@@ -145,3 +145,41 @@ hand, and checked only the two named census fixtures and hand-built rings. Its f
    - Item 3's formula, including doubled meetings.
    - The code's correctness otherwise.
    - The intuition that K follows the birth order, not the finished pattern.
+
+## Results (28 November)
+
+The run took 173 seconds under a 4 GiB cap with one thread (unit `clock-select-run`, no cut, peak 123 MiB). Outputs:
+[summary](summary.json), [gates](gates.json) and [rows](rows.jsonl.gz). One vote per closure.
+
+| # | Verdict | Count |
+| --- | --- | --- |
+| G | holds | Every gate holds. The referee's split is read back (152, 39, 986), and the closures number 1,819, 115 and 1,168. Nothing is born in the closing round, and K equals the decision-round pairs at all 106 later closures. Every round-1 closure has one birth, and its unheld pairs are K plus the start knots' whole choice. The natural rule commutes at 145 and closes odd at 53. Additivity holds wherever both parts commute. Item 3's counts and item 4's condition and sign agree. The fixtures are as item 5 says: rings of three to seven closed by a knot meeting all give K odd exactly for odd rings. Every commuting K is order-free. |
+| P1 | holds, without a case | K commutes and closes odd at none of the 986 closures, so there is no closure for the structural claim to fail at. |
+
+**P2, measured** (census-start closures, one vote per census start):
+
+| Category | Closures | K commutes | K commutes, odd | Newborn meets every start knot |
+| --- | --- | --- | --- | --- |
+| Odd minimal whole-choice set, round 1 | 141 | 21 | 6 | 12 (3 of them odd) |
+| Odd minimal set, later rounds | 11 | 0 | 0 | 0 |
+| Only nonminimal odd sets, round 1 | 38 | 6 | 1 | 1 (odd) |
+| Only nonminimal odd sets, later | 1 | 0 | 0 | 0 |
+| **No odd whole-choice set, round 1** | **912** | **74** | **0** | 11 |
+| **No odd whole-choice set, later** | **74** | **0** | **0** | 0 |
+| Not attaining odd | 642 | 59 | 0 | 0 |
+
+- **Where K closes odd.** It closes odd at 7 census closures, all of them closures where some set of knots already closes
+  odd. At the 986 it commutes 74 times, always even. It never commutes at a later closure.
+- **The samples.** In the extension K never commutes. In the second sample it commutes at 3 of 1,168 closures, none odd.
+- **Census start 2408**, a ring of five with one loose distinction at each knot, does not close: it stalls before any
+  birth. Read from the engine after the run: neighbouring ring knots meet no common knot, so the join rule cannot make
+  the five one group. It forms the five pairs of knots two steps apart, and each knot, with one loose distinction for
+  two groups, is short by one. So the configuration that item 4 shows would give K odd at such a closure, one birth
+  meeting every knot of an odd ring, is the one the join rule's pair condition keeps growth from making.
+
+**What it says.**
+- Growth's record of rounds does not pick an odd product where no set of knots carries one.
+- At the 986 the closing knot's pairs commute 74 times and always close even, and A320 has no other reading within the
+  rounds. So there the odd product of commuting checks remains a choice among birth choices.
+- The one configuration where the record would supply it is barred by the join rule's condition that every two knots
+  of a group meet a common knot.

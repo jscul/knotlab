@@ -6607,5 +6607,6 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The clock-selection study's P1 and measured counts. [Design](../research/CLOCK-SELECT-20261128-001/README.md)
 - **Challenge.** Within the rounds nothing varies this reading. Read the record otherwise: by the births' parents, or by the order of births within a round. A result about growth's selection must say which reading it uses.
 - **History.**
+  - 2026-11-28 · Tested (exhaustive over the census closures; referee pending): the reading commutes at 74 of the 986 closures with no odd whole-choice set, always even, and closes odd at 7 census closures, all where a set of knots already does; within the rounds it has no alternative. [The closing knot's pairs as the selection](../research/CLOCK-SELECT-20261128-001/decision.md)
   - 2026-11-28 · Entered with the clock-selection study's frozen design.
 

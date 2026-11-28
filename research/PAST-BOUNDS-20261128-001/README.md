@@ -138,3 +138,39 @@ gate population. Its findings and what changed:
    - The prefix and the counts are worded as measured.
    - The literature's span test is marked.
    - The weighting is stated in the question.
+
+## Results (28 November)
+
+The run took 352 seconds under a 4 GiB cap with one thread (unit `past-bounds-run`, no cut, peak 127 MiB). Outputs:
+[summary](summary.json), [gates](gates.json) and [rows](rows.jsonl.gz). One vote per five-knot start up to relabelling.
+
+| # | Verdict | Count |
+| --- | --- | --- |
+| G | holds | (i) The enumeration is the census's 3,772 five-knot starts with twelve distinctions, start for start. (ii) Their 872 closures (811, 60 and 1 by round) and every verdict equal the archived census rows. (iii) The witness is enumerated at fourteen, closes in round 1 by one birth meeting all five, attains odd, has no odd whole-choice set, and its 27 closing-knot pairs commute and close odd. (iv) The clock study's items 3 and 4 hold wherever defined. (v) The eligible-partner reading at twelve closes odd at exactly census starts 6797 and 7055, commuting at 22. (vi) Item 3 here holds at every round-1 closure of 13 and 14 distinctions, and the reviewer's (α) and (β) close with K odd and an odd whole-choice set. (vii) Every round-1 closure has one birth. |
+| P1 | holds | At no later closure grown from a 13- or 14-distinction start (109 and 183 target closures) does K commute. |
+| P2 | holds, as a consequence | None at 13 distinctions. |
+
+**P3, measured** (target closures attain odd under birth choices and have no odd whole-choice set):
+
+| D | Starts | Closures (by round 1/2/3) | Targets | K commutes there | K closes odd there | Eligible-partner reading odd there |
+| --- | --- | --- | --- | --- | --- | --- |
+| 12 | 3,772 | 872 (811/60/1) | 546 | 30 | 0 | 2 |
+| 13 | 6,854 | 1,189 (1,051/131/7) | 868 | 41 | 0 | 0 |
+| 14 | 10,127 | 1,320 (1,093/211/16) | 1,056 | 44 | 1 | 0 |
+
+- **The witness is unique.** Among all five-knot starts with up to fourteen distinctions, the closing knot's pairs close
+  odd at a target closure exactly once: at the clock referee's witness, a round-1 closure whose newborn meets all five
+  start knots. At 14, four target closures have a newborn meeting all five; only the witness's K commutes.
+- **Elsewhere K commutes only at round-1 targets whose newborn misses a start knot,** always even (30, 41 and 43). It
+  never commutes at a later target closure.
+- **The eligible-partner reading,** found after the clock study's run, closes odd past the bounds at no target closure.
+  Its four census closures do not generalize.
+- **The weighting.** Under one vote per five-knot start up to relabelling, K closes odd where no set of knots does at 1
+  of 1,056 target closures at fourteen distinctions (about 0.1%) and at none of 868 at thirteen.
+
+**What it says.**
+- Past the census's distinction bound, at five knots, growth's record (read as the closing knot's pairs) supplies an odd
+  product of commuting checks where no set of knots carries one exactly once, at the configuration the clock referee
+  built by hand.
+- Everywhere else, through fourteen distinctions, the odd product is carried by a set of knots or supplied by a choice
+  among birth choices. At round 1 this is a theorem (item 3); at later rounds it is P1, held on 292 target closures.

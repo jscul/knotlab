@@ -6602,11 +6602,12 @@ evidence: results and their status come from the records each entry links.
 
 **Assumed** · 2026-11-28 · scaffold
 
-- **Statement.** One selection of failing pairs is read off growth's record, one fixed choice per closure: the eligible pairs that include a distinction completed in the closing round (the closing knot's pairs). Every other pair commutes. The other reading of the rounds, the pairs decided in the last round in which a distinction was born, equals it at every later closure and is the natural rule at round 1, so it is not a second selection.
+- **Statement.** One selection of failing pairs is read off growth's record, one fixed choice per closure: the eligible pairs that include a distinction completed in the closing round (the closing knot's pairs). Every other pair commutes. The pairs decided in the last round in which a distinction was born equal it at every later closure and give the natural rule at round 1; other selections can use the same rounds (R1).
 - **Why.** Where no set of knots has an odd whole choice, an odd product of commuting checks exists only for a selection, and only a choice among birth choices supplies one (A314). The record's rounds are the one thing growth itself fixes about each pair, so they are the first place to look for a selection growth makes.
 - **Rests on it.** The clock-selection study's P1 and measured counts. [Design](../research/CLOCK-SELECT-20261128-001/README.md)
-- **Challenge.** Within the rounds nothing varies this reading. Read the record otherwise: by the births' parents, or by the order of births within a round. A result about growth's selection must say which reading it uses.
+- **Challenge.** K is a supplied selection. Compare it with other predicates on birth and completion rounds (4,906 selections at the 986, none odd) and with selections using the eligible pairs recorded in each round (one closes odd at 4 of the 986), and with the births' parents. A result about growth's selection must say which reading it uses.
 - **History.**
+  - 2026-11-28 · Refereed (R1, confirmed with fixes, two Blocks): K is well defined and its counts stand; its claim to exhaust the readings of the rounds is false, and ordinary growth from a 14-distinction start makes an odd K where no set of knots carries one. [Referee report](../research/CLOCK-SELECT-20261128-001/referee-R1/report.md)
   - 2026-11-28 · Tested (exhaustive over the census closures; referee pending): the reading commutes at 74 of the 986 closures with no odd whole-choice set, always even, and closes odd at 7 census closures, all where a set of knots already does; within the rounds it has no alternative. [The closing knot's pairs as the selection](../research/CLOCK-SELECT-20261128-001/decision.md)
   - 2026-11-28 · Entered with the clock-selection study's frozen design.
 

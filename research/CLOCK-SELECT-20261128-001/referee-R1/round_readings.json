@@ -1,0 +1,364 @@
+{
+  "weighting": "One vote per census start whose closure admits an odd birth choice and has no odd whole-choice set. Distinct unions are counted separately within each closure.",
+  "inputs": [
+    "The whole-choice referee's population_rows.jsonl.gz supplies the 986 start indices.",
+    "Its birth_later.jsonl supplies later holdings and widths. First-round holdings follow from the archived start and A3. The four odd examples and the first date-only example were grown again with forbid.py."
+  ],
+  "four dates": "For each eligible pair use the unordered pair of its distinctions' (birth, completion) rounds. Exhaust every union of classes present at each closure, including the empty choice. This includes rules that vary by a global histogram but treat pairs with the same dates alike within a closure.",
+  "why this exhausts four-date rules": "At one closure, two eligible pairs with the same input must receive the same declaration. At round one the only possible classes are two initially complete distinctions, or one initially complete and one initially loose. Their unions give the empty choice, the start knots' whole choice, the closing knot's pairs and the closure's whole choice. Some coincide when a class is empty.",
+  "unequal partner counts": "In each decision round, select an eligible pair exactly when its distinctions occur in different numbers of eligible pairs decided that round. Selection uses only that round's roster, with no holder identities, knot order, future information, sign test or use of the start index.",
+  "information used": "The second reading can recognize a distinction appearing in multiple eligible pairs. It uses their incidences, which the four dates of a single pair omit. The rule is chosen after the study and need not give commuting checks on other closures.",
+  "relabelling": "A relabelling permutes list entries while preserving the number of occurrences of each transported distinction. The inequality therefore selects exactly the transported pairs. The four positive examples were also checked with all distinction names reversed and with the orders within every birth round and every knot reversed.",
+  "scope": "The zero count for four-date readings is finite and specific to the 986 census closures. Other closed patterns and all other selection rules on the eligibility roster were not exhausted.",
+  "counts by closing round": {
+    "1": {
+      "closures": 912,
+      "four dates, distinct choices including empty": 3642,
+      "four dates, nonempty commuting even choices": 249,
+      "four dates, closures with a nonempty commuting even choice": 199,
+      "four dates, odd commuting choices": 0,
+      "unequal partner counts, nonempty": 912,
+      "unequal partner counts, nonempty commuting": 58,
+      "unequal partner counts, odd commuting": 4
+    },
+    "2": {
+      "closures": 73,
+      "four dates, distinct choices including empty": 1136,
+      "four dates, nonempty commuting even choices": 32,
+      "four dates, closures with a nonempty commuting even choice": 22,
+      "four dates, odd commuting choices": 0,
+      "unequal partner counts, nonempty": 73,
+      "unequal partner counts, nonempty commuting": 0,
+      "unequal partner counts, odd commuting": 0
+    },
+    "3": {
+      "closures": 1,
+      "four dates, distinct choices including empty": 128,
+      "four dates, nonempty commuting even choices": 0,
+      "four dates, closures with a nonempty commuting even choice": 0,
+      "four dates, odd commuting choices": 0,
+      "unequal partner counts, nonempty": 1,
+      "unequal partner counts, nonempty commuting": 0,
+      "unequal partner counts, odd commuting": 0
+    }
+  },
+  "counts over all 986": {
+    "closures": 986,
+    "four dates, distinct choices including empty": 4906,
+    "four dates, nonempty commuting even choices": 281,
+    "four dates, closures with a nonempty commuting even choice": 221,
+    "four dates, odd commuting choices": 0,
+    "unequal partner counts, nonempty": 986,
+    "unequal partner counts, nonempty commuting": 58,
+    "unequal partner counts, odd commuting": 4
+  },
+  "date-only commuting example distinct from the closing knot's pairs": {
+    "census start index": 61,
+    "start": "Four knots. One meets each of the other three, which each have two loose distinctions.",
+    "knots by round": [
+      4,
+      7,
+      8
+    ],
+    "eligible pairs by unordered date class": [
+      {
+        "dates": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "pairs": 12
+      },
+      {
+        "dates": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "pairs": 9
+      },
+      {
+        "dates": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "pairs": 12
+      }
+    ],
+    "eligible pairs involving a distinction loose at the start": 24,
+    "its check counts of odd parity": 0,
+    "its sign": "even",
+    "closing knot's pairs": 21,
+    "closing knot's check counts of odd parity": 10
+  },
+  "odd examples with unequal partner counts": [
+    {
+      "census start index": 5088,
+      "knots by round": [
+        5,
+        6
+      ],
+      "eligible pairs": 20,
+      "pairs selected by unequal partner counts": 15,
+      "all check counts by value": {
+        "2": 5,
+        "4": 5,
+        "6": 5
+      },
+      "all orders by literal word swaps": {
+        "3": 240,
+        "5": 240,
+        "7": 240
+      },
+      "knot subsets checked": 64,
+      "nonempty commuting whole choices, even": 0,
+      "nonempty commuting whole choices, odd": 0,
+      "start": "One knot meets four others in a chain, with a loose distinction at that knot and each chain end.",
+      "finished holdings": [
+        [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          8
+        ],
+        [
+          3,
+          6,
+          9
+        ],
+        [
+          7,
+          8,
+          9
+        ]
+      ],
+      "per-round eligible partner counts": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          5
+        ],
+        [
+          0,
+          6,
+          5
+        ],
+        [
+          0,
+          7,
+          3
+        ],
+        [
+          0,
+          8,
+          5
+        ],
+        [
+          0,
+          9,
+          5
+        ]
+      ],
+      "pairs selected": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "closing knot's pairs": 13,
+      "closing knot's check counts of odd parity": 6
+    },
+    {
+      "census start index": 5851,
+      "knots by round": [
+        5,
+        6
+      ],
+      "eligible pairs": 20,
+      "pairs selected by unequal partner counts": 12,
+      "all check counts by value": {
+        "0": 1,
+        "2": 6,
+        "4": 7,
+        "8": 1
+      },
+      "all orders by literal word swaps": {
+        "1": 96,
+        "3": 312,
+        "5": 216,
+        "7": 48,
+        "9": 48
+      },
+      "knot subsets checked": 64,
+      "nonempty commuting whole choices, even": 1,
+      "nonempty commuting whole choices, odd": 0
+    },
+    {
+      "census start index": 6797,
+      "knots by round": [
+        5,
+        6
+      ],
+      "eligible pairs": 28,
+      "pairs selected by unequal partner counts": 22,
+      "all check counts by value": {
+        "2": 1,
+        "4": 5,
+        "6": 7,
+        "10": 1,
+        "14": 1
+      },
+      "all orders by literal word swaps": {
+        "3": 72,
+        "5": 192,
+        "7": 168,
+        "9": 144,
+        "11": 120,
+        "13": 24
+      },
+      "knot subsets checked": 64,
+      "nonempty commuting whole choices, even": 3,
+      "nonempty commuting whole choices, odd": 0
+    },
+    {
+      "census start index": 7055,
+      "knots by round": [
+        5,
+        6
+      ],
+      "eligible pairs": 24,
+      "pairs selected by unequal partner counts": 16,
+      "all check counts by value": {
+        "0": 1,
+        "2": 4,
+        "4": 5,
+        "6": 2,
+        "8": 3
+      },
+      "all orders by literal word swaps": {
+        "1": 48,
+        "3": 216,
+        "5": 144,
+        "7": 240,
+        "9": 24,
+        "11": 48
+      },
+      "knot subsets checked": 64,
+      "nonempty commuting whole choices, even": 1,
+      "nonempty commuting whole choices, odd": 0
+    }
+  ]
+}

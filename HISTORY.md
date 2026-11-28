@@ -3,6 +3,10 @@
 Corrections are added here as new entries. Earlier versions stay in the git
 history. A withdrawn result keeps its files, with a notice explaining the gap.
 
+## 28 November 2026 · The closing knot's pairs refereed: two Blocks
+
+**Corrections from [an independent referee's report](research/CLOCK-SELECT-20261128-001/referee-R1/report.md), folded into [the decision](research/CLOCK-SELECT-20261128-001/decision.md).** The closing knot's pairs close odd at none of the 986 odd-attaining census closures with no odd whole-choice set, and every count stands. Two broader claims are withdrawn. The record of rounds allows other readings: one that uses which pairs were eligible together in a round closes odd at 4 of the 986. And the join rule does not keep out in general the closure where the closing knot's pairs close odd: from a five-knot start with 14 distinctions, beyond the census's 12, ordinary growth makes one with no odd whole-choice set.
+
 ## 28 November 2026 · Whole-choice sets refereed: one Block
 
 **Corrections from [an independent referee's report](research/NATIVE-CARRY-20261128-001/referee-R1/report.md), folded into [the decision](research/NATIVE-CARRY-20261128-001/decision.md).** The 1,028 odd minimal sets in the four populations and their two kinds (four mutually meeting knots, K_{2,3}) stand. Block: the closures without an odd minimal set do not all need a selection; 39 more have an odd nonminimal whole-choice set, so of the 1,177 odd-attaining census closures 152, 39 and 986 have an odd minimal set, an odd nonminimal one, and none. Narrowed: the classification's sizes; only four mutually meeting knots split into separated readers; a few later odd sets use pairs not decidable at birth; the parity reduction needs the unreduced pattern. Credit: for simple patterns the object is the literature's convex parity graph (Burger and Harborth), and an earlier whole-state study had tested the criterion on the census types.

@@ -148,6 +148,15 @@ hand, and checked only the two named census fixtures and hand-built rings. Its f
 
 ## Results (28 November)
 
+> **Refereed (R1, confirmed with fixes, two Blocks; [report](referee-R1/report.md)).** Corrections in full at the top of
+> [the decision](decision.md). The two Blocks:
+> - other readings of the record exist, and one using each round's eligible pairs closes odd at 4 of the 986;
+> - ordinary growth from a 14-distinction five-knot start makes K odd where no set of knots does, so the pair
+>   condition bars only the bare ring.
+>
+> Also corrected: "what it says" below, the sign statement, and the missing counts (24 census closures with the newborn
+> meeting every start knot: K commutes at 10, odd at 4).
+
 The run took 173 seconds under a 4 GiB cap with one thread (unit `clock-select-run`, no cut, peak 123 MiB). Outputs:
 [summary](summary.json), [gates](gates.json) and [rows](rows.jsonl.gz). One vote per closure.
 
@@ -178,8 +187,10 @@ The run took 173 seconds under a 4 GiB cap with one thread (unit `clock-select-r
   meeting every knot of an odd ring, is the one the join rule's pair condition keeps growth from making.
 
 **What it says.**
-- Growth's record of rounds does not pick an odd product where no set of knots carries one.
+- The closing knot's pairs close odd at none of the 986 odd-attaining census closures with no odd whole-choice set (as
+  narrowed by R1; other readings of the record exist).
 - At the 986 the closing knot's pairs commute 74 times and always close even, and A320 has no other reading within the
-  rounds. So there the odd product of commuting checks remains a choice among birth choices.
-- The one configuration where the record would supply it is barred by the join rule's condition that every two knots
-  of a group meet a common knot.
+  rounds by this reading. So there, by this reading, the odd product of commuting checks remains a choice among birth
+  choices.
+- The pair condition prevents one birth from closing the unmodified five-knot ring. At a five-knot start with two
+  additional doubled meetings, ordinary growth closes with an odd K and no odd whole-choice set (R1).

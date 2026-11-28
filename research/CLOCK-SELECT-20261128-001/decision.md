@@ -1,28 +1,52 @@
-# The closing knot's pairs as the selection: growth's record picks no odd product where no set of knots carries one
+# The closing knot's pairs as the selection: they close odd at none of the 986 census closures with no odd whole-choice set
+
+> **Referee report R1, 28 November 2026: confirmed with fixes, two Blocks** ([the report](referee-R1/report.md)). All
+> 3,102 closure rows and the frozen counts reproduce. Read this record with these corrections (logged in
+> `docs/CORRECTIONS.md`):
+> - **Block: the rounds allow more than one reading.** "Within the rounds there is one reading" and "growth's record of
+>   rounds does not pick an odd product" are withdrawn. What stands: the closing knot's pairs close odd at none of the
+>   986 odd-attaining census closures with no odd whole-choice set. Every rule that sees only the two distinctions'
+>   birth and completion rounds gives one of 4,906 selections there, none closing odd. But a fixed rule that also uses
+>   which pairs were eligible together in a round does close odd at 4 of the 986: select a pair when its two
+>   distinctions have different numbers of eligible partners in their decision round. It was found during review and
+>   has no predictive status.
+> - **Block: the join rule does not bar the configuration in general.** The pair condition stalls the bare ring of five
+>   (census start 2408). But a five-knot start with two more doubled meetings (14 distinctions) closes under ordinary
+>   growth, and there the closing knot's pairs close odd while no set of knots has an odd whole choice. The census
+>   allows at most 12 distinctions. Census start 6830's stall is the common-knot veto, not the pair condition.
+> - **Narrowing.** The sign statement needs both cases (the number of start meetings when all counts are even, plus
+>   n(n − 1)/2 when all odd). The ring of five closed by a knot meeting all is hand-built, not one of the 986. The
+>   claim that K is some set's whole choice exactly when no two start meetings are disjoint holds across these
+>   populations, not for every multiplicity. The selected choices do not split into readers.
+> - **Not a block.** Missing counts: where the newborn meets every start knot (24 census closures), K commutes at 10
+>   and closes odd at 4. P1 has no counterexample and no case satisfying its antecedent.
+
 
 Epic `CLOCK-SELECT-20261128-001`, at the owner's go-ahead ("Yes, let's do 1") on direction 1 of the whole-choice study.
 Design, frozen predictions, review and results: [README.md](README.md); code [clockselect.py](clockselect.py);
 outputs [summary.json](summary.json), [gates.json](gates.json) and [rows.jsonl.gz](rows.jsonl.gz). One vote per
-closure. Independent referee pending (brief in `referee-R1/`).
+closure. Refereed (R1, confirmed with fixes, two Blocks; [report](referee-R1/report.md)).
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt — whether the closing knot's pairs supply an odd product at the 986 closures with no odd whole-choice set | **Status:** Successful | All gates hold; P1 holds with no case to test (K closes odd at none of the 986); referee pending |
-| Local direction — a selection drawn from growth's record of rounds | Retire | Within the rounds there is one reading (A320). It commutes at 74 of the 986, always even, and closes odd only where a set of knots already does (7 closures) |
-| Broader exploration — the readers' games on growth's closures | Known alternatives | At the 986 the odd product of commuting checks stays a choice among birth choices; the configuration that would let the record supply it is barred by the join rule |
-| Long-term goal — G18 Comparing growth laws | Capability gained | The join rule's pair condition (every two knots of a group meet a common knot) is located as what keeps growth from making the closure where its record would select an odd product |
+| This attempt — whether the closing knot's pairs supply an odd product at the 986 closures with no odd whole-choice set | **Status:** Successful | All gates hold; P1 has no counterexample and no case satisfying its antecedent (K closes odd at none of the 986); refereed |
+| Local direction — a selection drawn from growth's record | Continue (R1) | K closes odd at none of the 986, but other readings exist: a rule using the eligible pairs of each round closes odd at 4 of them, and ordinary growth from a 14-distinction start makes K odd where no set of knots carries one |
+| Broader exploration — the readers' games on growth's closures | Known alternatives | Within the census bounds K adds nothing; beyond them ordinary growth can make an odd K (R1); the selected choices are odd products, not readers' games |
+| Long-term goal — G18 Comparing growth laws | Capability gained | The pair condition stalls the bare ring of five, and dropping it there gives an odd K (R1's one-change control); with two doubled meetings ordinary growth gives one too |
 
 The selection read off growth's record is the closing knot's pairs: the eligible pairs that include a distinction
 completed in the closing round. The other reading of the rounds coincides with it (item 1). At round 1 it is the
 closure's whole choice minus the start knots'.
 - **By hand:** where the newborn meets every start knot, it commutes exactly when every start knot's meeting count has
-  one parity, and it then closes with the parity of the start's meeting count. So a ring of n closed by a knot meeting
-  all n gives an odd product exactly when n is odd.
+  one parity. Its sign is then the parity of the number of start meetings when all counts are even, and of that number
+  plus n(n − 1)/2 when they are all odd (R1). So a ring of n closed by a knot meeting all n gives an odd product exactly
+  when n is odd.
 - **In the census closures:** it commutes at 160, all round 1, and closes odd at 7, all where a set of knots already
   closes odd. At the 986 it commutes 74 times and always closes even.
-- **The configuration that would have worked** is a ring of five with one loose distinction at each knot (census start
-  2408). It stalls: the join rule cannot make the five knots one group, because neighbouring ring knots meet no common
-  knot.
+- **The bare ring of five** with one loose distinction at each knot (census start 2408) stalls: the join rule cannot
+  make the five knots one group, because neighbouring ring knots meet no common knot. With two more doubled meetings
+  (14 distinctions, beyond the census bounds) ordinary growth closes it and K closes odd where no set of knots does
+  (R1).
 
 **Next step:** Research directions — #1 recommended; awaiting the owner's choice between #1 and #2
 
@@ -34,7 +58,9 @@ closure's whole choice minus the start knots'.
 | 4 | Credit check: Kleitman; Conway–Gordon and Sachs; Chartrand–Harary; Burger–Harborth | 1/3 — Incremental | 3/3 — Ready | Read the works → credit lines | Alternative · deferred |
 
 1. **Payoff 2/3:** it would name the law feature that decides whether growth's record can select the readers'
-   contradiction. The candidate is the pair condition that kept census starts 6830 and 2408 from their missing births.
+   contradiction (R1: whether the stated selection gives an odd product of commuting checks). The five-knot ring stalls
+   on the pair condition; at census start 6830 the three candidate parents meet a common knot and the common-knot veto
+   prevents their joint birth (R1).
    **Concreteness 3/3:** the variant is one condition removed, and the measure is this study's. It changes a growth law,
    which this program's G18 compares.
 2. **Payoff 3/3**, **Concreteness 1/3**, as before. This is the standing 3/3 direction at a STOP.
@@ -89,6 +115,6 @@ All were fixed, and P1 was restated before the freeze.
 
 - **The record follows the birth order, and the join rule fixes which orders exist.** A knot meeting every knot of a ring
   of five carries the ring's odd product in its own pairs exactly when it is the newborn (item 4). It does not when the
-  newborn is on the ring (census start 5088). Growth makes only the second, because a newborn's parents must pairwise
-  meet a common knot. So the rule that orders births is what keeps the contradiction out of growth's record. The
-  cheapest test is direction 1's variant law.
+  newborn is on the ring (census start 5088). From the census starts growth makes only the second; from a start with
+  two more doubled meetings it makes the first (R1). So the rule that orders births decides, start by start, whether the
+  contradiction appears in growth's record. The cheapest test is direction 1's variant law.

@@ -1,0 +1,1048 @@
+{
+  "round-one counts, by number of start distinctions then parents": {
+    "13": {
+      "1": {
+        "one-birth closures": 295,
+        "K commutes": 53,
+        "K odd": 0,
+        "K odd and no odd whole choice": 0
+      },
+      "2": {
+        "one-birth closures": 556,
+        "K commutes": 13,
+        "K odd": 0,
+        "K odd and no odd whole choice": 0
+      },
+      "3": {
+        "one-birth closures": 124,
+        "K commutes": 0,
+        "K odd": 0,
+        "K odd and no odd whole choice": 0
+      },
+      "4": {
+        "one-birth closures": 63,
+        "K commutes": 2,
+        "K odd": 2,
+        "K odd and no odd whole choice": 0
+      },
+      "5": {
+        "one-birth closures": 13,
+        "K commutes": 1,
+        "K odd": 0,
+        "K odd and no odd whole choice": 0
+      }
+    },
+    "14": {
+      "1": {
+        "one-birth closures": 233,
+        "K commutes": 39,
+        "K odd": 0,
+        "K odd and no odd whole choice": 0
+      },
+      "2": {
+        "one-birth closures": 554,
+        "K commutes": 19,
+        "K odd": 0,
+        "K odd and no odd whole choice": 0
+      },
+      "3": {
+        "one-birth closures": 152,
+        "K commutes": 4,
+        "K odd": 4,
+        "K odd and no odd whole choice": 0
+      },
+      "4": {
+        "one-birth closures": 126,
+        "K commutes": 5,
+        "K odd": 0,
+        "K odd and no odd whole choice": 0
+      },
+      "5": {
+        "one-birth closures": 28,
+        "K commutes": 3,
+        "K odd": 3,
+        "K odd and no odd whole choice": 1
+      }
+    }
+  },
+  "round-one weighting": "One vote per start up to relabelling; a closing birth takes the sole loose distinction of each parent.",
+  "four-parent 13-distinction premises, same weighting": {
+    "one loose per proposed parent, none at the fifth": 252,
+    "these passing the pair condition": 105,
+    "these passing the pair condition and veto": 63,
+    "K commutes before either group test": 8,
+    "ordinary one-birth closures with commuting K": 2
+  },
+  "four-parent 13-distinction survivors equal the two named fixtures up to relabelling": true,
+  "parity test": "For each parent count, the parents are fixed labels. All 1,024 subsets of the ten possible odd start meetings get one vote each. No start arity or group condition is required except the explicitly indicated forced veto.",
+  "abstract counts by number of parents": {
+    "1": {
+      "odd-multiplicity patterns": 1024,
+      "K commutes, allowing empty": 128
+    },
+    "2": {
+      "odd-multiplicity patterns": 1024,
+      "K commutes, allowing empty": 16
+    },
+    "3": {
+      "odd-multiplicity patterns": 1024,
+      "K commutes, allowing empty": 8,
+      "K odd before the veto": 4,
+      "K odd after excluding a forced veto": 1
+    },
+    "4": {
+      "odd-multiplicity patterns": 1024,
+      "K commutes, allowing empty": 16,
+      "K odd before the veto": 8,
+      "K odd after excluding a forced veto": 8,
+      "[1, 1, 1, 3]": 4,
+      "[0, 2, 2, 2]": 4
+    },
+    "5": {
+      "odd-multiplicity patterns": 1024,
+      "K commutes, allowing empty": 64,
+      "K odd before the veto": 32,
+      "K odd after excluding a forced veto": 32,
+      "of those, without an odd whole choice": 12
+    }
+  },
+  "14-distinction placements on the required ring of five odd meetings": {
+    "weighting": "One vote per pair of additional doubled meetings on the fixed labelled ring; cyclic relabelling takes any sharing placement to any other.",
+    "placements of two doubled meetings": 10,
+    "the two doubled meetings share a knot": 5,
+    "all pairs have a common knot": 5
+  },
+  "fixture labels": "0 through 4 are start knots and 5 is the newborn. The fixture check counts literal copies of each distinction.",
+  "fixtures": {
+    "alpha": {
+      "start distinctions": 13,
+      "start meetings [knot, knot, multiplicity]": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "parents each with one loose distinction": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "possible common knots for each parent pair": [
+        [
+          1,
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          3,
+          [
+            4
+          ]
+        ],
+        [
+          1,
+          4,
+          [
+            3
+          ]
+        ],
+        [
+          2,
+          3,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          4,
+          [
+            1
+          ]
+        ],
+        [
+          3,
+          4,
+          [
+            1
+          ]
+        ]
+      ],
+      "start meeting counts by knot": [
+        4,
+        6,
+        4,
+        2,
+        2
+      ],
+      "ordinary growth": {
+        "round": 1,
+        "births": 1,
+        "fresh distinctions": 0,
+        "newborn parity implied by the sum of start laws": true
+      },
+      "K": {
+        "pairs": 22,
+        "odd cross pairs": 0,
+        "sign": 1
+      },
+      "K integer counts [knot, knot, cross count]": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          5,
+          12
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          14
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          10
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          3,
+          5,
+          4
+        ],
+        [
+          4,
+          5,
+          4
+        ]
+      ],
+      "K by word cancellation in all orders": {
+        "1": 720
+      },
+      "start whole choice": {
+        "pairs": 10,
+        "odd cross pairs": 0,
+        "sign": 0
+      },
+      "entire closure whole choice": {
+        "pairs": 32,
+        "odd cross pairs": 0,
+        "sign": 1
+      },
+      "all 64 knot subsets": {
+        "empty": 43,
+        "even": 11,
+        "fails commutation": 6,
+        "odd": 4
+      },
+      "odd whole-choice subsets": [
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "attains odd at birth": true
+    },
+    "beta": {
+      "start distinctions": 13,
+      "start meetings [knot, knot, multiplicity]": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          2
+        ]
+      ],
+      "parents each with one loose distinction": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "possible common knots for each parent pair": [
+        [
+          1,
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          3,
+          [
+            4
+          ]
+        ],
+        [
+          1,
+          4,
+          [
+            3
+          ]
+        ],
+        [
+          2,
+          3,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          4,
+          [
+            1
+          ]
+        ],
+        [
+          3,
+          4,
+          [
+            1
+          ]
+        ]
+      ],
+      "start meeting counts by knot": [
+        4,
+        5,
+        3,
+        3,
+        3
+      ],
+      "ordinary growth": {
+        "round": 1,
+        "births": 1,
+        "fresh distinctions": 0,
+        "newborn parity implied by the sum of start laws": true
+      },
+      "K": {
+        "pairs": 22,
+        "odd cross pairs": 0,
+        "sign": 1
+      },
+      "K integer counts [knot, knot, cross count]": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          5,
+          12
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          12
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          8
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "K by word cancellation in all orders": {
+        "1": 720
+      },
+      "start whole choice": {
+        "pairs": 14,
+        "odd cross pairs": 0,
+        "sign": 0
+      },
+      "entire closure whole choice": {
+        "pairs": 36,
+        "odd cross pairs": 0,
+        "sign": 1
+      },
+      "all 64 knot subsets": {
+        "empty": 43,
+        "even": 13,
+        "fails commutation": 6,
+        "odd": 2
+      },
+      "odd whole-choice subsets": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "attains odd at birth": true
+    },
+    "14-distinction witness": {
+      "start distinctions": 14,
+      "start meetings [knot, knot, multiplicity]": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          4,
+          2
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "parents each with one loose distinction": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "possible common knots for each parent pair": [
+        [
+          0,
+          1,
+          [
+            3
+          ]
+        ],
+        [
+          0,
+          2,
+          [
+            4
+          ]
+        ],
+        [
+          0,
+          3,
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          0,
+          4,
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          1,
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          3,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          4,
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          2,
+          3,
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          2,
+          4,
+          [
+            0
+          ]
+        ],
+        [
+          3,
+          4,
+          [
+            0
+          ]
+        ]
+      ],
+      "start meeting counts by knot": [
+        6,
+        2,
+        2,
+        4,
+        4
+      ],
+      "ordinary growth": {
+        "round": 1,
+        "births": 1,
+        "fresh distinctions": 0,
+        "newborn parity implied by the sum of start laws": true
+      },
+      "K": {
+        "pairs": 27,
+        "odd cross pairs": 0,
+        "sign": 1
+      },
+      "K integer counts [knot, knot, cross count]": [
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          0,
+          2,
+          6
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          5,
+          18
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          4
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          12
+        ],
+        [
+          4,
+          5,
+          12
+        ]
+      ],
+      "K by word cancellation in all orders": {
+        "1": 720
+      },
+      "start whole choice": {
+        "pairs": 9,
+        "odd cross pairs": 10,
+        "sign": null
+      },
+      "entire closure whole choice": {
+        "pairs": 36,
+        "odd cross pairs": 10,
+        "sign": null
+      },
+      "all 64 knot subsets": {
+        "empty": 42,
+        "fails commutation": 22
+      },
+      "odd whole-choice subsets": [],
+      "attains odd at birth": true
+    },
+    "16-distinction control with two new meetings between knots 1 and 2": {
+      "start distinctions": 16,
+      "start meetings [knot, knot, multiplicity]": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          4,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "parents each with one loose distinction": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "possible common knots for each parent pair": [
+        [
+          0,
+          1,
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          0,
+          2,
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          0,
+          3,
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          0,
+          4,
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          1,
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          3,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          4,
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          2,
+          3,
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          2,
+          4,
+          [
+            0
+          ]
+        ],
+        [
+          3,
+          4,
+          [
+            0
+          ]
+        ]
+      ],
+      "start meeting counts by knot": [
+        6,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ordinary growth": {
+        "round": 1,
+        "births": 1,
+        "fresh distinctions": 0,
+        "newborn parity implied by the sum of start laws": true
+      },
+      "K": {
+        "pairs": 33,
+        "odd cross pairs": 0,
+        "sign": 1
+      },
+      "K integer counts [knot, knot, cross count]": [
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          0,
+          2,
+          8
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          5,
+          18
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          1,
+          5,
+          12
+        ],
+        [
+          2,
+          3,
+          8
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          12
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          12
+        ],
+        [
+          4,
+          5,
+          12
+        ]
+      ],
+      "K by word cancellation in all orders": {
+        "1": 720
+      },
+      "start whole choice": {
+        "pairs": 19,
+        "odd cross pairs": 10,
+        "sign": null
+      },
+      "entire closure whole choice": {
+        "pairs": 52,
+        "odd cross pairs": 10,
+        "sign": null
+      },
+      "all 64 knot subsets": {
+        "empty": 42,
+        "fails commutation": 22
+      },
+      "odd whole-choice subsets": [],
+      "attains odd at birth": true
+    }
+  }
+}

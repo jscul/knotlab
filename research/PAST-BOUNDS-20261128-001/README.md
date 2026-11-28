@@ -32,22 +32,23 @@ Four-knot starts at 13 and 14 are not run; their parity differs, since odd meeti
    - Every two of the five knots meet a common knot, so one birth meets all five.
    - Every meeting count is even, and there are 9 start meetings, so K closes odd.
    - No set of knots has an odd whole choice (all 64 checked).
-3. **At round 1 the whole question is settled by hand (the reviewer's argument).** At a round-1 closure of a five-knot
+3. **At round 1 the question is restricted by hand (the reviewer's argument).** At a round-1 closure of a five-knot
    start whose birth has k parents, K closes odd at a closure with no odd whole-choice set only when k = 5 and D is even:
    - **k = 1 or 2:** a commuting K closes even.
-   - **k = 3:** each non-parent meets every parent with its own parity. Odd parity would mean meeting all three parents,
+   - **k = 3:** assume K commutes (R1). Each non-parent meets every parent with its own parity. Odd parity would mean meeting all three parents,
      which the common-knot veto bars. The sign is then the common parity of the three parent–parent meetings: odd only
      when they meet once each. Then the newborn and its parents are four mutually meeting knots, an odd whole-choice
      set.
-   - **k = 4, one non-parent:** where K commutes it closes with D's parity. At D = 13 the pair condition leaves two starts
-     up to relabelling, (α) and (β), and each has an odd whole-choice set:
+   - **k = 4, one non-parent:** where K commutes it closes with D's parity. At thirteen distinctions the pair condition
+     leaves 105 of the 252 starts with these loose counts. Of the 63 also passing the veto, exactly (α) and (β) have
+     commuting K (R1), and each has an odd whole-choice set:
      - (α): the newborn with three parents is four mutually meeting knots;
      - (β): the whole closure's choice commutes, so by the clock study's additivity either it or the start knots' whole
        choice closes odd.
    - **k = 5:** item 1.
 
-   So at round 1, closures with K odd and no odd set can occur only at D = 14 with the newborn meeting all five; the
-   open question is the later closures.
+   So item 3 restricts an odd round-one target to an all-five birth at even size; the census finds one such target
+   through fourteen (R1). The open question is the later closures.
 
 ## Population and weighting
 
@@ -141,7 +142,15 @@ gate population. Its findings and what changed:
 
 ## Results (28 November)
 
-The run took 352 seconds under a 4 GiB cap with one thread (unit `past-bounds-run`, no cut, peak 127 MiB). Outputs:
+> **Refereed (R1, confirmed with fixes, one Block; [report](referee-R1/report.md)).** Corrections in full at the top of
+> [the decision](decision.md):
+> - **Block:** the uniqueness is K's; other fixed readings of the record give odd products at further targets.
+> - The counts are bounded by the caps and the weighting, and at sixteen distinctions another start gives a target.
+> - The forty-knot cap cut 16, 20 and 25 growths at 12, 13 and 14 distinctions.
+> - Target counts by round are 501/44/1, 759/103/6 and 873/168/15. Every commuting target K occurs in round one.
+
+The run took 352 seconds under a 4 GiB cap with one thread (unit `past-bounds-run`, peak 127 MiB). All starts were
+processed; the forty-knot cap cut 16, 20 and 25 growths at 12, 13 and 14 distinctions (R1). Outputs:
 [summary](summary.json), [gates](gates.json) and [rows](rows.jsonl.gz). One vote per five-knot start up to relabelling.
 
 | # | Verdict | Count |
@@ -158,19 +167,26 @@ The run took 352 seconds under a 4 GiB cap with one thread (unit `past-bounds-ru
 | 13 | 6,854 | 1,189 (1,051/131/7) | 868 | 41 | 0 | 0 |
 | 14 | 10,127 | 1,320 (1,093/211/16) | 1,056 | 44 | 1 | 0 |
 
-- **The witness is unique.** Among all five-knot starts with up to fourteen distinctions, the closing knot's pairs close
-  odd at a target closure exactly once: at the clock referee's witness, a round-1 closure whose newborn meets all five
-  start knots. At 14, four target closures have a newborn meeting all five; only the witness's K commutes.
+Round-one/two/three target counts are 501/44/1, 759/103/6 and 873/168/15 respectively. Every commuting target K occurs
+in round one (R1).
+
+- **The witness is the only K target in this census (as bounded by R1).** Under ordinary parity growth through four
+  rounds with a forty-knot cap, K closes odd at one of 16,981 five-knot starts with 13 or 14 distinctions, counting each
+  start up to relabelling once (and at none of the 3,772 with twelve). That start is one of 1,056 targets at fourteen
+  distinctions: the clock referee's witness, a round-1 closure whose newborn meets all five start knots. At 14, four target closures have a newborn meeting all five; only the witness's K commutes.
 - **Elsewhere K commutes only at round-1 targets whose newborn misses a start knot,** always even (30, 41 and 43). It
   never commutes at a later target closure.
 - **The eligible-partner reading,** found after the clock study's run, closes odd past the bounds at no target closure.
-  Its four census closures do not generalize.
+  It closes odd at zero of 868 and zero of 1,056 targets at thirteen and fourteen respectively (R1).
 - **The weighting.** Under one vote per five-knot start up to relabelling, K closes odd where no set of knots does at 1
-  of 1,056 target closures at fourteen distinctions (about 0.1%) and at none of 868 at thirteen.
+  of 1,056 target closures at fourteen distinctions (about 0.1%) and at none of 868 at thirteen. With one vote per
+  distinct labelling of the five knots it is 60 of 111,180 (R1). At sixteen distinctions the witness with two more
+  shared distinctions is another target (R1), so "through fourteen" is a bound of the census.
 
 **What it says.**
-- Past the census's distinction bound, at five knots, growth's record (read as the closing knot's pairs) supplies an odd
+- Past the census's distinction bound, at five knots and under the caps, growth's record read as the closing knot's
+  pairs (K) supplies an odd
   product of commuting checks where no set of knots carries one exactly once, at the configuration the clock referee
   built by hand.
-- Everywhere else, through fourteen distinctions, the odd product is carried by a set of knots or supplied by a choice
-  among birth choices. At round 1 this is a theorem (item 3); at later rounds it is P1, held on 292 target closures.
+- K closes odd at no other target in this census. Across the two new sizes, 282 grown closures do not attain odd under
+  any birth choice (R1). Other fixed readings of the record give odd products at further targets (R1).

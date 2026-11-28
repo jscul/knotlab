@@ -3,6 +3,10 @@
 Corrections are added here as new entries. Earlier versions stay in the git
 history. A withdrawn result keeps its files, with a notice explaining the gap.
 
+## 28 November 2026 · Past the census bounds refereed: one Block
+
+**Corrections from [an independent referee's report](research/PAST-BOUNDS-20261128-001/referee-R1/report.md), folded into [the decision](research/PAST-BOUNDS-20261128-001/decision.md).** In the capped census of five-knot starts with 13 or 14 distinctions, the closing knot's pairs close odd where no set of knots does at exactly one start, and never at later rounds. Withdrawn: that this uniqueness belongs to growth's record as a whole. Other fixed readings of the same record give odd products at further starts (two at fourteen, three at thirteen). Narrowed: the census's caps and weighting, and the premises of the round-1 argument.
+
 ## 28 November 2026 · The closing knot's pairs refereed: two Blocks
 
 **Corrections from [an independent referee's report](research/CLOCK-SELECT-20261128-001/referee-R1/report.md), folded into [the decision](research/CLOCK-SELECT-20261128-001/decision.md).** The closing knot's pairs close odd at none of the 986 odd-attaining census closures with no odd whole-choice set, and every count stands. Two broader claims are withdrawn. The record of rounds allows other readings: one that uses which pairs were eligible together in a round closes odd at 4 of the 986. And the join rule does not keep out in general the closure where the closing knot's pairs close odd: from a five-knot start with 14 distinctions, beyond the census's 12, ordinary growth makes one with no odd whole-choice set.

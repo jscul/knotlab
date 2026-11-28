@@ -218,3 +218,44 @@ it: random two-holder patterns and starts with five and six mutually sharing kno
    - The path bond is checked at every pair, not only at representatives.
    - `OVERLAP-READ-20261111-001` is cited.
    - Words: steps in a tree for "farther" and "nearer", no unqualified distances, "knot" for "junction".
+
+## Results (28 November)
+
+The run took 208 seconds under a 4 GiB cap with one thread (unit `law-or-history-run`, peak 194 MiB). Outputs:
+[gates](gates.json), [summary](summary.json) and [every pair](rounds.json.gz). Population counts are one per unordered
+pair per round; the gates count patterns, parts, bonds and queries.
+
+| # | Verdict | Count |
+| --- | --- | --- |
+| G | holds | (i) 150 of 150 draws, 672,024 parts, 4,347 bonds, 531 knot pairs, 1,062 runs of the program and 1,028 of the enumeration, no disagreement of any kind. (ii) 2,000 of 2,000 parts holding the outside knot met their needs. (iii)–(v) hold at every round and every pair. (vi) 140 sets passed the canonical test. (vii) The least cut equalled B_par at every pair of the rounds read in full. (viii) The two readers agreed at all 60 departures there. (ix) holds. |
+| P1 | **holds** | At all 86 departures B_NAE = W + 1: 66 read directly (60 at the rounds read in full, 6 representatives at the larger rounds) and 20 through their orbits. |
+| P2 | measured | Below. |
+
+The corollaries of item 6, scored as checks, hold at all 953 pairs: B_NAE ≥ 2s, B_NAE = s + 1 exactly at the 27 offshoot
+pairs, and B_NAE ≥ B_par.
+
+**P2, measured.**
+
+| m | Round | Departures | B_NAE − B_par | Sets listed by the enumeration |
+| --- | --- | --- | --- | --- |
+| 3 | 2 | 6 | 1 at all 6 | 1 each |
+| 3 | 3 | 6 | 1 at 3, 2 at 3 | 4 or 12 |
+| 3 | 4 | 12 | 1 at all 12 | 1 each |
+| 3 | 5 | 12 | 1 at all 12 | not run (larger round) |
+| 3 | 6 | 6 | 1 at all 6 | not run |
+| 4 | 2 | 12 | 1 at all 12 | 1 each |
+| 4 | 3 | 24 | 1 at 12, 2 at 12 | 2 or 12 |
+| 4 | 4 | 8 | 2 at all 8 | not run |
+
+**What it says.**
+- **Not-all-equal reads exactly the cheapest path count plus one between the members of a grown round,** at all 953
+  pairs: 867 by item 6, 86 read exactly. Parity reads the same count at 867 pairs and one or two less at the other 86,
+  where cycles of the history let a set save two distinctions per cycle. Under not-all-equal a cycle saves one only if
+  it is odd, and the only odd cycles run through the start knots' own meetings, where closing one costs more than it
+  saves.
+- **Neither law reads the round's steps** (item 6). On these two-holder histories both laws' bond distance between two
+  members is at least twice their witnessed steps, and steps plus one only beside an offshoot. The obstruction found
+  under parity is the history's, not the law's.
+- These are counts on two start families through rounds 6 and 4. Items 1–6 are proved for every two-holder system with
+  an outside knot (item 6's last step uses the ruler study's computed P2). P1 is computed on the 86 departures, not
+  proved.

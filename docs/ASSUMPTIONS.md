@@ -375,6 +375,7 @@ evidence: results and their status come from the records each entry links.
 | [A317](#a317--a-split-and-its-merges-count-as-the-same-game-encoded) | A split and its merges count as the same game, encoded | scaffold | Assumed |
 | [A318](#a318--a-failing-pair-read-as-a-cell-on-its-four-cross-pairs) | A failing pair read as a cell on its four cross pairs | scaffold | Assumed |
 | [A319](#a319--hand-built-starts-holding-the-smallest-non-orientable-even-choices) | Hand-built starts holding the smallest non-orientable even choices | scaffold | Assumed |
+| [A320](#a320--the-closing-knots-pairs-read-as-a-selection-of-failing-pairs) | The closing knot's pairs read as a selection of failing pairs | scaffold | Assumed |
 
 ## Entries
 
@@ -6596,3 +6597,15 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-11-28 · Refereed (R1, confirmed with fixes): B1 closes with (b) already held at the start; B2 and B4 complete their kinds with start distinctions that acquire a newborn as their second holder; at census start 6830 removing only the common-knot veto closes it into (c); each six-pair kind needs at least thirteen start distinctions. [Referee report](../research/EVEN-ORIENT-20261127-001/referee-R1/report.md)
   - 2026-11-28 · Entered with the even-orientation study's frozen design; tested in its run (B1, B2 and B4 close into the kinds, B3 stalls; the B1 family as above). [Why growth's minimal even choices can be oriented](../research/EVEN-ORIENT-20261127-001/decision.md)
+
+### A320 · The closing knot's pairs read as a selection of failing pairs
+
+**Assumed** · 2026-11-28 · scaffold
+
+- **Statement.** One selection of failing pairs is read off growth's record, one fixed choice per closure: the eligible pairs that include a distinction completed in the closing round (the closing knot's pairs). Every other pair commutes. The other reading of the rounds, the pairs decided in the last round in which a distinction was born, equals it at every later closure and is the natural rule at round 1, so it is not a second selection.
+- **Why.** Where no set of knots has an odd whole choice, an odd product of commuting checks exists only for a selection, and only a choice among birth choices supplies one (A314). The record's rounds are the one thing growth itself fixes about each pair, so they are the first place to look for a selection growth makes.
+- **Rests on it.** The clock-selection study's P1 and measured counts. [Design](../research/CLOCK-SELECT-20261128-001/README.md)
+- **Challenge.** Within the rounds nothing varies this reading. Read the record otherwise: by the births' parents, or by the order of births within a round. A result about growth's selection must say which reading it uses.
+- **History.**
+  - 2026-11-28 · Entered with the clock-selection study's frozen design.
+

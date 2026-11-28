@@ -376,6 +376,7 @@ evidence: results and their status come from the records each entry links.
 | [A318](#a318--a-failing-pair-read-as-a-cell-on-its-four-cross-pairs) | A failing pair read as a cell on its four cross pairs | scaffold | Assumed |
 | [A319](#a319--hand-built-starts-holding-the-smallest-non-orientable-even-choices) | Hand-built starts holding the smallest non-orientable even choices | scaffold | Assumed |
 | [A320](#a320--the-closing-knots-pairs-read-as-a-selection-of-failing-pairs) | The closing knot's pairs read as a selection of failing pairs | scaffold | Assumed |
+| [A321](#a321--a-members-bond-distance-is-read-over-the-distinctions-it-holds) | A member's bond distance is read over the distinctions it holds | scaffold | Assumed |
 
 ## Entries
 
@@ -6613,3 +6614,13 @@ evidence: results and their status come from the records each entry links.
   - 2026-11-28 · Tested (exhaustive over the census closures; referee pending): the reading commutes at 74 of the 986 closures with no odd whole-choice set, always even, and closes odd at 7 census closures, all where a set of knots already does; within the rounds it has no alternative. The subsequent referee withdrew the original exclusivity claim. [The closing knot's pairs as the selection](../research/CLOCK-SELECT-20261128-001/decision.md)
   - 2026-11-28 · Entered with the clock-selection study's frozen design.
 
+### A321 · A member's bond distance is read over the distinctions it holds
+
+**Assumed** · 2026-11-28 · scaffold
+
+- **Statement.** The bond distance between two knots is the least bond distance between a distinction one holds and a distinction the other holds (the member bond distance B). The ruler study reads it between the members of one round of the widening rosters.
+- **Why.** Bond distance is defined between distinctions, and a member is a knot. Taking the least over held distinctions lets any distinction a member holds stand for it, and the program's other readings of knots (steps through meetings, witnessed steps) also use every distinction a knot holds.
+- **Rests on it.** The ruler study's P1 and P2. [Design](../research/RULER-GROWN-20261128-001/README.md)
+- **Challenge.** Read over loose distinctions only (P1's second part, at the smaller rounds), over shared distinctions only, or between chosen distinctions; read the greatest instead of the least.
+- **History.**
+  - 2026-11-28 · Entered with the ruler study's frozen design.

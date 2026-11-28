@@ -237,3 +237,62 @@ population. It computed only on structures outside it: starts with five to seven
    - For five or more knots the full B equals W° + 1, the cheapest path with S counted as one knot of 2m places, less
      one for each step between S and a P_{e_i}. W° fails at m = 3: the reviewer's set at round 4 beats it by holding a
      five-place P_{e_1} with three of its places inside. W° is measured here (P3), not predicted.
+
+## Results (28 November)
+
+The run took 717 seconds under a 4 GiB cap with one thread (unit `ruler-grown-run`, peak 207 MiB). Outputs:
+[gates](gates.json), [summary](summary.json) and [every pair](rounds.json.gz). Every count below is over pairs of
+members, each pair counted once.
+
+| # | Verdict | Count |
+| --- | --- | --- |
+| G | holds | (i) 218 random joined patterns and 267 knot pairs, no disagreement. (ii)–(vi) hold at every round. (vii) Every cheapest path's set is a bond of the stated size. (viii) and (ix) hold on every orbit and every pair read in full. (x) All 400 least cuts tested are knots. |
+| P1 | **fails at m = 3; holds at m = 4** | With S barred: held reading 42 of 917 pairs below W_S + 1, all at m = 3 rounds 5 and 6, each by one; loose reading 51 of 365, all at m = 3 rounds 4 and 5, by one (three by two). At m = 4 no pair departs in either reading (371 and 95 pairs). 36 pairs are separated by S at round 2. |
+| P2 | holds | B ≥ 2s at all 953 pairs. B = s + 1 at exactly the 27 offshoot pairs (m a round). |
+
+**What the departures are.** Every departure the run read, held or loose, full or with S barred, has a least set of one
+of two kinds:
+- **It holds a start knot.** These are item 6's start sets: the start knots and P_0 meet each other, and their whole cut
+  is 2m.
+- **It holds a chain cycle, at m = 3 only.** A chain cycle is the four knots E_i^r, E_i^{r+1}, P_{(r+1)e_i}, P_{re_i}.
+  A cheapest route can pass a pure sum P_{re_i} by its three offshoots E_i^{r−1}, E_i^r, E_i^{r+1}. At m = 3 the pure
+  sum has five places, and three of them (the pure sums on either side and its own offshoot) then lie on the route, so
+  adding it to the set saves one distinction.
+- At m = 4 the pure sum has six places and adding it saves nothing. This is the mechanism the frozen "Why P1" named and
+  judged absent. In the held reading at m = 3 rounds 5 and 6 the least set is the cheapest path plus such a pure sum
+  (for example P_{(2,0,0)}).
+
+**P3, measured.**
+
+| m | Round | Pairs | B = W + 1 | B − W − 1 = −1 / −2 | B = W° + 1 | Mean B at s = 1, 2, 3, … |
+| --- | --- | --- | --- | --- | --- | --- |
+| 3 | 2 | 15 | 9 | 6 / 0 | 15 | 3.5, 6.0, 7.0 |
+| 3 | 3 | 36 | 30 | 3 / 3 | 36 | 3.5, 7.5, 9.0, 9.0 |
+| 3 | 4 | 78 | 66 | 12 / 0 | 66 | 3.7, 9.0, 10.8, 11.5, 11.0 |
+| 3 | 5 | 153 | 141 | 12 / 0 | 141 | 3.9, 9.6, 13.7, 14.4, 14.4, 13.0 |
+| 3 | 6 | 276 | 270 | 6 / 0 | 270 | 4.1, 10.2, 15.1, 17.9, 17.6, 17.0, 15.0 |
+| 4 | 2 | 28 | 16 | 12 / 0 | 28 | 5.0, 8.0, 9.0 |
+| 4 | 3 | 91 | 67 | 12 / 12 | 91 | 4.6, 10.1, 11.5, 11.0 |
+| 4 | 4 | 276 | 268 | 0 / 8 | 276 | 4.8, 12.0, 14.9, 15.2, 13.0 |
+
+- **B is not a function of s at any round.** At each of the 222 pairs one step apart, B is the cheapest common parent's
+  places minus one: 2 beside an offshoot, and 4, 5 or 7 elsewhere.
+- **The mean is not monotone in s.** At m = 3 round 6 it rises from 4.1 at one step to 17.9 at four, then falls to 15.0
+  at seven. The farthest pairs sit at the ends of the pure sums, where the cheapest routes run down the offshoot chains.
+- **B = W + 1 at 867 of 953 pairs.** Every departure is by one or two.
+- **The reviewer's count W°** (S as one knot of 2m places, less one per step between S and a P_{e_i}) gives B = W° + 1 at
+  every pair at m = 4 and at m = 3 rounds 2 and 3. At m = 3 rounds 4–6 it is one too high at 12, 12 and 6 pairs: the
+  chain cycles, alone or beside the start.
+- **The least sets.** Most are paths (no cycle). Those with three cycles at m = 3, or six at m = 4, hold the whole start
+  (m + 1 mutually meeting knots).
+- **The loose reading.** B_loose − B lies between 2 and 8. Where both readings are paths it is the two members' places
+  minus two each.
+
+**What it says.**
+- **The law's bond distance does not read the round's steps.** At every pair read it is at least twice the witnessed
+  steps. It equals steps plus one only beside an offshoot, the one place where the built weaves' ruler appears.
+- **What it reads is the history between the two members.** It is the cheapest path through their past, each knot
+  counted by its places minus two: exactly at 867 of the 953 pairs, and within two at the rest. It is shortened only
+  where the start knots meet each other, or, at m = 3, where a pure sum can be passed by its three offshoots.
+- **The far pairs are read closer than the middle ones,** through the offshoot chains that run back to the start.
+- These are finite counts on two start families through rounds 6 and 4. P2 is computed, not proved.

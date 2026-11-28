@@ -6620,8 +6620,9 @@ evidence: results and their status come from the records each entry links.
 
 - **Statement.** The bond distance between two knots is the least bond distance between a distinction one holds and a distinction the other holds (the member bond distance B). The ruler study reads it between the members of one round of the widening rosters.
 - **Why.** Bond distance is defined between distinctions, and a member is a knot. Taking the least over held distinctions lets any distinction a member holds stand for it, and the program's other readings of knots (steps through meetings, witnessed steps) also use every distinction a knot holds.
-- **Rests on it.** The ruler study's P1 and P2. [Design](../research/RULER-GROWN-20261128-001/README.md)
+- **Rests on it.** The ruler study's held arm of P1 and all of P2 (the loose arm uses its own definition, R1). [Design](../research/RULER-GROWN-20261128-001/README.md)
 - **Challenge.** Read over loose distinctions only (P1's second part, at the smaller rounds), over shared distinctions only, or between chosen distinctions; read the greatest instead of the least.
 - **History.**
+  - 2026-11-28 · Ruler study refereed (R1): among the 401 unordered pairs with a loose reading, both archived least sets were paths at 231 pairs after relabelling, and the loose-minus-held difference equalled the two endpoint charges at all 231. [Referee report](../research/RULER-GROWN-20261128-001/referee-R1/report.md)
   - 2026-11-28 · Tested in the ruler study's run against the loose-only reading: wherever both least sets are paths, B_loose − B is the two members' places minus two each; the departures sit at the start knots and, at m = 3, at chain cycles, in both readings. The answer to the study's question (B ≥ 2s, steps plus one only beside an offshoot) was read under the held reading only. [The ruler on grown rosters](../research/RULER-GROWN-20261128-001/decision.md)
   - 2026-11-28 · Entered with the ruler study's frozen design.

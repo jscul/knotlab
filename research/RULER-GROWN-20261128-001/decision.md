@@ -1,26 +1,49 @@
-# The ruler on grown rosters: the law's bond distance reads the history between members, never their steps
+# The ruler on grown rosters: held bond distance is at least twice the witnessed steps on the eight parity rosters tested
+
+> **Referee report R1, 28 November 2026: confirmed with fixes, one Block** ([the report](referee-R1/report.md)). Every
+> one of 2,636 finite distances was reproduced by an independent exact optimization, and P1's and P2's verdicts stand.
+> Read this record with these corrections (logged in `docs/CORRECTIONS.md`):
+> - **Block: the gate verdict and the archived sets.** "All ten hold" is withdrawn. The direct optima agree. Gate (i)
+>   accepted 218 of the required 300 joined controls. Gate (iv) failed on the copied certificates: at the symmetry-reduced
+>   rounds a pair read through its orbit was given the representative's own set, not that set carried to the pair
+>   (1,362 of 1,434 copied sets fail for the pair printed beside them; carried by the start permutation, all 2,636 pass).
+>   Gates (vii) and (x) checked one cheapest path per pair and the unbarred readings only; the referee's wider checks
+>   (every tied path, every eligible reading) all passed.
+> - **Narrowing: "the history between members" and "their common past".** A cheapest path can pass through another member
+>   of the same round. At m = 4 round 3, P_(1,1,0,0) and P_(0,0,1,1) have s = 2, W = 12 and B = 13, and the cheapest path
+>   uses the member P_(1,0,1,0); the best path through older knots only costs 14. What stands: on 867 of 953 pairs the
+>   bond distance equals the cheapest path count plus one in the history through that round, and on the other 86 it is
+>   one or two below.
+> - **Narrowings.** P2 is shown from round two (at round one the offshoot pairs have B = 3 or 4). The cut formula holds
+>   for a path with no extra meeting among its knots. A pure sum with three places inside saves one at m = 3 and nothing
+>   at m = 4. The mean of B falls at the last step in five of the eight rounds. At each tested round, equal witnessed
+>   steps can give different bond distances.
+> - **Not a block.** The counting is one per unordered pair per round and reading; two prior records were missing from
+>   the prior-work section (`OVERLAP-READ-20261111-001`, `RING-READ-20261118-001`).
+
 
 Epic `RULER-GROWN-20261128-001`, under G1 Space from a law, at the owner's go-ahead ("Yeah, let's do 1") on the G1
 reread's direction 1. Design, frozen predictions, review and results: [README.md](README.md); code
 [ruler_grown.py](ruler_grown.py); outputs [gates.json](gates.json), [summary.json](summary.json) and
 [rounds.json.gz](rounds.json.gz). Every pair of members of each round read, m = 3 through round 6 and m = 4 through
-round 4, each pair counted once. Independent referee pending (brief in `referee-R1/`).
+round 4, each pair counted once. Refereed (R1, confirmed with fixes, one Block; [report](referee-R1/report.md)).
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
 | This attempt — whether the law's bond distance between members of a grown round equals their witnessed steps | **Status:** Successful | No. B ≥ 2s at all 953 pairs, and s + 1 only at the 27 offshoot pairs (P2). B is the cheapest path through the history at 867 (P1 failed at m = 3) |
 | Local direction — the parity ruler on the widening rosters | Retire as a computation | The answer is clear on both families; what is left is a proof for every round (direction 2) |
 | Broader exploration — the law's own distance on grown structures | Known alternatives | Theorem 5's orthant bound, the built weaves' not-all-equal ruler and the cycle-ruler studies; not-all-equal on grown rosters not assessed |
-| Long-term goal — G1 Space from a law | Obstruction learned | Under parity the law's ruler does not read a grown round as a space: it reads the history beneath the round |
+| Long-term goal — G1 Space from a law | Obstruction learned | Under parity the law's ruler does not read a grown round's steps: at each tested round equal witnessed steps can give different bond distances (R1) |
 
 The members of one round of this growth are the literature's simplex lattice in witnessed steps. The parity law's own
 measure between two of them, the least bond holding a distinction of each, is never that lattice's distance:
 - it is at least twice the steps at every pair read;
 - it equals steps plus one, the built weaves' ruler, only for an offshoot and the pure sum beside it;
-- it is not a function of the steps at any round, and its mean falls again at the largest steps.
+- it is not a function of the steps at any round, and its mean falls at the last step in five of the eight rounds (R1).
 
-What it counts is a route through the members' common past. It is the cheapest path of knots between them, each knot
-counted by its places minus two: exactly so at 867 of the 953 pairs, and within two at the rest. Every departure the run
+On 867 of 953 pairs it equals the cheapest path count plus one in the history through that round, each knot counted
+by its places minus two, and on the other 86 it is one or two below (R1). The cheapest path can pass through another
+member of the same round. Every departure the run
 read has a least set of one of two kinds:
 - the start knots and P_0, which meet each other and so act as one knot of 2m places (the reviewer's sets, item 6);
 - at m = 3 only, a pure sum that the route passes by its three offshoots, three of whose five places then lie on the
@@ -35,7 +58,7 @@ that mechanism and judged it absent.
 | # | Direction | Payoff | Concreteness | First step → stop when | Status |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Not-all-equal on the same histories: does the built weave's law read the grown round's steps? | 3/3 — Barrier | 1/3 — Stated | Time an exact not-all-equal bond reader (projections by satisfiability) at m = 3 round 2 → a reader that finishes round 3, or a stop on its cost | Selected · awaiting go-ahead |
-| 2 | Prove P2 at every round: B ≥ 2s, and s + 1 only beside an offshoot | 2/3 — Theorem | 2/3 — Testable | Bound the cut of a joined set holding both members' parents by their meetings, with the start and chain cycles as cases → a proof, or a pair that breaks it at a larger round | Alternative · deferred |
+| 2 | Prove P2 for every round from round two: B ≥ 2s, and s + 1 only beside an offshoot | 2/3 — Theorem | 2/3 — Testable | Bound the cut of a joined set holding both members' parents by their meetings, with the start and chain cycles as cases → a proof, or a pair that breaks it at a larger round | Alternative · deferred |
 | 3 | The exact rule: the cheapest route with the start as one knot and the m = 3 pure-sum saving | 1/3 — Incremental | 2/3 — Testable | State the rule, score it on the 953 pairs, then predict m = 3 round 7 before reading it → every departure predicted, or the first missed | Alternative · deferred |
 | 4 | Credit check for the readers line: Kleitman; Conway–Gordon and Sachs; Chartrand–Harary; Burger–Harborth; the quadrangulation catalogues | 1/3 — Incremental | 3/3 — Ready | Read the works → credit lines | Alternative · deferred |
 
@@ -85,7 +108,8 @@ on the population and computing only outside it. Its findings, all adopted, are 
 
 ## What was found
 
-- **Gates.** All ten hold:
+- **Gates.** As frozen, not all hold (R1: the direct optima agree; gate (i) accepted 218 of the required 300 joined
+  controls, gate (iv) failed on the copied certificates, gates (vii) and (x) had narrower coverage). As run:
   - 218 random joined patterns and 267 knot pairs, no disagreement;
   - the history is the roster proof's at every round;
   - members are 2s meetings apart, two newest offshoots 2s − 1;
@@ -110,8 +134,8 @@ on the population and computing only outside it. Its findings, all adopted, are 
   - Under parity, with each distinction held by one or two knots, the program's bond is the literature's bond of a
     graph: a minimal edge cut, the loose distinctions wired to one outside vertex.
   - A joined set's cut counts each knot's places less twice its inside meetings: Σ (places − 2) + 2 − 2c. So the least
-    bond between two members is a cheapest route through their history, each knot charged its unused places, less two
-    for each cycle inside. That is the literature's vertex-weighted shortest path, corrected by cycles.
+    bond between two members minimizes the sum of places minus two, plus one, minus twice the independent cycle count
+    of that same set, over joined sets with joined complement (R1). That is the literature's vertex-weighted shortest path, corrected by cycles.
   - Cheapest test: the formula alone gives B at 867 of the 953 pairs, and the cycles explain every departure read.
 - **More than half inside.**
   - A knot added to a set lowers its cut exactly when more than half of its places lie inside. That is the gain rule of

@@ -3,6 +3,10 @@
 Corrections are added here as new entries. Earlier versions stay in the git
 history. A withdrawn result keeps its files, with a notice explaining the gap.
 
+## 28 November 2026 · The ruler on grown rosters refereed: one Block
+
+**Corrections from [an independent referee's report](research/RULER-GROWN-20261128-001/referee-R1/report.md), folded into [the decision](research/RULER-GROWN-20261128-001/decision.md).** Every finite distance was reproduced, and the finding stands: on the eight parity rosters tested, the bond distance between members of a grown round is at least twice their witnessed steps, and steps plus one only beside an offshoot. Withdrawn: the claim that all frozen gates held (one control count fell short, and sets copied across the start's symmetry were not carried to their own pair), and the reading of the cheapest path as a route through the members' common past (it can pass another member of the same round).
+
 ## 28 November 2026 · Past the census bounds refereed: one Block
 
 **Corrections from [an independent referee's report](research/PAST-BOUNDS-20261128-001/referee-R1/report.md), folded into [the decision](research/PAST-BOUNDS-20261128-001/decision.md).** In the capped census of five-knot starts with 13 or 14 distinctions, the closing knot's pairs close odd where no set of knots does at exactly one start, and never at later rounds. Withdrawn: that this uniqueness belongs to growth's record as a whole. Other fixed readings of the same record give odd products at further starts (two at fourteen, three at thirteen). Narrowed: the census's caps and weighting, and the premises of the round-1 argument.

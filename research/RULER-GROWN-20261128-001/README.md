@@ -56,8 +56,8 @@ changes except by a dated notice. The canonical K1–K3 test and the growth law 
    | R_i | m + 1 |
    | every offshoot | 3 |
 3. **The cut of a path (hand).** For a joined set U, the cut has Σ_{x∈U} places(x) − 2·(meetings inside U)
-   distinctions, that is Σ (places − 2) + 2 − 2c, where c counts U's independent cycles of meetings. For a path of
-   knots this is Σ (places − 2) + 2.
+   distinctions, that is Σ (places − 2) + 2 − 2c, where c counts U's independent cycles of meetings. For a path with no
+   extra meeting among its knots this is Σ (places − 2) + 2 (R1).
    - Write W(u, v) for the least sum, over the knots of a path from a knot meeting u to a knot meeting v that avoids u
      and v, of each knot's places minus two.
    - The cut of a cheapest path has W + 2 distinctions and holds u's and v's meetings with its ends. When the rest stays
@@ -240,13 +240,22 @@ population. It computed only on structures outside it: starts with five to seven
 
 ## Results (28 November)
 
+> **Refereed (R1, confirmed with fixes, one Block; [report](referee-R1/report.md)).** Corrections in full at the top of
+> [the decision](decision.md):
+> - **Block:** the G row's "holds" is withdrawn. The direct optima agree; gate (i) accepted 218 of the required 300
+>   joined controls; gate (iv) failed on the copied sets (a pair read through its orbit carries the representative's
+>   set; the referee's [direct witnesses](referee-R1/bonds.json) replace them); gates (vii) and (x) had narrower
+>   coverage than stated.
+> - A cheapest path can pass another member of the same round, so "through their past" is withdrawn.
+> - P2 holds from round two. The counting is one per unordered pair per round and reading.
+
 The run took 717 seconds under a 4 GiB cap with one thread (unit `ruler-grown-run`, peak 207 MiB). Outputs:
-[gates](gates.json), [summary](summary.json) and [every pair](rounds.json.gz). Every count below is over pairs of
-members, each pair counted once.
+[gates](gates.json), [summary](summary.json) and [every pair](rounds.json.gz). Population fractions and step means count
+each unordered pair once per round and reading; controls count patterns and queries (R1).
 
 | # | Verdict | Count |
 | --- | --- | --- |
-| G | holds | (i) 218 random joined patterns and 267 knot pairs, no disagreement. (ii)–(vi) hold at every round. (vii) Every cheapest path's set is a bond of the stated size. (viii) and (ix) hold on every orbit and every pair read in full. (x) All 400 least cuts tested are knots. |
+| G | **fails as frozen (R1)** | (i) 218 random joined patterns (of the 300 required) and 267 knot pairs, no disagreement. (ii)–(vi) hold at every round. (vii) Every cheapest path's set is a bond of the stated size. (viii) and (ix) hold on every orbit and every pair read in full. (x) All 400 least cuts tested are knots. |
 | P1 | **fails at m = 3; holds at m = 4** | With S barred: held reading 42 of 917 pairs below W_S + 1, all at m = 3 rounds 5 and 6, each by one; loose reading 51 of 365, all at m = 3 rounds 4 and 5, by one (three by two). At m = 4 no pair departs in either reading (371 and 95 pairs). 36 pairs are separated by S at round 2. |
 | P2 | holds | B ≥ 2s at all 953 pairs. B = s + 1 at exactly the 27 offshoot pairs (m a round). |
 
@@ -277,8 +286,8 @@ of two kinds:
 
 - **B is not a function of s at any round.** At each of the 222 pairs one step apart, B is the cheapest common parent's
   places minus one: 2 beside an offshoot, and 4, 5 or 7 elsewhere.
-- **The mean is not monotone in s.** At m = 3 round 6 it rises from 4.1 at one step to 17.9 at four, then falls to 15.0
-  at seven. The farthest pairs sit at the ends of the pure sums, where the cheapest routes run down the offshoot chains.
+- **The mean is not monotone in s.** It falls at the last step in five of the eight rounds (R1). At m = 3 round 6 it
+  rises from 4.1 at one step to 17.9 at four, then falls to 15.0 at seven. The farthest pairs sit at the ends of the pure sums, where the cheapest routes run down the offshoot chains.
 - **B = W + 1 at 867 of 953 pairs.** Every departure is by one or two.
 - **The reviewer's count W°** (S as one knot of 2m places, less one per step between S and a P_{e_i}) gives B = W° + 1 at
   every pair at m = 4 and at m = 3 rounds 2 and 3. At m = 3 rounds 4–6 it is one too high at 12, 12 and 6 pairs: the
@@ -291,8 +300,12 @@ of two kinds:
 **What it says.**
 - **The law's bond distance does not read the round's steps.** At every pair read it is at least twice the witnessed
   steps. It equals steps plus one only beside an offshoot, the one place where the built weaves' ruler appears.
-- **What it reads is the history between the two members.** It is the cheapest path through their past, each knot
-  counted by its places minus two: exactly at 867 of the 953 pairs, and within two at the rest. It is shortened only
+- **What it reads is a cheapest path in the history through that round** (which can pass another member of the same
+  round, R1), each knot counted by its places minus two: exactly at 867 of the 953 pairs, and within two at the rest. It is shortened only
   where the start knots meet each other, or, at m = 3, where a pure sum can be passed by its three offshoots.
 - **The far pairs are read closer than the middle ones,** through the offshoot chains that run back to the start.
-- These are finite counts on two start families through rounds 6 and 4. P2 is computed, not proved.
+- These are finite counts on two start families through rounds 6 and 4. P2 is computed, not proved, and shown from
+  round two.
+- **Prior work missed (R1).** The study of faithfully grown overlapping patterns, `OVERLAP-READ-20261111-001`, found
+  different bond distances at the same three-step separation under not-all-equal. The parity study of ring growth,
+  `RING-READ-20261118-001`, recovered grown knots from distinction bond distances.

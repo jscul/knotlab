@@ -1,0 +1,245 @@
+{
+  "rounds": {
+    "3,2": {
+      "pairs": 15,
+      "some_cheapest_path_uses_a_current_member": 0,
+      "no_cheapest_path_in_common_ancestors": 9
+    },
+    "3,3": {
+      "pairs": 36,
+      "some_cheapest_path_uses_a_current_member": 3,
+      "no_cheapest_path_using_only_older_knots": 3,
+      "no_cheapest_path_in_common_ancestors": 24
+    },
+    "3,4": {
+      "pairs": 78,
+      "some_cheapest_path_uses_a_current_member": 15,
+      "no_cheapest_path_in_common_ancestors": 57,
+      "B loose S departures": 24,
+      "B loose S some cheapest path plus one pure sum per unit saved": 24,
+      "B loose S with all three named offshoots": 24
+    },
+    "3,5": {
+      "pairs": 153,
+      "some_cheapest_path_uses_a_current_member": 36,
+      "no_cheapest_path_in_common_ancestors": 120,
+      "B loose S departures": 27,
+      "B loose S some cheapest path plus one pure sum per unit saved": 27,
+      "B loose S with all three named offshoots": 27,
+      "B S departures": 18,
+      "B S some cheapest path plus one pure sum per unit saved": 18,
+      "B S with all three named offshoots": 18
+    },
+    "3,6": {
+      "pairs": 276,
+      "some_cheapest_path_uses_a_current_member": 66,
+      "no_cheapest_path_in_common_ancestors": 228,
+      "B S departures": 24,
+      "B S some cheapest path plus one pure sum per unit saved": 24,
+      "B S with all three named offshoots": 24
+    },
+    "4,2": {
+      "pairs": 28,
+      "some_cheapest_path_uses_a_current_member": 0,
+      "no_cheapest_path_in_common_ancestors": 18
+    },
+    "4,3": {
+      "pairs": 91,
+      "some_cheapest_path_uses_a_current_member": 15,
+      "no_cheapest_path_using_only_older_knots": 15,
+      "B_equals_W_plus_one_and_every_cheapest_path_uses_current_member": 3,
+      "no_cheapest_path_in_common_ancestors": 63
+    },
+    "4,4": {
+      "pairs": 276,
+      "some_cheapest_path_uses_a_current_member": 36,
+      "no_cheapest_path_in_common_ancestors": 212
+    }
+  },
+  "totals": {
+    "pairs": 953,
+    "no_cheapest_path_in_common_ancestors": 731,
+    "some_cheapest_path_uses_a_current_member": 171,
+    "no_cheapest_path_using_only_older_knots": 18,
+    "B loose S departures": 51,
+    "B loose S some cheapest path plus one pure sum per unit saved": 51,
+    "B loose S with all three named offshoots": 51,
+    "B S departures": 42,
+    "B S some cheapest path plus one pure sum per unit saved": 42,
+    "B S with all three named offshoots": 42,
+    "B_equals_W_plus_one_and_every_cheapest_path_uses_current_member": 3
+  },
+  "examples": {
+    "outside_common_ancestors": {
+      "m": 3,
+      "t": 2,
+      "pair": [
+        7,
+        11
+      ],
+      "labels": [
+        [
+          "P",
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          "E",
+          1,
+          2
+        ]
+      ],
+      "W": 6,
+      "path": [
+        4,
+        0,
+        1,
+        5
+      ],
+      "common_ancestors": [
+        1
+      ]
+    },
+    "current_member_needed_in_every_cheapest_path": {
+      "m": 3,
+      "t": 3,
+      "pair": [
+        13,
+        18
+      ],
+      "labels": [
+        [
+          "P",
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        [
+          "P",
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      ],
+      "W": 9,
+      "B": 9,
+      "older_knots_only_B": 9,
+      "older_knots_only_W": 10,
+      "cheapest_internal_path": [
+        [
+          7,
+          [
+            "P",
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          14,
+          [
+            "P",
+            [
+              1,
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          9,
+          [
+            "P",
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ]
+      ],
+      "current_members_on_path": [
+        14
+      ]
+    },
+    "W_plus_one_equality_needing_current_member": {
+      "m": 4,
+      "t": 3,
+      "pair": [
+        17,
+        24
+      ],
+      "labels": [
+        [
+          "P",
+          [
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          "P",
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      ],
+      "W": 12,
+      "B": 13,
+      "older_knots_only_B": 13,
+      "older_knots_only_W": 14,
+      "cheapest_internal_path": [
+        [
+          9,
+          [
+            "P",
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          18,
+          [
+            "P",
+            [
+              1,
+              0,
+              1,
+              0
+            ]
+          ]
+        ],
+        [
+          11,
+          [
+            "P",
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        ]
+      ]
+    }
+  }
+}

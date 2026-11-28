@@ -353,6 +353,24 @@ def least_path_start_as_one(nbr, places, u, v, S, pure1, m):
     return None
 
 
+def act(q, pi, m):
+    """a knot's name under a permutation pi of the start knots"""
+    if q[0] == "P":
+        return ("P", tuple(q[1][pi[j]] for j in range(m)))
+    return (q[0], pi.index(q[1])) + tuple(q[2:])
+
+
+def carried(T, src, dst, names, m):
+    """the set T of the pair src carried to the pair dst by the permutation of the start knots taking one to the other
+    (added after the referee, R1: a copied set must be the representative's set carried to the displayed pair)"""
+    by_name = {q: k for k, q in names.items()}
+    want = sorted((names[dst[0]], names[dst[1]]))
+    for pi in itertools.permutations(range(m)):
+        if sorted((act(names[src[0]], pi, m), act(names[src[1]], pi, m))) == want:
+            return sorted(by_name[act(names[k], pi, m)] for k in T)
+    return None
+
+
 def pair_orbits(names, members, m):
     """the pairs of members up to permuting the m start knots (a symmetry of the start, the law and the history)"""
     def act(q, pi):
@@ -635,10 +653,23 @@ def read_round(stages, t, m, probe, loose_too, full):
     for row in pairs:
         if row.get("read"):
             by_orbit.setdefault(row["orbit"], row)
+    needs = {"B": lambda u, v: [at[u], at[v]], "B loose": lambda u, v: [loose_at[u], loose_at[v]]}
     for row in pairs:
         if not row.get("read") and row["orbit"] in by_orbit:
             src = by_orbit[row["orbit"]]
-            row.update({k: src[k] for k in src if k.startswith("B")})
+            for k in src:
+                if not k.startswith("B"):
+                    continue
+                if k.endswith(" set"):
+                    T = src[k]
+                    row[k] = None if T is None else carried(T, (src["u"], src["v"]), (row["u"], row["v"]), name, m)
+                elif not k.endswith(" checked"):
+                    row[k] = src[k]
+            for key in ("B", "B S", "B loose", "B loose S"):
+                if key + " set" in row and row[key + " set"] is not None:
+                    base = key.replace(" S", "")
+                    ok, size = check_bond(n, edges, row[key + " set"], needs[base](row["u"], row["v"]))
+                    row[key + " checked"] = ok and size == row[key] + 1
             row["from orbit"] = True
     return {"round": t, "full": full, "loose": loose_too, "knots": n, "distinctions": len(edges),
             "members": len(members), "start knots": S,

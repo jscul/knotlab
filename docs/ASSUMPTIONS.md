@@ -6670,13 +6670,15 @@ evidence: results and their status come from the records each entry links.
 
 - **Statement.** To check the even-count bound on patterns larger than an exhaustive list can hold, the free-growth
   study's disc-rule growth is run with one more rule: a knot that would close a distinction at a count other than an
-  even count of six or more is refused, leaving the distinction count as it was. Its closing biases, seeds, 80-knot cap
-  and stall are the free-growth study's.
+  even count of six or more is refused, leaving the distinction count as it was. The run uses the free-growth study's
+  proposal stream, selects closing biases 0.6 and 0.9, extends its seeds 0–9 to 0–19, and keeps the cap of 80 knots or
+  400 refusals in a row (corrected after R1).
 - **Why.** The rule keeps every grown pattern an even patch, so the bound applies to each, and the growth reaches sizes
   the enumeration cannot.
 - **Rests on it.** The even-count study's P3. [Design](../research/EVEN-BOUND-20261129-001/README.md)
 - **Challenge.** Grow even patterns another way, for example by closing at fixed counts of eight or ten, or by a
   weighting that favours closings, so that large counts off the selvage appear more often.
 - **History.**
-  - 2026-11-29 · Run: all 40 grown patterns are even and faithful and read exactly at three and four steps; their closed distinctions are 61 at six, 7 at eight and 3 at ten.
+  - 2026-11-29 · Referee R1: the wording "read exactly" is narrowed to "had no shortcut": 118 of the grown patterns' pairs at three and four steps lack a bond small enough for equality; and the seeds extend the free-growth study's.
+  - 2026-11-29 · Run: all 40 were faithful even patches and had no shortcut at three or four steps; their closed distinctions are 61 at six, 7 at eight and 3 at ten.
   - 2026-11-29 · Entered with the even-count study's frozen design.

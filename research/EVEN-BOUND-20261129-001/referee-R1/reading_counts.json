@@ -1,0 +1,6487 @@
+{
+  "command": "ulimit -v 2100000\nOMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=tools .venv/bin/python -B research/EVEN-BOUND-20261129-001/referee-R1/read_check.py",
+  "weighting": {
+    "readings": "One per unordered pair per patch. Carriers are counted once per patch.",
+    "sample": "Up to eight archive records drawn without replacement from each population and knot count, using seed 271032 in sorted size order.",
+    "criterion": "On each new construction, 48 draws at each size from one to seven. Sizes three to seven also have 48 draws by choosing a native knot and filling remaining places uniformly. Each distinct carrier gets one vote per patch.",
+    "larger": "One per specified construction. The last two constructions use all carriers through their reported step thresholds, then sample carrier sets at up to twelve distinct pairs at each larger step count. For each pair and candidate size, draw one set of members along a shortest path and twelve sets of unrestricted other members, discarding repeated sets."
+  },
+  "controls": {
+    "single closed count of three": {
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "shape": {
+        "knots": 4,
+        "distinctions": 5,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          3
+        ],
+        "counts on the selvage": [
+          1,
+          2,
+          3,
+          3
+        ],
+        "patch": true,
+        "even patch": false,
+        "off": {
+          "1": 3
+        }
+      },
+      "selected pair": [
+        1,
+        4
+      ],
+      "selected carrier": [
+        1,
+        3,
+        4
+      ],
+      "steps apart": 2,
+      "selected projection": {
+        "K1": true,
+        "K2": true,
+        "K3": true,
+        "allowed": [
+          "000",
+          "010",
+          "011",
+          "100",
+          "101",
+          "111"
+        ]
+      },
+      "proper carrier projection": null,
+      "reading": {
+        "faithful": false,
+        "states": 12,
+        "complete through steps apart": 2,
+        "pairs by steps apart": {
+          "1": 8,
+          "2": 2
+        },
+        "eligible carriers by size": {
+          "1": 5,
+          "2": 10,
+          "3": 10
+        },
+        "read carriers by size": {
+          "1": 5,
+          "2": 10,
+          "3": 10
+        },
+        "carriers ruled out by K2 without projection": {},
+        "shortcuts": [
+          {
+            "pair": [
+              1,
+              4
+            ],
+            "steps": 2,
+            "bond": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "pair": [
+              3,
+              4
+            ],
+            "steps": 2,
+            "bond": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 0
+      },
+      "lemmas": {
+        "flag (B)": false,
+        "no four pairwise co-knotted (B)": false,
+        "three classes (C)": false,
+        "no level knot (5)": false,
+        "balls convex (cited, 5)": true,
+        "triangle condition (cited, 5)": true,
+        "D + D = 3 steps (6)": null
+      }
+    },
+    "section 6 count of four": {
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "shape": {
+        "knots": 6,
+        "distinctions": 7,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          4
+        ],
+        "counts on the selvage": [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3
+        ],
+        "patch": true,
+        "even patch": false,
+        "off": {
+          "0": 4
+        }
+      },
+      "selected pair": [
+        5,
+        6
+      ],
+      "selected carrier": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "steps apart": 3,
+      "selected projection": {
+        "K1": true,
+        "K2": true,
+        "K3": true,
+        "allowed": [
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110"
+        ]
+      },
+      "proper carrier projection": {
+        "K1": false,
+        "K2": true,
+        "K3": true,
+        "allowed": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ]
+      },
+      "reading": {
+        "faithful": true,
+        "states": 34,
+        "complete through steps apart": 3,
+        "pairs by steps apart": {
+          "1": 12,
+          "2": 8,
+          "3": 1
+        },
+        "eligible carriers by size": {
+          "1": 7,
+          "2": 21,
+          "3": 35,
+          "4": 10
+        },
+        "read carriers by size": {
+          "1": 7,
+          "2": 21,
+          "3": 35,
+          "4": 8
+        },
+        "carriers ruled out by K2 without projection": {
+          "4": 2
+        },
+        "shortcuts": [
+          {
+            "pair": [
+              5,
+              6
+            ],
+            "steps": 3,
+            "bond": [
+              1,
+              3,
+              5,
+              6
+            ]
+          }
+        ],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 0
+      },
+      "lemmas": {
+        "flag (B)": true,
+        "no four pairwise co-knotted (B)": true,
+        "three classes (C)": true,
+        "no level knot (5)": false,
+        "balls convex (cited, 5)": false,
+        "triangle condition (cited, 5)": false,
+        "D + D = 3 steps (6)": false
+      }
+    },
+    "single closed count of five": {
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          4,
+          6
+        ]
+      ],
+      "shape": {
+        "knots": 7,
+        "distinctions": 8,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          5
+        ],
+        "counts on the selvage": [
+          1,
+          1,
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        "patch": true,
+        "even patch": false,
+        "off": {
+          "0": 5
+        }
+      },
+      "selected pair": [
+        5,
+        7
+      ],
+      "selected carrier": [
+        0,
+        4,
+        5,
+        7
+      ],
+      "steps apart": 3,
+      "selected projection": {
+        "K1": true,
+        "K2": true,
+        "K3": true,
+        "allowed": [
+          "0000",
+          "0001",
+          "0010",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "proper carrier projection": {
+        "K1": false,
+        "K2": true,
+        "K3": true,
+        "allowed": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ]
+      },
+      "reading": {
+        "faithful": true,
+        "states": 52,
+        "complete through steps apart": 3,
+        "pairs by steps apart": {
+          "1": 14,
+          "2": 11,
+          "3": 3
+        },
+        "eligible carriers by size": {
+          "1": 8,
+          "2": 28,
+          "3": 56,
+          "4": 35
+        },
+        "read carriers by size": {
+          "1": 8,
+          "2": 28,
+          "3": 56,
+          "4": 27
+        },
+        "carriers ruled out by K2 without projection": {
+          "4": 8
+        },
+        "shortcuts": [
+          {
+            "pair": [
+              5,
+              7
+            ],
+            "steps": 3,
+            "bond": [
+              0,
+              4,
+              5,
+              7
+            ]
+          }
+        ],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 0
+      },
+      "lemmas": {
+        "flag (B)": true,
+        "no four pairwise co-knotted (B)": true,
+        "three classes (C)": false,
+        "no level knot (5)": true,
+        "balls convex (cited, 5)": false,
+        "triangle condition (cited, 5)": true,
+        "D + D = 3 steps (6)": null
+      }
+    },
+    "section 6 count of seven": {
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          4,
+          7
+        ],
+        [
+          0,
+          6,
+          8
+        ],
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          3,
+          6,
+          9
+        ],
+        [
+          4,
+          7,
+          10
+        ]
+      ],
+      "shape": {
+        "knots": 10,
+        "distinctions": 11,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          7
+        ],
+        "counts on the selvage": [
+          1,
+          1,
+          1,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "patch": true,
+        "even patch": false,
+        "off": {
+          "0": 7
+        }
+      },
+      "selected pair": [
+        9,
+        10
+      ],
+      "selected carrier": [
+        0,
+        5,
+        8,
+        9,
+        10
+      ],
+      "steps apart": 4,
+      "selected projection": {
+        "K1": true,
+        "K2": true,
+        "K3": true,
+        "allowed": [
+          "00000",
+          "00001",
+          "00010",
+          "00011",
+          "00100",
+          "00101",
+          "00110",
+          "00111",
+          "01000",
+          "01001",
+          "01010",
+          "01100",
+          "01101",
+          "01110",
+          "01111",
+          "10000",
+          "10001",
+          "10010",
+          "10011",
+          "10101",
+          "10110",
+          "10111",
+          "11000",
+          "11001",
+          "11010",
+          "11011",
+          "11100",
+          "11101",
+          "11110",
+          "11111"
+        ]
+      },
+      "proper carrier projection": {
+        "K1": false,
+        "K2": true,
+        "K3": true,
+        "allowed": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "reading": {
+        "faithful": true,
+        "states": 212,
+        "complete through steps apart": 4,
+        "pairs by steps apart": {
+          "1": 20,
+          "2": 23,
+          "3": 11,
+          "4": 1
+        },
+        "eligible carriers by size": {
+          "1": 11,
+          "2": 55,
+          "3": 165,
+          "4": 230,
+          "5": 84
+        },
+        "read carriers by size": {
+          "1": 11,
+          "2": 55,
+          "3": 165,
+          "4": 203,
+          "5": 64
+        },
+        "carriers ruled out by K2 without projection": {
+          "4": 27,
+          "5": 20
+        },
+        "shortcuts": [
+          {
+            "pair": [
+              9,
+              10
+            ],
+            "steps": 4,
+            "bond": [
+              0,
+              5,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 0
+      },
+      "lemmas": {
+        "flag (B)": true,
+        "no four pairwise co-knotted (B)": true,
+        "three classes (C)": false,
+        "no level knot (5)": true,
+        "balls convex (cited, 5)": true,
+        "triangle condition (cited, 5)": true,
+        "D + D = 3 steps (6)": null
+      }
+    },
+    "unextended count of 4": {
+      "shape": {
+        "knots": 4,
+        "distinctions": 5,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          4
+        ],
+        "counts on the selvage": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "patch": true,
+        "even patch": false,
+        "off": {
+          "0": 4
+        }
+      },
+      "reading": {
+        "faithful": true,
+        "states": 14,
+        "complete through steps apart": 2,
+        "pairs by steps apart": {
+          "1": 8,
+          "2": 2
+        },
+        "eligible carriers by size": {
+          "1": 5,
+          "2": 10,
+          "3": 10
+        },
+        "read carriers by size": {
+          "1": 5,
+          "2": 10,
+          "3": 10
+        },
+        "carriers ruled out by K2 without projection": {},
+        "shortcuts": [],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 0
+      }
+    },
+    "unextended count of 6": {
+      "shape": {
+        "knots": 6,
+        "distinctions": 7,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          6
+        ],
+        "counts on the selvage": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "patch": true,
+        "even patch": true,
+        "off": {
+          "0": 6
+        }
+      },
+      "reading": {
+        "faithful": true,
+        "states": 36,
+        "complete through steps apart": 2,
+        "pairs by steps apart": {
+          "1": 12,
+          "2": 9
+        },
+        "eligible carriers by size": {
+          "1": 7,
+          "2": 21,
+          "3": 35
+        },
+        "read carriers by size": {
+          "1": 7,
+          "2": 21,
+          "3": 35
+        },
+        "carriers ruled out by K2 without projection": {},
+        "shortcuts": [],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 0
+      }
+    },
+    "unextended count of 7": {
+      "shape": {
+        "knots": 7,
+        "distinctions": 8,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          7
+        ],
+        "counts on the selvage": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "patch": true,
+        "even patch": false,
+        "off": {
+          "0": 7
+        }
+      },
+      "reading": {
+        "faithful": true,
+        "states": 58,
+        "complete through steps apart": 2,
+        "pairs by steps apart": {
+          "1": 14,
+          "2": 14
+        },
+        "eligible carriers by size": {
+          "1": 8,
+          "2": 28,
+          "3": 56
+        },
+        "read carriers by size": {
+          "1": 8,
+          "2": 28,
+          "3": 56
+        },
+        "carriers ruled out by K2 without projection": {},
+        "shortcuts": [],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 0
+      }
+    },
+    "unextended count of 8": {
+      "shape": {
+        "knots": 8,
+        "distinctions": 9,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          8
+        ],
+        "counts on the selvage": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "patch": true,
+        "even patch": true,
+        "off": {
+          "0": 8
+        }
+      },
+      "reading": {
+        "faithful": true,
+        "states": 94,
+        "complete through steps apart": 2,
+        "pairs by steps apart": {
+          "1": 16,
+          "2": 20
+        },
+        "eligible carriers by size": {
+          "1": 9,
+          "2": 36,
+          "3": 84
+        },
+        "read carriers by size": {
+          "1": 9,
+          "2": 36,
+          "3": 84
+        },
+        "carriers ruled out by K2 without projection": {},
+        "shortcuts": [],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 0
+      }
+    },
+    "earlier count-seven witness": {
+      "record": "research/KEPT-RULER-20261128-001/README.md",
+      "knots": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          8
+        ],
+        [
+          4,
+          8,
+          12
+        ],
+        [
+          5,
+          8,
+          10
+        ],
+        [
+          8,
+          10,
+          13
+        ],
+        [
+          8,
+          12,
+          18
+        ],
+        [
+          8,
+          13,
+          14
+        ],
+        [
+          8,
+          14,
+          18
+        ],
+        [
+          12,
+          18,
+          25
+        ],
+        [
+          13,
+          14,
+          15
+        ]
+      ],
+      "renaming by section 6 distinction": [
+        8,
+        18,
+        12,
+        14,
+        4,
+        25,
+        13,
+        5,
+        10,
+        15,
+        3
+      ],
+      "witness pair after renaming": [
+        3,
+        15
+      ],
+      "witness carrier after renaming": [
+        3,
+        8,
+        10,
+        15,
+        25
+      ]
+    },
+    "constrained non-bond contains a native knot": {
+      "K1": true,
+      "K2": false,
+      "K3": true,
+      "allowed": [
+        "0010",
+        "0011",
+        "0100",
+        "0101",
+        "0110",
+        "1001",
+        "1010",
+        "1011",
+        "1100",
+        "1101"
+      ]
+    },
+    "same number of knots and distinctions, different counts read from the relation": {
+      "6": {
+        "knots": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            0,
+            6,
+            1
+          ],
+          [
+            1,
+            2,
+            7
+          ],
+          [
+            3,
+            4,
+            8
+          ]
+        ],
+        "shape": {
+          "knots": 8,
+          "distinctions": 9,
+          "euler count": 1,
+          "connected through pairs": true,
+          "pairs in at most two knots": true,
+          "one group at each distinction": true,
+          "one selvage": true,
+          "counts off the selvage": [
+            6
+          ],
+          "counts on the selvage": [
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "patch": true,
+          "even patch": true,
+          "off": {
+            "0": 6
+          }
+        },
+        "counts off the selvage recovered from the relation": [
+          6
+        ],
+        "reading": {
+          "faithful": true,
+          "states": 86,
+          "complete through steps apart": 3,
+          "pairs by steps apart": {
+            "1": 16,
+            "2": 15,
+            "3": 5
+          },
+          "eligible carriers by size": {
+            "1": 9,
+            "2": 36,
+            "3": 84,
+            "4": 71
+          },
+          "read carriers by size": {
+            "1": 9,
+            "2": 36,
+            "3": 84,
+            "4": 59
+          },
+          "carriers ruled out by K2 without projection": {
+            "4": 12
+          },
+          "shortcuts": [],
+          "extra carriers sampled by size": {},
+          "extra carrier shortcuts": [],
+          "SAT calls for projections": 0
+        }
+      },
+      "8": {
+        "knots": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            0,
+            6,
+            7
+          ],
+          [
+            0,
+            7,
+            8
+          ],
+          [
+            0,
+            8,
+            1
+          ]
+        ],
+        "shape": {
+          "knots": 8,
+          "distinctions": 9,
+          "euler count": 1,
+          "connected through pairs": true,
+          "pairs in at most two knots": true,
+          "one group at each distinction": true,
+          "one selvage": true,
+          "counts off the selvage": [
+            8
+          ],
+          "counts on the selvage": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "patch": true,
+          "even patch": true,
+          "off": {
+            "0": 8
+          }
+        },
+        "counts off the selvage recovered from the relation": [
+          8
+        ],
+        "reading": {
+          "faithful": true,
+          "states": 94,
+          "complete through steps apart": 2,
+          "pairs by steps apart": {
+            "1": 16,
+            "2": 20
+          },
+          "eligible carriers by size": {
+            "1": 9,
+            "2": 36,
+            "3": 84
+          },
+          "read carriers by size": {
+            "1": 9,
+            "2": 36,
+            "3": 84
+          },
+          "carriers ruled out by K2 without projection": {},
+          "shortcuts": [],
+          "extra carriers sampled by size": {},
+          "extra carrier shortcuts": [],
+          "SAT calls for projections": 0
+        }
+      }
+    }
+  },
+  "sample": {
+    "even": {
+      "patches": 73,
+      "patches by knots": {
+        "2": 1,
+        "3": 1,
+        "4": 3,
+        "5": 4,
+        "6": 8,
+        "7": 8,
+        "8": 8,
+        "9": 8,
+        "10": 8,
+        "11": 8,
+        "12": 8,
+        "13": 8
+      },
+      "pairs by steps apart": {
+        "1": 1362,
+        "2": 1671,
+        "3": 912,
+        "4": 205,
+        "5": 20
+      },
+      "shape matches": 73,
+      "shortcut pair lists match": 73,
+      "shortcuts": 0,
+      "archived bond witnesses directly checked": 0,
+      "allowed-state counts match": 73,
+      "faithfulness flags match": 73,
+      "lemma flags match": {
+        "flag (B)": 73,
+        "no four pairwise co-knotted (B)": 73,
+        "three classes (C)": 73,
+        "no level knot (5)": 73,
+        "balls convex (cited, 5)": 73,
+        "triangle condition (cited, 5)": 73,
+        "D + D = 3 steps (6)": 73
+      },
+      "disagreements": []
+    },
+    "seeded": {
+      "patches": 62,
+      "patches by knots": {
+        "16": 8,
+        "17": 8,
+        "18": 8,
+        "19": 8,
+        "20": 8,
+        "21": 8,
+        "22": 8,
+        "23": 6
+      },
+      "pairs by steps apart": {
+        "1": 2343,
+        "2": 4277,
+        "3": 3214,
+        "4": 1094,
+        "5": 191,
+        "6": 20
+      },
+      "shape matches": 62,
+      "shortcut pair lists match": 62,
+      "shortcuts": 0,
+      "archived bond witnesses directly checked": 0,
+      "allowed-state counts match": 62,
+      "faithfulness flags match": 62,
+      "lemma flags match": {
+        "flag (B)": 62,
+        "no four pairwise co-knotted (B)": 62,
+        "three classes (C)": 62,
+        "no level knot (5)": 62,
+        "balls convex (cited, 5)": 62,
+        "triangle condition (cited, 5)": 62,
+        "D + D = 3 steps (6)": 62
+      },
+      "disagreements": []
+    },
+    "general": {
+      "patches": 64,
+      "patches by knots": {
+        "2": 1,
+        "3": 2,
+        "4": 5,
+        "5": 8,
+        "6": 8,
+        "7": 8,
+        "8": 8,
+        "9": 8,
+        "10": 8,
+        "11": 8
+      },
+      "pairs by steps apart": {
+        "1": 959,
+        "2": 882,
+        "3": 323,
+        "4": 70,
+        "5": 5
+      },
+      "shape matches": 64,
+      "shortcut pair lists match": 64,
+      "shortcuts": 152,
+      "archived bond witnesses directly checked": 152,
+      "allowed-state counts match": 0,
+      "faithfulness flags match": 0,
+      "lemma flags match": {},
+      "disagreements": []
+    }
+  },
+  "larger": [
+    {
+      "family": "three pairwise co-knotted closed distinctions",
+      "target counts": [
+        8,
+        10,
+        12
+      ],
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          0,
+          8,
+          1
+        ],
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          1,
+          9,
+          10
+        ],
+        [
+          1,
+          10,
+          11
+        ],
+        [
+          1,
+          11,
+          12
+        ],
+        [
+          1,
+          12,
+          13
+        ],
+        [
+          1,
+          13,
+          14
+        ],
+        [
+          1,
+          14,
+          15
+        ],
+        [
+          1,
+          15,
+          8
+        ],
+        [
+          2,
+          3,
+          16
+        ],
+        [
+          2,
+          16,
+          17
+        ],
+        [
+          2,
+          17,
+          18
+        ],
+        [
+          2,
+          18,
+          19
+        ],
+        [
+          2,
+          19,
+          20
+        ],
+        [
+          2,
+          20,
+          21
+        ],
+        [
+          2,
+          21,
+          22
+        ],
+        [
+          2,
+          22,
+          23
+        ],
+        [
+          2,
+          23,
+          9
+        ]
+      ],
+      "shape": {
+        "knots": 25,
+        "distinctions": 24,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          8,
+          10,
+          12
+        ],
+        "counts on the selvage": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "patch": true,
+        "even patch": true,
+        "off": {
+          "0": 8,
+          "1": 10,
+          "2": 12
+        }
+      },
+      "largest steps apart": 3,
+      "all pairs by steps apart": {
+        "1": 48,
+        "2": 109,
+        "3": 119
+      },
+      "co-knotted closed counts": [
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          10,
+          12
+        ]
+      ],
+      "lemmas": {
+        "flag (B)": true,
+        "no four pairwise co-knotted (B)": true,
+        "three classes (C)": true,
+        "no level knot (5)": true,
+        "balls convex (cited, 5)": true,
+        "triangle condition (cited, 5)": true,
+        "D + D = 3 steps (6)": true
+      },
+      "reading": {
+        "faithful": true,
+        "states": null,
+        "complete through steps apart": 3,
+        "pairs by steps apart": {
+          "1": 48,
+          "2": 109,
+          "3": 119
+        },
+        "eligible carriers by size": {
+          "1": 24,
+          "2": 276,
+          "3": 2024,
+          "4": 9437
+        },
+        "read carriers by size": {
+          "1": 24,
+          "2": 276,
+          "3": 2024,
+          "4": 9160
+        },
+        "carriers ruled out by K2 without projection": {
+          "4": 277
+        },
+        "shortcuts": [],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 33
+      },
+      "pairs selected for additional carrier sampling by steps apart": {},
+      "Proposition 3": {
+        "sets by size": {
+          "1": 22,
+          "2": 41,
+          "3": 65,
+          "4": 93,
+          "5": 96,
+          "6": 96,
+          "7": 96
+        },
+        "disagreement count": 0,
+        "disagreements": []
+      },
+      "seconds": 0.039
+    },
+    {
+      "family": "three pairwise co-knotted closed distinctions",
+      "target counts": [
+        12,
+        14,
+        16
+      ],
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          0,
+          9,
+          10
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          0,
+          11,
+          12
+        ],
+        [
+          0,
+          12,
+          1
+        ],
+        [
+          1,
+          2,
+          13
+        ],
+        [
+          1,
+          13,
+          14
+        ],
+        [
+          1,
+          14,
+          15
+        ],
+        [
+          1,
+          15,
+          16
+        ],
+        [
+          1,
+          16,
+          17
+        ],
+        [
+          1,
+          17,
+          18
+        ],
+        [
+          1,
+          18,
+          19
+        ],
+        [
+          1,
+          19,
+          20
+        ],
+        [
+          1,
+          20,
+          21
+        ],
+        [
+          1,
+          21,
+          22
+        ],
+        [
+          1,
+          22,
+          23
+        ],
+        [
+          1,
+          23,
+          12
+        ],
+        [
+          2,
+          3,
+          24
+        ],
+        [
+          2,
+          24,
+          25
+        ],
+        [
+          2,
+          25,
+          26
+        ],
+        [
+          2,
+          26,
+          27
+        ],
+        [
+          2,
+          27,
+          28
+        ],
+        [
+          2,
+          28,
+          29
+        ],
+        [
+          2,
+          29,
+          30
+        ],
+        [
+          2,
+          30,
+          31
+        ],
+        [
+          2,
+          31,
+          32
+        ],
+        [
+          2,
+          32,
+          33
+        ],
+        [
+          2,
+          33,
+          34
+        ],
+        [
+          2,
+          34,
+          35
+        ],
+        [
+          2,
+          35,
+          13
+        ]
+      ],
+      "shape": {
+        "knots": 37,
+        "distinctions": 36,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          12,
+          14,
+          16
+        ],
+        "counts on the selvage": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "patch": true,
+        "even patch": true,
+        "off": {
+          "0": 12,
+          "1": 14,
+          "2": 16
+        }
+      },
+      "largest steps apart": 3,
+      "all pairs by steps apart": {
+        "1": 72,
+        "2": 235,
+        "3": 323
+      },
+      "co-knotted closed counts": [
+        [
+          12,
+          14
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          14,
+          16
+        ]
+      ],
+      "lemmas": {
+        "flag (B)": true,
+        "no four pairwise co-knotted (B)": true,
+        "three classes (C)": true,
+        "no level knot (5)": true,
+        "balls convex (cited, 5)": true,
+        "triangle condition (cited, 5)": true,
+        "D + D = 3 steps (6)": true
+      },
+      "reading": {
+        "faithful": true,
+        "states": null,
+        "complete through steps apart": 3,
+        "pairs by steps apart": {
+          "1": 72,
+          "2": 235,
+          "3": 323
+        },
+        "eligible carriers by size": {
+          "1": 36,
+          "2": 630,
+          "3": 7140,
+          "4": 54427
+        },
+        "read carriers by size": {
+          "1": 36,
+          "2": 630,
+          "3": 7140,
+          "4": 53718
+        },
+        "carriers ruled out by K2 without projection": {
+          "4": 709
+        },
+        "shortcuts": [],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 62
+      },
+      "pairs selected for additional carrier sampling by steps apart": {},
+      "Proposition 3": {
+        "sets by size": {
+          "1": 27,
+          "2": 45,
+          "3": 72,
+          "4": 94,
+          "5": 96,
+          "6": 96,
+          "7": 96
+        },
+        "disagreement count": 0,
+        "disagreements": []
+      },
+      "seconds": 0.164
+    },
+    {
+      "family": "three pairwise co-knotted closed distinctions",
+      "target counts": [
+        16,
+        18,
+        20
+      ],
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          0,
+          9,
+          10
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          0,
+          11,
+          12
+        ],
+        [
+          0,
+          12,
+          13
+        ],
+        [
+          0,
+          13,
+          14
+        ],
+        [
+          0,
+          14,
+          15
+        ],
+        [
+          0,
+          15,
+          16
+        ],
+        [
+          0,
+          16,
+          1
+        ],
+        [
+          1,
+          2,
+          17
+        ],
+        [
+          1,
+          17,
+          18
+        ],
+        [
+          1,
+          18,
+          19
+        ],
+        [
+          1,
+          19,
+          20
+        ],
+        [
+          1,
+          20,
+          21
+        ],
+        [
+          1,
+          21,
+          22
+        ],
+        [
+          1,
+          22,
+          23
+        ],
+        [
+          1,
+          23,
+          24
+        ],
+        [
+          1,
+          24,
+          25
+        ],
+        [
+          1,
+          25,
+          26
+        ],
+        [
+          1,
+          26,
+          27
+        ],
+        [
+          1,
+          27,
+          28
+        ],
+        [
+          1,
+          28,
+          29
+        ],
+        [
+          1,
+          29,
+          30
+        ],
+        [
+          1,
+          30,
+          31
+        ],
+        [
+          1,
+          31,
+          16
+        ],
+        [
+          2,
+          3,
+          32
+        ],
+        [
+          2,
+          32,
+          33
+        ],
+        [
+          2,
+          33,
+          34
+        ],
+        [
+          2,
+          34,
+          35
+        ],
+        [
+          2,
+          35,
+          36
+        ],
+        [
+          2,
+          36,
+          37
+        ],
+        [
+          2,
+          37,
+          38
+        ],
+        [
+          2,
+          38,
+          39
+        ],
+        [
+          2,
+          39,
+          40
+        ],
+        [
+          2,
+          40,
+          41
+        ],
+        [
+          2,
+          41,
+          42
+        ],
+        [
+          2,
+          42,
+          43
+        ],
+        [
+          2,
+          43,
+          44
+        ],
+        [
+          2,
+          44,
+          45
+        ],
+        [
+          2,
+          45,
+          46
+        ],
+        [
+          2,
+          46,
+          47
+        ],
+        [
+          2,
+          47,
+          17
+        ]
+      ],
+      "shape": {
+        "knots": 49,
+        "distinctions": 48,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          16,
+          18,
+          20
+        ],
+        "counts on the selvage": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "patch": true,
+        "even patch": true,
+        "off": {
+          "0": 16,
+          "1": 18,
+          "2": 20
+        }
+      },
+      "largest steps apart": 3,
+      "all pairs by steps apart": {
+        "1": 96,
+        "2": 409,
+        "3": 623
+      },
+      "co-knotted closed counts": [
+        [
+          16,
+          18
+        ],
+        [
+          16,
+          20
+        ],
+        [
+          18,
+          20
+        ]
+      ],
+      "lemmas": {
+        "flag (B)": true,
+        "no four pairwise co-knotted (B)": true,
+        "three classes (C)": true,
+        "no level knot (5)": true,
+        "balls convex (cited, 5)": true,
+        "triangle condition (cited, 5)": true,
+        "D + D = 3 steps (6)": true
+      },
+      "reading": {
+        "faithful": true,
+        "states": null,
+        "complete through steps apart": 3,
+        "pairs by steps apart": {
+          "1": 96,
+          "2": 409,
+          "3": 623
+        },
+        "eligible carriers by size": {
+          "1": 48,
+          "2": 1128,
+          "3": 17296,
+          "4": 182321
+        },
+        "read carriers by size": {
+          "1": 48,
+          "2": 1128,
+          "3": 17296,
+          "4": 180988
+        },
+        "carriers ruled out by K2 without projection": {
+          "4": 1333
+        },
+        "shortcuts": [],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 103
+      },
+      "pairs selected for additional carrier sampling by steps apart": {},
+      "Proposition 3": {
+        "sets by size": {
+          "1": 29,
+          "2": 48,
+          "3": 78,
+          "4": 95,
+          "5": 96,
+          "6": 96,
+          "7": 96
+        },
+        "disagreement count": 0,
+        "disagreements": []
+      },
+      "seconds": 0.483
+    },
+    {
+      "family": "three pairwise co-knotted closed distinctions",
+      "target counts": [
+        20,
+        24,
+        28
+      ],
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          0,
+          9,
+          10
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          0,
+          11,
+          12
+        ],
+        [
+          0,
+          12,
+          13
+        ],
+        [
+          0,
+          13,
+          14
+        ],
+        [
+          0,
+          14,
+          15
+        ],
+        [
+          0,
+          15,
+          16
+        ],
+        [
+          0,
+          16,
+          17
+        ],
+        [
+          0,
+          17,
+          18
+        ],
+        [
+          0,
+          18,
+          19
+        ],
+        [
+          0,
+          19,
+          20
+        ],
+        [
+          0,
+          20,
+          1
+        ],
+        [
+          1,
+          2,
+          21
+        ],
+        [
+          1,
+          21,
+          22
+        ],
+        [
+          1,
+          22,
+          23
+        ],
+        [
+          1,
+          23,
+          24
+        ],
+        [
+          1,
+          24,
+          25
+        ],
+        [
+          1,
+          25,
+          26
+        ],
+        [
+          1,
+          26,
+          27
+        ],
+        [
+          1,
+          27,
+          28
+        ],
+        [
+          1,
+          28,
+          29
+        ],
+        [
+          1,
+          29,
+          30
+        ],
+        [
+          1,
+          30,
+          31
+        ],
+        [
+          1,
+          31,
+          32
+        ],
+        [
+          1,
+          32,
+          33
+        ],
+        [
+          1,
+          33,
+          34
+        ],
+        [
+          1,
+          34,
+          35
+        ],
+        [
+          1,
+          35,
+          36
+        ],
+        [
+          1,
+          36,
+          37
+        ],
+        [
+          1,
+          37,
+          38
+        ],
+        [
+          1,
+          38,
+          39
+        ],
+        [
+          1,
+          39,
+          40
+        ],
+        [
+          1,
+          40,
+          41
+        ],
+        [
+          1,
+          41,
+          20
+        ],
+        [
+          2,
+          3,
+          42
+        ],
+        [
+          2,
+          42,
+          43
+        ],
+        [
+          2,
+          43,
+          44
+        ],
+        [
+          2,
+          44,
+          45
+        ],
+        [
+          2,
+          45,
+          46
+        ],
+        [
+          2,
+          46,
+          47
+        ],
+        [
+          2,
+          47,
+          48
+        ],
+        [
+          2,
+          48,
+          49
+        ],
+        [
+          2,
+          49,
+          50
+        ],
+        [
+          2,
+          50,
+          51
+        ],
+        [
+          2,
+          51,
+          52
+        ],
+        [
+          2,
+          52,
+          53
+        ],
+        [
+          2,
+          53,
+          54
+        ],
+        [
+          2,
+          54,
+          55
+        ],
+        [
+          2,
+          55,
+          56
+        ],
+        [
+          2,
+          56,
+          57
+        ],
+        [
+          2,
+          57,
+          58
+        ],
+        [
+          2,
+          58,
+          59
+        ],
+        [
+          2,
+          59,
+          60
+        ],
+        [
+          2,
+          60,
+          61
+        ],
+        [
+          2,
+          61,
+          62
+        ],
+        [
+          2,
+          62,
+          63
+        ],
+        [
+          2,
+          63,
+          64
+        ],
+        [
+          2,
+          64,
+          65
+        ],
+        [
+          2,
+          65,
+          21
+        ]
+      ],
+      "shape": {
+        "knots": 67,
+        "distinctions": 66,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          20,
+          24,
+          28
+        ],
+        "counts on the selvage": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "patch": true,
+        "even patch": true,
+        "off": {
+          "0": 20,
+          "1": 24,
+          "2": 28
+        }
+      },
+      "largest steps apart": 3,
+      "all pairs by steps apart": {
+        "1": 132,
+        "2": 772,
+        "3": 1241
+      },
+      "co-knotted closed counts": [
+        [
+          20,
+          24
+        ],
+        [
+          20,
+          28
+        ],
+        [
+          24,
+          28
+        ]
+      ],
+      "lemmas": {
+        "flag (B)": true,
+        "no four pairwise co-knotted (B)": true,
+        "three classes (C)": true,
+        "no level knot (5)": true,
+        "balls convex (cited, 5)": true,
+        "triangle condition (cited, 5)": true,
+        "D + D = 3 steps (6)": true
+      },
+      "reading": {
+        "faithful": true,
+        "states": null,
+        "complete through steps apart": 3,
+        "pairs by steps apart": {
+          "1": 132,
+          "2": 772,
+          "3": 1241
+        },
+        "eligible carriers by size": {
+          "1": 66,
+          "2": 2145,
+          "3": 45760,
+          "4": 678316
+        },
+        "read carriers by size": {
+          "1": 66,
+          "2": 2145,
+          "3": 45760,
+          "4": 675711
+        },
+        "carriers ruled out by K2 without projection": {
+          "4": 2605
+        },
+        "shortcuts": [],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 175
+      },
+      "pairs selected for additional carrier sampling by steps apart": {},
+      "Proposition 3": {
+        "sets by size": {
+          "1": 34,
+          "2": 47,
+          "3": 82,
+          "4": 96,
+          "5": 96,
+          "6": 96,
+          "7": 96
+        },
+        "disagreement count": 0,
+        "disagreements": []
+      },
+      "seconds": 1.75
+    },
+    {
+      "family": "two co-knotted selvage distinctions after a closing",
+      "target counts": [
+        10,
+        15,
+        21
+      ],
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          0,
+          9,
+          10
+        ],
+        [
+          0,
+          10,
+          1
+        ],
+        [
+          1,
+          10,
+          11
+        ],
+        [
+          1,
+          11,
+          12
+        ],
+        [
+          1,
+          12,
+          13
+        ],
+        [
+          1,
+          13,
+          14
+        ],
+        [
+          1,
+          14,
+          15
+        ],
+        [
+          1,
+          15,
+          16
+        ],
+        [
+          1,
+          16,
+          17
+        ],
+        [
+          1,
+          17,
+          18
+        ],
+        [
+          1,
+          18,
+          19
+        ],
+        [
+          1,
+          19,
+          20
+        ],
+        [
+          1,
+          20,
+          21
+        ],
+        [
+          1,
+          21,
+          22
+        ],
+        [
+          1,
+          22,
+          23
+        ],
+        [
+          2,
+          3,
+          24
+        ],
+        [
+          2,
+          24,
+          25
+        ],
+        [
+          2,
+          25,
+          26
+        ],
+        [
+          2,
+          26,
+          27
+        ],
+        [
+          2,
+          27,
+          28
+        ],
+        [
+          2,
+          28,
+          29
+        ],
+        [
+          2,
+          29,
+          30
+        ],
+        [
+          2,
+          30,
+          31
+        ],
+        [
+          2,
+          31,
+          32
+        ],
+        [
+          2,
+          32,
+          33
+        ],
+        [
+          2,
+          33,
+          34
+        ],
+        [
+          2,
+          34,
+          35
+        ],
+        [
+          2,
+          35,
+          36
+        ],
+        [
+          2,
+          36,
+          37
+        ],
+        [
+          2,
+          37,
+          38
+        ],
+        [
+          2,
+          38,
+          39
+        ],
+        [
+          2,
+          39,
+          40
+        ],
+        [
+          2,
+          40,
+          41
+        ],
+        [
+          2,
+          41,
+          42
+        ]
+      ],
+      "shape": {
+        "knots": 42,
+        "distinctions": 43,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          10
+        ],
+        "counts on the selvage": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          15,
+          21
+        ],
+        "patch": true,
+        "even patch": true,
+        "off": {
+          "0": 10
+        }
+      },
+      "largest steps apart": 3,
+      "all pairs by steps apart": {
+        "1": 84,
+        "2": 350,
+        "3": 469
+      },
+      "co-knotted closed counts": [],
+      "lemmas": {
+        "flag (B)": true,
+        "no four pairwise co-knotted (B)": true,
+        "three classes (C)": true,
+        "no level knot (5)": true,
+        "balls convex (cited, 5)": true,
+        "triangle condition (cited, 5)": true,
+        "D + D = 3 steps (6)": true
+      },
+      "reading": {
+        "faithful": true,
+        "states": null,
+        "complete through steps apart": 3,
+        "pairs by steps apart": {
+          "1": 84,
+          "2": 350,
+          "3": 469
+        },
+        "eligible carriers by size": {
+          "1": 43,
+          "2": 903,
+          "3": 12341,
+          "4": 111835
+        },
+        "read carriers by size": {
+          "1": 43,
+          "2": 903,
+          "3": 12341,
+          "4": 110865
+        },
+        "carriers ruled out by K2 without projection": {
+          "4": 970
+        },
+        "shortcuts": [],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 70
+      },
+      "pairs selected for additional carrier sampling by steps apart": {},
+      "Proposition 3": {
+        "sets by size": {
+          "1": 32,
+          "2": 46,
+          "3": 78,
+          "4": 95,
+          "5": 96,
+          "6": 96,
+          "7": 96
+        },
+        "disagreement count": 0,
+        "disagreements": []
+      },
+      "seconds": 0.305
+    },
+    {
+      "family": "two co-knotted selvage distinctions after a closing",
+      "target counts": [
+        16,
+        24,
+        33
+      ],
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          0,
+          9,
+          10
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          0,
+          11,
+          12
+        ],
+        [
+          0,
+          12,
+          13
+        ],
+        [
+          0,
+          13,
+          14
+        ],
+        [
+          0,
+          14,
+          15
+        ],
+        [
+          0,
+          15,
+          16
+        ],
+        [
+          0,
+          16,
+          1
+        ],
+        [
+          1,
+          16,
+          17
+        ],
+        [
+          1,
+          17,
+          18
+        ],
+        [
+          1,
+          18,
+          19
+        ],
+        [
+          1,
+          19,
+          20
+        ],
+        [
+          1,
+          20,
+          21
+        ],
+        [
+          1,
+          21,
+          22
+        ],
+        [
+          1,
+          22,
+          23
+        ],
+        [
+          1,
+          23,
+          24
+        ],
+        [
+          1,
+          24,
+          25
+        ],
+        [
+          1,
+          25,
+          26
+        ],
+        [
+          1,
+          26,
+          27
+        ],
+        [
+          1,
+          27,
+          28
+        ],
+        [
+          1,
+          28,
+          29
+        ],
+        [
+          1,
+          29,
+          30
+        ],
+        [
+          1,
+          30,
+          31
+        ],
+        [
+          1,
+          31,
+          32
+        ],
+        [
+          1,
+          32,
+          33
+        ],
+        [
+          1,
+          33,
+          34
+        ],
+        [
+          1,
+          34,
+          35
+        ],
+        [
+          1,
+          35,
+          36
+        ],
+        [
+          1,
+          36,
+          37
+        ],
+        [
+          1,
+          37,
+          38
+        ],
+        [
+          2,
+          3,
+          39
+        ],
+        [
+          2,
+          39,
+          40
+        ],
+        [
+          2,
+          40,
+          41
+        ],
+        [
+          2,
+          41,
+          42
+        ],
+        [
+          2,
+          42,
+          43
+        ],
+        [
+          2,
+          43,
+          44
+        ],
+        [
+          2,
+          44,
+          45
+        ],
+        [
+          2,
+          45,
+          46
+        ],
+        [
+          2,
+          46,
+          47
+        ],
+        [
+          2,
+          47,
+          48
+        ],
+        [
+          2,
+          48,
+          49
+        ],
+        [
+          2,
+          49,
+          50
+        ],
+        [
+          2,
+          50,
+          51
+        ],
+        [
+          2,
+          51,
+          52
+        ],
+        [
+          2,
+          52,
+          53
+        ],
+        [
+          2,
+          53,
+          54
+        ],
+        [
+          2,
+          54,
+          55
+        ],
+        [
+          2,
+          55,
+          56
+        ],
+        [
+          2,
+          56,
+          57
+        ],
+        [
+          2,
+          57,
+          58
+        ],
+        [
+          2,
+          58,
+          59
+        ],
+        [
+          2,
+          59,
+          60
+        ],
+        [
+          2,
+          60,
+          61
+        ],
+        [
+          2,
+          61,
+          62
+        ],
+        [
+          2,
+          62,
+          63
+        ],
+        [
+          2,
+          63,
+          64
+        ],
+        [
+          2,
+          64,
+          65
+        ],
+        [
+          2,
+          65,
+          66
+        ],
+        [
+          2,
+          66,
+          67
+        ],
+        [
+          2,
+          67,
+          68
+        ],
+        [
+          2,
+          68,
+          69
+        ]
+      ],
+      "shape": {
+        "knots": 69,
+        "distinctions": 70,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          16
+        ],
+        "counts on the selvage": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          24,
+          33
+        ],
+        "patch": true,
+        "even patch": true,
+        "off": {
+          "0": 16
+        }
+      },
+      "largest steps apart": 3,
+      "all pairs by steps apart": {
+        "1": 138,
+        "2": 908,
+        "3": 1369
+      },
+      "co-knotted closed counts": [],
+      "lemmas": {
+        "flag (B)": true,
+        "no four pairwise co-knotted (B)": true,
+        "three classes (C)": true,
+        "no level knot (5)": true,
+        "balls convex (cited, 5)": true,
+        "triangle condition (cited, 5)": true,
+        "D + D = 3 steps (6)": true
+      },
+      "reading": {
+        "faithful": true,
+        "states": null,
+        "complete through steps apart": 3,
+        "pairs by steps apart": {
+          "1": 138,
+          "2": 908,
+          "3": 1369
+        },
+        "eligible carriers by size": {
+          "1": 70,
+          "2": 2415,
+          "3": 54740,
+          "4": 847195
+        },
+        "read carriers by size": {
+          "1": 70,
+          "2": 2415,
+          "3": 54740,
+          "4": 844404
+        },
+        "carriers ruled out by K2 without projection": {
+          "4": 2791
+        },
+        "shortcuts": [],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 178
+      },
+      "pairs selected for additional carrier sampling by steps apart": {},
+      "Proposition 3": {
+        "sets by size": {
+          "1": 37,
+          "2": 47,
+          "3": 79,
+          "4": 96,
+          "5": 96,
+          "6": 96,
+          "7": 96
+        },
+        "disagreement count": 0,
+        "disagreements": []
+      },
+      "seconds": 2.175
+    },
+    {
+      "family": "two co-knotted selvage distinctions after a closing",
+      "target counts": [
+        18,
+        28,
+        40
+      ],
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          0,
+          9,
+          10
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          0,
+          11,
+          12
+        ],
+        [
+          0,
+          12,
+          13
+        ],
+        [
+          0,
+          13,
+          14
+        ],
+        [
+          0,
+          14,
+          15
+        ],
+        [
+          0,
+          15,
+          16
+        ],
+        [
+          0,
+          16,
+          17
+        ],
+        [
+          0,
+          17,
+          18
+        ],
+        [
+          0,
+          18,
+          1
+        ],
+        [
+          1,
+          18,
+          19
+        ],
+        [
+          1,
+          19,
+          20
+        ],
+        [
+          1,
+          20,
+          21
+        ],
+        [
+          1,
+          21,
+          22
+        ],
+        [
+          1,
+          22,
+          23
+        ],
+        [
+          1,
+          23,
+          24
+        ],
+        [
+          1,
+          24,
+          25
+        ],
+        [
+          1,
+          25,
+          26
+        ],
+        [
+          1,
+          26,
+          27
+        ],
+        [
+          1,
+          27,
+          28
+        ],
+        [
+          1,
+          28,
+          29
+        ],
+        [
+          1,
+          29,
+          30
+        ],
+        [
+          1,
+          30,
+          31
+        ],
+        [
+          1,
+          31,
+          32
+        ],
+        [
+          1,
+          32,
+          33
+        ],
+        [
+          1,
+          33,
+          34
+        ],
+        [
+          1,
+          34,
+          35
+        ],
+        [
+          1,
+          35,
+          36
+        ],
+        [
+          1,
+          36,
+          37
+        ],
+        [
+          1,
+          37,
+          38
+        ],
+        [
+          1,
+          38,
+          39
+        ],
+        [
+          1,
+          39,
+          40
+        ],
+        [
+          1,
+          40,
+          41
+        ],
+        [
+          1,
+          41,
+          42
+        ],
+        [
+          1,
+          42,
+          43
+        ],
+        [
+          1,
+          43,
+          44
+        ],
+        [
+          2,
+          3,
+          45
+        ],
+        [
+          2,
+          45,
+          46
+        ],
+        [
+          2,
+          46,
+          47
+        ],
+        [
+          2,
+          47,
+          48
+        ],
+        [
+          2,
+          48,
+          49
+        ],
+        [
+          2,
+          49,
+          50
+        ],
+        [
+          2,
+          50,
+          51
+        ],
+        [
+          2,
+          51,
+          52
+        ],
+        [
+          2,
+          52,
+          53
+        ],
+        [
+          2,
+          53,
+          54
+        ],
+        [
+          2,
+          54,
+          55
+        ],
+        [
+          2,
+          55,
+          56
+        ],
+        [
+          2,
+          56,
+          57
+        ],
+        [
+          2,
+          57,
+          58
+        ],
+        [
+          2,
+          58,
+          59
+        ],
+        [
+          2,
+          59,
+          60
+        ],
+        [
+          2,
+          60,
+          61
+        ],
+        [
+          2,
+          61,
+          62
+        ],
+        [
+          2,
+          62,
+          63
+        ],
+        [
+          2,
+          63,
+          64
+        ],
+        [
+          2,
+          64,
+          65
+        ],
+        [
+          2,
+          65,
+          66
+        ],
+        [
+          2,
+          66,
+          67
+        ],
+        [
+          2,
+          67,
+          68
+        ],
+        [
+          2,
+          68,
+          69
+        ],
+        [
+          2,
+          69,
+          70
+        ],
+        [
+          2,
+          70,
+          71
+        ],
+        [
+          2,
+          71,
+          72
+        ],
+        [
+          2,
+          72,
+          73
+        ],
+        [
+          2,
+          73,
+          74
+        ],
+        [
+          2,
+          74,
+          75
+        ],
+        [
+          2,
+          75,
+          76
+        ],
+        [
+          2,
+          76,
+          77
+        ],
+        [
+          2,
+          77,
+          78
+        ],
+        [
+          2,
+          78,
+          79
+        ],
+        [
+          2,
+          79,
+          80
+        ],
+        [
+          2,
+          80,
+          81
+        ],
+        [
+          2,
+          81,
+          82
+        ]
+      ],
+      "shape": {
+        "knots": 82,
+        "distinctions": 83,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          18
+        ],
+        "counts on the selvage": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          28,
+          40
+        ],
+        "patch": true,
+        "even patch": true,
+        "off": {
+          "0": 18
+        }
+      },
+      "largest steps apart": 3,
+      "all pairs by steps apart": {
+        "1": 164,
+        "2": 1293,
+        "3": 1946
+      },
+      "co-knotted closed counts": [],
+      "lemmas": {
+        "flag (B)": true,
+        "no four pairwise co-knotted (B)": true,
+        "three classes (C)": true,
+        "no level knot (5)": true,
+        "balls convex (cited, 5)": true,
+        "triangle condition (cited, 5)": true,
+        "D + D = 3 steps (6)": true
+      },
+      "reading": {
+        "faithful": true,
+        "states": null,
+        "complete through steps apart": 3,
+        "pairs by steps apart": {
+          "1": 164,
+          "2": 1293,
+          "3": 1946
+        },
+        "eligible carriers by size": {
+          "1": 83,
+          "2": 3403,
+          "3": 91881,
+          "4": 1694399
+        },
+        "read carriers by size": {
+          "1": 83,
+          "2": 3403,
+          "3": 91881,
+          "4": 1690443
+        },
+        "carriers ruled out by K2 without projection": {
+          "4": 3956
+        },
+        "shortcuts": [],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 267
+      },
+      "pairs selected for additional carrier sampling by steps apart": {},
+      "Proposition 3": {
+        "sets by size": {
+          "1": 36,
+          "2": 48,
+          "3": 85,
+          "4": 96,
+          "5": 96,
+          "6": 96,
+          "7": 96
+        },
+        "disagreement count": 0,
+        "disagreements": []
+      },
+      "seconds": 4.285
+    },
+    {
+      "family": "three pairwise co-knotted closed distinctions with a high selvage count",
+      "target counts": [
+        12,
+        14,
+        16,
+        22
+      ],
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          0,
+          9,
+          10
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          0,
+          11,
+          12
+        ],
+        [
+          0,
+          12,
+          1
+        ],
+        [
+          1,
+          2,
+          13
+        ],
+        [
+          1,
+          13,
+          14
+        ],
+        [
+          1,
+          14,
+          15
+        ],
+        [
+          1,
+          15,
+          16
+        ],
+        [
+          1,
+          16,
+          17
+        ],
+        [
+          1,
+          17,
+          18
+        ],
+        [
+          1,
+          18,
+          19
+        ],
+        [
+          1,
+          19,
+          20
+        ],
+        [
+          1,
+          20,
+          21
+        ],
+        [
+          1,
+          21,
+          22
+        ],
+        [
+          1,
+          22,
+          23
+        ],
+        [
+          1,
+          23,
+          12
+        ],
+        [
+          2,
+          3,
+          24
+        ],
+        [
+          2,
+          24,
+          25
+        ],
+        [
+          2,
+          25,
+          26
+        ],
+        [
+          2,
+          26,
+          27
+        ],
+        [
+          2,
+          27,
+          28
+        ],
+        [
+          2,
+          28,
+          29
+        ],
+        [
+          2,
+          29,
+          30
+        ],
+        [
+          2,
+          30,
+          31
+        ],
+        [
+          2,
+          31,
+          32
+        ],
+        [
+          2,
+          32,
+          33
+        ],
+        [
+          2,
+          33,
+          34
+        ],
+        [
+          2,
+          34,
+          35
+        ],
+        [
+          2,
+          35,
+          13
+        ],
+        [
+          3,
+          4,
+          36
+        ],
+        [
+          3,
+          36,
+          37
+        ],
+        [
+          3,
+          37,
+          38
+        ],
+        [
+          3,
+          38,
+          39
+        ],
+        [
+          3,
+          39,
+          40
+        ],
+        [
+          3,
+          40,
+          41
+        ],
+        [
+          3,
+          41,
+          42
+        ],
+        [
+          3,
+          42,
+          43
+        ],
+        [
+          3,
+          43,
+          44
+        ],
+        [
+          3,
+          44,
+          45
+        ],
+        [
+          3,
+          45,
+          46
+        ],
+        [
+          3,
+          46,
+          47
+        ],
+        [
+          3,
+          47,
+          48
+        ],
+        [
+          3,
+          48,
+          49
+        ],
+        [
+          3,
+          49,
+          50
+        ],
+        [
+          3,
+          50,
+          51
+        ],
+        [
+          3,
+          51,
+          52
+        ],
+        [
+          3,
+          52,
+          53
+        ],
+        [
+          3,
+          53,
+          54
+        ]
+      ],
+      "shape": {
+        "knots": 56,
+        "distinctions": 55,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          12,
+          14,
+          16
+        ],
+        "counts on the selvage": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          22
+        ],
+        "patch": true,
+        "even patch": true,
+        "off": {
+          "0": 12,
+          "1": 14,
+          "2": 16
+        }
+      },
+      "largest steps apart": 4,
+      "all pairs by steps apart": {
+        "1": 110,
+        "2": 464,
+        "3": 721,
+        "4": 190
+      },
+      "co-knotted closed counts": [
+        [
+          12,
+          14
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          14,
+          16
+        ]
+      ],
+      "lemmas": {
+        "flag (B)": true,
+        "no four pairwise co-knotted (B)": true,
+        "three classes (C)": true,
+        "no level knot (5)": true,
+        "balls convex (cited, 5)": true,
+        "triangle condition (cited, 5)": true,
+        "D + D = 3 steps (6)": true
+      },
+      "reading": {
+        "faithful": true,
+        "states": null,
+        "complete through steps apart": 4,
+        "pairs by steps apart": {
+          "1": 110,
+          "2": 464,
+          "3": 721,
+          "4": 190
+        },
+        "eligible carriers by size": {
+          "1": 55,
+          "2": 1485,
+          "3": 26235,
+          "4": 325950,
+          "5": 1945790
+        },
+        "read carriers by size": {
+          "1": 55,
+          "2": 1485,
+          "3": 26235,
+          "4": 324008,
+          "5": 1923655
+        },
+        "carriers ruled out by K2 without projection": {
+          "4": 1942,
+          "5": 22135
+        },
+        "shortcuts": [],
+        "extra carriers sampled by size": {},
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 20893
+      },
+      "pairs selected for additional carrier sampling by steps apart": {},
+      "Proposition 3": {
+        "sets by size": {
+          "1": 28,
+          "2": 47,
+          "3": 77,
+          "4": 95,
+          "5": 96,
+          "6": 96,
+          "7": 96
+        },
+        "disagreement count": 0,
+        "disagreements": []
+      },
+      "seconds": 10.093
+    },
+    {
+      "family": "successive closings at co-knotted distinctions",
+      "target counts": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+      ],
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          0,
+          8,
+          1
+        ],
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          1,
+          9,
+          10
+        ],
+        [
+          1,
+          10,
+          11
+        ],
+        [
+          1,
+          11,
+          12
+        ],
+        [
+          1,
+          12,
+          13
+        ],
+        [
+          1,
+          13,
+          14
+        ],
+        [
+          1,
+          14,
+          15
+        ],
+        [
+          1,
+          15,
+          8
+        ],
+        [
+          12,
+          11,
+          16
+        ],
+        [
+          12,
+          16,
+          17
+        ],
+        [
+          12,
+          17,
+          18
+        ],
+        [
+          12,
+          18,
+          19
+        ],
+        [
+          12,
+          19,
+          20
+        ],
+        [
+          12,
+          20,
+          21
+        ],
+        [
+          12,
+          21,
+          22
+        ],
+        [
+          12,
+          22,
+          23
+        ],
+        [
+          12,
+          23,
+          24
+        ],
+        [
+          12,
+          24,
+          13
+        ],
+        [
+          20,
+          19,
+          25
+        ],
+        [
+          20,
+          25,
+          26
+        ],
+        [
+          20,
+          26,
+          27
+        ],
+        [
+          20,
+          27,
+          28
+        ],
+        [
+          20,
+          28,
+          29
+        ],
+        [
+          20,
+          29,
+          30
+        ],
+        [
+          20,
+          30,
+          31
+        ],
+        [
+          20,
+          31,
+          32
+        ],
+        [
+          20,
+          32,
+          33
+        ],
+        [
+          20,
+          33,
+          34
+        ],
+        [
+          20,
+          34,
+          35
+        ],
+        [
+          20,
+          35,
+          21
+        ],
+        [
+          30,
+          29,
+          36
+        ],
+        [
+          30,
+          36,
+          37
+        ],
+        [
+          30,
+          37,
+          38
+        ],
+        [
+          30,
+          38,
+          39
+        ],
+        [
+          30,
+          39,
+          40
+        ],
+        [
+          30,
+          40,
+          41
+        ],
+        [
+          30,
+          41,
+          42
+        ],
+        [
+          30,
+          42,
+          43
+        ],
+        [
+          30,
+          43,
+          44
+        ],
+        [
+          30,
+          44,
+          45
+        ],
+        [
+          30,
+          45,
+          46
+        ],
+        [
+          30,
+          46,
+          47
+        ],
+        [
+          30,
+          47,
+          48
+        ],
+        [
+          30,
+          48,
+          31
+        ],
+        [
+          42,
+          41,
+          49
+        ],
+        [
+          42,
+          49,
+          50
+        ],
+        [
+          42,
+          50,
+          51
+        ],
+        [
+          42,
+          51,
+          52
+        ],
+        [
+          42,
+          52,
+          53
+        ],
+        [
+          42,
+          53,
+          54
+        ],
+        [
+          42,
+          54,
+          55
+        ],
+        [
+          42,
+          55,
+          56
+        ],
+        [
+          42,
+          56,
+          57
+        ],
+        [
+          42,
+          57,
+          58
+        ],
+        [
+          42,
+          58,
+          59
+        ],
+        [
+          42,
+          59,
+          60
+        ],
+        [
+          42,
+          60,
+          61
+        ],
+        [
+          42,
+          61,
+          62
+        ],
+        [
+          42,
+          62,
+          63
+        ],
+        [
+          42,
+          63,
+          43
+        ]
+      ],
+      "shape": {
+        "knots": 68,
+        "distinctions": 64,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          8,
+          10,
+          12,
+          14,
+          16,
+          18
+        ],
+        "counts on the selvage": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "patch": true,
+        "even patch": true,
+        "off": {
+          "0": 8,
+          "1": 10,
+          "12": 12,
+          "20": 14,
+          "30": 16,
+          "42": 18
+        }
+      },
+      "largest steps apart": 7,
+      "all pairs by steps apart": {
+        "1": 131,
+        "2": 430,
+        "3": 525,
+        "4": 404,
+        "5": 281,
+        "6": 170,
+        "7": 75
+      },
+      "co-knotted closed counts": [
+        [
+          8,
+          10
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          16,
+          18
+        ]
+      ],
+      "lemmas": {
+        "flag (B)": true,
+        "no four pairwise co-knotted (B)": true,
+        "three classes (C)": true,
+        "no level knot (5)": true,
+        "balls convex (cited, 5)": true,
+        "triangle condition (cited, 5)": true,
+        "D + D = 3 steps (6)": true
+      },
+      "reading": {
+        "faithful": true,
+        "states": null,
+        "complete through steps apart": 3,
+        "pairs by steps apart": {
+          "1": 131,
+          "2": 430,
+          "3": 525
+        },
+        "eligible carriers by size": {
+          "1": 64,
+          "2": 2016,
+          "3": 41664,
+          "4": 489644
+        },
+        "read carriers by size": {
+          "1": 64,
+          "2": 2016,
+          "3": 41664,
+          "4": 487606
+        },
+        "carriers ruled out by K2 without projection": {
+          "4": 2038
+        },
+        "shortcuts": [],
+        "extra carriers sampled by size": {
+          "3": 563,
+          "4": 623,
+          "5": 624,
+          "6": 468,
+          "7": 312,
+          "8": 156
+        },
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 5015
+      },
+      "pairs selected for additional carrier sampling by steps apart": {
+        "4": 12,
+        "5": 12,
+        "6": 12,
+        "7": 12
+      },
+      "Proposition 3": {
+        "sets by size": {
+          "1": 35,
+          "2": 47,
+          "3": 85,
+          "4": 96,
+          "5": 96,
+          "6": 96,
+          "7": 96
+        },
+        "disagreement count": 0,
+        "disagreements": []
+      },
+      "seconds": 1.31
+    },
+    {
+      "family": "successive closings at co-knotted distinctions",
+      "target counts": [
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30
+      ],
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          0,
+          9,
+          10
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          0,
+          11,
+          12
+        ],
+        [
+          0,
+          12,
+          1
+        ],
+        [
+          1,
+          2,
+          13
+        ],
+        [
+          1,
+          13,
+          14
+        ],
+        [
+          1,
+          14,
+          15
+        ],
+        [
+          1,
+          15,
+          16
+        ],
+        [
+          1,
+          16,
+          17
+        ],
+        [
+          1,
+          17,
+          18
+        ],
+        [
+          1,
+          18,
+          19
+        ],
+        [
+          1,
+          19,
+          20
+        ],
+        [
+          1,
+          20,
+          21
+        ],
+        [
+          1,
+          21,
+          22
+        ],
+        [
+          1,
+          22,
+          23
+        ],
+        [
+          1,
+          23,
+          12
+        ],
+        [
+          18,
+          17,
+          24
+        ],
+        [
+          18,
+          24,
+          25
+        ],
+        [
+          18,
+          25,
+          26
+        ],
+        [
+          18,
+          26,
+          27
+        ],
+        [
+          18,
+          27,
+          28
+        ],
+        [
+          18,
+          28,
+          29
+        ],
+        [
+          18,
+          29,
+          30
+        ],
+        [
+          18,
+          30,
+          31
+        ],
+        [
+          18,
+          31,
+          32
+        ],
+        [
+          18,
+          32,
+          33
+        ],
+        [
+          18,
+          33,
+          34
+        ],
+        [
+          18,
+          34,
+          35
+        ],
+        [
+          18,
+          35,
+          36
+        ],
+        [
+          18,
+          36,
+          19
+        ],
+        [
+          30,
+          29,
+          37
+        ],
+        [
+          30,
+          37,
+          38
+        ],
+        [
+          30,
+          38,
+          39
+        ],
+        [
+          30,
+          39,
+          40
+        ],
+        [
+          30,
+          40,
+          41
+        ],
+        [
+          30,
+          41,
+          42
+        ],
+        [
+          30,
+          42,
+          43
+        ],
+        [
+          30,
+          43,
+          44
+        ],
+        [
+          30,
+          44,
+          45
+        ],
+        [
+          30,
+          45,
+          46
+        ],
+        [
+          30,
+          46,
+          47
+        ],
+        [
+          30,
+          47,
+          48
+        ],
+        [
+          30,
+          48,
+          49
+        ],
+        [
+          30,
+          49,
+          50
+        ],
+        [
+          30,
+          50,
+          51
+        ],
+        [
+          30,
+          51,
+          31
+        ],
+        [
+          44,
+          43,
+          52
+        ],
+        [
+          44,
+          52,
+          53
+        ],
+        [
+          44,
+          53,
+          54
+        ],
+        [
+          44,
+          54,
+          55
+        ],
+        [
+          44,
+          55,
+          56
+        ],
+        [
+          44,
+          56,
+          57
+        ],
+        [
+          44,
+          57,
+          58
+        ],
+        [
+          44,
+          58,
+          59
+        ],
+        [
+          44,
+          59,
+          60
+        ],
+        [
+          44,
+          60,
+          61
+        ],
+        [
+          44,
+          61,
+          62
+        ],
+        [
+          44,
+          62,
+          63
+        ],
+        [
+          44,
+          63,
+          64
+        ],
+        [
+          44,
+          64,
+          65
+        ],
+        [
+          44,
+          65,
+          66
+        ],
+        [
+          44,
+          66,
+          67
+        ],
+        [
+          44,
+          67,
+          68
+        ],
+        [
+          44,
+          68,
+          45
+        ],
+        [
+          60,
+          59,
+          69
+        ],
+        [
+          60,
+          69,
+          70
+        ],
+        [
+          60,
+          70,
+          71
+        ],
+        [
+          60,
+          71,
+          72
+        ],
+        [
+          60,
+          72,
+          73
+        ],
+        [
+          60,
+          73,
+          74
+        ],
+        [
+          60,
+          74,
+          75
+        ],
+        [
+          60,
+          75,
+          76
+        ],
+        [
+          60,
+          76,
+          77
+        ],
+        [
+          60,
+          77,
+          78
+        ],
+        [
+          60,
+          78,
+          79
+        ],
+        [
+          60,
+          79,
+          80
+        ],
+        [
+          60,
+          80,
+          81
+        ],
+        [
+          60,
+          81,
+          82
+        ],
+        [
+          60,
+          82,
+          83
+        ],
+        [
+          60,
+          83,
+          84
+        ],
+        [
+          60,
+          84,
+          85
+        ],
+        [
+          60,
+          85,
+          86
+        ],
+        [
+          60,
+          86,
+          87
+        ],
+        [
+          60,
+          87,
+          61
+        ],
+        [
+          78,
+          77,
+          88
+        ],
+        [
+          78,
+          88,
+          89
+        ],
+        [
+          78,
+          89,
+          90
+        ],
+        [
+          78,
+          90,
+          91
+        ],
+        [
+          78,
+          91,
+          92
+        ],
+        [
+          78,
+          92,
+          93
+        ],
+        [
+          78,
+          93,
+          94
+        ],
+        [
+          78,
+          94,
+          95
+        ],
+        [
+          78,
+          95,
+          96
+        ],
+        [
+          78,
+          96,
+          97
+        ],
+        [
+          78,
+          97,
+          98
+        ],
+        [
+          78,
+          98,
+          99
+        ],
+        [
+          78,
+          99,
+          100
+        ],
+        [
+          78,
+          100,
+          101
+        ],
+        [
+          78,
+          101,
+          102
+        ],
+        [
+          78,
+          102,
+          103
+        ],
+        [
+          78,
+          103,
+          104
+        ],
+        [
+          78,
+          104,
+          105
+        ],
+        [
+          78,
+          105,
+          106
+        ],
+        [
+          78,
+          106,
+          107
+        ],
+        [
+          78,
+          107,
+          108
+        ],
+        [
+          78,
+          108,
+          79
+        ],
+        [
+          98,
+          97,
+          109
+        ],
+        [
+          98,
+          109,
+          110
+        ],
+        [
+          98,
+          110,
+          111
+        ],
+        [
+          98,
+          111,
+          112
+        ],
+        [
+          98,
+          112,
+          113
+        ],
+        [
+          98,
+          113,
+          114
+        ],
+        [
+          98,
+          114,
+          115
+        ],
+        [
+          98,
+          115,
+          116
+        ],
+        [
+          98,
+          116,
+          117
+        ],
+        [
+          98,
+          117,
+          118
+        ],
+        [
+          98,
+          118,
+          119
+        ],
+        [
+          98,
+          119,
+          120
+        ],
+        [
+          98,
+          120,
+          121
+        ],
+        [
+          98,
+          121,
+          122
+        ],
+        [
+          98,
+          122,
+          123
+        ],
+        [
+          98,
+          123,
+          124
+        ],
+        [
+          98,
+          124,
+          125
+        ],
+        [
+          98,
+          125,
+          126
+        ],
+        [
+          98,
+          126,
+          127
+        ],
+        [
+          98,
+          127,
+          128
+        ],
+        [
+          98,
+          128,
+          129
+        ],
+        [
+          98,
+          129,
+          130
+        ],
+        [
+          98,
+          130,
+          131
+        ],
+        [
+          98,
+          131,
+          99
+        ],
+        [
+          120,
+          119,
+          132
+        ],
+        [
+          120,
+          132,
+          133
+        ],
+        [
+          120,
+          133,
+          134
+        ],
+        [
+          120,
+          134,
+          135
+        ],
+        [
+          120,
+          135,
+          136
+        ],
+        [
+          120,
+          136,
+          137
+        ],
+        [
+          120,
+          137,
+          138
+        ],
+        [
+          120,
+          138,
+          139
+        ],
+        [
+          120,
+          139,
+          140
+        ],
+        [
+          120,
+          140,
+          141
+        ],
+        [
+          120,
+          141,
+          142
+        ],
+        [
+          120,
+          142,
+          143
+        ],
+        [
+          120,
+          143,
+          144
+        ],
+        [
+          120,
+          144,
+          145
+        ],
+        [
+          120,
+          145,
+          146
+        ],
+        [
+          120,
+          146,
+          147
+        ],
+        [
+          120,
+          147,
+          148
+        ],
+        [
+          120,
+          148,
+          149
+        ],
+        [
+          120,
+          149,
+          150
+        ],
+        [
+          120,
+          150,
+          151
+        ],
+        [
+          120,
+          151,
+          152
+        ],
+        [
+          120,
+          152,
+          153
+        ],
+        [
+          120,
+          153,
+          154
+        ],
+        [
+          120,
+          154,
+          155
+        ],
+        [
+          120,
+          155,
+          156
+        ],
+        [
+          120,
+          156,
+          121
+        ],
+        [
+          144,
+          143,
+          157
+        ],
+        [
+          144,
+          157,
+          158
+        ],
+        [
+          144,
+          158,
+          159
+        ],
+        [
+          144,
+          159,
+          160
+        ],
+        [
+          144,
+          160,
+          161
+        ],
+        [
+          144,
+          161,
+          162
+        ],
+        [
+          144,
+          162,
+          163
+        ],
+        [
+          144,
+          163,
+          164
+        ],
+        [
+          144,
+          164,
+          165
+        ],
+        [
+          144,
+          165,
+          166
+        ],
+        [
+          144,
+          166,
+          167
+        ],
+        [
+          144,
+          167,
+          168
+        ],
+        [
+          144,
+          168,
+          169
+        ],
+        [
+          144,
+          169,
+          170
+        ],
+        [
+          144,
+          170,
+          171
+        ],
+        [
+          144,
+          171,
+          172
+        ],
+        [
+          144,
+          172,
+          173
+        ],
+        [
+          144,
+          173,
+          174
+        ],
+        [
+          144,
+          174,
+          175
+        ],
+        [
+          144,
+          175,
+          176
+        ],
+        [
+          144,
+          176,
+          177
+        ],
+        [
+          144,
+          177,
+          178
+        ],
+        [
+          144,
+          178,
+          179
+        ],
+        [
+          144,
+          179,
+          180
+        ],
+        [
+          144,
+          180,
+          181
+        ],
+        [
+          144,
+          181,
+          182
+        ],
+        [
+          144,
+          182,
+          183
+        ],
+        [
+          144,
+          183,
+          145
+        ]
+      ],
+      "shape": {
+        "knots": 192,
+        "distinctions": 184,
+        "euler count": 1,
+        "connected through pairs": true,
+        "pairs in at most two knots": true,
+        "one group at each distinction": true,
+        "one selvage": true,
+        "counts off the selvage": [
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30
+        ],
+        "counts on the selvage": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "patch": true,
+        "even patch": true,
+        "off": {
+          "0": 12,
+          "1": 14,
+          "18": 16,
+          "30": 18,
+          "44": 20,
+          "60": 22,
+          "78": 24,
+          "98": 26,
+          "120": 28,
+          "144": 30
+        }
+      },
+      "largest steps apart": 11,
+      "all pairs by steps apart": {
+        "1": 375,
+        "2": 2064,
+        "3": 3129,
+        "4": 2728,
+        "5": 2317,
+        "6": 1918,
+        "7": 1535,
+        "8": 1172,
+        "9": 833,
+        "10": 522,
+        "11": 243
+      },
+      "co-knotted closed counts": [
+        [
+          12,
+          14
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          26,
+          28
+        ],
+        [
+          28,
+          30
+        ]
+      ],
+      "lemmas": {
+        "flag (B)": true,
+        "no four pairwise co-knotted (B)": true,
+        "three classes (C)": true,
+        "no level knot (5)": true,
+        "balls convex (cited, 5)": true,
+        "triangle condition (cited, 5)": true,
+        "D + D = 3 steps (6)": true
+      },
+      "reading": {
+        "faithful": true,
+        "states": null,
+        "complete through steps apart": 2,
+        "pairs by steps apart": {
+          "1": 375,
+          "2": 2064
+        },
+        "eligible carriers by size": {
+          "1": 184,
+          "2": 16836,
+          "3": 1021384
+        },
+        "read carriers by size": {
+          "1": 184,
+          "2": 16836,
+          "3": 1021384
+        },
+        "carriers ruled out by K2 without projection": {},
+        "shortcuts": [],
+        "extra carriers sampled by size": {
+          "3": 1358,
+          "4": 1404,
+          "5": 1248,
+          "6": 1092,
+          "7": 936,
+          "8": 780,
+          "9": 624,
+          "10": 468,
+          "11": 312,
+          "12": 156
+        },
+        "extra carrier shortcuts": [],
+        "SAT calls for projections": 829657
+      },
+      "pairs selected for additional carrier sampling by steps apart": {
+        "3": 12,
+        "4": 12,
+        "5": 12,
+        "6": 12,
+        "7": 12,
+        "8": 12,
+        "9": 12,
+        "10": 12,
+        "11": 12
+      },
+      "Proposition 3": {
+        "sets by size": {
+          "1": 43,
+          "2": 48,
+          "3": 93,
+          "4": 96,
+          "5": 96,
+          "6": 96,
+          "7": 96
+        },
+        "disagreement count": 0,
+        "disagreements": []
+      },
+      "seconds": 12.121
+    }
+  ],
+  "seconds by stage": {
+    "controls": 0.016,
+    "sample": 13.719,
+    "larger": 32.746
+  },
+  "total seconds": 46.762,
+  "peak memory (KiB)": 242396
+}

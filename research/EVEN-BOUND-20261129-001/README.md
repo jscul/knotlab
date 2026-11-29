@@ -40,6 +40,21 @@ frozen together before the checks run, after a review (section "Review before th
 Results follow in sections of their own; nothing above them changes except by a dated notice. The canonical K1–K3 test
 is unchanged.
 
+**Notice, 29 November 2026 (referee R1, [report](referee-R1/report.md); logged in `docs/CORRECTIONS.md`).** The frozen
+text below stands as run, with these corrections to its prose:
+- "Probes and timing, outside the frozen readings": they were pre-freeze probes, including inputs later covered by the
+  exhaustive census.
+- The growth for P3 "(its code and seeds)": it uses the free-growth study's proposal stream, selects closing biases 0.6
+  and 0.9, extends its seeds 0–9 to 0–19, and keeps the cap of 80 knots or 400 refusals in a row.
+- Gate (vi) samples 300 rows without replacement from the even and general lists joined, at eight knots and above.
+- The four prior-work searches should end with `--exclude EVEN-BOUND-20261129-001`, since the study now finds itself.
+- "The proof's lemmas, mechanically, on every patch read": the seven structural checks and faithfulness ran on the
+  40,582 listed and seeded patches. The 40 grown ones were checked for shape, faithfulness and shortcuts.
+- Review item 9: in this generality the height is on distinctions, each knot's equal pair shared or on the selvage.
+  The same increments on even triangulations are Bodini and Rémila's, and the extension by minimum is Morales, Pak and
+  Tassy's; Thurston treats regular-grid tilings. The binary projections and the residue-cycle criterion here have
+  their own proof.
+
 ## The question
 
 - **Where it comes from.**
@@ -268,5 +283,5 @@ and 3 at 10. Their largest selvage distinction holds 13 knots.
 
 What the results say:
 - The bound holds on every even patch read, and every lemma of its proof holds there too.
-- Among odd counts, only seven read short in the wheel family. Nine and eleven read exactly there, within its span of
-  four steps.
+- Among odd counts, only seven read short in the wheel family. Nine and eleven had no shortcut there, within its span
+  of four steps; the referee found they also attain equality at every pair (R1).

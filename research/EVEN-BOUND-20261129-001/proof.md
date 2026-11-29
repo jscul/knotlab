@@ -7,6 +7,20 @@ count of six or more knots. Where a step is that proof's word for word, it is ci
 named. The steps not in that proof are Lemmas A, B and C and the adapted Lemma 5, each resting on known results
 (cited where used).
 
+**Notice, 29 November 2026 (referee R1, [report](referee-R1/report.md)).** The proof was confirmed, including its
+citations at their sources (Chepoi's Theorem 8.1; a second proof of Lemma 5 from Januszkiewicz and Świątkowski's
+Corollary 7.9; Izmestiev for Lemma C with a boundary). Wording corrections:
+- Lemma B: "bounds a smaller disc" should read "bounds a closed subdisc, possibly the whole patch".
+- Lemma 1: the height is on distinctions, and each knot's equal pair can be shared or on the selvage. The same
+  increments on even triangulations are Bodini and Rémila's. Thurston treats regular-grid tilings.
+- Section 6: the kept-ruler study's ten-knot example at a cycle of seven is this section's patch up to relabelling, so
+  there are two examples, one for each half.
+- "What is proved and what is not": bond distance above steps plus one and unbonded pairs occur on finite patches of the
+  endless six-regular weave; on the whole endless weave every pair attains steps plus one.
+- "What it adds": this extends the earlier finite-weave bond bound to every finite even patch, and no earlier statement
+  with this population and conclusion was found. At least six gives the no-level-knot property, which yields the
+  identity once evenness supplies the oriented costs.
+
 ## Setting
 
 Knots are three-place not-all-equal knots; values are 0 and 1. For a finite set T of knots, V is the set of its

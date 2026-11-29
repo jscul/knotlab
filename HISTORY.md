@@ -3,6 +3,10 @@
 Corrections are added here as new entries. Earlier versions stay in the git
 history. A withdrawn result keeps its files, with a notice explaining the gap.
 
+## 29 November 2026 · Even bound refereed: the theorem stands; one corollary narrowed
+
+**Corrections from [an independent referee's report](research/EVEN-BOUND-20261129-001/referee-R1/report.md), folded into [the decision](research/EVEN-BOUND-20261129-001/decision.md).** The theorem stands, checked against its literature: on every patch whose distinctions off the selvage hold an even count of six or more knots, the not-all-equal law has no shortcut. Withdrawn: that the law's own reading cannot single out six. The law's states recover every knot, and so every count. What holds is that the shortcut veto, at every depth and with faithfulness required, accepts every even patch. Also narrowed: "read exactly" to "no shortcut", since not every pair attains equality.
+
 ## 29 November 2026 · Kept ruler refereed: no growth law from the counts at shortfalls
 
 **Corrections from [an independent referee's report](research/KEPT-RULER-20261128-001/referee-R1/report.md), folded into [the decision](research/KEPT-RULER-20261128-001/decision.md).** The findings stand, and the referee strengthened the four-step one. Growth that refuses any knot after which the law reads short at three steps does not select six. Every refusal went through a cycle of fewer than six, and every minimal core of every four-step witnessing bond on these bases uses a cycle of fewer than six or of an odd count. Withdrawn: that the ruler could select six only by refusing long closings (earlier refusals change which closings occur); and that even counts above six never making the law read short means a deeper ruler could not single out six. These cores give no growth law: a no-shortcut test at every depth admits a closing at a count of 80.

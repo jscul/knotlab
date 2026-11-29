@@ -6634,9 +6634,10 @@ evidence: results and their status come from the records each entry links.
 **Assumed** · 2026-11-28 · scaffold
 
 - **Statement.** To find what makes a pair a shortcut, one excluded pattern of its first bond (by candidate order; every bond at the disc rule) is fixed, and a minimal set of the base's knots that already excludes it (a core) is found by deletion, in the knots' order and in reverse. What the core uses of the base's departures from the endless six-regular weave is read.
-- **Why.** A core is where the exclusion comes from. By the weave-heights theorem it cannot lie in a patch of the endless six-regular weave, so some departure must sit there.
+- **Why.** A core is where the exclusion comes from. By the weave-heights theorem a core of a bond witnessing the shortfall cannot lie in a patch of the endless six-regular weave, so some departure must sit there (qualified after referee R1).
 - **Rests on it.** The short-cause study's P1 and its measured P2. [Design](../research/SHORT-CAUSE-20261128-001/README.md)
 - **Challenge.** Cores are not unique: read every bond's and every excluded pattern's cores, other deletion orders or every minimal core, and read the departures in a larger set of knots that holds the core.
 - **History.**
   - 2026-11-28 · Entered with the short-cause study's frozen design.
-  - 2026-11-28 · Tested in the short-cause run: the two deletion orders' cores use the same departures at 194 of 194 disc-rule shortcuts, 841 of 919 open and 1,301 of 1,458 free, and P1 held at every core of every bond of four on the disc rule (1,102 of 1,102). Still assumed: other excluded patterns and every minimal core were not read.
+  - 2026-11-28 · Tested in the short-cause run: the two deletion orders' cores use the same departures at 194 of 194 disc-rule shortcuts, 843 of 919 open (with the label corrected after R1; the frozen output reads 841) and 1,301 of 1,458 free, and P1 held at every reading of every bond occurrence of four on the disc rule (1,102 of 1,102 readings). Still assumed: other excluded patterns and every minimal core were not read.
+  - 2026-11-28 · Referee R1: on the disc rule every excluded pattern of every witnessing bond and every possible minimal core were checked, and all use a short cycle, so the reading's choices do not matter there. The scaffold remains for the free and open rules.

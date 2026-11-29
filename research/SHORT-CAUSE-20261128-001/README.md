@@ -27,6 +27,25 @@ Seen before the freeze:
 No core of the archived population had been extracted. Results follow in sections of their own; nothing above them
 changes except by a dated notice. The canonical K1–K3 test is unchanged.
 
+**Notice, 28 November 2026 (referee R1, [report](referee-R1/report.md); logged in `docs/CORRECTIONS.md`).** The frozen
+text below stands as run, with these corrections to its prose:
+- "On its grown bases ... some pairs are shortcuts ... under every rule": the earlier reading (`OVERLAP-READ-20261111-001`)
+  read 26 free-rule bases; this archive supplies the evidence on open and disc.
+- Words: under the free rule a group of knots at a distinction can also branch, and a closed group at a split
+  distinction counts as a cycle of fewer than six only in its own group.
+- Item 2 holds for a core of a bond witnessing the shortfall. A different, longer bond through the same pair can have
+  its core in a patch (free base, bias 0.3, seed 1, pair {5, 7}).
+- "What this adds": a necessary core feature on disc and a measured comparison on free and open.
+- "The rule keeps the Euler count at 1": all 24 disc bases read have Euler count 1 and one selvage.
+- "Only the comparison with the null speaks to cause there": the null measures how often the same readings occur in
+  the sampled comparison cores. It does not speak to cause.
+- **Block.** "A growth that reads its steps beyond two would then have to keep cycles of six" is withdrawn. A short
+  cycle can coexist with exact bond distance: the referee's seven knots 012, 023, 034, 045, 015, 126, 167 grow
+  faithfully under the disc rule with no shortcut, and end with a cycle of five at distinction 0.
+- Prior work: the declared search also returns `REREAD-BIRTHS-AND-MIXED-LAWS-20261123-001`,
+  `KNOTS-WITHIN-REACH-20261125-001` and `IDLE-PHASE-AND-TREE-CLOSURE-20261121-001`. They study growth with mixed
+  laws, counts within reach and closure on trees, not shortcuts on grown bases.
+
 ## The question
 
 - **The finding to explain.** The free-growth study (`GROW-COUNT-20261111-001`) grew knot patterns of three-place
@@ -199,8 +218,10 @@ patterns by hand. Its findings and what changed:
 
 ## Results (run of 28 November 2026, 602 s on one thread, peak 30 MiB)
 
-Run as frozen at `dffa62ab0` (unit `short-cause-run`). Counts are one vote per unordered pair of distinctions per base.
-5,856 cores were read: free 2,916 and open 1,838 (two per shortcut, first bond), disc 1,102 (two per bond, every bond).
+Run as frozen at `dffa62ab0` (unit `short-cause-run`). Pair counts give one vote per unordered pair per base. P1 gives
+one reading per pair, bond and order, and P2 one per retained pair (R1). 5,856 core readings were taken: free 2,916 and
+open 1,838 (two per shortcut, first bond), disc 1,102 (two per bond occurrence, every bond; 551 occurrences of 461
+distinct bonds, 340 distinct core sets).
 
 **Gates: all four hold.**
 - (i) On the smallest base of each rule (free, closing bias 0.9, seed 2; open, 0.9, seed 3; disc, 0.9, seed 9), plain
@@ -217,14 +238,14 @@ Run as frozen at `dffa62ab0` (unit `short-cause-run`). Counts are one vote per u
 shortcuts uses a cycle of fewer than six: 1,102 of 1,102, both deletion orders. Without the base seen before the freeze
 (34 shortcuts, 145 bonds, 290 cores), 812 of 812.
 
-**P2, measured.** First bond, first order. A null core is one per sampled non-shortcut pair. Each entry is shortcut
-cores / null cores.
+**P2, measured.** First bond, first order. One null core per sampled pair for which the five-member bond search
+succeeded (2,007 of 2,010; R1). Each entry is shortcut cores / null cores.
 
 | | free | open | disc |
 | --- | --- | --- | --- |
 | Bases; three-step pairs; shortcuts | 26; 16,662; 1,458 | 17; 11,096; 919 | 24; 14,147; 194 |
 | Null cores | 779 | 510 | 718 |
-| Uses a cycle of fewer than six | 15 / 5 | 177 / 39 | 194 / 119 |
+| Uses a cycle of fewer than six | 15 / 5 | 177 / 39 (175 / 38 read in the core's own group, R1) | 194 / 119 |
 | Uses a split distinction | 1,244 / 415 | 909 / 380 | 0 / 0 |
 | Uses a pair in three knots | 120 / 14 | 0 / 0 | 0 / 0 |
 | Uses a triple with no knot | 1,161 / 270 | 877 / 211 | 0 / 0 |
@@ -232,14 +253,16 @@ cores / null cores.
 | Uses any of the five | 1,316 / 440 | 919 / 383 | 194 / 119 |
 | A cycle of fewer than six present among its distinctions | 22 / 8 | 345 / 99 | 194 / 330 |
 | Core knots, median (largest) | 7 (25) | 9 (31) | 5 (20) |
-| The two orders' cores use the same departures | 1,301 | 841 | 194 |
+| The two orders' cores use the same departures | 1,301 | 841 (843 with the corrected label) | 194 |
 
 What P2 says:
 - On the disc rule a cycle of fewer than six is necessary at every shortcut core read, but not sufficient: 119 of the
   718 null cores use one too.
-- Under the free and open rules each departure is used more often by shortcut cores than by null cores, but no one of
-  them separates the two. The five together are used by 90% of free shortcut cores against 56% of null cores, and by
-  100% of open ones against 75%.
+- Under the reported weighting, all five shares are higher for shortcut cores on free, and four on open (three knots
+  on one pair cannot occur on open). No one of them separates the two samples. The five together are used by 90% of
+  free shortcut cores against 56% of null cores, and by 100% of open ones against 75%. The comparison is descriptive:
+  bond sizes, core sizes and base weightings differ, and reweighting the free null by each base's share of shortcut
+  pairs reverses the short-cycle comparison (1.03% against 1.29%; R1).
 - On the free rule 142 shortcut cores use none of the five as frozen.
 
 ## After the run (not frozen)
@@ -256,8 +279,8 @@ the run's stored readings. The readings below were chosen after the results were
   - a triple with no knot;
   - an unfilled cycle.
 
-  No shortcut core rests on split distinctions or pairs in three knots alone. Null cores use one of the three at 376
-  of 779 (free), 236 of 510 (open) and 119 of 718 (disc).
+  Every core read also used one of the three, so none rested on split distinctions or pairs in three knots alone.
+  Null cores use one of the three at 376 of 779 (free), 236 of 510 (open) and 119 of 718 (disc).
 
   | Two knots on a cycle of fewer than six around a distinction | free | open | disc |
   | --- | --- | --- | --- |

@@ -30,6 +30,31 @@ def lacked_knots(K, T):
     return [t for t in T if t not in ks and all(frozenset(e) in pairs for e in itertools.combinations(t, 2))]
 
 
+def uses_short_group(K, h):
+    """corrected after referee R1: two or more of the core's knots in one group of a distinction, that group itself a
+    closed cycle of fewer than six knots (a split distinction's other groups lend it nothing)"""
+    at = collections.defaultdict(list)
+    for t in K:
+        for z in t:
+            at[z].append(tuple(sorted(t)))
+    for z, ks in at.items():
+        groups = collections.defaultdict(list)
+        for t in ks:
+            groups[h.group_of[(z, t)]].append(t)
+        for gid, gk in groups.items():
+            if len(gk) < 2:
+                continue
+            full = [t for t in h.T if z in t and h.group_of.get((z, t)) == gid]
+            link = collections.defaultdict(set)
+            for t in full:
+                a, b = [w for w in t if w != z]
+                link[a].add(b)
+                link[b].add(a)
+            if len(full) < 6 and all(len(v) == 2 for v in link.values()):
+                return True
+    return False
+
+
 def short_rounds(T):
     """for each distinction z, the cycles of fewer than six knots around it: rows of knots at z, each sharing a pair
     through z with the next and closing, read in z's link (whether or not z also has a pair in three knots or is
@@ -143,6 +168,29 @@ def main():
             "shortcut cores (every core read)": [sum(base_dep((r["rule"], r["bias"], r["seed"]), c["used"], c["knots"])
                                                      for r, c in sc_all), len(sc_all)],
             "null cores": [sum(base_dep((n["rule"], n["bias"], n["seed"]), n["used"], K) for n, K in nn), len(nn)]}
+
+    # referee R1's correction of the frozen label at split distinctions: the short cycle read in the core's own group
+    corr = {}
+    for rule in ("free", "open", "disc"):
+        sh = [(r, r["bonds"][0]["cores"]) for r in rows if r["rule"] == rule and r["steps"] == 3]
+        nn = [(n, K) for n, K in rebuilt if n["rule"] == rule]
+
+        def grp(key, K):
+            return uses_short_group([tuple(t) for t in K], base_of(key)[1])
+
+        def used_corr(key, c):
+            u = set(c["used"]) - {"uses a cycle under six"}
+            if grp(key, c["knots"]):
+                u.add("uses a cycle under six")
+            return u
+        corr[rule] = {
+            "uses a cycle under six, corrected: shortcut / null": [
+                sum(grp((r["rule"], r["bias"], r["seed"]), cs[0]["knots"]) for r, cs in sh),
+                sum(grp((n["rule"], n["bias"], n["seed"]), K) for n, K in nn)],
+            "the two orders' cores use the same departures, corrected": sum(
+                used_corr((r["rule"], r["bias"], r["seed"]), cs[0]) == used_corr((r["rule"], r["bias"], r["seed"]), cs[1])
+                for r, cs in sh)}
+    out["referee R1: the short-cycle label read in the core's own group (frozen outputs unchanged)"] = corr
 
     # every disc core (every bond, both orders), the same reading
     dc = [(r, c) for r in rows if r["rule"] == "disc" and r["steps"] == 3 for b in r["bonds"] for c in b["cores"]]

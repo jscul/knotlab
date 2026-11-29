@@ -3,6 +3,10 @@
 Corrections are added here as new entries. Earlier versions stay in the git
 history. A withdrawn result keeps its files, with a notice explaining the gap.
 
+## 28 November 2026 · Short cause refereed: a short cycle is necessary for a shortcut, not sufficient
+
+**Corrections from [an independent referee's report](research/SHORT-CAUSE-20261128-001/referee-R1/report.md), folded into [the decision](research/SHORT-CAUSE-20261128-001/decision.md).** The finding stands, strengthened: on the 24 archived disc-rule bases, every three-step shortcut required a bond core using two knots on a cycle of fewer than six, for every excluded pattern and every minimal core. Withdrawn: that a short cycle makes the law's ruler read short, so that a growth reading its steps would have to avoid such cycles (a seven-knot faithful growth keeps a cycle of five with every bond distance exact); that the 142 free-rule cores outside the frozen readings use a cycle of four (each uses one of fewer than six); and that the law's ruler reads exactly steps plus one on every pattern of the literature's systolic class (a ten-knot pattern reads more).
+
 ## 28 November 2026 · Law or history refereed: two universal bounds withdrawn
 
 **Corrections from [an independent referee's report](research/LAW-OR-HISTORY-20261128-001/referee-R1/report.md), folded into [the decision](research/LAW-OR-HISTORY-20261128-001/decision.md).** The finite result stands: on the eight grown rounds tested, the not-all-equal bond distance between members equals the cheapest path count plus one at every pair. Withdrawn: that parity's bond distance bounds not-all-equal's from below, and the cheapest path count from above, on every system whose distinctions have at most two holders (each needs a condition, met on the rounds tested), the claim that a round read as a space needs three or more holders, and the claim that all frozen gates held.

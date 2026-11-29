@@ -1,0 +1,507 @@
+{
+  "bases read": 67,
+  "by rule": {
+    "disc": {
+      "null candidate sets tested before first patch or stop": 7394,
+      "null cores tested only at their largest set": 0,
+      "null cores with a patch under the frozen cap": 140,
+      "recovered deletion-minimal null cores": 718,
+      "shortcut candidate sets omitted under the frozen cap": 327655,
+      "shortcut candidate sets tested under the frozen cap": 114701,
+      "shortcut cores": 1102,
+      "shortcut cores tested only at their largest set": 25,
+      "shortcut cores with a patch under the frozen cap": 0
+    },
+    "free": {
+      "null candidate sets tested before first patch or stop": 73672,
+      "null cores tested only at their largest set": 23,
+      "null cores with a patch under the frozen cap": 125,
+      "recovered deletion-minimal null cores": 779,
+      "shortcut candidate sets omitted under the frozen cap": 1112211363,
+      "shortcut candidate sets tested under the frozen cap": 267041,
+      "shortcut cores": 2916,
+      "shortcut cores tested only at their largest set": 93,
+      "shortcut cores with a patch under the frozen cap": 0
+    },
+    "open": {
+      "null candidate sets tested before first patch or stop": 47127,
+      "null cores tested only at their largest set": 27,
+      "null cores with a patch under the frozen cap": 35,
+      "recovered deletion-minimal null cores": 510,
+      "shortcut candidate sets omitted under the frozen cap": 252624740,
+      "shortcut candidate sets tested under the frozen cap": 360975,
+      "shortcut cores": 1838,
+      "shortcut cores tested only at their largest set": 156,
+      "shortcut cores with a patch under the frozen cap": 0
+    }
+  },
+  "capped null obstruction certificates": {
+    "more than six co-knotted neighbours": 50
+  },
+  "capped shortcut obstruction certificates": {
+    "a mandatory cycle of fewer than six at a distinction": 1,
+    "more than six co-knotted neighbours": 263,
+    "three co-knotted pairs with no available knot": 7,
+    "three mandatory knots on one pair": 3
+  },
+  "checks against stored shortcut and null records": {
+    "disconnected null cores": 0,
+    "disconnected shortcut cores": 0,
+    "null patch verdict mismatches": 0,
+    "shortcut cap mismatches": 0,
+    "shortcut patch verdict mismatches": 0,
+    "shortcut tested-set count mismatches": 0
+  },
+  "distinct shortcut core knot sets within bases": 3183,
+  "frozen gap cap": 12,
+  "hand-item controls": {
+    "item 2 needs the bond witnessing the shortfall": {
+      "bond witnessing the shortcut": {
+        "K1-K3": true,
+        "allowed states": 14,
+        "distinctions": [
+          5,
+          7,
+          1,
+          6
+        ],
+        "excluded patterns": [
+          "0011",
+          "1100"
+        ],
+        "one-distinction erasure counts": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "deletion-minimal core of the larger bond for 00100": [
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          4,
+          7
+        ]
+      ],
+      "larger bond through the same pair": {
+        "K1-K3": true,
+        "allowed states": 30,
+        "distinctions": [
+          5,
+          3,
+          1,
+          4,
+          7
+        ],
+        "excluded patterns": [
+          "00100",
+          "11011"
+        ],
+        "one-distinction erasure counts": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "pair": [
+        5,
+        7
+      ],
+      "patch holding a core of the larger bond": [
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          4,
+          7
+        ]
+      ],
+      "rule, closing bias, seed": [
+        "free",
+        0.3,
+        1
+      ],
+      "steps in the base and in the patch": 3
+    },
+    "item 3 needs faithfulness": {
+      "bond": {
+        "K1-K3": true,
+        "allowed states": 6,
+        "distinctions": [
+          0,
+          1,
+          4
+        ],
+        "excluded patterns": [
+          "001",
+          "110"
+        ],
+        "one-distinction erasure counts": [
+          4,
+          4,
+          4
+        ]
+      },
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "pair": [
+        0,
+        4
+      ],
+      "steps": 2
+    },
+    "strict excess on a weave patch included in the systolic class": {
+      "allowed states": 416,
+      "bond distance": 6,
+      "candidate sets through the pair tested by size": {
+        "2": 1,
+        "3": 10,
+        "4": 45,
+        "5": 120,
+        "6": 210,
+        "7": 49
+      },
+      "distinctions": 12,
+      "knots": [
+        [
+          "d",
+          0,
+          1
+        ],
+        [
+          "d",
+          0,
+          2
+        ],
+        [
+          "d",
+          1,
+          0
+        ],
+        [
+          "d",
+          1,
+          1
+        ],
+        [
+          "d",
+          1,
+          2
+        ],
+        [
+          "u",
+          0,
+          3
+        ],
+        [
+          "u",
+          1,
+          1
+        ],
+        [
+          "u",
+          1,
+          2
+        ],
+        [
+          "u",
+          1,
+          3
+        ],
+        [
+          "u",
+          2,
+          2
+        ]
+      ],
+      "least bond found": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "pair": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "source": "artifacts/DOUBLE-MEET-20261118-001B/DOUBLE-MEET-20261118-001B-E001_patches/results.json",
+      "steps in the patch": 4
+    }
+  },
+  "independent patch controls": {
+    "five knots in one cycle at a distinction": false,
+    "five knots in one path at a distinction": true,
+    "one knot": true,
+    "one knot followed by a disjoint finite repeat of six-regular weave": false,
+    "one pair in three knots": false,
+    "six knots in one cycle at a distinction": true,
+    "six knots in one path at a distinction": false,
+    "two knots sharing one pair": true,
+    "two knots sharing only one distinction": false
+  },
+  "null gap counts": {
+    "0": 471,
+    "1": 672,
+    "2": 402,
+    "3": 131,
+    "4": 83,
+    "5": 48,
+    "6": 41,
+    "7": 20,
+    "8": 30,
+    "9": 13,
+    "10": 21,
+    "11": 11,
+    "12": 14,
+    "13": 8,
+    "14": 7,
+    "15": 3,
+    "16": 4,
+    "17": 3,
+    "18": 8,
+    "19": 3,
+    "20": 3,
+    "21": 3,
+    "23": 2,
+    "24": 2,
+    "25": 2,
+    "27": 1,
+    "29": 1
+  },
+  "null seconds": 1.351,
+  "one example of each capped shortcut obstruction": {
+    "a mandatory cycle of fewer than six at a distinction": {
+      "bond": [
+        12,
+        33,
+        7,
+        16
+      ],
+      "deletion order (0 is forward)": 0,
+      "distinctions": [
+        8,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "gap": 14,
+      "pair": [
+        12,
+        33
+      ],
+      "rule, closing bias, seed": [
+        "free",
+        0.9,
+        6
+      ]
+    },
+    "more than six co-knotted neighbours": {
+      "bond": [
+        34,
+        43,
+        4,
+        8
+      ],
+      "deletion order (0 is forward)": 0,
+      "distinctions": [
+        2,
+        [
+          0,
+          3,
+          4,
+          5,
+          7,
+          9,
+          16
+        ]
+      ],
+      "gap": 16,
+      "pair": [
+        34,
+        43
+      ],
+      "rule, closing bias, seed": [
+        "free",
+        0.6,
+        0
+      ]
+    },
+    "three co-knotted pairs with no available knot": {
+      "bond": [
+        19,
+        28,
+        0,
+        8
+      ],
+      "deletion order (0 is forward)": 0,
+      "distinctions": [
+        0,
+        4,
+        12
+      ],
+      "gap": 18,
+      "pair": [
+        19,
+        28
+      ],
+      "rule, closing bias, seed": [
+        "free",
+        0.9,
+        0
+      ]
+    },
+    "three mandatory knots on one pair": {
+      "bond": [
+        8,
+        26,
+        0,
+        22
+      ],
+      "deletion order (0 is forward)": 1,
+      "distinctions": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3,
+          12
+        ]
+      ],
+      "gap": 13,
+      "pair": [
+        8,
+        26
+      ],
+      "rule, closing bias, seed": [
+        "free",
+        0.9,
+        0
+      ]
+    }
+  },
+  "peak resident memory (KiB)": 31308,
+  "shortcut gap counts": {
+    "0": 343,
+    "1": 1092,
+    "2": 1385,
+    "3": 717,
+    "4": 590,
+    "5": 403,
+    "6": 288,
+    "7": 240,
+    "8": 155,
+    "9": 98,
+    "10": 98,
+    "11": 118,
+    "12": 55,
+    "13": 70,
+    "14": 48,
+    "15": 36,
+    "16": 28,
+    "17": 26,
+    "18": 22,
+    "19": 10,
+    "20": 6,
+    "21": 13,
+    "22": 7,
+    "23": 1,
+    "24": 2,
+    "25": 1,
+    "26": 2,
+    "29": 2
+  },
+  "shortcut seconds": 1.527,
+  "unit": "One shortcut core per recorded pair, bond and deletion order. One null core per recorded pair."
+}

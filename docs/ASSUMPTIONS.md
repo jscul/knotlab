@@ -6639,3 +6639,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Cores are not unique: read every bond's and every excluded pattern's cores, other deletion orders or every minimal core, and read the departures in a larger set of knots that holds the core.
 - **History.**
   - 2026-11-28 · Entered with the short-cause study's frozen design.
+  - 2026-11-28 · Tested in the short-cause run: the two deletion orders' cores use the same departures at 194 of 194 disc-rule shortcuts, 841 of 919 open and 1,301 of 1,458 free, and P1 held at every core of every bond of four on the disc rule (1,102 of 1,102). Still assumed: other excluded patterns and every minimal core were not read.

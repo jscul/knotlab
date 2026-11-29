@@ -196,3 +196,78 @@ patterns by hand. Its findings and what changed:
      words; the code's output keys match.
 4. **Notes adopted.** Item 2 now says why F lies among the core's distinctions, and why steps counted in a patch are
    at least the base's.
+
+## Results (run of 28 November 2026, 602 s on one thread, peak 30 MiB)
+
+Run as frozen at `dffa62ab0` (unit `short-cause-run`). Counts are one vote per unordered pair of distinctions per base.
+5,856 cores were read: free 2,916 and open 1,838 (two per shortcut, first bond), disc 1,102 (two per bond, every bond).
+
+**Gates: all four hold.**
+- (i) On the smallest base of each rule (free, closing bias 0.9, seed 2; open, 0.9, seed 3; disc, 0.9, seed 9), plain
+  enumeration and the pooled reader agree:
+  - two steps: no shortcut among 350, 413 and 312 pairs;
+  - three steps: 52 of 113, 111 of 178 and 34 of 456.
+- (ii) Every one of the 5,856 cores excludes its pattern and is minimal.
+- (iii) No set of knots between a shortcut's core and the base's knots on its distinctions is a patch of the endless
+  six-regular weave. 274 cores had a gap above the cap, and only the largest set was tested for them (free 93, open
+  156, disc 25). Positive control: 300 of the 2,007 null cores have a set between that is such a patch.
+- (iv) No shortcut at two steps on any of the 67 bases (31,732 pairs).
+
+**P1 holds.** On the disc rule's 24 bases, every core of every one of the 551 bonds of four through the 194 three-step
+shortcuts uses a cycle of fewer than six: 1,102 of 1,102, both deletion orders. Without the base seen before the freeze
+(34 shortcuts, 145 bonds, 290 cores), 812 of 812.
+
+**P2, measured.** First bond, first order. A null core is one per sampled non-shortcut pair. Each entry is shortcut
+cores / null cores.
+
+| | free | open | disc |
+| --- | --- | --- | --- |
+| Bases; three-step pairs; shortcuts | 26; 16,662; 1,458 | 17; 11,096; 919 | 24; 14,147; 194 |
+| Null cores | 779 | 510 | 718 |
+| Uses a cycle of fewer than six | 15 / 5 | 177 / 39 | 194 / 119 |
+| Uses a split distinction | 1,244 / 415 | 909 / 380 | 0 / 0 |
+| Uses a pair in three knots | 120 / 14 | 0 / 0 | 0 / 0 |
+| Uses a triple with no knot | 1,161 / 270 | 877 / 211 | 0 / 0 |
+| Goes around an unfilled cycle | 1,309 / 326 | 917 / 236 | 0 / 0 |
+| Uses any of the five | 1,316 / 440 | 919 / 383 | 194 / 119 |
+| A cycle of fewer than six present among its distinctions | 22 / 8 | 345 / 99 | 194 / 330 |
+| Core knots, median (largest) | 7 (25) | 9 (31) | 5 (20) |
+| The two orders' cores use the same departures | 1,301 | 841 | 194 |
+
+What P2 says:
+- On the disc rule a cycle of fewer than six is necessary at every shortcut core read, but not sufficient: 119 of the
+  718 null cores use one too.
+- Under the free and open rules each departure is used more often by shortcut cores than by null cores, but no one of
+  them separates the two. The five together are used by 90% of free shortcut cores against 56% of null cores, and by
+  100% of open ones against 75%.
+- On the free rule 142 shortcut cores use none of the five as frozen.
+
+## After the run (not frozen)
+
+`posthoc.py` writes `posthoc.json`. It rebuilt the null cores from their stored bonds, and at 2,007 of 2,007 they give
+the run's stored readings. The readings below were chosen after the results were seen.
+
+- **The 142 free cores.** Each takes two knots on a cycle of fewer than six knots around a distinction where the base
+  also has a pair in three knots. The frozen label read cycles only at distinctions without such branching, so it
+  missed these. Each of the 142 also holds all three pairs of a knot of the base without holding that knot.
+- **A departure of the base at every shortcut core.** Cycles are now read around a distinction whether or not it
+  branches. Every one of the 5,856 shortcut cores uses at least one of three departures of the base:
+  - two of its knots on a cycle of fewer than six knots around one distinction;
+  - a triple with no knot;
+  - an unfilled cycle.
+
+  No shortcut core rests on split distinctions or pairs in three knots alone. Null cores use one of the three at 376
+  of 779 (free), 236 of 510 (open) and 119 of 718 (disc).
+
+  | Two knots on a cycle of fewer than six around a distinction | free | open | disc |
+  | --- | --- | --- | --- |
+  | Shortcut cores, every core read | 1,736 of 2,916 | 368 of 1,838 | 1,102 of 1,102 |
+  | Null cores | 248 of 779 | 38 of 510 | 119 of 718 |
+- **A base knot's pairs without the knot.** Cores holding all three pairs of a knot of the base without it, shortcut /
+  null (first bond, first order): free 1,293 / 362, open 751 / 199, disc 194 / 182. On the disc rule, 1,100 of the
+  1,102 cores of every bond hold one.
+- **Disc bases.** The 5 disc bases with no three-step shortcut are exactly the 5 with no distinction at a cycle of
+  fewer than six. All 19 that have one have shortcuts, from 2 to 34. The bases are mostly selvage: 34 to 82 of their 58
+  to 82 distinctions are on it. Four of the five bases without a shortcut have no distinction off the selvage at all
+  (closing bias 0.3, seeds 4, 7, 8 and 9). The fifth (0.6, seed 3) has one cycle of six and one of more than six. So
+  the base-level match rests on one base with inside distinctions and none at a cycle of fewer than six.

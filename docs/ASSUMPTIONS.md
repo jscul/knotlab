@@ -378,6 +378,7 @@ evidence: results and their status come from the records each entry links.
 | [A320](#a320--the-closing-knots-pairs-read-as-a-selection-of-failing-pairs) | The closing knot's pairs read as a selection of failing pairs | scaffold | Assumed |
 | [A321](#a321--a-members-bond-distance-is-read-over-the-distinctions-it-holds) | A member's bond distance is read over the distinctions it holds | scaffold | Assumed |
 | [A322](#a322--a-shortcuts-cause-is-read-at-a-core-a-minimal-set-of-knots-excluding-its-first-excluded-pattern) | A shortcut's cause is read at a core: a minimal set of knots excluding its first excluded pattern | scaffold | Assumed |
+| [A323](#a323--a-growth-keeps-its-ruler-by-refusing-any-knot-after-which-the-law-has-a-shortcut-three-steps-apart) | A growth keeps its ruler by refusing any knot after which the law has a shortcut three steps apart | scaffold | Assumed |
 
 ## Entries
 
@@ -6641,3 +6642,21 @@ evidence: results and their status come from the records each entry links.
   - 2026-11-28 · Entered with the short-cause study's frozen design.
   - 2026-11-28 · Tested in the short-cause run: the two deletion orders' cores use the same departures at 194 of 194 disc-rule shortcuts, 843 of 919 open (with the label corrected after R1; the frozen output reads 841) and 1,301 of 1,458 free, and P1 held at every reading of every bond occurrence of four on the disc rule (1,102 of 1,102 readings). Still assumed: other excluded patterns and every minimal core were not read.
   - 2026-11-28 · Referee R1: on the disc rule every excluded pattern of every witnessing bond and every possible minimal core were checked, and all use a short cycle, so the reading's choices do not matter there. The scaffold remains for the free and open rules.
+
+### A323 · A growth keeps its ruler by refusing any knot after which the law has a shortcut three steps apart
+
+**Assumed** · 2026-11-28 · scaffold
+
+- **Statement.** To ask whether the law's own reading can select how knots meet, the free-growth study's growth is
+  given one more test: after a knot the law reads faithfully, the whole pattern is read, and the knot is refused if
+  any pair three steps apart lies in a bond of four. The refusal works like a refusal by faithfulness, except that
+  it leaves the distinction count as it was before the proposal.
+- **Why.** Faithfulness is the law's reading at two steps, and it does not supply the count of six. Three steps is the
+  first depth at which grown patterns read short, and every such shortfall on the archived disc-rule patterns needed a
+  cycle of fewer than six.
+- **Rests on it.** The kept-ruler study's growths and every prediction about what they keep.
+  [Design](../research/KEPT-RULER-20261128-001/README.md)
+- **Challenge.** Keep the ruler at four steps or at every depth; read only near the new knot; or count shortcuts
+  without refusing, so that what the law reads is recorded but not enforced.
+- **History.**
+  - 2026-11-28 · Entered with the kept-ruler study's frozen design.

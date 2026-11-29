@@ -221,13 +221,23 @@ it: random two-holder patterns and starts with five and six mutually sharing kno
 
 ## Results (28 November)
 
+> **Refereed (R1: refuted on the universal claims, three Blocks; the finite results stand; [report](referee-R1/report.md)).**
+> Corrections in full at the top of [the decision](decision.md). In short:
+> - Item 3's comparison needs the least eligible cut to have at least three distinctions.
+> - Item 5's bound needs a cheapest path with joined rest.
+> - Both conditions hold on the eight rounds tested; the referee's patterns break each elsewhere.
+> - The G row's "holds" is withdrawn: gate (i) fails as written.
+> - "Neither law reads the round's steps" holds on these eight rounds only. The three-or-more-holder case remains
+>   open.
+> - Item 4: a knot with no fixed distinction still needs both values; the hand items are for finite systems.
+
 The run took 208 seconds under a 4 GiB cap with one thread (unit `law-or-history-run`, peak 194 MiB). Outputs:
 [gates](gates.json), [summary](summary.json) and [every pair](rounds.json.gz). Population counts are one per unordered
 pair per round; the gates count patterns, parts, bonds and queries.
 
 | # | Verdict | Count |
 | --- | --- | --- |
-| G | holds | (i) 150 of 150 draws, 672,024 parts, 4,347 bonds, 531 knot pairs, 1,062 runs of the program and 1,028 of the enumeration, no disagreement of any kind. (ii) 2,000 of 2,000 parts holding the outside knot met their needs. (iii)–(v) hold at every round and every pair. (vi) 140 sets passed the canonical test. (vii) The least cut equalled B_par at every pair of the rounds read in full. (viii) The two readers agreed at all 60 departures there. (ix) holds. |
+| G | **fails as written (R1)** | (i) 150 of 150 draws, 672,024 parts, 4,347 bonds, 531 knot pairs, 1,062 runs of the program and 1,028 of the enumeration, no disagreement of any kind. (ii) 2,000 of 2,000 parts holding the outside knot met their needs. (iii)–(v) hold at every round and every pair. (vi) 140 sets passed the canonical test. (vii) The least cut equalled B_par at every pair of the rounds read in full. (viii) The two readers agreed at all 60 departures there. (ix) holds. |
 | P1 | **holds** | At all 86 departures B_NAE = W + 1: 66 read directly (60 at the rounds read in full, 6 representatives at the larger rounds) and 20 through their orbits. |
 | P2 | measured | Below. |
 
@@ -253,9 +263,13 @@ pairs, and B_NAE ≥ B_par.
   where cycles of the history let a set save two distinctions per cycle. Under not-all-equal a cycle saves one only if
   it is odd, and the only odd cycles run through the start knots' own meetings, where closing one costs more than it
   saves.
-- **Neither law reads the round's steps** (item 6). On these two-holder histories both laws' bond distance between two
-  members is at least twice their witnessed steps, and steps plus one only beside an offshoot. The obstruction found
-  under parity is the history's, not the law's.
-- These are counts on two start families through rounds 6 and 4. Items 1–6 are proved for every two-holder system with
-  an outside knot (item 6's last step uses the ruler study's computed P2). P1 is computed on the 86 departures, not
+- **Neither law reads the round's steps on these eight rounds** (item 6, with its conditions met here, R1). Both laws'
+  bond distance between two members is at least twice their witnessed steps, and steps plus one only beside an
+  offshoot. This is a finite statement about these rounds, not a theorem about two holders (R1).
+- These are counts on two start families through rounds 6 and 4. Items 1, 2 and 4 are proved for finite two-holder
+  systems with an outside knot; item 3's comparison with parity needs a least eligible cut of at least three
+  distinctions, and item 5's bound a cheapest path with joined rest (R1). P1 is computed on the 86 departures, not
   proved.
+- **Prior work missed (R1).** The bond-metric study, `BOND-METRIC-20261118-001`, compared parity and not-all-equal on
+  other meeting patterns. The distance-information study, `DISTANCE-INFO-20261117-001`, distinguished two-place parity
+  ties from canonical bonds of at least three distinctions.

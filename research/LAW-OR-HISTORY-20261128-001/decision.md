@@ -1,18 +1,48 @@
-# Law or history: the history. On two-holder rosters not-all-equal reads the cheapest path count, never the steps
+# Law or history: not-all-equal bond distance equals the cheapest path count plus one on the eight grown rounds tested
+
+> **Referee report R1, 28 November 2026: refuted on the universal claims, three Blocks; the finite results stand**
+> ([the report](referee-R1/report.md)). An exact search at all 953 pairs found B_NAE = W + 1 at every one; P1 and P2
+> stand. Read this record with these corrections (logged in `docs/CORRECTIONS.md`):
+> - **Block: the lower bound B_par ≤ B_NAE is not universal.** A canonical knot needs at least three distinctions, and
+>   the least eligible cut can have two (a two-place parity tie). The referee's pattern has B_par = 4 > 3 = B_NAE. What
+>   stands: the least eligible cut has its rest joined; if it has at least three distinctions it is a parity bond and
+>   B_par ≤ B_NAE; in general its size bounds B_NAE + 1 from below.
+> - **Block: the upper bound B_NAE ≤ W + 1 needs a cheapest path with joined rest.** The referee's bipartite pattern,
+>   where every cheapest path leaves a tree of knots cut off from the outside, has B_NAE = 7 > 6 = W + 1. The comparison
+>   holds when the least eligible cut has at least three distinctions and some cheapest path has joined rest; both hold
+>   on the eight rounds tested.
+> - **Block: the gate verdict.** "All nine hold" is withdrawn. Gate (i) fails as written: 14 pairs had a two-distinction
+>   least cut below the canonical parity bond size, three pairs with no bond and 17 with no cheapest path were skipped,
+>   and the run checked one cheapest path per pair where 266 pairs have ties (the referee's checks of all 1,578 paths
+>   passed).
+> - **Narrowing: what the rounds tell.** "A round read as a space by the law's own ruler needs distinctions with three
+>   or more holders" is withdrawn: the three-or-more-holder case remains open for these member readings, and two holders
+>   alone do not force the obstruction (one three-place start knot growing three members gives s + 1 at every pair).
+>   What stands: on these eight rounds, equal witnessed steps can give different held bond distances under either law;
+>   not-all-equal gives W + 1 throughout, while parity gives a smaller value at 86 pairs.
+> - **Narrowings: the explanations.** A knot with no fixed distinction still needs both values (it supplies no fixed
+>   colour); the hand items are for finite systems; each fixed internal meeting closes one odd cycle with the chosen free
+>   tree, and the size formula subtracts the set's independent cycles (two such meetings can lie on an even cycle); at
+>   m = 3 round 3 a seven-meeting odd cycle through just two start knots exists (its bond, 18, is above the path's 10).
+>   The least meeting count is 2s at 920 pairs and 2s − 1 at the 33 pairs of two newest offshoots.
+> - **Not a block.** The counting statements; "140 sets" are 140 eligible path occurrences (54 distinct cuts within
+>   rounds); "86 read exactly" are 66 direct solves and 20 by symmetry; two prior records missing
+>   (`BOND-METRIC-20261118-001`, `DISTANCE-INFO-20261117-001`).
+
 
 Epic `LAW-OR-HISTORY-20261128-001`, under G1 Space from a law, at the owner's go-ahead ("Yes, let's do 1") on the
 direction recommended after the ruler study. A discovery root owned by the ruler study's scope. Design, frozen
 predictions, review and results: [README.md](README.md); code [lawhist.py](lawhist.py); outputs
 [gates.json](gates.json), [summary.json](summary.json) and [rounds.json.gz](rounds.json.gz). The ruler study's pairs,
 m = 3 through round 6 and m = 4 through round 4, each unordered pair counted once per round. Independent referee pending
-(brief in `referee-R1/`).
+Refereed (R1: refuted on the universal claims, three Blocks; the finite results stand; [report](referee-R1/report.md)).
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt — the not-all-equal law's bond distance between members of a grown round | **Status:** Successful | It equals the cheapest path count plus one at all 953 pairs: 86 read exactly (P1 held), 867 by hand. It is never the round's steps (proved with the ruler study's data) |
-| Local direction — the member ruler on two-holder rosters | Retire | Both laws read the cheapest path count, parity up to two less; the obstruction is proved for two holders |
+| This attempt — the not-all-equal law's bond distance between members of a grown round | **Status:** Successful | It equals the cheapest path count plus one at all 953 pairs (P1 held; the referee's exact search agrees). The universal bounds claimed by hand need two conditions, both met here (R1) |
+| Local direction — the member ruler on two-holder rosters | Retire | On these eight rounds both laws read the cheapest path count, parity up to two less; not a theorem about two holders (R1) |
 | Broader exploration — growth whose distinctions have three or more holders | Known alternatives | The built weave (six holders) reads steps plus one; three-holder growth and grown overlapping patterns exist in the record; members not read there |
-| Long-term goal — G1 Space from a law | Obstruction learned | On two-holder histories neither law reads a grown round's steps; a law's ruler can read a round only where distinctions have three or more holders |
+| Long-term goal — G1 Space from a law | Obstruction learned | On these eight rounds equal witnessed steps can give different held bond distances under either law; the three-or-more-holder case remains open (R1) |
 
 The study tested the ruler study's one untested scaffold, the law. Its hand items settle most of the question:
 - a part of the free distinctions that reaches the outside knot can always meet its needs (item 1);

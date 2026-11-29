@@ -1,0 +1,1507 @@
+{
+  "weighting": "One unordered pair of members per round. Path counts include all tied paths. Lower support counts include every eligible joined set and every choice of extra internal distinctions for that pair.",
+  "method": "Exact elimination on the whole NAE formula for every upper witness and every strictly cheaper candidate. No joined-rest restriction, tree rule, parity sandwich, or copying of readings by symmetry.",
+  "member names": "P records the multiplicities of the sum. E records the offshoot's starting knot (numbered from zero) and the round in which the offshoot was born.",
+  "coverage of least sets": "The lower search enumerates every eligible set below the cheapest path support size. All tied cheapest path supports are checked. Other supports at that same size are outside the lower search.",
+  "totals": {
+    "pairs": 20,
+    "controls": 12,
+    "NAE minus parity 0": 12,
+    "NAE equals W plus 1": 20,
+    "parity no greater than NAE": 20,
+    "parity at least twice s": 20,
+    "NAE at least twice s": 20,
+    "NAE twice s": 3,
+    "NAE equals s": 0,
+    "NAE equals s plus 1": 3,
+    "NAE equals s plus 1 iff offshoot": 20,
+    "all cheapest paths": 34,
+    "eligible tied path truth tables": 15,
+    "eligible pairs with path truth table": 15,
+    "lower joined sets": 46,
+    "lower support checks": 148,
+    "paths forbidding 2 states": 34,
+    "departures": 8,
+    "NAE minus parity 1": 7,
+    "lower supports full": 124,
+    "archived directly read departures": 8,
+    "archived orbit copied departures": 0,
+    "departure orbits": 3,
+    "constant departure orbits": 3,
+    "unique support projections": 171,
+    "unique raw SAT truth tables": 10,
+    "raw SAT state queries": 1240,
+    "additional original-formula SAT certificate queries": 1310,
+    "NAE minus parity 2": 1,
+    "lower supports constrained proper part": 24
+  },
+  "counts by round": [
+    {
+      "m": 3,
+      "round": 2,
+      "pairs": 15,
+      "controls": 9,
+      "NAE minus parity 0": 9,
+      "NAE equals W plus 1": 15,
+      "parity no greater than NAE": 15,
+      "parity at least twice s": 15,
+      "NAE at least twice s": 15,
+      "NAE twice s": 3,
+      "NAE equals s": 0,
+      "NAE equals s plus 1": 3,
+      "NAE equals s plus 1 iff offshoot": 15,
+      "all cheapest paths": 15,
+      "eligible tied path truth tables": 15,
+      "eligible pairs with path truth table": 15,
+      "lower joined sets": 6,
+      "lower support checks": 6,
+      "paths forbidding 2 states": 15,
+      "departures": 6,
+      "NAE minus parity 1": 6,
+      "lower supports full": 6,
+      "archived directly read departures": 6,
+      "archived orbit copied departures": 0,
+      "departure orbits": 1,
+      "constant departure orbits": 1,
+      "unique support projections": 10,
+      "unique raw SAT truth tables": 10,
+      "raw SAT state queries": 1240,
+      "additional original-formula SAT certificate queries": 104,
+      "first counterexample to determination (null means none in this panel)": {
+        "s determines B_NAE": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_NAE",
+          "examples": [
+            {
+              "indices": [
+                7,
+                8
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    0,
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "value": 5
+            },
+            {
+              "indices": [
+                7,
+                10
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  2
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_NAE determines s": {
+          "given": "B_NAE",
+          "given value": 7,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                7,
+                11
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  1,
+                  2
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                10,
+                11
+              ],
+              "names": [
+                [
+                  "E",
+                  0,
+                  2
+                ],
+                [
+                  "E",
+                  1,
+                  2
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        },
+        "s determines B_par": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_par",
+          "examples": [
+            {
+              "indices": [
+                7,
+                8
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    0,
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "value": 5
+            },
+            {
+              "indices": [
+                7,
+                10
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  2
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_par determines s": null
+      },
+      "history matches at every prefix": true,
+      "members": 6,
+      "knots": 13,
+      "solve counts": {
+        "solver calls": 21
+      },
+      "seconds": 0.015
+    },
+    {
+      "m": 3,
+      "round": 6,
+      "pairs": 3,
+      "controls": 2,
+      "NAE minus parity 0": 2,
+      "NAE equals W plus 1": 3,
+      "parity no greater than NAE": 3,
+      "parity at least twice s": 3,
+      "NAE at least twice s": 3,
+      "NAE twice s": 0,
+      "NAE equals s": 0,
+      "NAE equals s plus 1": 0,
+      "NAE equals s plus 1 iff offshoot": 3,
+      "all cheapest paths": 12,
+      "eligible tied path truth tables": 0,
+      "eligible pairs with path truth table": 0,
+      "lower joined sets": 1,
+      "lower support checks": 1,
+      "paths forbidding 2 states": 12,
+      "departures": 1,
+      "NAE minus parity 1": 1,
+      "lower supports full": 1,
+      "archived directly read departures": 1,
+      "archived orbit copied departures": 0,
+      "departure orbits": 1,
+      "constant departure orbits": 1,
+      "unique support projections": 13,
+      "unique raw SAT truth tables": 0,
+      "raw SAT state queries": 0,
+      "additional original-formula SAT certificate queries": 424,
+      "first counterexample to determination (null means none in this panel)": {
+        "s determines B_NAE": null,
+        "B_NAE determines s": null,
+        "s determines B_par": null,
+        "B_par determines s": null
+      },
+      "history matches at every prefix": true,
+      "members": 24,
+      "knots": 77,
+      "solve counts": {
+        "solver calls": 6,
+        "connectivity clauses": 1310
+      },
+      "seconds": 0.677
+    },
+    {
+      "m": 4,
+      "round": 4,
+      "pairs": 2,
+      "controls": 1,
+      "NAE minus parity 0": 1,
+      "NAE equals W plus 1": 2,
+      "parity no greater than NAE": 2,
+      "parity at least twice s": 2,
+      "NAE at least twice s": 2,
+      "NAE twice s": 0,
+      "NAE equals s": 0,
+      "NAE equals s plus 1": 0,
+      "NAE equals s plus 1 iff offshoot": 2,
+      "all cheapest paths": 7,
+      "eligible tied path truth tables": 0,
+      "eligible pairs with path truth table": 0,
+      "lower joined sets": 39,
+      "lower support checks": 141,
+      "paths forbidding 2 states": 7,
+      "departures": 1,
+      "NAE minus parity 2": 1,
+      "lower supports full": 117,
+      "lower supports constrained proper part": 24,
+      "archived directly read departures": 1,
+      "archived orbit copied departures": 0,
+      "departure orbits": 1,
+      "constant departure orbits": 1,
+      "unique support projections": 148,
+      "unique raw SAT truth tables": 0,
+      "raw SAT state queries": 0,
+      "additional original-formula SAT certificate queries": 782,
+      "first counterexample to determination (null means none in this panel)": {
+        "s determines B_NAE": null,
+        "B_NAE determines s": null,
+        "s determines B_par": null,
+        "B_par determines s": null
+      },
+      "history matches at every prefix": true,
+      "members": 24,
+      "knots": 55,
+      "solve counts": {
+        "solver calls": 46,
+        "connectivity clauses": 1697
+      },
+      "seconds": 0.262
+    }
+  ],
+  "disagreements with archive": [],
+  "seconds": 0.959,
+  "peak KiB": 48148,
+  "rounds": [
+    {
+      "m": 3,
+      "round": 2,
+      "members": 6,
+      "knots": 13,
+      "NAE history matches at every prefix": true,
+      "counts": {
+        "solver calls": 21
+      },
+      "unique support projections": 10,
+      "unique raw SAT truth tables": 10,
+      "raw SAT state queries": 1240,
+      "pairs": [
+        {
+          "u": 7,
+          "v": 8,
+          "member names": [
+            [
+              "P",
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            [
+              "P",
+              [
+                0,
+                1,
+                0
+              ]
+            ]
+          ],
+          "s": 1,
+          "offshoot pair": false,
+          "W": 4,
+          "B_par": 5,
+          "B_NAE": 5,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 0,
+          "lower support checks": 0,
+          "lower projections": {},
+          "least cut knots": [
+            3
+          ],
+          "NAE witness knots": [
+            3
+          ],
+          "NAE witness distinctions": [
+            3,
+            5,
+            7,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "u": 7,
+          "v": 9,
+          "member names": [
+            [
+              "P",
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            [
+              "P",
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          ],
+          "s": 1,
+          "offshoot pair": false,
+          "W": 4,
+          "B_par": 5,
+          "B_NAE": 5,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 0,
+          "lower support checks": 0,
+          "lower projections": {},
+          "least cut knots": [
+            3
+          ],
+          "NAE witness knots": [
+            3
+          ],
+          "NAE witness distinctions": [
+            3,
+            5,
+            7,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "u": 7,
+          "v": 10,
+          "member names": [
+            [
+              "P",
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            [
+              "E",
+              0,
+              2
+            ]
+          ],
+          "s": 1,
+          "offshoot pair": true,
+          "W": 1,
+          "B_par": 2,
+          "B_NAE": 2,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 0,
+          "lower support checks": 0,
+          "lower projections": {},
+          "least cut knots": [
+            4
+          ],
+          "NAE witness knots": [
+            4
+          ],
+          "NAE witness distinctions": [
+            4,
+            12,
+            13
+          ]
+        },
+        {
+          "u": 7,
+          "v": 11,
+          "member names": [
+            [
+              "P",
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            [
+              "E",
+              1,
+              2
+            ]
+          ],
+          "s": 2,
+          "offshoot pair": false,
+          "W": 6,
+          "B_par": 6,
+          "B_NAE": 7,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 1,
+          "lower support checks": 1,
+          "lower projections": {
+            "full": 1
+          },
+          "least cut knots": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "NAE witness knots": [
+            4,
+            0,
+            1,
+            5
+          ],
+          "NAE witness distinctions": [
+            1,
+            2,
+            3,
+            5,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "u": 7,
+          "v": 12,
+          "member names": [
+            [
+              "P",
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            [
+              "E",
+              2,
+              2
+            ]
+          ],
+          "s": 2,
+          "offshoot pair": false,
+          "W": 6,
+          "B_par": 6,
+          "B_NAE": 7,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 1,
+          "lower support checks": 1,
+          "lower projections": {
+            "full": 1
+          },
+          "least cut knots": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "NAE witness knots": [
+            4,
+            0,
+            2,
+            6
+          ],
+          "NAE witness distinctions": [
+            0,
+            2,
+            3,
+            7,
+            12,
+            13,
+            16,
+            17
+          ]
+        },
+        {
+          "u": 8,
+          "v": 9,
+          "member names": [
+            [
+              "P",
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            [
+              "P",
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          ],
+          "s": 1,
+          "offshoot pair": false,
+          "W": 4,
+          "B_par": 5,
+          "B_NAE": 5,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 0,
+          "lower support checks": 0,
+          "lower projections": {},
+          "least cut knots": [
+            3
+          ],
+          "NAE witness knots": [
+            3
+          ],
+          "NAE witness distinctions": [
+            3,
+            5,
+            7,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "u": 8,
+          "v": 10,
+          "member names": [
+            [
+              "P",
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            [
+              "E",
+              0,
+              2
+            ]
+          ],
+          "s": 2,
+          "offshoot pair": false,
+          "W": 6,
+          "B_par": 6,
+          "B_NAE": 7,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 1,
+          "lower support checks": 1,
+          "lower projections": {
+            "full": 1
+          },
+          "least cut knots": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "NAE witness knots": [
+            5,
+            1,
+            0,
+            4
+          ],
+          "NAE witness distinctions": [
+            1,
+            2,
+            3,
+            5,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "u": 8,
+          "v": 11,
+          "member names": [
+            [
+              "P",
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            [
+              "E",
+              1,
+              2
+            ]
+          ],
+          "s": 1,
+          "offshoot pair": true,
+          "W": 1,
+          "B_par": 2,
+          "B_NAE": 2,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 0,
+          "lower support checks": 0,
+          "lower projections": {},
+          "least cut knots": [
+            5
+          ],
+          "NAE witness knots": [
+            5
+          ],
+          "NAE witness distinctions": [
+            6,
+            14,
+            15
+          ]
+        },
+        {
+          "u": 8,
+          "v": 12,
+          "member names": [
+            [
+              "P",
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            [
+              "E",
+              2,
+              2
+            ]
+          ],
+          "s": 2,
+          "offshoot pair": false,
+          "W": 6,
+          "B_par": 6,
+          "B_NAE": 7,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 1,
+          "lower support checks": 1,
+          "lower projections": {
+            "full": 1
+          },
+          "least cut knots": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "NAE witness knots": [
+            5,
+            1,
+            2,
+            6
+          ],
+          "NAE witness distinctions": [
+            0,
+            1,
+            5,
+            7,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "u": 9,
+          "v": 10,
+          "member names": [
+            [
+              "P",
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            [
+              "E",
+              0,
+              2
+            ]
+          ],
+          "s": 2,
+          "offshoot pair": false,
+          "W": 6,
+          "B_par": 6,
+          "B_NAE": 7,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 1,
+          "lower support checks": 1,
+          "lower projections": {
+            "full": 1
+          },
+          "least cut knots": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "NAE witness knots": [
+            6,
+            2,
+            0,
+            4
+          ],
+          "NAE witness distinctions": [
+            0,
+            2,
+            3,
+            7,
+            12,
+            13,
+            16,
+            17
+          ]
+        },
+        {
+          "u": 9,
+          "v": 11,
+          "member names": [
+            [
+              "P",
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            [
+              "E",
+              1,
+              2
+            ]
+          ],
+          "s": 2,
+          "offshoot pair": false,
+          "W": 6,
+          "B_par": 6,
+          "B_NAE": 7,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 1,
+          "lower support checks": 1,
+          "lower projections": {
+            "full": 1
+          },
+          "least cut knots": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "NAE witness knots": [
+            6,
+            2,
+            1,
+            5
+          ],
+          "NAE witness distinctions": [
+            0,
+            1,
+            5,
+            7,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "u": 9,
+          "v": 12,
+          "member names": [
+            [
+              "P",
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            [
+              "E",
+              2,
+              2
+            ]
+          ],
+          "s": 1,
+          "offshoot pair": true,
+          "W": 1,
+          "B_par": 2,
+          "B_NAE": 2,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 0,
+          "lower support checks": 0,
+          "lower projections": {},
+          "least cut knots": [
+            6
+          ],
+          "NAE witness knots": [
+            6
+          ],
+          "NAE witness distinctions": [
+            8,
+            16,
+            17
+          ]
+        },
+        {
+          "u": 10,
+          "v": 11,
+          "member names": [
+            [
+              "E",
+              0,
+              2
+            ],
+            [
+              "E",
+              1,
+              2
+            ]
+          ],
+          "s": 3,
+          "offshoot pair": false,
+          "W": 6,
+          "B_par": 7,
+          "B_NAE": 7,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 0,
+          "lower support checks": 0,
+          "lower projections": {},
+          "least cut knots": [
+            4,
+            0,
+            1,
+            5
+          ],
+          "NAE witness knots": [
+            4,
+            0,
+            1,
+            5
+          ],
+          "NAE witness distinctions": [
+            1,
+            2,
+            3,
+            5,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "u": 10,
+          "v": 12,
+          "member names": [
+            [
+              "E",
+              0,
+              2
+            ],
+            [
+              "E",
+              2,
+              2
+            ]
+          ],
+          "s": 3,
+          "offshoot pair": false,
+          "W": 6,
+          "B_par": 7,
+          "B_NAE": 7,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 0,
+          "lower support checks": 0,
+          "lower projections": {},
+          "least cut knots": [
+            4,
+            0,
+            2,
+            6
+          ],
+          "NAE witness knots": [
+            4,
+            0,
+            2,
+            6
+          ],
+          "NAE witness distinctions": [
+            0,
+            2,
+            3,
+            7,
+            12,
+            13,
+            16,
+            17
+          ]
+        },
+        {
+          "u": 11,
+          "v": 12,
+          "member names": [
+            [
+              "E",
+              1,
+              2
+            ],
+            [
+              "E",
+              2,
+              2
+            ]
+          ],
+          "s": 3,
+          "offshoot pair": false,
+          "W": 6,
+          "B_par": 7,
+          "B_NAE": 7,
+          "cheapest paths checked": 1,
+          "small path truth tables": 1,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 0,
+          "lower support checks": 0,
+          "lower projections": {},
+          "least cut knots": [
+            5,
+            1,
+            2,
+            6
+          ],
+          "NAE witness knots": [
+            5,
+            1,
+            2,
+            6
+          ],
+          "NAE witness distinctions": [
+            0,
+            1,
+            5,
+            7,
+            14,
+            15,
+            16,
+            17
+          ]
+        }
+      ],
+      "additional original-formula SAT certificate queries": 104,
+      "seconds": 0.015
+    },
+    {
+      "m": 3,
+      "round": 6,
+      "members": 24,
+      "knots": 77,
+      "NAE history matches at every prefix": true,
+      "counts": {
+        "solver calls": 6,
+        "connectivity clauses": 1310
+      },
+      "unique support projections": 13,
+      "unique raw SAT truth tables": 0,
+      "raw SAT state queries": 0,
+      "pairs": [
+        {
+          "u": 53,
+          "v": 54,
+          "member names": [
+            [
+              "P",
+              [
+                2,
+                2,
+                1
+              ]
+            ],
+            [
+              "P",
+              [
+                2,
+                1,
+                2
+              ]
+            ]
+          ],
+          "s": 1,
+          "offshoot pair": false,
+          "W": 4,
+          "B_par": 5,
+          "B_NAE": 5,
+          "cheapest paths checked": 1,
+          "small path truth tables": 0,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 0,
+          "lower support checks": 0,
+          "lower projections": {},
+          "least cut knots": [
+            35
+          ],
+          "NAE witness knots": [
+            35
+          ],
+          "NAE witness distinctions": [
+            57,
+            60,
+            66,
+            93,
+            94,
+            95
+          ]
+        },
+        {
+          "u": 59,
+          "v": 66,
+          "member names": [
+            [
+              "P",
+              [
+                3,
+                2,
+                0
+              ]
+            ],
+            [
+              "P",
+              [
+                1,
+                0,
+                4
+              ]
+            ]
+          ],
+          "s": 4,
+          "offshoot pair": false,
+          "W": 20,
+          "B_par": 21,
+          "B_NAE": 21,
+          "cheapest paths checked": 1,
+          "small path truth tables": 0,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 0,
+          "lower support checks": 0,
+          "lower projections": {},
+          "least cut knots": [
+            39,
+            27,
+            19,
+            10,
+            4,
+            0,
+            2,
+            6,
+            12,
+            21,
+            34,
+            49
+          ],
+          "NAE witness knots": [
+            39,
+            27,
+            19,
+            10,
+            4,
+            0,
+            2,
+            6,
+            12,
+            21,
+            34,
+            49
+          ],
+          "NAE witness distinctions": [
+            0,
+            2,
+            3,
+            7,
+            12,
+            16,
+            27,
+            31,
+            41,
+            52,
+            55,
+            62,
+            73,
+            74,
+            86,
+            92,
+            105,
+            106,
+            107,
+            135,
+            136,
+            137
+          ]
+        },
+        {
+          "u": 59,
+          "v": 70,
+          "member names": [
+            [
+              "P",
+              [
+                3,
+                2,
+                0
+              ]
+            ],
+            [
+              "P",
+              [
+                0,
+                4,
+                1
+              ]
+            ]
+          ],
+          "s": 3,
+          "offshoot pair": false,
+          "W": 15,
+          "B_par": 15,
+          "B_NAE": 16,
+          "cheapest paths checked": 10,
+          "small path truth tables": 0,
+          "path forbidden state counts": {
+            "2": 10
+          },
+          "lower joined sets": 1,
+          "lower support checks": 1,
+          "lower projections": {
+            "full": 1
+          },
+          "least cut knots": [
+            11,
+            17,
+            20,
+            24,
+            30,
+            33,
+            38,
+            48
+          ],
+          "NAE witness knots": [
+            38,
+            24,
+            17,
+            11,
+            20,
+            33,
+            48
+          ],
+          "NAE witness distinctions": [
+            15,
+            23,
+            35,
+            46,
+            47,
+            53,
+            61,
+            63,
+            65,
+            83,
+            90,
+            102,
+            103,
+            104,
+            132,
+            133,
+            134
+          ]
+        }
+      ],
+      "additional original-formula SAT certificate queries": 424,
+      "seconds": 0.677
+    },
+    {
+      "m": 4,
+      "round": 4,
+      "members": 24,
+      "knots": 55,
+      "NAE history matches at every prefix": true,
+      "counts": {
+        "solver calls": 46,
+        "connectivity clauses": 1697
+      },
+      "unique support projections": 148,
+      "unique raw SAT truth tables": 0,
+      "raw SAT state queries": 0,
+      "pairs": [
+        {
+          "u": 31,
+          "v": 32,
+          "member names": [
+            [
+              "P",
+              [
+                1,
+                1,
+                1,
+                0
+              ]
+            ],
+            [
+              "P",
+              [
+                1,
+                1,
+                0,
+                1
+              ]
+            ]
+          ],
+          "s": 1,
+          "offshoot pair": false,
+          "W": 4,
+          "B_par": 5,
+          "B_NAE": 5,
+          "cheapest paths checked": 1,
+          "small path truth tables": 0,
+          "path forbidden state counts": {
+            "2": 1
+          },
+          "lower joined sets": 0,
+          "lower support checks": 0,
+          "lower projections": {},
+          "least cut knots": [
+            17
+          ],
+          "NAE witness knots": [
+            17
+          ],
+          "NAE witness distinctions": [
+            26,
+            30,
+            50,
+            51,
+            52,
+            53
+          ]
+        },
+        {
+          "u": 31,
+          "v": 50,
+          "member names": [
+            [
+              "P",
+              [
+                1,
+                1,
+                1,
+                0
+              ]
+            ],
+            [
+              "P",
+              [
+                0,
+                0,
+                0,
+                3
+              ]
+            ]
+          ],
+          "s": 3,
+          "offshoot pair": false,
+          "W": 18,
+          "B_par": 17,
+          "B_NAE": 19,
+          "cheapest paths checked": 6,
+          "small path truth tables": 0,
+          "path forbidden state counts": {
+            "2": 6
+          },
+          "lower joined sets": 39,
+          "lower support checks": 141,
+          "lower projections": {
+            "full": 117,
+            "constrained proper part": 24
+          },
+          "least cut knots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            16,
+            18,
+            30
+          ],
+          "NAE witness knots": [
+            17,
+            9,
+            5,
+            0,
+            3,
+            8,
+            16,
+            30
+          ],
+          "NAE witness distinctions": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            12,
+            14,
+            19,
+            24,
+            27,
+            28,
+            29,
+            30,
+            48,
+            50,
+            51,
+            52,
+            53,
+            96,
+            97
+          ]
+        }
+      ],
+      "additional original-formula SAT certificate queries": 782,
+      "seconds": 0.262
+    }
+  ]
+}

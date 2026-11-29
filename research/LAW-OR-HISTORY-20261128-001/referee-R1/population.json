@@ -1,0 +1,2036 @@
+{
+  "weighting": "One unordered pair of members per round. Path counts include all tied paths. Lower support counts include every eligible joined set and every choice of extra internal distinctions for that pair.",
+  "method": "Exact elimination on the whole NAE formula for every upper witness and every strictly cheaper candidate. No joined-rest restriction, tree rule, parity sandwich, or copying of readings by symmetry.",
+  "member names": "P records the multiplicities of the sum. E records the offshoot's starting knot (numbered from zero) and the round in which the offshoot was born.",
+  "coverage of least sets": "The lower search enumerates every eligible set below the cheapest path support size. All tied cheapest path supports are checked. Other supports at that same size are outside the lower search.",
+  "totals": {
+    "pairs": 953,
+    "controls": 867,
+    "NAE minus parity 0": 867,
+    "NAE equals W plus 1": 953,
+    "parity no greater than NAE": 953,
+    "parity at least twice s": 953,
+    "NAE at least twice s": 953,
+    "NAE twice s": 27,
+    "NAE equals s": 0,
+    "NAE equals s plus 1": 27,
+    "NAE equals s plus 1 iff offshoot": 953,
+    "all cheapest paths": 1578,
+    "eligible tied path truth tables": 140,
+    "eligible pairs with path truth table": 140,
+    "lower joined sets": 582,
+    "lower support checks": 1824,
+    "paths forbidding 2 states": 1578,
+    "departures": 86,
+    "NAE minus parity 1": 63,
+    "lower supports full": 1572,
+    "archived directly read departures": 66,
+    "archived orbit copied departures": 20,
+    "departure orbits": 14,
+    "constant departure orbits": 14,
+    "unique support projections": 1538,
+    "unique raw SAT truth tables": 70,
+    "raw SAT state queries": 24424,
+    "additional original-formula SAT certificate queries": 20700,
+    "NAE minus parity 2": 23,
+    "lower supports constrained proper part": 252
+  },
+  "counts by round": [
+    {
+      "m": 3,
+      "round": 2,
+      "pairs": 15,
+      "controls": 9,
+      "NAE minus parity 0": 9,
+      "NAE equals W plus 1": 15,
+      "parity no greater than NAE": 15,
+      "parity at least twice s": 15,
+      "NAE at least twice s": 15,
+      "NAE twice s": 3,
+      "NAE equals s": 0,
+      "NAE equals s plus 1": 3,
+      "NAE equals s plus 1 iff offshoot": 15,
+      "all cheapest paths": 15,
+      "eligible tied path truth tables": 15,
+      "eligible pairs with path truth table": 15,
+      "lower joined sets": 6,
+      "lower support checks": 6,
+      "paths forbidding 2 states": 15,
+      "departures": 6,
+      "NAE minus parity 1": 6,
+      "lower supports full": 6,
+      "archived directly read departures": 6,
+      "archived orbit copied departures": 0,
+      "departure orbits": 1,
+      "constant departure orbits": 1,
+      "unique support projections": 10,
+      "unique raw SAT truth tables": 10,
+      "raw SAT state queries": 1240,
+      "additional original-formula SAT certificate queries": 104,
+      "first counterexample to determination (null means none in this panel)": {
+        "s determines B_NAE": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_NAE",
+          "examples": [
+            {
+              "indices": [
+                7,
+                8
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    0,
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "value": 5
+            },
+            {
+              "indices": [
+                7,
+                10
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  2
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_NAE determines s": {
+          "given": "B_NAE",
+          "given value": 7,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                7,
+                11
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  1,
+                  2
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                10,
+                11
+              ],
+              "names": [
+                [
+                  "E",
+                  0,
+                  2
+                ],
+                [
+                  "E",
+                  1,
+                  2
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        },
+        "s determines B_par": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_par",
+          "examples": [
+            {
+              "indices": [
+                7,
+                8
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    0,
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "value": 5
+            },
+            {
+              "indices": [
+                7,
+                10
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  2
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_par determines s": null
+      },
+      "history matches at every prefix": true,
+      "members": 6,
+      "knots": 13,
+      "solve counts": {
+        "solver calls": 21
+      },
+      "seconds": 0.015
+    },
+    {
+      "m": 3,
+      "round": 3,
+      "pairs": 36,
+      "controls": 30,
+      "NAE minus parity 0": 30,
+      "NAE equals W plus 1": 36,
+      "parity no greater than NAE": 36,
+      "parity at least twice s": 36,
+      "NAE at least twice s": 36,
+      "NAE twice s": 3,
+      "NAE equals s": 0,
+      "NAE equals s plus 1": 3,
+      "NAE equals s plus 1 iff offshoot": 36,
+      "all cheapest paths": 42,
+      "eligible tied path truth tables": 30,
+      "eligible pairs with path truth table": 30,
+      "lower joined sets": 48,
+      "lower support checks": 114,
+      "paths forbidding 2 states": 42,
+      "departures": 6,
+      "NAE minus parity 1": 3,
+      "lower supports full": 102,
+      "archived directly read departures": 6,
+      "archived orbit copied departures": 0,
+      "NAE minus parity 2": 3,
+      "lower supports constrained proper part": 12,
+      "departure orbits": 2,
+      "constant departure orbits": 2,
+      "unique support projections": 126,
+      "unique raw SAT truth tables": 21,
+      "raw SAT state queries": 12792,
+      "additional original-formula SAT certificate queries": 798,
+      "first counterexample to determination (null means none in this panel)": {
+        "s determines B_NAE": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_NAE",
+          "examples": [
+            {
+              "indices": [
+                13,
+                14
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              "value": 4
+            },
+            {
+              "indices": [
+                15,
+                19
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  3
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_NAE determines s": {
+          "given": "B_NAE",
+          "given value": 9,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                15,
+                17
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    0,
+                    2,
+                    0
+                  ]
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                15,
+                20
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  1,
+                  3
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        },
+        "s determines B_par": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_par",
+          "examples": [
+            {
+              "indices": [
+                13,
+                14
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              "value": 4
+            },
+            {
+              "indices": [
+                15,
+                19
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  3
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_par determines s": {
+          "given": "B_par",
+          "given value": 9,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                13,
+                18
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    0,
+                    0,
+                    2
+                  ]
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                13,
+                21
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  2,
+                  3
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        }
+      },
+      "history matches at every prefix": true,
+      "members": 9,
+      "knots": 22,
+      "solve counts": {
+        "solver calls": 89,
+        "connectivity clauses": 336
+      },
+      "seconds": 0.081
+    },
+    {
+      "m": 3,
+      "round": 4,
+      "pairs": 78,
+      "controls": 66,
+      "NAE minus parity 0": 66,
+      "NAE equals W plus 1": 78,
+      "parity no greater than NAE": 78,
+      "parity at least twice s": 78,
+      "NAE at least twice s": 78,
+      "NAE twice s": 3,
+      "NAE equals s": 0,
+      "NAE equals s plus 1": 3,
+      "NAE equals s plus 1 iff offshoot": 78,
+      "all cheapest paths": 120,
+      "eligible tied path truth tables": 27,
+      "eligible pairs with path truth table": 27,
+      "lower joined sets": 12,
+      "lower support checks": 12,
+      "paths forbidding 2 states": 120,
+      "departures": 12,
+      "NAE minus parity 1": 12,
+      "lower supports full": 12,
+      "archived directly read departures": 12,
+      "archived orbit copied departures": 0,
+      "departure orbits": 2,
+      "constant departure orbits": 2,
+      "unique support projections": 48,
+      "unique raw SAT truth tables": 12,
+      "raw SAT state queries": 600,
+      "additional original-formula SAT certificate queries": 930,
+      "first counterexample to determination (null means none in this panel)": {
+        "s determines B_NAE": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_NAE",
+          "examples": [
+            {
+              "indices": [
+                22,
+                23
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    2,
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "value": 4
+            },
+            {
+              "indices": [
+                27,
+                32
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    3,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  4
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_NAE determines s": {
+          "given": "B_NAE",
+          "given value": 10,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                22,
+                27
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    3,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                22,
+                32
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  4
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        },
+        "s determines B_par": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_par",
+          "examples": [
+            {
+              "indices": [
+                22,
+                23
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    2,
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "value": 4
+            },
+            {
+              "indices": [
+                27,
+                32
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    3,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  4
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_par determines s": {
+          "given": "B_par",
+          "given value": 10,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                22,
+                27
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    3,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                22,
+                32
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  4
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        }
+      },
+      "history matches at every prefix": true,
+      "members": 13,
+      "knots": 35,
+      "solve counts": {
+        "solver calls": 93,
+        "connectivity clauses": 340
+      },
+      "seconds": 0.171
+    },
+    {
+      "m": 3,
+      "round": 5,
+      "pairs": 153,
+      "controls": 141,
+      "NAE minus parity 0": 141,
+      "NAE equals W plus 1": 153,
+      "parity no greater than NAE": 153,
+      "parity at least twice s": 153,
+      "NAE at least twice s": 153,
+      "NAE twice s": 3,
+      "NAE equals s": 0,
+      "NAE equals s plus 1": 3,
+      "NAE equals s plus 1 iff offshoot": 153,
+      "all cheapest paths": 291,
+      "eligible tied path truth tables": 0,
+      "eligible pairs with path truth table": 0,
+      "lower joined sets": 18,
+      "lower support checks": 18,
+      "paths forbidding 2 states": 291,
+      "departures": 12,
+      "NAE minus parity 1": 12,
+      "lower supports full": 18,
+      "archived directly read departures": 3,
+      "archived orbit copied departures": 9,
+      "departure orbits": 3,
+      "constant departure orbits": 3,
+      "unique support projections": 145,
+      "unique raw SAT truth tables": 0,
+      "raw SAT state queries": 0,
+      "additional original-formula SAT certificate queries": 4028,
+      "first counterexample to determination (null means none in this panel)": {
+        "s determines B_NAE": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_NAE",
+          "examples": [
+            {
+              "indices": [
+                35,
+                36
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    1,
+                    2,
+                    1
+                  ]
+                ]
+              ],
+              "value": 5
+            },
+            {
+              "indices": [
+                35,
+                38
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    2,
+                    2,
+                    0
+                  ]
+                ]
+              ],
+              "value": 4
+            }
+          ]
+        },
+        "B_NAE determines s": {
+          "given": "B_NAE",
+          "given value": 10,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                35,
+                40
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    1,
+                    3,
+                    0
+                  ]
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                35,
+                50
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  5
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        },
+        "s determines B_par": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_par",
+          "examples": [
+            {
+              "indices": [
+                35,
+                36
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    1,
+                    2,
+                    1
+                  ]
+                ]
+              ],
+              "value": 5
+            },
+            {
+              "indices": [
+                35,
+                38
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    2,
+                    2,
+                    0
+                  ]
+                ]
+              ],
+              "value": 4
+            }
+          ]
+        },
+        "B_par determines s": {
+          "given": "B_par",
+          "given value": 10,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                35,
+                40
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    1,
+                    3,
+                    0
+                  ]
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                35,
+                50
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  5
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        }
+      },
+      "history matches at every prefix": true,
+      "members": 18,
+      "knots": 53,
+      "solve counts": {
+        "solver calls": 178,
+        "connectivity clauses": 2357
+      },
+      "seconds": 1.385
+    },
+    {
+      "m": 3,
+      "round": 6,
+      "pairs": 276,
+      "controls": 270,
+      "NAE minus parity 0": 270,
+      "NAE equals W plus 1": 276,
+      "parity no greater than NAE": 276,
+      "parity at least twice s": 276,
+      "NAE at least twice s": 276,
+      "NAE twice s": 3,
+      "NAE equals s": 0,
+      "NAE equals s plus 1": 3,
+      "NAE equals s plus 1 iff offshoot": 276,
+      "all cheapest paths": 498,
+      "eligible tied path truth tables": 0,
+      "eligible pairs with path truth table": 0,
+      "lower joined sets": 6,
+      "lower support checks": 6,
+      "paths forbidding 2 states": 498,
+      "departures": 6,
+      "NAE minus parity 1": 6,
+      "lower supports full": 6,
+      "archived directly read departures": 1,
+      "archived orbit copied departures": 5,
+      "departure orbits": 1,
+      "constant departure orbits": 1,
+      "unique support projections": 228,
+      "unique raw SAT truth tables": 0,
+      "raw SAT state queries": 0,
+      "additional original-formula SAT certificate queries": 7206,
+      "first counterexample to determination (null means none in this panel)": {
+        "s determines B_NAE": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_NAE",
+          "examples": [
+            {
+              "indices": [
+                53,
+                54
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    2,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    2,
+                    1,
+                    2
+                  ]
+                ]
+              ],
+              "value": 5
+            },
+            {
+              "indices": [
+                53,
+                59
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    2,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    3,
+                    2,
+                    0
+                  ]
+                ]
+              ],
+              "value": 4
+            }
+          ]
+        },
+        "B_NAE determines s": {
+          "given": "B_NAE",
+          "given value": 10,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                53,
+                61
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    2,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    4,
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                55,
+                74
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    3,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  6
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        },
+        "s determines B_par": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_par",
+          "examples": [
+            {
+              "indices": [
+                53,
+                54
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    2,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    2,
+                    1,
+                    2
+                  ]
+                ]
+              ],
+              "value": 5
+            },
+            {
+              "indices": [
+                53,
+                59
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    2,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    3,
+                    2,
+                    0
+                  ]
+                ]
+              ],
+              "value": 4
+            }
+          ]
+        },
+        "B_par determines s": {
+          "given": "B_par",
+          "given value": 10,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                53,
+                61
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    2,
+                    1
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    4,
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                55,
+                74
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    3,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  6
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        }
+      },
+      "history matches at every prefix": true,
+      "members": 24,
+      "knots": 77,
+      "solve counts": {
+        "solver calls": 291,
+        "connectivity clauses": 5220
+      },
+      "seconds": 11.691
+    },
+    {
+      "m": 4,
+      "round": 2,
+      "pairs": 28,
+      "controls": 16,
+      "NAE minus parity 0": 16,
+      "NAE equals W plus 1": 28,
+      "parity no greater than NAE": 28,
+      "parity at least twice s": 28,
+      "NAE at least twice s": 28,
+      "NAE twice s": 4,
+      "NAE equals s": 0,
+      "NAE equals s plus 1": 4,
+      "NAE equals s plus 1 iff offshoot": 28,
+      "all cheapest paths": 28,
+      "eligible tied path truth tables": 28,
+      "eligible pairs with path truth table": 28,
+      "lower joined sets": 12,
+      "lower support checks": 12,
+      "paths forbidding 2 states": 28,
+      "departures": 12,
+      "NAE minus parity 1": 12,
+      "lower supports full": 12,
+      "archived directly read departures": 12,
+      "archived orbit copied departures": 0,
+      "departure orbits": 1,
+      "constant departure orbits": 1,
+      "unique support projections": 15,
+      "unique raw SAT truth tables": 15,
+      "raw SAT state queries": 8480,
+      "additional original-formula SAT certificate queries": 198,
+      "first counterexample to determination (null means none in this panel)": {
+        "s determines B_NAE": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_NAE",
+          "examples": [
+            {
+              "indices": [
+                9,
+                10
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    0,
+                    1,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "value": 7
+            },
+            {
+              "indices": [
+                9,
+                13
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  2
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_NAE determines s": {
+          "given": "B_NAE",
+          "given value": 9,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                9,
+                14
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  1,
+                  2
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                13,
+                14
+              ],
+              "names": [
+                [
+                  "E",
+                  0,
+                  2
+                ],
+                [
+                  "E",
+                  1,
+                  2
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        },
+        "s determines B_par": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_par",
+          "examples": [
+            {
+              "indices": [
+                9,
+                10
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    0,
+                    1,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "value": 7
+            },
+            {
+              "indices": [
+                9,
+                13
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  2
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_par determines s": null
+      },
+      "history matches at every prefix": true,
+      "members": 8,
+      "knots": 17,
+      "solve counts": {
+        "solver calls": 40
+      },
+      "seconds": 0.036
+    },
+    {
+      "m": 4,
+      "round": 3,
+      "pairs": 91,
+      "controls": 67,
+      "NAE minus parity 0": 67,
+      "NAE equals W plus 1": 91,
+      "parity no greater than NAE": 91,
+      "parity at least twice s": 91,
+      "NAE at least twice s": 91,
+      "NAE twice s": 4,
+      "NAE equals s": 0,
+      "NAE equals s plus 1": 4,
+      "NAE equals s plus 1 iff offshoot": 91,
+      "all cheapest paths": 124,
+      "eligible tied path truth tables": 40,
+      "eligible pairs with path truth table": 40,
+      "lower joined sets": 168,
+      "lower support checks": 528,
+      "paths forbidding 2 states": 124,
+      "departures": 24,
+      "NAE minus parity 1": 12,
+      "lower supports full": 480,
+      "archived directly read departures": 24,
+      "archived orbit copied departures": 0,
+      "NAE minus parity 2": 12,
+      "lower supports constrained proper part": 48,
+      "departure orbits": 2,
+      "constant departure orbits": 2,
+      "unique support projections": 288,
+      "unique raw SAT truth tables": 12,
+      "raw SAT state queries": 1312,
+      "additional original-formula SAT certificate queries": 1840,
+      "first counterexample to determination (null means none in this panel)": {
+        "s determines B_NAE": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_NAE",
+          "examples": [
+            {
+              "indices": [
+                17,
+                18
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "value": 5
+            },
+            {
+              "indices": [
+                20,
+                27
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  3
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_NAE determines s": {
+          "given": "B_NAE",
+          "given value": 11,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                20,
+                23
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    0,
+                    2,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                20,
+                28
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  1,
+                  3
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        },
+        "s determines B_par": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_par",
+          "examples": [
+            {
+              "indices": [
+                17,
+                18
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    1,
+                    0,
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "value": 5
+            },
+            {
+              "indices": [
+                20,
+                27
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  3
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_par determines s": {
+          "given": "B_par",
+          "given value": 11,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                20,
+                23
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    0,
+                    2,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                20,
+                28
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    2,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  1,
+                  3
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        }
+      },
+      "history matches at every prefix": true,
+      "members": 14,
+      "knots": 31,
+      "solve counts": {
+        "solver calls": 264,
+        "connectivity clauses": 627
+      },
+      "seconds": 0.195
+    },
+    {
+      "m": 4,
+      "round": 4,
+      "pairs": 276,
+      "controls": 268,
+      "NAE minus parity 0": 268,
+      "NAE equals W plus 1": 276,
+      "parity no greater than NAE": 276,
+      "parity at least twice s": 276,
+      "NAE at least twice s": 276,
+      "NAE twice s": 4,
+      "NAE equals s": 0,
+      "NAE equals s plus 1": 4,
+      "NAE equals s plus 1 iff offshoot": 276,
+      "all cheapest paths": 460,
+      "eligible tied path truth tables": 0,
+      "eligible pairs with path truth table": 0,
+      "lower joined sets": 312,
+      "lower support checks": 1128,
+      "paths forbidding 2 states": 460,
+      "departures": 8,
+      "NAE minus parity 2": 8,
+      "lower supports full": 936,
+      "lower supports constrained proper part": 192,
+      "archived directly read departures": 2,
+      "archived orbit copied departures": 6,
+      "departure orbits": 2,
+      "constant departure orbits": 2,
+      "unique support projections": 678,
+      "unique raw SAT truth tables": 0,
+      "raw SAT state queries": 0,
+      "additional original-formula SAT certificate queries": 5596,
+      "first counterexample to determination (null means none in this panel)": {
+        "s determines B_NAE": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_NAE",
+          "examples": [
+            {
+              "indices": [
+                31,
+                32
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              "value": 5
+            },
+            {
+              "indices": [
+                41,
+                51
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    3,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  4
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_NAE determines s": {
+          "given": "B_NAE",
+          "given value": 12,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                31,
+                41
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    3,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                31,
+                51
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  4
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        },
+        "s determines B_par": {
+          "given": "s",
+          "given value": 1,
+          "read": "B_par",
+          "examples": [
+            {
+              "indices": [
+                31,
+                32
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              "value": 5
+            },
+            {
+              "indices": [
+                41,
+                51
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    3,
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  4
+                ]
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "B_par determines s": {
+          "given": "B_par",
+          "given value": 12,
+          "read": "s",
+          "examples": [
+            {
+              "indices": [
+                31,
+                41
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "P",
+                  [
+                    3,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "value": 2
+            },
+            {
+              "indices": [
+                31,
+                51
+              ],
+              "names": [
+                [
+                  "P",
+                  [
+                    1,
+                    1,
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "E",
+                  0,
+                  4
+                ]
+              ],
+              "value": 3
+            }
+          ]
+        }
+      },
+      "history matches at every prefix": true,
+      "members": 24,
+      "knots": 55,
+      "solve counts": {
+        "solver calls": 613,
+        "connectivity clauses": 8600
+      },
+      "seconds": 2.179
+    }
+  ],
+  "disagreements with archive": [],
+  "seconds": 15.764,
+  "peak KiB": 53140,
+  "individual pairs": "population_pairs.json"
+}

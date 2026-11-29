@@ -1,0 +1,963 @@
+{
+  "tree_cases": {
+    "unpinned_centre": {
+      "meetings_in_distinction_order": [
+        "centre-l1",
+        "centre-l2",
+        "centre-l3",
+        "l1-q",
+        "l1-outside",
+        "l2-q",
+        "l2-outside",
+        "l3-q",
+        "l3-outside",
+        "outside-q"
+      ],
+      "ordinary_places": {
+        "centre": 3,
+        "l1": 3,
+        "l2": 3,
+        "l3": 3,
+        "q": 4
+      },
+      "cut": {
+        "size": 6,
+        "allowed_rows": 62,
+        "rows_after_each_forgetting": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "K1": true,
+        "K2": true,
+        "K3": true,
+        "distinctions": [
+          "l1-q",
+          "l1-outside",
+          "l2-q",
+          "l2-outside",
+          "l3-q",
+          "l3-outside"
+        ],
+        "canonical_bond": true
+      },
+      "all_boundary_zero_extends": false,
+      "all_boundary_zero_extends_when_centre_rule_removed": true
+    },
+    "odd_free_cycle_with_every_cycle_knot_unpinned": {
+      "meetings_in_distinction_order": [
+        "c1-c2",
+        "c1-c3",
+        "c2-c3",
+        "c1-l1",
+        "c2-l2",
+        "c3-l3",
+        "l1-q",
+        "l1-outside",
+        "l2-q",
+        "l2-outside",
+        "l3-q",
+        "l3-outside",
+        "outside-q"
+      ],
+      "ordinary_places": {
+        "c1": 3,
+        "c2": 3,
+        "c3": 3,
+        "l1": 3,
+        "l2": 3,
+        "l3": 3,
+        "q": 4
+      },
+      "cut": {
+        "size": 6,
+        "allowed_rows": 64,
+        "rows_after_each_forgetting": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "K1": false,
+        "K2": true,
+        "K3": true,
+        "distinctions": [
+          "l1-q",
+          "l1-outside",
+          "l2-q",
+          "l2-outside",
+          "l3-q",
+          "l3-outside"
+        ],
+        "canonical_bond": false
+      }
+    },
+    "odd_fundamental_cycles_can_coexist_with_an_even_cycle": {
+      "meetings_in_distinction_order": [
+        "a-x",
+        "b-x",
+        "c-x",
+        "a-b",
+        "b-c",
+        "a-outside",
+        "c-outside"
+      ],
+      "ordinary_places": {
+        "a": 3,
+        "b": 3,
+        "c": 3,
+        "x": 3
+      },
+      "bond": {
+        "size": 4,
+        "allowed_rows": 14,
+        "rows_after_each_forgetting": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "K1": true,
+        "K2": true,
+        "K3": true,
+        "distinctions": [
+          "a-b",
+          "b-c",
+          "a-outside",
+          "c-outside"
+        ],
+        "canonical_bond": true
+      },
+      "cycles": [
+        [
+          "x",
+          "a",
+          "b"
+        ],
+        [
+          "x",
+          "b",
+          "c"
+        ],
+        [
+          "x",
+          "a",
+          "b",
+          "c"
+        ]
+      ]
+    }
+  },
+  "canonical_parity_floor_reverses_lower_bound": {
+    "meetings_in_distinction_order": [
+      "a-u",
+      "b-u",
+      "outside-u",
+      "a-v",
+      "b-v",
+      "outside-v",
+      "a-b",
+      "a-outside",
+      "b-outside",
+      "u-w",
+      "v-w",
+      "d0-w",
+      "d0-d1",
+      "d0-d2",
+      "d0-d3",
+      "d1-d2",
+      "d1-d3",
+      "d2-d3"
+    ],
+    "ordinary_places": {
+      "a": 4,
+      "b": 4,
+      "d0": 4,
+      "d1": 3,
+      "d2": 3,
+      "d3": 3,
+      "u": 4,
+      "v": 4,
+      "w": 3
+    },
+    "W_and_cheapest_paths": [
+      1,
+      [
+        [
+          "w"
+        ]
+      ]
+    ],
+    "not_all_equal": {
+      "1": {
+        "member_supports_tested": 0,
+        "minimal_constrained_supports": 0,
+        "canonical_bonds": 0
+      },
+      "2": {
+        "member_supports_tested": 16,
+        "minimal_constrained_supports": 0,
+        "canonical_bonds": 0
+      },
+      "3": {
+        "member_supports_tested": 208,
+        "minimal_constrained_supports": 1,
+        "canonical_bonds": 1,
+        "first_minimal_support": [
+          "u-w",
+          "v-w",
+          "d0-w"
+        ]
+      }
+    },
+    "even_parity": {
+      "1": {
+        "member_supports_tested": 0,
+        "minimal_constrained_supports": 0,
+        "canonical_bonds": 0
+      },
+      "2": {
+        "member_supports_tested": 16,
+        "minimal_constrained_supports": 1,
+        "canonical_bonds": 0,
+        "first_minimal_support": [
+          "u-w",
+          "v-w"
+        ]
+      },
+      "3": {
+        "member_supports_tested": 208,
+        "minimal_constrained_supports": 0,
+        "canonical_bonds": 0
+      },
+      "4": {
+        "member_supports_tested": 1268,
+        "minimal_constrained_supports": 5,
+        "canonical_bonds": 5,
+        "first_minimal_support": [
+          "a-u",
+          "b-u",
+          "outside-u",
+          "v-w"
+        ]
+      }
+    },
+    "two_distinction_parity_cut": {
+      "size": 2,
+      "allowed_rows": 2,
+      "rows_after_each_forgetting": [
+        2,
+        2
+      ],
+      "K1": true,
+      "K2": true,
+      "K3": true,
+      "distinctions": [
+        "u-w",
+        "v-w"
+      ],
+      "canonical_bond": false
+    },
+    "four_distinction_parity_cut": {
+      "size": 4,
+      "allowed_rows": 8,
+      "rows_after_each_forgetting": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "K1": true,
+      "K2": true,
+      "K3": true,
+      "distinctions": [
+        "a-u",
+        "b-u",
+        "outside-u",
+        "v-w"
+      ],
+      "canonical_bond": true
+    },
+    "central_three_distinction_bond": {
+      "size": 3,
+      "allowed_rows": 6,
+      "rows_after_each_forgetting": [
+        4,
+        4,
+        4
+      ],
+      "K1": true,
+      "K2": true,
+      "K3": true,
+      "distinctions": [
+        "u-w",
+        "v-w",
+        "d0-w"
+      ],
+      "canonical_bond": true
+    }
+  },
+  "canonical_parity_floor_reversal_with_every_distinction_open": {
+    "meetings_in_distinction_order": [
+      "p-u",
+      "q-u",
+      "r-u",
+      "outside-u",
+      "p-v",
+      "q-v",
+      "r-v",
+      "outside-v",
+      "p-q",
+      "p-r",
+      "outside-p",
+      "q-r",
+      "outside-q",
+      "outside-r",
+      "a-x",
+      "b-x",
+      "c-x",
+      "a-b",
+      "b-c",
+      "a-u",
+      "c-v"
+    ],
+    "ordinary_places": {
+      "a": 3,
+      "b": 3,
+      "c": 3,
+      "p": 5,
+      "q": 5,
+      "r": 5,
+      "u": 5,
+      "v": 5,
+      "x": 3
+    },
+    "W_and_cheapest_paths": [
+      3,
+      [
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        [
+          "a",
+          "x",
+          "c"
+        ],
+        [
+          "p"
+        ],
+        [
+          "q"
+        ],
+        [
+          "r"
+        ]
+      ]
+    ],
+    "two_laws": {
+      "not-all-equal": {
+        "minimum_canonical_distance": 3,
+        "by_size": {
+          "1": {
+            "member_supports_tested": 0,
+            "minimal_constrained_supports": 0,
+            "canonical_bonds": 0
+          },
+          "2": {
+            "member_supports_tested": 25,
+            "minimal_constrained_supports": 0,
+            "canonical_bonds": 0
+          },
+          "3": {
+            "member_supports_tested": 375,
+            "minimal_constrained_supports": 0,
+            "canonical_bonds": 0
+          },
+          "4": {
+            "member_supports_tested": 2675,
+            "minimal_constrained_supports": 4,
+            "canonical_bonds": 4,
+            "first_minimal_support": [
+              "a-x",
+              "c-x",
+              "a-u",
+              "c-v"
+            ]
+          }
+        },
+        "open_distinctions": 21,
+        "canonical_ordinary_knots": [
+          "a",
+          "b",
+          "c",
+          "p",
+          "q",
+          "r",
+          "u",
+          "v",
+          "x"
+        ],
+        "two_distinction_cut": {
+          "size": 2,
+          "allowed_rows": 4,
+          "rows_after_each_forgetting": [
+            2,
+            2
+          ],
+          "K1": false,
+          "K2": true,
+          "K3": true,
+          "distinctions": [
+            "a-u",
+            "c-v"
+          ],
+          "canonical_bond": false
+        },
+        "least_member_bond": {
+          "size": 4,
+          "allowed_rows": 14,
+          "rows_after_each_forgetting": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "K1": true,
+          "K2": true,
+          "K3": true,
+          "distinctions": [
+            "a-b",
+            "b-c",
+            "a-u",
+            "c-v"
+          ],
+          "canonical_bond": true
+        }
+      },
+      "even parity": {
+        "minimum_canonical_distance": 4,
+        "by_size": {
+          "1": {
+            "member_supports_tested": 0,
+            "minimal_constrained_supports": 0,
+            "canonical_bonds": 0
+          },
+          "2": {
+            "member_supports_tested": 25,
+            "minimal_constrained_supports": 1,
+            "canonical_bonds": 0,
+            "first_minimal_support": [
+              "a-u",
+              "c-v"
+            ]
+          },
+          "3": {
+            "member_supports_tested": 375,
+            "minimal_constrained_supports": 0,
+            "canonical_bonds": 0
+          },
+          "4": {
+            "member_supports_tested": 2675,
+            "minimal_constrained_supports": 0,
+            "canonical_bonds": 0
+          },
+          "5": {
+            "member_supports_tested": 12075,
+            "minimal_constrained_supports": 6,
+            "canonical_bonds": 6,
+            "first_minimal_support": [
+              "p-u",
+              "q-u",
+              "r-u",
+              "outside-u",
+              "c-v"
+            ]
+          }
+        },
+        "open_distinctions": 21,
+        "canonical_ordinary_knots": [
+          "a",
+          "b",
+          "c",
+          "p",
+          "q",
+          "r",
+          "u",
+          "v",
+          "x"
+        ],
+        "two_distinction_cut": {
+          "size": 2,
+          "allowed_rows": 2,
+          "rows_after_each_forgetting": [
+            2,
+            2
+          ],
+          "K1": true,
+          "K2": true,
+          "K3": true,
+          "distinctions": [
+            "a-u",
+            "c-v"
+          ],
+          "canonical_bond": false
+        },
+        "least_member_bond": {
+          "size": 5,
+          "allowed_rows": 16,
+          "rows_after_each_forgetting": [
+            16,
+            16,
+            16,
+            16,
+            16
+          ],
+          "K1": true,
+          "K2": true,
+          "K3": true,
+          "distinctions": [
+            "p-u",
+            "q-u",
+            "r-u",
+            "outside-u",
+            "c-v"
+          ],
+          "canonical_bond": true
+        }
+      }
+    }
+  },
+  "disconnected_complement_reverses_upper_bound": {
+    "meetings_in_distinction_order": [
+      "a-x",
+      "c-x",
+      "d-x",
+      "a-z",
+      "c-z",
+      "d-z",
+      "a-b",
+      "b-c",
+      "b-d",
+      "u-x",
+      "v-z",
+      "t1-u",
+      "t1-t2",
+      "t2-t3",
+      "t3-t4",
+      "t4-t5",
+      "t5-t6",
+      "t6-t7",
+      "t7-v",
+      "outside-u",
+      "outside-t1",
+      "outside-t2",
+      "outside-t3",
+      "outside-t4",
+      "outside-t5",
+      "outside-t6",
+      "outside-t7",
+      "outside-v"
+    ],
+    "ordinary_places": {
+      "a": 3,
+      "b": 3,
+      "c": 3,
+      "d": 3,
+      "t1": 3,
+      "t2": 3,
+      "t3": 3,
+      "t4": 3,
+      "t5": 3,
+      "t6": 3,
+      "t7": 3,
+      "u": 3,
+      "v": 3,
+      "x": 4,
+      "z": 4
+    },
+    "W": 5,
+    "cheapest_paths": [
+      {
+        "path": [
+          "x",
+          "a",
+          "z"
+        ],
+        "cut": {
+          "size": 7,
+          "allowed_rows": 120,
+          "rows_after_each_forgetting": [
+            64,
+            64,
+            64,
+            64,
+            64,
+            60,
+            60
+          ],
+          "K1": true,
+          "K2": false,
+          "K3": true,
+          "distinctions": [
+            "c-x",
+            "d-x",
+            "c-z",
+            "d-z",
+            "a-b",
+            "u-x",
+            "v-z"
+          ],
+          "canonical_bond": false
+        }
+      },
+      {
+        "path": [
+          "x",
+          "c",
+          "z"
+        ],
+        "cut": {
+          "size": 7,
+          "allowed_rows": 120,
+          "rows_after_each_forgetting": [
+            64,
+            64,
+            64,
+            64,
+            64,
+            60,
+            60
+          ],
+          "K1": true,
+          "K2": false,
+          "K3": true,
+          "distinctions": [
+            "a-x",
+            "d-x",
+            "a-z",
+            "d-z",
+            "b-c",
+            "u-x",
+            "v-z"
+          ],
+          "canonical_bond": false
+        }
+      },
+      {
+        "path": [
+          "x",
+          "d",
+          "z"
+        ],
+        "cut": {
+          "size": 7,
+          "allowed_rows": 120,
+          "rows_after_each_forgetting": [
+            64,
+            64,
+            64,
+            64,
+            64,
+            60,
+            60
+          ],
+          "K1": true,
+          "K2": false,
+          "K3": true,
+          "distinctions": [
+            "a-x",
+            "c-x",
+            "a-z",
+            "c-z",
+            "b-d",
+            "u-x",
+            "v-z"
+          ],
+          "canonical_bond": false
+        }
+      }
+    ],
+    "support_size_limit_for_lower_bound": 8,
+    "all_candidates_from_item_2": {
+      "2": 1,
+      "3": 11,
+      "4": 59,
+      "5": 211,
+      "6": 584,
+      "7": 1376,
+      "8": 2939
+    },
+    "directly_confirmed_constrained_subsets_available_for_K2": 136,
+    "candidates_rejected_by_a_strict_constrained_subset": 3158,
+    "remaining_candidates_fully_projected": {
+      "2": 1,
+      "3": 11,
+      "4": 57,
+      "5": 181,
+      "6": 386,
+      "7": 591,
+      "8": 796
+    },
+    "failed_condition_in_remaining_candidates": {
+      "K1": 2023
+    },
+    "attaining_ordinary_knots": [
+      "t1",
+      "t2",
+      "t3",
+      "t4",
+      "t5",
+      "t6",
+      "t7"
+    ],
+    "minimum_bond": {
+      "size": 9,
+      "allowed_rows": 510,
+      "rows_after_each_forgetting": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "K1": true,
+      "K2": true,
+      "K3": true,
+      "distinctions": [
+        "t1-u",
+        "t7-v",
+        "outside-t1",
+        "outside-t2",
+        "outside-t3",
+        "outside-t4",
+        "outside-t5",
+        "outside-t6",
+        "outside-t7"
+      ],
+      "canonical_bond": true
+    },
+    "B_NAE": 8
+  },
+  "upper_bound_fails_even_when_the_wired_pattern_is_bipartite": {
+    "meetings_in_distinction_order": [
+      "a-x",
+      "c-x",
+      "d-x",
+      "a-z",
+      "c-z",
+      "d-z",
+      "a-b",
+      "b-c",
+      "b-d",
+      "u-x",
+      "v-z",
+      "h-u",
+      "h-v",
+      "outside-u",
+      "outside-v",
+      "h-p1",
+      "j-p1",
+      "outside-p1",
+      "h-p2",
+      "j-p2",
+      "outside-p2",
+      "h-p3",
+      "j-p3",
+      "outside-p3",
+      "h-p4",
+      "j-p4",
+      "outside-p4",
+      "h-p5",
+      "j-p5",
+      "outside-p5",
+      "h-p6",
+      "j-p6",
+      "outside-p6"
+    ],
+    "ordinary_places": {
+      "a": 3,
+      "b": 3,
+      "c": 3,
+      "d": 3,
+      "h": 8,
+      "j": 6,
+      "p1": 3,
+      "p2": 3,
+      "p3": 3,
+      "p4": 3,
+      "p5": 3,
+      "p6": 3,
+      "u": 3,
+      "v": 3,
+      "x": 4,
+      "z": 4
+    },
+    "W": 5,
+    "cheapest_paths": [
+      {
+        "path": [
+          "x",
+          "a",
+          "z"
+        ],
+        "cut": {
+          "size": 7,
+          "allowed_rows": 120,
+          "rows_after_each_forgetting": [
+            64,
+            64,
+            64,
+            64,
+            64,
+            60,
+            60
+          ],
+          "K1": true,
+          "K2": false,
+          "K3": true,
+          "distinctions": [
+            "c-x",
+            "d-x",
+            "c-z",
+            "d-z",
+            "a-b",
+            "u-x",
+            "v-z"
+          ],
+          "canonical_bond": false
+        }
+      },
+      {
+        "path": [
+          "x",
+          "c",
+          "z"
+        ],
+        "cut": {
+          "size": 7,
+          "allowed_rows": 120,
+          "rows_after_each_forgetting": [
+            64,
+            64,
+            64,
+            64,
+            64,
+            60,
+            60
+          ],
+          "K1": true,
+          "K2": false,
+          "K3": true,
+          "distinctions": [
+            "a-x",
+            "d-x",
+            "a-z",
+            "d-z",
+            "b-c",
+            "u-x",
+            "v-z"
+          ],
+          "canonical_bond": false
+        }
+      },
+      {
+        "path": [
+          "x",
+          "d",
+          "z"
+        ],
+        "cut": {
+          "size": 7,
+          "allowed_rows": 120,
+          "rows_after_each_forgetting": [
+            64,
+            64,
+            64,
+            64,
+            64,
+            60,
+            60
+          ],
+          "K1": true,
+          "K2": false,
+          "K3": true,
+          "distinctions": [
+            "a-x",
+            "c-x",
+            "a-z",
+            "c-z",
+            "b-d",
+            "u-x",
+            "v-z"
+          ],
+          "canonical_bond": false
+        }
+      }
+    ],
+    "support_size_limit_for_lower_bound": 7,
+    "all_candidates_from_item_2": {
+      "2": 1,
+      "3": 11,
+      "4": 57,
+      "5": 185,
+      "6": 421,
+      "7": 711
+    },
+    "directly_confirmed_constrained_subsets_available_for_K2": 71,
+    "candidates_rejected_by_a_strict_constrained_subset": 647,
+    "remaining_candidates_fully_projected": {
+      "2": 1,
+      "3": 11,
+      "4": 55,
+      "5": 159,
+      "6": 273,
+      "7": 240
+    },
+    "failed_condition_in_remaining_candidates": {
+      "K1": 739
+    },
+    "attaining_ordinary_knots": [
+      "h"
+    ],
+    "minimum_bond": {
+      "size": 8,
+      "allowed_rows": 254,
+      "rows_after_each_forgetting": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "K1": true,
+      "K2": true,
+      "K3": true,
+      "distinctions": [
+        "h-u",
+        "h-v",
+        "h-p1",
+        "h-p2",
+        "h-p3",
+        "h-p4",
+        "h-p5",
+        "h-p6"
+      ],
+      "canonical_bond": true
+    },
+    "B_NAE": 7
+  }
+}

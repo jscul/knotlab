@@ -1,0 +1,109 @@
+# Referee report on the two laws and the grown round
+
+**Refuted. Block on the claimed universal bounds and on the verdict that all nine frozen gates passed. The finite prediction P1 and the measured P2 both stand.**
+
+An exact search at **all 953 unordered member pairs, each counted once per round,** found that the not-all-equal bond distance equals the cheapest path count plus one. The two proposed universal inequalities each have a finite counterexample. One turns on the minimum of three distinctions in a canonical knot. The other turns on what happens to the rest of the knots when a cheapest path's cut is fixed.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Referee recount | Successful | All 953 pair readings reproduced individually |
+| Universal comparison of the two laws | Refuted | Either inequality can fail |
+| Ordinary growth on the two chosen starts | Finite comparison confirmed | Eight rounds, with all tied cheapest paths checked |
+| G1 Space from a law | Obstruction learned on these rosters | The holder count alone does not imply the obstruction |
+
+## What holds
+
+The weighting throughout the population is one per unordered member pair per round. Three mutually sharing start knots with two loose distinctions each contribute 558 pairs in rounds 2–6. Four such start knots contribute 395 pairs in rounds 2–4. The cost $W$ adds places minus two over the intermediate knots of a cheapest path. A departure is a pair at which parity gives less than $W+1$. Control counts below use their own units.
+
+**P1, P2 and item 6 on the population.** All 86 departures and all 867 other pairs gave $B_{\rm NAE}=W+1$. Of the departures, 63 gave $B_{\rm NAE}-B_{\rm par}=1$ and 23 gave 2. The latter comprised three pairs at three starts in round 3, twelve at four starts in round 3, and eight at four starts in round 4. P2 was a measurement. Given P1, both differences follow from the earlier parity counts. Both laws gave at least $2s$ at all 953 pairs. Both gave $s+1$ exactly at the 27 newest-offshoot and corresponding pure-sum pairs. On these rosters the least eligible cut always has at least three distinctions, and every cheapest path has joined rest. These facts supply the hypotheses missing from the universal claim. [Counts by round](population.json) · [Every pair and its witnesses](population_pairs.json)
+
+**Items 1–3, by hand.** In a finite free part containing the outside knot, reserve each ordinary knot's meeting toward the outside in a spanning tree. Set the other free distinctions first, then use the reserved ones from the leaves inward. Even a knot with no fixed distinction already has another valued place when its turn comes. This proves item 1. For item 2, take an assignment on a bond $F$ that fails in a part $C$. Every distinction leaving $C$ is fixed. Freeing a fixed distinction away from $C$ would preserve the failure, contradicting K2. Thus $F$ is the whole cut of $C$ together with some internal meetings. Each marked member holds a cut distinction, since a member inside $C$ has a loose distinction. A second failing part would likewise have to touch every distinction in $F$, leaving the two parts disconnected from the outside in the original system. For item 3, absorbing a complementary part missing the outside strictly shrinks the cut and retains both holdings. Neither marked member can be in the absorbed part, since both have loose distinctions. This proves the joined-rest assertion for every least eligible cut. Calling that cut a parity bond also requires at least three distinctions. The original draw stream supplied 14 exceptions to that last requirement. [Projection checks](pattern_checks.json)
+
+**Item 4, by hand.** The tree criterion holds for a **finite** part and asks whether *some* fixed assignment can fail. A knot with mixed fixed values can serve as a root that needs nothing. If there is a free cycle, complete the trees attached to it toward the cycle, after assigning other free meetings arbitrarily. Alternate values on an even cycle. On an odd cycle give one knot's two cycle meetings the value opposite its already valued third place, then alternate around the rest. On a free tree, each subtree admits at least one value on its meeting toward the root. It forces that meeting precisely when every other place at its first knot is forced to the same value. Following these requirements inward shows that failure requires alternating knot colours and every fixed place at a knot to carry its colour. A fixed internal meeting can do so only for like-coloured holders. Conversely, assign the fixed distinctions those colours. Each knot now needs at least one free meeting opposite its colour, including a knot with no fixed places. Each tree meeting can meet that need for only one holder. There are too few meetings by one. Therefore $|F|=|\mathrm{cut}(C)|+c(C)$, with $c(C)$ counting independent cycles. K2 must still be checked. All 672,024 parts in the original draw stream and 1,057,050 in the independent sample agreed with this criterion. [Small patterns](pattern_checks.json) · [Hand examples](hand_checks.json)
+
+The exact reader in item 7 excludes a whole choice of $C$ after one of its trees fails K2. This is sound. An ordinary complementary part has all its internal meetings free. If it is a tree, its cut is a constrained proper subset for every tree choice on $C$. Otherwise it contains a cycle. Freeing a cut distinction then joins $C$ to a cyclic part or to the outside, and freeing a fixed internal meeting makes a cycle in $C$. This proves that K2 has the same answer for every eligible tree on a fixed $C$. The random checks included 875 original and 736 fresh joined sets with multiple tree choices. [Pattern checks](pattern_checks.json)
+
+**Item 5, by hand.** On a path with single consecutive meetings, no other internal meeting and joined rest containing the outside, alternating the fixed colours gives K1. Forgetting any one cut distinction joins the free path to the outside part, giving K2 by item 1. With nothing fixed, item 1 gives K3. This proves the forcing chain under the stated condition. All 1,578 cheapest path occurrences on the rosters satisfied it. [Path checks](path_gates.json)
+
+| Frozen gate | Closing evidence and independent check |
+| --- | --- |
+| (i) Random patterns | **Fails as written.** Exact replay reproduced 150 accepted patterns, 420,160 fixed sets, 672,024 parts and 4,347 not-all-equal bonds. The checks on parts, both treatments of the outside, the unique failing part, the cut and its size agreed. Fourteen least cuts failed the parity arity requirement. Of 534 loose-holder pairs, the closing run skipped three with no bond. Its two modes of the tree reader covered 531 pairs each. Its two modes of the bounded enumeration covered 514 each. At the other 17 finite-bond pairs $W$ was undefined. The fresh sample had 150 patterns, 647,168 fixed sets, 3,465 not-all-equal bonds and seven two-place parity minima among 693 loose-holder pairs. |
+| (ii) Outside parts | All 2,000 original and 2,000 fresh fixed assignments extended on the outside part. Respectively 1,808 and 1,861 of those parts contained an ordinary knot. |
+| (iii) Growth | The two laws gave identical holdings at all ten growth transitions from the starts, including all eight measured rounds. |
+| (iv), (v) Cheapest paths | All 953 values of $W$ agreed. The closing reader took one path per pair. There are 1,578 path occurrences across the 953 pairs, with ties at 266 pairs. Every cut had joined rest, held both members and passed K1–K3. Each projection excluded exactly two opposite assignments. |
+| (vi) Canonical projection | All 140 eligible path occurrences passed direct projection and forgetting. They comprised 54 distinct cut supports counted within their rounds. The closing code used the canonical checker through eight places and the defining projection tests above eight. No below-path bond was returned. Every tie fell outside this gate's width and round limits. |
+| (vii) Absorption | All 248 pairs in the five full rounds matched the parity minimum. The closing code checked one minimizing set per pair for size, holdings and joining on the chosen side. Listing **all 503** minimizing sets at their own pairs confirmed joined rest as well, including the ties at 117 pairs. |
+| (viii), (ix) Reader and symmetry agreement | Both archived readings and the independent optimum agreed at all 60 smaller-round departures. The below-path joined-set listing counts agreed too. All eight departure orbits in the five full rounds were constant. All six larger-round orbits were also checked member by member. The closing run solved 66 departures directly and assigned the other 20 by symmetry. |
+
+The search below the path bound found 582 eligible joined sets and tested 1,824 candidate supports, counted at their own pairs. Exactly 1,572 projected to full freedom and 252 constrained a proper subset. None passed K1–K3. This exhausts the candidates by item 2 alone. It uses neither the tree rule nor the proposed comparison with parity. [Population counts](population.json)
+
+## The fixes
+
+Preserve the frozen text and attach dated corrections to it. Use the replacement wording below in the closing summaries.
+
+1. **Block — the lower bound.** Replace the final two sentences of [README item 3](../README.md) beginning “Parity's bonds are exactly such cuts” with “The least eligible cut has joined rest. If its size is at least three, it is a canonical parity bond and gives $B_{\rm par}\le B_{\rm NAE}$. In general its size bounds $B_{\rm NAE}+1$ from below.”
+
+   For a counterexample, let every pair of $u,v,p,q,r$ and the outside meet except $u,v$. Add $x$ meeting $a,b,c$, and add the four meetings $ab,bc,ua,vc$. Only $ua$ and $vc$ leave the four added knots. They form a two-place parity tie. All 21 distinctions stay open and all nine ordinary holdings are canonical under both laws. Exhausting eligible supports gave four smallest not-all-equal bonds of size four and six smallest parity bonds of size five. Thus $B_{\rm par}=4>3=B_{\rm NAE}$. The indexed earlier study of distance information records the same three-place rule. [Named holdings and projected states](hand_checks.json) · [Glossary](../../../publication/knotlab/INTUITIONS.md#glossary)
+
+2. **Block — the upper bound.** Replace “So $B_{\rm NAE}\le W+1$” in [README item 5](../README.md) with “If a cheapest path has joined rest, its cut gives $B_{\rm NAE}\le W+1$.” For the universal sentence in [the decision](../decision.md), README item 6 and closing summary, and [the objects outcome](../../../docs/OBJECTS.md), write “The comparison holds when the least eligible cut has at least three distinctions and some cheapest path has joined rest. Both conditions hold on the eight tested rounds.”
+
+   For a counterexample, let each of $x,z,b$ meet each of $a,c,d$. Add $ux,vz,uh,vh$. Add six more knots, each meeting $h$ and $j$. Give each of the six, and each of $u,v$, one loose distinction. The wired pattern is bipartite. Three cheapest paths cost 5. Their seven-distinction cuts each allow 120 of 128 assignments and fail K2. The least bond has eight distinctions, so $B_{\rm NAE}=7>6=W+1$. Of 1,386 smaller candidate supports, 647 contained a constrained proper subset and 739 were free. Each cheapest path leaves an ordinary tree disconnected from the outside. Its cut is already constrained when a member distinction is forgotten.
+
+   Replace the decision's “So on a bipartite two-holder history…” with “On a finite bipartite meeting pattern, a cheapest path with joined rest attains $W+1$ for two distinct, nonmeeting members with loose distinctions.” Here an eligible failing part is an induced tree by item 4. Its cut size minus one counts all its knot charges plus one, and it contains the intermediate knots of a path serving the pair. [Bipartite counterexample](hand_checks.json) · [Another finite example and a pair with no bond](pattern_path_cases.json)
+
+3. **Block — the frozen gate verdict.** Replace “All nine hold” in the [decision](../decision.md) and “G | holds” in the [README results](../README.md) with “G fails as written. Fourteen original pairs had a two-distinction minimum cut below the canonical parity bond size. The closing run also omitted tied paths and restricted its bounded reader to pairs with a usable path.” Record gate (i) and the aggregate as false in [gates.json](../gates.json).
+
+   Preserve which checks the original run actually performed for (iv), (v) and (vii), and cite the complete referee counts separately. In [the reader](../lawhist.py), enforce the three-place minimum when measuring a parity bond, report pairs with no bond or no path, test all tied paths and minimizing sets where promised, and score the required population explicitly. Thirteen of the fourteen binary cuts had canonical parity minimum size three and the other had size four. All fourteen had a finite canonical parity bond. The not-all-equal reader values at the measured departures survive.
+
+4. **Narrowing — what the round tells us.** Replace the [decision title](../decision.md) with “Not-all-equal bond distance equals the cheapest path count plus one on the eight grown rounds tested.” Replace the G1 evidence sentence “A round read as a space by the law's own ruler needs distinctions with three or more holders” with “The three-or-more-holder case remains open for these member readings.” In the [G1 checkpoint](../../../docs/RESEARCH_GOALS.md), decision's position table and direction 1, [README conclusion](../README.md), [notebook entry](../../../docs/KNOT_INTUITION.md) and [ticket status](../../../tickets/LAW-OR-HISTORY-20261128-001.json), qualify “neither law reads a grown round's steps” as follows. “On these eight rounds, equal witnessed steps can give different held bond distances under either law. Not-all-equal gives $W+1$ throughout, while parity gives a smaller value at 86 pairs.” In both round-two families parity's value even determines $s$ in the reverse direction. For not-all-equal, both directions admit ambiguity in every tested round.
+
+   A small ordinary-growth control directly tests the three-holder necessity. One three-place start knot with three loose distinctions grows three members. Each unordered pair has one witnessed step and canonical bond distance two under both laws. All three pairs give $s+1$, with only one step size represented. [Pair examples](population.json) · [Growth control and projected states](record_checks.json)
+
+5. **Narrowing — the tree and path explanations.** Replace “Knots needing both values impose nothing” in [README item 4](../README.md) with “A knot with no fixed distinction still needs both values. It supplies no fixed colour.” On a free three-meeting star, the leaves can force all meetings to 1, so retaining the centre's law changes the answer. State “finite” in the hand hypotheses. An infinite tree of finite binary words with each word meeting its two children and a loose distinction at its root and first child has the tree form, yet assigning the two child meetings different values at every word meets every need.
+
+   Replace “each cycle saves one distinction, and only an odd one” in the [decision](../decision.md) and [notebook](../../../docs/KNOT_INTUITION.md) with “Each fixed internal meeting closes one odd cycle with the chosen free tree. The size formula subtracts the number of independent cycles of that set.” Two such meetings can also belong to an even cycle.
+
+   Qualify “Closing an odd cycle needs a third start knot or P_0” in the README's frozen rationale with “In the three-start third round, three sums added to a cheapest path between two newest offshoots close a seven-meeting cycle through just two starts, omitting the first sum. The resulting bond has size 18, above the cheapest path's size 10.” The stated colouring away from start meetings did hold at all 519 ordinary meeting occurrences. Among 4,809 joined sets with eligible cut size at most the path size, none with a cycle had cut size plus independent cycle count equal to the path size.
+
+   Replace the decision's intuition “A route between two members of a round is at least twice their witnessed steps long” with “The least meeting count is $2s$ at 920 pairs and $2s-1$ at the 33 pairs of two newest offshoots. The bond bound uses the ruler study's parity counts.” [Cycle and path checks](record_checks.json) · [Star and even-cycle examples](hand_checks.json)
+
+6. **Not a block — counting, the freeze and earlier work.** The [design and results](../README.md), decision introduction, notebook and G1 checkpoint state the population weighting. In the G1 evidence sentence, the [assumption A321 history](../../../docs/ASSUMPTIONS.md) and the standalone [summary](../summary.json), use “953 unordered member pairs counted once per round, with three starts in rounds 2–6 and four starts in rounds 2–4.” For the decision's “140 sets” write “140 eligible path occurrences, representing 54 distinct cut supports within rounds.” For “86 read exactly”, the closing method was 66 direct solves and 20 copies by symmetry. In the summary key “corollaries (hand items 2-4, scored as checks)” write “corollaries from items 2–5 and the ruler study's finite parity counts.”
+
+   The freeze at `173036935` is an exact prefix of the closing README at `0d876a5f61`. All 41 added lines follow the frozen text. The reader and its named growth and ruler inputs were unchanged. P1 retained its one-departure threshold. Its written failure condition tests a value below $W+1$. The path witnesses exclude a larger value on this population. The draft's former P1 had already become a corollary at the freeze. The record discloses timings, including population reader timings. The commit comparison establishes the written rule and leaves private pre-freeze visibility unverified.
+
+   The objects gate exited 1, naming two missing studies. Add this sentence to the prior-work section. “The bond-metric study, `BOND-METRIC-20261118-001`, compared parity and not-all-equal on other meeting patterns. The distance-information study, `DISTANCE-INFO-20261117-001`, distinguished two-place parity ties from canonical bonds of at least three distinctions.” The [earlier knot-tree](../../FREE-READ-20261118-001/free_read.md) and [not-all-equal metric](../../NAE-METRIC-20261118-001/nae_metric.md) studies concern bond distances between distinctions. The new finite comparison concerns holdings of members of the same round. [Search and freeze record](record_checks.json)
+
+## What was not run
+
+The population recount covers every specified pair. Later rounds, an all-round theorem for these starts, and a census of other starts or laws were outside the recount. The exploratory numbers reported before the freeze, including the five- and six-start probes, were outside the recount. The original optimization programs were inspected and their outputs compared with independent calculations. They were not executed for this report.
+
+## How it was checked
+
+Run from the repository root. Each computation runs in the foreground. The population and path checks reuse the [ruler referee's](../../RULER-GROWN-20261128-001/referee-R1/histories.py) history replay, meetings and tied cheapest paths. New code regrows the not-all-equal histories, enumerates eligible joined sets without requiring joined rest, tries the possible fixed internal distinctions, and eliminates all hidden distinctions from the actual not-all-equal clauses. A clause on a proper subset defeats K2. If each clause names the whole candidate, K2 is decided by whether two forbidden assignments differ at one place. Raw satisfiability queries cross-check the elimination. The path audit enumerates every cut assignment at the gate's eligible widths and checks the canonical relation up to independent bit flips. The random-pattern checks enumerate allowed states directly.
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+ulimit -v 1843200
+ref=research/LAW-OR-HISTORY-20261128-001/referee-R1
+for check in population path_gates hand_checks pattern_checks pattern_path_cases record_checks
+do
+    .venv/bin/python -B "$ref/$check.py" || exit 1
+done
+.venv/bin/python -B scripts/track.py objects-gate "$ref/../README.md"
+```
+
+The last command reports the two omissions at the closing record. The additional objects query, full-text search and commit comparison run inside [record_checks.py](record_checks.py). Sources for the numerical checks are [population.py](population.py), [path_gates.py](path_gates.py), [hand_checks.py](hand_checks.py), [pattern_checks.py](pattern_checks.py) and [pattern_path_cases.py](pattern_path_cases.py).
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Apply the corrections to the closing record | 2/3 | 3/3 | Use the two finite reversals and the gate denominators → every universal statement has its hypotheses | Selected · deferred to the record owner |
+| 2 | Test for an all-round bound on the two named starts | 2/3 | 2/3 | Use the actual meeting counts and eligible cuts → proof or counterexample | Alternative · outside this review |
+
+**STOP** on the referee recount. The eight finite comparisons are settled individually. The two universal inequalities have counterexamples.
+
+**Corrections:** Block on each universal inequality and on the all-gates verdict. Narrow the headline, tree explanation and route counts.  
+**Goals:** G1 retains evidence from the two named start families. Its necessity claim needs correction.  
+**Assumptions:** A321 supplies the held-distinction member reading. Its history needs the population weighting.  
+**Scaffolds:** The two starts, the rounds and the held reading are fixed. Changing the law changes 86 of the 953 readings.

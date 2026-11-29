@@ -544,13 +544,18 @@ def gate_patterns(rng, trials):
             starsv = sum(1 << i for i in at[v])
             sizes = [bin(b).count("1") for b in bb if b & starsu and b & starsv]
             if not sizes:
+                t["knot pairs with no bond (skipped)"] += 1        # reported after the referee (R1)
                 continue
             bn = min(sizes)
             W, path = rg.least_path(nbr, plist, u, v)
             c, _ = least_cut(n, edges, [at[u], at[v]])
             pb, _ = rg.least_bond(n, edges, [at[u], at[v]])
-            if c != pb:
+            if c is not None and c < 3:
+                t["pairs whose least cut has fewer than three distinctions (no canonical parity bond)"] += 1
+            elif c != pb:
                 t["pairs where the least cut and the least parity bond differ"] += 1
+            if W is None:
+                t["knot pairs with no cheapest path"] += 1
             for lem in (False, True):
                 og, oF, oC = odd_tree_bond(n, edges, [at[u], at[v]], None, [u] + list(nbr[u]), lemma=lem)
                 t["tree rule's program pairs"] += 1

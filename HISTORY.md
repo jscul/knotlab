@@ -3,6 +3,10 @@
 Corrections are added here as new entries. Earlier versions stay in the git
 history. A withdrawn result keeps its files, with a notice explaining the gap.
 
+## 28 November 2026 · Law or history refereed: two universal bounds withdrawn
+
+**Corrections from [an independent referee's report](research/LAW-OR-HISTORY-20261128-001/referee-R1/report.md), folded into [the decision](research/LAW-OR-HISTORY-20261128-001/decision.md).** The finite result stands: on the eight grown rounds tested, the not-all-equal bond distance between members equals the cheapest path count plus one at every pair. Withdrawn: that parity's bond distance bounds not-all-equal's from below, and the cheapest path count from above, on every system whose distinctions have at most two holders (each needs a condition, met on the rounds tested), the claim that a round read as a space needs three or more holders, and the claim that all frozen gates held.
+
 ## 28 November 2026 · The ruler on grown rosters refereed: one Block
 
 **Corrections from [an independent referee's report](research/RULER-GROWN-20261128-001/referee-R1/report.md), folded into [the decision](research/RULER-GROWN-20261128-001/decision.md).** Every finite distance was reproduced, and the finding stands: on the eight parity rosters tested, the bond distance between members of a grown round is at least twice their witnessed steps, and steps plus one only beside an offshoot. Withdrawn: the claim that all frozen gates held (one control count fell short, and sets copied across the start's symmetry were not carried to their own pair), and the reading of the cheapest path as a route through the members' common past (it can pass another member of the same round).

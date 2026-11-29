@@ -377,6 +377,7 @@ evidence: results and their status come from the records each entry links.
 | [A319](#a319--hand-built-starts-holding-the-smallest-non-orientable-even-choices) | Hand-built starts holding the smallest non-orientable even choices | scaffold | Assumed |
 | [A320](#a320--the-closing-knots-pairs-read-as-a-selection-of-failing-pairs) | The closing knot's pairs read as a selection of failing pairs | scaffold | Assumed |
 | [A321](#a321--a-members-bond-distance-is-read-over-the-distinctions-it-holds) | A member's bond distance is read over the distinctions it holds | scaffold | Assumed |
+| [A322](#a322--a-shortcuts-cause-is-read-at-a-core-a-minimal-set-of-knots-excluding-its-first-excluded-pattern) | A shortcut's cause is read at a core: a minimal set of knots excluding its first excluded pattern | scaffold | Assumed |
 
 ## Entries
 
@@ -6627,3 +6628,14 @@ evidence: results and their status come from the records each entry links.
   - 2026-11-28 · Ruler study refereed (R1): among the 401 unordered pairs with a loose reading, both archived least sets were paths at 231 pairs after relabelling, and the loose-minus-held difference equalled the two endpoint charges at all 231. [Referee report](../research/RULER-GROWN-20261128-001/referee-R1/report.md)
   - 2026-11-28 · Tested in the ruler study's run against the loose-only reading: wherever both least sets are paths, B_loose − B is the two members' places minus two each; the departures sit at the start knots and, at m = 3, at chain cycles, in both readings. The answer to the study's question (B ≥ 2s, steps plus one only beside an offshoot) was read under the held reading only. [The ruler on grown rosters](../research/RULER-GROWN-20261128-001/decision.md)
   - 2026-11-28 · Entered with the ruler study's frozen design.
+
+### A322 · A shortcut's cause is read at a core: a minimal set of knots excluding its first excluded pattern
+
+**Assumed** · 2026-11-28 · scaffold
+
+- **Statement.** To find what makes a pair a shortcut, one excluded pattern of its first bond (by candidate order; every bond at the disc rule) is fixed, and a minimal set of the base's knots that already excludes it (a core) is found by deletion, in the knots' order and in reverse. What the core uses of the base's departures from the endless six-regular weave is read.
+- **Why.** A core is where the exclusion comes from. By the weave-heights theorem it cannot lie in a patch of the endless six-regular weave, so some departure must sit there.
+- **Rests on it.** The short-cause study's P1 and its measured P2. [Design](../research/SHORT-CAUSE-20261128-001/README.md)
+- **Challenge.** Cores are not unique: read every bond's and every excluded pattern's cores, other deletion orders or every minimal core, and read the departures in a larger set of knots that holds the core.
+- **History.**
+  - 2026-11-28 · Entered with the short-cause study's frozen design.

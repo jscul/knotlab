@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 716 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**408 current results** and 5 superseded ones, from 717 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 716 epics with their closures
+- [Epics](#epics): all 717 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2083,4 +2083,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-11-28 | Whole-choice sets: sets of knots whose own candidate cells commute with nothing selected (`NATIVE-CARRY-20261128-001`) | — | [folder](research/NATIVE-CARRY-20261128-001/) |
 | 2026-11-28 | Past the census bounds: how often do the closing knot's pairs close odd where no set of knots does? (`PAST-BOUNDS-20261128-001`) | — | [folder](research/PAST-BOUNDS-20261128-001/) |
 | 2026-11-28 | The ruler on grown rosters: does the law's bond distance between members equal their witnessed steps? (`RULER-GROWN-20261128-001`) | — | [folder](research/RULER-GROWN-20261128-001/) |
+| 2026-11-28 | What makes grown weaves read short at three steps? (`SHORT-CAUSE-20261128-001`) | — | [folder](research/SHORT-CAUSE-20261128-001/) |
 

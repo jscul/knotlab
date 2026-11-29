@@ -380,6 +380,8 @@ evidence: results and their status come from the records each entry links.
 | [A322](#a322--a-shortcuts-cause-is-read-at-a-core-a-minimal-set-of-knots-excluding-its-first-excluded-pattern) | A shortcut's cause is read at a core: a minimal set of knots excluding its first excluded pattern | scaffold | Assumed |
 | [A323](#a323--a-growth-keeps-its-ruler-by-refusing-any-knot-after-which-the-law-has-a-shortcut-three-steps-apart) | A growth keeps its ruler by refusing any knot after which the law has a shortcut three steps apart | scaffold | Assumed |
 | [A324](#a324--grown-even-patterns-the-free-growth-disc-rule-with-closings-only-at-even-counts-of-six-or-more) | Grown even patterns: the free-growth disc rule with closings only at even counts of six or more | scaffold | Assumed |
+| [A325](#a325--the-four-step-check-a-growth-refusing-any-knot-after-which-a-pair-four-steps-apart-lies-in-a-bond-of-four-or-five) | The four-step check: a growth refusing any knot after which a pair four steps apart lies in a bond of four or five | scaffold | Assumed |
+| [A326](#a326--closings-read-per-distinct-trial-one-knot-proposed-on-one-pattern) | Closings read per distinct trial: one knot proposed on one pattern | scaffold | Assumed |
 
 ## Entries
 
@@ -6682,3 +6684,37 @@ evidence: results and their status come from the records each entry links.
   - 2026-11-29 · Referee R1: the wording "read exactly" is narrowed to "had no shortcut": 118 of the grown patterns' pairs at three and four steps lack a bond small enough for equality; and the seeds extend the free-growth study's.
   - 2026-11-29 · Run: all 40 were faithful even patches and had no shortcut at three or four steps; their closed distinctions are 61 at six, 7 at eight and 3 at ten.
   - 2026-11-29 · Entered with the even-count study's frozen design.
+
+### A325 · The four-step check: a growth refusing any knot after which a pair four steps apart lies in a bond of four or five
+
+**Assumed** · 2026-11-29 · scaffold
+
+- **Statement.** In the six-weight study the free-growth study's disc-rule growth keeps a knot only while the
+  not-all-equal law reads the pattern faithfully, with no pair three steps apart in a bond of four (A323) and no pair
+  four steps apart in a bond of four or five. The check is read on the whole pattern after each knot. Every exclusion
+  is proved by satisfiability, and pairs nearest the new knot come first. Pairs five or more steps apart are not read.
+  A refused knot leaves the distinction count as it was.
+- **Why.** It is the law's own test one depth past the kept-ruler study's. The even-count theorem says no depth refuses
+  an even patch, and a reading of five steps would cost more than a run of about an hour.
+- **Rests on it.** The six-weight study's P1–P5. [Design](../research/SIX-WEIGHT-20261129-001/README.md)
+- **Challenge.** Depth five or more, a local test (pairs near the new knot only), or a check that counts shortcuts
+  without refusing.
+- **History.**
+  - 2026-11-29 · Entered with the six-weight study's frozen design.
+
+### A326 · Closings read per distinct trial: one knot proposed on one pattern
+
+**Assumed** · 2026-11-29 · scaffold
+
+- **Statement.** The six-weight study counts each closing offered once per distinct trial: one knot proposed on one
+  pattern of one growth, the pattern named by its number of knots. Between two kept knots the knots do not change, so
+  a repeated proposal repeats its verdict. The admitted share at a count is the share of distinct trials at that
+  count that are kept.
+- **Why.** Counting proposals weights a refused closing by how often the growth proposes it again before the pattern
+  changes. The proposal process sets that number, not the law.
+- **Rests on it.** The six-weight study's P2 and the per-trial tables of its P4.
+  [Design](../research/SIX-WEIGHT-20261129-001/README.md)
+- **Challenge.** Count per proposal (reported beside it), count one trial per distinction and count, or weight each
+  trial by the chance the growth proposes it.
+- **History.**
+  - 2026-11-29 · Entered with the six-weight study's frozen design.

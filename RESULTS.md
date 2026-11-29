@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 719 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**408 current results** and 5 superseded ones, from 720 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 719 epics with their closures
+- [Epics](#epics): all 720 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2086,4 +2086,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-11-28 | The ruler on grown rosters: does the law's bond distance between members equal their witnessed steps? (`RULER-GROWN-20261128-001`) | — | [folder](research/RULER-GROWN-20261128-001/) |
 | 2026-11-28 | What makes grown weaves read short at three steps? (`SHORT-CAUSE-20261128-001`) | — | [folder](research/SHORT-CAUSE-20261128-001/) |
 | 2026-11-29 | The even-count bound: does the law never read short on patches whose counts off the selvage are all even and at least six? (`EVEN-BOUND-20261129-001`) | — | [folder](research/EVEN-BOUND-20261129-001/) |
+| 2026-11-29 | What could make six typical: how are closing counts weighted when the only refusals are the law's own? (`SIX-WEIGHT-20261129-001`) | — | [folder](research/SIX-WEIGHT-20261129-001/) |
 

@@ -216,3 +216,57 @@ knots, and the code is exact where it claims to be. Its findings, all adopted:
 9. **Literature.** Lemma 1 and Proposition 3 in this generality are Thurston's height functions and extension
    criterion, now cited; the three-colouring is cited in the proof; Lemmas A to C are named as resting on known
    results.
+
+## Results (run of 29 November 2026, 1,811 s with four workers, peak 244 MiB in the parent)
+
+Run as frozen at `e6f490793` (unit `even-bound-run`).
+
+**Gates: all seven hold.**
+- (i) The patches with no distinction off the selvage number the literature's counts at every size from 1 to 13 knots.
+- (ii) The canonical code is unchanged by relabelling (300 patches).
+- (iii) Every patch enumerated as even satisfies (a)–(e).
+- (iv) Each control count (3, 4, 5, 7) has a general patch with that one count off the selvage that reads short.
+- (v) All 40 grown patterns are even patches, faithful at their end.
+- (vi) 268 of 300 sampled patches are faithful. On them the truth table and the kept-ruler reader agree at all 8,434
+  pairs compared, 16 of which read short.
+- (vii) All 298 wheel patterns are faithful.
+
+**P1 holds.** No even patch has a shortcut.
+- The list: 38,862 patches from 2 to 13 knots. 368 have a distinction off the selvage above six, and 24,031 have a
+  selvage distinction of six or more knots.
+- The seeded sample: 1,720 distinct new patches of 16 to 23 knots. 862 have two or more distinctions off the selvage,
+  one above six.
+  - Their closed distinctions pooled: 1,049 at 6, 844 at 8, 591 at 10 and 383 at 12.
+  - Pairs read: 112,708 two steps apart, 83,481 three, 24,505 four, 2,636 five and 93 six.
+
+**P2 holds.** On all 38,862 listed and 1,720 seeded patches, every check passes:
+- flagness and no four pairwise co-knotted distinctions (B);
+- three classes (C);
+- no level knot (5), with every ball convex and the triangle condition;
+- D + D = 3 steps (6);
+- faithfulness.
+
+Proposition 3 agrees with the truth table on every set checked: 437,126 sets on the 376 even patches from 3 to 9 knots,
+and 1,658,780 sets of up to five on 100 seeded patches.
+
+**P3 holds.** None of the 40 grown even patterns has a shortcut, over 23,964 pairs three steps apart and 30,339 four.
+None closed into the four-knot pattern, since a closing at three is refused. Their closed distinctions: 61 at 6, 7 at 8
+and 3 at 10. Their largest selvage distinction holds 13 knots.
+
+**P4, measured.**
+
+| General patches from 2 to 11 knots, by their counts off the selvage | With a shortcut | Without |
+| --- | --- | --- |
+| All even and six or more | 0 | 3,599 |
+| Some under six | 8,818 | 1,425 |
+| Some odd above six, none under six | 6 | 72 |
+
+- The smallest patch with one distinction off the selvage that reads short, by its count: three at 4 knots, four at 6,
+  five at 7 and seven at 10, as found before the freeze.
+- Wheels with new knots on the pairs of their knots that do not hold the closed distinction, by k: 7, 8 of 18
+  configurations read short (at four steps); 8, none of 30; 9, none of 46; 10, none of 78; 11, none of 126.
+
+What the results say:
+- The bound holds on every even patch read, and every lemma of its proof holds there too.
+- Among odd counts, only seven read short in the wheel family. Nine and eleven read exactly there, within its span of
+  four steps.

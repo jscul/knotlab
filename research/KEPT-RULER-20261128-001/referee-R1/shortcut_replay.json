@@ -1,0 +1,5589 @@
+{
+  "archive": "../results.json.gz",
+  "method": "Enumerate sets of distinctions in increasing size and then lexicographic order. A complete allowed state witnesses extension. Every potentially missing row is decided by satisfiability up to global complementation. K2 uses the exact results at the preceding size. Each first bond is checked against its exact projection.",
+  "weighting": "One vote per unordered pair per base. Reuse an exact reading when the archived knots are identical, with a vote for each archived base.",
+  "gate (iii) limit": "The archive stores the aggregate verdict and sample size, without the original sampled pair identities or the short-cause reader's per-pair values. Reconstruct the ordered strata and seed from the gate algorithm and check the regenerated sample against the exact replay.",
+  "totals": {
+    "kept ruler": {
+      "bases": 40,
+      "bases grown past four knots": 25,
+      "faithful bases recovered": 40,
+      "faithfulness disagreements": 0,
+      "distinct meeting patterns computed": 26,
+      "gate (iii)": {
+        "bases with a stored aggregate verdict": 25,
+        "stored passing aggregate verdicts": 25,
+        "sampled shortcut pairs": 11,
+        "sampled other pairs": 48,
+        "sampled verdict disagreements": 0
+      },
+      "by steps": {
+        "3": {
+          "pairs recovered": 13632,
+          "pairs stored": 13632,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "bases with a pair count disagreement": 0,
+          "bases without a stored reading with any recovered target pair": 0,
+          "shortcut pair disagreements": 0,
+          "first bond disagreements": 0,
+          "first exclusions compared": 0,
+          "first exclusion disagreements": 0,
+          "core bond disagreements": 0,
+          "most shortcuts on one base": 0,
+          "bases at the maximum when positive": []
+        },
+        "4": {
+          "pairs recovered": 16616,
+          "pairs stored": 16616,
+          "shortcuts recovered": 31,
+          "shortcuts stored": 31,
+          "bases with a pair count disagreement": 0,
+          "bases without a stored reading with any recovered target pair": 0,
+          "shortcut pair disagreements": 0,
+          "first bond disagreements": 0,
+          "first exclusions compared": 31,
+          "first exclusion disagreements": 0,
+          "core bond disagreements": 0,
+          "most shortcuts on one base": 7,
+          "bases at the maximum when positive": [
+            [
+              0.6,
+              5
+            ],
+            [
+              0.6,
+              6
+            ],
+            [
+              0.6,
+              16
+            ]
+          ]
+        }
+      }
+    },
+    "free growth": {
+      "bases": 40,
+      "bases grown past four knots": 25,
+      "faithful bases recovered": 40,
+      "faithfulness disagreements": 0,
+      "distinct meeting patterns computed": 22,
+      "gate (iii)": {
+        "bases with a stored aggregate verdict": 25,
+        "stored passing aggregate verdicts": 25,
+        "sampled shortcut pairs": 44,
+        "sampled other pairs": 50,
+        "sampled verdict disagreements": 0
+      },
+      "by steps": {
+        "3": {
+          "pairs recovered": 14186,
+          "pairs stored": 14186,
+          "shortcuts recovered": 311,
+          "shortcuts stored": 311,
+          "bases with a pair count disagreement": 0,
+          "bases without a stored reading with any recovered target pair": 0,
+          "shortcut pair disagreements": 0,
+          "first bond disagreements": 0,
+          "first exclusions compared": 0,
+          "first exclusion disagreements": 0,
+          "core bond disagreements": 0,
+          "most shortcuts on one base": 42,
+          "bases at the maximum when positive": [
+            [
+              0.9,
+              10
+            ]
+          ]
+        },
+        "4": {
+          "pairs recovered": 16577,
+          "pairs stored": 16577,
+          "shortcuts recovered": 1102,
+          "shortcuts stored": 1102,
+          "bases with a pair count disagreement": 0,
+          "bases without a stored reading with any recovered target pair": 0,
+          "shortcut pair disagreements": 0,
+          "first bond disagreements": 0,
+          "first exclusions compared": 1102,
+          "first exclusion disagreements": 0,
+          "core bond disagreements": 0,
+          "most shortcuts on one base": 114,
+          "bases at the maximum when positive": [
+            [
+              0.9,
+              10
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "truth table controls": [
+    {
+      "meeting pattern": "ten-knot patch with one cycle of seven",
+      "knots": 10,
+      "distinctions": 11,
+      "allowed states": 212,
+      "faithful": true,
+      "reader and truth table agree on pairs, first bonds and first exclusions": true,
+      "reader and truth table agree with stored pairs": true,
+      "by steps": {
+        "3": {
+          "pairs": 11,
+          "shortcuts": []
+        },
+        "4": {
+          "pairs": 1,
+          "shortcuts": [
+            [
+              3,
+              15
+            ]
+          ]
+        }
+      },
+      "pair 3 and 15": {
+        "steps apart": 4,
+        "first short bond": [
+          3,
+          15,
+          8,
+          10,
+          25
+        ],
+        "first excluded pattern": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "allowed rows on its bond": 30
+      }
+    },
+    {
+      "meeting pattern": "seven knots with a cycle of five from the short-cause referee",
+      "knots": 7,
+      "distinctions": 8,
+      "allowed states": 56,
+      "faithful": true,
+      "reader and truth table agree on pairs, first bonds and first exclusions": true,
+      "reader and truth table agree with stored pairs": true,
+      "by steps": {
+        "3": {
+          "pairs": 3,
+          "shortcuts": []
+        },
+        "4": {
+          "pairs": 0,
+          "shortcuts": []
+        }
+      }
+    },
+    {
+      "meeting pattern": "a cycle of five with two knots on disjoint co-knotted pairs",
+      "knots": 7,
+      "distinctions": 8,
+      "allowed states": 52,
+      "faithful": true,
+      "reader and truth table agree on pairs, first bonds and first exclusions": true,
+      "reader and truth table agree with stored pairs": true,
+      "by steps": {
+        "3": {
+          "pairs": 3,
+          "shortcuts": [
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        "4": {
+          "pairs": 0,
+          "shortcuts": []
+        }
+      }
+    },
+    {
+      "meeting pattern": "fifteen knots with all co-knotted distinctions closed at a cycle of four",
+      "knots": 15,
+      "distinctions": 12,
+      "allowed states": 216,
+      "faithful": true,
+      "reader and truth table agree on pairs, first bonds and first exclusions": true,
+      "reader and truth table agree with stored pairs": true,
+      "by steps": {
+        "3": {
+          "pairs": 8,
+          "shortcuts": []
+        },
+        "4": {
+          "pairs": 0,
+          "shortcuts": []
+        }
+      }
+    },
+    {
+      "meeting pattern": "a cycle of eight with four knots sharing selvage pairs",
+      "knots": 12,
+      "distinctions": 13,
+      "allowed states": 514,
+      "faithful": true,
+      "reader and truth table agree on pairs, first bonds and first exclusions": true,
+      "reader and truth table agree with stored pairs": true,
+      "by steps": {
+        "3": {
+          "pairs": 20,
+          "shortcuts": []
+        },
+        "4": {
+          "pairs": 2,
+          "shortcuts": []
+        }
+      }
+    }
+  ],
+  "hand item 3": {
+    "step transitions for the stored first shortcut pair": {
+      "3 to 3": 74,
+      "4 to 3": 5,
+      "fresh endpoint to 3": 258
+    },
+    "full prior projections for pairs shortened from four to three": [
+      {
+        "closing bias": 0.6,
+        "seed": 13,
+        "knots in candidate": 12,
+        "added knot": [
+          0,
+          5,
+          8
+        ],
+        "recorded bond": [
+          1,
+          9,
+          5,
+          6
+        ],
+        "rows allowed on this set before proposal": 16,
+        "recorded excluded row already excluded": false,
+        "recorded core includes added knot": true
+      },
+      {
+        "closing bias": 0.6,
+        "seed": 13,
+        "knots in candidate": 12,
+        "added knot": [
+          0,
+          5,
+          8
+        ],
+        "recorded bond": [
+          1,
+          9,
+          5,
+          6
+        ],
+        "rows allowed on this set before proposal": 16,
+        "recorded excluded row already excluded": false,
+        "recorded core includes added knot": true
+      },
+      {
+        "closing bias": 0.6,
+        "seed": 16,
+        "knots in candidate": 26,
+        "added knot": [
+          0,
+          3,
+          22
+        ],
+        "recorded bond": [
+          2,
+          23,
+          3,
+          19
+        ],
+        "rows allowed on this set before proposal": 16,
+        "recorded excluded row already excluded": false,
+        "recorded core includes added knot": true
+      },
+      {
+        "closing bias": 0.9,
+        "seed": 1,
+        "knots in candidate": 56,
+        "added knot": [
+          11,
+          22,
+          31
+        ],
+        "recorded bond": [
+          2,
+          47,
+          22,
+          23
+        ],
+        "rows allowed on this set before proposal": 16,
+        "recorded excluded row already excluded": false,
+        "recorded core includes added knot": true
+      },
+      {
+        "closing bias": 0.9,
+        "seed": 1,
+        "knots in candidate": 64,
+        "added knot": [
+          11,
+          22,
+          31
+        ],
+        "recorded bond": [
+          2,
+          47,
+          22,
+          23
+        ],
+        "rows allowed on this set before proposal": 16,
+        "recorded excluded row already excluded": false,
+        "recorded core includes added knot": true
+      }
+    ]
+  },
+  "bases": [
+    {
+      "closing bias": 0.6,
+      "seed": 0,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 78,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 18565532,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 72048,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 575,
+          "pair count stored": 575,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 674,
+          "pair count stored": 674,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 4,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              14,
+              63
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              19,
+              53
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 0,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 78,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 19046269,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 87522,
+      "canonical checks of first bonds": 75,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 595,
+          "pair count stored": 595,
+          "shortcuts recovered": 13,
+          "shortcuts stored": 13,
+          "shortcuts by first bond size": {
+            "4": 13
+          },
+          "shortcut list digest": "6af65e5fa26be20c58f559cb3dfc46efc8f36e967a59b684f356c00ac54a1650",
+          "first bond and excluded pattern digest": "e78843f83875ba8e8152ba1fd0a0c8be2e4ac35d8df061c9e98bf73861ae6de7",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 757,
+          "pair count stored": 757,
+          "shortcuts recovered": 62,
+          "shortcuts stored": 62,
+          "shortcuts by first bond size": {
+            "5": 62
+          },
+          "shortcut list digest": "5e8b771454ea471ad8aed7045e92f39c49459ded8cd5231adc21df9648128f24",
+          "first bond and excluded pattern digest": "bd4a1d26be51aef20e561737a84a17f044b283105ab196be727e1a12009f7628",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 62,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 4,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              6,
+              64
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              8,
+              11
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              7,
+              60
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              26,
+              41
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 1,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 81,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 23609761,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 114543,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 661,
+          "pair count stored": 661,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 836,
+          "pair count stored": 836,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 5,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              35,
+              44
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              13,
+              76
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 1,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 76,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 16833820,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 155753,
+      "canonical checks of first bonds": 40,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 575,
+          "pair count stored": 575,
+          "shortcuts recovered": 12,
+          "shortcuts stored": 12,
+          "shortcuts by first bond size": {
+            "4": 12
+          },
+          "shortcut list digest": "332b0458ab6cc2c3a8e9be9e597dda1fa1bb692fef0772e1c1f72af8d1eccb61",
+          "first bond and excluded pattern digest": "f9c783c9be62f2c2f30df6a8f8f84ca75e64bdc48c1632afc5aa56e5887a3cde",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 689,
+          "pair count stored": 689,
+          "shortcuts recovered": 28,
+          "shortcuts stored": 28,
+          "shortcuts by first bond size": {
+            "5": 28
+          },
+          "shortcut list digest": "59ee6fd13a887915d66778860b11d9f2087473aa45853bae8a45a7282a612c8c",
+          "first bond and excluded pattern digest": "6064d7a755cc48a50de64a3715448fb8c687c0be7cee58bcc426f4b8f0aec2d8",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 28,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 5,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              18,
+              19
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              9,
+              36
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              22,
+              52
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              39,
+              74
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 2,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 78,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 18700438,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 100372,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 570,
+          "pair count stored": 570,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 647,
+          "pair count stored": 647,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 6,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              51,
+              53
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              4,
+              56
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 2,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 74,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 14372027,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 82473,
+      "canonical checks of first bonds": 73,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 565,
+          "pair count stored": 565,
+          "shortcuts recovered": 20,
+          "shortcuts stored": 20,
+          "shortcuts by first bond size": {
+            "4": 20
+          },
+          "shortcut list digest": "5c8960aac9711131c81cbde90aff85584e3c78305f03e4fe1d1f735825922c98",
+          "first bond and excluded pattern digest": "61b673a215c70f56c8bf9df09909d518368f4191f48684b1c7a3a0d91e6fce92",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 647,
+          "pair count stored": 647,
+          "shortcuts recovered": 53,
+          "shortcuts stored": 53,
+          "shortcuts by first bond size": {
+            "5": 53
+          },
+          "shortcut list digest": "2ea875ce3c487cb44f9b882b81875405d4e9bbfee13cf77c30cf62ba6ead5b2a",
+          "first bond and excluded pattern digest": "dd6236472d3f0ca91122cfd651c60a461f2e852163172de388f0b93cafb3d3b0",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 53,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 6,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              41,
+              49
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              13,
+              34
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              4,
+              52
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              36,
+              43
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 3,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 80,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 22097378,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 88876,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 643,
+          "pair count stored": 643,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 809,
+          "pair count stored": 809,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 7,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              16,
+              74
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              8,
+              77
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 3,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 80,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 22097378,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 88876,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 643,
+          "pair count stored": 643,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 809,
+          "pair count stored": 809,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 7,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              16,
+              74
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              8,
+              77
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 4,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 77,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 18239328,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 96274,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 642,
+          "pair count stored": 642,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 785,
+          "pair count stored": 785,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 8,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              12,
+              29
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              21,
+              49
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 4,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 77,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 17995237,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 65768,
+      "canonical checks of first bonds": 12,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 545,
+          "pair count stored": 545,
+          "shortcuts recovered": 2,
+          "shortcuts stored": 2,
+          "shortcuts by first bond size": {
+            "4": 2
+          },
+          "shortcut list digest": "a5ce8fcde1bcbb87a767b2137e4deac2abcbd8aec2d43729bc081c5e3fa2044a",
+          "first bond and excluded pattern digest": "067c99f582554757362b7cfc0c6d7f578dcc1b19a17823c0e77cd2fa4f312467",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 739,
+          "pair count stored": 739,
+          "shortcuts recovered": 10,
+          "shortcuts stored": 10,
+          "shortcuts by first bond size": {
+            "5": 10
+          },
+          "shortcut list digest": "1bcbdbbf2e3adc3ab32f9ffc0f017e92fc2196c538971a2ce8c4263e5b65b7fc",
+          "first bond and excluded pattern digest": "ab3829a7ffbffd7e61b09427e96f57139ad93043aca70281df996d588a034d03",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 10,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 8,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              10,
+              37
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              11,
+              26
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              21,
+              58
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              7,
+              61
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 5,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 77,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 17762132,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 131674,
+      "canonical checks of first bonds": 7,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 554,
+          "pair count stored": 554,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 683,
+          "pair count stored": 683,
+          "shortcuts recovered": 7,
+          "shortcuts stored": 7,
+          "shortcuts by first bond size": {
+            "5": 7
+          },
+          "shortcut list digest": "8f30c4d4b6c8daf50859c7f93bba2e06f8539f5814ba022b4dcbbe6769bf6426",
+          "first bond and excluded pattern digest": "b46c249e48a9330c45607c5653df5677cf8ec760ea1bbed93aa3a969d41c1e35",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 7,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 9,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              15,
+              26
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              20,
+              21
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              23,
+              72
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              15,
+              35
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 5,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 73,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 12691347,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 127380,
+      "canonical checks of first bonds": 42,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 516,
+          "pair count stored": 516,
+          "shortcuts recovered": 13,
+          "shortcuts stored": 13,
+          "shortcuts by first bond size": {
+            "4": 13
+          },
+          "shortcut list digest": "ace30412b1ba26294d2ce11062a6cd77f2f1ae976b393a7e5c11184438246306",
+          "first bond and excluded pattern digest": "2990d5a9c43a8feb970504a36e85bd11448d56838a9105fa5c21b1458344ae42",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 537,
+          "pair count stored": 537,
+          "shortcuts recovered": 29,
+          "shortcuts stored": 29,
+          "shortcuts by first bond size": {
+            "5": 29
+          },
+          "shortcut list digest": "32cc3703d61546b16c9714f87b760afaf42202affb8d6f5598a1d93ee5a69b13",
+          "first bond and excluded pattern digest": "f326c13aea06301ddbfd6b9a59c17812af8632c17c7254416d79160586d1c907",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 29,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 9,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              8,
+              21
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              10,
+              45
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              9,
+              26
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              6,
+              40
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 6,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 77,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 16996873,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 84340,
+      "canonical checks of first bonds": 7,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 505,
+          "pair count stored": 505,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 592,
+          "pair count stored": 592,
+          "shortcuts recovered": 7,
+          "shortcuts stored": 7,
+          "shortcuts by first bond size": {
+            "5": 7
+          },
+          "shortcut list digest": "7642f0ee1db2048242dc2deb12e094bdab29d6af48af2394341b9e4c10d99607",
+          "first bond and excluded pattern digest": "aead2d35d7ccd6b20596c3d6ed9dd4eabf3dbdb9fcaa538f6f51b88e22c42e9d",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 7,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 10,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              9,
+              23
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              1,
+              47
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              34,
+              59
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              45,
+              46
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 6,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 78,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 19779559,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 71289,
+      "canonical checks of first bonds": 18,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 656,
+          "pair count stored": 656,
+          "shortcuts recovered": 2,
+          "shortcuts stored": 2,
+          "shortcuts by first bond size": {
+            "4": 2
+          },
+          "shortcut list digest": "afe35d5a9d9a5f72be0724693c75c76ac031f513e119500807bd6ddc559cd9b8",
+          "first bond and excluded pattern digest": "b0a84f94ab05ca899de7857a5aa4c8f2739910f009f1c659d0626b6fb205e663",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 840,
+          "pair count stored": 840,
+          "shortcuts recovered": 16,
+          "shortcuts stored": 16,
+          "shortcuts by first bond size": {
+            "5": 16
+          },
+          "shortcut list digest": "82f7e25ae3cf93d259c1cd69a0b6f297a8ccc3eb02519eac69d43cadcc412175",
+          "first bond and excluded pattern digest": "f2ebdc5505e24f5018beb726527c0d2d8b5734bcf5bce5508ae8b755d96e9692",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 16,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 10,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              5,
+              32
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              8,
+              30
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              27,
+              35
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              36,
+              59
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 7,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 81,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 23529252,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 129722,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 578,
+          "pair count stored": 578,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 826,
+          "pair count stored": 826,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 11,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              20,
+              27
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              27,
+              51
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 7,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 76,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 16822977,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 67442,
+      "canonical checks of first bonds": 52,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 532,
+          "pair count stored": 532,
+          "shortcuts recovered": 10,
+          "shortcuts stored": 10,
+          "shortcuts by first bond size": {
+            "4": 10
+          },
+          "shortcut list digest": "177a47688baf07ba0fa0ddfc22826f74a26e980ebabc6ee3af112dbd3eab7b3e",
+          "first bond and excluded pattern digest": "ddf4d0b4a5a51ac22502cdcbfd88d60747d2f12600d708a0e4db29cb395caa0c",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 727,
+          "pair count stored": 727,
+          "shortcuts recovered": 42,
+          "shortcuts stored": 42,
+          "shortcuts by first bond size": {
+            "5": 42
+          },
+          "shortcut list digest": "5e571dc4aeaa5324e4035fa67f0844080095d76a5c993cc9502e380ce3346648",
+          "first bond and excluded pattern digest": "ebfde9f31e8ed27158af05186fdcfccf2e542e58e16172f7b8f80efb6c9efff8",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 42,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 11,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              19,
+              29
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              29,
+              72
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              29,
+              41
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              25,
+              52
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 8,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 8,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 9,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 75,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 15438502,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 105560,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 537,
+          "pair count stored": 537,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 629,
+          "pair count stored": 629,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 13,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              15,
+              32
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              18,
+              55
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 9,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 75,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 15894611,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 208520,
+      "canonical checks of first bonds": 19,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 681,
+          "pair count stored": 681,
+          "shortcuts recovered": 3,
+          "shortcuts stored": 3,
+          "shortcuts by first bond size": {
+            "4": 3
+          },
+          "shortcut list digest": "aea26eedefa26bd1b42fbcc13675cc408b9c8d73669714de6e805031ddad2e12",
+          "first bond and excluded pattern digest": "d7192801368ca23a0b08666c75c3250dd89e0b0ed79b45c68c33974b7054d78f",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 739,
+          "pair count stored": 739,
+          "shortcuts recovered": 16,
+          "shortcuts stored": 16,
+          "shortcuts by first bond size": {
+            "5": 16
+          },
+          "shortcut list digest": "df7838badba59a59d34ab535e7a6337cf5f1d718b9285b335465f61e0ec9535b",
+          "first bond and excluded pattern digest": "938207a4f7cfede0083f9849add49e83c460288e489b7a1d0c88376200a62992",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 16,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 13,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              20,
+              42
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              17,
+              63
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              65,
+              67
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              65,
+              72
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 10,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 80,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 21850763,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 85589,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 639,
+          "pair count stored": 639,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 742,
+          "pair count stored": 742,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 14,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              6,
+              78
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              46,
+              63
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 10,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 81,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 22823164,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 76269,
+      "canonical checks of first bonds": 47,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 611,
+          "pair count stored": 611,
+          "shortcuts recovered": 5,
+          "shortcuts stored": 5,
+          "shortcuts by first bond size": {
+            "4": 5
+          },
+          "shortcut list digest": "85bbe9db8644209d5fe87e412b71afbac7a997e6d1a035dfab5c67645c2d77eb",
+          "first bond and excluded pattern digest": "e30b8b2c7ee9dda8d15b0fbc806bae586d71573430c9e052942e0e3ef35d62f7",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 746,
+          "pair count stored": 746,
+          "shortcuts recovered": 42,
+          "shortcuts stored": 42,
+          "shortcuts by first bond size": {
+            "5": 42
+          },
+          "shortcut list digest": "f0d8dddacf5b506ce71978b15daa347247c61df52fca065c569919ea41b53d71",
+          "first bond and excluded pattern digest": "73102ff52e317b8a1309a95961c2d79ad08e346e59abfc8441e2c15da3d04f59",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 42,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 14,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              4,
+              16
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              27,
+              40
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              57,
+              75
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              39,
+              73
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 11,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 11,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 12,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 12,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 13,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 79,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 19494540,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 67249,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 495,
+          "pair count stored": 495,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 605,
+          "pair count stored": 605,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 17,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              48,
+              77
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              34,
+              71
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 13,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 77,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 16940886,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 90966,
+      "canonical checks of first bonds": 57,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 524,
+          "pair count stored": 524,
+          "shortcuts recovered": 9,
+          "shortcuts stored": 9,
+          "shortcuts by first bond size": {
+            "4": 9
+          },
+          "shortcut list digest": "9324b7b370999140c9830d7f2f1c1f834d77cf04feb1b59a61f164096299c5ed",
+          "first bond and excluded pattern digest": "630b59e3975f6ad772be75f0cd7aa2e0e37443753596eba5a32b2b6c38517f56",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 603,
+          "pair count stored": 603,
+          "shortcuts recovered": 48,
+          "shortcuts stored": 48,
+          "shortcuts by first bond size": {
+            "5": 48
+          },
+          "shortcut list digest": "2a4f9d4a3f1b4122a2ad969eed031d9020ee9404f614efe6547df7e05521fae3",
+          "first bond and excluded pattern digest": "4f3c3f0bdab333b874ac12b5c055ab82408b27356627494eb36f8cbe4798a89d",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 48,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 17,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              16,
+              72
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              8,
+              24
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              21,
+              33
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              28,
+              60
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 14,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 81,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 23039877,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 110167,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 618,
+          "pair count stored": 618,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 776,
+          "pair count stored": 776,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 18,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              10,
+              75
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              7,
+              36
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 14,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 77,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 17882537,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 111027,
+      "canonical checks of first bonds": 45,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 564,
+          "pair count stored": 564,
+          "shortcuts recovered": 9,
+          "shortcuts stored": 9,
+          "shortcuts by first bond size": {
+            "4": 9
+          },
+          "shortcut list digest": "a043687047c77b1f012073626ce24c6f67689d62eedc87e4ae60e3904573cd12",
+          "first bond and excluded pattern digest": "e5957d436d1ef5f883ee8fbad151f01c9b3c012b4a064a4b483f32ed9f145e83",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 709,
+          "pair count stored": 709,
+          "shortcuts recovered": 36,
+          "shortcuts stored": 36,
+          "shortcuts by first bond size": {
+            "5": 36
+          },
+          "shortcut list digest": "c4d1ddaa5e525a91b2f54d6f7fed7dabcb5069ec6d1bf0801d1db3779537a83c",
+          "first bond and excluded pattern digest": "4753f62bdfbf2b04e65446331c9843be7055c54c00af4e0d929a434728669a44",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 36,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 18,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              7,
+              15
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              4,
+              58
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              27,
+              57
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              18,
+              58
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 15,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 81,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 23920863,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 121988,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 734,
+          "pair count stored": 734,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 913,
+          "pair count stored": 913,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 19,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              38,
+              42
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              4,
+              57
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 15,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 81,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 23920863,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 121988,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 734,
+          "pair count stored": 734,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 913,
+          "pair count stored": 913,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 19,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              38,
+              42
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              4,
+              57
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 16,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 76,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 16093282,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 124994,
+      "canonical checks of first bonds": 7,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 474,
+          "pair count stored": 474,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 612,
+          "pair count stored": 612,
+          "shortcuts recovered": 7,
+          "shortcuts stored": 7,
+          "shortcuts by first bond size": {
+            "5": 7
+          },
+          "shortcut list digest": "00eafc535dfda1c9e934bbbe1bf494131cfc1ee9bf365b286ea0a8fca4342912",
+          "first bond and excluded pattern digest": "d34547487f4222c305a3aa2c228e27baf1e75cb1d21ee10e36b60e88d7ef13a7",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 7,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 20,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              15,
+              20
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              18,
+              30
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              9,
+              56
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              16,
+              67
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 16,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 74,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 13997898,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 77664,
+      "canonical checks of first bonds": 48,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 457,
+          "pair count stored": 457,
+          "shortcuts recovered": 11,
+          "shortcuts stored": 11,
+          "shortcuts by first bond size": {
+            "4": 11
+          },
+          "shortcut list digest": "58f554dce944197b54faa7cf9abf57ec27262a2412dc00989337a73356e7f940",
+          "first bond and excluded pattern digest": "aa6772d21cb1104b07f9c97d8d76c870bd08e8d03309ddf6ff949d0de59fb375",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 593,
+          "pair count stored": 593,
+          "shortcuts recovered": 37,
+          "shortcuts stored": 37,
+          "shortcuts by first bond size": {
+            "5": 37
+          },
+          "shortcut list digest": "8ac00e3ca866637506f91260bb7cebe7f68fdfcdbed15e556bcf2d6248efc7b5",
+          "first bond and excluded pattern digest": "7f1a8921b20188baad7582e461e71f6c9b6b7e4d09cea0cb7139727487f7a56b",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 37,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 20,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              5,
+              14
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              12,
+              26
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              6,
+              50
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              23,
+              42
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 17,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 78,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 18599067,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 134211,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 517,
+          "pair count stored": 517,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 630,
+          "pair count stored": 630,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 21,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              9,
+              30
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              28,
+              75
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 17,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 81,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 22980000,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 105725,
+      "canonical checks of first bonds": 14,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 620,
+          "pair count stored": 620,
+          "shortcuts recovered": 2,
+          "shortcuts stored": 2,
+          "shortcuts by first bond size": {
+            "4": 2
+          },
+          "shortcut list digest": "478cd81029eeaf46ad1303b31dc1d5cb02789282b52f144e35cccc0164456602",
+          "first bond and excluded pattern digest": "c75a9df5461ea54e9fe67c65071735aa1364a192c814fc0265bdcd0ddd91a4e4",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 756,
+          "pair count stored": 756,
+          "shortcuts recovered": 12,
+          "shortcuts stored": 12,
+          "shortcuts by first bond size": {
+            "5": 12
+          },
+          "shortcut list digest": "90f15a1e3e7c049dbcb401e5c74af1882f4ca97123468fe0fa6a866d19aaca4f",
+          "first bond and excluded pattern digest": "0243cb3bc9b5d9d225103fd8a04c8119150372354b636175dd17a287d172a29e",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 12,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 21,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              14,
+              21
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              21,
+              48
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              59,
+              65
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              25,
+              28
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 18,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 82,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 25402078,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 78365,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 679,
+          "pair count stored": 679,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 887,
+          "pair count stored": 887,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 22,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              7,
+              32
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              12,
+              23
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 18,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 82,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 25402078,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 78365,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 679,
+          "pair count stored": 679,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 887,
+          "pair count stored": 887,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 22,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              7,
+              32
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              12,
+              23
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 19,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 81,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 23837760,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 122094,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 726,
+          "pair count stored": 726,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 909,
+          "pair count stored": 909,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 23,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              47,
+              49
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              14,
+              72
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.6,
+      "seed": 19,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 78,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 18530119,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 73567,
+      "canonical checks of first bonds": 29,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 573,
+          "pair count stored": 573,
+          "shortcuts recovered": 5,
+          "shortcuts stored": 5,
+          "shortcuts by first bond size": {
+            "4": 5
+          },
+          "shortcut list digest": "5cce68d2fb5fdf6db99736168b082c2e9c69921f6ce110dc5c2a87bdb56bef22",
+          "first bond and excluded pattern digest": "6baaf3a29142284df62778e5a4a49f1e8122f633b40ed7613feb09c3fd2eccbc",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 656,
+          "pair count stored": 656,
+          "shortcuts recovered": 24,
+          "shortcuts stored": 24,
+          "shortcuts by first bond size": {
+            "5": 24
+          },
+          "shortcut list digest": "f083ff3f4564c00a8c7f9e5ed2fe1004d867d0066faff4234642da9f39334e3f",
+          "first bond and excluded pattern digest": "b38e6b594e578a430c5559dc2eba1414a07469f1a11bed7e08eab8bacc0f4267",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 24,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 23,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              11,
+              32
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              3,
+              63
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              1,
+              67
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              61,
+              69
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 0,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 73,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 12704188,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 84551,
+      "canonical checks of first bonds": 4,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 437,
+          "pair count stored": 437,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 524,
+          "pair count stored": 524,
+          "shortcuts recovered": 4,
+          "shortcuts stored": 4,
+          "shortcuts by first bond size": {
+            "5": 4
+          },
+          "shortcut list digest": "c0bbcbecca95f7808ea9c20d5713528d671b1416c144b69b3aaf9620cb34bd07",
+          "first bond and excluded pattern digest": "61d90d09cf286aecfdc873a223f7853a3e20b40aaa131978bba14d9b436f4c96",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 4,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 4,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              15,
+              47
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              17,
+              18
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              6,
+              71
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              31,
+              60
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 0,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 64,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 6905624,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 129804,
+      "canonical checks of first bonds": 51,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 529,
+          "pair count stored": 529,
+          "shortcuts recovered": 18,
+          "shortcuts stored": 18,
+          "shortcuts by first bond size": {
+            "4": 18
+          },
+          "shortcut list digest": "73da0add9308efd83d26f68bdaa465177270bbe0c8475f5ae2541039e4762261",
+          "first bond and excluded pattern digest": "c24e91cf0008f34e966654af050ede813ad6e216d7374dca170256aefe2ddd19",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 526,
+          "pair count stored": 526,
+          "shortcuts recovered": 33,
+          "shortcuts stored": 33,
+          "shortcuts by first bond size": {
+            "5": 33
+          },
+          "shortcut list digest": "c52be8c911be4a7bd312cb86f1d050bd1d08568dd03a4cc4390aa57629708f8a",
+          "first bond and excluded pattern digest": "a6f034066ac93949fb2ff8efe8c909f6f5f57b963fbdd5e07e5ce70b919aba00",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 33,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 4,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              6,
+              40
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              8,
+              56
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              4,
+              46
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              30,
+              46
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 1,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 71,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 11913106,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 174947,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 545,
+          "pair count stored": 545,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 614,
+          "pair count stored": 614,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 5,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              14,
+              69
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              20,
+              63
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 1,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 73,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 13325937,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 194334,
+      "canonical checks of first bonds": 69,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 657,
+          "pair count stored": 657,
+          "shortcuts recovered": 8,
+          "shortcuts stored": 8,
+          "shortcuts by first bond size": {
+            "4": 8
+          },
+          "shortcut list digest": "eb3f80cc7c338fb5a19b6f274fc37b4700119d826961478d212a319c10ebf143",
+          "first bond and excluded pattern digest": "e7bc7cadfb61977c48052731e491eb846e13967c4f95dd46d1175992cccb5b8c",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 637,
+          "pair count stored": 637,
+          "shortcuts recovered": 61,
+          "shortcuts stored": 61,
+          "shortcuts by first bond size": {
+            "5": 61
+          },
+          "shortcut list digest": "2f7ff132070e30a9711d09085eab337d68a2d7df4fec519f5624b6b20cd504a9",
+          "first bond and excluded pattern digest": "8720e46071f0de7c0fdce4d11c088b32a2238f78739cf1c301c2d84522e4a798",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 61,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 5,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              15,
+              27
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              9,
+              29
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              31,
+              53
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              56,
+              66
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 2,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 2,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 3,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 73,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 12464570,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 88188,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 451,
+          "pair count stored": 451,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 491,
+          "pair count stored": 491,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 7,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              9,
+              36
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              61,
+              70
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 3,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 70,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 10624608,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 105214,
+      "canonical checks of first bonds": 85,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 493,
+          "pair count stored": 493,
+          "shortcuts recovered": 18,
+          "shortcuts stored": 18,
+          "shortcuts by first bond size": {
+            "4": 18
+          },
+          "shortcut list digest": "577edfea0af28593ac5592f7f28bb642dd98a65b6601b4584865048199d99ad3",
+          "first bond and excluded pattern digest": "2131804a10f9c978d6ef01dbd4e259f779f0c2b11aaf5405f41f8cde11959a46",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 565,
+          "pair count stored": 565,
+          "shortcuts recovered": 67,
+          "shortcuts stored": 67,
+          "shortcuts by first bond size": {
+            "5": 67
+          },
+          "shortcut list digest": "d49b7b22ffccdac4000fb2f5fd3cdc714ac55c98cbdd76c286be9daccf625eea",
+          "first bond and excluded pattern digest": "8c4fa35835eea79dcf65d29b1df4171353924eb3e7cbd1885ae3f5b9504f6000",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 67,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 7,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              18,
+              62
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              7,
+              33
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              17,
+              19
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              31,
+              34
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 4,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 4,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 5,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 5,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 6,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 70,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 10933681,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 87323,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 500,
+          "pair count stored": 500,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 573,
+          "pair count stored": 573,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 10,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              1,
+              29
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              31,
+              66
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 6,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 70,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 10628616,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 108073,
+      "canonical checks of first bonds": 112,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 535,
+          "pair count stored": 535,
+          "shortcuts recovered": 20,
+          "shortcuts stored": 20,
+          "shortcuts by first bond size": {
+            "4": 20
+          },
+          "shortcut list digest": "07bec5aabfbeed0776a281ec0ea4231b4f215de2b3cf9b4b5e9e03dbdbe2a36e",
+          "first bond and excluded pattern digest": "463d27b9e38349801a46810cfd8a0d7451b40e4f764f9fa46e71e14985738109",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 580,
+          "pair count stored": 580,
+          "shortcuts recovered": 92,
+          "shortcuts stored": 92,
+          "shortcuts by first bond size": {
+            "5": 92
+          },
+          "shortcut list digest": "10643cf24422b174d7851d1cbc1ba5422baab518579965b4dbde6769141b30c6",
+          "first bond and excluded pattern digest": "d7430dd81a70cbe234bbb06f33f82f0dc8df363488794704679d3f1a182b22af",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 92,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 10,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              22,
+              35
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              0,
+              39
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              18,
+              62
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              21,
+              56
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 7,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 7,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 8,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 8,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 9,
+      "kind": "kept ruler",
+      "knots": 9,
+      "distinctions": 8,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 38,
+      "projection SAT calls": 65,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": 0,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": 0,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 13,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": []
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 9,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 58,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 3867491,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 100314,
+      "canonical checks of first bonds": 127,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 456,
+          "pair count stored": 456,
+          "shortcuts recovered": 34,
+          "shortcuts stored": 34,
+          "shortcuts by first bond size": {
+            "4": 34
+          },
+          "shortcut list digest": "3a03aedfe81a859b765bc4fb9c630ef3e0df9e0a99a669c87a48b16578e4d38a",
+          "first bond and excluded pattern digest": "c177059634e6f50dc05f9a7ebf33f7847c4d0f755b16b9dc7a840542609a207c",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 423,
+          "pair count stored": 423,
+          "shortcuts recovered": 93,
+          "shortcuts stored": 93,
+          "shortcuts by first bond size": {
+            "5": 93
+          },
+          "shortcut list digest": "c130da47d86c84c6c6862a43608088212370b9598169ea07db22bc0605b041e6",
+          "first bond and excluded pattern digest": "b245c0b2a2170cecadcc217f69bfc5122ae0f7f7236df0a2739c39686eccc9cb",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 93,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 13,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              4,
+              36
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              4,
+              24
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              11,
+              55
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              15,
+              34
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 10,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 68,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 9482665,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 166663,
+      "canonical checks of first bonds": 1,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 502,
+          "pair count stored": 502,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 597,
+          "pair count stored": 597,
+          "shortcuts recovered": 1,
+          "shortcuts stored": 1,
+          "shortcuts by first bond size": {
+            "5": 1
+          },
+          "shortcut list digest": "7be0864c0338d90084c37b46559b79180357a4e8afa4574f117ed8a1997f54cf",
+          "first bond and excluded pattern digest": "880553771db9d288687656fe3e8656f889e6e9e8f62f80d96cebdd552327de9a",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 1,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 14,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              33,
+              36
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              44,
+              50
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              16,
+              30
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 10,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 64,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 6228609,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 106277,
+      "canonical checks of first bonds": 156,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 423,
+          "pair count stored": 423,
+          "shortcuts recovered": 42,
+          "shortcuts stored": 42,
+          "shortcuts by first bond size": {
+            "4": 42
+          },
+          "shortcut list digest": "9c82e57e4c07335f658bb4328c92acf34f07c6b48735a54e94b62e9100b97a12",
+          "first bond and excluded pattern digest": "aa80b4032b0008ccab3ff98d210695244075b34ddf67997cb09c46b6aa7ffe9b",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 443,
+          "pair count stored": 443,
+          "shortcuts recovered": 114,
+          "shortcuts stored": 114,
+          "shortcuts by first bond size": {
+            "5": 114
+          },
+          "shortcut list digest": "ded92c33c7c48e0364781ca15847a8ea3cb3c381c1635d3cd6f9cc662975a2f3",
+          "first bond and excluded pattern digest": "07c9d957ead76f2461410525531aba6945611d18a8e2193b7788dea0332ca6b8",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 114,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 14,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              3,
+              20
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              21,
+              45
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              34,
+              37
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              13,
+              34
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 11,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 64,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 7041270,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 165772,
+      "canonical checks of first bonds": 5,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 440,
+          "pair count stored": 440,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 536,
+          "pair count stored": 536,
+          "shortcuts recovered": 5,
+          "shortcuts stored": 5,
+          "shortcuts by first bond size": {
+            "5": 5
+          },
+          "shortcut list digest": "3be0934921bf8abcb24a63496a761d49cae957ce19cb6d5e77b978c38b74c4fd",
+          "first bond and excluded pattern digest": "ce452bd4b61c676e496df8a49657184e732ec00c1e58ffe4b5cf01f0144a86d4",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 5,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 15,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              9,
+              39
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              7,
+              52
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              1,
+              40
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              9,
+              33
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 11,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 64,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 6586301,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 107556,
+      "canonical checks of first bonds": 121,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 498,
+          "pair count stored": 498,
+          "shortcuts recovered": 29,
+          "shortcuts stored": 29,
+          "shortcuts by first bond size": {
+            "4": 29
+          },
+          "shortcut list digest": "914290d542590d804968bd7ff6a215b7ec362968a287e50250333a99a21b0d8b",
+          "first bond and excluded pattern digest": "18bb89f84ef17a148d817b294702c76d30f465649ed1dfb4e445c7ff988645d1",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 489,
+          "pair count stored": 489,
+          "shortcuts recovered": 92,
+          "shortcuts stored": 92,
+          "shortcuts by first bond size": {
+            "5": 92
+          },
+          "shortcut list digest": "190347dbac47ade62097aeca30659e508bf04b9250c6113837ded5850ae1192d",
+          "first bond and excluded pattern digest": "26293b1a326dc70da5947dd3ccbaae1319c4c24b45d7ecd5fe2b1a7b3b0218f8",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 92,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 15,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              5,
+              44
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              0,
+              39
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              26,
+              53
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              48,
+              53
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 12,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 12,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 13,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 13,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 14,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 14,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 15,
+      "kind": "kept ruler",
+      "knots": 80,
+      "distinctions": 70,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 11369891,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 96598,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 610,
+          "pair count stored": 610,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 726,
+          "pair count stored": 726,
+          "shortcuts recovered": 0,
+          "shortcuts stored": 0,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 0,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 19,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              54,
+              61
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              2,
+              67
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 15,
+      "kind": "free growth",
+      "knots": 80,
+      "distinctions": 61,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 5348362,
+      "distinct allowed witnesses": 512,
+      "projection SAT calls": 164704,
+      "canonical checks of first bonds": 121,
+      "reused identical meeting pattern": false,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 525,
+          "pair count stored": 525,
+          "shortcuts recovered": 26,
+          "shortcuts stored": 26,
+          "shortcuts by first bond size": {
+            "4": 26
+          },
+          "shortcut list digest": "159bd4120456b160a408097de9c51b7420c416732389d6e5394e7f8f98873366",
+          "first bond and excluded pattern digest": "49f847b46b00d726ac8264fe6db46d4ef9d97a81b2426ed04be4a597d656791f",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 567,
+          "pair count stored": 567,
+          "shortcuts recovered": 95,
+          "shortcuts stored": 95,
+          "shortcuts by first bond size": {
+            "5": 95
+          },
+          "shortcut list digest": "fb880cbbbf53488d8d58ad9fb3389ae8e4efc05972f507124b64bcd42fc6cfc4",
+          "first bond and excluded pattern digest": "8d6786d035fd8a5bc424f3c6d9f5fcced743009cd694f6cd44f867c178006c02",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": [],
+          "first excluded patterns compared": 95,
+          "stored core rows without matching shortcut": [],
+          "matched shortcuts without a stored core row": [],
+          "core bond disagreements": [],
+          "first exclusion disagreements": []
+        }
+      },
+      "gate (iii)": {
+        "seed": 19,
+        "stored aggregate verdict at replayed count": true,
+        "reconstructed sample": [
+          {
+            "pair": [
+              26,
+              42
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              2,
+              17
+            ],
+            "stored shortcut": true,
+            "recovered shortcut": true
+          },
+          {
+            "pair": [
+              38,
+              52
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          },
+          {
+            "pair": [
+              50,
+              55
+            ],
+            "stored shortcut": false,
+            "recovered shortcut": false
+          }
+        ]
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 16,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 16,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 17,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 17,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 18,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 18,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 19,
+      "kind": "kept ruler",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    },
+    {
+      "closing bias": 0.9,
+      "seed": 19,
+      "kind": "free growth",
+      "knots": 4,
+      "distinctions": 4,
+      "faithful": true,
+      "tied pairs": 0,
+      "extra constrained triples": 0,
+      "sets of five screened": 0,
+      "distinct allowed witnesses": 6,
+      "projection SAT calls": 16,
+      "canonical checks of first bonds": 0,
+      "reused identical meeting pattern": true,
+      "archived faithful at end": true,
+      "by steps": {
+        "3": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        },
+        "4": {
+          "pair count recovered": 0,
+          "pair count stored": null,
+          "shortcuts recovered": 0,
+          "shortcuts stored": null,
+          "shortcuts by first bond size": {},
+          "shortcut list digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "first bond and excluded pattern digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "shortcuts only in replay": [],
+          "shortcuts only in archive": [],
+          "first bond disagreements": []
+        }
+      }
+    }
+  ],
+  "measured runtime seconds": 360.99,
+  "measured peak resident KiB": 234992
+}

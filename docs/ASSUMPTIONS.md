@@ -6639,9 +6639,9 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The short-cause study's P1 and its measured P2. [Design](../research/SHORT-CAUSE-20261128-001/README.md)
 - **Challenge.** Cores are not unique: read every bond's and every excluded pattern's cores, other deletion orders or every minimal core, and read the departures in a larger set of knots that holds the core.
 - **History.**
-  - 2026-11-28 · Entered with the short-cause study's frozen design.
-  - 2026-11-28 · Tested in the short-cause run: the two deletion orders' cores use the same departures at 194 of 194 disc-rule shortcuts, 843 of 919 open (with the label corrected after R1; the frozen output reads 841) and 1,301 of 1,458 free, and P1 held at every reading of every bond occurrence of four on the disc rule (1,102 of 1,102 readings). Still assumed: other excluded patterns and every minimal core were not read.
   - 2026-11-28 · Referee R1: on the disc rule every excluded pattern of every witnessing bond and every possible minimal core were checked, and all use a short cycle, so the reading's choices do not matter there. The scaffold remains for the free and open rules.
+  - 2026-11-28 · Tested in the short-cause run: the two deletion orders' cores use the same departures at 194 of 194 disc-rule shortcuts, 843 of 919 open (with the label corrected after R1; the frozen output reads 841) and 1,301 of 1,458 free, and P1 held at every reading of every bond occurrence of four on the disc rule (1,102 of 1,102 readings). Still assumed: other excluded patterns and every minimal core were not read.
+  - 2026-11-28 · Entered with the short-cause study's frozen design.
 
 ### A323 · A growth keeps its ruler by refusing any knot after which the law has a shortcut three steps apart
 
@@ -6651,7 +6651,7 @@ evidence: results and their status come from the records each entry links.
   given one more test: after a knot the law reads faithfully, the whole pattern is read, and the knot is refused if
   any pair three steps apart lies in a bond of four. The refusal works like a refusal by faithfulness, except that
   it leaves the distinction count as it was before the proposal.
-- **Why.** Faithfulness is the law's reading at two steps, and it does not supply the count of six. Three steps is the
+- **Why.** Faithfulness rules out shortcuts at two steps, and it does not supply the count of six. Three steps is the
   first depth at which grown patterns read short, and every such shortfall on the archived disc-rule patterns needed a
   cycle of fewer than six.
 - **Rests on it.** The kept-ruler study's growths and every prediction about what they keep.
@@ -6659,5 +6659,6 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Keep the ruler at four steps or at every depth; read only near the new knot; or count shortcuts
   without refusing, so that what the law reads is recorded but not enforced.
 - **History.**
+  - 2026-11-29 · Referee R1: the counts recorded at shortfalls give no law for a deeper test; a no-shortcut test at every depth admits a closing at a count of 80 (the knots 012, 0·j·(j+1) for j = 2 to 79, and 0·1·80).
+  - 2026-11-28 · Run: every refusal went through a cycle of fewer than six (337 of 337), and the test kept 20% of closed distinctions at six against 15% without it. The 31 selected kept witnesses at four steps all use seven or nine (wording corrected after R1). Another depth or a local check was not tested.
   - 2026-11-28 · Entered with the kept-ruler study's frozen design.
-  - 2026-11-28 · Run: every refusal went through a cycle of fewer than six (337 of 337), and the test kept 20% of closed distinctions at six against 15% without it. Its blind spot at four steps is the odd count (every four-step shortcut left on a kept base uses a cycle of seven or nine). Another depth or a local check was not tested.

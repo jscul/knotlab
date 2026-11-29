@@ -3,6 +3,10 @@
 Corrections are added here as new entries. Earlier versions stay in the git
 history. A withdrawn result keeps its files, with a notice explaining the gap.
 
+## 29 November 2026 · Kept ruler refereed: no growth law from the counts at shortfalls
+
+**Corrections from [an independent referee's report](research/KEPT-RULER-20261128-001/referee-R1/report.md), folded into [the decision](research/KEPT-RULER-20261128-001/decision.md).** The findings stand, and the referee strengthened the four-step one. Growth that refuses any knot after which the law reads short at three steps does not select six. Every refusal went through a cycle of fewer than six, and every minimal core of every four-step witnessing bond on these bases uses a cycle of fewer than six or of an odd count. Withdrawn: that the ruler could select six only by refusing long closings (earlier refusals change which closings occur); and that even counts above six never making the law read short means a deeper ruler could not single out six. These cores give no growth law: a no-shortcut test at every depth admits a closing at a count of 80.
+
 ## 28 November 2026 · Short cause refereed: a short cycle is necessary for a shortcut, not sufficient
 
 **Corrections from [an independent referee's report](research/SHORT-CAUSE-20261128-001/referee-R1/report.md), folded into [the decision](research/SHORT-CAUSE-20261128-001/decision.md).** The finding stands, strengthened: on the 24 archived disc-rule bases, every three-step shortcut required a bond core using two knots on a cycle of fewer than six, for every excluded pattern and every minimal core. Withdrawn: that a short cycle makes the law's ruler read short, so that a growth reading its steps would have to avoid such cycles (a seven-knot faithful growth keeps a cycle of five with every bond distance exact); that the 142 free-rule cores outside the frozen readings use a cycle of four (each uses one of fewer than six); and that the law's ruler reads exactly steps plus one on every pattern of the literature's systolic class (a ten-knot pattern reads more).

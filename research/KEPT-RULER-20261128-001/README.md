@@ -50,6 +50,18 @@ study's direction 1. A discovery root owned by the ruler study's scope (commits 
 Results follow in sections of their own; nothing above them changes except by a dated notice. The canonical K1–K3 test
 is unchanged.
 
+**Notice, 29 November 2026 (referee R1, [report](referee-R1/report.md); logged in `docs/CORRECTIONS.md`).** The frozen
+text below stands as run, with these corrections to its prose:
+- **Block.** Hand item 5's "The ruler could select six only by refusing closings at seven or more" is withdrawn:
+  refusing earlier proposals changes which closings become available. "So the ruler cannot be expected to refuse them"
+  held only in the reviewer's growths, where closings below six were barred.
+- Hand item 3: if the old four-set still passes K2 when the pair moves to three steps, the old bond witnesses the new
+  shortcut, and its exclusion has a core without the new knot. In all five such cases here the four-set was free before.
+- Hand item 4: with the ruler off, the loop makes the same proposals and transitions as census.grow, using its rule and
+  faithfulness functions; it is a separate loop.
+- Prior work: `CUMULANT-DIST-20261118-001` concerns cumulant distance on knot trees. The searches also return the
+  review-leads, long-loop and knot-map studies, none on this acceptance rule.
+
 ## The question
 
 - **Where it comes from.**
@@ -223,10 +235,11 @@ Its findings and what changed:
 
 ## Results (run of 28 November 2026, 1,140 s with four workers, peak 48 MiB in the parent)
 
-Run as frozen at `a152001e2` (unit `kept-ruler-run`). 40 growths with the ruler test and 40 without. 25 seeds of each
-kind grew past four knots (17 at closing bias 0.6, 8 at 0.9); the other 15 closed into the four-knot pattern at once,
-the same with and without the ruler (hand item 2). One kept growth stopped early: at closing bias 0.9, seed 9, it was
-stuck at 9 knots, with cycles of four, five and five, after 46 ruler refusals.
+Run as frozen at `a152001e2` (unit `kept-ruler-run`). 40 growths with the ruler test and 40 without. 25
+closing-bias-and-seed runs per arm grew past four knots (17 at closing bias 0.6, 8 at 0.9), from 18 distinct seed
+numbers. The other 15 closed into the four-knot pattern at once, the same with and without the ruler (hand item 2).
+Besides those, one kept growth stopped at nine knots, at closing bias 0.9, seed 9, with cycles of four, five and five,
+after 46 ruler refusals over nine distinct candidate patterns (R1).
 
 **Gates: all six hold.**
 - (i) With the ruler off, seeds 0–9 reproduce the free-growth study's archived bases knot for knot (20 of 20).
@@ -243,11 +256,14 @@ would have closed nothing. Median core: 5 knots.
 
 **P2 holds.** All 1,133 four-step shortcut cores (31 on kept bases, 1,102 on free growths) use a cycle of fewer than
 six or of an odd count. Without the two free bases read before the freeze, 987 of 987.
-- The kept bases' 31 cores all use an odd count above six (7 or 9); 12 also use a short cycle. The free growths'
-  1,102 split into 517 using only short cycles, 580 using both and 5 using only odd counts above six.
+- The kept bases' 31 cores all use an odd count above six (7 or 9); 12 also use a short cycle. Of the free growths'
+  1,102, 517 use a short cycle without an odd count above six (71 of them also an even count above six), 580 use both,
+  and 5 an odd count above six without a short cycle (corrected, R1).
 - Even counts above six (8, 10, 12, 14) appear in 262 cores, always beside a short or odd one.
 
-**P3, measured: what the ruler keeps.** One vote per closed distinction, pooled over the 25 bases of each kind.
+**P3, measured: what the ruler keeps.** One vote per closed distinction, pooled over the 25 runs per arm that grew past
+four knots. Over all 40 runs per arm (R1): 28 of 200 at six kept against 32 of 268 free (14% against 12%), and 148
+against 199 short cycles.
 
 | | Kept ruler | Free growth |
 | --- | --- | --- |
@@ -276,4 +292,5 @@ What the results say:
 - The kept bases have no three-step shortcut (the free growths from the same seeds: 311) and 31 four-step ones (the
   free growths: 1,102). Every four-step shortcut on a kept base uses a cycle of seven or nine.
 - At four steps, on kept and free bases alike, the law read short only through a cycle of fewer than six or of an odd
-  count. Even counts above six never sufficed.
+  count. On these bases every minimal core of a four-step witnessing bond uses a short or odd count (R1). An even count
+  above six also occurred in 262 of the first cores.

@@ -379,6 +379,7 @@ evidence: results and their status come from the records each entry links.
 | [A321](#a321--a-members-bond-distance-is-read-over-the-distinctions-it-holds) | A member's bond distance is read over the distinctions it holds | scaffold | Assumed |
 | [A322](#a322--a-shortcuts-cause-is-read-at-a-core-a-minimal-set-of-knots-excluding-its-first-excluded-pattern) | A shortcut's cause is read at a core: a minimal set of knots excluding its first excluded pattern | scaffold | Assumed |
 | [A323](#a323--a-growth-keeps-its-ruler-by-refusing-any-knot-after-which-the-law-has-a-shortcut-three-steps-apart) | A growth keeps its ruler by refusing any knot after which the law has a shortcut three steps apart | scaffold | Assumed |
+| [A324](#a324--grown-even-patterns-the-free-growth-disc-rule-with-closings-only-at-even-counts-of-six-or-more) | Grown even patterns: the free-growth disc rule with closings only at even counts of six or more | scaffold | Assumed |
 
 ## Entries
 
@@ -6662,3 +6663,19 @@ evidence: results and their status come from the records each entry links.
   - 2026-11-29 · Referee R1: the counts recorded at shortfalls give no law for a deeper test; a no-shortcut test at every depth admits a closing at a count of 80 (the knots 012, 0·j·(j+1) for j = 2 to 79, and 0·1·80).
   - 2026-11-28 · Run: every refusal went through a cycle of fewer than six (337 of 337), and the test kept 20% of closed distinctions at six against 15% without it. The 31 selected kept witnesses at four steps all use seven or nine (wording corrected after R1). Another depth or a local check was not tested.
   - 2026-11-28 · Entered with the kept-ruler study's frozen design.
+
+### A324 · Grown even patterns: the free-growth disc rule with closings only at even counts of six or more
+
+**Assumed** · 2026-11-29 · scaffold
+
+- **Statement.** To check the even-count bound on patterns larger than an exhaustive list can hold, the free-growth
+  study's disc-rule growth is run with one more rule: a knot that would close a distinction at a count other than an
+  even count of six or more is refused, leaving the distinction count as it was. Its closing biases, seeds, 80-knot cap
+  and stall are the free-growth study's.
+- **Why.** The rule keeps every grown pattern an even patch, so the bound applies to each, and the growth reaches sizes
+  the enumeration cannot.
+- **Rests on it.** The even-count study's P3. [Design](../research/EVEN-BOUND-20261129-001/README.md)
+- **Challenge.** Grow even patterns another way, for example by closing at fixed counts of eight or ten, or by a
+  weighting that favours closings, so that large counts off the selvage appear more often.
+- **History.**
+  - 2026-11-29 · Entered with the even-count study's frozen design.

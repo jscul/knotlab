@@ -220,3 +220,60 @@ Its findings and what changed:
    - Words: no phrases from space for the program's objects; units for every count.
 5. **Notes.** Hand items 1–3 hold. The short-cause study's direction 2 and its open question on the literature's
    systolic class are answered by the ten-knot patch: the no-shortcut lower bound fails there at four steps.
+
+## Results (run of 28 November 2026, 1,140 s with four workers, peak 48 MiB in the parent)
+
+Run as frozen at `a152001e2` (unit `kept-ruler-run`). 40 growths with the ruler test and 40 without. 25 seeds of each
+kind grew past four knots (17 at closing bias 0.6, 8 at 0.9); the other 15 closed into the four-knot pattern at once,
+the same with and without the ruler (hand item 2). One kept growth stopped early: at closing bias 0.9, seed 9, it was
+stuck at 9 knots, with cycles of four, five and five, after 46 ruler refusals.
+
+**Gates: all six hold.**
+- (i) With the ruler off, seeds 0–9 reproduce the free-growth study's archived bases knot for knot (20 of 20).
+- (ii) Three-step shortcuts equal the short-cause study's reader's on all 50 bases read.
+- (iii) Four-step verdicts equal the short-cause reader's on the sampled pairs.
+- (iv) Every kept base is faithful at its end and has no three-step shortcut.
+- (v) Every refusal core and four-step core is of a confirmed bond, minimal, and neither it nor the set of all knots
+  on its distinctions is a patch of the endless six-regular weave.
+- (vi) On the five hand-built patterns the reader equals the truth table.
+
+**P1 holds (replication).** All 337 refusals go through a cycle of fewer than six: the core of the first shortcut found
+on each candidate pattern uses one. 79 of the refusals would have closed a distinction (at 4 to 10 knots), and 258
+would have closed nothing. Median core: 5 knots.
+
+**P2 holds.** All 1,133 four-step shortcut cores (31 on kept bases, 1,102 on free growths) use a cycle of fewer than
+six or of an odd count. Without the two free bases read before the freeze, 987 of 987.
+- The kept bases' 31 cores all use an odd count above six (7 or 9); 12 also use a short cycle. The free growths'
+  1,102 split into 517 using only short cycles, 580 using both and 5 using only odd counts above six.
+- Even counts above six (8, 10, 12, 14) appear in 262 cores, always beside a short or odd one.
+
+**P3, measured: what the ruler keeps.** One vote per closed distinction, pooled over the 25 bases of each kind.
+
+| | Kept ruler | Free growth |
+| --- | --- | --- |
+| Closed distinctions | 140 | 208 |
+| at 4, 5, 6, 7, 8 knots | 71, 17, 28, 9, 9 | 93, 46, 32, 22, 5 |
+| at 9 or more | 6 (9, 9, 9, 10, 10, 12) | 10 (9, 9, 10, 10, 11, 11, 11, 12, 13, 14) |
+| Share at six | 20% | 15% |
+| At a cycle of fewer than six | 88 | 139 |
+| of them with every co-knotted distinction closed | 5 | 23 |
+| their co-knotted distinctions on the selvage | 252 of 369 | 328 of 602 |
+
+**P4, measured, by closing bias.**
+
+| | 0.6, kept / free | 0.9, kept / free |
+| --- | --- | --- |
+| Bases grown past four knots | 17 / 17 | 8 / 8 |
+| Ruler refusals; of them closing a distinction | 139; 22 (6 at 4, 10 at 5, 2 at 6, 2 at 7, 1 at 9, 1 at 10) | 198; 57 (10 at 4, 30 at 5, 5 at 6, 8 at 7, 2 at 8, 2 at 10) |
+| Three-step shortcuts | 0 / 116 | 0 / 195 |
+| Four-step shortcuts / four-step pairs | 21 of 12,555 / 455 of 12,347 | 10 of 4,061 / 647 of 4,230 |
+| Kept bases with four-step shortcuts; of them with a cycle of fewer than six | 3; 3 | 3; 3 |
+| Kept bases with no cycle of fewer than six; of them with four-step shortcuts | 3; 0 | 0; 0 |
+
+What the results say:
+- The ruler test refuses only through cycles of fewer than six, and it does not select six. It keeps fewer short
+  cycles than free growth, and fewer of those with every co-knotted distinction closed, but still 88 of them.
+- The kept bases have no three-step shortcut (the free growths from the same seeds: 311) and 31 four-step ones (the
+  free growths: 1,102). Every four-step shortcut on a kept base uses a cycle of seven or nine.
+- At four steps, on kept and free bases alike, the law read short only through a cycle of fewer than six or of an odd
+  count. Even counts above six never sufficed.

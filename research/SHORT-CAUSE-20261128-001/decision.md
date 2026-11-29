@@ -70,7 +70,7 @@ reading was chosen after the results and is not frozen.
 | # | Direction | Payoff | Concreteness | First step → stop when | Status |
 | --- | --- | --- | --- | --- | --- |
 | 1 | A growth that keeps its ruler: grow by the free-growth study's rules, keeping each knot only while the not-all-equal law also has no shortcut within three steps. Does the growth refuse cycles of fewer than six, and what does it keep? | 3/3 — Barrier | 2/3 — Testable | Time a three-step check after each knot on the disc rule at closing bias 0.6, ten seeds → grown bases with their cycle counts and a four-step reading, or a stop on its cost | Selected · awaiting go-ahead |
-| 2 | The weave-heights theorem beyond six: on a patch whose every distinction off the selvage is at a cycle of six or more, does every bond holding two distinctions have at least steps + 2 members? | 2/3 — Theorem | 2/3 — Testable | Read every pair of hand-built patches with cycles of seven and eight to a stated size → a proof by the weave-heights method, or a patch that breaks it | Alternative · deferred |
+| 2 | The weave-heights theorem beyond six: on a patch whose every distinction off the selvage is at a cycle of six or more, does every bond holding two distinctions have at least steps + 2 members? | 2/3 — Theorem | 2/3 — Testable | Read every pair of hand-built patches with cycles of seven and eight to a stated size → a proof by the weave-heights method, or a patch that breaks it | Answered no (28 November 2026, below) |
 | 3 | Systolic patterns that branch: does a ball of the literature's Ã2 building of order two, where every pair is in three knots and every distinction's link is the literature's Heawood graph, have no shortcut (R1: test the lower bound, and report excess and unbonded pairs apart)? | 2/3 — Theorem | 2/3 — Testable | Build a ball of the building, check that the law reads it faithfully, read every pair two and three steps apart → no shortcut, or the first one found | Alternative · deferred |
 | 4 | Freeze the reading chosen after the run: on fresh growth, does every shortcut core use one of the three departures of the base? | 1/3 — Incremental | 3/3 — Ready | Grow seeds 10–19 at the three rules and closing biases, freeze the reading, read every three-step pair → every core covered, or the first that is not | Alternative · deferred |
 
@@ -180,3 +180,14 @@ hand-built patterns. Its two Blocks and its fixes were adopted (README, "Review 
     the referee's ten-knot pattern in it has a pair four steps apart at bond distance six (R1).
   - What this adds: the literature's condition governs routes; here it would govern the law's own bonds.
   - Cheapest test: directions 2 and 3.
+
+**Note, 28 November 2026 (the kept-ruler study's design, `KEPT-RULER-20261128-001`).** Direction 2 and the open question
+above are answered no. A patch of ten knots, 345, 458, 4812, 5810, 81013, 81218, 81314, 81418, 121825 and 131415, has
+Euler count 1 and one selvage. Its one distinction off the selvage is at a cycle of seven, and no selvage distinction
+holds more than three knots. Distinctions 3 and 15 are four steps apart, and {3, 15, 8, 10, 25} is a bond of five: 30
+of 32 patterns, checked over all 212 states and by the canonical checker. So their bond distance is four, below steps
+plus one. The patch is in the literature's systolic class, so the no-shortcut lower bound fails there at four steps. It
+first appeared in a kept-ruler pilot growth. The pre-freeze reviewer found the same patch on this study's archive, on
+the disc base at closing bias 0.3, seed 3, where it gives two four-step shortcuts. Only three steps were read here, so
+no claim of this record changes. Cycles of eight made no four-step shortcut in that reviewer's 25 growths and
+hand-built patterns; the kept-ruler study tests this (its P2).

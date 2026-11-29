@@ -6678,4 +6678,5 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Grow even patterns another way, for example by closing at fixed counts of eight or ten, or by a
   weighting that favours closings, so that large counts off the selvage appear more often.
 - **History.**
+  - 2026-11-29 · Run: all 40 grown patterns are even and faithful and read exactly at three and four steps; their closed distinctions are 61 at six, 7 at eight and 3 at ten.
   - 2026-11-29 · Entered with the even-count study's frozen design.

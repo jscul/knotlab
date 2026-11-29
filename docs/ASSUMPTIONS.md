@@ -6660,3 +6660,4 @@ evidence: results and their status come from the records each entry links.
   without refusing, so that what the law reads is recorded but not enforced.
 - **History.**
   - 2026-11-28 · Entered with the kept-ruler study's frozen design.
+  - 2026-11-28 · Run: every refusal went through a cycle of fewer than six (337 of 337), and the test kept 20% of closed distinctions at six against 15% without it. Its blind spot at four steps is the odd count (every four-step shortcut left on a kept base uses a cycle of seven or nine). Another depth or a local check was not tested.

@@ -1,6 +1,11 @@
 # Does the one-rule step stack twice? What stands
 
 
+> **Reading settled 2026-11-30.** The coordinator has since said the crossing reading is the one meant: A332 asks for
+> the same relation at every layer, and each first-layer knot takes one distinction from each block. That is recorded as
+> register entry A334, with the within-block reading as the named alternative, not shown and untested above two holders.
+> On the crossing reading the result stands: the tower stands at every height on built stages (proved).
+
 > **Referee R1: refuted, one Block** ([report](referee-R1/report.md)). **Block (which members bind):** the question asked
 > that the three members of each upper block be a strict bound triple. Both carriers instead bind six crossing triples
 > (one member from each upper block, the stock-take pattern one layer up) and the top. The three readings within each

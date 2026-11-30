@@ -6208,10 +6208,10 @@ says which it reaches:
    back as its own start.
 
 The first step of the second rung is reached on some starts (below). Under
-not-all-equal a relation of the same form one layer up exists, and ordinary
-growth builds stages that carry it; whether it is a second layer rather than a
-fixed arrangement of clauses, a step that repeats again, and the third rung,
-are not shown.
+not-all-equal, with one reading rule at every layer, the step stands at every
+height on stages built by hand (proved), and some growth laws make its first
+layer; growth making two layers from a small start, and the third rung, are
+not shown.
 
 **The question.** If a whole-held fact is a fact of the whole that no part
 holds, it might in turn serve as a distinction: two values, open until fixed.
@@ -6357,6 +6357,43 @@ refuted by its referee, who found the step one layer up;
 [one layer up, made by growth](research/UPPER-GROWN-20261127-001/decision.md),
 refuted by its referee, who found growth making it).
 
+**One reading rule at every layer (computed and proved, refereed).** The
+steps above change their reading from layer to layer: agreements, then "both"
+and "either". A cleaner test reads every layer the same way and binds it by the
+first layer's own law. Read a block of three distinctions by its majority,
+which flips when every distinction flips. Ask that three blocks' majorities take
+exactly the six not-all-equal words. Under a strict control, no block may hold
+two places of one knot. Then:
+
+- On a connected stage with a distinction held by only one knot, strict
+  majorities can never be so bound (proved). Every stage ordinary growth makes
+  is such a stage, so ordinary growth makes none, and neither do the two
+  fresh-count rivals.
+- Among stages where every distinction is held twice, exactly two kinds bind
+  them, both of six knots (proved). The stage of six knots
+  (a1 b1 c1), (a2 b2 c2), (a3 b3 c3), (a1 b1 c2), (a2 b2 c3) and (a3 b3 c1) is
+  one, and it binds the majorities of the a's, the b's and the c's.
+- Uniform addition of missing knots does make one layer: 35 of 268,837 sets of
+  six knots on nine distinctions, counting each set once. Growth by co-knotted
+  pairs also reaches one.
+- The same step stacks. Take one majority from each block at the next layer, as
+  each knot takes one distinction from each block (register entry A334). The
+  step then stands at every height on built stages, with 6^h knots and 2^h
+  holders a distinction, every law needed (proved). At height two, three
+  holders suffice and two never do.
+- Uniform addition reaches two layers only from a prepared stage: from a
+  35-knot preparation it draws the closing law first with chance 1/2,890. From
+  nothing, its chance is below 1e-28. Whether co-knotted pairs grown from one
+  knot reach it is open.
+
+So the tower stands at every height on built stages, and growth makes its first
+layer rarely. Not shown: growth making two layers from a small start, and
+recursion, since the stack is built by substitution, not fed back by growth
+([one reading rule](research/ONE-RULE-20261130-001/decision.md),
+[closed stages](research/STRICT-CLOSED-20261130-001/decision.md),
+[two layers](research/TWO-STACK-20261130-001/decision.md), each refuted in
+part by its referee).
+
 **Frequencies, under a named weighting.** Weight every allowed state the same.
 On a start with no ring, the mean of the product of two distinctions' signs is
 then a product along the route between them, −1/(2^(a−1) − 1) for each knot of
@@ -6393,6 +6430,7 @@ with nothing nested by hand.
 | A tower's first step: facts held by the whole, bound by a rule that passes the knot test and that nothing outside supplies, where before the step they were not such facts | reached for facts read by no single knot on built starts, and on sampled ones when a small change is any change of at most five distinctions; for facts held by no part, on one sampled start under the shortest changes and, at a larger scale, on 8 of 12 three-ring built starts read for the families' facts and 4 of 12 for the whole rings': the rule is the start's own sum of knot laws, and growth makes the bound parities facts ([the built binding](research/BUILT-BINDING-20261126-001/decision.md), computed, refereed); under the forbidding cuts one knot's law makes the rule itself |
 | A tower: the step repeated, the bound layer keeping facts of its own | open. The families' facts obey exactly one relation, the sum of all the start's laws (proved), but sums of them can be carried on their own: on a start of three rings of four knots the three rings' facts obey one rule and the first ring's fact with its two half-ring facts another, five facts on separate carriers held by no part, so two second-layer knots share a fact; and a third-layer knot exists under a reading we choose ([the third layer](research/THIRD-LAYER-20261126-001/decision.md), refuted by its referee). What growth itself selects is only partly settled: the least change flipping exactly two families' facts costs a shortest chain of steps d + 2t + 2, d the families' distance in the start (proved, refereed), so at a fixed scale the start's distances fix which cluster facts are kept, level by level; but the same places carry knots meeting as a tree or in a loop, so growth does not fix the knots ([selected knots](research/SELECTED-KNOTS-20261127-001/decision.md), refuted by its referee), and the tree is read off distances only once the families are named ([the pair cost](research/TREE-PROOF-20261127-001/tree_proof.md), refereed) |
 | The same under not-all-equal | a fact held by the whole: a grown three-knot ring binds three agreements in one clause that needs all four laws, with no knot reading any of them; growth picks none of its three versions, and a three-valued relation needs no choice; such clauses are common before growth; eight of them bind again one layer up on 49 of the 85 kinds of closed twelve-knot system, and ordinary growth builds, in one round from a built ten-knot start, a stage carrying such a step with every law needed, and builds chains of eight that carry the four-clause form on most growing census starts; the tests used cannot tell this from a fixed arrangement of clauses; which readings growth selects is open ([the not-all-equal layer](research/NAE-LAYER-20261127-001/decision.md) and [the grown ring's clauses](research/RING-BOND-20261127-001/decision.md), both refuted by their referees); under the equal weighting the whole carries a frequency no table of one, two or three distinctions shows ([the weights](research/NAE-WEIGHTS-20261127-001/decision.md), refereed) |
+| The tower with one reading rule (block majorities bound by not-all-equal) | stands at every height on built stages, every law needed (proved); never on a stage with a distinction held once, so ordinary growth makes none (proved); uniform addition of missing knots makes one layer, 35 of 268,837 six-knot sets, and two layers only from a prepared stage; growth making two layers from a small start not shown |
 | A pattern that grows back into itself (recursion) | not shown: growing a start and then exchanging it gives the start back only when we pin its loose values, which ordinary growth never does, and the exchange is ours; no free return or cycle on the iterations tested ([recursion's lead](research/RECURSION-LEAD-20261126-001/decision.md), refereed); parts that copy themselves (lesson 8.7) copy under laws added by hand. Two leads, not results: a part released by ordinary growth that itself keeps releasing parts, proved under both laws, where the second level depends on which released pattern an observer's test recognizes ([generators](research/GENERATORS-20261120-001/nested.md)); and two knots sharing one distinction compose into one knot exactly when they can force it to opposite values ([composition](research/BASE-THREE-20261021-001)) |
 
 ### 12.4 Two kinds of contradiction

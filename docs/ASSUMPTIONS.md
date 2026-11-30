@@ -389,6 +389,7 @@ evidence: results and their status come from the records each entry links.
 | [A331](#a331--the-swap-chain-sizes-12-24-and-36-knots-two-starts-steps-and-the-discarded-half) | The swap chain: sizes 12, 24 and 36 knots, two starts, steps and the discarded half | scaffold | Assumed |
 | [A332](#a332--a-step-of-the-tower-uses-the-same-reading-rule-and-the-same-kind-of-relation-at-every-layer) | A step of the tower uses the same reading rule and the same kind of relation at every layer | reading | Assumed |
 | [A333](#a333--a-ring-that-regrows-its-own-pattern-every-round-is-repetition-not-recursion) | A ring that regrows its own pattern every round is repetition, not recursion | reading | Assumed |
+| [A334](#a334--a-tower-step-reads-one-member-of-each-block-as-the-first-layers-knots-hold-one-distinction-of-each-block) | A tower step reads one member of each block, as the first layer's knots hold one distinction of each block | reading | Assumed |
 
 ## Entries
 
@@ -6843,3 +6844,23 @@ evidence: results and their status come from the records each entry links.
   growth law can have.
 - **History.**
   - 2026-11-30 · Entered on the coordinator's request.
+
+### A334 · A tower step reads one member of each block, as the first layer's knots hold one distinction of each block
+
+**Assumed** · 2026-11-30 · reading
+
+- **Statement.** In the tower with one reading rule (A332), the relations one layer up take one reading from each upper
+  block (the crossing reading), just as each first-layer knot holds one distinction from each block. A step one layer
+  higher therefore binds crossing triples of the readings below, not the three readings within one upper block. The
+  named alternative, the within-block reading, asks that the three members of each upper block be a bound triple
+  themselves.
+- **Why.** Adopted on the coordinator's call of 30 November 2026, after the referee of `TWO-STACK-20261130-001` found the
+  built carriers bind crossing triples while the coordinator's earlier wording had asked for within-block ones; the
+  coordinator judged its wording the error, since A332 asks for the same relation at every layer.
+- **Rests on it.** The verdict that the one-rule step stacks at every height on built stages (`TWO-STACK-20261130-001`,
+  refereed) and lesson 12.3's account of it.
+- **Challenge.** The within-block reading is not shown: with two holders, three disjoint bound triples covering the nine
+  readings always let all eight top words occur (that study's referee), and nothing was tried above two holders. A
+  construction meeting it with more holders, or an argument that it is the natural reading, would challenge this entry.
+- **History.**
+  - 2026-11-30 · Entered on the coordinator's call.

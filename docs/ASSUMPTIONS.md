@@ -385,6 +385,8 @@ evidence: results and their status come from the records each entry links.
 | [A327](#a327--an-original-zero-paid-sibling-bit-directly-reaches-a-one-input-birth-on-the-001-founder) | An original zero-paid sibling bit directly reaches a one-input birth on the 001 founder | working premise | Overturned |
 | [A328](#a328--coherently-compare-the-two-paid-bits-at-the-first-sibling-join-using-a-value-reference) | Coherently compare the two paid bits at the first sibling join using a value reference | scaffold | Assumed |
 | [A329](#a329--the-six-leads-pilots-choices-local-proposals-one-odd-patches-and-patches-weighted-once-up-to-relabelling) | The six-leads pilots' choices: local proposals, one-odd patches, and patches weighted once up to relabelling | scaffold | Assumed |
+| [A330](#a330--every-patch-read-faithfully-to-three-steps-weighted-equally-within-the-starts-swap-class) | Every patch read faithfully to three steps, weighted equally within the starts' swap class | scaffold | Assumed |
+| [A331](#a331--the-swap-chain-sizes-12-24-and-36-knots-two-starts-steps-and-the-discarded-half) | The swap chain: sizes 12, 24 and 36 knots, two starts, steps and the discarded half | scaffold | Assumed |
 
 ## Entries
 
@@ -6768,3 +6770,36 @@ evidence: results and their status come from the records each entry links.
   - Leads 1 and 3: patches weighted by their number of labelled copies, or larger patches by a chain.
 - **History.**
   - 2026-11-30 · Entered with the pilots.
+
+### A330 · Every patch read faithfully to three steps, weighted equally within the starts' swap class
+
+**Assumed** · 2026-11-30 · scaffold
+
+- **Statement.** The chain study weights every patch of n knots that the not-all-equal law reads faithfully to three
+  steps equally, each counted once up to relabelling, within the class that swaps (remove a knot, add one) connect to
+  its two starts. At 12 knots that class holds 11,750 of the 11,754 such patches.
+- **Why.** It is the long-run weighting of a growth that can remove as well as add knots and whose only refusals are
+  the law's own, so the order in which distinctions reach four or six cannot decide.
+- **Rests on it.** The chain study's predictions. [Design](../research/SIX-CHAIN-20261130-001/README.md)
+- **Challenge.** Weight each patch by its labelled copies (one over its automorphisms), by the four-step check too, or
+  by a weight per closed distinction or per knot.
+- **History.**
+  - 2026-11-30 · Entered with the chain study's frozen design.
+
+### A331 · The swap chain: sizes 12, 24 and 36 knots, two starts, steps and the discarded half
+
+**Assumed** · 2026-11-30 · scaffold
+
+- **Statement.** The chain study samples its weighting by a Metropolis–Hastings chain that swaps one knot at a time.
+  - Sizes are fixed at 12, 24 and 36 knots, with 16 chains at each: 8 from a patch of the six-regular weave and 8
+    from n knots in a row.
+  - The chains run 50,000, 50,000 and 30,000 steps. A sample is recorded every 50 steps, and the first half of each
+    chain is discarded.
+  - P1's margin for a level share is 0.03.
+- **Why.** Pilots showed the starts forgotten within about 150 steps, an autocorrelation of 1 to 3 samples, and a run
+  of about an hour at these settings.
+- **Rests on it.** The chain study's estimates and its convergence condition.
+  [Design](../research/SIX-CHAIN-20261130-001/README.md)
+- **Challenge.** Other starts, longer chains, larger sizes, or moves that add and remove knots with a weight per knot.
+- **History.**
+  - 2026-11-30 · Entered with the chain study's frozen design.

@@ -6688,7 +6688,9 @@ that earlier records used in two senses.
   freeze no distinction, tie no pair, and leave no hollow triple except the
   pattern's own knots, so that the knots can be read back from the allowed
   states (lesson 4.7). A distinction is **frozen** when it takes one value in
-  every allowed state.
+  every allowed state. A law reads a pattern **faithfully to d steps** when it
+  reads it faithfully and no two distinctions at most d steps apart are a
+  shortcut; faithfully is the same as faithfully to two steps.
 - **Periodic.** A base is periodic when one block of distinctions and knots
   repeats at every whole number, one shift, or at every pair of whole numbers,
   two shifts (lesson 4.7): the literature's periodic hypergraph over ℤ or ℤ².

@@ -382,6 +382,8 @@ evidence: results and their status come from the records each entry links.
 | [A324](#a324--grown-even-patterns-the-free-growth-disc-rule-with-closings-only-at-even-counts-of-six-or-more) | Grown even patterns: the free-growth disc rule with closings only at even counts of six or more | scaffold | Assumed |
 | [A325](#a325--the-four-step-check-a-growth-refusing-any-knot-after-which-a-pair-four-steps-apart-lies-in-a-bond-of-four-or-five) | The four-step check: a growth refusing any knot after which a pair four steps apart lies in a bond of four or five | scaffold | Assumed |
 | [A326](#a326--closings-read-per-distinct-trial-one-knot-proposed-on-one-pattern) | Closings read per distinct trial: one knot proposed on one pattern | scaffold | Assumed |
+| [A327](#a327--an-original-zero-paid-sibling-bit-directly-reaches-a-one-input-birth-on-the-001-founder) | An original zero-paid sibling bit directly reaches a one-input birth on the 001 founder | working premise | Overturned |
+| [A328](#a328--coherently-compare-the-two-paid-bits-at-the-first-sibling-join-using-a-value-reference) | Coherently compare the two paid bits at the first sibling join using a value reference | scaffold | Assumed |
 
 ## Entries
 
@@ -4381,6 +4383,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The selected growth, closing and motion preparations, their history controls and schedulers, the supplied squared-weight instrument, and its conditional state after each outcome in [the erasure design](../research/JOINT-PARENTS-AND-ERASURE-20261120-001B/preregistration.md).
 - **Challenge.** Keep an old which-word record, omit it, supply a complementary read of it, and interchange the outcome names. Compare the observed probabilities for the two singletons and the equal pair at each sign. A subsequent ordinary event that exploits their relative sign on the same preparation would change the physical conclusion.
 - **History.**
+  - 2026-11-29 · For the two-input sibling join, keeping either paid value in an untouched identifying record makes both sign arms write 1 with probability 1/4, even at the strongest calibrated coherent setting. [Sibling sign and ordinary records](../research/SIBLING-SIGN-RECORD-20261129-001/decision.md)
   - 2026-11-21 · The previously known three-child clean score 54/95 requires the successful erasure port. Two separately drawn matching ends reproduce its ordinary frequencies with probability 95/4374, whereas the coherent port occurs with probability 95/216. Counting all coherent outcomes recovers the retained state. [Spent pasts and two shared names](../research/SPENT-PASTS-AND-TWO-SHARED-NAMES-20261121-001/decision.md)
   - 2026-11-21 · Conditioning on the actual firing or on the classical controller's setting forces zero contrast. Forgetting such a record later keeps that zero. A distinguished output in a supplied signed measurement instead permits the whole-word contrast 1/4. [Study](../research/SHARED-DONOR-AND-SIGN-RESPONSE-20261121-001B/results.md)
   - 2026-11-20 · A supplied marked erasure on the positive not-all-equal ternary leaves a relative minus with probability 1/6. All 1,115 elementary outcomes of the 138 physical readings agreed between independently crossed signs. K2 alone states which positive completions exist. [Study](../research/JOINT-PARENTS-AND-ERASURE-20261120-001B/results.md)
@@ -4898,6 +4901,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The named start, two source actions, complete original state and alternative reference preparations, identified physical receiver and comparisons, orientation of local slots, one received batch, and the specified interruption. For secondary guessing odds give the sends equal weight and choose uniformly among each funded child’s allowed fresh words conditional on its actual inputs.
 - **Challenge.** Compare intact and interrupted carriers against the sham, the immediate receivers and a child of both affected parents. Vary whether a partner’s paid value is fixed and known, fixed but hidden, or varied between prescribed preparations. Compare complete possible records, their individual marks, and weighted probabilities separately.
 - **History.**
+  - 2026-11-29 · The later one-input reader writes a fresh 11 with chances 1/3 and 0 on the two named mixed input words. Its exchanged partner reverses the rates and their equally weighted read gives 1/6 in both cases. [Sibling sign and ordinary records](../research/SIBLING-SIGN-RECORD-20261129-001/decision.md)
   - 2026-11-22 · On the marked five-founder clock, matching current holdings and their next paid marks can conceal zero versus one prior signals even with the enrolled roles and age supplied. Parity preserves the latest disagreement in the pair of fresh bits. The prior signal is recoverable from two coholding steps with the predecessor identified. A supplied pointer to its old inputs changes that reading. With the return flag, payer roles, a known outgoing slot and an added conditional copy, one mark can carry count modulo two. [Sole payments and successor counts](../research/SOLE-PAYMENTS-AND-SUCCESSOR-COUNTS-20261122-001/decision.md)
   - 2026-11-22 · Opened for the [hidden sender mark study](../research/HIDDEN-SENDER-MARKS-20261122-001A/preregistration.md).
   - 2026-11-22 · After its one positive funding event the fixed receiver retains the same complete reading on every further ordinary cut. A second source request cannot create a second local receipt. [Repeated sends to the same receiver](../research/REPEATED-SENDS-20261122-001/decision.md)
@@ -6493,6 +6497,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The siblings’ dependent equal/mixed table and the coherent score above two use the chosen class weighting and the fixed founder. [Birth sign and joint sibling weights](../research/BIRTH-SIGN-WEIGHT-20261127-001/decision.md)
 - **Challenge.** Keep single-birth probabilities fixed using reinforcement, compare a shared random draw, allow all founder words, and change the stopping horizon. All were checked. Separation by knots depends on the chosen founder.
 - **History.**
+  - 2026-11-29 · On the fixed 001 founder the first-round equal-class weighting gives the unused one-paid sibling probabilities 1/2, 1/4 and 1/4. Uniform named words change the unconditional write. Both source signs still have identical ordinary complete histories under each weighting. [Sibling sign and ordinary records](../research/SIBLING-SIGN-RECORD-20261129-001/decision.md)
   - 2026-11-27 · Entered with the exploratory studies and their independent controls.
 
 ### A312 · Prepare coherent sibling words and measure combinations of the permitted changes
@@ -6504,6 +6509,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The fixed-questions score 2.1078403054, the need to distinguish two kinds of dephasing, and the comparison with a classical common list all use this specified reading. [Birth sign and joint sibling weights](../research/BIRTH-SIGN-WEIGHT-20261127-001/decision.md)
 - **Challenge.** Use fully mixed named words, class dephasing, two independent preparations, the other weighting, opposite zero-mode convention, or either actual one-bit toggle. A growth-derived alternative must give a different answer record at identical ordinary word probabilities.
 - **History.**
+  - 2026-11-29 · The original nine-word signs were crossed on a receiver made by growth. Coherent consumption at the first two-input join is a separate supplied operation. Changing its phase or keeping a perfect copy can remove the contrast. [Sibling sign and ordinary records](../research/SIBLING-SIGN-RECORD-20261129-001/decision.md)
   - 2026-11-27 · Entered with the exploratory studies and their independent controls.
 
 ### A313 · Read a parity knot, and each reader's pair, as one toy bit of Spekkens's toy theory
@@ -6718,3 +6724,25 @@ evidence: results and their status come from the records each entry links.
   trial by the chance the growth proposes it.
 - **History.**
   - 2026-11-29 · Entered with the six-weight study's frozen design.
+
+### A327 · An original zero-paid sibling bit directly reaches a one-input birth on the 001 founder
+
+**Overturned** · 2026-11-29 · working premise
+
+- **Statement.** The proposed one-birth sign test placed a one-input, two-fresh birth immediately after the first sibling word.
+- **Why.** The source has a one-bit reduced preparation, and a one-input birth has two common fresh words on which to compare its alternatives.
+- **Rests on it.** This assumption only concerned where to perform the proposed test. The earlier nine-word sibling calculation uses the original first round. [Sibling sign and ordinary records](../research/SIBLING-SIGN-RECORD-20261129-001/decision.md)
+- **Challenge.** Follow the actual paid distinctions. All three next births consume two bits and write one. The first later variable one-input birth appears in round four.
+- **History.**
+  - 2026-11-29 · Entered as overturned after the allocation replay corrected the proposed location. The actual early join and the later one-input control were both tested.
+
+### A328 · Coherently compare the two paid bits at the first sibling join using a value reference
+
+**Assumed** · 2026-11-29 · scaffold
+
+- **Statement.** For the rival two-input join, allow both paid values to be consumed coherently and set the relative phase of its two mixed alternatives. A supplied reference that reverses with the values can fix the real sign.
+- **Why.** Every allowed setting preserves the four ordinary chances for separately supplied inputs. Their values alone leave the coherent comparison undetermined.
+- **Rests on it.** The conditional rates 1/3 and 1/6 for the original nine-word source use an aligned comparison. The ordinary receiver and its value calibration use the existing growth law. [Sibling sign and ordinary records](../research/SIBLING-SIGN-RECORD-20261129-001/decision.md)
+- **Challenge.** Compare raw input exchange, value reversal, a transported reference, a quarter-turn phase and an untouched identifying copy. The model would have to bring the reference to the birth and provide the operation that compares the two inputs.
+- **History.**
+  - 2026-11-29 · Entered with the sharp two-input response. The ordinary join and both raw symmetries give equal rates for the two signs.

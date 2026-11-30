@@ -52,4 +52,40 @@ The ordinary enumeration and the independent replay used separate probability ca
 
 ## Verification
 
-The 28 study files passed the scoped checks. Replaying the producer and the independent calculation reproduced all scientific values, and both proof checkers passed. The terminal scope, discovery disposition, public assumptions register and 42 relative links checked successfully. The wider workspace check still flags a separately edited sentence in the project's instructions on coordinating tasks.
+The 28 study files passed the scoped checks. The two implementations matched all 4,590 complete histories and their exact weights entry by entry under each of the two weightings. Replays reproduced all scientific values and both proof checkers passed. The terminal scope, discovery disposition, public assumptions register and 42 relative links checked successfully. The wider workspace check still flags a separately edited sentence in the project's instructions on coordinating tasks.
+
+## Final report as sent
+
+2026-11-29 18:31 PST
+
+**The first actual receiver distinguishes the two sibling words. Reversing the source sign leaves its answer unchanged.** With the founder fixed at `001`, the receiver wrote `1` with probability **2/3** after the sibling word `01` and **1/6** after `10`. We then reversed the sign of both mixed words together relative to `11`, keeping all nine joint word probabilities fixed. The same receiver wrote `1` with probability **1/4 in both cases**. An independent calculation matched all **4,590** ordinary histories through round five. [Study](https://github.com/jscul/knotlab/blob/main/research/SIBLING-SIGN-RECORD-20261129-001/decision.md) · [Independent replay](https://github.com/jscul/knotlab/blob/main/research/SIBLING-SIGN-RECORD-20261129-001/review/report.md)
+
+The **one-input reader** occurs later. It wrote a fresh `11` with probability **1/3** after its local pair `01` and **0** after `10`. Following the original sign through growth gave **25/144 on both signs**. Deliberately preparing the sign-bearing bit at that later birth and supplying a coherent interaction there gave **29/108 versus 13/108**. [One-input test](https://github.com/jscul/knotlab/blob/main/proofs/SIBLING-SIGN-RECORD-20261129-001B/SIBLING-SIGN-RECORD-20261129-001B-P001_spent_bit/proof.md)
+
+**At the first two-input join, a different rule can record the original sign.** If the birth coherently compares both incoming bits, it can write `1` with probabilities **1/3 and 1/6** on the two signs. We proved that **1/6 is the largest possible gap** consistent with its ordinary response to each of the four input pairs. Leave an untouched copy of either input outside the comparison and both answers return to **1/4**. [Proof](https://github.com/jscul/knotlab/blob/main/proofs/SIBLING-SIGN-RECORD-20261129-001B/SIBLING-SIGN-RECORD-20261129-001B-P001_spent_bit/actual_join.md)
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Record the original sibling sign | Partially successful | The ordinary receiver records a word difference. The rival records a sign difference. |
+| Later one-input reader | STOP on this source | All complete ordinary histories agree. |
+| Quantum question | Open | Growth supplies the receiver. The coherent comparison still has to come from a law. |
+| G18 Comparing growth laws | Obstruction learned | Both laws now answer the same calibrated question. |
+
+**Next step:** Research directions — No next action selected.
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Derive the comparison from what both parents pass | 3/3 | 1/3 | Specify the interaction and its reference → a sign difference survives relabelling | Alternative · deferred |
+| 2 | Vary how much an input copy retains | 1/3 | 3/3 | Vary the copy → recover the proved response | Alternative · deferred |
+
+I’d reopen this test for a rule that lets the two donors pass the equal value they originally received as a reference **and** compare the two alternatives. Their child currently receives neither original distinction. More ordinary rounds give the same answers on the two signs.
+
+**Corrections:** My proposed immediate one-input birth is blocked on this founder. All three next births take two inputs. The first variable one-input birth occurs in round four and feeds its reader in round five.
+
+**Goals:** G18 now has a sharp test for turning a relative sign into an ordinary answer.
+
+**Assumptions:** A327 records the overturned placement. A328 records the supplied two-input comparison.
+
+**Scaffolds:** The positive sign result uses a coherent operation and an aligned phase reference. The ordinary tests used a reader chosen before seeing the values.
+
+The study checks passed. One pre-existing workspace check still flags wording in the project instructions. [Verification](https://github.com/jscul/knotlab/blob/main/research/SIBLING-SIGN-RECORD-20261129-001/decision.md#verification)

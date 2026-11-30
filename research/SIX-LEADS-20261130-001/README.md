@@ -74,7 +74,9 @@ to seven.
 - The free-growth loop with one change: the third distinction is drawn among those sharing a knot with the chosen
   pair, with probability equal to the closing bias, and otherwise a new one. Closings then come often and the selvage
   stays short.
-- Two arms: faithfulness only, and the three-step check. Seeds 200–215, closing biases 0.9 and 0.6, to 80 knots.
+- Arms: faithfulness only, and the three-step check, at seeds 200–215, closing biases 0.9 and 0.6, to 80 knots;
+  then both checks at closing bias 0.6. Each arm draws its own random stream, so the arms are separate samples, not
+  paired growths.
 - The code and outputs are `pilots/pilot2.py`, `pilots/pilot2.jsonl` and `pilots/pilot2_summary.json`.
 - On every pattern, the six-minus-count terms off the selvage and the three-minus-count terms on it summed to six, as
   Gauss–Bonnet requires (a check).
@@ -85,48 +87,59 @@ to seven.
 | Faithfulness only, 0.6 | 10 (0) | 0.25 | 49% / 17% / 5.20 |
 | Three-step check, 0.9 | 7 (3, at 11, 21 and 23 knots) | 0.51 | 67% / 13% / 4.74 |
 | Three-step check, 0.6 | 7 (0) | 0.19 | 57% / 15% / 4.82 |
+| Both checks, 0.6 | 7 (0) | 0.17 | 62% / 15% / 4.84 |
 
 **Reading.**
 - With 88% of the distinctions closed, the mean count is 5.69, near six. But four is still the most common count and
   six holds 10%, with counts up to 17 balancing the shortfall.
 - The sum rule fixes the mean, not the most common count. Adding the three-step check lowers the mean (4.7 to 4.8) and
-  raises four's share. At closing bias 0.9, three of seven such growths stop before 80 knots because every proposal is
+  raises four's share. Adding the four-step check changes little: it made 32 refusals in 4 of 7 growths, and four
+  stays at 62%. At closing bias 0.9, three of seven such growths stop before 80 knots because every proposal is
   refused.
 
-**Design to freeze.** The same two arms with the four-step check added, on seeds outside these, scoring whether four
-is the most common count and whether the checks lower the mean count.
+**Design to freeze.** The three arms grown in pairs from one random stream, on seeds outside these, scoring whether
+four is the most common count and whether the checks lower the mean count.
 
 ## Lead 4: do odd counts above seven read short?
 
 **Pilot.**
-- One-odd patches of depth 2 (k = 5 to 11) and depth 3 (k = 6, 7, 9, 11, 13), all read faithfully.
+- One-odd patches of depth 2 (k = 5 to 11), depth 3 (k = 6, 7, 9, 11, 13) and depth 4 (k = 6, 7, 9, 11), all read
+  faithfully.
 - Every pair three or four steps apart was read for a shortcut by the kept-ruler study's reader, an exact test for
   bonds of four and five.
 - Pairs five or six steps apart were read only for bonds of at most five. A bond of six would also make a shortcut at
   five steps, and it was not read.
-- The code and outputs are `pilots/pilot4.py`, `pilots/pilot4_radius2.txt`, `pilots/pilot4b.py` and
-  `pilots/pilot4b.jsonl`.
+- The code and outputs are `pilots/pilot4.py`, `pilots/pilot4_radius2.txt`, `pilots/pilot4b.py`,
+  `pilots/pilot4b.jsonl` (depth 3) and `pilots/pilot4c.jsonl` (depth 4).
 
-| k | Depth 2: shortcuts at three / four steps | Depth 3: bonds of at most five at three / four / five / six steps |
-| --- | --- | --- |
-| 5 | 5 of 30 / 0 of 10 | — |
-| 6 | 0 / 0 | 0 / 0 / 0 / 0 |
-| 7 | 0 / 7 of 42 | 0 / 7 of 196 / 0 / 0 |
-| 8 | 0 / 0 | — |
-| 9 | 0 / 0 | 0 / 0 / 0 / 0 (288, 342, 306 and 189 pairs) |
-| 10 | 0 / 0 | — |
-| 11 | 0 / 0 | 0 / 0 / 0 / 0 |
-| 13 | — | 0 / 0 / 0 / 0 |
+| k | Depth 2: shortcuts at three / four steps | Depth 3: bonds of at most five at three / four / five / six steps | Depth 4: the same |
+| --- | --- | --- | --- |
+| 5 | 5 of 30 / 0 of 10 | — | — |
+| 6 | 0 / 0 | 0 / 0 / 0 / 0 | 0 / 0 / 0 / 0 |
+| 7 | 0 / 7 of 42 | 0 / 7 of 196 / 0 / 0 | 0 / 7 of 420 / 0 / 0 |
+| 8 | 0 / 0 | — | — |
+| 9 | 0 / 0 | 0 / 0 / 0 / 0 (288, 342, 306 and 189 pairs) | 0 / 0 / 0 / 0 (531, 630, 720 and 693 pairs) |
+| 10 | 0 / 0 | — | — |
+| 11 | 0 / 0 | 0 / 0 / 0 / 0 | 0 / 0 / 0 / 0 (693, 880, 1,100 and 1,122 pairs) |
+| 13 | — | 0 / 0 / 0 / 0 | — |
 
 **Reading.**
 - Among odd counts, five reads short at three steps and seven at four steps. The first bonds read hold the odd
-  distinction. Nine, eleven and thirteen show no bond of at most five at any count of steps read, with a full first
-  and second ring.
+  distinction. Nine, eleven and thirteen show no bond of at most five at any count of steps read, with up to three
+  rings closed at six (depth 4 for nine and eleven). The seven's shortcuts number 7 pairs at every depth.
 - So the law's ruler, to bonds of five, sees odd counts only up to seven. A cycle of nine would need a bond of six or
   more to read short, which was not read.
 
+**Two odd counts together.**
+- Take a six-regular weave patch of depth 3 and flip one interior pair: two knots {a, b, c} and {a, b, d} become
+  {a, c, d} and {b, c, d}. This turns four counts of six into 5, 5, 7 and 7, the literature's two 5–7 pairs.
+- The result is read faithfully and reads short heavily: 10 of 161 pairs at three steps and 56 of 140 at four. At five
+  steps, 2 of 94 pairs lie in a bond of at most five. At depth 4 the figures are 10 of 323, 67 of 339 and 2 of 305.
+- The first bonds read hold one of the two fives. So two fives with every co-knotted distinction closed are enough,
+  as in the kept-ruler study's refusals. (`pilots/pilot4d.py`, `pilots/pilot4d.json`.)
+
 **Design to freeze.** Extend the reader to bonds of six and seven at five and six steps, on one-odd patches of depth 3
-and 4 around 9 and 11, and on two odd distinctions together.
+and 4 around 9 and 11, and on patches with one seven and no five.
 
 ## Lead 3: the uniform weighting over admissible patches
 
@@ -145,8 +158,9 @@ n knots, each once up to relabelling, the closed distinctions by count (`pilots/
 | 12 | 37,161 | 6,830 / 2,824 / 1,103 / 353 | 3,754 / 709 / 791 / 225 | 67% / 14% | 65% / 15% |
 
 **Reading.**
-- Admissibility removes closed distinctions at five most (2,824 to 709 at n = 12, three in four) and at six and
-  eight least (1,103 to 791; 106 to 94). At n = 12 six passes five among admissible patches.
+- Admissibility removes closed distinctions at five most (2,824 to 709 at n = 12, three in four), then at four
+  (nearly half) and seven (about a third). It removes about a quarter at six and a tenth or less at eight and above.
+  At n = 12 six passes five among admissible patches.
 - Four still holds about two thirds of the closed distinctions under this uniform weighting. Six's share rises slowly
   with n, from 11% to 14%.
 - At these sizes no patch has a shortcut at five or more steps that it lacks at three or four. A closed six needs six
@@ -171,7 +185,7 @@ refuses every closing below six by hand.
 ## Not run
 
 - Bonds of six and seven at five and six steps (lead 4).
-- The four-step check in the local growth (lead 2).
+- Paired arms in the local growth, and the four-step check at closing bias 0.9 (lead 2).
 - The weighted growth itself (lead 1).
 - The reversible chain at sizes beyond the listing (lead 3).
 - Weighting patches by their number of labelled copies rather than once each.

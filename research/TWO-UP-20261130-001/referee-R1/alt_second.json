@@ -1,0 +1,1048 @@
+{
+  "source supports": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      4,
+      5,
+      6
+    ],
+    [
+      6,
+      7,
+      8
+    ],
+    [
+      8,
+      9,
+      10
+    ],
+    [
+      10,
+      11,
+      12
+    ],
+    [
+      12,
+      13,
+      14
+    ],
+    [
+      14,
+      15,
+      16
+    ]
+  ],
+  "agreement names and carriers": [
+    [
+      "A0",
+      [
+        3,
+        4,
+        5
+      ]
+    ],
+    [
+      "A1",
+      [
+        11,
+        12,
+        13
+      ]
+    ],
+    [
+      "B0",
+      [
+        0,
+        1,
+        10
+      ]
+    ],
+    [
+      "B1",
+      [
+        6,
+        15,
+        16
+      ]
+    ],
+    [
+      "C0",
+      [
+        7,
+        8,
+        9
+      ]
+    ],
+    [
+      "C1",
+      [
+        2,
+        14
+      ]
+    ]
+  ],
+  "lower clauses": [
+    [
+      "A0",
+      "B0",
+      "C0"
+    ],
+    [
+      "A0",
+      "B1",
+      "C1"
+    ],
+    [
+      "A1",
+      "B0",
+      "C1"
+    ],
+    [
+      "A1",
+      "B1",
+      "C0"
+    ]
+  ],
+  "source states": 13122,
+  "actual six-agreement words": [
+    "000000",
+    "000001",
+    "000010",
+    "000011",
+    "000100",
+    "000101",
+    "000110",
+    "000111",
+    "001000",
+    "001001",
+    "001010",
+    "001011",
+    "001100",
+    "001101",
+    "001111",
+    "010000",
+    "010001",
+    "010010",
+    "010011",
+    "010100",
+    "010101",
+    "011000",
+    "011010",
+    "011100",
+    "100000",
+    "100001",
+    "100010",
+    "100011",
+    "100100",
+    "100110",
+    "101000",
+    "101001",
+    "101100",
+    "110000",
+    "110001",
+    "110011",
+    "110100",
+    "111000",
+    "111100"
+  ],
+  "additional auxiliary words": [
+    "001110",
+    "110010"
+  ],
+  "extra raw states in each single-knot deletion": [
+    4374,
+    4374,
+    4374,
+    4374,
+    4374,
+    4374,
+    4374,
+    4374
+  ],
+  "added six-agreement words for each physical deletion": [
+    [
+      "001110",
+      "011001",
+      "011011",
+      "011101",
+      "101010",
+      "101011",
+      "101110",
+      "111001",
+      "111011"
+    ],
+    [
+      "100101",
+      "100111",
+      "101010",
+      "101011",
+      "101101",
+      "101111",
+      "110010",
+      "110101",
+      "111010"
+    ],
+    [
+      "100101",
+      "100111",
+      "101010",
+      "101011",
+      "101101",
+      "101111",
+      "110010",
+      "110101",
+      "111010"
+    ],
+    [
+      "001110",
+      "010110",
+      "010111",
+      "011110",
+      "101010",
+      "101011",
+      "101110",
+      "110010",
+      "110110",
+      "111010",
+      "111110"
+    ],
+    [
+      "001110",
+      "010110",
+      "010111",
+      "011110",
+      "101010",
+      "101011",
+      "101110",
+      "110010",
+      "110110",
+      "111010",
+      "111110"
+    ],
+    [
+      "010110",
+      "010111",
+      "011001",
+      "011011",
+      "011101",
+      "011111",
+      "110010",
+      "110110",
+      "111001"
+    ],
+    [
+      "010110",
+      "010111",
+      "011001",
+      "011011",
+      "011101",
+      "011111",
+      "110010",
+      "110110",
+      "111001"
+    ],
+    [
+      "001110",
+      "010110",
+      "010111",
+      "011110",
+      "100101",
+      "100111",
+      "101101",
+      "110101",
+      "110111"
+    ]
+  ],
+  "pair-gate lower bond counts": {
+    "tested overlapping": 65650,
+    "bonds overlapping": 11996,
+    "tested disjoint": 1875,
+    "bonds disjoint": 402,
+    "distinct original partitions": 56,
+    "distinct disjoint partitions": 402,
+    "distinct overlapping partitions": 11444
+  },
+  "intermediate gate counts": [
+    10,
+    10,
+    8
+  ],
+  "intermediate bonds by number of essential clauses": {
+    "0": 96,
+    "4": 96,
+    "2": 160,
+    "1": 96
+  },
+  "intermediate gates in all-four-clause bonds per pair": [
+    6,
+    6,
+    6
+  ],
+  "all gates in all-four-clause bonds symmetric within their pair": true,
+  "direct gate patterns on actual six input words": 2722,
+  "candidate counts": {
+    "raw roster two pairs": 650,
+    "raw roster majority": 800,
+    "raw roster mixed": 11400,
+    "touches each deletion's newly allowed values": 8763,
+    "depends on ten raw distinctions and differs from direct gates": 8107,
+    "also unread at all disjoint pair-gate bonds": 3212,
+    "also unread at all overlapping pair-gate bonds": 2996
+  },
+  "legacy controls": [
+    {
+      "both pair": 0,
+      "words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "raw support counts": [
+        6,
+        6,
+        5
+      ],
+      "each reading determined by a single original relation": true
+    },
+    {
+      "both pair": 1,
+      "words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "raw support counts": [
+        6,
+        6,
+        5
+      ],
+      "each reading determined by a single original relation": true
+    },
+    {
+      "both pair": 2,
+      "words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "raw support counts": [
+        6,
+        6,
+        5
+      ],
+      "each reading determined by a single original relation": true
+    }
+  ],
+  "bounds": {
+    "candidate prefix per search": null,
+    "pair prefix per search": null,
+    "minimum auxiliary clauses for intermediate operands": 2
+  },
+  "searches": [
+    {
+      "locality included": "disjoint and overlapping",
+      "candidates": 2996,
+      "counts": {
+        "pair starts": 200,
+        "triple starts": 1,
+        "seven actual words": 1
+      },
+      "stop": "witness"
+    }
+  ],
+  "witness": {
+    "readings": [
+      [
+        "majority((A0 | A1), (B0 | B1), (C0 | C1))",
+        "majority"
+      ],
+      [
+        "(((B0 | B1) & (C0 | C1)) = (A0 | A1))",
+        "mixed"
+      ],
+      [
+        "(((B0 & ~B1) = (C0 | ~C1)) = (A0 & ~A1))",
+        "mixed"
+      ]
+    ],
+    "intermediate operands hexadecimal": [
+      [
+        "eeeeeeeeeeeeeeee",
+        "fff0fff0fff0fff0",
+        "ffffffffffff0000"
+      ],
+      [
+        "fff0fff0fff0fff0",
+        "ffffffffffff0000",
+        "eeeeeeeeeeeeeeee"
+      ],
+      [
+        "00f000f000f000f0",
+        "ffff0000ffffffff",
+        "2222222222222222"
+      ]
+    ],
+    "masks hexadecimal": [
+      "fffefffefffeeee0",
+      "eee1eee1eee11111",
+      "dd2d22d2dd2ddd2d"
+    ],
+    "actual words": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ],
+    "actual word counts": {
+      "000": 320,
+      "100": 1968,
+      "010": 3840,
+      "110": 240,
+      "001": 352,
+      "101": 1634,
+      "011": 4768,
+      "111": 0
+    },
+    "images pairwise free": true,
+    "abstract four-clause words": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ],
+    "unconstrained input words": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110",
+      "111"
+    ],
+    "missing word six-agreement preimage": [
+      "010110",
+      "010111",
+      "011001",
+      "011110",
+      "011111",
+      "100101",
+      "101010",
+      "101011",
+      "101101",
+      "110110",
+      "110111",
+      "111001",
+      "111110",
+      "111111"
+    ],
+    "auxiliary clause removals": [
+      [
+        "101010",
+        "101011"
+      ],
+      [
+        "100101",
+        "101101"
+      ],
+      [
+        "011001",
+        "111001"
+      ],
+      [
+        "010110",
+        "010111",
+        "011110",
+        "110110"
+      ]
+    ],
+    "physical source law removals": [
+      {
+        "knot": 0,
+        "additional raw states with 111": 224,
+        "raw witness": "11100011001000100",
+        "six agreements": "111001",
+        "added agreement words": [
+          "011001",
+          "101010",
+          "101011",
+          "111001"
+        ]
+      },
+      {
+        "knot": 1,
+        "additional raw states with 111": 232,
+        "raw witness": "00111100100100100",
+        "six agreements": "101101",
+        "added agreement words": [
+          "100101",
+          "101010",
+          "101011",
+          "101101"
+        ]
+      },
+      {
+        "knot": 2,
+        "additional raw states with 111": 232,
+        "raw witness": "00100000100100100",
+        "six agreements": "101101",
+        "added agreement words": [
+          "100101",
+          "101010",
+          "101011",
+          "101101"
+        ]
+      },
+      {
+        "knot": 3,
+        "additional raw states with 111": 94,
+        "raw witness": "10001000001000100",
+        "six agreements": "010110",
+        "added agreement words": [
+          "010110",
+          "010111",
+          "011110",
+          "101010",
+          "101011",
+          "110110",
+          "111110"
+        ]
+      },
+      {
+        "knot": 4,
+        "additional raw states with 111": 94,
+        "raw witness": "10001001111000100",
+        "six agreements": "010110",
+        "added agreement words": [
+          "010110",
+          "010111",
+          "011110",
+          "101010",
+          "101011",
+          "110110",
+          "111110"
+        ]
+      },
+      {
+        "knot": 5,
+        "additional raw states with 111": 238,
+        "raw witness": "00100010100000100",
+        "six agreements": "111001",
+        "added agreement words": [
+          "010110",
+          "010111",
+          "011001",
+          "011111",
+          "110110",
+          "111001"
+        ]
+      },
+      {
+        "knot": 6,
+        "additional raw states with 111": 238,
+        "raw witness": "00100010100111100",
+        "six agreements": "111001",
+        "added agreement words": [
+          "010110",
+          "010111",
+          "011001",
+          "011111",
+          "110110",
+          "111001"
+        ]
+      },
+      {
+        "knot": 7,
+        "additional raw states with 111": 246,
+        "raw witness": "10011100100010000",
+        "six agreements": "100101",
+        "added agreement words": [
+          "010110",
+          "010111",
+          "011110",
+          "100101",
+          "101101",
+          "110111"
+        ]
+      }
+    ],
+    "raw support for each reading": [
+      {
+        "count": 17,
+        "single flips": {
+          "0": [
+            "10100010100010010",
+            "00100010100010010"
+          ],
+          "1": [
+            "01100010100010010",
+            "00100010100010010"
+          ],
+          "2": [
+            "10010011001000100",
+            "10110011001000100"
+          ],
+          "3": [
+            "00110010100010010",
+            "00100010100010010"
+          ],
+          "4": [
+            "00101010100010010",
+            "00100010100010010"
+          ],
+          "5": [
+            "00100110100010010",
+            "00100010100010010"
+          ],
+          "6": [
+            "10001011001000100",
+            "10001001001000100"
+          ],
+          "7": [
+            "00100011001010010",
+            "00100010001010010"
+          ],
+          "8": [
+            "00100010101010010",
+            "00100010001010010"
+          ],
+          "9": [
+            "00100010011010010",
+            "00100010001010010"
+          ],
+          "10": [
+            "00100010101010010",
+            "00100010100010010"
+          ],
+          "11": [
+            "11010011001100100",
+            "11010011001000100"
+          ],
+          "12": [
+            "11010011001010100",
+            "11010011001000100"
+          ],
+          "13": [
+            "11010011001001100",
+            "11010011001000100"
+          ],
+          "14": [
+            "10100010100010010",
+            "10100010100010110"
+          ],
+          "15": [
+            "10011100100100110",
+            "10011100100100100"
+          ],
+          "16": [
+            "10100010100010010",
+            "10100010100010011"
+          ]
+        }
+      },
+      {
+        "count": 17,
+        "single flips": {
+          "0": [
+            "01010010001100100",
+            "11010010001100100"
+          ],
+          "1": [
+            "10010010001100100",
+            "11010010001100100"
+          ],
+          "2": [
+            "10001000100100100",
+            "10101000100100100"
+          ],
+          "3": [
+            "10110010100010010",
+            "10100010100010010"
+          ],
+          "4": [
+            "10101010100010010",
+            "10100010100010010"
+          ],
+          "5": [
+            "10100110100010010",
+            "10100010100010010"
+          ],
+          "6": [
+            "10101010100100100",
+            "10101000100100100"
+          ],
+          "7": [
+            "11010011001100100",
+            "11010010001100100"
+          ],
+          "8": [
+            "11010010101100100",
+            "11010010001100100"
+          ],
+          "9": [
+            "11010010011100100",
+            "11010010001100100"
+          ],
+          "10": [
+            "00110010101100100",
+            "00110010100100100"
+          ],
+          "11": [
+            "10010011001100100",
+            "10010011001000100"
+          ],
+          "12": [
+            "10010011001010100",
+            "10010011001000100"
+          ],
+          "13": [
+            "10010011001001100",
+            "10010011001000100"
+          ],
+          "14": [
+            "00101000100010010",
+            "00101000100010110"
+          ],
+          "15": [
+            "10001001110100110",
+            "10001001110100100"
+          ],
+          "16": [
+            "00110010001010010",
+            "00110010001010011"
+          ]
+        }
+      },
+      {
+        "count": 17,
+        "single flips": {
+          "0": [
+            "01010011001100100",
+            "11010011001100100"
+          ],
+          "1": [
+            "10010011001100100",
+            "11010011001100100"
+          ],
+          "2": [
+            "10010010100100100",
+            "10110010100100100"
+          ],
+          "3": [
+            "10110010100010010",
+            "10100010100010010"
+          ],
+          "4": [
+            "10101010100010010",
+            "10100010100010010"
+          ],
+          "5": [
+            "10100110100010010",
+            "10100010100010010"
+          ],
+          "6": [
+            "11001011001100100",
+            "11001001001100100"
+          ],
+          "7": [
+            "00110011001100100",
+            "00110010001100100"
+          ],
+          "8": [
+            "00110010101100100",
+            "00110010001100100"
+          ],
+          "9": [
+            "00110010011100100",
+            "00110010001100100"
+          ],
+          "10": [
+            "11010010100100100",
+            "11010010101100100"
+          ],
+          "11": [
+            "10100010100011010",
+            "10100010100111010"
+          ],
+          "12": [
+            "10100010100101010",
+            "10100010100111010"
+          ],
+          "13": [
+            "10100010100110010",
+            "10100010100111010"
+          ],
+          "14": [
+            "10101000100010010",
+            "10101000100010110"
+          ],
+          "15": [
+            "11001001001100110",
+            "11001001001100100"
+          ],
+          "16": [
+            "00110010100010010",
+            "00110010100010011"
+          ]
+        }
+      }
+    ],
+    "intermediate bonds for operands": {
+      "00f000f000f000f0": {
+        "readings": [
+          "(A0 & A1)",
+          "(B0 & ~B1)",
+          "(C0 | C1)"
+        ],
+        "masks hexadecimal": [
+          "8888888888888888",
+          "00f000f000f000f0",
+          "ffffffffffff0000"
+        ],
+        "actual words": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "missing word": "111",
+        "auxiliary clause deletions opening the missing word": [
+          0,
+          2
+        ],
+        "raw source law deletions opening the missing word": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "2222222222222222": {
+        "readings": [
+          "(A0 & ~A1)",
+          "(B0 & B1)",
+          "(C0 | C1)"
+        ],
+        "masks hexadecimal": [
+          "2222222222222222",
+          "f000f000f000f000",
+          "ffffffffffff0000"
+        ],
+        "actual words": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "missing word": "111",
+        "auxiliary clause deletions opening the missing word": [
+          0,
+          1
+        ],
+        "raw source law deletions opening the missing word": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ]
+      },
+      "eeeeeeeeeeeeeeee": {
+        "readings": [
+          "(A0 | A1)",
+          "(B0 & B1)",
+          "(C0 | C1)"
+        ],
+        "masks hexadecimal": [
+          "eeeeeeeeeeeeeeee",
+          "f000f000f000f000",
+          "ffffffffffff0000"
+        ],
+        "actual words": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "missing word": "111",
+        "auxiliary clause deletions opening the missing word": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "raw source law deletions opening the missing word": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "fff0fff0fff0fff0": {
+        "readings": [
+          "(A0 & A1)",
+          "(B0 | B1)",
+          "(C0 | C1)"
+        ],
+        "masks hexadecimal": [
+          "8888888888888888",
+          "fff0fff0fff0fff0",
+          "ffffffffffff0000"
+        ],
+        "actual words": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "missing word": "111",
+        "auxiliary clause deletions opening the missing word": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "raw source law deletions opening the missing word": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "ffff0000ffffffff": {
+        "readings": [
+          "(A0 & A1)",
+          "(B0 | B1)",
+          "(C0 | ~C1)"
+        ],
+        "masks hexadecimal": [
+          "8888888888888888",
+          "fff0fff0fff0fff0",
+          "ffff0000ffffffff"
+        ],
+        "actual words": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "111"
+        ],
+        "missing word": "110",
+        "auxiliary clause deletions opening the missing word": [
+          1,
+          2
+        ],
+        "raw source law deletions opening the missing word": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ]
+      },
+      "ffffffffffff0000": {
+        "readings": [
+          "(A0 & A1)",
+          "(B0 | B1)",
+          "(C0 | C1)"
+        ],
+        "masks hexadecimal": [
+          "8888888888888888",
+          "fff0fff0fff0fff0",
+          "ffffffffffff0000"
+        ],
+        "actual words": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "missing word": "111",
+        "auxiliary clause deletions opening the missing word": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "raw source law deletions opening the missing word": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "determining overlapping bond partitions per reading": [
+      0,
+      0,
+      0
+    ]
+  },
+  "seconds": {
+    "sources": 0.027384179993532598,
+    "locality relations": 0.9592104949988425,
+    "filter expressions": 0.19296297803521156,
+    "search and witness": 0.10728460899554193
+  }
+}

@@ -1,5 +1,10 @@
 # Two layers up along chains
 
+
+> **Referee R1: confirmed with fixes** ([report](referee-R1/report.md); notice in [decision.md](decision.md)). A strict witness needs
+> 24 distinctions, so the frozen chains of 8 to 11 knots could not hold one; at twelve knots there are zero joins.
+> "The advisor showed that the naive form cannot fail" becomes "four unrelated bonds on a 19-knot chain supply a false
+> positive under the weaker test".
 `TWO-UP-20261130-001`, on the coordinator's go-ahead. A bare chain of eight three-place not-all-equal knots carries the
 four-clause step one layer up (`CHAIN-STEP-20261127-001`, refereed, with `why_eight.md`). The question here is whether a
 longer chain carries a step two layers up.

@@ -6327,8 +6327,8 @@ stage that carries it. A connected start of ten knots grows two ordinary births
 in one round, and the grown stage carries 18 such steps on disjoint triples. Every one of its twelve
 laws is needed, both births included. A looser form of the step (four clauses, with
 both A agreements read and either B and either C) appears on sampled starts
-after two rounds of ordinary growth, with every birth's law needed: on 3 of 426
-growing census starts drawn with a stated seed. Those three are exactly the
+after two rounds of ordinary growth: on 3 of 426 growing census starts drawn
+with a stated seed, with at least one birth's law needed in each. Those three are exactly the
 stages that hold a chain of eight three-place knots, each sharing one
 distinction with the next, and a bare chain of eight such knots carries the
 looser step by itself, with every law needed: no ring, no closure and no

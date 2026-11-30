@@ -1,0 +1,312 @@
+{
+  "seed": 41953,
+  "proposals cap": 1000,
+  "stop": "first passing certificate or cap",
+  "require exactly one negative input literal at every majority": true,
+  "require all 18 middle words allowed by the two laws": true,
+  "require distinct carriers within each tier": true,
+  "distinct raw literals or signed majority columns up to output complement": 138,
+  "distinct column triples with at least one complementary word pair absent": 50881,
+  "self-dual functions up to complement determined by those triples or by one reading": 10265,
+  "middle relations needing at least two but fewer than all source laws": 340,
+  "two-knot top templates needing both middle laws": 48,
+  "search counts": {
+    "pairs proposed with replacement": 6,
+    "different source deletions and just one common intermediate reading": 1,
+    "at least three new readings not readable at any lower relation": 1,
+    "all source laws separately needed and six words": 6
+  },
+  "witness": {
+    "source knots": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "middle readings in the order V0,V1,V2,V3,V4": [
+      {
+        "carrier": [
+          0,
+          2,
+          4
+        ],
+        "negated": [
+          0,
+          0,
+          1
+        ],
+        "negate output": 0
+      },
+      {
+        "carrier": [
+          0,
+          3,
+          4
+        ],
+        "negated": [
+          0,
+          1,
+          0
+        ],
+        "negate output": 0
+      },
+      {
+        "carrier": [
+          0,
+          1,
+          5
+        ],
+        "negated": [
+          0,
+          1,
+          1
+        ],
+        "negate output": 1
+      },
+      {
+        "carrier": [
+          0,
+          2,
+          5
+        ],
+        "negated": [
+          0,
+          1,
+          0
+        ],
+        "negate output": 0
+      },
+      {
+        "carrier": [
+          1,
+          4,
+          6
+        ],
+        "negated": [
+          0,
+          1,
+          1
+        ],
+        "negate output": 1
+      }
+    ],
+    "middle not-all-equal relations, using middle-reading indices": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        3,
+        4
+      ]
+    ],
+    "source laws individually necessary to each middle relation": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "source counts of the five middle readings": {
+      "00000": 0,
+      "00001": 0,
+      "00010": 0,
+      "00011": 0,
+      "00100": 2,
+      "00101": 1,
+      "00110": 3,
+      "00111": 0,
+      "01000": 0,
+      "01001": 2,
+      "01010": 2,
+      "01011": 8,
+      "01100": 3,
+      "01101": 3,
+      "01110": 3,
+      "01111": 0,
+      "10000": 0,
+      "10001": 3,
+      "10010": 3,
+      "10011": 3,
+      "10100": 8,
+      "10101": 2,
+      "10110": 2,
+      "10111": 0,
+      "11000": 0,
+      "11001": 3,
+      "11010": 1,
+      "11011": 2,
+      "11100": 0,
+      "11101": 0,
+      "11110": 0,
+      "11111": 0
+    },
+    "physically realized five-reading words": 18,
+    "abstract five-reading words": 18,
+    "top readings on V0,V1,V2,V3,V4": [
+      {
+        "carrier": [
+          0,
+          2,
+          3
+        ],
+        "negated": [
+          0,
+          0,
+          1
+        ],
+        "negate output": 0
+      },
+      {
+        "carrier": [
+          0,
+          3,
+          4
+        ],
+        "negated": [
+          0,
+          0,
+          1
+        ],
+        "negate output": 0
+      },
+      {
+        "carrier": [
+          1,
+          2,
+          3
+        ],
+        "negated": [
+          0,
+          1,
+          0
+        ],
+        "negate output": 0
+      }
+    ],
+    "physical top counts": {
+      "000": 0,
+      "001": 10,
+      "010": 3,
+      "011": 14,
+      "100": 14,
+      "101": 3,
+      "110": 10,
+      "111": 0
+    },
+    "abstract top counts": {
+      "000": 0,
+      "001": 2,
+      "010": 1,
+      "011": 6,
+      "100": 6,
+      "101": 1,
+      "110": 2,
+      "111": 0
+    },
+    "top counts after deleting each physical source law": [
+      {
+        "000": 5,
+        "001": 13,
+        "010": 4,
+        "011": 14,
+        "100": 14,
+        "101": 4,
+        "110": 13,
+        "111": 5
+      },
+      {
+        "000": 2,
+        "001": 10,
+        "010": 5,
+        "011": 19,
+        "100": 19,
+        "101": 5,
+        "110": 10,
+        "111": 2
+      },
+      {
+        "000": 1,
+        "001": 15,
+        "010": 3,
+        "011": 17,
+        "100": 17,
+        "101": 3,
+        "110": 15,
+        "111": 1
+      }
+    ],
+    "top counts after deleting each of the two abstract middle laws": [
+      {
+        "000": 1,
+        "001": 3,
+        "010": 1,
+        "011": 7,
+        "100": 7,
+        "101": 1,
+        "110": 3,
+        "111": 1
+      },
+      {
+        "000": 1,
+        "001": 4,
+        "010": 1,
+        "011": 6,
+        "100": 6,
+        "101": 1,
+        "110": 4,
+        "111": 1
+      }
+    ],
+    "equal coordinate sums preclude a raw weighted threshold, rows encoded low bit first": [
+      {
+        "outputs one": [
+          18,
+          21
+        ],
+        "outputs zero": [
+          19,
+          20
+        ]
+      },
+      {
+        "outputs one": [
+          50,
+          53
+        ],
+        "outputs zero": [
+          49,
+          54
+        ]
+      },
+      {
+        "outputs one": [
+          20,
+          50
+        ],
+        "outputs zero": [
+          18,
+          52
+        ]
+      }
+    ]
+  },
+  "seconds": 0.5141,
+  "maximum resident KiB": 17592
+}

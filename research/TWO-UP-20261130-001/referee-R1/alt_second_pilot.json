@@ -1,0 +1,386 @@
+{
+  "source supports": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      4,
+      5,
+      6
+    ],
+    [
+      6,
+      7,
+      8
+    ],
+    [
+      8,
+      9,
+      10
+    ],
+    [
+      10,
+      11,
+      12
+    ],
+    [
+      12,
+      13,
+      14
+    ],
+    [
+      14,
+      15,
+      16
+    ]
+  ],
+  "agreement names and carriers": [
+    [
+      "A0",
+      [
+        3,
+        4,
+        5
+      ]
+    ],
+    [
+      "A1",
+      [
+        11,
+        12,
+        13
+      ]
+    ],
+    [
+      "B0",
+      [
+        0,
+        1,
+        10
+      ]
+    ],
+    [
+      "B1",
+      [
+        6,
+        15,
+        16
+      ]
+    ],
+    [
+      "C0",
+      [
+        7,
+        8,
+        9
+      ]
+    ],
+    [
+      "C1",
+      [
+        2,
+        14
+      ]
+    ]
+  ],
+  "lower clauses": [
+    [
+      "A0",
+      "B0",
+      "C0"
+    ],
+    [
+      "A0",
+      "B1",
+      "C1"
+    ],
+    [
+      "A1",
+      "B0",
+      "C1"
+    ],
+    [
+      "A1",
+      "B1",
+      "C0"
+    ]
+  ],
+  "source states": 13122,
+  "actual six-agreement words": [
+    "000000",
+    "000001",
+    "000010",
+    "000011",
+    "000100",
+    "000101",
+    "000110",
+    "000111",
+    "001000",
+    "001001",
+    "001010",
+    "001011",
+    "001100",
+    "001101",
+    "001111",
+    "010000",
+    "010001",
+    "010010",
+    "010011",
+    "010100",
+    "010101",
+    "011000",
+    "011010",
+    "011100",
+    "100000",
+    "100001",
+    "100010",
+    "100011",
+    "100100",
+    "100110",
+    "101000",
+    "101001",
+    "101100",
+    "110000",
+    "110001",
+    "110011",
+    "110100",
+    "111000",
+    "111100"
+  ],
+  "additional auxiliary words": [
+    "001110",
+    "110010"
+  ],
+  "extra raw states in each single-knot deletion": [
+    4374,
+    4374,
+    4374,
+    4374,
+    4374,
+    4374,
+    4374,
+    4374
+  ],
+  "added six-agreement words for each physical deletion": [
+    [
+      "001110",
+      "011001",
+      "011011",
+      "011101",
+      "101010",
+      "101011",
+      "101110",
+      "111001",
+      "111011"
+    ],
+    [
+      "100101",
+      "100111",
+      "101010",
+      "101011",
+      "101101",
+      "101111",
+      "110010",
+      "110101",
+      "111010"
+    ],
+    [
+      "100101",
+      "100111",
+      "101010",
+      "101011",
+      "101101",
+      "101111",
+      "110010",
+      "110101",
+      "111010"
+    ],
+    [
+      "001110",
+      "010110",
+      "010111",
+      "011110",
+      "101010",
+      "101011",
+      "101110",
+      "110010",
+      "110110",
+      "111010",
+      "111110"
+    ],
+    [
+      "001110",
+      "010110",
+      "010111",
+      "011110",
+      "101010",
+      "101011",
+      "101110",
+      "110010",
+      "110110",
+      "111010",
+      "111110"
+    ],
+    [
+      "010110",
+      "010111",
+      "011001",
+      "011011",
+      "011101",
+      "011111",
+      "110010",
+      "110110",
+      "111001"
+    ],
+    [
+      "010110",
+      "010111",
+      "011001",
+      "011011",
+      "011101",
+      "011111",
+      "110010",
+      "110110",
+      "111001"
+    ],
+    [
+      "001110",
+      "010110",
+      "010111",
+      "011110",
+      "100101",
+      "100111",
+      "101101",
+      "110101",
+      "110111"
+    ]
+  ],
+  "pair-gate lower bond counts": {
+    "tested overlapping": 65650,
+    "bonds overlapping": 11996,
+    "tested disjoint": 1875,
+    "bonds disjoint": 402,
+    "distinct original partitions": 56,
+    "distinct disjoint partitions": 402,
+    "distinct overlapping partitions": 11444
+  },
+  "intermediate gate counts": [
+    10,
+    10,
+    8
+  ],
+  "intermediate bonds by number of essential clauses": {
+    "0": 96,
+    "4": 96,
+    "2": 160,
+    "1": 96
+  },
+  "intermediate gates in all-four-clause bonds per pair": [
+    6,
+    6,
+    6
+  ],
+  "all gates in all-four-clause bonds symmetric within their pair": true,
+  "direct gate patterns on actual six input words": 2722,
+  "candidate counts": {
+    "raw roster two pairs": 650,
+    "raw roster majority": 800,
+    "raw roster mixed": 11400,
+    "touches each deletion's newly allowed values": 8763,
+    "depends on ten raw distinctions and differs from direct gates": 8107,
+    "also unread at all disjoint pair-gate bonds": 3212,
+    "also unread at all overlapping pair-gate bonds": 2996
+  },
+  "legacy controls": [
+    {
+      "both pair": 0,
+      "words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "raw support counts": [
+        6,
+        6,
+        5
+      ],
+      "each reading determined by a single original relation": true
+    },
+    {
+      "both pair": 1,
+      "words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "raw support counts": [
+        6,
+        6,
+        5
+      ],
+      "each reading determined by a single original relation": true
+    },
+    {
+      "both pair": 2,
+      "words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "raw support counts": [
+        6,
+        6,
+        5
+      ],
+      "each reading determined by a single original relation": true
+    }
+  ],
+  "bounds": {
+    "candidate prefix per search": 120,
+    "pair prefix per search": 7140,
+    "minimum auxiliary clauses for intermediate operands": 2
+  },
+  "searches": [
+    {
+      "locality included": "disjoint and overlapping",
+      "candidates": 120,
+      "counts": {
+        "pair starts": 7140
+      },
+      "stop": "exhausted"
+    },
+    {
+      "locality included": "disjoint",
+      "candidates": 120,
+      "counts": {
+        "pair starts": 7140
+      },
+      "stop": "exhausted"
+    }
+  ],
+  "seconds": {
+    "sources": 0.027927957999054343,
+    "locality relations": 0.9163137820432894,
+    "filter expressions": 0.15504404198145494,
+    "search and witness": 0.05229170899838209
+  }
+}

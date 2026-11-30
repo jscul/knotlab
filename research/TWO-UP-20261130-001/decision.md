@@ -1,5 +1,20 @@
 # Two layers up along chains: what stands
 
+
+> **Referee R1: confirmed with fixes, no Block** ([report](referee-R1/report.md)). The counts reproduce (1, 6, 15, 28
+> patterns; 0 joins). **But the frozen test could not have failed at 8 to 11 knots:** a strict witness needs twelve
+> disjoint carriers of at least two distinctions, so 24 distinctions, and those chains have 17 to 23. The referee ran
+> the first chain that fits, twelve knots (25 distinctions): 45 patterns, 10 repeated pairs, zero joins in 360
+> comparisons. **And with one reading rule the tower does go on with supplied roles:** on the first three knots of a
+> bare chain, the ordered signed majority F(a, b; c) = majority(a, b, not c), applied to the distinctions and then again
+> to the readings, gives not-all-equal relations at both derived layers (the top three readings take exactly the six
+> not-all-equal words on 54 states), with source and intermediate laws needed; the carriers overlap and the negated
+> input is chosen (1 of 243 choices works). **Narrowings:** "does not stack in its own form" becomes "no literal disjoint
+> alternating join occurs on the tested chains; the same ordered signed-majority reading gives two successive
+> not-all-equal relations there with supplied roles"; the advisor's unqualified "no shared pairs" failed (its disjoint-join
+> prediction held); the counterfeit motivates the strict test without singling it out; 25 GB was the estimate for the
+> dense implementation (the referee's lean search used about 106 MiB at twelve knots). Credit: the counts at eight and
+> nine are the FOUR-CLAUSE replay's and the CHAIN-STEP referee's; a chosen third-layer parity witness is prior work.
 `TWO-UP-20261130-001`. Frozen in commit c95734e116. Results are in `out/`. Referee pending.
 
 **Answer: no step two layers up in the strict form on bare chains of 8 to 11 knots.** The form is the advisor's (see
@@ -37,7 +52,7 @@ of the eight-knot kind sit on four spine distinctions whose six disjoint witness
 | Rung | Verdict |
 | --- | --- |
 | Repetition | met before (`CHAIN-STEP-20261127-001`): many copies of the step one layer up, more with length |
-| The tower's further step | **not shown**: no step two layers up in the strict form on bare chains of 8 to 11 knots |
+| The tower's further step | **not shown** in the strict form: no join on bare chains of 8 to 12 knots (the referee's twelve is the first that fits); with one ordered signed-majority rule and supplied roles, the referee found two successive not-all-equal layers on three knots |
 | The tower's every step | not shown |
 | Recursion | not shown. A further step would not be recursion either: recursion needs the upper relations to be again an instance of the input kind, fed back by growth (A333) |
 
@@ -50,7 +65,7 @@ the next study's question.
 | Scope | Verdict | Why |
 | --- | --- | --- |
 | This attempt: two layers up along chains | **Status:** STOP (T1, T3, T4 held; T2 held for the advisor's part) | No joinable patterns at 8 to 11 knots |
-| Local direction: the tower along chains | Stopped, in this form | The four-clause step does not stack on bare chains read |
+| Local direction: the tower along chains | Stopped, in this form | No disjoint alternating join on the chains read; one fixed reading rule with supplied roles does stack (referee) |
 | Long-term goal: G17 with G18 | Narrowed | The step one layer up repeats but does not stack in its own form |
 
 **Next step:** Continue with the coordinator's next study: the tower with one reading rule at every layer, using block

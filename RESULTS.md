@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 725 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**408 current results** and 5 superseded ones, from 726 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 725 epics with their closures
+- [Epics](#epics): all 726 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2091,5 +2091,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-11-30 | The tower with one reading rule: does growth bind block majorities by not-all-equal? (`ONE-RULE-20261130-001`) | — | [folder](research/ONE-RULE-20261130-001/) |
 | 2026-11-30 | Every admissible patch weighted equally: is six typical among the closed distinctions of large patches? (`SIX-CHAIN-20261130-001`) | — | [folder](research/SIX-CHAIN-20261130-001/) |
 | 2026-11-30 | Four weightings that might make six typical: the law's count of states, a short selvage, odd counts above seven, and the uniform weighting over admissible patches (pilots) (`SIX-LEADS-20261130-001`) | — | [folder](research/SIX-LEADS-20261130-001/) |
+| 2026-11-30 | Strict block majorities on closed stages: bound without a loose distinction, and made by a G18 growth law? (`STRICT-CLOSED-20261130-001`) | — | [folder](research/STRICT-CLOSED-20261130-001/) |
 | 2026-11-30 | Two layers up along chains: does a longer chain carry a step built on the step one layer up? (`TWO-UP-20261130-001`) | — | [folder](research/TWO-UP-20261130-001/) |
 

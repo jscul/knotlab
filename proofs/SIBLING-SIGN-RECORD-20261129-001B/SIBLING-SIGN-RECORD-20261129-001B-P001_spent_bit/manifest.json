@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "proof_id": "SIBLING-SIGN-RECORD-20261129-001B-P001",
+  "artifact_id": "SIBLING-SIGN-RECORD-20261129-001B-P001",
+  "ticket_id": "SIBLING-SIGN-RECORD-20261129-001B",
+  "status": "Proved",
+  "claim": "A binary-input channel has three equiprobable allowed strings of length two for each input, two in common. Characterize the input-phase information that can be written to one classical record with these fixed diagonal data, including exchange equivariance, complete old-value records and a specified correlated source. Contrast it with the actual two-input one-output transition reached first.",
+  "standard_statement": "A binary-input channel has three equiprobable allowed strings of length two for each input, two in common. Characterize the input-phase information that can be written to one classical record with these fixed diagonal data, including exchange equivariance, complete old-value records and a specified correlated source. Contrast it with the actual two-input one-output transition reached first.",
+  "dependencies": [
+    "BIRTH-SIGN-WEIGHT-20261127-001C",
+    "SHARED-DONOR-AND-SIGN-RESPONSE-20261121-001B",
+    "SPENT-PASTS-AND-TWO-SHARED-NAMES-20261121-001A"
+  ],
+  "novelty_assessment": "Local quantitative consequence of two-common-output cancellation and the specified nine-word source. No general quantum-information novelty claimed.",
+  "nearest_known_result": "Positivity and normalization of binary measurements, the spent-past spectator criterion, and the earlier four-common-output cancellation. The local delta is the attainable disk and symmetry restrictions combined with the exact input state and actual descendant calibrations. No novelty claim about quantum measurement theory.",
+  "obligations": [
+    "Calculate the reduced states of exactly the named sibling and the bit used.",
+    "Give the full attainable cross effect, probability formulas, and exact consequences of retained records and raw or signed name transport.",
+    "Distinguish the unary reference calibration from the actual first join and any access to both of its paid inputs."
+  ],
+  "prospective_scope": "research/SIBLING-SIGN-RECORD-20261129-001/preregistration.md",
+  "files": {
+    "proof": "proof.md",
+    "reached_join": "actual_join.md",
+    "unary_checker": "verify.py",
+    "two_input_checker": "actual_join.py",
+    "two_input_exact_output": "actual_join.json",
+    "independent_review": "research/SIBLING-SIGN-RECORD-20261129-001/review/report.md"
+  },
+  "activation_manifest_sha256": "643eeba54089e7067948dce5668a982e116ff0ff452b5144f6cd1c8aeb3166b1",
+  "result": "Full unary family |z| <= 1/3, maximal aligned downstream difference 4/27 for the locally deposited source. The actual two-input family has |z| <= 1/2 and maximum difference 1/6 on the original source. A perfect distinguishing input copy restores zero. Raw input exchange and global value reversal together set z=0 at the two-input join.",
+  "method": "Symbolic proof using positivity, completeness and direct substitution. An independent replay builds the whole retained histories and computes the reached reduced states and receiver rates.",
+  "remaining_obligations": [],
+  "scope_limit": "Specified finite source and write. Growth supplies no coherent consumer or reference in this construction. Any integrated physical law furnishing them remains open.",
+  "checked_artifacts_sha256": {
+    "proofs/SIBLING-SIGN-RECORD-20261129-001B/SIBLING-SIGN-RECORD-20261129-001B-P001_spent_bit/proof.md": "d939cfc754f9fde913848c21365ad4a883cba1259a1d65f195bb5ec5c12697c5",
+    "proofs/SIBLING-SIGN-RECORD-20261129-001B/SIBLING-SIGN-RECORD-20261129-001B-P001_spent_bit/verify.py": "b0d91cec446c46eee55e7ebcf8eda6c6a1104001c741785a00caae234be4b332",
+    "proofs/SIBLING-SIGN-RECORD-20261129-001B/SIBLING-SIGN-RECORD-20261129-001B-P001_spent_bit/actual_join.md": "7e324add301af8fb8c780b45736049b4781a70e678701289c5ca6e5bbb0e63fd",
+    "proofs/SIBLING-SIGN-RECORD-20261129-001B/SIBLING-SIGN-RECORD-20261129-001B-P001_spent_bit/actual_join.py": "4adfea2692f9c6ed699cb445b21afbbed4d8ac3881ea5e210402ca71088f5b67",
+    "proofs/SIBLING-SIGN-RECORD-20261129-001B/SIBLING-SIGN-RECORD-20261129-001B-P001_spent_bit/actual_join.json": "61bb35049c24aa2ff94dd4384656fa8c5bee2c4ca5043d85274370e8a66704a0",
+    "research/SIBLING-SIGN-RECORD-20261129-001/review/report.md": "b02e31b638fbdc6578ac6eaa42832a32cd6b95f4978ceb2e2dfd26d00e84d225",
+    "research/SIBLING-SIGN-RECORD-20261129-001/review/check.py": "7c24f95095d4bc2476d9073b60bc860b615ebf4777a19c02edceeb8809446194",
+    "research/SIBLING-SIGN-RECORD-20261129-001/review/results.json": "46ea7ba2698c00971f88bbae33cfcb5f300c8330d70ed3bd36bd340cca9c504a"
+  },
+  "safe_conclusions": {
+    "new_native_knot": false,
+    "native_quantum_measurement": false,
+    "physical_theory": false,
+    "p_ne_np": false
+  }
+}

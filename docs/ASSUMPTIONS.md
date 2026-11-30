@@ -6786,6 +6786,7 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Weight each patch by its labelled copies (one over its automorphisms), by the four-step check too, or
   by a weight per closed distinction or per knot.
 - **History.**
+  - 2026-11-30 · Run: at 12, 24 and 36 knots four is the most common closed count (0.656, 0.581, 0.531) and six rises (0.151, 0.183, 0.203); the closed distinctions stay about 3.5% of all and almost none is surrounded, so this weighting stays on the selvage.
   - 2026-11-30 · Entered with the chain study's frozen design.
 
 ### A331 · The swap chain: sizes 12, 24 and 36 knots, two starts, steps and the discarded half
@@ -6804,6 +6805,7 @@ evidence: results and their status come from the records each entry links.
   [Design](../research/SIX-CHAIN-20261130-001/README.md)
 - **Challenge.** Other starts, longer chains, larger sizes, or moves that add and remove knots with a weight per knot.
 - **History.**
+  - 2026-11-30 · Run: every size converged (split R-hat at most 1.014, at least 2,234 effective samples), and the 12-knot chains matched the exact listing.
   - 2026-11-30 · Entered with the chain study's frozen design.
 
 ### A332 · A step of the tower uses the same reading rule and the same kind of relation at every layer

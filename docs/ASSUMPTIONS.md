@@ -384,6 +384,7 @@ evidence: results and their status come from the records each entry links.
 | [A326](#a326--closings-read-per-distinct-trial-one-knot-proposed-on-one-pattern) | Closings read per distinct trial: one knot proposed on one pattern | scaffold | Assumed |
 | [A327](#a327--an-original-zero-paid-sibling-bit-directly-reaches-a-one-input-birth-on-the-001-founder) | An original zero-paid sibling bit directly reaches a one-input birth on the 001 founder | working premise | Overturned |
 | [A328](#a328--coherently-compare-the-two-paid-bits-at-the-first-sibling-join-using-a-value-reference) | Coherently compare the two paid bits at the first sibling join using a value reference | scaffold | Assumed |
+| [A329](#a329--the-six-leads-pilots-choices-local-proposals-one-odd-patches-and-patches-weighted-once-up-to-relabelling) | The six-leads pilots' choices: local proposals, one-odd patches, and patches weighted once up to relabelling | scaffold | Assumed |
 
 ## Entries
 
@@ -6746,3 +6747,24 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare raw input exchange, value reversal, a transported reference, a quarter-turn phase and an untouched identifying copy. The model would have to bring the reference to the birth and provide the operation that compares the two inputs.
 - **History.**
   - 2026-11-29 · Entered with the sharp two-input response. The ordinary join and both raw symmetries give equal rates for the two signs.
+
+### A329 · The six-leads pilots' choices: local proposals, one-odd patches, and patches weighted once up to relabelling
+
+**Assumed** · 2026-11-30 · scaffold
+
+- **Statement.** The pilots of four weightings that might make six typical make three choices.
+  - **Local proposals (lead 2).** The free-growth loop draws the third distinction among those sharing a knot with
+    the chosen pair, with probability equal to the closing bias, on seeds 200–215.
+  - **One-odd patches (lead 4).** One distinction is at a cycle of k, with every distinction fewer than r steps from it
+    closed at six, built from k sectors of the six-regular weave (the literature's cone). Depths 2 and 3 were read,
+    with bonds of at most five only.
+  - **Patches weighted once each (leads 1 and 3).** Every patch up to 12 knots is counted once up to relabelling, and
+    admissible means faithful with no shortcut at three or four steps.
+- **Why.** Each is the cheapest choice that answers its lead at pilot size.
+- **Rests on it.** The pilots of `SIX-LEADS-20261130-001`. [Pilots](../research/SIX-LEADS-20261130-001/README.md)
+- **Challenge.**
+  - Lead 2: proposals by another local rule (the pair's oldest distinction, or closings first).
+  - Lead 4: patches with two odd distinctions, or bonds of six and seven.
+  - Leads 1 and 3: patches weighted by their number of labelled copies, or larger patches by a chain.
+- **History.**
+  - 2026-11-30 · Entered with the pilots.

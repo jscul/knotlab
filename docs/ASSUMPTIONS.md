@@ -387,6 +387,8 @@ evidence: results and their status come from the records each entry links.
 | [A329](#a329--the-six-leads-pilots-choices-local-proposals-one-odd-patches-and-patches-weighted-once-up-to-relabelling) | The six-leads pilots' choices: local proposals, one-odd patches, and patches weighted once up to relabelling | scaffold | Assumed |
 | [A330](#a330--every-patch-read-faithfully-to-three-steps-weighted-equally-within-the-starts-swap-class) | Every patch read faithfully to three steps, weighted equally within the starts' swap class | scaffold | Assumed |
 | [A331](#a331--the-swap-chain-sizes-12-24-and-36-knots-two-starts-steps-and-the-discarded-half) | The swap chain: sizes 12, 24 and 36 knots, two starts, steps and the discarded half | scaffold | Assumed |
+| [A332](#a332--a-step-of-the-tower-uses-the-same-reading-rule-and-the-same-kind-of-relation-at-every-layer) | A step of the tower uses the same reading rule and the same kind of relation at every layer | reading | Assumed |
+| [A333](#a333--a-ring-that-regrows-its-own-pattern-every-round-is-repetition-not-recursion) | A ring that regrows its own pattern every round is repetition, not recursion | reading | Assumed |
 
 ## Entries
 
@@ -6803,3 +6805,39 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Other starts, longer chains, larger sizes, or moves that add and remove knots with a weight per knot.
 - **History.**
   - 2026-11-30 · Entered with the chain study's frozen design.
+
+### A332 · A step of the tower uses the same reading rule and the same kind of relation at every layer
+
+**Assumed** · 2026-11-30 · reading
+
+- **Statement.** A step of the tower (the second of the owner's three rungs) counts only when the readings at the new
+  layer are made from the readings below by the same rule that made those from the distinctions, and the relation
+  binding them is of the same kind as the relation one layer down. A change of rule between layers (agreements, then
+  "both" and "either") or of relation (a not-all-equal law, then a one-word clause) does not count as a step.
+- **Why.** Adopted on the coordinator's stock-take of 30 November 2026. Four bare one-word clauses laid on six free
+  distinctions pass every test the four-clause step was held to, so a step that may change its reading and its relation
+  cannot be told from a fixed arrangement of clauses.
+- **Rests on it.** The verdict that the tower's further step is not yet shown, and the design of the next study (one
+  reading rule at every layer; `TWO-UP-20261130-001` and its successor).
+- **Challenge.** Name a test, other than same rule and same relation, that a fixed arrangement of clauses fails and a
+  grown layer passes; or show that a change of reading at each layer is forced by the law (for example, that agreements
+  of a not-all-equal law always yield parity one layer up).
+- **History.**
+  - 2026-11-30 · Entered on the coordinator's request.
+
+### A333 · A ring that regrows its own pattern every round is repetition, not recursion
+
+**Assumed** · 2026-11-30 · reading
+
+- **Statement.** A part that grows back the same pattern every round (a ring that returns, a copier that copies) counts
+  as repetition, the first of the owner's three rungs. Recursion needs a pattern's product to be fed back as its own
+  start by growth, with the upper relations again an instance of the input kind.
+- **Why.** Adopted on the coordinator's stock-take of 30 November 2026, to keep the rungs apart. A pattern repeating
+  round by round adds no layer, and the record's returning rings and copiers repeat at one layer.
+- **Rests on it.** The verdicts "recursion not shown" in lesson 12.3 and the tower studies, and the reading of returning
+  rings (`RING-IN-BALANCE-20261123-001`) and copiers (lesson 8.7).
+- **Challenge.** Show a regrowing ring whose regrown copy reads its predecessor as its start, so that each round's
+  product is the next round's input under the same law; or argue that round-by-round return is the only recursion a
+  growth law can have.
+- **History.**
+  - 2026-11-30 · Entered on the coordinator's request.

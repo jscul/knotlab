@@ -1,6 +1,12 @@
 # Does growth make the step one layer up typical? What stands
 
 
+> **Narrowed 2026-11-30** (coordinator's stock-take, the advisor's hand check confirmed by enumeration): what growth makes
+> is the chain of eight; the step follows from the chain's own laws read through readings we chose (agreements, then
+> "both" and "either"). Four bare one-word clauses laid on six free distinctions in the alternating arrangement pass every
+> test the step was held to (seven upper words, pairs free, each clause needed in each role, no upper reading read at one
+> clause), so those tests cannot tell a second layer from a fixed arrangement of clauses.
+
 > **Referee R1: confirmed with fixes, no Block** ([report](referee-R1/report.md)). The counts reproduce, and the full
 > census settles the weighting: **4,213 of the 5,111 growing census starts (82.4%) carry the step on a chain of eight at
 > round 6** (59.5% of all 7,075 starts), each with a witness needing all eight chain laws in all three roles and at least
@@ -79,7 +85,7 @@ transfer-matrix count along the chain (exact, since a chain has no ring).
 **Assumptions:** none added (the chain definition, the carried pattern, the four-clause form and the caps are named in
 the note; A309 holds the form).
 **Scaffolds:**
-- The chain definition and the carried pattern: the bare chain's only one, so not a free choice.
+- The chain definition and the carried pattern: the bare chain's only one, so not a free choice [narrowed 2026-11-30: on larger stages the referee found other readings for the same chain (35 of 36 one-distinction extensions qualify), so the reading is a choice there].
 - The census weighting of starts.
 - The six-round limit, the 1,000-chain cap and three chains checked per stage.
 

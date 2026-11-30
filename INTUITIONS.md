@@ -7257,7 +7257,7 @@ that earlier records used in two senses.
 - **Odd set.** While no new distinction has added a state, each new distinction of a line takes, in every allowed state, the
   parity of an odd set of the line's distinctions: its odd set. The fill of three distinctions a < c < b is their parity (the
   advisor's parity form; `MEET-ORDERS-20261118-001`).
-- **Cross pair (provisional).** A pair of knots, one holding each of the two values of a failing pair of a
+- **Cross pair.** (Provisional.) A pair of knots, one holding each of the two values of a failing pair of a
   commuting choice (A314). Each failing pair has four: with x held by a and b and y by c and d, they are {a, c},
   {c, b}, {b, d} and {d, a}. They make the failing pair's cycle a, c, b, d, along which the holders of the two values
   alternate. Commutation says every pair of knots is a cross pair of an even number of failing pairs. The intuition:
@@ -7265,7 +7265,7 @@ that earlier records used in two senses.
   literature's name: the sides of a four-sided cell, with the two values as its diagonals. Earlier records called
   them holder pairs (the readers study), met pairs (the encoded-readers study) and covered pairs (its referee).
   Chosen without the advisor, which was unavailable.
-- **Whole-choice set** (provisional). A set of knots with at least one candidate cell whose whole choice commutes: every
+- **Whole-choice set.** (Provisional.) A set of knots with at least one candidate cell whose whole choice commutes: every
   unheld pair of distinctions held
   by four distinct knots of the set fails, nothing is selected, and every pair of knots is a cross pair of an even number of
   those failing pairs. Four mutually meeting knots are one, closing odd (the three-reader game). The intuition: a part of

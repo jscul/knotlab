@@ -1,0 +1,67 @@
+# Independent referee report on the twice-stacked strict majority
+**Refuted. Block on the claim that the two printed carriers bind the three members of each upper block. The frozen crossing-triple construction is confirmed.**
+
+The original question asks whether the three members of **each** upper block are themselves a strict bound triple. The frozen code tests six different triples, each taking **one member from each** upper block. Both built stages pass all six crossing tests and fail all three within-block tests. For the crossing reading, **three holders per distinction are necessary and sufficient**. The new 27-knot witness needs every law at the top. [Original question](../advisor/question.md) · [Frozen design](../README.md) · [Independent counts](crosscheck_three.json)
+
+## What holds
+
+| Stage on 27 distinctions | Holders | Allowed states out of 134,217,728 | Nine-majority words | Top words | Law deletions restoring both equal top words |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Four-law replacements | 2, 4, 2 in each block | 91,854 | 126 | 6 | 24/24 |
+| Six-law replacements | 4 throughout | 507,174 | 126 | 6 | 36/36 |
+| Joint construction for two upper laws at a time | 3 throughout | 42,946 | 126 | 6 | 27/27 |
+
+All three images are exactly the same 126 words. Of the 84 triples of middle readings, only the six specified crossing triples are constrained. They and the top take precisely 001 through 110 and pass K1–K3. All three within-block projections take 000 through 111. There are only two ways to regroup the nine readings into three disjoint bound triples. Both regroupings permit 000 and 111 at the top. On both printed stages all 15 saved fields match. Each of their 60 raw deletions adds exactly the 24 middle words gained by deleting its own upper law, including two words for each equal top value. [Carrier recount](carriers.md) · [Canonical checks and freeze](record.json)
+
+**Two holders.** Connectedness enters the earlier cover proof only after elimination of unread distinctions. Zero of 3,418 cases with an essential unread part can cover the 64 zero-majority words. Among 15,246 nonempty direct-law sets, the minimal covers are 54 four-law and 324 + 108 six-law sets. Each exhausts both holdings of every distinction it uses. The five-knot disconnected example gives 108 allowed states out of 512. All six eligible partitions bind, with 18 states per nonconstant word. Each of the first four deletions admits three states per equal word. The fifth admits none. [Disconnected proof](holders.md) · [Counts](holders.json)
+
+Within one fixed roster of nine disjoint blocks, two carriers sharing a block each use at least two of its three members. They therefore share a saturated distinction, are the same isolated carrier, and use the same three blocks. This excludes the six overlapping crossing triples. If three disjoint bound triples cover all nine readings instead, **all 280** placements of those triples allow all eight top words. [Proof](holders.md)
+
+**Three holders.** The new witness enforces two crossing upper laws jointly. At each of its 27 deletions, both equal words occur simultaneously at the top and on the law's own crossing triple. The two counters agree on the multiplicities for all 27 deletions. All 324 single-knot comparisons have explicit ambiguity witnesses. [Construction](three_argument.md) · [Independent cross-check](crosscheck_three.json)
+
+**Every height.** Each local replacement forces its three majorities to be nonconstant. Setting blocks constant lifts every allowed upper word. Together these facts prove equality of images at every finite height. In the repeated six-law construction, a chosen raw law can be the sole failure while the top is 000. Complementing gives 111. This proves every law is needed at every height h, with `6^h` laws and `2^h` holders per distinction. All deletion witnesses were checked through height four, including 216 at height three and 1,296 at height four. [Proof](substitution.md) · [Counts](substitution.json)
+
+**Uniform addition.** From zero knots on 27 named distinctions, the exact-stage probabilities up to renaming are **2.012 × 10⁻³³** for the 24-knot carrier, **2.261 × 10⁻⁶⁰** for 36 and **1.448 × 10⁻³⁹** for the new 27. Each is evaluated at its own size. The seven mixtures of four- and six-law local covers have a combined upper bound of **1.739 × 10⁻²⁹**. Containment by a fixed 57 draws has a different upper bound of **1.311 × 10⁻¹³**. Any additional laws are dispensable for that same top reading. [Weighting and exact fractions](growth_reach.json)
+
+**Co-knotted-pair growth.** From one founder, every birth must share a pair with an earlier knot. Under this kind of overlap the 24-, 36- and 27-knot targets have **21, 9 and 27** parts. The 24- and 27-knot targets each also force **24 unlisted raw triples**, failing the rule's faithfulness test. The 36-knot target passes. Nine specified starting knots suffice for 27 legal births. From a 35-knot preparation the needed law is the first proposal at closing bias 3/5 and seed 1252, probability **1/3,555**. Uniform addition from that preparation draws it first at seed 378, probability **1/2,890**. [Histories and checks](growth_reach.json)
+
+A different 49-knot stage admits a legal order from the **single founder**, with all 49 prefixes faithful, seven crossing upper triples and a six-word top. Only **12 of 49** raw laws are needed at the top. Exact subset checks exclude a repair preserving the seven specified upper triples on each of two tested stages. A seven-knot **one-layer** stage is reached by the first six proposals at bias 3/10 and seed 80. Under six consecutive fresh proposals, **1,416 of 135,135** possible pair histories qualify. Including the fresh-choice probabilities gives **0.0017611** for this event in the first six raw proposals. [49-knot stage](growth_other.json) · [Subset checks](growth_subsets.json) · [One-layer weighting](growth_founder.json)
+
+## The fixes
+
+1. **Block — which members bind.** Qualify “With four holders: yes, on built stages” in the [decision](../decision.md), “the step stacks twice on built four-holder carriers” in the [ticket status](../../../tickets/TWO-STACK-20261130-001.json), and “the strict block-majority step stacks once more” in the [G18 checkpoint](../../../docs/RESEARCH_GOALS.md). Use “Six crossing triples and the top bind. The three readings within each top block take all eight words.” Fixing two top groups to opposite constants frees the entire third group. This also forces nonlocality in **all 720** printed single-knot comparisons. Both readings were on record before the freeze. [Question](../advisor/question.md) · [Recount](carriers.md)
+2. **Narrowing — independence.** Within the five-knot example, nine of the 15 pairs of successful partitions share an identical block across different rosters. Replace “The nine lower majorities therefore take a product of not-all-equal triples and free values” in the [decision](../decision.md), and annotate the corresponding [frozen wording](../README.md), with “Each isolated triple contributes a six-word factor. Uncovered readings retain their joint relation.” A closed two-holder stage on 27 distinctions realizes **336** lower words, where one bound triple and six free readings would give **384**. In the disconnected result row replace “need not fill a whole connected component” with “the nine read distinctions span two components and the four supporting laws fill one.” [Counterexample](holders.md)
+3. **Narrowing — growth and denominator.** Replace “Made by growth: out of computational reach” and “the laws that allow more do not reach it” in the [decision](../decision.md). Qualify “a grown hit is out of reach” in the [goals row](../../../docs/RESEARCH_GOALS.md) and “a grown hit under uniform addition has chance below 1e-28” in the [object entry](../../../docs/OBJECTS.md). Use “The empty-pool bound covers the specified substitutions. Prepared growth reaches the 36-knot carrier. A fully necessary carrier from one co-knotted-pair founder remains open.” The 27-knot construction lies outside the counted family. Change “35 of 268,837 six-knot sets” to **52,920 of 406,481,544**, probability **35/268,837**. Update “Under co-knotted-pair growth no count exists” with the seven-knot one-layer count above. [Growth counts](growth_reach.json)
+4. **Narrowing — holder and size bounds.** Replace “rerun the cover enumeration at capacity three … a carrier, or four is the least” with “Three holders suffice by joint enforcement.” The earlier elimination uses the two-holder hypothesis. Change “Why four holders work at every height” to “Repeated substitution uses enough holders at each height.” A fixed cap of four above height two remains unproved. The global minimum knot count is also open. For three separate groups each enforcing two upper laws on their four blocks, eight laws per group are necessary. Zero of **79,669,980** seven-law choices (2+5 or 3+4, up to swapping outputs) suffice. Each output needs at least two laws when both shared blocks are zero. A smaller cover could be padded to seven. The 4+4 positive control gives **51,678** choices, so 24 is minimal in this restricted construction. [Decision](../decision.md) · [Seven-law check](paired_minimum.json)
+5. **Not a block — prediction and credit.** Replace “All frozen predictions held” with “The three computed checks reproduced. The uniform item was a bound.” All three hashes match at freeze, close and on disk. No changed threshold or post-result switch of reading was found. The 36 deletions form one class under reading-preserving renaming, and the pre-freeze witness breaks exactly its named law. The 24 deletions form six classes. The 126-word image already forces the crossing and top projections. Earlier records supplied the one-layer covers, two steps of signed majority on overlapping readings, and lifting for a different substitution. The guide's lesson 12.3 leaves selection by growth open. [Decision](../decision.md) · [Freeze, renamings and prior-work searches](record.json) · [Earlier signed construction](../../TWO-UP-20261130-001/referee-R1/report.md) · [Earlier lift](../../BASES-WITHIN-20261112-001/bases_within.md) · [Guide](../../../publication/knotlab/INTUITIONS.md#123-whether-it-happens-again-one-pattern-up)
+
+## What was not run
+
+There was no `post/` directory. All three saved outputs were recounted. An unprepared uniform seed search on 27 distinctions, an exhaustive search over other pair-grown stages, an unrestricted minimum-size search, and a construction meeting the within-block reading were not run. A separate fixed-seed search of **1,200** varied substitutions and deletions produced no fully qualifying founder route in that sample. [Search scope](growth_varied.json)
+
+## How it was checked
+
+The full replay passed. From the repository root run `bash research/TWO-STACK-20261130-001/referee-R1/replay.sh`. The checks use the repository interpreter, time a prefix before each full computation and run sequentially. The raw-state, cover, growth-proposal and substitution checks are independently written. I wrote both growth proposals anew. They reproduce two archived uniform histories and the earlier pair-proposal sequences from three prepared starts. [Reproduction commands](replay.sh) · [Carrier method](carriers.md) · [Cover check](holders.py) · [Three-holder search](three_paired.py) · [Growth methods and controls](growth_notes.md)
+
+## Position and next directions
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Closed two-layer study | Refuted on the within-block reading | Six failed internal checks across two stages |
+| Strict crossing-majority construction | Holder minimum settled | Two impossible, three sufficient |
+| Faithful co-knotted-pair growth | Unresolved from one founder | Exact targets excluded, prepared route verified |
+| G18, comparing growth laws | Reach distinguished by starting condition | Empty pool and prepared stage give different weightings |
+
+**Next step:** Research directions — No next action selected.
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | A fully necessary carrier from one founder | 2/3 — Substantial | 2/3 — Testable | Test a faithful, connected candidate → every deletion admits an equal top word | Alternative · deferred |
+| 2 | Deletion under mixed substitutions | 1/3 — Incremental | 2/3 — Testable | Test the identity majority(x,y,0) = x AND y after changing a replacement → a witness or a failed lift | Alternative · deferred |
+
+**STOP** on this referee assignment. The first direction could distinguish unprepared growth from the supplied constructions. The second uses the conjunction identity behind the six-law deletion witness. Transfer to mixed replacements has not been shown. Selection of the blocks by growth remains open.
+
+**Corrections:** One Block on the within-block claim, narrowings on independence, reach and the three-holder search, and a prediction-credit fix.  
+**Goals:** G18 gains a holder threshold and a comparison of starting conditions. The recommended checkpoint edit is specified above.  
+**Assumptions:** Finite unsigned three-place laws, a fixed disjoint reading, and the stated growth weightings.  
+**Scaffolds:** The block partition, the six upper laws, the supplied constructions, the 27-distinction uniform pool and the prepared starts.

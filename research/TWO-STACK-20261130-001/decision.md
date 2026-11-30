@@ -1,5 +1,24 @@
 # Does the one-rule step stack twice? What stands
 
+
+> **Referee R1: refuted, one Block** ([report](referee-R1/report.md)). **Block (which members bind):** the question asked
+> that the three members of each upper block be a strict bound triple. Both carriers instead bind six crossing triples
+> (one member from each upper block, the stock-take pattern one layer up) and the top. The three readings within each
+> upper block take all eight words. The frozen crossing construction is confirmed: 91,854 and 507,174 states, 126 words,
+> a six-word top, every law needed. On the crossing reading the referee settles more:
+> - three holders suffice: a new 27-knot carrier, every law needed;
+> - two holders are impossible: the cover proof extends to stages that are not connected;
+> - every height is proved, with 6^h laws and 2^h holders, all deletion witnesses checked through height four;
+> - prepared growth reaches the 36-knot carrier: uniform addition from a 35-knot preparation draws the closing law first
+>   with chance 1/2,890.
+> On the within-block reading, three disjoint bound triples covering the nine readings always let all eight top words
+> occur (all 280 placements, two holders); no construction was tried. **Narrowings:**
+> - the lower majorities are not a plain product (a closed two-holder stage realizes 336 words, not 384);
+> - "out of reach" holds for the empty pool only; one-founder co-knotted-pair growth remains open (a 49-knot stage it
+>   reaches has a six-word top but only 12 of 49 laws needed);
+> - the one-layer chance is 52,920 of 406,481,544 sets (35/268,837), and co-knotted-pair growth gives 0.0018 for a
+>   seven-knot one-layer stage in its first six proposals;
+> - 24 knots is least in the restricted construction.
 `TWO-STACK-20261130-001`. Frozen in commit 7782a82ca8. Results are in `out/`. Referee pending.
 
 **Answer.**

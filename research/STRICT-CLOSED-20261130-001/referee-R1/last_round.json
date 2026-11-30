@@ -1,0 +1,422 @@
+{
+  "four-knot positive control": {
+    "supports": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        0,
+        5
+      ],
+      [
+        3,
+        4,
+        5
+      ]
+    ],
+    "counts": {
+      "passes necessary parent checks": 4,
+      "two births share a distinction": 11
+    },
+    "surviving_birth_sets": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "single_birth_checks": [
+      {
+        "birth": [
+          0,
+          1,
+          3
+        ],
+        "parents": [
+          1,
+          2,
+          3
+        ],
+        "missing_witness_pairs": [],
+        "outcome": "passes necessary parent checks"
+      },
+      {
+        "birth": [
+          1,
+          2,
+          4
+        ],
+        "parents": [
+          0,
+          2,
+          3
+        ],
+        "missing_witness_pairs": [],
+        "outcome": "passes necessary parent checks"
+      },
+      {
+        "birth": [
+          2,
+          0,
+          5
+        ],
+        "parents": [
+          0,
+          1,
+          3
+        ],
+        "missing_witness_pairs": [],
+        "outcome": "passes necessary parent checks"
+      },
+      {
+        "birth": [
+          3,
+          4,
+          5
+        ],
+        "parents": [
+          0,
+          1,
+          2
+        ],
+        "missing_witness_pairs": [],
+        "outcome": "passes necessary parent checks"
+      }
+    ]
+  },
+  "one doubled pair": {
+    "supports": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        3,
+        6,
+        7
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        5,
+        7,
+        8
+      ]
+    ],
+    "counts": {
+      "two distinctions from the same parent": 8,
+      "two parents lack a common old witness": 5,
+      "two births share a distinction": 50
+    },
+    "surviving_birth_sets": [],
+    "single_birth_checks": [
+      {
+        "birth": [
+          0,
+          1,
+          2
+        ],
+        "parents": [
+          1,
+          2
+        ],
+        "missing_witness_pairs": [
+          [
+            1,
+            2
+          ]
+        ],
+        "outcome": "two distinctions from the same parent"
+      },
+      {
+        "birth": [
+          0,
+          1,
+          3
+        ],
+        "parents": [
+          0,
+          3
+        ],
+        "missing_witness_pairs": [
+          [
+            0,
+            3
+          ]
+        ],
+        "outcome": "two distinctions from the same parent"
+      },
+      {
+        "birth": [
+          2,
+          4,
+          5
+        ],
+        "parents": [
+          0,
+          4,
+          5
+        ],
+        "missing_witness_pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "outcome": "two parents lack a common old witness"
+      },
+      {
+        "birth": [
+          3,
+          6,
+          7
+        ],
+        "parents": [
+          1,
+          4,
+          5
+        ],
+        "missing_witness_pairs": [
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "outcome": "two parents lack a common old witness"
+      },
+      {
+        "birth": [
+          4,
+          6,
+          8
+        ],
+        "parents": [
+          2,
+          3,
+          5
+        ],
+        "missing_witness_pairs": [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "outcome": "two parents lack a common old witness"
+      },
+      {
+        "birth": [
+          5,
+          7,
+          8
+        ],
+        "parents": [
+          2,
+          3,
+          4
+        ],
+        "missing_witness_pairs": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "outcome": "two parents lack a common old witness"
+      }
+    ]
+  },
+  "three doubled pairs": {
+    "supports": [
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        2,
+        5,
+        8
+      ],
+      [
+        0,
+        3,
+        7
+      ],
+      [
+        1,
+        4,
+        8
+      ],
+      [
+        2,
+        5,
+        6
+      ]
+    ],
+    "counts": {
+      "two distinctions from the same parent": 17,
+      "two births share a distinction": 46
+    },
+    "surviving_birth_sets": [],
+    "single_birth_checks": [
+      {
+        "birth": [
+          0,
+          3,
+          6
+        ],
+        "parents": [
+          3,
+          5
+        ],
+        "missing_witness_pairs": [
+          [
+            3,
+            5
+          ]
+        ],
+        "outcome": "two distinctions from the same parent"
+      },
+      {
+        "birth": [
+          1,
+          4,
+          7
+        ],
+        "parents": [
+          3,
+          4
+        ],
+        "missing_witness_pairs": [
+          [
+            3,
+            4
+          ]
+        ],
+        "outcome": "two distinctions from the same parent"
+      },
+      {
+        "birth": [
+          2,
+          5,
+          8
+        ],
+        "parents": [
+          4,
+          5
+        ],
+        "missing_witness_pairs": [
+          [
+            4,
+            5
+          ]
+        ],
+        "outcome": "two distinctions from the same parent"
+      },
+      {
+        "birth": [
+          0,
+          3,
+          7
+        ],
+        "parents": [
+          0,
+          1
+        ],
+        "missing_witness_pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "outcome": "two distinctions from the same parent"
+      },
+      {
+        "birth": [
+          1,
+          4,
+          8
+        ],
+        "parents": [
+          1,
+          2
+        ],
+        "missing_witness_pairs": [
+          [
+            1,
+            2
+          ]
+        ],
+        "outcome": "two distinctions from the same parent"
+      },
+      {
+        "birth": [
+          2,
+          5,
+          6
+        ],
+        "parents": [
+          0,
+          2
+        ],
+        "missing_witness_pairs": [
+          [
+            0,
+            2
+          ]
+        ],
+        "outcome": "two distinctions from the same parent"
+      }
+    ]
+  },
+  "elapsed_seconds": 0.00023752899141982198
+}

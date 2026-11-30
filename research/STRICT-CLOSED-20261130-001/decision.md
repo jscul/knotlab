@@ -1,5 +1,18 @@
 # Strict block majorities on closed stages: what stands
 
+
+> **Referee R1: refuted, one Block** ([report](referee-R1/report.md)). The counts reproduce (six classes; strict bound
+> triples on exactly two, every law needed; none on the 171 stages the cuts close: 0 of 184,720 eligible triples on 90
+> stages). **Block:** a recorded growth law does make one. The uniform-addition rule of `RANDOM-FATES-20261112-001`
+> (add a uniformly chosen missing three-place knot) grows both classes from an empty pool of nine distinctions: seed 726
+> gives 456, 136, 123, 058, 047, 278, whose first five knots are this study's five-knot start (census 1567), closed by
+> the sixth, with all six laws needed; 35 of 268,837 six-knot sets under uniform addition bind. A second recorded rule
+> (propose a co-knotted pair, test faithfulness) reaches the stock-take class in two births from a four-knot census
+> start. Ordinary growth, both cuts (no last round can close either class) and merging (proved: no two distinctions are
+> ever tied) supply none. **Also proved by the referee:** exactly two classes of connected closed stages carry a strict
+> bound triple (the advisor's conjecture). **Narrowings:** the ingredient is a doubled pair, which a birth can create
+> or keep; the cuts do make zero-fresh births (315 and 363), but their parent rule prevents this closure; the theorem's
+> hypotheses (connected, three or more places, two holders) qualify "only on closed stages"; credit for predictions.
 `STRICT-CLOSED-20261130-001`. Frozen in commit f590ea9c8e. Results are in `out/strict_closed.json`. Referee pending.
 
 **Answer: strict bound majorities exist only on closed stages, and no recorded growth law makes one from the starts
@@ -35,7 +48,7 @@ No recorded growth law makes it on the starts read, so it is not shown as made b
 | Scope | Verdict | Why |
 | --- | --- | --- |
 | This attempt: strict majorities on closed stages | **Status:** STOP (P1 to P4 held; P5 an argument) | Two closed six-knot classes bind; no growth law makes one from the starts read |
-| Local direction: the one-rule tower | Closed (the coordinator's stop rule: a clean none) | The obstruction is the growth law: it never closes, or closes too small |
+| Local direction: the one-rule tower | [R1, Block: not a clean none; uniform addition and co-knotted-pair growth make strict hits] ~~Closed (the coordinator's stop rule: a clean none)~~ | Ordinary growth, the cuts and merging make none; two recorded rules do |
 | Long-term goal: G18, comparing growth laws | Obstruction learned | A law would need births with no fresh distinction that close a doubled pair |
 
 **Next step:** Full pivot within the line: close it (coordinator's call for the next direction).

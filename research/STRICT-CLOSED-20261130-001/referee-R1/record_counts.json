@@ -1,0 +1,227 @@
+{
+  "frozen_files": [
+    {
+      "path": "research/STRICT-CLOSED-20261130-001/README.md",
+      "sha256": "6b9dd8ae92cd9fbe0c00c5331c6f48ee231c000b8bf020e55a0b260ab20e7f7d"
+    },
+    {
+      "path": "research/STRICT-CLOSED-20261130-001/strict_closed.py",
+      "sha256": "c98546ffecee2ac4a460cd516c20b59458788872b6190f47178d15ab93597d39"
+    },
+    {
+      "path": "research/ONE-RULE-20261130-001/strict_blocks.py",
+      "sha256": "d100efafac62f6caf6bddc5a2bbfeee633fa2c64e14e690d787ceda53ed9effb"
+    }
+  ],
+  "object_queries": {
+    "strict block majorities": [
+      "STRICT-CLOSED-20261130-001/1",
+      "ONE-RULE-20261130-001/1",
+      "TWO-UP-20261130-001/1",
+      "SIGNED-KNOT-OVERLAP-20261114-001/2",
+      "ENCODED-READERS-20261127-001/1",
+      "TERNARY-REPORT-JOINS-20261115-001/1",
+      "TWO-CHOICE-IMPLICATIONS-20261115-001/3",
+      "SEQUENTIAL-WALL-20261116-001/3"
+    ],
+    "pair free not-all-equal": [
+      "LAST-DISTINCTION-AND-PRIVATE-PULSES-20261121-001/6",
+      "SHORT-CAUSE-20261128-001/1",
+      "NAE-WEIGHTS-20261127-001/1",
+      "RULER-20261111-001/1",
+      "KEPT-RULER-20261128-001/1",
+      "SPLIT-KNOT-METER-AND-CLOSING-TRIPLE-20261121-001/2",
+      "DISTANCE-ORDER-20261117-001/1",
+      "FORBIDDING-JOIN-20261120-001/1"
+    ],
+    "closed stages forbidding cuts": [
+      "CLOSED-BY-CUTS-20261127-001/1",
+      "CUT-BINDING-20261126-001/1",
+      "CHAIN-LAWS-20261127-001/1",
+      "BUILT-BINDING-20261126-001/1",
+      "MEET-ONCE-20261119-001/1",
+      "CUT-BOXES-20261127-001/1",
+      "UNSIGNED-ROUTE-JOINS-20261115-001/3",
+      "ERASURE-AND-CLOSING-SIGNS-20261121-001/6"
+    ],
+    "free growth co-knotted pair": [
+      "GROW-COUNT-20261111-001/1",
+      "GROW-COUNT-20261111-001/3",
+      "MEET-GROW-20261118-001/1",
+      "COMMON-FOLD-20261112-001/2",
+      "OVERLAP-READ-20261111-001/6",
+      "KNOTS-ALONE-20261111-001/1",
+      "SPEC-MERGE-20261117-001/1",
+      "KNOTS-ALONE-20261111-001/3"
+    ],
+    "random meeting patterns": [
+      "COMMON-FOLD-20261112-001/1",
+      "NAE-SURFACE-20261111-001/2",
+      "MEET-GROW-20261118-001/1",
+      "CARRY-STRANDS-20261116-001/1",
+      "SEQUENTIAL-WALL-20261116-001/2",
+      "FOUR-READINGS-20261120-001/5",
+      "SEQUENTIAL-WALL-20261116-001/1",
+      "MEET-ORDERS-20261118-001/2"
+    ]
+  },
+  "prior_unrestricted_post": {
+    "round 1": {
+      "allowed": 5130,
+      "upper_words": {
+        "1": 855,
+        "2": 837,
+        "3": 873,
+        "4": 873,
+        "5": 837,
+        "6": 855
+      },
+      "essential": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "largest_overlap_within_block": 2
+    },
+    "round 2": {
+      "allowed": 5115636,
+      "upper_words": {
+        "1": 855117,
+        "2": 833004,
+        "3": 869697,
+        "4": 869697,
+        "5": 833004,
+        "6": 855117
+      },
+      "essential": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "largest_overlap_within_block": 2
+    }
+  },
+  "checked_uniform_draws": [
+    {
+      "seed": 726,
+      "allowed": 94,
+      "strict_partitions": [
+        [
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            1,
+            5,
+            7
+          ],
+          [
+            3,
+            4,
+            8
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 285117,
+      "allowed": 126,
+      "strict_partitions": [
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2,
+            3,
+            8
+          ],
+          [
+            5,
+            6,
+            7
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            7
+          ],
+          [
+            2,
+            3,
+            8
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            1,
+            5,
+            7
+          ],
+          [
+            2,
+            3,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            6,
+            7
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            8
+          ]
+        ]
+      ]
+    }
+  ],
+  "subject_outputs": [
+    "out/strict_closed.json"
+  ],
+  "subject_has_post_directory": false,
+  "seconds": 1.597942587977741
+}

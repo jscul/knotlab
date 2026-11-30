@@ -1,0 +1,41 @@
+# Which recorded growth rules make a closed stage
+
+**The fixed-pool uniform rule makes both positive classes from zero knots.** It draws an unsigned not-all-equal knot uniformly from the triples still missing on its fixed set of distinctions. Nine distinctions suffice. The earlier study ran the same rule at 50, 100, 200 and 300 distinctions, saving 200, 200, 200 and 55 runs. The two histories below are new runs at nine. The number of available distinctions and the choice of uniform weighting are supplied. A closed stage here means that every distinction has two holders at that stage. The uniform rule can continue after it. [Recorded rule and original run sizes](../../RANDOM-FATES-20261112-001/preregistration.md) · [Archived implementation](../../../experiments/RANDOM-FATES-20261112-001A/RANDOM-FATES-20261112-001A-E001_fates_census/fates.py)
+
+Each three-digit group below gives the distinctions of one added knot. In each history all nonempty prefixes are connected through the distinctions used so far. The full source allows every prefix, so the recorded stopping rule reaches the sixth addition.
+
+| Six additions in draw order | Seed | Allowed states before and after the last addition | Strict triples after |
+| --- | ---: | ---: | ---: |
+| 456, 136, 123, 058, 047, 278 | 726 | 130 → 94 | 2 |
+| 347, 035, 025, 478, 126, 168 | 285117 | 150 → 126 | 4 |
+
+The first five additions in the first row give the **same five-knot start** as the closing-birth control, up to renaming. It is entry 1567 of the census. In the author's names its loose distinctions are 2, 4 and 5, with three different holders. Adding their triple gives exactly the six upper words for the blocks 047, 156 and 238. Each law matters. Dropping the closing law restores two states for each equal upper word on these blocks. Each of the 18 comparisons between a reading and one knot has states agreeing at the knot and differing on that reading. All six of the newly sampled triples across both histories pass every such comparison and every deletion test. [Histories, word counts and deletion counts](laws_uniform.json)
+
+At exactly six draws the 406,481,544 unordered sets of six distinct triples on nine distinctions have equal weight. The one-pair class has four ways to permute its knots preserving their pairwise meeting counts and two ways to permute distinctions held by the same pair. Thus it has 9! / 8 = 45,360 labelled realizations. The class with three pairs has 6 × 8 such symmetries and 7,560 realizations. Together the two give probability **35/268837**. This counts both possibilities across all draws. The seeds were sought for reproducible examples and their search frequencies are reported separately. The same rule permits every specified six-knot set on the nine distinctions.
+
+**Which closing moves are already in the record.** From the printed five-knot start the uniform next accepted addition is 245 with probability 1/79, one of the 79 remaining triples, and with seed 20. The earlier expanding rule also draws an arbitrary old triple with probability 0.3 in one registered setting. If initialized on this preparation, its very first raw proposal is exactly 245 with probability 1/280, and with seed 102. Its own registered founder has one knot. From that founder it has at most m + 2 distinctions after m knots, because a birth brings at most one new distinction. A closed three-place stage would need 3m/2 distinctions, forcing m ≤ 4. This last count also applies to the earlier rules restricted to the newest distinctions and to the overlap rules from one knot. [Uniform and expanding proposals](laws_uniform.json) · [Definitions](../../RANDOM-FATES-20261112-001/preregistration.md)
+
+The earlier rule that keeps a proposal while not-all-equal reads its knots faithfully can start a proposal from any co-knotted pair. Given the five-knot census class 1242, represented by 147, 258, 037, 148, 256, it can propose 036 using pair 03. All 36 raw pairs remain free and the only constrained raw triples are the six displayed knots. The accepted stage has four strict bound triples. The same rule accepts a closing move on census class 3196, the one-pair target with either of its doubled partners removed, giving two. All six marked last knots are legal proposals on the stock-take's class, and two of six on the other class. These are changes of starting condition for this rule. Its specified single founder can never reach a two-holder strict stage. After two knots, every co-knotted pair includes a distinction already held twice. All seven possible distinct third proposals, allowing one new name, would give a third holder. All 90 archived not-all-equal endings across its three proposal rules contain a third holder. [Prepared moves and the founder check](laws_free.json) · [Published proposal and founder](../../GROW-COUNT-20261111-001/preregistration.md)
+
+**The paid growth laws.** Every ordinary not-all-equal birth receives a fresh loose distinction. The positive-floor laws that hold back some demand, use a threshold, or make births one at a time retain that reason for remaining open. The complete-round rules with waiting and zero as their floor retain the requirement that a join takes one loose distinction from each eligible parent. A waiting or retired member can leave distinctions with one holder. A re-reading birth that takes a shared distinction makes a third holder, which persists when laws are only added. The published state-triggered veto releases a refused join's places as one-parent offshoots under parity. The free-edit comparisons supply a change of a starting holder before applying an ordinary or cut round. Their preparation keeps the original laws alongside the edited laws. None of these mechanisms gives the uniform old-triple choice above. [Waiting, old and new distinctions and serial proposals](../../RING-IN-BALANCE-20261123-001/definitions.md) · [Holding back](../../HOLD-BACK-20261126-001/hold.py) · [State-triggered veto](../../STATE-FEEDS-GROWTH-20261119-001/decision.md) · [Taking a shared distinction](../../REREAD-BIRTHS-AND-MIXED-LAWS-20261123-001A/result.md) · [Free edits](../../FORBID-EDITS-20261126-001/forbid.py)
+
+**Another sample of starts under the cuts.** The separate free-edit study archived 1,000 labelled starts of each of six, seven and eight knots. On their unedited first round each cut closed the same 12, left 1,399 funded and open, and stalled on 1,585. Four started closed. On the 12 newly closed stages per cut, all 210,461 disjoint strict candidate triples had an allowed state giving three zero majorities. All 26,031 candidates on the four already closed stages also had one. The earlier small census had 230 already closed starts, comprising two with three knots, 22 with four, and 206 with five. Strictness requires 18 read holdings for a closed triple, while these knots can carry at most 15. Later rounds of the larger sample and its separate edit placements were not run in this check. [Larger-sample results](laws_extension.json) · [Small census](laws_free.json)
+
+Six searches of the object index located the fixed-pool law, the faithful co-knotted-pair law, the waiting variants, the re-reading laws and the earlier grown-majority study. The two earlier growth publications studied other readings and their original recorded sizes and founders are specified above. [Search terms and ranked records](laws_index.json)
+
+## Reproduction
+
+Run from the repository root. The primary growth replays for the extra sample reuse the prior independent ordinary implementation and apply the two cuts directly to each resulting birth's fresh count. The fixed-pool sampler was written independently. The published generator and its stopping test also reproduce both ordered histories. No block-search routine from the closed study was used.
+
+```sh
+ulimit -v 2000000
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+d=research/STRICT-CLOSED-20261130-001/referee-R1
+for family in laws_free laws_uniform laws_extension
+do
+    .venv/bin/python -B "$d/$family.py" --pilot &&
+        .venv/bin/python -B "$d/$family.py" || exit 1
+done
+PYTHONPATH=tools .venv/bin/python -B -m knotlab check \
+    --cnf 'A B C; ~A ~B ~C' --loops A B --contact C --json
+```

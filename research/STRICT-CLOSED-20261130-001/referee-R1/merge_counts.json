@@ -1,0 +1,211 @@
+{
+  "population": "All multisets of unsigned supports on each named set, every name used at least once and at most twice, with at least three distinct places per support. Changing names can give another entry.",
+  "pilot": false,
+  "pilot rule": "At width eight, retain first-support indices divisible by eight in increasing arity and lexicographic order. Retain census indices divisible by eight.",
+  "counts by number of distinctions": {
+    "3": {
+      "systems": 2,
+      "open": 1,
+      "closed": 1,
+      "pairs": 6,
+      "pairs missing a word": 0,
+      "allowed states summed": 12
+    },
+    "4": {
+      "systems": 12,
+      "open": 11,
+      "closed": 1,
+      "pairs": 72,
+      "pairs missing a word": 0,
+      "allowed states summed": 136
+    },
+    "5": {
+      "systems": 117,
+      "open": 101,
+      "closed": 16,
+      "pairs": 1170,
+      "pairs missing a word": 0,
+      "allowed states summed": 2290
+    },
+    "6": {
+      "systems": 1773,
+      "open": 1602,
+      "closed": 171,
+      "pairs": 26595,
+      "pairs missing a word": 0,
+      "allowed states summed": 63154
+    },
+    "7": {
+      "systems": 32356,
+      "open": 29310,
+      "closed": 3046,
+      "pairs": 679476,
+      "pairs missing a word": 0,
+      "allowed states summed": 2134062
+    },
+    "8": {
+      "systems": 735794,
+      "open": 670798,
+      "closed": 64996,
+      "pairs": 20602232,
+      "pairs missing a word": 0,
+      "allowed states summed": 89490034
+    }
+  },
+  "total": {
+    "systems": 770054,
+    "open": 701823,
+    "closed": 68231,
+    "pairs": 21309551,
+    "pairs missing a word": 0,
+    "allowed states summed": 91689688
+  },
+  "archived census starts": {
+    "open": {
+      "starts": 6845,
+      "pairs": 406465,
+      "pairs missing a word": 0
+    },
+    "closed": {
+      "starts": 230,
+      "pairs": 11828,
+      "pairs missing a word": 0
+    }
+  },
+  "controls": {
+    "two knots sharing all three": {
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "reversed occurrences": {},
+      "raw pair": [
+        0,
+        1
+      ],
+      "counts in order 00 01 10 11": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "allowed states": 6
+    },
+    "one occurrence reversed": {
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "reversed occurrences": {
+        "1": [
+          2
+        ]
+      },
+      "raw pair": [
+        0,
+        1
+      ],
+      "counts in order 00 01 10 11": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "allowed states": 4
+    },
+    "two-place law": {
+      "knots": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reversed occurrences": {},
+      "raw pair": [
+        0,
+        1
+      ],
+      "counts in order 00 01 10 11": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "allowed states": 2
+    },
+    "four distinctions with a third holder": {
+      "knots": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          5,
+          6,
+          1
+        ],
+        [
+          6,
+          0,
+          2
+        ]
+      ],
+      "reversed occurrences": {},
+      "raw pair": [
+        0,
+        1
+      ],
+      "counts in order 00 01 10 11": [
+        5,
+        0,
+        0,
+        5
+      ],
+      "allowed states": 10
+    },
+    "two readings of the same three-place knot": {
+      "readings": [
+        "majority",
+        "parity"
+      ],
+      "counts in order 00 01 10 11": [
+        0,
+        3,
+        3,
+        0
+      ]
+    }
+  }
+}

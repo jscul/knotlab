@@ -1,0 +1,450 @@
+{
+ "gate (i) sampled patches compared, agreeing": [
+  144,
+  144
+ ],
+ "gate (ii)": {
+  "kind": "gate-ii",
+  "patches compared (code)": 3950,
+  "code disagreements": 0,
+  "patches compared (automorphisms)": 119,
+  "automorphism disagreements": 0,
+  "key": [
+   "gate-ii",
+   10,
+   7
+  ]
+ },
+ "gate (iii)": {
+  "kind": "gate-iii",
+  "pairs (smaller, larger)": 14985,
+  "pairs breaking the identity": 0,
+  "key": [
+   "gate-iii",
+   10
+  ]
+ },
+ "gate (iv)": {
+  "exact, once each": {
+   "share at four": 0.665,
+   "share at five": 0.1246,
+   "share at six": 0.1398,
+   "closed per patch": 0.4817,
+   "share of patches with no closed distinction": 0.6407,
+   "mean count of a closed distinction": 4.6465
+  },
+  "exact, without the acceptance step": {
+   "share at four": 0.6165,
+   "share at five": 0.1377,
+   "share at six": 0.1571,
+   "closed per patch": 0.5866,
+   "share of patches with no closed distinction": 0.5562,
+   "mean count of a closed distinction": 4.7548
+  },
+  "chains (mean over chains, standard error)": {
+   "four": [
+    0.6559171250608513,
+    0.00957472913248587
+   ],
+   "six": [
+    0.15096637569605864,
+    0.005536639941327694
+   ],
+   "closed per patch": [
+    0.47025,
+    0.007483036371242181
+   ]
+  },
+  "matches the target": true,
+  "apart from the control": true
+ },
+ "gate (vii) refusals read, not confirmed": [
+  320,
+  0
+ ],
+ "by size": {
+  "12": {
+   "chains": 16,
+   "samples read": 8000,
+   "closed distinctions by count (pooled)": {
+    "4": 2465,
+    "5": 475,
+    "6": 566,
+    "7": 165,
+    "8": 69,
+    "9": 16,
+    "10": 3,
+    "11": 1,
+    "12": 2
+   },
+   "shares by count (pooled)": {
+    "4": 0.6552,
+    "5": 0.1263,
+    "6": 0.1505,
+    "7": 0.0439,
+    "8": 0.0183,
+    "9": 0.0043,
+    "10": 0.0008,
+    "11": 0.0003,
+    "12": 0.0005
+   },
+   "share at four, at six, closed per patch (mean over chains, standard error)": [
+    [
+     0.6559171250608513,
+     0.00957472913248587
+    ],
+    [
+     0.15096637569605864,
+     0.005536639941327694
+    ],
+    [
+     0.47025,
+     0.007483036371242181
+    ]
+   ],
+   "convergence (weave against open starts)": {
+    "four": {
+     "weave": [
+      0.6596732090147576,
+      0.013745861470584781
+     ],
+     "open": [
+      0.652161041106945,
+      0.014139134407215178
+     ],
+     "agree within three standard errors": true
+    },
+    "six": {
+     "weave": [
+      0.13798090850901598,
+      0.006150092787872392
+     ],
+     "open": [
+      0.16395184288310127,
+      0.0067360570277696236
+     ],
+     "agree within three standard errors": true
+    },
+    "closed per patch": {
+     "weave": [
+      0.4745,
+      0.010702135968381002
+     ],
+     "open": [
+      0.46599999999999997,
+      0.010967484410096706
+     ],
+     "agree within three standard errors": true
+    }
+   },
+   "mixing": {
+    "closed": {
+     "split R-hat": 1.00001603695436,
+     "effective samples": 8575.9
+    },
+    "4": {
+     "split R-hat": 0.9994448965571358,
+     "effective samples": 8699.7
+    },
+    "6": {
+     "split R-hat": 1.0001577650677753,
+     "effective samples": 8634.3
+    }
+   },
+   "converged": true,
+   "share of patches with no closed distinction": 0.6445,
+   "surrounded closed distinctions by count (pooled)": {},
+   "samples read at four steps; faithful to four steps": [
+    800,
+    797
+   ],
+   "closed by count among those faithful to four steps": {
+    "4": 281,
+    "5": 43,
+    "6": 51,
+    "7": 16,
+    "8": 7,
+    "9": 3
+   },
+   "mean count of a closed distinction": 4.664,
+   "closed share of distinctions (pooled)": 0.0348,
+   "steps by outcome": {
+    "accepted": 511292,
+    "same patch": 15574,
+    "3 steps": 62509,
+    "faithfulness": 124674,
+    "metropolis": 85951
+   }
+  },
+  "24": {
+   "chains": 16,
+   "samples read": 8000,
+   "closed distinctions by count (pooled)": {
+    "4": 4106,
+    "5": 716,
+    "6": 1268,
+    "7": 525,
+    "8": 237,
+    "9": 104,
+    "10": 35,
+    "11": 15,
+    "12": 2,
+    "13": 2
+   },
+   "shares by count (pooled)": {
+    "4": 0.5857,
+    "5": 0.1021,
+    "6": 0.1809,
+    "7": 0.0749,
+    "8": 0.0338,
+    "9": 0.0148,
+    "10": 0.005,
+    "11": 0.0021,
+    "12": 0.0003,
+    "13": 0.0003
+   },
+   "share at four, at six, closed per patch (mean over chains, standard error)": [
+    [
+     0.5810590102641016,
+     0.013708330899027964
+    ],
+    [
+     0.1833361106868432,
+     0.007634501243620494
+    ],
+    [
+     0.87625,
+     0.022894595432110178
+    ]
+   ],
+   "convergence (weave against open starts)": {
+    "four": {
+     "weave": [
+      0.5984656750096866,
+      0.022481596843838547
+     ],
+     "open": [
+      0.5636523455185164,
+      0.014607291473999803
+     ],
+     "agree within three standard errors": true
+    },
+    "six": {
+     "weave": [
+      0.17938756307592618,
+      0.012970018555374593
+     ],
+     "open": [
+      0.18728465829776017,
+      0.008781771310151502
+     ],
+     "agree within three standard errors": true
+    },
+    "closed per patch": {
+     "weave": [
+      0.90375,
+      0.0401753966999705
+     ],
+     "open": [
+      0.84875,
+      0.020402862194169858
+     ],
+     "agree within three standard errors": true
+    }
+   },
+   "mixing": {
+    "closed": {
+     "split R-hat": 1.005226293718438,
+     "effective samples": 5063.2
+    },
+    "4": {
+     "split R-hat": 1.0093771419621906,
+     "effective samples": 3994.2
+    },
+    "6": {
+     "split R-hat": 0.999702481931566,
+     "effective samples": 8411.8
+    }
+   },
+   "converged": true,
+   "share of patches with no closed distinction": 0.4369,
+   "surrounded closed distinctions by count (pooled)": {},
+   "samples read at four steps; faithful to four steps": [
+    800,
+    781
+   ],
+   "closed by count among those faithful to four steps": {
+    "4": 400,
+    "5": 77,
+    "6": 127,
+    "7": 25,
+    "8": 28,
+    "9": 14,
+    "10": 2,
+    "11": 1,
+    "13": 1
+   },
+   "mean count of a closed distinction": 4.948,
+   "closed share of distinctions (pooled)": 0.0349,
+   "steps by outcome": {
+    "3 steps": 82227,
+    "metropolis": 45905,
+    "accepted": 542901,
+    "faithfulness": 122240,
+    "same patch": 6727
+   }
+  },
+  "36": {
+   "chains": 16,
+   "samples read": 4800,
+   "closed distinctions by count (pooled)": {
+    "4": 3220,
+    "5": 574,
+    "6": 1219,
+    "7": 580,
+    "8": 256,
+    "9": 98,
+    "10": 59,
+    "11": 23,
+    "12": 9,
+    "13": 6,
+    "14": 1
+   },
+   "shares by count (pooled)": {
+    "4": 0.5327,
+    "5": 0.095,
+    "6": 0.2017,
+    "7": 0.0959,
+    "8": 0.0423,
+    "9": 0.0162,
+    "10": 0.0098,
+    "11": 0.0038,
+    "12": 0.0015,
+    "13": 0.001,
+    "14": 0.0002
+   },
+   "share at four, at six, closed per patch (mean over chains, standard error)": [
+    [
+     0.5305625019066013,
+     0.01219638777361192
+    ],
+    [
+     0.20262502697052936,
+     0.005772959079534789
+    ],
+    [
+     1.259375,
+     0.02603455458438664
+    ]
+   ],
+   "convergence (weave against open starts)": {
+    "four": {
+     "weave": [
+      0.5292304999195759,
+      0.0207543518329044
+     ],
+     "open": [
+      0.5318945038936267,
+      0.014361684854971156
+     ],
+     "agree within three standard errors": true
+    },
+    "six": {
+     "weave": [
+      0.20209459960935094,
+      0.01071355351402222
+     ],
+     "open": [
+      0.20315545433170779,
+      0.005288631842571063
+     ],
+     "agree within three standard errors": true
+    },
+    "closed per patch": {
+     "weave": [
+      1.2708333333333333,
+      0.04240652652674459
+     ],
+     "open": [
+      1.2479166666666666,
+      0.03269591438483281
+     ],
+     "agree within three standard errors": true
+    }
+   },
+   "mixing": {
+    "closed": {
+     "split R-hat": 1.0058841895611463,
+     "effective samples": 2679.2
+    },
+    "4": {
+     "split R-hat": 1.0136171688867726,
+     "effective samples": 2234.2
+    },
+    "6": {
+     "split R-hat": 1.0001574644776337,
+     "effective samples": 4879.1
+    }
+   },
+   "converged": true,
+   "share of patches with no closed distinction": 0.2992,
+   "surrounded closed distinctions by count (pooled)": {
+    "4": 1
+   },
+   "samples read at four steps; faithful to four steps": [
+    480,
+    454
+   ],
+   "closed by count among those faithful to four steps": {
+    "4": 304,
+    "5": 44,
+    "6": 130,
+    "7": 25,
+    "8": 22,
+    "9": 8,
+    "10": 8,
+    "11": 2
+   },
+   "mean count of a closed distinction": 5.144,
+   "closed share of distinctions (pooled)": 0.0343,
+   "steps by outcome": {
+    "metropolis": 19373,
+    "accepted": 333642,
+    "same patch": 2487,
+    "3 steps": 52020,
+    "faithfulness": 72478
+   }
+  }
+ },
+ "P3 (measured) at 24: four strictly first, six under a third": [
+  true,
+  true
+ ],
+ "P3 (measured) at 36: four strictly first, six under a third": [
+  true,
+  true
+ ],
+ "P1": {
+  "verdict": "inconclusive",
+  "six's share at 24 and 36 knots (standard errors)": [
+   [
+    0.1833361106868432,
+    0.007634501243620494
+   ],
+   [
+    0.20262502697052936,
+    0.005772959079534789
+   ]
+  ],
+  "difference and its 95% interval": [
+   0.019288916283686175,
+   -0.0011078448541413759,
+   0.03968567742151373
+  ]
+ },
+ "P3 (measured): six's share at 36 knots against the exact 12-knot share": [
+  0.20262502697052936,
+  0.005772959079534789,
+  0.1398
+ ]
+}

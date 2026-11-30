@@ -235,3 +235,60 @@ the design and code and computed outside the population. Their findings and what
    - A restart that skips a line cut short.
    - The surrounded distinctions and the closed share of distinctions in P3.
    - Hand items 1 and 2 were confirmed by both reviews, and the starts were found to share one class.
+
+## Results (run of 30 November 2026, 5,737 s on 20 workers, peak 43 MiB in the parent)
+
+Run as frozen at `5c1a788f2` (unit `six-chain-run`). All 48 chains and both gate tasks finished. The 24-knot chains
+took 28 to 62 minutes each, slower than timed, under the machine's other load. Outputs: `results.json.gz`,
+`gates.json` and `summary.json`.
+
+**Gates: all seven hold.**
+- (i) The faster faithfulness test agreed with the free-growth study's on 144 of 144 kept patches.
+- (ii) The automorphism code agreed on 3,950 of 3,950 listed patches, and the count on 119 of 119.
+- (iii) The identity held on 14,985 of 14,985 pairs.
+- (iv) At 12 knots the chains are within three standard errors of the exact class values. Closed distinctions per
+  patch differ from the chain without its acceptance step by 15.6 standard errors.
+
+  | At 12 knots | Chains (mean, standard error) | Exact |
+  | --- | --- | --- |
+  | Four's share | 0.656 ± 0.010 | 0.665 |
+  | Six's share | 0.151 ± 0.006 | 0.140 |
+  | Closed distinctions per patch | 0.470 ± 0.007 | 0.482 |
+
+- (v) Every final patch passed.
+- (vi) The kernel balanced exactly at every size to 12 knots.
+- (vii) 320 of 320 kept refusals were confirmed.
+
+**Convergence: every size converged.** The weave and open starts agree within three standard errors on all three
+quantities at every size. Split R-hat was at most 1.014, and the effective samples were at least 2,234 per quantity
+per size.
+
+| Knots | Four's share | Five's share | Six's share | Seven's share | Mean count | Closed per patch | Patches with none | Closed share of distinctions |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 | 0.656 ± 0.010 | 0.126 | 0.151 ± 0.006 | 0.044 | 4.66 | 0.470 | 64% | 0.035 |
+| 24 | 0.581 ± 0.014 | 0.102 | 0.183 ± 0.008 | 0.075 | 4.95 | 0.876 | 44% | 0.035 |
+| 36 | 0.531 ± 0.012 | 0.095 | 0.203 ± 0.006 | 0.096 | 5.14 | 1.259 | 30% | 0.034 |
+
+Shares carrying a standard error are means over chains; the others are pooled.
+
+**P1 is inconclusive.** Six's share rose from 0.183 at 24 knots to 0.203 at 36. The difference is 0.019, with a 95%
+interval of −0.001 to 0.040: not inside (−0.03, 0.03), and not 0.03 or more.
+
+**P2 holds** (replication). At 24 and at 36 knots four is strictly the most common count, and six holds less than a
+third. The summary file records this check under P3's key, an inconsistency of naming only.
+
+**P3, measured.**
+- **Shares and mean count.** Four's share falls with size and six's and seven's rise; the mean count rises toward
+  six.
+- **Closed distinctions per patch.** They grow almost in proportion to size, so the closed distinctions stay about
+  3.5% of all distinctions at every size. About 96.5% of the distinctions lie on the selvage.
+- **Surrounded distinctions.** No closed distinction is surrounded at 12 or 24 knots, and one is at 36, a four.
+- **Faithful to four steps.** 797 of 800, 781 of 800 and 454 of 480 sampled patches are.
+  - The patches with a four-step shortcut hold sevens most of all: 3, 19 and 30 of their 7, 34 and 60 closed
+    distinctions.
+  - Among the patches faithful to four steps, seven's share halves: 0.062 to 0.037 at 24 knots and 0.091 to 0.046 at
+    36. Six's share rises a little, 0.182 to 0.188 and 0.229 to 0.239.
+  - These are the samples read at four steps, one in ten.
+- **Six at 36 knots against 12.** Six's share at 36 knots, 0.203 ± 0.006, is above the exact 12-knot 0.140.
+- **The run.** Acceptance was 64% to 70%. Patches with a non-trivial automorphism were 3.4% of samples at 12 knots and
+  none at 24 or 36.

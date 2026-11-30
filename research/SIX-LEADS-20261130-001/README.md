@@ -178,9 +178,10 @@ None of the four leads makes six typical:
   closed distinction, and six holds 10% to 17% (leads 2 and 3).
 - The law's checks, to bonds of five, see odd counts only up to seven (lead 4).
 
-The law's own refusals and counts favour even counts over odd and remove closings at five most. Nothing found here
-removes closings at four, which the growth offers first. Six became typical only under the even-only rule, which
-refuses every closing below six by hand.
+The law's own refusals and counts favour even counts over odd, and remove closings at five most. They remove
+closings at four too, nearly half among small patches. But four still leads, since the growth offers it first and the
+law keeps it most often per closing. Six became typical only under the even-only rule, which refuses every closing
+below six by hand.
 
 ## Not run
 
@@ -189,6 +190,7 @@ refuses every closing below six by hand.
 - The weighted growth itself (lead 1).
 - The reversible chain at sizes beyond the listing (lead 3).
 - Weighting patches by their number of labelled copies rather than once each.
+- The listing to 13 knots: started, and stopped before its enumeration finished, at the owner's stop time.
 
 ## Scaffolds (pilots)
 

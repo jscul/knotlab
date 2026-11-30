@@ -7257,7 +7257,7 @@ that earlier records used in two senses.
 - **Odd set.** While no new distinction has added a state, each new distinction of a line takes, in every allowed state, the
   parity of an odd set of the line's distinctions: its odd set. The fill of three distinctions a < c < b is their parity (the
   advisor's parity form; `MEET-ORDERS-20261118-001`).
-- **Cross pair** (provisional). A pair of knots, one holding each of the two values of a failing pair of a
+- **Cross pair (provisional).** A pair of knots, one holding each of the two values of a failing pair of a
   commuting choice (A314). Each failing pair has four: with x held by a and b and y by c and d, they are {a, c},
   {c, b}, {b, d} and {d, a}. They make the failing pair's cycle a, c, b, d, along which the holders of the two values
   alternate. Commutation says every pair of knots is a cross pair of an even number of failing pairs. The intuition:

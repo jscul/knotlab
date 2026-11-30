@@ -1,0 +1,1895 @@
+{
+  "all fields match": true,
+  "replay": {
+    "round 1": {
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          7,
+          8
+        ],
+        [
+          2,
+          9,
+          10
+        ],
+        [
+          4,
+          11,
+          12
+        ],
+        [
+          6,
+          13,
+          14
+        ]
+      ],
+      "start knots": 3,
+      "states": 5130,
+      "words": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "exactly not-all-equal": true,
+      "laws needed": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "births needed": [
+        [
+          2,
+          9,
+          10
+        ]
+      ],
+      "read at a single knot": [
+        false,
+        false,
+        false
+      ]
+    },
+    "round 2": {
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          7,
+          8
+        ],
+        [
+          2,
+          9,
+          10
+        ],
+        [
+          4,
+          11,
+          12
+        ],
+        [
+          6,
+          13,
+          14
+        ],
+        [
+          7,
+          11,
+          15,
+          16
+        ],
+        [
+          8,
+          13,
+          17,
+          18
+        ],
+        [
+          9,
+          19,
+          20
+        ],
+        [
+          10,
+          21,
+          22
+        ],
+        [
+          12,
+          23,
+          24
+        ],
+        [
+          14,
+          25,
+          26
+        ]
+      ],
+      "start knots": 3,
+      "states": 5115636,
+      "words": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "exactly not-all-equal": true,
+      "laws needed": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "births needed": [
+        [
+          2,
+          9,
+          10
+        ]
+      ],
+      "read at a single knot": [
+        false,
+        false,
+        false
+      ]
+    },
+    "knot checker on not-all-equal of the three majorities": true
+  },
+  "evidence": {
+    "round 1": {
+      "word counts": [
+        0,
+        855,
+        837,
+        873,
+        873,
+        837,
+        855,
+        0
+      ],
+      "deletions": [
+        {
+          "law": 0,
+          "added word counts": [
+            279,
+            189,
+            180,
+            189,
+            189,
+            180,
+            189,
+            279
+          ],
+          "missing-word witnesses": {
+            "0": 32040,
+            "7": 32047
+          }
+        },
+        {
+          "law": 1,
+          "added word counts": [
+            279,
+            0,
+            450,
+            108,
+            108,
+            450,
+            0,
+            279
+          ],
+          "missing-word witnesses": {
+            "0": 32164,
+            "7": 30523
+          }
+        },
+        {
+          "law": 2,
+          "added word counts": [
+            261,
+            486,
+            90,
+            0,
+            0,
+            90,
+            486,
+            261
+          ],
+          "missing-word witnesses": {
+            "0": 32137,
+            "7": 23918
+          }
+        },
+        {
+          "law": 3,
+          "added word counts": [
+            0,
+            117,
+            135,
+            99,
+            99,
+            135,
+            117,
+            0
+          ],
+          "missing-word witnesses": {}
+        },
+        {
+          "law": 4,
+          "added word counts": [
+            279,
+            99,
+            0,
+            477,
+            477,
+            0,
+            99,
+            279
+          ],
+          "missing-word witnesses": {
+            "0": 31115,
+            "7": 32557
+          }
+        },
+        {
+          "law": 5,
+          "added word counts": [
+            0,
+            285,
+            279,
+            291,
+            291,
+            279,
+            285,
+            0
+          ],
+          "missing-word witnesses": {}
+        },
+        {
+          "law": 6,
+          "added word counts": [
+            0,
+            285,
+            279,
+            291,
+            291,
+            279,
+            285,
+            0
+          ],
+          "missing-word witnesses": {}
+        }
+      ],
+      "same-knot-value pairs with differing block majority": [
+        [
+          {
+            "knot": 0,
+            "local word": 1,
+            "states": [
+              32044,
+              23916
+            ]
+          },
+          {
+            "knot": 1,
+            "local word": 1,
+            "states": [
+              30132,
+              22004
+            ]
+          },
+          {
+            "knot": 2,
+            "local word": 1,
+            "states": [
+              24012,
+              24009
+            ]
+          },
+          {
+            "knot": 3,
+            "local word": 1,
+            "states": [
+              28950,
+              23877
+            ]
+          },
+          {
+            "knot": 4,
+            "local word": 1,
+            "states": [
+              32139,
+              32161
+            ]
+          },
+          {
+            "knot": 5,
+            "local word": 1,
+            "states": [
+              29996,
+              30117
+            ]
+          },
+          {
+            "knot": 6,
+            "local word": 1,
+            "states": [
+              23852,
+              23973
+            ]
+          }
+        ],
+        [
+          {
+            "knot": 0,
+            "local word": 3,
+            "states": [
+              31118,
+              32142
+            ]
+          },
+          {
+            "knot": 1,
+            "local word": 1,
+            "states": [
+              30132,
+              30642
+            ]
+          },
+          {
+            "knot": 2,
+            "local word": 1,
+            "states": [
+              24012,
+              24521
+            ]
+          },
+          {
+            "knot": 3,
+            "local word": 1,
+            "states": [
+              28950,
+              32515
+            ]
+          },
+          {
+            "knot": 4,
+            "local word": 1,
+            "states": [
+              32161,
+              32139
+            ]
+          },
+          {
+            "knot": 5,
+            "local word": 1,
+            "states": [
+              29996,
+              30603
+            ]
+          },
+          {
+            "knot": 6,
+            "local word": 1,
+            "states": [
+              23852,
+              24459
+            ]
+          }
+        ],
+        [
+          {
+            "knot": 0,
+            "local word": 2,
+            "states": [
+              32650,
+              30618
+            ]
+          },
+          {
+            "knot": 1,
+            "local word": 1,
+            "states": [
+              30642,
+              30132
+            ]
+          },
+          {
+            "knot": 2,
+            "local word": 1,
+            "states": [
+              24009,
+              24012
+            ]
+          },
+          {
+            "knot": 3,
+            "local word": 1,
+            "states": [
+              32515,
+              28950
+            ]
+          },
+          {
+            "knot": 4,
+            "local word": 1,
+            "states": [
+              32139,
+              30106
+            ]
+          },
+          {
+            "knot": 5,
+            "local word": 1,
+            "states": [
+              30603,
+              29996
+            ]
+          },
+          {
+            "knot": 6,
+            "local word": 1,
+            "states": [
+              24459,
+              23852
+            ]
+          }
+        ]
+      ],
+      "single-knot assignments retaining all six outputs": [
+        0,
+        0,
+        0,
+        14,
+        0,
+        6,
+        6
+      ],
+      "feasible local assignments": [
+        6,
+        6,
+        6,
+        14,
+        6,
+        6,
+        6
+      ],
+      "strict block failures": [
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          1
+        ]
+      ],
+      "canonical checker on measured image": {
+        "allowed": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "binding": true,
+        "coexistence": true,
+        "contact": "c",
+        "erasure": "forgetting",
+        "invisible_in_parts": true,
+        "is_knot": true,
+        "loops": [
+          "a",
+          "b"
+        ],
+        "loss_on_erasure": true,
+        "minimum_width": 3,
+        "notes": [],
+        "pairwise_definable": false,
+        "variables": [
+          "a",
+          "b",
+          "c"
+        ]
+      }
+    },
+    "round 2": {
+      "word counts": [
+        0,
+        855117,
+        833004,
+        869697,
+        869697,
+        833004,
+        855117,
+        0
+      ],
+      "deletions": [
+        {
+          "law": 0,
+          "added word counts": [
+            279288,
+            187596,
+            178524,
+            187596,
+            187596,
+            178524,
+            187596,
+            279288
+          ],
+          "missing-word witnesses": {
+            "0": 134162567,
+            "7": 133671503
+          }
+        },
+        {
+          "law": 1,
+          "added word counts": [
+            276048,
+            0,
+            442260,
+            107163,
+            107163,
+            442260,
+            0,
+            276048
+          ],
+          "missing-word witnesses": {
+            "0": 134195238,
+            "7": 133671515
+          }
+        },
+        {
+          "law": 2,
+          "added word counts": [
+            254664,
+            482355,
+            88452,
+            0,
+            0,
+            88452,
+            482355,
+            254664
+          ],
+          "missing-word witnesses": {
+            "0": 134162565,
+            "7": 133671550
+          }
+        },
+        {
+          "law": 3,
+          "added word counts": [
+            0,
+            109350,
+            131463,
+            94770,
+            94770,
+            131463,
+            109350,
+            0
+          ],
+          "missing-word witnesses": {}
+        },
+        {
+          "law": 4,
+          "added word counts": [
+            277668,
+            98253,
+            0,
+            476685,
+            476685,
+            0,
+            98253,
+            277668
+          ],
+          "missing-word witnesses": {
+            "0": 134195274,
+            "7": 131575420
+          }
+        },
+        {
+          "law": 5,
+          "added word counts": [
+            0,
+            282285,
+            272646,
+            289251,
+            289251,
+            272646,
+            282285,
+            0
+          ],
+          "missing-word witnesses": {}
+        },
+        {
+          "law": 6,
+          "added word counts": [
+            0,
+            278883,
+            279450,
+            285849,
+            285849,
+            279450,
+            278883,
+            0
+          ],
+          "missing-word witnesses": {}
+        },
+        {
+          "law": 7,
+          "added word counts": [
+            0,
+            119799,
+            114696,
+            123687,
+            123687,
+            114696,
+            119799,
+            0
+          ],
+          "missing-word witnesses": {}
+        },
+        {
+          "law": 8,
+          "added word counts": [
+            0,
+            116883,
+            120528,
+            120771,
+            120771,
+            120528,
+            116883,
+            0
+          ],
+          "missing-word witnesses": {}
+        },
+        {
+          "law": 9,
+          "added word counts": [
+            0,
+            285039,
+            277668,
+            289899,
+            289899,
+            277668,
+            285039,
+            0
+          ],
+          "missing-word witnesses": {}
+        },
+        {
+          "law": 10,
+          "added word counts": [
+            0,
+            285039,
+            277668,
+            289899,
+            289899,
+            277668,
+            285039,
+            0
+          ],
+          "missing-word witnesses": {}
+        },
+        {
+          "law": 11,
+          "added word counts": [
+            0,
+            285039,
+            277668,
+            289899,
+            289899,
+            277668,
+            285039,
+            0
+          ],
+          "missing-word witnesses": {}
+        },
+        {
+          "law": 12,
+          "added word counts": [
+            0,
+            285039,
+            277668,
+            289899,
+            289899,
+            277668,
+            285039,
+            0
+          ],
+          "missing-word witnesses": {}
+        }
+      ],
+      "same-knot-value pairs with differing block majority": [
+        [
+          {
+            "knot": 0,
+            "local word": 1,
+            "states": [
+              134195292,
+              134195324
+            ]
+          },
+          {
+            "knot": 1,
+            "local word": 1,
+            "states": [
+              134195254,
+              134195316
+            ]
+          },
+          {
+            "knot": 2,
+            "local word": 1,
+            "states": [
+              134195292,
+              134187333
+            ]
+          },
+          {
+            "knot": 3,
+            "local word": 1,
+            "states": [
+              134187350,
+              134187333
+            ]
+          },
+          {
+            "knot": 4,
+            "local word": 1,
+            "states": [
+              132099146,
+              132099185
+            ]
+          },
+          {
+            "knot": 5,
+            "local word": 1,
+            "states": [
+              125808846,
+              125808869
+            ]
+          },
+          {
+            "knot": 6,
+            "local word": 1,
+            "states": [
+              100649278,
+              100649253
+            ]
+          },
+          {
+            "knot": 7,
+            "local word": 1,
+            "states": [
+              134160478,
+              133636721
+            ]
+          },
+          {
+            "knot": 8,
+            "local word": 1,
+            "states": [
+              134056030,
+              134056037
+            ]
+          },
+          {
+            "knot": 9,
+            "local word": 1,
+            "states": [
+              133671006,
+              133671013
+            ]
+          },
+          {
+            "knot": 10,
+            "local word": 1,
+            "states": [
+              132098142,
+              132098149
+            ]
+          },
+          {
+            "knot": 11,
+            "local word": 1,
+            "states": [
+              125806686,
+              125806693
+            ]
+          },
+          {
+            "knot": 12,
+            "local word": 1,
+            "states": [
+              100640862,
+              100640869
+            ]
+          }
+        ],
+        [
+          {
+            "knot": 0,
+            "local word": 3,
+            "states": [
+              134195294,
+              133671518
+            ]
+          },
+          {
+            "knot": 1,
+            "local word": 1,
+            "states": [
+              134195254,
+              133671474
+            ]
+          },
+          {
+            "knot": 2,
+            "local word": 1,
+            "states": [
+              134195292,
+              131575369
+            ]
+          },
+          {
+            "knot": 3,
+            "local word": 1,
+            "states": [
+              134187350,
+              133663570
+            ]
+          },
+          {
+            "knot": 4,
+            "local word": 1,
+            "states": [
+              132099185,
+              132099146
+            ]
+          },
+          {
+            "knot": 5,
+            "local word": 1,
+            "states": [
+              125808846,
+              125285066
+            ]
+          },
+          {
+            "knot": 6,
+            "local word": 1,
+            "states": [
+              100649278,
+              100125490
+            ]
+          },
+          {
+            "knot": 7,
+            "local word": 1,
+            "states": [
+              134160478,
+              133636658
+            ]
+          },
+          {
+            "knot": 8,
+            "local word": 1,
+            "states": [
+              134056030,
+              133532234
+            ]
+          },
+          {
+            "knot": 9,
+            "local word": 1,
+            "states": [
+              133671006,
+              131574858
+            ]
+          },
+          {
+            "knot": 10,
+            "local word": 1,
+            "states": [
+              132098142,
+              131574346
+            ]
+          },
+          {
+            "knot": 11,
+            "local word": 1,
+            "states": [
+              125806686,
+              125282890
+            ]
+          },
+          {
+            "knot": 12,
+            "local word": 1,
+            "states": [
+              100640862,
+              100117066
+            ]
+          }
+        ],
+        [
+          {
+            "knot": 0,
+            "local word": 2,
+            "states": [
+              133671498,
+              133671514
+            ]
+          },
+          {
+            "knot": 1,
+            "local word": 1,
+            "states": [
+              133671474,
+              134195254
+            ]
+          },
+          {
+            "knot": 2,
+            "local word": 1,
+            "states": [
+              134187333,
+              134195292
+            ]
+          },
+          {
+            "knot": 3,
+            "local word": 1,
+            "states": [
+              133663570,
+              134187350
+            ]
+          },
+          {
+            "knot": 4,
+            "local word": 1,
+            "states": [
+              132099146,
+              132099162
+            ]
+          },
+          {
+            "knot": 5,
+            "local word": 1,
+            "states": [
+              125285066,
+              125808846
+            ]
+          },
+          {
+            "knot": 6,
+            "local word": 1,
+            "states": [
+              100125490,
+              100649278
+            ]
+          },
+          {
+            "knot": 7,
+            "local word": 1,
+            "states": [
+              133636658,
+              134160478
+            ]
+          },
+          {
+            "knot": 8,
+            "local word": 1,
+            "states": [
+              133532234,
+              134056030
+            ]
+          },
+          {
+            "knot": 9,
+            "local word": 1,
+            "states": [
+              131574858,
+              133671006
+            ]
+          },
+          {
+            "knot": 10,
+            "local word": 1,
+            "states": [
+              131574346,
+              132098142
+            ]
+          },
+          {
+            "knot": 11,
+            "local word": 1,
+            "states": [
+              125282890,
+              125806686
+            ]
+          },
+          {
+            "knot": 12,
+            "local word": 1,
+            "states": [
+              100117066,
+              100640862
+            ]
+          }
+        ]
+      ],
+      "single-knot assignments retaining all six outputs": [
+        0,
+        0,
+        0,
+        14,
+        0,
+        6,
+        6,
+        14,
+        14,
+        6,
+        6,
+        6,
+        6
+      ],
+      "feasible local assignments": [
+        6,
+        6,
+        6,
+        14,
+        6,
+        6,
+        6,
+        14,
+        14,
+        6,
+        6,
+        6,
+        6
+      ],
+      "strict block failures": [
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          1
+        ]
+      ],
+      "canonical checker on measured image": {
+        "allowed": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "binding": true,
+        "coexistence": true,
+        "contact": "c",
+        "erasure": "forgetting",
+        "invisible_in_parts": true,
+        "is_knot": true,
+        "loops": [
+          "a",
+          "b"
+        ],
+        "loss_on_erasure": true,
+        "minimum_width": 3,
+        "notes": [],
+        "pairwise_definable": false,
+        "variables": [
+          "a",
+          "b",
+          "c"
+        ]
+      }
+    },
+    "first census start, round 1 catalogue": {
+      "blocks": 455,
+      "blocks passing locality": 445,
+      "disjoint triples passing locality": 1311323,
+      "triples avoiding 111": 2,
+      "bound triples": [
+        [
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            1,
+            9,
+            10
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            9,
+            10
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ]
+      ]
+    },
+    "projection": {
+      "old inputs": [
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          12
+        ],
+        [
+          14
+        ]
+      ],
+      "independent fresh distinctions": [
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          26
+        ]
+      ],
+      "minimum extensions of any old assignment": 729,
+      "maximum extensions of any old assignment": 1296,
+      "intact and exact single old-law violations": [
+        {
+          "sole law violated": null,
+          "image": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "extension word counts": [
+            0,
+            855117,
+            833004,
+            869697,
+            869697,
+            833004,
+            855117,
+            0
+          ]
+        },
+        {
+          "sole law violated": 0,
+          "image": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "extension word counts": [
+            279288,
+            187596,
+            178524,
+            187596,
+            187596,
+            178524,
+            187596,
+            279288
+          ]
+        },
+        {
+          "sole law violated": 1,
+          "image": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "extension word counts": [
+            276048,
+            0,
+            442260,
+            107163,
+            107163,
+            442260,
+            0,
+            276048
+          ]
+        },
+        {
+          "sole law violated": 2,
+          "image": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "extension word counts": [
+            254664,
+            482355,
+            88452,
+            0,
+            0,
+            88452,
+            482355,
+            254664
+          ]
+        },
+        {
+          "sole law violated": 3,
+          "image": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "extension word counts": [
+            0,
+            109350,
+            131463,
+            94770,
+            94770,
+            131463,
+            109350,
+            0
+          ]
+        },
+        {
+          "sole law violated": 4,
+          "image": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "extension word counts": [
+            277668,
+            98253,
+            0,
+            476685,
+            476685,
+            0,
+            98253,
+            277668
+          ]
+        },
+        {
+          "sole law violated": 5,
+          "image": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "extension word counts": [
+            0,
+            282285,
+            272646,
+            289251,
+            289251,
+            272646,
+            282285,
+            0
+          ]
+        },
+        {
+          "sole law violated": 6,
+          "image": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "extension word counts": [
+            0,
+            278883,
+            279450,
+            285849,
+            285849,
+            279450,
+            278883,
+            0
+          ]
+        }
+      ]
+    },
+    "locality projection limit": {
+      "old reading": "whether the two input distinctions differ",
+      "inputs": [
+        3,
+        5
+      ],
+      "new knot": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "counterexamples for every old knot": [
+        [
+          44,
+          52
+        ],
+        [
+          18,
+          50
+        ],
+        [
+          65,
+          73
+        ]
+      ]
+    },
+    "fixed four-law system": {
+      "retained law indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original to packed": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "9": 7,
+        "10": 8
+      },
+      "blocks": [
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          1,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "replay": {
+        "knots": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            2,
+            7,
+            8
+          ]
+        ],
+        "start knots": 4,
+        "states": 162,
+        "words": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exactly not-all-equal": true,
+        "laws needed": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "births needed": [],
+        "read at a single knot": [
+          false,
+          false,
+          false
+        ]
+      },
+      "evidence": {
+        "word counts": [
+          0,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          0
+        ],
+        "deletions": [
+          {
+            "law": 0,
+            "added word counts": [
+              9,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              9
+            ],
+            "missing-word witnesses": {
+              "0": 336,
+              "7": 504
+            }
+          },
+          {
+            "law": 1,
+            "added word counts": [
+              9,
+              0,
+              15,
+              3,
+              3,
+              15,
+              0,
+              9
+            ],
+            "missing-word witnesses": {
+              "0": 324,
+              "7": 505
+            }
+          },
+          {
+            "law": 2,
+            "added word counts": [
+              9,
+              15,
+              3,
+              0,
+              0,
+              3,
+              15,
+              9
+            ],
+            "missing-word witnesses": {
+              "0": 273,
+              "7": 506
+            }
+          },
+          {
+            "law": 3,
+            "added word counts": [
+              9,
+              3,
+              0,
+              15,
+              15,
+              0,
+              3,
+              9
+            ],
+            "missing-word witnesses": {
+              "0": 82,
+              "7": 508
+            }
+          }
+        ],
+        "same-knot-value pairs with differing block majority": [
+          [
+            {
+              "knot": 0,
+              "local word": 1,
+              "states": [
+                348,
+                380
+              ]
+            },
+            {
+              "knot": 1,
+              "local word": 1,
+              "states": [
+                340,
+                372
+              ]
+            },
+            {
+              "knot": 2,
+              "local word": 1,
+              "states": [
+                348,
+                337
+              ]
+            },
+            {
+              "knot": 3,
+              "local word": 1,
+              "states": [
+                338,
+                369
+              ]
+            }
+          ],
+          [
+            {
+              "knot": 0,
+              "local word": 3,
+              "states": [
+                94,
+                350
+              ]
+            },
+            {
+              "knot": 1,
+              "local word": 1,
+              "states": [
+                340,
+                466
+              ]
+            },
+            {
+              "knot": 2,
+              "local word": 1,
+              "states": [
+                348,
+                465
+              ]
+            },
+            {
+              "knot": 3,
+              "local word": 1,
+              "states": [
+                369,
+                338
+              ]
+            }
+          ],
+          [
+            {
+              "knot": 0,
+              "local word": 2,
+              "states": [
+                466,
+                474
+              ]
+            },
+            {
+              "knot": 1,
+              "local word": 1,
+              "states": [
+                466,
+                340
+              ]
+            },
+            {
+              "knot": 2,
+              "local word": 1,
+              "states": [
+                337,
+                348
+              ]
+            },
+            {
+              "knot": 3,
+              "local word": 1,
+              "states": [
+                338,
+                346
+              ]
+            }
+          ]
+        ],
+        "single-knot assignments retaining all six outputs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "feasible local assignments": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "strict block failures": [
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ]
+        ],
+        "canonical checker on four laws and three majority definitions": {
+          "allowed": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ],
+          "binding": true,
+          "coexistence": true,
+          "contact": "c",
+          "erasure": "forgetting",
+          "invisible_in_parts": true,
+          "is_knot": true,
+          "loops": [
+            "a",
+            "b"
+          ],
+          "loss_on_erasure": true,
+          "minimum_width": 3,
+          "notes": [],
+          "pairwise_definable": false,
+          "variables": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        "canonical checker after deleting the corresponding birth law": {
+          "allowed": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ],
+          "binding": false,
+          "coexistence": true,
+          "contact": "c",
+          "erasure": "forgetting",
+          "invisible_in_parts": true,
+          "is_knot": false,
+          "loops": [
+            "a",
+            "b"
+          ],
+          "loss_on_erasure": true,
+          "minimum_width": 0,
+          "notes": [
+            "the relation allows every joint state, so nothing binds"
+          ],
+          "pairwise_definable": true,
+          "variables": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      },
+      "individual CNF clause deletions": [
+        {
+          "knot": 0,
+          "clause forbids all": 0,
+          "added word counts": [
+            8,
+            4,
+            4,
+            2,
+            4,
+            2,
+            2,
+            1
+          ]
+        },
+        {
+          "knot": 0,
+          "clause forbids all": 1,
+          "added word counts": [
+            1,
+            2,
+            2,
+            4,
+            2,
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "knot": 1,
+          "clause forbids all": 0,
+          "added word counts": [
+            9,
+            0,
+            15,
+            0,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "knot": 1,
+          "clause forbids all": 1,
+          "added word counts": [
+            0,
+            0,
+            0,
+            3,
+            0,
+            15,
+            0,
+            9
+          ]
+        },
+        {
+          "knot": 2,
+          "clause forbids all": 0,
+          "added word counts": [
+            9,
+            15,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "knot": 2,
+          "clause forbids all": 1,
+          "added word counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            15,
+            9
+          ]
+        },
+        {
+          "knot": 3,
+          "clause forbids all": 0,
+          "added word counts": [
+            9,
+            3,
+            0,
+            0,
+            15,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "knot": 3,
+          "clause forbids all": 1,
+          "added word counts": [
+            0,
+            0,
+            0,
+            15,
+            0,
+            0,
+            3,
+            9
+          ]
+        }
+      ]
+    }
+  }
+}

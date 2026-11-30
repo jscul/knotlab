@@ -1,5 +1,20 @@
 # The tower with one reading rule: what stands
 
+
+> **Referee R1: confirmed with fixes, no Block** ([report](referee-R1/report.md)). The first hit replays (5,130 and
+> 5,115,636 states, the same four laws, the knot checker passes) and all 122 archived hits need a birth (100 from the
+> round read, 22 inherited; 100 distinct triples). **Every hit is one four-knot arrangement:** one knot holds a, b, c,
+> each of which shares a second knot with its own pair, and each block is one pair with the next distinction in a cyclic
+> order. If all three majorities were 1 the first knot's law would break, so the four laws alone exclude 000 and 111,
+> and growth supplied one of the four. The same four laws given as eight fixed clauses pass the same tests. **The strict
+> control leaves nothing, by necessity:** on every finite connected system of not-all-equal laws with at most two
+> holders per distinction and a loose distinction, blocks holding at most one place of any knot always let both 000 and
+> 111 occur (proved, and zero of 181,072,931 strict candidates on the 130 stages). Block parity's "none" is forced too:
+> three disjoint parities always take all eight words on such stages. **Narrowings:** growth supplied a necessary law of
+> a four-knot arrangement, not a new layer; O2's "none with only start laws" holds on the archived stages only (three
+> unarchived five-knot starts of the same sample carry a qualifying triple before growth); the run continued past the
+> first hit to its time limit (106 and 105 starts, a non-prefix sample); persistence holds by the projection argument, and
+> locality at new knots is a separate check.
 `ONE-RULE-20261130-001`. Frozen in commit aeb09409b9. Results are in `out/`, with the replay in `post/`. Referee pending.
 
 **Answer: yes. Ordinary growth binds block majorities by not-all-equal with a birth's law needed.** It does so already on
@@ -20,7 +35,7 @@ read at a knot. Growth keeps it, as the projection argument says it must.
 | --- | --- |
 | O1. Majority: no bound triple with a birth needed | **failed.** 122 bound triples on 36 of the 144 read grown stages, every one with a birth needed |
 | O2. Majority: some bound triples with only start laws needed | **failed.** None; every one needs a birth |
-| O3. Parity: none at all | held. None on 142 read stages |
+| O3. Parity: none at all | held by necessity on finite two-holder stages (R1) |
 
 **What was read.** The run stopped at its 45-minute limit after about 106 of the 1,000 starts per rule. Those are the
 first starts of each chunk, so the lowest census indices, and they lean to small starts. Among them, 29 of 106 starts
@@ -38,7 +53,7 @@ Whether the relation survives that control is not tested here.
 | Rung | Verdict |
 | --- | --- |
 | Repetition | met |
-| The tower's first step, by A332's standard (one reading rule, one kind of relation) | **reached and made by growth**: block majorities bound by not-all-equal, a birth's law needed, on a sampled start |
+| The tower's first step, by A332's standard (one reading rule, one kind of relation) | [R1: growth supplied a necessary law of a four-knot arrangement; two symmetry-related choices of blocks give the first not-all-equal majority reading; under the strict control none can exist on any connected grown stage] |
 | The tower's further step (majorities of majorities bound again) | not tested |
 | Recursion | not shown (A333) |
 

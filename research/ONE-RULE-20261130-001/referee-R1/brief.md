@@ -18,7 +18,7 @@ clauses pass the same tests?); and check that parity's "none" could have failed.
    `docs/ADVISOR_HIVEMIND.md` and the TWO-UP referee report. Read `AGENTS.md` ("Canonical foundation", "Research
    discipline", "Guardrails") and the glossary at the end of `publication/knotlab/INTUITIONS.md` first.
 2. **Recount.** Check every listed claim against the raw outputs (`out/`, `post/`) with code you write yourself in this
-   folder. Do not import the author's `blocks.py`, `grown_blocks.py` or `ringbond.py`.py`, `checks.py`, `fourclause.py`, `boxes.py` or `ringbond.py`. For the growth itself, either reuse the earlier
+   folder. Do not import the author's `blocks.py`, `grown_blocks.py` or `ringbond.py`. For the growth itself, either reuse the earlier
    referee's independent `research/NAE-LAYER-20261127-001/referee-R1/growth_rule.py` or write your own. Say which, and
    what you checked it against.
 3. **Press.** Take the points above and in the hand-off, then look for what neither lists:

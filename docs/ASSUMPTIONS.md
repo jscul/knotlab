@@ -393,6 +393,7 @@ evidence: results and their status come from the records each entry links.
 | [A335](#a335--rule-q-and-rule-q-under-the-arity-floor-as-the-holder-adding-rival-law-for-the-towers-first-layer) | Rule Q, and rule Q under the arity floor, as the holder-adding rival law for the tower's first layer | scaffold | Assumed |
 | [A336](#a336--the-meeting-rule-met-as-the-rival-law-whose-births-take-a-shared-distinction-outside-their-parents) | The meeting rule MET as the rival law whose births take a shared distinction outside their parents | scaffold | Assumed |
 | [A337](#a337--two-weightings-over-the-meeting-rules-histories-when-every-eligible-take-branches) | Two weightings over the meeting rule's histories when every eligible take branches | scaffold | Assumed |
+| [A338](#a338--one-take-per-birth-under-the-meeting-rule-as-a-setting-of-the-registered-rule-and-not-of-growth) | One take per birth under the meeting rule, as a setting of the registered rule and not of growth | scaffold | Assumed |
 
 ## Entries
 
@@ -6942,3 +6943,29 @@ evidence: results and their status come from the records each entry links.
   expected to replace the weighting only if it supplies one of its own.
 - **History.**
   - 2026-12-01 · Entered with `EVERY-TAKE-20261201-001` before its run.
+
+### A338 · One take per birth under the meeting rule, as a setting of the registered rule and not of growth
+
+**Assumed** · 2026-12-01 · scaffold
+
+- **Statement.** Under the meeting rule (A336) a birth takes at most one distinction already held twice or more, and a
+  member deals each loose distinction in the round after it appears (release, short members' groups cancelled with
+  offshoots). These are settings of the registered rule, chosen when the rule was frozen for another question, not
+  properties of growth.
+- **Why.** Named on the coordinator's instruction of 1 December 2026, when the advisor's take count showed that one take
+  per birth bounds the holders a grown stage can have (`docs/ADVISOR_HIVEMIND.md`, 2026-12-01). The recorded settings
+  SHORT-TAKES and CARRY let one birth hold two old shared distinctions, and HOLD and CANCEL-WAIT let a member deal a
+  loose distinction later. None of them has been run with the meeting rule's outside take.
+- **Rests on it.** `LAY-TWO-20261201-001`: no stage grown under the meeting rule contains the 16-law two-layer stage in
+  any layout, or the 24-, 27- or 36-knot carriers. The 27- and 36-knot exclusions and the descent proof for the
+  all-private layout use one take per birth only. The proof for the advisor's layout also uses dealing in the next
+  round. The verdicts of `EVERY-TAKE-20261201-001` and `ONE-BLOCK-20261201-001` on the fourth compatible triple were
+  reached under the same settings.
+- **Challenge.** The necessary-condition search of that study, rerun with two takes per birth or a later dealing
+  round (`out/probes.json`, probes only). With FLOOR0 and two takes, every layout and the 24-knot carrier meet the
+  conditions. With a later dealing round and one take, only the advisor's layout does. Under FLOOR1 none does, since a
+  three-place birth then has room for one take only. The discriminator is the engine: SHORT-TAKES with the meeting
+  rule's take, replayed toward a layout the conditions admit. The model is expected to replace this setting only if it
+  supplies its own rule for how many old shared distinctions a birth may hold.
+- **History.**
+  - 2026-12-01 · Entered with `LAY-TWO-20261201-001`.

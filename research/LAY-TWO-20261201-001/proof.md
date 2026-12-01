@@ -2,7 +2,8 @@
 
 `LAY-TWO-20261201-001`. Hand proofs for the take count, for the advisor's 16-law stage and for its all-private layout,
 with the engine facts each step uses. The other layouts and the 24-knot carrier rest on the exhaustive search
-(`roles.py`, `README.md`). Referee pending.
+(`roles.py`, `README.md`). Referee R1 confirmed with fixes, no Block, and proved the mixed layouts and the 24-knot
+carrier by hand ([cover argument](referee-R1/cover_argument.md)); its wording fixes are applied below.
 
 ## The setting
 
@@ -15,7 +16,7 @@ every distinction has one or two holders, which every census start does (`resear
 
 ## Engine facts
 
-- **E1. A loose distinction gets its second holder in the next round, from a child of its holder.** A member is a knot
+- **E1. A usable loose distinction is dealt if the next round completes, to a child of its holder.** A member is a knot
   holding a usable loose distinction (`usable`, 214–216; `live_members`, 606–614). In a round every member assigns every
   usable loose distinction to a birth, one per birth it is a parent of: the dealing loop raises an error if any is left
   (836–866). Under RELEASE a member keeps none (808), with no fillers and no bar nothing is barred, and a short member
@@ -23,11 +24,14 @@ every distinction has one or two holders, which every census start does (`resear
   that round, whose parent held it. A distinction made fresh in round r has its second holder in round r + 1, a start
   knot's loose distinction in round 1, and a start-shared distinction has two start knots as holders.
 - **E2. A birth receives exactly one distinction from each of its parents.** A join's parents are members of one round.
-- **E3. A birth takes at most one distinction.** The take has two or more holders at the start of the round, and no
+- **E3. A birth takes at most one distinction.** The take has at least two holders at the start of the round, and no
   parent holds it (`take_candidates`, 672–715; step 5′, 894–937; definitions of `PARTS-MEET-AGAIN`, section 2 items 2
   and 4: "Every taking rule adds at most one distinction to a birth, except CARRY").
 - **E4. Fresh count.** A birth with p received and t taken distinctions gets max(3 − p − t, 0) fresh ones under FLOOR0
-  and max(3 − p − t, 1) under FLOOR1 (`fresh_count`, 110–124; inputs counted at 996).
+  and max(3 − p − t, 1) under FLOOR1 (`fresh_count`, 110–124; inputs counted at 996). The knot law is not-all-equal
+  throughout; the closing exceptions apply only to parity.
+- **E5. (Whole stage only.)** A take is held at the start of the round by a knot that meets every parent, and a birth
+  that takes nothing had no candidate (`take_candidates`; the chooser takes one whenever the list is not empty).
 
 So every holder of a distinction is exactly one of: its **first** holder (a start knot, or the birth that made it
 fresh), its **second** holder (a start knot sharing it, or the birth that received it loose), or a **later** holder,
@@ -73,9 +77,11 @@ three private ones p_a, p_b, p_c in one of two layouts:
 - **centre layout:** (p_a,p_b,p_c), (p_a,s_b,s_c), (s_a,p_b,s_c), (s_a,s_b,p_c): the centre shares one private
   distinction with each of three leaves, and only leaves hold shared distinctions.
 
-Every one of the 16 layouts binds: the 18 held block majorities take exactly the 18 words the four upper laws allow,
-each crossing triple and the top take exactly the six unequal words, and deleting any one law lets an equal top word
-occur (`orient16.py`, `out/binding16.json`).
+Every one of the 16 layouts binds: on the 18 held distinctions the six held-block majorities realize exactly the 18
+words the four upper laws allow; with three further free blocks each crossing triple and the top take exactly the six
+unequal words, and deleting any one law lets an equal top word occur (`orient16.py`, `out/binding16.json`). A whole
+stage of only these laws has 18 distinctions, and extra laws may shrink the image; the exclusion concerns containing
+the laws.
 
 ### Theorem A: the hub layout (L16-0000, the advisor's stage)
 
@@ -110,12 +116,16 @@ The proof uses only E3 and the order of takes, not E1: it holds however late a m
 ### The mixed layouts and the 24-knot carrier
 
 For the 14 layouts with one to three centre covers, and for the 24-knot carrier (whose six covers are three of each
-layout), the search finds no assignment of roles and rounds meeting E1 to E4 (README.md). Its smallest sets of facts
-that already have no solution use E1, E3, E4's counts and the order of takes, as in Theorem A (`out/cores.json`).
+layout), the search finds no assignment of roles and rounds meeting E1 to E4 (README.md). Its inclusion-minimal sets
+of facts with no solution in this encoding use E1, E3, E4's counts and the order of takes, as in Theorem A
+(`out/cores.json`). The referee proves these cases by hand ([cover argument](referee-R1/cover_argument.md)): in a
+target of m covers the knots that take nothing and the outside first or second roles total exactly m; each cover needs
+at least one; so each has exactly one, every knot holding a shared member takes, and the earliest such knot has no
+earlier holder to take from.
 
 ## What this does not cover
 
-- Two-layer carriers made otherwise: five-law covers, the joint constructions like the 27-knot one at four triples,
+- Two-layer carriers made otherwise: five-law covers, analogous joint constructions on four crossing triples,
   carriers with unread distinctions, and bindings on actual states not forced by crossing triples.
 - Other settings: SHORT-TAKES and CARRY (a birth may hold two old shared distinctions), HOLD and CANCEL-WAIT (a member
   may deal a loose distinction later), starts with a distinction held three times or more. `out/probes.json` gives the

@@ -7,7 +7,8 @@ it fresh), its second holder (a start knot sharing it, or the birth that receive
 in the next round), or a later holder (a birth that took it).  The engine facts used, each cited in README.md:
 
   E1  every usable loose distinction is dealt in the round after it appears, to exactly one birth, whose parent holds it;
-  E2  a birth receives exactly one distinction from each parent; a join's parents were made in the same round;
+  E2  a birth receives exactly one distinction from each parent (that a join's parents were made in the same round
+      follows from E1's immediate dealing);
   E3  a birth takes at most one distinction, held twice or more at the start of the round and by none of its parents;
   E4  a birth with p parents and t takes gets 3 - p - t fresh distinctions (FLOOR0) or max(3 - p - t, 1) (FLOOR1);
   E5  (whole stage only) a take is held by a knot that meets every parent; a birth with no take had no candidate.

@@ -1,0 +1,688 @@
+{
+  "logs_exactly_matched": {
+    "run": 152,
+    "probes": 114,
+    "cores": 56
+  },
+  "target_results": {
+    "unsat": 152
+  },
+  "layout_orbits": {
+    "0000": [
+      "0000"
+    ],
+    "0001": [
+      "0001",
+      "0010",
+      "0100",
+      "1000"
+    ],
+    "0011": [
+      "0011",
+      "0101",
+      "0110",
+      "1001",
+      "1010",
+      "1100"
+    ],
+    "0111": [
+      "0111",
+      "1011",
+      "1101",
+      "1110"
+    ],
+    "1111": [
+      "1111"
+    ]
+  },
+  "probe_rows": [
+    {
+      "floor": "FLOOR0",
+      "dealing": "any later round",
+      "takes": 1,
+      "outcomes": {
+        "sat": 1,
+        "unsat": 18
+      },
+      "admitted": [
+        "L16-0000"
+      ],
+      "zero_outside_impossible": [],
+      "found_outside_second": 0,
+      "found_outside_first": 0,
+      "found_both_roles_outside_same_distinction": 0
+    },
+    {
+      "floor": "FLOOR0",
+      "dealing": "next round",
+      "takes": 2,
+      "outcomes": {
+        "sat": 17,
+        "unsat": 2
+      },
+      "admitted": [
+        "L16-0000",
+        "L16-0001",
+        "L16-0010",
+        "L16-0011",
+        "L16-0100",
+        "L16-0101",
+        "L16-0110",
+        "L16-0111",
+        "L16-1000",
+        "L16-1001",
+        "L16-1010",
+        "L16-1011",
+        "L16-1100",
+        "L16-1101",
+        "L16-1110",
+        "L16-1111",
+        "C24"
+      ],
+      "zero_outside_impossible": [
+        "L16-0000",
+        "L16-0001",
+        "L16-0010",
+        "L16-0100",
+        "L16-1000"
+      ],
+      "found_outside_second": 17,
+      "found_outside_first": 16,
+      "found_both_roles_outside_same_distinction": 9
+    },
+    {
+      "floor": "FLOOR0",
+      "dealing": "any later round",
+      "takes": 2,
+      "outcomes": {
+        "sat": 17,
+        "unsat": 2
+      },
+      "admitted": [
+        "L16-0000",
+        "L16-0001",
+        "L16-0010",
+        "L16-0011",
+        "L16-0100",
+        "L16-0101",
+        "L16-0110",
+        "L16-0111",
+        "L16-1000",
+        "L16-1001",
+        "L16-1010",
+        "L16-1011",
+        "L16-1100",
+        "L16-1101",
+        "L16-1110",
+        "L16-1111",
+        "C24"
+      ],
+      "zero_outside_impossible": [],
+      "found_outside_second": 17,
+      "found_outside_first": 17,
+      "found_both_roles_outside_same_distinction": 12
+    },
+    {
+      "floor": "FLOOR1",
+      "dealing": "any later round",
+      "takes": 1,
+      "outcomes": {
+        "unsat": 19
+      },
+      "admitted": [],
+      "zero_outside_impossible": [],
+      "found_outside_second": 0,
+      "found_outside_first": 0,
+      "found_both_roles_outside_same_distinction": 0
+    },
+    {
+      "floor": "FLOOR1",
+      "dealing": "next round",
+      "takes": 2,
+      "outcomes": {
+        "unsat": 19
+      },
+      "admitted": [],
+      "zero_outside_impossible": [],
+      "found_outside_second": 0,
+      "found_outside_first": 0,
+      "found_both_roles_outside_same_distinction": 0
+    },
+    {
+      "floor": "FLOOR1",
+      "dealing": "any later round",
+      "takes": 2,
+      "outcomes": {
+        "unsat": 19
+      },
+      "admitted": [],
+      "zero_outside_impossible": [],
+      "found_outside_second": 0,
+      "found_outside_first": 0,
+      "found_both_roles_outside_same_distinction": 0
+    }
+  ],
+  "hypotheses_of_cover_proof": {
+    "L16-0000": [
+      "shared",
+      "shared",
+      "shared",
+      "shared"
+    ],
+    "L16-0001": [
+      "shared",
+      "shared",
+      "shared",
+      "private"
+    ],
+    "L16-0010": [
+      "shared",
+      "shared",
+      "private",
+      "shared"
+    ],
+    "L16-0011": [
+      "shared",
+      "shared",
+      "private",
+      "private"
+    ],
+    "L16-0100": [
+      "shared",
+      "private",
+      "shared",
+      "shared"
+    ],
+    "L16-0101": [
+      "shared",
+      "private",
+      "shared",
+      "private"
+    ],
+    "L16-0110": [
+      "shared",
+      "private",
+      "private",
+      "shared"
+    ],
+    "L16-0111": [
+      "shared",
+      "private",
+      "private",
+      "private"
+    ],
+    "L16-1000": [
+      "private",
+      "shared",
+      "shared",
+      "shared"
+    ],
+    "L16-1001": [
+      "private",
+      "shared",
+      "shared",
+      "private"
+    ],
+    "L16-1010": [
+      "private",
+      "shared",
+      "private",
+      "shared"
+    ],
+    "L16-1011": [
+      "private",
+      "shared",
+      "private",
+      "private"
+    ],
+    "L16-1100": [
+      "private",
+      "private",
+      "shared",
+      "shared"
+    ],
+    "L16-1101": [
+      "private",
+      "private",
+      "shared",
+      "private"
+    ],
+    "L16-1110": [
+      "private",
+      "private",
+      "private",
+      "shared"
+    ],
+    "L16-1111": [
+      "private",
+      "private",
+      "private",
+      "private"
+    ],
+    "C24": [
+      "private",
+      "private",
+      "private",
+      "shared",
+      "shared",
+      "shared"
+    ]
+  },
+  "cores": {
+    "by_family_set": {
+      "BASE / E1 / E2E3E4-COUNTS / HOLDERS / LATER": 20,
+      "BASE / E1 / E2E3E4-COUNTS / HOLDERS": 18,
+      "BASE / E2E3E4-COUNTS / HOLDERS / LATER": 12,
+      "BASE / E1 / E5A / E5B / HOLDERS / LATER": 2,
+      "BASE / E2E3E4-COUNTS / HOLDERS": 4
+    },
+    "by_target": {
+      "C24": 8,
+      "C27": 4,
+      "C36": 4,
+      "L16-0000": 8,
+      "L16-0001": 8,
+      "L16-0011": 8,
+      "L16-0111": 8,
+      "L16-1111": 8
+    }
+  },
+  "controls": {
+    "fixed_runs": 80,
+    "fixed_rows": {
+      "out / FLOOR0 / sat": 40,
+      "out / FLOOR1 / sat": 40,
+      "whole / FLOOR0 / sat": 40,
+      "whole / FLOOR1 / sat": 40
+    },
+    "fixed_no_takes": 3,
+    "fixed_max_laws": 40,
+    "fixed_max_takes": 36,
+    "free_whole_stages": {
+      "FLOOR0 / out / sat": 5,
+      "FLOOR0 / whole / sat": 5,
+      "FLOOR1 / out / sat": 5,
+      "FLOOR1 / whole / sat": 5
+    },
+    "subcollections": {
+      "FLOOR0 / 16 / sat": 10,
+      "FLOOR0 / 4 / sat": 25,
+      "FLOOR0 / 8 / sat": 23,
+      "FLOOR1 / 16 / sat": 11,
+      "FLOOR1 / 4 / sat": 30,
+      "FLOOR1 / 8 / sat": 30
+    },
+    "archived_by_form": {
+      "M1 / sat": 4,
+      "MC / sat": 43,
+      "MN / sat": 50,
+      "MO / sat": 13,
+      "N1 / sat": 39
+    },
+    "named_among_carriers": {
+      "G5": 5,
+      "None": 144
+    },
+    "paired_and_large_controls": [
+      {
+        "case": "pattern level 4",
+        "form": "FLOOR0",
+        "result": "sat",
+        "min_outside_roles": 1
+      },
+      {
+        "case": "pattern level 4",
+        "form": "FLOOR1",
+        "result": "sat",
+        "min_outside_roles": 1
+      },
+      {
+        "case": "pattern level 8",
+        "form": "FLOOR0",
+        "result": "sat",
+        "min_outside_roles": 1
+      },
+      {
+        "case": "pattern level 8",
+        "form": "FLOOR1",
+        "result": "sat",
+        "min_outside_roles": 1
+      },
+      {
+        "case": "pattern level 12",
+        "form": "FLOOR0",
+        "result": "sat",
+        "min_outside_roles": 1
+      },
+      {
+        "case": "pattern level 12",
+        "form": "FLOOR1",
+        "result": "sat",
+        "min_outside_roles": 1
+      },
+      {
+        "case": "newest choice, census 1598, round 8",
+        "laws": 30,
+        "takes": 25,
+        "mode": "whole",
+        "result": "sat",
+        "seconds": 0.47
+      },
+      {
+        "case": "newest choice, census 1565, round 8",
+        "laws": 61,
+        "takes": 56,
+        "mode": "whole",
+        "result": "sat",
+        "seconds": 1.28
+      },
+      {
+        "case": "newest choice, census 1248, round 8",
+        "laws": 37,
+        "takes": 32,
+        "mode": "whole",
+        "result": "sat",
+        "seconds": 0.69
+      }
+    ]
+  },
+  "take_count": [
+    {
+      "target": "L16-0000",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-0001",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-0010",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-0011",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-0100",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-0101",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-0110",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-0111",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-1000",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-1001",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-1010",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-1011",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-1100",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-1101",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-1110",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "L16-1111",
+      "laws": 16,
+      "holder_histogram": {
+        "4": 6,
+        "2": 12
+      },
+      "excess": 12,
+      "bound": 14
+    },
+    {
+      "target": "C24",
+      "laws": 24,
+      "holder_histogram": {
+        "2": 18,
+        "4": 9
+      },
+      "excess": 18,
+      "bound": 22
+    },
+    {
+      "target": "C27",
+      "laws": 27,
+      "holder_histogram": {
+        "3": 27
+      },
+      "excess": 27,
+      "bound": 25
+    },
+    {
+      "target": "C36",
+      "laws": 36,
+      "holder_histogram": {
+        "4": 27
+      },
+      "excess": 54,
+      "bound": 34
+    }
+  ],
+  "prior_search": [
+    {
+      "query": "one take per birth meeting rule second layer",
+      "epic": null,
+      "indexed": [
+        "OUTSIDE-TAKE-20261201-001/1",
+        "EVERY-TAKE-20261201-001/1",
+        "WHAT-A-BIRTH-CARRIES-20261125-001/1",
+        "ONE-BLOCK-20261201-001/1",
+        "HOLDER-LAW-20261201-001/1",
+        "ONE-RULE-20261130-001/1",
+        "WIDENING-ROSTERS-20261125-001/3",
+        "ONE-PARENT-REREAD-20261123-001/1",
+        "PARTS-MEET-AGAIN-20261124-001/1",
+        "SELECTED-KNOTS-20261127-001/1",
+        "TIME-AS-FOLD-20261125-001/1",
+        "THIRD-LAYER-20261126-001/1"
+      ],
+      "other": [
+        "TWO-TAKE-20261201-001",
+        "ATOM-LAYERS-20261110-001",
+        "MADE-COPIER-20261125-001",
+        "GENUS-BAND-20261108-001",
+        "CHAIN-COUNT-20261127-001"
+      ]
+    },
+    {
+      "query": "four crossing triples two layers 24 27 36 holders",
+      "epic": null,
+      "indexed": [
+        "TWO-STACK-20261130-001/1",
+        "OUTSIDE-TAKE-20261201-001/1",
+        "ONE-BLOCK-20261201-001/1",
+        "EVERY-TAKE-20261201-001/1",
+        "UPPER-GROWN-20261127-001/1",
+        "REREAD-BIRTHS-AND-MIXED-LAWS-20261123-001/2",
+        "SIX-CHAIN-20261130-001/1",
+        "GUARD-CHOICE-SEPARATION-20261115-001/3",
+        "REREAD-BIRTHS-AND-MIXED-LAWS-20261123-001/3",
+        "HOLDER-LAW-20261201-001/1",
+        "FIVE-PRODUCT-TWO-ASSUMPTIONS-20261115-001/2",
+        "TWO-UP-20261130-001/1"
+      ],
+      "other": [
+        "BEYOND-CLASS2-20261027-001",
+        "COPRIME-DICHOTOMY-20261027-001",
+        "COPRIME-PAIRS-20261027-001",
+        "TOP-LAYER-20261102-001",
+        "LOOP-SHIELD-20261023-001"
+      ]
+    },
+    {
+      "query": "paired births newest compatible crossing triples",
+      "epic": null,
+      "indexed": [
+        "ONE-BLOCK-20261201-001/1",
+        "EVERY-TAKE-20261201-001/1",
+        "OUTSIDE-TAKE-20261201-001/1",
+        "GUARD-CHOICE-SEPARATION-20261115-001/1",
+        "PAIR-READINGS-AND-SEVEN-FOUNDERS-20261122-001/1",
+        "NEWEST-KNOTS-AND-LOCAL-JOINS-20261120-001/1",
+        "JOINT-BRAID-READS-20261114-001/1",
+        "GUARD-CHOICE-SEPARATION-20261115-001/3",
+        "RANDOM-FATES-20261112-001/2",
+        "GUARD-CHOICE-SEPARATION-20261115-001/2",
+        "FOUR-READINGS-20261120-001/2",
+        "RANDOM-FATES-20261112-001/4"
+      ],
+      "other": [
+        "COPRIME-DICHOTOMY-20261027-001",
+        "BEYOND-CLASS2-20261027-001",
+        "PLAIN-COUNT-20261031-001",
+        "SPACING-20261109-001",
+        "THIRD-READER-20261126-001"
+      ]
+    },
+    {
+      "query": null,
+      "epic": "TWO-STACK-20261130-001",
+      "indexed": [
+        "TWO-STACK-20261130-001/1"
+      ],
+      "other": []
+    },
+    {
+      "query": null,
+      "epic": "ONE-BLOCK-20261201-001",
+      "indexed": [
+        "ONE-BLOCK-20261201-001/1"
+      ],
+      "other": []
+    },
+    {
+      "query": null,
+      "epic": "EVERY-TAKE-20261201-001",
+      "indexed": [
+        "EVERY-TAKE-20261201-001/1"
+      ],
+      "other": []
+    },
+    {
+      "query": null,
+      "epic": "OUTSIDE-TAKE-20261201-001",
+      "indexed": [
+        "OUTSIDE-TAKE-20261201-001/1"
+      ],
+      "other": []
+    }
+  ]
+}

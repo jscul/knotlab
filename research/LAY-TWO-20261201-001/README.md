@@ -49,7 +49,8 @@ with outside laws, or the 24-knot carrier? If an order is found, replay it throu
   One encoding error was found and fixed this way: E2 had been applied to two start knots sharing two distinctions.
 - **Which facts carry each none** (`core.py`, `out/cores.json`): a minimal set of fact families with no solution.
 - **No round bound.** `run.py`, `probes.py` and `core.py` put no upper bound on the rounds; each z3 check has 300
-  seconds and would report `unknown`, never a none, if it ran out. None did.
+  seconds and would report `unknown`, never a none, if it ran out. None of the target or probe checks did. `core.py`
+  does not log the statuses of its deletion checks, and the referee settled four that timed out by containment.
 - **Which settings** (`probes.py`, `out/probes.json`, out mode only). Probes of the necessary conditions with a loose
   distinction dealt in any later round (as under HOLD or CANCEL-WAIT), and with two takes per birth. These are not laws
   run by the engine, and the coordinator asked that two-take laws not be opened yet.

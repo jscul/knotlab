@@ -1,0 +1,2404 @@
+{
+  "timeout_ms": 15000,
+  "summary": {
+    "recorded rows": 56,
+    "replayed rows": 56,
+    "logged cores independently unsat": 56,
+    "one-family deletions checked": 244,
+    "logged cores inclusion-minimal": 56,
+    "logged cores minimum-cardinality": 54,
+    "rows with unclassified subsets": 0,
+    "rows with multiple inclusion-minimal cores": 23
+  },
+  "cores": [
+    {
+      "stage": "L16-0000",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 10
+      }
+    },
+    {
+      "stage": "L16-0000",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 5
+      }
+    },
+    {
+      "stage": "L16-0000",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 10
+      }
+    },
+    {
+      "stage": "L16-0000",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 5
+      }
+    },
+    {
+      "stage": "L16-0000",
+      "mode": "whole",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 5,
+        "sat": 11
+      }
+    },
+    {
+      "stage": "L16-0000",
+      "mode": "whole",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 9
+      }
+    },
+    {
+      "stage": "L16-0000",
+      "mode": "whole",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 5,
+        "sat": 11
+      }
+    },
+    {
+      "stage": "L16-0000",
+      "mode": "whole",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 9
+      }
+    },
+    {
+      "stage": "L16-0001",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 10
+      }
+    },
+    {
+      "stage": "L16-0001",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 5
+      }
+    },
+    {
+      "stage": "L16-0001",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 10
+      }
+    },
+    {
+      "stage": "L16-0001",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 5
+      }
+    },
+    {
+      "stage": "L16-0001",
+      "mode": "whole",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 5,
+        "sat": 11
+      }
+    },
+    {
+      "stage": "L16-0001",
+      "mode": "whole",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 9
+      }
+    },
+    {
+      "stage": "L16-0001",
+      "mode": "whole",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 5,
+        "sat": 11
+      }
+    },
+    {
+      "stage": "L16-0001",
+      "mode": "whole",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 9
+      }
+    },
+    {
+      "stage": "L16-0011",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 10
+      }
+    },
+    {
+      "stage": "L16-0011",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 5
+      }
+    },
+    {
+      "stage": "L16-0011",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 10
+      }
+    },
+    {
+      "stage": "L16-0011",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 5
+      }
+    },
+    {
+      "stage": "L16-0011",
+      "mode": "whole",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5A",
+          "E5B",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5A",
+          "HOLDERS",
+          "LATER"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5B",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 5,
+        "sat": 14
+      }
+    },
+    {
+      "stage": "L16-0011",
+      "mode": "whole",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 9
+      }
+    },
+    {
+      "stage": "L16-0011",
+      "mode": "whole",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5A",
+          "E5B",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5A",
+          "HOLDERS",
+          "LATER"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5B",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 5,
+        "sat": 14
+      }
+    },
+    {
+      "stage": "L16-0011",
+      "mode": "whole",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 9
+      }
+    },
+    {
+      "stage": "L16-0111",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 10
+      }
+    },
+    {
+      "stage": "L16-0111",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 5
+      }
+    },
+    {
+      "stage": "L16-0111",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 10
+      }
+    },
+    {
+      "stage": "L16-0111",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 5
+      }
+    },
+    {
+      "stage": "L16-0111",
+      "mode": "whole",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5A",
+          "E5B",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5A",
+          "HOLDERS",
+          "LATER"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5B",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 5,
+        "sat": 14
+      }
+    },
+    {
+      "stage": "L16-0111",
+      "mode": "whole",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 9
+      }
+    },
+    {
+      "stage": "L16-0111",
+      "mode": "whole",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5A",
+          "E5B",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5A",
+          "HOLDERS",
+          "LATER"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5B",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 5,
+        "sat": 14
+      }
+    },
+    {
+      "stage": "L16-0111",
+      "mode": "whole",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 9
+      }
+    },
+    {
+      "stage": "L16-1111",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 8
+      }
+    },
+    {
+      "stage": "L16-1111",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 8
+      }
+    },
+    {
+      "stage": "L16-1111",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 8
+      }
+    },
+    {
+      "stage": "L16-1111",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 8
+      }
+    },
+    {
+      "stage": "L16-1111",
+      "mode": "whole",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "E5A",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5A",
+          "E5B",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5A",
+          "HOLDERS",
+          "LATER"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5B",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 12,
+        "sat": 15
+      }
+    },
+    {
+      "stage": "L16-1111",
+      "mode": "whole",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "E5A",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 6,
+        "sat": 10
+      }
+    },
+    {
+      "stage": "L16-1111",
+      "mode": "whole",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "E5A",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5A",
+          "E5B",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5A",
+          "HOLDERS",
+          "LATER"
+        ],
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "E5B",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 12,
+        "sat": 15
+      }
+    },
+    {
+      "stage": "L16-1111",
+      "mode": "whole",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "E5A",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 6,
+        "sat": 10
+      }
+    },
+    {
+      "stage": "C24",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 11
+      }
+    },
+    {
+      "stage": "C24",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 10
+      }
+    },
+    {
+      "stage": "C24",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ],
+        [
+          "CENSUS",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 3,
+        "sat": 14
+      }
+    },
+    {
+      "stage": "C24",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 5,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 10
+      }
+    },
+    {
+      "stage": "C24",
+      "mode": "whole",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E1",
+          "E5A",
+          "E5B",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 6,
+        "sat": 15
+      }
+    },
+    {
+      "stage": "C24",
+      "mode": "whole",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E5A",
+        "E5B",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E5A": "sat",
+        "E5B": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E1",
+          "E5A",
+          "E5B",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": false,
+      "solver checks": {
+        "unsat": 5,
+        "sat": 13
+      }
+    },
+    {
+      "stage": "C24",
+      "mode": "whole",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "CENSUS",
+          "E1",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "CENSUS",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ],
+        [
+          "BASE",
+          "E1",
+          "E5A",
+          "E5B",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 12,
+        "sat": 21
+      }
+    },
+    {
+      "stage": "C24",
+      "mode": "whole",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E1",
+        "E5A",
+        "E5B",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E1": "sat",
+        "E5A": "sat",
+        "E5B": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E1",
+          "E5A",
+          "E5B",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": false,
+      "solver checks": {
+        "unsat": 5,
+        "sat": 13
+      }
+    },
+    {
+      "stage": "C27",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 3,
+        "sat": 10
+      }
+    },
+    {
+      "stage": "C27",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 2,
+        "sat": 9
+      }
+    },
+    {
+      "stage": "C27",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ],
+        [
+          "CENSUS",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 4,
+        "sat": 14
+      }
+    },
+    {
+      "stage": "C27",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS",
+        "LATER"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat",
+        "LATER": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E1",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS",
+          "LATER"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 4,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 2,
+        "sat": 9
+      }
+    },
+    {
+      "stage": "C36",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "CENSUS",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 3,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 4,
+        "sat": 10,
+        "unknown": 2
+      }
+    },
+    {
+      "stage": "C36",
+      "mode": "out",
+      "floor": "FLOOR0",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 3,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 8
+      }
+    },
+    {
+      "stage": "C36",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": true,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ],
+        [
+          "CENSUS",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 3,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 4,
+        "sat": 10,
+        "unknown": 2
+      }
+    },
+    {
+      "stage": "C36",
+      "mode": "out",
+      "floor": "FLOOR1",
+      "census": false,
+      "result": "unsat",
+      "minimal core": [
+        "BASE",
+        "E2E3E4-COUNTS",
+        "HOLDERS"
+      ],
+      "replayed core": "unsat",
+      "one-family deletions": {
+        "BASE": "sat",
+        "E2E3E4-COUNTS": "sat",
+        "HOLDERS": "sat"
+      },
+      "logged core is inclusion-minimal": true,
+      "all inclusion-minimal cores": [
+        [
+          "BASE",
+          "E2E3E4-COUNTS",
+          "HOLDERS"
+        ]
+      ],
+      "unresolved subsets": [],
+      "minimum cardinality": 3,
+      "logged core is minimum-cardinality": true,
+      "solver checks": {
+        "unsat": 1,
+        "sat": 8
+      }
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "pilot": true,
+  "four_law_local_check": {
+    "words": 64,
+    "smaller_subsets_checked": 3304,
+    "smaller_covers_by_size": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "four_subsets_checked": 600,
+    "four_covers_recognized": 0,
+    "pair_and_parity_forms": 54
+  },
+  "counting": {
+    "normalized_rows": "One middle binding per class, one tuple per equality pattern of omitted members in each block, every parity.",
+    "named_rows": "All member labels distinct. Across named middle bindings, all group and block labels are retained as well.",
+    "fixed_binding_blocks_member_orbits": "After the take count, count all independent permutations of members in each block with the middle binding and its blocks fixed.",
+    "full_orbits": "After the take count and every permutation of groups, blocks within groups, and members within blocks."
+  },
+  "by_size": {
+    "4": {
+      "middle_classes": 1,
+      "middle_classes_with_rows": 1,
+      "normalized_rows_before_take_count": 1024,
+      "normalized_rows_after_take_count": 112,
+      "named_rows_before_take_count_all_middle_bindings": 459165024,
+      "named_rows_after_take_count_all_middle_bindings": 161243136,
+      "fixed_binding_blocks_member_orbits": 64,
+      "full_orbits": 11
+    }
+  },
+  "earlier_targets": {
+    "earlier_four_cover_layouts_by_full_class": [
+      [
+        "0000"
+      ],
+      [
+        "0001",
+        "0010",
+        "0100",
+        "1000"
+      ],
+      [
+        "0011",
+        "0101",
+        "0110",
+        "1001",
+        "1010",
+        "1100"
+      ],
+      [
+        "0111",
+        "1011",
+        "1101",
+        "1110"
+      ],
+      [
+        "1111"
+      ]
+    ]
+  },
+  "by_middle_class": [
+    {
+      "class_index": 0,
+      "triples": 4,
+      "named_middle_bindings": 54,
+      "block_degrees": [
+        2,
+        2,
+        0,
+        2,
+        2,
+        0,
+        2,
+        2,
+        0
+      ],
+      "required_distinctions": 17,
+      "maximum_distinctions": 18,
+      "parities_per_pair_choice": 16,
+      "normalized_pair_choices_by_distinctions": {
+        "12": 1,
+        "13": 6,
+        "14": 15,
+        "15": 20,
+        "16": 15,
+        "17": 6,
+        "18": 1
+      },
+      "normalized_rows_before_take_count": 1024,
+      "normalized_rows_after_take_count": 112,
+      "named_rows_before_take_count_per_middle_binding": 8503056,
+      "named_rows_after_take_count_per_middle_binding": 2985984,
+      "binding_symmetries": 24,
+      "fixed_binding_blocks_member_orbits": 64,
+      "full_orbits": 11,
+      "full_orbits_by_distinctions": {
+        "17": 6,
+        "18": 5
+      },
+      "normalized_rows_per_full_orbit": {
+        "1": 2,
+        "4": 2,
+        "6": 1,
+        "12": 4,
+        "24": 2
+      },
+      "raw_law_relabellings_checked_in_two_member_orders": 7,
+      "recorded_growth_counts": {
+        "admitted": 0,
+        "unknown": 0,
+        "hit_file_entries": 0
+      }
+    }
+  ]
+}

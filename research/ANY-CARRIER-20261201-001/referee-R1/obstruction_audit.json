@@ -1,0 +1,208 @@
+{
+  "pilot": false,
+  "local_cover": {
+    "normalized_round_tuples": 730,
+    "round_and_take_assignments_tested": 113377,
+    "assignments_satisfying_necessary_pair_facts": 65,
+    "by_number_of_blocks_with_both_members_internal": {
+      "3": 5,
+      "2": 60
+    },
+    "by_sorted_normalized_rounds": {
+      "(0, 0, 0, 0)": 1,
+      "(0, 0, 0, 1)": 16,
+      "(0, 0, 1, 1)": 6,
+      "(1, 1, 2, 2)": 6,
+      "(0, 1, 1, 2)": 12,
+      "(1, 2, 2, 3)": 24
+    },
+    "examples": {
+      "3": {
+        "rounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "partner_on_taken_member_or_null": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "blocks_with_both_members_internal": [
+          0,
+          1,
+          2
+        ]
+      },
+      "2": {
+        "rounds": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "partner_on_taken_member_or_null": [
+          null,
+          null,
+          null,
+          0
+        ],
+        "blocks_with_both_members_internal": [
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "middle_classes": [
+    {
+      "middle_triples": 4,
+      "used_blocks": 6,
+      "blocks_needed": 8,
+      "deposited_middle_classes": 1,
+      "deposited_growth_rows": 112
+    },
+    {
+      "middle_triples": 5,
+      "used_blocks": 9,
+      "blocks_needed": 10,
+      "deposited_middle_classes": 1,
+      "deposited_growth_rows": 1568
+    },
+    {
+      "middle_triples": 6,
+      "used_blocks": 7,
+      "blocks_needed": 12,
+      "deposited_middle_classes": 1,
+      "deposited_growth_rows": 0
+    },
+    {
+      "middle_triples": 6,
+      "used_blocks": 8,
+      "blocks_needed": 12,
+      "deposited_middle_classes": 5,
+      "deposited_growth_rows": 0
+    },
+    {
+      "middle_triples": 6,
+      "used_blocks": 9,
+      "blocks_needed": 12,
+      "deposited_middle_classes": 9,
+      "deposited_growth_rows": 11136
+    },
+    {
+      "middle_triples": 7,
+      "used_blocks": 8,
+      "blocks_needed": 14,
+      "deposited_middle_classes": 4,
+      "deposited_growth_rows": 0
+    },
+    {
+      "middle_triples": 7,
+      "used_blocks": 9,
+      "blocks_needed": 14,
+      "deposited_middle_classes": 28,
+      "deposited_growth_rows": 0
+    },
+    {
+      "middle_triples": 8,
+      "used_blocks": 8,
+      "blocks_needed": 16,
+      "deposited_middle_classes": 1,
+      "deposited_growth_rows": 0
+    }
+  ],
+  "outside_cover_witness": {
+    "pairs_of_blocks_and_unclaimed_members": 27,
+    "law_tests": 405,
+    "constant_law_tests_under_the_equal_majorities_witness": 0
+  },
+  "archived_relaxed_role_assignments_on_the_four_cover_layout": [
+    {
+      "dealing": "any later round",
+      "take_limit": 1,
+      "blocks_with_both_members_internal_by_cover": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rounds": [
+        2,
+        1,
+        4,
+        3,
+        2,
+        0,
+        5,
+        6,
+        3,
+        5,
+        6,
+        0,
+        4,
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "dealing": "next round",
+      "take_limit": 2,
+      "blocks_with_both_members_internal_by_cover": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rounds": [
+        2,
+        4,
+        5,
+        3,
+        1,
+        3,
+        4,
+        2,
+        1,
+        3,
+        4,
+        2,
+        2,
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "dealing": "any later round",
+      "take_limit": 2,
+      "blocks_with_both_members_internal_by_cover": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rounds": [
+        3,
+        1,
+        2,
+        4,
+        7,
+        4,
+        5,
+        8,
+        9,
+        10,
+        12,
+        11,
+        6,
+        10,
+        11,
+        9
+      ]
+    }
+  ]
+}

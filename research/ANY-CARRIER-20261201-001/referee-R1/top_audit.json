@@ -1,0 +1,1823 @@
+{
+  "scope": "Two levels of majority on 27 read distinctions, with unread distinctions free.",
+  "assumption": "Crossing reading, A334.",
+  "prune": "At least 4m + 1 used members for m four-law covers; A336 and A338.",
+  "coverage": "all deposited representatives with at most six triples",
+  "raw_state_method": "Direct witnesses for the unequal words; exact projection of each equal word.",
+  "source_sha256": {
+    "out/minimal.json": "65877481bce27142631c6f68aed66f7ca3e39c0837fcfa6e7793c7da7eb20341",
+    "out/bindcheck.json": "499c8b1756d6299b8231e93f88f419d3dcbe9f03eb01ca13901953222f4ce57a",
+    "out/bindcheck.log": "afb01314c2d806b6abc5801c83ce5fdf1f7715eae8a5fc3b772d2ed25f274c59",
+    "bindcheck.py": "1d49ca8cd901385592d57c1dbf7af5a3e913b2bac1416050fdc9e395387e2b26"
+  },
+  "saved_log_agrees_with_saved_json": true,
+  "local_cover_reconstruction": {
+    "sets_examined": {
+      "1": {
+        "law_sets": 27,
+        "exact_covers": 0
+      },
+      "2": {
+        "law_sets": 351,
+        "exact_covers": 0
+      },
+      "3": {
+        "law_sets": 2925,
+        "exact_covers": 0
+      },
+      "4": {
+        "law_sets": 17550,
+        "exact_covers": 54
+      }
+    },
+    "cover_count_by_allowed_local_state_count": {
+      "144": 54
+    },
+    "single_law_deletions_restoring_both_equal_local_words": 216
+  },
+  "allowed_top_word_sets": {
+    "001 010 011 100 101 110": 12816
+  },
+  "tested_carriers": 12816,
+  "crossing_triple_deletions_restoring_both_equal_words": 99,
+  "classes": [
+    {
+      "representative_index": 0,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          4,
+          7
+        ],
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          1,
+          4,
+          6
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 144,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "110000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              7
+            ],
+            "middle_state_for_000": "110000000"
+          },
+          {
+            "removed": [
+              1,
+              3,
+              7
+            ],
+            "middle_state_for_000": "110000000"
+          },
+          {
+            "removed": [
+              1,
+              4,
+              6
+            ],
+            "middle_state_for_000": "110000000"
+          }
+        ]
+      },
+      "tested_carriers": 112,
+      "allowed_top_word_sets": {
+        "001 010 011 100 101 110": 112
+      },
+      "mismatches": [],
+      "archived_summary": {
+        "size": 4,
+        "carriers": 112,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "1c4ca3f6fda764d332ccd9ce218f85ccc8e17c444135b765eca70c119e12b228"
+    },
+    {
+      "representative_index": 1,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          4,
+          7
+        ],
+        [
+          0,
+          5,
+          8
+        ],
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          2,
+          4,
+          6
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 114,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              5,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              3,
+              7
+            ],
+            "middle_state_for_000": "101000000"
+          },
+          {
+            "removed": [
+              2,
+              4,
+              6
+            ],
+            "middle_state_for_000": "110000000"
+          }
+        ]
+      },
+      "tested_carriers": 1568,
+      "allowed_top_word_sets": {
+        "001 010 011 100 101 110": 1568
+      },
+      "mismatches": [],
+      "archived_summary": {
+        "size": 5,
+        "carriers": 1568,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "1e8441d91d86b4d1943c1f0b2b098a89394ae8eb56885e4c2d4c75ef64c9137b"
+    },
+    {
+      "representative_index": 2,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          4,
+          7
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          7
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 136,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              3,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              3,
+              6
+            ],
+            "middle_state_for_000": "101000000"
+          },
+          {
+            "removed": [
+              2,
+              4,
+              7
+            ],
+            "middle_state_for_000": "110000000"
+          }
+        ]
+      },
+      "tested_carriers": 0,
+      "allowed_top_word_sets": {},
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 0,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "representative_index": 3,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          7
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 116,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              3,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              3,
+              6
+            ],
+            "middle_state_for_000": "101000000"
+          },
+          {
+            "removed": [
+              2,
+              4,
+              7
+            ],
+            "middle_state_for_000": "110000000"
+          }
+        ]
+      },
+      "tested_carriers": 0,
+      "allowed_top_word_sets": {},
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 0,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "representative_index": 4,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          1,
+          3,
+          8
+        ],
+        [
+          2,
+          4,
+          7
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 112,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              3,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              3,
+              8
+            ],
+            "middle_state_for_000": "101000000"
+          },
+          {
+            "removed": [
+              2,
+              4,
+              7
+            ],
+            "middle_state_for_000": "110000000"
+          }
+        ]
+      },
+      "tested_carriers": 0,
+      "allowed_top_word_sets": {},
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 0,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "representative_index": 5,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          5,
+          8
+        ],
+        [
+          1,
+          3,
+          8
+        ],
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 96,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              3,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              5,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              3,
+              8
+            ],
+            "middle_state_for_000": "101000000"
+          },
+          {
+            "removed": [
+              2,
+              5,
+              6
+            ],
+            "middle_state_for_000": "110000000"
+          }
+        ]
+      },
+      "tested_carriers": 0,
+      "allowed_top_word_sets": {},
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 0,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "representative_index": 6,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          1,
+          5,
+          7
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 108,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "110000000"
+          },
+          {
+            "removed": [
+              0,
+              3,
+              7
+            ],
+            "middle_state_for_000": "110000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              6
+            ],
+            "middle_state_for_000": "110000000"
+          },
+          {
+            "removed": [
+              1,
+              3,
+              6
+            ],
+            "middle_state_for_000": "110000000"
+          },
+          {
+            "removed": [
+              1,
+              4,
+              8
+            ],
+            "middle_state_for_000": "110000000"
+          },
+          {
+            "removed": [
+              1,
+              5,
+              7
+            ],
+            "middle_state_for_000": "110000000"
+          }
+        ]
+      },
+      "tested_carriers": 0,
+      "allowed_top_word_sets": {},
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 0,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "representative_index": 7,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          2,
+          5,
+          7
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 108,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              3,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              4,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              2,
+              5,
+              7
+            ],
+            "middle_state_for_000": "110000000"
+          }
+        ]
+      },
+      "tested_carriers": 0,
+      "allowed_top_word_sets": {},
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 0,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "representative_index": 8,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          8
+        ],
+        [
+          1,
+          5,
+          7
+        ],
+        [
+          2,
+          4,
+          7
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 104,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              3,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              3,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              5,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              2,
+              4,
+              7
+            ],
+            "middle_state_for_000": "110000000"
+          }
+        ]
+      },
+      "tested_carriers": 0,
+      "allowed_top_word_sets": {},
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 0,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "representative_index": 9,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          1,
+          3,
+          8
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 92,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              3,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              3,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              5,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              2,
+              4,
+              6
+            ],
+            "middle_state_for_000": "110000000"
+          }
+        ]
+      },
+      "tested_carriers": 0,
+      "allowed_top_word_sets": {},
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 0,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "representative_index": 10,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          1,
+          3,
+          8
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          7
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 92,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              3,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              3,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              5,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              2,
+              4,
+              7
+            ],
+            "middle_state_for_000": "110000000"
+          }
+        ]
+      },
+      "tested_carriers": 1024,
+      "allowed_top_word_sets": {
+        "001 010 011 100 101 110": 1024
+      },
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 1024,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "6e756c418d0dc9f2da8e5abd973a74c421a70c3cfbf222c02e271a29ed3b67e2"
+    },
+    {
+      "representative_index": 11,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          7
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 140,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              3,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              4,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              4,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              2,
+              5,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              2,
+              5,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          }
+        ]
+      },
+      "tested_carriers": 0,
+      "allowed_top_word_sets": {},
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 0,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "representative_index": 12,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          8
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 130,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              3,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              4,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              4,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              2,
+              5,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              2,
+              5,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          }
+        ]
+      },
+      "tested_carriers": 2112,
+      "allowed_top_word_sets": {
+        "001 010 011 100 101 110": 2112
+      },
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 2112,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "bb195d4e0c3e6ecb50d7d99f90e6d523057b35635c5cbf5cb5af921a04cd79ec"
+    },
+    {
+      "representative_index": 13,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          2,
+          5,
+          7
+        ],
+        [
+          2,
+          5,
+          8
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 126,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              3,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              4,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              4,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              2,
+              5,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              2,
+              5,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          }
+        ]
+      },
+      "tested_carriers": 2944,
+      "allowed_top_word_sets": {
+        "001 010 011 100 101 110": 2944
+      },
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 2944,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "2eaab59330aacc50e529f6c35d980e870ab1372472e6014b035dcb516df6c5a7"
+    },
+    {
+      "representative_index": 14,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          2,
+          4,
+          8
+        ],
+        [
+          2,
+          5,
+          7
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 94,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              3,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              4,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              5,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              2,
+              4,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              2,
+              5,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          }
+        ]
+      },
+      "tested_carriers": 2944,
+      "allowed_top_word_sets": {
+        "001 010 011 100 101 110": 2944
+      },
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 2944,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "6b33ba49aeeb1f73bc13eff930f337256aafbfcb4f2cd67b99201c4ecc64e914"
+    },
+    {
+      "representative_index": 15,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          4,
+          7
+        ],
+        [
+          0,
+          5,
+          8
+        ],
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 80,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "110000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              7
+            ],
+            "middle_state_for_000": "110000000"
+          },
+          {
+            "removed": [
+              0,
+              5,
+              8
+            ],
+            "middle_state_for_000": "110000000"
+          },
+          {
+            "removed": [
+              1,
+              3,
+              7
+            ],
+            "middle_state_for_000": "110000000"
+          },
+          {
+            "removed": [
+              1,
+              4,
+              8
+            ],
+            "middle_state_for_000": "110000000"
+          },
+          {
+            "removed": [
+              1,
+              5,
+              6
+            ],
+            "middle_state_for_000": "110000000"
+          }
+        ]
+      },
+      "tested_carriers": 0,
+      "allowed_top_word_sets": {},
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 0,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "representative_index": 16,
+      "crossing_triples": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          4,
+          7
+        ],
+        [
+          0,
+          5,
+          8
+        ],
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "middle_reading": {
+        "allowed_middle_states": 80,
+        "top_words_of_free_middle_assignments": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "single_triple_deletions": [
+          {
+            "removed": [
+              0,
+              3,
+              6
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              4,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              0,
+              5,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              3,
+              7
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              1,
+              4,
+              8
+            ],
+            "middle_state_for_000": "111000000"
+          },
+          {
+            "removed": [
+              2,
+              5,
+              6
+            ],
+            "middle_state_for_000": "110000000"
+          }
+        ]
+      },
+      "tested_carriers": 2112,
+      "allowed_top_word_sets": {
+        "001 010 011 100 101 110": 2112
+      },
+      "mismatches": [],
+      "archived_summary": {
+        "size": 6,
+        "carriers": 2112,
+        "not exactly the six unequal top words": 0
+      },
+      "archive_agrees": true,
+      "law_sequence_sha256": "5c02737fd1eeca4a9e367c146e17b5ab9af0caaa12e2fab1dd8420b1c6d0cb8c"
+    }
+  ],
+  "seconds": 9.131
+}

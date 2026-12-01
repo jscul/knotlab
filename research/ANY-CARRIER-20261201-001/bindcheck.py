@@ -22,9 +22,9 @@ for ci, c in enumerate(classes):
         ok = True
         for w in itertools.product((False, True), repeat=3):
             s.push(); s.add(*[top[g] == w[g] for g in range(3)])
-            r = s.check() == z3.sat
+            r = str(s.check())
             s.pop()
-            if r != (len(set(w)) > 1):
+            if r != ('sat' if len(set(w)) > 1 else 'unsat'):      # an undecided check counts as a failure
                 ok = False
         bad += not ok
     out[ci] = {'size': c['size'], 'carriers': n, 'not exactly the six unequal top words': bad}

@@ -390,6 +390,7 @@ evidence: results and their status come from the records each entry links.
 | [A332](#a332--a-step-of-the-tower-uses-the-same-reading-rule-and-the-same-kind-of-relation-at-every-layer) | A step of the tower uses the same reading rule and the same kind of relation at every layer | reading | Assumed |
 | [A333](#a333--a-ring-that-regrows-its-own-pattern-every-round-is-repetition-not-recursion) | A ring that regrows its own pattern every round is repetition, not recursion | reading | Assumed |
 | [A334](#a334--a-tower-step-reads-one-member-of-each-block-as-the-first-layers-knots-hold-one-distinction-of-each-block) | A tower step reads one member of each block, as the first layer's knots hold one distinction of each block | reading | Assumed |
+| [A335](#a335--rule-q-and-rule-q-under-the-arity-floor-as-the-holder-adding-rival-law-for-the-towers-first-layer) | Rule Q, and rule Q under the arity floor, as the holder-adding rival law for the tower's first layer | scaffold | Assumed |
 
 ## Entries
 
@@ -6864,3 +6865,24 @@ evidence: results and their status come from the records each entry links.
   construction meeting it with more holders, or an argument that it is the natural reading, would challenge this entry.
 - **History.**
   - 2026-11-30 · Entered on the coordinator's call.
+
+### A335 · Rule Q, and rule Q under the arity floor, as the holder-adding rival law for the tower's first layer
+
+**Assumed** · 2026-12-01 · scaffold
+
+- **Statement.** For G18's comparison on the tower with one reading rule, the growth law that lets holders exceed two is
+  taken to be rule Q (A235, A236). A one-parent birth also takes one of its parent's shared distinctions, the oldest
+  (convention O) or the newest (N), with fresh counts max(demand, 3 − inputs, 1). Its second form is rule Q under the
+  arity floor (A130), in which a join of three or more parents gets only the fresh distinctions its arity requires. The
+  population is a seeded sample of 1,000 census starts (seed 20261201), each counted once, grown up to six rounds. A
+  stage is read only up to 22 distinctions.
+- **Why.** Adopted for `HOLDER-LAW-20261201-001` on the coordinator's go-ahead of 1 December 2026. The advisor pointed
+  out that the law asked for already exists in the record, frozen for another question on 23 November, so it is not
+  tuned to this one.
+- **Rests on it.** That study's frequency of the first layer under a holder-adding law, and its verdict on two layers.
+- **Challenge.** Other holder-adding laws: a join that takes a distinction no parent holds (the kind that reaches the
+  advisor's five-knot control in one birth), or every choice of the shared distinction instead of a convention. Also a
+  meeting convention other than full holdings above two holders, and stages above 22 distinctions. The model is not
+  expected to keep this choice.
+- **History.**
+  - 2026-12-01 · Entered with `HOLDER-LAW-20261201-001` before its run.

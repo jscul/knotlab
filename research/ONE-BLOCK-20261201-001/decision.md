@@ -88,9 +88,9 @@ The 90-minute cut left part unread: of the stages generated, these were read:
 ## Intuition (not evidence)
 
 The smallest binding pattern one layer up is the parity check of length three on two readings per block (000, 011,
-101, 110). It needs four triples, any two meeting in exactly one block: a square of meetings. The grown sign comes from
+101, 110). It needs four triples, any two meeting in exactly one block: six meetings (the literature's Pasch configuration). The grown sign comes from
 one repeating sub-pattern that adds pairs as it lengthens (8, 36, 96, ...), yet never closes three meetings into a
-fourth triple. Read this way, growth here makes line-like repetition one layer up, and the second layer needs a square.
+fourth triple. Read this way, growth here makes chain-like repetition one layer up, and the second layer needs all six meetings.
 This echoes the earlier finding that one rule repeated along a chain gives repetition, not a tower (A333). Cheapest
 test: isolate the sub-pattern that makes the sign at round 8, and ask what single added law would supply a fourth
 compatible triple.

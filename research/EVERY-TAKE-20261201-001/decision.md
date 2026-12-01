@@ -95,12 +95,14 @@ script file (`run_w.sh`). Same code, settings and seeds.
 
 ## Intuition (not evidence)
 
-One minimum crossing binding one layer up is the parity check on two readings per block; other crossing bindings need
-six triples and contain no binding four-triple subset (the referee). The parity check's four triples meet pairwise in
-single blocks, a closed square of meetings. Growth by births adds laws at a frontier. Every history read produces
-meetings along a line (the sign) and, near the paired-birth pattern, two such lines apart. None closes a square. A
-square needs a later law to return to blocks already read, and a growth rule that only adds fresh distinctions at its
-frontier may not return. This is the same shape as the earlier finding that repetition along a chain is not a tower
+A minimum crossing binding one layer up uses four triples: the parity check on two readings per block (54 such sets).
+Other minimal crossing bindings use five triples (324, on all nine readings) or six (324, on seven readings), and
+contain no binding four-triple subset (`ONE-BLOCK-20261201-001/referee-R1/crossing_method.md`; corrected 2026-12-01,
+this read "other crossing bindings need six triples"). The parity check's four triples meet pairwise in single blocks:
+six meetings, each two triples meeting once (the literature's Pasch configuration). Growth by births adds laws at a
+frontier. Every history read produces a chain of meetings (the sign) and, near the paired-birth pattern, two such
+chains apart. None closes all six meetings. That needs a later law to return to blocks already read, and a growth rule
+that only adds fresh distinctions at its frontier may not return. This is the same shape as the earlier finding that repetition along a chain is not a tower
 (A333). Cheapest test: a rule that lets a birth take two old shared distinctions from different sign-bearing blocks.
 
 ## Position and next directions

@@ -12,7 +12,7 @@ For each sampled census start: up to R rounds; every stage of at most F distinct
 six not-all-equal words, none read at a knot).  Recorded per stage: strict bound triples, those with every law needed,
 those with a birth needed, whether two strict bound triples of different block rosters share a block (the first step
 toward two layers), the most holders of a distinction, and whether any re-reading birth has occurred."""
-import sys, json, random, time, itertools
+import sys, json, random, time, itertools, signal
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -55,6 +55,15 @@ def read(stage, n_start):
             'example': next((t for t in T if t.get('a birth needed')), None)}
 
 
+STAGE_SECONDS = 60
+
+
+def _timeout(*a): raise TimeoutError
+
+
+signal.signal(signal.SIGALRM, _timeout)
+
+
 if __name__ == '__main__':
     form, out = sys.argv[1], sys.argv[2]; args = sys.argv[3:]
     get = lambda k, d: type(d)(args[args.index(k) + 1]) if k in args else d
@@ -70,7 +79,11 @@ if __name__ == '__main__':
                 stage = tuple(q.stars); n = len({x for k in stage for x in k})
                 row = {'round': t, 'knots': len(stage), 'distinctions': n, 'most holders': q.max_holders(),
                        'reread so far': any(b['reread'] for rw in q.births for b in rw)}
-                if n <= cap: row.update(read(stage, len(S)))
+                if n <= cap:
+                    signal.alarm(STAGE_SECONDS)                # a stage whose search outlasts the limit is not read
+                    try: row.update(read(stage, len(S)))
+                    except TimeoutError: row['not read'] = 'time'
+                    finally: signal.alarm(0)
                 else: row['not read'] = True
                 rec['rounds'].append(row)
             rec['seconds'] = round(time.time() - t0, 1); f.write(json.dumps(rec, default=list) + '\n'); f.flush()

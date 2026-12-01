@@ -42,3 +42,12 @@ The denominators are all starts, starts funded at round 1, and starts with a re-
 **Scaffolds:** the law's three forms (register entry), the census sample, the 22-distinction cap, six rounds.
 **Advisor:** consulted before the freeze.
 **Compute:** under a second per stage; 12 chunks per form, with a 4G memory cap and a 45-minute stop.
+
+## Deviations (process only; recorded after the freeze)
+
+- The first launch passed relative output paths. The script changes to the repository root for the engine, so no output
+  was written. It was relaunched with absolute paths.
+- The second launch stopped at its 45-minute limit after 118, 126 and 146 of the 1,000 starts under QO, QN and QB. A
+  few stages near 20 distinctions took up to 35 minutes each in the strict search. A third launch adds a 60-second limit
+  per stage search; a stage over it is recorded as not read (time). The second launch's outputs are kept in
+  `out/first_pass/`.

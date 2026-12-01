@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 730 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**408 current results** and 5 superseded ones, from 731 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 730 epics with their closures
+- [Epics](#epics): all 731 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2094,6 +2094,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-11-30 | Strict block majorities on closed stages: bound without a loose distinction, and made by a G18 growth law? (`STRICT-CLOSED-20261130-001`) | — | [folder](research/STRICT-CLOSED-20261130-001/) |
 | 2026-11-30 | Does the one-rule step stack twice: strict block majorities of strict bound majorities, bound by not-all-equal? (`TWO-STACK-20261130-001`) | — | [folder](research/TWO-STACK-20261130-001/) |
 | 2026-11-30 | Two layers up along chains: does a longer chain carry a step built on the step one layer up? (`TWO-UP-20261130-001`) | — | [folder](research/TWO-UP-20261130-001/) |
+| 2026-12-01 | Every eligible take branches: does growth then reach a fourth compatible triple? (`EVERY-TAKE-20261201-001`) | — | [folder](research/EVERY-TAKE-20261201-001/) |
 | 2026-12-01 | A growth law that adds holders: does it make the tower's first layer, and ever two? (`HOLDER-LAW-20261201-001`) | — | [folder](research/HOLDER-LAW-20261201-001/) |
 | 2026-12-01 | When grown bound triples share exactly one block under the newest choice (`ONE-BLOCK-20261201-001`) | — | [folder](research/ONE-BLOCK-20261201-001/) |
 | 2026-12-01 | Births that take a shared distinction outside their parents: does growth make the tower's first layer, and ever two? (`OUTSIDE-TAKE-20261201-001`) | — | [folder](research/OUTSIDE-TAKE-20261201-001/) |

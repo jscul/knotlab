@@ -392,6 +392,7 @@ evidence: results and their status come from the records each entry links.
 | [A334](#a334--a-tower-step-reads-one-member-of-each-block-as-the-first-layers-knots-hold-one-distinction-of-each-block) | A tower step reads one member of each block, as the first layer's knots hold one distinction of each block | reading | Assumed |
 | [A335](#a335--rule-q-and-rule-q-under-the-arity-floor-as-the-holder-adding-rival-law-for-the-towers-first-layer) | Rule Q, and rule Q under the arity floor, as the holder-adding rival law for the tower's first layer | scaffold | Assumed |
 | [A336](#a336--the-meeting-rule-met-as-the-rival-law-whose-births-take-a-shared-distinction-outside-their-parents) | The meeting rule MET as the rival law whose births take a shared distinction outside their parents | scaffold | Assumed |
+| [A337](#a337--two-weightings-over-the-meeting-rules-histories-when-every-eligible-take-branches) | Two weightings over the meeting rule's histories when every eligible take branches | scaffold | Assumed |
 
 ## Entries
 
@@ -6916,3 +6917,28 @@ evidence: results and their status come from the records each entry links.
   a lone chain settles into one repeating pattern (A333). The model is not expected to keep this choice.
 - **History.**
   - 2026-12-01 · Entered with `OUTSIDE-TAKE-20261201-001` before its run.
+  - 2026-12-01 · Tested (refereed): the first-layer rate and the first step toward a second layer both depend on the
+    choice; the step comes only from the newest choice. `EVERY-TAKE-20261201-001` removes the choice: every eligible take
+    branches, under the weightings of A337.
+
+### A337 · Two weightings over the meeting rule's histories when every eligible take branches
+
+**Assumed** · 2026-12-01 · scaffold
+
+- **Statement.** When no convention chooses which eligible shared distinction a birth takes under the meeting rule
+  (A336), every eligible distinction is a branch, and histories are counted under two named weightings: W1, each
+  eligible distinction equally likely, independently at every take; and ROUTES, each in proportion to the number of the
+  parent's met knots that hold it (for a join, the common met knots). A third count, every history that departs from
+  the newest choice at exactly one take, each once, keeps the one pattern known to give the first step toward a second
+  layer.
+- **Why.** Adopted for `EVERY-TAKE-20261201-001` on the coordinator's go-ahead of 1 December 2026, following the owner's
+  picture that nothing chooses and every process is a weighting. W1 is the plainest weighting; ROUTES reads only what
+  the rule itself reads (the advisor's proposal). Exhaustive enumeration of all histories is out of reach (34 to 82
+  branching takes by round 12 on the starts that grow the sign).
+- **Rests on it.** That study's shares of histories with a first layer, the sign, a fourth compatible triple or a
+  binding one layer up.
+- **Challenge.** Other weightings (each distinct resulting stage once, holder-proportional or its inverse, deviations at
+  two takes), exhaustive enumeration to a small depth, and a law in which a birth may also take nothing. The model is
+  expected to replace the weighting only if it supplies one of its own.
+- **History.**
+  - 2026-12-01 · Entered with `EVERY-TAKE-20261201-001` before its run.

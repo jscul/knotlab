@@ -391,6 +391,7 @@ evidence: results and their status come from the records each entry links.
 | [A333](#a333--a-ring-that-regrows-its-own-pattern-every-round-is-repetition-not-recursion) | A ring that regrows its own pattern every round is repetition, not recursion | reading | Assumed |
 | [A334](#a334--a-tower-step-reads-one-member-of-each-block-as-the-first-layers-knots-hold-one-distinction-of-each-block) | A tower step reads one member of each block, as the first layer's knots hold one distinction of each block | reading | Assumed |
 | [A335](#a335--rule-q-and-rule-q-under-the-arity-floor-as-the-holder-adding-rival-law-for-the-towers-first-layer) | Rule Q, and rule Q under the arity floor, as the holder-adding rival law for the tower's first layer | scaffold | Assumed |
+| [A336](#a336--the-meeting-rule-met-as-the-rival-law-whose-births-take-a-shared-distinction-outside-their-parents) | The meeting rule MET as the rival law whose births take a shared distinction outside their parents | scaffold | Assumed |
 
 ## Entries
 
@@ -6886,3 +6887,32 @@ evidence: results and their status come from the records each entry links.
   expected to keep this choice.
 - **History.**
   - 2026-12-01 · Entered with `HOLDER-LAW-20261201-001` before its run.
+  - 2026-12-01 · Tested as frozen: no strict first layer on any of the 12,319 stages the sample formed (referee R1 of
+    `HOLDER-LAW-20261201-001`). Its first challenge, a birth taking a shared distinction its parent does not hold, is
+    taken up as A336.
+
+### A336 · The meeting rule MET as the rival law whose births take a shared distinction outside their parents
+
+**Assumed** · 2026-12-01 · scaffold
+
+- **Statement.** For G18's comparison on the tower with one reading rule, the growth law in which a birth may take an
+  old shared distinction its own parent does not hold is taken to be the meeting rule MET of
+  `PARTS-MEET-AGAIN-20261124-001` (its definitions, section 3.3), run by that study's engine unchanged. An offshoot also
+  takes one distinction held two or more times at the start of the round, held by a knot its parent meets and not by its
+  parent. A join also takes one held by a common knot of its parents and by no parent. Settings: fresh distinctions only
+  as the arity needs (FLOOR0), a short member's groups cancelled with offshoots, release. The distinction taken is the
+  oldest eligible (primary), the newest (second form) or the one picked by the parent's number of places (a choice that
+  does not read the start's numbering). Controls give a fresh distinction at every birth (FLOOR1) under the oldest and
+  the newest choice. The population is 1,000 census starts sampled with seed 20261202, each counted once, grown up to
+  six rounds.
+- **Why.** Adopted for `OUTSIDE-TAKE-20261201-001` on the coordinator's go-ahead of 1 December 2026. The rule Q referee
+  found that the record already holds this kind of law, frozen on 24 November for another question (whether parts that
+  came apart meet again), so it is not tuned to this one.
+- **Rests on it.** That study's frequencies of the tower's first layer under an outside-taking law, and its verdict on
+  two layers.
+- **Challenge.** The record's other outside-taking laws (STEPS-k, UP-TO-k, FIRST), every choice instead of a convention,
+  reversed names, other treatments of short members (waiting, no offshoots), other rations, and the full census. The
+  advisor found the choice of distinction, not the fresh count, carries the pilot's hits, and that the newest choice on
+  a lone chain settles into one repeating pattern (A333). The model is not expected to keep this choice.
+- **History.**
+  - 2026-12-01 · Entered with `OUTSIDE-TAKE-20261201-001` before its run.

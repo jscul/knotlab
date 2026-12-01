@@ -1,0 +1,724 @@
+{
+  "laws": 27,
+  "sign_free": {
+    "by_size": {
+      "0": 1,
+      "1": 27,
+      "2": 189,
+      "3": 387,
+      "4": 162
+    },
+    "binding_by_size": {},
+    "size_four_degrees_counting_two_shared_slots": [
+      {
+        "sorted_degrees": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "families": 162
+      }
+    ],
+    "largest_example": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        2
+      ]
+    ],
+    "largest_example_literal_image": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110",
+      "111"
+    ]
+  },
+  "literal_grouping_controls": {
+    "four-law parity": {
+      "partitions": 280,
+      "with_sign": {
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "without_sign": {
+        "1": 4
+      },
+      "binding": {
+        "4": 1
+      }
+    },
+    "four, sign-free": {
+      "partitions": 280,
+      "with_sign": {},
+      "without_sign": {
+        "1": 4,
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "binding": {}
+    },
+    "six laws, seven held slots": {
+      "partitions": 280,
+      "with_sign": {
+        "2": 6,
+        "3": 18,
+        "4": 15,
+        "5": 6,
+        "6": 1
+      },
+      "without_sign": {
+        "1": 6,
+        "2": 9,
+        "3": 2
+      },
+      "binding": {
+        "6": 1
+      }
+    },
+    "disjoint triples and repeated pairs": {
+      "partitions": 280,
+      "with_sign": {
+        "2": 4,
+        "3": 14,
+        "4": 15,
+        "5": 6,
+        "6": 1
+      },
+      "without_sign": {
+        "1": 6,
+        "2": 11,
+        "3": 6
+      },
+      "binding": {}
+    },
+    "three laws with conflicting group assignments": {
+      "partitions": 280,
+      "with_sign": {},
+      "without_sign": {
+        "1": 3,
+        "2": 3
+      },
+      "binding": {}
+    }
+  },
+  "all": {
+    "examined": 134217728,
+    "binding_by_size": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 54,
+      "5": 1566,
+      "6": 27702,
+      "7": 260982,
+      "8": 1191537,
+      "9": 3436743,
+      "10": 7264539,
+      "11": 12172815,
+      "12": 16877826,
+      "13": 19825263,
+      "14": 19975356,
+      "15": 17361801,
+      "16": 13033764,
+      "17": 8435799,
+      "18": 4686798,
+      "19": 2220075,
+      "20": 888030,
+      "21": 296010,
+      "22": 80730,
+      "23": 17550,
+      "24": 2925,
+      "25": 351,
+      "26": 27,
+      "27": 1
+    }
+  },
+  "small": {
+    "counts": [
+      {
+        "laws": 4,
+        "held": 6,
+        "binding": 54,
+        "minimal": 54
+      },
+      {
+        "laws": 5,
+        "held": 6,
+        "binding": 216,
+        "minimal": 0
+      },
+      {
+        "laws": 5,
+        "held": 7,
+        "binding": 648,
+        "minimal": 0
+      },
+      {
+        "laws": 5,
+        "held": 8,
+        "binding": 324,
+        "minimal": 0
+      },
+      {
+        "laws": 5,
+        "held": 9,
+        "binding": 378,
+        "minimal": 324
+      },
+      {
+        "laws": 6,
+        "held": 6,
+        "binding": 324,
+        "minimal": 0
+      },
+      {
+        "laws": 6,
+        "held": 7,
+        "binding": 3726,
+        "minimal": 324
+      },
+      {
+        "laws": 6,
+        "held": 8,
+        "binding": 9396,
+        "minimal": 2754
+      },
+      {
+        "laws": 6,
+        "held": 9,
+        "binding": 14256,
+        "minimal": 5292
+      }
+    ],
+    "minimal_examples": [
+      {
+        "laws": 4,
+        "held": 6,
+        "crossings": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "literal_image": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "top_zero_counts_after_each_deletion": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "laws": 5,
+        "held": 9,
+        "crossings": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "literal_image": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "top_zero_counts_after_each_deletion": [
+          3,
+          3,
+          2,
+          5,
+          5
+        ]
+      },
+      {
+        "laws": 6,
+        "held": 7,
+        "crossings": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "literal_image": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "top_zero_counts_after_each_deletion": [
+          1,
+          4,
+          4,
+          1,
+          4,
+          4
+        ]
+      },
+      {
+        "laws": 6,
+        "held": 8,
+        "crossings": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "literal_image": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "top_zero_counts_after_each_deletion": [
+          1,
+          4,
+          2,
+          1,
+          4,
+          4
+        ]
+      },
+      {
+        "laws": 6,
+        "held": 9,
+        "crossings": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "literal_image": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "top_zero_counts_after_each_deletion": [
+          1,
+          1,
+          1,
+          4,
+          4,
+          4
+        ]
+      }
+    ],
+    "four_law_binding_pair_agreements": [
+      {
+        "six_pair_agreements": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "families": 54
+      }
+    ],
+    "four_law_sets_with_sign_allowing_equal_top": 17334
+  },
+  "families_with_at_most_three_sign_slots": [
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        0,
+        0,
+        0
+      ],
+      "equivalent_masks_on_full_roster": 1,
+      "families_per_representative_mask": 766,
+      "binding_per_representative_mask": 0,
+      "binding_example": null
+    },
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        1,
+        0,
+        0
+      ],
+      "equivalent_masks_on_full_roster": 9,
+      "families_per_representative_mask": 1216,
+      "binding_per_representative_mask": 0,
+      "binding_example": null
+    },
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        2,
+        0,
+        0
+      ],
+      "equivalent_masks_on_full_roster": 9,
+      "families_per_representative_mask": 384,
+      "binding_per_representative_mask": 60,
+      "binding_example": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        1,
+        1,
+        0
+      ],
+      "equivalent_masks_on_full_roster": 27,
+      "families_per_representative_mask": 1554,
+      "binding_per_representative_mask": 0,
+      "binding_example": null
+    },
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        3,
+        0,
+        0
+      ],
+      "equivalent_masks_on_full_roster": 3,
+      "families_per_representative_mask": 384,
+      "binding_per_representative_mask": 204,
+      "binding_example": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        2,
+        1,
+        0
+      ],
+      "equivalent_masks_on_full_roster": 54,
+      "families_per_representative_mask": 486,
+      "binding_per_representative_mask": 0,
+      "binding_example": null
+    },
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        1,
+        1,
+        1
+      ],
+      "equivalent_masks_on_full_roster": 27,
+      "families_per_representative_mask": 7308,
+      "binding_per_representative_mask": 216,
+      "binding_example": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ]
+    }
+  ],
+  "canonical_checks": {
+    "four, sign-free": {
+      "allowed": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "is_knot": false,
+      "binding": false,
+      "invisible_in_parts": true,
+      "coexistence": true
+    },
+    "four, binding": {
+      "allowed": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "is_knot": true,
+      "binding": true,
+      "invisible_in_parts": true,
+      "coexistence": true
+    },
+    "six, two sign-bearing slots": {
+      "allowed": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "is_knot": true,
+      "binding": true,
+      "invisible_in_parts": true,
+      "coexistence": true
+    }
+  },
+  "wall_seconds": 0.4239
+}

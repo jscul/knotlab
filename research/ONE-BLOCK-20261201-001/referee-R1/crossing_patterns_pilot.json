@@ -1,0 +1,276 @@
+{
+  "laws": 12,
+  "sign_free": {
+    "by_size": {
+      "0": 1,
+      "1": 12,
+      "2": 36,
+      "3": 25,
+      "4": 3
+    },
+    "binding_by_size": {},
+    "size_four_degrees_counting_two_shared_slots": [
+      {
+        "sorted_degrees": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "families": 3
+      }
+    ],
+    "largest_example": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ]
+    ],
+    "largest_example_literal_image": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110",
+      "111"
+    ]
+  },
+  "literal_grouping_controls": {
+    "four-law parity": {
+      "partitions": 280,
+      "with_sign": {
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "without_sign": {
+        "1": 4
+      },
+      "binding": {
+        "4": 1
+      }
+    },
+    "four, sign-free": {
+      "partitions": 280,
+      "with_sign": {},
+      "without_sign": {
+        "1": 4,
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "binding": {}
+    },
+    "six laws, seven held slots": {
+      "partitions": 280,
+      "with_sign": {
+        "2": 6,
+        "3": 18,
+        "4": 15,
+        "5": 6,
+        "6": 1
+      },
+      "without_sign": {
+        "1": 6,
+        "2": 9,
+        "3": 2
+      },
+      "binding": {
+        "6": 1
+      }
+    },
+    "disjoint triples and repeated pairs": {
+      "partitions": 280,
+      "with_sign": {
+        "2": 4,
+        "3": 14,
+        "4": 15,
+        "5": 6,
+        "6": 1
+      },
+      "without_sign": {
+        "1": 6,
+        "2": 11,
+        "3": 6
+      },
+      "binding": {}
+    },
+    "three laws with conflicting group assignments": {
+      "partitions": 280,
+      "with_sign": {},
+      "without_sign": {
+        "1": 3,
+        "2": 3
+      },
+      "binding": {}
+    }
+  },
+  "all": {
+    "examined": 4096,
+    "binding_by_size": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0
+    }
+  },
+  "small": {
+    "counts": [],
+    "minimal_examples": [],
+    "four_law_binding_pair_agreements": [],
+    "four_law_sets_with_sign_allowing_equal_top": 492
+  },
+  "families_with_at_most_three_sign_slots": [
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        0,
+        0,
+        0
+      ],
+      "equivalent_masks_on_full_roster": 1,
+      "families_per_representative_mask": 77,
+      "binding_per_representative_mask": 0,
+      "binding_example": null
+    },
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        1,
+        0,
+        0
+      ],
+      "equivalent_masks_on_full_roster": 9,
+      "families_per_representative_mask": 544,
+      "binding_per_representative_mask": 0,
+      "binding_example": null
+    },
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        2,
+        0,
+        0
+      ],
+      "equivalent_masks_on_full_roster": 9,
+      "families_per_representative_mask": 0,
+      "binding_per_representative_mask": 0,
+      "binding_example": null
+    },
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        1,
+        1,
+        0
+      ],
+      "equivalent_masks_on_full_roster": 27,
+      "families_per_representative_mask": 306,
+      "binding_per_representative_mask": 0,
+      "binding_example": null
+    },
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        3,
+        0,
+        0
+      ],
+      "equivalent_masks_on_full_roster": 3,
+      "families_per_representative_mask": 0,
+      "binding_per_representative_mask": 0,
+      "binding_example": null
+    },
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        2,
+        1,
+        0
+      ],
+      "equivalent_masks_on_full_roster": 54,
+      "families_per_representative_mask": 0,
+      "binding_per_representative_mask": 0,
+      "binding_example": null
+    },
+    {
+      "exact_sign_slots_per_group_up_to_permutation": [
+        1,
+        1,
+        1
+      ],
+      "equivalent_masks_on_full_roster": 27,
+      "families_per_representative_mask": 468,
+      "binding_per_representative_mask": 0,
+      "binding_example": null
+    }
+  ],
+  "canonical_checks": {
+    "four, sign-free": {
+      "allowed": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "is_knot": false,
+      "binding": false,
+      "invisible_in_parts": true,
+      "coexistence": true
+    },
+    "four, binding": {
+      "allowed": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "is_knot": true,
+      "binding": true,
+      "invisible_in_parts": true,
+      "coexistence": true
+    },
+    "six, two sign-bearing slots": {
+      "allowed": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "is_knot": true,
+      "binding": true,
+      "invisible_in_parts": true,
+      "coexistence": true
+    }
+  },
+  "wall_seconds": 0.2127
+}

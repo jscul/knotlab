@@ -5,6 +5,7 @@ two copies of it sharing one block (the outside-take referee's built pair) must 
 import sys, json, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
+FOUR = '--four' in sys.argv            # read before screen_seeded, whose import truncates the argument list
 import reader as RD, screen_seeded as SS
 UP = [(0, 3, 6), (1, 4, 7), (2, 5, 8), (0, 3, 7), (1, 4, 8), (2, 5, 6)]
 def component(u, v, w):
@@ -21,7 +22,7 @@ stages = {'six': tuple(k for up in UP for k in component(*up)), 'four': tuple(k 
           'G5': G5, 'two G5 sharing a block': G5 + G5b}
 res = {}
 for name, st in stages.items():
-    if name == 'four' and '--four' not in sys.argv: continue      # 28,606 triples: the pair scan alone is too slow here
+    if name == 'four' and not FOUR: continue      # 28,606 triples: the pair scan alone is too slow here
     t0 = time.time(); r = RD.read_stage(tuple(tuple(sorted(k)) for k in st), 0)
     T = list(dict.fromkeys(tuple(sorted((frozenset(b) for b in h['blocks']), key=sorted)) for h in r['hits']))
     s = SS.seeded(T, budget=3_000_000); s['triples'] = len(T); s['seconds'] = round(time.time() - t0, 1)

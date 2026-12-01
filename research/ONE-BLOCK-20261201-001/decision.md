@@ -1,16 +1,28 @@
-# Grown bound triples that share exactly one block: what stands
+# When grown bound triples share exactly one block under the newest choice: what stands
 
-`ONE-BLOCK-20261201-001`. An exploratory check, not frozen (`README.md`). Results are in `out/`. Referee pending.
+`ONE-BLOCK-20261201-001`. An exploratory check, not frozen (`README.md`). Results are in `out/`.
+
+> **Referee R1: confirmed with fixes, no Block.** All 1,288 archived readings reproduce, and the referee read the 116
+> wider stages. The sign appears at round 8 on **15** of 232 continuing starts: census entry 1565, at 68 distinctions,
+> was outside the first reading. All 15 carry the same pattern of paired births. Two start laws (a,b,c), (b,u_0,v_0),
+> then (a,u_0,u_1), (a,v_0,v_1), then at every level t the laws (u_{t-1}, v_{t-2}, u_t) and (v_{t-1}, u_{t-2}, v_t).
+> At level r it supplies exactly 2(r−6)²(r−7) sign pairs. **The referee proves that this pattern, isolated, can never
+> supply a fourth compatible crossing triple at any finite length.** A third is attained from level 12. On the whole
+> grown stages a binding would need two jointly placeable sign-bearing blocks, which no sign stage has. Using actual
+> states, every tested grouping allows an equal top word. Narrowings: the denominators, the scope of "no second
+> layer", the pair anatomy and the minimum binding sizes. [Referee report](referee-R1/report.md) · [The all-length
+> argument](referee-R1/pattern.md) · `docs/CORRECTIONS.md`, 2026-12-01.
 
 **Answer: the six-round none was about six rounds, but the second layer still does not form.** Under the registered
 meeting rule (newest choice), two bound triples sharing exactly one block with the other four blocks apart (the sign)
-first appear at round 8. They do so on 14 of the 231 starts read there, among the 245 census starts that carry a first
-layer by round 6. Every binding one layer up needs this sign, so it is the first step toward a second layer. The second
+first appear at round 8. They do so on 14 of the 231 starts read there (15 of 232 once the wider stages are read, the
+referee), among the 245 census starts that carry a first layer by round 6. Every binding one layer up needs this sign, so it is the first step toward a second layer. The second
 step never comes:
-- on all 62 stages with the sign, no set of crossing bound triples binds the top;
-- the largest set of crossing triples that fit together on one grouping through a sign pair has three triples (33
-  stages), and two on the rest;
-- binding needs four (the parity pattern) or five (holding all nine readings).
+- on the 56 capped newest-choice stages with the sign, plus six changed-release stages, no set of crossing strict
+  triples binds the top on otherwise free readings;
+- the largest set of crossing triples that fit together on one grouping through a sign pair has three triples (29 of
+  the 56, and four of the six), and two on the rest;
+- every crossing binding needs at least four triples, and using all nine readings needs at least five.
 
 | Round | MN stages read (of 232) | Not read (over 63 distinctions) | Stages with the sign | Sign pairs per stage |
 | --- | ---: | ---: | ---: | --- |
@@ -27,12 +39,13 @@ The changed-release history on census entry 1297 has the sign from round 6 (10 p
 - **One pattern, grown in lockstep.** Every one of the 14 starts first shows the sign at round 8. The number of sign
   pairs per stage then runs 8, 36, 96, 200, 360 on every start read that far, at stage sizes 35 to 62. That is the
   signature of a single repeating sub-pattern grown the same way on each start (A333), not of independent events.
-  Which sub-pattern it is has not been isolated. It is not the bare chain (f_{t−1}, f_{t−3}, f_t), which has no sign
-  pair at any length from 7 to 40 laws.
-- **What the earlier none rested on.** On the six-round sample, 3,208,272 pairs share exactly one whole block. In 88%
-  the two triples have the same needed laws and differ only by interchangeable members of the other blocks. The
-  nearest misses share one distinction in their other blocks (1,156 pairs). Across all such pairs the most-held shared
-  distinction has 2 to 20 holders, so no single hub explains the overlap (`out/pairs_anatomy.json`, `out/shared_holders.json`).
+  Two offshoots per round give the paired laws above (the referee). By themselves they admit at most three compatible
+  triples at any length. It is not the bare chain (f_{t−1}, f_{t−3}, f_t), which has no sign pair at any length from 7
+  to 40 laws (the referee filled the eight lengths I skipped).
+- **What the earlier none rested on.** On the six-round sample, 3,208,272 pairs share exactly one whole block. In
+  2,811,817 of them (87.64%) the individually needed laws agree. The nearest misses share one distinction in their
+  other blocks (1,156 pairs). Across all such pairs the most-held shared distinction has 2 to 20 holders. A distinction
+  belongs to every such overlap on 712 of 1,818 contributing stages; on 1,106 the intersection is empty (`out/pairs_anatomy.json`, `out/shared_holders.json`).
 - **The searches can see a hit.** On the 36-knot two-layer stage, the seeded search finds 128 binding sets and six
   compatible triples. On two hand-placed copies of the five-knot stage sharing a block, it finds 8 sign pairs, two
   compatible triples and no binding set, as expected.
@@ -46,7 +59,7 @@ scan too slow); the plain screen and exact check cover it in `OUTSIDE-TAKE-20261
 | Rung | Verdict |
 | --- | --- |
 | The first step toward a second layer (two bound triples sharing exactly one block, the rest apart) | **grown** from round 8 under the registered rule, on 14 of 231 starts read that carry a first layer, as one pattern in lockstep |
-| The second layer | **not grown** through round 12: never more than three compatible crossing triples, and binding needs four |
+| The second layer | **not grown**: no set of crossing strict triples binds the top on otherwise free readings on the tested histories through round 12; the pattern that grows the sign can never supply a fourth compatible triple, at any length (the referee's proof) |
 
 ## Intuition (not evidence)
 
@@ -70,7 +83,7 @@ compatible triple.
 
 | # | Direction | Payoff | Concreteness | First step → stop when | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Isolate the sub-pattern that grows the sign in lockstep, and ask why it never gives a fourth compatible triple | 3/3 | 3/3 | Take start 1598 at round 8; find the least set of laws carrying the eight sign pairs → its growth law and a proof or a counterexample for the fourth triple | Proposed |
+| 1 | Isolate the sub-pattern that grows the sign in lockstep, and ask why it never gives a fourth compatible triple | 3/3 | 3/3 | Done by the referee: the paired births, at most three at any length | Settled by the referee |
 | 2 | Read past 63 distinctions and past round 12 on the 14 sign starts | 2/3 | 2/3 | Extend the reader to wider masks; run to round 16 → a fourth compatible triple, or none | Proposed |
 
 **Corrections:** none. The outside-take study's "on every stage, no two bound triples share exactly one block" was

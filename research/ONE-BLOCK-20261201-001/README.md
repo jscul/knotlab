@@ -1,4 +1,7 @@
-# Why grown bound triples never share exactly one block, which every second layer needs
+# When grown bound triples share exactly one block under the newest choice
+
+(Retitled after the referee; first titled "Why grown bound triples never share exactly one block, which every second
+layer needs".)
 
 `ONE-BLOCK-20261201-001`, on the coordinator's go-ahead after the outside-take referee.
 

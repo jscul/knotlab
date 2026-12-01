@@ -2095,6 +2095,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-11-30 | Does the one-rule step stack twice: strict block majorities of strict bound majorities, bound by not-all-equal? (`TWO-STACK-20261130-001`) | — | [folder](research/TWO-STACK-20261130-001/) |
 | 2026-11-30 | Two layers up along chains: does a longer chain carry a step built on the step one layer up? (`TWO-UP-20261130-001`) | — | [folder](research/TWO-UP-20261130-001/) |
 | 2026-12-01 | A growth law that adds holders: does it make the tower's first layer, and ever two? (`HOLDER-LAW-20261201-001`) | — | [folder](research/HOLDER-LAW-20261201-001/) |
-| 2026-12-01 | Why grown bound triples never share exactly one block, which every second layer needs (`ONE-BLOCK-20261201-001`) | — | [folder](research/ONE-BLOCK-20261201-001/) |
+| 2026-12-01 | When grown bound triples share exactly one block under the newest choice (`ONE-BLOCK-20261201-001`) | — | [folder](research/ONE-BLOCK-20261201-001/) |
 | 2026-12-01 | Births that take a shared distinction outside their parents: does growth make the tower's first layer, and ever two? (`OUTSIDE-TAKE-20261201-001`) | — | [folder](research/OUTSIDE-TAKE-20261201-001/) |
 

@@ -54,6 +54,30 @@ The changed-release history on census entry 1297 has the sign from round 6 (10 p
 forms and the other census starts. The 24-knot two-layer control in the seeded search (its 28,606 triples make the pair
 scan too slow); the plain screen and exact check cover it in `OUTSIDE-TAKE-20261201-001`.
 
+## Background check after the referee (computed; not frozen, not refereed; cut at 90 minutes)
+
+On the coordinator's go-ahead: rounds 13 to 16 on the 15 starts with the sign, the 116 wider stages, and rounds 7 to 12
+under the other four forms on their own first-layer starts (`gen_stages2.py`, `wide_reader.py`, the referee's reader
+widened to 127 distinctions and checked against it on 60 of 60 stages; `out/bg/`; `screen_bg.py`, `out/screen_bg.json`).
+The 90-minute cut left part unread: of the stages generated, these were read:
+
+| Form | Stages generated | Read | Starts with the sign | Second-layer binding sets | Most compatible triples through a sign |
+| --- | ---: | ---: | --- | ---: | ---: |
+| MN, rounds 13 to 16 | 60 | 35 | 13 of the 15 (the others not reached) | 0 | 3 |
+| MN, wider stages of rounds 8 to 12 | 116 | 116 | as the referee found | 0 | 3 |
+| N1, newest with a fresh distinction at every birth | 1,566 | 838 | 16 (the 15 and census entry 1802) | 0 | 3 |
+| MO, oldest | 174 | 89 | none | | |
+| MC, by count | 354 | 176 | none | | |
+| M1, oldest with a fresh distinction at every birth | 174 | 91 | none | | |
+
+- **The count runs on exactly as the referee's formula says:** 588, 896, 1,296 and 1,800 sign pairs at rounds 13 to
+  16, which is 2(r−6)²(r−7). So through round 16 every sign on these stages comes from the paired-birth pattern.
+- **No second layer through round 16.** All 106 sign stages searched finish with no binding set and at most three
+  compatible crossing triples through a sign, as the referee's proof requires.
+- **The pattern belongs to the newest choice, under both fresh counts.** It appears under N1 on the same starts, plus
+  one. On the stages read it never appears under the oldest or by-count choice. About half of those stages were not
+  read before the cut, so "never" holds only on what was read.
+
 ## On the owner's rungs
 
 | Rung | Verdict |

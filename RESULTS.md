@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 732 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**408 current results** and 5 superseded ones, from 733 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 732 epics with their closures
+- [Epics](#epics): all 733 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2099,4 +2099,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-01 | Can births under the meeting rule lay a two-layer stage? (`LAY-TWO-20261201-001`) | — | [folder](research/LAY-TWO-20261201-001/) |
 | 2026-12-01 | When grown bound triples share exactly one block under the newest choice (`ONE-BLOCK-20261201-001`) | — | [folder](research/ONE-BLOCK-20261201-001/) |
 | 2026-12-01 | Births that take a shared distinction outside their parents: does growth make the tower's first layer, and ever two? (`OUTSIDE-TAKE-20261201-001`) | — | [folder](research/OUTSIDE-TAKE-20261201-001/) |
+| 2026-12-01 | Does the recorded two-take treatment lay a two-layer stage under the meeting rule? (`TWO-TAKE-20261201-001`) | — | [folder](research/TWO-TAKE-20261201-001/) |
 

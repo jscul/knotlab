@@ -1,0 +1,429 @@
+{
+  "minimum distinctions": 60,
+  "controls": {
+    "five-law positive": {
+      "method": "opposite-pair elimination",
+      "minimal sets by size": {
+        "2": 1,
+        "3": 7,
+        "4": 7,
+        "5": 4
+      },
+      "elimination rounds including fixed point": 6,
+      "sum of maximum choices covered": 104,
+      "unions inspected": 98,
+      "unions needing partitions": 21,
+      "unresolved padded roster": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          4,
+          5,
+          null
+        ],
+        [
+          7,
+          8,
+          null
+        ]
+      ],
+      "all strict rosters certified": false
+    },
+    "six-law positive": {
+      "method": "opposite-pair elimination",
+      "minimal sets by size": {
+        "3": 6,
+        "4": 3
+      },
+      "elimination rounds including fixed point": 3,
+      "sum of maximum choices covered": 60,
+      "unions inspected": 38,
+      "unions needing partitions": 13,
+      "unresolved padded roster": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "all strict rosters certified": false
+    },
+    "one three-place law": {
+      "method": "once-held sets",
+      "minimal sets": [
+        [
+          1,
+          4,
+          7
+        ]
+      ],
+      "sum of maximum choices covered": 8,
+      "all strict rosters certified": true,
+      "law subfamilies tested": 1
+    },
+    "nine-place law": {
+      "method": "once-held sets",
+      "minimal sets": [],
+      "sum of maximum choices covered": 0,
+      "all strict rosters certified": true,
+      "law subfamilies tested": 0
+    },
+    "pin-set cross-check": {
+      "symbolic and literal pin sets compared": 2138,
+      "constructive extensions checked against all assignments": 1448
+    }
+  },
+  "stages": [
+    {
+      "form": "QN",
+      "census index": 101,
+      "round": 2,
+      "distinctions": 68,
+      "laws": 20,
+      "core laws": 10,
+      "core distinctions": 28,
+      "certificate": "1"
+    },
+    {
+      "form": "QN",
+      "census index": 101,
+      "round": 3,
+      "distinctions": 136,
+      "laws": 36,
+      "core laws": 10,
+      "core distinctions": 28,
+      "certificate": "1"
+    },
+    {
+      "form": "QN",
+      "census index": 101,
+      "round": 4,
+      "distinctions": 268,
+      "laws": 64,
+      "core laws": 10,
+      "core distinctions": 28,
+      "certificate": "1"
+    },
+    {
+      "form": "QN",
+      "census index": 101,
+      "round": 5,
+      "distinctions": 532,
+      "laws": 116,
+      "core laws": 10,
+      "core distinctions": 28,
+      "certificate": "1"
+    },
+    {
+      "form": "QN",
+      "census index": 101,
+      "round": 6,
+      "distinctions": 1068,
+      "laws": 212,
+      "core laws": 10,
+      "core distinctions": 28,
+      "certificate": "1"
+    },
+    {
+      "form": "QN",
+      "census index": 133,
+      "round": 4,
+      "distinctions": 60,
+      "laws": 27,
+      "core laws": 27,
+      "core distinctions": 60,
+      "certificate": "2"
+    },
+    {
+      "form": "QN",
+      "census index": 133,
+      "round": 5,
+      "distinctions": 61,
+      "laws": 28,
+      "core laws": 28,
+      "core distinctions": 61,
+      "certificate": "3"
+    },
+    {
+      "form": "QN",
+      "census index": 133,
+      "round": 6,
+      "distinctions": 62,
+      "laws": 29,
+      "core laws": 29,
+      "core distinctions": 62,
+      "certificate": "4"
+    },
+    {
+      "form": "QN",
+      "census index": 162,
+      "round": 6,
+      "distinctions": 60,
+      "laws": 28,
+      "core laws": 28,
+      "core distinctions": 60,
+      "certificate": "5"
+    },
+    {
+      "form": "QN",
+      "census index": 1198,
+      "round": 4,
+      "distinctions": 61,
+      "laws": 28,
+      "core laws": 28,
+      "core distinctions": 61,
+      "certificate": "6"
+    },
+    {
+      "form": "QN",
+      "census index": 1198,
+      "round": 5,
+      "distinctions": 62,
+      "laws": 29,
+      "core laws": 29,
+      "core distinctions": 62,
+      "certificate": "7"
+    },
+    {
+      "form": "QN",
+      "census index": 1198,
+      "round": 6,
+      "distinctions": 63,
+      "laws": 30,
+      "core laws": 30,
+      "core distinctions": 63,
+      "certificate": "8"
+    },
+    {
+      "form": "QB",
+      "census index": 1233,
+      "round": 5,
+      "distinctions": 62,
+      "laws": 30,
+      "core laws": 30,
+      "core distinctions": 62,
+      "certificate": "9"
+    },
+    {
+      "form": "QB",
+      "census index": 1233,
+      "round": 6,
+      "distinctions": 70,
+      "laws": 34,
+      "core laws": 34,
+      "core distinctions": 70,
+      "certificate": "10"
+    }
+  ],
+  "certificates": {
+    "1": {
+      "method": "once-held sets",
+      "minimal sets": [
+        [
+          1,
+          8,
+          9
+        ],
+        [
+          9,
+          26,
+          27,
+          28
+        ],
+        [
+          0,
+          4,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          6,
+          7,
+          10,
+          11
+        ],
+        [
+          0,
+          5,
+          20,
+          21,
+          22
+        ],
+        [
+          2,
+          11,
+          29,
+          30,
+          31
+        ],
+        [
+          0,
+          2,
+          7,
+          23,
+          24,
+          25
+        ],
+        [
+          9,
+          20,
+          27,
+          28,
+          64,
+          65
+        ]
+      ],
+      "sum of maximum choices covered": 22,
+      "all strict rosters certified": true,
+      "law subfamilies tested": 1023
+    },
+    "2": {
+      "method": "opposite-pair elimination",
+      "minimal sets by size": {
+        "3": 3,
+        "4": 2,
+        "6": 9
+      },
+      "elimination rounds including fixed point": 6,
+      "sum of maximum choices covered": 41,
+      "unions inspected": 47,
+      "unions needing partitions": 1,
+      "unresolved padded roster": null,
+      "all strict rosters certified": true
+    },
+    "3": {
+      "method": "opposite-pair elimination",
+      "minimal sets by size": {
+        "3": 3,
+        "4": 2,
+        "6": 9
+      },
+      "elimination rounds including fixed point": 8,
+      "sum of maximum choices covered": 41,
+      "unions inspected": 47,
+      "unions needing partitions": 1,
+      "unresolved padded roster": null,
+      "all strict rosters certified": true
+    },
+    "4": {
+      "method": "opposite-pair elimination",
+      "minimal sets by size": {
+        "3": 4,
+        "4": 2,
+        "5": 1,
+        "6": 9
+      },
+      "elimination rounds including fixed point": 8,
+      "sum of maximum choices covered": 51,
+      "unions inspected": 80,
+      "unions needing partitions": 4,
+      "unresolved padded roster": null,
+      "all strict rosters certified": true
+    },
+    "5": {
+      "method": "opposite-pair elimination",
+      "minimal sets by size": {
+        "3": 2,
+        "5": 4,
+        "6": 40
+      },
+      "elimination rounds including fixed point": 8,
+      "sum of maximum choices covered": 64,
+      "unions inspected": 154,
+      "unions needing partitions": 0,
+      "unresolved padded roster": null,
+      "all strict rosters certified": true
+    },
+    "6": {
+      "method": "opposite-pair elimination",
+      "minimal sets by size": {
+        "3": 4,
+        "4": 1,
+        "5": 4,
+        "6": 10
+      },
+      "elimination rounds including fixed point": 8,
+      "sum of maximum choices covered": 54,
+      "unions inspected": 108,
+      "unions needing partitions": 4,
+      "unresolved padded roster": null,
+      "all strict rosters certified": true
+    },
+    "7": {
+      "method": "opposite-pair elimination",
+      "minimal sets by size": {
+        "3": 4,
+        "4": 1,
+        "5": 4,
+        "6": 13
+      },
+      "elimination rounds including fixed point": 10,
+      "sum of maximum choices covered": 57,
+      "unions inspected": 143,
+      "unions needing partitions": 4,
+      "unresolved padded roster": null,
+      "all strict rosters certified": true
+    },
+    "8": {
+      "method": "opposite-pair elimination",
+      "minimal sets by size": {
+        "3": 5,
+        "4": 1,
+        "5": 5,
+        "6": 13
+      },
+      "elimination rounds including fixed point": 10,
+      "sum of maximum choices covered": 67,
+      "unions inspected": 196,
+      "unions needing partitions": 6,
+      "unresolved padded roster": null,
+      "all strict rosters certified": true
+    },
+    "9": {
+      "method": "opposite-pair elimination",
+      "minimal sets by size": {
+        "3": 8,
+        "4": 4,
+        "5": 9,
+        "6": 28
+      },
+      "elimination rounds including fixed point": 9,
+      "sum of maximum choices covered": 126,
+      "unions inspected": 645,
+      "unions needing partitions": 32,
+      "unresolved padded roster": null,
+      "all strict rosters certified": true
+    },
+    "10": {
+      "method": "opposite-pair elimination",
+      "minimal sets by size": {
+        "3": 8,
+        "4": 4,
+        "5": 9,
+        "6": 36
+      },
+      "elimination rounds including fixed point": 9,
+      "sum of maximum choices covered": 134,
+      "unions inspected": 717,
+      "unions needing partitions": 32,
+      "unresolved padded roster": null,
+      "all strict rosters certified": true
+    }
+  },
+  "certified stages": 14
+}

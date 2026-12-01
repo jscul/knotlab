@@ -51,3 +51,13 @@ The denominators are all starts, starts funded at round 1, and starts with a re-
   few stages near 20 distinctions took up to 35 minutes each in the strict search. A third launch adds a 60-second limit
   per stage search; a stage over it is recorded as not read (time). The second launch's outputs are kept in
   `out/first_pass/`.
+- The 60-second limit changed which stages counted as read; the reading and the size cap stayed fixed.
+
+## Referee qualifications (added after the run; the text above is frozen)
+
+- "Two strict bound triples of different rosters share a block, which is the first step toward two layers": the
+  controls flag one and six such pairs, and none of these seven pairs fits in one disjoint roster, as the crossing
+  reading requires. Sharing a block is a weaker flag than a first step toward two layers.
+- H3 predicted the absence of a pair of bound triples; the absence of even one is a stronger outcome.
+- F4's bounds of 21 and 39 distinctions are unproved (a fresh distinction can gain later holders).
+  [Referee report](referee-R1/report.md)

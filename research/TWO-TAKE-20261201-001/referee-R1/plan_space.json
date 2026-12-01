@@ -1,0 +1,437 @@
+{
+  "input": "research/TWO-TAKE-20261201-001/out/targets2.json",
+  "rerun_from_repository_root": "ulimit -v 1900000\nOMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/TWO-TAKE-20261201-001/referee-R1/plan_space.py",
+  "settings": {
+    "worker_processes": 1,
+    "solver_threads": 1,
+    "OMP_NUM_THREADS": "1",
+    "address_space_limit_bytes": 1945600000
+  },
+  "targets": {
+    "L16-0001": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "remaining": "unsat",
+      "suppliers_by_chronology": [
+        {
+          "law_supplier_options_before_testing_repeated_gifts": {
+            "0": 8,
+            "3": 2,
+            "4": 8,
+            "6": 2,
+            "8": 8,
+            "9": 2,
+            "15": 1
+          },
+          "supplier_assignments_by_number_of_rule_takes": {
+            "0": 64
+          },
+          "supplier_assignments_by_number_of_givers": {
+            "9": 64
+          },
+          "supplier_assignments": 64,
+          "double_start_distinctions": 9,
+          "orientations_of_first_and_second_start_holders": 512,
+          "assignments_including_start_holder_orders": 32768,
+          "start_component_sizes_by_sharing_a_distinction": [
+            3,
+            6
+          ],
+          "target_component_sizes_by_sharing_a_distinction": [
+            16
+          ],
+          "fixed_rounds_search": {
+            "supplier_assignments": 64,
+            "remaining": "unsat"
+          }
+        }
+      ],
+      "at_most_five_starts_first_two_holder_rounds_only": "unsat",
+      "elapsed_seconds": 0.909
+    },
+    "C24": {
+      "knots": 24,
+      "holder_counts": {
+        "2": 18,
+        "4": 9
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "unsat",
+      "elapsed_seconds": 0.519
+    },
+    "C27": {
+      "knots": 27,
+      "holder_counts": {
+        "3": 27
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "sat",
+      "elapsed_seconds": 0.871
+    },
+    "C36": {
+      "knots": 36,
+      "holder_counts": {
+        "4": 27
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "sat",
+      "elapsed_seconds": 0.971
+    },
+    "L16-0000": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "unsat",
+      "elapsed_seconds": 0.459
+    },
+    "L16-0010": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "remaining": "unsat",
+      "suppliers_by_chronology": [
+        {
+          "law_supplier_options_before_testing_repeated_gifts": {
+            "0": 8,
+            "2": 2,
+            "4": 8,
+            "7": 2,
+            "11": 1,
+            "12": 8,
+            "13": 2
+          },
+          "supplier_assignments_by_number_of_rule_takes": {
+            "0": 64
+          },
+          "supplier_assignments_by_number_of_givers": {
+            "9": 64
+          },
+          "supplier_assignments": 64,
+          "double_start_distinctions": 9,
+          "orientations_of_first_and_second_start_holders": 512,
+          "assignments_including_start_holder_orders": 32768,
+          "start_component_sizes_by_sharing_a_distinction": [
+            3,
+            6
+          ],
+          "target_component_sizes_by_sharing_a_distinction": [
+            16
+          ],
+          "fixed_rounds_search": {
+            "supplier_assignments": 64,
+            "remaining": "unsat"
+          }
+        }
+      ],
+      "at_most_five_starts_first_two_holder_rounds_only": "unsat",
+      "elapsed_seconds": 1.08
+    },
+    "L16-0011": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "sat",
+      "elapsed_seconds": 0.538
+    },
+    "L16-0100": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "remaining": "unsat",
+      "suppliers_by_chronology": [
+        {
+          "law_supplier_options_before_testing_repeated_gifts": {
+            "0": 8,
+            "1": 2,
+            "7": 1,
+            "8": 8,
+            "11": 2,
+            "12": 8,
+            "14": 2
+          },
+          "supplier_assignments_by_number_of_rule_takes": {
+            "0": 64
+          },
+          "supplier_assignments_by_number_of_givers": {
+            "9": 64
+          },
+          "supplier_assignments": 64,
+          "double_start_distinctions": 9,
+          "orientations_of_first_and_second_start_holders": 512,
+          "assignments_including_start_holder_orders": 32768,
+          "start_component_sizes_by_sharing_a_distinction": [
+            3,
+            6
+          ],
+          "target_component_sizes_by_sharing_a_distinction": [
+            16
+          ],
+          "fixed_rounds_search": {
+            "supplier_assignments": 64,
+            "remaining": "unsat"
+          }
+        }
+      ],
+      "at_most_five_starts_first_two_holder_rounds_only": "unsat",
+      "elapsed_seconds": 0.892
+    },
+    "L16-0101": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "sat",
+      "elapsed_seconds": 0.532
+    },
+    "L16-0110": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "sat",
+      "elapsed_seconds": 0.453
+    },
+    "L16-0111": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "sat",
+      "elapsed_seconds": 0.615
+    },
+    "L16-1000": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "remaining": "unsat",
+      "suppliers_by_chronology": [
+        {
+          "law_supplier_options_before_testing_repeated_gifts": {
+            "3": 1,
+            "4": 8,
+            "5": 2,
+            "8": 8,
+            "10": 2,
+            "12": 8,
+            "15": 2
+          },
+          "supplier_assignments_by_number_of_rule_takes": {
+            "0": 64
+          },
+          "supplier_assignments_by_number_of_givers": {
+            "9": 64
+          },
+          "supplier_assignments": 64,
+          "double_start_distinctions": 9,
+          "orientations_of_first_and_second_start_holders": 512,
+          "assignments_including_start_holder_orders": 32768,
+          "start_component_sizes_by_sharing_a_distinction": [
+            3,
+            6
+          ],
+          "target_component_sizes_by_sharing_a_distinction": [
+            16
+          ],
+          "fixed_rounds_search": {
+            "supplier_assignments": 64,
+            "remaining": "unsat"
+          }
+        }
+      ],
+      "at_most_five_starts_first_two_holder_rounds_only": "unsat",
+      "elapsed_seconds": 0.992
+    },
+    "L16-1001": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "sat",
+      "elapsed_seconds": 0.474
+    },
+    "L16-1010": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "sat",
+      "elapsed_seconds": 0.519
+    },
+    "L16-1011": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "sat",
+      "elapsed_seconds": 0.51
+    },
+    "L16-1100": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "sat",
+      "elapsed_seconds": 0.517
+    },
+    "L16-1101": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "sat",
+      "elapsed_seconds": 0.507
+    },
+    "L16-1110": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "sat",
+      "elapsed_seconds": 0.556
+    },
+    "L16-1111": {
+      "knots": 16,
+      "holder_counts": {
+        "2": 12,
+        "4": 6
+      },
+      "chronologies": [],
+      "remaining": "unsat",
+      "at_most_five_starts_first_two_holder_rounds_only": "sat",
+      "elapsed_seconds": 0.494
+    }
+  },
+  "exact_configuration_pilot": {
+    "target": "L16-0001",
+    "seconds": 0.909,
+    "estimate_for_all_targets_seconds": 17.27
+  },
+  "serial_elapsed_seconds": 12.436
+}

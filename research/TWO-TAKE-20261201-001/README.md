@@ -1,4 +1,4 @@
-# Does the recorded two-take treatment lay a two-layer stage under the meeting rule?
+# Does SHORT-TAKES with the meeting-rule take lay a two-layer stage?
 
 `TWO-TAKE-20261201-001`, on the coordinator's go-ahead of 1 December 2026 after `LAY-TWO-20261201-001` (its direction
 1). An exploratory check, not frozen: the searches run in seconds and the replay is a single deterministic run per plan.
@@ -19,18 +19,19 @@
 
 - **Conditions** (`roles2.py`). LAY-TWO's necessary conditions with given distinctions added. A birth gets one
   distinction from each parent: loose, or (from a short parent, in a join) a shared one that parent holds and no other
-  parent holds. The giver was made in the round before and is a member then. It gives a distinction once in a round.
+  parent holds. The giver was made in the round before and deals a loose distinction in that round. Each giver gives
+  each distinction at most once in the round.
   A birth makes at most one rule take, and its fresh count is read from all inputs. `law='one'` gives LAY-TWO's model.
 - **Soundness** (`ctl_true2.py`). 119 stages grown by the engine under SHORT-TAKES with the meeting rule's take (both
-  fresh counts, census starts, seed 20261202, up to 60 laws, 257 given distinctions in all). Each is fixed to its own
+  fresh counts, census starts, seed 20261202; 5 to 20 knots; 48 histories made a gift, 257 gifts in all). Each is fixed to its own
   roles, rounds and givers, and must satisfy the conditions in both modes: 238 of 238 do
   (`out/controls_true_roles_short.json`).
 - **Targets** (`run2.py`, `out/targets2.json`). The 16 layouts and the 24-, 27- and 36-knot carriers, both modes, both
   fresh counts, census and any start. `law='one'` reproduces LAY-TWO's 152 nones.
-- **Replay** (`replay.py`, `out/replay_whole_*.json`). Each whole-stage solution is replayed in the engine. The start is
+- **Replay** (`replay.py`, `out/replay_whole_*.json`). The four saved whole-stage witnesses are replayed in the engine. The start is
   the plan's round-0 laws. The engine forms the groups, joins, offshoots and dealing itself. The replay only answers
   the choosers (which shared distinction a short member gives, which distinction a birth takes) with the plan's choice.
-  It stops at the first departure.
+  It stops at the first departure, and compares only the saved first rounds (see the referee on rounds past the first).
 
 ## Commands
 

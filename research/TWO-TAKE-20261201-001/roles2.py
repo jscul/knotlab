@@ -7,11 +7,11 @@ distinction it holds, held at the start of the round by no other parent of that 
 it makes no offshoot.  The meeting rule then adds at most one take (pm.py 894-937).  So a birth may hold old shared
 distinctions given by its short parents and one take.  The engine facts used (E1-E5 of LAY-TWO's proof.md) become:
 
-  E1  a loose distinction gets its second holder in the next round, from a child of its holder (unchanged);
+  E1  a loose distinction gets its second holder in the next birth round if it completes, from a child of its holder;
   E2  a birth gets exactly one distinction from each parent: a loose one, or (from a short parent, in a join) a shared
       one; every parent was made in the round before (a member deals everything in the round after its birth);
-  E3  at most one rule take, held twice at the start of the round, by no parent; a given distinction is held twice at
-      the start of the round, by the giver and by no other parent; a giver gives one distinction once in a round;
+  E3  at most one rule take, held at least twice at the start of the round, by no parent; a given distinction is held at
+      least twice then, by the giver and by no other parent; each giver gives each distinction at most once in a round;
   E4  fresh count from all inputs;
   E5  (whole stage) a rule take is held by a knot meeting every parent; a birth with no rule take had no candidate.
 

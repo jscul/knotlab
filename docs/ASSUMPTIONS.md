@@ -6956,7 +6956,8 @@ evidence: results and their status come from the records each entry links.
   per birth bounds the holders a grown stage can have (`docs/ADVISOR_HIVEMIND.md`, 2026-12-01). The recorded settings
   SHORT-TAKES and CARRY let one birth hold two old shared distinctions, and HOLD and CANCEL-WAIT let a member deal a
   loose distinction later. HOLD and CANCEL-WAIT have been run with the meeting rule's take (`OUTSIDE-TAKE-20261201-001`,
-  its referee), but not toward the two-layer targets; SHORT-TAKES and CARRY have not been run with it.
+  its referee), but not toward the two-layer targets. As of `LAY-TWO-20261201-001`, SHORT-TAKES and CARRY had not been
+  run with it; `TWO-TAKE-20261201-001` then ran SHORT-TAKES with it.
 - **Rests on it.** `LAY-TWO-20261201-001`: no stage grown under the meeting rule contains the 16-law two-layer stage in
   any layout, or the 24-, 27- or 36-knot carriers. Every proof uses one take per birth and the strict order of a take
   after the second holder; the proofs for the covers on their shared members also use dealing in the next round, and
@@ -6974,3 +6975,6 @@ evidence: results and their status come from the records each entry links.
   - 2026-12-01 · Narrowed with that study's referee: one take per birth carries the none only in the FLOOR0 conditions;
     the 27- and 36-knot exclusions and every FLOOR1 exclusion do not rest on it. `TWO-TAKE-20261201-001` tests the
     recorded SHORT-TAKES treatment with the meeting rule's take.
+  - 2026-12-01 · Tested (`TWO-TAKE-20261201-001`, refereed): under SHORT-TAKES with the meeting-rule take none of the
+    targets can be a whole stage, for any choice and start with at most two holders; containment among other laws under
+    FLOOR0 is unresolved, since the outside-law search admits every list of three-place laws.

@@ -1,7 +1,16 @@
 # Every eligible take branches: what stands
 
 `EVERY-TAKE-20261201-001`. Frozen in commit 0cd5af0be0. Results are in `out/run/`, counts in `out/summary.json`.
-Referee pending.
+
+> **Referee R1: confirmed with fixes, no Block.** All 26,594 scheduled stage readings were recounted from the raw laws,
+> and every one agrees with the archive. The largest compatible crossing family is three triples everywhere. The
+> referee also finds something stronger than two disjoint sign-bearing blocks: on 57 one-take departures, two signs
+> fit in one grouping, as three triples on seven blocks (ABC, CDE, EFG). Twelve departures on each of the eight starts
+> the cut left unread gave 83 round-12 readings: 72 with a sign, none with a fourth. On actual states, every grouping
+> tested realizes all eight upper words; an unrestricted census of groupings on the grown stages was not run, so a
+> binding on actual states remains open. Narrowings: denominators (7,022 histories had a scheduled read), the scope of
+> the zero (crossing triples on otherwise free readings), first rounds, and prediction credit. [Referee
+> report](referee-R1/report.md) · [Exact edits](referee-R1/record_edits.md) · `docs/CORRECTIONS.md`, 2026-12-01.
 
 **Answer: no.** With no convention choosing the take, no history read reaches a fourth compatible crossing triple
 through a sign, and none binds one layer up. This holds under both weightings and under every one-take departure read
@@ -21,24 +30,30 @@ from the newest choice. Removing the convention changes what is reached on the w
 W1 and ROUTES shares are of histories as drawn under each weighting; start counts are of the 966 funded starts with at
 least one of five histories showing the event. DEV counts each departure once.
 
-- **Under the weightings, signs appear by other routes.** The newest-choice pattern itself has weight 2^−84 to 2^−231
-  under W1 (`out/check_newest.jsonl.gz`), so none of these sign histories is that pattern. They first show the sign at
-  round 6 (5 histories), 8 (3), 10 (2) or 12 (14). The 21 starts include census entries 1248, 1600 and 1745, which are
+- **Under the weightings, signs appear by other routes.** The 15 full named newest-choice histories have probabilities
+  from about 2^−231 to 2^−84 under W1 (`out/check_newest.jsonl.gz`). Direct reading (the referee) finds none of the 24
+  scheduled sign histories contains even the first six paired laws. The first scheduled detections are at rounds 6, 8,
+  10 and 12 (5, 3, 2 and 14 histories); reading all earlier rounds places first occurrence at rounds 5 through 12, with
+  2, 3, 2, 1, 1, 1, 4 and 10 histories. The 21 starts include census entries 1248, 1600 and 1745, which are
   also sign starts of the newest choice.
-- **One-take departures keep the sign and vary it.** At round 12, 924 of the departures read keep the newest count of
-  360 pairs. Others give 0 to 564. Departures create extra sign-bearing blocks (three to six), two of them disjoint in
+- **One-take departures keep the sign and vary it.** At round twelve, 917 of 1,565 measured departures have 360 sign
+  pairs; the seven unchanged controls also have 360. Others give 0 to 564. Departures create extra sign-bearing blocks (three to six), two of them disjoint in
   153 histories. A fourth compatible triple never comes.
 - **Reweighting W1 to count each history once is uninformative.** Its effective sample size is 1, so no share is given
   under that third weighting.
 
 **What was not read or run.**
-- DEV was cut at 75 minutes after 1,722 of 4,198 departures, a prefix of the registered order. Six starts were done in
-  full (census entries 1248, 1261, 1598, 1600, 1669, 1674) and 114 of 276 departures of 1745 were read. Eight starts
-  were not run: 1751, 1754, 1804, 1866, 1868, 1991, 3244 and 1565.
+- At the 75-minute cut, the 16 DEV files contained 1,715 genuine departures and seven unchanged controls. Each file
+  followed its assigned order; together they covered 1,622 consecutive jobs and 100 of the next 244. Six starts have a
+  job record for every departure, including 32 timeouts (census entries 1248, 1261, 1598, 1600, 1669, 1674). At census
+  entry 1745, 113 of 275 departures have records, including 20 timeouts. Eight starts were not run: 1751, 1754, 1804,
+  1866, 1868, 1991, 3244 and 1565 (the referee read 12 departures of each).
 - 52 departures exceeded the 300-second limit per history and were not read.
-- Rounds past 12; histories departing at two or more takes; exhaustive enumeration; other weightings.
-- (d) is the crossing reading on otherwise free readings. The 154 stages with two disjoint sign-bearing blocks are
-  stored (`row['stage']`) for an actual-state test, which was not run.
+- Rounds past twelve, dedicated enumeration at two or more departures, exhaustive enumeration and further weightings.
+  The two sampled arms include 7,756 histories departing from newest at least twice.
+- (d) is the crossing reading on otherwise free readings. The archive contains 157 stages from 154 histories with two
+  disjoint sign-bearing blocks, including four rounds of one ROUTES history; the referee's actual-state test on them
+  found every tested grouping realizing all eight upper words.
 
 **Process deviation (recorded).** The first launch of W1 and ROUTES wrote both arms to the same files: the unit command
 lost `${m}` to the service manager's own expansion. Those files were deleted unread, and the two arms were rerun from a
@@ -60,7 +75,9 @@ script file (`run_w.sh`). Same code, settings and seeds.
 ## Scaffolds tested
 
 - **The choice of take** is removed, not replaced. The result is about branching under the law's other settings.
-- **The weighting** (A337): W1 and ROUTES agree on every event within a factor of two, and on (c) and (d) exactly.
+- **The weighting** (A337): the two birth-needed shares and the two sign shares differ by at most a factor of two.
+  Disjoint sign-bearing blocks occur in zero W1 draws and one ROUTES draw. Both give zero on the fourth-triple and
+  crossing-binding tests.
 - **Nearness to the one known pattern** (DEV): it multiplies the sign and the disjoint sign-bearing blocks, and still
   gives no fourth triple.
 - Still supplied by the law: one take per birth whenever a candidate exists, takes read at the start of the round,
@@ -71,14 +88,15 @@ script file (`run_w.sh`). Same code, settings and seeds.
 
 | Rung | Verdict |
 | --- | --- |
-| The tower's first layer, grown with no convention choosing the take | **made** on about 61% of funded census starts within five histories, under both weightings |
+| The tower's first layer, grown with no convention choosing the take | **made**: at least one of five histories has a strict triple with an individually needed birth on 599 of 966 (W1) and 593 of 966 (ROUTES) funded starts, and those starts keep a sufficient carrier holding all nine distinctions |
 | The first step toward a second layer (the sign) | **made** without the convention, on 0.8% (W1) and 1.5% (ROUTES) of funded starts |
 | Two disjoint sign-bearing blocks | **made** near the newest choice (153 one-take departures) and once under ROUTES |
 | A fourth compatible crossing triple, or a binding one layer up | **not made** on any history read |
 
 ## Intuition (not evidence)
 
-The binding pattern one layer up is the parity check on two readings per block. Its four triples meet pairwise in
+One minimum crossing binding one layer up is the parity check on two readings per block; other crossing bindings need
+six triples and contain no binding four-triple subset (the referee). The parity check's four triples meet pairwise in
 single blocks, a closed square of meetings. Growth by births adds laws at a frontier. Every history read produces
 meetings along a line (the sign) and, near the paired-birth pattern, two such lines apart. None closes a square. A
 square needs a later law to return to blocks already read, and a growth rule that only adds fresh distinctions at its
@@ -89,14 +107,14 @@ frontier may not return. This is the same shape as the earlier finding that repe
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt: branching takes | **Status:** STOP (no fourth triple, no binding) | 11,722 histories read under two weightings and one-take departures |
-| Local direction: the tower made by growth under the meeting rule | **Closed (the coordinator's stop rule)** | The second layer is not reached with or without a convention |
+| This attempt: branching takes | **Status:** STOP (no fourth triple, no binding) | 7,022 histories with a scheduled read (11,722 job records) under two weightings and one-take departures |
+| Local direction: the tower made by growth under the meeting rule | **Closed after the registered disjoint-block hit, with no fourth or crossing binding** | No tested stage yields a binding forced by crossing strict triples on otherwise free readings |
 | Long-term goal: G18 | Obstruction learned | Growth reaches the sign and two disjoint sign-bearing blocks, never the closing fourth triple |
 
 **Next step:** Full pivot of this line, per the coordinator's instruction: a short close report, no new direction. The
 remaining departures (eight starts) and the actual-state test of the 154 stored stages are the only unfinished checks.
 
-**Corrections:** none new.
+**Corrections:** five Narrowings and one Not a block from referee R1 (`docs/CORRECTIONS.md`, 2026-12-01).
 **Goals:** G18 checkpoint row added.
 **Assumptions:**
 - A337 (the two weightings) added before the run.
@@ -110,5 +128,6 @@ remaining departures (eight starts) and the actual-state test of the 154 stored 
 - The crossing reading on free readings (A334).
 
 **Advisor:** consulted before the freeze. Its changes were adopted. It was right that the weightings do not rebuild the
-pattern. It was wrong that signs and two disjoint sign-bearing blocks would be absent, and its first-layer ranges were
-low.
+pattern. Both first-layer ranges were low. The two sign-history predictions allowed positive counts, and only the
+ROUTES ceiling failed; both funded-start sign ceilings held. Disjoint sign-bearing blocks met a registered hit
+criterion, an event already in the frozen departure pilot.

@@ -6406,13 +6406,19 @@ that adds holders only by re-reading its own parent's distinction (none on
 [outside takes](research/OUTSIDE-TAKE-20261201-001/decision.md), each refuted
 in part by its referee).
 
-The second layer is not grown on any of those stages. One layer up, every
-binding by crossing triples needs two bound triples sharing exactly one block,
-with their other blocks apart (checked over every set of crossing triples).
-Under the recorded rule, two bound triples that share a whole block always
-share a distinction in their other blocks as well. A changed release rule
-makes one grown stage with such a pair, but no third triple that fits with it.
-Not shown: growth making two layers from a small start, and
+The second layer is not grown. One layer up, every binding by crossing
+triples needs two bound triples sharing exactly one block, with their other
+blocks apart, and at least four triples that fit together (checked over every
+set of crossing triples). Growth reaches the first of these steps: under the
+newest choice from round 8, through one pattern of paired births that can
+never supply a fourth triple at any length (proved); and with no convention at
+all, letting every eligible take branch, on about 1% of funded census starts.
+Near that pattern two such pairs even fit in one grouping. But no history
+read, under two weightings and thousands of departures from the pattern, ever
+has four triples that fit together
+([shared blocks](research/ONE-BLOCK-20261201-001/decision.md),
+[every take branching](research/EVERY-TAKE-20261201-001/decision.md), each
+confirmed with fixes by its referee). Not shown: growth making two layers from a small start, and
 recursion, since the stack is built by substitution, not fed back by growth
 ([one reading rule](research/ONE-RULE-20261130-001/decision.md),
 [closed stages](research/STRICT-CLOSED-20261130-001/decision.md),

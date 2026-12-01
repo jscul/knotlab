@@ -82,3 +82,13 @@ screen's node budget, the two-layer classes. **Advisor:** consulted before the f
 **Compute:** a pilot of 30 starts per form took about 7 seconds a start; the run uses four chunks per form under a
 memory cap, about 35 minutes; a form that runs past 75 minutes is cut, and the starts not reached are recorded as not
 run.
+
+## Referee qualifications (added after the run; the text above is frozen)
+
+- "A choice that does not read the start's numbering": the count indexes the list of eligible distinctions in name
+  order, so it still reads the names' order (exchanging two shared names changes its positives from 73 to 61).
+- "In one round it binds strict majorities with a birth needed on 6 to 18 of the 7,075 census starts": the earlier
+  one-round readings had 7 and 17 birth-needed hits among 6,845 funded starts per setting, with size censoring; 8 and 18
+  counted any bound triple.
+- The pilot's 30 starts per form and the controls were seen before the freeze; they give sensitivity, not prediction
+  credit. [Referee report](referee-R1/report.md)

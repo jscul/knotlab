@@ -1,0 +1,27 @@
+# Exact first-layer reading
+
+A strict block holds three distinctions, with at most one held by any stage knot. The reader considers unordered triples of disjoint strict blocks. It asks which majority words occur among states satisfying every unsigned not-all-equal law and whether a single knot determines any of the three majorities.
+
+## Finding every roster that excludes 000
+
+For the three majorities to be zero, some two distinctions in each block must be zero. There are 27 choices of these three pairs. A roster excludes 000 exactly when each choice of six zeros contradicts the stage.
+
+The finite projection attaches a Boolean flag to each distinction. A false flag forces that distinction to zero. Each stage law contributes the two clauses forbidding its two constant words. Eliminating a raw distinction combines each clause containing it positively with each containing it negatively, then discards the clauses that contained it. Tautologies and subsumed clauses disappear. The flags occur only positively. Thus after elimination each residual clause says that its flags cannot all be false. A requested set of zeros is impossible exactly when it contains all flags of a residual clause. Clauses that already contain more than six flags, or more than three flags held by a single knot, can be discarded during elimination. Their flags persist in every clause they could produce, and no such flag set fits inside a legal choice of six zeros.
+
+For a partially filled roster, the search picks an unaccounted-for choice of two places per block. A choice already containing a forbidden flag set stays impossible under every completion. A filled, possible choice immediately rejects this partial roster. Otherwise every qualifying completion must place some forbidden set inside the selected places. The search tries every compatible forbidden set and every assignment of its missing distinctions to those places. Once all choices are accounted for, it completes any empty places in every legal way. This proves exhaustiveness by induction on the number of unfilled places. The reader records each unordered roster once. The mathematical six-zero criterion is shared with the earlier reader. The code here implements its own elimination, placement and verification. [Finite search](first_layer_search.cpp)
+
+## Checking a candidate
+
+An exact Boolean query verifies exclusion of 000 again. Complementing all raw distinctions preserves every unsigned law, so existence of the three words with exactly one 1 gives existence of their complements, and exclusion of 000 gives exclusion of 111. For each block and each knot, a second query asks for two allowed states that agree on that knot's distinctions and have opposite block majorities. Two such states disprove determination by that knot.
+
+A law is individually needed when deleting that law permits 000. An unsatisfiable core can discard an obviously unnecessary deletion because the whole core remains after that deletion. Every other deletion is tested on the full stage with just that one law released. For every qualifying roster the reader then tests the conjunction of its individually needed laws alone. It also checks whether those laws jointly hold the nine read distinctions on **that roster**. Finally it tests each needed stage law's projection. Every complementary pair of its nonconstant local words must extend to an allowed state of the whole stage. [Exact checks](first_layer.py)
+
+## Two triples and the archive
+
+The stage reader groups occurrences of each complete block. It asks whether two triples in that group have four disjoint remaining blocks. The archive audit counts the same sign another way across every unordered pair of triples. Exactly one block must be identical, and the two sets of nine raw distinctions must have exactly three distinctions in common. The audit also records how many extra common distinctions rule out the sign.
+
+A per-stage comparison checks all reported counts. The archive retains up to twenty sets of needed laws in first-example order and reports whether each example holds all nine distinctions. The audit reconstructs that ordering and checks each saved example against the full enumeration. It gives counts by disposition, lists every insufficient set with its roster, and supplies a full and a nonfull example wherever the same needed set can occur with both. [Counts and examples](first_layer_counts.json) · [Audit](first_layer_audit.py)
+
+Two copies of the five-knot carrier built with one shared block give eight positive pairs at that block. A literal count of all 32,768 assignments verifies the two named rosters. Each still needs all five laws of its own copy. The earlier referee's two rejection controls also exercise both filters. The first yields 166 rosters with six words and a locally determined majority. The second yields 34 rosters with fewer than six words. [Control counts](first_layer_control_counts.json) · [Control law sets and checks](first_layer_controls.py)
+
+The input counts each form, census start and round separately. Equal ordered stages share a computation and retain separate output rows, including the terminal round when its record had no new births. Each form's rate counts each funded census start once, across its first six rounds. The replay uses three single-thread processes under individual memory caps and times the first 100 distinct stages in each partition. [Timings](first_layer_performance.json) · [Reproduction](first_layer_replay.sh)

@@ -7001,10 +7001,12 @@ evidence: results and their status come from the records each entry links.
   needed, the two standards agree there. Or argue that spare laws are part of what growth is and should not count
   against a layer.
 - **History.**
-  - 2026-12-02 · `ONE-HELD-20261202-001`: the strict reading is met by grown stages. Under the registered gate, births
-    on one held distinction grow the built tower (TWO-STACK) from one knot at every height, and three more strict
-    classes through height 3; held-pair births grow no whole single-pattern tower from height 3. With
-    `STRICT-FORM-20261202-001`'s 44-law stage under held pairs, the first grown stages meeting strict.
+  - 2026-12-02 · `ONE-HELD-20261202-001` (refereed): one-knot strict stages under the registered gate. Births on one
+    held distinction grow the built tower (TWO-STACK) from one knot at every height, and three more strict classes
+    through height 3 (the second six-law class at every height); from one knot, using only tower laws, held-pair
+    births grow no whole single-pattern tower (two slots per group) from height 3. Beside them,
+    `STRICT-FORM-20261202-001`'s 44-law two-layer stage grows under held pairs; the 36-law carrier had grown before
+    from nine supplied knots.
   - 2026-12-02 · `TAKE-UP-20261202-001`'s referee (R2): on the fourth reading, strict up to forced laws, the laying
     and refusing rules differ. K27 at height 2 passes it with all 729 laws forced (none needed at the top), and only the
     laying rule grows it; T7's stages fail it at heights 2 to 4. A reading that excuses forced laws admits trivial

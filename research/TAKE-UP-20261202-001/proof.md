@@ -3,7 +3,8 @@
 `TAKE-UP-20261202-001`. Hand proofs, with their finite inputs computed. Words are the glossary's. A **law** is a knot
 read under not-all-equal (its three distinctions are not all equal). Revised after the advisor's review of 2 December
 2026 (`docs/ADVISOR_HIVEMIND.md`): Theorem 3 needs only T7 itself, Theorem 1 is limited to readings of the allowed
-states, Theorem 5 is extended, and section 6 is new.
+states, Theorem 5 is extended, and section 6 is new. Revised again with the referee's report (`referee-R2/report.md`):
+Theorem 1's scope (A339's fourth reading), Lemma 3a, the copy's orders, and boundary cases.
 
 ## Setting
 
@@ -30,7 +31,7 @@ misses are none, or exactly one of {000,111}, {001,110}, {010,101}, {100,011}.
 
 *Proof.* Exchanging 0 and 1 on every distinction keeps every state allowed, so the missing set is closed under
 complement and is a union of the four complementary pairs above. Name them by the position that differs from the other
-two: none (000, 111), or position 1, 2 or 3. If two pairs were missing, the words left would be the other two pairs.
+two: none (000, 111), or position 1, 2 or 3. If two or more pairs were missing, the words left would lie in at most two of the pairs.
 If those are "none" and "p differs", the two positions other than p are always equal, a tie. If they are "p differs"
 and "q differs", positions p and q always differ, a tie. ∎
 
@@ -54,24 +55,32 @@ from the allowed states alone, including block majorities and which of them are 
   it changes no allowed state, so no reading of the allowed states needs it. Two readings that are not of the states
   alone do count it: faithfulness (deleting it leaves a bond with no knot) and the pairs it offers later births.
 
-**Theorem 1 (the strict reading cannot tell the rules apart).** Read "needed" as any reading of the allowed states
-alone: deleting the law changes the top, a middle triple, or the states. A stage grown under the laying rule in which
-every law is needed laid no implied knot. Its history is then a history of the refusing rule, with every prefix
-faithful. Conversely, every history of the refusing rule is a history of the laying rule that lays nothing. So the
-stages with every law needed that the two rules can grow are the same.
+**Theorem 1 (the readings that need each law cannot tell the rules apart).** Read "needed" as any reading of the
+allowed states alone that asks of each law individually whether deleting it changes something: the top, a middle
+triple, or the states. A stage grown under the laying rule in which every law is needed laid no implied knot. Its
+history (the sequence of its accepted births) is then a history of the refusing rule, with every prefix faithful.
+Conversely, every history of the refusing rule is a history of the laying rule that lays nothing. So the stages with
+every law needed that the two rules can grow are the same. (The attempts in between can differ: on one five-law stage a
+further proposal is refused by one rule and kept, laying two knots, by the other; the referee.)
 
 *Proof.* If an implied knot was laid, it is needed for nothing (above). If none was laid, every birth's new stage had
 no tie and no triple missing a word other than its knots, so it was faithful. The converse is immediate. ∎
 
-A339's three readings (joint, layered, strict) all delete laws from the final stage, so Theorem 1 covers each of them.
+A339's joint, layered and strict readings all ask this of every law, so Theorem 1 covers each of them. Its fourth
+reading, **strict up to forced laws**, excuses a law the rest of the stage forces, and there the rules differ: K27 at
+height 2 passes it with all 729 laws forced and only the laying rule grows it (the referee). The same argument covers
+every gate that keeps the pair rule's proposals, keeps every proposal whose stage is faithful, and lays only implied
+relations.
 
 ## 3. Parts of a faithful stage
 
 **Lemma 3 (closure).** Let S be a faithful stage and P a subset of its laws, read on the distinctions P holds. Then P
-has an allowed state, no tie, and no bond of another shape, and the relations P implies on triples of its own
-distinctions are exactly the laws of S not in P whose three distinctions P holds and which P implies.
+has an allowed state, no tie, and no bond of another shape, and the additional relations P implies on triples of its
+own distinctions that are no knot of P are exactly the laws of S not in P whose three distinctions P holds and which P
+implies.
 
-*Proof.* (This extends PAIR-TOWER's fast-gate argument, `order2.py`, to the shape of the missing words.) Every allowed
+*Proof.* (PAIR-TOWER's fast-gate argument, `order2.py`, already gives the six unequal words and the complementary
+pair; this adds the shape of the missing words.) Every allowed
 state of S, restricted to P's distinctions, is allowed by P. So every word a pair or triple takes under S it also
 takes under P. S has no tie, so P has none. A triple that is no law of S takes all eight words under S, so under P too.
 A law t of S takes exactly the six unequal words under S (Lemma 1, with its pairs free). Under P its missing set is
@@ -89,8 +98,13 @@ held, so it is a legal birth, its new distinction named as the next new one. By 
 no tie and no bond of another shape, and the relations it implies are laws of S. So the birth is kept and the held set
 remains a part of S. Every law of the order is born or laid by its turn. ∎
 
-The converse is open. An implied knot need not share a pair with any held knot, so the stages the laying rule grows
-may be wider than "faithful and connected by shared pairs". No case is known.
+**Lemma 3a (the referee's).** In a stage whose knots each hold one distinction from each of three groups, every pair of
+a triple the stage implies is held together by some knot. *Proof.* If the pair b, c of an implied triple (a, b, c) is
+held by no knot, give 0 to b, to c and to the whole of a's group, and 1 to every other distinction of b's and c's
+groups. Every knot holds a 0 from a's group, and, since no knot holds b and c together, a 1 from b's or c's group: it is
+unequal. Yet (a, b, c) is all 0, so the stage does not imply it. ∎ So an implied knot always shares a pair with knots already held, and
+in such stages the laying rule never joins two parts that share no pair. Whether its stages are exactly the faithful
+ones connected by shared pairs, outside three-group targets, is not settled.
 
 ## 4. The substitution tower is faithful at every height
 
@@ -128,7 +142,9 @@ the advisor's standing fact). Two laws of S_h that differ in one letter, at a pa
 groups g and g', hold the same distinctions of g and g'. Change one letter at a time along a path in that tree. ∎
 
 **Corollary.** Under the laying rule, from one knot, S_h is grown for every h along any pair order of its laws. From
-S_(h−1)'s copy in S_h (the laws whose last letter is the founder law), S_h is grown along any pair order of the rest.
+S_(h−1)'s copy in S_h (the laws whose last letter is the founder law), S_h is grown along any pair order of the rest
+that extends the copy (each law sharing a pair with the copy or an earlier law; an order of the rest alone may start
+at a law sharing nothing with the copy).
 The copy is a part of S_h holding no other law of S_h on its distinctions, so it implies no knot it lacks.
 
 *Inputs, and checks of the prediction.* T7 is faithful (registered gate, PAIR-TOWER `out/tower_h1.json`; again here,
@@ -157,7 +173,8 @@ readings are x. ∎
 Checked at height 2: the nine middle readings of S_2 take exactly T7's 106 allowed states (`checks.py t5`).
 
 So S_h meets, at every height, "every block read, every crossing triple bound, and the crossings alone binding the next
-layer". It does not meet "every law needed": deleting one law frees the top for 7 of 7 laws at height 1, 12 of 49 at
+layer" (S_0 being one law on the three group readings). From height 2 it does not meet "every law needed" (at height 1
+all seven are needed): deleting one law frees the top for 7 of 7 laws at height 1, 12 of 49 at
 height 2 and 10 of 343 at height 3 (PAIR-TOWER), and under the laying rule the implied knots are needed for nothing
 (Theorem 1). Applied to K27, the pattern of all 27 laws with one slot per group (faithful, binding its top), the same
 theorems give a tower of every height in which, at height 1 and 2, no law is needed at the top (`controls.py`).
@@ -173,17 +190,19 @@ from a start holding at most |C| − k − 2 laws of a (k+1)-robust set C reache
 
 *Proof.* Let e be the first birth after which, its implied knots laid, the held set contains at least |C| − k − 1 laws
 of C. Before e it held at most |C| − k − 2. After e it holds C − X for some X of at most k + 1 laws, and C − X implies
-X, so every law of X is implied and laid at e. So e brings at least k + 2 laws of C, of which one is born: e lays at
-least k + 1 implied knots. For k = 0 this is PAIR-TOWER's eight-law-set argument. ∎
+X, so every law of X is implied and laid at e. (Each law of X has its distinctions held then: a law with an unheld
+distinction could be made all equal by the free pairs and a free extension, so it is not implied; the referee.) So e
+brings at least k + 2 laws of C, of which at most one is born: e lays at least k + 1 implied knots. For k = 0 this is PAIR-TOWER's eight-law-set argument. ∎
 
 Put as a gap (the advisor's form): a stage grown by the bounded form holds all of C or at most |C| − k − 2 of it. The
-start condition is needed only for a start that is not itself closed.
+start condition matters: a start one law above the cutoff that is not closed can finish C in one birth, and a closed
+start can already contain C.
 
 A union of ρ-robust sets is ρ-robust, so each stage has a largest; `robust.py` finds it by pruning, with one SAT call
 per law and a bound on how many other laws may be broken.
 
 **Lemma 5 (complete patterns).** The complete pattern K(m1, m2, m3) (every triple with one distinction from each of
-three groups of sizes m1, m2, m3 a law) is (μ − 1)-robust and not μ-robust, where μ = min(m1, m2, m3).
+three groups of positive sizes m1, m2, m3 a law) is (μ − 1)-robust and not μ-robust, where μ = min(m1, m2, m3).
 
 *Proof.* A state making the law x all 0 has a_i ≥ 1 zeros in group i and breaks Π a_i + Π (m_i − a_i) laws. If some
 a_i = m_i the count is at least m_i, with equality for a_j = a_k = 1; so μ is reached. If every a_i < m_i, the count is
@@ -201,12 +220,15 @@ the choices at the positions assigned to g. The 2^(a+b+c) laws are all triples a
 knots per birth cannot grow S_h from one knot once 2^⌊h/3⌋ ≥ k + 2, that is from height 3⌈log₂(k + 2)⌉; the refusing
 rule cannot grow S_3. No fixed bound grows every height; the unbounded laying rule does (section 4).
 
-*Proof.* Lemmas 5 and 6 with a = b = c = ⌊h/3⌋, then Lemma 4 (one knot holds at most one law of the set). ∎
+*Proof.* Lemmas 5 and 6 with a = b = c = ⌊h/3⌋ when h ≥ 3, then Lemma 4 (one knot holds at most one law of the set,
+below the cutoff since the set has at least (k + 2)³ laws). For h = 1, 2 the claim is 0-robustness, which any single
+law witnesses. ∎
 
 Computed (`robust.py`, exact implication by SAT). Every law the pruning removed is certified by its witness state,
 checked by direct evaluation; every law of a set that remains is certified by a second solver with another cardinality
-encoding. The largest 1-robust set of S_3 has 247 laws (PAIR-TOWER's union of eight-law sets) and S_3 has no 2-robust
-set; S_4 has a 2-robust set of 303 laws and no 3-robust set; S_5 has a 3-robust set of 5,451 laws and no 4-robust set.
+encoding. The largest 1-robust set of S_3 has 247 laws (PAIR-TOWER's union of eight-law sets) and S_3 has no nonempty
+2-robust set; S_4 has a 2-robust set of 303 laws and no nonempty 3-robust set; S_5 has a 3-robust set of 5,451 laws and
+no nonempty 4-robust set. (The referee reproduced these, and checked the 303-law set against all 45,753 pairs.)
 So the second form (k = 1) cannot grow S_4 from one knot or from S_3's copy (which holds 12 of the 303; `checks.py
 starts`), though it grows S_3 (`peel1.py`); at most two per birth cannot grow S_5, earlier than the hand bound's height
 6. The hand bound is weaker than the computed one at small heights:
@@ -219,4 +241,5 @@ no eight-law set explains).
   by shared pairs, so "every height" says that the tower is faithful, not that the rule favours towers. The order of
   births and the substituted pattern are supplied. How often the rule finds layers when births are proposed by a
   weighting is measured separately (`rates.py`).
-- Whether a bounded form with k = 2 grows S_4 is open: no 3-robust set, and the breadth-first order needs up to 6.
+- Whether a bounded form with k = 2 grows S_4 is open: no nonempty 3-robust set, and the breadth-first order needs up
+  to 6.

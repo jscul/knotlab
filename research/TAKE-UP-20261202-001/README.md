@@ -28,7 +28,7 @@ names a birth that holds a distinction with two holders (A338).
 | Which implied relations count | Three-place relations of the knot's own shape (missing 000 and 111) | Not run: laying knots on bonds of another shape would need signed knots, a different law | Not tested |
 | In what order implied knots are laid | Immaterial | Proved: the implied relations depend only on the allowed states, which laying does not change (proof.md, Lemma 2) | The model |
 | All at once | Every implied knot of a birth is laid at once | **Bounded forms**: at most k per birth (`take1`, k = 1, the second form) | The scaffold at height 4 and up (proof.md, section 6) |
-| Which knots offer pairs to later births | Every knot, born or implied | Born knots only (`born`; the "tolerating" arm: the same states, implied relations left unheld) | Rates only |
+| Which knots offer pairs to later births | Every knot, born or implied | Born knots only (`born`: laid knots stay held and cannot be born again, but offer no pairs) | Rates only |
 | The tower tested | T7 substituted into itself, along supplied orders | T7 without one law (no top binding); K27, all 27 laws across the groups (a trivial tower) | Faithfulness, not towers |
 
 ## What is run

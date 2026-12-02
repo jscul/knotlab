@@ -6227,15 +6227,17 @@ one knot: a stage of 190 laws whose middle triples alone bind each layer above,
 with 64 of its laws needed at the top
 ([third layer](research/LEAN-THIRD-20261202-001/decision.md), referee pending).
 A rival law keeps the births that rule refuses only because the laws already
-imply a relation no knot holds, and lays a knot on each such relation. It
-grows the repeated substitution from one knot at every height, every middle
-triple bound (proved). But it grows any stage that implies no tie and no
-relation of another shape, including a trivial one with no law needed at the
-top, and a laid knot changes no allowed state. So on the strict reading it
-grows exactly what the recorded rule grows (proved). Allowed one laid knot
-per birth, it grows three layers but not four, and any fixed allowance fails
-at some height ([laid knots](research/TAKE-UP-20261202-001/decision.md),
-referee pending).
+imply a relation no knot holds, and lays a knot on each such relation. Given
+the first layer and an order of births, it grows the repeated substitution
+from one knot at every height, every specified middle triple bound (proved).
+But the same theorem lets it grow any stage with no tied pair whose laws are
+connected by shared pairs, including a trivial one with no law needed at the
+top, and a laid knot changes no allowed state. So when every law must be
+needed on its own, it grows exactly what the recorded rule grows (proved);
+excusing laws the rest forces, it adds only such trivial stages. Allowed one
+laid knot per birth, it grows three layers but not four, and any fixed
+allowance fails at some height
+([laid knots](research/TAKE-UP-20261202-001/decision.md), refereed).
 
 **The question.** If a whole-held fact is a fact of the whole that no part
 holds, it might in turn serve as a distinction: two values, open until fixed.

@@ -11,7 +11,7 @@ import controls
 if __name__ == '__main__':
     out = []
     for name, h in [('K27', 1), ('T7-0', 2), ('T7', 2), ('N7', 2), ('T7-1', 2), ('T7-2', 2), ('T7-4', 2), ('T7-5', 2),
-                    ('T7-1', 3), ('T7-5', 3)]:
+                    ('T7-1', 3), ('T7-2', 3), ('T7-4', 3), ('T7-5', 3)]:
         laws, n = controls.stage(controls.PATTERNS[name], h)
         for rule in ('take', 'refuse'):
             r = controls.grow_exact(laws, rule)

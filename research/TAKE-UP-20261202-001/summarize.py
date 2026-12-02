@@ -49,8 +49,10 @@ def summarize(path):
         row['PAIR-TOWER history differs though nothing laid'] = sum(
             r.get('same history as PAIR-TOWER (final stage equal)') is False for r in R)
         f_all = [flags(r['rows'], 'all knots') for r in R]
-        f_born = [flags(r['rows'], 'born knots only') if any('born knots only' in x for x in r['rows'])
-                  else flags(r['rows'], 'all knots') for r in R]
+        # before the first implied knot the born knots are all the knots: fall back checkpoint by checkpoint (the
+        # referee's fix; it changes no saved flag)
+        f_born = [flags([{'born knots only': x.get('born knots only', x['all knots'])} for x in r['rows']], 'born knots only')
+                  for r in R]
         row['one layer (all knots)'] = sum(x[0] for x in f_all)
         row['one layer (born knots only)'] = sum(x[0] for x in f_born)
         row['free-reading binding found (all knots)'] = sum(x[1] for x in f_all)

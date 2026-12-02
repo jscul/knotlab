@@ -232,8 +232,10 @@ the records; its table and ratings as it gave them), followed by the thread's ch
 - **#4.** This study answers part of it: under W_pair(b), 12, 72 and 48 of 300 histories lay an implied knot by 49
   births, and none of the 18 read reads a layer its refusing twin lacks; the rest of the changed histories were not read.
 - **#5 and #6.** Agreed.
-- **Where the thread differs.** For T7 the obstacle is the pattern and the reading, not the proposal: no subset of S_2
-  on T7's blocks is strict, whatever grew it. The advisor's view (the obstacle is the shared pair) holds for the
+- **Where the thread differs.** For T7's substitution the obstacle is the pattern and the reading, not the proposal: no
+  subset of S_2 (the 49-law pool) on T7's blocks is strict, whatever grew it. *Narrowed later the same day:* with a wider
+  pool on T7's blocks (any cover under each crossing) the held-pair rule grows a strict two-layer stage of 44 laws
+  (`STRICT-FORM-20261202-001`, not yet refereed), so this holds for the 49-law pool only (`docs/CORRECTIONS.md`). The advisor's view (the obstacle is the shared pair) holds for the
   six-law pattern, whose strict stage grows from nine supplied knots. Its claims against this decision are folded in:
   15 seeds (not 14) at height 4, K27 grown in part by the refusing rule, the born-law claim narrowed, and the
   "bridging" control called untested.
@@ -308,3 +310,8 @@ bound" and "a seven-law pattern ... that binds nothing", and "on A339's readings
 referee's fold-in above narrows these: any faithful stage connected by shared pairs; every specified crossing; N7's top
 and crossings free though its knots bind; the readings that need each law individually (on A339's fourth reading only
 laying grows K27). The control row for T7 less law 4 was wrong (the Block).
+
+*Note (2 December 2026, later).* The report's "For T7 the obstacle is the pattern and the reading, since no rule could
+grow a strict subset there" holds for the 49-law pool of T7's substitution only. `STRICT-FORM-20261202-001` grows a
+strict two-layer stage under the held-pair rule from a wider pool on T7's blocks (`ONE-HELD-20261202-001`, "How this
+fits with STRICT-FORM").

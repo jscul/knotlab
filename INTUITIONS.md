@@ -6238,6 +6238,17 @@ excusing laws the rest forces, it adds only such trivial stages. Allowed one
 laid knot per birth, it grows three layers but not four, and any fixed
 allowance fails at some height
 ([laid knots](research/TAKE-UP-20261202-001/decision.md), refereed).
+A second rival keeps the recorded gate and changes only what a birth must
+reuse: one distinction an older knot holds, not a pair. It grows the built
+tower itself from one knot, along any order in which each knot meets an
+earlier one, at every height, with every law needed at the top (proved).
+Three more small patterns give such towers through three layers, the
+smallest with five laws. The recorded proposal grows no whole tower of one
+pattern from three layers on (proved): either the tower holds a set of laws
+each forced by the others, or its laws share pairs only within small parts.
+The order of births no longer needs supplying; the pattern still does
+([one held distinction](research/ONE-HELD-20261202-001/decision.md),
+referee pending).
 
 **The question.** If a whole-held fact is a fact of the whole that no part
 holds, it might in turn serve as a distinction: two values, open until fixed.

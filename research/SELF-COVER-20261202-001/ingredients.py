@@ -61,7 +61,7 @@ if __name__ == '__main__':
         if r['rounds completed faithful'] == rounds:
             keys[r['class key']] = keys.get(r['class key'], 0) + 1
     out = {'variant': variant + ('+skip' if SC.SKIP else ''), 'recipe': recipe, 'rounds': rounds, 'seeds': seeds, 'check every': check,
-           'reached the last round with every read prefix faithful': sum(r['rounds completed faithful'] == rounds for r in rows),
+           'finished with faithful round endpoints': sum(r['rounds completed faithful'] == rounds for r in rows),
            'equal to R^r by name': sum(bool(r['equals R^r by name']) for r in rows),
            'isomorphic to R^r': (sum(bool(r['isomorphic to R^r']) for r in rows) if rounds <= 2 else 'not run at round 3'),
            'strict at the last round': sum(bool(r['strict']) for r in rows),

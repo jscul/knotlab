@@ -18,9 +18,9 @@ registered gate. Each piece is removed or changed in turn:
 
 | Piece | Used | Changed to | Program |
 | --- | --- | --- | --- |
-| Cover pattern | P6 (the built tower's) | F5, P6-3 (binds nothing), P6 with a spare law, T7, N7, four laws meeting once each | `selfcover.py base`, `ingredients.py base` |
+| Cover pattern | P6 (the built tower's) | F5, P6-3 (top free), P6 with a spare law, T7, N7, four laws meeting once each | `selfcover.py base`, `ingredients.py base` |
 | Order within a round | Breadth-first | Seeded random, with laws that meet nothing yet waiting | `variants.py order` |
-| Synchronous rounds | Rounds | A count of covers laid on each knot | `async_cover.py` |
+| Synchronous rounds | Rounds | An absolute expansion depth inherited at birth and incremented when the knot expands | `async_cover.py` |
 | Block members shared and matched alike | Shared | Each knot's own matching (`match`); swaps in the odd place only (`oddswap`) | `ingredients.py` |
 | Group labels | Inherited | Random role order per knot (`roles`); odd place read from the shared pair (`shared`); odd group rotated by round (`rotate`) | `ingredients.py` |
 | New members every round | Yes | The same members every round (`nodepth`) | `selfcover.py nodepth` |

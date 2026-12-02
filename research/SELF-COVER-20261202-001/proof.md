@@ -14,11 +14,12 @@ A342), and adds a **written record**:
   inherits its block's group.
 - **Blocks.** In each round every distinction x gets two new members of its block, x_1 and x_2, in that order, shared
   by every knot holding x; x itself counts as x_0.
-- **The round.** The two new members are new in every round, or, without rounds, keyed by a count of covers laid.
+- **The round.** The two new members are new in every round, or, without rounds, keyed by an absolute expansion depth
+  inherited at birth and incremented when the knot expands (a newborn at depth one has laid no cover yet).
 
 One round: every knot present at the round's start, with its places read by group as (a, b, c), lays for each law
 (s_A, s_B, s_C) of R the knot (a_(s_A), b_(s_B − 3), c_(s_C − 6)). R's slot-0 law gives the knot itself. The laws are
-laid in breadth-first order by shared distinctions from the slot-0 law, and a law that meets no held distinction yet
+laid in the written order, the first currently connected law next, and a law that meets no held distinction yet
 waits. Every laid knot is a birth, kept only if the gate reads the new stage faithfully.
 
 ## Theorem 1: the rule grows the tower of its cover pattern
@@ -36,7 +37,7 @@ legal one-distinction proposal, and every prefix is faithful.
    So the laid laws are the laws of R^r, and the round ends at R^r. This step is bookkeeping: the rule is written so
    that it carries out the substitution.
 3. **Legality.** Two laws (w, ℓ) and (w, ℓ′) of R^r share the group-g distinction exactly when ℓ and ℓ′ share their
-   slot in g. In breadth-first order, each laid law meets the knot w or a law laid before it. Its new distinctions are
+   slot in g. Taking the first currently connected law each time, each laid law meets the knot w or a law laid before it. Its new distinctions are
    named next.
 4. **Faithfulness.** Every prefix is a part of R^r. R^r is faithful (TAKE-UP's Theorem 3) and implies none of its laws
    from the others, so each part implies no law it lacks and is faithful (ONE-HELD's Lemma 1, TAKE-UP's Lemma 3). ∎
@@ -68,27 +69,40 @@ layer-k readings are the stage of round r − k.
   is again an instance of the input.
 - **Against.** "The rule takes its last stage as the next round's start" is true of every growth rule, so it cannot
   carry the claim alone. And every knot lays the same pattern every round, all births at the raw layer. Layers appear
-  only because the reading moves. A strict reader would call that a copier that copies (A333, A244).
-- **The fair claim.** This is a recursive rule that the registered gate allows. Its output, read up, is its input. The
+  only because the reading moves. A strict reader would call that a written substitution, repetition written into the rule (A333); the
+  glossary's copier (A244) is a pattern made by growth, which this is not.
+- **The fair claim.** The registered gate permits a written substitution that grows the strict tower from one knot. Its output, read up, is its input. The
   cover pattern and the block names are written into the rule, so it is not recursion found by growth.
 - **A known mechanism, as an intuition only.** This is a substitution system: parallel rewriting, Lindenmayer's kind.
   "x is its own slot 0" is the inclusion of each stage in the next.
+  Here, unlike there, different copies share distinctions and each addition must pass the gate (the referee;
+  Lindenmayer 1968, https://doi.org/10.1016/0022-5193(68)90079-9).
+- **Credit** (the referee). The stock-take proof (TWO-STACK) already established strictness at every height, and
+  ONE-HELD's proof already gave growth from any target law along any connected order. The contribution here is the
+  explicit generator and the tests of its supplied choices.
 
-## What is handed in, and what cannot be removed
+## What is handed in, and what the tested rule is given
+
+The tested rule is given a cover pattern and fresh shared members for each expansion depth (the referee's wording). For
+the six-law member-swap variant, relative matching on each shared pair must agree for faithfulness; odd-member swaps
+preserve strictness. New members are available on demand where a pattern leaves slots unused.
 
 `selfcover.py`, `async_cover.py` and `ingredients.py` remove each piece in turn (the decision note has the counts). By
 argument (the advisor's, checked against the runs where stated):
 
 | Piece | Removable? | Why |
 | --- | --- | --- |
-| The cover pattern | No (it is the rule) | A pattern that binds nothing grows just as readily (P6-3) |
-| Shared block members, matched alike by every knot holding them | No | Two covers that match a shared pair's members by an exchange give four laws meeting once each, which imply four triples no knot holds. Independent per-knot matching survives round 2 in 13 of 100 runs and round 3 in none |
-| New members every round, or a count of covers laid | No | In R^r a distinction present from round t lies in r − t blocks as its own slot 0, so a bounded stamp cannot do. With the same members every round the stage is not the tower and has no layered blocks |
-| Group labels | Yes | Read the odd place as the place outside the one pair the knot shares. This gives P6^r, the founder's first choice aside |
+| The cover pattern | No (it is the rule) | A pattern that leaves its top free grows just as readily (P6-3). No pattern-free rule was tested here |
+| Shared block members, matched alike by every knot holding them | No | Two covers that match a shared pair's members by an exchange give four laws meeting once each, which imply four triples no knot holds. Independent per-knot matching survives round 2 in 13 of 100 runs and finishes round 3 in none (four reach it). Per-knot swaps keep the shared identities; it is the relative matching on each shared pair that must agree |
+| New members every round, or an expansion depth | No | In R^r a distinction present from round t lies in r − t blocks as its own slot 0, so a bounded stamp cannot do. With the same members every round the stage is not the tower, and the fixed members do not form the written layers |
+| Group labels | Yes | The supplied group label can be replaced by reading the odd place as the place outside the one pair the knot shares. This gives P6^r. The original program reuses the founder's roles whenever it acts; reading its unique pair after the first cover gives the same result |
 | Member order in the odd group | Yes, for strictness | Any per-knot swap there stays faithful and strict, but gives towers that are not always P6^r |
-| Breadth-first order, synchronous rounds | Yes | Waiting replaces the order; a count of covers laid replaces the round |
+| The written order, synchronous rounds | Yes | Waiting replaces the order; an expansion depth inherited at birth replaces the round (for any order of whole covers by the referee's finite-depth argument, `referee-R1/arguments.md`) |
 
-**The count cannot be read from a finished stage.** Exchanging letter positions is a renaming of P6^r, and P6 has a
-renaming carrying L_0 to M_0. So any law goes to any law, and a finished round keeps no trace of the founder or of a
-knot's round. This is PARENTS-FROM-HOLDERS-20261124-001 in this setting. It needs a count that grows without bound,
+**The individual round cannot be read from a finished stage** (narrowed by the referee). The completed six-law tower
+reveals the common round through its size. Applying independent base renamings at each letter (a single simultaneous
+letter renaming is not enough), any one of its laws goes to any other, hiding the founder and each law's individual
+birth round. The five-law pattern already has inequivalent laws at height one. The lower bound below applies to a
+permanent table indexed by distinction, slot and stamp; a synchronous pass can discard its member table and allocate
+anew on the next pass. This is PARENTS-FROM-HOLDERS-20261124-001 in this setting. It needs a count that grows without bound,
 where the stamp of A247 (LEAST-RECORD-20261124-001) has three values.

@@ -267,7 +267,9 @@ def readings(W, r):
     with Solver(name='g4', bootstrap_with=cl) as s:
         bound = lambda lits, act: not (s.solve(assumptions=act + [-t for t in lits]) or s.solve(assumptions=act + list(lits)))
         out['top bound'] = bound(top, sel)
-        out['laws needed at the top'] = sum(not bound(top, sel[:i] + sel[i + 1:]) for i in range(len(sel)))
+        # a deletion counts only when the intact top is bound (the referee's fix: a free top needs no law)
+        out['laws needed at the top'] = (sum(not bound(top, sel[:i] + sel[i + 1:]) for i in range(len(sel)))
+                                         if out['top bound'] else None)
         per = []
         for k in range(1, r):
             cross = [[read[(x, k)] for x in kn] for kn in W.layer_knots[r - k]]

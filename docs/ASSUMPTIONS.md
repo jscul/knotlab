@@ -7117,16 +7117,22 @@ evidence: results and their status come from the records each entry links.
 
 **Assumed** · 2026-12-02 · scaffold
 
-- **Statement.** The recursive rule of `SELF-COVER-20261202-001` grows the built strict tower from one knot because
-  three things are written into it rather than read from the stage: the cover pattern (P6's five laws relative to the
-  knot); each distinction's block members, shared and matched alike by every knot holding it; and the round (or a count
-  of covers laid). The odd place, the order within a round and synchronous rounds are not needed.
+- **Statement.** The written substitution of `SELF-COVER-20261202-001` grows the built strict tower from one knot. The
+  tested rule is given a cover pattern (P6's five laws relative to the knot) and fresh shared members for each
+  expansion depth (the round, or an absolute expansion depth inherited at birth). For the six-law member-swap variant,
+  relative matching on each shared pair must agree for faithfulness; odd-member swaps preserve strictness. The supplied
+  group label can be replaced by reading the odd place, and the order within a round and synchronous rounds are not
+  needed.
 - **Why.** The simplest rule that carries out the substitution under the registered gate with one-distinction births;
-  each piece was removed in turn and the three above did not survive (per-knot matching on P6: 13 of 100 at round 2,
-  0 of 10 at round 3; fixed members: not the tower).
+  each piece was removed in turn (per-knot matching on P6: 13 of 100 at round 2, 0 of 10 finished round 3; fixed
+  members: not the tower). No pattern-free rule was tested there.
 - **Rests on it.** "The strict tower grows from one knot by one written rule" and the study's verdict that the recursion
   rung is not reached.
 - **Challenge.** A rule that reads each knot's cover pattern from the cover it lies in (the advisor's direction 1); a
   weighting that supplies first covers; matching by held pairs. The model is not expected to supply a written pattern.
 - **History.**
   - 2026-12-02 · Entered with `SELF-COVER-20261202-001`.
+  - 2026-12-02 · Narrowed after the study's referee (R1, confirmed with fixes): "recursive rule" became "written
+    substitution"; "cannot be removed" became what the tested rule is given; "a count of covers laid" became an
+    expansion depth inherited at birth; the odd place's entry now says its supplied group label can be replaced
+    (`docs/CORRECTIONS.md`).

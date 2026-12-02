@@ -1,0 +1,510 @@
+{
+  "truth_tables": {
+    "P6": {
+      "held_names": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "assignments": 512,
+      "allowed": 126,
+      "all_pairs_free": true,
+      "extra_constrained_triples": [],
+      "faithful": true,
+      "laws_with_single_failure": 6,
+      "majority_words": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "majority_000_example_by_group": null
+    },
+    "P6_without_001": {
+      "held_names": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "assignments": 512,
+      "allowed": 150,
+      "all_pairs_free": true,
+      "extra_constrained_triples": [],
+      "faithful": true,
+      "laws_with_single_failure": 5,
+      "majority_words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "majority_000_example_by_group": [
+        "001",
+        "010",
+        "100"
+      ]
+    },
+    "four_meeting_once": {
+      "held_names": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "assignments": 64,
+      "allowed": 18,
+      "all_pairs_free": true,
+      "extra_constrained_triples": [
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          7
+        ]
+      ],
+      "faithful": false,
+      "laws_with_single_failure": 4,
+      "majority_words": null,
+      "majority_000_example_by_group": null
+    },
+    "disjoint_three": {
+      "held_names": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "assignments": 512,
+      "allowed": 216,
+      "all_pairs_free": true,
+      "extra_constrained_triples": [],
+      "faithful": true,
+      "laws_with_single_failure": 3,
+      "majority_words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "majority_000_example_by_group": [
+        "001",
+        "010",
+        "100"
+      ]
+    },
+    "five_law_strict": {
+      "held_names": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "assignments": 512,
+      "allowed": 114,
+      "all_pairs_free": true,
+      "extra_constrained_triples": [],
+      "faithful": true,
+      "laws_with_single_failure": 5,
+      "majority_words": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "majority_000_example_by_group": null
+    },
+    "T7": {
+      "held_names": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "assignments": 512,
+      "allowed": 106,
+      "all_pairs_free": true,
+      "extra_constrained_triples": [],
+      "faithful": true,
+      "laws_with_single_failure": 7,
+      "majority_words": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "majority_000_example_by_group": null
+    },
+    "N7": {
+      "held_names": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "assignments": 512,
+      "allowed": 96,
+      "all_pairs_free": true,
+      "extra_constrained_triples": [],
+      "faithful": true,
+      "laws_with_single_failure": 7,
+      "majority_words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "majority_000_example_by_group": [
+        "000",
+        "100",
+        "100"
+      ]
+    }
+  },
+  "three_slot_word_obstructions": {
+    "T7": {
+      "letter_pairs": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      ],
+      "subcollection_size": 8,
+      "assignments_by_number_of_failures": {
+        "0": 18,
+        "2": 32,
+        "4": 12,
+        "8": 2
+      }
+    },
+    "N7": {
+      "letter_pairs": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      ],
+      "subcollection_size": 8,
+      "assignments_by_number_of_failures": {
+        "0": 18,
+        "2": 32,
+        "4": 12,
+        "8": 2
+      }
+    }
+  },
+  "finished_stage_renamings": {
+    "base_maps_preserving_all_six_laws": 6,
+    "independent_position_maps": [
+      {
+        "height": 1,
+        "founder_images": 6,
+        "founder_images_using_same_base_renaming_at_all_positions": 6,
+        "laws_by_recorded_birth_round": {
+          "0": 1,
+          "1": 5
+        }
+      },
+      {
+        "height": 2,
+        "founder_images": 36,
+        "founder_images_using_same_base_renaming_at_all_positions": 6,
+        "laws_by_recorded_birth_round": {
+          "0": 1,
+          "1": 5,
+          "2": 30
+        }
+      },
+      {
+        "height": 3,
+        "founder_images": 216,
+        "founder_images_using_same_base_renaming_at_all_positions": 6,
+        "laws_by_recorded_birth_round": {
+          "0": 1,
+          "1": 5,
+          "2": 30,
+          "3": 180
+        }
+      },
+      {
+        "height": 4,
+        "founder_images": 1296,
+        "founder_images_using_same_base_renaming_at_all_positions": 6,
+        "laws_by_recorded_birth_round": {
+          "0": 1,
+          "1": 5,
+          "2": 30,
+          "3": 180,
+          "4": 1080
+        }
+      },
+      {
+        "height": 5,
+        "founder_images": 7776,
+        "founder_images_using_same_base_renaming_at_all_positions": 6,
+        "laws_by_recorded_birth_round": {
+          "0": 1,
+          "1": 5,
+          "2": 30,
+          "3": 180,
+          "4": 1080,
+          "5": 6480
+        }
+      }
+    ],
+    "partial_stage_only_the_founder_expanded": [
+      {
+        "founder_covers": 1,
+        "held_laws": 6,
+        "depths_exchanged_while_fixing_the_founder": [
+          1
+        ]
+      },
+      {
+        "founder_covers": 2,
+        "held_laws": 11,
+        "depths_exchanged_while_fixing_the_founder": [
+          1,
+          2
+        ]
+      },
+      {
+        "founder_covers": 3,
+        "held_laws": 16,
+        "depths_exchanged_while_fixing_the_founder": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "founder_covers": 4,
+        "held_laws": 21,
+        "depths_exchanged_while_fixing_the_founder": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "founder_covers": 5,
+        "held_laws": 26,
+        "depths_exchanged_while_fixing_the_founder": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "F5_holder_counts_on_each_law": [
+      [
+        2,
+        2,
+        3
+      ],
+      [
+        2,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2
+      ]
+    ]
+  },
+  "whole_cover_choices": {
+    "depth": 2,
+    "whole_cover_orders_after_first_cover": 720,
+    "stages_after_first_cover": 64,
+    "one_cover_choices_from_those_stages": 192,
+    "intermediate_births_across_choices": 960,
+    "target_laws": 36,
+    "early_single_birth_interleaving": {
+      "held_p_q": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "newest_law_shared_pairs": 0
+    },
+    "inherited_depth_example": {
+      "new_law_p_q": [
+        0,
+        1
+      ],
+      "depth_after_first_cover": 1,
+      "number_of_covers_this_new_law_has_laid": 0
+    }
+  },
+  "odd_member_swaps": {
+    "odd_choices_at_height_two": 64,
+    "height_two_single_deletions_read": 2304,
+    "fixed_nonuniform_choice": [
+      {
+        "height": 2,
+        "single_deletions_read_at_the_top": 36
+      },
+      {
+        "height": 3,
+        "single_deletions_read_at_the_top": 216
+      },
+      {
+        "height": 4,
+        "single_deletions_read_at_the_top": 1296
+      }
+    ]
+  }
+}

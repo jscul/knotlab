@@ -1,7 +1,7 @@
 # A growth law that lays implied knots, against the law that refuses them — what stands
 
 `TAKE-UP-20261202-001`. An exploratory study, not frozen (`README.md`); proofs in `proof.md`, results in `out/`.
-**Referee pending** (TAKE-UP-R2).
+**Referee pending** (TAKE-UP-R2). The rates' readings were cut at two hours (see "How often").
 
 **Answer.**
 - **It reaches the three-layer stage, and every height.** The laying rule lays a knot on each relation the laws already
@@ -38,7 +38,19 @@
 - **Laying never changes the allowed states.** This is proved (Lemma 2) and checked: every implied knot in every run is
   implied by the born knots alone (an independent solver), and on stages of at most 22 distinctions the states before
   and after were compared by brute force.
-- **How often.** RATES-PENDING
+- **How often: the two rules rarely part.** Under PAIR-TOWER's weighting W_pair(b), with its 300 seeds per bias to
+  49 births (every seed's history computed, `out/growth_all.json`):
+  - A proposal whose only fault is implied relations comes up in 0.07%, 0.35% and 0.38% of proposals at b = 0.3, 0.6
+    and 0.9. Bonds of another shape refuse 17%, 43% and 55% of proposals, ties 0.1%, 1% and 25%.
+  - So 288, 228 and 252 of 300 histories lay no implied knot and are the refusing rule's own. The rest lay 27, 151 and
+    284 implied knots in all, at most 5, 3 and 6 at one birth.
+  - Stalls are unchanged: 2, 20 and 144 runs, as under the refusing rule.
+  - The readings were cut at two hours. Of the 132 changed histories, 18 were read (5 more ran out of time, 109 were not
+    read). Each of the 18 reads one layer, as its refusing twin does, and none has a crossing binding on free readings.
+    Reading born knots only changes no reading.
+  - The other arms barely move. The second form parts from the laying rule in 9, 43 and 37 histories, and born knots
+    alone offering pairs in 2, 23 and 13.
+  - Three layers: not run (at most 51 distinctions by 49 births).
 
 ## The rules by height (G18)
 
@@ -113,6 +125,8 @@ evaluation), and each law of a set that remains by a second solver with another 
 - **Robust sets at height 6 and up**, beyond the hand bound.
 - **Sub-collections of S_3 whose born laws are each needed at the top.**
 - **Three layers in the rates.** 49 births from one knot hold at most 51 distinctions; three layers need 81.
+- **114 of the 132 changed histories' readings** (5 timed out at an hour each, 109 not reached), and the second form's
+  89 changed histories.
 - **Stages the laying rule grows that no faithful stage connected by shared pairs contains** (Theorem 2's converse). No
   case is known.
 
@@ -177,7 +191,8 @@ the records; its table and ratings as it gave them), followed by the thread's ch
   not checked. The first step succeeds by construction; what counts is which ingredients the stage can supply itself.
 - **#3.** The advisor's own estimate is low (the one strict cover on record shares pairs in one group only). The
   study's search covers only the 49-law pool, so this pool is new.
-- **#4.** This study answers part of it: under W_pair(b), RATES-SHARE.
+- **#4.** This study answers part of it: under W_pair(b), 12, 72 and 48 of 300 histories lay an implied knot by 49
+  births, and none of the 18 read reads a layer its refusing twin lacks; the rest of the changed histories were not read.
 - **#5 and #6.** Agreed.
 - **Where the thread differs.** For T7 the obstacle is the pattern and the reading, not the proposal: no subset of S_2
   on T7's blocks is strict, whatever grew it. The advisor's view (the obstacle is the shared pair) holds for the

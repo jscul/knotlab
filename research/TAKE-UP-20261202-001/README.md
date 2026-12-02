@@ -53,8 +53,12 @@ names a birth that holds a distinction with two holders (A338).
   knot is the refusing rule's history with the same seed: it is checked against PAIR-TOWER's stored final stage and
   takes PAIR-TOWER's readings. A history that lays one is read here with all its knots and with its born knots only.
   The first full-reading job (`out/run_rates_take_v1`, 65 cases) checks that shortcut: its 64 histories without an
-  implied knot gave PAIR-TOWER's stages and readings exactly. Three arms: `take` with all knots offering pairs,
-  `take1`, and `take` with born knots only offering pairs.
+  implied knot gave PAIR-TOWER's stages and readings exactly. Every seed's history under the four rules (refusing,
+  laying, laying with born knots alone offering pairs, the second form) is computed without readings by
+  `growth_all.py`. **Cut, recorded before the fold-in:** the reading jobs were stopped at about two hours
+  (`out/run_rates_take`: 212 cases read, 5 timed out at an hour each; `out/run_rates_take_born`: 70 read, 1 timed out;
+  the second form's reading job `out/run_rates_take1_all` was stopped after 59 cases, its histories compared by
+  `growth_all.py` instead). What was not read is reported as not run.
 
 ## Commands
 
@@ -65,10 +69,14 @@ for h in 1 2 3 4; do ../../.venv/bin/python -B faith.py $h 1024; done
 ../../.venv/bin/python -B reach.py 3 take knot bfs 0 10    # also: take below; refuse knot/below; take1 knot/below bfs and greedy
 ../../.venv/bin/python -B reach.py 4 take knot bfs 0 300
 ../../.venv/bin/python -B peel1.py 3 knot 0 3; ../../.venv/bin/python -B peel1.py 3 below 0 3; ../../.venv/bin/python -B peel1.py 4 knot 0 3
-for h in 2 3 4 5; do for k in 0 1 2 3; do ../../.venv/bin/python -B robust.py $h $k; done; done
-../../.venv/bin/python -B robust.py 1 1 K27; ../../.venv/bin/python -B robust.py 3 0 T7-0
-for p in T7 T7-0 T7-1 T7-2 T7-3 T7-4 T7-5 T7-6; do for h in 1 2 3; do ../../.venv/bin/python -B controls.py $p $h; done; done
-for c in t5 born eight; do ../../.venv/bin/python -B checks.py $c; done
+for a in "2 0" "3 0" "3 1" "4 0" "4 1" "4 2" "5 2" "5 3"; do ../../.venv/bin/python -B robust.py $a; done
+for a in "1 0 K27" "1 1 K27" "1 2 K27" "2 2 K27" "2 1 T7-0" "3 0 T7-0" "3 1 T7-0" "3 0 T7-3" "3 0 T7-6" "3 0 N7"; do
+  ../../.venv/bin/python -B robust.py $a; done
+for p in T7 T7-0 T7-1 T7-2 T7-3 T7-4 T7-5 T7-6 N7; do for h in 1 2 3; do ../../.venv/bin/python -B controls.py $p $h; done; done
+for h in 1 2; do ../../.venv/bin/python -B controls.py K27 $h; done
+../../.venv/bin/python -B controls_exact.py
+for c in t5 born eight starts; do ../../.venv/bin/python -B checks.py $c; done
+../../.venv/bin/python -B growth_all.py
 ../../.venv/bin/python -B born_strict.py 5000
 cd ../..; for a in "take all" "take1 all" "take born"; do set -- $a; .venv/bin/python -B scripts/longrun.py launch \
   research/TAKE-UP-20261202-001/rates_job.py --out research/TAKE-UP-20261202-001/out/run_rates_$1_$2 ...; done

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 740 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**408 current results** and 5 superseded ones, from 741 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 740 epics with their closures
+- [Epics](#epics): all 741 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2105,6 +2105,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-02 | A third layer under the pair rule that breaks every self-forcing set (`LEAN-THIRD-20261202-001`) | — | [folder](research/LEAN-THIRD-20261202-001/) |
 | 2026-12-02 | Births on one held distinction against births on a held pair, on the built strict tower (`ONE-HELD-20261202-001`) | — | [folder](research/ONE-HELD-20261202-001/) |
 | 2026-12-02 | The pair rule's grown two layers: which laws, how often, and a third layer (`PAIR-TOWER-20261202-001`) | — | [folder](research/PAIR-TOWER-20261202-001/) |
+| 2026-12-02 | The cover as a law each knot applies to itself (`SELF-COVER-20261202-001`) | — | [folder](research/SELF-COVER-20261202-001/) |
 | 2026-12-02 | An exact search for the strict form of the tower under the pair rule (`STRICT-FORM-20261202-001`) | — | [folder](research/STRICT-FORM-20261202-001/) |
 | 2026-12-02 | A growth law that takes up forced relations, against the law that refuses them (`TAKE-UP-20261202-001`) | — | [folder](research/TAKE-UP-20261202-001/) |
 

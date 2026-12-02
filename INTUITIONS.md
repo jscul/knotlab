@@ -6254,6 +6254,16 @@ holds a set of laws each forced by the others, and the gate blocks it, or
 its laws share pairs only within small parts, and the proposal cannot join
 them ([one held distinction](research/ONE-HELD-20261202-001/decision.md),
 refereed).
+The cover can also be laid by a rule that every knot applies to itself each
+round: every distinction gets two new members of its block, and every knot
+lays the cover's other laws on them. From one knot this grows the built tower
+at every height under the recorded gate (proved). But the cover's pattern,
+the block members and a round count are written into the rule; only a knot's
+odd place can be read from what the stage holds. Its output read one layer
+up is its input, as for any tower of one pattern, so this is a rule that
+copies, and the third rung is not reached
+([the cover applied to itself](research/SELF-COVER-20261202-001/decision.md),
+referee pending).
 
 **The question.** If a whole-held fact is a fact of the whole that no part
 holds, it might in turn serve as a distinction: two values, open until fixed.

@@ -397,6 +397,7 @@ evidence: results and their status come from the records each entry links.
 | [A339](#a339--the-tower-rung-counts-a-grown-layer-only-when-every-law-of-the-stage-is-needed) | The tower rung counts a grown layer only when every law of the stage is needed | reading | Assumed |
 | [A340](#a340--the-laying-rule-lays-a-knot-on-every-implied-relation-of-the-knots-own-shape-at-once) | The laying rule lays a knot on every implied relation of the knot's own shape at once | scaffold | Assumed |
 | [A341](#a341--the-substitution-tower-its-order-of-births-and-its-pattern-t7-as-the-tower-under-test) | The substitution tower, its order of births and its pattern T7 as the tower under test | scaffold | Assumed |
+| [A342](#a342--births-on-one-held-distinction-as-the-rival-proposal-under-the-registered-gate) | Births on one held distinction as the rival proposal under the registered gate | scaffold | Assumed |
 
 ## Entries
 
@@ -7000,6 +7001,10 @@ evidence: results and their status come from the records each entry links.
   needed, the two standards agree there. Or argue that spare laws are part of what growth is and should not count
   against a layer.
 - **History.**
+  - 2026-12-02 · `ONE-HELD-20261202-001`: the strict reading is met by grown stages. Under the registered gate, births
+    on one held distinction grow the built tower (TWO-STACK) from one knot at every height, and three more strict
+    classes through height 3; held-pair births grow no whole single-pattern tower from height 3. With
+    `STRICT-FORM-20261202-001`'s 44-law stage under held pairs, the first grown stages meeting strict.
   - 2026-12-02 · `TAKE-UP-20261202-001`'s referee (R2): on the fourth reading, strict up to forced laws, the laying
     and refusing rules differ. K27 at height 2 passes it with all 729 laws forced (none needed at the top), and only the
     laying rule grows it; T7's stages fail it at heights 2 to 4. A reading that excuses forced laws admits trivial
@@ -7078,3 +7083,23 @@ evidence: results and their status come from the records each entry links.
     pairs" is shown for three-group targets (an implied knot's pairs are always held there); T7 less law 4 at height 3
     leaves a 125-law part that only the laying rule finishes.
   - 2026-12-02 · Entered with `TAKE-UP-20261202-001` (named as a scaffold in PAIR-TOWER's report, never entered).
+
+### A342 · Births on one held distinction as the rival proposal under the registered gate
+
+**Assumed** · 2026-12-02 · scaffold
+
+- **Statement.** The rival growth law of `ONE-HELD-20261202-001` keeps the registered gate (a birth is kept only while
+  the not-all-equal law reads the stage faithfully) and changes only the proposal: a birth is a knot on one distinction
+  some knot holds, its other two distinctions old or the next new ones, where the co-knotted-pair rule needs a held
+  pair. Its weighting W_one(b) picks a held distinction uniformly and draws the other two, each old with chance b
+  (uniformly from the distinctions held before the birth) or the next new one.
+- **Why.** The advisor's direction 1 after `TAKE-UP-20261202-001`, picked by the coordinator: the strict built tower
+  (TWO-STACK) has no law implied by the others, so the gate refuses nothing inside it, and its laws share pairs only in
+  small parts. The simplest proposal that joins those parts.
+- **Rests on it.** "The strict tower reading is reached by growth" (`ONE-HELD-20261202-001`), the first-layer rates
+  under W_one(b), and the census of patterns open to one-distinction births.
+- **Challenge.** Other proposals that join the parts (a held pair or a held distinction with a bound on new
+  distinctions; births that share a distinction with a parent only). Sampled growth with no order supplied. The model is
+  not expected to fix a proposal by hand: the open question is which proposals a growth law can supply itself.
+- **History.**
+  - 2026-12-02 · Entered with `ONE-HELD-20261202-001`.

@@ -7000,6 +7000,11 @@ evidence: results and their status come from the records each entry links.
   needed, the two standards agree there. Or argue that spare laws are part of what growth is and should not count
   against a layer.
 - **History.**
+  - 2026-12-02 · `TAKE-UP-20261202-001`: all three readings delete laws from the final stage and read only the allowed
+    states, so a knot laid on a relation the stage already implies is needed under none of them; a rule that lays such
+    knots grows the same stages with every law needed as the refusing rule (proved). The reading, not the gate, decides
+    the strict rung for every gate of that family; on T7's blocks no subset of the 49-law stage meets the strict form
+    (the PAIR-TOWER referee's search rerun without its connectivity cuts). Still challengeable.
   - 2026-12-02 · Entered with `PAIR-TOWER-20261202-001` on the coordinator's decision.
   - 2026-12-02 · Narrowed with that study's referee: "every law needed" has three readings on a grown stage. They
     are (a) each law individually needed at the top, with every block in a bound crossing triple; (b) each law needed

@@ -23,6 +23,10 @@ because the stage implies not-all-equal relations on triples no knot holds, it k
   PAIR-TOWER's weighting and seeds (`out/rates_summary.json`), with histories that lay no implied knot taken from
   PAIR-TOWER's stored runs after checking the final stage.
 
+**State at launch.** The study was committed with its rates still running (a prefix of the readings; every seed's
+history under each rule in `out/growth_all.json` when it finishes). Check what is in `out/` when you start; the
+decision's "How often" line is filled in when the rates end. The register entries are A340 and A341.
+
 **Your main tasks.**
 - **The proofs.** Check every step of `proof.md`, the hypotheses each uses, and the cases. In particular Lemma 5's
   bound (the least number of laws broken by a state making one law all equal), Lemma 4's counting and its start

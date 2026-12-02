@@ -14,7 +14,8 @@
 >   every law needed at the top and every block in a bound crossing triple, but its crossing triples alone do not bind
 >   the top. A 40-law stage keeps all seven crossings, with every law needed for some crossing and 24 at the top.
 >   Requiring both "the crossings alone bind the top" and "every law needed at the top" excludes every pair-connected
->   subset on these blocks.
+>   subset among the subsets of that fixed 49-law stage on its declared blocks. (A wider pool on the same blocks has a
+>   strict 44-law stage grown from one knot: `STRICT-FORM-20261202-001`, its referee R1.)
 > - **Further narrowings:** the scope of the two-layer zero (stages with 27 or more distinctions; checkpoints), the
 >   phrase "needed" (individual deletion), the chance of an order (an upper bound of about 10^-56 to 10^-39 too),
 >   credit (the order and its counts were the TWO-STACK referee's), and wording.
@@ -99,7 +100,7 @@
 
 | Rung | Verdict |
 | --- | --- |
-| Tower, second layer, by growth | **Grown with every law needed at the top** (35 laws, the referee; checked here) when the top may be bound by the actual states; with the middle crossings alone binding the top and every law needed, not found on these blocks (A339 must say which) |
+| Tower, second layer, by growth | **Grown with every law needed at the top** (35 laws, the referee; checked here) when the top may be bound by the actual states; with the middle crossings alone binding the top and every law needed, not found among the subsets of the 49-law stage on these blocks; a wider pool has one (`STRICT-FORM-20261202-001`) |
 | Tower, third layer, by repeating this substitution | **Impossible** (proved: 48 eight-law sets) |
 | Recursion | Not shown |
 

@@ -17,6 +17,7 @@ The other conditions are learned as in strict2.py and are each satisfied by ever
   C1 all 27 distinctions held (direct clauses);  C2 each of T7's seven crossings bound;  C4 faithful under the
   registered gate;  C5 connected by shared pairs.
 When the solver has no model left, no stage in the pool meets the conditions (certificate: the clauses).
+Every model has every law needed at the top once the selected laws bind the top (referee R1).
 Usage: strict4.py MODE [SEED]   MODE strict or d   (writes out/strict4_MODE[_SEED].json)"""
 import sys, json, itertools, time, random
 from pathlib import Path

@@ -1,0 +1,261 @@
+{
+  "stopped logs": {
+    "strict2_d": {
+      "log sha256": "4f3d4e8b19f9df52ae2186fa22da531e35a184a91604f032ed3006a28f0c64f4",
+      "log rows": 5,
+      "terminal rows": [],
+      "last progress row": {
+        "round": 250,
+        "laws": 125,
+        "new clauses": 2,
+        "clauses": 4491,
+        "seconds": 2.1
+      },
+      "clause instances counted including the last proposal": 4493,
+      "sampled proposal law count range": [
+        49,
+        125
+      ],
+      "sampled proposals with zero new clauses": 0,
+      "clause instances per second through last progress row": 2139.52
+    },
+    "strict2_strict": {
+      "log sha256": "2a4f4304d38bdbeb4083490614778a6297cc62af6c1c9172d0dcfdc371d5e890",
+      "log rows": 901,
+      "terminal rows": [],
+      "last progress row": {
+        "round": 45050,
+        "laws": 47,
+        "new clauses": 2,
+        "clauses": 1630361,
+        "seconds": 143.9
+      },
+      "clause instances counted including the last proposal": 1630363,
+      "sampled proposal law count range": [
+        42,
+        91
+      ],
+      "sampled proposals with zero new clauses": 0,
+      "clause instances per second through last progress row": 11329.83
+    },
+    "strict3_d": {
+      "log sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "log rows": 0,
+      "terminal rows": []
+    },
+    "strict3_strict": {
+      "log sha256": "95d177cf480b8171624bfb8a8a0ac84bda54c7ca5fb4ad42d41fcbbb5be2e186",
+      "log rows": 739,
+      "terminal rows": [],
+      "last progress row": {
+        "round": 14780,
+        "laws": 41,
+        "forced marks": 0,
+        "new clauses": 3,
+        "clauses learned": 85197,
+        "seconds": 844.3
+      },
+      "clause instances counted including the last proposal": 85200,
+      "sampled proposal law count range": [
+        23,
+        46
+      ],
+      "sampled proposals with zero new clauses": 0,
+      "clause instances per second through last progress row": 100.91
+    },
+    "strict4_d": {
+      "log sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "log rows": 0,
+      "terminal rows": []
+    },
+    "strict4_strict_timeout": {
+      "log sha256": "2f2235faca82c60d29c3918d53d7f6f43d0595526fa0caeb77a132fbed47719c",
+      "log rows": 11352,
+      "terminal rows": [],
+      "last progress row": {
+        "round": 113520,
+        "laws": 45,
+        "forced marks": 0,
+        "new clauses": 2,
+        "clauses learned": 261161,
+        "seconds": 2996.9
+      },
+      "clause instances counted including the last proposal": 261163,
+      "sampled proposal law count range": [
+        37,
+        133
+      ],
+      "sampled proposals with zero new clauses": 0,
+      "clause instances per second through last progress row": 87.14,
+      "kinds counted including the last proposal": {
+        "a crossing bound (some law chosen)": 261163
+      },
+      "only crossing clauses through last progress row": true
+    },
+    "strict5_strict_timeout": {
+      "log sha256": "3ff88255ff5840bb91286f429e13d6cb36406d51bf309312d22d5bf2fa43bccd",
+      "log rows": 16958,
+      "terminal rows": [],
+      "last progress row": {
+        "round": 169580,
+        "laws": 59,
+        "forced marks": 0,
+        "new clauses": 1,
+        "clauses learned": 346032,
+        "seconds": 3595.5
+      },
+      "clause instances counted including the last proposal": 346033,
+      "sampled proposal law count range": [
+        40,
+        93
+      ],
+      "sampled proposals with zero new clauses": 0,
+      "clause instances per second through last progress row": 96.24,
+      "kinds counted including the last proposal": {
+        "a crossing bound (some law chosen)": 346033
+      },
+      "only crossing clauses through last progress row": true
+    }
+  },
+  "other search logs": {
+    "strict6": {
+      "log sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "log rows": [],
+      "result file present": false
+    },
+    "strict3l": {
+      "log sha256": "6fa7a29ef17bf2d5111924f018af93317255cb864ceaeeba245be1f2cc3cdb56",
+      "log rows": [
+        {
+          "pool": 1188,
+          "clauses": 3104765,
+          "seconds": 0.9
+        }
+      ],
+      "result file present": false,
+      "recounted pool size": 1188,
+      "recounted input clauses": 3104765,
+      "upper laws": 44,
+      "upper law selection agrees with the gated model": true
+    }
+  },
+  "plain sampling clock": {
+    "by file": {
+      "sample2_0.log": {
+        "samples": 1000,
+        "strict": 0,
+        "seconds": 347.9
+      },
+      "sample2_1000.log": {
+        "samples": 1000,
+        "strict": 0,
+        "seconds": 381.8
+      },
+      "sample2_2000.log": {
+        "samples": 1000,
+        "strict": 0,
+        "seconds": 373.5
+      },
+      "sample2_3000.log": {
+        "samples": 1000,
+        "strict": 2,
+        "seconds": 358.7
+      },
+      "sample2_4000.log": {
+        "samples": 4000,
+        "strict": 3,
+        "seconds": 1704.2
+      },
+      "sample2_8000.log": {
+        "samples": 4000,
+        "strict": 2,
+        "seconds": 1747.3
+      }
+    },
+    "samples": 12000,
+    "strict hits": 7,
+    "sum of batch seconds": 4913.4,
+    "minutes per observed hit at this sampling weighting": 11.699
+  },
+  "upper word census": {
+    "top words with multiplicities under T7": {
+      "001": 18,
+      "011": 17,
+      "010": 18,
+      "101": 18,
+      "100": 17,
+      "110": 18
+    },
+    "number of broken laws on words with top 000": {
+      "7": 1,
+      "3": 16,
+      "5": 8,
+      "6": 3,
+      "4": 11,
+      "1": 11,
+      "2": 14
+    },
+    "words with top 000 breaking only the corresponding law": [
+      [
+        "000010001",
+        "010010001"
+      ],
+      [
+        "001010100"
+      ],
+      [
+        "001100010",
+        "100010001"
+      ],
+      [
+        "001100001"
+      ],
+      [
+        "010100001"
+      ],
+      [
+        "100001010"
+      ],
+      [
+        "100010000",
+        "100010010",
+        "100010100"
+      ]
+    ],
+    "total words breaking exactly one law at top 000": 11
+  },
+  "pool counts": {
+    "laws": 189,
+    "upper pairs": 15,
+    "upper pairs in two laws": 6,
+    "all pool pairs": 135,
+    "upper bound on steps from any founder": 66
+  },
+  "crossing clause counts": {
+    "block weight tuples counted": 262144,
+    "direct clause width histogram for one crossing": {
+      "27": 1,
+      "18": 9,
+      "12": 27,
+      "9": 27
+    },
+    "global minimum width by failed crossing": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      15,
+      12
+    ],
+    "raw states giving that minimum by failed crossing": [
+      7227,
+      135,
+      72,
+      6093,
+      261,
+      783,
+      4896
+    ]
+  }
+}

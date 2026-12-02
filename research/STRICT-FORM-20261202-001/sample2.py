@@ -1,4 +1,6 @@
-"""sample2.py: random least stages of the 189-law pool that bind all seven crossings, read against the strict form.
+"""sample2.py: one-pass deletion endpoints of the 189-law pool that keep all 27 distinctions and bind all seven
+crossings, read against the strict form.  (Referee R1: an endpoint is not always least: 6,484 of 12,000 are least for
+their binding alone; with connection kept, a later deletion can free an earlier law.)
 STRICT-FORM-20261202-001.
 
 Why.  The exact clause search (strict2.py) adds a clause of some 43 laws for each law found spare, about 12,000 clauses a

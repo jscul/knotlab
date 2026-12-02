@@ -1,4 +1,6 @@
-"""sample3.py: least stages of the 189-law pool that bind the top; those whose crossings alone bind the top are strict.
+"""sample3.py: one-pass deletion endpoints of the 189-law pool that keep all 27 distinctions and bind the top (3,072 of
+5,010 are least for that, referee R1).  The saved flag 'strict' means only "all seven crossings bound"; individual need
+is not rechecked there (it had zero hits).
 STRICT-FORM-20261202-001.
 
 A stage that binds the top and from which no law can go without freeing it has every law needed at the top.  If it also

@@ -9,11 +9,13 @@ The pool: the 27 possible laws (one distinction from each of the crossing's thre
 the 44 crossings, 1,188 laws.
 Conditions, as in strict7.py: every distinction held; each first-layer crossing bound by the laws under it (64
 clauses each); every chosen law needed at the top (one witness state of the 81 distinctions per pool law, whose top
-word is 000 and which keeps every other chosen law); connection by shared pairs and the registered gate learned by
-clauses from failed proposals (strict2.py's component and faithfulness clauses).
+word is 000 and which keeps every other chosen law).  Connection failures add clauses (strict2.py's component
+clauses).  The first connected proposal receives one registered gate check; a refusal ends the run (referee R1).
 Why a model is a strict three-layer stage: with every first-layer crossing bound, the first-layer readings keep S's
 laws, and S binds its seven crossings by their own laws whatever else holds, so the second-layer crossings are bound,
 and T7 binds the top from them; the witnesses make every law needed at the top.
+The exchange of two members of a first-layer block is broken by lex-leader clauses (sound: the conditions are
+unchanged by such exchanges).
 Usage: strict3l.py   (writes out/strict3l.json)"""
 import sys, json, time, itertools, random
 from pathlib import Path
@@ -92,6 +94,24 @@ def build():
                     cl.append([SEL[27 * c + k] for k in range(27)
                                if POOL[27 * c + k] == (p, q, r) or
                                (POOL[27 * c + k][0] != p and POOL[27 * c + k][1] != q and POOL[27 * c + k][2] != r)])
+    # symmetry: exchanging two members of a first-layer block maps the pool to itself and keeps every condition
+    # (lex-leader clauses for the exchanges (0 1) and (1 2) of each block, as in strict5.py)
+    pos = {l: i for i, l in enumerate(POOL)}
+    for f in range(27):
+        for u, v in ((0, 1), (1, 2)):
+            a, b = 3 * f + u, 3 * f + v
+            sw = {a: b, b: a}
+            perm = [pos[tuple(sw.get(x, x) for x in POOL[i])] for i in range(P)]
+            moved = [i for i in range(P) if perm[i] != i]
+            e = None
+            for i in moved:
+                j = perm[i]
+                pre = [] if e is None else [-e]
+                cl.append(pre + [SEL[i], -SEL[j]])
+                e2 = new()
+                cl.append(pre + [-SEL[i], -SEL[j], e2])
+                cl.append(pre + [SEL[i], SEL[j], e2])
+                e = e2
     return cl
 
 

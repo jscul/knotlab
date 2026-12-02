@@ -6,7 +6,8 @@ condition is written into the solver directly: for each of the 189 pool laws i, 
 distinctions; if law i is chosen, W_i's top word is 000 (complement symmetry: not-all-equal laws are closed under
 exchanging 0 and 1, so 000 stands for both equal words) and W_i keeps every other chosen law.  Such a W_i exists
 exactly when the stage without law i lets the top take an equal word, i.e. when law i is needed at the top.  So every
-model is a stage whose every law is needed at the top, and nothing else is excluded.
+model is a stage whose every law is needed at the top, once the selected laws bind the top (referee R1), and
+nothing else is excluded.
 Reading d: a law may instead be marked forced (f_i); then its witness is not required, and the rest of the stage must
 force it, learned by clauses (a state of the rest that breaks law i: some law breaking that state must be chosen).
 The other conditions are learned as in strict2.py and are each satisfied by every stage that meets them all:

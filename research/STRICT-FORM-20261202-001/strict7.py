@@ -4,7 +4,10 @@ advisor's direction 1 after this study's first draft.  STRICT-FORM-20261202-001.
 Binding each of T7's seven crossings by the laws under it alone is 64 fixed clauses per crossing (strict5.py, option
 direct): for each state of the crossing's nine distinctions with all three block majorities 0, some chosen law under
 it is broken there (complement symmetry covers majorities 1).  With the witness clauses (every chosen law needed at
-the top), every model is a strict stage, so "no model" is a certificate for this class, with no learned rounds.
+the top), the static clauses decide direct binding and individual top necessity up to member relabelling, with
+connection when requested; faithfulness is checked afterward (referee R1).  With connection off, a gate refusal adds
+only faithfulness clauses (no component clauses, which could discard valid stages); all four saved runs accepted their
+first proposal.
 Options: connection by shared pairs (reachability from one founder, exact: 188 steps), and the registered gate (when
 on, a model that the gate refuses adds strict2's faithfulness clauses and the solver is asked again).
 Usage: strict7.py CONN GATE   CONN, GATE in on, off   (writes out/strict7_CONN_GATE.json)"""
@@ -31,7 +34,7 @@ if __name__ == '__main__':
         S = [i for i in range(P) if SEL[i] in m]
         faithful = S2.order2.registered([POOL[i] for i in S])
         if gate and not faithful:
-            cls = S5.check(S, [], 'strict')
+            cls = S5.check(S, [], 'strict', conn=conn)
             if not cls:
                 res['found'] = None; res['note'] = 'gate refused but no clause found'; res['stage'] = S
                 break

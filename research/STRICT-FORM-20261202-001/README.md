@@ -16,11 +16,12 @@ it is a legal growth order.
 
 ## What was run
 
-- `strict2.py`: a solver over the 189 choices, every condition learned by clauses from failed candidates. "Needed at
-  the top" produced clauses of about 43 laws, some 12,000 a second; stopped at 1.6 million clauses (`out/stopped/`).
-- `sample2.py`: least stages binding all seven crossings, by deletion from the whole pool in a seeded random order
-  (also keeping connection). `sample3.py`: least stages binding the top (a least top-binder that also binds all seven
-  crossings is strict). `closure.py`: a stage's forced three-place relations added as knots (reading d).
+- `strict2.py`: a solver over the 189 choices, every condition learned by clauses from failed candidates. The last
+  strict checkpoint counts 1,630,363 clause instances through proposal 45,050 at 143.9 seconds, across clause kinds;
+  widths were not logged. Stopped (`out/stopped/`).
+- `sample2.py`: one-pass deletion endpoints preserving all 27 distinctions and all seven crossings, in a seeded random
+  order (also keeping connection). `sample3.py`: one-pass endpoints preserving all 27 distinctions and the top's
+  binding. Endpoints are not always least (referee R1). `closure.py`: a stage's forced three-place relations added as knots (reading d).
 - `strict3.py`: "needed at the top" written into the solver with one witness state per law (exact). `strict4.py`:
   also connection by shared pairs written in (reachability from one founder law), crossing clauses taken from a state
   breaking the fewest pool laws (MaxSAT), and the kinds of learned clauses counted.

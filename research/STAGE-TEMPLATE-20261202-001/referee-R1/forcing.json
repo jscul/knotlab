@@ -1,0 +1,1801 @@
+{
+  "stage": "N7 is the seven-law pattern containing 000 and its six one-place changes. Distinctions such as A01 name group A, first slot 0, last slot 1. A cover is indexed by its three first slots.",
+  "gate": "Independent exact check for three disjoint groups and not-all-equal laws. Explicit group assignments cover singletons, pairs and mixed words. Remaining projections are checked by SAT.",
+  "four-law lemma": {
+    "assignments tested on six distinct names": 64,
+    "assignments satisfying all four": 18,
+    "target words": [
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ],
+    "other triples across the paired names with the same six words": 4,
+    "each single deletion allows 000": true,
+    "all partitions of the six names checked": 203,
+    "partitions invalidating the implication": 0,
+    "identifications allowed by three groups": 8,
+    "target already a premise": 7
+  },
+  "candidate certificates at the retained hub": [
+    {
+      "offer": "A00 B01 C01",
+      "places changed": 2,
+      "premises": [
+        "A00 B01 C01",
+        "A00 B00 C00",
+        "A10 B01 C00",
+        "A10 B00 C01"
+      ],
+      "outside triple forced": "A10 B01 C01",
+      "states satisfying premises": 18,
+      "outside triple admits 000 using the first four premises": false,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A00 B01 C02",
+      "places changed": 2,
+      "premises": [
+        "A00 B01 C02",
+        "A00 B00 C00",
+        "A10 B01 C00",
+        "A10 B00 C02"
+      ],
+      "outside triple forced": "A10 B01 C02",
+      "states satisfying premises": 18,
+      "outside triple admits 000 using the first four premises": false,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A00 B02 C01",
+      "places changed": 2,
+      "premises": [
+        "A00 B02 C01",
+        "A00 B00 C00",
+        "A10 B02 C00",
+        "A10 B00 C01"
+      ],
+      "outside triple forced": "A10 B02 C01",
+      "states satisfying premises": 18,
+      "outside triple admits 000 using the first four premises": false,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A00 B02 C02",
+      "places changed": 2,
+      "premises": [
+        "A00 B02 C02",
+        "A00 B00 C00",
+        "A10 B02 C00",
+        "A10 B00 C02"
+      ],
+      "outside triple forced": "A10 B02 C02",
+      "states satisfying premises": 18,
+      "outside triple admits 000 using the first four premises": false,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A01 B00 C01",
+      "places changed": 2,
+      "premises": [
+        "A01 B00 C01",
+        "A00 B00 C00",
+        "A01 B10 C00",
+        "A00 B10 C01"
+      ],
+      "outside triple forced": "A01 B10 C01",
+      "states satisfying premises": 18,
+      "outside triple admits 000 using the first four premises": false,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A01 B00 C02",
+      "places changed": 2,
+      "premises": [
+        "A01 B00 C02",
+        "A00 B00 C00",
+        "A01 B10 C00",
+        "A00 B10 C02"
+      ],
+      "outside triple forced": "A01 B10 C02",
+      "states satisfying premises": 18,
+      "outside triple admits 000 using the first four premises": false,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A01 B01 C00",
+      "places changed": 2,
+      "premises": [
+        "A01 B01 C00",
+        "A00 B00 C00",
+        "A01 B00 C10",
+        "A00 B01 C10"
+      ],
+      "outside triple forced": "A01 B01 C10",
+      "states satisfying premises": 18,
+      "outside triple admits 000 using the first four premises": false,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A01 B01 C01",
+      "places changed": 3,
+      "premises": [
+        "A01 B01 C01",
+        "A00 B00 C00",
+        "A01 B00 C10",
+        "A00 B01 C10",
+        "A01 B10 C00",
+        "A00 B10 C01"
+      ],
+      "outside triple forced": "A01 B01 C10",
+      "states satisfying premises": 40,
+      "outside triple admits 000 using the first four premises": true,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A01 B01 C02",
+      "places changed": 3,
+      "premises": [
+        "A01 B01 C02",
+        "A00 B00 C00",
+        "A01 B00 C10",
+        "A00 B01 C10",
+        "A01 B10 C00",
+        "A00 B10 C02"
+      ],
+      "outside triple forced": "A01 B01 C10",
+      "states satisfying premises": 40,
+      "outside triple admits 000 using the first four premises": true,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A01 B02 C00",
+      "places changed": 2,
+      "premises": [
+        "A01 B02 C00",
+        "A00 B00 C00",
+        "A01 B00 C10",
+        "A00 B02 C10"
+      ],
+      "outside triple forced": "A01 B02 C10",
+      "states satisfying premises": 18,
+      "outside triple admits 000 using the first four premises": false,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A01 B02 C01",
+      "places changed": 3,
+      "premises": [
+        "A01 B02 C01",
+        "A00 B00 C00",
+        "A01 B00 C10",
+        "A00 B02 C10",
+        "A01 B10 C00",
+        "A00 B10 C01"
+      ],
+      "outside triple forced": "A01 B02 C10",
+      "states satisfying premises": 40,
+      "outside triple admits 000 using the first four premises": true,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A01 B02 C02",
+      "places changed": 3,
+      "premises": [
+        "A01 B02 C02",
+        "A00 B00 C00",
+        "A01 B00 C10",
+        "A00 B02 C10",
+        "A01 B10 C00",
+        "A00 B10 C02"
+      ],
+      "outside triple forced": "A01 B02 C10",
+      "states satisfying premises": 40,
+      "outside triple admits 000 using the first four premises": true,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A02 B00 C01",
+      "places changed": 2,
+      "premises": [
+        "A02 B00 C01",
+        "A00 B00 C00",
+        "A02 B10 C00",
+        "A00 B10 C01"
+      ],
+      "outside triple forced": "A02 B10 C01",
+      "states satisfying premises": 18,
+      "outside triple admits 000 using the first four premises": false,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A02 B00 C02",
+      "places changed": 2,
+      "premises": [
+        "A02 B00 C02",
+        "A00 B00 C00",
+        "A02 B10 C00",
+        "A00 B10 C02"
+      ],
+      "outside triple forced": "A02 B10 C02",
+      "states satisfying premises": 18,
+      "outside triple admits 000 using the first four premises": false,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A02 B01 C00",
+      "places changed": 2,
+      "premises": [
+        "A02 B01 C00",
+        "A00 B00 C00",
+        "A02 B00 C10",
+        "A00 B01 C10"
+      ],
+      "outside triple forced": "A02 B01 C10",
+      "states satisfying premises": 18,
+      "outside triple admits 000 using the first four premises": false,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A02 B01 C01",
+      "places changed": 3,
+      "premises": [
+        "A02 B01 C01",
+        "A00 B00 C00",
+        "A02 B00 C10",
+        "A00 B01 C10",
+        "A02 B10 C00",
+        "A00 B10 C01"
+      ],
+      "outside triple forced": "A02 B01 C10",
+      "states satisfying premises": 40,
+      "outside triple admits 000 using the first four premises": true,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A02 B01 C02",
+      "places changed": 3,
+      "premises": [
+        "A02 B01 C02",
+        "A00 B00 C00",
+        "A02 B00 C10",
+        "A00 B01 C10",
+        "A02 B10 C00",
+        "A00 B10 C02"
+      ],
+      "outside triple forced": "A02 B01 C10",
+      "states satisfying premises": 40,
+      "outside triple admits 000 using the first four premises": true,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A02 B02 C00",
+      "places changed": 2,
+      "premises": [
+        "A02 B02 C00",
+        "A00 B00 C00",
+        "A02 B00 C10",
+        "A00 B02 C10"
+      ],
+      "outside triple forced": "A02 B02 C10",
+      "states satisfying premises": 18,
+      "outside triple admits 000 using the first four premises": false,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A02 B02 C01",
+      "places changed": 3,
+      "premises": [
+        "A02 B02 C01",
+        "A00 B00 C00",
+        "A02 B00 C10",
+        "A00 B02 C10",
+        "A02 B10 C00",
+        "A00 B10 C01"
+      ],
+      "outside triple forced": "A02 B02 C10",
+      "states satisfying premises": 40,
+      "outside triple admits 000 using the first four premises": true,
+      "each listed premise needed for this certificate": true
+    },
+    {
+      "offer": "A02 B02 C02",
+      "places changed": 3,
+      "premises": [
+        "A02 B02 C02",
+        "A00 B00 C00",
+        "A02 B00 C10",
+        "A00 B02 C10",
+        "A02 B10 C00",
+        "A00 B10 C02"
+      ],
+      "outside triple forced": "A02 B02 C10",
+      "states satisfying premises": 40,
+      "outside triple admits 000 using the first four premises": true,
+      "each listed premise needed for this certificate": true
+    }
+  ],
+  "all short forcing certificates for representative offers": [
+    {
+      "offer": "A01 B01 C00",
+      "total premises including offer": 4,
+      "choices": 12341,
+      "force an unheld triple": 2,
+      "force an unheld triple outside the hole": 2
+    },
+    {
+      "offer": "A01 B01 C01",
+      "total premises including offer": 4,
+      "choices": 12341,
+      "force an unheld triple": 0,
+      "force an unheld triple outside the hole": 0
+    },
+    {
+      "offer": "A01 B01 C01",
+      "total premises including offer": 5,
+      "choices": 123410,
+      "force an unheld triple": 0,
+      "force an unheld triple outside the hole": 0
+    }
+  ],
+  "subsets with the own law kept": [
+    {
+      "outer slots": [
+        0,
+        0,
+        0
+      ],
+      "named subsets tested": 64,
+      "named subsets admitted": 64,
+      "named subsets binding the crossing": 0,
+      "single named additions tested": 192,
+      "single named additions admitted": 192,
+      "outside-pattern offers tested": 1280,
+      "outside-pattern offers admitted": 0,
+      "admitted at every tested subset (last slots)": [],
+      "admitted after the exact named refill (last slots)": [],
+      "all offers meet an initially held distinction": true
+    },
+    {
+      "outer slots": [
+        0,
+        0,
+        1
+      ],
+      "named subsets tested": 64,
+      "named subsets admitted": 64,
+      "named subsets binding the crossing": 0,
+      "single named additions tested": 192,
+      "single named additions admitted": 192,
+      "outside-pattern offers tested": 1280,
+      "outside-pattern offers admitted": 768,
+      "admitted at every tested subset (last slots)": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ],
+      "admitted after the exact named refill (last slots)": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ],
+      "all offers meet an initially held distinction": true
+    },
+    {
+      "outer slots": [
+        0,
+        0,
+        2
+      ],
+      "named subsets tested": 64,
+      "named subsets admitted": 64,
+      "named subsets binding the crossing": 0,
+      "single named additions tested": 192,
+      "single named additions admitted": 192,
+      "outside-pattern offers tested": 1280,
+      "outside-pattern offers admitted": 768,
+      "admitted at every tested subset (last slots)": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ],
+      "admitted after the exact named refill (last slots)": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ],
+      "all offers meet an initially held distinction": true
+    },
+    {
+      "outer slots": [
+        0,
+        1,
+        0
+      ],
+      "named subsets tested": 64,
+      "named subsets admitted": 64,
+      "named subsets binding the crossing": 0,
+      "single named additions tested": 192,
+      "single named additions admitted": 192,
+      "outside-pattern offers tested": 1280,
+      "outside-pattern offers admitted": 768,
+      "admitted at every tested subset (last slots)": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "admitted after the exact named refill (last slots)": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "all offers meet an initially held distinction": true
+    },
+    {
+      "outer slots": [
+        0,
+        2,
+        0
+      ],
+      "named subsets tested": 64,
+      "named subsets admitted": 64,
+      "named subsets binding the crossing": 0,
+      "single named additions tested": 192,
+      "single named additions admitted": 192,
+      "outside-pattern offers tested": 1280,
+      "outside-pattern offers admitted": 768,
+      "admitted at every tested subset (last slots)": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "admitted after the exact named refill (last slots)": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "all offers meet an initially held distinction": true
+    },
+    {
+      "outer slots": [
+        1,
+        0,
+        0
+      ],
+      "named subsets tested": 64,
+      "named subsets admitted": 64,
+      "named subsets binding the crossing": 0,
+      "single named additions tested": 192,
+      "single named additions admitted": 192,
+      "outside-pattern offers tested": 1280,
+      "outside-pattern offers admitted": 768,
+      "admitted at every tested subset (last slots)": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "admitted after the exact named refill (last slots)": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "all offers meet an initially held distinction": true
+    },
+    {
+      "outer slots": [
+        2,
+        0,
+        0
+      ],
+      "named subsets tested": 64,
+      "named subsets admitted": 64,
+      "named subsets binding the crossing": 0,
+      "single named additions tested": 192,
+      "single named additions admitted": 192,
+      "outside-pattern offers tested": 1280,
+      "outside-pattern offers admitted": 768,
+      "admitted at every tested subset (last slots)": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "admitted after the exact named refill (last slots)": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "all offers meet an initially held distinction": true
+    }
+  ],
+  "class used in the order check": "Independent renamings of the slots and permutations of the groups take the seven named triples to all seven triples differing in at most one slot from a chosen center. Exactly seven centers among the 27 give a class member containing the held own law.",
+  "order check by exact seven-law class member, own law kept": [
+    {
+      "outer slots": [
+        0,
+        0,
+        0
+      ],
+      "final candidates": [
+        {
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "admitted": true,
+          "G possible": true,
+          "B possible": true,
+          "crossing free at the end": true,
+          "admitted further offers at end": 0
+        },
+        {
+          "center": [
+            0,
+            0,
+            1
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            0,
+            0,
+            2
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            0,
+            2,
+            0
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            1,
+            0,
+            0
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            2,
+            0,
+            0
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        }
+      ]
+    },
+    {
+      "outer slots": [
+        0,
+        0,
+        1
+      ],
+      "final candidates": [
+        {
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "center": [
+            0,
+            0,
+            1
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "center": [
+            0,
+            0,
+            2
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "center": [
+            0,
+            1,
+            1
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            0,
+            2,
+            1
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            1,
+            0,
+            1
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            2,
+            0,
+            1
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        }
+      ]
+    },
+    {
+      "outer slots": [
+        0,
+        0,
+        2
+      ],
+      "final candidates": [
+        {
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "center": [
+            0,
+            0,
+            1
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "center": [
+            0,
+            0,
+            2
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "center": [
+            0,
+            1,
+            2
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            0,
+            2,
+            2
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            1,
+            0,
+            2
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            2,
+            0,
+            2
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        }
+      ]
+    },
+    {
+      "outer slots": [
+        0,
+        1,
+        0
+      ],
+      "final candidates": [
+        {
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "center": [
+            0,
+            1,
+            1
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            0,
+            1,
+            2
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            0,
+            2,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "center": [
+            1,
+            1,
+            0
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            2,
+            1,
+            0
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        }
+      ]
+    },
+    {
+      "outer slots": [
+        0,
+        2,
+        0
+      ],
+      "final candidates": [
+        {
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "center": [
+            0,
+            1,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "center": [
+            0,
+            2,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "center": [
+            0,
+            2,
+            1
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            0,
+            2,
+            2
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            1,
+            2,
+            0
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            2,
+            2,
+            0
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        }
+      ]
+    },
+    {
+      "outer slots": [
+        1,
+        0,
+        0
+      ],
+      "final candidates": [
+        {
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "center": [
+            1,
+            0,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "center": [
+            1,
+            0,
+            1
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            1,
+            0,
+            2
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            1,
+            1,
+            0
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            1,
+            2,
+            0
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            2,
+            0,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "outer slots": [
+        2,
+        0,
+        0
+      ],
+      "final candidates": [
+        {
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "center": [
+            1,
+            0,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "center": [
+            2,
+            0,
+            0
+          ],
+          "admitted": true,
+          "G possible": false,
+          "B possible": false,
+          "crossing free at the end": true,
+          "admitted further offers at end": 8,
+          "an unavoidable additional offer (last slots)": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "center": [
+            2,
+            0,
+            1
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            2,
+            0,
+            2
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            2,
+            1,
+            0
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        },
+        {
+          "center": [
+            2,
+            2,
+            0
+          ],
+          "admitted": false,
+          "G possible": false,
+          "B possible": false
+        }
+      ]
+    }
+  ],
+  "missing named laws and the initial state": [
+    {
+      "law": "A00 B00 C01",
+      "000 allowed at start": true,
+      "000 allowed with all other 48 laws present": true
+    },
+    {
+      "law": "A00 B00 C02",
+      "000 allowed at start": true,
+      "000 allowed with all other 48 laws present": true
+    },
+    {
+      "law": "A00 B01 C00",
+      "000 allowed at start": true,
+      "000 allowed with all other 48 laws present": true
+    },
+    {
+      "law": "A00 B02 C00",
+      "000 allowed at start": true,
+      "000 allowed with all other 48 laws present": true
+    },
+    {
+      "law": "A01 B00 C00",
+      "000 allowed at start": true,
+      "000 allowed with all other 48 laws present": true
+    },
+    {
+      "law": "A02 B00 C00",
+      "000 allowed at start": true,
+      "000 allowed with all other 48 laws present": true
+    }
+  ],
+  "hub cover without a kept law": {
+    "hub admissible when offered first": true,
+    "admitted nonpattern first offers (last slots)": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ]
+  },
+  "upper readings of the intact stage": {
+    "values by group and last slot": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "satisfied named raw laws at height two": 49,
+    "first-level zero majorities": 9,
+    "prescribed crossings admitting 000": 7,
+    "top words": 8,
+    "construction": "At every positive height apply the base state to the last slot. Every raw law reads a base law. Every first majority is zero, as are all later majorities. Complementation gives 111. Constant unequal group values give the six mixed words."
+  }
+}

@@ -7200,10 +7200,13 @@ evidence: results and their status come from the records each entry links.
   the kept law are told; only what is kept is left to the gate.
 - **Why.** The least set-up in which no pattern is read or written: the rest of the stage is the only template, and the
   gate the only judge (A244's copier as a pattern growth makes, the owner's generator idea).
-- **Rests on it.** "The gate alone never refills a strict cover", the containment rise through covers sharing two
-  blocks, and N7's forced hub refill.
+- **Rests on it.** "The gate alone never refills a strict cover" (under these schedules; the stopping rule precludes a
+  class return), the containment rise through covers sharing two blocks (confirmed under the tested conditions only),
+  and N7's hub refill (guaranteed in every order with the hub law kept).
 - **Challenge.** Offer triples beyond the hole's blocks; a grown stage instead of a built one; holes of two covers; the
   taking-up gate in place of the refusing one (the advisor's direction 1). The model is not expected to tell the hole or
   the pool.
 - **History.**
+  - 2026-12-02 · Narrowed after the study's referee (R1, confirmed with fixes): the claims it rests on bounded to the
+    tested schedules and conditions.
   - 2026-12-02 · Entered with `STAGE-TEMPLATE-20261202-001`.

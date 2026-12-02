@@ -1,12 +1,14 @@
 # The stage as the template — what stands
 
 `STAGE-TEMPLATE-20261202-001`. An exploratory study, not frozen, bounded to one question by the coordinator
-(`README.md`); results in `out/`. **Referee pending.**
+(`README.md`); results in `out/`. **Refereed** ([referee-R1/report.md](referee-R1/report.md)): confirmed with
+fixes, no Block; the narrowings are folded in below on 2 December 2026 (`docs/CORRECTIONS.md`).
 
 **Answer: no. With no copying rule, the gate alone does not refill a strict stage's missing cover with the stage's
-pattern; it keeps a maximal set of 12 to 18 laws instead. The one exact refill found is forced, not copied, and it is in
-a pattern whose tower binds nothing.** A positive here would have been the nearest thing yet to a copier made by
-growth (A244); what was found is a part fixed by the rest of the stage.
+pattern; it stops at 12 to 18 laws, where no single eligible addition passes. The one exact refill found is forced by
+the offer process, not copied, and it is in a pattern whose prescribed upper majorities are free.** A positive here
+would have been the nearest thing yet to a copier made by growth (A244); what was found is a part the offer process
+fixes from the rest of the stage.
 - **The test.** A built strict two-layer stage R² has the cover under one knot removed (its own law kept). Every triple
   on that knot's three blocks is offered in a random order, and the registered gate alone decides what is kept (arm G,
   passes until nothing more is kept). Arm B instead stops once the knot's block majorities are bound, which reads the
@@ -14,27 +16,39 @@ growth (A244); what was found is a part fixed by the rest of the stage.
   no-template baseline.
 - **The strict patterns never come back.** Under arm G no strict cover returned by name or by class for P6, S6, F5 or
   the seven-law class (500 seeds each; P6 and F5 also at height 3, 40 each), and the kept set was never least: 12 to 18
-  laws. Under arm B, R's class came back only for F5, in 2 of 500 seeds, which are the same two seeds with no template
-  (F5's arm B runs equal its no-template runs row by row).
+  laws; the stopping rule precludes a class return (of 1,464 compatible hole and class-member pairs for the strict
+  patterns at height 2, 398 fail the gate and all 1,066 others admit another offer, the referee), and at every F5 hole
+  all 27 laws together pass, so the stop is the schedule's, not a largest set. Under arm B, R's class came back only for
+  F5, in seeds 136 and 500, both strict stages, neither by name; they are the same two seeds with no template (F5's arm B
+  ends at the founder's final named set in all 500 pairs, despite 172 different first offers).
 - **The template does bias the gate, through covers that share two blocks with the hole.** Under arm G the kept set
   holds the removed cover in 256 of 500 seeds for P6, 312 for S6, 86 for the seven-law class and 16 for F5, against 43,
   44, 11 and 21 with no template. By cover, the rise follows how many neighbouring covers share two of the hole's blocks
   (the advisor's prediction, counted from the rows): none for F5 (16 against 21), and for the seven-law class 1 of 72
-  where no cover shares two blocks, 4 to 9 of about 71 where one does, 24 and 34 of 71 where two do. That the effect runs
-  only through such covers is a conjecture.
-- **One exact refill: N7's hub.** N7 is (0,3,6) with the six laws that differ from it in one place, and its tower binds
-  nothing (a control where no tower should arise). When the hole is the hub's cover and the hub's own law is kept, both
-  arms return N7's cover exactly by name in 28 of 28 seeds; no other N7 cover ever returns, and with nothing kept 1 of 28.
-  It is forced in every order (checked: every one of the 64 subsets of the six one-place laws is admitted, and every
-  one of the 20 other triples is refused with each, 1,344 gate calls; `out/n7_hub.json`). The advisor's argument: four
-  laws (x′,y,z′), (x,y′,z′), (x,y,z), (x′,y′,z) force (x′,y′,z′) to be not all equal; each wrong triple, with the kept
-  hub law and two laws of a neighbouring cover sharing two blocks, forces a triple outside the hole that no knot holds,
-  so the gate refuses it.
-- **Arm B gives founder-alone refills, and some strict stages of mixed classes.** Least refills under arm B: 32 of 500
-  (P6), 26 (S6), 32 (F5), 24 (the seven-law class), against 42, 37, 32 and 33 with no template (about two standard
-  deviations lower for P6, S6 and C7 pooled; plainly lower only for T7, 1 of 200 against 12, and N7, 3 against 19). The
-  whole stage is strict in 19 (P6), 19 (S6) and 16 (F5) seeds, with a refill of another class: strict two-layer stages
-  with one foreign cover, read at height 2 only. For F5 these are founder-alone least covers placed under one knot.
+  where no cover shares two blocks, 4 to 9 of about 71 where one does, 24 and 34 of 71 where two do. Under the tested
+  conditions the referee confirms it: with offer eligibility matched to the template but only the founder's law
+  constraining the gate, containment stays at the founder's level (42, 47, 16, 10), and for the seven-law class's holes
+  with zero, one and two such neighbours the template gives 1/72, 27/286 and 58/142 against 2/72, 9/286 and 0/142;
+  keeping only those neighbours reproduced every full-template named result in 2,400 paired runs, and removing them
+  reproduced every local-only result. Beyond these patterns and this schedule it is not claimed.
+- **One exact refill: N7's hub.** N7 is (0,3,6) with the six laws that differ from it in one place; its prescribed
+  upper majorities are free (a control where no strict tower should arise), though its knots bind. When the hole is the
+  hub's cover and the hub's own law is kept, both arms return N7's cover exactly by name in 28 of 28 seeds; no other N7
+  cover returns (0 of 172 other holes in each arm), and with nothing kept 1 of 28 (seed 126). It is guaranteed in every
+  order with the hub law kept (checked: every one of the 64 subsets of the six one-place laws is admitted, and every one
+  of the 20 other triples is refused with each, 1,344 gate calls; `out/n7_hub.json`; the referee adds all 192 correct
+  single additions pass and 0 of 1,280 wrong ones). The advisor's four-law lemma ((x′,y,z′), (x,y′,z′), (x,y,z),
+  (x′,y′,z) force (x′,y′,z′) to be not all equal) explains the 12 wrong triples that change two places: with the kept
+  hub law and two laws of a neighbouring cover sharing two blocks they force an unheld triple outside the hole. For the
+  8 that change three places no four or five premises suffice (0 of 12,341 and 0 of 123,410 choices); six premises using
+  two neighbouring covers do (the referee). "Fixed by the rest" describes the offer process: each missing law is still
+  not implied (it allows 000 with the other 48 laws present).
+- **Arm B: least refills a little rarer with the template, and some strict stages of mixed classes.** Least refills
+  under arm B: 32 of 500 (P6), 26 (S6), 32 (F5), 24 (the seven-law class), against 42, 37, 32 and 33 with no template;
+  paired by seed, P6, S6 and C7 together give 82 against 112, with 15 template-only and 45 founder-only (the referee);
+  T7 1 of 200 against 12, N7 3 against 19. The whole stage is strict in 19 (P6), 19 (S6) and 16 (F5) seeds: with a
+  refill of a foreign class in 19, 19 and 14 (F5's other 2 are its own class), and with a refill least on its own in 13,
+  14 and 16. These are strict two-layer stages with one foreign cover, read at height 2 only.
 
 ## Runs
 
@@ -60,19 +74,19 @@ growth (A244); what was found is a part fixed by the rest of the stage.
 
 | Question | Verdict |
 | --- | --- |
-| A copier made by growth (A244) | **Not found.** The hub's return takes no input (what returns is fixed by the stage), leaves nothing twice (seven covers before the removal, seven after), and the place is told. It is a part fixed by the rest (the advisor) |
+| A copier made by growth (A244) | **Untested in A244's form, and not found here.** No separate input meets a copier and leaves two copies (the referee). The hub's return takes no input (what returns is fixed by the stage through the offer process), leaves nothing twice (seven covers before the removal, seven after), and the place is told |
 | Repetition (A333) | Not this either: nothing regrows round by round; one filling at one layer |
-| Tower | Strict two-layer stages with one foreign cover arise under arm B, from founder-alone least refills; height 2 only |
+| Tower | Strict two-layer stages arise under arm B, 54 in 2,000 strict-template runs, 52 with one foreign cover; height 2 only |
 | What is told | The built stage (43 of N7²'s 49 laws, or R² less a cover), the hole and its three blocks, the offer of every triple on them, the kept law, and which cover is tested; arm B also its stop |
 
 ## Position and next directions
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt — the stage as the template | **Status:** Answered (referee pending) | The gate alone never refills a strict cover; it is biased toward the missing laws through covers sharing two blocks; one exact forced refill, in a pattern that binds nothing |
+| This attempt — the stage as the template | **Status:** Answered (refereed, confirmed with fixes) | The gate alone never refills a strict cover under these schedules; it is biased toward the missing laws through covers sharing two blocks; one exact refill guaranteed by the offer process, in a pattern whose upper majorities are free |
 | Local direction — the gate as the only copier | Narrowed | What the gate can force is a part fixed by neighbours sharing two blocks; the strict patterns have too few such neighbours |
 | Broader exploration — a copier made by growth (A244) | Narrowed | Forcing across covers is the one mechanism seen; under the refusing gate it can only refuse |
-| Long-term goal — G18 Comparing growth laws | Obstruction learned | Neither copying rules (COPY-COVER, COPY-REPAIR) nor the gate alone carries a strict pattern from one cover to another |
+| Long-term goal — G18 Comparing growth laws | Obstruction learned | The copying rule carries a told strict pattern through height 3 (COPY-COVER), but the gate alone does not carry a stage's strict pattern into a hole |
 
 **Next step:** Research directions — the coordinator pauses here.
 
@@ -89,8 +103,11 @@ the records; its table and ratings as it gave them, the last column shortened), 
 
 - **#1.** It turns the one mechanism found (four laws forcing a fifth across covers sharing two blocks) from a refusal
   into a birth, so that growth itself would copy. Its first step is 20 gate calls. The thread adds: TAKE-UP's laying
-  rule already lays implied knots, so the record should be searched before running; and the copy would again be of a
-  pattern (N7) whose tower binds nothing unless a binding pattern has such neighbours.
+  rule already lays implied knots without changing the allowed states (its Lemma 2), so the record should be searched
+  before running; on intact N7 each two-place change implies its slots in two other covers, but each three-place change
+  implies nine triples and repeats its slots in no other cover (the referee); and the copy would again be of a pattern
+  (N7) whose upper majorities are free unless a binding pattern has such neighbours. One refill supplies no
+  round-by-round repetition or feedback (A333).
 - **#3.** Checked against the rows: the containment rise by cover for the seven-law class matches the two-block count
   (1 of 72 with none, 24 and 34 of 71 with two).
 - **Where the thread differs.** Nowhere on the ratings. The advisor's checks are folded in: R's class does return for F5
@@ -99,21 +116,25 @@ the records; its table and ratings as it gave them, the last column shortened), 
 
 **STOP** on this line's question, as the coordinator set it. Settled: with no copying rule, the registered gate alone
 does not carry a strict stage's pattern into a missing cover; it is biased toward the missing laws through neighbouring
-covers that share two blocks, and it forces an exact refill only where every wrong triple is caught that way (N7's hub),
-in a pattern whose tower binds nothing. Open for the stock-take: taking up as the copying step (#1), or heritable
+covers that share two blocks (under the tested conditions), and the offer process fixes an exact refill only where
+every wrong triple is caught through such neighbours (N7's hub, given its own law), in a pattern whose prescribed upper
+majorities are free. Open for the stock-take: taking up as the copying step (#1), or heritable
 variation inside a strict tower (#2).
 
-**Corrections:** none.
+**Corrections:** none at the close. After the referee: five narrowings (N7's forcing, the stop, containment, strict
+stages and rates, copying and prior work), no Block, `docs/CORRECTIONS.md`.
 **Goals:** G18 checkpoint row added.
 **Assumptions:** A346 added (the template test's built stage, hole, pool and kept law, a scaffold).
 **Scaffolds:**
 - The template's pattern and height: P6, S6, F5 and the seven-law class at height 2; P6 and F5 at height 3; the result
-  (no strict refill) holds under each.
+  (no strict cover returns under arm G) holds under each.
 - Which cover is removed: every cover in turn by seed; the result depends on it (N7's hub only; the containment rise by
   cover follows the two-block count).
 - The kept law: own, (w,(0,3,6)) and nothing: containment for P6 is similar (256/500, 109/200, 92/200); N7's exact
-  refill needs the hub law kept (28 of 28 against 1 of 28).
-- The schedule and stop: arm G (gate only) and arm B (stop at binding): no strict refill under either.
+  refill is guaranteed with the hub law kept (28 of 28 against 1 of 28 without).
+- The schedule and stop: arm G (gate only, retrying offers in passes: a refusal was later kept in 255 runs) and arm B
+  (stop at binding, each offer tried once; it exhausted the pool in 645 of 5,200 runs): no strict cover by name under
+  either; R's class twice under arm B, for F5, as with no template.
 - The offer pool (triples with one member in each of the hole's blocks) and the uniform order: not varied.
 **Basket:** `WIDENING-ROSTERS-20261125-001#1`, `LINKED-UNDER-CAP-20261126-001#1`, `TWO-RECEPTIONS-20261126-001#1`
 (none about copying); taken: `COPY-REPAIR-20261202-001#2` (this study).
@@ -154,3 +175,9 @@ I agree with the ratings. #1's first step is about 20 gate calls.
 **Corrections:** none. **Goals:** G18 row added. **Assumptions:** A346 added (built stage, hole, pool, kept law). **Scaffolds:** varied, and the result held: template pattern and height, kept law, schedule and stop; N7's refill needs the hub law kept. Varied, and the result changed: which cover is removed (only N7's hub returns). Not varied: the offer pool and order.
 
 [Decision record](https://github.com/jscul/knotlab/blob/main/research/STAGE-TEMPLATE-20261202-001/decision.md)
+
+**Corrected after the referee (2 December 2026).** The report above is kept as sent. "It keeps a set of 12 to 18 laws" is
+where no single eligible addition passes, not a largest set; "the tower binds nothing" is "its prescribed upper
+majorities are free"; the four-law argument covers the 12 two-place wrong triples, six premises the other 8; "the gate
+alone" carrying nothing holds for the hole under these schedules, while the copying rule carries a told strict pattern;
+the two-block bias is confirmed under the tested conditions only. All in `docs/CORRECTIONS.md`.

@@ -16,7 +16,7 @@ still told?
 ## The test and its pieces (scaffolds)
 
 `template.py`: start from R^h (the words of h laws of R), remove the laws (w, l) for one word w and every l in R except
-the kept law, and offer the slot triples on w's three blocks that the stage lacks, each once it meets a held distinction
+the kept law, and offer the slot triples on w's three blocks that the stage lacks, once each meets a held distinction
 (one-distinction births, A342), each kept if the registered gate admits the stage with it.
 
 | Piece | Used | Changed to |
@@ -24,7 +24,7 @@ the kept law, and offer the slot triples on w's three blocks that the stage lack
 | The template | P6², S6², F5², C7² (strict) | P6³, F5³; controls P6-3², P6+², T7², N7²; no template (`--empty`: only the kept law on the blocks) |
 | Which cover is removed | Cover index = seed mod the number of words | Every cover in turn, by seed |
 | The kept law | `own`: (w, last letter of w), the knot as the copying rule names it | `zero`: (w, (0,3,6)); `none` |
-| The schedule and stop | Arm G: passes until nothing more is kept; the gate alone decides | Arm B: W_offer's schedule until the knot's block majorities are bound (reads the majorities) |
+| The schedule and stop | Arm G: passes until nothing more is kept, a refused triple offered again on later passes; the gate alone decides | Arm B: W_offer's schedule, each triple offered at most once, until the knot's block majorities are bound (reads the majorities) |
 | The offer order | Uniform random (seed) | — |
 | The offer pool | Triples with one member in each of the knot's blocks | — |
 

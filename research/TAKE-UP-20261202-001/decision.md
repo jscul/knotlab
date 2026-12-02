@@ -222,3 +222,40 @@ taken: `PAIR-TOWER-20261202-001#2` (this study); none of the three is about grow
 **Advisor:** consulted before the claims were fixed (holes in the lemmas, readings of "needed", the second form, the
 controls, the words and the citations; its points folded in, among them Theorem 3 needing only T7 and the word
 "implied knot") and at the close for the directions above; both logged in `docs/ADVISOR_HIVEMIND.md`.
+
+## Final report as sent
+
+Sent to the thread on 2 December 2026 at 07:24 UTC.
+
+**Result: the laying rule climbs every height, but it does so by growing anything faithful, and on the strict reading it is the same rule as the refusing one.** The rule lays a knot on each relation the laws already imply. Referee running.
+
+**What holds**
+- **Proved:** from one knot it grows the 343-law three-layer stage (294 births, 48 implied knots) and every taller one. The 2,401-law stage was grown as a check. Every crossing is bound at every layer, and each layer reads as the tower one height down.
+- **Controls:** a seven-law pattern holding every slot that binds nothing grows to height 3 just as readily, with no layer. The complete pattern K27 gives towers with no law needed at the top.
+- **The strict reading:** a laid knot changes no allowed state, so on A339's readings both rules grow the same stages (proved).
+- **The cap:** allowing one laid knot per birth grows height 3 but provably not 4. No fixed cap reaches every height, so "every height" rests on the all-at-once scaffold.
+- **How often:** under PAIR-TOWER's weighting the two rules share 768 of 900 histories, and stalls are unchanged.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt: laying against refusing | **Successful** (referee pending) | Every height proved; strict reading blind to the gate; every cap fails somewhere |
+| Local: changing the gate | Practically exhausted | Theorem 1 covers every gate of this family |
+| Broader: laws for a tower | Known alternatives | LEAN-THIRD's 190-law stage; other proposals untested |
+| Goal: G18 | Obstruction learned | The gate does not decide the strict tower; on T7's blocks no subset of the 49 laws is strict |
+
+**Next step:** Research directions, selected #1. The directions are the advisor's, not mine.
+
+| # | Direction | Payoff | Concreteness |
+| --- | --- | --- | --- |
+| 1 | Proposal against gate: births on one held distinction, under the registered gate, on the six-law strict pattern | 2/3 (3 if positive) | 3/3 |
+| 2 | Recursion as a written law, then strip its ingredients (B338) | 2/3 (3) | 2/3 |
+| 3 | Exact search for strict two layers on the 189-law pool | 1/3 (3) | 3/3 |
+| 4 | What the rules do with no order supplied | 1/3 (2) | 3/3 |
+| 5 | This study's leftovers | 1/3 | 3/3 |
+| 6 | Stop: more gates of this family, robust sets past height 5 | 0 | — |
+
+Where I differ from the advisor: it says the obstacle is the shared-pair proposal. For T7 the obstacle is the pattern and the reading, since no rule could grow a strict subset there. Its view holds for the six-law pattern.
+
+**Corrections:** none. **Goals:** G18 checkpoint row added. **Assumptions:** A340 and A341 added; A339 has a new history line. **Scaffolds:** the all-at-once choice was swapped for caps and did not survive, so "every height" is about that scaffold. The patterns were swapped too (N7, K27, T7 less one law): reach survived, the layers did not, so the layers come from the pattern.
+
+[Decision record](https://github.com/jscul/knotlab/blob/main/research/TAKE-UP-20261202-001/decision.md)

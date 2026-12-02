@@ -55,7 +55,7 @@ The search ran to the end in 1,848 seconds, not cut. The growth check of the sur
 
 | Rung | Verdict |
 | --- | --- |
-| A tower made by growth under the registered meeting rule, through any crossing carrier with a cover per triple | **None** (computed for five triples; proved for the other sizes by the ANY-CARRIER referee) |
+| A tower made by growth under the registered meeting rule, through any crossing carrier whose directly covered triples bind the top | **None** (computed for five triples; proved for the other sizes by the ANY-CARRIER referee) |
 | A tower through joint constructions, or under another law | Not covered |
 
 ## Intuition (not evidence)
@@ -75,7 +75,37 @@ already seeded, and those uses cost takes their laws do not have.
 | Local direction: direct-cover carriers under the registered rule | Closed | Every middle size now excluded |
 | Long-term goal: G18 | Obstruction learned | The registered rule's one take per birth and next-round dealing cannot pay for a second layer whose directly covered triples bind the top |
 
-**Next step:** Research directions, from the advisor (below, to be added after its consultation).
+**Next step:** Research directions, from the advisor (Fable 5.2, consulted after the close at the owner's request;
+`docs/ADVISOR_HIVEMIND.md`, 2026-12-01). Its table, as it gave it (Payoff: expected outcome, then a positive):
+
+| # | Direction (the advisor's) | Payoff | Concreteness | First step → stop when |
+| --- | --- | --- | --- | --- |
+| 1 | The co-knotted-pair rule's own tower: a third layer, and which laws are needed | 2/3; 3/3 if it holds at every height | 3/3 | Substitute the seven-law first layer once more (343 laws on 81 distinctions), look for an order from one founder in which every birth keeps a pair → an induction for every height, or the first refusal at height three |
+| 2 | Recursion as a property of the law: a law that lays the cover of each of its own births | 2/3; 3/3 if proved for pair-keeping | 2/3 | Tabulate birth kinds (received, taken, kept pair, fresh) against the 49 recorded births → a kind closed under covers, or none |
+| 3 | What a law must allow: old shared distinctions per birth, by height (G18) | 2/3; 3/3 if "layers ≤ takes" is proved | 3/3 | Write the count as a lemma; run the two-take conditions on a 64-law three-layer carrier → each cell proved, computed or open |
+| 4 | The weighting of pair growth's layers from one founder (G17) | 1/3; 3/3 if two layers appear | 3/3 | Sample the registered proposal at its closing biases → a share for one layer, a bound for two |
+| 5 | Forward runs of SHORT-TAKES with the meeting-rule take | 1/3; 3/3 if a fourth compatible triple appears | 3/3 | A seeded sample under both fresh counts → a fourth compatible triple, or histories ending before 16 laws |
+| 6 | One-take leftovers (joint constructions, unread distinctions) | 0–1/3 | 2/3 | Stop |
+
+**The thread's checks of the advisor's answer.**
+- **Its main point holds in the record.** The TWO-STACK referee (`referee-R1/growth_notes.md`, "Single-founder controls")
+  verified a legal order of 49 births from one founder under the co-knotted-pair rule (GROW-COUNT's recorded law). The
+  stage has a seven-law direct cover on each of seven crossing triples and exactly the six unequal top words, and all
+  49 prefixes are faithful. Only 12 of the 49 laws are needed at the top, and its frequency was not measured. (Read,
+  not rerun.) Lesson 12.3, its rungs table and the G18 rows say "growth making two layers from a small start" is not
+  shown; that holds only under the standard "every law of the grown stage needed". Under the containment standard of
+  these studies, the 49-law stage holds a two-layer binding. The owner and coordinator should decide which standard the
+  rung uses.
+- **Checked by arithmetic:** the pair rule's seven-law first layer has holders 3, 4, 4, 2, 3, 2, 1, 1, 1, so six
+  third-or-later holdings against the five Lemma 1 allows under one take per birth. So that first layer is outside the
+  meeting rule's reach, as the advisor says.
+- **Checked in the code:** the LAY-TWO two-take probe (`roles.py`, the count of received places) gives every born law
+  at least one received place, so "two takes" there means one received and two taken. The probe is narrower than its
+  name.
+- **Already folded in:** the C3 cross-check's sample frame (the referee's fix).
+- **Not checked:** the renaming that makes the 49-law stage the first layer substituted into itself, the claim that
+  pair-keeping survives substitution, and the count (3 − k)n ≤ 2D − 2k behind direction 3. These are the advisor's,
+  by hand, unverified.
 
 **Corrections:** this study's referee folded in (Narrowings on units, condition domains, sampling, the explanation and the family's wording; `docs/CORRECTIONS.md`, 2026-12-02).
 **Goals:** G18 checkpoint row added.
@@ -84,4 +114,5 @@ already seeded, and those uses cost takes their laws do not have.
 - One take per birth and next-round dealing (A338, A336).
 - The crossing reading and direct covers (A334).
 - Starts with at most two holders.
-**Advisor:** consulted after the close for the next directions (the owner's request of 2026-12-01).
+**Advisor:** consulted after the close for the next directions (the owner's request of 2026-12-01); its table and the
+thread's checks are above.

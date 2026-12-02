@@ -1,7 +1,7 @@
 # A third layer under the pair rule that breaks every self-forcing set — what stands
 
 `LEAN-THIRD-20261202-001`. An exploratory check, not frozen (`README.md`). Results in `out/`. **Referee pending. Rates
-under the registered census code: running (stress test pending; LEAN-THIRD-CENSUS).**
+under the registered census code: folded in (57 of 90 runs; the rest cut by the two-hour limit).**
 
 **Answer: yes. Under the pair rule, three layers grow from one knot, and in the layered form.**
 - **The headline stage** has 190 laws. It is built from the PAIR-TOWER referee's 40-law two-layer stage, with a full
@@ -89,9 +89,17 @@ remaining idle laws cannot go either: the laws that bind force them.
   is forced by the rest. But with the upper knot laid, the stage still forces nine other three-place relations it does
   not hold, for example on (0, 3, n_2): block members of two different blocks with the third block's new distinction.
   So it cannot be grown, and direction 3 needs a different candidate.
-- **Rates under the registered census code:** running; see the LONG_RUNNING row. So far every final stage it
-  reproduces matches the census's records: seeds 0 to 5 at bias 0.3, and 0 and 1 at bias 0.6. Results will be folded
-  in when the runs end.
+- **Rates under the registered census code** (`census_rates.py`, `out/census_rates_summary.json`; GROW-COUNT's own
+  growth loop to its 80-knot cap, read every tenth knot). Every final stage it could compare reproduces the census's
+  record (15 of 15, seeds 0 to 9).
+  - A first layer (a strict bound triple at some reading) appeared in 30 of 30 runs at bias 0.3, 13 of 14 at 0.6 and
+    3 of 13 at 0.9.
+  - At 0.9, 10 of the 13 stalled at 4 knots, as 4 of the census's own 10 do.
+  - No run had a crossing binding on free readings at any reading with 27 or more distinctions.
+  - Not run, cut by the two-hour limit: 16 runs at 0.6 and 17 at 0.9 (each process ran the first seeds of its block
+    of six).
+  - So under the rule's registered proposal process, two layers did not appear by 80 knots in these 57 runs, and the
+    grown three-layer stage above comes from a chosen order, not from that process.
 
 **What was not read or run.**
 - The strict form at three layers, beyond the searches above.

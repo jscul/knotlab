@@ -16,8 +16,17 @@ under the registered census code: running (stress test pending; LEAN-THIRD-CENSU
 - **Not every law is needed at the top: 64 of 190 are.**
   - 186 laws are each needed for some crossing. Eight pruning runs over two grown stages end at 190 to 193 laws, with
     4 to 7 laws needed for no crossing (`out/min_*keep*.json`).
-  - Each of the other 4 stays for another reason. Either the rest of the stage forces it, so a faithful stage must hold
-    it (two laws). Or it holds the stage together by shared pairs, which growth needs (one law). Or both (one law).
+  - Each of the other 4 stays for another reason. Three are forced by the 186 needed laws, so a faithful stage holding
+    those must hold them (the record's word is a redundant knot). One is kept only because without it the stage would
+    not hang together by shared pairs, which growth needs.
+
+**Each layer reads exactly the stage below it** (an argument the advisor gave by hand, checked here). Every
+first-layer reading word satisfies the 40 bound crossings, so it is a state of the 40-law stage. Conversely, setting
+each block's three distinctions equal to its reading turns any state of the 40-law stage into a state of the 190 laws,
+since every kept law sits under one of the 40-law stage's laws. So the first-layer readings take exactly the 40-law
+stage's states, 135,232 by the referee's count, not recounted here. By the same argument one layer up, the second-layer
+readings take exactly T7's states. The chain one knot, T7, the 40-law stage, the 190-law stage is therefore one stage
+read exactly from the next.
 
 Against A339's readings, this is the **layered** form: the middle crossing triples alone bind the top. That is the
 three-layer counterpart of the referee's 40-law stage ("bound by its middle triples, 24 of 40 needed at the top"). It
@@ -49,7 +58,9 @@ remaining idle laws cannot go either: the laws that bind force them.
     finished, stuck at self-forcing sets of 8, 12 or 16 laws (`out/lean_layered_40_lower.json`). So no stage binding every
     crossing was grown.
   - On the plain 343-law stage, keeping all 56 crossings bound, 0 of 4 seeds finished (`out/third3_crossings_*.json`).
-  - In every case "stuck" describes a seeded search, not a proof.
+  - In every case "stuck" describes a seeded search, not a proof. Each run draws one self-forcing set, tries groups
+    inside it only, and stops at the first set where none passes. A law lying in two such sets cannot be freed by a
+    partner from one of them (the advisor). Several runs stopped at zero removals in under a second.
 - **The joint reading's layer conditions are easy to keep.**
   - Each middle reading in some bound crossing triple and the top bound: grown on 3 of 4 seeds from the 343. From the
     lean pools (`out/lean_*.json`) it grew on 3 and 4 of 4 from the 35-law stage's upper and lower pools (205 laws), and
@@ -116,12 +127,34 @@ may have to count them.
 | Local direction: the strict tower by growth | Narrowed | Layered reached at three layers; strict not reached at two or three |
 | Long-term goal: G18 | Capability gained | A growth law with a faithfulness gate grows three layers when its self-forcing loops are broken and its middle layer starts irredundant |
 
-**Next step:** research directions from the advisor (consulted after the close, per the owner's request).
+**Next step:** direction 2 below (an exact search for the strict form), since direction 1 overlaps the coordinator's
+study of growth that takes up forced knots (`TAKE-UP-20261202-001`).
+
+The directions are the advisor's (asked at the close, per the owner's rule), with the thread's checks of each.
+
+| # | Direction (the advisor's) | Payoff (likely; positive) | Concreteness | First step → stop | Thread's check |
+| --- | --- | --- | --- | --- | --- |
+| 1 | G18: a gate that lays the knots a stage forces, against the gate that refuses | 2/3; 3/3 | 3/3 | Search STATES-GROWTH and MANY-VALUED first. Then the registered gate on the 2,401-law stage, and T7 to the third in 20 pair orders with forced knots laid after each birth → a table of gate by height, or the first stage that fails | Overlaps the coordinator's `TAKE-UP-20261202-001`, which grows layers by taking up forced knots. A gate that lays is a different growth law, so it is a comparison for G18 and not a repair of the pair rule. "T7 to the h is faithful at every height" is the advisor's argument and is unchecked beyond height 3 |
+| 2 | The strict form as an exact search for a finished stage | 2/3; 3/3 | 3/3 | Replay 20 random pair orders of the 35- and 40-law stages. Then a search over all 27 laws under each of T7's seven crossings (189 laws), adding a clause from each failure → a strict two-layer stage and then three layers, or none, with the clauses as certificate | Its premise checks: a stage with every law needed has no forced law, so any pair-connected order of it is legal, and only the finished stage needs to be found. "Needed at the top" holds for every state, so each candidate costs one solver call per law. The pool is wider than the referee's exclusion, which covered the 49-law stage's blocks. Concreteness 2/3 by this check |
+| 3 | Recursion: the readings' history as a history of the same rule | 2/3; 3/3 | 2/3 | Along the 190-law order, record when each of the 47 crossings becomes bound. Check that each shares two readings with one bound earlier, and at which prefixes the readings take exactly the bound crossings' states → one history legal one and two layers up, or the birth where none can be | Now has a footing: each layer of the 190-law stage reads exactly the stage below (checked above). Cheap, since the order and the reader exist |
+| 4 | A fourth layer under the refusing gate, and the count of removal steps by height | 1/3; 3/3 | 2/3 | Count removal steps with no reading condition (50 seeds on the 343), then a full cover under each of the 190 laws (1,330 laws) → a four-layer stage, or a count the covers cannot pay | Every finished removal run took 48 steps (343) or 20 (each lean pool), all pairs. That these are invariants is unproved. At 1,330 laws the search for a smallest self-forcing set is too slow as written |
+| 5 | All 56 crossings, and no spare law, made exact | 1/3; 2/3 | 3/3 | Try groups across self-forcing sets that share a law, or direction 2's search with "all 56 bound" → a stage or a certificate | The stuck runs try one set at a time (see above), so this is the honest version of the stuck verdicts |
+| 6 | Stop | 0/3 | | More seeds of the searches as written; random relabelled covers; the family that copies a majority into a distinction; rates of the 190-law order | Agreed. The advisor also says its 17-law family has no faithful member at all; unchecked |
+
+On the owner's question of what counts as needed, the advisor's view is that a law forced by the others should not
+count against "every law needed", and a law kept only for shared pairs should count. Its reasons: deleting a forced law
+changes no allowed state, and any faithful stage holding the laws that force it must hold it. A law kept only for
+shared pairs restricts states and serves no reading. On that count the 190-law stage has one spare law. Excusing forced
+laws would also let the whole substitution tower count at every height under a gate that lays them, which is why the
+choice is the coordinator's to make knowingly (A339 stays as it is until then).
 
 **Corrections:** none to earlier claims; one error caught inside the study before it was reported (the one-law
 removal), kept in `out/invalid/`.
 **Goals:** G18 checkpoint row added.
-**Assumptions:** none added; A339's readings are used to name what is met.
+**Assumptions:** none added; A339's readings are used to name what is met. Open for the coordinator: whether laws
+forced by the rest count against "every law needed".
+**Advisor:** consulted at the close for the directions and checks (hivemind, 2026-12-02); two of its checks upheld,
+the rest unverified.
 **Scaffolds:**
 - The pair rule "free".
 - The 343-law tower stage and the lean pools.

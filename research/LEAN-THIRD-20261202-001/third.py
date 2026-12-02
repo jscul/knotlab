@@ -2,10 +2,12 @@
 LEAN-THIRD-20261202-001.
 
 Start from the 343-law height-3 tower stage (PAIR-TOWER's tower.py), which is faithful under the registered gate and
-reads three layers, but holds 48 eight-law sets in which any seven force the eighth (so no birth order passes).  A
-sub-collection of a faithful stage is faithful on the distinctions it holds, so removing laws keeps faithfulness; the
-question is whether removals can break every eight-law set, keep all 81 distinctions held and keep the three layers,
-and leave a stage the rule can grow.
+reads three layers, but holds 48 eight-law sets in which any seven force the eighth (so no birth order passes).
+[Discarded argument, kept as the record of the first attempt: "a sub-collection of a faithful stage is faithful on the
+distinctions it holds, so removing laws keeps faithfulness" is false.  A sub-collection of the faithful 343-law stage is
+faithful exactly when it forces no omitted law on distinctions it holds (referee R1); see third3.py.]  The question is
+whether removals can break every eight-law set, keep all 81 distinctions held and keep the three layers, and leave a
+stage the rule can grow.
 
 Layers kept (on the states of the remaining laws), as asked:
   'crossings'  every one of the 49 first and 7 second crossing triples bound, and the top bound (the layered reading);

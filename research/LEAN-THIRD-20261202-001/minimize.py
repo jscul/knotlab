@@ -4,11 +4,12 @@ three-layered; does it reach a stage with every law needed at the top (A339's jo
 A law t of a grown stage K may go when: the rest does not force it (otherwise the smaller stage forces a relation it
 does not hold; laws removed earlier stay unforced, since forcing only weakens as laws go); the top stays bound without
 it (it is spare at the top); all 81 distinctions stay held; every reading at both middle layers stays in some bound
-crossing triple; and the rest stays connected by shared pairs.  Removing laws cannot make a self-forcing set, so the
-backward peel still finds a birth order; it is rebuilt at the end and checked forwards with the fast gate on every
-prefix and with the registered gate on sampled prefixes (verify3.py checks every prefix).  Seeded random choice.
-Mode 'keep' (third argument): instead of the middle readings' cover and the top, every crossing triple bound in the
-input stage must stay bound (the layered reading), and a law may go even if the top needs it, so long as they stay bound.
+crossing triple; and the rest stays connected by shared pairs.  Removing laws cannot make a self-forcing set, but that
+alone does not prove a birth order exists: the pair-sharing order is rebuilt at the end and checked forwards with the
+fast gate on every prefix and with the registered gate on sampled prefixes (verify3.py checks every prefix).  Seeded
+random choice.
+Mode 'keep' (third argument): instead of the middle readings' cover, every crossing triple bound in the input stage
+must stay bound, and the top too (tested explicitly, so a law the top needs cannot go).
 Option 'groups' (fourth argument): when no single law can go, try groups of laws that are each idle for the binding.
 Usage: minimize.py INPUT.json[:RUN] SEED [keep|joint] [groups]   (INPUT holds 'kept' or 'order', or a list of runs under 'runs';
 writes out/min_<input stem>[_<run>][_keep]_<seed>.json)"""

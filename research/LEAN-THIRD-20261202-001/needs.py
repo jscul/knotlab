@@ -14,7 +14,7 @@ if len(sys.argv) > 2:
     d = d['runs'][int(sys.argv[2])]
 K = sorted(d['order'])
 bound = [(li, t) for li, t in R.cross if R.bound(K, t)]
-need = {'top': 0, 'a first-layer crossing only': 0, 'a second-layer crossing only': 0, 'nothing': 0}
+need = {'top': 0, 'a first-layer crossing only': 0, 'a second-layer crossing, with the top preserved': 0, 'nothing': 0}
 per = []
 for i in K:
     rest = [j for j in K if j != i]
@@ -23,7 +23,7 @@ for i in K:
     c2 = any(not R.bound(rest, t) for li, t in bound if li == 2)
     per.append((i, top, c1, c2))
     if top: need['top'] += 1
-    elif c2: need['a second-layer crossing only'] += 1
+    elif c2: need['a second-layer crossing, with the top preserved'] += 1   # it may also affect a first crossing
     elif c1: need['a first-layer crossing only'] += 1
     else: need['nothing'] += 1
 out = {'file': sys.argv[1:], 'laws': len(K), 'crossings bound': {'1': sum(li == 1 for li, _ in bound), '2': sum(li == 2 for li, _ in bound)},

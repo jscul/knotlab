@@ -1,0 +1,263 @@
+{
+  "pilot": true,
+  "parent faithfulness": {
+    "actual full-stage assignments used": 630,
+    "raw projections by arity and allowed word count": {
+      "1": {
+        "2": 81
+      },
+      "2": {
+        "4": 1000
+      },
+      "3": {
+        "8": 1000
+      }
+    }
+  },
+  "eight-law removals": {
+    "complete eight-law sets": 48,
+    "union laws": 247,
+    "products with a law unique to that product": 42,
+    "nonempty self-forcing subsets, lower bound from distinct unions": 4398046511103,
+    "individual single removals checked within those sets, both equal words": 16,
+    "pair counts, with multiplicity across sets": {
+      "same parity": {
+        "forced in eight-law set 2, forced in parent 2": 24
+      },
+      "opposite parity": {
+        "forced in eight-law set 0, forced in parent 0": 6,
+        "forced in eight-law set 0, forced in parent 2": 26
+      }
+    },
+    "examples": {
+      "local success, parent failure": {
+        "eight laws": [
+          9,
+          12,
+          16,
+          19,
+          58,
+          61,
+          65,
+          68
+        ],
+        "two removed": [
+          9,
+          58
+        ],
+        "forced by other parent laws": [
+          9,
+          58
+        ]
+      }
+    }
+  },
+  "theorem and scope controls": {
+    "full parent peel sizes": [
+      343,
+      247
+    ],
+    "full parent fixed set is exactly union of eight-law sets": true,
+    "additional inclusion-minimal self-forcing set": [
+      103,
+      104,
+      110,
+      111,
+      205,
+      208,
+      212,
+      215,
+      250,
+      251,
+      254,
+      258,
+      261,
+      264
+    ],
+    "faithful empty-core pair-rule counterexample without connectivity": [
+      0,
+      3
+    ],
+    "first eight-law set, all member subsets": {
+      "laws": [
+        9,
+        12,
+        16,
+        19,
+        58,
+        61,
+        65,
+        68
+      ],
+      "checked nonempty subsets": 255,
+      "faithful by number of laws": {
+        "1": 8,
+        "2": 28,
+        "3": 56,
+        "4": 68,
+        "5": 48,
+        "6": 16,
+        "8": 1
+      },
+      "reachable by number of laws, including empty start": {
+        "0": 1,
+        "1": 8,
+        "2": 12,
+        "3": 24,
+        "4": 38,
+        "5": 48,
+        "6": 16
+      }
+    }
+  },
+  "lean starting pools": {
+    "35 upper": {
+      "laws": 245,
+      "missing laws forced": [],
+      "simultaneous peel sizes": [
+        245,
+        119
+      ]
+    }
+  },
+  "retained stages": {
+    "record occurrences": 3,
+    "distinct law collections": 3,
+    "distinct collections by outcome": {
+      "largest size 211, missing forced 0": 1,
+      "largest size 214, missing forced 0": 1,
+      "largest size 238, missing forced 0": 1
+    },
+    "results": {
+      "third3_crossings_0.json": {
+        "laws": 325,
+        "missing laws forced": [],
+        "largest self-forcing subset, round sizes": [
+          325,
+          211
+        ],
+        "largest self-forcing subset size": 211,
+        "recorded core membership matches": true,
+        "recorded inclusion-minimal subset size": 8,
+        "laws in the inclusion-minimal subset": [
+          259,
+          260,
+          280,
+          281,
+          308,
+          309,
+          329,
+          330
+        ],
+        "missing laws forced by the inclusion-minimal subset": [],
+        "eight-law products missing both parities from that subset": 47,
+        "eight-law sets in same retained stage": 38,
+        "one eight-law set in that stage": [
+          9,
+          12,
+          16,
+          19,
+          58,
+          61,
+          65,
+          68
+        ]
+      },
+      "third3_crossings_1.json": {
+        "laws": 323,
+        "missing laws forced": [],
+        "largest self-forcing subset, round sizes": [
+          323,
+          214
+        ],
+        "largest self-forcing subset size": 214,
+        "recorded core membership matches": true,
+        "recorded inclusion-minimal subset size": 8,
+        "laws in the inclusion-minimal subset": [
+          131,
+          132,
+          138,
+          139,
+          278,
+          279,
+          285,
+          286
+        ],
+        "missing laws forced by the inclusion-minimal subset": [],
+        "eight-law products missing both parities from that subset": 47,
+        "eight-law sets in same retained stage": 37,
+        "one eight-law set in that stage": [
+          9,
+          12,
+          16,
+          19,
+          58,
+          61,
+          65,
+          68
+        ]
+      },
+      "third3_crossings_2.json": {
+        "laws": 339,
+        "missing laws forced": [],
+        "largest self-forcing subset, round sizes": [
+          339,
+          238
+        ],
+        "largest self-forcing subset size": 238,
+        "recorded core membership matches": true,
+        "recorded inclusion-minimal subset size": 12,
+        "laws in the inclusion-minimal subset": [
+          180,
+          181,
+          187,
+          188,
+          222,
+          223,
+          236,
+          237,
+          271,
+          272,
+          278,
+          279
+        ],
+        "missing laws forced by the inclusion-minimal subset": [],
+        "eight-law products missing both parities from that subset": 48,
+        "eight-law sets in same retained stage": 46,
+        "one eight-law set in that stage": [
+          9,
+          12,
+          16,
+          19,
+          58,
+          61,
+          65,
+          68
+        ]
+      }
+    }
+  },
+  "removal groups inferred from archived sizes": {
+    "finished": {
+      "record occurrences": 0,
+      "pair removals": 0,
+      "triple removals": 0,
+      "by endpoint size": {}
+    },
+    "stuck": {
+      "record occurrences": 1,
+      "pair removals": 9,
+      "triple removals": 0
+    }
+  },
+  "seconds by check": {
+    "parent faithfulness": 0.096,
+    "enumeration of eight-law sets": 0.178,
+    "eight-law removals": 0.012,
+    "theorem and scope controls": 0.139,
+    "lean starting pools": 0.015,
+    "retained stages": 0.067,
+    "removal groups inferred from archived sizes": 0.001
+  },
+  "seconds": 0.508
+}

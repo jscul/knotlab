@@ -1,0 +1,2051 @@
+{
+  "relabelled stages": [
+    {
+      "height": 2,
+      "seed": 0,
+      "laws": 49,
+      "extra raw bonds": 0,
+      "first extra raw bond": null,
+      "top words": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "laws needed at the top": 12,
+      "laws forced by the rest": 0,
+      "largest self-forcing subset": 0,
+      "pair-connected component sizes": [
+        49
+      ],
+      "crossing counts, relabelled positions": [
+        7
+      ],
+      "crossing counts, original positions": [
+        7
+      ],
+      "raw laws sha256": "3c6fb4f9d4a039ecc5a843479d0ab19f6b0f1845e6e3280099a5fca87b9a67ac",
+      "all prefixes faithful in stored order": 49,
+      "legal additions in stored order": 48
+    },
+    {
+      "height": 3,
+      "seed": 1,
+      "laws": 343,
+      "extra raw bonds": 333,
+      "first extra raw bond": [
+        0,
+        27,
+        72
+      ],
+      "top words": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "laws needed at the top": 2,
+      "laws forced by the rest": 133,
+      "largest self-forcing subset": 0,
+      "pair-connected component sizes": [
+        343
+      ],
+      "crossing counts, relabelled positions": [
+        49,
+        7
+      ],
+      "crossing counts, original positions": [
+        21,
+        7
+      ],
+      "raw laws sha256": "a70098e582a337a5c586ea2bc0e440bb4a826b23081aa637eafe26a77c6e2d3e"
+    }
+  ],
+  "fixed-block exact checks": [
+    {
+      "template": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          8
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          2,
+          4,
+          7
+        ],
+        [
+          2,
+          4,
+          8
+        ],
+        [
+          2,
+          5,
+          8
+        ]
+      ],
+      "pool laws": 49,
+      "all 27 distinctions required": true,
+      "upper laws individually necessary": 7,
+      "free middle triples": 77,
+      "mandatory raw law indices for crossings": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7,
+        11,
+        12,
+        15,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        30,
+        31,
+        32,
+        33,
+        39,
+        40,
+        42,
+        43,
+        46,
+        47,
+        48
+      ],
+      "candidate selections rejected": [
+        {
+          "selected": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7,
+            11,
+            12,
+            15,
+            18,
+            19,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            30,
+            31,
+            32,
+            33,
+            39,
+            40,
+            42,
+            43,
+            46,
+            47,
+            48
+          ],
+          "failures": [
+            {
+              "target literals": [
+                37,
+                38,
+                39
+              ],
+              "violated laws": [
+                36,
+                41
+              ],
+              "raw state": "101000000010010111100101100"
+            },
+            {
+              "target literals": [
+                28,
+                31,
+                34
+              ],
+              "violated laws": [
+                1,
+                8,
+                41
+              ],
+              "raw state": "001000000010110111100101100"
+            },
+            {
+              "target literals": [
+                28,
+                31,
+                36
+              ],
+              "violated laws": [
+                1,
+                8,
+                41
+              ],
+              "raw state": "001000000010110111100101100"
+            },
+            {
+              "target literals": [
+                28,
+                32,
+                36
+              ],
+              "violated laws": [
+                6,
+                14,
+                35
+              ],
+              "raw state": "000000000110010111100101001"
+            },
+            {
+              "target literals": [
+                29,
+                32,
+                35
+              ],
+              "violated laws": [
+                6,
+                14,
+                21,
+                28,
+                35
+              ],
+              "raw state": "000000000110010111100001001"
+            },
+            {
+              "target literals": [
+                30,
+                32,
+                35
+              ],
+              "violated laws": [
+                6,
+                14,
+                21,
+                28,
+                35
+              ],
+              "raw state": "000000000110010111100001001"
+            },
+            {
+              "target literals": [
+                30,
+                32,
+                36
+              ],
+              "violated laws": [
+                6,
+                14,
+                21,
+                28,
+                35
+              ],
+              "raw state": "000000000110010111100001001"
+            },
+            {
+              "target literals": [
+                30,
+                33,
+                36
+              ],
+              "violated laws": [
+                6,
+                14,
+                34,
+                37,
+                44
+              ],
+              "raw state": "000101100110010010100000001"
+            }
+          ],
+          "pair-connected component sizes": [
+            2,
+            24,
+            1,
+            2
+          ]
+        },
+        {
+          "selected": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            11,
+            12,
+            15,
+            18,
+            19,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            30,
+            31,
+            32,
+            33,
+            36,
+            39,
+            40,
+            42,
+            43,
+            46,
+            47,
+            48
+          ],
+          "failures": [
+            {
+              "target literals": [
+                37,
+                38,
+                39
+              ],
+              "violated laws": [
+                14,
+                34,
+                37,
+                44
+              ],
+              "raw state": "000101100110010010001000001"
+            },
+            {
+              "target literals": [
+                28,
+                31,
+                36
+              ],
+              "violated laws": [
+                8,
+                9,
+                10,
+                34,
+                35,
+                41
+              ],
+              "raw state": "001101100000110011111000100"
+            },
+            {
+              "target literals": [
+                28,
+                32,
+                36
+              ],
+              "violated laws": [
+                14,
+                34,
+                37,
+                44
+              ],
+              "raw state": "000101100110010011111000001"
+            },
+            {
+              "target literals": [
+                29,
+                32,
+                35
+              ],
+              "violated laws": [
+                14,
+                21,
+                28,
+                35
+              ],
+              "raw state": "000000000110010111111001001"
+            },
+            {
+              "target literals": [
+                30,
+                32,
+                35
+              ],
+              "violated laws": [
+                14,
+                21,
+                28,
+                35
+              ],
+              "raw state": "000000000110010111111001001"
+            },
+            {
+              "target literals": [
+                30,
+                32,
+                36
+              ],
+              "violated laws": [
+                14,
+                21,
+                28,
+                35
+              ],
+              "raw state": "000000000110010111111001001"
+            },
+            {
+              "target literals": [
+                30,
+                33,
+                36
+              ],
+              "violated laws": [
+                14,
+                34,
+                37,
+                44
+              ],
+              "raw state": "000101100110010010111000001"
+            }
+          ],
+          "pair-connected component sizes": [
+            28,
+            4
+          ]
+        },
+        {
+          "selected": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            15,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            30,
+            31,
+            32,
+            33,
+            36,
+            37,
+            39,
+            40,
+            42,
+            43,
+            46,
+            47,
+            48
+          ],
+          "failures": [
+            {
+              "target literals": [
+                37,
+                38,
+                39
+              ],
+              "violated laws": [
+                9,
+                16,
+                28,
+                29,
+                34
+              ],
+              "raw state": "100101000011010010100000101"
+            },
+            {
+              "target literals": [
+                28,
+                31,
+                36
+              ],
+              "violated laws": [
+                8,
+                13
+              ],
+              "raw state": "000101000010111111101000100"
+            },
+            {
+              "target literals": [
+                28,
+                32,
+                36
+              ],
+              "violated laws": [
+                16,
+                17,
+                35
+              ],
+              "raw state": "001111111110100011100000100"
+            },
+            {
+              "target literals": [
+                30,
+                32,
+                35
+              ],
+              "violated laws": [
+                34,
+                41
+              ],
+              "raw state": "101111100110010011000000000"
+            },
+            {
+              "target literals": [
+                30,
+                32,
+                36
+              ],
+              "violated laws": [
+                34,
+                41
+              ],
+              "raw state": "101111100110010011000000000"
+            },
+            {
+              "target literals": [
+                30,
+                33,
+                36
+              ],
+              "violated laws": [
+                44,
+                45
+              ],
+              "raw state": "101111001110110100000000000"
+            }
+          ],
+          "pair-connected component sizes": [
+            35
+          ]
+        },
+        {
+          "selected": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            11,
+            12,
+            14,
+            15,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            39,
+            40,
+            42,
+            43,
+            45,
+            46,
+            47,
+            48
+          ],
+          "failures": [
+            {
+              "target literals": [
+                37,
+                38,
+                39
+              ],
+              "violated laws": [
+                9,
+                10,
+                44
+              ],
+              "raw state": "001001011100110100011000000"
+            },
+            {
+              "target literals": [
+                28,
+                31,
+                34
+              ],
+              "violated laws": [
+                6,
+                13,
+                44
+              ],
+              "raw state": "100001011010111100010000000"
+            },
+            {
+              "target literals": [
+                28,
+                31,
+                36
+              ],
+              "violated laws": [
+                6,
+                13,
+                44
+              ],
+              "raw state": "100001011010111100010000000"
+            },
+            {
+              "target literals": [
+                28,
+                32,
+                36
+              ],
+              "violated laws": [
+                16,
+                17,
+                37,
+                44
+              ],
+              "raw state": "001011011110100100000001000"
+            },
+            {
+              "target literals": [
+                30,
+                32,
+                36
+              ],
+              "violated laws": [
+                17,
+                37,
+                38
+              ],
+              "raw state": "101010001110100111000011000"
+            },
+            {
+              "target literals": [
+                30,
+                33,
+                36
+              ],
+              "violated laws": [
+                37,
+                44
+              ],
+              "raw state": "101010001101100100010011010"
+            }
+          ],
+          "pair-connected component sizes": [
+            9,
+            27
+          ]
+        },
+        {
+          "selected": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            11,
+            12,
+            14,
+            15,
+            18,
+            19,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            30,
+            31,
+            32,
+            33,
+            35,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "failures": [
+            {
+              "target literals": [
+                37,
+                38,
+                39
+              ],
+              "violated laws": [
+                16,
+                17,
+                29
+              ],
+              "raw state": "001010111111100100000011000"
+            },
+            {
+              "target literals": [
+                28,
+                31,
+                34
+              ],
+              "violated laws": [
+                6,
+                13
+              ],
+              "raw state": "100010111010111100010000000"
+            },
+            {
+              "target literals": [
+                28,
+                31,
+                36
+              ],
+              "violated laws": [
+                6,
+                13
+              ],
+              "raw state": "100010111010111100010000000"
+            },
+            {
+              "target literals": [
+                28,
+                32,
+                36
+              ],
+              "violated laws": [
+                16,
+                17
+              ],
+              "raw state": "001111111110100100000000000"
+            },
+            {
+              "target literals": [
+                30,
+                32,
+                35
+              ],
+              "violated laws": [
+                9,
+                16,
+                29,
+                34
+              ],
+              "raw state": "110111010011010010000100101"
+            },
+            {
+              "target literals": [
+                30,
+                32,
+                36
+              ],
+              "violated laws": [
+                29,
+                36
+              ],
+              "raw state": "111111001011010110000100100"
+            }
+          ],
+          "pair-connected component sizes": [
+            37
+          ]
+        }
+      ],
+      "excluded including disconnected subsets": true,
+      "strict selection": null,
+      "control witnesses": {
+        "35": {
+          "top-necessary laws": 35,
+          "crossings": 3,
+          "top words from crossings only": 8
+        },
+        "40": {
+          "top-necessary laws": 24,
+          "crossings": 7,
+          "top words from crossings only": 6
+        }
+      }
+    }
+  ],
+  "four-cover layouts": [
+    {
+      "layout": "0000",
+      "laws": 16,
+      "distinct pairs": 48,
+      "legal first-to-second transitions": 0,
+      "middle words": 18,
+      "top words": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "top words from crossing laws only": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "laws needed at the top": 16,
+      "extra raw bonds": 20
+    }
+  ],
+  "four-cover faithful completion": {
+    "16-law layout cover occurrences checked": 4,
+    "24-law carrier covers checked": 6,
+    "repeated raw pairs in the 24-law carrier": [
+      [
+        1,
+        10
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        7,
+        16
+      ]
+    ],
+    "six-distinction assignments checked": 64,
+    "states of either four-law cover and their union": 18,
+    "deletions from the eight laws still forcing the omitted law": 8
+  },
+  "recursion candidate": {
+    "states before and after upper law": [
+      106,
+      106
+    ],
+    "extra raw bonds and their words": {
+      "16": [
+        [
+          [
+            0,
+            3,
+            11
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            0,
+            8,
+            10
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            2,
+            4,
+            11
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            2,
+            8,
+            10
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            2,
+            10,
+            11
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            4,
+            7,
+            9
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            4,
+            8,
+            9
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            4,
+            9,
+            11
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            8,
+            9,
+            10
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            9,
+            10,
+            11
+          ],
+          [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ]
+        ]
+      ],
+      "17": [
+        [
+          [
+            0,
+            3,
+            11
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            0,
+            8,
+            10
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            2,
+            4,
+            11
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            2,
+            8,
+            10
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            2,
+            10,
+            11
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            4,
+            7,
+            9
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            4,
+            8,
+            9
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            4,
+            9,
+            11
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            8,
+            9,
+            10
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ]
+      ]
+    },
+    "laws forced by the rest": [
+      16
+    ],
+    "pair-connected component sizes before upper law": [
+      7,
+      3,
+      3,
+      3
+    ],
+    "pair-connected component sizes after upper law": [
+      7,
+      3,
+      3,
+      3,
+      1
+    ],
+    "pair-legal insertion positions for the upper law": 0,
+    "orders actually tested in archive": 0,
+    "obstruction to any faithful uniform not-all-equal superset": {
+      "supporting laws already present in the 16-law candidate": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          8
+        ],
+        [
+          6,
+          8,
+          11
+        ]
+      ],
+      "unlisted triple": [
+        0,
+        3,
+        11
+      ],
+      "allowed words": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "missing unequal words": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "tied pair if the triple is imposed": [
+        0,
+        3
+      ],
+      "pair words after imposing the triple alone on the 17-law candidate": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "states after imposing the triple alone on the 17-law candidate": 80
+    },
+    "26-law attempted completion with unsigned laws on all nine extra bonds": {
+      "states": 0,
+      "literal gate verdict": {
+        "allowed": false
+      },
+      "imposed triple projections": [
+        [
+          [
+            0,
+            3,
+            6
+          ],
+          []
+        ],
+        [
+          [
+            0,
+            3,
+            8
+          ],
+          []
+        ],
+        [
+          [
+            0,
+            4,
+            8
+          ],
+          []
+        ],
+        [
+          [
+            1,
+            4,
+            7
+          ],
+          []
+        ],
+        [
+          [
+            2,
+            4,
+            7
+          ],
+          []
+        ],
+        [
+          [
+            2,
+            4,
+            8
+          ],
+          []
+        ],
+        [
+          [
+            2,
+            5,
+            8
+          ],
+          []
+        ],
+        [
+          [
+            0,
+            1,
+            9
+          ],
+          []
+        ],
+        [
+          [
+            0,
+            2,
+            9
+          ],
+          []
+        ],
+        [
+          [
+            1,
+            2,
+            9
+          ],
+          []
+        ],
+        [
+          [
+            3,
+            4,
+            10
+          ],
+          []
+        ],
+        [
+          [
+            3,
+            5,
+            10
+          ],
+          []
+        ],
+        [
+          [
+            4,
+            5,
+            10
+          ],
+          []
+        ],
+        [
+          [
+            6,
+            7,
+            11
+          ],
+          []
+        ],
+        [
+          [
+            6,
+            8,
+            11
+          ],
+          []
+        ],
+        [
+          [
+            7,
+            8,
+            11
+          ],
+          []
+        ],
+        [
+          [
+            9,
+            10,
+            11
+          ],
+          []
+        ],
+        [
+          [
+            0,
+            3,
+            11
+          ],
+          []
+        ],
+        [
+          [
+            0,
+            8,
+            10
+          ],
+          []
+        ],
+        [
+          [
+            2,
+            4,
+            11
+          ],
+          []
+        ],
+        [
+          [
+            2,
+            8,
+            10
+          ],
+          []
+        ],
+        [
+          [
+            2,
+            10,
+            11
+          ],
+          []
+        ],
+        [
+          [
+            4,
+            7,
+            9
+          ],
+          []
+        ],
+        [
+          [
+            4,
+            8,
+            9
+          ],
+          []
+        ],
+        [
+          [
+            4,
+            9,
+            11
+          ],
+          []
+        ],
+        [
+          [
+            8,
+            9,
+            10
+          ],
+          []
+        ]
+      ]
+    },
+    "control with an outside law connecting two selected laws": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        4
+      ]
+    ]
+  },
+  "seconds": 1.579
+}

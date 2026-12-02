@@ -12,19 +12,21 @@ so peeling away laws not forced by the rest finds the largest one, the **core** 
 
 ## What is done
 
-- **Removal one law at a time is invalid** (`third.py`'s `run`, `third2.py`, outputs in `out/invalid/`; `third.py`'s `Reader` is used throughout). Removing one law of a
-  self-forcing set leaves the others forcing it, so the smaller stage forces a relation it does not hold. A first
-  attempt tested the gate only against the kept laws; the registered gate on sampled prefixes caught it (4 to 6 of 16
-  passed), and its outputs are not used.
-- **Removal in groups** (`third3.py`). From the 343-law height-3 tower stage, repeatedly find a smallest self-forcing
-  set in the core. Remove a pair, or failing that a triple, of its laws such that the kept laws force none of them;
+- **Removal one law at a time is invalid** (`third.py`'s `run`, `third2.py`, outputs in `out/invalid/`; `third.py`'s `Reader` is used throughout). Removing a
+  single member of an intact self-forcing set breaks faithfulness: the others still force it. The retained first
+  attempt tested against too few absent laws; the registered gate on sampled prefixes caught it (4 to 6 of 16 passed),
+  and its outputs are not used.
+- **Removal in groups** (`third3.py`). From the 343-law height-3 tower stage, repeatedly find an inclusion-minimal
+  self-forcing set in the core. Remove a pair, or failing that a triple, of its laws such that the kept laws force none of them;
   forcing only weakens as laws go, so earlier removals stay unforced. Each removal keeps all 81 distinctions held and
-  either the layered reading (all 49 first and 7 second crossing triples and the top bound) or the joint reading (the
-  top bound, and every reading at both middle layers in some bound crossing triple). Then the backward peel with shared
+  one of these search conditions: 'crossings' (all 49 first and 7 second crossing triples and the top bound) or
+  'joint' (the top bound, and every reading at both middle layers in some bound crossing triple). These are search
+  conditions, not A339's readings: neither coverage nor kept crossings alone meets an A339 test of each law's need. Then the backward peel with shared
   pairs gives a birth order, checked forwards with the fast gate and with the registered gate (`verify3.py`: every
   prefix). Seeds 0 to 3 in each reading; up to 2,000 groups tried per step.
 - **Growth inside the stage** (`forward.py`): from a seeded founder, add laws of the 343 that share a pair with a placed
-  law while the stage stays faithful; read the result. Ten runs.
+  law while the stage stays faithful; read the result. Eleven saved runs, six with random priorities and five preferring
+  to complete a cover.
 - **Relabelled covers** (`relabel.py`): each cover's use of a shared block's members relabelled per (parent word,
   group). Heights 2 (40 seeds) and 3 (40 seeds): whole-stage faithfulness (registered), forced laws, core, growth,
   needed laws. At height 3 the crossing count in those outputs uses the unrelabelled positions and is not meaningful.

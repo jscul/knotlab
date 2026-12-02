@@ -1,0 +1,286 @@
+{
+  "revision": "dbab9f39ba",
+  "numbering": "Fixes follow report.md in order. Line numbers refer to this revision.",
+  "source_changes": [
+    {
+      "fix": 1,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 6,
+      "last_line": 6,
+      "exact_passage": "**Answer: yes. Under the pair rule, three layers grow from one knot, and in the layered form.**",
+      "proposed_change": "Under the pair rule three layers grow from one knot, with layer-by-layer binding and four laws spare for all crossing readings."
+    },
+    {
+      "fix": 1,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 31,
+      "last_line": 35,
+      "exact_passage": "Against A339's readings, this is the **layered** form: the middle crossing triples alone bind the top. That is the\nthree-layer counterpart of the referee's 40-law stage (\"bound by its middle triples, 24 of 40 needed at the top\"). It\nis not the **strict** form, which also needs every law at the top. Nor is it the coordinator's fourth reading, **strict\nup to forced laws** (every law needed at the top or forced by the rest; A339): 64 laws are needed at the top and 3\nare forced, which leaves 123 that are neither.",
+      "proposed_change": "Classify the stage as layered with spare laws. It has the crossing implication and fails the individual-necessity requirements of all three original readings and the fourth allowance."
+    },
+    {
+      "fix": 1,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 39,
+      "last_line": 42,
+      "exact_passage": "| From the 40-law stage, layered, pruned (`min_lean_layered_40_3_keep_0`) | 190 | 40 of 49, 7 of 7 | **yes** (both layers) | 64 | 4 (kept by faithfulness or growth) | every prefix |\n| From the 40-law stage, layered (`lean_layered_40`, seeds 3, 5 and 7 of 8) | 240 | 40 of 49, 7 of 7 | yes | 39–41 | 91 (seed 3) | sampled prefixes |\n| From the 343-law stage, joint (`third3_joint`, seeds 1 to 3 of 4) | 247 | 20–30 of 49, 3–5 of 7 | no | 50–53 | — | every prefix |\n| The same, pruned of laws the top does not need (`min_third3_joint_*`, 18 runs) | 158–169 | 11–18 of 49 (seed 0), 3 of 7 | no | 115–140 | — | every prefix (seed 0, three stages) |",
+      "proposed_change": "Qualify rows 1 and 2 as binding through the crossings with crossing-spare laws. Describe rows 3 and 4 by actual top binding and coverage with top-spare laws."
+    },
+    {
+      "fix": 1,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 107,
+      "last_line": 107,
+      "exact_passage": "| Tower: three layers grown from one knot | **Grown in the layered form** (190 laws; the crossings alone bind each layer above; 64 needed at the top; computed, every prefix checked) |",
+      "proposed_change": "Three layers grow with layer-by-layer binding and four crossing-spare laws."
+    },
+    {
+      "fix": 1,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 128,
+      "last_line": 130,
+      "exact_passage": "| This attempt: a third layer under the pair rule | **Status:** STOP (found, layered form) | 190-law stage, every prefix registered-checked; crossings alone bind each layer above |\n| Local direction: the strict tower by growth | Narrowed | Layered reached at three layers; strict not reached at two or three |\n| Long-term goal: G18 | Capability gained | A growth law with a faithfulness gate grows three layers when its self-forcing loops are broken and its middle layer starts irredundant |",
+      "proposed_change": "The recorded order establishes the existence of three layers with spare laws. No full A339 reading was realized at three layers on the recorded orders."
+    },
+    {
+      "fix": 1,
+      "path": "docs/RESEARCH_GOALS.md",
+      "first_line": 6240,
+      "last_line": 6240,
+      "exact_passage": "| 2026-12-02 | [A third layer under the pair rule](../research/LEAN-THIRD-20261202-001/decision.md) | G18 | Capability gained | An exploratory check by the thread at the coordinator's go-ahead (the advisor's direction 1; referee pending). Under the co-knotted-pair rule three layers grow from one knot in the layered form. The stage has 190 laws, built on the PAIR-TOWER referee's 40-law stage with a full seven-law cover under each law, its self-forcing sets broken by removing laws in pairs, then pruned. Every prefix is faithful under the registered gate. Its 40 bound first-layer crossings alone bind its 7 second-layer ones, which alone bind the top. 64 laws are needed at the top. All but 4 are needed for some crossing, and those 4 are kept by faithfulness or by growth's shared pairs. Not the strict form. From the plain 343-law substitution only the joint form grew (247 laws). No stage binding all 56 crossings was grown (seeded searches stuck). The advisor's 17-law recursion candidate is not faithful. |",
+      "proposed_change": "Use “three layers grow from one founder with layer-by-layer binding and four crossing-spare laws” and “direct searches initialized with all 343 grew stages with middle coverage and a jointly bound top, with spare laws.”"
+    },
+    {
+      "fix": 1,
+      "path": "docs/ASSUMPTIONS.md",
+      "first_line": 7015,
+      "last_line": 7022,
+      "exact_passage": "  - 2026-12-02 · A fourth reading added by the coordinator, after `LEAN-THIRD-20261202-001` grew three layers whose\n    laws needed for no crossing are mostly ones the rest forces. **Strict up to forced laws** (d): the middle crossing\n    triples alone bind the top, and every law is either needed at the top or forced by the rest of the stage, which\n    faithfulness requires the stage to hold. A forced law changes no allowed state, so it is not needed. The strict\n    reading is not loosened: the built tower meets it with no forced law, and the coordinator declined to move the bar\n    when a result lands just under it (the advisor had proposed excusing forced laws). Every stage is reported against\n    both strict and (d). The 190-law three-layer stage of `LEAN-THIRD-20261202-001` meets neither. It meets layered,\n    with 64 laws needed at the top, 3 forced and 1 kept only for shared pairs. Still challengeable.",
+      "proposed_change": "In the final two sentences use “It binds the layers through their crossings with four laws spare for the crossings, including three forced laws and one required only for shared-pair connectivity.”"
+    },
+    {
+      "fix": 1,
+      "path": "tickets/LEAN-THIRD-20261202-001.json",
+      "first_line": 24,
+      "last_line": 24,
+      "exact_passage": "  \"status\": \"Complete 2026-12-02, referee pending: under the pair rule three layers grow from one knot in the layered form (190 laws, every prefix faithful under the registered gate; the 40 bound first-layer crossings alone bind the 7 second-layer ones, which alone bind the top; 64 needed at the top; 4 laws needed for no crossing, kept by faithfulness or growth); built on the referee's 40-law stage. From the plain substitution only the joint form (247 laws). No stage binding all 56 crossings grown; strict form not found; the 17-law recursion candidate is not faithful.\",",
+      "proposed_change": "Update the two classifications in the status field as for the G18 row."
+    },
+    {
+      "fix": 1,
+      "path": "docs/OBJECTS.md",
+      "first_line": 14,
+      "last_line": 14,
+      "exact_passage": "| LEAN-THIRD-20261202-001/1 | Three-layer crossing stages under the co-knotted-pair rule with every self-forcing set broken by group removal (from the 343-law T7 substitution and from pools on the PAIR-TOWER referee's 35- and 40-law stages), grown from one knot and pruned | 343-law stage and six lean pools; seeds 0-7 per search; 8 pruning runs in the layered form, 18 in the joint form |  | Layered form grown: 190 laws (every prefix faithful, registered gate), 40 bound first-layer crossings alone bind the 7 second-layer ones, which alone bind the top; 64 needed at the top; 4-7 laws needed for no crossing, kept by faithfulness or shared pairs. From the plain substitution only the joint form (247 laws). No stage binding all 56 crossings grown (seeded searches stuck). Advisor's 17-law recursion candidate not faithful. | computed | [research/LEAN-THIRD-20261202-001/decision.md](../research/LEAN-THIRD-20261202-001/decision.md) |",
+      "proposed_change": "Update the source of this generated object row as for the G18 row. Keep the search arms distinct from A339."
+    },
+    {
+      "fix": 1,
+      "path": "research/LEAN-THIRD-20261202-001/README.md",
+      "first_line": 19,
+      "last_line": 25,
+      "exact_passage": "- **Removal in groups** (`third3.py`). From the 343-law height-3 tower stage, repeatedly find a smallest self-forcing\n  set in the core. Remove a pair, or failing that a triple, of its laws such that the kept laws force none of them;\n  forcing only weakens as laws go, so earlier removals stay unforced. Each removal keeps all 81 distinctions held and\n  either the layered reading (all 49 first and 7 second crossing triples and the top bound) or the joint reading (the\n  top bound, and every reading at both middle layers in some bound crossing triple). Then the backward peel with shared\n  pairs gives a birth order, checked forwards with the fast gate and with the registered gate (`verify3.py`: every\n  prefix). Seeds 0 to 3 in each reading; up to 2,000 groups tried per step.",
+      "proposed_change": "Name these as search conditions. Neither coverage of the middle readings nor retention of designated crossings by itself satisfies an A339 individual-necessity test."
+    },
+    {
+      "fix": 2,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 9,
+      "last_line": 12,
+      "exact_passage": "- **It grows from one knot.** Every one of its 190 growth steps reuses a pair of distinctions an earlier knot holds,\n  and every prefix passes the registered faithfulness gate.\n- **Every crossing stays bound.** It holds all 81 distinctions. All 7 second-layer crossing triples and 40 of the 49\n  first-layer ones are bound.",
+      "proposed_change": "All 190 prefixes pass. The 189 births after the founder each reuse a pair. All 47 crossings initially bound in this upper pool are retained."
+    },
+    {
+      "fix": 2,
+      "path": "research/LEAN-THIRD-20261202-001/README.md",
+      "first_line": 26,
+      "last_line": 27,
+      "exact_passage": "- **Growth inside the stage** (`forward.py`): from a seeded founder, add laws of the 343 that share a pair with a placed\n  law while the stage stays faithful; read the result. Ten runs.",
+      "proposed_change": "Eleven saved runs, six with random priorities and five preferring to complete a cover."
+    },
+    {
+      "fix": 2,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 101,
+      "last_line": 101,
+      "exact_passage": "- More than eight seeds for any search.",
+      "proposed_change": "More than eight seeds for one backward-removal pool and mode were not run."
+    },
+    {
+      "fix": 3,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 42,
+      "last_line": 42,
+      "exact_passage": "| The same, pruned of laws the top does not need (`min_third3_joint_*`, 18 runs) | 158–169 | 11–18 of 49 (seed 0), 3 of 7 | no | 115–140 | — | every prefix (seed 0, three stages) |",
+      "proposed_change": "Across all 18, first crossings range from 11 to 20 and second crossings from 3 to 4. For pruning seed 0 the three counts are 11, 18 and 14, with three second crossings in each."
+    },
+    {
+      "fix": 3,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 73,
+      "last_line": 74,
+      "exact_passage": "  - None of these has every law needed at the top. Pruning leaves 18 to 54 laws that the top does not need, and each is\n    kept by a middle reading's cover, by faithfulness or by growth (`why_spare.py`).",
+      "proposed_change": "Of 158–169 retained laws per endpoint, 22–50 can individually be deleted without freeing the top."
+    },
+    {
+      "fix": 3,
+      "path": "research/LEAN-THIRD-20261202-001/needs.py",
+      "first_line": 25,
+      "last_line": 28,
+      "exact_passage": "    if top: need['top'] += 1\n    elif c2: need['a second-layer crossing only'] += 1\n    elif c1: need['a first-layer crossing only'] += 1\n    else: need['nothing'] += 1",
+      "proposed_change": "Rename the second category “a second-layer crossing with the top preserved” in both dictionary initialization and attribution. A law can also affect a first crossing."
+    },
+    {
+      "fix": 4,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 50,
+      "last_line": 51,
+      "exact_passage": "unforced, the stage stays connected by shared pairs, and the chosen reading holds (`minimize.py`). Groups of the\nremaining idle laws cannot go either: the laws that bind force them.",
+      "proposed_change": "The headline admits no simultaneous deletion of its individually spare laws that preserves faithfulness, connectivity and the readings. Across eight prunings no group passed, with forcing, lost bindings and loss of connectivity distinguished in the referee table."
+    },
+    {
+      "fix": 5,
+      "path": "research/LEAN-THIRD-20261202-001/README.md",
+      "first_line": 19,
+      "last_line": 20,
+      "exact_passage": "- **Removal in groups** (`third3.py`). From the 343-law height-3 tower stage, repeatedly find a smallest self-forcing\n  set in the core. Remove a pair, or failing that a triple, of its laws such that the kept laws force none of them;",
+      "proposed_change": "Use “an inclusion-minimal self-forcing set”."
+    },
+    {
+      "fix": 5,
+      "path": "research/LEAN-THIRD-20261202-001/third3.py",
+      "first_line": 7,
+      "last_line": 9,
+      "exact_passage": "stay unforced, because forcing only weakens as laws go.  Groups tried: pairs, then triples, from a smallest\nself-forcing set found inside the current core (core.py).  Each removal must keep all 81 distinctions held and the\nlayered reading (all 49 first and 7 second crossing triples and the top bound).  At the end: the backward peel with",
+      "proposed_change": "Use “an inclusion-minimal self-forcing set”; give the enabled reading for each mode."
+    },
+    {
+      "fix": 5,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 54,
+      "last_line": 57,
+      "exact_passage": "- **The layered form's search does not always finish.**\n  - On the 40-law stage's upper pool (280 laws), keeping every crossing the pool binds bound, the search finished on\n    3 of 8 seeds. On the other 5 it was stuck at an 8-law self-forcing set with no removable pair or triple\n    (`out/lean_layered_40.json`).",
+      "proposed_change": "On the upper 40-law construction, five of eight runs exhausted the groups of size two or three in the selected inclusion-minimal eight-law set."
+    },
+    {
+      "fix": 5,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 59,
+      "last_line": 65,
+      "exact_passage": "  - The 40-law stage's lower pool binds all 56 crossings, as the built tower does. Keeping all 56 bound, 0 of 8 seeds\n    finished, stuck at self-forcing sets of 8, 12 or 16 laws (`out/lean_layered_40_lower.json`). So no stage binding every\n    crossing was grown.\n  - On the plain 343-law stage, keeping all 56 crossings bound, 0 of 4 seeds finished (`out/third3_crossings_*.json`).\n  - In every case \"stuck\" describes a seeded search, not a proof. Each run draws one self-forcing set, tries groups\n    inside it only, and stops at the first set where none passes. A law lying in two such sets cannot be freed by a\n    partner from one of them (the advisor). Several runs stopped at zero removals in under a second.",
+      "proposed_change": "The four full-pool and eight lower-pool searches retaining all 56 yielded no completed order. Every full-pool stopped endpoint saved its law list and permitted a step using another set."
+    },
+    {
+      "fix": 5,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 163,
+      "last_line": 163,
+      "exact_passage": "- Removals in pairs and triples from a smallest self-forcing set, and pruning one law at a time, with seeded choices.",
+      "proposed_change": "Use “an inclusion-minimal self-forcing set”."
+    },
+    {
+      "fix": 6,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 63,
+      "last_line": 65,
+      "exact_passage": "  - In every case \"stuck\" describes a seeded search, not a proof. Each run draws one self-forcing set, tries groups\n    inside it only, and stops at the first set where none passes. A law lying in two such sets cannot be freed by a\n    partner from one of them (the advisor). Several runs stopped at zero removals in under a second.",
+      "proposed_change": "A group that deletes exactly one law of a self-forcing set leaves the missing law forced. Two laws can belong to two of the same self-forcing sets and be removable together."
+    },
+    {
+      "fix": 6,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 113,
+      "last_line": 118,
+      "exact_passage": "A self-forcing set is a closed loop of consequences. Growth can lay all but one of its laws, and then must stop. The\ncure is to give up two laws of each loop, one from each of its two interlocking halves (the eight-law sets are two sets\nof four laws meeting once each, the literature's Pasch configuration twice over). Then neither of the two is forced by\nwhat remains. The lean start matters because its middle layer is already irredundant: the 40-law stage keeps exactly the\ncrossings it needs, so breaking the loops below costs no crossing. Starting from the plain substitution's 49 laws, it\ncosts crossings.",
+      "proposed_change": "An accepted stage grown from one founder can hold at most six of an eight-law self-forcing set. A pair that breaks one set can still be forced elsewhere, so check the whole remainder. A 12-law self-forcing set can remain after all 48 eight-law sets have been broken."
+    },
+    {
+      "fix": 7,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 44,
+      "last_line": 50,
+      "exact_passage": "**How.** No birth order completes a self-forcing set of laws, meaning a set each of whose laws the others force,\nbecause the gate refuses the prefix before its last law. The plain height-3 tower has 48 such sets. Removing one law\nof a set leaves the stage forcing it, so that stage is unfaithful (`out/invalid/` keeps my first attempt, which missed\nthis; the registered gate caught it). So laws go in pairs or triples that the laws left force none of (`third3.py`).\nForcing only weakens as laws go, so earlier removals stay unforced. When no self-forcing set remains, a backward peel\nfinds a birth order, and the pair rule checks every step. Pruning then sheds one law at a time while it stays\nunforced, the stage stays connected by shared pairs, and the chosen reading holds (`minimize.py`). Groups of the",
+      "proposed_change": "There are exactly 48 eight-law self-forcing sets. The backward search attempts to construct a pair-sharing order after the greatest self-forcing set is empty. An explicit order passing the gate supplies the growth certificate."
+    },
+    {
+      "fix": 7,
+      "path": "research/LEAN-THIRD-20261202-001/README.md",
+      "first_line": 15,
+      "last_line": 18,
+      "exact_passage": "- **Removal one law at a time is invalid** (`third.py`'s `run`, `third2.py`, outputs in `out/invalid/`; `third.py`'s `Reader` is used throughout). Removing one law of a\n  self-forcing set leaves the others forcing it, so the smaller stage forces a relation it does not hold. A first\n  attempt tested the gate only against the kept laws; the registered gate on sampled prefixes caught it (4 to 6 of 16\n  passed), and its outputs are not used.",
+      "proposed_change": "Removing a single member of an intact self-forcing set breaks faithfulness. The retained first attempt was tested against too few absent laws."
+    },
+    {
+      "fix": 7,
+      "path": "research/LEAN-THIRD-20261202-001/third.py",
+      "first_line": 4,
+      "last_line": 8,
+      "exact_passage": "Start from the 343-law height-3 tower stage (PAIR-TOWER's tower.py), which is faithful under the registered gate and\nreads three layers, but holds 48 eight-law sets in which any seven force the eighth (so no birth order passes).  A\nsub-collection of a faithful stage is faithful on the distinctions it holds, so removing laws keeps faithfulness; the\nquestion is whether removals can break every eight-law set, keep all 81 distinctions held and keep the three layers,\nand leave a stage the rule can grow.",
+      "proposed_change": "Flag the old statement as the discarded removal argument. A subcollection of the faithful unsigned parent is faithful exactly when it forces no omitted parent law on its held distinctions."
+    },
+    {
+      "fix": 7,
+      "path": "research/LEAN-THIRD-20261202-001/minimize.py",
+      "first_line": 7,
+      "last_line": 11,
+      "exact_passage": "crossing triple; and the rest stays connected by shared pairs.  Removing laws cannot make a self-forcing set, so the\nbackward peel still finds a birth order; it is rebuilt at the end and checked forwards with the fast gate on every\nprefix and with the registered gate on sampled prefixes (verify3.py checks every prefix).  Seeded random choice.\nMode 'keep' (third argument): instead of the middle readings' cover and the top, every crossing triple bound in the\ninput stage must stay bound (the layered reading), and a law may go even if the top needs it, so long as they stay bound.",
+      "proposed_change": "Deletion cannot create a self-forcing set. Rebuild the pair-compatible order and check it; its existence is not proved by this observation alone. The keep-mode predicate also tests the top explicitly, so a law needed at the top cannot pass this deletion."
+    },
+    {
+      "fix": 8,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 116,
+      "last_line": 118,
+      "exact_passage": "what remains. The lean start matters because its middle layer is already irredundant: the 40-law stage keeps exactly the\ncrossings it needs, so breaking the loops below costs no crossing. Starting from the plain substitution's 49 laws, it\ncosts crossings.",
+      "proposed_change": "Three of eight upper-pool runs retained their original 47 crossings to completion. Four direct full-pool searches retaining all 56 did not complete."
+    },
+    {
+      "fix": 9,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 80,
+      "last_line": 81,
+      "exact_passage": "  - at height 2, 37 of 40 stages force relations they do not hold, and the other 3 need only 4 to 16 of 49 laws at the\n    top;",
+      "proposed_change": "At height two the three faithful labellings have 12, 13 and 16 laws individually needed at the top. Across all 40 the range is 4–16."
+    },
+    {
+      "fix": 9,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 85,
+      "last_line": 87,
+      "exact_passage": "  - The PAIR-TOWER referee's exact search excludes it on the 49-law stage's blocks.\n  - The four-law-cover carriers of LAY-TWO cannot be grown by the pair rule at all: in every 16-law layout no two laws\n    share a pair, so no birth after the founder is legal.",
+      "proposed_change": "Limit the strict exclusion to subsets of the specified finite pools on their declared blocks. Limit the no-shared-pair explanation to the 16 layouts. Their four-law forcing obstruction also rules out containment with outside births."
+    },
+    {
+      "fix": 10,
+      "path": "research/LEAN-THIRD-20261202-001/rec17.py",
+      "first_line": 32,
+      "last_line": 54,
+      "exact_passage": "out['laws forced by the rest (indices; 16 is the upper knot)'] = [t for t in allk if G.implied([i for i in allk if i != t], t)]\n# orders: every pair-legal order of the 17 from each founder is too many; test: orders by breadth-first pair order with\n# the upper knot placed at each possible position where it is pair-legal, checking every prefix with the registered gate\npairs_of = [set(itertools.combinations(l, 2)) for l in L17]\ndef legal_order(order):\n    have = set(pairs_of[order[0]])\n    for i in order[1:]:\n        if not (pairs_of[i] & have):\n            return False\n        have |= pairs_of[i]\n    return True\ndef faithful_order(order):\n    return all(gate([L17[i] for i in order[:k]]).get('faithful') for k in range(1, len(order) + 1))\nbase, ok = tower.pair_order(L16)\nres = []\nfor pos in range(1, 18):\n    order = base[:pos] + [16] + base[pos:]\n    if len(order) != 17:\n        continue\n    res.append({'upper knot born at': pos + 1, 'pair-legal': legal_order(order), 'every prefix faithful': faithful_order(order) if legal_order(order) else None})\nout['orders with the upper knot at each position (a breadth-first order of the other 16)'] = res\nprint(json.dumps({k: v for k, v in out.items()}, indent=1))\njson.dump(out, open(HERE / 'out/rec17.json', 'w'), indent=1)",
+      "proposed_change": "Report the incomplete traversal and zero tested insertion orders. Enumerate and save the nine signed projections along with the registered counts."
+    },
+    {
+      "fix": 11,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 140,
+      "last_line": 140,
+      "exact_passage": "| 2 | The strict form as an exact search for a finished stage | 2/3; 3/3 | 3/3 | Replay 20 random pair orders of the 35- and 40-law stages. Then a search over all 27 laws under each of T7's seven crossings (189 laws), adding a clause from each failure → a strict two-layer stage and then three layers, or none, with the clauses as certificate | Its premise checks: a stage with every law needed has no forced law, so any pair-connected order of it is legal, and only the finished stage needs to be found. \"Needed at the top\" holds for every state, so each candidate costs one solver call per law. The pool is wider than the referee's exclusion, which covered the 49-law stage's blocks. Concreteness 2/3 by this check |",
+      "proposed_change": "The proposed endpoint shortcut requires a faithful endpoint, a pair-sharing order and individual top-necessity. Under these hypotheses the endpoint witnesses supply all unlisted words through deletion, and no omitted endpoint law is forced."
+    },
+    {
+      "fix": 11,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 146,
+      "last_line": 151,
+      "exact_passage": "On the owner's question of what counts as needed, the advisor's view is that a law forced by the others should not\ncount against \"every law needed\", and a law kept only for shared pairs should count. Its reasons: deleting a forced law\nchanges no allowed state, and any faithful stage holding the laws that force it must hold it. A law kept only for\nshared pairs restricts states and serves no reading. On that count the 190-law stage has one spare law. Excusing forced\nlaws would also let the whole substitution tower count at every height under a gate that lays them, which is why the\nchoice is the coordinator's to make knowingly (A339 stays as it is until then).",
+      "proposed_change": "Under the fourth reading the 190-law stage has 123 laws neither forced nor needed at the top. The whole repeated seven-law substitution has 37 such laws at height two and 86 at height three."
+    },
+    {
+      "fix": 11,
+      "path": "research/LEAN-THIRD-20261202-001/decision.md",
+      "first_line": 155,
+      "last_line": 157,
+      "exact_passage": "**Goals:** G18 checkpoint row added.\n**Assumptions:** none added; A339's readings are used to name what is met. Open for the coordinator: whether laws\nforced by the rest count against \"every law needed\".",
+      "proposed_change": "Refer to the fourth reading already recorded in A339 and report its separate verdict."
+    }
+  ]
+}

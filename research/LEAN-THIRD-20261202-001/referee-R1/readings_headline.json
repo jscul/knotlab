@@ -1,0 +1,4200 @@
+{
+  "encoding": "T7 rows give substitution distinctions by base-three words. All wrong majority rows are excluded. Both equality words are excluded by each law. Global complementation permits testing only 000 after deletions. All eight words were tested for each actual designated triple.",
+  "numbering": "Law and crossing numbers start at zero. Raw distinction identifiers and birth positions start at one.",
+  "selection": "headline",
+  "orders": 1,
+  "distinct_orders": 1,
+  "distinct_sets_of_laws": 1,
+  "upper_layer_truth_table_controls": {
+    "no_laws": {
+      "input_words": 512,
+      "top_words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ]
+    },
+    "three_disjoint_crossings": {
+      "input_words": 216,
+      "top_words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ]
+    },
+    "all_seven": {
+      "input_words": 106,
+      "top_words": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ]
+    },
+    "without_crossing_0": {
+      "input_words": 132,
+      "top_words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ]
+    },
+    "without_crossing_1": {
+      "input_words": 120,
+      "top_words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ]
+    },
+    "without_crossing_2": {
+      "input_words": 130,
+      "top_words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ]
+    },
+    "without_crossing_3": {
+      "input_words": 128,
+      "top_words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ]
+    },
+    "without_crossing_4": {
+      "input_words": 126,
+      "top_words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ]
+    },
+    "without_crossing_5": {
+      "input_words": 118,
+      "top_words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ]
+    },
+    "without_crossing_6": {
+      "input_words": 136,
+      "top_words": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ]
+    }
+  },
+  "full_343_law_template_control": {
+    "laws": 343,
+    "top_words": [
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ],
+    "middle_layers": {
+      "1": {
+        "all_reading_triples_checked": 2925,
+        "designated_triples_bound": 49,
+        "other_triples_bound": []
+      },
+      "2": {
+        "all_reading_triples_checked": 84,
+        "designated_triples_bound": 7,
+        "other_triples_bound": []
+      }
+    }
+  },
+  "summary": {
+    "top_takes_exact_six_words": {
+      "orders": 1,
+      "distinct_sets_of_laws": 1
+    },
+    "all_readings_covered_and_top_bound": {
+      "orders": 1,
+      "distinct_sets_of_laws": 1
+    },
+    "all_56_crossings_bound": {
+      "orders": 0,
+      "distinct_sets_of_laws": 0
+    },
+    "layer_by_layer_binding": {
+      "orders": 1,
+      "distinct_sets_of_laws": 1
+    },
+    "joint_A339": {
+      "orders": 0,
+      "distinct_sets_of_laws": 0
+    },
+    "layered_A339": {
+      "orders": 0,
+      "distinct_sets_of_laws": 0
+    },
+    "strict_A339": {
+      "orders": 0,
+      "distinct_sets_of_laws": 0
+    }
+  },
+  "results": [
+    {
+      "source": "min_lean_layered_40_3_keep_0.json",
+      "laws": 190,
+      "distinctions_held": 81,
+      "top_words": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "bound_crossings": {
+        "1": 40,
+        "2": 7
+      },
+      "bound_crossing_numbers": {
+        "1": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          15,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          46,
+          47,
+          48
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "exact_nae_crossings": {
+        "1": 40,
+        "2": 7
+      },
+      "readings_covered": {
+        "1": 27,
+        "2": 9
+      },
+      "component_sizes": [
+        190
+      ],
+      "top_words_from_layer_1_alone": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "second_crossings_from_first_alone": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layer_2_words_from_layer_1_alone": 106,
+      "top_words_from_layer_2_alone": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "layer_2_words_from_layer_2_alone": 106,
+      "layer_by_layer_binding": true,
+      "single_deletions": {
+        "needed_at_top": 64,
+        "needed_for_first_crossing": 186,
+        "needed_for_second_crossing": 137,
+        "needed_for_any_crossing": 186,
+        "needed_at_top_but_not_any_crossing": 0,
+        "needed_for_neither_top_nor_crossing": 4,
+        "needed_for_neither_indices": [
+          137,
+          187,
+          203,
+          281
+        ],
+        "needed_for_neither_by_reason": {
+          "disconnected": 1,
+          "law_forced": 2,
+          "law_forced + disconnected": 1
+        },
+        "spare_at_top_by_reason": {
+          "disconnected": 11,
+          "disconnected + middle_reading_uncovered": 9,
+          "law_forced": 2,
+          "law_forced + disconnected": 1,
+          "middle_reading_uncovered": 47,
+          "none": 56
+        },
+        "first_crossing_without_top_or_second": 49,
+        "second_crossing_without_top": 73
+      },
+      "per_law": {
+        "0": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            0
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            100,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": [
+            55
+          ]
+        },
+        "1": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            0,
+            7,
+            8
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            91,
+            100,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            4,
+            185
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "2": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            0
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            100
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            5,
+            184
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "3": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            0
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            100
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "4": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            0
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            100
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "5": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            0,
+            7,
+            8
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            91,
+            100,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "15": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2,
+            9,
+            12,
+            15,
+            19
+          ],
+          "second_crossings_lost": [
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "17": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "18": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "19": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2,
+            9,
+            12
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "22": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            3,
+            11,
+            12,
+            18,
+            19,
+            43,
+            44,
+            47
+          ],
+          "second_crossings_lost": [
+            1,
+            2,
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "23": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            3
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "24": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            3
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "25": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            3
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "26": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            3
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "27": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            3
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "28": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            3,
+            4
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            101,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": [
+            58
+          ]
+        },
+        "30": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            2,
+            3,
+            4,
+            5,
+            11,
+            12,
+            18,
+            19,
+            43,
+            44,
+            47
+          ],
+          "second_crossings_lost": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "middle_readings_uncovered": 5,
+          "middle_readings_newly_uncovered": [
+            101,
+            109,
+            112,
+            114,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "31": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            4
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "32": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            4
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "33": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            4
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "34": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2,
+            4,
+            5,
+            11,
+            12
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "35": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2,
+            5
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "36": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2,
+            5,
+            12
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "38": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            5,
+            6,
+            12,
+            19
+          ],
+          "second_crossings_lost": [
+            0,
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 4,
+          "middle_readings_newly_uncovered": [
+            93,
+            109,
+            112,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "39": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            5
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "40": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            2,
+            5,
+            6
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            93,
+            102,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "42": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            6
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            93,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "43": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            6
+          ],
+          "second_crossings_lost": [
+            0,
+            1
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            93,
+            112,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "44": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            2,
+            5,
+            6,
+            12,
+            19
+          ],
+          "second_crossings_lost": [
+            0,
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 5,
+          "middle_readings_newly_uncovered": [
+            93,
+            102,
+            109,
+            112,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            10,
+            179
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "46": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            2,
+            5,
+            6,
+            12,
+            19
+          ],
+          "second_crossings_lost": [
+            0,
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 5,
+          "middle_readings_newly_uncovered": [
+            93,
+            102,
+            109,
+            112,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "47": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            6
+          ],
+          "second_crossings_lost": [
+            0
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            93,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            11,
+            178
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "48": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            6
+          ],
+          "second_crossings_lost": [
+            0,
+            1
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            93,
+            112,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": [
+            36
+          ]
+        },
+        "49": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            7
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "51": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2,
+            7
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "52": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            7
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "53": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            7
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "54": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            7,
+            15
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "55": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            7
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "56": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            8
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "58": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            8,
+            15
+          ],
+          "second_crossings_lost": [
+            0,
+            1
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            112,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "60": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            8
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "61": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            8
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "62": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            8
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "66": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            2,
+            8,
+            9,
+            15
+          ],
+          "second_crossings_lost": [
+            0,
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            109,
+            112,
+            115
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "67": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            9
+          ],
+          "second_crossings_lost": [
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "68": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            8,
+            9,
+            15
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "69": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2,
+            9,
+            12
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "77": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            11
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "78": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            11
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "80": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            11,
+            12
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "81": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            11,
+            18,
+            19
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "82": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            11
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "84": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2,
+            9,
+            12,
+            15,
+            19
+          ],
+          "second_crossings_lost": [
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "88": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            12
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "89": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            12,
+            47
+          ],
+          "second_crossings_lost": [
+            1,
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "105": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2,
+            15
+          ],
+          "second_crossings_lost": [
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "107": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            12,
+            15,
+            19
+          ],
+          "second_crossings_lost": [
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "109": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            15
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "110": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            15
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "111": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            15
+          ],
+          "second_crossings_lost": [
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "119": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            17,
+            18,
+            38,
+            39
+          ],
+          "second_crossings_lost": [
+            2,
+            5
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "120": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            17
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "121": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            11,
+            12,
+            17,
+            18,
+            19,
+            38,
+            39,
+            43,
+            44,
+            47
+          ],
+          "second_crossings_lost": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            114,
+            117
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "122": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            17
+          ],
+          "second_crossings_lost": [
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "123": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            17
+          ],
+          "second_crossings_lost": [
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "124": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            17
+          ],
+          "second_crossings_lost": [
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "125": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            17
+          ],
+          "second_crossings_lost": [
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "129": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            18,
+            19
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "130": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            11,
+            12,
+            18
+          ],
+          "second_crossings_lost": [
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "131": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            18
+          ],
+          "second_crossings_lost": [
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "132": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            18,
+            19
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "134": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2,
+            12,
+            15,
+            18,
+            19,
+            20,
+            41,
+            43,
+            44,
+            47
+          ],
+          "second_crossings_lost": [
+            1,
+            2,
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "137": {
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            137
+          ],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "138": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            19,
+            20
+          ],
+          "second_crossings_lost": [
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "140": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            20,
+            41
+          ],
+          "second_crossings_lost": [
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "143": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            12,
+            19,
+            20
+          ],
+          "second_crossings_lost": [
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "146": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            20
+          ],
+          "second_crossings_lost": [
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "154": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            22,
+            30
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "157": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            22,
+            23
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            85,
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": [
+            11
+          ]
+        },
+        "160": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            22
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "162": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            22,
+            23,
+            30
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            85,
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "163": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            22,
+            23
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            85
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "165": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            22,
+            23
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            85,
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "166": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            22,
+            23
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            85,
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "167": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            23
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "169": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            24
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            86
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "170": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            24
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            86
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            2,
+            187
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "171": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            24
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            86,
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": [
+            14
+          ]
+        },
+        "172": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            24
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            86,
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "173": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            24
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            86
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "174": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            24
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            86
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "176": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            25,
+            26
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "178": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            25
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "179": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            25
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "180": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            25
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "185": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            25,
+            26,
+            27
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            87,
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "186": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            26,
+            27,
+            34
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "187": {
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            187
+          ],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "188": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            25,
+            26
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "190": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            27
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "191": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            25,
+            26,
+            27
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            87,
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "192": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            27
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "195": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            27,
+            34
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "196": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            28
+          ],
+          "second_crossings_lost": [
+            3,
+            4
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            103,
+            110,
+            116
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": [
+            64
+          ]
+        },
+        "197": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            28
+          ],
+          "second_crossings_lost": [
+            3,
+            4
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            103,
+            110,
+            116
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "198": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            28
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            103
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "199": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            28
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            103
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "200": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            28
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            103
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "201": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            28
+          ],
+          "second_crossings_lost": [
+            3,
+            4
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            103,
+            110,
+            116
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "203": {
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            1,
+            187
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "205": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            22,
+            28,
+            29,
+            35
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            103
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "207": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            22,
+            29,
+            30
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "208": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            12,
+            19,
+            20,
+            22,
+            23,
+            27,
+            29,
+            34
+          ],
+          "second_crossings_lost": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            85,
+            110,
+            116
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "209": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            22,
+            28,
+            29,
+            35
+          ],
+          "second_crossings_lost": [
+            3,
+            4,
+            5
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            103,
+            110,
+            116
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "210": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            22,
+            23,
+            26,
+            27,
+            30,
+            33,
+            34
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            85,
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "213": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            29,
+            30
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "214": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            22,
+            23,
+            27,
+            30,
+            34
+          ],
+          "second_crossings_lost": [
+            3,
+            4
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            85,
+            110,
+            116
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "215": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            22,
+            23,
+            26,
+            29,
+            30,
+            33
+          ],
+          "second_crossings_lost": [
+            3,
+            4
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            85,
+            110,
+            116
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "216": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            30
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "217": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            24,
+            25,
+            31,
+            32
+          ],
+          "second_crossings_lost": [
+            3,
+            4
+          ],
+          "middle_readings_uncovered": 4,
+          "middle_readings_newly_uncovered": [
+            86,
+            104,
+            110,
+            116
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": [
+            67
+          ]
+        },
+        "220": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            31
+          ],
+          "second_crossings_lost": [
+            4
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "221": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            31
+          ],
+          "second_crossings_lost": [
+            4
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "222": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            31
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "223": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            25,
+            31,
+            32,
+            38
+          ],
+          "second_crossings_lost": [
+            3,
+            4
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            89,
+            110,
+            116
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "226": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            25,
+            31,
+            32
+          ],
+          "second_crossings_lost": [
+            3,
+            4
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            110,
+            116
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "227": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            32
+          ],
+          "second_crossings_lost": [
+            4
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "228": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            32
+          ],
+          "second_crossings_lost": [
+            4
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "229": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            32
+          ],
+          "second_crossings_lost": [
+            4
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "232": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            25
+          ],
+          "second_crossings_lost": [
+            3
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            110
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "233": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            12,
+            19
+          ],
+          "second_crossings_lost": [
+            1
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "234": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            33,
+            34,
+            40,
+            47
+          ],
+          "second_crossings_lost": [
+            4,
+            5,
+            6
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            111,
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "235": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            27,
+            33
+          ],
+          "second_crossings_lost": [
+            4
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "236": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            20,
+            33,
+            34,
+            41
+          ],
+          "second_crossings_lost": [
+            2,
+            4,
+            5
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "237": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            32,
+            33,
+            39,
+            40
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "238": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            27,
+            34
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "239": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            20,
+            34,
+            41
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            2,
+            186
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "242": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            25,
+            26,
+            27,
+            34,
+            40,
+            47
+          ],
+          "second_crossings_lost": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "middle_readings_uncovered": 5,
+          "middle_readings_newly_uncovered": [
+            87,
+            110,
+            111,
+            114,
+            116
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "245": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            35
+          ],
+          "second_crossings_lost": [
+            2,
+            5
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "246": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2,
+            15,
+            35
+          ],
+          "second_crossings_lost": [
+            2,
+            5
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "247": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            27,
+            34,
+            35
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "249": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            35
+          ],
+          "second_crossings_lost": [
+            2,
+            5
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "250": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            35,
+            44,
+            47
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "267": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            31,
+            38
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            89
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "268": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            24,
+            25,
+            31,
+            32,
+            38
+          ],
+          "second_crossings_lost": [
+            3,
+            4
+          ],
+          "middle_readings_uncovered": 5,
+          "middle_readings_newly_uncovered": [
+            86,
+            89,
+            104,
+            110,
+            116
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "269": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            38
+          ],
+          "second_crossings_lost": [
+            5,
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "270": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            38
+          ],
+          "second_crossings_lost": [
+            5,
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "271": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            25,
+            31,
+            32,
+            38
+          ],
+          "second_crossings_lost": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "middle_readings_uncovered": 5,
+          "middle_readings_newly_uncovered": [
+            89,
+            110,
+            111,
+            114,
+            116
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "274": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            12,
+            19,
+            31,
+            44,
+            47
+          ],
+          "second_crossings_lost": [
+            1,
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "276": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            39,
+            46
+          ],
+          "second_crossings_lost": [
+            5,
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "277": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            39
+          ],
+          "second_crossings_lost": [
+            5
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "278": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            39,
+            46,
+            47
+          ],
+          "second_crossings_lost": [
+            5,
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "280": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            15,
+            19,
+            20,
+            40
+          ],
+          "second_crossings_lost": [
+            2
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "281": {
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            281
+          ],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "284": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            12,
+            19,
+            20,
+            40,
+            43,
+            44,
+            47
+          ],
+          "second_crossings_lost": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            114,
+            117
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "285": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            20,
+            40,
+            47
+          ],
+          "second_crossings_lost": [
+            2,
+            5,
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "289": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            34,
+            40,
+            41,
+            47,
+            48
+          ],
+          "second_crossings_lost": [
+            4,
+            5,
+            6
+          ],
+          "middle_readings_uncovered": 3,
+          "middle_readings_newly_uncovered": [
+            99,
+            111,
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "291": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            20,
+            41
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "292": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            12,
+            19,
+            20,
+            27,
+            34,
+            41
+          ],
+          "second_crossings_lost": [
+            1,
+            2
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            96
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "293": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            20,
+            34,
+            41
+          ],
+          "second_crossings_lost": [
+            2,
+            4,
+            5
+          ],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "294": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            42
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "295": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            42,
+            43
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            97,
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "296": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            44,
+            47
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "297": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            35,
+            42
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "298": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            42
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "299": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            12,
+            19,
+            20,
+            27,
+            34,
+            35,
+            42
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "301": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            43
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "303": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            12,
+            19,
+            20,
+            27,
+            34,
+            42,
+            43,
+            44
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            97,
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "305": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            43,
+            44
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            2,
+            187
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "306": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            43,
+            44,
+            47
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "307": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            42,
+            43
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            97,
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": [
+            48
+          ]
+        },
+        "308": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            2,
+            15,
+            43,
+            44
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "309": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            47
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "311": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            43,
+            44
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "312": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            44,
+            47
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "314": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            44
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "322": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            46
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "324": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            46,
+            47
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "326": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            46
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "327": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            43,
+            44,
+            46,
+            47
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            98,
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "328": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            46
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "329": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            47
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "330": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            2,
+            15,
+            43,
+            46,
+            47
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "335": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            47
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "336": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            48
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            99
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "337": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            48
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            99
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "339": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            40,
+            41,
+            47,
+            48
+          ],
+          "second_crossings_lost": [
+            5,
+            6
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            99,
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "340": {
+          "top_lost": false,
+          "first_crossings_lost": [
+            48
+          ],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 1,
+          "middle_readings_newly_uncovered": [
+            99
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            1,
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "341": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            40,
+            41,
+            47,
+            48
+          ],
+          "second_crossings_lost": [
+            5,
+            6
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            99,
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": []
+        },
+        "342": {
+          "top_lost": true,
+          "first_crossings_lost": [
+            48
+          ],
+          "second_crossings_lost": [
+            6
+          ],
+          "middle_readings_uncovered": 2,
+          "middle_readings_newly_uncovered": [
+            99,
+            114
+          ],
+          "omitted_laws_still_forced": [],
+          "remaining_component_sizes": [
+            189
+          ],
+          "raw_distinctions_unheld": [
+            54
+          ]
+        }
+      },
+      "joint_A339": false,
+      "layered_A339": false,
+      "strict_A339": false,
+      "layered_even_with_only_top_step_required": false,
+      "strict_even_with_only_top_step_required": false,
+      "layer_2_words_in_actual_stage": 106,
+      "unnamed_cross_group_triples": {
+        "1": {
+          "checked": 680,
+          "bound": []
+        },
+        "2": {
+          "checked": 20,
+          "bound": []
+        }
+      },
+      "groups_of_idle_laws": [
+        {
+          "removed": [
+            137,
+            187
+          ],
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            137,
+            187
+          ],
+          "remaining_component_sizes": [
+            188
+          ],
+          "raw_distinctions_unheld": []
+        },
+        {
+          "removed": [
+            137,
+            203
+          ],
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            137
+          ],
+          "remaining_component_sizes": [
+            1,
+            1,
+            186
+          ],
+          "raw_distinctions_unheld": []
+        },
+        {
+          "removed": [
+            137,
+            281
+          ],
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            137,
+            281
+          ],
+          "remaining_component_sizes": [
+            1,
+            187
+          ],
+          "raw_distinctions_unheld": []
+        },
+        {
+          "removed": [
+            187,
+            203
+          ],
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            187
+          ],
+          "remaining_component_sizes": [
+            1,
+            1,
+            186
+          ],
+          "raw_distinctions_unheld": []
+        },
+        {
+          "removed": [
+            187,
+            281
+          ],
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            187,
+            281
+          ],
+          "remaining_component_sizes": [
+            1,
+            187
+          ],
+          "raw_distinctions_unheld": []
+        },
+        {
+          "removed": [
+            203,
+            281
+          ],
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            281
+          ],
+          "remaining_component_sizes": [
+            1,
+            1,
+            1,
+            185
+          ],
+          "raw_distinctions_unheld": []
+        },
+        {
+          "removed": [
+            137,
+            187,
+            203
+          ],
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            137,
+            187
+          ],
+          "remaining_component_sizes": [
+            1,
+            1,
+            185
+          ],
+          "raw_distinctions_unheld": []
+        },
+        {
+          "removed": [
+            137,
+            187,
+            281
+          ],
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            137,
+            187,
+            281
+          ],
+          "remaining_component_sizes": [
+            1,
+            186
+          ],
+          "raw_distinctions_unheld": []
+        },
+        {
+          "removed": [
+            137,
+            203,
+            281
+          ],
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            137,
+            281
+          ],
+          "remaining_component_sizes": [
+            1,
+            1,
+            1,
+            184
+          ],
+          "raw_distinctions_unheld": []
+        },
+        {
+          "removed": [
+            187,
+            203,
+            281
+          ],
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            187,
+            281
+          ],
+          "remaining_component_sizes": [
+            1,
+            1,
+            1,
+            184
+          ],
+          "raw_distinctions_unheld": []
+        },
+        {
+          "removed": [
+            137,
+            187,
+            203,
+            281
+          ],
+          "top_lost": false,
+          "first_crossings_lost": [],
+          "second_crossings_lost": [],
+          "middle_readings_uncovered": 0,
+          "middle_readings_newly_uncovered": [],
+          "omitted_laws_still_forced": [
+            137,
+            187,
+            281
+          ],
+          "remaining_component_sizes": [
+            1,
+            1,
+            1,
+            183
+          ],
+          "raw_distinctions_unheld": []
+        }
+      ],
+      "illegal_birth_positions": [],
+      "source_discrepancies": {},
+      "deletion_record_discrepancies": {},
+      "verify3_discrepancies": {}
+    }
+  ],
+  "seconds": 0.583
+}

@@ -7029,8 +7029,10 @@ evidence: results and their status come from the records each entry links.
     faithfulness requires the stage to hold. A forced law changes no allowed state, so it is not needed. The strict
     reading is not loosened: the built tower meets it with no forced law, and the coordinator declined to move the bar
     when a result lands just under it (the advisor had proposed excusing forced laws). Every stage is reported against
-    both strict and (d). The 190-law three-layer stage of `LEAN-THIRD-20261202-001` meets neither. It meets layered,
-    with 64 laws needed at the top, 3 forced and 1 kept only for shared pairs. Still challengeable.
+    both strict and (d). The 190-law three-layer stage of `LEAN-THIRD-20261202-001` meets neither (64 laws needed at the
+    top, 3 forced, 123 neither). It binds the layers through their crossings with four laws spare for the crossings,
+    including three forced laws and one required only for shared-pair connectivity, so it is not layered either (that
+    stage's referee, R1: no prefix of any recorded order meets a full reading). Still challengeable.
 
 ### A340 · The laying rule lays a knot on every implied relation of the knot's own shape at once
 

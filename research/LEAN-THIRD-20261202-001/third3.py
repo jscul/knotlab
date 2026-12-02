@@ -4,9 +4,11 @@ forced, until no self-forcing set remains, keeping the three layers; then test g
 A kept set K of the 343 laws is faithful exactly when K forces none of the removed laws (the fast gate against the
 whole faithful stage).  A self-forcing set cannot be broken by removing one of its laws (the others still force it),
 so each step removes a group R of laws of a self-forcing set such that K minus R forces none of R; laws removed earlier
-stay unforced, because forcing only weakens as laws go.  Groups tried: pairs, then triples, from a smallest
+stay unforced, because forcing only weakens as laws go.  Groups tried: pairs, then triples, from an inclusion-minimal
 self-forcing set found inside the current core (core.py).  Each removal must keep all 81 distinctions held and the
-layered reading (all 49 first and 7 second crossing triples and the top bound).  At the end: the backward peel with
+mode's condition: 'crossings', all 49 first and 7 second crossing triples and the top bound; 'joint', the top bound
+and every middle reading in a bound crossing triple; 'top', the top bound; a frozenset, those crossing triples bound.
+The run stops ('stuck') when no group inside the selected set passes; other sets are not tried (referee R1).  At the end: the backward peel with
 shared pairs (growth), checked forwards with the fast gate and on sampled prefixes with the registered gate.
 Usage: third3.py SEED [MODE]   MODE crossings (default), joint, or top (the top bound only)"""
 import sys, json, random, itertools, time

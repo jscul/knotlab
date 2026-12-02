@@ -2,7 +2,10 @@
 T7 on blocks {0,1,2}, {3,4,5}, {6,7,8}; for each block b a new distinction n_b with the three knots (x_i, x_j, n_b), which
 force n_b to the opposite of the block's majority; and the upper knot (n_0, n_1, n_2).  Predicted by the advisor: without
 the upper knot the gate reports that triple as an extra bond; with it the stage is faithful; only the upper knot is
-forced by the rest; an order passes exactly when the upper knot is not born last."""
+forced by the rest; an order passes exactly when the upper knot is not born last.
+Referee R1: the order test below tested zero insertion orders (the breadth-first traversal reaches only seven laws, and
+the insertion loop skips every candidate); the direct state count and the upper law's pair test settle the candidate.
+The nine extra projections are in out/rec17.json."""
 import sys, json, itertools
 from pathlib import Path
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parents[1]

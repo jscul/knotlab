@@ -9,7 +9,7 @@ proposals.  ONE-HELD-20261202-001.
           ceiling; this is a lower bound for this one order, as PAIR-TOWER's order_weight.py).  W_one(b): pick a held
           distinction uniformly, then two more distinctions one after the other, each with probability b an old one
           uniformly from the distinctions held before the birth, otherwise the next new one.  The same is computed for
-          T7's 49-law stage under the registered pair proposal, PAIR-TOWER's W_pair(b), for comparison.
+          T7's 49-law stage under the registered pair proposal, W_pair(b) (a variant of PAIR-TOWER's that also biases the first draw), for comparison.
 Usage: orders.py random SEEDS | orders.py weight"""
 import sys, json, random, math, itertools
 from pathlib import Path

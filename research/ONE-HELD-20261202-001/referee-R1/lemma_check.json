@@ -1,0 +1,535 @@
+{
+  "scope": "Every nonempty law set on five or six named distinctions, plus every subset of one eleven-law witness on nine distinctions. Orders have no proposal restriction.",
+  "reader": "Every single and pair has every word. Among triples, exactly the proposed laws miss a word. The allowed-state set is nonempty.",
+  "order test": "Evaluate every nonempty subset directly, then check every possible last law by dynamic programming over smaller subsets.",
+  "core test": "Evaluate every Boolean assignment independently. Remove every law which can be the unique failure, repeat on the remaining laws, and record the fixed point.",
+  "coverage": "The all-names-held counts exclude subsets that leave a labelled distinction unused. The nonempty-subset counts include these subsets once per labelled placement.",
+  "pilot": {
+    "5": {
+      "nonempty masks": 255,
+      "seconds": 0.0018,
+      "estimated full seconds": 0.01
+    },
+    "6": {
+      "nonempty masks": 16383,
+      "seconds": 0.0985,
+      "estimated full seconds": 6.3
+    },
+    "9": {
+      "nonempty masks": 127,
+      "seconds": 0.0237,
+      "estimated full seconds": 0.38
+    }
+  },
+  "censuses": [
+    {
+      "distinctions": 5,
+      "all possible triples observed by the gate": 10,
+      "candidate laws": 10,
+      "raw assignments": 32,
+      "distinct assignment failure sets": 16,
+      "nonempty stage masks examined": 1023,
+      "counts": {
+        "all nonempty subsets": {
+          "stages": 1023,
+          "faithful": 260,
+          "some faithful order": 260,
+          "every order faithful": 260,
+          "orders disagree with core test": 0,
+          "every-order verdict disagrees with individual deletion test": 0,
+          "faithful stages by class": {
+            "every law independently breakable": 260,
+            "some law implied with empty self-forcing core": 0,
+            "nonempty self-forcing core": 0
+          },
+          "faithful stages by class and number of laws": {
+            "every law independently breakable": {
+              "1": 10,
+              "2": 45,
+              "3": 90,
+              "4": 80,
+              "5": 30,
+              "6": 5
+            },
+            "some law implied with empty self-forcing core": {},
+            "nonempty self-forcing core": {}
+          }
+        },
+        "all names held": {
+          "stages": 958,
+          "faithful": 195,
+          "some faithful order": 195,
+          "every order faithful": 195,
+          "orders disagree with core test": 0,
+          "every-order verdict disagrees with individual deletion test": 0,
+          "faithful stages by class": {
+            "every law independently breakable": 195,
+            "some law implied with empty self-forcing core": 0,
+            "nonempty self-forcing core": 0
+          },
+          "faithful stages by class and number of laws": {
+            "every law independently breakable": {
+              "3": 70,
+              "2": 15,
+              "4": 75,
+              "5": 30,
+              "6": 5
+            },
+            "some law implied with empty self-forcing core": {},
+            "nonempty self-forcing core": {}
+          }
+        }
+      },
+      "smallest full-roster examples found": {},
+      "seconds": 0.0051
+    },
+    {
+      "distinctions": 6,
+      "all possible triples observed by the gate": 20,
+      "candidate laws": 20,
+      "raw assignments": 64,
+      "distinct assignment failure sets": 32,
+      "nonempty stage masks examined": 1048575,
+      "counts": {
+        "all nonempty subsets": {
+          "stages": 1048575,
+          "faithful": 8808,
+          "some faithful order": 8793,
+          "every order faithful": 8793,
+          "orders disagree with core test": 0,
+          "every-order verdict disagrees with individual deletion test": 0,
+          "faithful stages by class": {
+            "every law independently breakable": 8793,
+            "some law implied with empty self-forcing core": 0,
+            "nonempty self-forcing core": 15
+          },
+          "faithful stages by class and number of laws": {
+            "every law independently breakable": {
+              "1": 20,
+              "2": 190,
+              "3": 960,
+              "4": 2325,
+              "5": 2652,
+              "6": 1590,
+              "7": 720,
+              "8": 270,
+              "9": 60,
+              "10": 6
+            },
+            "some law implied with empty self-forcing core": {},
+            "nonempty self-forcing core": {
+              "8": 15
+            }
+          }
+        },
+        "all names held": {
+          "stages": 1042642,
+          "faithful": 7453,
+          "some faithful order": 7438,
+          "every order faithful": 7438,
+          "orders disagree with core test": 0,
+          "every-order verdict disagrees with individual deletion test": 0,
+          "faithful stages by class": {
+            "every law independently breakable": 7438,
+            "some law implied with empty self-forcing core": 0,
+            "nonempty self-forcing core": 15
+          },
+          "faithful stages by class and number of laws": {
+            "every law independently breakable": {
+              "4": 1860,
+              "3": 480,
+              "5": 2472,
+              "6": 1560,
+              "7": 720,
+              "8": 270,
+              "9": 60,
+              "10": 6,
+              "2": 10
+            },
+            "some law implied with empty self-forcing core": {},
+            "nonempty self-forcing core": {
+              "8": 15
+            }
+          }
+        }
+      },
+      "smallest full-roster examples found": {
+        "nonempty self-forcing core": {
+          "laws": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "laws individually implied by the rest": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "largest self-forcing set": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              0,
+              3,
+              5
+            ],
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "one faithful order": null
+        }
+      },
+      "seconds": 2.5665
+    },
+    {
+      "distinctions": 9,
+      "all possible triples observed by the gate": 84,
+      "candidate laws": 11,
+      "raw assignments": 512,
+      "distinct assignment failure sets": 141,
+      "nonempty stage masks examined": 2047,
+      "counts": {
+        "all nonempty subsets": {
+          "stages": 2047,
+          "faithful": 2039,
+          "some faithful order": 2039,
+          "every order faithful": 2031,
+          "orders disagree with core test": 0,
+          "every-order verdict disagrees with individual deletion test": 0,
+          "faithful stages by class": {
+            "every law independently breakable": 2031,
+            "some law implied with empty self-forcing core": 8,
+            "nonempty self-forcing core": 0
+          },
+          "faithful stages by class and number of laws": {
+            "every law independently breakable": {
+              "1": 11,
+              "2": 55,
+              "3": 165,
+              "4": 330,
+              "5": 462,
+              "6": 462,
+              "7": 329,
+              "8": 161,
+              "9": 49,
+              "10": 7
+            },
+            "some law implied with empty self-forcing core": {
+              "8": 1,
+              "9": 3,
+              "10": 3,
+              "11": 1
+            },
+            "nonempty self-forcing core": {}
+          }
+        },
+        "all names held": {
+          "stages": 898,
+          "faithful": 890,
+          "some faithful order": 890,
+          "every order faithful": 882,
+          "orders disagree with core test": 0,
+          "every-order verdict disagrees with individual deletion test": 0,
+          "faithful stages by class": {
+            "every law independently breakable": 882,
+            "some law implied with empty self-forcing core": 8,
+            "nonempty self-forcing core": 0
+          },
+          "faithful stages by class and number of laws": {
+            "every law independently breakable": {
+              "3": 2,
+              "4": 40,
+              "5": 149,
+              "6": 253,
+              "7": 243,
+              "8": 141,
+              "9": 47,
+              "10": 7
+            },
+            "some law implied with empty self-forcing core": {
+              "8": 1,
+              "9": 3,
+              "10": 3,
+              "11": 1
+            },
+            "nonempty self-forcing core": {}
+          }
+        }
+      },
+      "smallest full-roster examples found": {
+        "some law implied with empty self-forcing core": {
+          "laws": [
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              0,
+              4,
+              6
+            ],
+            [
+              0,
+              5,
+              7
+            ],
+            [
+              0,
+              5,
+              8
+            ],
+            [
+              1,
+              3,
+              6
+            ],
+            [
+              1,
+              5,
+              7
+            ],
+            [
+              2,
+              4,
+              8
+            ],
+            [
+              2,
+              5,
+              7
+            ]
+          ],
+          "laws individually implied by the rest": [
+            [
+              0,
+              5,
+              7
+            ]
+          ],
+          "largest self-forcing set": [],
+          "one faithful order": [
+            [
+              2,
+              5,
+              7
+            ],
+            [
+              2,
+              4,
+              8
+            ],
+            [
+              1,
+              5,
+              7
+            ],
+            [
+              1,
+              3,
+              6
+            ],
+            [
+              0,
+              5,
+              8
+            ],
+            [
+              0,
+              5,
+              7
+            ],
+            [
+              0,
+              4,
+              6
+            ],
+            [
+              0,
+              3,
+              7
+            ]
+          ],
+          "faithful orders": 35280,
+          "all orders": 40320
+        }
+      },
+      "seconds": 0.0963,
+      "candidate roster": [
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          0,
+          5,
+          7
+        ],
+        [
+          0,
+          5,
+          8
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          5,
+          7
+        ],
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          2,
+          4,
+          8
+        ],
+        [
+          2,
+          5,
+          7
+        ],
+        [
+          2,
+          5,
+          8
+        ]
+      ],
+      "full roster verdict": {
+        "individually implied laws": [
+          [
+            0,
+            5,
+            7
+          ]
+        ],
+        "largest self-forcing set": [],
+        "faithful": true,
+        "faithful orders": 34927200,
+        "all orders": 39916800
+      }
+    }
+  ]
+}

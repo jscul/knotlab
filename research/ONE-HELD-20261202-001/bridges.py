@@ -86,14 +86,17 @@ def bridges(h=2):
     illegal = onedist.legal(seq, 2)
     def gate(T):
         V = max(max(t) for t in T) + 1
-        return tk.registered(V, T) if V <= 100 else bool(tk.Reader(V, T).read()['faithful'])
-    faithful = [gate(seq[:m]) for m in range(1, len(seq) + 1)]
+        return ('registered', tk.registered(V, T)) if V <= 100 else ('exact', bool(tk.Reader(V, T).read()['faithful']))
+    checks = [gate(seq[:m]) for m in range(1, len(seq) + 1)]
+    faithful = [ok for _, ok in checks]
     bound, need = needed_at_top([tuple(k) for k in order], nz, n)
     is_tower = [k[0] < n and k[1] < n and k[2] < n for k in order]
-    return {'knots': len(order), 'laws of P6^2 among them': sum(is_tower), 'outside knots': len(order) - sum(is_tower),
-            'illegal held-pair births': illegal, 'prefixes faithful (registered gate)': sum(faithful), 'prefixes': len(faithful),
+    return {'knots': len(order), 'laws of the tower among them': sum(is_tower), 'outside knots': len(order) - sum(is_tower),
+            'illegal held-pair births': illegal, 'prefixes': len(faithful), 'prefixes faithful': sum(faithful),
+            'prefixes read by the registered gate': sum(k == 'registered' for k, _ in checks),
+            'prefixes read by the exact reader (above 100 distinctions)': sum(k == 'exact' for k, _ in checks),
             'top bound': bound, 'tower laws needed at the top': sum(n_ for n_, t in zip(need, is_tower) if t),
-            'outside knots needed at the top': sum(n_ for n_, t in zip(need, is_tower) if not t),
+            'outside knots needed at the specified top': sum(n_ for n_, t in zip(need, is_tower) if not t),
             'strict (every knot needed at the top)': bound and all(need)}, order
 
 

@@ -14,7 +14,7 @@ registered gate, let a birth reuse one distinction an existing knot holds, and t
 | Choice | Used | Tested against | About |
 | --- | --- | --- | --- |
 | The proposal | One held distinction, the other two old or the next new ones | A held pair (the registered rule) | The question itself |
-| The pattern | P6 (the built tower) | T7; P6 less one law; TWO-STACK's 24- and 27-knot carriers; every six- and seven-law pattern that binds its top (`patterns.py`) | The tower comes from P6's strictness |
+| The pattern | P6 (the built tower) | T7; two relabelled deletions of P6; TWO-STACK's 24- and 27-knot carriers; every five- to eight-law pattern with one slot per group that holds all nine slots, is faithful and binds its top (`patterns.py`, `patterns8.py`) | The tower comes from P6's strictness |
 | The order | Breadth-first by shared distinctions | Random orders of the same kind (`orders.py random`); the proof covers every such order | The model (proved) |
 | The weighting for rates | W_one(b) (a held distinction uniformly, two draws old with chance b) and W_pair(b) | The first-layer event only (`onelayer.py`) | A first number, not a tower rate |
 

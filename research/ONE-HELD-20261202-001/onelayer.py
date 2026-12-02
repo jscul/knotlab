@@ -9,7 +9,7 @@ and every knot needed for that (deleting it lets the majorities be all equal).  
 K = 6 (seven knots, T7's size).  Refused or invalid proposals end the sample, so this is the chance of the event in the
 first K proposals, a lower bound on its chance in a longer run.
 
-Weightings.  W_pair(b), PAIR-TOWER's: a pair held by some knot uniformly (each pair once), the third distinction old
+Weightings.  W_pair(b), a variant of PAIR-TOWER's that also biases the first draw (PAIR-TOWER's forces it fresh): a pair held by some knot uniformly (each pair once), the third distinction old
 with probability b (uniformly from the held distinctions) or the next new one.  W_one(b): a held distinction uniformly,
 then two more one after the other, each old with probability b (uniformly from the distinctions held before the birth)
 or the next new one.  Monte Carlo with seed 20261202, SAMPLES per cell; the standard error is reported.

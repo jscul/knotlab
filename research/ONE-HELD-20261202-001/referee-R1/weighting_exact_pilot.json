@@ -1,0 +1,145 @@
+{
+  "fixed-partition candidate limit per size": 1800,
+  "fresh pair history limit": 6000,
+  "fixed orders": [
+    {
+      "pattern": "P6",
+      "height": 1,
+      "weighting": "one",
+      "laws": 6,
+      "log10 by bias": {
+        "0.3": -8.042016761449034,
+        "0.6": -8.296125070910875,
+        "0.9": -11.204119982655925
+      },
+      "agrees with recorded precision": true
+    },
+    {
+      "pattern": "P6",
+      "height": 2,
+      "weighting": "one",
+      "laws": 36,
+      "log10 by bias": {
+        "0.3": -114.32484247198991,
+        "0.6": -106.31037583991784,
+        "0.9": -112.6596177152276
+      },
+      "agrees with recorded precision": true
+    },
+    {
+      "pattern": "P6",
+      "height": 3,
+      "weighting": "one",
+      "laws": 216,
+      "log10 by bias": {
+        "0.3": -1086.5314503897296,
+        "0.6": -999.5258597135432,
+        "0.9": -984.5024158495244
+      },
+      "agrees with recorded precision": true
+    },
+    {
+      "pattern": "T7",
+      "height": 2,
+      "weighting": "pair",
+      "laws": 49,
+      "log10 by bias": {
+        "0.3": -112.49034684776363,
+        "0.6": -111.09854012029916,
+        "0.9": -121.32178969483392
+      },
+      "agrees with recorded precision": true
+    }
+  ],
+  "W_pair": {
+    "K=4 and K=5": "zero, each birth introduces at most one distinction",
+    "K=6": {
+      "fresh histories checked": 6000,
+      "wrong group sizes": 5127,
+      "allows equal top values": 873
+    },
+    "chance given six fresh proposals": {
+      "fraction": "0",
+      "decimal": 0.0
+    },
+    "chance with every proposal subject to b": {
+      "3/10": {
+        "fraction": "0",
+        "decimal": 0.0
+      },
+      "3/5": {
+        "fraction": "0",
+        "decimal": 0.0
+      }
+    },
+    "chance with first proposal fresh by rule": {
+      "3/10": {
+        "fraction": "0",
+        "decimal": 0.0
+      },
+      "3/5": {
+        "fraction": "0",
+        "decimal": 0.0
+      }
+    }
+  },
+  "W_one": {
+    "4": {
+      "counts": {
+        "end stages checked": 1800,
+        "end stages holding nine distinctions": 253
+      },
+      "normalized successful ordered histories": "0",
+      "probability coefficient of b^(2K-6) (1-b)^6": "0",
+      "coefficient by number of strict partitions": {},
+      "event chance": {
+        "3/10": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "3/5": {
+          "fraction": "0",
+          "decimal": 0.0
+        }
+      }
+    },
+    "5": {
+      "counts": {
+        "end stages checked": 1800,
+        "end stages holding nine distinctions": 500
+      },
+      "normalized successful ordered histories": "0",
+      "probability coefficient of b^(2K-6) (1-b)^6": "0",
+      "coefficient by number of strict partitions": {},
+      "event chance": {
+        "3/10": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "3/5": {
+          "fraction": "0",
+          "decimal": 0.0
+        }
+      }
+    },
+    "6": {
+      "counts": {
+        "end stages checked": 1800,
+        "end stages holding nine distinctions": 801
+      },
+      "normalized successful ordered histories": "0",
+      "probability coefficient of b^(2K-6) (1-b)^6": "0",
+      "coefficient by number of strict partitions": {},
+      "event chance": {
+        "3/10": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "3/5": {
+          "fraction": "0",
+          "decimal": 0.0
+        }
+      }
+    }
+  }
+}

@@ -6219,8 +6219,11 @@ its 49 laws frees the top
 grows smaller stages from one knot: one of 35 laws, each needed at the top,
 though its middle triples alone do not bind the top. Two layers whose middle
 triples alone bind the top with every law needed at the top, the form the
-built tower has, are not found grown; the third rung is not shown, and
-repeating the substitution a third time cannot be grown at all. Built instead
+built tower has, were absent from the 49-law pool on these blocks; a wider
+pool yields a strict 44-law stage from one knot under the same rule
+([strict form](research/STRICT-FORM-20261202-001/decision.md)). The third
+rung is not shown, and repeating this seven-law pattern a third time is
+blocked from one knot under the recorded gate. Built instead
 on a 40-law two-layer stage the same rule grows, with pairs of laws removed so
 that no set of laws forces each of its own members, three layers do grow from
 one knot: a stage of 190 laws whose middle triples alone bind each layer above,
@@ -6239,16 +6242,18 @@ laid knot per birth, it grows three layers but not four, and any fixed
 allowance fails at some height
 ([laid knots](research/TAKE-UP-20261202-001/decision.md), refereed).
 A second rival keeps the recorded gate and changes only what a birth must
-reuse: one distinction an older knot holds, not a pair. It grows the built
-tower itself from one knot, along any order in which each knot meets an
-earlier one, at every height, with every law needed at the top (proved).
-Three more small patterns give such towers through three layers, the
-smallest with five laws. The recorded proposal grows no whole tower of one
-pattern from three layers on (proved): either the tower holds a set of laws
-each forced by the others, or its laws share pairs only within small parts.
-The order of births no longer needs supplying; the pattern still does
-([one held distinction](research/ONE-HELD-20261202-001/decision.md),
-referee pending).
+reuse: one distinction an older knot holds, not a pair. Given the built
+tower's pattern, it grows the tower from one knot along any order in which
+each knot meets an earlier one, at every height, with every law needed at
+the top (proved). Among the small patterns with one slot of each group per
+law that hold every slot, three more give such towers through three layers,
+the smallest with five laws. From one knot, using only the tower's own laws,
+the recorded proposal grows no whole tower of one such pattern from three
+layers on (proved). The reason depends on the pattern: either the tower
+holds a set of laws each forced by the others, and the gate blocks it, or
+its laws share pairs only within small parts, and the proposal cannot join
+them ([one held distinction](research/ONE-HELD-20261202-001/decision.md),
+refereed).
 
 **The question.** If a whole-held fact is a fact of the whole that no part
 holds, it might in turn serve as a distinction: two values, open until fixed.

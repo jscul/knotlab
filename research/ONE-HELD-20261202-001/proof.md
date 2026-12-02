@@ -24,7 +24,9 @@ the deletion state directly, and the held-pair clause is about whole stages.
 
 ## Lemma 1: the gate's only obstruction (the advisor's)
 
-**Lemma 1.** Let S be a faithful stage. Leave aside which proposals are allowed. S has an order of its laws in which
+**Lemma 1.** Let S be a faithful stage (the final stage must be faithful: four individually needed laws on six
+distinctions can imply four relations no knot holds, and fail the gate; the referee). Leave aside which proposals are
+allowed. S has an order of its laws in which
 every prefix is faithful exactly when S holds no self-forcing set. If no law of S is implied by the others, every order
 has this property.
 
@@ -56,7 +58,7 @@ knots outside P6^h they never grow it whole.
 2. **No law of P6^h is implied by the others.** For each law (p, q) the TWO-STACK referee gives a state that breaks it
    alone:
    - A[p] = B[p] = 0, and A[s] ≠ B[s] for every other word s;
-   - C equal to 1 on the 2^h words p allows other than q, and 0 elsewhere.
+   - C equal to 1 on the other 2^h − 1 words p allows, and 0 elsewhere.
 
    Laws (s, ·) with s ≠ p are unequal through A and B. Laws (p, q′) with q′ ≠ q read 0, 0, 1. The law (p, q) reads
    0, 0, 0. So the others allow a state in which (p, q) fails.
@@ -72,20 +74,24 @@ knots outside P6^h they never grow it whole.
 
 **Outside knots do not rescue the strict reading.** Held-pair births can carry a pair from one part to the next through
 two outside knots: (A[p], C[q], z) with z new, then (C[q], z, A[p′]). Then they hold every law of P6^h. At height 2
-that takes 16 outside knots, and every one of the 52 prefixes is faithful (`bridges.py`). The outside knots are needed
-for nothing at the top, so the stage is not strict.
+this construction uses 16 outside knots, and every one of the 52 prefixes is faithful (`bridges.py`). 8 suffice at
+height 2 and 26 at height 3, since each new part needs an outside birth to bring its first A or B distinction (the
+referee). The outside knots are needed for nothing at the specified top, so the stage is not strict.
 
 ## Theorem 2: held pairs and the gate exclude each other on whole towers
 
-**Theorem 2.** Let P be a pattern holding at least two slots of each group.
-- If P is connected by shared pairs, then for every h ≥ 3 no order of births under the registered gate grows P^h, with
-  any proposals.
-- If P is not, then for every h ≥ 1 held-pair births from one law never grow P^h whole.
+**Theorem 2.** Let P be a pattern holding at least two slots of each group. (A pattern whose top is bound holds them.)
+- If P is connected by shared pairs, then for every h ≥ 3 no order of births from one knot under the registered gate
+  grows P^h, with any proposals. Here the gate is the obstacle.
+- If P is not, then for every h ≥ 1 held-pair births from one law, using only laws of P^h, never grow P^h whole. Here
+  the proposal is the obstacle.
 
-So held-pair births from one knot under the registered gate, with no knot outside the tower, grow no whole tower of
-one pattern at height 3 or more. (The first case says more: no stage holding P^h grows from any start. Neither case
-covers sub-collections of a tower, or covers chosen differently under different upper laws, such as STRICT-FORM's
-44-law stage.)
+So held-pair births from one knot under the registered gate, using only tower laws, grow no whole tower of one pattern
+holding two slots of each group at height 3 or more. (The first case says more: no stage containing the eight-law set
+grows from a faithful start missing a member of that set. A start holding the set already escapes it: T7^3 grows from a
+supplied 247-law start by 96 held-pair births, the referee. The hypothesis matters too: a pattern on one A slot, two B
+and two C slots holding all four laws gives 64 of 64 faithful prefixes at height 3. Neither case covers sub-collections
+of a tower, or covers chosen differently under different upper laws, such as STRICT-FORM's 44-law stage.)
 
 *Proof.*
 - **Connected by shared pairs.** Take two laws of P with different slots in group g. A path between them by shared pairs
@@ -104,11 +110,16 @@ covers sub-collections of a tower, or covers chosen differently under different 
 a pattern at every height (Theorem 1, step 2). `patterns.py` counts how the five-, six-, seven- and eight-law patterns
 that bind their top fall into these cases.
 
-**Two more strict classes at every height (the advisor's, checked here).** The five-law class (0,3,6), (0,4,7), (0,5,8),
-(1,3,7), (2,4,6), and the six-law class (A_i, B_i, C_j) with j in {6,7}, {6,7}, {6,8}, are computed strict through
-height 3. For the six-law class the TWO-STACK referee's witness applies unchanged, since it uses the cyclic order only
-on A and B and needs only that two of three C slots are allowed at each letter: strict at every height by that
-argument (the advisor's, by hand; not rechecked line by line here). For the five-law class and the seven-law class no every-height proof is given here.
+**A second six-law class is strict at every height.** The class (A_i, B_i, C_j) with j in {6,7}, {6,7}, {6,8} (the
+advisor's suggestion; proved by this study's referee, `referee-R1/proof_notes.md`): for fixed p its allowed C words are
+a product of two choices per letter, so within it each majority has a third child equal to 0, and taking out q makes
+the iterated conjunction 0; the A and B readings also end at 0. Deletion states checked through height 4. The five-law
+class (0,3,6), (0,4,7), (0,5,8), (1,3,7), (2,4,6) and the seven-law class are computed strict through height 3 only.
+
+**Every open pattern grows at every height (the referee's).** If some group has no two laws differing only there, the
+other two slots identify a law of P^h letter by letter. Setting that group to 0, the two identifying distinctions to 0
+and every other distinction of their groups to 1 breaks that law alone. So no law of P^h is implied by the others, and
+by Lemma 1 every order connected by shared distinctions grows P^h at every height. This proves growth, not strictness.
 
 ## What this does not show
 

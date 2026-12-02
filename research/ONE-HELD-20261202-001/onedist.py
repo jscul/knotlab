@@ -31,7 +31,8 @@ import controls, order2
 sys.argv = _argv
 
 PATTERNS = {'P6': [(0, 3, 6), (1, 4, 7), (2, 5, 8), (0, 3, 7), (1, 4, 8), (2, 5, 6)], 'T7': controls.PATTERNS['T7']}
-# controls: P6 less one law, of each of its two kinds (up to its symmetry): the top is no longer bound
+# controls: two relabelled deletions of P6, with different chosen founders (a symmetry of P6 exchanges them); the top and
+# the designated crossings take all eight words
 PATTERNS['P6-0'] = [l for l in PATTERNS['P6'] if l != (0, 3, 6)]
 PATTERNS['P6-3'] = [l for l in PATTERNS['P6'] if l != (0, 3, 7)]
 

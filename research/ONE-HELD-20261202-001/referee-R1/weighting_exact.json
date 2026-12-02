@@ -1,0 +1,172 @@
+{
+  "fixed-partition candidate limit per size": null,
+  "fresh pair history limit": null,
+  "fixed orders": [
+    {
+      "pattern": "P6",
+      "height": 1,
+      "weighting": "one",
+      "laws": 6,
+      "log10 by bias": {
+        "0.3": -8.042016761449034,
+        "0.6": -8.296125070910875,
+        "0.9": -11.204119982655925
+      },
+      "agrees with recorded precision": true
+    },
+    {
+      "pattern": "P6",
+      "height": 2,
+      "weighting": "one",
+      "laws": 36,
+      "log10 by bias": {
+        "0.3": -114.32484247198991,
+        "0.6": -106.31037583991784,
+        "0.9": -112.6596177152276
+      },
+      "agrees with recorded precision": true
+    },
+    {
+      "pattern": "P6",
+      "height": 3,
+      "weighting": "one",
+      "laws": 216,
+      "log10 by bias": {
+        "0.3": -1086.5314503897296,
+        "0.6": -999.5258597135432,
+        "0.9": -984.5024158495244
+      },
+      "agrees with recorded precision": true
+    },
+    {
+      "pattern": "T7",
+      "height": 2,
+      "weighting": "pair",
+      "laws": 49,
+      "log10 by bias": {
+        "0.3": -112.49034684776363,
+        "0.6": -111.09854012029916,
+        "0.9": -121.32178969483392
+      },
+      "agrees with recorded precision": true
+    }
+  ],
+  "W_pair": {
+    "K=4 and K=5": "zero, each birth introduces at most one distinction",
+    "K=6": {
+      "fresh histories checked": 135135,
+      "wrong group sizes": 106665,
+      "allows equal top values": 27054,
+      "success": 1416
+    },
+    "chance given six fresh proposals": {
+      "fraction": "472/45045",
+      "decimal": 0.010478410478410478
+    },
+    "chance with every proposal subject to b": {
+      "3/10": {
+        "fraction": "991613/804375000",
+        "decimal": 0.0012327745143745144
+      },
+      "3/5": {
+        "fraction": "30208/703828125",
+        "decimal": 4.291956931956932e-05
+      }
+    },
+    "chance with first proposal fresh by rule": {
+      "3/10": {
+        "fraction": "141659/80437500",
+        "decimal": 0.0017611064491064492
+      },
+      "3/5": {
+        "fraction": "15104/140765625",
+        "decimal": 0.0001072989232989233
+      }
+    }
+  },
+  "W_one": {
+    "4": {
+      "counts": {
+        "end stages checked": 14950,
+        "end stages holding nine distinctions": 4500,
+        "strict for fixed partition": 60,
+        "also faithful": 60,
+        "strict and faithful with 2 strict partitions": 60,
+        "with at least one compatible order": 60
+      },
+      "normalized successful ordered histories": "348",
+      "probability coefficient of b^(2K-6) (1-b)^6": "956183/9724050",
+      "coefficient by number of strict partitions": {
+        "2": "956183/9724050"
+      },
+      "event chance": {
+        "3/10": {
+          "fraction": "46852967/45000000000",
+          "decimal": 0.0010411770444444443
+        },
+        "3/5": {
+          "fraction": "30597856/211025390625",
+          "decimal": 0.00014499608748206767
+        }
+      }
+    },
+    "5": {
+      "counts": {
+        "end stages checked": 65780,
+        "end stages holding nine distinctions": 34184,
+        "strict for fixed partition": 1176,
+        "also faithful": 1176,
+        "strict and faithful with 1 strict partitions": 864,
+        "with at least one compatible order": 1176,
+        "strict and faithful with 2 strict partitions": 216,
+        "strict and faithful with 4 strict partitions": 96
+      },
+      "normalized successful ordered histories": "35106",
+      "probability coefficient of b^(2K-6) (1-b)^6": "55750454955399017/155614049942400000",
+      "coefficient by number of strict partitions": {
+        "1": "245849529237289/793949234400000",
+        "2": "3573807580073249/77807024971200000",
+        "4": "2446553/914457600"
+      },
+      "event chance": {
+        "3/10": {
+          "fraction": "55750454955399017/163296000000000000000",
+          "decimal": 0.0003414073520196393
+        },
+        "3/5": {
+          "fraction": "55750454955399017/293145921386718750000",
+          "decimal": 0.00019017987591869953
+        }
+      }
+    },
+    "6": {
+      "counts": {
+        "end stages checked": 230230,
+        "end stages holding nine distinctions": 161546,
+        "strict for fixed partition": 6608,
+        "also faithful": 6608,
+        "strict and faithful with 2 strict partitions": 2352,
+        "with at least one compatible order": 6580,
+        "strict and faithful with 1 strict partitions": 4228,
+        "strict and faithful with 6 strict partitions": 28
+      },
+      "normalized successful ordered histories": "923736",
+      "probability coefficient of b^(2K-6) (1-b)^6": "33818337371117326098401/128101485912583680000000",
+      "coefficient by number of strict partitions": {
+        "1": "136601808434081066264323/705865330538726400000000",
+        "2": "2437462476931705799616443/34587401196397593600000000",
+        "6": "0"
+      },
+      "event chance": {
+        "3/10": {
+          "fraction": "33818337371117326098401/1493614080000000000000000000",
+          "decimal": 2.2641951374157726e-05
+        },
+        "3/5": {
+          "fraction": "33818337371117326098401/670327006904296875000000000",
+          "decimal": 5.04505070253653e-05
+        }
+      }
+    }
+  }
+}

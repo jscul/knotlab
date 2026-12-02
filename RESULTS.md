@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 742 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**408 current results** and 5 superseded ones, from 743 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 742 epics with their closures
+- [Epics](#epics): all 743 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2103,6 +2103,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-01 | Births that take a shared distinction outside their parents: does growth make the tower's first layer, and ever two? (`OUTSIDE-TAKE-20261201-001`) | — | [folder](research/OUTSIDE-TAKE-20261201-001/) |
 | 2026-12-01 | Does the recorded two-take treatment lay a two-layer stage under the meeting rule? (`TWO-TAKE-20261201-001`) | — | [folder](research/TWO-TAKE-20261201-001/) |
 | 2026-12-02 | Each knot copies the cover it lies in: the cover pattern read from the stage (`COPY-COVER-20261202-001`) | — | [folder](research/COPY-COVER-20261202-001/) |
+| 2026-12-02 | Copying with repair: a refused copy offers new laws on the knot's own blocks, and children copy the result (`COPY-REPAIR-20261202-001`) | — | [folder](research/COPY-REPAIR-20261202-001/) |
 | 2026-12-02 | A third layer under the pair rule that breaks every self-forcing set (`LEAN-THIRD-20261202-001`) | — | [folder](research/LEAN-THIRD-20261202-001/) |
 | 2026-12-02 | Births on one held distinction against births on a held pair, on the built strict tower (`ONE-HELD-20261202-001`) | — | [folder](research/ONE-HELD-20261202-001/) |
 | 2026-12-02 | The pair rule's grown two layers: which laws, how often, and a third layer (`PAIR-TOWER-20261202-001`) | — | [folder](research/PAIR-TOWER-20261202-001/) |

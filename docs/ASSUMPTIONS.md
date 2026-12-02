@@ -400,6 +400,7 @@ evidence: results and their status come from the records each entry links.
 | [A342](#a342--births-on-one-held-distinction-as-the-rival-proposal-under-the-registered-gate) | Births on one held distinction as the rival proposal under the registered gate | scaffold | Assumed |
 | [A343](#a343--the-self-cover-rules-written-record-a-cover-pattern-matched-block-members-and-a-round-count) | The self-cover rule's written record: a cover pattern, matched block members and a round count | scaffold | Assumed |
 | [A344](#a344--the-copying-rules-first-cover-and-block-record) | The copying rule's first cover and block record | scaffold | Assumed |
+| [A345](#a345--the-repair-rules-offer-triggers-and-stops) | The repair rule's offer, triggers and stops | scaffold | Assumed |
 
 ## Entries
 
@@ -7165,3 +7166,22 @@ evidence: results and their status come from the records each entry links.
   - 2026-12-02 · Narrowed after the study's referee (R1, confirmed with fixes): the theorem's hypotheses (the founder
     in the first cover, every birth accepted) stated at the claim; "the least" is the record used here.
   - 2026-12-02 · Entered with `COPY-COVER-20261202-001`.
+
+### A345 · The repair rule's offer, triggers and stops
+
+**Assumed** · 2026-12-02 · scaffold
+
+- **Statement.** The repair rule of `COPY-REPAIR-20261202-001` adds to the copying rule (A344) a repair after each
+  round's copies: a parent knot offers, in a uniformly random order and in one pass, the slot triples on its own three
+  new blocks that the cover it read lacked, each kept if the registered gate admits it. Arm A is triggered by a refused
+  copy and stops at the first law kept; arm B is triggered when the knot's crossing (the majorities of its three new
+  blocks) is unbound in the stage, and stops when it is bound. Repairs follow all copies, parents in birth order.
+- **Why.** The least addition that lets a cover gain a law the first cover lacked, at an event the rule already has
+  (a refusal), as the copying study's advisor proposed; arm B puts the block-majority reading into the rule.
+- **Rests on it.** The study's counts: new least binding covers in about 1% of the covers repair changes, none of a
+  strict class that grows after a refused copy, and laid least covers mostly repeating.
+- **Challenge.** W_offer's rescanning schedule in place of one pass; a no-repair arm; arm B stopping on the cover alone;
+  other repair orders; a repair that offers to children rather than parents. The model is not expected to keep a
+  written offer; this is a probe of what heredity plus single new laws can do.
+- **History.**
+  - 2026-12-02 · Entered with `COPY-REPAIR-20261202-001`.

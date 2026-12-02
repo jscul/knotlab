@@ -395,6 +395,8 @@ evidence: results and their status come from the records each entry links.
 | [A337](#a337--two-weightings-over-the-meeting-rules-histories-when-every-eligible-take-branches) | Two weightings over the meeting rule's histories when every eligible take branches | scaffold | Assumed |
 | [A338](#a338--one-take-per-birth-under-the-meeting-rule-as-a-setting-of-the-registered-rule-and-not-of-growth) | One take per birth under the meeting rule, as a setting of the registered rule and not of growth | scaffold | Assumed |
 | [A339](#a339--the-tower-rung-counts-a-grown-layer-only-when-every-law-of-the-stage-is-needed) | The tower rung counts a grown layer only when every law of the stage is needed | reading | Assumed |
+| [A340](#a340--the-laying-rule-lays-a-knot-on-every-implied-relation-of-the-knots-own-shape-at-once) | The laying rule lays a knot on every implied relation of the knot's own shape at once | scaffold | Assumed |
+| [A341](#a341--the-substitution-tower-its-order-of-births-and-its-pattern-t7-as-the-tower-under-test) | The substitution tower, its order of births and its pattern T7 as the tower under test | scaffold | Assumed |
 
 ## Entries
 
@@ -7020,3 +7022,44 @@ evidence: results and their status come from the records each entry links.
     when a result lands just under it (the advisor had proposed excusing forced laws). Every stage is reported against
     both strict and (d). The 190-law three-layer stage of `LEAN-THIRD-20261202-001` meets neither. It meets layered,
     with 64 laws needed at the top, 3 forced and 1 kept only for shared pairs. Still challengeable.
+
+### A340 · The laying rule lays a knot on every implied relation of the knot's own shape at once
+
+**Assumed** · 2026-12-02 · scaffold
+
+- **Statement.** The rival growth law (the laying rule) compared with the co-knotted-pair rule in `TAKE-UP-20261202-001` keeps the pair
+  rule's births and, where the pair rule refuses a birth because the stage implies a relation no knot holds, lays a
+  knot on each such relation instead (an implied knot). Three choices make it: only relations of the knot's own shape
+  count (a triple missing exactly 000 and 111; a bond of another shape, a tie or a frozen distinction still refuses
+  the birth); all implied knots of a birth are laid at once, with no bound; and implied knots offer their pairs to
+  later births like born ones.
+- **Why.** The simplest honest form, fixed with the advisor before the study's claims. The order in which implied knots
+  are laid is not a choice: the implied relations depend only on the allowed states, which laying does not change
+  (proved).
+- **Rests on it.** The study's "the laying rule grows the substitution tower at every height", its controls and its
+  rates.
+- **Challenge.** Bound the number laid per birth: proved to change the answer (a bound of one grows height 3 but not
+  height 4; every bound fails at some height). Let born knots alone offer pairs (rates arm). Lay knots on bonds of
+  another shape: needs signed knots, a different law, not run. The model is not expected to supply a bound; the open
+  question is whether a law with a bound can still make towers some other way.
+- **History.**
+  - 2026-12-02 · Entered with `TAKE-UP-20261202-001`; the all-at-once choice tested and found to carry "every height"
+    (a scaffold result), the order proved immaterial.
+
+### A341 · The substitution tower, its order of births and its pattern T7 as the tower under test
+
+**Assumed** · 2026-12-02 · scaffold
+
+- **Statement.** The tower whose growth is tested is T7, the seven-law first layer the pair rule grows from one knot,
+  substituted into itself h times, grown along orders a study supplies (breadth-first pair orders, or orders found by
+  a search).
+- **Why.** Recorded by the `TWO-STACK-20261130-001` referee and used by `PAIR-TOWER-20261202-001`,
+  `LEAN-THIRD-20261202-001` and `TAKE-UP-20261202-001`; no growth law chooses it.
+- **Rests on it.** "Grown at every height" under the laying rule; "not growable at height 3" under the refusing rule;
+  the robust sets that bound the second form.
+- **Challenge.** Substitute other patterns. Done in `TAKE-UP-20261202-001`: T7 less one law and K27 grow under the
+  laying rule exactly when they are faithful and connected by shared pairs, whatever they read, so the reach is about
+  faithfulness and the layers come from the pattern. Still supplied: the order. Moving to sampled births under a
+  named weighting is the rates arm, where the tower was not found.
+- **History.**
+  - 2026-12-02 · Entered with `TAKE-UP-20261202-001` (named as a scaffold in PAIR-TOWER's report, never entered).

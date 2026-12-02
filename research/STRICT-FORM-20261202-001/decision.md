@@ -141,12 +141,26 @@ shared pairs as the Fano plane does, is withdrawn: T7 itself is critical for its
 | Local direction: the strict tower by growth | Reached at two layers | The built tower's form, grown from one knot |
 | Long-term goal: G18 | Capability gained | One held pair at each birth suffices for the strict form at two layers |
 
-**Next step:** PENDING_ADVISOR
+**Next step:** three layers on the 44-law stage by parts (direction 1 below); its first step, a reading word per law
+(`strict3v.py`), is running beside the full search.
+
+The directions are the advisor's (asked at the close, per the owner's rule), with the thread's checks of each.
+
+| # | Direction (the advisor's) | Payoff (likely; positive) | Concreteness | First step → stop | Thread's check |
+| --- | --- | --- | --- | --- | --- |
+| 1 | The 44-law stage's third layer, decided by parts | 2/3; 3/3 | 3/3 | (a) `strict3w.py` with a reading word per law; (b) the full witnesses for the 27 laws under one crossing at a time (44 runs of about 64,000 clauses), then a crossing with its neighbours; (c) the full run with three sound clause families added (first-layer readings keep the other 43 laws; second-layer readings are one of T7's eleven deletion words; each crossing holds five to eight laws) → a part with no model (a certificate, its clauses being a subset of the full formulation's), or a model the gate accepts on every prefix | (a) is running (`strict3v.py`). The added families follow from the witness keeping every other cover whole; checked by reading, not run |
+| 2 | A regular stage built to extend: P6's form under every crossing on one cyclic labelling | 2/3; 3/3 | 3/3 | Read all 6^7 = 279,936 two-layer stages over T7 (needed at the top, connected, gate), then their third layers with the same six options → a strict connected faithful three-layer stage, or the family excluded | The advisor worked one case by hand (all 42 needed, but 3^k parts by shared pairs) and one change that fails. Unchecked. The 44-law stage's four P6-form covers fit one cyclic labelling (by hand) |
+| 3 | Which strict two-layer stages extend | 1/3; 3/3 | 3/3 | `strict7.py on on` with blocking clauses for 20 more models; run 1(b) on each → one extends, or a common core | Rests on a lemma by hand: the upper layers of a strict stage bound crossing by crossing are strict. Not checked |
+| 4 | Recursion: the recipe "T7 at round 1, P6 after" handed to SELF-COVER, the odd place as a choice | 2/3; 3/3 | 2/3 | Its readings on 42 and 252 laws, then the odd place set by what #2 finds → a choice rule whose rounds are strict and connected, or a record that the choice must be handed in | SELF-COVER is another thread's study; this would go to it through the coordinator |
+| 5 | G18's row as one statement: under the registered gate a stage with every law needed grows from one knot exactly when it is faithful and connected | 2/3; 2/3 | 3/3 | Write the statement and the table of proposal against height, each cell citing a proof or a run | The referee's check supports the two-layer case (every founder and every pair-sharing order of the 44-law stage pass) |
+| 6 | Stop | 0/3 | — | More hours of `strict3l.py` as written; wider local classes beyond 1(a); weights; other tops; the smallest strict stage | Agreed, except that the running `strict3l.py` hours are already spent and are folded in |
 
 **Corrections:** two Blocks and four Narrowings from the referee, on the search wording and the connected sample, not
 the headline; logged in `docs/CORRECTIONS.md` (2026-12-02). The first draft's "connection is the obstacle", never
 committed, was withdrawn before commit (the advisor's check).
 **Goals:** G18 checkpoint row added.
+**Advisor:** consulted twice: after the first draft (its direction 1 found the stage) and at this close (the
+directions above). Its checks of the first draft were upheld by the referee; the hivemind logs both.
 **Assumptions:** none added. A339's history records the first grown stage meeting strict. The class searched, each
 crossing bound by its own laws, is a condition of the search, stronger than A339's strict reading. The stage found
 meets strict either way.

@@ -7,20 +7,29 @@ it asks whether a three-layer crossing stage with no self-forcing set of laws (a
 others) exists and can be grown from one knot. The PAIR-TOWER study proved that the plain height-3 substitution (343
 laws) holds 48 eight-law self-forcing sets, so it cannot be grown. This study removes laws from that stage, and from
 three-layer pools built on the PAIR-TOWER referee's leaner 35- and 40-law two-layer stages, in groups that leave no
-removed law forced, until no self-forcing set remains, and then finds a birth order. It claims:
-- three-layer stages grown from one knot (247 laws from the 343; 205 and 240 laws from the lean pools), every prefix
-  faithful under the registered gate, all 81 distinctions held, the top taking exactly the six unequal words, every
-  middle reading in a bound crossing triple, with spare laws (50 to 72 needed at the top);
-- that, measured against A339's three readings, these stages meet none fully (top bound jointly through the states);
-- that the layered requirement (all 56 crossing triples bound) left every removal search stuck;
+removed law forced, until no self-forcing set remains, and then finds a birth order; it then prunes laws one at a time.
+It claims:
+- **the headline**: a 190-law three-layer stage grown from one knot (`out/min_lean_layered_40_3_keep_0.json`, built on
+  the referee's 40-law stage), every prefix faithful under the registered gate, every birth legal under the pair rule,
+  all 81 distinctions held, 40 of 49 first-layer and 7 of 7 second-layer crossing triples bound; the 40 bound
+  first-layer crossings alone (not-all-equal imposed on them only) bind the 7 second-layer ones, which alone bind the
+  top (six words); 64 laws needed at the top; 186 laws each needed for some crossing, and the other 4 kept because the
+  rest forces them or because the rest would no longer be connected by shared pairs. It reads this as A339's layered
+  form at three layers, not the strict form;
+- from the plain 343-law substitution, only the joint form (247 laws; pruned, 158 to 169);
+- that no stage binding all 56 crossing triples was grown (seeded searches stuck, not a proof);
 - that the strict form of two layers was not found, and the four-law-cover carriers cannot be grown by the pair rule;
 - that the advisor's 17-law recursion candidate is not faithful;
-- rates under the registered census code (if folded in by the time you start).
+- rates under the registered census code (preliminary; if folded in by the time you start).
 
 **Your main tasks.**
-- **The grown stages.** Recheck the stages in `out/verify3_*.json` (and any `out/min_*.json` or `out/lean_*.json`
-  stage with an order) with your own code: the registered gate on every prefix, pair legality of every birth, the top
-  words, crossing triples bound by layer, readings covered, laws needed at the top.
+- **The grown stages.** Recheck the headline stage first, then the stages in `out/verify3_*.json` and a sample of the
+  other `out/min_*.json` and `out/lean_*.json` stages with an order, with your own code: the registered gate on every
+  prefix, pair legality of every birth, the top words, crossing triples bound by layer, readings covered, laws needed
+  at the top, and what each other law is needed for.
+- **The layered reading at three layers.** Is "the bound crossings alone bind the layer above" (`layered_check.py`)
+  the right test of A339's layered form, and is it computed correctly? Should the 4 laws kept only by faithfulness or
+  by shared pairs count against "every law needed for some crossing"?
 - **The removal argument.** Is the condition in `third3.py` right: a sub-collection of the faithful 343-law stage is
   faithful exactly when it forces none of the laws it lacks on distinctions it holds, and removing a group of laws that
   the rest does not force keeps every earlier removal unforced? Is "no self-forcing set" correctly established (the

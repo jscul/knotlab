@@ -1,7 +1,7 @@
 # An exact search for the strict form of the tower under the pair rule — what stands
 
 `STRICT-FORM-20261202-001`. An exploratory check, not frozen (`README.md`). Results in `out/`. **Three layers: open;
-the exact search is running (stress test pending; STRICT-FORM-3L).**
+the exact searches ran to their time limits undecided.**
 
 > **Referee R1: confirmed with fixes, two scoped Blocks. The headline stands: the 44-law growth witness meets A339's
 > strict reading in full.**
@@ -72,16 +72,26 @@ the exact search is running (stress test pending; STRICT-FORM-3L).**
     distinctions.
   - Each first-layer crossing must be bound by the laws under it, and each law gets one full witness state: 3.1 million
     clauses.
-  - The first solve did not end in 50 minutes (`out/stopped/strict3l_timeout.log`). It is running again with member
-    exchanges broken, for up to two hours.
-  - On the first connected model it reads the gate once. A refusal would end the run and leave the question open.
+  - The first solve did not end in 50 minutes, nor, with member exchanges broken, in 7,000 seconds
+    (`out/stopped/logs_summary.json`). Undecided.
+  - On the first connected model it would read the gate once; a refusal would end the run and leave the question
+    open.
 - **A narrower class is excluded** (`strict3w.py`, `out/strict3w_unsat.log`).
   - Two extra demands: one first-layer reading word per crossing, shared by all laws under it; and each law's witness
     moving only the members of that crossing's three first-layer blocks, every other block taking its reading on all
     three members.
   - Then the solver finds no stage at all, even without connection or the gate (one round, 133 seconds). The run kept
     no proof.
-  - The class is sufficient for strictness, not necessary. PENDING_STRICT3V
+  - Letting each law choose its own first-layer reading word (`strict3v.py`, the advisor's direction 1(a)) still
+    leaves no model (one round, 1,052 seconds; `out/strict3v.json`).
+  - The class is sufficient for strictness, not necessary. So a strict three-layer stage above the 44-law stage, if
+    one exists, needs a witness that moves members outside its own crossing's three first-layer blocks.
+- **By parts** (`strict3p.py`, direction 1(b)). With the full witnesses asked only for the laws under one first-layer
+  crossing at a time, all 44 parts have a model, in under 3 seconds each (`out/strict3p_*.json`). So no single
+  crossing rules the class out.
+- **Crossing by crossing** (`strict3i.py`). Adding the full witnesses one crossing at a time, in an order where each
+  new crossing shares a first-layer block with one already added, the first 10 crossings are met together
+  (`out/strict3i.json`; solves of up to 168 seconds). The 11th step did not finish within the 50-minute limit.
 
 **What else stands.**
 - **Sampling found strict conditions without faithfulness** (`sample2.py`, `closure.py`). Among 12,000 one-pass
@@ -111,7 +121,8 @@ the exact search is running (stress test pending; STRICT-FORM-3L).**
   of eight) match ANY-CARRIER's count, confirmed by the referee.
 
 **What was not read or run.**
-- Three layers beyond the narrow class (running).
+- Three layers past these limits: the full search, the incremental one past 10 crossings, the advisor's directions 2
+  and 3.
 - Whether a strict stage exists whose crossings are bound only jointly, connected and faithful.
 - The other class of pair-connected seven-law tops (432 labelled patterns); T7's class accounts for the other 1,296.
 - The smallest strict grown stage.
@@ -122,7 +133,7 @@ the exact search is running (stress test pending; STRICT-FORM-3L).**
 | Rung | Verdict |
 | --- | --- |
 | Tower in the strict form (A339), two layers | **Grown from one knot under the pair rule** (44 laws; computed, every prefix checked, refereed) |
-| Tower in the strict form, three layers | Open: the exact search is running; a narrow class with local witnesses has no stage |
+| Tower in the strict form, three layers | Open: a class with local witnesses has no stage; the exact searches stopped undecided at their limits (10 of 44 crossings' witnesses met together) |
 
 ## Intuition (not evidence)
 
@@ -137,23 +148,24 @@ shared pairs as the Fano plane does, is withdrawn: T7 itself is critical for its
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt: the strict form under the pair rule | **Status:** STOP for two layers (found, refereed); three layers open, stress test pending | 44-law stage, every prefix registered-checked, every law needed at the top |
+| This attempt: the strict form under the pair rule | **Status:** STOP (two layers found, refereed; three layers open) | 44-law stage, every prefix registered-checked, every law needed at the top; three layers undecided at the run-time limits |
 | Local direction: the strict tower by growth | Reached at two layers | The built tower's form, grown from one knot |
 | Long-term goal: G18 | Capability gained | One held pair at each birth suffices for the strict form at two layers |
 
-**Next step:** three layers on the 44-law stage by parts (direction 1 below); its first step, a reading word per law
-(`strict3v.py`), is running beside the full search.
+**Next step:** research directions; the advisor's list below. Its direction 1(a) and the first part of 1(b) are done
+here (no stage with a reading word per law; every single crossing has a model; 10 crossings together); what remains
+of it is 1(c), the full run with the added clause families.
 
 The directions are the advisor's (asked at the close, per the owner's rule), with the thread's checks of each.
 
 | # | Direction (the advisor's) | Payoff (likely; positive) | Concreteness | First step → stop | Thread's check |
 | --- | --- | --- | --- | --- | --- |
-| 1 | The 44-law stage's third layer, decided by parts | 2/3; 3/3 | 3/3 | (a) `strict3w.py` with a reading word per law; (b) the full witnesses for the 27 laws under one crossing at a time (44 runs of about 64,000 clauses), then a crossing with its neighbours; (c) the full run with three sound clause families added (first-layer readings keep the other 43 laws; second-layer readings are one of T7's eleven deletion words; each crossing holds five to eight laws) → a part with no model (a certificate, its clauses being a subset of the full formulation's), or a model the gate accepts on every prefix | (a) is running (`strict3v.py`). The added families follow from the witness keeping every other cover whole; checked by reading, not run |
+| 1 | The 44-law stage's third layer, decided by parts | 2/3; 3/3 | 3/3 | (a) `strict3w.py` with a reading word per law; (b) the full witnesses for the 27 laws under one crossing at a time (44 runs of about 64,000 clauses), then a crossing with its neighbours; (c) the full run with three sound clause families added (first-layer readings keep the other 43 laws; second-layer readings are one of T7's eleven deletion words; each crossing holds five to eight laws) → a part with no model (a certificate, its clauses being a subset of the full formulation's), or a model the gate accepts on every prefix | (a) done: no model (`strict3v.py`). (b) done for single crossings (all 44 have models) and 10 crossings together; the 11th did not finish in 50 minutes. (c) not run. The added families follow from the witness keeping every other cover whole; checked by reading, not run |
 | 2 | A regular stage built to extend: P6's form under every crossing on one cyclic labelling | 2/3; 3/3 | 3/3 | Read all 6^7 = 279,936 two-layer stages over T7 (needed at the top, connected, gate), then their third layers with the same six options → a strict connected faithful three-layer stage, or the family excluded | The advisor worked one case by hand (all 42 needed, but 3^k parts by shared pairs) and one change that fails. Unchecked. The 44-law stage's four P6-form covers fit one cyclic labelling (by hand) |
 | 3 | Which strict two-layer stages extend | 1/3; 3/3 | 3/3 | `strict7.py on on` with blocking clauses for 20 more models; run 1(b) on each → one extends, or a common core | Rests on a lemma by hand: the upper layers of a strict stage bound crossing by crossing are strict. Not checked |
 | 4 | Recursion: the recipe "T7 at round 1, P6 after" handed to SELF-COVER, the odd place as a choice | 2/3; 3/3 | 2/3 | Its readings on 42 and 252 laws, then the odd place set by what #2 finds → a choice rule whose rounds are strict and connected, or a record that the choice must be handed in | SELF-COVER is another thread's study; this would go to it through the coordinator |
 | 5 | G18's row as one statement: under the registered gate a stage with every law needed grows from one knot exactly when it is faithful and connected | 2/3; 2/3 | 3/3 | Write the statement and the table of proposal against height, each cell citing a proof or a run | The referee's check supports the two-layer case (every founder and every pair-sharing order of the 44-law stage pass) |
-| 6 | Stop | 0/3 | — | More hours of `strict3l.py` as written; wider local classes beyond 1(a); weights; other tops; the smallest strict stage | Agreed, except that the running `strict3l.py` hours are already spent and are folded in |
+| 6 | Stop | 0/3 | — | More hours of `strict3l.py` as written; wider local classes beyond 1(a); weights; other tops; the smallest strict stage | Agreed; `strict3l.py` ran two hours undecided |
 
 **Corrections:** two Blocks and four Narrowings from the referee, on the search wording and the connected sample, not
 the headline; logged in `docs/CORRECTIONS.md` (2026-12-02). The first draft's "connection is the obstacle", never

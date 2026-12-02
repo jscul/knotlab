@@ -185,6 +185,9 @@ def lay(C, births, check, row):
                     if row['first refusal'] is None:
                         row['first refusal'] = row['births']
                     if not SKIP:
+                        # the refused trial is not held: take it out, and keep it apart (the referee's label fix; the
+                        # saved outputs of the stopped runs predate this and count it in `knots`)
+                        C.knots.pop(); C.kset.discard(t); row['refused trial'] = list(t)
                         return False
                     # skip: the refused birth is not made, and the rule goes on (a later copy reads the cover without it)
                     C.knots.pop(); C.kset.discard(t); row['refused and skipped'] += 1

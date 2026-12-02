@@ -28,7 +28,7 @@ yet waits; the rule stops at the first refusal (or, with `--skip`, leaves the re
 | Pattern each knot lays | Read from the cover it lies in | Written, the first cover's (`--fixed`, the repetition control) | `copycover.py --fixed`, `classcopy.py --fixed` |
 | A refused birth | Stops the rule | Left out, and the rule goes on (`--skip`) | `copycover.py --skip`, `classcopy.py --skip` |
 | Order within a round | The order read, laws that meet nothing waiting | The written rule with the laws the copy would not propose offered last (`--fixed-last`) | `classcopy.py --fixed-last` |
-| The stop of an offered first cover | At the first binding | Every law offered (`all`); no gate (`bound-nogate`) | `firstcover.py` |
+| The stop of an offered first cover | At the first binding (rescanning the order from the beginning after each eligible attempt) | Every law offered (`all`, scanning in passes: a different schedule as well as a different stop); no gate (`bound-nogate`) | `firstcover.py` |
 
 ## Commands
 

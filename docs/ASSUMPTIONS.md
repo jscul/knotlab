@@ -7148,10 +7148,10 @@ evidence: results and their status come from the records each entry links.
 
 - **Statement.** The copying rule of `COPY-COVER-20261202-001` writes no cover pattern: each knot lays the cover it lies
   in. It is given two things: the first cover laid on the founder's three blocks (told, or picked by a named weighting),
-  and a block record (each distinction's block, named by the distinction it was made from, and its slot). From a told
-  first cover R, connected by shared distinctions, it grows R's tower R^r (proved), so the tower's content is the first
-  cover's.
-- **Why.** The least that lets a knot read "the cover it lies in" and lay it again with shared members matched alike;
+  and a block record (each distinction's block, named by the distinction it was made from and the round, and its
+  slot). If the first cover R contains the founder and is connected by shared distinctions, and the gate accepts every
+  birth through round r, the stage is R's tower R^r (proved), so the tower's content is the first cover's.
+- **Why.** The record used here is the least that lets a knot read "the cover it lies in" and lay it again with shared members matched alike;
   the first cover is where the pattern sits once it is not in the rule.
 - **Rests on it.** "A strict tower grows with no pattern in the rule" and the study's verdict that a positive is
   repetition of the first cover.
@@ -7162,4 +7162,6 @@ evidence: results and their status come from the records each entry links.
   slot read from held pairs (for P6); a source of first covers that favours least binding ones; a rule that adds laws
   between rounds. The model is not expected to supply a told first cover; copying does not replace it.
 - **History.**
+  - 2026-12-02 · Narrowed after the study's referee (R1, confirmed with fixes): the theorem's hypotheses (the founder
+    in the first cover, every birth accepted) stated at the claim; "the least" is the record used here.
   - 2026-12-02 · Entered with `COPY-COVER-20261202-001`.

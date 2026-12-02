@@ -1,48 +1,54 @@
 # Each knot copies the cover it lies in — what stands
 
 `COPY-COVER-20261202-001`. An exploratory study, not frozen (`README.md`); proofs in `proof.md`, results in `out/`.
-**Referee pending.**
+**Refereed** ([referee-R1/report.md](referee-R1/report.md)): confirmed with fixes, no Block; the narrowings are
+folded in below on 2 December 2026 (`docs/CORRECTIONS.md`).
 
 **Answer: the cover pattern can be read from the stage, and the result is still repetition of the first cover.** No
 pattern is written into the copying rule: each knot reads the laws on its own three blocks and lays them on its own new
-blocks. From a told first cover R this grows exactly R's tower, R^r, under the registered gate. That is growth reading
-its own output (through a written block record), but with nothing refused the output is the same tower the written rule
-makes, and with refused births left out it is a part of that tower (proved), so the content is fixed by the first
-cover. Two ingredients must still be told: **the first cover**, and **the block record** (which
-distinction each was made from, and its slot).
+blocks. If the first cover R contains the founder and is connected by shared distinctions, and the registered gate
+accepts every birth through round r, the stage at that round is exactly R^r. That is growth reading its own output
+(through a written block record), but the completed stage is the same tower the written rule makes, and with refused
+births left out it is a part of that tower (proved), so the content is fixed by the first cover. This rule takes a
+first cover, told or sampled, and a supplied block record giving each distinction's parent, round and slot.
 - **The rule.** Round 1 lays a first cover on the founder's three blocks. In each later round, every knot reads the
   cover it lies in (laid in the round before, by its parent or by itself) and lays the same slots on its distinctions'
   new blocks, each distinction keeping its slot. Births are one-distinction proposals under the registered gate.
-- **What it grows** (proof.md, Theorem 1, for R connected by shared distinctions): R^r at every round, every knot
-  reading R. Computed through round 3 for ten first covers, every prefix read (table below). With refused births left
+- **What it grows** (proof.md, Theorem 1, for R containing the founder and connected by shared distinctions, while the
+  gate accepts every birth): R^r, every knot reading R. T7 is connected and stops at round 3. Computed through round 3 for ten first covers, every prefix read (table below). With refused births left
   out, every cover read is a part of R and the stage a part of R^r (Proposition 2), so the rule never lays a law the
   first cover lacks.
-- **Starts where no tower should arise stay without one.** The gate refuses T7 and N7 at round 3 and K27 and the four
-  laws meeting once at round 1. P6-3 grows its whole tower with the top and every designated crossing free. P6 with a
-  spare law grows with the top bound but only 141 of 343 laws needed.
+- **Starts where no strict tower should arise stay without one.** The gate refuses T7 and N7 at round 3 and K27 and
+  the four laws meeting once at round 1. P6-3 grows its whole tower with the top and every designated crossing free. P6
+  with a spare law grows its whole tower with the top bound but only 141 of 343 laws needed. Q4 is a weaker control:
+  its disjoint fifth law can never be a legal birth from the founder, even with the gate off.
 - **Recursion or repetition, plainly.** The rule reads its own output: what round r lays is computed from what round
   r − 1 laid, through the written block record, and no pattern is in the rule. The effect is repetition: every cover
   read is a copy of the first, or a part of it. The template has moved from the rule into the stage, and a positive is
   that, not growth that adds anything. The rule also makes copying a law, which A244 keeps apart from a copier (a
   pattern the growth makes).
-- **Feeding back changes something only through refusals, and then only by not re-proposing.** When a refused birth is
-  left out and the rule goes on, the next round copies the edited cover. With the same order the copying rule's stage
-  is a part of the written rule's (by construction when no birth waits; checked for three first covers), and the
-  written rule regains 2, 0 and 3 of the 27 to 40 laws it proposes again. In the runs tried pruning gave nothing new: of
-  296 covers laid at round 2 from 30 bound spare-law first covers refused there (one order each, each cover judged on
-  its own), none binds with every law needed and none is a strict class that grows. A crossing can still be bound
+- **Feeding back changes something only through refusals.** Without refusals the completed stages of the copying and
+  written rules agree, though the order of births can already differ (for P6, 12 of 30 named round-2 prefixes, the
+  referee). When a refused birth is left out and the rule goes on, the next round copies the edited cover. In the three
+  extra-last comparisons the arms started from the same round-2 stage and processed the complete copying trace before
+  any extras, so all copied laws remained; the written rule regained 2, 0 and 3 of the 27 to 40 laws it proposed
+  again. (Ordinary writing and copying on class 106 have only 119 of 123 laws in common, and moving one legal extra
+  first displaced four copied laws, the referee.) Of 139 changed local covers in 30 spare-law starts, zero became
+  least binding (one order each; only 138 contained a faithful least candidate and 73 one of a grown class, the
+  referee). Whether deletion can yield a strict whole stage is open. A crossing can still be bound
   through other covers' laws in the stage (T7 at round 3: 26 of 49 covers bind alone, 33 crossings are bound), so
-  whether a skipped run can be strict is open; none on record is.
+  none on record is strict.
 - **Where the first cover comes from (the scaffold, tested under two other choices).**
   - **Offered until bound** (W_offer: the 26 other laws on the founder's blocks in a uniform random order, each kept if
     the gate admits it, stopping at the first binding): 18 of 2,000 seeds give a strict class that grows (1.0% of the
     1,781 bound, 11% of the 165 with every law needed; 17 F5, strict through round 3 computed; 1 S6, strict at every
-    round). The stop, which reads the very majorities the tower is judged by, does most of the picking: in 156 of the
-    165 the gate refused nothing. The gate adds 9 such covers by refusing one law each, removes 8 four-law covers no
-    gate can keep (strict with the gate off), and leaves 219 seeds that never bind.
+    round). The paired samples had 156 strict outcomes in common, 9 with the gate only (each after one refusal) and 8
+    with the gate off only (four-law covers that fail faithfulness): the gate changed which seeds counted. 219 seeds
+    never bind.
   - **Grown by one-distinction births, blocks read from the stage, the number of knots told** (W_one(b), ONE-HELD's
-    sampler): with five knots every strict first layer is F5, which is forced (every least five-law cover is in F5's
-    class, the advisor's count from ONE-HELD's census); only the rate is evidence: 0.107% of samples at b = 0.3, 0.021%
+    sampler): with five knots every strict first layer is F5, which is forced (of all 80,730 five-law covers, the 324
+    that bind with every law needed are exactly F5's class, the referee's count); only the rate is evidence (per
+    attempted sample, with the knot count supplied; a hit needs some strict split into blocks): 0.107% of samples at b = 0.3, 0.021%
     at b = 0.6. With six knots, 1 of 200,000 samples at b = 0.3 is P6 and none at b = 0.6; with seven, none in 400,000.
   - So the result is about the told first cover: under the sampled choices "the tower follows" becomes "it follows
     from 18 of 2,000 seeds under W_offer, and from at most about 0.1% of samples under W_one".
@@ -62,9 +68,11 @@ distinction each was made from, and its slot).
 | K27 (all 27 laws) | 27 | 1 | refused at the 12th birth | — |
 | Q4 (four laws meeting once each, with (2,5,8)) | 5 | 1 | refused at the 3rd birth | — |
 
-Every cover laid was read (`copycover.py`'s census): at every round each knot read one cover, of R's class. T7 with
-refused births left out keeps 279 laws at round 3 (64 refused), top bound by 28 laws, not strict; the copying and
-written rules agree through round 3 there, since the first refusal is in round 3.
+Every parent read the first pattern at the start of each reached, unpruned round (`copycover.py`'s census; on an
+interrupted round the census includes partial covers). The saved `knots` of the stopped runs include the refused trial:
+the accepted counts for T7, N7, K27 and Q4 are 101, 140, 12 and 3. T7 with refused births left out keeps 279 laws at
+round 3 (64 refused), top bound by 28 laws, not strict; the copying rule and the same-slot written control end at the
+same named stage there (the earlier slot-zero written rule kept 276 with its top free).
 
 ## First covers from a weighting
 
@@ -72,7 +80,7 @@ written rules agree through round 3 there, since the first refusal is in round 3
 | --- | ---: | ---: | ---: | ---: | --- |
 | W_offer, stop at the first binding | 2,000 seeds | 1,781 | 165 (38 classes) | 18 (17 F5, 1 S6) | 2 of the 38 classes strict at round 2 (F5, S6: the 18 seeds); 30 complete round 2 |
 | W_offer, gate off (control) | 2,000 | 2,000 | 164 | 17 | — |
-| W_offer, every law offered | 2,000 | 1,764 | 0 (14 to 18 laws) | 0 | — |
+| W_offer, every law offered (scanned in passes) | 2,000 | 1,764 | 0 (14 to 18 laws) | 0 | — |
 | W_one(0.3), five knots | 200,000 | — | 214 | 214 (F5) | F5^r |
 | W_one(0.6), five knots | 200,000 | — | 41 | 41 (F5) | F5^r |
 | W_one(0.3), six knots | 200,000 | — | 62 | 1 (P6) | P6^r |
@@ -83,7 +91,11 @@ written rules agree through round 3 there, since the first refusal is in round 3
   165 seeds) are not strict at round 2 once copied, and the two that are are exactly grown classes. A control sample of
   56 bound classes with a spare law cannot be strict (a spare law stays spare under substitution, the advisor), and
   none is: 26 complete round 2.
-- **The every-law-offered stop is never strict by construction** (a cover of 14 to 18 laws is never least).
+- **The every-law-offered stop is never strict, and this is forced** (the referee): the full offers scan in passes,
+  while the binding stop rescans from the beginning after each eligible attempt (the same binding-stop order run to
+  exhaustion gives 1,781 bound and 0 strict). Among all 2^27 subsets of the 27 laws the largest least binding cover has
+  eight laws; each of the 48 faithful classes of least covers has an extra law the gate would have passed when eligible,
+  so no exhaustive offer ends at a least cover.
 - **The gate's most frequent first cover under the bound stop never binds:** 215 of 2,000 seeds (230 under the
   every-law stop) end at one 18-law class, not-all-equal on one marked member per block with the other two members
   alike (the advisor's reading of its form), and none of the 215 binds the founder.
@@ -103,25 +115,25 @@ written rules agree through round 3 there, since the first refusal is in round 3
 | 89 (seven) | 248; 4, 47 | 249; 4, 66 | not run |
 
 All eight first covers have every law needed at height 1 and are refused at round 2. None of the 16 runs binds its top.
-The copying rule's stage is a part of the written rule's when both take the same order; the earlier 26-law difference
-for class 106 was the order. The advisor predicted the two written runs that were unfinished when it was asked (48 and
+In the three extra-last comparisons all copied laws remained, because the arms started from the same round-2 stage and
+processed the complete copying trace before any extras; the earlier 26-law difference for class 106 was the order. The advisor predicted the two written runs that were unfinished when it was asked (48 and
 142) exactly.
 
 ## On the owner's rungs
 
 | Rung | Verdict |
 | --- | --- |
-| Repetition | Every cover is a copy of the first: repetition, with the template in the stage rather than in the rule |
-| Tower | Strict at every height from a strict class that grows (P6, S6 proved; F5, C7 through round 3), from one knot with the first cover told |
+| Repetition | Intact rounds repeat the first cover; after skips, each read cover is a part of it. Repetition, with the template in the stage rather than in the rule |
+| Tower | P6 and S6 are strict at every height; F5 and C7 were checked through three. From one knot with the first cover told |
 | Recursion | **Not reached.** Each round's births are read off the previous round's laws through the written block record, which is the form of "feeding its own output back in". But with nothing refused the result is the same function of the first cover as the written rule's, and with refusals left out it is a part of the first cover's tower (Proposition 2): the rule never lays a law the first cover lacks, so nothing is added |
 
 ## Position and next directions
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt — each knot copies the cover it lies in | **Status:** Answered (referee pending) | The rule grows R^r from any connected first cover the gate passes (proved); a positive is repetition of the first cover; the first cover and the block record must be told |
-| Local direction — copying rules | Practically exhausted | Copying with deletion by the gate only loses laws (proved); in the runs tried no least binding cover arose |
-| Broader exploration — recursion by growth | Narrowed | What is missing is a source of new laws between rounds; copying supplies heredity, the gate supplies only deletion |
+| This attempt — each knot copies the cover it lies in | **Status:** Answered (refereed, confirmed with fixes) | The rule grows R^r from a connected first cover containing the founder while the gate accepts every birth (proved); a positive is repetition of the first cover; it takes a first cover and a supplied block record |
+| Local direction — copying rules | Practically exhausted | Copying with deletion by the gate only loses laws (proved); of 139 changed local covers none became least binding |
+| Broader exploration — recursion by growth | Narrowed | A source of new laws is one proposed way beyond this deletion-only rule; copying supplies heredity, the gate supplies only deletion |
 | Long-term goal — G18 Comparing growth laws (the recursion rung) | Obstruction learned | The pattern need not be written in the rule, but then it must be in the first cover; sampled first covers give a strict tower rarely |
 
 **Next step:** Research directions — selected: #1
@@ -159,13 +171,16 @@ puts the block-majority reading inside the rule. #2 at about one in three. #3 we
   narrowed.
 
 **STOP** on this line's question. Settled: the cover pattern need not be written into the rule; a rule in which each
-knot copies the cover it lies in grows the first cover's tower, and with deletion by the gate as the only change it
-never lays a law the first cover lacks. The ingredients that must be told are the first cover and the block record.
-The recursion rung is not reached by copying. Open: a source of new laws between rounds (#1), and the stage as the
-template with no copying law (#3).
+knot copies the cover it lies in grows the first cover's tower (for a connected first cover containing the founder,
+while the gate accepts every birth), and with deletion by the gate as the only change it never lays a law the first
+cover lacks. This rule takes a first cover, told or sampled, and a supplied block record giving each distinction's
+parent, round and slot. The recursion rung is not reached by copying. Open: a source of new laws between rounds (#1),
+one proposed way beyond deletion, and the stage as the template with no copying law (#3).
 
-**Corrections:** none from this study. Folded in before its close: the written-rule study's referee (one Block,
-narrowings), `docs/CORRECTIONS.md`.
+**Corrections:** none at the close. After this study's referee: narrowings and wording (the theorem's hypotheses at
+each claim, the pair obstruction's premise, the two written rules and the order of births, the stops' schedules and
+the gate's role, the four classes, what deletion and the record establish, labels and credit), no Block,
+`docs/CORRECTIONS.md`. Folded in before the close: the written-rule study's referee (one Block, narrowings).
 **Goals:** G18 checkpoint row added.
 **Assumptions:** A344 added (the copying rule's first cover and block record, a scaffold); A333 history line (the
 copying rule meets its challenge's wording but not its statement: what is laid is fixed by the first round).
@@ -174,16 +189,20 @@ copying rule meets its challenge's wording but not its statement: what is laid i
   one-distinction births with blocks read from the stage (W_one). The tower follows from the told strict classes; under
   the sampled choices from 18 of 2,000 seeds (W_offer) and at most about 0.1% of samples (W_one). So "a strict tower
   follows" is about the told first cover. Copying with deletion cannot replace it (Proposition 2). A source favouring
-  covers with every law needed is not enough (36 of 38 such classes are not strict once copied); it would have to
-  favour the four grown classes, by the advisor's count 2% to 5% of the least covers of five to eight laws under the
-  uniform weighting (C7's class not worked).
+  covers with every law needed is not enough (36 of 38 such classes are not strict once copied). The four recorded
+  classes exhaust the earlier five- to eight-law census with all nine slots held; their named forms account for
+  1,080 of 37,746 (2.86%) under uniform weighting of all labelled least covers of those sizes (the referee). Covers that
+  leave a slot unheld can also be strict: for each i in {0, 1, 2} and c in {6, 7}, the six laws (i, 3+i, c) need all
+  6, 36 and 216 laws at heights one to three with every crossing bound (the referee); none appeared in the 2,000
+  seeds.
 - The number of knots in W_one's first layer: told (five, six, seven); not tested under a stop.
 - The block record (made from whom, slot): kept; matching read from held pairs was not run.
 - The order within a round (the order read, with waiting): changed by offering the written rule's extra laws last. The
   final stage then contains the copying rule's; with nothing refused, Theorem 1 makes the order irrelevant to the final
   stage.
-- The stop at the first binding (W_offer): it reads the readings the tower is judged by; with the gate off it gives the
-  same rate, so the stop, not the gate, picks the strict covers.
+- The stop at the first binding (W_offer): it reads the readings the tower is judged by. With the gate off the rate is
+  nearly the same, but the seeds differ: 156 in common, 9 with the gate only, 8 with it off only (four-law covers that
+  fail faithfulness); the gate changed which seeds counted.
 **Basket:** `WIDENING-ROSTERS-20261125-001#1`, `LINKED-UNDER-CAP-20261126-001#1`, `TWO-RECEPTIONS-20261126-001#1`
 (3/3, 3/3, none about recursion); taken: `SELF-COVER-20261202-001#1` (this study).
 **Advisor:** consulted before the claims were fixed (Theorem 1's connectedness, the births, the skip reading, the rates
@@ -225,3 +244,10 @@ I agree with the ratings. The advisor puts a strict positive for #1 at about one
 **Corrections:** none from this study. Earlier today: SELF-COVER's referee, one Block plus narrowings, already reported. The advisor's close check withdrew one draft proof step before commit, replaced by a proved proposition. **Goals:** G18 row added. **Assumptions:** A344 added (first cover and block record, scaffold); A333 history line. **Scaffolds:** the first cover was told, then gate-picked, then grown, and the result changed, so it is about the scaffold. The block record and W_one's knot count are still told.
 
 [Decision record](https://github.com/jscul/knotlab/blob/main/research/COPY-COVER-20261202-001/decision.md)
+
+**Corrected after the referee (2 December 2026).** The report above is kept as sent. "It grows exactly that cover's
+tower (proved, if the cover is connected)" also needs the founder in the first cover and every birth accepted through
+the round; "mostly the stop picks it, not the gate" is replaced by the paired seed count (156 common, 9 gate-only, 8
+gate-off-only); "pruning produced no cover that binds with every law needed (0 of 296)" is "of 139 changed local
+covers none became least binding"; "what's missing for recursion is a source of new laws" is "a source of new laws is
+one proposed way beyond this deletion-only rule". All in `docs/CORRECTIONS.md`.

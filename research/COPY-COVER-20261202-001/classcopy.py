@@ -45,7 +45,8 @@ if __name__ == '__main__':
         done = len(rr) == rounds and (CC.SKIP or rr[-1]['first refusal'] is None)
         rd = CC.readings(C, rounds) if done else None
         row = {'class index': i, 'laws': len(T), 'seeds': table[i]['seeds'], 'a grown strict class': table[i]['a grown strict class'],
-               'rounds completed': sum(r['first refusal'] is None for r in rr),
+               'refusal-free rounds': sum(r['first refusal'] is None for r in rr),
+               'rounds traversed': len(rr),
                'first refusal': next(((r['round'], r['first refusal']) for r in rr if r['first refusal'] is not None), None),
                'equals R^r': rr[-1]['equals R^r under the record'], 'knots': rr[-1]['knots'],
                'refused and skipped by round': [r['refused and skipped'] for r in rr],
@@ -57,7 +58,7 @@ if __name__ == '__main__':
                'laws needed at the top': None if rd is None else rd['laws needed at the top']}
         rows.append(row); print(json.dumps(row), flush=True)
     out = {'which': which, 'rounds': rounds, 'classes': len(rows), 'seeds covered': sum(r['seeds'] for r in rows),
-           'completed every round': sum(r['rounds completed'] == rounds for r in rows),
+           'refusal-free through every round': sum(r['refusal-free rounds'] == rounds for r in rows),
            'strict at the last round': sum(bool(r['strict']) for r in rows),
            'seeds strict at the last round': sum(r['seeds'] for r in rows if r['strict']),
            'seconds': round(time.time() - t0, 1)}

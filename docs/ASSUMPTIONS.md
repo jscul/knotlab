@@ -398,6 +398,7 @@ evidence: results and their status come from the records each entry links.
 | [A340](#a340--the-laying-rule-lays-a-knot-on-every-implied-relation-of-the-knots-own-shape-at-once) | The laying rule lays a knot on every implied relation of the knot's own shape at once | scaffold | Assumed |
 | [A341](#a341--the-substitution-tower-its-order-of-births-and-its-pattern-t7-as-the-tower-under-test) | The substitution tower, its order of births and its pattern T7 as the tower under test | scaffold | Assumed |
 | [A342](#a342--births-on-one-held-distinction-as-the-rival-proposal-under-the-registered-gate) | Births on one held distinction as the rival proposal under the registered gate | scaffold | Assumed |
+| [A343](#a343--the-self-cover-rules-written-record-a-cover-pattern-matched-block-members-and-a-round-count) | The self-cover rule's written record: a cover pattern, matched block members and a round count | scaffold | Assumed |
 
 ## Entries
 
@@ -7111,3 +7112,21 @@ evidence: results and their status come from the records each entry links.
   not expected to fix a proposal by hand: the open question is which proposals a growth law can supply itself.
 - **History.**
   - 2026-12-02 · Entered with `ONE-HELD-20261202-001`.
+
+### A343 · The self-cover rule's written record: a cover pattern, matched block members and a round count
+
+**Assumed** · 2026-12-02 · scaffold
+
+- **Statement.** The recursive rule of `SELF-COVER-20261202-001` grows the built strict tower from one knot because
+  three things are written into it rather than read from the stage: the cover pattern (P6's five laws relative to the
+  knot); each distinction's block members, shared and matched alike by every knot holding it; and the round (or a count
+  of covers laid). The odd place, the order within a round and synchronous rounds are not needed.
+- **Why.** The simplest rule that carries out the substitution under the registered gate with one-distinction births;
+  each piece was removed in turn and the three above did not survive (per-knot matching on P6: 13 of 100 at round 2,
+  0 of 10 at round 3; fixed members: not the tower).
+- **Rests on it.** "The strict tower grows from one knot by one written rule" and the study's verdict that the recursion
+  rung is not reached.
+- **Challenge.** A rule that reads each knot's cover pattern from the cover it lies in (the advisor's direction 1); a
+  weighting that supplies first covers; matching by held pairs. The model is not expected to supply a written pattern.
+- **History.**
+  - 2026-12-02 · Entered with `SELF-COVER-20261202-001`.

@@ -25,13 +25,14 @@ distinction and the registered gate admits it.
 
 Other choices, each a scaffold: the order of offers (uniform, seeded, one pass: a triple that meets nothing held at its
 turn is dropped, so round-1 repair under arm B is not COPY-COVER's W_offer, which rescans; the founder's first covers
-differ on seeds 4 and 7 of 10, the advisor's check); repairs done after all the round's copies, parent by parent in
+differ on seeds 4, 7, 9 and 10, and W_offer's are least on seeds 4 and 7, the one-pass ones on none; the referee's
+check); repairs done after all the round's copies, parent by parent in
 birth order on one random stream; round 1 repaired like any later round; the triples offered are those the read cover
 lacked (refused copies are not offered again); the block record (made from whom, slot), as in COPY-COVER. Arm A's
 trigger is any proposed law absent after the copy (a birth never legal included). Arm B reads the block majorities
 inside the rule, in the whole stage, which the readings also use; the census reads each cover alone. The counters
 `births`, `refused and skipped` and `first refusal` mix copy and repair trials. "New" is by name against the told
-start, so after a round-1 repair every later cover counts as new.
+start: a cover counts as new while it still holds a law absent from the told start.
 
 ## Starts
 

@@ -6286,15 +6286,19 @@ knot by births on one held distinction, in at most about one in a thousand of
 the samples tried
 ([each knot copies its cover](research/COPY-COVER-20261202-001/decision.md),
 refereed).
-Letting a knot repair a refused copy, by offering the laws its cover lacked
-on its own new blocks until one is kept or its own crossing is bound, does
-add laws the first cover lacked, and its children copy them. In the samples
-tried about one changed cover in a hundred then binds with every law needed,
-none of them in a class that grows a strict tower, and once laid such a
-cover is mostly copied unchanged: it repeats. The repair's offer and its test
-are written into the rule, so this too stays short of the third rung
+Letting a knot repair its copy adds laws the first cover lacked, and its
+children copy them. In one form a knot whose copy lost a law offers laws its
+cover lacked on its own new blocks until one is kept; in the other a knot
+whose own crossing is unbound offers them until it is bound. In the samples
+tried, about six in a thousand of the covers that kept such a law then bound
+with every law needed, none of them at that round in a class that grows a
+strict tower, and one round later each of them was copied unchanged by some
+of the knots that read it; once, at a later round, a repaired cover fell in
+a class that does. Whether such covers settle for good was not tested, and
+the repair's offer and its test are written into the rule, so this too stays
+short of the third rung
 ([copying with repair](research/COPY-REPAIR-20261202-001/decision.md),
-referee pending).
+refereed).
 
 **The question.** If a whole-held fact is a fact of the whole that no part
 holds, it might in turn serve as a distinction: two values, open until fixed.

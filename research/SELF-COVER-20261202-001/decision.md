@@ -161,3 +161,45 @@ taken: `ONE-HELD-20261202-001#1` and B338 (this study). None of the three is abo
 **Advisor:** consulted before the claims were fixed (Theorem 1's hypotheses, the recursion reading, roles, matchings,
 what cannot be removed, words) and at the close for the directions above and checks (the recursion claim, the scope of
 the removals, the F5 runs); logged in `docs/ADVISOR_HIVEMIND.md`.
+
+## Final report as sent
+
+Sent to the thread on 2 December 2026 at 18:20 UTC.
+
+**Result: a written rule each knot applies to itself grows the built strict tower from one knot at every height. It is a copier with the pattern written in, so the recursion rung is not reached.** Referee running.
+
+- **What grows:** each round every distinction gets two new block members, and every knot lays the cover's other five laws on them. Under the registered gate with one-distinction births this makes exactly the strict tower at every round. It is proved, and computed through round 4 (1,296 laws).
+- **Can be removed:**
+  - group labels: a knot's odd place can be read from the pair it shares;
+  - the order within a round;
+  - synchronous rounds: a count of covers laid does instead.
+- **Cannot be removed:**
+  - the cover pattern;
+  - block members matched alike by every knot holding them: per-knot matching survives 13 of 100 runs at round 2 and none at round 3;
+  - new members each round.
+- **Recursion, plainly:** the rule's output read one layer up is its input, but that is true of any tower of one pattern. Each knot copies a written pattern, so this is repetition carried out by a written rule, not growth feeding itself.
+- **The gate stops** T7, N7, roles rotated by round, and four laws meeting once. It passes patterns that bind nothing.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt | **Successful as a written rule** (referee pending) | Strict tower at every round; each piece tested |
+| Local: the written rule | Practically exhausted | The removable pieces are removed |
+| Broader: recursion by growth | Unmapped | No rule yet reads its pattern from the stage |
+| G18 / recursion rung | Obstruction learned | The gate allows a recursive rule; the pattern must be told |
+
+**Next step:** Research directions, selected #1. The directions are the advisor's.
+
+| # | Direction | Payoff | Concreteness |
+| --- | --- | --- | --- |
+| 1 | The cover pattern read from the stage: each knot copies the cover it lies in | 2/3 (3 if positive) | 2/3 |
+| 2 | What P6 needs that F5 does not; matching by held pairs | 2/3 | 3/3 |
+| 3 | The odd place kept per knot, at three layers | 1/3 (3) | 3/3 |
+| 4 | The pattern from a weighting (exact at round 1) | 1/3 (2) | 3/3 |
+| 5 | Leftovers | 1/3 (2) | 3/3 |
+| 6 | Stop: more rounds or seeds of the base rule | 0 | — |
+
+I agree with the ratings.
+
+**Corrections:** none. **Goals:** G18 row added; B338's first step answered. **Assumptions:** A343 added (the written record as a scaffold). **Scaffolds:** the cover pattern, block matching and round count were swapped and did not survive; group labels, order and rounds were swapped and survived.
+
+[Decision record](https://github.com/jscul/knotlab/blob/main/research/SELF-COVER-20261202-001/decision.md)

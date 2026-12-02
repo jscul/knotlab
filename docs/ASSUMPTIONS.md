@@ -7004,3 +7004,11 @@ evidence: results and their status come from the records each entry links.
     for some crossing, with the crossings alone binding the top; (c) both. The pair rule grows a 35-law stage meeting
     (a) and a 40-law stage meeting (b) from one knot; (c) is excluded on the 49-law stage's blocks. The coordinator is
     to say which reading the rung uses.
+  - 2026-12-02 · The coordinator chose the strictest reading and named the three. **Joint** (a): every law individually
+    needed at the top, each block in a bound crossing triple, the top possibly bound jointly through the states. **Layered**
+    (b): the middle crossing triples alone bind the top, every law needed for some crossing. **Strict** (c), the built
+    tower's form and the rung's standard: the middle crossing triples alone bind the top and every law is needed at the
+    top. Stages: the built tower meets strict at every height; the pair rule's 49-law stage meets layered with spare laws
+    (12 of 49 needed at the top); its 35-law sub-stage meets joint ("two layers grown from one knot with every law needed,
+    top bound jointly through the states"); its 40-law sub-stage meets layered ("bound by its middle triples, 24 of 40
+    needed at the top"). No grown stage meets strict yet. Still challengeable.

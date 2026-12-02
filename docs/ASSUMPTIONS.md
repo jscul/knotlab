@@ -7000,6 +7000,10 @@ evidence: results and their status come from the records each entry links.
   needed, the two standards agree there. Or argue that spare laws are part of what growth is and should not count
   against a layer.
 - **History.**
+  - 2026-12-02 · `TAKE-UP-20261202-001`'s referee (R2): on the fourth reading, strict up to forced laws, the laying
+    and refusing rules differ. K27 at height 2 passes it with all 729 laws forced (none needed at the top), and only the
+    laying rule grows it; T7's stages fail it at heights 2 to 4. A reading that excuses forced laws admits trivial
+    complete stages.
   - 2026-12-02 · `TAKE-UP-20261202-001`: all three readings delete laws from the final stage and read only the allowed
     states, so a knot laid on a relation the stage already implies is needed under none of them; a rule that lays such
     knots grows the same stages with every law needed as the refusing rule (proved). The reading, not the gate, decides
@@ -7063,8 +7067,12 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** "Grown at every height" under the laying rule; "not growable at height 3" under the refusing rule;
   the robust sets that bound the second form.
 - **Challenge.** Substitute other patterns. Done in `TAKE-UP-20261202-001`: T7 less one law and K27 grow under the
-  laying rule exactly when they are faithful and connected by shared pairs, whatever they read, so the reach is about
+  laying rule exactly when they are faithful and connected by shared pairs (shown for these three-group
+  patterns), whatever they read, so the reach is about
   faithfulness and the layers come from the pattern. Still supplied: the order. Moving to sampled births under a
   named weighting is the rates arm, where the tower was not found.
 - **History.**
+  - 2026-12-02 · Qualified with that study's referee (R2): "exactly when they are faithful and connected by shared
+    pairs" is shown for three-group targets (an implied knot's pairs are always held there); T7 less law 4 at height 3
+    leaves a 125-law part that only the laying rule finishes.
   - 2026-12-02 · Entered with `TAKE-UP-20261202-001` (named as a scaffold in PAIR-TOWER's report, never entered).

@@ -21,22 +21,24 @@ cover, so this covers every direct cover.
 - **The search** (`dfs5.py`). Covers are chosen triple by triple in the order (0,3,6), (0,4,7), (1,3,7), (2,4,6),
   (0,5,8). A cover is kept only if it is least under permuting the members of the blocks no earlier cover touches, so
   every carrier is reached up to relabelling. Three necessary conditions of growth with one take per birth prune it.
-  Each holds for any set of laws of a stage grown under the registered rule, so also for partial carriers:
+  C2 holds for any set of laws of a stage grown under the registered rule; C1 for any two or more complete three-place
+  laws; C3 for intact covers. Every partial carrier searched has at least four laws:
   - C1, the take count (LAY-TWO Lemma 1, refereed), written per block: sum over blocks of (2 × members used −
     members held once) ≥ 2 × laws + 2, with a block not yet complete bounded by 6 and each cover not yet chosen adding
     at least four laws;
   - C2, the chronology (ANY-CARRIER's referee): the laws can be removed one at a time, each holding at most one
     distinction with three or more holders among the laws left;
   - C3, the seeded blocks (ANY-CARRIER's referee): a four-law cover supplies the first and second holders of both its
-    members on two blocks of its own; no two covers share such a block; and a cover with two blocks seeded by other
+    members on two blocks of its own; two covers cannot both seed the same block; and a cover with two blocks seeded by other
     covers cannot bind its triple. C3 is applied to complete carriers, over every choice of seeded blocks.
   Survivors of all three go to LAY-TWO's `roles.py` in its weakest setting (outside laws, any start, FLOOR0).
 - **Controls.**
   - C2 holds on all 300 stages grown by the engine from random census starts with random takes (both fresh counts, up
     to eight rounds; 3,944 laws, 2,405 takes) and on 1,500 random sub-collections of them (`ctl_peel.py`,
     `out/ctl_peel.json`).
-  - C3 is cross-checked by running a seeded sample of 200 carriers that pass C1 and C2 but fail C3 through `roles.py`;
-    all 200 are rejected there too.
+  - C3 is cross-checked by running a seeded sample of 200 carriers that pass C1 and C2 but fail C3 through `roles.py`
+    (uniform over the first 200,000 of the 313,728 failure rows); all 200 are rejected there too. The referee repeats
+    it uniformly over all failures and over the survivors.
   - A first z3 formulation of C2 over every cover choice at once did not finish in ten minutes and was stopped; it is
     not part of the record.
 

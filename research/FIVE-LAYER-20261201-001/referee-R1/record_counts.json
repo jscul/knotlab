@@ -1,0 +1,168 @@
+{
+  "source_sha256": {
+    "covers.json": "ce3704bbc0a47d70d4ae772dd5b61c4e6b7e008b344f3bb2fb29b7d0a1571546",
+    "ctl_peel.json": "d975b846175197f0077d1e18797912a76b5ac435e12fff4d0f070e3836f4d9c0",
+    "dfs5.json": "83e8aab986d40c0faf814bd1259276f812f135c1eb987a562a24b6cbaf4d7ee5",
+    "dfs5.log": "194ef851cd07b29fcddb3c523d62cabffbb726caa9eed5cdbf1f93b2eea4f610"
+  },
+  "growth_log_exit": "[exited with code 0]",
+  "log_fields_match_json": {
+    "stats": true,
+    "seconds": true,
+    "survivors": true,
+    "C3 cross-check on a sample of 200 C3 failures (roles.py)": true
+  },
+  "rows_by_level_from_source": {
+    "1": {
+      "options": 205,
+      "tried": 205,
+      "failed_C1": 0,
+      "failed_C2_after_passing_C1": 88,
+      "passed_both": 117
+    },
+    "2": {
+      "options": 1081,
+      "tried": 126477,
+      "failed_C1": 888,
+      "failed_C2_after_passing_C1": 106794,
+      "passed_both": 18795
+    },
+    "3": {
+      "options": 6303,
+      "tried": 118464885,
+      "failed_C1": 110624391,
+      "failed_C2_after_passing_C1": 7829130,
+      "passed_both": 11364
+    },
+    "4": {
+      "options": 6303,
+      "tried": 71627292,
+      "failed_C1": 53906817,
+      "failed_C2_after_passing_C1": 17711451,
+      "passed_both": 9024
+    },
+    "5": {
+      "options": 1081,
+      "tried": 9754944,
+      "failed_C1": 8866736,
+      "failed_C2_after_passing_C1": 538192,
+      "passed_both": 350016
+    }
+  },
+  "full_generated_survivors_reported": 36288,
+  "saved_survivor_rows": 2000,
+  "reported_growth_results": {
+    "roles unsat": 36288
+  },
+  "reported_non_rejections": 0,
+  "reported_control_results": {
+    "unsat": 200
+  },
+  "search_seconds": 1848.3,
+  "registered_start_utc": "2026-12-01 21:52",
+  "registered_finish_status": "done 2026-12-02 01:01 UTC: search complete in 1,848 s; 36,288 survivors all rejected; 200 of 200 cross-checks rejected",
+  "minutes_after_DFS_both_growth_batches_and_overhead": 158.2,
+  "reported_stage_checks": {
+    "stages": 300,
+    "pass": 300,
+    "laws": 3944,
+    "takes": 2405,
+    "subsets": 1500,
+    "subsets pass": 1500
+  },
+  "prior_index_searches": {
+    "direct cover crossing carrier middle triples one take": {
+      "index": [
+        "ANY-CARRIER-20261201-001/1",
+        "LAY-TWO-20261201-001/1",
+        "OUTSIDE-TAKE-20261201-001/1",
+        "GUARD-CHOICE-SEPARATION-20261115-001/2",
+        "GUARD-CHOICE-SEPARATION-20261115-001/3",
+        "TWO-STACK-20261130-001/1",
+        "TWO-TAKE-20261201-001/1",
+        "EVERY-TAKE-20261201-001/1",
+        "WIDENING-ROSTERS-20261125-001/3",
+        "TICK-BIRTHS-AND-SCARCITY-20261121-001/2",
+        "TWO-RELAY-PADDING-20261115-001/4",
+        "UNSIGNED-ROUTE-JOINS-20261115-001/1"
+      ],
+      "other_epics": [
+        "NAE-INVARIANT-20261022-001",
+        "READING-COST-20261024-001",
+        "THIRD-READER-20261126-001",
+        "NATIVE-PATH-20261108-001",
+        "TIE-LAW-20261109-001"
+      ]
+    },
+    "minimal crossing triples five triple bindings free block majorities": {
+      "index": [
+        "OUTSIDE-TAKE-20261201-001/1",
+        "TWO-STACK-20261130-001/1",
+        "ANY-CARRIER-20261201-001/1",
+        "STRICT-CLOSED-20261130-001/1",
+        "ONE-BLOCK-20261201-001/1",
+        "EVERY-TAKE-20261201-001/1",
+        "SUBST-NEST-20261112-001/1",
+        "HOLDER-LAW-20261201-001/1",
+        "UPPER-GROWN-20261127-001/1",
+        "SHORT-CAUSE-20261128-001/1",
+        "NEWBORN-TABLES-AND-THREE-DONOR-RETURNS-20261121-001/3",
+        "OVERLAP-READ-20261111-001/2"
+      ],
+      "other_epics": [
+        "PLAIN-COUNT-20261031-001",
+        "TIME-KNOTS-20261107-001",
+        "TRIPLE-PRODUCT-20261026-001",
+        "DIRECTION-COMPLETION-20260920-001",
+        "COPRIME-DICHOTOMY-20261027-001"
+      ]
+    },
+    "five-law minimal direct cover strict block majorities": {
+      "index": [
+        "STRICT-CLOSED-20261130-001/1",
+        "ANY-CARRIER-20261201-001/1",
+        "OUTSIDE-TAKE-20261201-001/1",
+        "HOLDER-LAW-20261201-001/1",
+        "TWO-STACK-20261130-001/1",
+        "ONE-RULE-20261130-001/1",
+        "ENCODED-READERS-20261127-001/1",
+        "SIGNED-KNOT-OVERLAP-20261114-001/2",
+        "SIGNED-KNOT-OVERLAP-20261114-001/3",
+        "CELL-SIGN-20261127-001/1",
+        "UNSIGNED-ROUTE-JOINS-20261115-001/1",
+        "TWO-CHOICE-IMPLICATIONS-20261115-001/3"
+      ],
+      "other_epics": [
+        "TIE-LAW-20261109-001",
+        "THREE-IN-20261110-001",
+        "INFINITE-ORGANIZATION-20261010-001B",
+        "KNOT-COMPETITION-20261019-001",
+        "READING-COST-20261024-001"
+      ]
+    },
+    "second layer actual states joint carrier two takes": {
+      "index": [
+        "LAY-TWO-20261201-001/1",
+        "OUTSIDE-TAKE-20261201-001/1",
+        "TWO-TAKE-20261201-001/1",
+        "ANY-CARRIER-20261201-001/1",
+        "CUT-BINDING-20261126-001/1",
+        "EVERY-TAKE-20261201-001/1",
+        "THIRD-LAYER-20261126-001/1",
+        "NAE-LAYER-20261127-001/1",
+        "ONE-STATEMENT-20261127-001/1",
+        "ONE-BLOCK-20261201-001/1",
+        "RING-BOND-20261127-001/1",
+        "HOLDER-LAW-20261201-001/1"
+      ],
+      "other_epics": [
+        "RELATIONAL-REUSE-20261010-001B",
+        "ATOM-LAYERS-20261110-001",
+        "COPRIME-PAIRS-20261027-001",
+        "NATIVE-PATH-20261108-001",
+        "NATIVE-DISTRIBUTED-REPAIR-20261005-001"
+      ]
+    }
+  },
+  "seconds": 1.08
+}

@@ -119,3 +119,38 @@ variation inside a strict tower (#2).
 (none about copying); taken: `COPY-REPAIR-20261202-001#2` (this study).
 **Advisor:** consulted at the close for checks, N7's argument and the directions above (extra-high effort); logged in
 `docs/ADVISOR_HIVEMIND.md`. No separate consultation before the runs: the design is the advisor's direction 2 as given.
+
+## Final report as sent
+
+Sent to the thread on 2 December 2026 at about 23:45 UTC.
+
+**Result: no. With no copying rule, the gate alone does not refill a strict stage's missing cover with the stage's pattern.** It keeps a set of 12 to 18 laws instead. The one exact refill found is forced, not copied, and it's in a pattern whose tower binds nothing. So this is not a copier made by growth, and not repetition either. Referee running; I'll stop once it's folded in.
+
+- **The test.** A built strict two-layer stage has one knot's cover removed. Every law on that knot's three blocks is offered in random order, and the registered gate alone keeps what it admits. A second arm stops once the knot's majorities bind. The same code with the rest of the stage removed is the no-template baseline.
+- **The strict patterns never come back.** P6, S6, F5 and the seven-law class, 500 seeds each, never return by name or class. P6 and F5 at height 3 don't either.
+- **The stage does bias the gate.** The kept set holds the missing cover in 256 of 500 seeds for P6 and 312 for S6, against 43 and 44 with no template. The rise follows how many neighbouring covers share two blocks with the hole; F5 has none and shows no rise.
+- **One exact refill: N7's hub.** N7 is a law plus the six laws that differ from it in one place (a no-tower control). With the hub law kept, its cover returns exactly in 28 of 28 seeds. It is forced in every order (checked over all 64 subsets): four laws force a fifth across neighbouring covers, so every wrong law is refused.
+- **Told:** the built stage, the hole and its blocks, the kept law, and which cover is tested.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt | Answered (referee pending) | No strict refill; a bias; one forced refill |
+| Local: the gate as only copier | Narrowed | It can only force where neighbours share two blocks |
+| Broader: a copier made by growth (A244) | Narrowed | Forcing across covers is the one mechanism seen |
+| G18 | Obstruction learned | Neither copying rules nor the gate alone carry a strict pattern |
+
+**Next step:** pause, as you asked. The directions are the advisor's:
+
+| # | Direction | Payoff | Concreteness |
+| --- | --- | --- | --- |
+| 1 | Taking up as the copying step: under the laying rule the forced triple becomes a birth, so growth itself would copy | 1/3 (3 if positive) | 3/3 |
+| 2 | Inherited one-law exchange inside P6's family | 2/3 (3) | 3/3 |
+| 3 | Which stages fix which covers (census) | 1/3 (2) | 3/3 |
+| 4 | Leftovers | 0–1/3 | 3/3 |
+| 5 | Stop: more seeds or arms here | — | — |
+
+I agree with the ratings. #1's first step is about 20 gate calls.
+
+**Corrections:** none. **Goals:** G18 row added. **Assumptions:** A346 added (built stage, hole, pool, kept law). **Scaffolds:** varied, and the result held: template pattern and height, kept law, schedule and stop; N7's refill needs the hub law kept. Varied, and the result changed: which cover is removed (only N7's hub returns). Not varied: the offer pool and order.
+
+[Decision record](https://github.com/jscul/knotlab/blob/main/research/STAGE-TEMPLATE-20261202-001/decision.md)

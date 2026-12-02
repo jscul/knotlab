@@ -30,7 +30,9 @@ read exactly from the next.
 
 Against A339's readings, this is the **layered** form: the middle crossing triples alone bind the top. That is the
 three-layer counterpart of the referee's 40-law stage ("bound by its middle triples, 24 of 40 needed at the top"). It
-is not the **strict** form, which also needs every law at the top.
+is not the **strict** form, which also needs every law at the top. Nor is it the coordinator's fourth reading, **strict
+up to forced laws** (every law needed at the top or forced by the rest; A339): 64 laws are needed at the top and 3
+are forced, which leaves 123 that are neither.
 
 | Stage (all grown from one knot under the pair rule) | Laws | Crossings bound (first, second layer) | Crossings alone bind the top | Laws needed at the top | Laws needed for nothing | Registered gate |
 | --- | ---: | --- | --- | ---: | ---: | --- |

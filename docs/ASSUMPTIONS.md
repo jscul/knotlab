@@ -7012,3 +7012,11 @@ evidence: results and their status come from the records each entry links.
     (12 of 49 needed at the top); its 35-law sub-stage meets joint ("two layers grown from one knot with every law needed,
     top bound jointly through the states"); its 40-law sub-stage meets layered ("bound by its middle triples, 24 of 40
     needed at the top"). No grown stage meets strict yet. Still challengeable.
+  - 2026-12-02 · A fourth reading added by the coordinator, after `LEAN-THIRD-20261202-001` grew three layers whose
+    laws needed for no crossing are mostly ones the rest forces. **Strict up to forced laws** (d): the middle crossing
+    triples alone bind the top, and every law is either needed at the top or forced by the rest of the stage, which
+    faithfulness requires the stage to hold. A forced law changes no allowed state, so it is not needed. The strict
+    reading is not loosened: the built tower meets it with no forced law, and the coordinator declined to move the bar
+    when a result lands just under it (the advisor had proposed excusing forced laws). Every stage is reported against
+    both strict and (d). The 190-law three-layer stage of `LEAN-THIRD-20261202-001` meets neither. It meets layered,
+    with 64 laws needed at the top, 3 forced and 1 kept only for shared pairs. Still challengeable.

@@ -6299,6 +6299,17 @@ the repair's offer and its test are written into the rule, so this too stays
 short of the third rung
 ([copying with repair](research/COPY-REPAIR-20261202-001/decision.md),
 refereed).
+Can the stage itself be the template, with no copying rule at all? Remove the
+cover under one knot of a built strict tower, offer every law on that knot's
+blocks, and let the gate alone keep what it admits. The strict covers never
+came back: the gate kept twelve to eighteen laws, though more often holding
+the missing ones when neighbouring covers share two of the knot's blocks.
+The one exact return was forced, not copied: around the hub of a pattern
+made of one law and the six laws that differ from it in one place, four laws
+force a fifth across the neighbouring covers, so the gate refuses every wrong
+law, and that pattern's tower binds nothing
+([the stage as the template](research/STAGE-TEMPLATE-20261202-001/decision.md),
+referee pending).
 
 **The question.** If a whole-held fact is a fact of the whole that no part
 holds, it might in turn serve as a distinction: two values, open until fixed.

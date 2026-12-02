@@ -401,6 +401,7 @@ evidence: results and their status come from the records each entry links.
 | [A343](#a343--the-self-cover-rules-written-record-a-cover-pattern-matched-block-members-and-a-round-count) | The self-cover rule's written record: a cover pattern, matched block members and a round count | scaffold | Assumed |
 | [A344](#a344--the-copying-rules-first-cover-and-block-record) | The copying rule's first cover and block record | scaffold | Assumed |
 | [A345](#a345--the-repair-rules-offer-triggers-and-stops) | The repair rule's offer, triggers and stops | scaffold | Assumed |
+| [A346](#a346--the-template-tests-built-stage-hole-pool-and-kept-law) | The template test's built stage, hole, pool and kept law | scaffold | Assumed |
 
 ## Entries
 
@@ -7188,3 +7189,21 @@ evidence: results and their status come from the records each entry links.
   - 2026-12-02 · Narrowed after the study's referee (R1, confirmed with fixes): the round and sample of the counts, and
     the one-round limit on inheritance.
   - 2026-12-02 · Entered with `COPY-REPAIR-20261202-001`.
+
+### A346 · The template test's built stage, hole, pool and kept law
+
+**Assumed** · 2026-12-02 · scaffold
+
+- **Statement.** `STAGE-TEMPLATE-20261202-001` tests the registered gate as the only copier by starting from a built
+  stage R^h with the cover under one knot removed (the knot's own law kept), and offering every triple with one member
+  in each of that knot's three blocks, in a uniform random order. The stage, the hole, its blocks (the offer pool) and
+  the kept law are told; only what is kept is left to the gate.
+- **Why.** The least set-up in which no pattern is read or written: the rest of the stage is the only template, and the
+  gate the only judge (A244's copier as a pattern growth makes, the owner's generator idea).
+- **Rests on it.** "The gate alone never refills a strict cover", the containment rise through covers sharing two
+  blocks, and N7's forced hub refill.
+- **Challenge.** Offer triples beyond the hole's blocks; a grown stage instead of a built one; holes of two covers; the
+  taking-up gate in place of the refusing one (the advisor's direction 1). The model is not expected to tell the hole or
+  the pool.
+- **History.**
+  - 2026-12-02 · Entered with `STAGE-TEMPLATE-20261202-001`.

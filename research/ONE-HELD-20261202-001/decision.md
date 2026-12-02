@@ -189,3 +189,40 @@ taken: `TAKE-UP-20261202-001#1` (this study). None of the three is about proposa
 **Advisor:** consulted before the claims were fixed (Lemma 1, the dichotomy of Theorem 2, the controls, the meeting rule's
 counts, the novelty) and at the close for the directions above and checks (the census's sizes, the five-law class, Lemma
 1's wording, the rates' footing); logged in `docs/ADVISOR_HIVEMIND.md`.
+
+## Final report as sent
+
+Sent to the thread on 2 December 2026 at 08:56 UTC.
+
+**Result: yes. For whole towers of one pattern, the obstacle to a strict tower is the proposal, not the gate.** Referee running.
+
+- **The tower grows.** Under the registered gate, with births reusing one held distinction instead of a pair, the built strict tower grows from one knot along any order in which each knot meets an earlier one. This is proved for every height and computed through height 4 (1,296 laws). Every law is needed at the top.
+- **Held pairs can't grow it whole.** They stay inside parts of 2^h laws. They can reach every law only by adding outside knots, and those are needed for nothing, so that stage is not strict.
+- **Proved in general:**
+  - The gate's only obstruction is a set of laws each forced by the others.
+  - From height 3 on, held-pair births grow no whole tower of one pattern: either the tower holds such a set (T7's case), or its laws share pairs only within small parts.
+- **Census:** of 827,064 five- to eight-law patterns that bind their top, four classes give strict towers through height 3. All four are grown by one-distinction births, and none whole by held pairs. The smallest has five laws per first layer.
+- **How it fits the other study:** its 44-law strict stage under held pairs chooses a cover crossing by crossing, which my theorem does not cover.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt | **Successful** (referee pending) | Strict tower grown at every height under one rule |
+| Local: the proposal | Continue (bounded) | The order needs no supplying now; the pattern still does |
+| Broader | Known alternatives | The other study's 44-law stage under held pairs |
+| G18 | Capability gained | For whole towers the registered rule's obstacle is its proposal |
+
+**Next step:** Research directions, selected #1. The directions are the advisor's.
+
+| # | Direction | Payoff | Concreteness |
+| --- | --- | --- | --- |
+| 1 | The cover as a law each knot applies to itself (recursion, B338) | 2/3 (3 if positive) | 3/3 |
+| 2 | Leftovers (every height for the five- and seven-law classes) | 2/3 | 3/3 |
+| 3 | A whole strict two-layer tower under held pairs | 1/3 (3) | 3/3 |
+| 4 | The one-distinction rule with nothing named | 1/3 (2) | 2/3 |
+| 5 | Stop: single-order weights, more heights of P6 | 0 | — |
+
+I largely agree. Direction 3 is already mostly answered here: no five- to eight-law pattern gives one.
+
+**Corrections:** one Narrowing, to the earlier study. Its "for T7 the obstacle is the pattern" holds only for the 49-law pool, given the other study's result. **Goals:** G18 row added. **Assumptions:** A342 added; A339 history line added. **Scaffolds:** the pattern is still supplied; the order was swapped (random orders, and every order by proof) and survived.
+
+[Decision record](https://github.com/jscul/knotlab/blob/main/research/ONE-HELD-20261202-001/decision.md)

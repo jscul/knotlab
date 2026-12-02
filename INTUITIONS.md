@@ -6266,6 +6266,22 @@ its input whenever the cover forces its three block majorities to be not all
 equal, so this is a written substitution, and the third rung is not reached
 ([the cover applied to itself](research/SELF-COVER-20261202-001/decision.md),
 refereed).
+The pattern need not be written into the rule. If each knot reads the laws on
+its own three blocks, the cover it lies in, and lays them again on its own new
+blocks, each distinction keeping its place in its block, then from a first
+cover the rule grows exactly that cover's tower (proved). This is growth
+reading its own output, but what it reads is always a copy of the first
+cover, so it repeats the first cover with the pattern kept in the stage
+instead of the rule. Where the gate refuses a copy, the next round copies
+the cover without the refused law, so every cover stays a part of the first
+and the rule never lays a law the first cover lacks (proved); in the runs
+tried this pruning produced no cover that binds with every law needed. The
+first cover must still be supplied: picked by the
+gate from offered laws until the founder is bound, it starts a strict tower
+in 18 of 2,000 samples, and grown from one knot by births on one held
+distinction, in at most about one in a thousand of the samples tried
+([each knot copies its cover](research/COPY-COVER-20261202-001/decision.md),
+referee pending).
 
 **The question.** If a whole-held fact is a fact of the whole that no part
 holds, it might in turn serve as a distinction: two values, open until fixed.

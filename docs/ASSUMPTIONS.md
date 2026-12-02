@@ -399,6 +399,7 @@ evidence: results and their status come from the records each entry links.
 | [A341](#a341--the-substitution-tower-its-order-of-births-and-its-pattern-t7-as-the-tower-under-test) | The substitution tower, its order of births and its pattern T7 as the tower under test | scaffold | Assumed |
 | [A342](#a342--births-on-one-held-distinction-as-the-rival-proposal-under-the-registered-gate) | Births on one held distinction as the rival proposal under the registered gate | scaffold | Assumed |
 | [A343](#a343--the-self-cover-rules-written-record-a-cover-pattern-matched-block-members-and-a-round-count) | The self-cover rule's written record: a cover pattern, matched block members and a round count | scaffold | Assumed |
+| [A344](#a344--the-copying-rules-first-cover-and-block-record) | The copying rule's first cover and block record | scaffold | Assumed |
 
 ## Entries
 
@@ -6852,6 +6853,10 @@ evidence: results and their status come from the records each entry links.
   product is the next round's input under the same law; or argue that round-by-round return is the only recursion a
   growth law can have.
 - **History.**
+  - 2026-12-02 · `COPY-COVER-20261202-001`: a rule in which each knot copies the cover it lies in meets the
+    challenge's wording (each round's product is read as the next round's input under the same law) but not the
+    statement: what it lays is fixed by the first round, a copy of the first cover or, with refusals left out, a part of
+    its tower (that study's Proposition 2). The challenge should add "and what is laid is not fixed by the first round".
   - 2026-11-30 · Entered on the coordinator's request.
 
 ### A334 · A tower step reads one member of each block, as the first layer's knots hold one distinction of each block
@@ -7136,3 +7141,25 @@ evidence: results and their status come from the records each entry links.
     substitution"; "cannot be removed" became what the tested rule is given; "a count of covers laid" became an
     expansion depth inherited at birth; the odd place's entry now says its supplied group label can be replaced
     (`docs/CORRECTIONS.md`).
+
+### A344 · The copying rule's first cover and block record
+
+**Assumed** · 2026-12-02 · scaffold
+
+- **Statement.** The copying rule of `COPY-COVER-20261202-001` writes no cover pattern: each knot lays the cover it lies
+  in. It is given two things: the first cover laid on the founder's three blocks (told, or picked by a named weighting),
+  and a block record (each distinction's block, named by the distinction it was made from, and its slot). From a told
+  first cover R, connected by shared distinctions, it grows R's tower R^r (proved), so the tower's content is the first
+  cover's.
+- **Why.** The least that lets a knot read "the cover it lies in" and lay it again with shared members matched alike;
+  the first cover is where the pattern sits once it is not in the rule.
+- **Rests on it.** "A strict tower grows with no pattern in the rule" and the study's verdict that a positive is
+  repetition of the first cover.
+- **Challenge.** Tested here under two other choices of first cover: picked by the gate from offered laws until the
+  founder is bound (W_offer; a grown strict class in 18 of 2,000 seeds, 17 with the gate off) and grown by
+  one-distinction births with blocks read from the stage (W_one; F5 in 0.02% to 0.1% of samples at five knots, P6 in 1
+  of 200,000 at six). So "a strict tower follows" is about the told first cover. Further challenges: the block record's
+  slot read from held pairs (for P6); a source of first covers that favours least binding ones; a rule that adds laws
+  between rounds. The model is not expected to supply a told first cover; copying does not replace it.
+- **History.**
+  - 2026-12-02 · Entered with `COPY-COVER-20261202-001`.

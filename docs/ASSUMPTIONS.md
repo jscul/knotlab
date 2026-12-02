@@ -7040,6 +7040,11 @@ evidence: results and their status come from the records each entry links.
     top, 3 forced, 123 neither). It binds the layers through their crossings with four laws spare for the crossings,
     including three forced laws and one required only for shared-pair connectivity, so it is not layered either (that
     stage's referee, R1: no prefix of any recorded order meets a full reading). Still challengeable.
+  - 2026-12-02 · The first grown stage meeting strict (`STRICT-FORM-20261202-001`, referee pending): under the pair
+    rule a 44-law two-layer stage grows from one knot, every prefix faithful under the registered gate, each of T7's
+    seven crossings bound by its own laws, the crossings alone binding the top, and every law needed at the top. It
+    therefore meets (d) as well. Found by asking each crossing to be bound by its own laws, a condition of the search
+    stronger than strict. Three layers in the strict form are open. Still challengeable.
 
 ### A340 · The laying rule lays a knot on every implied relation of the knot's own shape at once
 

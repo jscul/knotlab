@@ -1,0 +1,209 @@
+# A growth law that lays implied knots, against the law that refuses them — what stands
+
+`TAKE-UP-20261202-001`. An exploratory study, not frozen (`README.md`); proofs in `proof.md`, results in `out/`.
+**Referee pending** (TAKE-UP-R2).
+
+**Answer.**
+- **It reaches the three-layer stage, and every height.** The laying rule lays a knot on each relation the laws already
+  imply. From one knot it grows the 343-law three-layer stage. Along the breadth-first pair order that takes 294 births
+  and 48 implied knots, at most 2 at one birth. From the 49-law stage's copy it takes 246 births and 48 implied knots.
+  A proof covers every height: any pair order of the h-fold substitution S_h works, because S_h is faithful
+  (proof.md, Theorems 2 to 4). The 2,401-law stage S_4 was grown as a check (1,632 births, 768 implied knots).
+- **What it reads.** At every height every crossing triple is bound, the crossing triples alone bind the next layer,
+  and the top takes the six unequal words. The readings at layer k take exactly the allowed states of S_(h−k)
+  (Theorem 5).
+- **But the rule does not choose towers.** It grows every faithful stage connected by shared pairs.
+  - **A start that binds nothing.** N7 is a seven-law pattern holding all nine slots, and its top is not bound. The rule
+    grows its 343-law height-3 stage just as readily (294 births, 48 implied knots), and no crossing triple at any layer
+    is bound.
+  - **A trivial tower.** K27, all 27 laws across three groups of three, reads one layer, and two when substituted, with
+    no law needed at the top. The laying rule grows it. The refusing rule cannot grow the whole of it, since every law
+    is implied by the others.
+- **On the strict reading the two rules are the same** (Theorem 1).
+  - **Why.** An implied knot is needed for nothing that the allowed states read. So a stage with every law needed laid
+    no implied knot, and its history was a refusing-rule history.
+  - **On these blocks no rule can do better.** On the 49-law stage's blocks, no subset of the 49 laws binds the top
+    through T7's seven crossings with every law needed at the top. The PAIR-TOWER referee's exact search, rerun without
+    its connectivity cuts, excludes every subset, whatever rule grew it.
+  - **Born laws only.** In the two height-3 histories read, only 22 of 295 born laws are needed at the top (19 of 295
+    under the second form). A sub-collection of S_3 whose born laws are each needed was not searched.
+- **The all-at-once scaffold carries the "every height".**
+  - **The second form fails at height 4.** Laying at most one implied knot per birth grows height 3, from one knot and
+    from the copy, but cannot grow height 4: S_4 holds a set of 303 laws in which any two are implied by the rest
+    (Lemma 4).
+  - **Every bound fails somewhere.** No fixed bound of k implied knots per birth grows every height. It fails by height
+    3⌈log₂(k+2)⌉, because S_h holds the complete pattern K(2^a, 2^b, 2^c) (Theorem 6).
+  - **Computed.** The most laws a set of S_h can lose and still imply back is 0, 1, 2 and 3 at heights 2 to 5, so at
+    most two per birth already fails at height 5.
+- **Laying never changes the allowed states.** This is proved (Lemma 2) and checked: every implied knot in every run is
+  implied by the born knots alone (an independent solver), and on stages of at most 22 distinctions the states before
+  and after were compared by brute force.
+- **How often.** RATES-PENDING
+
+## The rules by height (G18)
+
+The columns are about S_h itself, the h-fold substitution of T7.
+
+| Rule | S_2 (49 laws) | S_3 (343 laws) | S_h, h ≥ 4 | Strict reading (A339) |
+| --- | --- | --- | --- | --- |
+| Refusing (the pair rule; bound 0) | grown (PAIR-TOWER) | not growable: 48 eight-law sets (PAIR-TOWER) | not growable: eight-law sets | not reached |
+| Laying, at most one implied knot per birth | grown | grown (`peel1.py`, both starts) | S_4 not growable: a 2-robust set of 303 laws | adds no stage (Theorem 1) |
+| Laying, at most two per birth | grown | grown | S_4 open; S_5 not growable: a 3-robust set of 5,451 laws | adds none |
+| Laying, at most k per birth | grown | grown for k ≥ 1 | not growable from height 3⌈log₂(k+2)⌉ | adds none |
+| Laying, unbounded | grown | grown | **every height** (proved; S_4 grown) | adds none |
+
+Other three-layer stages exist under the refusing rule: LEAN-THIRD grows a 190-law stage in the layered form, breaking
+every self-forcing set, with 40 of S_3's 49 first-layer crossings bound.
+
+A set is ρ-robust when any ρ or fewer of its laws are implied by the rest (proof.md, section 6). The refusing rule is
+the bound 0, and PAIR-TOWER's eight-law sets are its 1-robust sets.
+
+| Height h | Laws of S_h | Largest 1-robust set | 2-robust | 3-robust | 4-robust |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2 | 49 | 0 | 0 | 0 | 0 |
+| 3 | 343 | 247 | 0 | 0 | 0 |
+| 4 | 2,401 | 2,137 | 303 | 0 | 0 |
+| 5 | 16,807 | (not run) | (not run) | 5,451 | 0 |
+
+`robust.py`, exact implication by SAT. Each law the pruning removed is certified by its witness state (direct
+evaluation), and each law of a set that remains by a second solver with another cardinality encoding.
+
+## Controls: starts where no tower should arise, and a trivial one
+
+| Pattern, substituted | Height | Laws | Laying rule (births, implied knots) | Refusing rule | Top bound | Crossings bound | Laws needed at the top |
+| --- | ---: | ---: | --- | --- | --- | --- | ---: |
+| T7 | 3 | 343 | all (294, 48) | no: a 1-robust set of 247 | yes | 49 + 7 of 49 + 7 | 10 |
+| **N7** (all nine slots, top free) | 3 | 343 | all (294, 48) | no: a 1-robust set of 139 | **no** | **0 of 49 + 7** | — |
+| T7 less law 0, 3 or 6 | 3 | 216 | all (191, 24) | no: 1-robust sets of 118 to 132 | no | 0 | — |
+| T7 less law 1, 2, 4 or 5 | 2–3 | 36, 216 | the founder's component only (1 to 27 laws), both rules | same | no | 0 | — |
+| K27 | 1 | 27 | all (18, 8) | not the whole: all 27 form a 1-robust set (a greedy order stops at 15) | yes | (one layer) | **0** |
+| K27 | 2 | 729 | all (216, 512) | not the whole | yes | 27 of 27 | **0** |
+
+- **The controls without law 0, 3 or 6.** Each of those laws is the only holder of one slot, so the stage it leaves
+  holds 62 of 81 distinctions at height 3, and its "no layer" is partly a block with a missing member. N7 has no such
+  gap: among the 23,625 seven-law patterns holding all nine slots and connected by shared pairs (all faithful), 1,728
+  bind the top and 21,897 do not (`out/nine_slot_patterns.json`).
+- **K27 also defeats the second form.** It is 2-robust (Lemma 5), so the second form cannot grow it, while at most two
+  per birth does (the breadth-first order lays at most 2 at height 1).
+- **These rows check code and readings, not the claim.** Every control is faithful, by Theorem 3. They show that the
+  laying rule's reach is faithfulness, and that a tower comes from the substituted pattern.
+- **Exact gate.** On K27 at height 1, T7 less law 0 and N7 at height 2, and the four disconnected patterns, the exact
+  gate grows what the fast gate grows (`out/controls_exact.json`). The disconnected runs laid no implied knot, so
+  whether one could join two components was not tested.
+
+## What else was checked
+
+- **The exact reader** agrees with the registered gate on 982 stages, and with brute force on the 500 of them with at
+  most 20 distinctions (`out/check_reader.json`).
+- **The refusing rule's first refusal** on the breadth-first order of S_3 comes at its 45th knot from one knot, as in
+  PAIR-TOWER.
+- **Not every implied knot comes from an eight-law set.** Eight-law sets explain the implied knots at every birth of
+  the breadth-first histories at heights 3 and 4. They miss them at 1 of 246 births from the copy and at 2 of 294
+  births of the second form's history (`checks.py eight`).
+- **An implied knot can lie away from its birth.** In the second form's history, 5 of the 48 implied knots share no
+  distinction with the birth that implied them.
+- **The second form's backward search at height 4** stops on every seed: 15 seeds from one knot (885 to 889 laws left)
+  and 3 from the copy (1,172 left). The one dead end stored contains all 303 laws of the 2-robust set, as Lemma 4
+  requires (`checks.py starts`).
+
+## What was not read or run
+
+- **Bonds of another shape.** Laying knots on them would need signed knots, a different law.
+- **At most two per birth at height 4.** Lemma 4 does not exclude it; the breadth-first order needs 6.
+- **Robust sets at height 6 and up**, beyond the hand bound.
+- **Sub-collections of S_3 whose born laws are each needed at the top.**
+- **Three layers in the rates.** 49 births from one knot hold at most 51 distinctions; three layers need 81.
+- **Stages the laying rule grows that no faithful stage connected by shared pairs contains** (Theorem 2's converse). No
+  case is known.
+
+## On the owner's rungs
+
+| Rung | Verdict |
+| --- | --- |
+| Tower, by repeating one substitution | **Every height under the laying rule, in the layered form with spare laws** (proved): every crossing bound, the crossings alone binding each next layer. The order and the pattern are supplied |
+| Tower, strict form (every law needed) | Not reached. Laying adds no stage on this reading (Theorem 1), and on T7's blocks at height 2 no subset of the 49 laws has it |
+| Recursion | Not shown by growth. Under the laying rule, S_(h−1) serves as the start of S_h at every height, and each layer reads as the stage one height down (Theorem 5). That is A333's form, but only with the order and the pattern supplied: nothing in the law names the next layer's births |
+
+## Intuition (not evidence)
+
+A gate that refuses must reach each closed stage one law at a time, through closed stages. The literature knows when
+every closed set can be reached that way: in a convex geometry (an antimatroid's closed sets; Edelman and Jamison,
+*Geometriae Dedicata* 19, 1985). For the refusing rule a robust set is exactly where that fails: its last laws imply
+one another, so they can only arrive together. For a bound k ≥ 1 the link runs one way: a (k+1)-robust set forces a
+jump of k + 2 laws. Laying implied knots lets laws arrive together, and the tower's robust sets grow with height, so no
+fixed bound climbs every height.
+
+Making implied relations explicit leaves the solutions alone: Tarski's consequence operator (1930), and the minimal
+network of a constraint problem (Montanari, 1974). Colourings pulled back along a product's projections are folklore
+(Hell and Nešetřil, *Graphs and Homomorphisms*, 2004).
+
+What is ours:
+- the comparison of the two gates, and that the strict reading cannot see it;
+- the budget lemma and the tower's robust sets;
+- that the tower's readings at each layer are the tower one height down.
+
+## Position and next directions
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt — the laying rule against the refusing rule on the substitution tower | **Status:** Successful (referee pending) | Grows S_3 and every height (proved); the strict reading cannot tell the two rules apart (proved); every fixed bound per birth fails at some height (proved) |
+| Local direction — changing the gate (the laying family) | Practically exhausted for the strict rung | Theorem 1 covers every gate that only lays implied relations; reach is settled by proof |
+| Broader exploration — growth laws for a tower | Known alternatives | The refusing rule's 190-law layered stage (LEAN-THIRD); proposals other than a held pair untested |
+| Long-term goal — G18 Comparing growth laws | Obstruction learned | The gate is not what blocks the strict tower. On T7's blocks no subset of S_2 has the strict form, whatever grows it; elsewhere the proposal (a held pair) is the lever left |
+
+The attempt leaves open the bound of two per birth at height 4, born-law readings of sub-collections of S_3, and what a
+law does with no order supplied beyond the rates read here.
+
+**Next step:** Research directions — selected: #1
+
+The directions are the advisor's (Fable 5.2 at extra-high effort, consulted at the close from the repository, pointed at
+the records; its table and ratings as it gave them), followed by the thread's checks.
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | The proposal against the gate, on the strict tower: a birth on one held distinction against one on a held pair, under the one registered gate | 2/3 expected; 3/3 if positive | 3/3 | The registered gate on the six-law pattern's stages at heights 1–3 (6, 36, 216 laws) and on every prefix of one order from one knot in which each birth shares one held distinction; count the parts under shared pairs (predicted 3^h parts of 2^h laws) → a prefix the gate refuses, or a proposal column in the rules table and a ruling on the one-distinction proposal as a rival | Selected · awaiting go-ahead |
+| 2 | Recursion as a written law, then its ingredients removed (B338) | 2/3 expected; 3/3 if positive | 2/3 | Write the step S_(h−1) → S_h in rounds (two fresh successors per distinction, six births per knot, each keeping a pair of the one before), run rounds 1–4 under the laying gate and check Theorem 5's readings; then remove the rounds, the recipe and the roles of places one at a time → a version with an ingredient removed that still reads in layers, or the least list that must be handed in | Alternative · deferred |
+| 3 | Strict two layers connected by shared pairs on the 189-law pool (all 27 laws under each of T7's seven crossings) | 1/3 expected; 3/3 if positive | 3/3 | An exact search, not seeded → a finished stage (every pair order then legal), or all excluded | Alternative · deferred |
+| 4 | What the rules do with no order supplied | 1/3 expected; 2/3 if positive | 3/3 | When the rates end: the share of histories with an implied knot by bias, and whether any such history reads a layer its refusing twin lacks → if few lay anything by 49 births, record that the two gates are one process at this size | Alternative · deferred |
+| 5 | Leftovers of this study, as one direction | 1/3 expected; 1/3 if positive | 3/3 | A bound of two at height 4; the born reading at height 3; a control holding every slot with forced laws inside a part → each cell proved, computed or open | Alternative · deferred |
+| 6 | Stop: more gates of the laying family for the strict row (bounded forms, knots on bonds of another shape: Theorem 1 covers them); robust sets past height 5; more seeded prunings of T7's pools; single orders' weights | 0/3 | — | — | Alternative · deferred |
+
+- **#1.** It moves G18 from gates to proposals. Its premise is in the record: the TWO-STACK referee's six-law-cover
+  variant (36 laws) has no extra triple among all 2,925 (`growth_reach.json`, "six"), and its notes say every subset
+  is faithful and nine supplied starts were needed. The 3^h parts and the pattern's faithfulness at every height (which
+  Theorem 3 would give) are the advisor's by hand, not checked. It needs only the registered gate and small stages, an
+  hour at most.
+- **#2.** It aims at the third rung (A333). The recipe (T7 with slot orders 0,2,1 / 0,1,2 / 0,2,1) is the advisor's,
+  not checked. The first step succeeds by construction; what counts is which ingredients the stage can supply itself.
+- **#3.** The advisor's own estimate is low (the one strict cover on record shares pairs in one group only). The
+  study's search covers only the 49-law pool, so this pool is new.
+- **#4.** This study answers part of it: under W_pair(b), RATES-SHARE.
+- **#5 and #6.** Agreed.
+- **Where the thread differs.** For T7 the obstacle is the pattern and the reading, not the proposal: no subset of S_2
+  on T7's blocks is strict, whatever grew it. The advisor's view (the obstacle is the shared pair) holds for the
+  six-law pattern, whose strict stage grows from nine supplied knots. Its claims against this decision are folded in:
+  15 seeds (not 14) at height 4, K27 grown in part by the refusing rule, the born-law claim narrowed, and the
+  "bridging" control called untested.
+
+**STOP** on this line. Settled: the laying rule reaches every height of the substitution tower; on the strict reading
+it adds nothing; any fixed bound per birth fails at some height. Open: what a different proposal does (#1), and
+recursion as a property of a law (#2). New evidence that would reopen it: a reading under which a laid knot counts.
+
+**Corrections:** none. The guide's "repeating the substitution a third time cannot be grown at all" refers to the
+recorded (refusing) rule and stays true; lesson 12.3 now adds the laying rule.
+**Goals:** G18 checkpoint row added (the gate does not decide the strict tower; every fixed bound fails at a height).
+**Assumptions:** A340 (the laying rule's choices) and A341 (the tower, its orders and its pattern as the thing under
+test) added; A339 history line (Theorem 1 covers its three readings).
+**Scaffolds:**
+- The laying rule's all-at-once choice, swapped for bounds of one and two per birth: "every height" did not survive,
+  so it is about the scaffold. The order of laying was proved immaterial.
+- The shape of the relations laid: not swapped (signed knots would be a different law).
+- The source of pairs (all knots or born knots only): swapped in the rates, with no reading changed in the part read.
+- T7 and its supplied orders: swapped for N7, T7 less one law and K27. The laying rule's reach survived; the layers did
+  not, so the reach is about faithfulness and the layers about the pattern.
+- PAIR-TOWER's weighting W_pair(b), 49 births and three biases, kept from PAIR-TOWER.
+**Basket:** `WIDENING-ROSTERS-20261125-001#1`, `LINKED-UNDER-CAP-20261126-001#1`, `TWO-RECEPTIONS-20261126-001#1`;
+taken: `PAIR-TOWER-20261202-001#2` (this study); none of the three is about growth gates, so none was ranked here.
+**Advisor:** consulted before the claims were fixed (holes in the lemmas, readings of "needed", the second form, the
+controls, the words and the citations; its points folded in, among them Theorem 3 needing only T7 and the word
+"implied knot") and at the close for the directions above; both logged in `docs/ADVISOR_HIVEMIND.md`.

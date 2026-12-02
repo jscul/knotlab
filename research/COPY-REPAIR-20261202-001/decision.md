@@ -117,3 +117,38 @@ as the only copier (#2).
 (none about recursion); taken: `COPY-COVER-20261202-001#1` (this study).
 **Advisor:** consulted at the close for checks and the directions above (extra-high effort); logged in
 `docs/ADVISOR_HIVEMIND.md`. No separate consultation before the runs: the design is the advisor's direction 1 as given.
+
+## Final report as sent
+
+Sent to the thread on 2 December 2026 at about 20:10 UTC.
+
+**Result: repair does add covers the first cover lacked that bind with every law needed, but rarely (about 1% of the covers it changes). None comes from a strict class that grows, and once laid they mostly repeat.** Recursion is not reached. Referee running. Per your note, I'll stop after this one is refereed.
+
+- **The rule.** Copying with refused births left out, plus a repair. A parent knot offers the laws its cover lacked on its own new blocks, and children copy the result. Arm A: triggered by a refused copy, stops at the first law kept. Arm B: triggered when the knot's crossing is unbound, offers until it is bound.
+- **Round 2 (920 runs).** Of 2,061 covers holding a new law, 13 bind on their own with every law needed. None is one of the four classes that grow a strict tower, and no stage is strict. Arm B binds every crossing in most runs, but with spare laws.
+- **Settle or keep changing?** At round 3, 9 of those 13 covers are copied unchanged by every knot that reads them. 4 change again where refusals recur.
+- **Notable once each.** A round-1 repair turned P6 less a law into S6's class, which then grew strict through round 3. At round 3 repair laid one cover of a class that leaves a slot unheld and is strict through height 3 when told; whether it settles was not run.
+- **No-tower starts and the founder alone:** no strict stage. P6 and F5 never repaired.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt | Answered (referee pending) | ~1% least covers, none growing strict; they mostly repeat |
+| Local: repair rules of this kind | Practically exhausted | Repair mostly returns unbound or spare covers |
+| Broader: recursion by growth | Narrowed | Heredity plus single new laws gives rare least covers, then repetition |
+| G18 recursion rung | Obstruction learned | A least cover can be picked later, at W_offer's rate or below |
+
+**Next step:** pause for your stock-take with John. The directions are the advisor's:
+
+| # | Direction | Payoff | Concreteness |
+| --- | --- | --- | --- |
+| 1 | An inherited one-law exchange inside P6's family (P6, S6 and the unheld-slot class differ by one or two laws) | 2/3 (3 if positive) | 3/3 |
+| 2 | The stage as template through the gate, with no copying law (A244) | 1/3 (3) | 3/3 |
+| 3 | The exchange map of the 50 classes of least covers | 1/3 (2) | 3/3 |
+| 4 | Leftovers | 1/3 (2) | 3/3 |
+| 5 | Stop: more seeds or rounds of these arms | 0 | — |
+
+I agree with the ratings. The advisor frames the fork for John: accept copying as a law and look for heritable variation inside a strict tower (#1), or hold A244 and test the gate as the only copier (#2).
+
+**Corrections:** none from this study (the copying study's referee fold-in was reported earlier). The advisor's checks were folded in before commit: arm B's round 1 is not W_offer, and the settling count is in knots, not covers. **Goals:** G18 row added. **Assumptions:** A345 added (the repair's offer, triggers and stops). **Scaffolds:** the offer schedule and repair order were not varied. The two arms differ (bound crossings 15 vs 61 of 80), so those counts are about the arm.
+
+[Decision record](https://github.com/jscul/knotlab/blob/main/research/COPY-REPAIR-20261202-001/decision.md)

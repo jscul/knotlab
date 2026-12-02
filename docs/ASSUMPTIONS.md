@@ -6999,3 +6999,8 @@ evidence: results and their status come from the records each entry links.
   against a layer.
 - **History.**
   - 2026-12-02 · Entered with `PAIR-TOWER-20261202-001` on the coordinator's decision.
+  - 2026-12-02 · Narrowed with that study's referee: "every law needed" has three readings on a grown stage. They
+    are (a) each law individually needed at the top, with every block in a bound crossing triple; (b) each law needed
+    for some crossing, with the crossings alone binding the top; (c) both. The pair rule grows a 35-law stage meeting
+    (a) and a 40-law stage meeting (b) from one knot; (c) is excluded on the 49-law stage's blocks. The coordinator is
+    to say which reading the rung uses.

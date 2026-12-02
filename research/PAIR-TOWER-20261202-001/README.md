@@ -24,10 +24,13 @@ An exploratory check, not frozen.
 - **What the 49 laws do** (`spare.py`, part A). For each law: is it needed at the top, needed for its own crossing
   triple, and does the stage stay faithful without it?
 - **A smaller stage with every law needed?** (`spare.py`, part B). Randomised greedy deletion from the 49, keeping every
-  read distinction held and the top bound, down to least sets. Each is tested for every block in a bound crossing
+  read distinction held and the top bound (not the middle layer), down to least sets: 3,000 seed outcomes, 2,498
+  distinct subsets. Each is tested for every block in a bound crossing
   triple, a pair order, and the gate on every prefix. Seeds 0 to 2,999.
-- **How often** (`rates.py`). Weighting W_pair(b) is the rule's registered proposal process: a held pair uniformly, the
-  third distinction old with probability b (uniform over all) or new; retried until kept; a stall after 400 refusals.
+- **How often** (`rates.py`). The weighting is the written free rule as implemented here: a held pair uniformly, the
+  third distinction old with probability b (uniform over held distinctions) or new; retried until kept; a stall after
+  400 refusals. It is not GROW-COUNT's `census.py`, which keeps a refused fresh name (the referee). The stored field
+  `two layers` means "a crossing binding on free readings was found", whatever the number of distinctions.
   300 runs from the founder at each b in {0.3, 0.6, 0.9} (GROW-COUNT's biases), to 49 knots, read every seventh knot:
   - one layer, with the exact strict reader of ONE-BLOCK/EVERY-TAKE (`wide_reader.read_stage`);
   - two layers, with the seeded binding search (`screen_seeded.seeded`) when a sign pair exists.
@@ -38,7 +41,7 @@ An exploratory check, not frozen.
 - **Height 3** (`order2.py`, `peelorder.py`). The registered gate on 343 laws is slow, so an exact fast form is used.
   The whole stage passes the registered gate. A part of a faithful stage fails it exactly when it forces one of the
   stage's laws it lacks, on distinctions it holds (proof in `order2.py`). The fast gate agrees with the registered one on
-  all 79 prefixes compared. The order search runs backwards from the whole stage. Implication only weakens as laws are
+  the first 79 prefixes of the breadth-first height-3 order; the referee adds 21 comparisons. The order search runs backwards from the whole stage. Implication only weakens as laws are
   removed, so a backward removal order exists exactly when a forward birth order does.
 - **The variant** (scaffold test). Under GROW-COUNT's rule "open", a pair may sit in at most two knots. The height-2
   stage has pairs in four knots (`tower.py` counts). Under the meeting rule (one take per birth), T7 already exceeds the

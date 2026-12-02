@@ -1,0 +1,572 @@
+{
+  "result": {
+    "census comparison": {
+      "0.3": {
+        "archived census runs matched": 1,
+        "compared runs": 1,
+        "different ordered histories": 1,
+        "different held distinction counts": 1,
+        "different final numbers of knots": 0,
+        "knot cap": 80,
+        "different histories": [
+          {
+            "seed": 0,
+            "first different knot number": 8,
+            "census next knot": [
+              6,
+              7,
+              9
+            ],
+            "declared rule next knot": [
+              6,
+              7,
+              8
+            ],
+            "census number of knots": 80,
+            "declared rule number of knots": 80,
+            "census width": 70,
+            "census held distinctions": 66,
+            "first discarded fresh proposal": {
+              "attempt": 8,
+              "held knots": 7,
+              "proposal": [
+                0,
+                3,
+                8
+              ]
+            }
+          }
+        ],
+        "seconds": 0.10502807598095387
+      },
+      "0.6": {
+        "archived census runs matched": 1,
+        "compared runs": 1,
+        "different ordered histories": 1,
+        "different held distinction counts": 0,
+        "different final numbers of knots": 0,
+        "knot cap": 80,
+        "different histories": [
+          {
+            "seed": 0,
+            "first different knot number": 26,
+            "census next knot": [
+              9,
+              12,
+              20
+            ],
+            "declared rule next knot": [
+              9,
+              12,
+              18
+            ],
+            "census number of knots": 80,
+            "declared rule number of knots": 80,
+            "census width": 57,
+            "census held distinctions": 55,
+            "first discarded fresh proposal": {
+              "attempt": 35,
+              "held knots": 25,
+              "proposal": [
+                1,
+                5,
+                18
+              ]
+            }
+          }
+        ],
+        "seconds": 0.09227639297023416
+      },
+      "0.9": {
+        "archived census runs matched": 1,
+        "compared runs": 1,
+        "different ordered histories": 1,
+        "different held distinction counts": 1,
+        "different final numbers of knots": 0,
+        "knot cap": 80,
+        "different histories": [
+          {
+            "seed": 0,
+            "first different knot number": 4,
+            "census next knot": [
+              0,
+              2,
+              5
+            ],
+            "declared rule next knot": [
+              0,
+              3,
+              4
+            ],
+            "census number of knots": 80,
+            "declared rule number of knots": 80,
+            "census width": 37,
+            "census held distinctions": 37,
+            "first discarded fresh proposal": {
+              "attempt": 17,
+              "held knots": 3,
+              "proposal": [
+                1,
+                2,
+                4
+              ]
+            }
+          }
+        ],
+        "seconds": 0.2469518560101278
+      }
+    },
+    "seeded counterexample": {
+      "closing bias": 0.3,
+      "registered census seed": 0,
+      "random seed": 20261115,
+      "first differing birth (founder counts as one)": 8,
+      "census": {
+        "history": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            6,
+            7
+          ],
+          [
+            6,
+            7,
+            9
+          ],
+          [
+            3,
+            4,
+            10
+          ],
+          [
+            0,
+            7,
+            11
+          ],
+          [
+            3,
+            4,
+            12
+          ],
+          [
+            0,
+            11,
+            13
+          ]
+        ],
+        "width": 14,
+        "attempts": 13,
+        "stalled": false,
+        "any fresh refusal": true,
+        "first fresh refusal": {
+          "attempt": 8,
+          "held knots": 7,
+          "proposal": [
+            0,
+            3,
+            8
+          ]
+        },
+        "proposal trace": [
+          {
+            "attempt": 1,
+            "pool width before proposal": 3,
+            "proposal": [
+              0,
+              2,
+              3
+            ],
+            "accepted": true,
+            "pool width after proposal": 4
+          },
+          {
+            "attempt": 2,
+            "pool width before proposal": 4,
+            "proposal": [
+              1,
+              2,
+              3
+            ],
+            "accepted": true,
+            "pool width after proposal": 4
+          },
+          {
+            "attempt": 3,
+            "pool width before proposal": 4,
+            "proposal": [
+              2,
+              3,
+              4
+            ],
+            "accepted": true,
+            "pool width after proposal": 5
+          },
+          {
+            "attempt": 4,
+            "pool width before proposal": 5,
+            "proposal": [
+              3,
+              4,
+              5
+            ],
+            "accepted": true,
+            "pool width after proposal": 6
+          },
+          {
+            "attempt": 5,
+            "pool width before proposal": 6,
+            "proposal": [
+              0,
+              2,
+              6
+            ],
+            "accepted": true,
+            "pool width after proposal": 7
+          },
+          {
+            "attempt": 6,
+            "pool width before proposal": 7,
+            "proposal": [
+              0,
+              6,
+              7
+            ],
+            "accepted": true,
+            "pool width after proposal": 8
+          },
+          {
+            "attempt": 7,
+            "pool width before proposal": 8,
+            "proposal": [
+              0,
+              3,
+              7
+            ],
+            "accepted": false,
+            "pool width after proposal": 8
+          },
+          {
+            "attempt": 8,
+            "pool width before proposal": 8,
+            "proposal": [
+              0,
+              3,
+              8
+            ],
+            "accepted": false,
+            "pool width after proposal": 9
+          },
+          {
+            "attempt": 9,
+            "pool width before proposal": 9,
+            "proposal": [
+              6,
+              7,
+              9
+            ],
+            "accepted": true,
+            "pool width after proposal": 10
+          },
+          {
+            "attempt": 10,
+            "pool width before proposal": 10,
+            "proposal": [
+              3,
+              4,
+              10
+            ],
+            "accepted": true,
+            "pool width after proposal": 11
+          },
+          {
+            "attempt": 11,
+            "pool width before proposal": 11,
+            "proposal": [
+              0,
+              7,
+              11
+            ],
+            "accepted": true,
+            "pool width after proposal": 12
+          },
+          {
+            "attempt": 12,
+            "pool width before proposal": 12,
+            "proposal": [
+              3,
+              4,
+              12
+            ],
+            "accepted": true,
+            "pool width after proposal": 13
+          },
+          {
+            "attempt": 13,
+            "pool width before proposal": 13,
+            "proposal": [
+              0,
+              11,
+              13
+            ],
+            "accepted": true,
+            "pool width after proposal": 14
+          }
+        ]
+      },
+      "declared rule": {
+        "history": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            6,
+            7
+          ],
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            3,
+            4,
+            9
+          ],
+          [
+            0,
+            7,
+            10
+          ],
+          [
+            3,
+            4,
+            11
+          ],
+          [
+            0,
+            10,
+            12
+          ]
+        ],
+        "width": 13,
+        "attempts": 13,
+        "stalled": false,
+        "any fresh refusal": true,
+        "first fresh refusal": {
+          "attempt": 8,
+          "held knots": 7,
+          "proposal": [
+            0,
+            3,
+            8
+          ]
+        },
+        "proposal trace": [
+          {
+            "attempt": 1,
+            "pool width before proposal": 3,
+            "proposal": [
+              0,
+              2,
+              3
+            ],
+            "accepted": true,
+            "pool width after proposal": 4
+          },
+          {
+            "attempt": 2,
+            "pool width before proposal": 4,
+            "proposal": [
+              1,
+              2,
+              3
+            ],
+            "accepted": true,
+            "pool width after proposal": 4
+          },
+          {
+            "attempt": 3,
+            "pool width before proposal": 4,
+            "proposal": [
+              2,
+              3,
+              4
+            ],
+            "accepted": true,
+            "pool width after proposal": 5
+          },
+          {
+            "attempt": 4,
+            "pool width before proposal": 5,
+            "proposal": [
+              3,
+              4,
+              5
+            ],
+            "accepted": true,
+            "pool width after proposal": 6
+          },
+          {
+            "attempt": 5,
+            "pool width before proposal": 6,
+            "proposal": [
+              0,
+              2,
+              6
+            ],
+            "accepted": true,
+            "pool width after proposal": 7
+          },
+          {
+            "attempt": 6,
+            "pool width before proposal": 7,
+            "proposal": [
+              0,
+              6,
+              7
+            ],
+            "accepted": true,
+            "pool width after proposal": 8
+          },
+          {
+            "attempt": 7,
+            "pool width before proposal": 8,
+            "proposal": [
+              0,
+              3,
+              7
+            ],
+            "accepted": false,
+            "pool width after proposal": 8
+          },
+          {
+            "attempt": 8,
+            "pool width before proposal": 8,
+            "proposal": [
+              0,
+              3,
+              8
+            ],
+            "accepted": false,
+            "pool width after proposal": 8
+          },
+          {
+            "attempt": 9,
+            "pool width before proposal": 8,
+            "proposal": [
+              6,
+              7,
+              8
+            ],
+            "accepted": true,
+            "pool width after proposal": 9
+          },
+          {
+            "attempt": 10,
+            "pool width before proposal": 9,
+            "proposal": [
+              3,
+              4,
+              9
+            ],
+            "accepted": true,
+            "pool width after proposal": 10
+          },
+          {
+            "attempt": 11,
+            "pool width before proposal": 10,
+            "proposal": [
+              0,
+              7,
+              10
+            ],
+            "accepted": true,
+            "pool width after proposal": 11
+          },
+          {
+            "attempt": 12,
+            "pool width before proposal": 11,
+            "proposal": [
+              3,
+              4,
+              11
+            ],
+            "accepted": true,
+            "pool width after proposal": 12
+          },
+          {
+            "attempt": 13,
+            "pool width before proposal": 12,
+            "proposal": [
+              0,
+              10,
+              12
+            ],
+            "accepted": true,
+            "pool width after proposal": 13
+          }
+        ]
+      }
+    }
+  },
+  "wall seconds": 0.45155031996546313,
+  "peak resident kibibytes": 88928
+}

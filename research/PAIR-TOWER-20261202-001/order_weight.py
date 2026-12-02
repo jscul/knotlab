@@ -1,9 +1,10 @@
-"""order_weight.py: the weight of one legal birth order under W_pair(b), the pair rule's registered proposal process.
+"""order_weight.py: the weight of one legal birth order under the written free rule as implemented in rates.py.
 PAIR-TOWER-20261202-001.
 
-At each step the process proposes knots until one is kept; the next kept knot is t with probability
-P(propose t) / P(propose a keepable knot) >= P(propose t).  So the product of P(propose t_i) over the order is a lower
-bound on the probability that the process lays exactly this order.  P(propose t) sums, over the pairs of t that some
+At each step the process proposes knots until one is kept or 400 are refused in a row.  If p is the one-proposal chance
+of t and q the chance of any acceptance from this stage, t is kept next with chance (p/q)[1 - (1 - q)^400] >= p
+(the referee's form).  So the product of P(propose t_i) over the order is a lower bound on the probability that the
+process lays exactly this order.  P(propose t) sums, over the pairs of t that some
 knot already holds, (1 / number of held pairs) times the chance of t's third distinction: (1 - b) if it is new (or 1
 while only three distinctions exist), b / V if it is old.
 Usage: order_weight.py H   (uses the order in out/tower_hH.json)"""

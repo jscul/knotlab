@@ -1,0 +1,267 @@
+{
+  "pilot": true,
+  "laws": 343,
+  "distinctions": 81,
+  "raw_order_matches": true,
+  "registered_comparator_sha256": "aee9a2eda0907064b89eae4fe4badddb22b80fecb62bd91d5a5fa448397010de",
+  "constructive_raw_projections": {
+    "distinct_allowed_raw_witnesses": 630,
+    "base_allowed_states": 106,
+    "unlisted_crossing_base_triples_with_eight_words": 20,
+    "by_arity_and_number_of_words": {
+      "1": {
+        "2": 2
+      },
+      "2": {
+        "4": 80
+      },
+      "3": {
+        "8": 2076,
+        "6": 5
+      }
+    }
+  },
+  "majority": {
+    "layer_sizes": [
+      81,
+      27,
+      9,
+      3
+    ],
+    "top_words": [
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ],
+    "middle_projections": [
+      {
+        "crossing": {
+          "checked": 10,
+          "words_each": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ]
+        },
+        "within_block": {
+          "checked": 2,
+          "words_each": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ]
+        }
+      },
+      {
+        "crossing": {
+          "checked": 2,
+          "words_each": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ]
+        },
+        "within_block": {
+          "checked": 1,
+          "words_each": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ]
+        }
+      }
+    ],
+    "raw_deletions_checked": 8,
+    "top_needed_ids": [
+      0,
+      171,
+      342
+    ],
+    "raw_witnesses_for_top_000_after_deletion": {
+      "0": "000000000000100000000000000010111010111111011011001001001100101000000101101111111",
+      "171": "000000000000001011000011011111111110111100100100000000010100011001001111011111111",
+      "342": "111000111100010000101010100000111001011111111010111010101000000100000000000000000"
+    }
+  },
+  "obstruction": {
+    "whole_deletions_checked": 8,
+    "forced_by_whole_minus_self": [
+      9,
+      63,
+      135,
+      186,
+      279
+    ],
+    "forced_by_candidate_minus_self_count": 5,
+    "exact_recorded_members_match_within_checked_ids": true,
+    "candidate_held_distinctions": 52,
+    "fewest_remaining_holders_after_own_deletion": 6,
+    "independent_legal_backward_removals": [
+      294,
+      171,
+      172,
+      168,
+      178,
+      150,
+      220,
+      42,
+      24,
+      6,
+      49,
+      7,
+      0,
+      1,
+      318,
+      342,
+      341,
+      335,
+      293,
+      340,
+      339,
+      338,
+      337,
+      336,
+      328,
+      321,
+      317,
+      314,
+      307,
+      311,
+      310,
+      302,
+      301,
+      300,
+      295,
+      244,
+      227,
+      228,
+      224,
+      221,
+      217,
+      199,
+      200,
+      245,
+      196,
+      192,
+      195,
+      191,
+      174,
+      179,
+      173,
+      170,
+      175,
+      169,
+      185,
+      164,
+      167,
+      157,
+      163,
+      151,
+      147,
+      269,
+      122,
+      98,
+      146,
+      97,
+      143,
+      142,
+      92,
+      91,
+      125,
+      73,
+      121,
+      56,
+      118,
+      62,
+      115,
+      114,
+      57,
+      55,
+      50,
+      48,
+      31,
+      43,
+      32,
+      35,
+      28,
+      25,
+      21,
+      14,
+      13,
+      5,
+      4,
+      3,
+      8,
+      2
+    ],
+    "raw_111_witnesses_for_unforced_laws_with_every_other_law_held": {
+      "0": "111111111111111111111111111100000000000000000000000000100000000000000000000000000",
+      "171": "111111111111110100111100100000000000000011011000011011000000000000010000000000000",
+      "342": "111111111111101111111111111000000000000000000000000001000000000000010000000000001"
+    }
+  },
+  "prefixes": {
+    "prefixes_checked": 10,
+    "faithful": 3,
+    "first_checked_bad": {
+      "prefix": 46,
+      "missing_forced_ids": [
+        68,
+        110
+      ]
+    },
+    "implication_queries": 256,
+    "extra_triples_per_prefix": {
+      "45": 0,
+      "46": 2,
+      "64": 0,
+      "134": 2,
+      "171": 1,
+      "247": 4,
+      "300": 4,
+      "321": 2,
+      "342": 1,
+      "343": 0
+    }
+  },
+  "registered_direct": {
+    "321": {
+      "allowed": true,
+      "frozen": 0,
+      "ties": 0,
+      "native": true,
+      "bonds3": 323,
+      "extra_bonds3": 2,
+      "faithful": false
+    }
+  },
+  "independent_registered_comparison_prefixes": [
+    321
+  ],
+  "seconds_by_check": {
+    "constructive_raw_projections": 0.015677,
+    "majority": 0.188677,
+    "obstruction": 0.01884,
+    "prefixes": 0.001632,
+    "registered_direct": 2.597525
+  }
+}

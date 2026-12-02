@@ -394,6 +394,7 @@ evidence: results and their status come from the records each entry links.
 | [A336](#a336--the-meeting-rule-met-as-the-rival-law-whose-births-take-a-shared-distinction-outside-their-parents) | The meeting rule MET as the rival law whose births take a shared distinction outside their parents | scaffold | Assumed |
 | [A337](#a337--two-weightings-over-the-meeting-rules-histories-when-every-eligible-take-branches) | Two weightings over the meeting rule's histories when every eligible take branches | scaffold | Assumed |
 | [A338](#a338--one-take-per-birth-under-the-meeting-rule-as-a-setting-of-the-registered-rule-and-not-of-growth) | One take per birth under the meeting rule, as a setting of the registered rule and not of growth | scaffold | Assumed |
+| [A339](#a339--the-tower-rung-counts-a-grown-layer-only-when-every-law-of-the-stage-is-needed) | The tower rung counts a grown layer only when every law of the stage is needed | reading | Assumed |
 
 ## Entries
 
@@ -6978,3 +6979,23 @@ evidence: results and their status come from the records each entry links.
   - 2026-12-01 · Tested (`TWO-TAKE-20261201-001`, refereed): under SHORT-TAKES with the meeting-rule take none of the
     targets can be a whole stage, for any choice and start with at most two holders; containment among other laws under
     FLOOR0 is unresolved, since the outside-law search admits every list of three-place laws.
+
+### A339 · The tower rung counts a grown layer only when every law of the stage is needed
+
+**Assumed** · 2026-12-02 · reading
+
+- **Statement.** A tower made by growth counts for the owner's second rung only when the grown stage meets the standard
+  the built tower meets: its laws bind the readings layer by layer, and every law of the stage is needed. A grown stage
+  that binds two layers but holds laws not needed for that binding is reported as "two layers grown from one knot, with
+  spare laws", a real but weaker result.
+- **Why.** Decided by the coordinator on 2 December 2026, not by the owner. The built tower meets this standard at every
+  height (`TWO-STACK-20261130-001`, refereed). The advisor pointed out that the TWO-STACK referee's notes already hold a
+  legal 49-birth order from one founder under the co-knotted-pair rule whose stage binds two layers with only 12 of its
+  49 laws needed at the top. The alternative is the containment standard of the meeting-rule studies (a grown stage
+  holding a binding carrier among its laws), under which that stage counts.
+- **Rests on it.** Lesson 12.3 and G18's wording of what is and is not shown; the reading of `PAIR-TOWER-20261202-001`.
+- **Challenge.** Read the grown stage's least binding sub-collections: if growth reaches a stage whose every law is
+  needed, the two standards agree there. Or argue that spare laws are part of what growth is and should not count
+  against a layer.
+- **History.**
+  - 2026-12-02 · Entered with `PAIR-TOWER-20261202-001` on the coordinator's decision.

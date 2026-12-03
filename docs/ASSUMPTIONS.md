@@ -7518,4 +7518,7 @@ evidence: results and their status come from the records each entry links.
   weighting under which held readings are not vanishingly rare (under W_one(b) and W_pair(b) the least routes have
   chances of order 10^−11). The model is not expected to keep a written choice of readings.
 - **History.**
+  - 2026-12-03 · The study's referee (R1, refuted with two Blocks): the written way of holding a reading (gadgets) was a
+    choice the result depended on; chains of pairs hold C readings above the bottom layer and a whole crossing, at the
+    cost of the tower's strictness (144 of 216 laws needed).
   - 2026-12-03 · Entered with `HELD-READING-20261203-001`.

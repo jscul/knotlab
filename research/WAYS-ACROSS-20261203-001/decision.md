@@ -197,4 +197,12 @@ since all are readings (A353). Starts are samples (A347).
 
 ## Final report as sent
 
-[Appended after the report is sent.]
+Sent to the owner in the project thread on 2026-12-03 at about 20:58 UTC, in summary (the message itself carried the
+two tables above in short form): yes, the number of directions shows up as a count of ways on the grown structures, but
+only as an exponent (how fast the members at k steps from a source grow); Hinton's own number does not carry over (no
+radians: about 179 against 114.6 at one ninetieth, in the limit only); the number is the start's (the start knots that
+each make one offshoot, read back from each stage; under the ordinary count three is not singled out, under a cap of
+three only the three-chain roster stays whole); from the middle far is fewer than near; the product towers stay within
+4 steps at every height (proved), paid for by holders. Position table, the advisor's five directions with Payoff and
+Concreteness, the thread's checks, and the Corrections (none), Goals (G2, G1 checkpoints), Assumptions (A353 added,
+A105 note) and Scaffolds lines as in this note. Referee R1 running.

@@ -411,6 +411,7 @@ evidence: results and their status come from the records each entry links.
 | [A353](#a353--hintons-count-read-from-steps-the-source-the-step-and-the-weighting-of-rows) | Hinton's count read from steps: the source, the step and the weighting of rows | scaffold | Assumed |
 | [A354](#a354--the-tower-among-outside-knots-studys-start-weightings-order-of-arrival-and-readings) | The tower-among-outside-knots study's start, weightings, order of arrival and readings | scaffold | Assumed |
 | [A355](#a355--the-check-from-above-its-bound-and-the-pieces-of-the-study-that-tests-it) | The check from above, its bound, and the pieces of the study that tests it | scaffold | Assumed |
+| [A356](#a356--the-held-reading-studys-written-choices-which-readings-are-held-what-is-laid-on-them-and-the-order) | The held-reading study's written choices: which readings are held, what is laid on them, and the order | scaffold | Assumed |
 
 ## Entries
 
@@ -7496,3 +7497,25 @@ evidence: results and their status come from the records each entry links.
     told apart (no finished layer is strict when growth stops; the control's binders mostly lose states before
     thinning; the stop and blocks are supplied); the counts against k are not monotone.
   - 2026-12-03 · Entered with `CHECK-ABOVE-20261203-001`.
+
+### A356 · The held-reading study's written choices: which readings are held, what is laid on them, and the order
+
+**Assumed** · 2026-12-03 · scaffold
+
+- **Statement.** `HELD-READING-20261203-001` holds the strict tower's block readings by the majority gadget (three
+  outside knots (x, y, o), (x, z, o), (y, z, o), which the registered gate forces on any held reading) and writes which
+  readings are held (a triple of A and B readings; nine or 27 of them as three outer groups, either tower blocks or one
+  from each of three blocks), what is laid on them (one knot; an outer P6 or S6; an outer P6^2) and the order of births
+  (gadgets first). The tower P6^h is a sample (A347).
+- **Why.** The least arrangements that test whether the surroundings can bind the tower one layer up (the advisor's
+  direction 1 after `TOWER-AMONG-20261203-001`).
+- **Rests on it.** "The surroundings can build a strict layer and a strict two-layer tower on the tower's A and B
+  readings" ([decision](../research/HELD-READING-20261203-001/decision.md)), not the proved parts (the gadget is forced;
+  no C reading can be held).
+- **Challenge.** Tested under another choice: every one of the 20 triples at height 2; outer groups as blocks or across;
+  outer P6 or S6; the knot laid before the third gadget; S6 as the tower (not all A and B readings together); the signed
+  gate (C readings held, a whole crossing's knot spare). Not tested: an outer layer grown by a law instead of written; a
+  weighting under which held readings are not vanishingly rare (under W_one(b) and W_pair(b) the least routes have
+  chances of order 10^−11). The model is not expected to keep a written choice of readings.
+- **History.**
+  - 2026-12-03 · Entered with `HELD-READING-20261203-001`.

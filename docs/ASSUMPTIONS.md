@@ -407,6 +407,7 @@ evidence: results and their status come from the records each entry links.
 | [A349](#a349--the-tied-copies-studys-tie-rules-weightings-and-next-height-rules) | The tied-copies study's tie rules, weightings and next-height rules | scaffold | Assumed |
 | [A350](#a350--the-held-pair-tie-studys-pool-proposal-weighting-cadence-and-stops) | The held-pair tie study's pool, proposal weighting, cadence and stops | scaffold | Assumed |
 | [A351](#a351--the-tie-at-every-height-rules-one-seven-knot-cover-per-height-or-the-tied-layer-beneath-every-knot) | The tie-at-every-height rules: one seven-knot cover per height, or the tied layer beneath every knot | scaffold | Assumed |
+| [A352](#a352--the-thinning-rule-drop-spare-knots-that-free-no-crossing-and-are-not-forced) | The thinning rule: drop spare knots that free no crossing and are not forced | scaffold | Assumed |
 
 ## Entries
 
@@ -7003,9 +7004,11 @@ evidence: results and their status come from the records each entry links.
 - **Statement.** A tower made by growth counts for the owner's second rung only when the grown stage meets the standard
   the built tower meets: its laws bind the readings layer by layer, and every law of the stage is needed. A grown stage
   that binds two layers but holds laws not needed for that binding is reported as "two layers grown from one knot, with
-  spare laws", a real but weaker result.
-- **Why.** Decided by the coordinator on 2 December 2026, not by the owner. The built tower meets this standard at every
-  height (`TWO-STACK-20261130-001`, refereed). The advisor pointed out that the TWO-STACK referee's notes already hold a
+  spare laws", a real but weaker result. From 3 December 2026 every tower study reports both kinds side by side, every
+  law needed (strict) and binding with spare laws, and says which kind each claim is about.
+- **Why.** Decided by the coordinator on 2 December 2026, not by the owner, and kept by the coordinator on 3 December
+  as a default the owner may overrule (his rule that defaults are recorded as challengeable assumptions). The built
+  tower meets this standard at every height (`TWO-STACK-20261130-001`, refereed). The advisor pointed out that the TWO-STACK referee's notes already hold a
   legal 49-birth order from one founder under the co-knotted-pair rule whose stage binds two layers with only 12 of its
   49 laws needed at the top. The alternative is the containment standard of the meeting-rule studies (a grown stage
   holding a binding carrier among its laws), under which that stage counts.
@@ -7014,6 +7017,10 @@ evidence: results and their status come from the records each entry links.
   needed, the two standards agree there. Or argue that spare laws are part of what growth is and should not count
   against a layer.
 - **History.**
+  - 2026-12-03 · The programme stock-take (the advisor's consultation of that date) asked the owner to choose between this bar and the containment standard. The coordinator kept "a tower counts only if
+    every law is needed" as the coordinator's bar, not the owner's, told the owner he can overrule it, and set that
+    studies from now on report both kinds (every law needed, and binding with spare laws) and say which. Still
+    challengeable.
   - 2026-12-03 · `LEAN-TOWER-20261203-001` (machine-checked in Lean 4; refereed, confirmed with fixes, no Block): the built tower meets the strict reading at every height in the Lean kernel, in its local form (under each upper law its own crossing triples alone bind its reading, whatever the values) and with every law needed at the top; so does the second six-law class's representative. All 27 patterns of that shape with two third-group slots per slot satisfy the formal reading; in 24, growth holds all its inputs; in 3, a slot is held by no law and strictness uses supplied free inputs, whose standing under this reading's grown-stage criterion remains open (the referee).
   - 2026-12-02 · `ONE-HELD-20261202-001` (refereed): one-knot strict stages under the registered gate. Births on one
     held distinction grow the built tower (TWO-STACK) from one knot at every height, and three more strict classes
@@ -7363,3 +7370,20 @@ evidence: results and their status come from the records each entry links.
     fixed knot is never constrained at any finite height (proved), so a uniform laying cannot leave no part apart;
     every one of the seven-knot cover's 1,296 labellings leaves a spare knot under rule A.
   - 2026-12-03 · Entered with `TIE-EVERY-20261203-001`.
+
+### A352 · The thinning rule: drop spare knots that free no crossing and are not forced
+
+**Assumed** · 2026-12-03 · scaffold
+
+- **Statement.** `THIN-TIE-20261203-001` thins a stage by repeatedly dropping the first knot not needed at the top whose
+  removal keeps every listed crossing bound and which the rest does not force, in a fixed order (by name, or seeded),
+  recomputing after each drop, until the stage is strict or no spare knot can be dropped. Crossings are never dropped.
+- **Why.** The advisor's direction 1 after TIE-EVERY: the least change that could restore strictness after a written
+  tie leaves spare knots, keeping the gate passing.
+- **Rests on it.** The study's verdict that rule A's height-3 stages cannot be thinned to strictness (48 runs, every
+  spare knot left frees its own crossing) ([decision](../research/THIN-TIE-20261203-001/decision.md)).
+- **Challenge.** Swapped in the study: the order (the ends differ in 4 of 16 classes; none strict). Further: thinning that may drop whole crossings with the
+  cover beneath them; thinning before laying (choosing the cover's knots); other labellings under thinning. The model
+  is not expected to keep a written thinning rule.
+- **History.**
+  - 2026-12-03 · Entered with `THIN-TIE-20261203-001`.

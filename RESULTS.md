@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 748 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**408 current results** and 5 superseded ones, from 749 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 748 epics with their closures
+- [Epics](#epics): all 749 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2114,5 +2114,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-03 | Can births on held pairs make the tie? (`HELD-TIE-20261203-001`) | — | [folder](research/HELD-TIE-20261203-001/) |
 | 2026-12-03 | Machine-check where the gate refuses, in Lean 4 (`LEAN-REFUSE-20261203-001`) | — | [folder](research/LEAN-REFUSE-20261203-001/) |
 | 2026-12-03 | Machine-check the strict tower proofs in Lean 4 (`LEAN-TOWER-20261203-001`) | — | [folder](research/LEAN-TOWER-20261203-001/) |
+| 2026-12-03 | A tie at every height by one written rule: what grows (`TIE-EVERY-20261203-001`) | — | [folder](research/TIE-EVERY-20261203-001/) |
 | 2026-12-03 | Copies tied at each height: does a tower stay strict with no group standing apart? (`TIED-COPIES-20261203-001`) | — | [folder](research/TIED-COPIES-20261203-001/) |
 

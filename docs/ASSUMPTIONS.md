@@ -406,6 +406,7 @@ evidence: results and their status come from the records each entry links.
 | [A348](#a348--what-stands-apart-in-a-tower-a-part-the-rest-never-restricts-closed-under-growth) | What stands apart in a tower: a part the rest never restricts, closed under growth | reading | Assumed |
 | [A349](#a349--the-tied-copies-studys-tie-rules-weightings-and-next-height-rules) | The tied-copies study's tie rules, weightings and next-height rules | scaffold | Assumed |
 | [A350](#a350--the-held-pair-tie-studys-pool-proposal-weighting-cadence-and-stops) | The held-pair tie study's pool, proposal weighting, cadence and stops | scaffold | Assumed |
+| [A351](#a351--the-tie-at-every-height-rules-one-seven-knot-cover-per-height-or-the-tied-layer-beneath-every-knot) | The tie-at-every-height rules: one seven-knot cover per height, or the tied layer beneath every knot | scaffold | Assumed |
 
 ## Entries
 
@@ -7338,3 +7339,24 @@ evidence: results and their status come from the records each entry links.
   - 2026-12-03 · Narrowed after the study's referee (R1, confirmed with fixes): the cadence decides where growth can
     stop (with two births per reading the 48-knot layer lies between readings); the top stop reads the accepted batch.
   - 2026-12-03 · Entered with `HELD-TIE-20261203-001`.
+
+### A351 · The tie-at-every-height rules: one seven-knot cover per height, or the tied layer beneath every knot
+
+**Assumed** · 2026-12-03 · scaffold
+
+- **Statement.** `TIE-EVERY-20261203-001` grows the tower above the 48-knot tied layer S2 (HELD-TIE) by written rules:
+  rule A lays the first cover P6 beneath every knot and the seven-knot T7-form cover (slots 001, 012, 021, 022, 110,
+  112, 222) beneath one special knot per height; rule B lays the whole tied layer S2 beneath every knot (S2 (x) S2, two
+  heights a step). The special knot, the laid layer's labelling and the products' naming of new distinctions are
+  choices of the study.
+- **Why.** The advisor's direction 1 after HELD-TIE; the owner, on 3 December 2026: "It's okay for us to write rules
+  ... We're in an exploratory phase where we're trying to suss out interesting growth patterns. We can experiment."
+- **Rests on it.** The study's readings at heights 3 and 4: rule A never strict (48 choices); rule B one shared-pair
+  piece with the old closed-off parts reached, the fresh copies closed off and no knot needed
+  ([decision](../research/TIE-EVERY-20261203-001/decision.md)).
+- **Challenge.** Swapped in the study: the special knot (all 48), the labelling of the laid layer (no change), rule A
+  against rule B, and the paper's top-down form. Further: a placement of the seven-knot cover that keeps strictness;
+  rule B at height 6; a rule laying the tied layer only beneath some knots. The model is not expected to keep a written
+  tie rule; the owner asked that written rules be explored for the patterns they grow.
+- **History.**
+  - 2026-12-03 · Entered with `TIE-EVERY-20261203-001`.

@@ -403,6 +403,8 @@ evidence: results and their status come from the records each entry links.
 | [A345](#a345--the-repair-rules-offer-triggers-and-stops) | The repair rule's offer, triggers and stops | scaffold | Assumed |
 | [A346](#a346--the-template-tests-built-stage-hole-pool-and-kept-law) | The template test's built stage, hole, pool and kept law | scaffold | Assumed |
 | [A347](#a347--how-the-recursion-studies-are-graded-a-supplied-start-is-a-sample-a-written-behaviour-is-a-scaffold) | How the recursion studies are graded: a supplied start is a sample, a written behaviour is a scaffold | reading | Assumed |
+| [A348](#a348--what-stands-apart-in-a-tower-a-part-the-rest-never-restricts-closed-under-growth) | What stands apart in a tower: a part the rest never restricts, closed under growth | reading | Assumed |
+| [A349](#a349--the-tied-copies-studys-tie-rules-weightings-and-next-height-rules) | The tied-copies study's tie rules, weightings and next-height rules | scaffold | Assumed |
 
 ## Entries
 
@@ -7252,3 +7254,50 @@ evidence: results and their status come from the records each entry links.
     is that it is possible under the law, not how rare it is; rarity is a note, never a grade; the untested point that
     a supplied start sits alone added.
   - 2026-12-03 · Entered on the coordinator's decision after the owner's question.
+
+### A348 · What stands apart in a tower: a part the rest never restricts, closed under growth
+
+**Assumed** · 2026-12-03 · reading
+
+- **Statement.** In `TIED-COPIES-20261203-001`, a part of a stage **stands apart** when the rest never restricts it
+  (every state the part allows on its own distinctions extends to a state of the whole stage) and it is closed under
+  growth (a set of knots with everything later laid beneath them), read on the copies and pairs of copies under the
+  first cover's laws. "No part stands apart" means there is no such part. This is the invariant subspace problem's
+  notion carried over: a part the limit rule never moves out of; relations have no direction, so "the rest never
+  restricts it" is the reading that carries.
+- **Why.** The coordinator asked the thread to choose the notion (3 December 2026); chosen after the advisor's review.
+  Without "closed under growth" every stage the registered gate accepts has such a part, each single knot, by the
+  gate's own faithfulness (the study's Proposition 1), the finite counterpart of an eigenvector.
+- **Rests on it.** The study's verdict that a part stands apart in every strict stage found, including the 16 strict,
+  gate-passing height-2 stages where no group does its binding alone ([decision](../research/TIED-COPIES-20261203-001/decision.md)).
+- **Challenge.** Tested in the study under three other choices: the same on any part (a part always stands apart,
+  proved); two-way, neither side restricting the other (P6's and S6's pairs stand apart whenever every knot descends
+  from one first-cover law; no copy or pair does in the 16 joined stages); the work reading, the groups of knots that
+  share the need set of a crossing (one group in the 16 joined stages, and in 5 of them one height up). So "no part
+  stands apart" is about the reading, not yet about the model. Further: parts as the sub-towers under deeper knots; a
+  reading by weights of states instead of which states occur.
+- **History.**
+  - 2026-12-03 · Entered with `TIED-COPIES-20261203-001`.
+
+### A349 · The tied-copies study's tie rules, weightings and next-height rules
+
+**Assumed** · 2026-12-03 · scaffold
+
+- **Statement.** `TIED-COPIES-20261203-001` ties copies by rules written into the study: one knot exchanged; two copies
+  sharing two blocks resampled together; the whole layer resampled from copies' blocks; knots joining two pairs of
+  copies offered among the candidates; and grows a height by the copying law, by the written substitution (every knot
+  lays the first cover beneath it), or by the substitution plus a new tie. Two weightings pick the samples: W_shrink
+  (the candidate knots in a uniformly random order, each dropped while every crossing stays bound) and W_near (the
+  plain stage plus J random joining knots, those offered last). The tie rules, the substitution and "a new tie at each
+  height" are behaviour written into the rule; the sampled stages are samples (A347).
+- **Why.** The least changes that tie copies while keeping every crossing bound: a knot only added is never needed at
+  the top, and no single exchange off its copy stays strict (all 24,192 at height 2).
+- **Rests on it.** The counts in the study's [decision](../research/TIED-COPIES-20261203-001/decision.md): the pair
+  tie's rates, the 16 strict one-group stages under W_near and none under W_shrink, and the height-3 outcomes.
+- **Challenge.** Each result was read under a second choice where one ran: W_shrink against W_near (one work group
+  appears only under W_near); copying against substitution (copying never keeps the top in the joined stages); four
+  first covers. Further: an exhaustive search for a strict stage in which every copy is restricted by the rest; ties
+  made by a growth law (the taking-up gate, untested); heights past 3. The model is not expected to keep any written
+  tie rule.
+- **History.**
+  - 2026-12-03 · Entered with `TIED-COPIES-20261203-001`.

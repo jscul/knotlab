@@ -7382,8 +7382,10 @@ evidence: results and their status come from the records each entry links.
   tie leaves spare knots, keeping the gate passing.
 - **Rests on it.** The study's verdict that rule A's height-3 stages cannot be thinned to strictness (48 runs, every
   spare knot left frees its own crossing) ([decision](../research/THIN-TIE-20261203-001/decision.md)).
-- **Challenge.** Swapped in the study: the order (the ends differ in 4 of 16 classes; none strict). Further: thinning that may drop whole crossings with the
+- **Challenge.** Swapped in the study: the order (eight different retained sets, none strict; the referee showed no order ends strict). Further: thinning that may drop whole crossings with the
   cover beneath them; thinning before laying (choosing the cover's knots); other labellings under thinning. The model
   is not expected to keep a written thinning rule.
 - **History.**
+  - 2026-12-03 · After the study's referee (R1, confirmed with fixes): no order of drops ends strict for this cover and
+    labelling (exhaustive); the seeded order reshuffles after each drop.
   - 2026-12-03 · Entered with `THIN-TIE-20261203-001`.

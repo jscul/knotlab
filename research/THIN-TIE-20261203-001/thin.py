@@ -2,7 +2,7 @@
 
 Rule A (TIE-EVERY, A351): beneath every knot of the 48-knot tied layer S2 the first cover P6, beneath the special
 knot(s) the seven-knot T7-form cover.  It leaves spare knots at the top for every placement.  Thinning (written, a
-scaffold, A352): repeatedly take the knots not needed at the top, in a fixed order (ORDER = 'name' or a seed), and drop
+scaffold, A352): repeatedly take the knots not needed at the top, in an order (ORDER = 'name', or a seed: a fresh seeded shuffle after each drop), and drop
 the first whose removal keeps every crossing bound (layers 1 and 2) and which the rest does not force (some state of
 the rest has its three distinctions equal, so the gate is not made to refuse an implied, unheld knot); recompute; stop
 when no knot is spare (strict) or no spare knot can be dropped (stuck).

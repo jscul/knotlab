@@ -1,0 +1,8518 @@
+{
+ "method": "Can a crossing-preserving subset of rule A's height-three stage be strict?\n\nLet U contain each knot that, when omitted alone from the full stage, frees\nthe top or any required crossing. Every subset binding those facts contains\nU, since removing more constraints preserves the witness that freed the fact.\nIf U without some k still binds the top, k stays spare in every such subset.\nThis excludes even simultaneous removals, and hence every legal drop order.\nIf this first test cannot decide the case, a second SAT problem searches\nthe subsets containing U. Each added clause has a direct witness or a\ntop-binding subset, as described in search_subsets().\n\nThe left-to-right labels of knots below are the integers in the study.\nThe majority and not-all-equal laws commute with complementing every bit,\nso a triple can be all equal exactly when it can be all zero.",
+ "certificate_reading": [
+  "U is all knots except the legal first drops. The initially forced list is empty in all rows.",
+  "A positive clause lists, by 1-based index into legal_first_drop_knots, the knots its bottom_state breaks while freeing a required fact.",
+  "A negative clause says its indexed knots cannot all be kept in a strict subset. U together with those knots, less the named spare knot, still binds the top.",
+  "For certificates with witness_requirements, give each named retained knot its own top-equal state after deletion. In each state keep all other mandatory knots and the same chosen optional knots. No choice can meet all these requirements and positive clauses together.",
+  "The signed clause collections and the collections with top witnesses are inclusion-minimal incompatible sets of requirements."
+ ],
+ "rows": {
+  "plain_control": [
+   {
+    "special": [],
+    "knots": 288,
+    "needed_at_top": 288,
+    "needed_for_crossing_only": 0,
+    "mandatory": 288,
+    "legal_first_drops": 0,
+    "legal_first_drop_knots": [],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": null,
+    "verdict": "strict at the start",
+    "classify_seconds": 0.116,
+    "mandatory_test_seconds": 0.0,
+    "subset_search_seconds": 0.0
+   }
+  ],
+  "one_special": [
+   {
+    "special": [
+     [
+      0,
+      9,
+      19
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 271,
+    "needed_for_crossing_only": 18,
+    "mandatory": 289,
+    "legal_first_drops": 0,
+    "legal_first_drop_knots": [],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 18,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      0,
+      29,
+      59
+     ],
+     [
+      1,
+      28,
+      57
+     ],
+     [
+      1,
+      40,
+      67
+     ],
+     [
+      1,
+      43,
+      67
+     ],
+     [
+      2,
+      41,
+      66
+     ],
+     [
+      2,
+      44,
+      66
+     ],
+     [
+      3,
+      30,
+      69
+     ],
+     [
+      3,
+      30,
+      70
+     ],
+     [
+      4,
+      31,
+      70
+     ],
+     [
+      5,
+      32,
+      69
+     ],
+     [
+      9,
+      36,
+      66
+     ],
+     [
+      9,
+      36,
+      67
+     ],
+     [
+      18,
+      30,
+      57
+     ],
+     [
+      18,
+      33,
+      57
+     ],
+     [
+      19,
+      31,
+      58
+     ],
+     [
+      19,
+      34,
+      58
+     ],
+     [
+      20,
+      32,
+      57
+     ],
+     [
+      20,
+      35,
+      57
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.137,
+    "mandatory_test_seconds": 0.001,
+    "subset_search_seconds": 0.0
+   },
+   {
+    "special": [
+     [
+      0,
+      9,
+      22
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 263,
+    "needed_for_crossing_only": 22,
+    "mandatory": 285,
+    "legal_first_drops": 4,
+    "legal_first_drop_knots": [
+     [
+      1,
+      34,
+      67
+     ],
+     [
+      1,
+      40,
+      67
+     ],
+     [
+      1,
+      43,
+      67
+     ],
+     [
+      14,
+      41,
+      66
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 19,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      0,
+      39,
+      66
+     ],
+     [
+      0,
+      39,
+      67
+     ],
+     [
+      0,
+      42,
+      66
+     ],
+     [
+      0,
+      42,
+      67
+     ],
+     [
+      1,
+      28,
+      59
+     ],
+     [
+      2,
+      29,
+      59
+     ],
+     [
+      2,
+      41,
+      66
+     ],
+     [
+      2,
+      41,
+      68
+     ],
+     [
+      2,
+      44,
+      66
+     ],
+     [
+      2,
+      44,
+      68
+     ],
+     [
+      4,
+      31,
+      71
+     ],
+     [
+      5,
+      32,
+      71
+     ],
+     [
+      9,
+      36,
+      67
+     ],
+     [
+      10,
+      37,
+      67
+     ],
+     [
+      11,
+      38,
+      66
+     ],
+     [
+      19,
+      31,
+      59
+     ],
+     [
+      19,
+      34,
+      59
+     ],
+     [
+      20,
+      32,
+      59
+     ],
+     [
+      20,
+      35,
+      59
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.172,
+    "mandatory_test_seconds": 0.011,
+    "subset_search_seconds": 0.0
+   },
+   {
+    "special": [
+     [
+      0,
+      10,
+      23
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 276,
+    "needed_for_crossing_only": 8,
+    "mandatory": 284,
+    "legal_first_drops": 5,
+    "legal_first_drop_knots": [
+     [
+      1,
+      34,
+      70
+     ],
+     [
+      1,
+      40,
+      70
+     ],
+     [
+      1,
+      43,
+      70
+     ],
+     [
+      4,
+      31,
+      71
+     ],
+     [
+      14,
+      41,
+      69
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 8,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      2,
+      29,
+      59
+     ],
+     [
+      5,
+      32,
+      71
+     ],
+     [
+      6,
+      33,
+      69
+     ],
+     [
+      7,
+      34,
+      70
+     ],
+     [
+      8,
+      35,
+      69
+     ],
+     [
+      19,
+      31,
+      59
+     ],
+     [
+      19,
+      34,
+      59
+     ],
+     [
+      20,
+      35,
+      59
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.13,
+    "mandatory_test_seconds": 0.004,
+    "subset_search_seconds": 0.0
+   },
+   {
+    "special": [
+     [
+      0,
+      11,
+      22
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 260,
+    "needed_for_crossing_only": 18,
+    "mandatory": 278,
+    "legal_first_drops": 11,
+    "legal_first_drop_knots": [
+     [
+      0,
+      39,
+      66
+     ],
+     [
+      0,
+      39,
+      67
+     ],
+     [
+      0,
+      42,
+      66
+     ],
+     [
+      0,
+      42,
+      67
+     ],
+     [
+      1,
+      28,
+      67
+     ],
+     [
+      1,
+      40,
+      67
+     ],
+     [
+      1,
+      40,
+      68
+     ],
+     [
+      1,
+      43,
+      67
+     ],
+     [
+      1,
+      43,
+      68
+     ],
+     [
+      13,
+      40,
+      68
+     ],
+     [
+      14,
+      41,
+      66
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 19,
+     "certificate_kind": "signed clauses",
+     "exclusions": [
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "101101101001001101101001001010010010010110010010110110001001000000110000101111111"
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        8,
+        9
+       ],
+       "bottom_state": "011111111001011001111001001100100100100100110000110110001000000000011000111111111"
+      },
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "011111111001001011111001001100100100100110100000110110001000000000011000111111111"
+      },
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "101111101001101001101001001010110010010010110010110110001000000000110000111111111"
+      },
+      {
+       "clause": [
+        -8,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -8,
+        -6,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        3,
+        9
+       ],
+       "bottom_state": "000101100000000000101100101111010011111111001010011010101010010111010111111111111"
+      },
+      {
+       "clause": [
+        -8,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -8,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      }
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.128,
+    "mandatory_test_seconds": 0.003,
+    "subset_search_seconds": 0.031
+   },
+   {
+    "special": [
+     [
+      0,
+      11,
+      23
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 256,
+    "needed_for_crossing_only": 21,
+    "mandatory": 277,
+    "legal_first_drops": 12,
+    "legal_first_drop_knots": [
+     [
+      0,
+      39,
+      69
+     ],
+     [
+      0,
+      39,
+      70
+     ],
+     [
+      0,
+      42,
+      69
+     ],
+     [
+      0,
+      42,
+      70
+     ],
+     [
+      1,
+      31,
+      70
+     ],
+     [
+      1,
+      40,
+      70
+     ],
+     [
+      1,
+      40,
+      71
+     ],
+     [
+      1,
+      43,
+      70
+     ],
+     [
+      1,
+      43,
+      71
+     ],
+     [
+      7,
+      34,
+      71
+     ],
+     [
+      13,
+      40,
+      71
+     ],
+     [
+      14,
+      41,
+      69
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 15,
+     "certificate_kind": "signed clauses",
+     "exclusions": [
+      {
+       "clause": [
+        8,
+        9
+       ],
+       "bottom_state": "100100100000100110111011100011011011100011001000100011110000000000111100111111111"
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -8,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "010010110010010110111010111101101101100101001000101000000000000000111001111111111"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010010110010110010111010111101101101100001101000101000000000000000111001111111111"
+      },
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "100010100000110100111010111011111011100001011000101000000000000000111000111111111"
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        3,
+        9
+       ],
+       "bottom_state": "000000000000000110111010111111111111100111001000101000000000000000111010111111111"
+      },
+      {
+       "clause": [
+        1,
+        7
+       ],
+       "bottom_state": "000001000000110000111010111111111111100001111000101000000000000000111010111111111"
+      },
+      {
+       "clause": [
+        -8,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -8,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      }
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.132,
+    "mandatory_test_seconds": 0.004,
+    "subset_search_seconds": 0.016
+   },
+   {
+    "special": [
+     [
+      0,
+      13,
+      22
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 261,
+    "needed_for_crossing_only": 16,
+    "mandatory": 277,
+    "legal_first_drops": 12,
+    "legal_first_drop_knots": [
+     [
+      0,
+      33,
+      66
+     ],
+     [
+      0,
+      33,
+      67
+     ],
+     [
+      0,
+      42,
+      66
+     ],
+     [
+      0,
+      42,
+      67
+     ],
+     [
+      1,
+      28,
+      67
+     ],
+     [
+      1,
+      34,
+      67
+     ],
+     [
+      1,
+      34,
+      68
+     ],
+     [
+      1,
+      43,
+      67
+     ],
+     [
+      1,
+      43,
+      68
+     ],
+     [
+      13,
+      40,
+      67
+     ],
+     [
+      13,
+      40,
+      68
+     ],
+     [
+      14,
+      41,
+      66
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 31,
+     "certificate_kind": "signed clauses",
+     "exclusions": [
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "100101000111100100000011011011010001110011011111100100111111111000000111101000000"
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -9,
+        -7,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -9,
+        -7,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        10,
+        12
+       ],
+       "bottom_state": "111111111000100111111100100000000000111000000000011011011000000000001111111111111"
+      },
+      {
+       "clause": [
+        10,
+        11
+       ],
+       "bottom_state": "110111110000100110111100100001000001111001001000011011011000000000000111111111111"
+      },
+      {
+       "clause": [
+        8,
+        9
+       ],
+       "bottom_state": "011111011001011001111001001100100100100100110000110110011000000000011000111111111"
+      },
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "101011101001101001101001001010111010010010110010110110111000000000110000111110110"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010011100011010010000011011101100001100101101111100100111111111000001111111000000"
+      },
+      {
+       "clause": [
+        -10,
+        -8,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -8,
+        -7,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        1,
+        7
+       ],
+       "bottom_state": "000110100111100000010011011111001001001011111101100100111111111000010111111000000"
+      },
+      {
+       "clause": [
+        -10,
+        -8,
+        -6,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -9,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -9,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -9,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -9,
+        -7,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -9,
+        -6,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -9,
+        -6,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -8,
+        -7,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -8,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -8,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -8,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -8,
+        -6,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -8,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -8,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -8,
+        -7,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -8,
+        -7,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -9,
+        -7,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -9,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -9,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -9,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      }
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.116,
+    "mandatory_test_seconds": 0.002,
+    "subset_search_seconds": 0.037
+   },
+   {
+    "special": [
+     [
+      0,
+      13,
+      23
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 259,
+    "needed_for_crossing_only": 18,
+    "mandatory": 277,
+    "legal_first_drops": 12,
+    "legal_first_drop_knots": [
+     [
+      0,
+      33,
+      69
+     ],
+     [
+      0,
+      33,
+      70
+     ],
+     [
+      0,
+      42,
+      69
+     ],
+     [
+      0,
+      42,
+      70
+     ],
+     [
+      1,
+      31,
+      70
+     ],
+     [
+      1,
+      34,
+      70
+     ],
+     [
+      1,
+      34,
+      71
+     ],
+     [
+      1,
+      43,
+      70
+     ],
+     [
+      1,
+      43,
+      71
+     ],
+     [
+      13,
+      40,
+      70
+     ],
+     [
+      13,
+      40,
+      71
+     ],
+     [
+      14,
+      41,
+      69
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 26,
+     "certificate_kind": "signed clauses",
+     "exclusions": [
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "100100110111100100000011011001011001000011011111100100110111111010011000100000000"
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -9,
+        -7,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -9,
+        -7,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        10,
+        12
+       ],
+       "bottom_state": "111011111000100111111100100000100000001000000000011011000000000010111001111111111"
+      },
+      {
+       "clause": [
+        10,
+        11
+       ],
+       "bottom_state": "110111111000100110111100100001001001101001001000011011000000000010011000111111111"
+      },
+      {
+       "clause": [
+        8,
+        9
+       ],
+       "bottom_state": "100100111100100110111110100011011011001011001000001011000000000010011000111111111"
+      },
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "010010110010010110011011010101101101001101001100100101000010000010111001111111111"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010010110110010010010110110001101001001101101101001001000111111010111001111001001"
+      },
+      {
+       "clause": [
+        -10,
+        -8,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -8,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        1,
+        7
+       ],
+       "bottom_state": "000000110011000001000011011001111001100111111111100100000111111010111010111000000"
+      },
+      {
+       "clause": [
+        3,
+        9
+       ],
+       "bottom_state": "000000001000000110011011011111111111100111001100100100000000000010111010111111111"
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -9,
+        -7,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -9,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -9,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -9,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -9,
+        -6,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -8,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -8,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -8,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -9,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -9,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -9,
+        -7,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -10,
+        -9,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -9,
+        -6,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -12,
+        -11,
+        -8,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      }
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.136,
+    "mandatory_test_seconds": 0.003,
+    "subset_search_seconds": 0.035
+   },
+   {
+    "special": [
+     [
+      0,
+      14,
+      22
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 262,
+    "needed_for_crossing_only": 16,
+    "mandatory": 278,
+    "legal_first_drops": 11,
+    "legal_first_drop_knots": [
+     [
+      0,
+      33,
+      66
+     ],
+     [
+      0,
+      33,
+      67
+     ],
+     [
+      0,
+      39,
+      66
+     ],
+     [
+      0,
+      39,
+      67
+     ],
+     [
+      1,
+      28,
+      67
+     ],
+     [
+      1,
+      34,
+      67
+     ],
+     [
+      1,
+      34,
+      68
+     ],
+     [
+      1,
+      40,
+      67
+     ],
+     [
+      1,
+      40,
+      68
+     ],
+     [
+      13,
+      40,
+      68
+     ],
+     [
+      14,
+      41,
+      66
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 17,
+     "certificate_kind": "signed clauses",
+     "exclusions": [
+      {
+       "clause": [
+        8,
+        9
+       ],
+       "bottom_state": "011100011000001011011010001100111100010110100100101110111000000000111000101111111"
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -8,
+        -7,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "101111101001001101111001001010110010010110010000110110101000000000110000010110110"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010110010110010010000110110101001001101101101111001001111111111000001110010000000"
+      },
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "100110100101100100000101101011001001111011011111010010111111111000000011010000000"
+      },
+      {
+       "clause": [
+        -8,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        1,
+        7
+       ],
+       "bottom_state": "000011010110000000010110110111100001001111111101001001111111111000010111011000000"
+      },
+      {
+       "clause": [
+        -8,
+        -6,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -8,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -8,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -8,
+        -7,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        66
+       ]
+      }
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.176,
+    "mandatory_test_seconds": 0.002,
+    "subset_search_seconds": 0.03
+   },
+   {
+    "special": [
+     [
+      0,
+      14,
+      23
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 259,
+    "needed_for_crossing_only": 18,
+    "mandatory": 277,
+    "legal_first_drops": 12,
+    "legal_first_drop_knots": [
+     [
+      0,
+      33,
+      69
+     ],
+     [
+      0,
+      33,
+      70
+     ],
+     [
+      0,
+      39,
+      69
+     ],
+     [
+      0,
+      39,
+      70
+     ],
+     [
+      1,
+      31,
+      70
+     ],
+     [
+      1,
+      34,
+      70
+     ],
+     [
+      1,
+      34,
+      71
+     ],
+     [
+      1,
+      40,
+      70
+     ],
+     [
+      1,
+      40,
+      71
+     ],
+     [
+      13,
+      40,
+      71
+     ],
+     [
+      14,
+      41,
+      69
+     ],
+     [
+      16,
+      43,
+      71
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 15,
+     "certificate_kind": "signed clauses",
+     "exclusions": [
+      {
+       "clause": [
+        1,
+        7
+       ],
+       "bottom_state": "000000110111000001000011011001111001000111111111100100100111111010111010101000000"
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -8,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        8,
+        9
+       ],
+       "bottom_state": "100100111100110100111110100011011011001001011000001011000000000010011000111011111"
+      },
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "010010110000110010110110100101101101001001101001001011000000000000111001111111111"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010010110111010010000110101001101001000101101111001010000111111000111001111000000"
+      },
+      {
+       "clause": [
+        3,
+        9
+       ],
+       "bottom_state": "000001001000110000110110100111111111001001111001001011000000000000111010111111111"
+      },
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "100100110110100100000110110000011001001011011111001001000111111000111100111000000"
+      },
+      {
+       "clause": [
+        -8,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -7,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      },
+      {
+       "clause": [
+        -8,
+        -7,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        30,
+        69
+       ]
+      }
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.182,
+    "mandatory_test_seconds": 0.004,
+    "subset_search_seconds": 0.031
+   },
+   {
+    "special": [
+     [
+      1,
+      10,
+      19
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 258,
+    "needed_for_crossing_only": 22,
+    "mandatory": 280,
+    "legal_first_drops": 9,
+    "legal_first_drop_knots": [
+     [
+      18,
+      33,
+      57
+     ],
+     [
+      18,
+      33,
+      58
+     ],
+     [
+      18,
+      51,
+      57
+     ],
+     [
+      18,
+      51,
+      58
+     ],
+     [
+      19,
+      31,
+      58
+     ],
+     [
+      19,
+      31,
+      59
+     ],
+     [
+      19,
+      34,
+      58
+     ],
+     [
+      19,
+      52,
+      58
+     ],
+     [
+      20,
+      32,
+      57
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 13,
+     "certificate_kind": "signed clauses",
+     "exclusions": [
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "111010010110110110010110010100101101001001001101001001001001110000000000110000110"
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -5,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        5,
+        9
+       ],
+       "bottom_state": "111111100110100010100110100100000011011011101111001011110001111110000000010000000"
+      },
+      {
+       "clause": [
+        5,
+        6
+       ],
+       "bottom_state": "000001011111100010011011011100110100000011101100100100010111100110111111010000000"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "001101001111001001101111111010010110000110110010010010000110000110111111000000000"
+      },
+      {
+       "clause": [
+        -5,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        58
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -5,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -5,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        58
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        58
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        58
+       ]
+      }
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.185,
+    "mandatory_test_seconds": 0.003,
+    "subset_search_seconds": 0.025
+   },
+   {
+    "special": [
+     [
+      1,
+      10,
+      20
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 257,
+    "needed_for_crossing_only": 23,
+    "mandatory": 280,
+    "legal_first_drops": 9,
+    "legal_first_drop_knots": [
+     [
+      18,
+      33,
+      60
+     ],
+     [
+      18,
+      33,
+      61
+     ],
+     [
+      18,
+      51,
+      60
+     ],
+     [
+      18,
+      51,
+      61
+     ],
+     [
+      19,
+      31,
+      61
+     ],
+     [
+      19,
+      31,
+      62
+     ],
+     [
+      19,
+      34,
+      61
+     ],
+     [
+      19,
+      52,
+      61
+     ],
+     [
+      20,
+      32,
+      60
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 12,
+     "certificate_kind": "signed clauses",
+     "exclusions": [
+      {
+       "clause": [
+        5,
+        9
+       ],
+       "bottom_state": "100111100101101100100100100010000011010010011011011011010111001111101111100010010"
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -5,
+        -4,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        5,
+        6
+       ],
+       "bottom_state": "000110100101101100100100100001001011010010011011011011010111100001111111010010010"
+      },
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "110010010010110110010010110001101101101001001001101001010110001001001001010110110"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010010110110110110010010110001101001001001001101101101010110001001111111000000000"
+      },
+      {
+       "clause": [
+        -5,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -5,
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -9,
+        -6,
+        -3,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -5,
+        -4,
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      }
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.259,
+    "mandatory_test_seconds": 0.004,
+    "subset_search_seconds": 0.047
+   },
+   {
+    "special": [
+     [
+      1,
+      10,
+      21
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 287,
+    "needed_for_crossing_only": 2,
+    "mandatory": 289,
+    "legal_first_drops": 0,
+    "legal_first_drop_knots": [],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 2,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      4,
+      31,
+      70
+     ],
+     [
+      5,
+      32,
+      69
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.176,
+    "mandatory_test_seconds": 0.0,
+    "subset_search_seconds": 0.0
+   },
+   {
+    "special": [
+     [
+      1,
+      10,
+      23
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 265,
+    "needed_for_crossing_only": 22,
+    "mandatory": 287,
+    "legal_first_drops": 2,
+    "legal_first_drop_knots": [
+     [
+      1,
+      31,
+      71
+     ],
+     [
+      13,
+      40,
+      71
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 20,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      1,
+      28,
+      59
+     ],
+     [
+      2,
+      29,
+      59
+     ],
+     [
+      2,
+      32,
+      69
+     ],
+     [
+      4,
+      31,
+      69
+     ],
+     [
+      7,
+      34,
+      71
+     ],
+     [
+      8,
+      35,
+      69
+     ],
+     [
+      8,
+      35,
+      71
+     ],
+     [
+      9,
+      48,
+      76
+     ],
+     [
+      9,
+      51,
+      76
+     ],
+     [
+      10,
+      49,
+      76
+     ],
+     [
+      10,
+      52,
+      76
+     ],
+     [
+      11,
+      50,
+      75
+     ],
+     [
+      11,
+      53,
+      75
+     ],
+     [
+      18,
+      33,
+      57
+     ],
+     [
+      19,
+      31,
+      59
+     ],
+     [
+      19,
+      34,
+      59
+     ],
+     [
+      20,
+      32,
+      59
+     ],
+     [
+      20,
+      35,
+      59
+     ],
+     [
+      23,
+      50,
+      62
+     ],
+     [
+      26,
+      53,
+      62
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.156,
+    "mandatory_test_seconds": 0.011,
+    "subset_search_seconds": 0.0
+   },
+   {
+    "special": [
+     [
+      2,
+      11,
+      18
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 279,
+    "needed_for_crossing_only": 10,
+    "mandatory": 289,
+    "legal_first_drops": 0,
+    "legal_first_drop_knots": [],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 10,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      7,
+      34,
+      70
+     ],
+     [
+      8,
+      35,
+      69
+     ],
+     [
+      18,
+      33,
+      58
+     ],
+     [
+      19,
+      31,
+      58
+     ],
+     [
+      19,
+      34,
+      58
+     ],
+     [
+      20,
+      32,
+      57
+     ],
+     [
+      21,
+      48,
+      61
+     ],
+     [
+      22,
+      49,
+      55
+     ],
+     [
+      22,
+      49,
+      56
+     ],
+     [
+      23,
+      50,
+      54
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.148,
+    "mandatory_test_seconds": 0.0,
+    "subset_search_seconds": 0.0
+   },
+   {
+    "special": [
+     [
+      2,
+      11,
+      20
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 252,
+    "needed_for_crossing_only": 29,
+    "mandatory": 281,
+    "legal_first_drops": 8,
+    "legal_first_drop_knots": [
+     [
+      4,
+      31,
+      61
+     ],
+     [
+      4,
+      31,
+      62
+     ],
+     [
+      5,
+      32,
+      60
+     ],
+     [
+      18,
+      30,
+      60
+     ],
+     [
+      18,
+      51,
+      60
+     ],
+     [
+      19,
+      31,
+      61
+     ],
+     [
+      19,
+      34,
+      62
+     ],
+     [
+      19,
+      52,
+      61
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 4,
+     "certificate_kind": "signed clauses",
+     "exclusions": [
+      {
+       "clause": [
+        1,
+        3
+       ],
+       "bottom_state": "010100111111010010111111111001000000000101101000000000001111001111111111101000000"
+      },
+      {
+       "clause": [
+        -3,
+        -2
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -1
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010100110111010010110010111001001001000101101001101001001111000111110111000000000"
+      }
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.298,
+    "mandatory_test_seconds": 0.005,
+    "subset_search_seconds": 0.006
+   },
+   {
+    "special": [
+     [
+      2,
+      11,
+      23
+     ]
+    ],
+    "knots": 289,
+    "needed_at_top": 257,
+    "needed_for_crossing_only": 26,
+    "mandatory": 283,
+    "legal_first_drops": 6,
+    "legal_first_drop_knots": [
+     [
+      0,
+      39,
+      69
+     ],
+     [
+      0,
+      42,
+      69
+     ],
+     [
+      1,
+      34,
+      71
+     ],
+     [
+      1,
+      40,
+      70
+     ],
+     [
+      1,
+      43,
+      70
+     ],
+     [
+      13,
+      40,
+      71
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 22,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      0,
+      30,
+      69
+     ],
+     [
+      1,
+      28,
+      59
+     ],
+     [
+      1,
+      31,
+      70
+     ],
+     [
+      2,
+      29,
+      59
+     ],
+     [
+      2,
+      35,
+      69
+     ],
+     [
+      4,
+      31,
+      71
+     ],
+     [
+      5,
+      32,
+      69
+     ],
+     [
+      5,
+      32,
+      71
+     ],
+     [
+      7,
+      34,
+      69
+     ],
+     [
+      9,
+      48,
+      76
+     ],
+     [
+      9,
+      51,
+      76
+     ],
+     [
+      10,
+      49,
+      76
+     ],
+     [
+      10,
+      52,
+      76
+     ],
+     [
+      11,
+      50,
+      75
+     ],
+     [
+      11,
+      53,
+      75
+     ],
+     [
+      18,
+      30,
+      57
+     ],
+     [
+      19,
+      31,
+      59
+     ],
+     [
+      19,
+      34,
+      59
+     ],
+     [
+      20,
+      32,
+      59
+     ],
+     [
+      20,
+      35,
+      59
+     ],
+     [
+      23,
+      50,
+      62
+     ],
+     [
+      26,
+      53,
+      62
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.144,
+    "mandatory_test_seconds": 0.009,
+    "subset_search_seconds": 0.0
+   }
+  ],
+  "three_special": [
+   {
+    "special": [
+     [
+      0,
+      9,
+      19
+     ],
+     [
+      3,
+      12,
+      22
+     ],
+     [
+      6,
+      15,
+      25
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 234,
+    "needed_for_crossing_only": 57,
+    "mandatory": 291,
+    "legal_first_drops": 0,
+    "legal_first_drop_knots": [],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 57,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      0,
+      28,
+      59
+     ],
+     [
+      0,
+      29,
+      59
+     ],
+     [
+      0,
+      39,
+      66
+     ],
+     [
+      0,
+      39,
+      69
+     ],
+     [
+      0,
+      39,
+      70
+     ],
+     [
+      0,
+      42,
+      66
+     ],
+     [
+      0,
+      42,
+      69
+     ],
+     [
+      0,
+      42,
+      70
+     ],
+     [
+      1,
+      28,
+      57
+     ],
+     [
+      1,
+      40,
+      67
+     ],
+     [
+      1,
+      43,
+      67
+     ],
+     [
+      2,
+      41,
+      66
+     ],
+     [
+      2,
+      44,
+      66
+     ],
+     [
+      3,
+      30,
+      63
+     ],
+     [
+      3,
+      30,
+      64
+     ],
+     [
+      3,
+      30,
+      69
+     ],
+     [
+      3,
+      30,
+      70
+     ],
+     [
+      4,
+      31,
+      70
+     ],
+     [
+      5,
+      32,
+      69
+     ],
+     [
+      9,
+      37,
+      68
+     ],
+     [
+      9,
+      38,
+      68
+     ],
+     [
+      9,
+      48,
+      75
+     ],
+     [
+      9,
+      48,
+      78
+     ],
+     [
+      9,
+      48,
+      79
+     ],
+     [
+      9,
+      51,
+      75
+     ],
+     [
+      9,
+      51,
+      78
+     ],
+     [
+      9,
+      51,
+      79
+     ],
+     [
+      10,
+      37,
+      66
+     ],
+     [
+      10,
+      49,
+      76
+     ],
+     [
+      10,
+      52,
+      76
+     ],
+     [
+      11,
+      50,
+      75
+     ],
+     [
+      11,
+      53,
+      75
+     ],
+     [
+      12,
+      39,
+      72
+     ],
+     [
+      12,
+      39,
+      73
+     ],
+     [
+      12,
+      39,
+      78
+     ],
+     [
+      12,
+      39,
+      79
+     ],
+     [
+      13,
+      40,
+      79
+     ],
+     [
+      14,
+      41,
+      78
+     ],
+     [
+      18,
+      30,
+      57
+     ],
+     [
+      18,
+      30,
+      60
+     ],
+     [
+      18,
+      30,
+      61
+     ],
+     [
+      18,
+      33,
+      57
+     ],
+     [
+      18,
+      33,
+      60
+     ],
+     [
+      18,
+      33,
+      61
+     ],
+     [
+      18,
+      46,
+      77
+     ],
+     [
+      18,
+      47,
+      77
+     ],
+     [
+      19,
+      31,
+      58
+     ],
+     [
+      19,
+      34,
+      58
+     ],
+     [
+      19,
+      46,
+      75
+     ],
+     [
+      20,
+      32,
+      57
+     ],
+     [
+      20,
+      35,
+      57
+     ],
+     [
+      21,
+      48,
+      54
+     ],
+     [
+      21,
+      48,
+      55
+     ],
+     [
+      21,
+      48,
+      60
+     ],
+     [
+      21,
+      48,
+      61
+     ],
+     [
+      22,
+      49,
+      61
+     ],
+     [
+      23,
+      50,
+      60
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.181,
+    "mandatory_test_seconds": 0.002,
+    "subset_search_seconds": 0.0
+   },
+   {
+    "special": [
+     [
+      0,
+      9,
+      22
+     ],
+     [
+      3,
+      12,
+      25
+     ],
+     [
+      6,
+      15,
+      19
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 225,
+    "needed_for_crossing_only": 54,
+    "mandatory": 279,
+    "legal_first_drops": 12,
+    "legal_first_drop_knots": [
+     [
+      1,
+      34,
+      67
+     ],
+     [
+      1,
+      40,
+      67
+     ],
+     [
+      1,
+      43,
+      67
+     ],
+     [
+      5,
+      32,
+      57
+     ],
+     [
+      10,
+      43,
+      76
+     ],
+     [
+      10,
+      49,
+      76
+     ],
+     [
+      10,
+      52,
+      76
+     ],
+     [
+      14,
+      41,
+      66
+     ],
+     [
+      19,
+      31,
+      58
+     ],
+     [
+      19,
+      34,
+      58
+     ],
+     [
+      19,
+      52,
+      58
+     ],
+     [
+      23,
+      50,
+      75
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 42,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      0,
+      27,
+      58
+     ],
+     [
+      0,
+      39,
+      66
+     ],
+     [
+      0,
+      39,
+      67
+     ],
+     [
+      0,
+      42,
+      66
+     ],
+     [
+      0,
+      42,
+      67
+     ],
+     [
+      1,
+      28,
+      58
+     ],
+     [
+      2,
+      29,
+      57
+     ],
+     [
+      2,
+      29,
+      59
+     ],
+     [
+      2,
+      41,
+      66
+     ],
+     [
+      2,
+      41,
+      68
+     ],
+     [
+      2,
+      44,
+      66
+     ],
+     [
+      2,
+      44,
+      68
+     ],
+     [
+      4,
+      31,
+      71
+     ],
+     [
+      5,
+      32,
+      71
+     ],
+     [
+      9,
+      36,
+      67
+     ],
+     [
+      9,
+      48,
+      75
+     ],
+     [
+      9,
+      48,
+      76
+     ],
+     [
+      9,
+      51,
+      75
+     ],
+     [
+      9,
+      51,
+      76
+     ],
+     [
+      10,
+      37,
+      67
+     ],
+     [
+      11,
+      38,
+      66
+     ],
+     [
+      11,
+      38,
+      68
+     ],
+     [
+      11,
+      50,
+      75
+     ],
+     [
+      11,
+      50,
+      77
+     ],
+     [
+      11,
+      53,
+      75
+     ],
+     [
+      11,
+      53,
+      77
+     ],
+     [
+      13,
+      40,
+      80
+     ],
+     [
+      14,
+      41,
+      80
+     ],
+     [
+      18,
+      30,
+      57
+     ],
+     [
+      18,
+      30,
+      58
+     ],
+     [
+      18,
+      33,
+      57
+     ],
+     [
+      18,
+      33,
+      58
+     ],
+     [
+      18,
+      45,
+      76
+     ],
+     [
+      19,
+      46,
+      76
+     ],
+     [
+      20,
+      32,
+      57
+     ],
+     [
+      20,
+      32,
+      59
+     ],
+     [
+      20,
+      35,
+      57
+     ],
+     [
+      20,
+      35,
+      59
+     ],
+     [
+      20,
+      47,
+      75
+     ],
+     [
+      20,
+      47,
+      77
+     ],
+     [
+      22,
+      49,
+      62
+     ],
+     [
+      23,
+      50,
+      62
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.253,
+    "mandatory_test_seconds": 0.027,
+    "subset_search_seconds": 0.0
+   },
+   {
+    "special": [
+     [
+      0,
+      10,
+      23
+     ],
+     [
+      3,
+      13,
+      26
+     ],
+     [
+      6,
+      16,
+      20
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 252,
+    "needed_for_crossing_only": 24,
+    "mandatory": 276,
+    "legal_first_drops": 15,
+    "legal_first_drop_knots": [
+     [
+      1,
+      34,
+      70
+     ],
+     [
+      1,
+      40,
+      70
+     ],
+     [
+      1,
+      43,
+      70
+     ],
+     [
+      4,
+      31,
+      71
+     ],
+     [
+      5,
+      32,
+      60
+     ],
+     [
+      10,
+      43,
+      79
+     ],
+     [
+      10,
+      49,
+      79
+     ],
+     [
+      10,
+      52,
+      79
+     ],
+     [
+      13,
+      40,
+      80
+     ],
+     [
+      14,
+      41,
+      69
+     ],
+     [
+      19,
+      31,
+      61
+     ],
+     [
+      19,
+      34,
+      61
+     ],
+     [
+      19,
+      52,
+      61
+     ],
+     [
+      22,
+      49,
+      62
+     ],
+     [
+      23,
+      50,
+      78
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 24,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      1,
+      40,
+      68
+     ],
+     [
+      1,
+      43,
+      68
+     ],
+     [
+      2,
+      29,
+      59
+     ],
+     [
+      2,
+      44,
+      68
+     ],
+     [
+      5,
+      32,
+      71
+     ],
+     [
+      6,
+      33,
+      69
+     ],
+     [
+      7,
+      34,
+      70
+     ],
+     [
+      8,
+      35,
+      69
+     ],
+     [
+      10,
+      49,
+      77
+     ],
+     [
+      10,
+      52,
+      77
+     ],
+     [
+      11,
+      38,
+      68
+     ],
+     [
+      11,
+      53,
+      77
+     ],
+     [
+      14,
+      41,
+      80
+     ],
+     [
+      15,
+      42,
+      78
+     ],
+     [
+      16,
+      43,
+      79
+     ],
+     [
+      17,
+      44,
+      78
+     ],
+     [
+      19,
+      31,
+      59
+     ],
+     [
+      19,
+      34,
+      59
+     ],
+     [
+      20,
+      35,
+      59
+     ],
+     [
+      20,
+      47,
+      77
+     ],
+     [
+      23,
+      50,
+      62
+     ],
+     [
+      24,
+      51,
+      60
+     ],
+     [
+      25,
+      52,
+      61
+     ],
+     [
+      26,
+      53,
+      60
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.19,
+    "mandatory_test_seconds": 0.026,
+    "subset_search_seconds": 0.0
+   },
+   {
+    "special": [
+     [
+      0,
+      11,
+      22
+     ],
+     [
+      3,
+      14,
+      25
+     ],
+     [
+      6,
+      17,
+      19
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 216,
+    "needed_for_crossing_only": 42,
+    "mandatory": 258,
+    "legal_first_drops": 33,
+    "legal_first_drop_knots": [
+     [
+      0,
+      39,
+      66
+     ],
+     [
+      0,
+      39,
+      67
+     ],
+     [
+      0,
+      42,
+      66
+     ],
+     [
+      0,
+      42,
+      67
+     ],
+     [
+      1,
+      28,
+      67
+     ],
+     [
+      1,
+      40,
+      67
+     ],
+     [
+      1,
+      40,
+      68
+     ],
+     [
+      1,
+      43,
+      67
+     ],
+     [
+      1,
+      43,
+      68
+     ],
+     [
+      4,
+      31,
+      59
+     ],
+     [
+      5,
+      32,
+      57
+     ],
+     [
+      9,
+      48,
+      75
+     ],
+     [
+      9,
+      48,
+      76
+     ],
+     [
+      9,
+      51,
+      75
+     ],
+     [
+      9,
+      51,
+      76
+     ],
+     [
+      10,
+      37,
+      76
+     ],
+     [
+      10,
+      49,
+      76
+     ],
+     [
+      10,
+      49,
+      77
+     ],
+     [
+      10,
+      52,
+      76
+     ],
+     [
+      10,
+      52,
+      77
+     ],
+     [
+      13,
+      40,
+      68
+     ],
+     [
+      14,
+      41,
+      66
+     ],
+     [
+      18,
+      30,
+      57
+     ],
+     [
+      18,
+      30,
+      58
+     ],
+     [
+      18,
+      33,
+      57
+     ],
+     [
+      18,
+      33,
+      58
+     ],
+     [
+      19,
+      31,
+      58
+     ],
+     [
+      19,
+      31,
+      59
+     ],
+     [
+      19,
+      34,
+      58
+     ],
+     [
+      19,
+      34,
+      59
+     ],
+     [
+      19,
+      46,
+      58
+     ],
+     [
+      22,
+      49,
+      77
+     ],
+     [
+      23,
+      50,
+      75
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 1831,
+     "certificate_kind": "positive clauses and top witnesses",
+     "exclusions": [
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "011011011001001011111001001100100100100110100000110110001000000000011000101111111"
+      },
+      {
+       "clause": [
+        29,
+        30
+       ],
+       "bottom_state": "001011001111001001011011011100100110000110110100100100000111100011111111000000000"
+      },
+      {
+       "clause": [
+        17,
+        18
+       ],
+       "bottom_state": "111001001011011111001001011000110110100100100100110100000111111001000000010111000"
+      },
+      {
+       "clause": [
+        19,
+        20
+       ],
+       "bottom_state": "111001001011011111001011001000110110100100100100100110000111111001000000010111000"
+      },
+      {
+       "clause": [
+        27,
+        28
+       ],
+       "bottom_state": "000001011011010000011001011001110100100101111100110100000111000101111111010000000"
+      },
+      {
+       "clause": [
+        25,
+        26
+       ],
+       "bottom_state": "001101001111001001101101111010010110000110110010011010000110000001111111000000000"
+      },
+      {
+       "clause": [
+        23,
+        24
+       ],
+       "bottom_state": "001001101111001001101101111010110010000110110010011010000110000101111111000000000"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "101111101001001101101001001010011010010110010010110110000000000000110000011111111"
+      },
+      {
+       "clause": [
+        12,
+        13
+       ],
+       "bottom_state": "101001001101001101001001101010110110010110010010110010000111110000000000010110001"
+      },
+      {
+       "clause": [
+        14,
+        15
+       ],
+       "bottom_state": "101001001101001101001101001010110110010110010010010110000111110000000000010110001"
+      },
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "101011101001101001101001001010110010010010110010110110011000000000110000010111111"
+      },
+      {
+       "clause": [
+        8,
+        9
+       ],
+       "bottom_state": "011111111001011001111001001100100100100100110000110110001000000000111000011111111"
+      },
+      {
+       "clause": [
+        3,
+        9
+       ],
+       "bottom_state": "000111100111000110100101111111000011000111001011010000000111111111010111011000000"
+      },
+      {
+       "clause": [
+        14,
+        20
+       ],
+       "bottom_state": "111110000000100100000000100000001111111011011111111001111111111000000000011010111"
+      },
+      {
+       "clause": [
+        25,
+        30
+       ],
+       "bottom_state": "000000110111010011000111100111111001000101100111000011001010111011111111011000000"
+      }
+     ],
+     "witness_requirements": [
+      [
+       0,
+       27,
+       66
+      ]
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.182,
+    "mandatory_test_seconds": 0.005,
+    "subset_search_seconds": 3.799
+   },
+   {
+    "special": [
+     [
+      0,
+      11,
+      23
+     ],
+     [
+      3,
+      14,
+      26
+     ],
+     [
+      6,
+      17,
+      20
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 192,
+    "needed_for_crossing_only": 63,
+    "mandatory": 255,
+    "legal_first_drops": 36,
+    "legal_first_drop_knots": [
+     [
+      0,
+      39,
+      69
+     ],
+     [
+      0,
+      39,
+      70
+     ],
+     [
+      0,
+      42,
+      69
+     ],
+     [
+      0,
+      42,
+      70
+     ],
+     [
+      1,
+      31,
+      70
+     ],
+     [
+      1,
+      40,
+      70
+     ],
+     [
+      1,
+      40,
+      71
+     ],
+     [
+      1,
+      43,
+      70
+     ],
+     [
+      1,
+      43,
+      71
+     ],
+     [
+      4,
+      31,
+      62
+     ],
+     [
+      5,
+      32,
+      60
+     ],
+     [
+      7,
+      34,
+      71
+     ],
+     [
+      9,
+      48,
+      78
+     ],
+     [
+      9,
+      48,
+      79
+     ],
+     [
+      9,
+      51,
+      78
+     ],
+     [
+      9,
+      51,
+      79
+     ],
+     [
+      10,
+      40,
+      79
+     ],
+     [
+      10,
+      49,
+      79
+     ],
+     [
+      10,
+      49,
+      80
+     ],
+     [
+      10,
+      52,
+      79
+     ],
+     [
+      10,
+      52,
+      80
+     ],
+     [
+      13,
+      40,
+      71
+     ],
+     [
+      14,
+      41,
+      69
+     ],
+     [
+      16,
+      43,
+      80
+     ],
+     [
+      18,
+      30,
+      60
+     ],
+     [
+      18,
+      30,
+      61
+     ],
+     [
+      18,
+      33,
+      60
+     ],
+     [
+      18,
+      33,
+      61
+     ],
+     [
+      19,
+      31,
+      61
+     ],
+     [
+      19,
+      31,
+      62
+     ],
+     [
+      19,
+      34,
+      61
+     ],
+     [
+      19,
+      34,
+      62
+     ],
+     [
+      19,
+      49,
+      61
+     ],
+     [
+      22,
+      49,
+      80
+     ],
+     [
+      23,
+      50,
+      78
+     ],
+     [
+      25,
+      52,
+      62
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 747,
+     "certificate_kind": "positive clauses and top witnesses",
+     "exclusions": [
+      {
+       "clause": [
+        15,
+        16
+       ],
+       "bottom_state": "111110010010010110000010110000001101101101101001101001011111111000000000100111001"
+      },
+      {
+       "clause": [
+        31,
+        32
+       ],
+       "bottom_state": "000100110110110110100110100000011001001001001011111011000111000000111111100000000"
+      },
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "010010110000010110110000110101101101001101001001111001000000000000111001100111111"
+      },
+      {
+       "clause": [
+        18,
+        19
+       ],
+       "bottom_state": "111010111100010111000110100000101000011111011001001011000111111000000000100111000"
+      },
+      {
+       "clause": [
+        15,
+        21
+       ],
+       "bottom_state": "011011000000001000000000110100100111111111111010111001000111111000000000000111010"
+      },
+      {
+       "clause": [
+        13,
+        14
+       ],
+       "bottom_state": "011011000010010010000110010100100111101101101010001101000111111000000000000111001"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010110010010110010110010110101101101001001101001101001000001000000110001101110111"
+      },
+      {
+       "clause": [
+        3,
+        9
+       ],
+       "bottom_state": "000000001000000110011011000111111111010111001100100111000000000000111010101111111"
+      },
+      {
+       "clause": [
+        1,
+        7
+       ],
+       "bottom_state": "000000101000110000111110010111111011010001111000001101000000000000111010101111111"
+      },
+      {
+       "clause": [
+        27,
+        28
+       ],
+       "bottom_state": "010010110111111111010110010100101001000000000101101101001111001001111111100000000"
+      },
+      {
+       "clause": [
+        25,
+        26
+       ],
+       "bottom_state": "010110010111010011010010010001001101000101100101101101001110001001111111101000000"
+      },
+      {
+       "clause": [
+        25,
+        30
+       ],
+       "bottom_state": "000110000111010011000000100001001111000101100111111011001111010001111111101000000"
+      },
+      {
+       "clause": [
+        27,
+        32
+       ],
+       "bottom_state": "000000110111010011000000000001111001000101100111111111001111010001111111101000000"
+      },
+      {
+       "clause": [
+        29,
+        30
+       ],
+       "bottom_state": "000110100111010011100000100001001011000101100011111011001111000001111111101000000"
+      },
+      {
+       "clause": [
+        20,
+        21
+       ],
+       "bottom_state": "111010111100110100000100110000101000011011011100011001001111111001000000100111100"
+      },
+      {
+       "clause": [
+        8,
+        9
+       ],
+       "bottom_state": "100100100000100110111001101011011011100011001000110010100000000100111100100111111"
+      },
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "100100100000110100101100101011011011000001011010011010100010000100111000100111111"
+      },
+      {
+       "clause": [
+        13,
+        19
+       ],
+       "bottom_state": "110100110000000100000110000001011001111111011001001111000111111011000000000111010"
+      }
+     ],
+     "witness_requirements": [
+      [
+       0,
+       27,
+       57
+      ]
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.315,
+    "mandatory_test_seconds": 0.007,
+    "subset_search_seconds": 1.493
+   },
+   {
+    "special": [
+     [
+      0,
+      13,
+      22
+     ],
+     [
+      3,
+      16,
+      25
+     ],
+     [
+      6,
+      10,
+      19
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 219,
+    "needed_for_crossing_only": 36,
+    "mandatory": 255,
+    "legal_first_drops": 36,
+    "legal_first_drop_knots": [
+     [
+      0,
+      33,
+      66
+     ],
+     [
+      0,
+      33,
+      67
+     ],
+     [
+      0,
+      42,
+      66
+     ],
+     [
+      0,
+      42,
+      67
+     ],
+     [
+      1,
+      28,
+      67
+     ],
+     [
+      1,
+      34,
+      67
+     ],
+     [
+      1,
+      34,
+      68
+     ],
+     [
+      1,
+      43,
+      67
+     ],
+     [
+      1,
+      43,
+      68
+     ],
+     [
+      4,
+      31,
+      58
+     ],
+     [
+      4,
+      31,
+      59
+     ],
+     [
+      5,
+      32,
+      57
+     ],
+     [
+      9,
+      42,
+      75
+     ],
+     [
+      9,
+      42,
+      76
+     ],
+     [
+      9,
+      51,
+      75
+     ],
+     [
+      9,
+      51,
+      76
+     ],
+     [
+      10,
+      37,
+      76
+     ],
+     [
+      10,
+      43,
+      76
+     ],
+     [
+      10,
+      43,
+      77
+     ],
+     [
+      10,
+      52,
+      76
+     ],
+     [
+      10,
+      52,
+      77
+     ],
+     [
+      13,
+      40,
+      67
+     ],
+     [
+      13,
+      40,
+      68
+     ],
+     [
+      14,
+      41,
+      66
+     ],
+     [
+      18,
+      33,
+      57
+     ],
+     [
+      18,
+      33,
+      58
+     ],
+     [
+      18,
+      51,
+      57
+     ],
+     [
+      18,
+      51,
+      58
+     ],
+     [
+      19,
+      34,
+      58
+     ],
+     [
+      19,
+      34,
+      59
+     ],
+     [
+      19,
+      46,
+      58
+     ],
+     [
+      19,
+      52,
+      58
+     ],
+     [
+      19,
+      52,
+      59
+     ],
+     [
+      22,
+      49,
+      76
+     ],
+     [
+      22,
+      49,
+      77
+     ],
+     [
+      23,
+      50,
+      75
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 10406,
+     "certificate_kind": "positive clauses and top witnesses",
+     "exclusions": [
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "101101101001101001111001001010010010010010110000110110111000000001110001001111111"
+      },
+      {
+       "clause": [
+        34,
+        36
+       ],
+       "bottom_state": "111000000111111111000100111000111111000000000111000000111111111001000000100001111"
+      },
+      {
+       "clause": [
+        34,
+        35
+       ],
+       "bottom_state": "111000000110111110000100110000111111001000001111001001111111111001000000100000111"
+      },
+      {
+       "clause": [
+        15,
+        16
+       ],
+       "bottom_state": "111001001101111111001101001000110110010011010010010110111111111000000000000110000"
+      },
+      {
+       "clause": [
+        29,
+        30
+       ],
+       "bottom_state": "001011001011001001011011011100100110100110110100111100000111000000011011000000000"
+      },
+      {
+       "clause": [
+        27,
+        28
+       ],
+       "bottom_state": "110010010000110110010011000001101101111001001101100001000001111000000000111111111"
+      },
+      {
+       "clause": [
+        20,
+        21
+       ],
+       "bottom_state": "011010010011000111000011001100101101100111100000100110000111111001010000100111000"
+      },
+      {
+       "clause": [
+        10,
+        11
+       ],
+       "bottom_state": "000100110110100100110110110111001001001011011001001001100000011011111111101100100"
+      },
+      {
+       "clause": [
+        13,
+        14
+       ],
+       "bottom_state": "000011011010111100111010010111100100101000001000101101100000000011111111100001111"
+      },
+      {
+       "clause": [
+        22,
+        23
+       ],
+       "bottom_state": "110111110000100110111001000011000001111001001000110111100000000001100111111111111"
+      },
+      {
+       "clause": [
+        22,
+        24
+       ],
+       "bottom_state": "110111110000100110111001000101000001111000001000110111100000000001001111111111111"
+      },
+      {
+       "clause": [
+        32,
+        33
+       ],
+       "bottom_state": "111100100100111110100111000100011011011000001011000001100000111001000000111111111"
+      },
+      {
+       "clause": [
+        25,
+        26
+       ],
+       "bottom_state": "001101001111001001101101101010010110000110110010110010000110000001111111100000000"
+      },
+      {
+       "clause": [
+        18,
+        19
+       ],
+       "bottom_state": "100110110100111000110100100011001001011000001001011011000000000111111111100000111"
+      },
+      {
+       "clause": [
+        10,
+        12
+       ],
+       "bottom_state": "000100110110100100110110110111000001001011011001001001000001111111111111101100100"
+      },
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "100101100111100100000011011011010001001011011111100100011111111001000111101000000"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010111100111010010100111111101000001100101101011000000011111111001001111101000000"
+      },
+      {
+       "clause": [
+        8,
+        9
+       ],
+       "bottom_state": "011001011001011001111001001100110100100100110000110110011000000001011000100111111"
+      },
+      {
+       "clause": [
+        1,
+        7
+       ],
+       "bottom_state": "000110010110100000010110110111001001001011111101001001111111111001010111100000000"
+      },
+      {
+       "clause": [
+        13,
+        19
+       ],
+       "bottom_state": "110110110000110100110100000001001001111001001001011111111000000011000011001010111"
+      },
+      {
+       "clause": [
+        27,
+        33
+       ],
+       "bottom_state": "111000000110111110000110100000111111011000001111001001010010111001000000011100111"
+      }
+     ],
+     "witness_requirements": [
+      [
+       0,
+       27,
+       66
+      ]
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.268,
+    "mandatory_test_seconds": 0.005,
+    "subset_search_seconds": 31.316
+   },
+   {
+    "special": [
+     [
+      0,
+      13,
+      23
+     ],
+     [
+      3,
+      16,
+      26
+     ],
+     [
+      6,
+      10,
+      20
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 201,
+    "needed_for_crossing_only": 54,
+    "mandatory": 255,
+    "legal_first_drops": 36,
+    "legal_first_drop_knots": [
+     [
+      0,
+      33,
+      69
+     ],
+     [
+      0,
+      33,
+      70
+     ],
+     [
+      0,
+      42,
+      69
+     ],
+     [
+      0,
+      42,
+      70
+     ],
+     [
+      1,
+      31,
+      70
+     ],
+     [
+      1,
+      34,
+      70
+     ],
+     [
+      1,
+      34,
+      71
+     ],
+     [
+      1,
+      43,
+      70
+     ],
+     [
+      1,
+      43,
+      71
+     ],
+     [
+      4,
+      31,
+      61
+     ],
+     [
+      4,
+      31,
+      62
+     ],
+     [
+      5,
+      32,
+      60
+     ],
+     [
+      9,
+      42,
+      78
+     ],
+     [
+      9,
+      42,
+      79
+     ],
+     [
+      9,
+      51,
+      78
+     ],
+     [
+      9,
+      51,
+      79
+     ],
+     [
+      10,
+      40,
+      79
+     ],
+     [
+      10,
+      43,
+      79
+     ],
+     [
+      10,
+      43,
+      80
+     ],
+     [
+      10,
+      52,
+      79
+     ],
+     [
+      10,
+      52,
+      80
+     ],
+     [
+      13,
+      40,
+      70
+     ],
+     [
+      13,
+      40,
+      71
+     ],
+     [
+      14,
+      41,
+      69
+     ],
+     [
+      18,
+      33,
+      60
+     ],
+     [
+      18,
+      33,
+      61
+     ],
+     [
+      18,
+      51,
+      60
+     ],
+     [
+      18,
+      51,
+      61
+     ],
+     [
+      19,
+      34,
+      61
+     ],
+     [
+      19,
+      34,
+      62
+     ],
+     [
+      19,
+      49,
+      61
+     ],
+     [
+      19,
+      52,
+      61
+     ],
+     [
+      19,
+      52,
+      62
+     ],
+     [
+      22,
+      49,
+      79
+     ],
+     [
+      22,
+      49,
+      80
+     ],
+     [
+      23,
+      50,
+      78
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 5856,
+     "certificate_kind": "positive clauses and top witnesses",
+     "exclusions": [
+      {
+       "clause": [
+        34,
+        36
+       ],
+       "bottom_state": "111010100111111111000100111000101011000000000010000000111111111000000000001111001"
+      },
+      {
+       "clause": [
+        34,
+        35
+       ],
+       "bottom_state": "111010100110100111000100110000101011001011001000001001111111111010000000001111000"
+      },
+      {
+       "clause": [
+        29,
+        30
+       ],
+       "bottom_state": "000100110101000101100100100100011001010111010011011011000111100010111111001000000"
+      },
+      {
+       "clause": [
+        15,
+        16
+       ],
+       "bottom_state": "110100110010010110000010110001011001101101101000101001000111111001001000001111001"
+      },
+      {
+       "clause": [
+        20,
+        21
+       ],
+       "bottom_state": "110100110100100110000100110001011001011011011000011001000111111000000000001111100"
+      },
+      {
+       "clause": [
+        22,
+        24
+       ],
+       "bottom_state": "111111111000100111111010001000100000111000000000101110101000000000111001111111111"
+      },
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "010010010000010110110010110101101101100101001001101001101000000000111001111111111"
+      },
+      {
+       "clause": [
+        32,
+        33
+       ],
+       "bottom_state": "111100100000011011100000110000011011111100100001111001001011000101000000111111111"
+      },
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "100100110110100100000110110001011001001011011111001001101111111100011000111100100"
+      },
+      {
+       "clause": [
+        27,
+        28
+       ],
+       "bottom_state": "110010010000110110010010110001101101111001001001101001001111001100000000111111111"
+      },
+      {
+       "clause": [
+        10,
+        12
+       ],
+       "bottom_state": "000100110110010100110110110001000001001101011001001001001111001111111111111100000"
+      },
+      {
+       "clause": [
+        10,
+        11
+       ],
+       "bottom_state": "000100110110010100110110111001001001001101011001001001001111000111111111010100000"
+      },
+      {
+       "clause": [
+        3,
+        9
+       ],
+       "bottom_state": "000000001000000110110000110111111111000111001001111001000000000010111010010111111"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010010110111010010010110011001101001000101101101001100101111111001110001010000000"
+      },
+      {
+       "clause": [
+        25,
+        26
+       ],
+       "bottom_state": "010010110111111110010110010001101001000000001101101101001110001101111111000000000"
+      },
+      {
+       "clause": [
+        18,
+        19
+       ],
+       "bottom_state": "000101101100100110101100100111010010010011001010011011001000000101111111000111100"
+      },
+      {
+       "clause": [
+        22,
+        23
+       ],
+       "bottom_state": "110110110000100110110000000001001001100001001001111111001000000100111100011111111"
+      },
+      {
+       "clause": [
+        13,
+        14
+       ],
+       "bottom_state": "010110110010010110110010010101001001100101001001101101001000000100111111001111001"
+      },
+      {
+       "clause": [
+        8,
+        9
+       ],
+       "bottom_state": "100100110100100110111111110011011011001011001000000001000000000100111100110111111"
+      },
+      {
+       "clause": [
+        1,
+        7
+       ],
+       "bottom_state": "000000110111000000000111110000111001000111111111000001111111111010111010000000000"
+      },
+      {
+       "clause": [
+        13,
+        19
+       ],
+       "bottom_state": "000110110000000110110100000111001001001111001001011111010000000101111111001111010"
+      },
+      {
+       "clause": [
+        15,
+        21
+       ],
+       "bottom_state": "111111110000000000100100110000000001111111111000011001111111111010000000001111010"
+      },
+      {
+       "clause": [
+        25,
+        30
+       ],
+       "bottom_state": "000000110110100110000000000001111001001011001111111111010111010001111111001000000"
+      },
+      {
+       "clause": [
+        27,
+        33
+       ],
+       "bottom_state": "110100000000110110000000110001011111111001001010111001001111010000000000000111111"
+      }
+     ],
+     "witness_requirements": [
+      [
+       0,
+       27,
+       57
+      ]
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.225,
+    "mandatory_test_seconds": 0.006,
+    "subset_search_seconds": 16.031
+   },
+   {
+    "special": [
+     [
+      0,
+      14,
+      22
+     ],
+     [
+      3,
+      17,
+      25
+     ],
+     [
+      6,
+      11,
+      19
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 222,
+    "needed_for_crossing_only": 36,
+    "mandatory": 258,
+    "legal_first_drops": 33,
+    "legal_first_drop_knots": [
+     [
+      0,
+      33,
+      66
+     ],
+     [
+      0,
+      33,
+      67
+     ],
+     [
+      0,
+      39,
+      66
+     ],
+     [
+      0,
+      39,
+      67
+     ],
+     [
+      1,
+      28,
+      67
+     ],
+     [
+      1,
+      34,
+      67
+     ],
+     [
+      1,
+      34,
+      68
+     ],
+     [
+      1,
+      40,
+      67
+     ],
+     [
+      1,
+      40,
+      68
+     ],
+     [
+      4,
+      31,
+      59
+     ],
+     [
+      5,
+      32,
+      57
+     ],
+     [
+      9,
+      42,
+      75
+     ],
+     [
+      9,
+      42,
+      76
+     ],
+     [
+      9,
+      48,
+      75
+     ],
+     [
+      9,
+      48,
+      76
+     ],
+     [
+      10,
+      37,
+      76
+     ],
+     [
+      10,
+      43,
+      76
+     ],
+     [
+      10,
+      43,
+      77
+     ],
+     [
+      10,
+      49,
+      76
+     ],
+     [
+      10,
+      49,
+      77
+     ],
+     [
+      13,
+      40,
+      68
+     ],
+     [
+      14,
+      41,
+      66
+     ],
+     [
+      18,
+      30,
+      57
+     ],
+     [
+      18,
+      30,
+      58
+     ],
+     [
+      18,
+      51,
+      57
+     ],
+     [
+      18,
+      51,
+      58
+     ],
+     [
+      19,
+      31,
+      58
+     ],
+     [
+      19,
+      31,
+      59
+     ],
+     [
+      19,
+      46,
+      58
+     ],
+     [
+      19,
+      52,
+      58
+     ],
+     [
+      19,
+      52,
+      59
+     ],
+     [
+      22,
+      49,
+      77
+     ],
+     [
+      23,
+      50,
+      75
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 1743,
+     "certificate_kind": "positive clauses and top witnesses",
+     "exclusions": [
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "101001101001001101111001001010110010010110010000110110111000000000110001001111111"
+      },
+      {
+       "clause": [
+        30,
+        31
+       ],
+       "bottom_state": "110100100110110110100110100001011011101001001111001001100000011001000000011000011"
+      },
+      {
+       "clause": [
+        25,
+        26
+       ],
+       "bottom_state": "110010010110110110010110100001101101101001001101001001100001111001000000011000011"
+      },
+      {
+       "clause": [
+        19,
+        20
+       ],
+       "bottom_state": "111010001011011111000001011000101110100100100010110100101111111001000000010111000"
+      },
+      {
+       "clause": [
+        14,
+        15
+       ],
+       "bottom_state": "111001001101101101001001101000110110010010010010110010101111110000000000000110001"
+      },
+      {
+       "clause": [
+        27,
+        28
+       ],
+       "bottom_state": "001001011111001001011111111100110100000110110100100100000011000011111111000000000"
+      },
+      {
+       "clause": [
+        23,
+        24
+       ],
+       "bottom_state": "001001101111001001101111111010110010000110110010010010000110000011111111000000000"
+      },
+      {
+       "clause": [
+        8,
+        9
+       ],
+       "bottom_state": "011011111001001011111001001100110100100110100000110110000000000000111000000011111"
+      },
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "100110100110100100110110110011001001011011011001001001111100011000000011000100100"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010110010111010010110110110101001001100101101001001001111100111000001110000000000"
+      },
+      {
+       "clause": [
+        12,
+        13
+       ],
+       "bottom_state": "110110110010110010110010010101001001101001001101101101100000001110000110000001110"
+      },
+      {
+       "clause": [
+        12,
+        18
+       ],
+       "bottom_state": "110110110000110010110000000101001001111001001001111111100000000110000110000010111"
+      },
+      {
+       "clause": [
+        25,
+        31
+       ],
+       "bottom_state": "110000100110110110000110100001111011111001001111001001100010111110000000111000111"
+      },
+      {
+       "clause": [
+        17,
+        18
+       ],
+       "bottom_state": "110110110100110010110100100011001001011001001011011011000100100110000110010100111"
+      },
+      {
+       "clause": [
+        1,
+        7
+       ],
+       "bottom_state": "000110100110000100110110110111001001001111011011001001111100111100010111111100000"
+      }
+     ],
+     "witness_requirements": [
+      [
+       0,
+       27,
+       66
+      ]
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.22,
+    "mandatory_test_seconds": 0.005,
+    "subset_search_seconds": 3.559
+   },
+   {
+    "special": [
+     [
+      0,
+      14,
+      23
+     ],
+     [
+      3,
+      17,
+      26
+     ],
+     [
+      6,
+      11,
+      20
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 201,
+    "needed_for_crossing_only": 54,
+    "mandatory": 255,
+    "legal_first_drops": 36,
+    "legal_first_drop_knots": [
+     [
+      0,
+      33,
+      69
+     ],
+     [
+      0,
+      33,
+      70
+     ],
+     [
+      0,
+      39,
+      69
+     ],
+     [
+      0,
+      39,
+      70
+     ],
+     [
+      1,
+      31,
+      70
+     ],
+     [
+      1,
+      34,
+      70
+     ],
+     [
+      1,
+      34,
+      71
+     ],
+     [
+      1,
+      40,
+      70
+     ],
+     [
+      1,
+      40,
+      71
+     ],
+     [
+      4,
+      31,
+      62
+     ],
+     [
+      5,
+      32,
+      60
+     ],
+     [
+      7,
+      34,
+      62
+     ],
+     [
+      9,
+      42,
+      78
+     ],
+     [
+      9,
+      42,
+      79
+     ],
+     [
+      9,
+      48,
+      78
+     ],
+     [
+      9,
+      48,
+      79
+     ],
+     [
+      10,
+      40,
+      79
+     ],
+     [
+      10,
+      43,
+      79
+     ],
+     [
+      10,
+      43,
+      80
+     ],
+     [
+      10,
+      49,
+      79
+     ],
+     [
+      10,
+      49,
+      80
+     ],
+     [
+      13,
+      40,
+      71
+     ],
+     [
+      14,
+      41,
+      69
+     ],
+     [
+      16,
+      43,
+      71
+     ],
+     [
+      18,
+      30,
+      60
+     ],
+     [
+      18,
+      30,
+      61
+     ],
+     [
+      18,
+      51,
+      60
+     ],
+     [
+      18,
+      51,
+      61
+     ],
+     [
+      19,
+      31,
+      61
+     ],
+     [
+      19,
+      31,
+      62
+     ],
+     [
+      19,
+      49,
+      61
+     ],
+     [
+      19,
+      52,
+      61
+     ],
+     [
+      19,
+      52,
+      62
+     ],
+     [
+      22,
+      49,
+      80
+     ],
+     [
+      23,
+      50,
+      78
+     ],
+     [
+      25,
+      52,
+      80
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 747,
+     "certificate_kind": "positive clauses and top witnesses",
+     "exclusions": [
+      {
+       "clause": [
+        15,
+        16
+       ],
+       "bottom_state": "111011011010110010010110010000100100101101101100001101101101111111000000001111001"
+      },
+      {
+       "clause": [
+        32,
+        33
+       ],
+       "bottom_state": "110100100000110110100100110001011011111001001001011001000111000100000000010111111"
+      },
+      {
+       "clause": [
+        25,
+        26
+       ],
+       "bottom_state": "000110010110110110010010110001001101001001001101101101000111001101111111000001000"
+      },
+      {
+       "clause": [
+        27,
+        28
+       ],
+       "bottom_state": "110010010010110110010010110001101101101001001100101001000111001101001000000111111"
+      },
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "010010010000110010111010011101101101001001101000101100000000000100111001101111111"
+      },
+      {
+       "clause": [
+        15,
+        21
+       ],
+       "bottom_state": "011001011000000000000110000100110100111111111100001111110111111100000000001111010"
+      },
+      {
+       "clause": [
+        3,
+        9
+       ],
+       "bottom_state": "000001000000110100011011011111111111001001011100100100110000000000111010111111111"
+      },
+      {
+       "clause": [
+        1,
+        7
+       ],
+       "bottom_state": "000000110111000000000011110001111001000111111111100001110111111000111010111000000"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010010110111010010010011110001101001000101101101100001110111111000111001111000000"
+      },
+      {
+       "clause": [
+        13,
+        14
+       ],
+       "bottom_state": "000011011010010110111010010111100100000101001000101101110000000000111111010111001"
+      },
+      {
+       "clause": [
+        29,
+        30
+       ],
+       "bottom_state": "100110100111101111100000100001001011000010000011111011100011000110111111010000000"
+      },
+      {
+       "clause": [
+        13,
+        19
+       ],
+       "bottom_state": "000011110000000110111000000111100001000111001000111111110000000110111111010111010"
+      },
+      {
+       "clause": [
+        27,
+        33
+       ],
+       "bottom_state": "111000000000011110000000110000111111111100001000111001100111010010000000010111111"
+      },
+      {
+       "clause": [
+        25,
+        30
+       ],
+       "bottom_state": "000110000101001101000001001000001111010110010111111111000111010011111111010000000"
+      },
+      {
+       "clause": [
+        20,
+        21
+       ],
+       "bottom_state": "111010110100001101000110100000101001011111011001001011101111111010000000010111000"
+      },
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "100000110111100100000011110001111001000011011111100001111111111010111000010000000"
+      },
+      {
+       "clause": [
+        8,
+        9
+       ],
+       "bottom_state": "100100100000110100110110100011011011001001011001001011001100000010111100111111111"
+      },
+      {
+       "clause": [
+        18,
+        19
+       ],
+       "bottom_state": "000110111100100110111100100111001000000011001000011011001000000111111111100111100"
+      }
+     ],
+     "witness_requirements": [
+      [
+       0,
+       27,
+       57
+      ]
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.219,
+    "mandatory_test_seconds": 0.005,
+    "subset_search_seconds": 1.766
+   },
+   {
+    "special": [
+     [
+      1,
+      10,
+      19
+     ],
+     [
+      4,
+      13,
+      22
+     ],
+     [
+      7,
+      16,
+      25
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 189,
+    "needed_for_crossing_only": 75,
+    "mandatory": 264,
+    "legal_first_drops": 27,
+    "legal_first_drop_knots": [
+     [
+      0,
+      33,
+      66
+     ],
+     [
+      0,
+      33,
+      67
+     ],
+     [
+      0,
+      42,
+      66
+     ],
+     [
+      0,
+      42,
+      67
+     ],
+     [
+      1,
+      34,
+      67
+     ],
+     [
+      1,
+      40,
+      67
+     ],
+     [
+      1,
+      40,
+      68
+     ],
+     [
+      1,
+      43,
+      67
+     ],
+     [
+      2,
+      41,
+      66
+     ],
+     [
+      9,
+      42,
+      75
+     ],
+     [
+      9,
+      42,
+      76
+     ],
+     [
+      9,
+      51,
+      75
+     ],
+     [
+      9,
+      51,
+      76
+     ],
+     [
+      10,
+      43,
+      76
+     ],
+     [
+      10,
+      49,
+      76
+     ],
+     [
+      10,
+      49,
+      77
+     ],
+     [
+      10,
+      52,
+      76
+     ],
+     [
+      11,
+      50,
+      75
+     ],
+     [
+      18,
+      33,
+      57
+     ],
+     [
+      18,
+      33,
+      58
+     ],
+     [
+      18,
+      51,
+      57
+     ],
+     [
+      18,
+      51,
+      58
+     ],
+     [
+      19,
+      31,
+      58
+     ],
+     [
+      19,
+      31,
+      59
+     ],
+     [
+      19,
+      34,
+      58
+     ],
+     [
+      19,
+      52,
+      58
+     ],
+     [
+      20,
+      32,
+      57
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 527,
+     "certificate_kind": "positive clauses and top witnesses",
+     "exclusions": [
+      {
+       "clause": [
+        15,
+        16
+       ],
+       "bottom_state": "111001001011111111001001011000110110100100100100110100011111111001000000001011000"
+      },
+      {
+       "clause": [
+        23,
+        27
+       ],
+       "bottom_state": "000111100100000101100000100111000011011011010011011011110001111001111111111111111"
+      },
+      {
+       "clause": [
+        23,
+        24
+       ],
+       "bottom_state": "000001011111000001011000011001110100000111110100111100100111000001111111101000000"
+      },
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "101001101001101001111001001010111010010010110000110110100000000000110000101111111"
+      },
+      {
+       "clause": [
+        12,
+        13
+       ],
+       "bottom_state": "101001001101010101001101001010110110010111010010010110100111111011000000100110000"
+      },
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "011101011000001011111010100100110100010110100000101011100000000001111000101111111"
+      },
+      {
+       "clause": [
+        21,
+        22
+       ],
+       "bottom_state": "110010010110110110010110100001101101001001001101001001100001111011000000111100111"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010111010111010010110111111101000001100101101001000000111101111010001111010000000"
+      },
+      {
+       "clause": [
+        6,
+        9
+       ],
+       "bottom_state": "100111100111111100100100111011000011100000011011011000100111111011001111010000000"
+      },
+      {
+       "clause": [
+        10,
+        11
+       ],
+       "bottom_state": "000110011010011100111010010111001100101100001000101101100000000011111111000001111"
+      },
+      {
+       "clause": [
+        15,
+        18
+       ],
+       "bottom_state": "000000100100111100100111100111011011011000011011000011100110111111111111000001111"
+      },
+      {
+       "clause": [
+        19,
+        20
+       ],
+       "bottom_state": "001101001101001001101101101010010110010110110010010010100110001111111111101000001"
+      }
+     ],
+     "witness_requirements": [
+      [
+       0,
+       27,
+       57
+      ],
+      [
+       0,
+       27,
+       58
+      ]
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.328,
+    "mandatory_test_seconds": 0.008,
+    "subset_search_seconds": 1.182
+   },
+   {
+    "special": [
+     [
+      1,
+      10,
+      20
+     ],
+     [
+      4,
+      13,
+      23
+     ],
+     [
+      7,
+      16,
+      26
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 195,
+    "needed_for_crossing_only": 66,
+    "mandatory": 261,
+    "legal_first_drops": 30,
+    "legal_first_drop_knots": [
+     [
+      0,
+      33,
+      69
+     ],
+     [
+      0,
+      33,
+      70
+     ],
+     [
+      0,
+      42,
+      69
+     ],
+     [
+      0,
+      42,
+      70
+     ],
+     [
+      1,
+      34,
+      70
+     ],
+     [
+      1,
+      40,
+      70
+     ],
+     [
+      1,
+      40,
+      71
+     ],
+     [
+      1,
+      43,
+      70
+     ],
+     [
+      2,
+      41,
+      69
+     ],
+     [
+      4,
+      31,
+      71
+     ],
+     [
+      9,
+      42,
+      78
+     ],
+     [
+      9,
+      42,
+      79
+     ],
+     [
+      9,
+      51,
+      78
+     ],
+     [
+      9,
+      51,
+      79
+     ],
+     [
+      10,
+      43,
+      79
+     ],
+     [
+      10,
+      49,
+      79
+     ],
+     [
+      10,
+      49,
+      80
+     ],
+     [
+      10,
+      52,
+      79
+     ],
+     [
+      11,
+      50,
+      78
+     ],
+     [
+      13,
+      40,
+      80
+     ],
+     [
+      18,
+      33,
+      60
+     ],
+     [
+      18,
+      33,
+      61
+     ],
+     [
+      18,
+      51,
+      60
+     ],
+     [
+      18,
+      51,
+      61
+     ],
+     [
+      19,
+      31,
+      61
+     ],
+     [
+      19,
+      31,
+      62
+     ],
+     [
+      19,
+      34,
+      61
+     ],
+     [
+      19,
+      52,
+      61
+     ],
+     [
+      20,
+      32,
+      60
+     ],
+     [
+      22,
+      49,
+      62
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 527,
+     "certificate_kind": "positive clauses and top witnesses",
+     "exclusions": [
+      {
+       "clause": [
+        6,
+        10
+       ],
+       "bottom_state": "011001010111001011000101001100100101100111100111010110110111111011000010000000000"
+      },
+      {
+       "clause": [
+        25,
+        30
+       ],
+       "bottom_state": "111011011000101001011001010001111100111010110100100101011000010000000000010111111"
+      },
+      {
+       "clause": [
+        25,
+        29
+       ],
+       "bottom_state": "000111100110000110100100100001000011001111001011011011001111001000111111010100000"
+      },
+      {
+       "clause": [
+        25,
+        26
+       ],
+       "bottom_state": "100110100111111110100100100001001011000000001011011011001011000000111111010000000"
+      },
+      {
+       "clause": [
+        16,
+        20
+       ],
+       "bottom_state": "010110110011001010110001010101001001100100101001111101000001000001111111111000010"
+      },
+      {
+       "clause": [
+        13,
+        14
+       ],
+       "bottom_state": "111111001010110010000010110000000110101101101100101001010111111001000000001111001"
+      },
+      {
+       "clause": [
+        16,
+        17
+       ],
+       "bottom_state": "111111100100100110100110100000000011011011011000001011010111111100000000100111100"
+      },
+      {
+       "clause": [
+        21,
+        22
+       ],
+       "bottom_state": "010010110110010110010010010001101001001101001101101101010110001100110111100000001"
+      },
+      {
+       "clause": [
+        16,
+        19
+       ],
+       "bottom_state": "111010111100100100000110100000101000011111011010000011111111111110000000001111001"
+      },
+      {
+       "clause": [
+        1,
+        2
+       ],
+       "bottom_state": "010010110111010010000111111001101001000101101111000000001111111100110001000000000"
+      },
+      {
+       "clause": [
+        23,
+        24
+       ],
+       "bottom_state": "110010010010110110010010110001101101101001001001101001001111001100000000000110111"
+      },
+      {
+       "clause": [
+        11,
+        12
+       ],
+       "bottom_state": "000110111010010110111010010111001000100101001000101101001000000000111111000111001"
+      },
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "100010110000110100111010110011111011000001011000101001000000000000111000011111111"
+      },
+      {
+       "clause": [
+        3,
+        4
+       ],
+       "bottom_state": "010110010010010110011011010101101101100101001100100101000000000000111001010111111"
+      },
+      {
+       "clause": [
+        6,
+        9
+       ],
+       "bottom_state": "100000100000111100110010110011111011001000011001101001000000000000111001100111111"
+      }
+     ],
+     "witness_requirements": [
+      [
+       0,
+       27,
+       57
+      ]
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.507,
+    "mandatory_test_seconds": 0.007,
+    "subset_search_seconds": 1.431
+   },
+   {
+    "special": [
+     [
+      1,
+      10,
+      21
+     ],
+     [
+      4,
+      13,
+      24
+     ],
+     [
+      7,
+      16,
+      18
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 282,
+    "needed_for_crossing_only": 9,
+    "mandatory": 291,
+    "legal_first_drops": 0,
+    "legal_first_drop_knots": [],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 9,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      4,
+      31,
+      70
+     ],
+     [
+      5,
+      32,
+      62
+     ],
+     [
+      5,
+      32,
+      69
+     ],
+     [
+      13,
+      40,
+      79
+     ],
+     [
+      14,
+      41,
+      71
+     ],
+     [
+      14,
+      41,
+      78
+     ],
+     [
+      22,
+      49,
+      61
+     ],
+     [
+      23,
+      50,
+      60
+     ],
+     [
+      23,
+      50,
+      80
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.144,
+    "mandatory_test_seconds": 0.0,
+    "subset_search_seconds": 0.0
+   },
+   {
+    "special": [
+     [
+      1,
+      10,
+      23
+     ],
+     [
+      4,
+      13,
+      26
+     ],
+     [
+      7,
+      16,
+      20
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 177,
+    "needed_for_crossing_only": 108,
+    "mandatory": 285,
+    "legal_first_drops": 6,
+    "legal_first_drop_knots": [
+     [
+      1,
+      31,
+      71
+     ],
+     [
+      4,
+      31,
+      62
+     ],
+     [
+      10,
+      40,
+      80
+     ],
+     [
+      13,
+      40,
+      71
+     ],
+     [
+      19,
+      49,
+      62
+     ],
+     [
+      22,
+      49,
+      80
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 99,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      0,
+      27,
+      66
+     ],
+     [
+      0,
+      27,
+      67
+     ],
+     [
+      0,
+      33,
+      66
+     ],
+     [
+      0,
+      33,
+      67
+     ],
+     [
+      0,
+      33,
+      69
+     ],
+     [
+      0,
+      33,
+      70
+     ],
+     [
+      0,
+      39,
+      67
+     ],
+     [
+      0,
+      42,
+      66
+     ],
+     [
+      0,
+      42,
+      67
+     ],
+     [
+      1,
+      28,
+      59
+     ],
+     [
+      1,
+      34,
+      71
+     ],
+     [
+      1,
+      40,
+      67
+     ],
+     [
+      1,
+      40,
+      68
+     ],
+     [
+      1,
+      40,
+      70
+     ],
+     [
+      1,
+      43,
+      67
+     ],
+     [
+      1,
+      43,
+      68
+     ],
+     [
+      1,
+      43,
+      70
+     ],
+     [
+      2,
+      29,
+      59
+     ],
+     [
+      2,
+      32,
+      69
+     ],
+     [
+      2,
+      41,
+      66
+     ],
+     [
+      2,
+      41,
+      68
+     ],
+     [
+      2,
+      44,
+      66
+     ],
+     [
+      2,
+      44,
+      68
+     ],
+     [
+      4,
+      31,
+      64
+     ],
+     [
+      4,
+      31,
+      65
+     ],
+     [
+      4,
+      31,
+      69
+     ],
+     [
+      5,
+      32,
+      63
+     ],
+     [
+      5,
+      32,
+      65
+     ],
+     [
+      6,
+      33,
+      54
+     ],
+     [
+      6,
+      33,
+      55
+     ],
+     [
+      7,
+      34,
+      71
+     ],
+     [
+      8,
+      35,
+      69
+     ],
+     [
+      8,
+      35,
+      71
+     ],
+     [
+      9,
+      36,
+      75
+     ],
+     [
+      9,
+      36,
+      76
+     ],
+     [
+      9,
+      42,
+      75
+     ],
+     [
+      9,
+      42,
+      76
+     ],
+     [
+      9,
+      42,
+      78
+     ],
+     [
+      9,
+      42,
+      79
+     ],
+     [
+      9,
+      48,
+      76
+     ],
+     [
+      9,
+      51,
+      75
+     ],
+     [
+      9,
+      51,
+      76
+     ],
+     [
+      10,
+      37,
+      68
+     ],
+     [
+      10,
+      43,
+      80
+     ],
+     [
+      10,
+      49,
+      76
+     ],
+     [
+      10,
+      49,
+      77
+     ],
+     [
+      10,
+      49,
+      79
+     ],
+     [
+      10,
+      52,
+      76
+     ],
+     [
+      10,
+      52,
+      77
+     ],
+     [
+      10,
+      52,
+      79
+     ],
+     [
+      11,
+      38,
+      68
+     ],
+     [
+      11,
+      41,
+      78
+     ],
+     [
+      11,
+      50,
+      75
+     ],
+     [
+      11,
+      50,
+      77
+     ],
+     [
+      11,
+      53,
+      75
+     ],
+     [
+      11,
+      53,
+      77
+     ],
+     [
+      13,
+      40,
+      73
+     ],
+     [
+      13,
+      40,
+      74
+     ],
+     [
+      13,
+      40,
+      78
+     ],
+     [
+      14,
+      41,
+      72
+     ],
+     [
+      14,
+      41,
+      74
+     ],
+     [
+      15,
+      42,
+      63
+     ],
+     [
+      15,
+      42,
+      64
+     ],
+     [
+      16,
+      43,
+      80
+     ],
+     [
+      17,
+      44,
+      78
+     ],
+     [
+      17,
+      44,
+      80
+     ],
+     [
+      18,
+      30,
+      58
+     ],
+     [
+      18,
+      33,
+      57
+     ],
+     [
+      18,
+      33,
+      58
+     ],
+     [
+      18,
+      45,
+      57
+     ],
+     [
+      18,
+      45,
+      58
+     ],
+     [
+      18,
+      51,
+      57
+     ],
+     [
+      18,
+      51,
+      58
+     ],
+     [
+      18,
+      51,
+      60
+     ],
+     [
+      18,
+      51,
+      61
+     ],
+     [
+      19,
+      31,
+      58
+     ],
+     [
+      19,
+      31,
+      59
+     ],
+     [
+      19,
+      31,
+      61
+     ],
+     [
+      19,
+      34,
+      58
+     ],
+     [
+      19,
+      34,
+      59
+     ],
+     [
+      19,
+      34,
+      61
+     ],
+     [
+      19,
+      46,
+      77
+     ],
+     [
+      19,
+      52,
+      62
+     ],
+     [
+      20,
+      32,
+      57
+     ],
+     [
+      20,
+      32,
+      59
+     ],
+     [
+      20,
+      35,
+      57
+     ],
+     [
+      20,
+      35,
+      59
+     ],
+     [
+      20,
+      47,
+      77
+     ],
+     [
+      20,
+      50,
+      60
+     ],
+     [
+      22,
+      49,
+      55
+     ],
+     [
+      22,
+      49,
+      56
+     ],
+     [
+      22,
+      49,
+      60
+     ],
+     [
+      23,
+      50,
+      54
+     ],
+     [
+      23,
+      50,
+      56
+     ],
+     [
+      24,
+      51,
+      72
+     ],
+     [
+      24,
+      51,
+      73
+     ],
+     [
+      25,
+      52,
+      62
+     ],
+     [
+      26,
+      53,
+      60
+     ],
+     [
+      26,
+      53,
+      62
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.406,
+    "mandatory_test_seconds": 0.073,
+    "subset_search_seconds": 0.0
+   },
+   {
+    "special": [
+     [
+      2,
+      11,
+      18
+     ],
+     [
+      5,
+      14,
+      21
+     ],
+     [
+      8,
+      17,
+      24
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 261,
+    "needed_for_crossing_only": 30,
+    "mandatory": 291,
+    "legal_first_drops": 0,
+    "legal_first_drop_knots": [],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 30,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      0,
+      42,
+      67
+     ],
+     [
+      1,
+      40,
+      67
+     ],
+     [
+      1,
+      43,
+      67
+     ],
+     [
+      2,
+      41,
+      66
+     ],
+     [
+      3,
+      30,
+      70
+     ],
+     [
+      4,
+      31,
+      64
+     ],
+     [
+      4,
+      31,
+      65
+     ],
+     [
+      5,
+      32,
+      63
+     ],
+     [
+      7,
+      34,
+      70
+     ],
+     [
+      8,
+      35,
+      69
+     ],
+     [
+      9,
+      51,
+      76
+     ],
+     [
+      10,
+      49,
+      76
+     ],
+     [
+      10,
+      52,
+      76
+     ],
+     [
+      11,
+      50,
+      75
+     ],
+     [
+      12,
+      39,
+      79
+     ],
+     [
+      13,
+      40,
+      73
+     ],
+     [
+      13,
+      40,
+      74
+     ],
+     [
+      14,
+      41,
+      72
+     ],
+     [
+      16,
+      43,
+      79
+     ],
+     [
+      17,
+      44,
+      78
+     ],
+     [
+      18,
+      33,
+      58
+     ],
+     [
+      19,
+      31,
+      58
+     ],
+     [
+      19,
+      34,
+      58
+     ],
+     [
+      20,
+      32,
+      57
+     ],
+     [
+      21,
+      48,
+      61
+     ],
+     [
+      22,
+      49,
+      55
+     ],
+     [
+      22,
+      49,
+      56
+     ],
+     [
+      23,
+      50,
+      54
+     ],
+     [
+      25,
+      52,
+      61
+     ],
+     [
+      26,
+      53,
+      60
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.25,
+    "mandatory_test_seconds": 0.001,
+    "subset_search_seconds": 0.0
+   },
+   {
+    "special": [
+     [
+      2,
+      11,
+      20
+     ],
+     [
+      5,
+      14,
+      23
+     ],
+     [
+      8,
+      17,
+      26
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 153,
+    "needed_for_crossing_only": 111,
+    "mandatory": 264,
+    "legal_first_drops": 27,
+    "legal_first_drop_knots": [
+     [
+      0,
+      33,
+      69
+     ],
+     [
+      0,
+      39,
+      69
+     ],
+     [
+      1,
+      34,
+      70
+     ],
+     [
+      1,
+      40,
+      70
+     ],
+     [
+      1,
+      43,
+      71
+     ],
+     [
+      4,
+      31,
+      61
+     ],
+     [
+      4,
+      31,
+      62
+     ],
+     [
+      5,
+      32,
+      60
+     ],
+     [
+      7,
+      34,
+      71
+     ],
+     [
+      9,
+      42,
+      78
+     ],
+     [
+      9,
+      48,
+      78
+     ],
+     [
+      10,
+      43,
+      79
+     ],
+     [
+      10,
+      49,
+      79
+     ],
+     [
+      10,
+      52,
+      80
+     ],
+     [
+      13,
+      40,
+      70
+     ],
+     [
+      13,
+      40,
+      71
+     ],
+     [
+      14,
+      41,
+      69
+     ],
+     [
+      16,
+      43,
+      80
+     ],
+     [
+      18,
+      30,
+      60
+     ],
+     [
+      18,
+      51,
+      60
+     ],
+     [
+      19,
+      31,
+      61
+     ],
+     [
+      19,
+      34,
+      62
+     ],
+     [
+      19,
+      52,
+      61
+     ],
+     [
+      22,
+      49,
+      79
+     ],
+     [
+      22,
+      49,
+      80
+     ],
+     [
+      23,
+      50,
+      78
+     ],
+     [
+      25,
+      52,
+      62
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 0,
+    "spare_knots_certified_by_mandatory_set": [],
+    "subset_search": {
+     "strict_subset": false,
+     "choices_tested": 14,
+     "certificate_kind": "signed clauses",
+     "exclusions": [
+      {
+       "clause": [
+        24,
+        26
+       ],
+       "bottom_state": "111001001111011111001100111000110110000100000110000000111111111000000000001111001"
+      },
+      {
+       "clause": [
+        -26,
+        -25,
+        -17,
+        -16,
+        -8,
+        -7
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -24,
+        -17,
+        -16,
+        -8,
+        -7
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        24,
+        25
+       ],
+       "bottom_state": "110000000110111111000100110001111111001001001000001001111111111000000000000111000"
+      },
+      {
+       "clause": [
+        15,
+        17
+       ],
+       "bottom_state": "111111111010100111111010010000000000001000000000101101100000000000111001111111111"
+      },
+      {
+       "clause": [
+        6,
+        8
+       ],
+       "bottom_state": "000100111111001010111111111110000000000110101000000000100111001111111111010000000"
+      },
+      {
+       "clause": [
+        6,
+        7
+       ],
+       "bottom_state": "010100110111010010110111111101001001000101101001001001000011000111110111010000000"
+      },
+      {
+       "clause": [
+        15,
+        16
+       ],
+       "bottom_state": "110100110010100110111010010001011001101001001000101101000000000010011000011110111"
+      },
+      {
+       "clause": [
+        -24,
+        -15,
+        -6
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -26,
+        -25,
+        -15,
+        -8,
+        -7
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -24,
+        -15,
+        -8,
+        -7
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -26,
+        -25,
+        -17,
+        -16,
+        -6
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -24,
+        -17,
+        -16,
+        -6
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      },
+      {
+       "clause": [
+        -26,
+        -25,
+        -15,
+        -6
+       ],
+       "spare_knot": [
+        0,
+        27,
+        57
+       ]
+      }
+     ]
+    },
+    "verdict": "no strict subset",
+    "classify_seconds": 0.492,
+    "mandatory_test_seconds": 0.011,
+    "subset_search_seconds": 0.057
+   },
+   {
+    "special": [
+     [
+      2,
+      11,
+      23
+     ],
+     [
+      5,
+      14,
+      26
+     ],
+     [
+      8,
+      17,
+      20
+     ]
+    ],
+    "knots": 291,
+    "needed_at_top": 156,
+    "needed_for_crossing_only": 114,
+    "mandatory": 270,
+    "legal_first_drops": 21,
+    "legal_first_drop_knots": [
+     [
+      0,
+      39,
+      69
+     ],
+     [
+      0,
+      42,
+      69
+     ],
+     [
+      1,
+      34,
+      71
+     ],
+     [
+      1,
+      40,
+      70
+     ],
+     [
+      1,
+      43,
+      70
+     ],
+     [
+      4,
+      31,
+      62
+     ],
+     [
+      7,
+      34,
+      62
+     ],
+     [
+      9,
+      48,
+      78
+     ],
+     [
+      9,
+      51,
+      78
+     ],
+     [
+      10,
+      43,
+      80
+     ],
+     [
+      10,
+      49,
+      79
+     ],
+     [
+      10,
+      52,
+      79
+     ],
+     [
+      13,
+      40,
+      71
+     ],
+     [
+      16,
+      43,
+      71
+     ],
+     [
+      18,
+      30,
+      60
+     ],
+     [
+      18,
+      33,
+      60
+     ],
+     [
+      19,
+      31,
+      61
+     ],
+     [
+      19,
+      34,
+      61
+     ],
+     [
+      19,
+      52,
+      62
+     ],
+     [
+      22,
+      49,
+      80
+     ],
+     [
+      25,
+      52,
+      80
+     ]
+    ],
+    "forced_otherwise_removable": [],
+    "spares_certified_by_mandatory_set": 90,
+    "spare_knots_certified_by_mandatory_set": [
+     [
+      0,
+      27,
+      57
+     ],
+     [
+      0,
+      27,
+      58
+     ],
+     [
+      0,
+      27,
+      66
+     ],
+     [
+      0,
+      27,
+      67
+     ],
+     [
+      0,
+      30,
+      69
+     ],
+     [
+      0,
+      33,
+      66
+     ],
+     [
+      0,
+      33,
+      67
+     ],
+     [
+      0,
+      33,
+      70
+     ],
+     [
+      0,
+      39,
+      66
+     ],
+     [
+      0,
+      39,
+      67
+     ],
+     [
+      0,
+      42,
+      67
+     ],
+     [
+      1,
+      28,
+      58
+     ],
+     [
+      1,
+      28,
+      59
+     ],
+     [
+      1,
+      31,
+      70
+     ],
+     [
+      1,
+      40,
+      67
+     ],
+     [
+      1,
+      40,
+      68
+     ],
+     [
+      1,
+      43,
+      67
+     ],
+     [
+      1,
+      43,
+      68
+     ],
+     [
+      2,
+      29,
+      59
+     ],
+     [
+      2,
+      32,
+      69
+     ],
+     [
+      2,
+      35,
+      69
+     ],
+     [
+      2,
+      41,
+      66
+     ],
+     [
+      2,
+      44,
+      66
+     ],
+     [
+      2,
+      44,
+      68
+     ],
+     [
+      3,
+      30,
+      57
+     ],
+     [
+      3,
+      30,
+      61
+     ],
+     [
+      4,
+      31,
+      71
+     ],
+     [
+      5,
+      32,
+      69
+     ],
+     [
+      5,
+      32,
+      71
+     ],
+     [
+      7,
+      34,
+      69
+     ],
+     [
+      9,
+      36,
+      66
+     ],
+     [
+      9,
+      36,
+      67
+     ],
+     [
+      9,
+      36,
+      75
+     ],
+     [
+      9,
+      36,
+      76
+     ],
+     [
+      9,
+      39,
+      78
+     ],
+     [
+      9,
+      42,
+      75
+     ],
+     [
+      9,
+      42,
+      76
+     ],
+     [
+      9,
+      42,
+      79
+     ],
+     [
+      9,
+      48,
+      75
+     ],
+     [
+      9,
+      48,
+      76
+     ],
+     [
+      9,
+      51,
+      76
+     ],
+     [
+      10,
+      37,
+      67
+     ],
+     [
+      10,
+      37,
+      68
+     ],
+     [
+      10,
+      40,
+      79
+     ],
+     [
+      10,
+      49,
+      76
+     ],
+     [
+      10,
+      49,
+      77
+     ],
+     [
+      10,
+      52,
+      76
+     ],
+     [
+      10,
+      52,
+      77
+     ],
+     [
+      11,
+      38,
+      68
+     ],
+     [
+      11,
+      41,
+      78
+     ],
+     [
+      11,
+      44,
+      78
+     ],
+     [
+      11,
+      50,
+      75
+     ],
+     [
+      11,
+      53,
+      75
+     ],
+     [
+      11,
+      53,
+      77
+     ],
+     [
+      12,
+      39,
+      66
+     ],
+     [
+      12,
+      39,
+      70
+     ],
+     [
+      13,
+      40,
+      80
+     ],
+     [
+      14,
+      41,
+      78
+     ],
+     [
+      14,
+      41,
+      80
+     ],
+     [
+      16,
+      43,
+      78
+     ],
+     [
+      18,
+      30,
+      57
+     ],
+     [
+      18,
+      30,
+      58
+     ],
+     [
+      18,
+      33,
+      58
+     ],
+     [
+      18,
+      45,
+      57
+     ],
+     [
+      18,
+      45,
+      58
+     ],
+     [
+      18,
+      45,
+      75
+     ],
+     [
+      18,
+      45,
+      76
+     ],
+     [
+      18,
+      48,
+      60
+     ],
+     [
+      18,
+      51,
+      57
+     ],
+     [
+      18,
+      51,
+      58
+     ],
+     [
+      18,
+      51,
+      61
+     ],
+     [
+      19,
+      31,
+      58
+     ],
+     [
+      19,
+      31,
+      59
+     ],
+     [
+      19,
+      34,
+      58
+     ],
+     [
+      19,
+      34,
+      59
+     ],
+     [
+      19,
+      46,
+      76
+     ],
+     [
+      19,
+      46,
+      77
+     ],
+     [
+      19,
+      49,
+      61
+     ],
+     [
+      20,
+      32,
+      57
+     ],
+     [
+      20,
+      35,
+      57
+     ],
+     [
+      20,
+      35,
+      59
+     ],
+     [
+      20,
+      47,
+      77
+     ],
+     [
+      20,
+      50,
+      60
+     ],
+     [
+      20,
+      53,
+      60
+     ],
+     [
+      21,
+      48,
+      75
+     ],
+     [
+      21,
+      48,
+      79
+     ],
+     [
+      22,
+      49,
+      62
+     ],
+     [
+      23,
+      50,
+      60
+     ],
+     [
+      23,
+      50,
+      62
+     ],
+     [
+      25,
+      52,
+      60
+     ]
+    ],
+    "subset_search": null,
+    "verdict": "no strict subset",
+    "classify_seconds": 0.529,
+    "mandatory_test_seconds": 0.045,
+    "subset_search_seconds": 0.0
+   }
+  ]
+ },
+ "elapsed_seconds": 68.699,
+ "peak_resident_kib": 46480
+}

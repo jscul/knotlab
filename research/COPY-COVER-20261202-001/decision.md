@@ -10,11 +10,13 @@ blocks. If the first cover R contains the founder and is connected by shared dis
 accepts every birth through round r, the stage at that round is exactly R^r. That is growth reading its own output
 (through a written block record), but the completed stage is the same tower the written rule makes, and with refused
 births left out it is a part of that tower (proved), so the content is fixed by the first cover. Read with A347's split:
-**a pattern-free copying law plus a rare sampled first cover grows a strict tower** (at every height from P6's or S6's
-class, through height 3 from F5's or the seven-law class; the sampled first covers give such a class in 18 of 2,000
-seeds under W_offer), and the copying step itself is a candidate law for G18 that growth has not produced. The first
-cover is a sample, judged by its rarity; the copying step and the block record (each distinction's parent, round and
-slot) are written into the law, and those are the scaffolds.
+**a pattern-free copying law plus a sampled first cover grows a strict tower** (at every height from P6's or S6's
+class, through height 3 from F5's or the seven-law class), and the copying step itself is a candidate law for G18 that
+growth has not produced. The first cover is a sample, and it passes A347's test of being possible under the law: such
+classes arise unprompted (in 18 of 2,000 seeds under W_offer, a note on what is typical, not a grade) and grow legally
+by one-distinction births (ONE-HELD). The copying step and the block record (each distinction's parent, round and slot)
+are written into the law, and those are the scaffolds. Untested: whether such a first cover survives when folded into
+surroundings that can bind into it.
 - **The rule.** Round 1 lays a first cover on the founder's three blocks. In each later round, every knot reads the
   cover it lies in (laid in the round before, by its parent or by itself) and lays the same slots on its distinctions'
   new blocks, each distinction keeping its slot. Births are one-distinction proposals under the registered gate.
@@ -54,8 +56,8 @@ slot) are written into the law, and those are the scaffolds.
     that bind with every law needed are exactly F5's class, the referee's count); only the rate is evidence (per
     attempted sample, with the knot count supplied; a hit needs some strict split into blocks): 0.107% of samples at b = 0.3, 0.021%
     at b = 0.6. With six knots, 1 of 200,000 samples at b = 0.3 is P6 and none at b = 0.6; with seven, none in 400,000.
-  - So the first cover is a sample whose rarity is now measured: a strict tower follows from 18 of 2,000 seeds under
-    W_offer, and from at most about 0.1% of samples under W_one (A347: a sample, not a defect).
+  - So the strict first covers are possible under the law (they arise unprompted): a strict tower follows from 18 of
+    2,000 seeds under W_offer, and from at most about 0.1% of samples under W_one, a note on what is typical (A347).
 
 ## Told first covers
 
@@ -135,7 +137,7 @@ processed the complete copying trace before any extras; the earlier 26-law diffe
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt — each knot copies the cover it lies in | **Status:** Answered (refereed, confirmed with fixes) | The rule grows R^r from a connected first cover containing the founder while the gate accepts every birth (proved); a pattern-free copying law plus a rare sampled first cover grows a strict tower; the copying step and block record are written into the law |
+| This attempt — each knot copies the cover it lies in | **Status:** Answered (refereed, confirmed with fixes) | The rule grows R^r from a connected first cover containing the founder while the gate accepts every birth (proved); a pattern-free copying law plus a sampled first cover, possible under the law, grows a strict tower; the copying step and block record are written into the law |
 | Local direction — copying rules | Practically exhausted | Copying with deletion by the gate only loses laws (proved); of 139 changed local covers none became least binding |
 | Broader exploration — recursion by growth | Narrowed | A source of new laws is one proposed way beyond this deletion-only rule; copying supplies heredity, the gate supplies only deletion |
 | Long-term goal — G18 Comparing growth laws (the recursion rung) | Obstruction learned | The pattern need not be written in the rule: it sits in a sampled first cover (strict in 18 of 2,000 W_offer seeds). The copying step is a candidate law that growth has not produced; on the strict reading of the rung (A347) a tower of copies is repetition |
@@ -178,7 +180,7 @@ puts the block-majority reading inside the rule. #2 at about one in three. #3 we
 knot copies the cover it lies in grows the first cover's tower (for a connected first cover containing the founder,
 while the gate accepts every birth), and with deletion by the gate as the only change it never lays a law the first
 cover lacks. The first cover is a sample (A347); the copying step and the block record (each distinction's parent,
-round and slot) are written into the law. A pattern-free copying law plus a rare sampled first cover grows a strict
+round and slot) are written into the law. A pattern-free copying law plus a sampled first cover grows a strict
 tower, and the copying step is a candidate law for G18 that growth has not produced. On the strict reading of the rung
 (something new going up), the recursion rung is not reached by copying. Open: a source of new laws between rounds (#1),
 one proposed way beyond deletion, and the stage as the template with no copying law (#3).
@@ -195,7 +197,8 @@ statement: what is laid is fixed by the first round).
 - The first cover is a sample, not a scaffold (A347, 3 December): told (ten patterns), then picked by the gate from
   offered laws until bound (W_offer), then grown by one-distinction births with blocks read from the stage (W_one). The
   tower follows from the strict classes; under the sampled choices from 18 of 2,000 seeds (W_offer) and at most about
-  0.1% of samples (W_one): that is the sample's rarity, not a defect. Copying with deletion cannot replace it (Proposition 2). A source favouring
+  0.1% of samples (W_one): these show the strict covers are possible under the law (they arise unprompted); the rates
+  are a note on what is typical, not a grade. Copying with deletion cannot replace it (Proposition 2). A source favouring
   covers with every law needed is not enough (36 of 38 such classes are not strict once copied). The four recorded
   classes exhaust the earlier five- to eight-law census with all nine slots held; their named forms account for
   1,080 of 37,746 (2.86%) under uniform weighting of all labelled least covers of those sizes (the referee). Covers that
@@ -260,7 +263,8 @@ covers none became least binding"; "what's missing for recursion is a source of 
 one proposed way beyond this deletion-only rule". All in `docs/CORRECTIONS.md`.
 
 **Regraded on 3 December 2026 (A347).** The report above is kept as sent. Its "must be told: the first cover" counted a
-supplied first cover as a shortfall. Under A347 the first cover is a sample, judged by its rarity (18 of 2,000 seeds
-under W_offer), and only behaviour written into the law is a scaffold (here the copying step and the block record).
-The result reads: a pattern-free copying law plus a rare sampled first cover grows a strict tower, and the copying step
+supplied first cover as a shortfall. Under A347 the first cover is a sample, tested by being possible under the law
+(it arises unprompted, in 18 of 2,000 seeds under W_offer, a note on what is typical, not a grade), and only behaviour
+written into the law is a scaffold (here the copying step and the block record). The result reads: a pattern-free
+copying law plus a sampled first cover grows a strict tower, and the copying step
 is a candidate law for G18 that growth has not produced. Logged in `docs/CORRECTIONS.md`.

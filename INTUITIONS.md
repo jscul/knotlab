@@ -6279,14 +6279,16 @@ every cover stays a part of the first and the rule never lays a law the first
 cover lacks (proved); of 139 covers changed this way in the samples tried,
 none came to bind with every law needed, and whether deletion can ever give a
 strict whole stage is open. So a copying law with no pattern written into it,
-started from a rare sampled first cover, grows a strict tower: picked by the
-gate from offered laws until the founder is bound, a first cover starts one
-in 18 of 2,000 samples, and grown from one knot by births on one held
-distinction, in at most about one in a thousand of the samples tried. The
-first cover is a sample of what logic forms, not a shortfall; what is written
-into the law is the copying step and a record of each distinction's parent,
-round and place in its block, and the copying step is a law growth has not
-yet been shown to make
+started from a sampled first cover, grows a strict tower. The first cover is
+a sample of what logic forms, and in an unlimited structure anything the law
+can form occurs, so what matters is that such a cover can form, not how
+often: it does arise unprompted, picked by the gate from offered laws until
+the founder is bound in 18 of 2,000 samples, and grown from one knot by
+births on one held distinction in at most about one in a thousand. What is
+written into the law is the copying step and a record of each distinction's
+parent, round and place in its block, and the copying step is a law growth
+has not yet been shown to make. Whether a first cover handed in alone
+survives among surroundings that can bind into it has not been tested
 ([each knot copies its cover](research/COPY-COVER-20261202-001/decision.md),
 refereed).
 Letting a knot repair its copy adds laws the first cover lacked, and its

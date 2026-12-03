@@ -220,6 +220,7 @@ for p in N7 T7 P6 S6 F5 C7 P6-3 P6+; do ../../.venv/bin/python -B takeup_step.py
 ```
 
 **Regraded on 3 December 2026 (A347).** Where this record and the report as sent list what is "told", the built stage,
-the hole, the kept law and the cover tested are a sample (judged by how typical they are, not a defect); the offer pool
+the hole, the kept law and the cover tested are a sample (tested by being possible under the law, not by rarity; P6² and the others are grown legally by
+one-distinction births, ONE-HELD); the offer pool
 restricted to the hole's blocks and arm B's stop are written into the law and remain scaffolds. The verdicts stand: the
 gate alone does not carry a stage's strict pattern into a hole. Logged in `docs/CORRECTIONS.md`.

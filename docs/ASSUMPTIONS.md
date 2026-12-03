@@ -7222,19 +7222,30 @@ evidence: results and their status come from the records each entry links.
 
 - **Statement.** The recursion rung (G18) is graded on the strict reading: something new must arise going up, and a
   tower of copies of the first cover counts as repetition. What a study supplies is split in two. A supplied first cover
-  or starting stage is a **sample**: it stands for one of the structures logic forms, and is judged by how typical or
-  rare it is under a named weighting, never counted as a defect. Only behaviour written into the law (a cover pattern,
-  a copying step, a repair test, a stop that reads the majorities) counts as a **scaffold** standing in for the model.
+  or starting stage is a **sample**: it stands for one of the structures logic forms, a bootstrap for a wait no run can
+  simulate. In an unlimited structure anything the law can form occurs, so the test for a supplied start is that it is
+  **possible under the law**: it arises unprompted with nonzero frequency, or it has a legal growth. Its rarity under a
+  named weighting is recorded as a note on what is typical, never as a grade, and it is never counted as a defect. Only
+  behaviour written into the law (a cover pattern, a copying step, a repair test, a stop that reads the majorities)
+  counts as a **scaffold** standing in for the model. Open and untested: a supplied start sits alone, and whether it
+  survives when folded into surroundings that can bind into it has not been tested.
 - **Why.** The coordinator's decision of 3 December 2026, after the owner questioned why supplying something was
   treated as bad: "Everything will come from logic, right? In the theory, it's random the shapes/structures the logic
   forms, so when we supply things, we're basically mimicking that random selection and applying it." The studies from
-  `SELF-COVER-20261202-001` to `STAGE-TEMPLATE-20261202-001` had counted a told first cover as a shortfall.
+  `SELF-COVER-20261202-001` to `STAGE-TEMPLATE-20261202-001` had counted a told first cover as a shortfall. Amended the
+  same day after the owner's second question: "If we're looking at infinite permutations of infinite bindings, surely
+  eventually we'll get the right one? It's just that it's basically impossible to simulate that many cases so we need
+  to bootstrap it, right?"
 - **Rests on it.** The verdicts of those four studies as reworded: the written-rule study's cover pattern is written
   into the law (a scaffold); the copying study's copying step is a candidate law that growth has not produced, and its
   first cover a sample (A344's first part); the repair study's offer and test are written (A345); the template study's
   built stage and hole are a sample, its offer pool and arm B's stop written (A346).
 - **Challenge.** Read the rung less strictly (a tower grown by a pattern-free law from a sampled start counts as
-  recursion); or argue that a sample's weighting is itself a choice the model must make, so a rare sample is a cost.
+  recursion); argue that a sample's weighting is itself a choice the model must make, so a rare sample is a cost; or
+  fold a supplied start into surroundings that can bind into it and see whether it survives.
   Either would regrade the four studies.
 - **History.**
+  - 2026-12-03 · Amended on the coordinator's decision after the owner's second question: the test for a supplied start
+    is that it is possible under the law, not how rare it is; rarity is a note, never a grade; the untested point that
+    a supplied start sits alone added.
   - 2026-12-03 · Entered on the coordinator's decision after the owner's question.

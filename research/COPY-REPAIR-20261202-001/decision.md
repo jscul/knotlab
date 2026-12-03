@@ -127,6 +127,8 @@ during the study: the copying study's referee (no Block, narrowings).
   choices run; the counts above differ by arm (least covers 5 and 5; bound crossings 15 and 61 of 80).
 - Repair order: after all copies, parents in birth order; not varied.
 - The first cover and block record (A344): as in COPY-COVER; the starts span least, spare-law, no-tower and founder-only.
+  Since 3 December the starts count as samples, not scaffolds (A347); the repair's offer, triggers and stops are written
+  into the law and remain scaffolds (A345).
 **Basket:** `WIDENING-ROSTERS-20261125-001#1`, `LINKED-UNDER-CAP-20261126-001#1`, `TWO-RECEPTIONS-20261126-001#1`
 (none about recursion); taken: `COPY-COVER-20261202-001#1` (this study).
 **Advisor:** consulted at the close for checks and the directions above (extra-high effort); logged in

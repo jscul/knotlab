@@ -402,6 +402,7 @@ evidence: results and their status come from the records each entry links.
 | [A344](#a344--the-copying-rules-first-cover-and-block-record) | The copying rule's first cover and block record | scaffold | Assumed |
 | [A345](#a345--the-repair-rules-offer-triggers-and-stops) | The repair rule's offer, triggers and stops | scaffold | Assumed |
 | [A346](#a346--the-template-tests-built-stage-hole-pool-and-kept-law) | The template test's built stage, hole, pool and kept law | scaffold | Assumed |
+| [A347](#a347--how-the-recursion-studies-are-graded-a-supplied-start-is-a-sample-a-written-behaviour-is-a-scaffold) | How the recursion studies are graded: a supplied start is a sample, a written behaviour is a scaffold | reading | Assumed |
 
 ## Entries
 
@@ -7164,6 +7165,8 @@ evidence: results and their status come from the records each entry links.
   slot read from held pairs (for P6); a source of first covers that favours least binding ones; a rule that adds laws
   between rounds. The model is not expected to supply a told first cover; copying does not replace it.
 - **History.**
+  - 2026-12-03 · Split by A347: the first cover is a sample (judged by its rarity, not a defect); the block record,
+    written into the law, remains a scaffold.
   - 2026-12-02 · Narrowed after the study's referee (R1, confirmed with fixes): the theorem's hypotheses (the founder
     in the first cover, every birth accepted) stated at the claim; "the least" is the record used here.
   - 2026-12-02 · Entered with `COPY-COVER-20261202-001`.
@@ -7207,6 +7210,31 @@ evidence: results and their status come from the records each entry links.
   taking-up gate in place of the refusing one (the advisor's direction 1). The model is not expected to tell the hole or
   the pool.
 - **History.**
+  - 2026-12-03 · Split by A347: the built stage, the hole and the kept law are a sample; the offer pool on the hole's
+    blocks (and arm B's stop) are written into the law and remain scaffolds.
   - 2026-12-02 · Narrowed after the study's referee (R1, confirmed with fixes): the claims it rests on bounded to the
     tested schedules and conditions.
   - 2026-12-02 · Entered with `STAGE-TEMPLATE-20261202-001`.
+
+### A347 · How the recursion studies are graded: a supplied start is a sample, a written behaviour is a scaffold
+
+**Assumed** · 2026-12-03 · reading
+
+- **Statement.** The recursion rung (G18) is graded on the strict reading: something new must arise going up, and a
+  tower of copies of the first cover counts as repetition. What a study supplies is split in two. A supplied first cover
+  or starting stage is a **sample**: it stands for one of the structures logic forms, and is judged by how typical or
+  rare it is under a named weighting, never counted as a defect. Only behaviour written into the law (a cover pattern,
+  a copying step, a repair test, a stop that reads the majorities) counts as a **scaffold** standing in for the model.
+- **Why.** The coordinator's decision of 3 December 2026, after the owner questioned why supplying something was
+  treated as bad: "Everything will come from logic, right? In the theory, it's random the shapes/structures the logic
+  forms, so when we supply things, we're basically mimicking that random selection and applying it." The studies from
+  `SELF-COVER-20261202-001` to `STAGE-TEMPLATE-20261202-001` had counted a told first cover as a shortfall.
+- **Rests on it.** The verdicts of those four studies as reworded: the written-rule study's cover pattern is written
+  into the law (a scaffold); the copying study's copying step is a candidate law that growth has not produced, and its
+  first cover a sample (A344's first part); the repair study's offer and test are written (A345); the template study's
+  built stage and hole are a sample, its offer pool and arm B's stop written (A346).
+- **Challenge.** Read the rung less strictly (a tower grown by a pattern-free law from a sampled start counts as
+  recursion); or argue that a sample's weighting is itself a choice the model must make, so a rare sample is a cost.
+  Either would regrade the four studies.
+- **History.**
+  - 2026-12-03 · Entered on the coordinator's decision after the owner's question.

@@ -230,3 +230,7 @@ rests on a conclusion the referee overturned for the recorded order (Block; see 
 of one pattern" needs the cover to force not-all-equal on its block majorities; "cannot be removed" is narrowed to what
 the tested rule is given; "a count of covers laid" is an expansion depth inherited at birth; "copier" is replaced by
 "written substitution". All in `docs/CORRECTIONS.md`.
+
+**Regraded on 3 December 2026 (A347).** Under the split between samples and scaffolds, what this rule is given (the
+cover pattern, fresh shared members for each depth) is written into the law, so it remains a scaffold; the founder
+knot it starts from is a sample. The verdicts stand. Logged in `docs/CORRECTIONS.md`.

@@ -77,7 +77,7 @@ fixes from the rest of the stage.
 | A copier made by growth (A244) | **Untested in A244's form, and not found here.** No separate input meets a copier and leaves two copies (the referee). The hub's return takes no input (what returns is fixed by the stage through the offer process), leaves nothing twice (seven covers before the removal, seven after), and the place is told |
 | Repetition (A333) | Not this either: nothing regrows round by round; one filling at one layer |
 | Tower | Strict two-layer stages arise under arm B, 54 in 2,000 strict-template runs, 52 with one foreign cover; height 2 only |
-| What is told | The built stage (43 of N7²'s 49 laws, or R² less a cover), the hole and its three blocks, the offer of every triple on them, the kept law, and which cover is tested; arm B also its stop |
+| What is supplied | A sample (A347): the built stage (43 of N7²'s 49 laws, or R² less a cover), the hole, the kept law and which cover is tested. Written into the law (scaffolds): the offer of every triple on the hole's three blocks, and arm B's stop, which reads the majorities |
 
 ## Position and next directions
 
@@ -218,3 +218,8 @@ one.
 ```sh
 for p in N7 T7 P6 S6 F5 C7 P6-3 P6+; do ../../.venv/bin/python -B takeup_step.py $p; done
 ```
+
+**Regraded on 3 December 2026 (A347).** Where this record and the report as sent list what is "told", the built stage,
+the hole, the kept law and the cover tested are a sample (judged by how typical they are, not a defect); the offer pool
+restricted to the hole's blocks and arm B's stop are written into the law and remain scaffolds. The verdicts stand: the
+gate alone does not carry a stage's strict pattern into a hole. Logged in `docs/CORRECTIONS.md`.

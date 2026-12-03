@@ -116,10 +116,17 @@ a product of two choices per letter, so within it each majority has a third chil
 the iterated conjunction 0; the A and B readings also end at 0. Deletion states checked through height 4. The five-law
 class (0,3,6), (0,4,7), (0,5,8), (1,3,7), (2,4,6) and the seven-law class are computed strict through height 3 only.
 
-**Every open pattern grows at every height (the referee's).** If some group has no two laws differing only there, the
+**Every open pattern grows at every height (the referee's), for a faithful base connected by shared distinctions.**
+If some group has no two laws differing only there, the
 other two slots identify a law of P^h letter by letter. Setting that group to 0, the two identifying distinctions to 0
 and every other distinction of their groups to 1 breaks that law alone. So no law of P^h is implied by the others, and
+if P is faithful and connected by shared distinctions,
 by Lemma 1 every order connected by shared distinctions grows P^h at every height. This proves growth, not strictness.
+*Corrected 3 December 2026 (`LEAN-TOWER-20261203-001`'s referee; `docs/CORRECTIONS.md`): the paragraph first lacked
+the hypothesis now in its heading and its fourth sentence. Lemma 1 needs the final stage faithful, and "no law implied by the others" does not
+give it, since the gate also reads triples no knot holds: the four laws (0,3,6), (1,3,7), (1,4,6), (0,4,7) imply
+(1,3,6) and are refused, and adding (2,3,8) and (2,5,8) gives a connected open pattern holding all nine slots with
+four extra constrained triples. The census of this study assumed both hypotheses, so its counts stand.*
 
 ## What this does not show
 

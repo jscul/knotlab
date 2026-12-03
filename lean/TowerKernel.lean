@@ -27,8 +27,8 @@ by majority layer after layer; the top is three readings.
   `A` slot and is connected; `two_choice_towers`: every pattern of this shape with two `C` slots
   for each `A` slot qualifies (27 patterns; in 3 of them one `C` slot is held by no law, and the
   readings then include distinctions no law holds); `built_tower` and `second_class` are P6 and Q6;
-* controls: one `C` slot for each `A` slot does not bind the top, and with three no law is
-  needed at height one.
+* controls: the diagonal pattern (one `C` slot for each `A` slot, the same slot) does not bind the
+  top, and with all nine laws no law is needed at height one.
 
 The statements are proved for every height by induction; the finite inputs (a pattern binds its
 top, the counts at heights 1 to 3) are checked by `decide`.
@@ -1100,12 +1100,12 @@ theorem Q6_eq : Q6 = excl 2 2 1 := by
 
 /-! ## Controls -/
 
-/-- One `C` slot for each `A` slot: the three laws do not bind their top. -/
+/-- The diagonal pattern, one `C` slot for each `A` slot: its three laws do not bind their top. -/
 theorem one_choice_not_binding : ¬ BindsTop (fun a b => b == a) := by
   unfold BindsTop; decide
 
 /-- Three `C` slots for each `A` slot (all nine laws): the top is bound, but at height one no law is
-needed at the top; the other eight already bind it. -/
+needed at the top; any eight already bind it. -/
 theorem all_choices_binding : BindsTop (fun _ _ => true) := by
   unfold BindsTop; decide
 

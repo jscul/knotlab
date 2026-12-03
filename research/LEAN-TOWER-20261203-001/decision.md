@@ -1,56 +1,63 @@
 # The strict tower proofs, machine-checked: decision
 
-`LEAN-TOWER-20261203-001` · closed 3 December 2026 · **machine-checked** (Lean 4 kernel); referee pending.
+`LEAN-TOWER-20261203-001` · closed 3 December 2026 · **machine-checked** (Lean 4 kernel); refereed (R1: confirmed with
+fixes, no Block; folded in below and logged in `docs/CORRECTIONS.md`).
 
 ## Result
 
 The proof that the built strict tower grows from one knot and is strict at every height is accepted by the Lean 4
-kernel, with the checked statement matching the record's claims (`README.md` has the table, claim by claim). No gap
-or error was found in the published proofs. The file is
+kernel, with the checked statement matching the record's claims (`README.md` has the table, claim by claim). The
+built tower's growth and strictness arguments and the second representative's proof hold under their stated readings.
+(The referee found one older paragraph, outside this check, missing a hypothesis: ONE-HELD's "every open pattern grows
+at every height" needs a faithful base connected by shared distinctions; logged as a correction.) The file is
 [`publication/knotlab/lean/TowerKernel.lean`](../../publication/knotlab/lean/TowerKernel.lean): core Lean 4.32.2,
 no `sorry`, every theorem on the standard axioms (`propext`, `Quot.sound`, `Classical.choice`). `python3 check.py` in
 that folder compiles it and prints the axioms, in about 30 seconds.
 
 What the kernel checks, at every height, for the built tower (P6 substituted into itself; `built_tower`):
 
-- **Growth.** Every set of its laws passes the registered gate, so the gate keeps every birth of every order. From any
-  one law, births each sharing a distinction with an earlier law list the whole tower, and such a growth never stalls
-  before it is whole.
+- **Growth.** Every set of its laws passes the registered gate, so the gate keeps every birth of every order. Since the
+  pattern's laws are connected by shared slots, from any one law births each sharing a distinction with an earlier law
+  list the whole tower, and such a growth never stalls before it is whole.
 - **Strictness** (A339's strict reading). Under each upper law, its own crossing triples alone bind its reading,
   whatever the values beneath; every crossing at every layer is bound; the readings take exactly the allowed states of
   the tower below, and the top exactly the six unequal words. Every law is needed at the top.
-- **Held pairs.** Births on a held pair from one law reach exactly the laws sharing its `A` and `B` distinctions, a
-  proper part from height one.
+- **Held pairs.** Among tower-only held-pair births, the laws reachable from one founder are exactly those sharing its
+  `A` and `B` distinctions, a proper part from height one.
 
-The same holds for ONE-HELD's second six-law class (`second_class`), and the kernel goes one step beyond the record:
-**every** pattern of this shape (a law's first two distinctions take the same slot) in which each slot allows exactly
-two slots in the third group gives such a tower at every height (`two_choice_towers`, 27 patterns). 24 of them hold all
-nine slots and fall in the record's two six-law classes; in the other 3 one slot is held by no law, and their readings
-include distinctions no law holds.
+The same holds for the displayed representative of ONE-HELD's second six-law class (`second_class`). One kernel proof
+also covers all 27 patterns of this shape (a law's first two distinctions take the same slot) in which each slot allows
+exactly two slots in the third group (`two_choice_towers`), the masks of the earlier cover catalogue; the record
+already had the built and second classes at every height, and this extends its finite result for the third. In 24 of
+them (6 presentations of P6's class, 18 of the second) growth holds every input of the reading. In the other 3 a slot
+is held by no law, and the top reading uses values the grown stage does not supply (the referee: either value of an
+unheld distinction can change the top); their standing under A339's grown-stage reading is open.
 
 Three things the check makes plain:
 - **The gate is silent on this shape.** Every set of laws of the shape is faithful, whatever the pattern, so on these
   towers the registered gate permits everything and the content is in the strictness, not in the gate. The kernel's
   gate is not idle in general: it refuses the four laws meeting once (`four_meeting_once_refused`), a stage of another
   shape.
-- **Strictness in this shape is a count.** Of the 343 patterns of this shape, exactly the 27 in which each slot allows
-  two slots of the third group are strict at height one (computed, `count_check.py`, `out/count_check.json`): with one
-  choice at some slot the top is free, with three its laws are not needed. That these 27 are strict at every height is
-  in Lean; the converse at height one is computed, not in Lean. The two ends are also Lean controls: one choice at every
-  slot leaves the top free (`one_choice_not_binding`), three at every slot leave no law needed at height one
+- **Strictness in this shape is a count.** Of the 343 patterns with nonempty choices in all three rows, exactly the 27
+  in which each slot allows two slots of the third group are strict at height one (computed, `count_check.py`,
+  `out/count_check.json`; recounted by the referee, with a short proof): with one choice at some slot the top is free,
+  and in a binding pattern precisely the laws of a three-choice row are spare. That the 27 are strict at every height
+  is in Lean; the converse at height one is computed, not in Lean. Two Lean controls: the diagonal three-law pattern
+  admits an equal top (`one_choice_not_binding`), and with all nine laws no law is needed at height one
   (`all_choices_none_needed`).
 - **Shorter than the record's route.** Faithfulness of every part follows from the shape directly, without ONE-HELD's
   Lemma 1 or TAKE-UP's Theorem 3, and binding needs only the pattern's nine-value check.
 
 Not checked: ONE-HELD's Lemma 1 and Theorem 2 (held pairs and the gate exclude each other), its five- and seven-law
-classes, TAKE-UP's Theorems 3, 5 and 6 for T7 (another shape), the copying and self-cover rules, outside knots, and the
-counts 6^h and 2^h beyond height 3.
+classes, TAKE-UP's Theorems 3, 5 and 6 for T7 (another shape), the copying and self-cover rules, growth through outside
+knots, and the counts: for the built pattern Lean checks totals of 6, 36 and 216 laws with no repeats and eight laws
+for each `A` word at height three, not every height.
 
 ## Report
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt — the strict tower proofs in Lean | **Status:** Successful | Built tower and second six-law class machine-checked at every height, statement matched; no gap found |
+| This attempt — the strict tower proofs in Lean | **Status:** Successful | Built tower and second six-law class machine-checked at every height, statement matched; refereed, no Block |
 | Local direction — machine-checking the tower line | Continue | Held pairs against the gate (ONE-HELD Theorem 2) and T7's towers remain |
 | Broader exploration — growth laws (G18) | Known alternatives | Copying and self-cover rules proved by hand, not checked |
 | Long-term goal — G18 Comparing growth laws | Capability gained | The strict-tower rung now rests on a kernel-checked proof; the gate is shown silent on this shape |
@@ -83,14 +90,28 @@ checks against the code and records:
 - The advisor's "only the representatives of the 27 are proved" was wrong: `two_choice_towers` covers each pattern
   directly.
 
-**Corrections:** none. No published claim was found false; the record's held-pair clause is checked except for its
-counts beyond height 3 and its outside-knot paragraph.
+**Corrections:** two, both Narrowing, from the referee (logged 3 December): this study's own summaries worded beyond
+the Lean file in places (the 3 patterns with an unheld slot, the counts, the controls, the connectivity hypothesis,
+credit for the 27), and ONE-HELD's paragraph "Every open pattern grows at every height" lacked the hypothesis of a
+faithful base connected by shared distinctions. No Block.
 **Goals:** G18, a checkpoint row: the strict-tower rung now rests on a machine-checked proof.
-**Assumptions:** A342 and A339, history lines (the proposal's tower result and the strict reading machine-checked).
-No new entry.
-**Scaffolds:** none added. The pattern, its tower, the reading and the gate are the record's; the start is any law and
-the order any order; the theorem is stated for all of them.
+**Assumptions:** A342 and A339, history lines (the proposal's growth and gate clauses, and the strict reading,
+machine-checked; the 3 unheld-slot patterns left open under A339). No new entry.
+**Scaffolds:** none added for the built tower and the second class: the pattern, its tower, the reading and the gate are
+the record's; the start is any law and the order any connected order. The 3 patterns with an unheld slot inherit the
+record's convention of reading every slot, which supplies majority inputs no grown law holds; their result is about
+that convention until A339 decides it.
 
 Advisor: consulted once at the close (statement match and directions; logged in `docs/ADVISOR_HIVEMIND.md`). Its
-file readings were upheld by the thread's checks; its points on the gate's negative control, the local form of
-binding, the exact held-pair part and the counts were acted on before the commit.
+file readings were upheld by the thread's checks and by the referee; its points on the gate's negative control, the
+local form of binding, the exact held-pair part and the counts were acted on before the commit. Its "only the
+representatives are proved" was wrong.
+
+## Referee
+
+`referee-R1/report.md`: **confirmed with fixes, no Block**. It compiled the file and queried all 86 theorems' axioms
+(standard only), checked each definition against `read_law_sat`, `onedist.py`, `controls.py` and the proofs, recounted
+the 343 patterns with a short proof of the count, and found the 27 masks in the earlier cover catalogue. Its seven
+fixes are folded in here, in `README.md`, in A339, A342, the G18 row, lesson 12.3 and the knotlab Lean index; fix 7
+narrows ONE-HELD's "every open pattern" paragraph. Not run by it: assignments above height one, outside-knot growth,
+T7, the copying rules.

@@ -6253,8 +6253,10 @@ pattern of six laws, does so at every height (proved and checked by
 machine). The machine check also shows why: when the first two distinctions
 of every law sit in matching slots, the recorded gate keeps every set of such
 laws, and the tower is strict at every height when each slot allows exactly
-two slots of the third group (with one or three at some slot it is not, a
-computed check). From one knot, using only the tower's own laws,
+two slots of the third group (with one or three at some slot it is not
+strict at height one, a computed check). Three of these patterns leave a slot
+that no law holds, and there the top is read from values the grown stage does
+not hold, so whether they count as grown towers is open. From one knot, using only the tower's own laws,
 the recorded proposal grows no whole tower of one such pattern from three
 layers on (proved). The reason depends on the pattern: either the tower
 holds a set of laws each forced by the others, and the gate blocks it, or

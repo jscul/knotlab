@@ -1,0 +1,11027 @@
+{
+ "encoding": "A0..A2, B0..B2, C0..C2 have IDs 0..8. In words bit 0 is the first distinction. Row-mask digit i uses bit j for C slot j. Laws have ID 3i+j.",
+ "patterns": 343,
+ "omitted_empty_row_patterns_allowing_000": 169,
+ "assignments_per_pattern": 512,
+ "assignments_per_equal_top_word": 64,
+ "strict_patterns": [
+  "333",
+  "335",
+  "336",
+  "353",
+  "355",
+  "356",
+  "363",
+  "365",
+  "366",
+  "533",
+  "535",
+  "536",
+  "553",
+  "555",
+  "556",
+  "563",
+  "565",
+  "566",
+  "633",
+  "635",
+  "636",
+  "653",
+  "655",
+  "656",
+  "663",
+  "665",
+  "666"
+ ],
+ "rows": [
+  {
+   "choices per slot": "111",
+   "binds its top": false,
+   "every deletion allows 000": true,
+   "patterns": 27
+  },
+  {
+   "choices per slot": "112",
+   "binds its top": false,
+   "every deletion allows 000": true,
+   "patterns": 81
+  },
+  {
+   "choices per slot": "113",
+   "binds its top": false,
+   "every deletion allows 000": true,
+   "patterns": 27
+  },
+  {
+   "choices per slot": "122",
+   "binds its top": false,
+   "every deletion allows 000": true,
+   "patterns": 81
+  },
+  {
+   "choices per slot": "123",
+   "binds its top": false,
+   "every deletion allows 000": true,
+   "patterns": 54
+  },
+  {
+   "choices per slot": "133",
+   "binds its top": false,
+   "every deletion allows 000": true,
+   "patterns": 9
+  },
+  {
+   "choices per slot": "222",
+   "binds its top": true,
+   "every deletion allows 000": true,
+   "patterns": 27
+  },
+  {
+   "choices per slot": "223",
+   "binds its top": true,
+   "every deletion allows 000": false,
+   "patterns": 27
+  },
+  {
+   "choices per slot": "233",
+   "binds its top": true,
+   "every deletion allows 000": false,
+   "patterns": 9
+  },
+  {
+   "choices per slot": "333",
+   "binds its top": true,
+   "every deletion allows 000": false,
+   "patterns": 1
+  }
+ ],
+ "per_law": {
+  "laws_in_nonbinding_patterns": 1332,
+  "laws_with_a_deletion_witness": 1620,
+  "laws_in_binding_patterns": 432,
+  "laws_needed_in_binding_patterns": 288
+ },
+ "growth": {
+  "founders_tested": 1764,
+  "founders_reaching_all_by_one_distinction": 1467,
+  "founders_reaching_exactly_a_proper_part_by_held_pair": 1764
+ },
+ "patterns_reaching_all_by_one_distinction": 265,
+ "strict_patterns_holding_all_nine_distinctions": 24,
+ "gate_on_all_subsets": {
+  "stages": 512,
+  "satisfiable_stages": 512,
+  "held_distinctions_tested": 4032,
+  "held_pairs_tested": 14424,
+  "native_laws_tested": 2304,
+  "eligible_nonlaw_triples_tested": 28311,
+  "frozen_distinctions": 0,
+  "tied_pairs": 0,
+  "non_native_laws": 0,
+  "extra_bonds": 0
+ },
+ "four_meeting_once_control": {
+  "allowed_states": 144,
+  "held_distinctions_tested": 6,
+  "held_pairs_tested": 15,
+  "native_laws_tested": 4,
+  "eligible_nonlaw_triples_tested": 16,
+  "frozen_distinctions": [],
+  "tied_pairs": [],
+  "non_native_laws": [],
+  "extra_bonds": [
+   {
+    "distinctions": [
+     0,
+     3,
+     7
+    ],
+    "missing_words": [
+     0,
+     7
+    ]
+   },
+   {
+    "distinctions": [
+     0,
+     4,
+     6
+    ],
+    "missing_words": [
+     0,
+     7
+    ]
+   },
+   {
+    "distinctions": [
+     1,
+     3,
+     6
+    ],
+    "missing_words": [
+     0,
+     7
+    ]
+   },
+   {
+    "distinctions": [
+     1,
+     4,
+     7
+    ],
+    "missing_words": [
+     0,
+     7
+    ]
+   }
+  ]
+ },
+ "four_meeting_once_proper_subsets_tested": 15,
+ "four_meeting_once_proper_subsets_with_extra_bonds": 0,
+ "pattern_records": [
+  {
+   "row_masks": "111",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 1
+  },
+  {
+   "row_masks": "211",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "311",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "411",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "511",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "611",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    2,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "711",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "121",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "221",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "321",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "421",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "521",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "621",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "721",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "131",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "231",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "331",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "431",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "531",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "631",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "731",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "141",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "241",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "341",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "441",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "541",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "641",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "741",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "151",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "251",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "351",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "451",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "551",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "651",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "751",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "161",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    2,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "261",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "361",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "461",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "561",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "661",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "761",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "171",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "271",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "371",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "471",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "571",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "671",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "771",
+   "choice_sizes": "133",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    1,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "112",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "212",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "312",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "412",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "512",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "612",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "712",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "122",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "222",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 1
+  },
+  {
+   "row_masks": "322",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "422",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "522",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    2,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "622",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "722",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "132",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "232",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "332",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "432",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "532",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "632",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "732",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "142",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "242",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "342",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "442",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "542",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "642",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "742",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "152",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "252",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    2,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "352",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "452",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "552",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "652",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "752",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "162",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "262",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "362",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "462",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "562",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "662",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "762",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "172",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "272",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "372",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "472",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "572",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "672",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "772",
+   "choice_sizes": "133",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    1,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "113",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "213",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "313",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "413",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "513",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "613",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "713",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "123",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "223",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "323",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "423",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "523",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "623",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "723",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "133",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "233",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "333",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "433",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "533",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "633",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "733",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    3,
+    4,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    3,
+    4,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "143",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "243",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "343",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "443",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    2,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "543",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "643",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "743",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "153",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "253",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "353",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "453",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "553",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "653",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "753",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    3,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    3,
+    5,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "163",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "263",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "363",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "463",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "563",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "663",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "763",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "173",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "273",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "373",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "473",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "573",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "673",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "773",
+   "choice_sizes": "233",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    6,
+    7
+   ],
+   "laws_needed_at_top": [
+    6,
+    7
+   ],
+   "one_distinction_component_sizes": [
+    8
+   ],
+   "held_pair_component_sizes": [
+    2,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "114",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "214",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "314",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "414",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "514",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "614",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "714",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "124",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "224",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "324",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "424",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "524",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "624",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "724",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "134",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "234",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "334",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "434",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    2,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "534",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "634",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "734",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "144",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "244",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "344",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    2,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "444",
+   "choice_sizes": "111",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    1
+   ],
+   "held_C_distinctions": 1
+  },
+  {
+   "row_masks": "544",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "644",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "744",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "154",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "254",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "354",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "454",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "554",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "654",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "754",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "164",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "264",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "364",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "464",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "564",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "664",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "764",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "174",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "274",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "374",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "474",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "574",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "674",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "774",
+   "choice_sizes": "133",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    1,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "115",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "215",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "315",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "415",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "515",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "615",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "715",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "125",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "225",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    2,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "325",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "425",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "525",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "625",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "725",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "135",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "235",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "335",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "435",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "535",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "635",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "735",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    3,
+    4,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    3,
+    4,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "145",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "245",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "345",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "445",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "545",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "645",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "745",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "155",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "255",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "355",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "455",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "555",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "655",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "755",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    3,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    3,
+    5,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "165",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "265",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "365",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "465",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "565",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "665",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "765",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    4,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    4,
+    5,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "175",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "275",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "375",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "475",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "575",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "675",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "775",
+   "choice_sizes": "233",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    6,
+    8
+   ],
+   "laws_needed_at_top": [
+    6,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    8
+   ],
+   "held_pair_component_sizes": [
+    2,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "116",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    2,
+    2
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "216",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "316",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "416",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "516",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "616",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "716",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "126",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "226",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "326",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "426",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "526",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "626",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "726",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "136",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "236",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "336",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    3,
+    4,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "436",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "536",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "636",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "736",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    3,
+    4,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    3,
+    4,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "146",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    3
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "246",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "346",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "446",
+   "choice_sizes": "112",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "546",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "646",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "746",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "156",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "256",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "356",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "456",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "556",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "656",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "756",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    3,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    3,
+    5,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "166",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    1,
+    4
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "266",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "366",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "466",
+   "choice_sizes": "122",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "566",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "666",
+   "choice_sizes": "222",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    2
+   ],
+   "held_C_distinctions": 2
+  },
+  {
+   "row_masks": "766",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    4,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    4,
+    5,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "176",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "276",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "376",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "476",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "576",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "676",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "776",
+   "choice_sizes": "233",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    7,
+    8
+   ],
+   "laws_needed_at_top": [
+    7,
+    8
+   ],
+   "one_distinction_component_sizes": [
+    8
+   ],
+   "held_pair_component_sizes": [
+    2,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "117",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "217",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "317",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "417",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "517",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "617",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "717",
+   "choice_sizes": "133",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    1,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "127",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "227",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "327",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "427",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "527",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "627",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "727",
+   "choice_sizes": "133",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    1,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "137",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "237",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "337",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "437",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "537",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "637",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "737",
+   "choice_sizes": "233",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    3,
+    4
+   ],
+   "laws_needed_at_top": [
+    3,
+    4
+   ],
+   "one_distinction_component_sizes": [
+    8
+   ],
+   "held_pair_component_sizes": [
+    2,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "147",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "247",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "347",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "447",
+   "choice_sizes": "113",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    5
+   ],
+   "held_pair_component_sizes": [
+    1,
+    1,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "547",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "647",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "747",
+   "choice_sizes": "133",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    1,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "157",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "257",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "357",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "457",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "557",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "657",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "757",
+   "choice_sizes": "233",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    3,
+    5
+   ],
+   "laws_needed_at_top": [
+    3,
+    5
+   ],
+   "one_distinction_component_sizes": [
+    8
+   ],
+   "held_pair_component_sizes": [
+    2,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "167",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "267",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "367",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "laws_needed_at_top": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "467",
+   "choice_sizes": "123",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    6
+   ],
+   "held_pair_component_sizes": [
+    1,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "567",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "laws_needed_at_top": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "667",
+   "choice_sizes": "223",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "laws_needed_at_top": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    2,
+    2,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "767",
+   "choice_sizes": "233",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    4,
+    5
+   ],
+   "laws_needed_at_top": [
+    4,
+    5
+   ],
+   "one_distinction_component_sizes": [
+    8
+   ],
+   "held_pair_component_sizes": [
+    2,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "177",
+   "choice_sizes": "133",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    1,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "277",
+   "choice_sizes": "133",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    1,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "377",
+   "choice_sizes": "233",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    1
+   ],
+   "laws_needed_at_top": [
+    0,
+    1
+   ],
+   "one_distinction_component_sizes": [
+    8
+   ],
+   "held_pair_component_sizes": [
+    2,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "477",
+   "choice_sizes": "133",
+   "top_words": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "deletion_allows_000": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "laws_needed_at_top": null,
+   "one_distinction_component_sizes": [
+    7
+   ],
+   "held_pair_component_sizes": [
+    1,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "577",
+   "choice_sizes": "233",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    0,
+    2
+   ],
+   "laws_needed_at_top": [
+    0,
+    2
+   ],
+   "one_distinction_component_sizes": [
+    8
+   ],
+   "held_pair_component_sizes": [
+    2,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "677",
+   "choice_sizes": "233",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [
+    1,
+    2
+   ],
+   "laws_needed_at_top": [
+    1,
+    2
+   ],
+   "one_distinction_component_sizes": [
+    8
+   ],
+   "held_pair_component_sizes": [
+    2,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  },
+  {
+   "row_masks": "777",
+   "choice_sizes": "333",
+   "top_words": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "deletion_allows_000": [],
+   "laws_needed_at_top": [],
+   "one_distinction_component_sizes": [
+    9
+   ],
+   "held_pair_component_sizes": [
+    3,
+    3,
+    3
+   ],
+   "held_C_distinctions": 3
+  }
+ ]
+}

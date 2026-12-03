@@ -1,0 +1,312 @@
+{
+  "counts": {
+    "break": 216,
+    "harmless": 61713,
+    "refused": 23067,
+    "swap": 108
+  },
+  "direct_SAT_gate_controls": [
+    {
+      "gate": "kept",
+      "knot": [
+        0,
+        9,
+        20
+      ],
+      "refusal_assignment": []
+    },
+    {
+      "gate": "kept",
+      "knot": [
+        0,
+        9,
+        24
+      ],
+      "refusal_assignment": []
+    },
+    {
+      "gate": "kept",
+      "knot": [
+        0,
+        18,
+        22
+      ],
+      "refusal_assignment": []
+    },
+    {
+      "gate": "bond of another shape",
+      "knot": [
+        0,
+        18,
+        19
+      ],
+      "refusal_assignment": [
+        -1,
+        7,
+        16
+      ]
+    },
+    {
+      "gate": "bond of another shape",
+      "knot": [
+        0,
+        1,
+        9
+      ],
+      "refusal_assignment": [
+        -10,
+        -1,
+        11
+      ]
+    },
+    {
+      "gate": "kept",
+      "knot": [
+        0,
+        10,
+        21
+      ],
+      "refusal_assignment": []
+    },
+    {
+      "gate": "bond of another shape",
+      "knot": [
+        18,
+        19,
+        20
+      ],
+      "refusal_assignment": [
+        -21,
+        1,
+        10
+      ]
+    },
+    {
+      "gate": "kept",
+      "knot": [
+        0,
+        1,
+        2
+      ],
+      "refusal_assignment": []
+    }
+  ],
+  "height_four_gate_for_kept_height_three": {
+    "bond of another shape": 216,
+    "kept": 61821
+  },
+  "height_four_spare_laws": {
+    "deletion_partition": {
+      "SAT_queries": 235,
+      "canonical_classes_with_at_least_three_distinctions": [
+        [
+          0,
+          81,
+          162,
+          164
+        ],
+        [
+          163,
+          165,
+          166,
+          171,
+          172,
+          174,
+          175,
+          189,
+          190,
+          192,
+          193,
+          198,
+          199,
+          201,
+          202
+        ]
+      ],
+      "partition_refinements": 121
+    },
+    "discrepancies_from_embedded_height_three_spares": [],
+    "embeddings_passing_height_four_gate": 61821,
+    "logical_implication_SAT_queries": 216,
+    "spare_law_counts": {
+      "0": 61713,
+      "2": 108
+    },
+    "tower_laws_logically_implied_by_the_rest": []
+  },
+  "height_three_gate": {
+    "bond of another shape": 21879,
+    "kept": 62037,
+    "tied pair": 1188
+  },
+  "peak_RSS_KiB": 57896,
+  "population": 85104,
+  "prediction_disagreements": {
+    "break": [],
+    "harmless": [],
+    "refused": [],
+    "swap": []
+  },
+  "predictions": {
+    "break": 216,
+    "harmless": 61713,
+    "refused": 23067,
+    "swap": 108
+  },
+  "raw_replay": {
+    "files": {
+      "h3_break_a.jsonl": {
+        "break": 108
+      },
+      "h3_break_b.jsonl": {
+        "break": 108
+      },
+      "h3_other_a.jsonl": {
+        "harmless": 111,
+        "refused": 39
+      },
+      "h3_other_b.jsonl": {
+        "harmless": 102,
+        "refused": 48
+      },
+      "h3_swap.jsonl": {
+        "swap": 108
+      }
+    },
+    "matched_rows": 624,
+    "sample_draws": 300,
+    "sample_population": 84780,
+    "seed": 20261203
+  },
+  "seconds": 2.691,
+  "spare_law_counts_for_kept_height_three": {
+    "0": 61929,
+    "2": 108
+  },
+  "spare_law_deletion_partition": {
+    "SAT_queries": 85,
+    "canonical_classes_with_at_least_three_distinctions": [
+      [
+        0,
+        27,
+        54,
+        56
+      ],
+      [
+        55,
+        57,
+        58,
+        63,
+        64,
+        66,
+        67
+      ]
+    ],
+    "partition_refinements": 36
+  },
+  "symmetry_classes": 103,
+  "targeted_strata": {
+    "AAA": {
+      "harmless": 2925
+    },
+    "AAB": {
+      "harmless": 8775,
+      "refused": 702
+    },
+    "AAC": {
+      "harmless": 9477
+    },
+    "ABB": {
+      "harmless": 8775,
+      "refused": 702
+    },
+    "ABC": {
+      "harmless": 18954
+    },
+    "ABC, matched A/B pair, outside choices at letters 1": {
+      "harmless": 108
+    },
+    "ABC, matched A/B pair, outside choices at letters 12": {
+      "harmless": 54
+    },
+    "ABC, matched A/B pair, outside choices at letters 123": {
+      "harmless": 27
+    },
+    "ABC, matched A/B pair, outside choices at letters 13": {
+      "harmless": 54
+    },
+    "ABC, matched A/B pair, outside choices at letters 2": {
+      "harmless": 108
+    },
+    "ABC, matched A/B pair, outside choices at letters 23": {
+      "harmless": 54
+    },
+    "ABC, matched A/B pair, outside choices at letters 3": {
+      "swap": 108
+    },
+    "ACC, 1 common A/B pairs, uses one: False": {
+      "refused": 2808
+    },
+    "ACC, 1 common A/B pairs, uses one: True": {
+      "break": 108
+    },
+    "ACC, 2 common A/B pairs, uses one: False": {
+      "refused": 4050
+    },
+    "ACC, 2 common A/B pairs, uses one: True": {
+      "refused": 324
+    },
+    "ACC, 4 common A/B pairs, uses one: False": {
+      "refused": 1863
+    },
+    "ACC, 4 common A/B pairs, uses one: True": {
+      "refused": 324
+    },
+    "BBB": {
+      "harmless": 2925
+    },
+    "BBC": {
+      "harmless": 9477
+    },
+    "BCC, 1 common A/B pairs, uses one: False": {
+      "refused": 2808
+    },
+    "BCC, 1 common A/B pairs, uses one: True": {
+      "break": 108
+    },
+    "BCC, 2 common A/B pairs, uses one: False": {
+      "refused": 4050
+    },
+    "BCC, 2 common A/B pairs, uses one: True": {
+      "refused": 324
+    },
+    "BCC, 4 common A/B pairs, uses one: False": {
+      "refused": 1863
+    },
+    "BCC, 4 common A/B pairs, uses one: True": {
+      "refused": 324
+    },
+    "CCC": {
+      "refused": 2925
+    },
+    "one substituted distinction from a predicted special": {
+      "harmless": 26973,
+      "refused": 17748
+    }
+  },
+  "thinned_cores": {
+    "bound crossings at layer 1": 7776,
+    "bound crossings at layer 2": 1296,
+    "cores through the gate": 216,
+    "strict cores with the outside knot": 216,
+    "two-law deletions allowing a top-000 state": 108
+  },
+  "truth_table_control": {
+    "added_knots": 78,
+    "gate_reasons": {
+      "bond of another shape": 25,
+      "kept": 53
+    },
+    "tower_states": 126
+  }
+}

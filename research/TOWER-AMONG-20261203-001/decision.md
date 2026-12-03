@@ -198,3 +198,72 @@ permutation (different blocks); and two groups shared (`run_b.py`, `batch_b.py`;
 - `TAKE-UP-20261202-001` (the laying rule, A340), `HELD-TIE-20261203-001` and `THIN-TIE-20261203-001` (written joining and
   thinning). `GENERATORS-20261120-001` (B221, "one bit crosses" between patterns sharing a distinction): two towers sharing
   a group pass exactly the shared group's readings, one at the top.
+
+## Intuitions (links, not evidence)
+
+- **A majority needs two of three.** A knot that takes a law's place is the third module of a majority vote (the
+  literature's triple modular redundancy, von Neumann 1956): once all three members of a block are forced, any one forcing
+  can fail. The cheapest test is the one run: exactly the knots that complete a block two of whose members the pair
+  already forces.
+- **First come, first kept.** The refused sets for a bond of another shape are closed upward (a larger stage keeps the
+  missing words), so the gate keeps an order-dependent maximal set, as a greedy choice does in an independence system:
+  which of two incompatible knots survives is decided by arrival alone.
+- **Only the separator's readings cross.** W_AB = F is the word-set form of conditional independence given a separator
+  (the literature's Markov property): the shared group's readings are a sufficient summary of it exactly when both towers
+  read it by the same blocks.
+- **The surroundings compute a reading.** NAE(x,y,o), NAE(x,z,o), NAE(y,z,o) hold exactly when o is the opposite of
+  maj(x, y, z), the literature's majority gadget from not-all-equal clauses; a knot on three such outputs is a knot on
+  readings. That is how surroundings can lay a knot one layer up.
+
+## Position and next directions
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt — the strict tower among outside knots; two touching towers | **Status:** Successful (referee pending) | Exact rule for every single knot (refused, harmless, takes a law's place, cannot be held with the next layer), checked one height up; rates under two weightings; outside knots can lay a knot on the readings; two towers sharing a group pass exactly the shared readings |
+| Local direction — a tower beside surroundings | Continue | The surroundings can compute and bind readings through the gate (the ten-knot stage): the next layer can come from outside the tower |
+| Broader exploration — growth laws for towers (G18) | Known alternatives | The laying rule heals only implied knots of the law's shape (13 of 349, 0 of 41); signed laying and growth with no "before" untested |
+| Long-term goal — G18 Comparing growth laws (the recursion rung, A339, A347) | Capability gained | A347's open clause tested for the strict tower; a knot one layer up laid by outside knots, every birth through the gate, as a built sample |
+
+The ten-knot stage is a built sample: its rate under the weightings was not measured and no sampled stage formed it. The
+rates of loss are about the order of arrival and the weighting; the rules are about P6 and S6 only (a cover in which no
+two laws share two slots gives Lemma T nothing to act on, and none was read).
+
+**Next step:** Research directions — selected: #1
+
+The directions are the advisor's (Fable 5.2 at extra-high effort, at the close; `docs/ADVISOR_HIVEMIND.md`), with my
+checks after the table.
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | A reading held as a distinction: surroundings that compute and bind the tower's readings | 3/3 — a next layer made from outside | 3/3 — first step run | Three knots on an A, a B and a C block (done: kept, kept, refused), the ten-knot stage (done: binds); then a whole crossing (A, B, C) held, sampled rates under W_one/W_pair → stop when the C block's obstacle is settled and a rate is measured | Selected · started |
+| 2 | Laying extended to signed knots, as a rival law | 2/3 — a law that keeps towers among surroundings | 3/3 — rows exist | `why_refused` on the 865 knots refused beside the tower; the 390 lost samples with bonds of another shape laid → stop after those rows and direction 1's stages under it | Alternative · awaiting go-ahead |
+| 3 | No "before": tower and outside births from one knot | 2/3 — removes the order scaffold | 3/3 — code exists | Predict the loss rate from Lemma T, run heights 1 and 2 under two birth orders → stop when prediction matches or an unlisted loss appears | Alternative · awaiting go-ahead |
+| 4 | Towers beneath a stage not of three groups (three towers pairwise sharing groups; a weave's least part) | 2/3 | 2/3 | Three towers each sharing a group with the other two, mixed roles → stop at the first bond among three covers, or the weave part passes | Alternative · deferred |
+| 5 | Leftovers (lower layers at heights 3 and 4, S6 height 2 under (2,5,8), row 3866's core, a control that can fail) | 1/3 | 3/3 | Read them → stop when read | Alternative · deferred |
+
+- **#1** moves G18 and the recursion rung: if surroundings can hold a whole crossing's readings, the layer above is
+  made of knots the gate reads, not of blocks an observer chose. Checked: the first step ran here and came out as the
+  advisor predicted (A and B blocks kept, C block refused by Lemma T; the ten knots bind (A0, A1, B2) to the six
+  not-all-equal words, every prefix through the gate). Main uncertainty: a C block cannot hold its reading this way
+  beside the tower, so a whole crossing may need another construction or the laying of signed knots (#2). Bound: small
+  exact stages first, then about 1,000 samples.
+- **#2**: the advisor predicts all 390 lost samples complete under signed laying (unchecked); a laid knot is never needed
+  (TAKE-UP), so it is a law for keeping towers, not for strictness.
+- **#3**: checked the advisor's figure: in the during census 25 of 36 C pairs are kept and then stop a law (16 and 9).
+- **#4**: the advisor's argument that towers beneath any stage read exactly its states (constant lift) is unchecked.
+- Not recommended by the advisor, and I agree on the record: the laying rule alone (13 of 349, 0 of 41); iterating
+  "takes a law's place" (those knots are of the tower's own shape and the law never removes a knot); the C-block
+  minority slot as a second channel between towers (none at the top under different blocks; the knot that would force it
+  is refused).
+
+**Corrections:** none (no published claim was changed; the draft's "readings never change" was narrowed before it was
+published).
+**Goals:** G18 checkpoint row added (Capability gained); G17 named for two towers that touch (B221 not yet tested:
+nothing here makes two distinctions one).
+**Assumptions:** A354 entered (this study's start, weightings, order of arrival and readings; scaffold); A347's history
+records its open clause tested for the strict tower.
+**Scaffolds:** the tower's copy (tested: S6 under all six copies), outside knots before the layer (tested: during it; the
+rates are about this), W_one(b)/W_pair(b) with b and k (tested: both, two b, five k, one batch; rates only), the tower's
+written next layer and cadence (tested: three cadences, no difference), the refusing gate (tested: the laying rule),
+"takes a law's place" by thinning tower laws first (a reading), the identification of a shared group (tested: three);
+none is expected to stay in the model; the order of arrival is the one the results depend on.

@@ -410,6 +410,7 @@ evidence: results and their status come from the records each entry links.
 | [A352](#a352--the-thinning-rule-drop-spare-knots-that-free-no-crossing-and-are-not-forced) | The thinning rule: drop spare knots that free no crossing and are not forced | scaffold | Assumed |
 | [A353](#a353--hintons-count-read-from-steps-the-source-the-step-and-the-weighting-of-rows) | Hinton's count read from steps: the source, the step and the weighting of rows | scaffold | Assumed |
 | [A354](#a354--the-tower-among-outside-knots-studys-start-weightings-order-of-arrival-and-readings) | The tower-among-outside-knots study's start, weightings, order of arrival and readings | scaffold | Assumed |
+| [A355](#a355--the-check-from-above-its-bound-and-the-pieces-of-the-study-that-tests-it) | The check from above, its bound, and the pieces of the study that tests it | scaffold | Assumed |
 
 ## Entries
 
@@ -7458,3 +7459,37 @@ evidence: results and their status come from the records each entry links.
     held distinction; the identification of a shared group decides what crosses at the top (26 joint words under one
     map that reverses C letters, 36 under the five random maps sampled).
   - 2026-12-03 · Entered with `TOWER-AMONG-20261203-001`.
+
+### A355 · The check from above, its bound, and the pieces of the study that tests it
+
+**Assumed** · 2026-12-03 · scaffold
+
+- **Statement.** `CHECK-ABOVE-20261203-001` grows P6's height-2 layer under a check read one layer up, with these
+  pieces written into the study. The **check** (the law under test, written by us): a birth is refused when some state
+  P6 allows would no longer be realised below (no state of the stage has those block majorities); read with every
+  realisation counted (the advisor's form) or with a **bound k**, counting only realisations in which at most k blocks
+  are not constant (k = 0 to 4; at k = 0 it refuses exactly the knots off the crossings' blocks, a fixed list). The
+  **stop**: finished when every crossing is bound, so that the readings take exactly P6's states. The registered gate
+  (A342's) read after every birth or every two. **Births**: held-pair (A342's rival), on one held distinction (A342) or
+  on any knot, from the 729 triples with one distinction in each group (or HELD-TIE's 648). **Weightings**: even over
+  the legal births, or a knot off the crossings' blocks with chance q (0.5, 0.1, 0). The founder (0, 9, 18) or one drawn
+  per run. **Thinning** after a finish: drop a knot while the rest binds every crossing and passes the gate (six
+  orders). The second height: births on any knot beneath a finished layer under the gate and the check at k = 0,
+  thinned in passes.
+- **Why.** The advisor's direction 1 at the programme stock-take of 3 December 2026 ("the gate carried through the
+  reading"), picked by the coordinator; the bound is the advisor's mid-study proposal after the check as proposed let 1
+  run of 112 finish. The owner, 3 December 2026: "It's okay for us to write rules ... We're in an exploratory phase".
+- **Rests on it.** The study's verdicts ([decision](../research/CHECK-ABOVE-20261203-001/decision.md)): as proposed
+  the check lets almost no run finish; bounded, it lets layers finish by themselves, and 88 finished layers thin to
+  strict layers of 30 to 40 knots, all different; no second height finished in 50 runs.
+- **Challenge.** Swapped in the study: births (three rules), pool (two), the gate (registered, none, with a look-ahead,
+  and the control with no check), cadence (one or two births per reading), weighting (even, q = 0.5, 0.1, 0), founder
+  (fixed, drawn from all knots, drawn on a crossing), the bound (k = 0 to 4 and unbounded), the thinning order (six).
+  The unbounded check fails under every choice, but so does the gate alone under even drawing. At k = 0 the result is
+  about the fixed list (the control with crossing knots first binds as often); at k ≥ 1 the check reads the stage and
+  does work. Strictness after thinning is close to forced for crossing knots by the thinning rule (the advisor, by
+  hand), so it is about the thinning, not the model. Further: a law that sets its own bound; the second height with
+  retry inside pairs of crossings; deaths in place of thinning; a sampled layer above in place of P6. The model is not
+  expected to keep the written bound, the stop as written, or the thinning.
+- **History.**
+  - 2026-12-03 · Entered with `CHECK-ABOVE-20261203-001`.

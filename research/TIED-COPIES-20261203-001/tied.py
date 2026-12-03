@@ -13,7 +13,7 @@ Readings of a stage:
 - strict: all three;
 - need set of a bound fact (a crossing or the top): the knots whose removal alone unbinds it;
 - the work graph: knots joined when they lie in one need set of a crossing (the top left out); its components are the
-  groups that do their work apart (the primary reading of "stands apart", A348).
+  groups that do their work apart (the work reading of "stands apart", a second choice beside A348's one-way reading).
 """
 import sys, itertools
 from pathlib import Path

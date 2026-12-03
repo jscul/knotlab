@@ -1,0 +1,26 @@
+# Slot colourings and plain-copy splits
+
+The independent replay confirmed all 280 oriented parts tested by the slot-colouring table, including every recorded colouring. The count of parts with a colouring is 6 for P6, 6 for S6, 8 for F5 and 3 for C7. The corresponding two-way split counts are 3, 3, 1 and 0. Exact allowed-state projections give 6, 5, 9 and 7 two-way splits at height 1, and 6, 5, 1 and 0 at plain height 2. Each height includes all 140 splits across the four first covers.
+
+## The three additional plain P6 splits
+
+Each P6 first-cover pair has the same first two slots and two different third slots. In each of the three additional two-way splits, exactly one pair is split. Its two third slots are held on opposite sides and neither is shared across the split. Given any allowed state on either side, extend it into the split pair's other copy by keeping the first two blocks and copying the whole word from its third block to the other copy's third block. The receiving third block is private to the side being extended into. Where the other pairs also use that block, assign their first two blocks opposite constants. Those blocks are private to their respective pairs and can be set freely. This works in either direction and at every height of the plain tower. Proposition 7 uses the same argument for a single copy. It needs one direction only, so only the receiving third block must be private to the rest. Other pairs may hold it and are satisfied regardless of its word.
+
+The same condition generalizes to a split with several divided pairs. To extend into the rest, each divided pair asks to copy its third word to its partner's third block. If the destination is shared, the part can force its partner to require a word opposite to the value already given to the destination. If two requests have different source blocks and the same private destination, the part can force the requests to disagree. For either witness, equal constant first and second blocks force the opposite constant throughout their third block, since every suffix in the third group occurs in a knot. The other pairs can use opposite first and second constants. These are the only obstructions to copying the words and finishing all undivided pairs with opposite constants. This criterion agreed with each direction of every plain P6 and S6 split at heights 1 and 2.
+
+## Limits of the two arguments
+
+Lemma 6 establishes the extension and need-set claims as stated. For the need-set claim, the particular crossing must read only distinctions under slots held by the chosen part. To derive the work-reading separation for all pairs, each listed crossing must have that property for one pair. A crossing outside the declared class does not affect the allowed-state extension claim.
+
+The sentence after the lemma that specifies a joining knot with its first two slots from different pairs needs a distinction about the part being read. If a part contains all knots with a given first-two-slot pair, the other pairs can use opposite constants even when a knot uses a new third slot. If the part consists of knots descending from the first-cover laws only, outside knots with those same first two slots can restrict it. The control adds two knots per pair with an otherwise unused third slot of that pair. Within each pair set the first two blocks' values at matching indices opposite, so the original pair accepts. The two added knots can then require opposite values of the same third distinction. The replay verifies the restriction for all three original pair parts. The control adds to a strict plain stage, so the added knots cannot be needed at its top. It makes no claim about the strict, gate-passing case.
+
+The five paired resamples recorded in `apart.json` each restrict at least one tied copy. They restrict both in three of five samples, and eight of ten tied copies in total. Source row 5 leaves the copy under `(0,3,7)` unrestricted. Source row 6 leaves the copy under `(0,3,6)` unrestricted. All three pairs remain two-way in every recorded sample. Among the 96 joined copy projections, 46 are unrestricted, all among the 52 complete copies. None has an outside autarky. Every partner copy is a subset of the corresponding plain mirror, including for the six complete copies that are restricted. The partner renaming can satisfy the partner, while the joined knots still have to be satisfied.
+
+The replay used direct truth tables at height 1, elimination of hidden distinctions by resolution and both implication checks at height 2, and an independent assumption-based truth-set check for all height-2 cuts with at most 12 shared distinctions. It recomputed all recorded named splits and compared all joined copy projections and outside autarkies. Editing, additional heights and new random draws were outside this replay. Run from the repository root with a single process and a 1.5 GiB address-space cap.
+
+```bash
+ulimit -v 1572864
+OMP_NUM_THREADS=1 .venv/bin/python -B research/TIED-COPIES-20261203-001/referee-R1/slots_replay.py
+```
+
+The timed pilot using `--pilot` took 0.34 s and peaked at 33,816 KiB. The full run took 0.57 s and peaked at 34,080 KiB. Its JSON includes the input digests and an independently generated witness for each supported part.

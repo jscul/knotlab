@@ -1,0 +1,418 @@
+{
+  "gate": {
+    "stages": 1024,
+    "renamings": 1024,
+    "outcomes": {
+      "faithful": 261,
+      "unexpected triple relation": 372,
+      "tied pair": 390,
+      "no allowed state": 1
+    },
+    "examples": {
+      "faithful": [],
+      "unexpected triple relation": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "tied pair": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "no allowed state": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  "plain towers": [
+    {
+      "cover": "P6",
+      "height": 1,
+      "knots": 6,
+      "work groups": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reading seconds": 0.00017,
+      "gate seconds": 0.0001
+    },
+    {
+      "cover": "P6",
+      "height": 2,
+      "knots": 36,
+      "work groups": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "reading seconds": 0.00099,
+      "gate seconds": 0.00116
+    },
+    {
+      "cover": "P6",
+      "height": 3,
+      "knots": 216,
+      "work groups": [
+        36,
+        36,
+        36,
+        36,
+        36,
+        36
+      ],
+      "reading seconds": 0.0285,
+      "gate seconds": 0.02539
+    },
+    {
+      "cover": "S6",
+      "height": 1,
+      "knots": 6,
+      "work groups": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reading seconds": 0.00017,
+      "gate seconds": 0.0001
+    },
+    {
+      "cover": "S6",
+      "height": 2,
+      "knots": 36,
+      "work groups": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "reading seconds": 0.00109,
+      "gate seconds": 0.00117
+    },
+    {
+      "cover": "S6",
+      "height": 3,
+      "knots": 216,
+      "work groups": [
+        36,
+        36,
+        36,
+        36,
+        36,
+        36
+      ],
+      "reading seconds": 0.02004,
+      "gate seconds": 0.02495
+    },
+    {
+      "cover": "F5",
+      "height": 1,
+      "knots": 5,
+      "work groups": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reading seconds": 0.00017,
+      "gate seconds": 0.00012
+    },
+    {
+      "cover": "F5",
+      "height": 2,
+      "knots": 25,
+      "work groups": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "reading seconds": 0.00084,
+      "gate seconds": 0.00106
+    },
+    {
+      "cover": "F5",
+      "height": 3,
+      "knots": 125,
+      "work groups": [
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "reading seconds": 0.02876,
+      "gate seconds": 0.02093
+    },
+    {
+      "cover": "C7",
+      "height": 1,
+      "knots": 7,
+      "work groups": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reading seconds": 0.00015,
+      "gate seconds": 0.0001
+    },
+    {
+      "cover": "C7",
+      "height": 2,
+      "knots": 49,
+      "work groups": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "reading seconds": 0.00147,
+      "gate seconds": 0.00102
+    },
+    {
+      "cover": "C7",
+      "height": 3,
+      "knots": 343,
+      "work groups": [
+        49,
+        49,
+        49,
+        49,
+        49,
+        49,
+        49
+      ],
+      "reading seconds": 0.16195,
+      "gate seconds": 0.02188
+    }
+  ],
+  "first cover readings": {
+    "P6": {
+      "compressed assignments": 512,
+      "knots": 6,
+      "readings": 1,
+      "deletion comparisons": 6,
+      "strict": true,
+      "top words": 6,
+      "work groups": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "S6": {
+      "compressed assignments": 512,
+      "knots": 6,
+      "readings": 1,
+      "deletion comparisons": 6,
+      "strict": true,
+      "top words": 6,
+      "work groups": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "F5": {
+      "compressed assignments": 512,
+      "knots": 5,
+      "readings": 1,
+      "deletion comparisons": 5,
+      "strict": true,
+      "top words": 6,
+      "work groups": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "C7": {
+      "compressed assignments": 512,
+      "knots": 7,
+      "readings": 1,
+      "deletion comparisons": 7,
+      "strict": true,
+      "top words": 6,
+      "work groups": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "part projections": {
+    "shared restrictions in one direction": {
+      "shared": 3,
+      "S states on I": 6,
+      "T states on I": 8,
+      "T does not reach S": true,
+      "S does not reach T": false,
+      "two-way": false
+    },
+    "no shared distinctions": {
+      "shared": 0,
+      "S states on I": 1,
+      "T states on I": 1,
+      "T does not reach S": true,
+      "S does not reach T": true,
+      "two-way": true
+    },
+    "plain copies sharing two blocks": {
+      "shared": 6,
+      "S states on I": 46,
+      "T states on I": 46,
+      "T does not reach S": true,
+      "S does not reach T": true,
+      "two-way": true
+    }
+  },
+  "height 2 readings": {
+    "two plain copies sharing two blocks": {
+      "compressed assignments": 131072,
+      "knots": 12,
+      "readings": 7,
+      "deletion comparisons": 84,
+      "strict": false,
+      "top words": 8,
+      "work groups": [
+        6,
+        6
+      ]
+    },
+    "the same two copies with one knot removed": {
+      "compressed assignments": 131072,
+      "knots": 11,
+      "readings": 7,
+      "deletion comparisons": 77,
+      "strict": false,
+      "top words": 8,
+      "work groups": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        6
+      ]
+    }
+  },
+  "pilot": false,
+  "elapsed seconds": 1.12498,
+  "peak resident KiB": 27864,
+  "memory cap KiB": 2343750,
+  "numerical threads": 1,
+  "reader SHA-256": "190e02f40c3f00fdda4bc9b6e921a3a09cbb024cb3687c4390ba74cfcc84a927",
+  "gate comparison": "Enumerated assignments, including every word of every held triple",
+  "reader comparison": "Enumerated allowed assignments and assignments violating exactly one knot"
+}

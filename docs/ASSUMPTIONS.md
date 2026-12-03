@@ -7262,21 +7262,26 @@ evidence: results and their status come from the records each entry links.
 - **Statement.** In `TIED-COPIES-20261203-001`, a part of a stage **stands apart** when the rest never restricts it
   (every state the part allows on its own distinctions extends to a state of the whole stage) and it is closed under
   growth (a set of knots with everything later laid beneath them), read on the copies and pairs of copies under the
-  first cover's laws. "No part stands apart" means there is no such part. This is the invariant subspace problem's
-  notion carried over: a part the limit rule never moves out of; relations have no direction, so "the rest never
-  restricts it" is the reading that carries.
+  first cover's laws. "No part stands apart" means there is no such part. It is the study's one-way analogy of the
+  invariant subspace problem's notion (a part the rule never moves out of), not that notion: allowed states cannot see
+  direction, and a finite extension leaves closure in the limit open.
 - **Why.** The coordinator asked the thread to choose the notion (3 December 2026); chosen after the advisor's review.
   Without "closed under growth" every stage the registered gate accepts has such a part, each single knot, by the
-  gate's own faithfulness (the study's Proposition 1), the finite counterpart of an eigenvector.
-- **Rests on it.** The study's verdict that a part stands apart in every strict stage found, including the 16 strict,
-  gate-passing height-2 stages where no group does its binding alone ([decision](../research/TIED-COPIES-20261203-001/decision.md)).
+  gate's own faithfulness (the study's Proposition 1), the counterpart of an eigenvector on a nonzero
+  finite-dimensional complex space.
+- **Rests on it.** The study's verdict that a part stands apart in every strict stage read, including all 546 strict,
+  gate-passing height-2 stages with a knot joining two pairs and the 16 of them where no group does its binding alone
+  ([decision](../research/TIED-COPIES-20261203-001/decision.md)).
 - **Challenge.** Tested in the study under three other choices: the same on any part (a part always stands apart,
-  proved); two-way, neither side restricting the other (P6's and S6's pairs stand apart whenever every knot descends
-  from one first-cover law; no copy or pair does in the 16 joined stages); the work reading, the groups of knots that
-  share the need set of a crossing (one group in the 16 joined stages, and in 5 of them one height up). So "no part
-  stands apart" is about the reading, not yet about the model. Further: parts as the sub-towers under deeper knots; a
-  reading by weights of states instead of which states occur.
+  proved); two-way, neither side restricting the other (P6's and S6's enlarged pairs stand apart whenever no knot joins
+  two pairs; no copy or pair does in the 16 joined stages); the work reading, the groups of knots that share the need
+  set of a crossing (one group in the 16 joined stages, and in 5 of them one height up). So "no part stands apart" is
+  about the reading, not yet about the model. The identity and the exchange of two coordinates allow the same states
+  but disagree about invariance (the study's referee), so a reading that sees direction, or weights of states, could
+  differ. Further: parts as the sub-towers under deeper knots.
 - **History.**
+  - 2026-12-03 · Reworded after the study's referee (R1, confirmed with fixes): called the study's one-way analogy,
+    not the paper's notion; the 546 stages read; the enlarged pairs.
   - 2026-12-03 · Entered with `TIED-COPIES-20261203-001`.
 
 ### A349 · The tied-copies study's tie rules, weightings and next-height rules
@@ -7293,11 +7298,14 @@ evidence: results and their status come from the records each entry links.
 - **Why.** The least changes that tie copies while keeping every crossing bound: a knot only added is never needed at
   the top, and no single exchange off its copy stays strict (all 24,192 at height 2).
 - **Rests on it.** The counts in the study's [decision](../research/TIED-COPIES-20261203-001/decision.md): the pair
-  tie's rates, the 16 strict one-group stages under W_near and none under W_shrink, and the height-3 outcomes.
+  tie's rates, the 16 strict one-group stages under W_near, none under W_touch (one knot left out of every copy
+  first), and the height-3 outcomes. The W_shrink pool for joining knots kept the third pair plain, which forces at
+  least three groups, so its zeros say nothing about the weighting (the study's referee).
 - **Challenge.** Each result was read under a second choice where one ran: W_shrink against W_near (one work group
   appears only under W_near); copying against substitution (copying never keeps the top in the joined stages); four
   first covers. Further: an exhaustive search for a strict stage in which every copy is restricted by the rest; ties
   made by a growth law (the taking-up gate, untested); heights past 3. The model is not expected to keep any written
   tie rule.
 - **History.**
+  - 2026-12-03 · Narrowed after the study's referee (R1, confirmed with fixes): W_touch and the frozen pair named.
   - 2026-12-03 · Entered with `TIED-COPIES-20261203-001`.

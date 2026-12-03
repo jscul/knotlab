@@ -20,7 +20,7 @@ tested under another choice? Can the law make or carry the tie, or must it be wr
 
 | Piece | Used | Changed to | Program |
 | --- | --- | --- | --- |
-| "Stands apart" | The paper's notion, one-way: the rest never restricts the part, on parts closed under growth (copies and pairs of copies under first-cover laws; A348) | The same on any part (Proposition 1); two-way; the work reading (groups of the graph joining knots that share the need set of a crossing) | `apart.py`, `joined.py`, `slots.py`, `tied.py` |
+| "Stands apart" | The study's one-way analogy of the paper's notion: the rest never restricts the part, on parts closed under growth (copies and pairs of copies under first-cover laws; A348) | The same on any part (Proposition 1); two-way; the work reading (groups of the graph joining knots that share the need set of a crossing) | `apart.py`, `joined.py`, `slots.py`, `tied.py` |
 | First cover | P6 (strict at every height) | S6, F5, C7 (the other grown strict classes) | `layer.py` |
 | The tie | Exchanges of one knot (every one at height 2); two copies sharing two blocks resampled as one (W_shrink) | The whole layer sampled from copies' blocks, no tie written (W_shrink); joining knots (members from two pairs of copies) under W_shrink and under W_near | `exchange.py`, `pairtie.py`, `layer.py`, `mix.py`, `near.py` |
 | Next height | The copying law | The written substitution; the written substitution plus a new pair tie, or plus joining knots (W_near) | `height3.py`, `joined.py`, `near3.py` |
@@ -49,6 +49,8 @@ for j in 3 10 30; do ../../.venv/bin/python -B near.py P6 $j 200 $j; done      #
 ../../.venv/bin/python -B height3.py out/pairtie_P6_0_3_1.json 64 1 --gate   # about 10 minutes
 ../../.venv/bin/python -B near3.py out/near_P6_10_10.json 143 20 100 2; ../../.venv/bin/python -B near3.py out/near_P6_10_10.json 143 60 100 3
 ```
+
+The referee's own code and counts are in `referee-R1/` (its strict 39-knot stage in `proof_witness.json`).
 
 Timings: each `near.py` run of 200 takes about 20 seconds; `joined.py` about 15 seconds a row; `near3.py`
 3 to 10 seconds a sample.

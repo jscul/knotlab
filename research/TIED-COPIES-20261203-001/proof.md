@@ -10,16 +10,19 @@ cover beneath that knot. A **split** divides a stage's knots into two nonempty p
 The rest **does not reach** a part when every state the part allows on its own distinctions extends to a state the
 whole stage allows. Revised after the advisor's review before the write-up (`docs/ADVISOR_HIVEMIND.md`, 3 December
 2026): the autarky's name, Corollary 4's hypothesis on crossings, Proposition 1's limit, Lemma 6 (from the advisor's
-argument for F5) and Proposition 7.
+argument for F5) and Proposition 7. Narrowed after the referee (R1, confirmed with fixes, no Block; `docs/CORRECTIONS.md`):
+the reading is the study's analogy, not the paper's notion; Lemma 6's closing sentence (a strict counterexample); the
+crossing proviso; Proposition 7's closing sentence; the limit's hypotheses; credit.
 
 ## The readings of "stands apart" (A348)
 
-- **Primary: the paper's notion, one-way, on parts closed under growth.** A part stands apart when the rest never
+- **Primary: the study's one-way analogy, on parts closed under growth.** A part stands apart when the rest never
   restricts it (every state it allows extends to the whole) and it is closed under growth: a set of knots together
   with everything later laid beneath them. Read here on the copies and pairs of copies under the first cover's laws.
-  The invariant subspace problem asks for a part the rule never moves out of; relations have no direction, and "the
-  rest never restricts it" is the reading that carries over (a part invariant under the limit rule, so closed under
-  growth, as the advisor proposed).
+  It is modelled on the invariant subspace problem's notion (a part the rule never moves out of), but it is an analogy,
+  not that notion: allowed states cannot see direction (the identity and the exchange of two coordinates allow the
+  same states and disagree about whether the first coordinate's line is invariant, the referee), and a finite
+  extension leaves closure in the limit open.
 - **Second choices.** (a) The same one-way reading on any part, closed under growth or not (Proposition 1 settles it).
   (b) Two-way: neither part restricts the other. (c) The work reading: the need set of a bound crossing is the set of
   knots whose removal alone unbinds it; join knots sharing a need set; the groups of this graph stand apart (the top is
@@ -36,11 +39,11 @@ triple whose pairs are free misses a set of words closed under complement; a kno
 other complementary pair as well would tie a pair. ∎
 
 So under reading (a), at every height, with any tie or none, a single knot stands apart. For a tower grown by a rule
-that keeps every knot as a knot of the next stage (the copying law lays every knot again, COPY-COVER), the stages are
-nested and the same holds in the limit: a word on the knot's three distinctions that extends to every finite stage
+that keeps every knot, under the same distinctions, as a knot of the next stage (the copying law lays every knot again,
+COPY-COVER), with every stage accepted by the gate, the stages are nested and the same holds in the limit: a word on the knot's three distinctions that extends to every finite stage
 extends to the whole (compactness, the literature's König argument). For rules that do not keep knots, the limit is
 not claimed. *Intuition only:* the gate is a locality condition; in the paper's setting it plays the part of the
-finite-dimensional fact that every operator has an eigenvector, the case the paper's construction escapes by going to
+fact that every operator on a nonzero finite-dimensional complex space has an eigenvector, the case the paper's construction escapes by going to
 the limit. This is why the primary reading asks for parts closed under growth.
 
 ## Lemma 2: a part with two private sides imposes nothing outside them (an autarky)
@@ -69,8 +72,10 @@ the whole binds the crossing, S does; removing a knot of T leaves S, so no knot 
 Every distinction at height h descends from one slot of the first cover R (its first digit, in its group). A knot
 **descends from** a law ℓ of R when each of its three members descends from ℓ's slot in its group. Plain towers,
 copying, the written substitution, and every tie laid on the blocks of a cover beneath some knot give stages whose
-knots each descend from one law of R; a knot on no such blocks need not. The crossings, too, must descend from single
-laws (the advisor's point on the draft): true of every crossing list used here.
+knots each descend from one law of R; a knot on no such blocks need not, and copying keeps descent from one law when
+the parents have it. Descent of the knots is enough for the one-way claim; the claim on need sets also needs the
+crossing to be read on the protected slots' descendants (the advisor's and the referee's point): true of the height-2
+lists and of height-3 lists built from such stages, not of the height-3 lists of the joined stages.
 
 **Lemma 6.** Let C be a set of R's laws, and suppose the slots no law of C holds can be given two colours so that every
 law outside C has two such slots of different colours. Then in every stage of every height whose knots each descend
@@ -96,9 +101,17 @@ P6 splits hold in the plain tower by Proposition 7's argument (the advisor).
 So for every grown strict class, in every stage whose knots each descend from one first-cover law, a part closed under
 growth stands apart (primary reading) at every height, whatever ties are laid inside copies' blocks; for P6 and S6 the
 pairs stand apart under the two-way and work readings too (this is Corollary 4 of the draft, with the hypothesis the
-advisor found missing: the crossings, too, descend from single laws). To end these parts a knot must descend from no
-single law: in P6 and S6, its group-0 member descend from one pair's slot and its group-1 member from another's (a
-**joining knot**).
+advisor found missing, on the crossings). To end these parts a knot must descend from no single law of the first cover.
+The referee's strict, gate-passing 39-knot stage (`referee-R1/proof_witness.json`) does so without joining pairs: six
+knots keep a pair's group-0 and group-1 slots and take another group-2 slot; all three original pairs are restricted
+and no copy is left whole. But the **enlarged pairs** (every knot whose group-0 and group-1 members descend from one
+pair's slots) still stand apart both ways, by Corollary 3, since each holds its group-0 and group-1 sides alone.
+
+**Corollary 4 (enlarged pairs).** In P6 and S6, in every stage of every height whose knots each have their group-0 and
+group-1 members descending from one pair's slots, each enlarged pair and the rest neither restrict the other, and a
+crossing read on one pair's group-0 and group-1 descendants and any group-2 distinctions has its need set inside that
+enlarged pair. To end them, a knot must have its group-0 member from one pair and its group-1 member from another (a
+**joining knot**). *Proof.* Corollary 3 with A, B the pair's group-0 and group-1 descendants. ∎
 
 ## Proposition 7: in the plain tower each copy stands apart
 
@@ -112,7 +125,8 @@ agree. The other two pairs are satisfied by Lemma 6's colouring of their private
 the group-2 values. ∎
 
 `apart.py` confirms it at height 2 (each copy allows 126 states on its 9 shared distinctions, all extending). A tie
-inside the pair breaks the renaming, and the tied copies are then restricted by the rest (five tied samples).
+inside the pair breaks the renaming: in the five tied samples read, both tied copies are restricted in 3 and at least
+one in all 5 (the referee; two samples have a crossing needing a partner knot while its own copy is unrestricted).
 
 ## Proposition 5: a single exchange across copies never stays strict at height 2 (computed)
 
@@ -123,6 +137,7 @@ knots already there, so the added knot is not needed: a tie that is only added n
 
 ## Credit
 
-The block-majority readings and the substitution tower are TAKE-UP's; the copying law is COPY-COVER's; the strict
+The block-majority readings and the substitution tower are TAKE-UP's, and so are the missing-word lemma behind
+Proposition 1 and the suffix projection behind Proposition 7 (the referee); the copying law is COPY-COVER's; the strict
 classes P6, S6, F5 and C7 are ONE-HELD's. The F5 argument behind Lemma 6, the missing hypothesis, the limit's hole and
 the reading closed under growth are the advisor's (3 December 2026, checked by the thread as stated above).

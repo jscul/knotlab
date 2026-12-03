@@ -1,0 +1,43 @@
+**Confirmed with fixes. No Block to the central result.** All 16 selected height-2 stages are strict, pass the gate, form one work group and retain an unrestricted copy. A strict 39-knot counterexample overturns one necessity claim after Lemma 6. [Counts](counts.json) · [Counterexample](proof_witness.json)
+
+| Scope | Verdict | Evidence |
+| --- | --- | --- |
+| Ties between copies | Confirmed | Each selected stage binds exactly six of the 27 reading triples |
+| One-way extension | Confirmed on the samples | All 546 qualifying samples on the six-law cover P6 had an unrestricted copy |
+| Every growth-closed part restricted | Open | One work group can contain unrestricted parts |
+| G18 · Comparing growth laws | Obstruction learned | Written substitution carried some ties one height |
+
+**Next step:** Research directions — No next action selected. STOP at the referee brief.
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Every first-cover copy restricted | 2/3 | 3/3 | Test each copy on the distinctions it holds → a failed extension for each | Alternative · deferred |
+
+**What held.** All 24,192 off-copy exchanges freed the top and the losing crossing. Of 756 within-copy controls, 36 passed both strictness and the gate. All 200 one-pair resamples were strict, 196 tied the pair and 64 passed the gate. The first 30 regenerated lists matched exactly, with 12 gate passes. Among the 16 joined stages, 46 of 96 copies were unrestricted, one to four per stage. Seven of 48 named pairs passed one way. None of the 144 named splits passed both ways. [Exchange witnesses](perturb_exchange_summary.json) · [Pair samples](perturb_pairtie_rows.json) · [Joined stages](joined_replay.json)
+
+**Proofs.** Proposition 1 follows from complement symmetry and free pairs. In the sampled three-group stages, group constants already extend all six unequal words on a single knot, even without the gate. Compactness requires retained identities, nested knots and acceptance at every height. Opposite private constants prove Lemma 2 and Corollary 3. For Proposition 7, repeat the chosen copy’s suffix assignment under every first slot. Each knot reads its counterpart, with one value per shared third-group distinction. Credit the preceding study’s missing-word lemma and suffix projection. [Earlier proof](../../TAKE-UP-20261202-001/proof.md)
+
+### Changes to make
+
+1. **Narrowing.** After Lemma 6, replace “from another’s [slot]” with “outside every first-cover law.” The strict, gate-passing 39-knot stage keeps the first two slots matched, restricts **all three original pairs**, and keeps no plain copy whole. Six knots use a different third slot. This settles the decision’s “can do neither” question. The three enlarged pairs including those knots still pass both ways. Knot descent suffices for one-way extension. The need-set claim also requires a crossing supported on the protected slots. “True of every crossing list” fails for joined height-3 rosters. Copying preserves first-law descent when the parents have it. All 280 slot-colouring cases match. [Proof](../proof.md#lemma-6-parts-fixed-by-the-first-cover-at-every-height) · [Decision](../decision.md) · [Slot table](slots_results.json) · [Witness check](pair_scope.json)
+
+2. **Narrowing.** Change “the tied copies are restricted” to “both in **3/5**, at least one in **5/5**.” Two gate-passing samples have a crossing needing a partner knot while its own copy remains unrestricted. Direction 1’s proposed implication requires the copy to hold the crossing’s inputs. Among the 16 joined stages six whole copies were restricted, including one with a complete partner. The original files read 17 of the 546 cases, leaving 529 unread. Our projections found four unrestricted incomplete copies outside the 16. [Proposition 7 closing sentence](../proof.md#proposition-7-in-the-plain-tower-each-copy-stands-apart) · [Decision, directions and partner explanation](../decision.md) · [Projections](compare_parts.json)
+
+3. **Narrowing.** Qualify “every strict stage is in its support” by the candidate pool and frozen knots. Deleting extras first reaches any compatible strict target. The mixed pool freezes a pair whose two copies bind separately, guaranteeing at least three groups. Only 73 of the 546 qualifying P6 samples fit that pool, **none of the 16**. Its 0/1,100 P6 and 0/300 S6 strict counts cannot isolate weighting. The omission-first weighting produced 635 one-group samples in 1,200, all nonstrict. [Decision, joining samples and Scaffolds](../decision.md) · [Pool comparison](compare_parts.json)
+
+4. **Narrowing.** Replace “no growth law here … carries it” with the two observed outcomes. Copying gave 0/16 and 0/64 strict continuations. All 16 joined tops came free, but **31/64** pair tops stayed bound. Exactly one bound every crossing and failed only on spare knots. Written substitution alone gave **15/16** strict gate passes, five with one group. From pairs it gave **43/64**, with five groups in 38 and six in five. Correct the table’s group range and claim that the pair stays together. A broader copying check also gave zero strict continuations in 698 archived sample rows. [Decision, height-3 table and STOP](../decision.md) · [G18 checkpoint](../../../docs/RESEARCH_GOALS.md) · [Copying check](copy_claim.json)
+
+5. **Not a block.** Change P6 whole-layer gate passes from **9 to 8**. Strict / strict-and-gate counts for the four whole-layer covers were P6 200/8, S6 100/5, F5 19/3 and C7 1/0. Pair resampling used P6 alone. With 20 joining knots offered at height 3, **85/100 were strict and 83/100 passed both tests**. Of 22 retaining a new knot, seven were strict and five passed both. The other 78 reproduced the substitution. With 60 offered none was strict. Neither run produced a strict one-group stage. [Decision, tables and Scaffolds](../decision.md) · [Recount](recount.json)
+
+6. **Narrowing.** Replace “every tied stage here passes the gate … so each has a legal growth.” Of 196 actual pair ties, 132 failed the gate. The faithful-prefix lemma assumes final acceptance and leaves the birth proposal separate. All 16 selected stages admit connected one-distinction orders. All split under shared-pair births confined to their final knots. [Decision](../decision.md) · [Earlier lemma](../../ONE-HELD-20261202-001/proof.md) · [Connection checks](recount.json)
+
+7. **Not a block.** Call A348 the study’s one-way analogy. Identity and coordinate exchange have the same allowed state space and disagree about invariance of the first coordinate subspace. Finite extension also leaves limit closure open. Update “the paper’s own reading” and the reader’s primary label. Shared third-group distinctions also make the direct-sum comparison an analogy. Qualify the eigenvector analogy to nonzero finite-dimensional complex vector spaces. [A348](../../../docs/ASSUMPTIONS.md#a348--what-stands-apart-in-a-tower-a-part-the-rest-never-restricts-closed-under-growth) · [Proof](../proof.md) · [Decision](../decision.md) · [README](../README.md) · [Reader](../tied.py)
+
+**Controls.** In P6 and S6, shrinking within pairs to minimal binding guarantees strictness. Extend a crossing’s deletion witness by setting the unused third-group block to the exposed bit and the two other pairs to opposite constants in opposite orders. Gate acceptance and tying remain empirical. Under substitution, an upper need set can use only children of previously needed parents, because the other covers remain intact. After substitution one group of 40 became four groups of 36, 36, 36 and 132. Of 96 upper need sets, 32 lost an entire previously needed parent. A single work group still allows individual copies to bind crossings alone. [Need sets by layer](joined_replay.json)
+
+**Method and limits.** Fresh code rebuilt majorities, the gate, need sets and projections without importing study scripts or the registered checker. Truth tables checked the reader. All compared fields matched across 5,655 stored sample stages and all three continuations of the 64 selected pairs. **Not run** — fresh whole-layer or joining-pool draws, heights above three, exhaustive search over stages, or verification of the motivating paper. [Reader controls](readings_checks.json) · [Sample replay](samples.json) · [Second ties](perturb_retie_rows.json)
+
+**Corrections:** Seven above. The false necessity claim has a strict counterexample.  
+**Goals:** G18 remains open.  
+**Assumptions:** A348 is a chosen reading. A347 requires a named birth proposal.  
+**Scaffolds:** Pool, deletion order, crossing roster and substitution affect the comparisons.

@@ -1,0 +1,301 @@
+{
+  "reported rows": {
+    "stage comparisons": {
+      "rows compared": 53,
+      "fields compared": 424,
+      "differences": []
+    },
+    "part comparisons": {
+      "named part rows compared": 384,
+      "disagreements": [],
+      "earlier substitution pass": {
+        "unrestricted": 48,
+        "undecided": [
+          "Q_0",
+          "Q_1",
+          "Q_2"
+        ],
+        "unrestricted in recount": 48,
+        "originally undecided that now extend": [
+          "Q_0",
+          "Q_1",
+          "Q_2"
+        ]
+      }
+    }
+  },
+  "products": {
+    "sub3": {
+      "height": 3,
+      "knots": 288,
+      "top bound": true,
+      "knots needed": 288,
+      "crossings bound": {
+        "1": "6/6",
+        "2": "48/48"
+      },
+      "gate": true,
+      "shared-pair piece sizes": [
+        96,
+        96,
+        96
+      ]
+    },
+    "paper3": {
+      "height": 3,
+      "knots": 288,
+      "top bound": true,
+      "knots needed": 198,
+      "crossings bound": {
+        "1": "6/6",
+        "2": "36/36"
+      },
+      "gate": true,
+      "shared-pair piece sizes": [
+        96,
+        96,
+        96
+      ]
+    },
+    "B4": {
+      "height": 4,
+      "knots": 2304,
+      "top bound": true,
+      "knots needed": 0,
+      "crossings bound": {
+        "1": "6/6",
+        "2": "48/48",
+        "3": "288/288"
+      },
+      "gate": true,
+      "shared-pair piece sizes": [
+        2304
+      ]
+    },
+    "B4alt": {
+      "height": 4,
+      "knots": 2304,
+      "top bound": true,
+      "knots needed": 0,
+      "crossings bound": {
+        "1": "6/6",
+        "2": "48/48",
+        "3": "288/288"
+      },
+      "gate": true,
+      "shared-pair piece sizes": [
+        2304
+      ]
+    }
+  },
+  "rule A, original labelling": {
+    "placements": 48,
+    "rotations": 16,
+    "top needed counts, with placement multiplicities": {
+      "252": 3,
+      "256": 3,
+      "257": 6,
+      "258": 3,
+      "259": 6,
+      "260": 3,
+      "261": 3,
+      "262": 3,
+      "263": 3,
+      "265": 3,
+      "271": 3,
+      "276": 3,
+      "279": 3,
+      "287": 3
+    },
+    "part samples": [
+      {
+        "placement": [
+          0,
+          9,
+          19
+        ],
+        "special cover restricted": true,
+        "own Q restricted": false,
+        "restricted covers": 2,
+        "restricted upper Q parts": []
+      },
+      {
+        "placement": [
+          0,
+          13,
+          22
+        ],
+        "special cover restricted": true,
+        "own Q restricted": false,
+        "restricted covers": 9,
+        "restricted upper Q parts": [
+          "Q_0"
+        ]
+      },
+      {
+        "placement": [
+          8,
+          17,
+          26
+        ],
+        "special cover restricted": true,
+        "own Q restricted": false,
+        "restricted covers": 11,
+        "restricted upper Q parts": [
+          "Q_1"
+        ]
+      }
+    ]
+  },
+  "rule A, all permutations of roles and slots": {
+    "individual labelled placements": 62208,
+    "classes with a spare knot, independently reread": 6912,
+    "classes omitted": 0,
+    "evidence": [
+      "label_counts.json",
+      "label_verification.json"
+    ]
+  },
+  "named parts": {
+    "sub3": {
+      "beneath a first-level copy": {
+        "restricted": 6,
+        "unrestricted": 0
+      },
+      "beneath an upper Q": {
+        "restricted": 0,
+        "unrestricted": 3
+      },
+      "complete laid copy": {
+        "restricted": 0,
+        "unrestricted": 48
+      }
+    },
+    "paper3": {
+      "Q within one laid copy": {
+        "restricted": 0,
+        "unrestricted": 18
+      },
+      "complete laid copy": {
+        "restricted": 0,
+        "unrestricted": 6
+      }
+    },
+    "B4": {
+      "Q within one laid copy": {
+        "restricted": 0,
+        "unrestricted": 9
+      },
+      "beneath a first-level copy": {
+        "restricted": 6,
+        "unrestricted": 0
+      },
+      "beneath an upper Q": {
+        "restricted": 3,
+        "unrestricted": 0
+      },
+      "complete laid copy": {
+        "restricted": 0,
+        "unrestricted": 48
+      }
+    },
+    "B4alt": {
+      "Q within one laid copy": {
+        "restricted": 0,
+        "unrestricted": 9
+      },
+      "beneath a first-level copy": {
+        "restricted": 6,
+        "unrestricted": 0
+      },
+      "beneath an upper Q": {
+        "restricted": 3,
+        "unrestricted": 0
+      },
+      "complete laid copy": {
+        "restricted": 0,
+        "unrestricted": 48
+      }
+    },
+    "A at [0, 9, 19]": {
+      "beneath a first-level copy": {
+        "restricted": 6,
+        "unrestricted": 0
+      },
+      "beneath an upper Q": {
+        "restricted": 0,
+        "unrestricted": 3
+      },
+      "complete laid copy": {
+        "restricted": 2,
+        "unrestricted": 46
+      }
+    },
+    "A at [0, 13, 22]": {
+      "beneath a first-level copy": {
+        "restricted": 6,
+        "unrestricted": 0
+      },
+      "beneath an upper Q": {
+        "restricted": 1,
+        "unrestricted": 2
+      },
+      "complete laid copy": {
+        "restricted": 9,
+        "unrestricted": 39
+      }
+    },
+    "A at [8, 17, 26]": {
+      "beneath a first-level copy": {
+        "restricted": 6,
+        "unrestricted": 0
+      },
+      "beneath an upper Q": {
+        "restricted": 1,
+        "unrestricted": 2
+      },
+      "complete laid copy": {
+        "restricted": 11,
+        "unrestricted": 37
+      }
+    }
+  },
+  "height two": {
+    "parts": 253952,
+    "counts": {
+      "restricted, induced on its distinctions": 183,
+      "restricted by a missing knot on the part's distinctions": 253757,
+      "unrestricted": 12
+    },
+    "unrestricted by size": {
+      "16": 3,
+      "18": 6,
+      "20": 3
+    },
+    "checked generalisations": 962736,
+    "undecided": 0
+  },
+  "rule B, old unrestricted census parts now restricted": 12,
+  "rule B, whole copies whose individual deletion frees top": 48,
+  "rule B, own crossing retained in the three recorded samples": [
+    27,
+    42,
+    48
+  ],
+  "rule B, leaves needed for own crossing": 540,
+  "rule B, individually implied written knots": 1152,
+  "rule B, layer two, bound triples among 729 one per group and 2196 others": [
+    48,
+    0
+  ],
+  "stage and part counts": [
+    "stage_counts.json",
+    "part_counts.json",
+    "height_two_counts.json"
+  ],
+  "deletions, fixed-depth maps and carried witnesses": [
+    "deletion_counts.json",
+    "structural_counts.json",
+    "carried_counts.json"
+  ]
+}

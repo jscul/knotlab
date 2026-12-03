@@ -10,8 +10,8 @@ and group-1 members share their last digit); the T7-form cover holds knots whose
 Choice of the special knot (the scaffold's choice): 'least' (the least knot by name) or a seeded uniform choice.
 
 Readings at each height: strict (top bound, every knot needed at the top, every crossing bound: layer 1 P6, layer j the
-knots of height j), the registered gate (exact `Reader` above 100 distinctions), shared-pair components (one means
-held-pair births can grow the stage from one knot), and whether the rest reaches given parts (A348's one-way reading):
+knots of height j), the registered gate (exact `Reader` above 100 distinctions), shared-pair components (one is necessary, not sufficient, for held-pair births to grow the stage from one knot: a set of knots
+forcing a missing one blocks every order, the referee), and whether the rest reaches given parts (A348's one-way reading):
 the descendants of the six first-level copies, of the three Q_i and of every height-2 part found unrestricted.
 The rest does not reach a part when some assignment outside the part's distinctions gives every other knot a 0 and a 1
 among its members outside the part (an outside autarky, sufficient); otherwise a state of the part with no extension

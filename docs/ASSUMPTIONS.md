@@ -7359,4 +7359,7 @@ evidence: results and their status come from the records each entry links.
   rule B at height 6; a rule laying the tied layer only beneath some knots. The model is not expected to keep a written
   tie rule; the owner asked that written rules be explored for the patterns they grow.
 - **History.**
+  - 2026-12-03 · After the study's referee (R1, confirmed with fixes, a Block for rule B): under rule B the copy beneath a
+    fixed knot is never constrained at any finite height (proved), so a uniform laying cannot leave no part apart;
+    every one of the seven-knot cover's 1,296 labellings leaves a spare knot under rule A.
   - 2026-12-03 · Entered with `TIE-EVERY-20261203-001`.

@@ -2,7 +2,7 @@
 
 On S2 (x) S2 (height 4): is the top still bound when the whole copy beneath one height-2 knot is removed (for the first
 six knots); and which one-per-group triples of layer-2 readings are bound (S2's 48 knots, and how many others among
-all 19,683), against the same reading for P6^2 (x) P6 = P6^3 (control: exactly its 36 laws expected).
+all 729), against the same reading for P6^2 (x) P6 = P6^3 (control: exactly its 36 laws expected).
 Usage: diag4.py"""
 import sys, json, itertools, time
 from pathlib import Path

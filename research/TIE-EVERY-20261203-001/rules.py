@@ -10,7 +10,7 @@ at layer a; and at layer a + j (0 < j < b) the pairs (t, c) for c in B's crossin
 
 reach(K, S): does the rest of the stage restrict the part S (some state S allows on its own distinctions with no
 extension)?  Exact counterexample search: a state of S is drawn, the rest is solved with the shared distinctions fixed;
-when the rest extends it, the rest's state is generalised to the fewest shared values it needs (every rest knot keeps a
+when the rest extends it, the rest's state is generalised to enough shared values that it still extends (not always the fewest) (every rest knot keeps a
 0 and a 1 among its fixed members), and every state of S agreeing on those is set aside.  Returns (True, n) with a
 witness, (False, n) when S has no state left, (None, n) at the cap.
 """

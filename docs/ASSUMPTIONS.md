@@ -405,6 +405,7 @@ evidence: results and their status come from the records each entry links.
 | [A347](#a347--how-the-recursion-studies-are-graded-a-supplied-start-is-a-sample-a-written-behaviour-is-a-scaffold) | How the recursion studies are graded: a supplied start is a sample, a written behaviour is a scaffold | reading | Assumed |
 | [A348](#a348--what-stands-apart-in-a-tower-a-part-the-rest-never-restricts-closed-under-growth) | What stands apart in a tower: a part the rest never restricts, closed under growth | reading | Assumed |
 | [A349](#a349--the-tied-copies-studys-tie-rules-weightings-and-next-height-rules) | The tied-copies study's tie rules, weightings and next-height rules | scaffold | Assumed |
+| [A350](#a350--the-held-pair-tie-studys-pool-proposal-weighting-cadence-and-stops) | The held-pair tie study's pool, proposal weighting, cadence and stops | scaffold | Assumed |
 
 ## Entries
 
@@ -7309,3 +7310,25 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-03 · Narrowed after the study's referee (R1, confirmed with fixes): W_touch and the frozen pair named.
   - 2026-12-03 · Entered with `TIED-COPIES-20261203-001`.
+
+### A350 · The held-pair tie study's pool, proposal weighting, cadence and stops
+
+**Assumed** · 2026-12-03 · scaffold
+
+- **Statement.** `HELD-TIE-20261203-001` grows P6's height-2 layer by held-pair births (a knot sharing a pair of
+  distinctions with a knot held) from the founder (0, 9, 18), with these pieces written into the study: the pool (the
+  162 triples on the crossings' blocks and the 486 joining triples, so a new distinction takes its block from its name,
+  not the recorded rule's "old or the next new one"); the proposal weighting W_hp(q) (a joining knot with chance q, else
+  a crossing-block knot, each uniform among those sharing a held pair); the registered gate read after every birth or
+  after every two; and the stop (every crossing bound, or the first birth that binds the top; 100 refusals in a row).
+  Its possibility samplers W_conn and W_conn_near keep the stage connected by shared pairs while shrinking.
+- **Why.** The least set-up in which held-pair births can reach every crossing of a layer: without joining knots they
+  stay in one part (the study's control and TIED-COPIES' Corollary 4).
+- **Rests on it.** The study's forward counts (no strict layer grown forward) and the samplers' zeros; not its
+  possibility result, which is a replayed stage and a legal held-pair growth of it, at either cadence
+  ([decision](../research/HELD-TIE-20261203-001/decision.md)).
+- **Challenge.** The cadence was varied (after every birth and every two); q was varied (0.1, 0.5, uniform); the stop
+  was varied (crossings, top). Further: the recorded rule's own naming of new distinctions; proposals weighted by need;
+  heights past 2. The model is not expected to keep a written pool or stop.
+- **History.**
+  - 2026-12-03 · Entered with `HELD-TIE-20261203-001`.

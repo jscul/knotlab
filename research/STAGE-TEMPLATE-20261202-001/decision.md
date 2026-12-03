@@ -181,3 +181,40 @@ where no single eligible addition passes, not a largest set; "the tower binds no
 majorities are free"; the four-law argument covers the 12 two-place wrong triples, six premises the other 8; "the gate
 alone" carrying nothing holds for the hole under these schedules, while the copying rule carries a told strict pattern;
 the two-block bias is confirmed under the tested conditions only. All in `docs/CORRECTIONS.md`.
+
+## Addendum: the first step of direction 1 (taking up as the copying step)
+
+Run on the coordinator's go-ahead of 3 December 2026, the first step only; not the full study, and not refereed.
+`takeup_step.py`: on each whole built stage R², every triple on one cover's three blocks that the stage lacks is offered
+once, alone, to the laying rule's gate (TAKE-UP's `takeup.gate('take', ...)`, which keeps a birth and lays every triple
+it implies). A taken-up triple is a **copy** when it lies on another cover's blocks in the same slots as the offered
+one.
+
+| Stage | Offers | Kept | Offers that lay something | Triples laid | Copies | Offers whose every laid triple is a copy |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| N7² (upper majorities free) | 140 | 140 | 92 | 384 | 72 | 36 |
+| T7² (connected by shared pairs; no tower past height 2) | 140 | 140 | 31 | 57 | 24 | 24 |
+| P6², S6² (strict) | 126 each | all | 0 | 0 | 0 | 0 |
+| F5² (strict) | 110 | 110 | 10 | 40 | 0 | 0 |
+| C7² (the seven-law strict class) | 140 | 140 | 14 | 74 | 0 | 0 |
+| P6-3² (top free), P6+² (a spare law) | 110, 140 | all | 0, 7 | 0, 37 | 0 | 0 |
+
+- **What it shows.** Under the laying rule, laying one law on a cover's blocks does lay the same-slot law in two
+  neighbouring covers, with no copying rule, but only in the patterns connected by shared pairs (N7, T7), whose towers
+  are not strict. At N7's hub, the 12 offers that change two places each lay exactly two copies, and the 8 that change
+  three places lay nine triples each, none a copy, as the referee found. In every strict pattern tested nothing laid is
+  a copy: P6 and S6 imply nothing at all, F5 and the seven-law class imply triples that are not copies. Each copy is one
+  law; no class of two or more laws is laid whole in another cover.
+- **By the direction's own stop** ("what is taken up is not the offered slots"), the strict patterns end it. The
+  copying found is the kind the coordinator warned of: it appears where the laying rule was already "too easy", in the
+  no-tower controls.
+- **An intuition, not evidence.** Copying by implication needs covers that force one another (shared pairs, the
+  four-law lemma); the same structure gives T7 and N7 their self-forcing sets from height 3 (ONE-HELD's Theorem 2). In
+  the strict patterns no law is implied by the rest, and here nothing they imply is a copy. So far a pattern either
+  copies by forcing and is not strict, or is strict and copies nothing.
+- **Told:** the built stages, the offered triples (one cover's blocks), one offer at a time. Not run: offers in
+  sequence, heights above 2, the refusing gate on the same offers.
+
+```sh
+for p in N7 T7 P6 S6 F5 C7 P6-3 P6+; do ../../.venv/bin/python -B takeup_step.py $p; done
+```

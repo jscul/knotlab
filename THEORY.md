@@ -117,9 +117,12 @@ principle: nothing in the record proves it. It holds by definition in the knot
 test, where the whole rules something out and no part does, and again where
 computed: a start grown under parity can keep a class value, or several, that
 no single knot reads. That is repetition. A tower, where such facts are bound as
-distinctions once more, is not shown, and neither is recursion.
+distinctions once more, is shown for a given pattern under not-all-equal: births
+that each reuse one distinction an older knot holds grow the built tower from one
+knot at every height, with every law needed at the top (proved, checked by
+machine). Recursion is not shown.
 
-Evidence: [Intuitions, Chapter 12](INTUITIONS.md#chapter-12-emergence-again-and-again), [the register, A293](docs/ASSUMPTIONS.md#a293--emergence-is-a-fact-held-by-the-whole-and-by-no-part-and-it-shows-up-at-more-than-one-layer), [what a knot hides](INTUITIONS.md#23-what-a-knot-hides), [the ring's class](research/TWO-CLASS-SIGN-20261126-001/decision.md)
+Evidence: [Intuitions, Chapter 12](INTUITIONS.md#chapter-12-emergence-again-and-again), [the register, A293](docs/ASSUMPTIONS.md#a293--emergence-is-a-fact-held-by-the-whole-and-by-no-part-and-it-shows-up-at-more-than-one-layer), [what a knot hides](INTUITIONS.md#23-what-a-knot-hides), [the ring's class](research/TWO-CLASS-SIGN-20261126-001/decision.md), [one held distinction](research/ONE-HELD-20261202-001/decision.md), [the Lean proof](lean/TowerKernel.lean)
 
 ### The knot test K1–K3
 

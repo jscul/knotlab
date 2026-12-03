@@ -409,6 +409,7 @@ evidence: results and their status come from the records each entry links.
 | [A351](#a351--the-tie-at-every-height-rules-one-seven-knot-cover-per-height-or-the-tied-layer-beneath-every-knot) | The tie-at-every-height rules: one seven-knot cover per height, or the tied layer beneath every knot | scaffold | Assumed |
 | [A352](#a352--the-thinning-rule-drop-spare-knots-that-free-no-crossing-and-are-not-forced) | The thinning rule: drop spare knots that free no crossing and are not forced | scaffold | Assumed |
 | [A353](#a353--hintons-count-read-from-steps-the-source-the-step-and-the-weighting-of-rows) | Hinton's count read from steps: the source, the step and the weighting of rows | scaffold | Assumed |
+| [A354](#a354--the-tower-among-outside-knots-studys-start-weightings-order-of-arrival-and-readings) | The tower-among-outside-knots study's start, weightings, order of arrival and readings | scaffold | Assumed |
 
 ## Entries
 
@@ -7261,6 +7262,15 @@ evidence: results and their status come from the records each entry links.
   fold a supplied start into surroundings that can bind into it and see whether it survives.
   Either would regrade the four studies.
 - **History.**
+  - 2026-12-03 · `TOWER-AMONG-20261203-001` (exploratory, referee pending): the open clause tested for the strict tower
+    (P6^h, and S6^h). Beside outside knots sampled under W_one(b) and W_pair(b) the next layer still grows in most
+    samples (3,651 of 4,000 at height 1, 959 of 1,000 at height 2, with the knots before the layer); a knot that forces
+    the third member of a block takes one of the tower's laws' places (a second strict core with it); a knot on two
+    members a pair forces together cannot be held with the next layer, and arriving after the layer it is refused
+    instead (first come, first kept). Which single knot does which is exact (proved from the tower's states). Two
+    towers sharing one group never restrict each other. So the supplied tower is not closed off from its surroundings,
+    and it survives them except where order lets a blocking knot in first. Still a reading; the clause stays open for
+    a tower and surroundings that grow at once.
   - 2026-12-03 · Amended on the coordinator's decision after the owner's second question: the test for a supplied start
     is that it is possible under the law, not how rare it is; rarity is a note, never a grade; the untested point that
     a supplied start sits alone added.
@@ -7413,4 +7423,34 @@ evidence: results and their status come from the records each entry links.
   the source's position, not the degree). Further: the law's own bond distance on the rosters; structures whose number
   is not the start's. The model is not expected to replace these: they are readings.
 - **History.**
+  - 2026-12-03 · After the study's referee (R1, confirmed with fixes, no Block): the source and the far window decide what far over near reads (exponent m − 2 from a chain's newest offshoot, zero from the balanced member, where the widest window exceeds the near count); the step does not (holder steps twice the witnessed steps, except 488 of 588 pairs of extra members, one less). Status unchanged.
   - 2026-12-03 · Entered with `WAYS-ACROSS-20261203-001`.
+
+### A354 · The tower-among-outside-knots study's start, weightings, order of arrival and readings
+
+**Assumed** · 2026-12-03 · scaffold
+
+- **Statement.** `TOWER-AMONG-20261203-001` puts the strict tower P6^h (built; a sample under A347) beside outside knots
+  and grows the next layer, with these pieces chosen by the study: the tower sits as the copy under one law of P6 (the
+  law (0, 3, 6)); outside knots are sampled one at a time under A342's W_one(b) or the registered W_pair(b), b = 0.3 or
+  0.6, k = 1 to 16 kept, each through the gate; they arrive all before the layer; the layer's own births are written (the
+  next layer's laws, breadth-first, one-distinction births); "an outside knot takes a law's place" is read by dropping
+  knots not needed at the top, tower laws first, and asking whether a core with every knot needed, every crossing bound
+  and the gate passing keeps the outside knot. For two towers that touch: the shared group laid by the identity, by an
+  automorphism of the place tree or by a random permutation, in every pair of roles, one or two groups shared.
+- **Why.** The smallest set-up that tests A347's open clause (does a supplied start survive surroundings that can bind
+  into it?) for the one strict tower grown from one knot, with sampled rather than built surroundings.
+- **Rests on it.** The study's rates (how often the next layer cannot be grown, how often an outside knot takes a law's
+  place), not its exact rules: which single knots are refused, take a law's place or cannot be held with the next layer
+  is proved from the tower's states (Lemma T and its counts, every height) and computed exhaustively at heights 1 and 2
+  ([decision](../research/TOWER-AMONG-20261203-001/decision.md)).
+- **Challenge.** Tested under another choice: the second strict tower S6 (same three behaviours; whether a knot cannot
+  be held with the next layer depends on the copy it sits under, none under the law (2, 5, 8)); outside knots during
+  the layer (more layers lost, because the gate then keeps knots it would refuse beside the finished tower: first come,
+  first kept); one batch read once for the outside knots (rates alike); the gate read once per copy or once per layer
+  for the tower's births (no difference in any sample); TAKE-UP's laying rule in place of refusing (13 of 349 lost
+  layers at height 1 complete). Further: outside knots weighted by the law's own growth rather than a written proposal;
+  a tower grown by a law beside a growing surrounding with no "before"; heights past 3. The model is not expected to keep
+  a written order of arrival or a written next layer.
+- **History.**
+  - 2026-12-03 · Entered with `TOWER-AMONG-20261203-001`.

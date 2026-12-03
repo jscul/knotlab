@@ -1,0 +1,418 @@
+{
+  "centre_limit": {
+    "conditions": "Fixed m, e grows without bound and e <= floor(s/m); this includes any positive fixed share e/s below 1/m.",
+    "far": "For q=floor(s/m), u_i=x_i-q, a sum qualifies near the far end at i when s-y_i <= e-1-u_i. Its extra qualifies when e >= u_i.",
+    "near": "U_m(e) from the prior maximum-count proof: leading term C(2m-2,m-1)*e^(m-1)/(m-1)!.",
+    "ratio": {
+      "3": "1/2",
+      "4": "1/5",
+      "5": "1/14"
+    },
+    "strict_reversal_on_intermediate_windows": "For 1 <= e <= q and d=m-1 >= 2, transfers decreasing only one term give N >= 1 + m(C(e+d,d)-1). Counting the far sets gives F <= m(1+C(e+d-1,d)). Their difference is at least 1 + m(C(e+d-1,d-1)-2), which is positive."
+  },
+  "checks": {
+    "extra profiles on the two denser rows verified from finite subsets": 120,
+    "extra profiles verified from ordered sums and bounded entries": 882,
+    "ordinary equal near/far at doubled interior window": 5795,
+    "ordinary simple least-greatest-steps sources checked": 55,
+    "simple extra source windows verified including endpoints": 23418,
+    "simple least-greatest-steps sources identified by profile": 234,
+    "simple pure sum profiles checked": 762
+  },
+  "dense_extra_profiles": {
+    "2 bounded entries, s=19": {
+      "count_at_greatest_steps": 2,
+      "greatest_steps": 21,
+      "initial_counts": [
+        1,
+        1,
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "linear_from_k": 2,
+      "linear_through_k": 20,
+      "penultimate_count": 76,
+      "window_e_and_ratio_times_e_over_s": [
+        [
+          2,
+          "50/19"
+        ],
+        [
+          5,
+          "15/7"
+        ],
+        [
+          8,
+          "664/361"
+        ],
+        [
+          11,
+          "1133/703"
+        ]
+      ]
+    },
+    "2 bounded entries, s=9": {
+      "count_at_greatest_steps": 2,
+      "greatest_steps": 11,
+      "initial_counts": [
+        1,
+        1,
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "linear_from_k": 2,
+      "linear_through_k": 10,
+      "penultimate_count": 36,
+      "window_e_and_ratio_times_e_over_s": [
+        [
+          2,
+          "70/27"
+        ],
+        [
+          5,
+          "355/189"
+        ],
+        [
+          8,
+          "712/513"
+        ],
+        [
+          11,
+          "11/9"
+        ]
+      ]
+    },
+    "4 bounded entries, s=19": {
+      "count_at_greatest_steps": 2,
+      "greatest_steps": 21,
+      "initial_counts": [
+        1,
+        1,
+        6,
+        17,
+        32,
+        48,
+        64
+      ],
+      "linear_from_k": 4,
+      "linear_through_k": 20,
+      "penultimate_count": 288,
+      "window_e_and_ratio_times_e_over_s": [
+        [
+          2,
+          "281/38"
+        ],
+        [
+          5,
+          "1282/399"
+        ],
+        [
+          8,
+          "14864/6555"
+        ],
+        [
+          11,
+          "25190/13851"
+        ]
+      ]
+    },
+    "4 bounded entries, s=9": {
+      "count_at_greatest_steps": 2,
+      "greatest_steps": 11,
+      "initial_counts": [
+        1,
+        1,
+        6,
+        17,
+        32,
+        48,
+        64
+      ],
+      "linear_from_k": 4,
+      "linear_through_k": 10,
+      "penultimate_count": 128,
+      "window_e_and_ratio_times_e_over_s": [
+        [
+          2,
+          "121/18"
+        ],
+        [
+          5,
+          "482/189"
+        ],
+        [
+          8,
+          "1544/1035"
+        ],
+        [
+          11,
+          "11/9"
+        ]
+      ]
+    }
+  },
+  "four_chain_census_177_round_8_holder_steps_by_extra_source": {
+    "extra 362": {
+      "twice witnessed": 0,
+      "twice witnessed less one": 3
+    },
+    "extra 363": {
+      "twice witnessed": 1,
+      "twice witnessed less one": 2
+    },
+    "extra 364": {
+      "twice witnessed": 0,
+      "twice witnessed less one": 3
+    },
+    "extra 365": {
+      "twice witnessed": 1,
+      "twice witnessed less one": 2
+    }
+  },
+  "ordinary_least_greatest_steps_examples_not_balanced_to_one": {},
+  "ordinary_least_greatest_steps_source_shapes_by_stage": {
+    "m=3, s=19": {
+      "6,6,7": 9
+    },
+    "m=3, s=39": {
+      "13,13,13": 9
+    },
+    "m=3, s=65": {
+      "21,22,22": 9
+    },
+    "m=3, s=9": {
+      "3,3,3": 9
+    },
+    "m=4, s=13": {
+      "3,3,3,4": 4
+    },
+    "m=4, s=19": {
+      "4,5,5,5": 4
+    },
+    "m=4, s=25": {
+      "6,6,6,7": 4
+    },
+    "m=4, s=7": {
+      "1,2,2,2": 4
+    },
+    "m=5, s=11": {
+      "2,2,2,2,3": 1
+    },
+    "m=5, s=5": {
+      "1,1,1,1,1": 1
+    },
+    "m=5, s=8": {
+      "1,1,2,2,2": 1
+    }
+  },
+  "ordinary_other_extra_ordered_pairs_by_row": {
+    "five mutually sharing": {
+      "all targets at twice witnessed": 9945,
+      "extra sources read": 15,
+      "other extra at twice witnessed": 0,
+      "other extra at twice witnessed less one": 60
+    },
+    "row 1": {
+      "all targets at twice witnessed": 89148,
+      "extra sources read": 108,
+      "other extra at twice witnessed": 48,
+      "other extra at twice witnessed less one": 168
+    },
+    "row 2": {
+      "all targets at twice witnessed": 88016,
+      "extra sources read": 64,
+      "other extra at twice witnessed": 16,
+      "other extra at twice witnessed less one": 176
+    },
+    "row 3": {
+      "all targets at twice witnessed": 22676,
+      "extra sources read": 48,
+      "other extra at twice witnessed": 20,
+      "other extra at twice witnessed less one": 76
+    },
+    "row 4": {
+      "all targets at twice witnessed": 19996,
+      "extra sources read": 12,
+      "other extra at twice witnessed": 16,
+      "other extra at twice witnessed less one": 8
+    }
+  },
+  "ordinary_simple_least_greatest_steps_windows": {
+    "e=1..6 where present equal": 5,
+    "e=1..6 where present far less": 314,
+    "e=1..6 where present far more": 10,
+    "e=1..min(6,floor(s/m)) far less": 249,
+    "equal": 89,
+    "far less": 966,
+    "far more": 76
+  },
+  "ordinary_simple_pure_source_identity_windows": {
+    "F differs at e=s or s+1": 374,
+    "N differs at e=0": 187,
+    "interior both identities": 4521
+  },
+  "raw_stages_read": 375,
+  "source_and_denominator_limits": {
+    "finite_integer_windows": [
+      {
+        "denominator": "sum s",
+        "e": 1,
+        "far_over_near": "93/2",
+        "greatest_steps": 92,
+        "round": 91,
+        "s": 90
+      },
+      {
+        "denominator": "greatest witnessed steps",
+        "e": 1,
+        "far_over_near": "91/2",
+        "greatest_steps": 90,
+        "round": 89,
+        "s": 88
+      },
+      {
+        "denominator": "sum s",
+        "e": 2,
+        "far_over_near": "363/4",
+        "greatest_steps": 182,
+        "round": 181,
+        "s": 180
+      },
+      {
+        "denominator": "greatest witnessed steps",
+        "e": 2,
+        "far_over_near": "359/4",
+        "greatest_steps": 180,
+        "round": 179,
+        "s": 178
+      },
+      {
+        "denominator": "sum s",
+        "e": 3,
+        "far_over_near": "116",
+        "greatest_steps": 272,
+        "round": 271,
+        "s": 270
+      },
+      {
+        "denominator": "greatest witnessed steps",
+        "e": 3,
+        "far_over_near": "806/7",
+        "greatest_steps": 270,
+        "round": 269,
+        "s": 268
+      },
+      {
+        "denominator": "sum s",
+        "e": 10,
+        "far_over_near": "1281/8",
+        "greatest_steps": 902,
+        "round": 901,
+        "s": 900
+      },
+      {
+        "denominator": "greatest witnessed steps",
+        "e": 10,
+        "far_over_near": "8947/56",
+        "greatest_steps": 900,
+        "round": 899,
+        "s": 898
+      }
+    ],
+    "fixed_share_limit": {
+      "m3_a1over90": "179",
+      "m4_a1over10": "271"
+    },
+    "fixed_share_regime": "For fixed m and e/s tending to a in (0,1], the limit is (1-(1-a)^(m-1))/a^(m-1).",
+    "m3_fixed_e1_ratio": "(s+3)/2, so (e/s) times the ratio tends to 1/2",
+    "m3_floor_greatest_steps_over_90_first_above_rods": {
+      "e": 2,
+      "far_over_near": "459/4",
+      "rods_at_one_degree": 114.58865012930961,
+      "round": 229,
+      "s": 228
+    },
+    "m4_a1over10_s1000_finite_ratio": "45356853/171701",
+    "small_share_regime": "For fixed m, as e tends to infinity and e/s tends to zero, the ratio times (e/s)^(m-2) tends to m-1."
+  },
+  "three_chain_round_40_equal_terms": {
+    "exact_intermediate_forms": "1 <= e <= 13: N=1+3e(e+1), F=3+3e(e+1)/2",
+    "greatest_steps": 27,
+    "source": [
+      13,
+      13,
+      13
+    ],
+    "windows_e_near_far": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        7,
+        6
+      ],
+      [
+        6,
+        127,
+        66
+      ],
+      [
+        13,
+        547,
+        276
+      ],
+      [
+        26,
+        820,
+        822
+      ],
+      [
+        27,
+        823,
+        823
+      ]
+    ]
+  },
+  "three_chain_round_66_equal_greatest_step_control": [
+    {
+      "farthest_extra_members": 1,
+      "greatest_steps": 45,
+      "near_far_at_e2": [
+        19,
+        8
+      ],
+      "source": [
+        21,
+        22,
+        22
+      ]
+    },
+    {
+      "farthest_extra_members": 2,
+      "greatest_steps": 45,
+      "near_far_at_e2": [
+        19,
+        9
+      ],
+      "source": [
+        21,
+        21,
+        23
+      ]
+    }
+  ],
+  "window_ending_at_greatest_or_one_before_ordinary_simple_1_to_D_minus_1": {
+    "equal last two windows": 187,
+    "only greatest": 374,
+    "only one before greatest": 4334
+  }
+}

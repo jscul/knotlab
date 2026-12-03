@@ -1,0 +1,2450 @@
+{
+  "provenance SHA256": {
+    "research/KNOTS-WITHIN-REACH-20261125-001A/census_starts.json": "bb6c3456a573af80e8657013ab9f8103851694d285145ecefa3911cb3cfa45ed",
+    "experiments/KNOTS-WITHIN-REACH-20261125-001A/KNOTS-WITHIN-REACH-20261125-001A-E001_knots_within_reach/kwr.py": "51c8705d33a8df619b6493c5ba12bbd91a3ab3587ecb7ad2ce67b54bb76fd473",
+    "research/WAYS-ACROSS-20261203-001/b.json": "6543ca750bd0ffb27d7709fee0b5f2b2caf656b47b045b8661ef9be4de6c28ac",
+    "research/WAYS-ACROSS-20261203-001/b_round32.json": "19e55758fb49ee31cfe0cbc9530007179f2023c2a6bdcf03d65290036d98452a"
+  },
+  "validation of clearing the unused parity basis": {
+    "ordinary not-all-equal four-chain roster": "census:177",
+    "rounds compared": 28,
+    "same incidence and roster digest": "581bab39c4d50131055d7c9ff9945a458b42be4b9f7aa670046125cbcdce4ba7",
+    "unmodified seconds": 4.604671958019026,
+    "after clearing unused parity basis seconds": 4.77252107905224,
+    "unmodified high-water KiB": 416948
+  },
+  "final": [
+    {
+      "structure": "roster of census:19, round 66",
+      "members": 2214,
+      "R": 21,
+      "k window": [
+        4,
+        110
+      ],
+      "sources": {
+        "balanced": {
+          "D_ball": 1.85007981816259,
+          "D_exact (1 + slope of the count at exactly k)": 2.0,
+          "D_return, step-by-step": 1.976536777123997,
+          "D_return, step-by-step, halves": [
+            1.976421758377795,
+            1.987439881358757
+          ],
+          "D_return, every row once": 1.9654565619861046,
+          "D_return, every row once, halves": [
+            1.9762068413882274,
+            1.9145465319207704
+          ]
+        },
+        "extra member": {
+          "D_ball": 1.7763771507271693,
+          "D_exact (1 + slope of the count at exactly k)": 2.0,
+          "D_return, step-by-step": 2.3781760726625443,
+          "D_return, step-by-step, halves": [
+            2.602771159453475,
+            2.0416055138445857
+          ],
+          "D_return, every row once": 5.052608293737804,
+          "D_return, every row once, halves": [
+            5.144674653841185,
+            4.9642874555817125
+          ]
+        },
+        "pure sum": {
+          "D_ball": 1.5851195111677123,
+          "D_exact (1 + slope of the count at exactly k)": 1.8665917182120935,
+          "D_return, step-by-step": 2.1285694271047535,
+          "D_return, step-by-step, halves": [
+            2.230757329051791,
+            1.990246110596238
+          ],
+          "D_return, every row once": 4.474485088766807,
+          "D_return, every row once, halves": [
+            4.300762484392744,
+            4.8081369157983715
+          ]
+        }
+      },
+      "largest fitted even k": 110,
+      "even k fitted per source": 54,
+      "degree counts": {
+        "6": 2016,
+        "4": 192,
+        "3": 3,
+        "1": 3
+      },
+      "source evidence": {
+        "balanced": {
+          "member": 48103,
+          "degree": 6,
+          "own rim R": 21,
+          "exact witnessed-step counts from zero": [
+            1,
+            6,
+            12,
+            18,
+            24,
+            30,
+            36,
+            42,
+            48,
+            54,
+            60,
+            66,
+            72,
+            78,
+            84,
+            90,
+            96,
+            102,
+            108,
+            114,
+            120,
+            126,
+            109,
+            64,
+            61,
+            58,
+            55,
+            52,
+            49,
+            46,
+            43,
+            40,
+            37,
+            34,
+            31,
+            28,
+            25,
+            22,
+            19,
+            16,
+            13,
+            10,
+            7,
+            4,
+            3,
+            1
+          ],
+          "exact return checkpoints": {
+            "2": {
+              "step-by-step numerator and denominator": [
+                24,
+                144
+              ],
+              "closed and total rows": [
+                6,
+                36
+              ]
+            },
+            "4": {
+              "step-by-step numerator and denominator": [
+                1440,
+                20736
+              ],
+              "closed and total rows": [
+                90,
+                1296
+              ]
+            },
+            "8": {
+              "step-by-step numerator and denominator": [
+                14031360,
+                429981696
+              ],
+              "closed and total rows": [
+                54810,
+                1679616
+              ]
+            },
+            "16": {
+              "step-by-step numerator and denominator": [
+                3087033502924800,
+                184884258895036416
+              ],
+              "closed and total rows": [
+                47104393050,
+                2821109907456
+              ]
+            },
+            "110": {
+              "step-by-step numerator and denominator": [
+                127924063637967460456323306746085571629856978132413268840133565136131252000186493802849045397088637334789995970428928,
+                51278706927735272145774276823269142628248097565872606433483849333140985984082853860901962339735221501111799412869300224
+              ],
+              "closed and total rows": [
+                98548304974482541916048096765846742721330349898737651693051430979098622599507504688,
+                38537794532227983548530366044475256297570521282960597080760151395423125729084834014040
+              ]
+            }
+          },
+          "variants": {
+            "common even k from 4 to 16": {
+              "D_return, step-by-step": 2.0381902667239475,
+              "D_return, step-by-step, halves": [
+                2.185852841733214,
+                1.9279724072464057
+              ],
+              "D_return, every row once": 2.0381902667239475,
+              "D_return, every row once, halves": [
+                2.185852841733214,
+                1.9279724072464057
+              ]
+            }
+          }
+        },
+        "extra member": {
+          "member": 50314,
+          "degree": 1,
+          "own rim R": 0,
+          "exact witnessed-step counts from zero": [
+            1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            2
+          ],
+          "exact return checkpoints": {
+            "2": {
+              "step-by-step numerator and denominator": [
+                48,
+                144
+              ],
+              "closed and total rows": [
+                1,
+                3
+              ]
+            },
+            "4": {
+              "step-by-step numerator and denominator": [
+                3456,
+                20736
+              ],
+              "closed and total rows": [
+                3,
+                37
+              ]
+            },
+            "8": {
+              "step-by-step numerator and denominator": [
+                25615872,
+                429981696
+              ],
+              "closed and total rows": [
+                165,
+                17273
+              ]
+            },
+            "16": {
+              "step-by-step numerator and denominator": [
+                3663536628612096,
+                184884258895036416
+              ],
+              "closed and total rows": [
+                16784847,
+                10601661329
+              ]
+            },
+            "110": {
+              "step-by-step numerator and denominator": [
+                126614443135380856991800971708050376628615118398327392425626548693955108081921724027147865841772027767226754367936512,
+                51278706927735272145774276823269142628248097565872606433483849333140985984082853860901962339735221501111799412869300224
+              ],
+              "closed and total rows": [
+                116101890898673799385824155629009663347639194086946074948298326043447795739197,
+                8561436626793540017213691453928178856235355566370484506840197365748425081871287921
+              ]
+            }
+          },
+          "variants": {
+            "common even k from 4 to 16": {
+              "D_return, step-by-step": 3.129258177039631,
+              "D_return, step-by-step, halves": [
+                2.9558770412274713,
+                3.084760604084455
+              ],
+              "D_return, every row once": 5.684576708118254,
+              "D_return, every row once, halves": [
+                6.16925780451164,
+                5.01252366077242
+              ]
+            },
+            "source's own rim window": {
+              "D_ball": null,
+              "D_exact (1 + slope of the count at exactly k)": null,
+              "D_return, step-by-step": 3.129258177039631,
+              "D_return, step-by-step, halves": [
+                2.9558770412274713,
+                3.084760604084455
+              ],
+              "D_return, every row once": 5.684576708118254,
+              "D_return, every row once, halves": [
+                6.16925780451164,
+                5.01252366077242
+              ]
+            }
+          }
+        },
+        "pure sum": {
+          "member": 50247,
+          "degree": 3,
+          "own rim R": 0,
+          "exact witnessed-step counts from zero": [
+            1,
+            3,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            2
+          ],
+          "exact return checkpoints": {
+            "2": {
+              "step-by-step numerator and denominator": [
+                72,
+                144
+              ],
+              "closed and total rows": [
+                3,
+                9
+              ]
+            },
+            "4": {
+              "step-by-step numerator and denominator": [
+                5904,
+                20736
+              ],
+              "closed and total rows": [
+                17,
+                157
+              ]
+            },
+            "8": {
+              "step-by-step numerator and denominator": [
+                52703568,
+                429981696
+              ],
+              "closed and total rows": [
+                2315,
+                87353
+              ]
+            },
+            "16": {
+              "step-by-step numerator and denominator": [
+                9423802061707536,
+                184884258895036416
+              ],
+              "closed and total rows": [
+                381056009,
+                58218684113
+              ]
+            },
+            "110": {
+              "step-by-step numerator and denominator": [
+                372977772387689072548721150769028808192001705323060073706664504000717113370958326941099813881334443196707332738449152,
+                51278706927735272145774276823269142628248097565872606433483849333140985984082853860901962339735221501111799412869300224
+              ],
+              "closed and total rows": [
+                3890468018118053103881242226804140527971731081892501956323135360152660770063347,
+                50679377030671526219601294841250900809338633768346787316163106826435015775621454305
+              ]
+            }
+          },
+          "variants": {
+            "common even k from 4 to 16": {
+              "D_return, step-by-step": 2.519653074486593,
+              "D_return, step-by-step, halves": [
+                2.423008043328475,
+                2.46306136783663
+              ],
+              "D_return, every row once": 4.033744876404772,
+              "D_return, every row once, halves": [
+                4.062679429371345,
+                4.071290219710932
+              ]
+            },
+            "source's own rim window": {
+              "D_ball": null,
+              "D_exact (1 + slope of the count at exactly k)": null,
+              "D_return, step-by-step": 2.519653074486593,
+              "D_return, step-by-step, halves": [
+                2.423008043328475,
+                2.46306136783663
+              ],
+              "D_return, every row once": 4.033744876404772,
+              "D_return, every row once, halves": [
+                4.062679429371345,
+                4.071290219710932
+              ]
+            }
+          }
+        }
+      },
+      "reading seconds": 0.9135888270102441,
+      "history knots": 50317,
+      "growth knot bound": 400000,
+      "round requested": 66,
+      "round reached": 66,
+      "growth stop": null,
+      "growth seconds": 5.555284914094955,
+      "growth high-water KiB": 416948,
+      "all minimax sources": [
+        48103,
+        48104,
+        48105,
+        48106,
+        48107,
+        48108
+      ],
+      "extra members": [
+        50314,
+        50315,
+        50316
+      ],
+      "minimum greatest steps": 45
+    },
+    {
+      "structure": "roster of census:177, round 41",
+      "members": 12345,
+      "R": 10,
+      "k window": [
+        4,
+        25
+      ],
+      "sources": {
+        "balanced": {
+          "D_ball": 2.6581937716697537,
+          "D_exact (1 + slope of the count at exactly k)": 2.9741493685988156,
+          "D_return, step-by-step": 2.8938312584265717,
+          "D_return, step-by-step, halves": [
+            2.902330534701987,
+            2.9164894531768577
+          ],
+          "D_return, every row once": 2.889606709371161,
+          "D_return, every row once, halves": [
+            2.9023226948771557,
+            2.8969896813545706
+          ]
+        },
+        "extra member": {
+          "D_ball": 2.3832696042148727,
+          "D_exact (1 + slope of the count at exactly k)": 2.8134612658720073,
+          "D_return, step-by-step": 3.867198038743371,
+          "D_return, step-by-step, halves": [
+            4.224015665402506,
+            3.180986791968108
+          ],
+          "D_return, every row once": 7.466617567487415,
+          "D_return, every row once, halves": [
+            7.589778541916699,
+            7.582248966416041
+          ]
+        },
+        "pure sum": {
+          "D_ball": 2.0520318881642394,
+          "D_exact (1 + slope of the count at exactly k)": 2.503557988628306,
+          "D_return, step-by-step": 3.074895657271055,
+          "D_return, step-by-step, halves": [
+            3.2486529035045266,
+            2.794362102773055
+          ],
+          "D_return, every row once": 5.7635782338275625,
+          "D_return, every row once, halves": [
+            5.165507408534713,
+            6.674699849839371
+          ]
+        }
+      },
+      "largest fitted even k": 24,
+      "even k fitted per source": 11,
+      "degree counts": {
+        "12": 9139,
+        "9": 2964,
+        "6": 234,
+        "4": 4,
+        "1": 4
+      },
+      "source evidence": {
+        "balanced": {
+          "member": 123574,
+          "degree": 12,
+          "own rim R": 10,
+          "exact witnessed-step counts from zero": [
+            1,
+            12,
+            42,
+            92,
+            162,
+            252,
+            362,
+            492,
+            642,
+            812,
+            1002,
+            900,
+            922,
+            924,
+            906,
+            868,
+            810,
+            732,
+            634,
+            516,
+            378,
+            220,
+            180,
+            144,
+            112,
+            84,
+            60,
+            40,
+            24,
+            12,
+            4,
+            4
+          ],
+          "exact return checkpoints": {
+            "2": {
+              "step-by-step numerator and denominator": [
+                108,
+                1296
+              ],
+              "closed and total rows": [
+                12,
+                144
+              ]
+            },
+            "4": {
+              "step-by-step numerator and denominator": [
+                43740,
+                1679616
+              ],
+              "closed and total rows": [
+                540,
+                20736
+              ]
+            },
+            "8": {
+              "step-by-step numerator and denominator": [
+                26495286300,
+                2821109907456
+              ],
+              "closed and total rows": [
+                4038300,
+                429981696
+              ]
+            },
+            "16": {
+              "step-by-step numerator and denominator": [
+                27673660310005415457180,
+                7958661109946400884391936
+              ],
+              "closed and total rows": [
+                642874989479580,
+                184835310640774200
+              ]
+            },
+            "24": {
+              "step-by-step numerator and denominator": [
+                43172521703098359867405497997489600,
+                22452257707354557240087211123792674816
+              ],
+              "closed and total rows": [
+                152861211261274286786400,
+                79050810200552302547045160
+              ]
+            }
+          },
+          "variants": {
+            "common even k from 4 to 16": {
+              "D_return, step-by-step": 2.8921363817583154,
+              "D_return, step-by-step, halves": [
+                2.9471264199176757,
+                2.8791173643172336
+              ],
+              "D_return, every row once": 2.8918924892530953,
+              "D_return, every row once, halves": [
+                2.9471264199176757,
+                2.8780755480730873
+              ]
+            }
+          }
+        },
+        "extra member": {
+          "member": 135915,
+          "degree": 1,
+          "own rim R": 0,
+          "exact witnessed-step counts from zero": [
+            1,
+            1,
+            3,
+            6,
+            10,
+            15,
+            21,
+            28,
+            36,
+            45,
+            55,
+            66,
+            78,
+            91,
+            105,
+            120,
+            136,
+            153,
+            171,
+            190,
+            210,
+            231,
+            253,
+            276,
+            300,
+            325,
+            351,
+            378,
+            406,
+            435,
+            465,
+            496,
+            528,
+            561,
+            595,
+            630,
+            666,
+            703,
+            741,
+            780,
+            820,
+            861,
+            3
+          ],
+          "exact return checkpoints": {
+            "2": {
+              "step-by-step numerator and denominator": [
+                324,
+                1296
+              ],
+              "closed and total rows": [
+                1,
+                4
+              ]
+            },
+            "4": {
+              "step-by-step numerator and denominator": [
+                157464,
+                1679616
+              ],
+              "closed and total rows": [
+                4,
+                124
+              ]
+            },
+            "8": {
+              "step-by-step numerator and denominator": [
+                62127106272,
+                2821109907456
+              ],
+              "closed and total rows": [
+                1060,
+                507052
+              ]
+            },
+            "16": {
+              "step-by-step numerator and denominator": [
+                45057365599951981444608,
+                7958661109946400884391936
+              ],
+              "closed and total rows": [
+                6474599104,
+                37713492450196
+              ]
+            },
+            "24": {
+              "step-by-step numerator and denominator": [
+                67482236010142341302700974930583552,
+                22452257707354557240087211123792674816
+              ],
+              "closed and total rows": [
+                202190566312282246,
+                5537247846996318995974
+              ]
+            }
+          },
+          "variants": {
+            "common even k from 4 to 16": {
+              "D_return, step-by-step": 4.114853187736095,
+              "D_return, step-by-step, halves": [
+                4.166799510303041,
+                3.7124878642148276
+              ],
+              "D_return, every row once": 7.483886284118221,
+              "D_return, every row once, halves": [
+                7.915006620520279,
+                7.270917774051683
+              ]
+            },
+            "source's own rim window": {
+              "D_ball": null,
+              "D_exact (1 + slope of the count at exactly k)": null,
+              "D_return, step-by-step": 4.114853187736095,
+              "D_return, step-by-step, halves": [
+                4.166799510303041,
+                3.7124878642148276
+              ],
+              "D_return, every row once": 7.483886284118221,
+              "D_return, every row once, halves": [
+                7.915006620520279,
+                7.270917774051683
+              ]
+            }
+          }
+        },
+        "pure sum": {
+          "member": 135794,
+          "degree": 4,
+          "own rim R": 0,
+          "exact witnessed-step counts from zero": [
+            1,
+            4,
+            6,
+            10,
+            15,
+            21,
+            28,
+            36,
+            45,
+            55,
+            66,
+            78,
+            91,
+            105,
+            120,
+            136,
+            153,
+            171,
+            190,
+            210,
+            231,
+            253,
+            276,
+            300,
+            325,
+            351,
+            378,
+            406,
+            435,
+            465,
+            496,
+            528,
+            561,
+            595,
+            630,
+            666,
+            703,
+            741,
+            780,
+            820,
+            861,
+            3
+          ],
+          "exact return checkpoints": {
+            "2": {
+              "step-by-step numerator and denominator": [
+                486,
+                1296
+              ],
+              "closed and total rows": [
+                4,
+                19
+              ]
+            },
+            "4": {
+              "step-by-step numerator and denominator": [
+                280908,
+                1679616
+              ],
+              "closed and total rows": [
+                43,
+                892
+              ]
+            },
+            "8": {
+              "step-by-step numerator and denominator": [
+                152746771248,
+                2821109907456
+              ],
+              "closed and total rows": [
+                39898,
+                4555888
+              ]
+            },
+            "16": {
+              "step-by-step numerator and denominator": [
+                149066622822396202308864,
+                7958661109946400884391936
+              ],
+              "closed and total rows": [
+                439492305592,
+                386127436458598
+              ]
+            },
+            "24": {
+              "step-by-step numerator and denominator": [
+                239266867115235475721079902520299520,
+                22452257707354557240087211123792674816
+              ],
+              "closed and total rows": [
+                17170273474303328344,
+                59543947867106573452360
+              ]
+            }
+          },
+          "variants": {
+            "common even k from 4 to 16": {
+              "D_return, step-by-step": 3.185284857870578,
+              "D_return, step-by-step, halves": [
+                3.248149058491964,
+                2.964760780969602
+              ],
+              "D_return, every row once": 5.397824982475063,
+              "D_return, every row once, halves": [
+                4.91429528364571,
+                6.0797121038612225
+              ]
+            },
+            "source's own rim window": {
+              "D_ball": null,
+              "D_exact (1 + slope of the count at exactly k)": null,
+              "D_return, step-by-step": 3.185284857870578,
+              "D_return, step-by-step, halves": [
+                3.248149058491964,
+                2.964760780969602
+              ],
+              "D_return, every row once": 5.397824982475063,
+              "D_return, every row once, halves": [
+                4.91429528364571,
+                6.0797121038612225
+              ]
+            }
+          }
+        }
+      },
+      "reading seconds": 1.4988584329839796,
+      "history knots": 135919,
+      "growth knot bound": 400000,
+      "round requested": 41,
+      "round reached": 41,
+      "growth stop": null,
+      "growth seconds": 29.608059374964796,
+      "growth high-water KiB": 1162492,
+      "all minimax sources": [
+        123574
+      ],
+      "extra members": [
+        135915,
+        135916,
+        135917,
+        135918
+      ],
+      "minimum greatest steps": 31
+    },
+    {
+      "structure": "drawn chain of 801",
+      "members": 801,
+      "R": 400,
+      "k window": [
+        4,
+        40000
+      ],
+      "sources": {
+        "middle": {
+          "D_ball": 0.9864583907874779,
+          "D_exact (1 + slope of the count at exactly k)": 1.0,
+          "D_return, step-by-step": 0.9994302254748584,
+          "D_return, step-by-step, halves": [
+            0.9992470980684888,
+            0.9984977331130485
+          ],
+          "D_return, every row once": 0.9629708109561622,
+          "D_return, every row once, halves": [
+            0.9966688531317505,
+            0.7532116958139884
+          ]
+        }
+      },
+      "largest fitted even k": 40000,
+      "even k fitted per source": 19999,
+      "degree counts": {
+        "1": 2,
+        "2": 799
+      },
+      "source evidence": {
+        "middle": {
+          "member": 400,
+          "degree": 2,
+          "own rim R": 400,
+          "exact witnessed-step counts from zero": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "exact return checkpoints": {
+            "2": {
+              "step-by-step numerator and denominator": [
+                2,
+                4
+              ],
+              "closed and total rows": [
+                2,
+                4
+              ]
+            },
+            "4": {
+              "step-by-step numerator and denominator": [
+                6,
+                16
+              ],
+              "closed and total rows": [
+                6,
+                16
+              ]
+            },
+            "8": {
+              "step-by-step numerator and denominator": [
+                70,
+                256
+              ],
+              "closed and total rows": [
+                70,
+                256
+              ]
+            },
+            "16": {
+              "step-by-step numerator and denominator": [
+                12870,
+                65536
+              ],
+              "closed and total rows": [
+                12870,
+                65536
+              ]
+            }
+          },
+          "variants": {
+            "common even k from 4 to 16": {
+              "D_return, step-by-step": 0.9346910409610665,
+              "D_return, step-by-step, halves": [
+                0.9105688302291144,
+                0.9601718021078655
+              ],
+              "D_return, every row once": 0.9346910409610665,
+              "D_return, every row once, halves": [
+                0.9105688302291144,
+                0.9601718021078655
+              ]
+            }
+          },
+          "walk mass error": 8.881784197001252e-16,
+          "exact prefix error": 0.0
+        }
+      },
+      "reading seconds": 1.0188523299293593
+    },
+    {
+      "structure": "drawn comb, spine 101, teeth 100",
+      "members": 10201,
+      "R": 50,
+      "k window": [
+        4,
+        625
+      ],
+      "sources": {
+        "spine middle": {
+          "D_ball": 1.8276560262125272,
+          "D_exact (1 + slope of the count at exactly k)": 1.953747960832204,
+          "D_return, step-by-step": 1.5290926972787622,
+          "D_return, step-by-step, halves": [
+            1.5278197201037358,
+            1.525018888324058
+          ],
+          "D_return, every row once": 0.9888218849487025,
+          "D_return, every row once, halves": [
+            0.9929480826467065,
+            0.9519812840841241
+          ]
+        }
+      },
+      "largest fitted even k": 624,
+      "even k fitted per source": 311,
+      "degree counts": {
+        "2": 10001,
+        "3": 99,
+        "1": 101
+      },
+      "source evidence": {
+        "spine middle": {
+          "member": 50,
+          "degree": 3,
+          "own rim R": 1,
+          "exact witnessed-step counts from zero": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29,
+            31,
+            33,
+            35,
+            37,
+            39,
+            41,
+            43,
+            45,
+            47,
+            49,
+            51,
+            53,
+            55,
+            57,
+            59,
+            61,
+            63,
+            65,
+            67,
+            69,
+            71,
+            73,
+            75,
+            77,
+            79,
+            81,
+            83,
+            85,
+            87,
+            89,
+            91,
+            93,
+            95,
+            97,
+            99,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            101,
+            100,
+            98,
+            96,
+            94,
+            92,
+            90,
+            88,
+            86,
+            84,
+            82,
+            80,
+            78,
+            76,
+            74,
+            72,
+            70,
+            68,
+            66,
+            64,
+            62,
+            60,
+            58,
+            56,
+            54,
+            52,
+            50,
+            48,
+            46,
+            44,
+            42,
+            40,
+            38,
+            36,
+            34,
+            32,
+            30,
+            28,
+            26,
+            24,
+            22,
+            20,
+            18,
+            16,
+            14,
+            12,
+            10,
+            8,
+            6,
+            4,
+            2
+          ],
+          "exact return checkpoints": {
+            "2": {
+              "step-by-step numerator and denominator": [
+                14,
+                36
+              ],
+              "closed and total rows": [
+                3,
+                8
+              ]
+            },
+            "4": {
+              "step-by-step numerator and denominator": [
+                330,
+                1296
+              ],
+              "closed and total rows": [
+                14,
+                54
+              ]
+            },
+            "8": {
+              "step-by-step numerator and denominator": [
+                264730,
+                1679616
+              ],
+              "closed and total rows": [
+                400,
+                2230
+              ]
+            },
+            "16": {
+              "step-by-step numerator and denominator": [
+                266422263930,
+                2821109907456
+              ],
+              "closed and total rows": [
+                440620,
+                3480870
+              ]
+            }
+          },
+          "variants": {
+            "common even k from 4 to 16": {
+              "D_return, step-by-step": 1.434044368351155,
+              "D_return, step-by-step, halves": [
+                1.3823450271763906,
+                1.4887495380423288
+              ],
+              "D_return, every row once": 1.0335077413784606,
+              "D_return, every row once, halves": [
+                1.0635476207709023,
+                0.9968212683085482
+              ]
+            },
+            "source's own rim window": {
+              "D_ball": null,
+              "D_exact (1 + slope of the count at exactly k)": null,
+              "D_return, step-by-step": 1.434044368351155,
+              "D_return, step-by-step, halves": [
+                1.3823450271763906,
+                1.4887495380423288
+              ],
+              "D_return, every row once": 1.0335077413784606,
+              "D_return, every row once, halves": [
+                1.0635476207709023,
+                0.9968212683085482
+              ]
+            },
+            "prescribed R halved to 25": {
+              "D_ball": 1.7547443824564164,
+              "D_exact (1 + slope of the count at exactly k)": 1.9332467603151025,
+              "D_return, step-by-step": 1.5214369781529968,
+              "D_return, step-by-step, halves": [
+                1.5074515414111962,
+                1.5379542046550547
+              ],
+              "D_return, every row once": 0.992173317800242,
+              "D_return, every row once, halves": [
+                0.9940501323858398,
+                0.994464817681504
+              ]
+            }
+          },
+          "walk mass error": 2.220446049250313e-16,
+          "exact prefix error": 5.551115123125783e-17
+        }
+      },
+      "reading seconds": 0.2124662200221792
+    },
+    {
+      "structure": "Sierpinski gasket, level 7",
+      "members": 3282,
+      "R": 64,
+      "k window": [
+        4,
+        1024
+      ],
+      "sources": {
+        "centre": {
+          "D_ball": 1.4991651153504595,
+          "D_exact (1 + slope of the count at exactly k)": 1.5207391491771864,
+          "D_return, step-by-step": 1.3632193442475833,
+          "D_return, step-by-step, halves": [
+            1.3716255153623194,
+            1.3158892221219487
+          ],
+          "D_return, every row once": 1.3631836912576045,
+          "D_return, every row once, halves": [
+            1.3716254282787803,
+            1.315530875864349
+          ]
+        }
+      },
+      "largest fitted even k": 1024,
+      "even k fitted per source": 511,
+      "degree counts": {
+        "2": 3,
+        "4": 3279
+      },
+      "source evidence": {
+        "centre": {
+          "member": [
+            32,
+            32
+          ],
+          "degree": 4,
+          "own rim R": 64,
+          "exact witnessed-step counts from zero": [
+            1,
+            4,
+            6,
+            8,
+            10,
+            8,
+            12,
+            16,
+            18,
+            8,
+            12,
+            16,
+            20,
+            16,
+            24,
+            32,
+            34,
+            8,
+            12,
+            16,
+            20,
+            16,
+            24,
+            32,
+            36,
+            16,
+            24,
+            32,
+            40,
+            32,
+            48,
+            64,
+            66,
+            8,
+            12,
+            16,
+            20,
+            16,
+            24,
+            32,
+            36,
+            16,
+            24,
+            32,
+            40,
+            32,
+            48,
+            64,
+            67,
+            12,
+            18,
+            24,
+            30,
+            24,
+            36,
+            48,
+            53,
+            20,
+            30,
+            40,
+            49,
+            36,
+            53,
+            67,
+            67,
+            8,
+            12,
+            16,
+            20,
+            16,
+            24,
+            32,
+            36,
+            16,
+            24,
+            32,
+            40,
+            32,
+            48,
+            64,
+            68,
+            16,
+            24,
+            32,
+            40,
+            32,
+            48,
+            64,
+            72,
+            32,
+            48,
+            64,
+            80,
+            64,
+            96,
+            128,
+            129
+          ],
+          "exact return checkpoints": {
+            "2": {
+              "step-by-step numerator and denominator": [
+                4,
+                16
+              ],
+              "closed and total rows": [
+                4,
+                16
+              ]
+            },
+            "4": {
+              "step-by-step numerator and denominator": [
+                32,
+                256
+              ],
+              "closed and total rows": [
+                32,
+                256
+              ]
+            },
+            "8": {
+              "step-by-step numerator and denominator": [
+                4376,
+                65536
+              ],
+              "closed and total rows": [
+                4376,
+                65536
+              ]
+            },
+            "16": {
+              "step-by-step numerator and denominator": [
+                173055520,
+                4294967296
+              ],
+              "closed and total rows": [
+                173055520,
+                4294967296
+              ]
+            }
+          },
+          "variants": {
+            "common even k from 4 to 16": {
+              "D_return, step-by-step": 1.6210470962108618,
+              "D_return, step-by-step, halves": [
+                1.8154663842344094,
+                1.4211186315697129
+              ],
+              "D_return, every row once": 1.6210470962108618,
+              "D_return, every row once, halves": [
+                1.8154663842344094,
+                1.4211186315697129
+              ]
+            }
+          },
+          "walk mass error": 3.3306690738754696e-16,
+          "exact prefix error": 0.0
+        }
+      },
+      "reading seconds": 0.11910458595957607,
+      "all minimax sources": [
+        [
+          32,
+          32
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          64
+        ]
+      ],
+      "minimum greatest steps": 96,
+      "diameter": 128,
+      "outer pair steps": 128
+    }
+  ],
+  "first run differing roster": {
+    "structure": "roster of census:177, round 32",
+    "members": 5988,
+    "R": 7,
+    "k window": [
+      4,
+      16
+    ],
+    "sources": {
+      "balanced": {
+        "D_ball": 2.5961179230933844,
+        "D_exact (1 + slope of the count at exactly k)": 2.9655521696581557,
+        "D_return, step-by-step": 2.892135968161033,
+        "D_return, step-by-step, halves": [
+          2.9471264199176757,
+          2.879115453962781
+        ],
+        "D_return, every row once": 2.882601223329826,
+        "D_return, every row once, halves": [
+          2.947085281784255,
+          2.8449924102149797
+        ]
+      },
+      "extra member": {
+        "D_ball": 2.269489553638421,
+        "D_exact (1 + slope of the count at exactly k)": 2.7841873769744026,
+        "D_return, step-by-step": 4.114853187736095,
+        "D_return, step-by-step, halves": [
+          4.166799510303041,
+          3.7124878642148276
+        ],
+        "D_return, every row once": 7.483886284118221,
+        "D_return, every row once, halves": [
+          7.915006620520279,
+          7.270917774051683
+        ]
+      },
+      "pure sum": {
+        "D_ball": 1.9182917444441296,
+        "D_exact (1 + slope of the count at exactly k)": 2.432579808832231,
+        "D_return, step-by-step": 3.185284857870578,
+        "D_return, step-by-step, halves": [
+          3.248149058491964,
+          2.964760780969602
+        ],
+        "D_return, every row once": 5.397824982475063,
+        "D_return, every row once, halves": [
+          4.91429528364571,
+          6.0797121038612225
+        ]
+      }
+    },
+    "largest fitted even k": 16,
+    "even k fitted per source": 7,
+    "degree counts": {
+      "12": 4060,
+      "9": 1740,
+      "6": 180,
+      "4": 4,
+      "1": 4
+    },
+    "source evidence": {
+      "balanced": {
+        "member": 46504,
+        "degree": 12,
+        "own rim R": 7,
+        "exact witnessed-step counts from zero": [
+          1,
+          12,
+          42,
+          92,
+          162,
+          252,
+          362,
+          492,
+          597,
+          562,
+          570,
+          558,
+          526,
+          474,
+          402,
+          310,
+          198,
+          120,
+          91,
+          66,
+          45,
+          28,
+          15,
+          6,
+          4,
+          1
+        ],
+        "exact return checkpoints": {
+          "2": {
+            "step-by-step numerator and denominator": [
+              108,
+              1296
+            ],
+            "closed and total rows": [
+              12,
+              144
+            ]
+          },
+          "4": {
+            "step-by-step numerator and denominator": [
+              43740,
+              1679616
+            ],
+            "closed and total rows": [
+              540,
+              20736
+            ]
+          },
+          "8": {
+            "step-by-step numerator and denominator": [
+              26495286300,
+              2821109907456
+            ],
+            "closed and total rows": [
+              4038300,
+              429975135
+            ]
+          },
+          "16": {
+            "step-by-step numerator and denominator": [
+              27673674707916836124363,
+              7958661109946400884391936
+            ],
+            "closed and total rows": [
+              642874987321821,
+              183311343934965180
+            ]
+          }
+        },
+        "variants": {
+          "common even k from 4 to 16": {
+            "D_return, step-by-step": 2.892135968161033,
+            "D_return, step-by-step, halves": [
+              2.9471264199176757,
+              2.879115453962781
+            ],
+            "D_return, every row once": 2.882601223329826,
+            "D_return, every row once, halves": [
+              2.947085281784255,
+              2.8449924102149797
+            ]
+          }
+        }
+      },
+      "extra member": {
+        "member": 52488,
+        "degree": 1,
+        "own rim R": 0,
+        "exact witnessed-step counts from zero": [
+          1,
+          1,
+          3,
+          6,
+          10,
+          15,
+          21,
+          28,
+          36,
+          45,
+          55,
+          66,
+          78,
+          91,
+          105,
+          120,
+          136,
+          153,
+          171,
+          190,
+          210,
+          231,
+          253,
+          276,
+          300,
+          325,
+          351,
+          378,
+          406,
+          435,
+          465,
+          496,
+          528,
+          3
+        ],
+        "exact return checkpoints": {
+          "2": {
+            "step-by-step numerator and denominator": [
+              324,
+              1296
+            ],
+            "closed and total rows": [
+              1,
+              4
+            ]
+          },
+          "4": {
+            "step-by-step numerator and denominator": [
+              157464,
+              1679616
+            ],
+            "closed and total rows": [
+              4,
+              124
+            ]
+          },
+          "8": {
+            "step-by-step numerator and denominator": [
+              62127106272,
+              2821109907456
+            ],
+            "closed and total rows": [
+              1060,
+              507052
+            ]
+          },
+          "16": {
+            "step-by-step numerator and denominator": [
+              45057365599951981444608,
+              7958661109946400884391936
+            ],
+            "closed and total rows": [
+              6474599104,
+              37713492450196
+            ]
+          }
+        },
+        "variants": {
+          "common even k from 4 to 16": {
+            "D_return, step-by-step": 4.114853187736095,
+            "D_return, step-by-step, halves": [
+              4.166799510303041,
+              3.7124878642148276
+            ],
+            "D_return, every row once": 7.483886284118221,
+            "D_return, every row once, halves": [
+              7.915006620520279,
+              7.270917774051683
+            ]
+          },
+          "source's own rim window": {
+            "D_ball": null,
+            "D_exact (1 + slope of the count at exactly k)": null,
+            "D_return, step-by-step": 4.114853187736095,
+            "D_return, step-by-step, halves": [
+              4.166799510303041,
+              3.7124878642148276
+            ],
+            "D_return, every row once": 7.483886284118221,
+            "D_return, every row once, halves": [
+              7.915006620520279,
+              7.270917774051683
+            ]
+          }
+        }
+      },
+      "pure sum": {
+        "member": 52394,
+        "degree": 4,
+        "own rim R": 0,
+        "exact witnessed-step counts from zero": [
+          1,
+          4,
+          6,
+          10,
+          15,
+          21,
+          28,
+          36,
+          45,
+          55,
+          66,
+          78,
+          91,
+          105,
+          120,
+          136,
+          153,
+          171,
+          190,
+          210,
+          231,
+          253,
+          276,
+          300,
+          325,
+          351,
+          378,
+          406,
+          435,
+          465,
+          496,
+          528,
+          3
+        ],
+        "exact return checkpoints": {
+          "2": {
+            "step-by-step numerator and denominator": [
+              486,
+              1296
+            ],
+            "closed and total rows": [
+              4,
+              19
+            ]
+          },
+          "4": {
+            "step-by-step numerator and denominator": [
+              280908,
+              1679616
+            ],
+            "closed and total rows": [
+              43,
+              892
+            ]
+          },
+          "8": {
+            "step-by-step numerator and denominator": [
+              152746771248,
+              2821109907456
+            ],
+            "closed and total rows": [
+              39898,
+              4555888
+            ]
+          },
+          "16": {
+            "step-by-step numerator and denominator": [
+              149066622822396202308864,
+              7958661109946400884391936
+            ],
+            "closed and total rows": [
+              439492305592,
+              386127436458598
+            ]
+          }
+        },
+        "variants": {
+          "common even k from 4 to 16": {
+            "D_return, step-by-step": 3.185284857870578,
+            "D_return, step-by-step, halves": [
+              3.248149058491964,
+              2.964760780969602
+            ],
+            "D_return, every row once": 5.397824982475063,
+            "D_return, every row once, halves": [
+              4.91429528364571,
+              6.0797121038612225
+            ]
+          },
+          "source's own rim window": {
+            "D_ball": null,
+            "D_exact (1 + slope of the count at exactly k)": null,
+            "D_return, step-by-step": 3.185284857870578,
+            "D_return, step-by-step, halves": [
+              3.248149058491964,
+              2.964760780969602
+            ],
+            "D_return, every row once": 5.397824982475063,
+            "D_return, every row once, halves": [
+              4.91429528364571,
+              6.0797121038612225
+            ]
+          }
+        }
+      }
+    },
+    "reading seconds": 0.4530757860047743,
+    "history knots": 52492,
+    "growth knot bound": 50000,
+    "round requested": 41,
+    "round reached": 32,
+    "growth stop": "knots",
+    "growth seconds": 9.350705014890991,
+    "growth high-water KiB": 416948,
+    "all minimax sources": [
+      46504,
+      46505,
+      46506,
+      46507,
+      46508,
+      46509,
+      46510,
+      46511,
+      46512,
+      46513,
+      46514,
+      46515,
+      46516,
+      46517,
+      46518,
+      46519,
+      46520,
+      46521,
+      46522,
+      46523
+    ],
+    "extra members": [
+      52488,
+      52489,
+      52490,
+      52491
+    ],
+    "minimum greatest steps": 25
+  },
+  "raw comparisons": [
+    {
+      "file": "b.json",
+      "recorded round label corrected from 41 to 32 for census:177": false,
+      "numeric fit values compared": 72,
+      "maximum absolute fit difference": 5.473399511402022e-14,
+      "remaining differences": []
+    },
+    {
+      "file": "b_round32.json",
+      "recorded round label corrected from 41 to 32 for census:177": true,
+      "numeric fit values compared": 63,
+      "maximum absolute fit difference": 5.473399511402022e-14,
+      "remaining differences": []
+    }
+  ],
+  "prediction comparisons": {
+    "roster of census:19, round 66": {
+      "cumulative ball versus step-by-step gap": 0.12645695896140707,
+      "exact steps versus step-by-step gap": 0.023463222876002998,
+      "balanced step-by-step error from degree": 0.023463222876002998,
+      "pure sum step-by-step error from degree": 0.1285694271047535,
+      "balanced within 0.15": true,
+      "pure sum within 0.15": true,
+      "extra member versus balanced step-by-step gap": 0.40163929553854727,
+      "extra member versus balanced every row once gap": 3.0871517317516997
+    },
+    "roster of census:177, round 41": {
+      "cumulative ball versus step-by-step gap": 0.23563748675681806,
+      "exact steps versus step-by-step gap": 0.08031811017224388,
+      "balanced step-by-step error from degree": 0.10616874157342826,
+      "pure sum step-by-step error from degree": 0.07489565727105507,
+      "balanced within 0.15": true,
+      "pure sum within 0.15": true,
+      "extra member versus balanced step-by-step gap": 0.9733667803167991,
+      "extra member versus balanced every row once gap": 4.577010858116253
+    },
+    "drawn chain of 801": {
+      "cumulative ball versus step-by-step gap": 0.012971834687380501,
+      "exact steps versus step-by-step gap": 0.0005697745251416197
+    },
+    "drawn comb, spine 101, teeth 100": {
+      "cumulative ball versus step-by-step gap": 0.298563328933765,
+      "exact steps versus step-by-step gap": 0.42465526355344174
+    },
+    "Sierpinski gasket, level 7": {
+      "cumulative ball versus step-by-step gap": 0.1359457711028762,
+      "exact steps versus step-by-step gap": 0.15751980492960316
+    },
+    "roster of census:177, round 32": {
+      "cumulative ball versus step-by-step gap": 0.2960180450676484,
+      "exact steps versus step-by-step gap": 0.07341620149712291,
+      "balanced step-by-step error from degree": 0.1078640318389672,
+      "pure sum step-by-step error from degree": 0.1852848578705779,
+      "balanced within 0.15": true,
+      "pure sum within 0.15": false,
+      "extra member versus balanced step-by-step gap": 1.2227172195750624,
+      "extra member versus balanced every row once gap": 4.6012850607883955
+    }
+  },
+  "limits": {
+    "process address space bytes": 3758096384,
+    "processes": 1,
+    "threads per math library": 1
+  },
+  "elapsed seconds": 67.97684374602977,
+  "peak KiB": 1162492
+}

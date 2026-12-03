@@ -9,8 +9,43 @@ after the run (Part B's four-chain roster had been read at round 32; rerun at ro
 outputs [a.json.gz](a.json.gz) (375 stages), [b.json](b.json) (and the first run, [b_round32.json](b_round32.json)),
 [towers.json](towers.json), [summary.json](summary.json). Evidence class: Part A computed on every stage read, its exact
 counts following by arithmetic from the proved roster description; Part B computed; Part C proved by a lemma and a
-finite enumeration. The advisor was consulted on the design and at the close (`docs/ADVISOR_HIVEMIND.md`, this date);
-its close review narrowed nine sentences of the first draft, all taken below. **Referee pending.**
+finite enumeration; refereed (R1, confirmed with fixes, no Block). The advisor was consulted on the design and at the close (`docs/ADVISOR_HIVEMIND.md`, this date);
+its close review narrowed nine sentences of the first draft, all taken below.
+
+> **Referee report R1, 3 December 2026: confirmed with fixes, no Block** ([the report](referee-R1/report.md); counts in
+> its JSON files). All 375 stages regrown and every member counted under both steps; the near and far binomials on 162
+> of 165 stages; the round as holder steps on all 300 stages that do not wait; both return weightings to 5.5 × 10^−14;
+> the tower lemma and all 23 tower entries. Read this note with these narrowings (logged in `docs/CORRECTIONS.md`):
+> - **The source and the window decide what far over near reads.** Its small-share exponent is m − 2 from an extra
+>   member and zero from an evenly balanced member; from the balanced members the widest window exceeds the near count
+>   in all 501 disjoint comparisons where far is below it (three-chain round 40, six steps: near 127, far 66, widest
+>   420). So "the exponent survives the source" and "the far window changes nothing" are withdrawn: the exponent is
+>   read from a chain's newest offshoot with the far window at the greatest steps.
+> - **One ninetieth.** With e = D/90 for the greatest steps D = s + 2 the finite values are 45.5, 89.75 and 115.14 at
+>   rounds 89, 179 and 269 (46.5, 90.75, 116.0 used e = s/90); both tend to 179 against 114.59.
+> - **From the balanced member** far exceeds near on ten readings and ties on five among the first six widths (small
+>   rounds); the limit m/C(2m − 2, m − 1) holds for growing e up to s/m. The pure-sum shift needs e ≥ 1, and its far
+>   count is one more than the extra member's at e = s and s + 1.
+> - **Holder steps between extra members.** Of 588 ordered pairs of different extra members, 488 are one less than
+>   twice the witnessed steps (those whose start knots share a distinction) and 100 exactly twice; every other pair
+>   exactly twice.
+> - **m read from the stage.** On all 234 whole stages of ordered sums the count at exactly k has degree m − 2 and the
+>   ball m − 1 (the history's m follows from the earlier proof); on the 40 whole stages of the denser rows the
+>   difference test gives no degree (120 profiles), their linear counts starting at step 2 or 4 and stopping before the
+>   last count of two; P7's four ratios are of the first denser row only; one split part is a single member with no end.
+> - **Part B.** Pure sums pass P8's tolerance too (2.129 and 3.075), so "agrees only from the middle" is withdrawn; all
+>   miss on the window 4–16. Delmotte's bounds and the results on walks in cones are consistent with the slopes but do
+>   not establish these finite slopes or their cause. The frozen cumulative-count gap exceeds 0.1 on both rosters as on
+>   the comb and the gasket; the comparison on the count at exactly k is post hoc.
+> - **Part C.** "No number of directions" means height gives no growing range of step radii; the counts one step away
+>   still rise (3 or 4 at the first cover, 33 to 64 at its fifth power). The literature's Kronecker product must be
+>   restricted to tuples within one group to be the towers' product (in the seven-knot cover's square a pair takes 3
+>   steps in the unrestricted product and 4 here), and the cited diameter lemma assumes self-loops.
+> - **Not a block.** P1 is of completed rounds without a stall; the four-chain roster at round 41 has 12,345 members.
+>   Prior work to credit: the reach study's lemma (the round as holder steps, `KNOTS-WITHIN-REACH-20261125-001`,
+>   definitions, Lemma 8), the two-layer proof of 2^h holders at every height (`TWO-STACK-20261130-001`, referee
+>   R1's `substitution.md`), and `LEAN-TOWER-20261203-001`, which proposed the three-step bound unchecked; the waiting
+>   failure and the cap threshold are in the widening proof, so P1's and P6's controls check the implementation.
 
 **The answer in one paragraph.** Yes, on the structures the growth makes, the number of directions shows up as a count
 of ways, as an exponent: how fast the count of members at exactly k witnessed steps grows with k (the step-count form
@@ -34,7 +69,7 @@ distinction gains holders (2^h in P6^h, up to 4^h in T7F^h).
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt — a count of ways read from steps that gives a number of directions | **Status:** Successful (referee pending) | From a chain's newest offshoot the near and far counts match exact forms on 162 of 165 stages (the three misses: the five-knot start under a cap of four splits, as the roster proof's condition says), and m is read back from the stage's own count on every whole roster; the exponent survives the step and the source, the constant and the rods' 114.6 do not |
+| This attempt — a count of ways read from steps that gives a number of directions | **Status:** Successful (refereed, R1: confirmed with fixes) | From a chain's newest offshoot the near and far counts match exact forms on 162 of 165 stages (the three misses: the five-knot start under a cap of four splits, as the roster proof's condition says), and m is read back from the stage's own count on every whole roster; the exponent survives the step and the source, the constant and the rods' 114.6 do not |
 | Local direction — Hinton's count on structures already built | Practically exhausted on the rosters | They are proved patches of the literature's simplex lattice, so every reading agrees by known theory; what is left is a structure whose number is not supplied by the start |
 | Broader exploration — the number of directions as a test of "reads as space" | Known alternatives | Ball growth (lesson 4.6) and the walk's returns (the literature's spectral dimension) are the literature's pair; read on the count at exactly k, the rosters give 2.00 and 2.97 against returns 1.98 and 2.89, the gasket 1.52 against 1.36 |
 | Long-term goal — G2 Dimension three, G1 Space from a law | No demonstrated advance (G2); obstruction learned (G1, towers) | Three is read back from the start, or chosen by a written cap (A105); the towers' bounded steps are paid for by holders, and a growth history has at most two a distinction |
@@ -88,9 +123,11 @@ the source: it holds from a chain's newest offshoot and fails from the middle.
 - *the step*: holder steps in the history are exactly twice the witnessed steps (P5): no change;
 - *the law*: L9 and L11 keep the two main rows; caps split the larger rosters into chains, each read as two directions
   (F/N = 1, m read 2); L1 breaks P1. The number read depends on the law where the law splits the roster (P6);
-- *the source*: decides the asymmetry, not the exponent (P4);
+- *the source*: decides the asymmetry and, for far over near, the exponent (m − 2 from an extra member, zero from the
+  balanced member; P4 and R1);
 - *the far count's window*: the widest window of e + 1 distances ends one distance short of the greatest
-  (W(e) = F(e + 1) − (m − 1) on 4,521 of 4,895 readings, the rest at the ends of the range), with the same exponent.
+  (W(e) = F(e + 1) − (m − 1) on 4,521 of 4,895 readings, the rest at the ends of the range), with the same exponent from
+  an extra member; from the balanced member the widest window exceeds the near count where the far count does not (R1).
 
 **Part B: a second count.** Under the step-by-step weighting (each step to one of the member's neighbours, each
 equally; the literature's simple random walk), the chance of being back after k steps from the balanced member falls
@@ -190,8 +227,8 @@ constant a height. It also advised scoring `SIX-WEIGHT-20261129-001` before any 
 close). **Goals:** G2 checkpoint (no demonstrated advance: three is read back from the start, or chosen by a written
 cap); G1 checkpoint (obstruction learned for product towers under steps apart). **Assumptions:** A353 added (the
 readings of Hinton's count: source, step, far window, weighting); A105 history note (the number read back from the
-start's chains; under a cap of three a written number chooses three). **Scaffolds:** the source decides the asymmetry,
-not the exponent; the step and the far window change nothing; the law changes the number only where it splits the
+start's chains; under a cap of three a written number chooses three). **Scaffolds:** the source and the far window decide what far over
+near reads (exponent m − 2 from a chain's newest offshoot, zero from the balanced member; R1); the step changes nothing; the law changes the number only where it splits the
 roster into chains; the rows-once weighting reads the source's position; none is expected to be replaced by the model,
 since all are readings (A353). Starts are samples (A347).
 

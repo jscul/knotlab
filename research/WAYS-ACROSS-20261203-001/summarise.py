@@ -29,7 +29,7 @@ S['P3 m = 3, share 1/90: exact ratio at (s, e)'] = {f'{s},{e}': round(ratio(3, s
 S['P3 m = 3, limit at share 1/90 (2/a - 1)'] = 179
 S['P3 rods at one degree, cot(a/2)'] = round(1 / tan(pi / 360), 2)
 S['P3 rods in shares of the pole-to-equator distance, d = 3, (d - 1)(2/pi)/a at a = 1/90'] = round(2 * (2 / pi) * 90, 2)
-S['P3 m = 4, share 1/10: exact ratio at s = 1000, e = 100, and the limit 3/a^2 = 300'] = round(ratio(4, 1000, 100), 1)
+S['P3 m = 4, share 1/10: exact ratio at s = 1000, e = 100 (fixed-share limit 271; leading term 3/a^2 = 300)'] = round(ratio(4, 1000, 100), 1)
 
 # P4 balanced sources, at the largest round of each start (L0)
 p4 = {}

@@ -1,0 +1,30 @@
+{
+  "acceptance_gate": "",
+  "completion_gate": "",
+  "dependencies": [
+    "ONE-HELD-20261202-001",
+    "TAKE-UP-20261202-001",
+    "TWO-STACK-20261130-001"
+  ],
+  "dependency_text": "",
+  "fields": {
+    "groups": [
+      "postulates"
+    ],
+    "program": "topology"
+  },
+  "id": "LEAN-TOWER-20261203-001",
+  "kind": "epic",
+  "legacy": {},
+  "objective": "The owner's request of 2026-12-03 (\"Yes, let's do it\", on the coordinator's offer to machine-check the all-height proofs): check in Lean 4 that the built strict tower grows from one knot and is strict at every height (ONE-HELD-20261202-001 Theorem 1 with TWO-STACK-20261130-001's strictness), with the Lean statement matching the record's claim and every difference stated. A gap or error found is a correction. Goal served: G18, and that proved claims be machine-checked.",
+  "ownership": {
+    "root": true,
+    "scope_id": "LEAN-TOWER-20261203-001"
+  },
+  "parent": null,
+  "schema_version": 1,
+  "status": "Complete 2026-12-03, machine-checked (Lean 4 kernel), referee pending: the built strict tower (P6 substituted) grows from one knot and is strict at every height (every part faithful under the registered gate; any law grows the whole tower by one-distinction births; each crossing bound by its own lower copy; every law needed at the top; held-pair births stay in the founder's A/B part), statement matched to ONE-HELD Theorem 1 and TWO-STACK's strictness; also the second six-law class and all 27 two-choice patterns of this shape. No gap found; the gate is silent on this shape. publication/knotlab/lean/TowerKernel.lean.",
+  "status_class": "complete",
+  "stop_rule": "One theorem fully checked with its statement matched to the record, or a gap found and logged.",
+  "title": "Machine-check the strict tower proofs in Lean 4"
+}

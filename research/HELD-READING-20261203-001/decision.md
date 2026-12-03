@@ -16,7 +16,9 @@ gate, their binding surviving the removal of every tower law, though each outer 
 only by the tower and the outside knots together; they pass only while the readings that would expose them stay
 unheld; single knots on a fully held layer behave as on groups A and B one height down (8 of 20, 672 of 816, and
 23,400 of 24,804 at height 4, the referee), but sets of knots do not (five knots pass at height 3 whose counterpart
-below is refused). None of it arises from the sampled surroundings: none of 9,460 sampled stages holds a reading; the
+below is refused). In the sampled surroundings: none of 9,460 sampled stages holds a reading, but those samples kept at most 16 outside
+knots, so they could contain only the small arrangements (one held reading, three knots; the ten-knot stage), not the
+whole crossing, the outer layers or the 19-birth C holding (corrected; Codex's reading, `docs/CORRECTIONS.md`); the
 least routes have chances of 10^−13 to 10^−9 with a new output, and up to 4.1 × 10^−8 under W_pair(0.6) when an existing
 C distinction serves as the output (three births, the referee). The open question is now sharper: can a whole crossing
 be held with every tower law still needed?
@@ -105,6 +107,9 @@ the exact four-birth value at 0.3 is 14149/59661460130828608). No chance was cou
 
 - **Sampled** (`scan.py`, `out/scan.json`): of the 9,460 sampled stages of TOWER-AMONG (W_one(b), W_pair(b), b = 0.3, 0.6, up to 16 outside knots, h =
   1 to 3, before and during the layer) none holds a reading; 32 hold two of the three knots of a gadget.
+- The samples kept at most 16 outside knots, so the zero speaks only to arrangements of at most 16 knots (one held
+  reading; the ten-knot stage), not to the outer layers or the whole crossing; a sampled run with 40 outside births is
+  in `TOWERS-JOINED-20261203-001`.
 - So the knot one layer up arises here only from a built arrangement. It is possible under the law (every birth is a
   legal one-distinction birth through the gate), a sample under A347; its rarity under these weightings is a note, not a
   grade.

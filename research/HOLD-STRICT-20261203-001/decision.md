@@ -27,9 +27,9 @@ the gate; the knot binds the three towers' C top readings; **every one of the 10
 binding**, and each tower keeps all 36 laws needed at its own top. Of the 58 outside knots, 31 are needed for it and the
 other 27 are the anchors the gate forces (implied by the rest): strict up to forced knots (A339's fourth reading). With
 the readings held without the towers (fresh pairs) the same knot needs 0 of 108. So a knot one layer up can arise that
-needs every law beneath it, when it joins readings of different towers held through those towers. Built only: under
-W_one(b) and W_pair(b) at b = 0.3, 0.6 no held reading appeared in 9,460 sampled stages (HELD-READING); the chance of the
-19 births was not counted.
+needs every law beneath it, when it joins readings of different towers held through those towers. Built only: the 9,460 sampled
+stages of HELD-READING kept at most 16 outside knots and could not contain the 19 births, so their zero is no evidence
+here (corrected); the chance of the 19 births is counted in `TOWERS-JOINED-20261203-001`.
 
 ## Where the 72 laws go (`lost.py`, `parts.py`, computed)
 
@@ -106,7 +106,7 @@ force A_3, A_6 and B_7. So these rows say nothing about holdings through the tow
 | The knot on the held crossing needs no tower law | the referee's construction | without the knot; all tower laws removed | the model, for holdings in that class |
 | Holdings through the tower refused | the chains' index lists and the compact parts | two lists, with and without A, B and the knot | the construction tried, not every holding |
 | A knot across three towers needs all 108 laws | holdings through each tower's pairs; three P6^2 | holdings with fresh pairs: 0 of 108 | the holding's kind (built) |
-| Built only | — | HELD-READING's 9,460 samples under W_one(b), W_pair(b), b = 0.3, 0.6 | the weighting |
+| Built only | — | HELD-READING's 9,460 samples cannot contain the 19 births (at most 16 outside knots); the chance is counted in TOWERS-JOINED | the weighting |
 
 ## Prior work in the program
 

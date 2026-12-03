@@ -18,8 +18,10 @@ Two modes.
   chance q a joining knot, else a knot on a crossing's blocks, each uniformly (the other kind when one is empty; q =
   'u' proposes uniformly over all such knots);
   the registered gate reads the stage once after the CAD births and keeps them all or none (the cadence, A342); stop
-  when every crossing is bound (STOP = cross) or at the first birth that binds the top (STOP = top: every later birth
-  would be spare at the top, the advisor), or after 100 refusals in a row, or with no candidate left.
+  when every crossing is bound (STOP = cross) or at the first accepted batch that binds the top (STOP = top: every later
+  birth would be spare at the top, the advisor; with CAD = 2 the second birth of the batch may already be spare, the
+  referee), or after 100 refusals in a row, or with no candidate left.  q = 'u' weights the eligible candidates
+  uniformly (at the founder 12 of 21 are joining knots).
 - near (possibility near the plain stage, weighting W_conn_near): the plain stage R^2 (nine shared-pair components) plus
   pool knots drawn uniformly, one at a time, until the whole is connected by shared pairs; then W_conn's shrink with the
   plain knots offered first and the added knots last.

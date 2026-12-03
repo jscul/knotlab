@@ -72,7 +72,7 @@ up.**
 | Four copies with joining knots, the third pair kept plain (W_shrink, `mix.py`) | 1,100 (S6 300) | 0 (0) | 0 (0) | 3 at least, by the frozen pair | — |
 | Joining knots offered last (W_near, 3 to 30 offered), keeping one | 1,192 of 2,100 (S6 218 of 500) | 708 (S6 200) | 546 (S6 139) | one group in 16 (S6 0) | 1 to 6 copies in each of the 546 |
 | W_touch: one knot left out of every copy, joining knots offered last (15 to 100 offered) | 1,200 | 0 | 0 | one group in 635, none strict | — |
-| The referee's 39-knot stage (knots moved to another group-2 slot) | 1 | yes | yes | 3 (the enlarged pairs) | no original pair, no copy; the enlarged pairs, both ways |
+| The referee's 39-knot stage (knots moved to another group-2 slot) | 1 | yes | yes | 3 (the enlarged pairs) | no unrestricted original pair; three unrestricted copies; the enlarged pairs, both ways (narrowed after HELD-TIE's referee) |
 
 ## One height up (computed, recounted by the referee)
 

@@ -76,8 +76,9 @@ def reaches(S, T, cap=200000):
 
 
 def orders(K, starts, seeds, cad):
-    """random held-pair orders (breadth by shared pairs, random choice) from each start; every CAD-th prefix and the
-    last read by the registered gate"""
+    """random held-pair orders (breadth by shared pairs, random choice) from each start; the gate reads the stage as
+    growth from the start would: after the start and after every CAD further births (sizes 1, 1 + CAD, 1 + 2 CAD, ...;
+    the referee's fix), and at the last size"""
     out = []
     for st in starts:
         for sd in range(seeds):
@@ -87,7 +88,7 @@ def orders(K, starts, seeds, cad):
                 if not opts:
                     break
                 t = rng.choice(sorted(opts)); seq.append(t); rest.discard(t)
-            reads = [k for k in range(1, len(seq) + 1) if k % cad == 0 or k == len(seq)]
+            reads = [k for k in range(1, len(seq) + 1) if (k - 1) % cad == 0 or k == len(seq)]
             ok = all(tied.faithful(seq[:k], 27) for k in reads)
             out.append({'start': list(st), 'seed': sd, 'cadence': cad, 'reached': len(seq), 'every read prefix passes': ok})
     return out

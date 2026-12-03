@@ -7281,6 +7281,10 @@ evidence: results and their status come from the records each entry links.
   but disagree about invariance (the study's referee), so a reading that sees direction, or weights of states, could
   differ. Further: parts as the sub-towers under deeper knots.
 - **History.**
+  - 2026-12-03 · `HELD-TIE-20261203-001` (refereed, confirmed with fixes): on a layer grown by held-pair births the
+    reading needs a stated closure rule: closed under laying, 12 parts of the 48-knot layer stand apart (the least of
+    two copies and four joining knots); closed under the law's own births, the layer is one component with no proper
+    part.
   - 2026-12-03 · Reworded after the study's referee (R1, confirmed with fixes): called the study's one-way analogy,
     not the paper's notion; the 546 stages read; the enlarged pairs.
   - 2026-12-03 · Entered with `TIED-COPIES-20261203-001`.
@@ -7325,10 +7329,12 @@ evidence: results and their status come from the records each entry links.
 - **Why.** The least set-up in which held-pair births can reach every crossing of a layer: without joining knots they
   stay in one part (the study's control and TIED-COPIES' Corollary 4).
 - **Rests on it.** The study's forward counts (no strict layer grown forward) and the samplers' zeros; not its
-  possibility result, which is a replayed stage and a legal held-pair growth of it, at either cadence
+  possibility result, which is a replayed stage and a legal held-pair growth of it with the gate read after every birth
   ([decision](../research/HELD-TIE-20261203-001/decision.md)).
 - **Challenge.** The cadence was varied (after every birth and every two); q was varied (0.1, 0.5, uniform); the stop
   was varied (crossings, top). Further: the recorded rule's own naming of new distinctions; proposals weighted by need;
   heights past 2. The model is not expected to keep a written pool or stop.
 - **History.**
+  - 2026-12-03 · Narrowed after the study's referee (R1, confirmed with fixes): the cadence decides where growth can
+    stop (with two births per reading the 48-knot layer lies between readings); the top stop reads the accepted batch.
   - 2026-12-03 · Entered with `HELD-TIE-20261203-001`.

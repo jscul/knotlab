@@ -19,8 +19,8 @@ growth by held-pair births under the registered gate make such a tie, and reach 
 | Births | Held-pair births: a knot sharing a pair with a knot held, from the pool | No joining knots in the pool (the control, where it must fail) | `heldtie.py grow` |
 | Pool | The 162 triples on crossings' blocks and the 486 joining triples (one distinction per group) | Crossing-block triples only | |
 | Cadence | The registered gate read after every birth (A342's recorded cadence) | Read after every two births, both kept or both refused | `heldtie.py grow … 2 …` |
-| Proposal weighting W_hp(q) | A joining knot with chance q, else a crossing-block knot, each uniform among those sharing a held pair | q = 0.1 against q uniform over the pool (about 0.75) and q = 0.5 | |
-| Stop | Every crossing bound | The first birth that binds the top (the advisor: every later birth is spare) | `… top` |
+| Proposal weighting W_hp(q) | A joining knot with chance q, else a crossing-block knot, each uniform among those sharing a held pair | q = 0.1 against q uniform over the eligible candidates (at the founder 12 of 21 are joining knots) and q = 0.5 | |
+| Stop | Every crossing bound | The first accepted batch that binds the top (the advisor: every later birth is spare) | `… top` |
 | Possibility | W_conn: the pool in random order, dropped while every crossing stays bound and the rest stays connected by shared pairs; W_conn_near: the plain stage plus pool knots until connected, plain knots offered first | The advisor's hand-built 48-knot stage, replayed | `heldtie.py conn`, `heldtie.py near`, `replay.py` |
 | Next height | The copying law and the written substitution (TIED-COPIES' `height3.py`) | — | `nextheight.py` |
 

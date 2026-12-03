@@ -6245,9 +6245,16 @@ A second rival keeps the recorded gate and changes only what a birth must
 reuse: one distinction an older knot holds, not a pair. Given the built
 tower's pattern, it grows the tower from one knot along any order in which
 each knot meets an earlier one, at every height, with every law needed at
-the top (proved). Among the small patterns with one slot of each group per
-law that hold every slot, three more give such towers through three layers,
-the smallest with five laws. From one knot, using only the tower's own laws,
+the top (proved, and checked by machine:
+[the Lean proof](lean/TowerKernel.lean)). Among the small patterns with one
+slot of each group per law that hold every slot, three more give such towers
+through three layers, the smallest with five laws; one of them, a second
+pattern of six laws, does so at every height (proved and checked by
+machine). The machine check also shows why: when the first two distinctions
+of every law sit in matching slots, the recorded gate keeps every set of such
+laws, and the tower is strict at every height when each slot allows exactly
+two slots of the third group (with one or three at some slot it is not, a
+computed check). From one knot, using only the tower's own laws,
 the recorded proposal grows no whole tower of one such pattern from three
 layers on (proved). The reason depends on the pattern: either the tower
 holds a set of laws each forced by the others, and the gate blocks it, or

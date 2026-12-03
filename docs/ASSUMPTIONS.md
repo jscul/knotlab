@@ -7010,6 +7010,7 @@ evidence: results and their status come from the records each entry links.
   needed, the two standards agree there. Or argue that spare laws are part of what growth is and should not count
   against a layer.
 - **History.**
+  - 2026-12-03 · `LEAN-TOWER-20261203-001` (machine-checked in Lean 4, referee pending): the built tower meets the strict reading at every height in the Lean kernel, in its local form (under each upper law its own crossing triples alone bind its reading, whatever the values) and with every law needed at the top; so do the second six-law class and every pattern of that shape with two third-group slots per slot.
   - 2026-12-02 · `ONE-HELD-20261202-001` (refereed): one-knot strict stages under the registered gate. Births on one
     held distinction grow the built tower (TWO-STACK) from one knot at every height, and three more strict classes
     through height 3 (the second six-law class at every height); from one knot, using only tower laws, held-pair
@@ -7119,6 +7120,7 @@ evidence: results and their status come from the records each entry links.
   distinctions; births that share a distinction with a parent only). Sampled growth with no order supplied. The model is
   not expected to fix a proposal by hand: the open question is which proposals a growth law can supply itself.
 - **History.**
+  - 2026-12-03 · `LEAN-TOWER-20261203-001` (machine-checked in Lean 4, referee pending): the tower result under this proposal holds in the Lean kernel at every height, statement matched to ONE-HELD's Theorem 1: every set of laws of the built tower's shape passes the registered gate, and from any law births on one held distinction reach the whole tower without stalling; also for the second six-law class and every pattern of that shape with two third-group slots per slot. The gate is silent on that shape, so the proposal, not the gate, decides growth there.
   - 2026-12-02 · Entered with `ONE-HELD-20261202-001`.
 
 ### A343 · The self-cover rule's written record: a cover pattern, matched block members and a round count

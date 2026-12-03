@@ -27,10 +27,12 @@ def touching(m):
     return [[pair[frozenset((i, j))] for j in range(m) if j != i] + [next(d), next(d)] for i in range(m)]
 
 
-def grow(key, law, rounds, knot_law='nae'):
-    """key 'census:N' or 'touching-m'; law a label of kwr.LAWS."""
+def grow(key, law, rounds, knot_law='nae', knot_bound=None):
+    """key 'census:N' or 'touching-m'; law a label of kwr.LAWS.  The engine stops after the first round leaving more
+    than knot_bound knots (default the reach study's 50,000)."""
     S = pm.from_stars(touching(int(key.split('-')[1]))) if key.startswith('touching-') else None
-    return kwr.Grown(key, kwr.make_law(law, knot_law), rounds, S=S, parts_every_round=False)
+    kb = kwr.KNOT_BOUND if knot_bound is None else knot_bound
+    return kwr.Grown(key, kwr.make_law(law, knot_law), rounds, knot_bound=kb, S=S, parts_every_round=False)
 
 
 def bfs(adj, src):

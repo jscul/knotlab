@@ -408,6 +408,7 @@ evidence: results and their status come from the records each entry links.
 | [A350](#a350--the-held-pair-tie-studys-pool-proposal-weighting-cadence-and-stops) | The held-pair tie study's pool, proposal weighting, cadence and stops | scaffold | Assumed |
 | [A351](#a351--the-tie-at-every-height-rules-one-seven-knot-cover-per-height-or-the-tied-layer-beneath-every-knot) | The tie-at-every-height rules: one seven-knot cover per height, or the tied layer beneath every knot | scaffold | Assumed |
 | [A352](#a352--the-thinning-rule-drop-spare-knots-that-free-no-crossing-and-are-not-forced) | The thinning rule: drop spare knots that free no crossing and are not forced | scaffold | Assumed |
+| [A353](#a353--hintons-count-read-from-steps-the-source-the-step-and-the-weighting-of-rows) | Hinton's count read from steps: the source, the step and the weighting of rows | scaffold | Assumed |
 
 ## Entries
 
@@ -3428,6 +3429,7 @@ evidence: results and their status come from the records each entry links.
   (2^(a−1) for a places), or a competition between first knots of different sizes in one base, and test whether the three-place
   knot wins; or show that nothing in the law prefers it, which leaves the number a choice of start.
 - **History.**
+  - 2026-12-03 · [WAYS-ACROSS-20261203-001](../research/WAYS-ACROSS-20261203-001/decision.md) (computed, referee pending): read as a count of ways (Hinton's near and far counts from a chain's newest offshoot, and returns of the step-by-step walk), a grown roster's number of directions is the number m of start knots that each make one offshoot: m = 3, 4, 5 read 2, 3, 4 (the history 3, 4, 5), read from the stage without being supplied. The count reads the start's arrangement back; it chooses nothing. Under a cap of three only the three-chain roster stays whole (the others split into chains), so there a written number chooses three. Status unchanged.
   - 2026-11-18 · Returned to Assumed by `FIRST-KNOT-20261118-001`
     ([decision note](../research/FIRST-KNOT-20261118-001/first_knot.md); referee pending): nothing in the parity law or the
     joining rule prefers the smallest first knot. The rule reads only a first knot's open distinctions, never its size; a three-place
@@ -7389,3 +7391,26 @@ evidence: results and their status come from the records each entry links.
   - 2026-12-03 · After the study's referee (R1, confirmed with fixes): no order of drops ends strict for this cover and
     labelling (exhaustive); the seeded order reshuffles after each drop.
   - 2026-12-03 · Entered with `THIN-TIE-20261203-001`.
+
+### A353 · Hinton's count read from steps: the source, the step and the weighting of rows
+
+**Assumed** · 2026-12-03 · scaffold
+
+- **Statement.** `WAYS-ACROSS-20261203-001` reads the number of directions of a grown roster as Hinton's count: from
+  a source member, the near count (members within e steps) against the far count (members within e of the source's
+  greatest steps), with the source at a chain's newest offshoot (an extra member), witnessed steps as the distance,
+  and the round taken as the holder steps from the start. Its second count, closed rows, uses the step-by-step
+  weighting (each step to one of the member's neighbours, each equally). The source, the step, the far window and the
+  weighting are choices of the study.
+- **Why.** The owner's question after Hinton's rods ("the number of independent directions should itself show up as
+  a count of ways"); A97 (distance is the only form of information) asks for a count read from steps alone.
+- **Rests on it.** The study's reading that the far-over-near ratio grows as the share's power m − 2 on the rosters
+  of m chains, with the rods' constant not carried over (179 against 114.6 at the share 1/90), and that the second
+  count reads the same degree ([decision](../research/WAYS-ACROSS-20261203-001/decision.md)).
+- **Challenge.** Swapped in the study: the source (a pure sum: same exponent; the balanced member: far fewer than
+  near, the asymmetry reversed), the step (holder steps: exactly twice), the law (L9, L11, L6 keep the reading; waiting
+  breaks the round as holder steps), the far window (the widest window: the same), the weighting (every row once reads
+  the source's position, not the degree). Further: the law's own bond distance on the rosters; structures whose number
+  is not the start's. The model is not expected to replace these: they are readings.
+- **History.**
+  - 2026-12-03 · Entered with `WAYS-ACROSS-20261203-001`.

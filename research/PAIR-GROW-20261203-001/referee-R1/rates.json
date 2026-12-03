@@ -1,0 +1,1941 @@
+{
+  "method": "Independent recount of stored JSON and text unit logs, with SAT checks for the static k0 filter. No new growth.",
+  "coverage": {
+    "batch JSON files": 20,
+    "completed batch logs checked": 18,
+    "censored batch logs checked": 1,
+    "batch JSON files without text logs": [
+      "h2_P6_r0_pair_s_k0_R20_1.json",
+      "h3_h2_P6_r0_pair_s_k0_R20_11_r0_pair_s_k0_R20_21.json"
+    ],
+    "layer JSON rows": 263,
+    "unit JSON rows": 941,
+    "duplicate nonempty grown endpoint lists": [],
+    "duplicate positive thinned endpoint lists": []
+  },
+  "arms": {
+    "h2_cross_s_k0_20": {
+      "finished": {
+        "numerator": 30,
+        "denominator": 30,
+        "fraction": 1.0
+      },
+      "grown retained prefixes": {
+        "layers": 30,
+        "knots range": [
+          42,
+          62
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 30,
+        "losing states": 0
+      },
+      "grown finished layers": {
+        "layers": 30,
+        "knots range": [
+          42,
+          62
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 30,
+        "losing states": 0
+      },
+      "thinned finished layers": {
+        "layers": 30,
+        "knots range": [
+          30,
+          35
+        ],
+        "strict": 30,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 30,
+        "losing states": 0
+      },
+      "attempt frequencies by unit size": {
+        "1": {
+          "numerator": 180,
+          "denominator": 217,
+          "fraction": 0.8294930875576036,
+          "units reached": 180,
+          "first-attempt finishes": 155
+        }
+      },
+      "scheduled unit slots": 180,
+      "unit slots skipped after a failure": 0,
+      "terminal failed unit sizes": [],
+      "growth seconds range": [
+        0.1,
+        0.6
+      ],
+      "finished layer attempts range": [
+        6,
+        11
+      ],
+      "finished layers with no retries in stored histories": 11,
+      "finished attempts times crossings": [
+        9,
+        6,
+        6,
+        6,
+        8,
+        7,
+        8,
+        8,
+        6,
+        8,
+        6,
+        7,
+        6,
+        6,
+        7,
+        7,
+        9,
+        6,
+        11,
+        7,
+        9,
+        9,
+        6,
+        6,
+        7,
+        6,
+        8,
+        7,
+        7,
+        8
+      ]
+    },
+    "h2_pair_r_k0_20": {
+      "finished": {
+        "numerator": 30,
+        "denominator": 30,
+        "fraction": 1.0
+      },
+      "grown retained prefixes": {
+        "layers": 30,
+        "knots range": [
+          45,
+          69
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 30,
+        "losing states": 0
+      },
+      "grown finished layers": {
+        "layers": 30,
+        "knots range": [
+          45,
+          69
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 30,
+        "losing states": 0
+      },
+      "thinned finished layers": {
+        "layers": 30,
+        "knots range": [
+          29,
+          35
+        ],
+        "strict": 30,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 30,
+        "losing states": 0
+      },
+      "attempt frequencies by unit size": {
+        "2": {
+          "numerator": 90,
+          "denominator": 133,
+          "fraction": 0.6766917293233082,
+          "units reached": 90,
+          "first-attempt finishes": 63
+        }
+      },
+      "scheduled unit slots": 90,
+      "unit slots skipped after a failure": 0,
+      "terminal failed unit sizes": [],
+      "growth seconds range": [
+        0.1,
+        1.4
+      ],
+      "finished layer attempts range": [
+        3,
+        8
+      ],
+      "finished layers with no retries in stored histories": 10,
+      "finished attempts times crossings": [
+        6,
+        8,
+        8,
+        14,
+        6,
+        8,
+        6,
+        8,
+        10,
+        6,
+        8,
+        8,
+        6,
+        10,
+        6,
+        8,
+        16,
+        6,
+        6,
+        12,
+        6,
+        8,
+        10,
+        14,
+        8,
+        14,
+        10,
+        14,
+        10,
+        6
+      ]
+    },
+    "h2_pair_s_full_1": {
+      "finished": {
+        "numerator": 10,
+        "denominator": 30,
+        "fraction": 0.3333333333333333
+      },
+      "grown retained prefixes": {
+        "layers": 30,
+        "knots range": [
+          0,
+          97
+        ],
+        "strict": 0,
+        "with off-crossing knots": 24,
+        "with state-loss counts": 30,
+        "losing states": 0
+      },
+      "grown finished layers": {
+        "layers": 10,
+        "knots range": [
+          59,
+          97
+        ],
+        "strict": 0,
+        "with off-crossing knots": 10,
+        "with state-loss counts": 10,
+        "losing states": 0
+      },
+      "thinned finished layers": {
+        "layers": 10,
+        "knots range": [
+          30,
+          38
+        ],
+        "strict": 10,
+        "with off-crossing knots": 7,
+        "with state-loss counts": 10,
+        "losing states": 0
+      },
+      "attempt frequencies by unit size": {
+        "2": {
+          "numerator": 49,
+          "denominator": 69,
+          "fraction": 0.7101449275362319,
+          "units reached": 69,
+          "first-attempt finishes": 49
+        }
+      },
+      "scheduled unit slots": 90,
+      "unit slots skipped after a failure": 21,
+      "terminal failed unit sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "growth seconds range": [
+        0.1,
+        0.7
+      ],
+      "finished layer attempts range": [
+        3,
+        3
+      ],
+      "finished layers with no retries in stored histories": 10,
+      "finished attempts times crossings": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    "h2_pair_s_full_20": {
+      "finished": {
+        "numerator": 30,
+        "denominator": 30,
+        "fraction": 1.0
+      },
+      "grown retained prefixes": {
+        "layers": 30,
+        "knots range": [
+          67,
+          108
+        ],
+        "strict": 0,
+        "with off-crossing knots": 30,
+        "with state-loss counts": 30,
+        "losing states": 0
+      },
+      "grown finished layers": {
+        "layers": 30,
+        "knots range": [
+          67,
+          108
+        ],
+        "strict": 0,
+        "with off-crossing knots": 30,
+        "with state-loss counts": 30,
+        "losing states": 0
+      },
+      "thinned finished layers": {
+        "layers": 30,
+        "knots range": [
+          30,
+          39
+        ],
+        "strict": 24,
+        "with off-crossing knots": 27,
+        "with state-loss counts": 30,
+        "losing states": 0
+      },
+      "attempt frequencies by unit size": {
+        "2": {
+          "numerator": 90,
+          "denominator": 133,
+          "fraction": 0.6766917293233082,
+          "units reached": 90,
+          "first-attempt finishes": 64
+        }
+      },
+      "scheduled unit slots": 90,
+      "unit slots skipped after a failure": 0,
+      "terminal failed unit sizes": [],
+      "growth seconds range": [
+        0.2,
+        2.1
+      ],
+      "finished layer attempts range": [
+        3,
+        9
+      ],
+      "finished layers with no retries in stored histories": 10,
+      "finished attempts times crossings": [
+        6,
+        6,
+        10,
+        8,
+        6,
+        8,
+        8,
+        6,
+        10,
+        16,
+        8,
+        18,
+        10,
+        8,
+        8,
+        10,
+        6,
+        12,
+        6,
+        6,
+        8,
+        16,
+        6,
+        8,
+        6,
+        14,
+        8,
+        8,
+        10,
+        6
+      ]
+    },
+    "h2_pair_s_k0_1": {
+      "finished": {
+        "numerator": 11,
+        "denominator": 30,
+        "fraction": 0.36666666666666664
+      },
+      "grown retained prefixes": {
+        "layers": 30,
+        "knots range": [
+          0,
+          66
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 30,
+        "losing states": 0
+      },
+      "grown finished layers": {
+        "layers": 11,
+        "knots range": [
+          48,
+          66
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 11,
+        "losing states": 0
+      },
+      "thinned finished layers": {
+        "layers": 11,
+        "knots range": [
+          28,
+          32
+        ],
+        "strict": 11,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 11,
+        "losing states": 0
+      },
+      "attempt frequencies by unit size": {
+        "2": {
+          "numerator": 45,
+          "denominator": 64,
+          "fraction": 0.703125,
+          "units reached": 64,
+          "first-attempt finishes": 45
+        }
+      },
+      "scheduled unit slots": 90,
+      "unit slots skipped after a failure": 26,
+      "terminal failed unit sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "growth seconds range": [
+        0.1,
+        0.4
+      ],
+      "finished layer attempts range": [
+        3,
+        3
+      ],
+      "finished layers with no retries in stored histories": 11,
+      "finished attempts times crossings": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    "h2_pair_s_k0_20": {
+      "finished": {
+        "numerator": 33,
+        "denominator": 33,
+        "fraction": 1.0
+      },
+      "grown retained prefixes": {
+        "layers": 33,
+        "knots range": [
+          44,
+          69
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 33,
+        "losing states": 0
+      },
+      "grown finished layers": {
+        "layers": 33,
+        "knots range": [
+          44,
+          69
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 33,
+        "losing states": 0
+      },
+      "thinned finished layers": {
+        "layers": 33,
+        "knots range": [
+          28,
+          34
+        ],
+        "strict": 33,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 33,
+        "losing states": 0
+      },
+      "attempt frequencies by unit size": {
+        "2": {
+          "numerator": 99,
+          "denominator": 128,
+          "fraction": 0.7734375,
+          "units reached": 99,
+          "first-attempt finishes": 72
+        }
+      },
+      "scheduled unit slots": 99,
+      "unit slots skipped after a failure": 0,
+      "terminal failed unit sizes": [],
+      "growth seconds range": [
+        0.1,
+        0.8
+      ],
+      "finished layer attempts range": [
+        3,
+        6
+      ],
+      "finished layers with no retries in stored histories": 13,
+      "finished attempts times crossings": [
+        8,
+        6,
+        8,
+        10,
+        6,
+        6,
+        8,
+        6,
+        8,
+        8,
+        8,
+        6,
+        8,
+        6,
+        10,
+        10,
+        10,
+        10,
+        12,
+        8,
+        6,
+        12,
+        6,
+        8,
+        6,
+        8,
+        6,
+        6,
+        8,
+        8,
+        8,
+        6,
+        6
+      ]
+    },
+    "h2_pair_s_none_1": {
+      "finished": {
+        "numerator": 11,
+        "denominator": 30,
+        "fraction": 0.36666666666666664
+      },
+      "grown retained prefixes": {
+        "layers": 30,
+        "knots range": [
+          0,
+          93
+        ],
+        "strict": 0,
+        "with off-crossing knots": 18,
+        "with state-loss counts": 30,
+        "losing states": 13
+      },
+      "grown finished layers": {
+        "layers": 11,
+        "knots range": [
+          64,
+          93
+        ],
+        "strict": 0,
+        "with off-crossing knots": 11,
+        "with state-loss counts": 11,
+        "losing states": 9
+      },
+      "thinned finished layers": {
+        "layers": 11,
+        "knots range": [
+          31,
+          40
+        ],
+        "strict": 8,
+        "with off-crossing knots": 11,
+        "with state-loss counts": 11,
+        "losing states": 0
+      },
+      "attempt frequencies by unit size": {
+        "2": {
+          "numerator": 43,
+          "denominator": 62,
+          "fraction": 0.6935483870967742,
+          "units reached": 62,
+          "first-attempt finishes": 43
+        }
+      },
+      "scheduled unit slots": 90,
+      "unit slots skipped after a failure": 28,
+      "terminal failed unit sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "growth seconds range": [
+        0.1,
+        0.6
+      ],
+      "finished layer attempts range": [
+        3,
+        3
+      ],
+      "finished layers with no retries in stored histories": 11,
+      "finished attempts times crossings": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    "h2_pair_s_none_20": {
+      "finished": {
+        "numerator": 30,
+        "denominator": 30,
+        "fraction": 1.0
+      },
+      "grown retained prefixes": {
+        "layers": 30,
+        "knots range": [
+          62,
+          101
+        ],
+        "strict": 0,
+        "with off-crossing knots": 30,
+        "with state-loss counts": 30,
+        "losing states": 26
+      },
+      "grown finished layers": {
+        "layers": 30,
+        "knots range": [
+          62,
+          101
+        ],
+        "strict": 0,
+        "with off-crossing knots": 30,
+        "with state-loss counts": 30,
+        "losing states": 26
+      },
+      "thinned finished layers": {
+        "layers": 30,
+        "knots range": [
+          30,
+          40
+        ],
+        "strict": 24,
+        "with off-crossing knots": 29,
+        "with state-loss counts": 30,
+        "losing states": 0
+      },
+      "attempt frequencies by unit size": {
+        "2": {
+          "numerator": 90,
+          "denominator": 134,
+          "fraction": 0.6716417910447762,
+          "units reached": 90,
+          "first-attempt finishes": 60
+        }
+      },
+      "scheduled unit slots": 90,
+      "unit slots skipped after a failure": 0,
+      "terminal failed unit sizes": [],
+      "growth seconds range": [
+        0.1,
+        1.8
+      ],
+      "finished layer attempts range": [
+        3,
+        7
+      ],
+      "finished layers with no retries in stored histories": 8,
+      "finished attempts times crossings": [
+        6,
+        8,
+        8,
+        12,
+        10,
+        14,
+        8,
+        10,
+        8,
+        12,
+        12,
+        10,
+        6,
+        6,
+        6,
+        12,
+        6,
+        8,
+        6,
+        10,
+        6,
+        10,
+        12,
+        6,
+        10,
+        10,
+        8,
+        8,
+        10,
+        10
+      ]
+    },
+    "h3_cross_s_k0_20": {
+      "finished": {
+        "numerator": 1,
+        "denominator": 2,
+        "fraction": 0.5
+      },
+      "grown retained prefixes": {
+        "layers": 2,
+        "knots range": [
+          170,
+          280
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 2,
+        "losing states": 0
+      },
+      "grown finished layers": {
+        "layers": 1,
+        "knots range": [
+          280,
+          280
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 1,
+        "losing states": 0
+      },
+      "thinned finished layers": {
+        "layers": 1,
+        "knots range": [
+          178,
+          178
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 1,
+        "losing states": 0
+      },
+      "attempt frequencies by unit size": {
+        "1": {
+          "numerator": 54,
+          "denominator": 93,
+          "fraction": 0.5806451612903226,
+          "units reached": 55,
+          "first-attempt finishes": 44
+        }
+      },
+      "scheduled unit slots": 66,
+      "unit slots skipped after a failure": 11,
+      "terminal failed unit sizes": [
+        1
+      ],
+      "growth seconds range": [
+        28.0,
+        33.7
+      ],
+      "finished layer attempts range": [
+        48,
+        48
+      ],
+      "finished layers with no retries in stored histories": 0,
+      "finished attempts times crossings": [
+        48
+      ]
+    },
+    "h3_pair_s_full_20": {
+      "finished": {
+        "numerator": 0,
+        "denominator": 2,
+        "fraction": 0.0
+      },
+      "grown retained prefixes": {
+        "layers": 2,
+        "knots range": [
+          278,
+          302
+        ],
+        "strict": 0,
+        "with off-crossing knots": 2,
+        "with state-loss counts": 2,
+        "losing states": 0
+      },
+      "grown finished layers": {
+        "layers": 0,
+        "knots range": null,
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 0,
+        "losing states": 0
+      },
+      "thinned finished layers": {
+        "layers": 0,
+        "knots range": null,
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 0,
+        "losing states": 0
+      },
+      "attempt frequencies by unit size": {
+        "1": {
+          "numerator": 4,
+          "denominator": 46,
+          "fraction": 0.08695652173913043,
+          "units reached": 6,
+          "first-attempt finishes": 3
+        },
+        "3": {
+          "numerator": 2,
+          "denominator": 24,
+          "fraction": 0.08333333333333333,
+          "units reached": 2,
+          "first-attempt finishes": 0
+        },
+        "5": {
+          "numerator": 2,
+          "denominator": 6,
+          "fraction": 0.3333333333333333,
+          "units reached": 2,
+          "first-attempt finishes": 0
+        }
+      },
+      "scheduled unit slots": 26,
+      "unit slots skipped after a failure": 16,
+      "terminal failed unit sizes": [
+        1,
+        1
+      ],
+      "growth seconds range": [
+        815.1,
+        976.4
+      ],
+      "finished layer attempts range": null,
+      "finished layers with no retries in stored histories": 0,
+      "finished attempts times crossings": []
+    },
+    "h3_pair_s_k0_20": {
+      "finished": {
+        "numerator": 7,
+        "denominator": 9,
+        "fraction": 0.7777777777777778
+      },
+      "grown retained prefixes": {
+        "layers": 9,
+        "knots range": [
+          123,
+          378
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 9,
+        "losing states": 0
+      },
+      "grown finished layers": {
+        "layers": 7,
+        "knots range": [
+          312,
+          378
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 7,
+        "losing states": 0
+      },
+      "thinned finished layers": {
+        "layers": 7,
+        "knots range": [
+          168,
+          189
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 7,
+        "losing states": 0
+      },
+      "attempt frequencies by unit size": {
+        "1": {
+          "numerator": 43,
+          "denominator": 55,
+          "fraction": 0.7818181818181819,
+          "units reached": 43,
+          "first-attempt finishes": 33
+        },
+        "2": {
+          "numerator": 23,
+          "denominator": 34,
+          "fraction": 0.6764705882352942,
+          "units reached": 23,
+          "first-attempt finishes": 17
+        },
+        "3": {
+          "numerator": 9,
+          "denominator": 20,
+          "fraction": 0.45,
+          "units reached": 9,
+          "first-attempt finishes": 2
+        },
+        "4": {
+          "numerator": 9,
+          "denominator": 30,
+          "fraction": 0.3,
+          "units reached": 9,
+          "first-attempt finishes": 2
+        },
+        "5": {
+          "numerator": 10,
+          "denominator": 36,
+          "fraction": 0.2777777777777778,
+          "units reached": 10,
+          "first-attempt finishes": 2
+        },
+        "6": {
+          "numerator": 2,
+          "denominator": 6,
+          "fraction": 0.3333333333333333,
+          "units reached": 2,
+          "first-attempt finishes": 0
+        },
+        "7": {
+          "numerator": 2,
+          "denominator": 7,
+          "fraction": 0.2857142857142857,
+          "units reached": 2,
+          "first-attempt finishes": 1
+        },
+        "8": {
+          "numerator": 4,
+          "denominator": 50,
+          "fraction": 0.08,
+          "units reached": 5,
+          "first-attempt finishes": 0
+        },
+        "9": {
+          "numerator": 1,
+          "denominator": 26,
+          "fraction": 0.038461538461538464,
+          "units reached": 2,
+          "first-attempt finishes": 0
+        }
+      },
+      "scheduled unit slots": 113,
+      "unit slots skipped after a failure": 8,
+      "terminal failed unit sizes": [
+        8,
+        9
+      ],
+      "growth seconds range": [
+        64.2,
+        527.5
+      ],
+      "finished layer attempts range": [
+        18,
+        41
+      ],
+      "finished layers with no retries in stored histories": 0,
+      "finished attempts times crossings": [
+        86,
+        92,
+        189,
+        146,
+        101,
+        57,
+        123
+      ]
+    },
+    "h3_pair_s_none_20": {
+      "finished": {
+        "numerator": 0,
+        "denominator": 6,
+        "fraction": 0.0
+      },
+      "grown retained prefixes": {
+        "layers": 6,
+        "knots range": [
+          0,
+          452
+        ],
+        "strict": 0,
+        "with off-crossing knots": 4,
+        "with state-loss counts": 6,
+        "losing states": 4
+      },
+      "grown finished layers": {
+        "layers": 0,
+        "knots range": null,
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 0,
+        "losing states": 0
+      },
+      "thinned finished layers": {
+        "layers": 0,
+        "knots range": null,
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 0,
+        "losing states": 0
+      },
+      "attempt frequencies by unit size": {
+        "1": {
+          "numerator": 8,
+          "denominator": 12,
+          "fraction": 0.6666666666666666,
+          "units reached": 8,
+          "first-attempt finishes": 5
+        },
+        "2": {
+          "numerator": 3,
+          "denominator": 8,
+          "fraction": 0.375,
+          "units reached": 3,
+          "first-attempt finishes": 1
+        },
+        "3": {
+          "numerator": 1,
+          "denominator": 23,
+          "fraction": 0.043478260869565216,
+          "units reached": 2,
+          "first-attempt finishes": 0
+        },
+        "4": {
+          "numerator": 0,
+          "denominator": 20,
+          "fraction": 0.0,
+          "units reached": 1,
+          "first-attempt finishes": 0
+        },
+        "5": {
+          "numerator": 2,
+          "denominator": 6,
+          "fraction": 0.3333333333333333,
+          "units reached": 2,
+          "first-attempt finishes": 0
+        },
+        "6": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0,
+          "units reached": 2,
+          "first-attempt finishes": 0
+        },
+        "8": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0,
+          "units reached": 2,
+          "first-attempt finishes": 0
+        }
+      },
+      "scheduled unit slots": 74,
+      "unit slots skipped after a failure": 54,
+      "terminal failed unit sizes": [
+        4,
+        3,
+        6,
+        6,
+        8,
+        8
+      ],
+      "growth seconds range": [
+        461.8,
+        1083.5
+      ],
+      "finished layer attempts range": null,
+      "finished layers with no retries in stored histories": 0,
+      "finished attempts times crossings": []
+    },
+    "h4_pair_s_k0_20": {
+      "finished": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "grown retained prefixes": {
+        "layers": 1,
+        "knots range": [
+          169,
+          169
+        ],
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 0,
+        "losing states": 0
+      },
+      "grown finished layers": {
+        "layers": 0,
+        "knots range": null,
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 0,
+        "losing states": 0
+      },
+      "thinned finished layers": {
+        "layers": 0,
+        "knots range": null,
+        "strict": 0,
+        "with off-crossing knots": 0,
+        "with state-loss counts": 0,
+        "losing states": 0
+      },
+      "attempt frequencies by unit size": {
+        "1": {
+          "numerator": 4,
+          "denominator": 4,
+          "fraction": 1.0,
+          "units reached": 4,
+          "first-attempt finishes": 4
+        },
+        "2": {
+          "numerator": 1,
+          "denominator": 2,
+          "fraction": 0.5,
+          "units reached": 1,
+          "first-attempt finishes": 0
+        },
+        "10": {
+          "numerator": 1,
+          "denominator": 3,
+          "fraction": 0.3333333333333333,
+          "units reached": 1,
+          "first-attempt finishes": 0
+        },
+        "14": {
+          "numerator": 0,
+          "denominator": 20,
+          "fraction": 0.0,
+          "units reached": 1,
+          "first-attempt finishes": 0
+        }
+      },
+      "scheduled unit slots": 58,
+      "unit slots skipped after a failure": 51,
+      "terminal failed unit sizes": [
+        14
+      ],
+      "growth seconds range": [
+        1234.9,
+        1234.9
+      ],
+      "finished layer attempts range": null,
+      "finished layers with no retries in stored histories": 0,
+      "finished attempts times crossings": []
+    }
+  },
+  "batches": {
+    "h2_P6_r0_cross_s_k0_R20_14.json": {
+      "seed": 14,
+      "completed log": true,
+      "finished": {
+        "numerator": 30,
+        "denominator": 30,
+        "fraction": 1.0
+      },
+      "growth seconds range": [
+        0.1,
+        0.6
+      ],
+      "setup seconds": 0.0,
+      "through output write seconds": 7.8
+    },
+    "h2_P6_r0_pair_r_k0_R20_15.json": {
+      "seed": 15,
+      "completed log": true,
+      "finished": {
+        "numerator": 30,
+        "denominator": 30,
+        "fraction": 1.0
+      },
+      "growth seconds range": [
+        0.1,
+        1.4
+      ],
+      "setup seconds": 0.0,
+      "through output write seconds": 13.3
+    },
+    "h2_P6_r0_pair_s_full_R1_18.json": {
+      "seed": 18,
+      "completed log": true,
+      "finished": {
+        "numerator": 10,
+        "denominator": 30,
+        "fraction": 0.3333333333333333
+      },
+      "growth seconds range": [
+        0.1,
+        0.7
+      ],
+      "setup seconds": 0.0,
+      "through output write seconds": 10.6
+    },
+    "h2_P6_r0_pair_s_full_R20_13.json": {
+      "seed": 13,
+      "completed log": true,
+      "finished": {
+        "numerator": 30,
+        "denominator": 30,
+        "fraction": 1.0
+      },
+      "growth seconds range": [
+        0.2,
+        2.1
+      ],
+      "setup seconds": 0.0,
+      "through output write seconds": 24.1
+    },
+    "h2_P6_r0_pair_s_k0_R1_16.json": {
+      "seed": 16,
+      "completed log": true,
+      "finished": {
+        "numerator": 11,
+        "denominator": 30,
+        "fraction": 0.36666666666666664
+      },
+      "growth seconds range": [
+        0.1,
+        0.4
+      ],
+      "setup seconds": 0.0,
+      "through output write seconds": 5.1
+    },
+    "h2_P6_r0_pair_s_k0_R20_1.json": {
+      "seed": 1,
+      "completed log": false,
+      "finished": {
+        "numerator": 3,
+        "denominator": 3,
+        "fraction": 1.0
+      },
+      "growth seconds range": [
+        0.1,
+        0.4
+      ],
+      "setup seconds": null,
+      "through output write seconds": null
+    },
+    "h2_P6_r0_pair_s_k0_R20_11.json": {
+      "seed": 11,
+      "completed log": true,
+      "finished": {
+        "numerator": 30,
+        "denominator": 30,
+        "fraction": 1.0
+      },
+      "growth seconds range": [
+        0.1,
+        0.8
+      ],
+      "setup seconds": 0.0,
+      "through output write seconds": 10.1
+    },
+    "h2_P6_r0_pair_s_none_R1_17.json": {
+      "seed": 17,
+      "completed log": true,
+      "finished": {
+        "numerator": 11,
+        "denominator": 30,
+        "fraction": 0.36666666666666664
+      },
+      "growth seconds range": [
+        0.1,
+        0.6
+      ],
+      "setup seconds": 0.0,
+      "through output write seconds": 11.5
+    },
+    "h2_P6_r0_pair_s_none_R20_12.json": {
+      "seed": 12,
+      "completed log": true,
+      "finished": {
+        "numerator": 30,
+        "denominator": 30,
+        "fraction": 1.0
+      },
+      "growth seconds range": [
+        0.1,
+        1.8
+      ],
+      "setup seconds": 0.0,
+      "through output write seconds": 23.8
+    },
+    "h3_h2_P6_r0_pair_s_full_R20_13_r0_pair_s_k0_R20_52.json": {
+      "seed": 52,
+      "completed log": true,
+      "finished": {
+        "numerator": 2,
+        "denominator": 2,
+        "fraction": 1.0
+      },
+      "growth seconds range": [
+        90.4,
+        106.9
+      ],
+      "setup seconds": 125.5,
+      "through output write seconds": 342.6
+    },
+    "h3_h2_P6_r0_pair_s_k0_R20_11_r0_cross_s_k0_R20_51.json": {
+      "seed": 51,
+      "completed log": true,
+      "finished": {
+        "numerator": 1,
+        "denominator": 2,
+        "fraction": 0.5
+      },
+      "growth seconds range": [
+        28.0,
+        33.7
+      ],
+      "setup seconds": 112.8,
+      "through output write seconds": 180.2
+    },
+    "h3_h2_P6_r0_pair_s_k0_R20_11_r0_pair_s_full_R20_50.json": {
+      "seed": 50,
+      "completed log": true,
+      "finished": {
+        "numerator": 0,
+        "denominator": 2,
+        "fraction": 0.0
+      },
+      "growth seconds range": [
+        815.1,
+        976.4
+      ],
+      "setup seconds": 143.5,
+      "through output write seconds": 1937.3
+    },
+    "h3_h2_P6_r0_pair_s_k0_R20_11_r0_pair_s_k0_R20_21.json": {
+      "seed": 21,
+      "completed log": false,
+      "finished": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "growth seconds range": [
+        309.3,
+        309.3
+      ],
+      "setup seconds": null,
+      "through output write seconds": null
+    },
+    "h3_h2_P6_r0_pair_s_k0_R20_11_r0_pair_s_k0_R20_30.json": {
+      "seed": 30,
+      "completed log": true,
+      "finished": {
+        "numerator": 1,
+        "denominator": 2,
+        "fraction": 0.5
+      },
+      "growth seconds range": [
+        315.2,
+        527.5
+      ],
+      "setup seconds": 126.8,
+      "through output write seconds": 977.1
+    },
+    "h3_h2_P6_r0_pair_s_k0_R20_11_r0_pair_s_none_R20_40.json": {
+      "seed": 40,
+      "completed log": true,
+      "finished": {
+        "numerator": 0,
+        "denominator": 2,
+        "fraction": 0.0
+      },
+      "growth seconds range": [
+        461.8,
+        1083.5
+      ],
+      "setup seconds": 152.8,
+      "through output write seconds": 1699.4
+    },
+    "h3_h2_P6_r0_pair_s_k0_R20_11_r1_pair_s_k0_R20_31.json": {
+      "seed": 31,
+      "completed log": true,
+      "finished": {
+        "numerator": 2,
+        "denominator": 2,
+        "fraction": 1.0
+      },
+      "growth seconds range": [
+        64.2,
+        118.9
+      ],
+      "setup seconds": 111.0,
+      "through output write seconds": 311.0
+    },
+    "h3_h2_P6_r0_pair_s_k0_R20_11_r1_pair_s_none_R20_41.json": {
+      "seed": 41,
+      "completed log": true,
+      "finished": {
+        "numerator": 0,
+        "denominator": 2,
+        "fraction": 0.0
+      },
+      "growth seconds range": [
+        754.1,
+        865.4
+      ],
+      "setup seconds": 113.4,
+      "through output write seconds": 1733.8
+    },
+    "h3_h2_P6_r0_pair_s_k0_R20_11_r2_pair_s_k0_R20_32.json": {
+      "seed": 32,
+      "completed log": true,
+      "finished": {
+        "numerator": 1,
+        "denominator": 2,
+        "fraction": 0.5
+      },
+      "growth seconds range": [
+        156.2,
+        256.3
+      ],
+      "setup seconds": 121.9,
+      "through output write seconds": 543.0
+    },
+    "h3_h2_P6_r0_pair_s_k0_R20_11_r2_pair_s_none_R20_42.json": {
+      "seed": 42,
+      "completed log": true,
+      "finished": {
+        "numerator": 0,
+        "denominator": 2,
+        "fraction": 0.0
+      },
+      "growth seconds range": [
+        826.7,
+        923.5
+      ],
+      "setup seconds": 128.6,
+      "through output write seconds": 1878.8
+    },
+    "h4_h3_h2_P6_r0_pair_s_k0_R20_11_r0_pair_s_k0_R20_21_r0_pair_s_k0_R20_61.json": {
+      "seed": 61,
+      "completed log": true,
+      "finished": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "growth seconds range": [
+        1234.9,
+        1234.9
+      ],
+      "setup seconds": 0.1,
+      "through output write seconds": 1235.1
+    }
+  },
+  "pools": {
+    "h2 P6#0 cross": {
+      "unfiltered candidates": 162,
+      "k0 candidates": 162
+    },
+    "h2 P6#0 pair": {
+      "unfiltered candidates": 243,
+      "k0 candidates": 162,
+      "k0 off-crossing block triples": []
+    },
+    "h3 out/h2_P6_r0_pair_s_full_R20_13.json#0 pair": {
+      "unfiltered candidates": 5346,
+      "k0 candidates": 945,
+      "k0 off-crossing block triples": []
+    },
+    "h3 out/h2_P6_r0_pair_s_k0_R20_11.json#0 cross": {
+      "unfiltered candidates": 891,
+      "k0 candidates": 891
+    },
+    "h3 out/h2_P6_r0_pair_s_k0_R20_11.json#0 pair": {
+      "unfiltered candidates": 5346,
+      "k0 candidates": 891,
+      "k0 off-crossing block triples": []
+    },
+    "h3 out/h2_P6_r0_pair_s_k0_R20_11.json#1 pair": {
+      "unfiltered candidates": 4860,
+      "k0 candidates": 891,
+      "k0 off-crossing block triples": []
+    },
+    "h3 out/h2_P6_r0_pair_s_k0_R20_11.json#2 pair": {
+      "unfiltered candidates": 4860,
+      "k0 candidates": 891,
+      "k0 off-crossing block triples": []
+    },
+    "h4 out/h3_h2_P6_r0_pair_s_k0_R20_11_r0_pair_s_k0_R20_21.json#0 pair": {
+      "unfiltered candidates": 90396,
+      "k0 candidates": 4779,
+      "k0 off-crossing block triples": []
+    }
+  },
+  "height 3 matched-parent and size counts": {
+    "pooled frequencies": {
+      "1": {
+        "numerator": 43,
+        "denominator": 55,
+        "fraction": 0.7818181818181819,
+        "units reached": 43
+      },
+      "2–3": {
+        "numerator": 32,
+        "denominator": 54,
+        "fraction": 0.5925925925925926,
+        "units reached": 32
+      },
+      "4–7": {
+        "numerator": 23,
+        "denominator": 79,
+        "fraction": 0.2911392405063291,
+        "units reached": 23
+      },
+      "8–9": {
+        "numerator": 5,
+        "denominator": 76,
+        "fraction": 0.06578947368421052,
+        "units reached": 7
+      }
+    },
+    "large unit frequencies by parent and unit": {
+      "h2_P6_r0_pair_s_k0_R20_11.json#0 unit 10": {
+        "8": {
+          "numerator": 2,
+          "denominator": 44,
+          "fraction": 0.045454545454545456,
+          "units reached": 3,
+          "first-attempt finishes": 0
+        }
+      },
+      "h2_P6_r0_pair_s_k0_R20_11.json#2 unit 0": {
+        "8": {
+          "numerator": 2,
+          "denominator": 6,
+          "fraction": 0.3333333333333333,
+          "units reached": 2,
+          "first-attempt finishes": 0
+        }
+      },
+      "h2_P6_r0_pair_s_k0_R20_11.json#2 unit 4": {
+        "9": {
+          "numerator": 1,
+          "denominator": 26,
+          "fraction": 0.038461538461538464,
+          "units reached": 2,
+          "first-attempt finishes": 0
+        }
+      }
+    },
+    "all k0 treated parents and seeds": {
+      "numerator": 7,
+      "denominator": 9,
+      "fraction": 0.7777777777777778
+    },
+    "same first three parents, with additional pilot": {
+      "numerator": 5,
+      "denominator": 7,
+      "fraction": 0.7142857142857143
+    },
+    "same first three parents, balanced k0 batches": {
+      "numerator": 4,
+      "denominator": 6,
+      "fraction": 0.6666666666666666
+    },
+    "same first three parents, no check": {
+      "numerator": 0,
+      "denominator": 6,
+      "fraction": 0.0
+    },
+    "same first parent, k0 balanced batch": {
+      "numerator": 1,
+      "denominator": 2,
+      "fraction": 0.5
+    },
+    "same first parent, full check": {
+      "numerator": 0,
+      "denominator": 2,
+      "fraction": 0.0
+    },
+    "attempts at failed full-check unit in the same parent": {
+      "unit index": 4,
+      "full check": [
+        20,
+        20
+      ],
+      "k0 balanced batch": [
+        1,
+        1
+      ],
+      "k0 additional pilot": 2
+    },
+    "no-check final units and retained off-crossing knots": [
+      {
+        "parent index": 0,
+        "run": 0,
+        "failed unit crossings": 4,
+        "last discarded attempt knots": 141,
+        "retained off-crossing knots": 361
+      },
+      {
+        "parent index": 0,
+        "run": 1,
+        "failed unit crossings": 3,
+        "last discarded attempt knots": 84,
+        "retained off-crossing knots": 172
+      },
+      {
+        "parent index": 1,
+        "run": 0,
+        "failed unit crossings": 6,
+        "last discarded attempt knots": 177,
+        "retained off-crossing knots": 147
+      },
+      {
+        "parent index": 1,
+        "run": 1,
+        "failed unit crossings": 6,
+        "last discarded attempt knots": 146,
+        "retained off-crossing knots": 109
+      },
+      {
+        "parent index": 2,
+        "run": 0,
+        "failed unit crossings": 8,
+        "last discarded attempt knots": 339,
+        "retained off-crossing knots": 0
+      },
+      {
+        "parent index": 2,
+        "run": 1,
+        "failed unit crossings": 8,
+        "last discarded attempt knots": 341,
+        "retained off-crossing knots": 0
+      }
+    ],
+    "singleton-product hypothetical probabilities": {
+      "8": 0.1395873712862803,
+      "9": 0.10913194482381913,
+      "14": 0.031877240953708454
+    },
+    "hypothetical failure with twenty independent attempts": {
+      "reuse pooled size eight or nine rate": 0.2563864852648438,
+      "extend singleton product to size fourteen": 0.5231287595802315
+    }
+  },
+  "height 4": {
+    "input crossing count": 177,
+    "unit sizes": [
+      1,
+      1,
+      2,
+      1,
+      10,
+      1,
+      14,
+      2,
+      1,
+      4,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      6,
+      1,
+      1,
+      3,
+      1,
+      1,
+      3,
+      7,
+      11,
+      2,
+      2,
+      1,
+      14,
+      1,
+      6,
+      1,
+      1,
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      27,
+      1,
+      2,
+      11,
+      1,
+      1,
+      1,
+      1,
+      1,
+      5,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "bound": {
+      "output": "h4_h3_h2_P6_r0_pair_s_k0_R20_11_r0_pair_s_k0_R20_21_r0_pair_s_k0_R20_61.json",
+      "growth seconds": 1234.9,
+      "through output write seconds": 1235.1,
+      "failed unit seconds": 1167.8,
+      "finished units": 6,
+      "units not reached": 51,
+      "attempt frequencies among reached units": {
+        "1": {
+          "numerator": 4,
+          "denominator": 4,
+          "fraction": 1.0,
+          "units reached": 4,
+          "first-attempt finishes": 4
+        },
+        "2": {
+          "numerator": 1,
+          "denominator": 2,
+          "fraction": 0.5,
+          "units reached": 1,
+          "first-attempt finishes": 0
+        },
+        "10": {
+          "numerator": 1,
+          "denominator": 3,
+          "fraction": 0.3333333333333333,
+          "units reached": 1,
+          "first-attempt finishes": 0
+        },
+        "14": {
+          "numerator": 0,
+          "denominator": 20,
+          "fraction": 0.0,
+          "units reached": 1,
+          "first-attempt finishes": 0
+        }
+      },
+      "units": [
+        {
+          "unit": 0,
+          "crossings": 1,
+          "attempts": 1,
+          "done": true,
+          "knots": 10,
+          "stage": 10,
+          "seconds": 0.0
+        },
+        {
+          "unit": 1,
+          "crossings": 1,
+          "attempts": 1,
+          "done": true,
+          "knots": 7,
+          "stage": 17,
+          "seconds": 0.0
+        },
+        {
+          "unit": 2,
+          "crossings": 2,
+          "attempts": 2,
+          "done": true,
+          "knots": 19,
+          "stage": 36,
+          "seconds": 1.1
+        },
+        {
+          "unit": 3,
+          "crossings": 1,
+          "attempts": 1,
+          "done": true,
+          "knots": 8,
+          "stage": 44,
+          "seconds": 1.2
+        },
+        {
+          "unit": 4,
+          "crossings": 10,
+          "attempts": 3,
+          "done": true,
+          "knots": 118,
+          "stage": 162,
+          "seconds": 66.5
+        },
+        {
+          "unit": 5,
+          "crossings": 1,
+          "attempts": 1,
+          "done": true,
+          "knots": 7,
+          "stage": 169,
+          "seconds": 67.1
+        },
+        {
+          "unit": 6,
+          "crossings": 14,
+          "attempts": 20,
+          "done": false,
+          "knots": 174,
+          "stage": 169,
+          "seconds": 1234.9
+        }
+      ]
+    },
+    "no check": {
+      "configured timeout seconds": 3600,
+      "rows with recorded outcomes": 0,
+      "unit completion records": [
+        {
+          "unit": 0,
+          "crossings": 1,
+          "attempts": 1,
+          "done": true,
+          "knots": 190,
+          "stage": 190,
+          "seconds": 18.4
+        },
+        {
+          "unit": 1,
+          "crossings": 1,
+          "attempts": 3,
+          "done": true,
+          "knots": 131,
+          "stage": 321,
+          "seconds": 545.1
+        }
+      ],
+      "completed attempts recorded": 4,
+      "last unit completion seconds": 545.1,
+      "later units without a record": 56,
+      "censored": true,
+      "terminal time recorded": false
+    }
+  },
+  "height 2 strict class inventory reconciliation": {
+    "strict thinnings": 170,
+    "class count": 170,
+    "joint reported layers": 259,
+    "joint reported classes": 259,
+    "reported class sizes": {
+      "1": 259
+    },
+    "joint class member prefixes": {
+      "P6^2": 1,
+      "PG": 170,
+      "CA": 88
+    },
+    "scope": "This recount checks class membership labels and counts. It does not classify up to relabelling."
+  },
+  "previous study counts for comparison": {
+    "fixed-founder k0 height 2 finishes": {
+      "numerator": 4,
+      "denominator": 15,
+      "fraction": 0.26666666666666666
+    },
+    "isolated pair binds both height-2 crossings": {
+      "numerator": 9,
+      "denominator": 15,
+      "fraction": 0.6
+    },
+    "height 3 finishes": {
+      "numerator": 0,
+      "denominator": 50,
+      "fraction": 0.0
+    },
+    "height 3 stop reasons": {
+      "stuck": 50
+    }
+  },
+  "limitations": [
+    "Attempt frequencies count only reached units. Whole-stage histories, order and different upper layers vary their conditions.",
+    "The height-4 no-check log has no terminal result or timestamps after the second unit completion.",
+    "No raw record measures the reported thinning-pass cost at height 4.",
+    "The height-4 extrapolations illustrate model assumptions only. No 14-crossing unit was attempted at height 3."
+  ]
+}

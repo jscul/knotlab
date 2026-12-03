@@ -1,0 +1,288 @@
+{
+  "verdict": "Confirmed with fixes",
+  "block_to_sampled_growth_result": false,
+  "height_two": {
+    "finish_counts": {
+      "h2_cross_s_k0_20": {
+        "numerator": 30,
+        "denominator": 30,
+        "fraction": 1.0
+      },
+      "h2_pair_r_k0_20": {
+        "numerator": 30,
+        "denominator": 30,
+        "fraction": 1.0
+      },
+      "h2_pair_s_full_1": {
+        "numerator": 10,
+        "denominator": 30,
+        "fraction": 0.3333333333333333
+      },
+      "h2_pair_s_full_20": {
+        "numerator": 30,
+        "denominator": 30,
+        "fraction": 1.0
+      },
+      "h2_pair_s_k0_1": {
+        "numerator": 11,
+        "denominator": 30,
+        "fraction": 0.36666666666666664
+      },
+      "h2_pair_s_k0_20": {
+        "numerator": 33,
+        "denominator": 33,
+        "fraction": 1.0
+      },
+      "h2_pair_s_none_1": {
+        "numerator": 11,
+        "denominator": 30,
+        "fraction": 0.36666666666666664
+      },
+      "h2_pair_s_none_20": {
+        "numerator": 30,
+        "denominator": 30,
+        "fraction": 1.0
+      }
+    },
+    "strict_and_comparison_classes": {
+      "pair growth, strict": {
+        "layers": 170,
+        "classes": 170,
+        "repeated classes": []
+      },
+      "check from above, strict": {
+        "layers": 88,
+        "classes": 88,
+        "repeated classes": []
+      },
+      "both strict samples and the written substitution": {
+        "layers": 259,
+        "classes": 259,
+        "repeated classes": []
+      },
+      "pair growth, all thinnings": {
+        "layers": 185,
+        "classes": 185,
+        "repeated classes": []
+      },
+      "all pair growth thinnings, strict check from above, and the written substitution": {
+        "layers": 274,
+        "classes": 274,
+        "repeated classes": []
+      },
+      "all thinnings and the written substitution": {
+        "layers": 290,
+        "classes": 290,
+        "repeated classes": []
+      },
+      "agrees with the saved partitions": {
+        "pair growth": true,
+        "check from above": true,
+        "combined": true
+      }
+    },
+    "independent_state_lists_checked": 428
+  },
+  "height_three": {
+    "arm_counts": {
+      "pair k0": {
+        "saved_rows": 9,
+        "finished": 7
+      },
+      "cross k0": {
+        "saved_rows": 2,
+        "finished": 1
+      },
+      "pair full": {
+        "saved_rows": 2,
+        "finished": 0
+      },
+      "pair none": {
+        "saved_rows": 6,
+        "finished": 0
+      }
+    },
+    "replay_coverage": {
+      "saved_rows": 19,
+      "retained_birth_prefixes": 4743,
+      "committed_unit_stops": 179,
+      "finished_endpoint_pairs": 8,
+      "reconstructed_deletions": 1254,
+      "thinned_knots_kept_only_by_gate": 7
+    },
+    "finished_layers": [
+      {
+        "file": "h3_h2_P6_r0_pair_s_full_R20_13_r0_pair_s_k0_R20_52.json",
+        "run": 0,
+        "unit": "pair",
+        "knots_grown": 378,
+        "knots_thinned": 185,
+        "top_needed": 143,
+        "realised_upper_states": 75968,
+        "parents_with_spare": 21
+      },
+      {
+        "file": "h3_h2_P6_r0_pair_s_full_R20_13_r0_pair_s_k0_R20_52.json",
+        "run": 1,
+        "unit": "pair",
+        "knots_grown": 372,
+        "knots_thinned": 189,
+        "top_needed": 132,
+        "realised_upper_states": 75968,
+        "parents_with_spare": 23
+      },
+      {
+        "file": "h3_h2_P6_r0_pair_s_k0_R20_11_r0_cross_s_k0_R20_51.json",
+        "run": 1,
+        "unit": "cross",
+        "knots_grown": 280,
+        "knots_thinned": 178,
+        "top_needed": 137,
+        "realised_upper_states": 68744,
+        "parents_with_spare": 21
+      },
+      {
+        "file": "h3_h2_P6_r0_pair_s_k0_R20_11_r0_pair_s_k0_R20_21.json",
+        "run": 0,
+        "unit": "pair",
+        "knots_grown": 364,
+        "knots_thinned": 177,
+        "top_needed": 115,
+        "realised_upper_states": 68744,
+        "parents_with_spare": 25
+      },
+      {
+        "file": "h3_h2_P6_r0_pair_s_k0_R20_11_r0_pair_s_k0_R20_30.json",
+        "run": 0,
+        "unit": "pair",
+        "knots_grown": 333,
+        "knots_thinned": 178,
+        "top_needed": 122,
+        "realised_upper_states": 68744,
+        "parents_with_spare": 21
+      },
+      {
+        "file": "h3_h2_P6_r0_pair_s_k0_R20_11_r1_pair_s_k0_R20_31.json",
+        "run": 0,
+        "unit": "pair",
+        "knots_grown": 323,
+        "knots_thinned": 175,
+        "top_needed": 132,
+        "realised_upper_states": 86494,
+        "parents_with_spare": 19
+      },
+      {
+        "file": "h3_h2_P6_r0_pair_s_k0_R20_11_r1_pair_s_k0_R20_31.json",
+        "run": 1,
+        "unit": "pair",
+        "knots_grown": 312,
+        "knots_thinned": 176,
+        "top_needed": 138,
+        "realised_upper_states": 86494,
+        "parents_with_spare": 19
+      },
+      {
+        "file": "h3_h2_P6_r0_pair_s_k0_R20_11_r2_pair_s_k0_R20_32.json",
+        "run": 0,
+        "unit": "pair",
+        "knots_grown": 318,
+        "knots_thinned": 168,
+        "top_needed": 123,
+        "realised_upper_states": 98394,
+        "parents_with_spare": 25
+      }
+    ],
+    "distinct_finished_thinnings_by_size_and_incidence": 8,
+    "substitutions": [
+      {
+        "layer above from": "h3_h2_P6_r0_pair_s_full_R20_13_r0_pair_s_k0_R20_52.json",
+        "substitution knots": 210,
+        "needed at the top": 210,
+        "strict": true,
+        "gate": true
+      },
+      {
+        "layer above from": "h3_h2_P6_r0_pair_s_k0_R20_11_r0_cross_s_k0_R20_51.json",
+        "substitution knots": 198,
+        "needed at the top": 168,
+        "strict": false,
+        "gate": true
+      },
+      {
+        "layer above from": "h3_h2_P6_r0_pair_s_k0_R20_11_r1_pair_s_k0_R20_31.json",
+        "substitution knots": 198,
+        "needed at the top": 192,
+        "strict": false,
+        "gate": true
+      },
+      {
+        "layer above from": "h3_h2_P6_r0_pair_s_k0_R20_11_r2_pair_s_k0_R20_32.json",
+        "substitution knots": 198,
+        "needed at the top": 192,
+        "strict": false,
+        "gate": true
+      }
+    ],
+    "size_rates": {
+      "1": {
+        "numerator": 43,
+        "denominator": 55,
+        "fraction": 0.7818181818181819,
+        "units reached": 43
+      },
+      "2\u20133": {
+        "numerator": 32,
+        "denominator": 54,
+        "fraction": 0.5925925925925926,
+        "units reached": 32
+      },
+      "4\u20137": {
+        "numerator": 23,
+        "denominator": 79,
+        "fraction": 0.2911392405063291,
+        "units reached": 23
+      },
+      "8\u20139": {
+        "numerator": 5,
+        "denominator": 76,
+        "fraction": 0.06578947368421052,
+        "units reached": 7
+      }
+    },
+    "legal_off_crossing_finish": {
+      "offer": [
+        24,
+        51,
+        61
+      ],
+      "grown_knots": 365,
+      "source": "h3_h2_P6_r0_pair_s_k0_R20_11_r0_pair_s_k0_R20_21.json",
+      "certificate": "alternate_birth.json"
+    },
+    "spare_knot_certificate": "mechanism.json"
+  },
+  "height_four": {
+    "units_available": 58,
+    "units_finished": 6,
+    "failed_unit_attempts": {
+      "numerator": 0,
+      "denominator": 20,
+      "fraction": 0.0,
+      "units reached": 1,
+      "first-attempt finishes": 0
+    },
+    "failed_unit_seconds": 1167.8,
+    "whole_growth_seconds": 1234.9,
+    "control_units_recorded": 2,
+    "control_censored": true
+  },
+  "detailed_counts": [
+    "height_two.json",
+    "pair_states.json",
+    "replay.json",
+    "strictness.json",
+    "rates.json",
+    "alternate_birth.json",
+    "mechanism.json"
+  ]
+}

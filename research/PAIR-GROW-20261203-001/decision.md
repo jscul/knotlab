@@ -1,7 +1,8 @@
 # Grow the tower one pair of crossings at a time — what stands
 
 `PAIR-GROW-20261203-001`. An exploratory study, one design with a second choice of its written pieces (`README.md`);
-outputs in `out/`. **Referee pending.** The advisor wrote the directions at the close (`docs/ADVISOR_HIVEMIND.md`,
+outputs in `out/`. **Refereed** ([referee-R1/report.md](referee-R1/report.md)): confirmed with fixes, no Block; the
+narrowings are folded in below (3 December 2026, `docs/CORRECTIONS.md`). The advisor wrote the directions at the close (`docs/ADVISOR_HIVEMIND.md`,
 3 December 2026).
 
 **Answer: growing one unit of crossings at a time, and growing a stuck unit again, makes layers reach the stop. At
@@ -14,10 +15,12 @@ thinning, 65 to 78% of their knots are needed at the top, so each is the second 
 spare knots). Even the written substitution (P6's cover beneath every knot) is not strict beneath three of the four
 grown layers above, so strictness two layers up depends on the layer above, not only on the covers laid. The third
 height did not grow: the one run beneath a grown height-3 layer stopped at the cap of 20 attempts on a unit of 14
-crossings, which at height-3 rates is the cap, not a shown wall. Beside the controls, knots off the crossings are what
-stop layers at height 3: the bound's arm (crossing knots only) finished 7 of 9, the no-check control 0 of 6 and the
-full check 0 of 2, both of which take knots off the crossings; at height 2 the control's grown layers lose states of
-P6 in 26 of 30.**
+crossings; whether a unit that size can finish in more attempts is not measured. Beside the controls: the bound's arm
+(crossing knots only) finished 7 of 9, on the same three layers above 4 of 6 against the no-check control's 0 of 6, and
+on the one common layer above 1 of 2 against the full check's 0 of 2. The enlarged pool does not forbid a finish: a
+legal 365-knot layer with one knot off the crossings reaches the stop and passes even the full check (the referee), so
+how often knots off the crossings stop a layer is not measured. At height 2 the control's grown layers lose states of
+P6 in 26 of 30, and none after thinning.**
 
 - **Units and retry** (written; A357). A unit is the set of crossings of the layer above joined by sharing two
   distinctions (at height 2, P6's three pairs; at height 3, 11 to 13 units of 1 to 9 crossings; at height 4, 58 units
@@ -25,7 +28,7 @@ P6 in 26 of 30.**
   whole stage after every birth; a unit stuck before its crossings are bound loses its knots and is grown again, up to
   20 attempts. Units are independent at height 2 (the rest never restricts a pair; CHECK-ABOVE), so a layer's chance
   with one attempt is the product of its pairs' (11 of 30 with the bound, 11 of 30 with no check, 10 of 30 with the full
-  check, against a pair alone binding in 9 of 15 in CHECK-ABOVE).
+  check, against 9 of 15 runs of earlier held-pair births in CHECK-ABOVE binding both crossings of a pair).
 - **Height 2: every layer reaches the stop** (computed; `out/h2_*.json`). With 20 attempts: the bound at k = 0, 30 of
   30 (3 to 6 attempts over the three pairs), all strict after thinning (28 to 34 knots); no check, 30 of 30, the grown
   layers losing states of P6 in 26, the thinned ones in none, 24 strict; every realisation counted, 30 of 30, none
@@ -39,22 +42,23 @@ P6 in 26 of 30.**
   passing; 115 to 143 of their knots are needed at the top (65 to 78%), so none is strict. Two stopped at a unit of 8 and of 9 crossings after 20
   attempts. With single crossings as units, 1 of 2 (one crossing failed 20 attempts). The control (no check) finished
   0 of 6, its units of 3 or more crossings failing; the full check 0 of 2, both runs stopping at a unit of one crossing
-  that the bound's arm grew in one attempt: with the enlarged pool both take knots off the crossings. The spare knots at the top lie beneath 19 to 25 of the 33 to 35 parents, more often beneath parents
-  in units of one crossing whose own knots bind them alone (95 of 248 knots spare, 38%) than elsewhere (about 25%;
-  `spare.py`, the advisor's split). The written substitution beneath the same four layers above (`subst.py`) is strict
+  that the bound's arm grew in one attempt. Both take knots off the crossings, but that does not forbid a finish: the
+  referee inserted (24,51,61) before the first layer's last birth, and the 365-knot layer passes the gate and the full
+  check and reaches the stop. The spare knots at the top lie beneath 19 to 25 of the 33 to 35 parents, more often beneath parents
+  in units of one crossing whose own knots bind them alone (87 of 219 knots spare in the seven main layers) than
+  elsewhere (256 of 1,029; the referee's recount of `spare.py`). The written substitution beneath the same four layers above (`subst.py`) is strict
   beneath the full-check layer (210 of 210 knots needed) and not beneath the three bound-arm layers (168 of 198, 192 of
   198, 192 of 198): beneath a grown layer even the plain cover does not carry strictness up.
 - **Height 4: not reached** (computed; `out/log_h4_*.txt`). Beneath the first grown height-3 layer (177 knots, 58
   units of 1 to 27 crossings), with the bound: the first six units done (169 knots; a unit of 10 crossings at its third
-  attempt), then a unit of 14 crossings failed 20 attempts in 21 minutes. At height-3 rates a unit of 14 fails 20
-  attempts in about a quarter to a half of runs (the advisor), so this is the cap of 20, not a shown wall. The control was cut at one hour after two units (units of one crossing took 190 and 131 knots: its pool
+  attempt), then a unit of 14 crossings failed 20 attempts in 19.5 minutes. How often a unit of 14 fails 20 attempts is not
+  measured; the outcome was decided at the cap. The control was censored at one hour after two units (units of one crossing took 190 and 131 knots: its pool
   lets in knots off the crossings). Thinning at height 4 was not run (about 40 minutes a pass).
-- **Big units fail more often** (computed). Per attempt, at height 3 with the bound over the nine layers: units of 1
-  crossing 0.78 (43 units), 2 to 3 0.59 (32), 4 to 7 0.29 (23), 8 or more 0.07 (7); at height 4 one unit of 14
-  crossings, 0 of 20. No arm repairs part of a unit, so this does not show that restarting whole units is the cause;
-  the rows also fall below one crossing's chance raised to the unit's size at 8 or 9 crossings (0.07 against about
-  0.17), two units of 8 differ (2 of 44 against 2 of 6), and one single crossing failed 20 times beside its finished
-  neighbours, so crossings within a unit are not independent.
+- **Big units fail more often** (computed). Successes per attempt at height 3 with the bound over the nine layers:
+  units of 1 crossing 43 of 55, 2 to 3 32 of 54, 4 to 7 23 of 79, 8 or 9 5 of 76; at height 4 one unit of 14
+  crossings, 0 of 20. No arm repairs part of a unit, so this does not show that restarting whole units is the cause.
+  43/55 raised to the powers 8 and 9 gives 0.140 and 0.109 against 5 of 76, and the two units of 8 gave 2 of 44 and 2 of
+  6, but these comparisons mix units and stages; dependence between crossings is not measured.
 
 ## Counts
 
@@ -65,13 +69,13 @@ P6 in 26 of 30.**
 | 2, every realisation counted, pairs, 20 attempts | 30 | 30 | 24 | 30–39 | 0 / 0 |
 | 2, bound, single crossings, 20 attempts | 30 | 30 | 30 | 30–35 | 0 / 0 |
 | 2, bound, pairs in a seeded order, 20 attempts | 30 | 30 | 30 | 29–35 | 0 / 0 |
-| 2, one attempt: bound / no check / every realisation | 30 each | 11 / 11 / 10 | 11 / 8 / 10 | 28–40 | 0 / 0 (no check: 9 grown) |
+| 2, one attempt: bound / no check / every realisation | 30 each | 11 / 11 / 10 | 11 / 8 / 10 | 28–40 | 0 / 0 (no check: 9 of its 11 finishes lose states when grown, 13 of 30 with the runs that stopped) |
 | 3, bound, pairs | 9 | 7 | 0 (65–78% needed) | 168–189 | 0 / 0 |
 | 3, bound, single crossings | 2 | 1 | 0 (137 of 178) | 178 | 0 / 0 |
 | 3, no check, pairs | 6 | 0 | — | — | — |
 | 3, every realisation counted, pairs | 2 | 0 | — | — | — |
 | 4, bound, pairs | 1 | 0 (6 of 58 units) | not run | — | — |
-| 4, no check, pairs | 1 (cut at one hour) | 0 (2 of 58 units) | not run | — | — |
+| 4, no check, pairs | 1 (censored at one hour) | censored (2 of 58 units) | not run | — | — |
 
 ## Scaffolds (A357)
 
@@ -89,13 +93,16 @@ P6 in 26 of 30.**
 
 ## On the coordinator's question, plainly
 
-Does growing a pair at a time, with retries, build the tower? It builds one more height than before. At height 2 every
-layer now finishes and each is new. At height 3 most layers reach the stop under the written units and retry, every
+Does growing a pair at a time, with retries, build the tower? Under written units, pool, order, retry and stop, and
+beneath thinned layers, forward growth now reaches a second height, which whole-layer growth had not (0 of 50; strict
+second heights had been reached before only by written substitution). At height 2 every layer finishes and each
+thinned layer is different. At height 3 most layers reach the stop under the written units and retry, every
 crossing of the layer above bound and its every state kept. But those layers carry spare knots at the top, so they are
 the weaker kind of tower; and beneath these grown layers even the plain cover laid by hand is not strict, so the
 strict kind may need a different layer above. At height 4 the units of crossings that must be grown together get
-large (up to 27 crossings), and the one run stopped at the cap on a unit of 14. Keeping to the crossing knots is what
-lets height-3 layers finish; the arms that let in other knots finished none.
+large (up to 27 crossings), and the one run stopped at the cap on a unit of 14. Keeping to the crossing knots finished
+more height-3 layers than the arms that let in other knots (4 of 6 against 0 of 6 on the same layers above), though a
+finish with a knot off the crossings exists.
 
 What this does not show: a strict second height grown by the law; anything at height 4 beyond six units; whether more
 attempts, or retry inside part of a unit, would finish the big units; growth beneath an unthinned layer, or beneath
@@ -113,15 +120,17 @@ P6² by this law.
   exactly when its pair's other knots no longer bind. Two layers up the top is decided by whether a state breaking a
   parent alone, with the top equal, can be given contents the neighbours' knots accept; beneath P6² each pair has
   private distinctions that make this possible, and beneath a grown layer it need not be. So thinning reads crossings
-  one layer up, the top is decided two layers up, and the two agree only beneath a layer with private pairs. It fits
-  `subst.py`: the plain cover is strict beneath P6², the 48-knot and 27-knot layers and the full-check grown layer, not
-  beneath the three bound-arm layers. Cheapest test: this law beneath P6², predicted strict after thinning.
+  one layer up and the top is decided two layers up. The referee verified one such obstruction (deleting (17,42,70) in
+  the 177-knot layer frees its parent but not the top, its neighbours accepting contents that cover only part of the
+  parent's alike readings) but found private pairs not necessary in the advisor's sense: the strict substitution's layer
+  above has none of the pairs of distinctions that always occur together in P6². `subst.py`: the plain cover is strict
+  beneath P6², the 48-knot and 27-knot layers and the full-check grown layer, not beneath the three bound-arm layers. Cheapest test: this law beneath P6², predicted strict after thinning.
 
 ## Position and next directions
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt — growth one unit of crossings at a time | **Status:** Answered (referee pending) | Every height-2 layer reaches the stop; 7 of 9 height-3 layers with the bound do, none strict (65–78% needed at the top); the height-4 run stopped at the retry cap on a unit of 14 |
+| This attempt — growth one unit of crossings at a time | **Status:** Answered (refereed, R1 confirmed with fixes, no Block) | Every height-2 layer reaches the stop; 7 of 9 height-3 layers with the bound do, none strict (65–78% needed at the top); the height-4 run stopped at the retry cap on a unit of 14 |
 | Local direction — the second height | Narrowed | Binding is reached, strictness is not; beneath these grown layers even the plain cover is not strict (3 of 4) |
 | Broader exploration — a tower grown by a law, every height | Not reached | A third height did not grow; big units stop at the cap; the strict kind is not reached at height 3 |
 | Long-term goal — G18 (something new at each height) | Capability gained, one height | A law with written units and retry reaches a second height that binds every crossing above and is new each run |
@@ -154,7 +163,11 @@ The thread's checks of the advisor's directions:
   it was right that "the substitution beneath the same layers is strict" had no row, and the row, once run, is
   "strict beneath one of four".
 
-**Corrections:** none.
+**Corrections:** none at the close; after the referee (R1, confirmed with fixes) four narrowings and one clarification,
+logged as one entry: the second height is under written units, pool, order, retry and stop beneath thinned layers; knots
+off the crossings do not forbid a finish (a 365-knot one exists), so "they are what stop layers" is withdrawn; the
+spare-knot split recounted (87 of 219); private pairs not necessary; the unit rates as counts and the size-14 failure as
+the cap.
 **Goals:** G18 checkpoint row added (a second height reaching the stop, not strict; the third height not reached).
 **Assumptions:** A357 added (scaffold): units, pools, retry and order.
 **Scaffolds:** units and retry (written; second choices run: single crossings, one attempt; layers reaching the stop is

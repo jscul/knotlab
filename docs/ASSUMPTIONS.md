@@ -7548,6 +7548,9 @@ evidence: results and their status come from the records each entry links.
   fail holds for single crossings too. Further: retry of only the knots on the crossing that failed; more attempts;
   units chosen by the law; a law with deaths in place of retry. The model is not expected to keep a retry rule.
 - **History.**
+  - 2026-12-03 · After the study's referee (R1, confirmed with fixes, no Block): the second height is reached under
+    these written pieces beneath thinned layers; the enlarged pool does not forbid a finish (a 365-knot one exists);
+    the height-4 outcome was decided at the cap of 20.
   - 2026-12-03 · Entered with `PAIR-GROW-20261203-001`.
 
 ### A358 · The held-crossing study's written choices: which crossing, the holding's class, and the chains through the tower

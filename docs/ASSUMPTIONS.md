@@ -7567,4 +7567,7 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Other holdings of the C reading through the tower (other gadgets, other lists), other crossings and
   heights, and the S6 tower. The model is not expected to keep a written holding.
 - **History.**
+  - 2026-12-03 · The study's referee (R1, refuted with a Block): the identity of the C output (new or existing) and single
+    against simultaneous removal change the result; the referee's interleaved lists and pair-role order give a whole
+    crossing with all 216 laws needed (another role order: 152).
   - 2026-12-03 · Entered with `HOLD-STRICT-20261203-001`.

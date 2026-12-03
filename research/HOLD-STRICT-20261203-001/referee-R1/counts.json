@@ -1,0 +1,230 @@
+{
+  "matching closed outputs": [
+    "lost.json",
+    "parts.json",
+    "through.json",
+    "through_closure.json",
+    "upper.json"
+  ],
+  "question": "Tower laws individually needed at the original height-three top for a wholly held crossing.",
+  "unrestricted minimum loss": 0,
+  "whole crossing with fresh outputs": {
+    "births passed": 502,
+    "tower laws necessary": 216,
+    "reading and output equations": [
+      true,
+      true,
+      true
+    ],
+    "top words": [
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ],
+    "original tower laws whose individual removal breaks C below the selected block": 72,
+    "terminal triples certified": 2218636,
+    "complete assignments in gate cover": 714,
+    "one separate raw assignment per birth and per tower deletion": "strict_witnesses.json"
+  },
+  "C equality survives every tested individual deletion": {
+    "sharp minimum with fresh C output": 72,
+    "sharp minimum for a C holding allowing an original output": 64,
+    "loss in the whole crossing with C input 000 as output": 68,
+    "whole crossing, tower laws needed to imply the omitted written join": [
+      [
+        0,
+        27,
+        54
+      ],
+      [
+        2,
+        29,
+        54
+      ],
+      [
+        6,
+        33,
+        54
+      ],
+      [
+        8,
+        35,
+        54
+      ]
+    ]
+  },
+  "parts table": {
+    "A part": {
+      "outside knots": 55,
+      "gate": true,
+      "tower laws needed": 216,
+      "spare by crossing (first letter)": {},
+      "crossing (0,3,6) bound by outside knots alone": false,
+      "crossing (2,5,6) bound by outside knots alone": false
+    },
+    "B part": {
+      "outside knots": 55,
+      "gate": true,
+      "tower laws needed": 216,
+      "spare by crossing (first letter)": {},
+      "crossing (0,3,6) bound by outside knots alone": false,
+      "crossing (2,5,6) bound by outside knots alone": false
+    },
+    "C part": {
+      "outside knots": 55,
+      "gate": false,
+      "why": "implied not-all-equal relation unheld",
+      "tower laws needed": 216,
+      "spare by crossing (first letter)": {},
+      "crossing (0,3,6) bound by outside knots alone": false,
+      "crossing (2,5,6) bound by outside knots alone": false
+    },
+    "C part + anchors": {
+      "outside knots": 73,
+      "gate": true,
+      "tower laws needed": 144,
+      "spare by crossing (first letter)": {
+        "0": 36,
+        "5": 36
+      },
+      "crossing (0,3,6) bound by outside knots alone": true,
+      "crossing (2,5,6) bound by outside knots alone": true
+    },
+    "A part + B part": {
+      "outside knots": 110,
+      "gate": true,
+      "tower laws needed": 216,
+      "spare by crossing (first letter)": {},
+      "crossing (0,3,6) bound by outside knots alone": false,
+      "crossing (2,5,6) bound by outside knots alone": false
+    },
+    "A part + B part + C part + anchors": {
+      "outside knots": 183,
+      "gate": false,
+      "why": "implied not-all-equal relation unheld",
+      "tower laws needed": 144,
+      "spare by crossing (first letter)": {
+        "0": 36,
+        "5": 36
+      },
+      "crossing (0,3,6) bound by outside knots alone": true,
+      "crossing (2,5,6) bound by outside knots alone": true
+    },
+    "A part + B part + C part + anchors + knot": {
+      "outside knots": 184,
+      "gate": true,
+      "tower laws needed": 144,
+      "spare by crossing (first letter)": {
+        "0": 36,
+        "5": 36
+      },
+      "crossing (0,3,6) bound by outside knots alone": true,
+      "crossing (2,5,6) bound by outside knots alone": true
+    }
+  },
+  "through table": [
+    {
+      "variant": "9 pairs, A, B, knot",
+      "before": 36,
+      "after laying": 16,
+      "gate after laying": false,
+      "unlaid knots before": 15,
+      "other missing word pairs before": 64
+    },
+    {
+      "variant": "9 pairs only",
+      "before": 108,
+      "after laying": 72,
+      "gate after laying": true,
+      "unlaid knots before": 9,
+      "other missing word pairs before": 0
+    },
+    {
+      "variant": "18 pairs, A, B, knot",
+      "before": 112,
+      "after laying": 72,
+      "gate after laying": false,
+      "unlaid knots before": 17,
+      "other missing word pairs before": 67
+    },
+    {
+      "variant": "18 pairs only",
+      "before": 184,
+      "after laying": 144,
+      "gate after laying": false,
+      "unlaid knots before": 11,
+      "other missing word pairs before": 5
+    }
+  ],
+  "three towers": {
+    "old rows": {
+      "outside knots": 58,
+      "first refused outside birth": null,
+      "outputs equal the C top readings": [
+        true,
+        true,
+        true
+      ],
+      "three C top readings bound": true,
+      "three C top readings bound without the upper knot": false,
+      "tower laws needed for the knot one layer up (of 108)": 108,
+      "outside knots needed for the knot one layer up": "31 of 58",
+      "outside knots not needed, by kind": {
+        "touches an output": 27
+      },
+      "each tower: laws needed at its own top": [
+        36,
+        36,
+        36
+      ],
+      "each tower top bound": [
+        true,
+        true,
+        true
+      ]
+    },
+    "fresh rows": {
+      "outside knots": 193,
+      "first refused outside birth": null,
+      "outputs equal the C top readings": [
+        true,
+        true,
+        true
+      ],
+      "three C top readings bound": true,
+      "three C top readings bound without the upper knot": false,
+      "tower laws needed for the knot one layer up (of 108)": 0,
+      "outside knots needed for the knot one layer up": "139 of 193",
+      "outside knots not needed, by kind": {
+        "touches an output": 54
+      },
+      "each tower: laws needed at its own top": [
+        0,
+        0,
+        0
+      ],
+      "each tower top bound": [
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "source and independent counts": {
+    "conditional bound and exceptions": "bound_counts.json",
+    "published parts and both whole crossings": "parts_counts.json",
+    "anchor ablations": "intervention_counts.json",
+    "own-group counterexample": "own_group_counts.json",
+    "terminal gates and all four closures": "through_counts.json",
+    "three separate towers": "upper_counts.json",
+    "constructions and controls": "search_counts.json",
+    "independent old-output recount": "alias_counts.json",
+    "fresh-output A substitutions": "output_implication_counts.json",
+    "height-two comparison": "height_two_counts.json",
+    "earlier sample scope": "sample_counts.json",
+    "gate controls": "gate_counts.json"
+  }
+}

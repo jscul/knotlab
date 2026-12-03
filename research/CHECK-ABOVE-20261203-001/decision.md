@@ -1,7 +1,8 @@
 # Can growth check one layer up? — what stands
 
 `CHECK-ABOVE-20261203-001`. An exploratory study, one main design with a second choice of each scaffold (`README.md`);
-outputs in `out/`. **Referee pending.** The advisor was consulted mid-study and at the close (`docs/ADVISOR_HIVEMIND.md`,
+outputs in `out/`. **Refereed** ([referee-R1/report.md](referee-R1/report.md)): confirmed with fixes, no Block; the
+narrowings are folded in below (3 December 2026, `docs/CORRECTIONS.md`). The advisor was consulted mid-study and at the close (`docs/ADVISOR_HIVEMIND.md`,
 3 December 2026): mid-study it checked the dead-end certificate against the code, predicted that states run down to
 their last realisation before a run dies, and proposed the bounded reading of the check; at the close it found a defect
 in the bounded check (fixed, and every affected run redone), showed that strictness after thinning is nearly forced for
@@ -9,15 +10,17 @@ layers of crossing knots, and wrote the directions.
 
 **Answer: as proposed (refuse a birth when some state the layer above allows would lose its last realisation below),
 the check lets growth finish a height-2 layer in 1 run of 112, and most other runs provably can no longer finish. Read
-with a bound (every state above must keep a realisation in which at most k blocks are not constant), it lets layers
-finish by themselves: with births on any knot, 4 runs of 15 at k = 0, and 1 to 5 of 15 or 30 at k = 1 to 3. At k = 0 the bounded
+with a bound (every state above must keep a realisation in which at most k blocks are not constant), it lets growth
+reach the stop with no layout written in (the blocks, the majority reading and the stop are supplied): with births on any knot, 4 runs of 15 at k = 0, and 1 to 5 of 15 or 30 at k = 1 to 3. At k = 0 the bounded
 check is a fixed list (the 162 knots on the crossings' blocks), so what finishes there is that list with the gate and
-the law's own stop, as a control without the check confirms; at k ≥ 1 the check admits some knots off the crossings
-and does work of its own (held-pair births need k ≥ 1 to leave the founder's pair). Finished layers are new: 88
-thin to strict layers of 30 to 40 knots, every one different up to relabelling and none of them P6²; in them 143 of
-528 crossings bind by their own knots, the rest only together with the crossing that shares two blocks, and in 5 knots
-off the crossings tie pairs of crossings together. The least strict layer of crossing knots has 27 knots. A second
-height beneath five finished layers did not finish in any of 50 runs; a strict second height exists under the law, but
+the stop, as a control without the check shows (it binds as often, though only 2 of its 14 binders realise every
+state when growth stops); at k ≥ 1 the check admits some knots off the crossings
+and does work of its own (held-pair births need k ≥ 1 to leave the founder's pair). No finished layer is strict when growth
+stops; thinning makes 76 of 89 strict, and the control's thinning 12 more: 88 strict layers of 30 to 40 knots, every
+one different up to relabelling and none of them P6². In them 143 of 528 crossings bind by their own knots and 370 more
+only together with the crossing that shares two blocks (15 need other knots too); nine keep knots off the crossings,
+and in five of these the rest restricts a pair of copies. The least strict layer of crossing knots has 27 knots. A second
+height beneath four finished layers did not finish in any of 50 runs; a strict second height exists under the law, but
 forward growth did not reach it.**
 
 - **What the check can refuse** (proved; computed). A stage whose knots each lie on the blocks of one crossing
@@ -25,8 +28,9 @@ forward growth did not reach it.**
   them (the lift TAKE-UP's `proof.md` 165–171 uses). So the check refuses only in a stage that holds, or is born, a
   knot off the crossings' blocks, and there it refuses births on a crossing too. "It can refuse only knots that join
   two crossings", reported at the stock-take, is wrong as worded (Corrections): HELD-TIE's 210 stored forward runs all
-  lose states of P6 (first at births 19 to 47), and 117 of the 210 first losses are births on a crossing's blocks
-  (read again by a second encoding, `out/verify.json`). Few knots are harmless: every one of the 729 knots, alone or
+  lose states of P6 (first at 19 to 75 knots, the founder counted), and 117 of the 210 first losses are births on a
+  crossing's blocks (read again by a second encoding, `out/verify.json`); in 61 of the 105 runs with two births a
+  reading the first loss came inside a pair of births, 43 of them a pair of crossing knots (the referee). Few knots are harmless: every one of the 729 knots, alone or
   beside P6², loses no state, and P6² with any one knot added passes the gate (`out/single.json`); no sampled triple of
   knots off the crossings loses one (0 of 3,150 on a common block triple, 0 of 2,000 others); the advisor's four knots
   (0,12,18), (0,13,19), (1,12,19), (1,13,18) lose exactly the 24 states in which blocks 0, 4 and 6 read alike, and no
@@ -40,19 +44,22 @@ forward growth did not reach it.**
   that singly keep every state, added at once, leave a crossing unbound: then no set of further births can finish it
   (`dead.py`; sound because fewer knots realise more and more knots bind more). Of the 111 stuck main runs, 101 are
   certified dead; the first dead prefix comes at 37 to 131 knots (median 58), with no crossing bound in 66 of them and
-  one in 28 (over every unbounded arm: 202 of 228, at 32 to 137 knots). Along two dead runs the fewest realisations
+  one in 28 (213 of 334 over every unbounded arm, the crossing-first stalls included; the referee). Along two dead runs the fewest realisations
   of any state of P6 fall from 1,308 and 600 at 20 knots to 1 or 2 by 40, and at the first dead prefix 42 and 24 of
-  the 126 states keep four or fewer (`margin.py`, the advisor's prediction). The check refuses only at a state's last
-  realisation, and those last ones are far from constant (7 or 8 of 9 blocks not constant), so they forbid many of the
+  the 126 states keep four or fewer (`margin.py`, the advisor's prediction). The check refuses only when some state would have no
+  realisation left, and one birth can remove many at once (the four knots above remove 32,768 from each of 24 states;
+  the referee); the last realisations are far from constant (7 or 8 of 9 blocks not constant), so they forbid many of the
   knots that would bind the crossings.
-- **With a bound, layers finish by themselves** (computed; the table below). At k = 0 the check refuses exactly the 567
+- **With a bound, growth reaches the stop** (computed; the table below). At k = 0 the check refuses exactly the 567
   knots off the crossings' blocks (`out/checkbounded.json`: beside the founder it admits 161 knots, all on a crossing's
   blocks), since such a knot reads alike in some state of P6 and so breaks that state's constant realisation; its
   verdicts never depend on the stage, so k = 0 is a fixed list. With births on any knot it finishes 4 of 15 runs from the
   founder and 4 of 15 from a founder drawn among the crossing knots. Offering crossing knots first under the unbounded
   check (q = 0) gives the same runs up to the point where crossing knots run out (any knot 17 of 45, one held
   distinction 10 of 45, held pair 32 of 75), and the control with the gate alone and crossing knots first binds 14 of
-  30 with no state lost: at k = 0 the finishing is the list's, the gate's and the stop's, not the check's. At k ≥ 1 the
+  30, of which only 2 realise every state of P6 when growth stops and all 14 after thinning (the referee): at k = 0 the
+  finishing is the list's, the gate's and the stop's, and the check's part is to keep every state at the stop. The
+  counts against k are not monotone. At k ≥ 1 the
   check admits some knots off the crossings, depending on the stage, and does work. With births on any knot: k = 1,
   1 of 15; k = 2, 4; k = 3, 3. With held-pair births, which at k = 0 cannot leave the founder's pair of copies (0 of
   15): k = 1, 1 of 30; k = 2, 1 of 30; k = 3, 5 of 30; k = 4, 0 of 20. Layers finished at k ≥ 1 keep 2 to 19 knots off
@@ -61,15 +68,15 @@ forward growth did not reach it.**
   are set aside in `out/superseded_*`: one did not read the founder's knot, and one struck the realisations of a birth
   the gate then refused (the advisor found it); every k ≥ 1 row here is the rerun.
 - **The finished layers are new** (computed, exact readings; the 178 finished stages of 89 runs, grown and thinned,
-  read again by the second encoding). Of 104 finished runs over every arm (the control's 15 bound runs included), 88 thin to a strict layer
-  (every knot needed at the top, every crossing bound, the gate passing), of 30 to 40 knots. All 88 are different up to
+  read again by the second encoding). None of the 89 finished runs is strict when growth stops (the referee). Of 104 finished runs over every arm (the control's 15 bound runs included), 88 thin to a strict layer
+  (every knot needed at the top, every crossing bound, the gate passing), of 30 to 40 knots. All 88 thinned layers are different up to
   relabelling (members inside blocks, blocks preserving groups and P6's crossings, groups; `iso.py`: 88 classes; if
   growth weighted the classes evenly, the number of classes would be in the hundreds at least, the advisor's
   estimate), and none is P6² (at most four of a layer's six crossings bind by their own knots; in P6² all six do).
-  Across them 143 of 528 crossings bind by their own knots; the rest are bound only together with the crossing that
-  shares two blocks, the tie that TIED-COPIES had to write as a rule (two copies resampled together) and growth here
-  lays itself. In 5 layers knots off the crossings survive thinning and one or two of the three pairs of copies are
-  restricted by the rest, which TIED-COPIES' Corollary 4 says needs exactly such knots; no layer has all three pairs
+  Across them 143 of 528 crossings bind by their own knots and 370 more only together with the crossing that shares
+  two blocks, the tie that TIED-COPIES had to write as a rule (two copies resampled together) and growth here lays
+  itself; 15 crossings in nine layers need other knots as well (the referee). Nine layers keep knots off the crossings
+  after thinning, and in five of them one or two of the three pairs of copies are restricted by the rest, which TIED-COPIES' Corollary 4 says needs exactly such knots; no layer has all three pairs
   restricted, and copies the rest never restricts remain in 78 of the 88. Strictness after thinning is close to forced for layers of crossing knots (the advisor, by hand): a knot there is needed at the
   top exactly when its pair's other knots no longer bind, and thinning drops every knot whose loss keeps binding and
   the gate, so it ends strict unless it keeps a knot the rest implies. The one non-strict thinning of a crossing-first
@@ -81,17 +88,18 @@ forward growth did not reach it.**
   c_(i+1)); the rest never restricts a pair (any values of group C extend over another pair with a_j constant and b_j
   constant and opposite), so a layer of such knots binds every crossing exactly when each pair's own knots bind its two
   crossings. No set of 7 knots binds a pair (SAT, none of any kind); 8 do (integer program), and none of all 51,678
-  binding sets of 8 passes the gate; a failure of the gate persists in any layer containing the set (a tie stays a tie;
-  a relation the set implies stays implied, and no knot of another pair lies wholly on the pair's distinctions), so
-  every finished, gate-passing layer of crossing knots has at least 27 knots. 7,642 of the first 300,000 binding sets of
+  binding sets of 8 passes the gate; knots of other pairs cannot repair that (none lies wholly on the pair's
+  distinctions), though implied knots added to the same pair can (the referee), so each pair needs 9 knots with the
+  gate and every finished, gate-passing layer of crossing knots has at least 27 knots; without the gate the least is 24
+  (three rotations of a binding set of 8, strict; the referee). 7,642 of the first 300,000 binding sets of
   9 pass; three rotations i → i + 1 of one make a 27-knot layer that is strict and passes the gate (`out/supplied.json`):
-  in each pair five knots bind (i,i,i) alone and four bind (i,i,i+1) only with them. Every recorded strict,
-  gate-passing height-2 layer before this had 36 knots or more (the advisor's search of thirteen studies, not a proof
-  of absence). Over all 729 knots no lower bound is shown.
-- **A second height did not grow** (computed). Beneath three supplied layers (P6², HELD-TIE's 48-knot stage, the
-  27-knot layer; samples, A347) and two grown strict layers, births on any knot under the gate and the check at k = 0:
+  in each pair five knots bind (i,i,i) alone and four bind (i,i,i+1) only with them. Smaller strict layers than 36 were recorded
+  before: a 29-knot one in TIED-COPIES' whole-layer cover samples (`layer_P6_cover_2.json`, row 79; the referee). The
+  advisor's search of thirteen studies, which reported none under 36, missed it. Over all 729 knots no lower bound is shown.
+- **A second height did not grow** (computed). Beneath four layers (P6² and the 27-knot layer, supplied samples,
+  A347; two grown strict layers; HELD-TIE's 48-knot stage was read by its substitution only), births on any knot under the gate and the check at k = 0:
   50 runs (18, 16 and 16 beneath the 27-knot layer, P6² and the grown layers), none finished; every run stuck at 400
-  to 534 knots, the gate refusing every remaining knot, with 0.86, 0.76 and 0.81 of the layer-2 crossings bound. At
+  to 534 knots, the gate refusing every remaining knot (all 19,917 such candidates, the referee), with 0.86, 0.76 and 0.81 of the layer-2 crossings bound. At
   height 2 the same law binds 0.86 of its crossings and finishes 4 of 15; with crossings bound independently, 0.86 over
   27 crossings gives about 2 finishes in 100 runs (the advisor's estimate), so these zeros do not show that growth
   cannot reach a second height. The written substitution (P6's cover beneath every knot) is strict and passes the
@@ -145,7 +153,7 @@ Every piece the study wrote is named in A355; each was read under a second choic
 - **Thinning** (drop a knot while the rest binds every crossing and passes the gate; six orders): close to forced for
   crossing knots (above); for layers with many knots off the crossings it rarely ends strict. The model is not expected
   to keep a thinning rule.
-- **The layer above** (P6, a sample, A347) and, at height 3, three supplied samples and two grown layers.
+- **The layer above** (P6, a sample, A347) and, at height 3, two supplied samples and two grown layers grown beneath, and three substitutions read.
 
 ## On the coordinator's question, plainly
 
@@ -153,8 +161,8 @@ Can a growth law check the layer above and finish layers by itself? As first pro
 birth that would take away some state's last realisation lets the stage run states down to their last few
 realisations, which are far from simple, and by then the knots that would bind the crossings are refused; nearly every
 run reaches a point from which no further births can finish the layer. Asking instead that each state above keep a
-simple realisation works: layers finish by themselves, with the law's own stop (the readings take exactly the states
-above), every knot needed after thinning, and a different layer every run. At the strictest bound that is the same as
+simple realisation works: growth reaches the stop (the readings take exactly the states above) with no layout
+written in, and after thinning every knot is needed and each run's layer is a different one. At the strictest bound that is the same as
 allowing only knots on the crossings' blocks, and the check adds nothing beyond that list; with a looser bound it
 lets in a few knots that tie pairs of crossings together, and those layers are the newest. A second height did not grow in 50
 runs, though one exists under the law.
@@ -170,7 +178,7 @@ all three pairs of copies stand apart in every layer of crossing knots); a least
   member changed in each block, 4⁹ per word, and every state below belongs to exactly one word. A knot whose blocks read
   alike in a state needs a changed member among its own; a knot on a crossing forbids some placements. The bound k is a
   decoding radius: the check at k keeps, for every state above, a realisation within k changed blocks. Its test was this
-  study's finishing count against k (falling as k grows).
+  study's finishing count against k, which is not monotone.
 - **A gadget** (the literature's sense: Trevisan, Sorkin, Sudan and Williamson, "Gadgets, approximation, and linear
   programming", 1996): a finished layer implements P6 under majority reading, complete (every state above realised)
   and sound (no state below reads outside it). The advisor's caveat holds: the changed members are shared by every knot
@@ -182,14 +190,14 @@ all three pairs of copies stand apart in every layer of crossing knots); a least
   first dead prefix have 7 or 8 blocks not constant, as predicted (5 to 8), but they leave 518 and 567 of the 729 knots
   unbroken against the predicted 231 and 410, so the count's estimate fails while its picture holds
   (`out/last_lifts.json`).
-- **No margin.** Counting every realisation, the check refuses only at a state's last one, like a packing that stops
+- **No margin.** Counting every realisation, the check refuses only when a state would have none left, like a packing that stops
   only when no piece fits: it jams before it covers. The bound keeps a margin by refusing early.
 
 ## Position and next directions
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt — growth checked one layer up | **Status:** Answered (referee pending) | As proposed, 1 of 112 runs finish and 101 of the 111 stuck runs are provably dead; bounded, layers finish by themselves (4 of 15 at k = 0, 1 to 5 at k = 1 to 3) and 88 strict layers of 30 to 40 knots, all different, none P6² |
+| This attempt — growth checked one layer up | **Status:** Answered (refereed, R1 confirmed with fixes, no Block) | As proposed, 1 of 112 runs finish and 101 of the 111 stuck runs are provably dead; bounded, growth reaches the stop (4 of 15 at k = 0, 1 to 5 at k = 1 to 3), none strict at the stop; thinned, 88 strict layers of 30 to 40 knots, all different, none P6² |
 | Local direction — the check at height 2 | Narrowed | At k = 0 the check is a fixed list and adds nothing the list does not; at k ≥ 1 it does work but finished layers keep knots off the crossings and are strict less often |
 | Broader exploration — a law that checks the layer above at every height | Not reached | 0 of 50 second-height runs finished (the gate stops them first); a strict second height exists under the law |
 | Long-term goal — G18 (something new at each height) | Capability gained, one height | Growth makes new strict layers by itself at height 2, including the pair tie and ties across pairs that earlier studies wrote by hand |
@@ -227,7 +235,11 @@ The thread's checks of the advisor's directions:
 
 **Corrections:** one, logged in `docs/CORRECTIONS.md`: "the check can refuse only knots that join two crossings"
 (reported at the stock-take) is wrong as worded; it refuses only where a knot off the crossings is held or born, and
-then births on a crossing too (117 of 210 first losses). Not a block.
+then births on a crossing too (117 of 210 first losses). Not a block. After the referee (R1, confirmed with fixes):
+seven narrowings, none a block, logged as one entry: no finished layer is strict at the stop (thinning makes them);
+the stop and blocks are supplied; the control's binders mostly lose states before thinning; first losses at 19 to 75
+knots; 213 of 334 stalls certified; 370 crossings bound with their partner and 15 needing more; the least layer's
+step and an earlier 29-knot strict layer; four layers, not five, beneath the second height.
 **Goals:** G18 checkpoint row added (capability gained at height 2; no second height).
 **Assumptions:** A355 added (scaffold): the check's reading and bound, births, weightings, cadence, founder, thinning
 and the second height's pieces.

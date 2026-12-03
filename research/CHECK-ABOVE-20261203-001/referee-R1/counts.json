@@ -1,0 +1,203 @@
+{
+  "verdict": "Confirmed with fixes",
+  "block to the scoped existence and minimum results": false,
+  "outcome definitions": {
+    "bound": "Every supplied crossing excludes an all-equal majority reading.",
+    "finished": "Bound and every state of P6 still realised. In a bounded run each needs a realisation with at most k nonconstant blocks.",
+    "strict": "The top is bound, every specified crossing is bound, and deleting any one knot unbinds the top. Record the registered gate separately.",
+    "certified dead": "All individually check-admissible additions taken together still leave a crossing unbound. The reverse implication is not required.",
+    "relabellings": "Independent permutations within blocks, together with block and group permutations taking the six P6 crossings to themselves."
+  },
+  "headline counts": {
+    "stored height-2 runs": 673,
+    "checked finishes": 89,
+    "strict checked before thinning": 0,
+    "strict checked after thinning": 76,
+    "gate-only bound": 15,
+    "gate-only exactly P6 at stop": 2,
+    "gate-only exactly P6 after thinning": 14,
+    "gate-only strict after thinning": 12,
+    "checked or control strict thinned classes": 88,
+    "main unbounded finishes": [
+      1,
+      112
+    ],
+    "main stuck certified dead": [
+      101,
+      111
+    ],
+    "all unbounded stuck certified dead": [
+      213,
+      334
+    ],
+    "height-3 recorded finishes": [
+      0,
+      50
+    ],
+    "height-3 upper layers used for growth": 4,
+    "least strict size with gate on the crossings": 27,
+    "least strict size without gate on the crossings": 24
+  },
+  "evidence": [
+    {
+      "counts": "replay_counts.json",
+      "reader": "replay_audit.py",
+      "scope": "All arm counts, full P6 word list, bounded checks, grown and thinned lists, proposal and gate coverage."
+    },
+    {
+      "counts": "dead_counts.json",
+      "reader": "dead_audit.py",
+      "scope": "All 334 unbounded stalls, both complete traces, first certified prefixes and the two deletion-minimal parts."
+    },
+    {
+      "counts": "least_counts.json",
+      "reader": "least_audit.py",
+      "scope": "Independent exhaustive eight-set census, the nine- and ten-knot ordered prefixes, explicit 24-, 27- and 30-knot witnesses."
+    },
+    {
+      "counts": "classes_counts.json",
+      "reader": "classes_audit.py",
+      "scope": "Class comparison, per-knot deletions, shared distinctions and extensions, per-crossing counterexamples, six orders, and earlier 29-knot sample."
+    },
+    {
+      "counts": "height_counts.json",
+      "reader": "height_audit.py",
+      "scope": "Second-height terminal stages, accepted prefixes, gate-exhaustion witnesses, upper-state counts, supplied and grown substitutions."
+    },
+    {
+      "counts": "loss_counts.json",
+      "reader": "loss_audit.py",
+      "scope": "210 prior first losses including individual versus batch stops, 729 single knots and exactly the 5,150 seeded triple trials."
+    },
+    {
+      "counts": "control_counts.json",
+      "reader": "control_audit.py",
+      "scope": "Bound versus finish, changes due to thinning, common-candidate test at k=1, four cadence controls, remaining realisations before a refusal."
+    },
+    {
+      "counts": "precedent_counts.json",
+      "reader": "precedent_audit.py",
+      "scope": "A legal held-pair ordering of the earlier 48-knot layer, exact first finish, and least required k for each upper word."
+    }
+  ],
+  "supplement to the report's grouped fixes": [
+    {
+      "location": "decision.md lines 10–22, 153–162, 188–197, 233–239; README.md, The question; docs/ASSUMPTIONS.md, A355; docs/RESEARCH_GOALS.md, G18 checkpoint",
+      "sentence": "Finish by themselves; every knot needed after thinning; a different layer every run; no layout is written in.",
+      "verdict": "Narrowing",
+      "replacement": "The law is given P6, nine labelled blocks, the majority map and a stop on P6's crossings. Growth finds a finish under these inputs. Strictness is evaluated after a separate deletion rule. Uniform weighting over legal births does not specify a uniform weighting over finished classes or guarantee novelty beyond the tested sample."
+    },
+    {
+      "location": "decision.md lines 51–60, 132–149 and direction 1",
+      "sentence": "The same runs; crossing knots first is the k=0 list by another route; the control confirms.",
+      "verdict": "Narrowing",
+      "replacement": "On a legal all-crossing prefix the next retained crossing birth has the same distribution while one is available, at the same birth rule. The seeds and individual paths need not coincide. The crossing-first rule can then admit off-crossing knots. All 17 any-knot and 10 one-held crossing-first finishes used only crossing knots. All 32 held-pair finishes and all 14 crossing-first gate-only binders used off-crossing knots before stopping. The compared gate-only control also has a different birth rule from the k=0 any-knot arm. An effect on finishing rates at k>=1 is not identified."
+    },
+    {
+      "location": "decision.md lines 127–149, 166–186; README.md design rows on founder, weighting and stop",
+      "sentence": "Founder drawn from the pool; even over the legal births; finishing count falling as k grows; near-last realisations explain the certificate.",
+      "verdict": "Narrowing",
+      "replacement": "The all-pool k=0 arm installs 13 inadmissible founders out of 15. It finishes 1/15 overall and 1/2 among eligible founders. A two-birth reading tests a batch boundary, and 200 successive refusals is its stall cap. For held-pair batches the uniform draw is conditional on each partial proposal. The bounded counts are nonmonotone. States with multiple realisations exclude 345 and 289 additional candidate knots in the two margin records. The singleton lifts occur in complementary pairs that forbid identical knots."
+    },
+    {
+      "location": "decision.md lines 24–32 and 230; docs/CORRECTIONS.md, entry on what the check can refuse",
+      "sentence": "117 of the 210 first losses are births on a crossing; read again by the second encoding.",
+      "verdict": "Not a block",
+      "replacement": "The 117/210 count is per individual knot. In 205 histories at least one lost word had multiple realisations immediately before the birth. The archived verifier checked a lost word in each history but did not save the crossing tally. The independent count is in loss_counts.json."
+    },
+    {
+      "location": "decision.md lines 65–78 and docs/RESEARCH_GOALS.md, G18 checkpoint",
+      "sentence": "The rest are bound only together with the crossing that shares two blocks; Corollary 4; layers at k>=1 keep knots off the crossings.",
+      "verdict": "Narrowing",
+      "replacement": "In the 88 layers, 15 of 528 crossings still fail to bind using the two copies alone. Two of those 15 bind if all knots on that pair's first two blocks are included. The other 13 need knots outside even that enlarged pair. The restricted-original-pair reading uses the earlier proof's Lemma 6. Corollary 4 concerns enlarged pairs. The positive off-crossing count at k>=1 is for the original thinning. Four of the 15 stages yielded 14 crossing-only alternatives in the six-order replay, all strict. The 88 classes give a deterministic lower bound on class count under this relabelling group."
+    },
+    {
+      "location": "decision.md lines 79–90, 204–215; least.py opening description and usage",
+      "sentence": "Every binding set of those sizes; 2,048 such states; a failure of the gate persists in any layer containing the set.",
+      "verdict": "Narrowing",
+      "replacement": "The union of the two sets of bad words has size 1024+1024-512=1536. The default integer-program sample contains 2000 least sets and their rotations. The size-eight census is exhaustive. At sizes nine and ten, 7642 and 17975 of the first 300000 sets passed in the recorded enumeration order. Fixing the pair's own set is necessary for persistence: a four-knot repair of one eight-set gives a passing 12-set with exactly the original 648 pair states. For P6 on crossing knots the pair gates suffice for the union. The 9/15 pair datum comes from held-pair births. A product prediction for any-knot births needs its matching pair weighting."
+    },
+    {
+      "location": "decision.md lines 91–100, 148, 157–161; supplied.py opening description",
+      "sentence": "A second height beneath five finished layers; about two finishes in a hundred; every order legal.",
+      "verdict": "Not a block",
+      "replacement": "Four upper layers had stored forward rows. The 48-knot supplied layer was read by substitution only. At height 3 the gate exhausted every remaining k=0 candidate, not every knot in the unrestricted pool. For the any-knot rule the written order begins with the fixed founder and then may take the remaining knots in any order. An independence calculation with the pooled 77/90 height-2 crossing rate gives (77/90)^27=0.0148. It requires independent crossings with a common rate, neither established by these rows."
+    },
+    {
+      "location": "decision.md lines 75–78; rethin.py and the two out/rethin_*.json files",
+      "sentence": "The one non-strict thinning of a crossing-first layer holds exactly such a knot.",
+      "verdict": "Not a block",
+      "replacement": "Distinguish two cases. The original held-pair crossing-first result at seed 212, run 4, holds 34 knots; deleting (2,11,21) leaves it implied by the other 33. The six-order test of any-knot crossing-first growth at seed 203, run 12, produced a 33-knot layer in thinning order 1, with (7,15,26) implied by the other 32. Close-to-forced strictness on the crossing list follows because a binding-preserving deletion can fail the gate only by leaving that deleted knot implied. Thinning tests binding and the gate by design."
+    },
+    {
+      "location": "decision.md lines 94–102 and README.md, design table",
+      "sentence": "Layers finish with the law's own stop; two births per reading.",
+      "verdict": "Narrowing",
+      "replacement": "The sole two-birth k=0 finisher first bound all six crossings at 44 knots and passed the gate there. It stopped at the next tested batch boundary, 45 knots. In four crossing-first stalls the verified counts of gate-passing pairs were 10, 5, 3 and 4. No single passed and no passing pair bound another crossing."
+    },
+    {
+      "location": "README.md, summary of second-height controls; decision.md lines 97–100",
+      "sentence": "The written substitution is possible under the law.",
+      "verdict": "Not a block",
+      "replacement": "These positive examples are legal from their prescribed founders. The previous held-pair study already established the 288-knot substitution under the 48-knot upper layer and the earlier faithful-prefix argument. This study tests forward growth and supplies the 162-knot example beneath its 27-knot layer. The two grown upper layers also admit strict substitutions of 198 and 192 knots."
+    }
+  ],
+  "earlier results and proof notes": {
+    "constant lift": "Repeating each reading is the earlier taking-up study's Theorem 5 pullback applied to any set of crossing knots. The 126 allowed P6 words follow from 2*27+6*12: a constant third-group triple gives three choices per matched first/second-group pair; a mixed triple gives two choices at two pairs and three at the other.",
+    "least number of knots that can lose a word": "Four for the unbounded reading without a gate requirement. Fix an upper word and choose one changed member independently and uniformly in each block. A knot is broken with probability 1/3 for three equal majorities, 2/9 otherwise. For three knots the sum is below one unless all three have equal majorities. In that case any two break together with positive probability: select an unmentioned member to change in each block. Thus their union still has probability less than one. The stored four-knot example attains loss; it fails the gate. Its eight-knot extension passes the gate and loses the same 24 words.",
+    "static gate": "On these three-group stages, nonconstant words across the three groups have whole-group witnesses. Words using at most two groups have extensions using opposite group constants. This leaves only an omitted three-group knot whose all-zero word is impossible as a gate failure. The admission of all 162 crossing knots by the k=0 coverage check is independent of the valid prefix.",
+    "earlier held-pair witness": "After a within-block relabelling, all prefixes of the earlier 48-knot target pass the gate; only its last prefix binds all six crossings. The least k counts are 78, 24, 12, 6 and 6 upper words for k=0,1,2,3,4 respectively. Coverage at k=4 passes down to every prefix. This shows a legal finish even under the arm with zero finishes in 20 draws."
+  },
+  "not run": [
+    "New random growth studies or an unbounded second height.",
+    "A minimum over all subsets of the 729 available knots or a census of all relabelling classes.",
+    "Alternate thinning orders beyond the recorded ones, or all binding nine- and ten-sets beyond the recorded prefixes.",
+    "An independent gate decision for every preterminal refusal at height 3. All remaining allowed-list candidates at each recorded terminal stage were checked.",
+    "338 of the 673 height-2 proposal histories were not regenerated. No finishers were omitted. All 673 were included in the raw arm recount."
+  ],
+  "method constraints": "One process per independent read. The exact-configuration pilot preceded the full runs. The repository interpreter was used with bytecode writes disabled and OMP_NUM_THREADS=1. The resource limits assigned across concurrent processes sum to less than 16 GB.",
+  "replay coverage": {
+    "proposals classified for seed replay": 1127220,
+    "proposals with gate independently read": 536947,
+    "earlier rows used to recover the shared seed stream": 231,
+    "proposals in finished runs": 62194,
+    "proposals in finished runs with gate independently read": 37170,
+    "retained batches in finished runs": 8217,
+    "finished seed replays": 104,
+    "endpoints independently read and registered gate compared": 208,
+    "bounded endpoints preserving all P6 states": 50,
+    "already binding after the first of the last two births": 1
+  },
+  "interpretation of trace counts": {
+    "at 20 knots, minima": [
+      1308,
+      600
+    ],
+    "at 40 knots, minima": [
+      1,
+      2
+    ],
+    "first certified prefixes": [
+      71,
+      49
+    ],
+    "states with at most four realisations at those prefixes": [
+      42,
+      24
+    ],
+    "singleton states at those prefixes": [
+      4,
+      2
+    ],
+    "knots surviving all singleton restrictions": [
+      518,
+      567
+    ],
+    "all singleton-compatible knots together bind every crossing in both cases": true
+  },
+  "summary table comparison": {
+    "file": "../out/summary.md",
+    "arm rows matching independent recount": 27,
+    "summary fields checked per row": 12
+  }
+}

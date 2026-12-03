@@ -1,0 +1,5813 @@
+{
+  "settings": {
+    "timing sample": false,
+    "P6 states": 126
+  },
+  "scope": {
+    "not run": [
+      "new unbounded or bounded growth runs",
+      "independent gate reading of every preterminal refusal"
+    ],
+    "no completed stored run": [
+      "unbounded pilot beneath P6 squared",
+      "growth beneath the 48-knot supplied layer"
+    ]
+  },
+  "counts": {
+    "rows": 50,
+    "finished": 0,
+    "stuck": 50,
+    "knots at termination": [
+      400,
+      534
+    ],
+    "prefixes checked": 22797,
+    "legal-list births remaining at termination": 19917,
+    "remaining births proved refused by gate": 19917,
+    "agrees with stored rows": true
+  },
+  "archive files": [
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r11_any_k0_57.json",
+      "seed": 57,
+      "rows": 8,
+      "sha256": "05a1e3a58b928a0115570e16b0e702f6d773956aa920ac51def4c7fcce943077"
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r7_any_k0_56.json",
+      "seed": 56,
+      "rows": 8,
+      "sha256": "1e8fb1aeec021c54de86b73a2a3d80ca2d4f7d4a2a43f9860bbafac5b0609bea"
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_54.json",
+      "seed": 54,
+      "rows": 8,
+      "sha256": "c1f70bb6ffd7712ddc030e81fe79f5d3156738aac89071ea653038ec959e8238"
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_55.json",
+      "seed": 55,
+      "rows": 8,
+      "sha256": "6b81504c2f6c520eb0bb81f690620448a5be6366da2d98534aaf749b6700d213"
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_51.json",
+      "seed": 51,
+      "rows": 2,
+      "sha256": "b496a0a8e60d934625263ca6719379d923e509c352b6486901a8814554592bed"
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_52.json",
+      "seed": 52,
+      "rows": 8,
+      "sha256": "9844cbc3de151845cc3c39b25e26a7d636226518177df3ee20402661f30310c5"
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_53.json",
+      "seed": 53,
+      "rows": 8,
+      "sha256": "0324dfa94569ef4e898d17746061a546c5a60ece8531b4ef01865aed399c256f"
+    }
+  ],
+  "upper layers": [
+    {
+      "knots": 36,
+      "strict": true,
+      "top bound": true,
+      "knots needed at the top": 36,
+      "crossings bound": {
+        "1": 6
+      },
+      "unbound crossings": {
+        "1": []
+      },
+      "upper words missing": 0,
+      "source": "k2_supplied.json",
+      "run": 0,
+      "name": "P6 squared",
+      "gate": true,
+      "states": 507174,
+      "k0 list size": 972
+    },
+    {
+      "knots": 48,
+      "strict": true,
+      "top bound": true,
+      "knots needed at the top": 48,
+      "crossings bound": {
+        "1": 6
+      },
+      "unbound crossings": {
+        "1": []
+      },
+      "upper words missing": 0,
+      "source": "k2_supplied.json",
+      "run": 1,
+      "name": "48-knot supplied layer",
+      "gate": true,
+      "states": 74286,
+      "k0 list size": 1296
+    },
+    {
+      "knots": 27,
+      "strict": true,
+      "top bound": true,
+      "knots needed at the top": 27,
+      "crossings bound": {
+        "1": 6
+      },
+      "unbound crossings": {
+        "1": []
+      },
+      "upper words missing": 0,
+      "source": "k2_supplied.json",
+      "run": 2,
+      "name": "27-knot supplied layer",
+      "gate": true,
+      "states": 109706,
+      "k0 list size": 729
+    },
+    {
+      "knots": 33,
+      "strict": true,
+      "top bound": true,
+      "knots needed at the top": 33,
+      "crossings bound": {
+        "1": 6
+      },
+      "unbound crossings": {
+        "1": []
+      },
+      "upper words missing": 0,
+      "source": "grow_any_all_gate_c1_q0_f_r_203.json",
+      "run": 7,
+      "name": "first grown strict layer",
+      "gate": true,
+      "states": 106894,
+      "k0 list size": 891
+    },
+    {
+      "knots": 32,
+      "strict": true,
+      "top bound": true,
+      "knots needed at the top": 32,
+      "crossings bound": {
+        "1": 6
+      },
+      "unbound crossings": {
+        "1": []
+      },
+      "upper words missing": 0,
+      "source": "grow_any_all_gate_c1_q0_f_r_203.json",
+      "run": 11,
+      "name": "second grown strict layer",
+      "gate": true,
+      "states": 131874,
+      "k0 list size": 864
+    }
+  ],
+  "written substitutions": [
+    {
+      "knots": 216,
+      "strict": true,
+      "top bound": true,
+      "knots needed at the top": 216,
+      "crossings bound": {
+        "1": 6,
+        "2": 36
+      },
+      "unbound crossings": {
+        "1": [],
+        "2": []
+      },
+      "upper words missing": null,
+      "name": "P6 squared",
+      "gate": true,
+      "founder": [
+        0,
+        27,
+        54
+      ],
+      "legal order from the stored rule's founder": true,
+      "constant lift exists for every upper state": true,
+      "agrees with stored substitution readings": true
+    },
+    {
+      "knots": 288,
+      "strict": true,
+      "top bound": true,
+      "knots needed at the top": 288,
+      "crossings bound": {
+        "1": 6,
+        "2": 48
+      },
+      "unbound crossings": {
+        "1": [],
+        "2": []
+      },
+      "upper words missing": null,
+      "name": "48-knot supplied layer",
+      "gate": true,
+      "founder": [
+        0,
+        27,
+        57
+      ],
+      "legal order from the stored rule's founder": true,
+      "constant lift exists for every upper state": true,
+      "agrees with stored substitution readings": true
+    },
+    {
+      "knots": 162,
+      "strict": true,
+      "top bound": true,
+      "knots needed at the top": 162,
+      "crossings bound": {
+        "1": 6,
+        "2": 27
+      },
+      "unbound crossings": {
+        "1": [],
+        "2": []
+      },
+      "upper words missing": null,
+      "name": "27-knot supplied layer",
+      "gate": true,
+      "founder": [
+        0,
+        27,
+        69
+      ],
+      "legal order from the stored rule's founder": true,
+      "constant lift exists for every upper state": true,
+      "agrees with stored substitution readings": true
+    },
+    {
+      "knots": 198,
+      "strict": true,
+      "top bound": true,
+      "knots needed at the top": 198,
+      "crossings bound": {
+        "1": 6,
+        "2": 33
+      },
+      "unbound crossings": {
+        "1": [],
+        "2": []
+      },
+      "upper words missing": null,
+      "name": "first grown strict layer",
+      "gate": true,
+      "founder": [
+        0,
+        27,
+        54
+      ],
+      "legal order from the stored rule's founder": true,
+      "constant lift exists for every upper state": true
+    },
+    {
+      "knots": 192,
+      "strict": true,
+      "top bound": true,
+      "knots needed at the top": 192,
+      "crossings bound": {
+        "1": 6,
+        "2": 32
+      },
+      "unbound crossings": {
+        "1": [],
+        "2": []
+      },
+      "upper words missing": null,
+      "name": "second grown strict layer",
+      "gate": true,
+      "founder": [
+        0,
+        27,
+        60
+      ],
+      "legal order from the stored rule's founder": true,
+      "constant lift exists for every upper state": true
+    }
+  ],
+  "second-height metrics": {
+    "P6 squared": {
+      "runs": 16,
+      "bound": 437,
+      "crossings read": 576,
+      "bound fraction": 0.7586805555555556,
+      "bound per run": [
+        21,
+        30,
+        27,
+        30,
+        23,
+        28,
+        25,
+        28,
+        27,
+        26,
+        30,
+        27,
+        30,
+        30,
+        28,
+        27
+      ],
+      "per-crossing bound counts": [
+        {
+          "crossing": [
+            0,
+            9,
+            18
+          ],
+          "bound in runs": 15
+        },
+        {
+          "crossing": [
+            0,
+            9,
+            19
+          ],
+          "bound in runs": 11
+        },
+        {
+          "crossing": [
+            0,
+            9,
+            21
+          ],
+          "bound in runs": 12
+        },
+        {
+          "crossing": [
+            0,
+            9,
+            22
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            1,
+            10,
+            19
+          ],
+          "bound in runs": 13
+        },
+        {
+          "crossing": [
+            1,
+            10,
+            20
+          ],
+          "bound in runs": 12
+        },
+        {
+          "crossing": [
+            1,
+            10,
+            22
+          ],
+          "bound in runs": 12
+        },
+        {
+          "crossing": [
+            1,
+            10,
+            23
+          ],
+          "bound in runs": 11
+        },
+        {
+          "crossing": [
+            2,
+            11,
+            18
+          ],
+          "bound in runs": 14
+        },
+        {
+          "crossing": [
+            2,
+            11,
+            20
+          ],
+          "bound in runs": 11
+        },
+        {
+          "crossing": [
+            2,
+            11,
+            21
+          ],
+          "bound in runs": 10
+        },
+        {
+          "crossing": [
+            2,
+            11,
+            23
+          ],
+          "bound in runs": 10
+        },
+        {
+          "crossing": [
+            3,
+            12,
+            21
+          ],
+          "bound in runs": 12
+        },
+        {
+          "crossing": [
+            3,
+            12,
+            22
+          ],
+          "bound in runs": 12
+        },
+        {
+          "crossing": [
+            3,
+            12,
+            24
+          ],
+          "bound in runs": 10
+        },
+        {
+          "crossing": [
+            3,
+            12,
+            25
+          ],
+          "bound in runs": 11
+        },
+        {
+          "crossing": [
+            4,
+            13,
+            22
+          ],
+          "bound in runs": 12
+        },
+        {
+          "crossing": [
+            4,
+            13,
+            23
+          ],
+          "bound in runs": 14
+        },
+        {
+          "crossing": [
+            4,
+            13,
+            25
+          ],
+          "bound in runs": 13
+        },
+        {
+          "crossing": [
+            4,
+            13,
+            26
+          ],
+          "bound in runs": 16
+        },
+        {
+          "crossing": [
+            5,
+            14,
+            21
+          ],
+          "bound in runs": 15
+        },
+        {
+          "crossing": [
+            5,
+            14,
+            23
+          ],
+          "bound in runs": 12
+        },
+        {
+          "crossing": [
+            5,
+            14,
+            24
+          ],
+          "bound in runs": 12
+        },
+        {
+          "crossing": [
+            5,
+            14,
+            26
+          ],
+          "bound in runs": 12
+        },
+        {
+          "crossing": [
+            6,
+            15,
+            18
+          ],
+          "bound in runs": 11
+        },
+        {
+          "crossing": [
+            6,
+            15,
+            19
+          ],
+          "bound in runs": 11
+        },
+        {
+          "crossing": [
+            6,
+            15,
+            24
+          ],
+          "bound in runs": 14
+        },
+        {
+          "crossing": [
+            6,
+            15,
+            25
+          ],
+          "bound in runs": 13
+        },
+        {
+          "crossing": [
+            7,
+            16,
+            19
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            7,
+            16,
+            20
+          ],
+          "bound in runs": 13
+        },
+        {
+          "crossing": [
+            7,
+            16,
+            25
+          ],
+          "bound in runs": 12
+        },
+        {
+          "crossing": [
+            7,
+            16,
+            26
+          ],
+          "bound in runs": 11
+        },
+        {
+          "crossing": [
+            8,
+            17,
+            18
+          ],
+          "bound in runs": 13
+        },
+        {
+          "crossing": [
+            8,
+            17,
+            20
+          ],
+          "bound in runs": 14
+        },
+        {
+          "crossing": [
+            8,
+            17,
+            24
+          ],
+          "bound in runs": 14
+        },
+        {
+          "crossing": [
+            8,
+            17,
+            26
+          ],
+          "bound in runs": 13
+        }
+      ]
+    },
+    "27-knot supplied layer": {
+      "runs": 18,
+      "bound": 417,
+      "crossings read": 486,
+      "bound fraction": 0.8580246913580247,
+      "bound per run": [
+        22,
+        21,
+        25,
+        26,
+        24,
+        26,
+        26,
+        23,
+        25,
+        22,
+        20,
+        24,
+        25,
+        23,
+        22,
+        23,
+        21,
+        19
+      ],
+      "per-crossing bound counts": [
+        {
+          "crossing": [
+            0,
+            9,
+            23
+          ],
+          "bound in runs": 17
+        },
+        {
+          "crossing": [
+            0,
+            10,
+            18
+          ],
+          "bound in runs": 14
+        },
+        {
+          "crossing": [
+            0,
+            10,
+            22
+          ],
+          "bound in runs": 13
+        },
+        {
+          "crossing": [
+            0,
+            11,
+            19
+          ],
+          "bound in runs": 15
+        },
+        {
+          "crossing": [
+            1,
+            10,
+            20
+          ],
+          "bound in runs": 13
+        },
+        {
+          "crossing": [
+            1,
+            10,
+            22
+          ],
+          "bound in runs": 13
+        },
+        {
+          "crossing": [
+            2,
+            9,
+            18
+          ],
+          "bound in runs": 17
+        },
+        {
+          "crossing": [
+            2,
+            10,
+            19
+          ],
+          "bound in runs": 15
+        },
+        {
+          "crossing": [
+            2,
+            11,
+            21
+          ],
+          "bound in runs": 17
+        },
+        {
+          "crossing": [
+            3,
+            12,
+            26
+          ],
+          "bound in runs": 18
+        },
+        {
+          "crossing": [
+            3,
+            13,
+            21
+          ],
+          "bound in runs": 15
+        },
+        {
+          "crossing": [
+            3,
+            13,
+            25
+          ],
+          "bound in runs": 10
+        },
+        {
+          "crossing": [
+            3,
+            14,
+            22
+          ],
+          "bound in runs": 18
+        },
+        {
+          "crossing": [
+            4,
+            13,
+            23
+          ],
+          "bound in runs": 16
+        },
+        {
+          "crossing": [
+            4,
+            13,
+            25
+          ],
+          "bound in runs": 13
+        },
+        {
+          "crossing": [
+            5,
+            12,
+            21
+          ],
+          "bound in runs": 16
+        },
+        {
+          "crossing": [
+            5,
+            13,
+            22
+          ],
+          "bound in runs": 16
+        },
+        {
+          "crossing": [
+            5,
+            14,
+            24
+          ],
+          "bound in runs": 17
+        },
+        {
+          "crossing": [
+            6,
+            15,
+            20
+          ],
+          "bound in runs": 16
+        },
+        {
+          "crossing": [
+            6,
+            16,
+            19
+          ],
+          "bound in runs": 15
+        },
+        {
+          "crossing": [
+            6,
+            16,
+            24
+          ],
+          "bound in runs": 16
+        },
+        {
+          "crossing": [
+            6,
+            17,
+            25
+          ],
+          "bound in runs": 17
+        },
+        {
+          "crossing": [
+            7,
+            16,
+            19
+          ],
+          "bound in runs": 13
+        },
+        {
+          "crossing": [
+            7,
+            16,
+            26
+          ],
+          "bound in runs": 16
+        },
+        {
+          "crossing": [
+            8,
+            15,
+            24
+          ],
+          "bound in runs": 17
+        },
+        {
+          "crossing": [
+            8,
+            16,
+            25
+          ],
+          "bound in runs": 17
+        },
+        {
+          "crossing": [
+            8,
+            17,
+            18
+          ],
+          "bound in runs": 17
+        }
+      ]
+    },
+    "first grown strict layer": {
+      "runs": 8,
+      "bound": 217,
+      "crossings read": 264,
+      "bound fraction": 0.821969696969697,
+      "bound per run": [
+        29,
+        28,
+        24,
+        25,
+        27,
+        27,
+        29,
+        28
+      ],
+      "per-crossing bound counts": [
+        {
+          "crossing": [
+            0,
+            9,
+            18
+          ],
+          "bound in runs": 6
+        },
+        {
+          "crossing": [
+            0,
+            9,
+            19
+          ],
+          "bound in runs": 6
+        },
+        {
+          "crossing": [
+            0,
+            10,
+            18
+          ],
+          "bound in runs": 5
+        },
+        {
+          "crossing": [
+            0,
+            10,
+            19
+          ],
+          "bound in runs": 4
+        },
+        {
+          "crossing": [
+            0,
+            10,
+            21
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            0,
+            10,
+            22
+          ],
+          "bound in runs": 5
+        },
+        {
+          "crossing": [
+            0,
+            11,
+            22
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            1,
+            9,
+            20
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            1,
+            9,
+            21
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            2,
+            9,
+            23
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            2,
+            10,
+            18
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            3,
+            12,
+            23
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            3,
+            13,
+            21
+          ],
+          "bound in runs": 5
+        },
+        {
+          "crossing": [
+            3,
+            13,
+            23
+          ],
+          "bound in runs": 4
+        },
+        {
+          "crossing": [
+            3,
+            13,
+            25
+          ],
+          "bound in runs": 6
+        },
+        {
+          "crossing": [
+            3,
+            13,
+            26
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            3,
+            14,
+            26
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            4,
+            13,
+            23
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            4,
+            14,
+            25
+          ],
+          "bound in runs": 6
+        },
+        {
+          "crossing": [
+            5,
+            12,
+            22
+          ],
+          "bound in runs": 5
+        },
+        {
+          "crossing": [
+            5,
+            13,
+            26
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            6,
+            15,
+            19
+          ],
+          "bound in runs": 6
+        },
+        {
+          "crossing": [
+            6,
+            15,
+            24
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            6,
+            15,
+            26
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            6,
+            17,
+            19
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            6,
+            17,
+            25
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            7,
+            15,
+            20
+          ],
+          "bound in runs": 5
+        },
+        {
+          "crossing": [
+            7,
+            16,
+            20
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            7,
+            17,
+            24
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            7,
+            17,
+            25
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            8,
+            16,
+            24
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            8,
+            16,
+            25
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            8,
+            17,
+            18
+          ],
+          "bound in runs": 8
+        }
+      ]
+    },
+    "second grown strict layer": {
+      "runs": 8,
+      "bound": 206,
+      "crossings read": 256,
+      "bound fraction": 0.8046875,
+      "bound per run": [
+        26,
+        26,
+        28,
+        21,
+        24,
+        26,
+        28,
+        27
+      ],
+      "per-crossing bound counts": [
+        {
+          "crossing": [
+            0,
+            9,
+            20
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            0,
+            11,
+            23
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            1,
+            9,
+            18
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            1,
+            10,
+            22
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            1,
+            10,
+            23
+          ],
+          "bound in runs": 5
+        },
+        {
+          "crossing": [
+            1,
+            11,
+            19
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            1,
+            11,
+            20
+          ],
+          "bound in runs": 5
+        },
+        {
+          "crossing": [
+            1,
+            11,
+            21
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            1,
+            11,
+            23
+          ],
+          "bound in runs": 6
+        },
+        {
+          "crossing": [
+            2,
+            10,
+            18
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            2,
+            10,
+            22
+          ],
+          "bound in runs": 6
+        },
+        {
+          "crossing": [
+            3,
+            12,
+            24
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            3,
+            13,
+            23
+          ],
+          "bound in runs": 5
+        },
+        {
+          "crossing": [
+            3,
+            13,
+            25
+          ],
+          "bound in runs": 6
+        },
+        {
+          "crossing": [
+            4,
+            13,
+            22
+          ],
+          "bound in runs": 6
+        },
+        {
+          "crossing": [
+            4,
+            13,
+            23
+          ],
+          "bound in runs": 5
+        },
+        {
+          "crossing": [
+            5,
+            12,
+            22
+          ],
+          "bound in runs": 6
+        },
+        {
+          "crossing": [
+            5,
+            12,
+            24
+          ],
+          "bound in runs": 5
+        },
+        {
+          "crossing": [
+            5,
+            12,
+            26
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            5,
+            13,
+            24
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            5,
+            14,
+            21
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            6,
+            16,
+            18
+          ],
+          "bound in runs": 6
+        },
+        {
+          "crossing": [
+            6,
+            16,
+            24
+          ],
+          "bound in runs": 6
+        },
+        {
+          "crossing": [
+            6,
+            17,
+            19
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            7,
+            15,
+            24
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            7,
+            17,
+            25
+          ],
+          "bound in runs": 8
+        },
+        {
+          "crossing": [
+            8,
+            16,
+            18
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            8,
+            16,
+            20
+          ],
+          "bound in runs": 7
+        },
+        {
+          "crossing": [
+            8,
+            16,
+            25
+          ],
+          "bound in runs": 5
+        },
+        {
+          "crossing": [
+            8,
+            17,
+            18
+          ],
+          "bound in runs": 5
+        },
+        {
+          "crossing": [
+            8,
+            17,
+            25
+          ],
+          "bound in runs": 6
+        },
+        {
+          "crossing": [
+            8,
+            17,
+            26
+          ],
+          "bound in runs": 5
+        }
+      ]
+    }
+  },
+  "height-2 reference": {
+    "source": "grow_any_all_k0_c1_qu_f_r_410.json",
+    "runs": 15,
+    "finished": 4,
+    "bound": 77,
+    "crossings read": 90,
+    "bound fraction": 0.8555555555555555,
+    "fixed common-rate independence illustration": {
+      "product using exact height-2 fraction": 0.014815005764353387,
+      "product using rounded height-2 fraction": 0.017039552445970024,
+      "zero finishes in 18 independent runs, using rounded prediction": 0.7339200867101829
+    }
+  },
+  "rows": [
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r11_any_k0_57.json",
+      "run": 0,
+      "upper": "second grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 440,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2154,
+      "remaining k0 births": 424,
+      "remaining births proved refused by gate": 424,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          28,
+          62
+        ],
+        [
+          1,
+          27,
+          60
+        ]
+      ],
+      "knots": 440,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 26
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ]
+        ],
+        "2": [
+          [
+            5,
+            12,
+            24
+          ],
+          [
+            4,
+            13,
+            22
+          ],
+          [
+            1,
+            11,
+            20
+          ],
+          [
+            1,
+            11,
+            19
+          ],
+          [
+            3,
+            13,
+            25
+          ],
+          [
+            5,
+            13,
+            24
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2154
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r11_any_k0_57.json",
+      "run": 1,
+      "upper": "second grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 438,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2256,
+      "remaining k0 births": 426,
+      "remaining births proved refused by gate": 426,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          62
+        ],
+        [
+          0,
+          29,
+          62
+        ]
+      ],
+      "knots": 438,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 26
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            2,
+            5,
+            8
+          ]
+        ],
+        "2": [
+          [
+            6,
+            16,
+            24
+          ],
+          [
+            1,
+            11,
+            23
+          ],
+          [
+            3,
+            13,
+            23
+          ],
+          [
+            4,
+            13,
+            22
+          ],
+          [
+            8,
+            16,
+            20
+          ],
+          [
+            8,
+            16,
+            25
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2256
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r11_any_k0_57.json",
+      "run": 2,
+      "upper": "second grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 428,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2131,
+      "remaining k0 births": 436,
+      "remaining births proved refused by gate": 436,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          61
+        ],
+        [
+          0,
+          27,
+          62
+        ]
+      ],
+      "knots": 428,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 5,
+        "2": 28
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            1,
+            4,
+            7
+          ]
+        ],
+        "2": [
+          [
+            4,
+            13,
+            23
+          ],
+          [
+            5,
+            12,
+            22
+          ],
+          [
+            8,
+            17,
+            26
+          ],
+          [
+            1,
+            10,
+            23
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2131
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r11_any_k0_57.json",
+      "run": 3,
+      "upper": "second grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 443,
+      "implied before birth": [],
+      "reported gate refusals across the run": 3447,
+      "remaining k0 births": 421,
+      "remaining births proved refused by gate": 421,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          28,
+          61
+        ],
+        [
+          0,
+          29,
+          61
+        ]
+      ],
+      "knots": 443,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 21
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            2,
+            10,
+            22
+          ],
+          [
+            6,
+            16,
+            18
+          ],
+          [
+            1,
+            11,
+            23
+          ],
+          [
+            8,
+            17,
+            26
+          ],
+          [
+            1,
+            11,
+            21
+          ],
+          [
+            8,
+            17,
+            25
+          ],
+          [
+            1,
+            11,
+            20
+          ],
+          [
+            1,
+            10,
+            23
+          ],
+          [
+            8,
+            17,
+            18
+          ],
+          [
+            8,
+            16,
+            25
+          ],
+          [
+            3,
+            13,
+            25
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 3447
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r11_any_k0_57.json",
+      "run": 4,
+      "upper": "second grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 433,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2289,
+      "remaining k0 births": 431,
+      "remaining births proved refused by gate": 431,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          28,
+          60
+        ],
+        [
+          0,
+          28,
+          62
+        ]
+      ],
+      "knots": 433,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 2,
+        "2": 24
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            4,
+            13,
+            23
+          ],
+          [
+            5,
+            12,
+            22
+          ],
+          [
+            3,
+            13,
+            23
+          ],
+          [
+            8,
+            17,
+            26
+          ],
+          [
+            5,
+            12,
+            24
+          ],
+          [
+            8,
+            17,
+            25
+          ],
+          [
+            2,
+            10,
+            18
+          ],
+          [
+            8,
+            17,
+            18
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2289
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r11_any_k0_57.json",
+      "run": 5,
+      "upper": "second grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 451,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2655,
+      "remaining k0 births": 413,
+      "remaining births proved refused by gate": 413,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          28,
+          60
+        ],
+        [
+          0,
+          28,
+          62
+        ]
+      ],
+      "knots": 451,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 26
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            4,
+            13,
+            23
+          ],
+          [
+            3,
+            13,
+            23
+          ],
+          [
+            5,
+            12,
+            24
+          ],
+          [
+            1,
+            10,
+            22
+          ],
+          [
+            1,
+            10,
+            23
+          ],
+          [
+            8,
+            17,
+            18
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2655
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r11_any_k0_57.json",
+      "run": 6,
+      "upper": "second grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 438,
+      "implied before birth": [],
+      "reported gate refusals across the run": 3190,
+      "remaining k0 births": 426,
+      "remaining births proved refused by gate": 426,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          61
+        ],
+        [
+          0,
+          28,
+          61
+        ]
+      ],
+      "knots": 438,
+      "strict": false,
+      "top bound": true,
+      "knots needed at the top": 8,
+      "crossings bound": {
+        "1": 6,
+        "2": 28
+      },
+      "unbound crossings": {
+        "1": [],
+        "2": [
+          [
+            6,
+            16,
+            18
+          ],
+          [
+            5,
+            14,
+            21
+          ],
+          [
+            1,
+            11,
+            20
+          ],
+          [
+            0,
+            9,
+            20
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 3190
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r11_any_k0_57.json",
+      "run": 7,
+      "upper": "second grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 437,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2796,
+      "remaining k0 births": 427,
+      "remaining births proved refused by gate": 427,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          62
+        ],
+        [
+          0,
+          29,
+          62
+        ]
+      ],
+      "knots": 437,
+      "strict": false,
+      "top bound": true,
+      "knots needed at the top": 2,
+      "crossings bound": {
+        "1": 6,
+        "2": 27
+      },
+      "unbound crossings": {
+        "1": [],
+        "2": [
+          [
+            2,
+            10,
+            22
+          ],
+          [
+            6,
+            16,
+            24
+          ],
+          [
+            0,
+            11,
+            23
+          ],
+          [
+            8,
+            16,
+            18
+          ],
+          [
+            8,
+            16,
+            25
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2796
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r7_any_k0_56.json",
+      "run": 0,
+      "upper": "first grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 452,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2894,
+      "remaining k0 births": 439,
+      "remaining births proved refused by gate": 439,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          58
+        ],
+        [
+          0,
+          27,
+          59
+        ]
+      ],
+      "knots": 452,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 29
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            8
+          ]
+        ],
+        "2": [
+          [
+            2,
+            10,
+            18
+          ],
+          [
+            7,
+            15,
+            20
+          ],
+          [
+            0,
+            10,
+            18
+          ],
+          [
+            3,
+            13,
+            25
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2894
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r7_any_k0_56.json",
+      "run": 1,
+      "upper": "first grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 442,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2233,
+      "remaining k0 births": 449,
+      "remaining births proved refused by gate": 449,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          59
+        ],
+        [
+          0,
+          29,
+          59
+        ]
+      ],
+      "knots": 442,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 5,
+        "2": 28
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            6,
+            15,
+            19
+          ],
+          [
+            0,
+            10,
+            19
+          ],
+          [
+            0,
+            10,
+            22
+          ],
+          [
+            6,
+            17,
+            19
+          ],
+          [
+            3,
+            13,
+            21
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2233
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r7_any_k0_56.json",
+      "run": 2,
+      "upper": "first grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 450,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2840,
+      "remaining k0 births": 441,
+      "remaining births proved refused by gate": 441,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          58
+        ],
+        [
+          0,
+          29,
+          58
+        ]
+      ],
+      "knots": 450,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 24
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ]
+        ],
+        "2": [
+          [
+            5,
+            12,
+            22
+          ],
+          [
+            0,
+            10,
+            19
+          ],
+          [
+            7,
+            15,
+            20
+          ],
+          [
+            3,
+            13,
+            26
+          ],
+          [
+            8,
+            16,
+            24
+          ],
+          [
+            3,
+            13,
+            23
+          ],
+          [
+            5,
+            13,
+            26
+          ],
+          [
+            3,
+            13,
+            25
+          ],
+          [
+            0,
+            9,
+            19
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2840
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r7_any_k0_56.json",
+      "run": 3,
+      "upper": "first grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 451,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2614,
+      "remaining k0 births": 440,
+      "remaining births proved refused by gate": 440,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          55
+        ],
+        [
+          0,
+          27,
+          56
+        ]
+      ],
+      "knots": 451,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 5,
+        "2": 25
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            1,
+            4,
+            7
+          ]
+        ],
+        "2": [
+          [
+            7,
+            17,
+            24
+          ],
+          [
+            7,
+            15,
+            20
+          ],
+          [
+            4,
+            13,
+            23
+          ],
+          [
+            3,
+            13,
+            23
+          ],
+          [
+            1,
+            9,
+            20
+          ],
+          [
+            3,
+            12,
+            23
+          ],
+          [
+            0,
+            10,
+            18
+          ],
+          [
+            3,
+            13,
+            21
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2614
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r7_any_k0_56.json",
+      "run": 4,
+      "upper": "first grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 444,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2178,
+      "remaining k0 births": 447,
+      "remaining births proved refused by gate": 447,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          56
+        ],
+        [
+          0,
+          27,
+          58
+        ]
+      ],
+      "knots": 444,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 5,
+        "2": 27
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            7
+          ]
+        ],
+        "2": [
+          [
+            0,
+            11,
+            22
+          ],
+          [
+            0,
+            10,
+            21
+          ],
+          [
+            0,
+            10,
+            22
+          ],
+          [
+            8,
+            16,
+            25
+          ],
+          [
+            6,
+            15,
+            24
+          ],
+          [
+            0,
+            9,
+            19
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2178
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r7_any_k0_56.json",
+      "run": 5,
+      "upper": "first grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 448,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2430,
+      "remaining k0 births": 443,
+      "remaining births proved refused by gate": 443,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          58
+        ],
+        [
+          0,
+          33,
+          68
+        ]
+      ],
+      "knots": 448,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 27
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            6,
+            15,
+            19
+          ],
+          [
+            5,
+            12,
+            22
+          ],
+          [
+            0,
+            10,
+            19
+          ],
+          [
+            3,
+            13,
+            23
+          ],
+          [
+            0,
+            10,
+            18
+          ],
+          [
+            4,
+            14,
+            25
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2430
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r7_any_k0_56.json",
+      "run": 6,
+      "upper": "first grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 458,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2224,
+      "remaining k0 births": 433,
+      "remaining births proved refused by gate": 433,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          55
+        ],
+        [
+          0,
+          27,
+          57
+        ]
+      ],
+      "knots": 458,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 29
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ],
+        "2": [
+          [
+            0,
+            9,
+            18
+          ],
+          [
+            5,
+            12,
+            22
+          ],
+          [
+            0,
+            10,
+            22
+          ],
+          [
+            3,
+            13,
+            23
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2224
+    },
+    {
+      "file": "h3_grow_any_all_gate_c1_q0_f_r_203_r7_any_k0_56.json",
+      "run": 7,
+      "upper": "first grown strict layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 457,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2829,
+      "remaining k0 births": 434,
+      "remaining births proved refused by gate": 434,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          55
+        ],
+        [
+          0,
+          29,
+          57
+        ]
+      ],
+      "knots": 457,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 5,
+        "2": 28
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            1,
+            4,
+            7
+          ]
+        ],
+        "2": [
+          [
+            0,
+            9,
+            18
+          ],
+          [
+            0,
+            10,
+            19
+          ],
+          [
+            7,
+            17,
+            25
+          ],
+          [
+            4,
+            14,
+            25
+          ],
+          [
+            3,
+            13,
+            21
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2829
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_54.json",
+      "run": 0,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 520,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2247,
+      "remaining k0 births": 452,
+      "remaining births proved refused by gate": 452,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          56
+        ],
+        [
+          0,
+          29,
+          56
+        ]
+      ],
+      "knots": 520,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 0,
+        "2": 21
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            1,
+            10,
+            19
+          ],
+          [
+            2,
+            11,
+            20
+          ],
+          [
+            0,
+            9,
+            19
+          ],
+          [
+            1,
+            10,
+            20
+          ],
+          [
+            4,
+            13,
+            22
+          ],
+          [
+            5,
+            14,
+            23
+          ],
+          [
+            4,
+            13,
+            23
+          ],
+          [
+            7,
+            16,
+            25
+          ],
+          [
+            8,
+            17,
+            26
+          ],
+          [
+            6,
+            15,
+            25
+          ],
+          [
+            0,
+            9,
+            21
+          ],
+          [
+            1,
+            10,
+            23
+          ],
+          [
+            5,
+            14,
+            24
+          ],
+          [
+            6,
+            15,
+            18
+          ],
+          [
+            6,
+            15,
+            19
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2247
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_54.json",
+      "run": 1,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 525,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2812,
+      "remaining k0 births": 447,
+      "remaining births proved refused by gate": 447,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          55
+        ],
+        [
+          0,
+          27,
+          59
+        ]
+      ],
+      "knots": 525,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 3,
+        "2": 30
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            2,
+            11,
+            23
+          ],
+          [
+            0,
+            9,
+            22
+          ],
+          [
+            5,
+            14,
+            26
+          ],
+          [
+            3,
+            12,
+            25
+          ],
+          [
+            5,
+            14,
+            24
+          ],
+          [
+            7,
+            16,
+            19
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2812
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_54.json",
+      "run": 2,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 534,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2457,
+      "remaining k0 births": 438,
+      "remaining births proved refused by gate": 438,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          55
+        ],
+        [
+          0,
+          27,
+          56
+        ]
+      ],
+      "knots": 534,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 1,
+        "2": 27
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            0,
+            9,
+            18
+          ],
+          [
+            2,
+            11,
+            20
+          ],
+          [
+            4,
+            13,
+            22
+          ],
+          [
+            7,
+            16,
+            26
+          ],
+          [
+            2,
+            11,
+            23
+          ],
+          [
+            2,
+            11,
+            21
+          ],
+          [
+            7,
+            16,
+            19
+          ],
+          [
+            6,
+            15,
+            19
+          ],
+          [
+            8,
+            17,
+            18
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2457
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_54.json",
+      "run": 3,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 517,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2496,
+      "remaining k0 births": 455,
+      "remaining births proved refused by gate": 455,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          58
+        ],
+        [
+          0,
+          28,
+          58
+        ]
+      ],
+      "knots": 517,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 0,
+        "2": 30
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            2,
+            11,
+            20
+          ],
+          [
+            3,
+            12,
+            21
+          ],
+          [
+            6,
+            15,
+            24
+          ],
+          [
+            0,
+            9,
+            22
+          ],
+          [
+            4,
+            13,
+            25
+          ],
+          [
+            7,
+            16,
+            19
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2496
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_54.json",
+      "run": 4,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 523,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2690,
+      "remaining k0 births": 449,
+      "remaining births proved refused by gate": 449,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          55
+        ],
+        [
+          0,
+          27,
+          57
+        ]
+      ],
+      "knots": 523,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 0,
+        "2": 23
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            0,
+            9,
+            19
+          ],
+          [
+            3,
+            12,
+            21
+          ],
+          [
+            3,
+            12,
+            22
+          ],
+          [
+            7,
+            16,
+            26
+          ],
+          [
+            0,
+            9,
+            21
+          ],
+          [
+            0,
+            9,
+            22
+          ],
+          [
+            1,
+            10,
+            23
+          ],
+          [
+            3,
+            12,
+            24
+          ],
+          [
+            5,
+            14,
+            24
+          ],
+          [
+            6,
+            15,
+            18
+          ],
+          [
+            7,
+            16,
+            19
+          ],
+          [
+            8,
+            17,
+            20
+          ],
+          [
+            7,
+            16,
+            20
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2690
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_54.json",
+      "run": 5,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 518,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2685,
+      "remaining k0 births": 454,
+      "remaining births proved refused by gate": 454,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          55
+        ],
+        [
+          0,
+          27,
+          57
+        ]
+      ],
+      "knots": 518,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 1,
+        "2": 28
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            2,
+            11,
+            20
+          ],
+          [
+            0,
+            9,
+            19
+          ],
+          [
+            3,
+            12,
+            22
+          ],
+          [
+            7,
+            16,
+            25
+          ],
+          [
+            0,
+            9,
+            22
+          ],
+          [
+            7,
+            16,
+            19
+          ],
+          [
+            6,
+            15,
+            19
+          ],
+          [
+            7,
+            16,
+            20
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2685
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_54.json",
+      "run": 6,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 524,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2886,
+      "remaining k0 births": 448,
+      "remaining births proved refused by gate": 448,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          55
+        ],
+        [
+          0,
+          27,
+          65
+        ]
+      ],
+      "knots": 524,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 0,
+        "2": 25
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            1,
+            10,
+            20
+          ],
+          [
+            4,
+            13,
+            22
+          ],
+          [
+            8,
+            17,
+            26
+          ],
+          [
+            6,
+            15,
+            25
+          ],
+          [
+            0,
+            9,
+            22
+          ],
+          [
+            3,
+            12,
+            24
+          ],
+          [
+            5,
+            14,
+            26
+          ],
+          [
+            3,
+            12,
+            25
+          ],
+          [
+            5,
+            14,
+            24
+          ],
+          [
+            6,
+            15,
+            18
+          ],
+          [
+            6,
+            15,
+            19
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2886
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_54.json",
+      "run": 7,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 524,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2671,
+      "remaining k0 births": 448,
+      "remaining births proved refused by gate": 448,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          28,
+          56
+        ],
+        [
+          0,
+          28,
+          57
+        ]
+      ],
+      "knots": 524,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 1,
+        "2": 28
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            1,
+            10,
+            19
+          ],
+          [
+            2,
+            11,
+            20
+          ],
+          [
+            0,
+            9,
+            19
+          ],
+          [
+            7,
+            16,
+            26
+          ],
+          [
+            1,
+            10,
+            22
+          ],
+          [
+            3,
+            12,
+            24
+          ],
+          [
+            3,
+            12,
+            25
+          ],
+          [
+            8,
+            17,
+            18
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2671
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_55.json",
+      "run": 0,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 518,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2948,
+      "remaining k0 births": 454,
+      "remaining births proved refused by gate": 454,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          28,
+          54
+        ],
+        [
+          0,
+          28,
+          56
+        ]
+      ],
+      "knots": 518,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 1,
+        "2": 27
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            4,
+            13,
+            22
+          ],
+          [
+            7,
+            16,
+            25
+          ],
+          [
+            6,
+            15,
+            25
+          ],
+          [
+            2,
+            11,
+            23
+          ],
+          [
+            3,
+            12,
+            24
+          ],
+          [
+            4,
+            13,
+            25
+          ],
+          [
+            6,
+            15,
+            18
+          ],
+          [
+            7,
+            16,
+            19
+          ],
+          [
+            7,
+            16,
+            20
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2948
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_55.json",
+      "run": 1,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 531,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2324,
+      "remaining k0 births": 441,
+      "remaining births proved refused by gate": 441,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          28,
+          54
+        ],
+        [
+          0,
+          28,
+          63
+        ]
+      ],
+      "knots": 531,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 0,
+        "2": 26
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            0,
+            9,
+            19
+          ],
+          [
+            3,
+            12,
+            21
+          ],
+          [
+            6,
+            15,
+            24
+          ],
+          [
+            7,
+            16,
+            25
+          ],
+          [
+            1,
+            10,
+            23
+          ],
+          [
+            3,
+            12,
+            24
+          ],
+          [
+            3,
+            12,
+            25
+          ],
+          [
+            6,
+            15,
+            18
+          ],
+          [
+            7,
+            16,
+            19
+          ],
+          [
+            8,
+            17,
+            20
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2324
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_55.json",
+      "run": 2,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 521,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2393,
+      "remaining k0 births": 451,
+      "remaining births proved refused by gate": 451,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          56
+        ],
+        [
+          0,
+          27,
+          64
+        ]
+      ],
+      "knots": 521,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 3,
+        "2": 30
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ]
+        ],
+        "2": [
+          [
+            5,
+            14,
+            23
+          ],
+          [
+            3,
+            12,
+            22
+          ],
+          [
+            1,
+            10,
+            22
+          ],
+          [
+            2,
+            11,
+            23
+          ],
+          [
+            0,
+            9,
+            22
+          ],
+          [
+            5,
+            14,
+            26
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2393
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_55.json",
+      "run": 3,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 513,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2805,
+      "remaining k0 births": 459,
+      "remaining births proved refused by gate": 459,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          57
+        ],
+        [
+          1,
+          27,
+          57
+        ]
+      ],
+      "knots": 513,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 1,
+        "2": 27
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            1,
+            10,
+            19
+          ],
+          [
+            1,
+            10,
+            20
+          ],
+          [
+            5,
+            14,
+            23
+          ],
+          [
+            4,
+            13,
+            23
+          ],
+          [
+            5,
+            14,
+            21
+          ],
+          [
+            8,
+            17,
+            24
+          ],
+          [
+            0,
+            9,
+            22
+          ],
+          [
+            2,
+            11,
+            21
+          ],
+          [
+            8,
+            17,
+            18
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2805
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_55.json",
+      "run": 4,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 523,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2391,
+      "remaining k0 births": 449,
+      "remaining births proved refused by gate": 449,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          55
+        ],
+        [
+          0,
+          27,
+          57
+        ]
+      ],
+      "knots": 523,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 3,
+        "2": 30
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ],
+        "2": [
+          [
+            2,
+            11,
+            18
+          ],
+          [
+            3,
+            12,
+            21
+          ],
+          [
+            0,
+            9,
+            21
+          ],
+          [
+            2,
+            11,
+            23
+          ],
+          [
+            1,
+            10,
+            23
+          ],
+          [
+            2,
+            11,
+            21
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2391
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_55.json",
+      "run": 5,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 505,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2458,
+      "remaining k0 births": 467,
+      "remaining births proved refused by gate": 467,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          28,
+          54
+        ],
+        [
+          0,
+          28,
+          58
+        ]
+      ],
+      "knots": 505,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 2,
+        "2": 30
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            2,
+            5,
+            8
+          ]
+        ],
+        "2": [
+          [
+            2,
+            11,
+            18
+          ],
+          [
+            5,
+            14,
+            23
+          ],
+          [
+            8,
+            17,
+            26
+          ],
+          [
+            1,
+            10,
+            22
+          ],
+          [
+            2,
+            11,
+            23
+          ],
+          [
+            2,
+            11,
+            21
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2458
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_55.json",
+      "run": 6,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 519,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2491,
+      "remaining k0 births": 453,
+      "remaining births proved refused by gate": 453,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          55
+        ],
+        [
+          1,
+          27,
+          55
+        ]
+      ],
+      "knots": 519,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 1,
+        "2": 28
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            8
+          ]
+        ],
+        "2": [
+          [
+            1,
+            10,
+            20
+          ],
+          [
+            3,
+            12,
+            22
+          ],
+          [
+            7,
+            16,
+            26
+          ],
+          [
+            0,
+            9,
+            21
+          ],
+          [
+            0,
+            9,
+            22
+          ],
+          [
+            2,
+            11,
+            21
+          ],
+          [
+            5,
+            14,
+            26
+          ],
+          [
+            3,
+            12,
+            25
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2491
+    },
+    {
+      "file": "h3_k2_supplied_r0_any_k0_55.json",
+      "run": 7,
+      "upper": "P6 squared",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 520,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2231,
+      "remaining k0 births": 452,
+      "remaining births proved refused by gate": 452,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          55
+        ],
+        [
+          0,
+          27,
+          56
+        ]
+      ],
+      "knots": 520,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 2,
+        "2": 27
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            7,
+            16,
+            26
+          ],
+          [
+            8,
+            17,
+            24
+          ],
+          [
+            1,
+            10,
+            22
+          ],
+          [
+            1,
+            10,
+            23
+          ],
+          [
+            2,
+            11,
+            21
+          ],
+          [
+            3,
+            12,
+            24
+          ],
+          [
+            4,
+            13,
+            25
+          ],
+          [
+            7,
+            16,
+            19
+          ],
+          [
+            6,
+            15,
+            19
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2231
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_51.json",
+      "run": 0,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 407,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1420,
+      "remaining k0 births": 322,
+      "remaining births proved refused by gate": 322,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          70
+        ],
+        [
+          2,
+          27,
+          70
+        ]
+      ],
+      "knots": 407,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 22
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            8
+          ]
+        ],
+        "2": [
+          [
+            0,
+            10,
+            18
+          ],
+          [
+            1,
+            10,
+            20
+          ],
+          [
+            2,
+            10,
+            19
+          ],
+          [
+            3,
+            13,
+            25
+          ],
+          [
+            5,
+            14,
+            24
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1420
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_51.json",
+      "run": 1,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 405,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1959,
+      "remaining k0 births": 324,
+      "remaining births proved refused by gate": 324,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          70
+        ],
+        [
+          0,
+          29,
+          70
+        ]
+      ],
+      "knots": 405,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 3,
+        "2": 21
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            1,
+            10,
+            22
+          ],
+          [
+            2,
+            11,
+            21
+          ],
+          [
+            3,
+            13,
+            25
+          ],
+          [
+            4,
+            13,
+            25
+          ],
+          [
+            6,
+            16,
+            19
+          ],
+          [
+            8,
+            17,
+            18
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1959
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_52.json",
+      "run": 0,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 408,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1375,
+      "remaining k0 births": 321,
+      "remaining births proved refused by gate": 321,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          70
+        ],
+        [
+          0,
+          28,
+          70
+        ]
+      ],
+      "knots": 408,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 25
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            8
+          ]
+        ],
+        "2": [
+          [
+            1,
+            10,
+            20
+          ],
+          [
+            3,
+            13,
+            25
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1375
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_52.json",
+      "run": 1,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 400,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1455,
+      "remaining k0 births": 329,
+      "remaining births proved refused by gate": 329,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          71
+        ],
+        [
+          1,
+          27,
+          71
+        ]
+      ],
+      "knots": 400,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 5,
+        "2": 26
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            1,
+            4,
+            7
+          ]
+        ],
+        "2": [
+          [
+            3,
+            13,
+            21
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1455
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_52.json",
+      "run": 2,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 412,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1735,
+      "remaining k0 births": 317,
+      "remaining births proved refused by gate": 317,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          71
+        ],
+        [
+          1,
+          27,
+          71
+        ]
+      ],
+      "knots": 412,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 3,
+        "2": 24
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ]
+        ],
+        "2": [
+          [
+            0,
+            10,
+            18
+          ],
+          [
+            0,
+            10,
+            22
+          ],
+          [
+            3,
+            13,
+            25
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1735
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_52.json",
+      "run": 3,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 412,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1493,
+      "remaining k0 births": 317,
+      "remaining births proved refused by gate": 317,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          70
+        ],
+        [
+          0,
+          27,
+          71
+        ]
+      ],
+      "knots": 412,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 5,
+        "2": 26
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ]
+        ],
+        "2": [
+          [
+            1,
+            10,
+            20
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1493
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_52.json",
+      "run": 4,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 411,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1481,
+      "remaining k0 births": 318,
+      "remaining births proved refused by gate": 318,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          28,
+          69
+        ],
+        [
+          0,
+          29,
+          69
+        ]
+      ],
+      "knots": 411,
+      "strict": false,
+      "top bound": true,
+      "knots needed at the top": 6,
+      "crossings bound": {
+        "1": 6,
+        "2": 26
+      },
+      "unbound crossings": {
+        "1": [],
+        "2": [
+          [
+            6,
+            17,
+            25
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1481
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_52.json",
+      "run": 5,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 407,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1753,
+      "remaining k0 births": 322,
+      "remaining births proved refused by gate": 322,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          70
+        ],
+        [
+          0,
+          27,
+          71
+        ]
+      ],
+      "knots": 407,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 23
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            3,
+            13,
+            25
+          ],
+          [
+            4,
+            13,
+            25
+          ],
+          [
+            6,
+            16,
+            19
+          ],
+          [
+            7,
+            16,
+            19
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1753
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_52.json",
+      "run": 6,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 402,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1723,
+      "remaining k0 births": 327,
+      "remaining births proved refused by gate": 327,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          28,
+          69
+        ],
+        [
+          1,
+          28,
+          69
+        ]
+      ],
+      "knots": 402,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 25
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            3,
+            13,
+            21
+          ],
+          [
+            7,
+            16,
+            19
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1723
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_52.json",
+      "run": 7,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 405,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1689,
+      "remaining k0 births": 324,
+      "remaining births proved refused by gate": 324,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          28,
+          70
+        ],
+        [
+          1,
+          27,
+          69
+        ]
+      ],
+      "knots": 405,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 3,
+        "2": 22
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            1,
+            10,
+            20
+          ],
+          [
+            3,
+            13,
+            25
+          ],
+          [
+            4,
+            13,
+            25
+          ],
+          [
+            6,
+            15,
+            20
+          ],
+          [
+            6,
+            16,
+            19
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1689
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_53.json",
+      "run": 0,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 409,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1633,
+      "remaining k0 births": 320,
+      "remaining births proved refused by gate": 320,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          70
+        ],
+        [
+          0,
+          27,
+          71
+        ]
+      ],
+      "knots": 409,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 1,
+        "2": 20
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            8
+          ]
+        ],
+        "2": [
+          [
+            0,
+            10,
+            18
+          ],
+          [
+            0,
+            10,
+            22
+          ],
+          [
+            1,
+            10,
+            22
+          ],
+          [
+            3,
+            13,
+            21
+          ],
+          [
+            4,
+            13,
+            23
+          ],
+          [
+            4,
+            13,
+            25
+          ],
+          [
+            7,
+            16,
+            26
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1633
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_53.json",
+      "run": 1,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 408,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1780,
+      "remaining k0 births": 321,
+      "remaining births proved refused by gate": 321,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          29,
+          69
+        ],
+        [
+          1,
+          27,
+          70
+        ]
+      ],
+      "knots": 408,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 5,
+        "2": 24
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            7
+          ]
+        ],
+        "2": [
+          [
+            0,
+            9,
+            23
+          ],
+          [
+            0,
+            10,
+            22
+          ],
+          [
+            2,
+            10,
+            19
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1780
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_53.json",
+      "run": 2,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 406,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1737,
+      "remaining k0 births": 323,
+      "remaining births proved refused by gate": 323,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          28,
+          69
+        ],
+        [
+          0,
+          28,
+          70
+        ]
+      ],
+      "knots": 406,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 25
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            2,
+            5,
+            8
+          ]
+        ],
+        "2": [
+          [
+            1,
+            10,
+            22
+          ],
+          [
+            6,
+            16,
+            24
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1737
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_53.json",
+      "run": 3,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 407,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1668,
+      "remaining k0 births": 322,
+      "remaining births proved refused by gate": 322,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          71
+        ],
+        [
+          0,
+          28,
+          71
+        ]
+      ],
+      "knots": 407,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 23
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            0,
+            11,
+            19
+          ],
+          [
+            5,
+            12,
+            21
+          ],
+          [
+            6,
+            16,
+            24
+          ],
+          [
+            7,
+            16,
+            19
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1668
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_53.json",
+      "run": 4,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 418,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1548,
+      "remaining k0 births": 311,
+      "remaining births proved refused by gate": 311,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          28,
+          69
+        ],
+        [
+          2,
+          27,
+          71
+        ]
+      ],
+      "knots": 418,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 3,
+        "2": 22
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ]
+        ],
+        "2": [
+          [
+            0,
+            11,
+            19
+          ],
+          [
+            2,
+            10,
+            19
+          ],
+          [
+            3,
+            13,
+            25
+          ],
+          [
+            4,
+            13,
+            23
+          ],
+          [
+            8,
+            16,
+            25
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1548
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_53.json",
+      "run": 5,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 413,
+      "implied before birth": [],
+      "reported gate refusals across the run": 2172,
+      "remaining k0 births": 316,
+      "remaining births proved refused by gate": 316,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          70
+        ],
+        [
+          0,
+          27,
+          71
+        ]
+      ],
+      "knots": 413,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 4,
+        "2": 23
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            2,
+            9,
+            18
+          ],
+          [
+            3,
+            13,
+            25
+          ],
+          [
+            6,
+            15,
+            20
+          ],
+          [
+            7,
+            16,
+            19
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 2172
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_53.json",
+      "run": 6,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 407,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1712,
+      "remaining k0 births": 322,
+      "remaining births proved refused by gate": 322,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          70
+        ],
+        [
+          0,
+          29,
+          70
+        ]
+      ],
+      "knots": 407,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 3,
+        "2": 21
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            2,
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "2": [
+          [
+            0,
+            10,
+            22
+          ],
+          [
+            1,
+            10,
+            22
+          ],
+          [
+            5,
+            12,
+            21
+          ],
+          [
+            5,
+            13,
+            22
+          ],
+          [
+            7,
+            16,
+            19
+          ],
+          [
+            7,
+            16,
+            26
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1712
+    },
+    {
+      "file": "h3_k2_supplied_r2_any_k0_53.json",
+      "run": 7,
+      "upper": "27-knot supplied layer",
+      "reported stop": "stuck",
+      "checked stop": "stuck",
+      "agrees with stored readings": true,
+      "founder and accepted births checked": 415,
+      "implied before birth": [],
+      "reported gate refusals across the run": 1880,
+      "remaining k0 births": 314,
+      "remaining births proved refused by gate": 314,
+      "example refused birth and implied unheld knot": [
+        [
+          0,
+          27,
+          70
+        ],
+        [
+          1,
+          27,
+          70
+        ]
+      ],
+      "knots": 415,
+      "strict": false,
+      "top bound": false,
+      "knots needed at the top": null,
+      "crossings bound": {
+        "1": 2,
+        "2": 19
+      },
+      "unbound crossings": {
+        "1": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            8
+          ]
+        ],
+        "2": [
+          [
+            0,
+            10,
+            18
+          ],
+          [
+            0,
+            10,
+            22
+          ],
+          [
+            0,
+            11,
+            19
+          ],
+          [
+            1,
+            10,
+            20
+          ],
+          [
+            1,
+            10,
+            22
+          ],
+          [
+            4,
+            13,
+            25
+          ],
+          [
+            5,
+            13,
+            22
+          ],
+          [
+            8,
+            15,
+            24
+          ]
+        ]
+      },
+      "upper words missing": null,
+      "gate": true,
+      "off the crossings": 0,
+      "gate refusal count from seeded draws conditional on accepted sequence": 1880
+    }
+  ]
+}

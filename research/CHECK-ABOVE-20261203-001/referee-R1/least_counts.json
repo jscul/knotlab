@@ -1,0 +1,797 @@
+{
+  "least binding pair": {
+    "scope": "The 54 candidate knots on the two crossings of one pair beneath P6.",
+    "states on four blocks": 4096,
+    "break first crossing": 1024,
+    "break second crossing": 1024,
+    "break both": 512,
+    "break at least one": 1536,
+    "smaller crossing sets": {
+      "0": {
+        "examined": 1,
+        "survive constant A or B": 0,
+        "necessary knots on other crossing": null
+      },
+      "1": {
+        "examined": 27,
+        "survive constant A or B": 0,
+        "necessary knots on other crossing": null
+      },
+      "2": {
+        "examined": 351,
+        "survive constant A or B": 0,
+        "necessary knots on other crossing": null
+      },
+      "3": {
+        "examined": 2925,
+        "survive constant A or B": 36,
+        "necessary knots on other crossing": 6
+      }
+    },
+    "size four examined on one crossing": 17550,
+    "size four survive constant A or B": 3564,
+    "different pairs of masks at four": 405,
+    "binding sets of at most seven": 0,
+    "binding sets of eight": 51678,
+    "eight-set gate passes": 0,
+    "by number of omitted implied knots": {
+      "4": 7776,
+      "6": 19440,
+      "8": 24462
+    },
+    "by number of crossings bound by their own knots": {
+      "0": 37746,
+      "1": 11016,
+      "2": 2916
+    },
+    "gate failure repaired inside the same pair": {
+      "original": [
+        [
+          0,
+          9,
+          18
+        ],
+        [
+          0,
+          9,
+          19
+        ],
+        [
+          1,
+          10,
+          18
+        ],
+        [
+          1,
+          10,
+          20
+        ],
+        [
+          0,
+          9,
+          21
+        ],
+        [
+          0,
+          10,
+          22
+        ],
+        [
+          1,
+          9,
+          22
+        ],
+        [
+          1,
+          10,
+          23
+        ]
+      ],
+      "added implied knots": [
+        [
+          0,
+          10,
+          18
+        ],
+        [
+          1,
+          9,
+          18
+        ],
+        [
+          0,
+          9,
+          22
+        ],
+        [
+          1,
+          10,
+          22
+        ]
+      ],
+      "allowed states before and after": 648,
+      "registered gate before": false,
+      "registered gate after": true
+    },
+    "timing seconds": {
+      "signature pilot sets": 250,
+      "signature pilot": 0.000572060002014041,
+      "projected signature count": 0.04015861214138568,
+      "gate pilot sets": 128,
+      "gate pilot": 0.0009051390225067735,
+      "projected complete eight-set gates": 0.3654357375398831,
+      "complete eight-set gates": 0.32908967800904065
+    }
+  },
+  "stored integer-program prefix": {
+    "rows": 2000,
+    "unique": 2000,
+    "both bound alone": 96,
+    "gate passes": 0,
+    "strict rotations": 2000,
+    "discrepancies": [],
+    "pilot length": 32,
+    "pilot seconds": 0.000822816975414753,
+    "projected seconds": 0.05142606096342206
+  },
+  "whole-layer witnesses": {
+    "pilot seconds for 24-knot layer": 0.07135290000587702,
+    "projected seconds for 30-knot layer": 0.13936113282397855,
+    "nine-knot pair from stored prefix": {
+      "knots": [
+        [
+          0,
+          10,
+          18
+        ],
+        [
+          0,
+          11,
+          19
+        ],
+        [
+          1,
+          10,
+          20
+        ],
+        [
+          2,
+          9,
+          18
+        ],
+        [
+          2,
+          10,
+          19
+        ],
+        [
+          0,
+          9,
+          23
+        ],
+        [
+          0,
+          10,
+          22
+        ],
+        [
+          1,
+          10,
+          22
+        ],
+        [
+          2,
+          11,
+          21
+        ]
+      ],
+      "numbers of knots": [
+        5,
+        4
+      ],
+      "crossings bound by own knots": [
+        true,
+        false
+      ],
+      "both bound by the pair": true,
+      "pair gate": true,
+      "deletions unbinding a crossing": 9,
+      "registered gate": true
+    },
+    "rotations equal the supplied 27-knot list": true,
+    "three rotations of one eight-set": {
+      "knots": 24,
+      "crossings bound": 6,
+      "P6 states realised": 126,
+      "P6 states missing": 0,
+      "other upper states realised": 0,
+      "top bound": true,
+      "needed at the top": 24,
+      "strict": true,
+      "registered gate": false,
+      "top counterexample for each necessary knot": [
+        {
+          "delete": [
+            0,
+            11,
+            19
+          ],
+          "bottom word": "001111000000000101001101010"
+        },
+        {
+          "delete": [
+            1,
+            9,
+            20
+          ],
+          "bottom word": "010111000100000101011001010"
+        },
+        {
+          "delete": [
+            2,
+            9,
+            19
+          ],
+          "bottom word": "000111000001000101001101010"
+        },
+        {
+          "delete": [
+            2,
+            11,
+            20
+          ],
+          "bottom word": "001111000001000101001101010"
+        },
+        {
+          "delete": [
+            0,
+            9,
+            21
+          ],
+          "bottom word": "000111000001000101011001010"
+        },
+        {
+          "delete": [
+            1,
+            11,
+            21
+          ],
+          "bottom word": "100111000000000101011001010"
+        },
+        {
+          "delete": [
+            1,
+            11,
+            23
+          ],
+          "bottom word": "000111100100000111011100001"
+        },
+        {
+          "delete": [
+            2,
+            9,
+            23
+          ],
+          "bottom word": "010111100000000111011100001"
+        },
+        {
+          "delete": [
+            3,
+            14,
+            22
+          ],
+          "bottom word": "111000000000100111000001111"
+        },
+        {
+          "delete": [
+            4,
+            12,
+            23
+          ],
+          "bottom word": "111010000000100111000011001"
+        },
+        {
+          "delete": [
+            5,
+            12,
+            22
+          ],
+          "bottom word": "111100000000000111000001101"
+        },
+        {
+          "delete": [
+            5,
+            14,
+            23
+          ],
+          "bottom word": "111001000000001111000001101"
+        },
+        {
+          "delete": [
+            3,
+            12,
+            24
+          ],
+          "bottom word": "111000000000001111000011001"
+        },
+        {
+          "delete": [
+            4,
+            14,
+            24
+          ],
+          "bottom word": "111100000000000111000011001"
+        },
+        {
+          "delete": [
+            4,
+            14,
+            26
+          ],
+          "bottom word": "000000111101100010001111100"
+        },
+        {
+          "delete": [
+            5,
+            12,
+            26
+          ],
+          "bottom word": "000000111101001010001111100"
+        },
+        {
+          "delete": [
+            6,
+            17,
+            25
+          ],
+          "bottom word": "110000000000101100111001001"
+        },
+        {
+          "delete": [
+            7,
+            15,
+            26
+          ],
+          "bottom word": "111000010000101100001001011"
+        },
+        {
+          "delete": [
+            8,
+            15,
+            25
+          ],
+          "bottom word": "111000100000101000101001001"
+        },
+        {
+          "delete": [
+            8,
+            17,
+            26
+          ],
+          "bottom word": "111000001000101001101001001"
+        },
+        {
+          "delete": [
+            6,
+            15,
+            18
+          ],
+          "bottom word": "111000000000101001001001011"
+        },
+        {
+          "delete": [
+            7,
+            17,
+            18
+          ],
+          "bottom word": "111000100000101000001001011"
+        },
+        {
+          "delete": [
+            7,
+            17,
+            20
+          ],
+          "bottom word": "111000000000101100100001111"
+        },
+        {
+          "delete": [
+            8,
+            15,
+            20
+          ],
+          "bottom word": "111000000000101001100001111"
+        }
+      ]
+    },
+    "three rotations of the stored nine-set": {
+      "knots": 27,
+      "crossings bound": 6,
+      "P6 states realised": 126,
+      "P6 states missing": 0,
+      "other upper states realised": 0,
+      "top bound": true,
+      "needed at the top": 27,
+      "strict": true,
+      "registered gate": true,
+      "top counterexample for each necessary knot": [
+        {
+          "delete": [
+            0,
+            10,
+            18
+          ],
+          "bottom word": "100000110010111000100100110"
+        },
+        {
+          "delete": [
+            0,
+            11,
+            19
+          ],
+          "bottom word": "001000111010111000000111100"
+        },
+        {
+          "delete": [
+            1,
+            10,
+            20
+          ],
+          "bottom word": "100000111100111000010110100"
+        },
+        {
+          "delete": [
+            2,
+            9,
+            18
+          ],
+          "bottom word": "100000111010111000010101100"
+        },
+        {
+          "delete": [
+            2,
+            10,
+            19
+          ],
+          "bottom word": "001000111010111000010101100"
+        },
+        {
+          "delete": [
+            0,
+            9,
+            23
+          ],
+          "bottom word": "000000111010111000111100100"
+        },
+        {
+          "delete": [
+            0,
+            10,
+            22
+          ],
+          "bottom word": "010000111100111000111100100"
+        },
+        {
+          "delete": [
+            1,
+            10,
+            22
+          ],
+          "bottom word": "100000111100111000111100100"
+        },
+        {
+          "delete": [
+            2,
+            11,
+            21
+          ],
+          "bottom word": "010111000100100111110010000"
+        },
+        {
+          "delete": [
+            3,
+            13,
+            21
+          ],
+          "bottom word": "111001000000001111100001011"
+        },
+        {
+          "delete": [
+            3,
+            14,
+            22
+          ],
+          "bottom word": "111001000000010111100001011"
+        },
+        {
+          "delete": [
+            4,
+            13,
+            23
+          ],
+          "bottom word": "000100110111100100100010110"
+        },
+        {
+          "delete": [
+            5,
+            12,
+            21
+          ],
+          "bottom word": "000100111111010000100010101"
+        },
+        {
+          "delete": [
+            5,
+            13,
+            22
+          ],
+          "bottom word": "000100111111100000100001110"
+        },
+        {
+          "delete": [
+            3,
+            12,
+            26
+          ],
+          "bottom word": "101000010000010111001111100"
+        },
+        {
+          "delete": [
+            3,
+            13,
+            25
+          ],
+          "bottom word": "101010010000100111001111100"
+        },
+        {
+          "delete": [
+            4,
+            13,
+            25
+          ],
+          "bottom word": "101100010000100111001111100"
+        },
+        {
+          "delete": [
+            5,
+            14,
+            24
+          ],
+          "bottom word": "110010000100100111010110010"
+        },
+        {
+          "delete": [
+            6,
+            16,
+            24
+          ],
+          "bottom word": "110000001100111001011100001"
+        },
+        {
+          "delete": [
+            6,
+            17,
+            25
+          ],
+          "bottom word": "110000001100111010011100001"
+        },
+        {
+          "delete": [
+            7,
+            16,
+            26
+          ],
+          "bottom word": "110000001100111001011100100"
+        },
+        {
+          "delete": [
+            8,
+            15,
+            24
+          ],
+          "bottom word": "110000001100111100010100111"
+        },
+        {
+          "delete": [
+            8,
+            16,
+            25
+          ],
+          "bottom word": "110000100100111001010100101"
+        },
+        {
+          "delete": [
+            6,
+            15,
+            20
+          ],
+          "bottom word": "110000001100111001010100101"
+        },
+        {
+          "delete": [
+            6,
+            16,
+            19
+          ],
+          "bottom word": "111000010100111001001100111"
+        },
+        {
+          "delete": [
+            7,
+            16,
+            19
+          ],
+          "bottom word": "000101100111000000100001111"
+        },
+        {
+          "delete": [
+            8,
+            17,
+            18
+          ],
+          "bottom word": "000111000111000010001000110"
+        }
+      ]
+    },
+    "finished layer with repaired eight-set and two nine-sets": {
+      "knots": 30,
+      "crossings bound": 6,
+      "P6 states realised": 126,
+      "P6 states missing": 0,
+      "other upper states realised": 0,
+      "top bound": true,
+      "needed at the top": 22,
+      "strict": false,
+      "registered gate": true
+    }
+  },
+  "ordered 9-knot prefix": {
+    "examined": 300000,
+    "passing": 7642,
+    "first passing": [
+      [
+        0,
+        10,
+        18
+      ],
+      [
+        0,
+        11,
+        19
+      ],
+      [
+        1,
+        10,
+        20
+      ],
+      [
+        2,
+        9,
+        18
+      ],
+      [
+        2,
+        10,
+        19
+      ],
+      [
+        0,
+        9,
+        23
+      ],
+      [
+        0,
+        10,
+        22
+      ],
+      [
+        1,
+        10,
+        22
+      ],
+      [
+        2,
+        11,
+        21
+      ]
+    ],
+    "pilot length": 1024,
+    "pilot seconds": 0.09011403506156057,
+    "projected seconds": 26.400596209441574,
+    "actual seconds": 82.6241583180381,
+    "stored prefix length": 300000,
+    "stored passing": 7642,
+    "matches stored first passing": true,
+    "matches stored passing at same length": true
+  },
+  "ordered 10-knot prefix": {
+    "examined": 300000,
+    "passing": 17975,
+    "first passing": [
+      [
+        0,
+        10,
+        20
+      ],
+      [
+        1,
+        10,
+        19
+      ],
+      [
+        2,
+        9,
+        18
+      ],
+      [
+        2,
+        11,
+        20
+      ],
+      [
+        0,
+        9,
+        21
+      ],
+      [
+        0,
+        11,
+        22
+      ],
+      [
+        1,
+        9,
+        23
+      ],
+      [
+        1,
+        10,
+        21
+      ],
+      [
+        2,
+        9,
+        23
+      ],
+      [
+        2,
+        10,
+        23
+      ]
+    ],
+    "pilot length": 1024,
+    "pilot seconds": 0.06055947195272893,
+    "projected seconds": 17.742032798651053,
+    "actual seconds": 48.46453991497401,
+    "stored prefix length": 300000,
+    "stored passing": 17975,
+    "matches stored first passing": true,
+    "matches stored passing at same length": true
+  },
+  "scope of ordered prefixes": "Each prefix follows the enumeration order used in the stored count. The sets beyond those prefixes were not run.",
+  "peak resident KiB": 136500,
+  "two-way apartness, gate and strictness": {
+    "pilot words": 64,
+    "pilot seconds": 0.001600746065378189,
+    "projected seconds": 0.3073432445526123,
+    "pair extensions": [
+      {
+        "local words extending over all 108 other knots": 4096,
+        "failed crossings extended to a failed top": 1536
+      },
+      {
+        "local words extending over all 108 other knots": 4096,
+        "failed crossings extended to a failed top": 1536
+      },
+      {
+        "local words extending over all 108 other knots": 4096,
+        "failed crossings extended to a failed top": 1536
+      }
+    ],
+    "shared C words extended per pair in reverse": 64,
+    "knots on the six crossings": 162,
+    "other triples allowing 000 with all crossing knots held": 567,
+    "conclusion": "Each pair keeps precisely its own states in a crossing-only layer. The full gate passes exactly when each of its three fixed pair sets passes. A crossing that fails to bind permits a state with the top readings all equal.",
+    "extension of the seven-knot obstruction": "In the full three-group pool, keep a chosen pair's twelve distinctions fixed and map every other distinction to any of those twelve in the same group. At most seven knots map to at most seven of the pair's 54. A local word violating a crossing extends to the full stage by copying along this map. The sum of three separate pair bounds requires knots on the crossings."
+  }
+}

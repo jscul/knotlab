@@ -7492,4 +7492,7 @@ evidence: results and their status come from the records each entry links.
   retry inside pairs of crossings; deaths in place of thinning; a sampled layer above in place of P6. The model is not
   expected to keep the written bound, the stop as written, or the thinning.
 - **History.**
+  - 2026-12-03 · After the study's referee (R1, confirmed with fixes, no Block): the grown and the thinned counts are
+    told apart (no finished layer is strict when growth stops; the control's binders mostly lose states before
+    thinning; the stop and blocks are supplied); the counts against k are not monotone.
   - 2026-12-03 · Entered with `CHECK-ABOVE-20261203-001`.

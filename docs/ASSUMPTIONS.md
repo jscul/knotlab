@@ -412,6 +412,8 @@ evidence: results and their status come from the records each entry links.
 | [A354](#a354--the-tower-among-outside-knots-studys-start-weightings-order-of-arrival-and-readings) | The tower-among-outside-knots study's start, weightings, order of arrival and readings | scaffold | Assumed |
 | [A355](#a355--the-check-from-above-its-bound-and-the-pieces-of-the-study-that-tests-it) | The check from above, its bound, and the pieces of the study that tests it | scaffold | Assumed |
 | [A356](#a356--the-held-reading-studys-written-choices-which-readings-are-held-what-is-laid-on-them-and-the-order) | The held-reading study's written choices: which readings are held, what is laid on them, and the order | scaffold | Assumed |
+| [A357](#a357--growth-one-unit-of-crossings-at-a-time-units-pools-retry-and-order) | Growth one unit of crossings at a time: units, pools, retry and order | scaffold | Assumed |
+| [A358](#a358--the-held-crossing-studys-written-choices-which-crossing-the-holdings-class-and-the-chains-through-the-tower) | The held-crossing study's written choices: which crossing, the holding's class, and the chains through the tower | scaffold | Assumed |
 
 ## Entries
 
@@ -7522,3 +7524,44 @@ evidence: results and their status come from the records each entry links.
     choice the result depended on; chains of pairs hold C readings above the bottom layer and a whole crossing, at the
     cost of the tower's strictness (144 of 216 laws needed).
   - 2026-12-03 · Entered with `HELD-READING-20261203-001`.
+
+### A357 · Growth one unit of crossings at a time: units, pools, retry and order
+
+**Assumed** · 2026-12-03 · scaffold
+
+- **Statement.** `PAIR-GROW-20261203-001` grows a layer one unit at a time, with these pieces written into the study:
+  a **unit** is the set of crossings of the layer above joined by sharing two distinctions (shared-pair components; at
+  height 2 P6's three pairs), or each crossing alone; a unit's **pool** is every triple whose first two blocks are those
+  of one of its crossings (its own knots and the knots off the crossings sharing those blocks), or the crossing's own 27
+  knots; births on any knot of the current unit's pool, drawn evenly over the legal ones, under the registered gate on
+  the whole stage and the check from above at k = 0, every realisation counted, or none; a unit stuck before its
+  crossings are bound has its knots discarded and is **grown again**, up to 20 attempts; units in order by name or
+  seeded; the layer finished when every unit is done, then thinned (passes in a seeded order).
+- **Why.** The advisor's direction 1 after `CHECK-ABOVE-20261203-001`, picked by the coordinator ("The retry is a
+  written rule, which John has said is fine: record it as a scaffold and test another choice of it"): at height 2 the
+  pairs bind apart, so a layer is stuck because one pair is.
+- **Rests on it.** The study's verdicts ([decision](../research/PAIR-GROW-20261203-001/decision.md)): every height-2
+  layer reaches the stop with retry; 7 of 9 height-3 layers reach it, none strict; the height-4 layer fails at a unit
+  of 14 crossings.
+- **Challenge.** Swapped in the study: units (pairs, single crossings), retry (20 attempts, one), the check (k = 0,
+  every realisation, none), the order (by name, seeded). That layers reach the stop is about the retry; that big units
+  fail holds for single crossings too. Further: retry of only the knots on the crossing that failed; more attempts;
+  units chosen by the law; a law with deaths in place of retry. The model is not expected to keep a retry rule.
+- **History.**
+  - 2026-12-03 · Entered with `PAIR-GROW-20261203-001`.
+
+### A358 · The held-crossing study's written choices: which crossing, the holding's class, and the chains through the tower
+
+**Assumed** · 2026-12-03 · scaffold
+
+- **Statement.** `HOLD-STRICT-20261203-001` reads the referee's held crossing of `HELD-READING-20261203-001` at P6^3
+  (crossing (0, 3, 6) of layer 2, held by parts that read each group alone, the knots the gate then requires, and the
+  knot on the three outputs), and tries holdings of the C reading through the tower's own pairs with written chains
+  (index lists over the nine pairs of one crossing or the 18 of both crossings meeting the C block).
+- **Why.** The least set-up for the question whether a whole crossing can be held with every tower law still needed.
+- **Rests on it.** The computed tables of the study ([decision](../research/HOLD-STRICT-20261203-001/decision.md)); not
+  the lower bound, which is proved for every holding that keeps holding when tower laws are removed.
+- **Challenge.** Other holdings of the C reading through the tower (other gadgets, other lists), other crossings and
+  heights, and the S6 tower. The model is not expected to keep a written holding.
+- **History.**
+  - 2026-12-03 · Entered with `HOLD-STRICT-20261203-001`.

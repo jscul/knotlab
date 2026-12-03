@@ -208,7 +208,10 @@ def sample(h, k, weighting, b, seed, when='before', cadences=('each', 'copy', 'l
         pi = 0; stuck = False
         for step in range(len(order) + 1):
             while pi < len(points) and points[pi] == step:
-                got, inf = am.sample_neighbours(knots, 1, b, weighting, rng, nxt=nxt)
+                # an outside proposal equal to a tower law not yet born is not an outside knot (the referee's fix 3;
+                # the recorded during-arrival rows predate this line and are corrected in decision.md by recount)
+                got, inf = am.sample_neighbours(knots, 1, b, weighting, rng, nxt=nxt,
+                                                exclude={tuple(laws_up[j]) for j in left})
                 nb_info['proposals refused by the gate'] += inf['proposals refused by the gate']
                 nb_info['repeats drawn again'] += inf['repeats drawn again']
                 if got:

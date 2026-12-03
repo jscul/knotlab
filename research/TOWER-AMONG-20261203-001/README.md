@@ -26,7 +26,7 @@ Both kinds are reported: every knot needed (strict, A339's reading (c)) and bind
   of P6^h, one under each law of P6, sharing whole blocks as their laws share slots (`among.py`, `copies`, `embed`).
 - **The gate** is the registered one (KNOTS-ALONE's `read_law_sat`), read by TAKE-UP's exact reader; when the final
   stage passes, its prefixes are read by PAIR-TOWER's exact fast form. When the final stage passes and no tower law is
-  implied by the rest, every order of the remaining births passes (ONE-HELD's Lemma 1 with the start fixed), so the
+  implied by the rest, every order of the remaining births in which each shares a held distinction passes (ONE-HELD's Lemma 1 with the start fixed), so the
   tower completes under any cadence; when it fails, no order and no cadence completes the tower beside those
   neighbours.
 - **Restricts.** A part is restricted by the rest when some state of the part extends to no state of the whole

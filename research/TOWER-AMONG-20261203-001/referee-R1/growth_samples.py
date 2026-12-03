@@ -44,6 +44,11 @@ def tower(h):
                        for g in range(3)) for word in product(digits, repeat=h))
 
 
+@lru_cache(None)
+def tower_knots(h):
+    return frozenset(tower(h))
+
+
 def clauses(t, selector=None):
     guard = [] if selector is None else [-selector]
     return [guard + [x for x in t], guard + [-x for x in t]]
@@ -193,8 +198,9 @@ def baseline_below():
 def check_readings(reader, idx):
     top = 2 * sum(reader.can_match(idx, pins(reader.levels[-1], bits))
                   for bits in ((0, 0, 0), (0, 0, 1), (0, 1, 0), (0, 1, 1)))
-    # The full tower projects to P6 at this reading by majority preservation
-    # and constant lifting. Adding outside knots can only lose words.
+    # Equal A and B majorities force agreement at some place, then force the
+    # opposite C majority. Constant lifts realise every allowed reading.
+    # Adding outside knots can only lose words.
     below = 2 * sum(reader.can_match(idx, pins(reader.levels[-2], bits)) for bits in baseline_below())
     return [top, below]
 
@@ -254,6 +260,11 @@ def count(rows):
         bump(c, "final gate passes", d["grown stage faithful"])
         c["outside knots kept"] += len(d["neighbours"])
         bump(c, "samples keeping requested number", len(d["neighbours"]) == d["k"])
+        tower_overlaps = sum(tuple(t) in tower_knots(d["h"] + 1) for t in d["neighbours"])
+        bump(c, "samples logging a tower law as an outside knot", tower_overlaps)
+        bump(c, "passing samples logging a tower law as an outside knot", tower_overlaps and d["grown stage faithful"])
+        c["tower-law triples logged as outside knots"] += tower_overlaps
+        bump(c, "samples keeping requested number of genuine outside knots", len(d["neighbours"]) - tower_overlaps == d["k"])
         bump(c, "samples exhausting batch redraws", d["sampling"].get("batches refused by the gate") == 50)
         bump(c, "samples exhausting batch redraws and completing", d["sampling"].get("batches refused by the gate") == 50
              and d["grown stage faithful"])
@@ -296,6 +307,12 @@ def count(rows):
             bump(c, part + " tower-first top-minimal with outside knots and gate", top_minimal and before["through the gate"])
             bump(c, part + " tower-first strict core with outside knots and gate",
                  top_minimal and crossings and before["through the gate"])
+            if part == "end":
+                genuine = any(tuple(knot) not in tower_knots(d["h"] + 1) for knot in before["neighbours kept"])
+                bump(c, "end tower-first strict gated core keeping a genuine outside knot",
+                     top_minimal and crossings and before["through the gate"] and genuine)
+                bump(c, "end tower-first strict gated core in samples without outside-labeled tower laws",
+                     top_minimal and crossings and before["through the gate"] and not tower_overlaps)
             bump(c, part + " outside-first returns the tower", after["tower laws"] == m and not after["neighbours"]
                  and after["through the gate"] and after["every knot needed"])
     return dict(c)
@@ -397,7 +414,7 @@ def subset_gate(reader, knots, core):
                if i not in active and all(x in distinctions for x in knot))
 
 
-def search_core(reader, knots, towers, greedy, max_swaps, shuffles):
+def search_core(reader, knots, towers, greedy, max_swaps, shuffles, max_visits):
     """Try one exchange first, then top thinning under other law orders."""
     full = tuple(range(len(knots)))
     omission = sorted(set(full) - set(greedy))
@@ -408,7 +425,9 @@ def search_core(reader, knots, towers, greedy, max_swaps, shuffles):
                 and not reader.spare(c) and subset_gate(reader, knots, c))
 
     def details(c, method):
-        return {"method": method, "checks": dict(attempts),
+        checked_gate = gate([knots[i] for i in c])
+        assert checked_gate["reason"] == "kept"
+        return {"method": method, "checks": dict(attempts), "gate": checked_gate,
                 "outside knots retained": [knots[i] for i in c if i >= towers],
                 "tower laws dropped": [knots[i] for i in range(towers) if i not in c]}
 
@@ -428,15 +447,91 @@ def search_core(reader, knots, towers, greedy, max_swaps, shuffles):
         candidate = thin(reader, full, a, b)
         if accept(candidate):
             return details(candidate, "alternative thinning order")
-    return {"method": "unresolved after bounded search", "checks": dict(attempts)}
+
+    # Every top-minimal core using an outside knot omits a tower law. If
+    # removing any top-spare tower law already opens a crossing with every
+    # other knot kept, no further deletion can bind that crossing again.
+    first_removals = []
+    for i in range(towers):
+        rest = tuple(j for j in full if j != i)
+        if reader.bound(rest):
+            first_removals.append({"tower law": knots[i], "crossings lost": reader.crossings_lost(rest)})
+    if first_removals and all(x["crossings lost"] for x in first_removals):
+        return {"method": "impossible by monotonicity of deletion", "checks": dict(attempts),
+                "initially top-spare tower laws tested": first_removals}
+
+    allowed_tower_drops = [knots.index(x["tower law"]) for x in first_removals if not x["crossings lost"]]
+    outer = tuple(range(towers, len(knots)))
+
+    def examine(fixed, remaining):
+        if attempts["outside subset branches"] >= max_visits:
+            return None
+        attempts["outside subset branches"] += 1
+        if reader.bound(fixed):
+            attempts["top-binding subset checks"] += 1
+            return fixed if accept(fixed) else None
+        # No superset in this branch can work unless the largest does.
+        if remaining and reader.bound(fixed + remaining):
+            return examine(fixed, remaining[1:]) or examine(fixed + remaining[:1], remaining[1:])
+        return None
+
+    for number in range(1, len(allowed_tower_drops) + 1):
+        for omission in combinations(allowed_tower_drops, number):
+            a = tuple(i for i in range(towers) if i not in omission)
+            upper = a + outer
+            attempts["candidate tower omissions"] += 1
+            if not reader.bound(upper) or reader.crossings_lost(upper):
+                continue
+            attempts["tower omissions preserving top and crossings with all outside knots"] += 1
+            c = examine(a, outer)
+            if c is not None:
+                return details(c, "outside subset search")
+    method = ("unresolved at outside-subset search limit" if attempts["outside subset branches"] >= max_visits
+              else "impossible in exhaustive outside-subset search")
+    return {"method": method, "checks": dict(attempts), "initially top-spare tower laws tested": first_removals}
 
 
-def anomaly_details(name, rows, limit, max_swaps, shuffles):
+def implication_witness(rows, law):
+    d = rows[key(law["id"])]
+    t, n, h = grow_inputs(d, "end")
+    knots = t + n
+    last = t.index(tuple(law["implied law"]))
+    full = tuple(range(len(knots)))
+    prelast = [i for i in full if i != last]
+    with Readings(h, knots) as r:
+        assert r.implied(full, last)
+        used = set(r.solver.get_core())
+        support = [i for i in prelast if r.selectors[i] in used]
+        for i in tuple(support):
+            subset = [j for j in support if i != j]
+            if r.implied(subset, last):
+                support = subset
+        unique_deletion = [i for i in prelast if knots[i] != knots[last]]
+        still_implied = r.implied(unique_deletion, last)
+    values = sorted({x for i in support + [last] for x in knots[i]})
+    allowed = bad = 0
+    for bits in product(range(2), repeat=len(values)):
+        state = dict(zip(values, bits))
+        if all(len({state[x] for x in knots[i]}) == 2 for i in support):
+            allowed += 1
+            bad += len({state[x] for x in knots[last]}) == 1
+    assert allowed > 0 and bad == 0
+    return law | {"sufficient knots": [knots[i] for i in support], "allowed states on their distinctions": allowed,
+                  "monochromatic states on the implied law": bad,
+                  "also logged as an outside knot": knots[last] in n,
+                  "gate after removing only the tower occurrence": gate([knots[i] for i in prelast]),
+                  "implied after removing every occurrence of this knot": still_implied,
+                  "gate after removing every occurrence": gate([knots[i] for i in unique_deletion])}
+
+
+def anomaly_details(name, rows, limit, max_swaps, shuffles, max_visits):
     anomalies = []
     for d in rows:
         core = d.get("end", {}).get("thinned, tower laws dropped first")
         if core and (not core["through the gate"] or any(n != m for _, n, m in core["crossings bound"])):
             anomalies.append(d)
+    if limit:
+        anomalies.sort(key=lambda d: -len(d["end"]["tower laws not needed"]))
     result = []
     for d in anomalies[:limit]:
         t, n, h = grow_inputs(d, "end")
@@ -453,7 +548,7 @@ def anomaly_details(name, rows, limit, max_swaps, shuffles):
                            outside == list(knot_words(raw["neighbours kept"])) and len(c) - len(outside) == raw["tower laws"],
                            "top remains bound": r.bound(c), "every retained knot needed at top": not r.spare(c),
                            "crossings lost, layer and law index": r.crossings_lost(c), "gate": p,
-                           "alternative strict core": search_core(r, knots, len(t), c, max_swaps, shuffles)})
+                           "alternative strict core": search_core(r, knots, len(t), c, max_swaps, shuffles, max_visits)})
     return result
 
 
@@ -718,20 +813,52 @@ def during_blockers(rows):
     return dict(total)
 
 
+def normalize_logged_tower_laws(rows):
+    """Re-read affected outcomes after giving each tower law only one occurrence."""
+    cases = []
+    for d in rows:
+        t, n, h = grow_inputs(d, "end")
+        duplicates = [k for k in n if k in tower_knots(h)]
+        if not duplicates:
+            continue
+        dups = set(duplicates)
+        case = {"id": sample_id(d), "tower laws counted among outside knots": duplicates,
+                "passed final gate": d["grown stage faithful"]}
+        if d["grown stage faithful"]:
+            raw = d["end"].get("thinned, tower laws dropped first", {})
+            n_unique = tuple(k for k in n if k not in dups)
+            idx = tuple(range(len(t) + len(n_unique)))
+            case["saved tower-first genuine outside knots"] = [k for k in knot_words(raw.get("neighbours kept", []))
+                                                               if k not in dups]
+            with Readings(h, t + n_unique) as r:
+                spares = {i for i in r.spare(idx) if i < len(t)}
+                core = thin(r, idx, range(len(t)), range(len(t), len(idx))) if spares else tuple(range(len(t)))
+                case["top-spare tower laws after deduplication"] = [t[i] for i in sorted(spares)]
+                case["genuine outside knots retained after deduplication"] = [n_unique[i - len(t)] for i in core if i >= len(t)]
+                if spares:
+                    case["deduplicated core passes all gates"] = not (r.spare(core) or r.crossings_lost(core)) and kept(
+                        [(t + n_unique)[i] for i in core])
+        cases.append(case)
+    return cases
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--smoke", action="store_true")
-    parser.add_argument("--only", choices=("recount", "anomalies", "controls", "laws", "seeds"))
+    parser.add_argument("--only", choices=("recount", "anomalies", "controls", "laws", "seeds", "implications"))
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
     started = perf_counter()
     inputs = {name: load(name) for name in PRIMARY}
     limits = {"anomalies": 1, "controls": 2, "laws": 3} if args.smoke else dict.fromkeys(("anomalies", "controls", "laws"), None)
+    dest = HERE / "growth_counts.json"
     result = {}
     if args.only in (None, "recount"):
         result["official sample recount"] = {name: summarize(rows[:30] if args.smoke else rows) for name, rows in inputs.items()}
         result["during arrival direct obstructions"] = {name: during_blockers(rows[:30] if args.smoke else rows)
                                                         for name, rows in inputs.items() if "during" in name}
+        result["during arrival tower law duplicates"] = {name: normalize_logged_tower_laws(rows[:30] if args.smoke else rows)
+                                                          for name, rows in inputs.items() if "during" in name}
         if not args.smoke:
             result["split file coverage"] = {}
             for aggregate, names in SPLITS.items():
@@ -758,12 +885,22 @@ def main():
     if args.only in (None, "anomalies"):
         result["independent thinning anomalies"] = sum(
             (anomaly_details(name, inputs[name], limits["anomalies"], 300 if args.smoke else 7500,
-                             2 if args.smoke else 16) for name in PRIMARY), [])
+                             2 if args.smoke else 16, 128 if args.smoke else 10_000) for name in PRIMARY), [])
         print("Checked the thinning exceptions", flush=True)
     if args.only in (None, "laws"):
         result["independent readings and no-implied-law checks"] = {name: remaining_laws_check(rows, limits["laws"])
                                                                    for name, rows in inputs.items()}
         print("Checked readings and tower law deletion witnesses", flush=True)
+    if args.only in (None, "implications"):
+        counts = result if args.only is None else json.loads(dest.read_text())
+        result["explicit implication witnesses"] = []
+        for name, part in counts["independent readings and no-implied-law checks"].items():
+            lookup = {key(d): d for d in inputs[name]}
+            for law in part["discrepancies"]:
+                if "implied law" in law:
+                    result["explicit implication witnesses"].append({"file": name, **implication_witness(lookup, law)})
+                    if args.smoke:
+                        break
     if args.only in (None, "seeds"):
         result["independent seed replays"] = []
         for name, rows in inputs.items():
@@ -772,9 +909,15 @@ def main():
         print("Replayed selected seeds", flush=True)
     result["elapsed seconds"] = round(perf_counter() - started, 2)
     if args.write:
-        (HERE / "growth_counts.json").write_text(json.dumps(result, indent=2) + "\n")
+        if args.only is not None:
+            previous = json.loads(dest.read_text())
+            previous.update({k: v for k, v in result.items() if k != "elapsed seconds"})
+        else:
+            previous = result
+        dest.write_text(json.dumps(previous, indent=2) + "\n")
     for k, v in result.items():
-        print(k, json.dumps(v) if args.smoke or args.only else len(v) if isinstance(v, (dict, list)) else v, flush=True)
+        detailed = args.smoke or args.only in ("anomalies", "controls", "implications", "seeds")
+        print(k, json.dumps(v) if detailed else len(v) if isinstance(v, (dict, list)) else v, flush=True)
 
 
 if __name__ == "__main__":

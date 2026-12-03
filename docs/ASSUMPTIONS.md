@@ -7453,4 +7453,8 @@ evidence: results and their status come from the records each entry links.
   a tower grown by a law beside a growing surrounding with no "before"; heights past 3. The model is not expected to keep
   a written order of arrival or a written next layer.
 - **History.**
+  - 2026-12-03 · Narrowed after the study's referee (R1, confirmed with fixes, no Block): the rates of law places are by
+    recount with genuinely outside knots (369, 159, 65, 28, 4, 0); "every order" means orders in which each birth shares a
+    held distinction; the identification of a shared group decides what crosses at the top (26 joint words under one
+    map that reverses C letters, 36 under the five random maps sampled).
   - 2026-12-03 · Entered with `TOWER-AMONG-20261203-001`.

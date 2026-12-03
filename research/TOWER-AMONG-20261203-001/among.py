@@ -161,7 +161,7 @@ def sample_batch(base, k, b, weighting, rng, nxt, max_tries=50, gate=faithful):
     return [], {'batches refused by the gate': refused}
 
 
-def sample_neighbours(base, k, b, weighting, rng, nxt, max_tries=None, gate=faithful):
+def sample_neighbours(base, k, b, weighting, rng, nxt, max_tries=None, gate=faithful, exclude=()):
     """k births sampled under the weighting around `base`, each kept only through the gate (read after every birth)"""
     knots = [tuple(t) for t in base]; have = set(knots)
     kept = []; refused = 0; repeats = 0; tries = 0
@@ -170,7 +170,7 @@ def sample_neighbours(base, k, b, weighting, rng, nxt, max_tries=None, gate=fait
     while len(kept) < k and tries < max_tries:
         tries += 1
         p = propose(knots, b, weighting, rng, nxt)
-        if p is None or p[0] in have:
+        if p is None or p[0] in have or p[0] in exclude:
             repeats += 1; continue
         t, new = p
         if gate(knots + [t]):

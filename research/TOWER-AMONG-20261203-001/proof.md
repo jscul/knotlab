@@ -32,8 +32,8 @@ one where they differ). It is never zero.
 
 Let K = NAE(C[q], C[q'], z) stand beside the two laws (A[p], B[p], C[q]) and (A[p], B[p], C[q']). Every state with
 A[p] = B[p] = w has C[q] = C[q'] = 1 − w, so z = w. If z is not A[p] or B[p], the triple (A[p], B[p], z) misses the words
-001 and 110: a bond of another shape. (If z lies in cube(p) as a C distinction, the pair A[p], B[p] is tied instead.)
-The three knots are refused together in every stage and every order.
+001 and 110: a bond of another shape. The three knots are refused together in every stage and every order when z is
+neither A[p] nor B[p] (with z = A[p], P6 and (A[0], C[0], C[1]) pass the gate with 100 states, the referee).
 
 Consequences, every height:
 1. **A pair knot (C[q], C[q'], o) is refused beside the whole tower** (2^e ≥ 1 common cubes). Computed: the 3 such pair
@@ -44,7 +44,7 @@ Consequences, every height:
    of the 2^e common cubes is refused for ever (16 kept with 1 law left unborn, 9 with 2, 11 refused, all as the rule
    says); the 315 other pairs are kept and harmless.
 3. **The outside knots refused beside P6^h** are of three kinds: three C members; two C members (z another C or an A or
-   B outside every common cube), except the form below; and (A[p], B[p], A[p']) or (A[p], B[p], B[p']) (A[p] = B[p] = v
+   B when some common cube's pair differs from it), except the form below; and (A[p], B[p], A[p']) or (A[p], B[p], B[p']) (A[p] = B[p] = v
    forces A[p'] = 1 − v, then B[p'] = v because cubes meet). C(3^h, 3) + [C(3^h, 2) · 2 · 3^h − 2 · 3^h · 2^(h−1)] +
    2 · 3^h · (3^h − 1) = 1 + 12 + 12 = 25 at h = 1 and 84 + 612 + 144 = 840 at h = 2, the census's totals; by groups at
    h = 2: CCC 84, ACC and BCC 306 each, AAB and ABB 72 each (checked).
@@ -82,7 +82,7 @@ here.
 **Proposition (one shared group never restricts).** Setting a tower's two unshared groups to the constants 0 and 1
 satisfies all its laws whatever the shared group holds. So every state of either tower extends to a state of both, for
 any roles, any identification and any height; each tower's deletion witnesses extend, every law stays needed at its own
-top, and no law is implied by the others, so the two complete under every order and cadence.
+top, and no law is implied by the others, so the two complete under every order of births in which each shares a held distinction, and every cadence.
 
 **Two shared groups.** P6^h's states take every word on (B, C) and on (A, C) (set the third group constant) but not on
 (A, B): no two words p may hold A = B = 0 and A = B = 1, since their cubes meet. So one tower restricts the other exactly

@@ -1,10 +1,11 @@
 # A tower among outside knots, and two towers that touch — what stands
 
 `TOWER-AMONG-20261203-001`. An exploratory study, not frozen (`README.md`); hand arguments in `proof.md`, outputs in
-`out/`. **Referee pending.** The advisor was consulted before the full runs; its description of the tower's states and
+`out/`. **Refereed** ([referee-R1/report.md](referee-R1/report.md)): confirmed with fixes, no Block; the six
+narrowings are folded in below (3 December 2026, `docs/CORRECTIONS.md`). The advisor was consulted before the full runs; its description of the tower's states and
 its exact predictions one height up were checked against the runs (`docs/ADVISOR_HIVEMIND.md`, 3 December 2026).
 
-**Answer.** (a) Beside outside knots sampled under the named weightings the next layer of the strict tower still grows
+**Answer.** (a) Beside outside knots sampled under W_one(b) and W_pair(b) (b = 0.3, 0.6; up to 16 kept) the next layer of the strict tower still grows
 in most samples (91% at height 1, 96% at height 2 with the knots before the layer; 80% when they arrive during it), and a
 single outside knot does one of three things, each decided exactly by the tower's states. Most are harmless: the next
 layer grows under every order and cadence, every tower law stays needed, and the readings read (the top and the layer
@@ -18,8 +19,9 @@ new distinction, and a tenth knot on three such held readings puts a not-all-equ
 the gate, with the next layer still growable (the advisor's construction, `held_reading.py`): the surroundings can lay
 a knot one layer up. (b) Two towers that share one group both complete under any order, and neither restricts the other's
 states; exactly the shared group's readings cross between them when they read it by the same blocks, so their tops are
-two knots sharing one distinction, one layer up. Read by different blocks, nothing crosses at the top. Sharing two groups,
-one tower restricts the other in 4 of 9 role pairs.
+two knots sharing one distinction, one layer up. Read by different blocks, the shared group's two top readings can be independent (36 joint words for
+the five random maps sampled) or not (26 for the map that reverses the letters of every shared C distinction, the
+referee's). Sharing two groups laid by one map, one tower restricts the other in 4 of 9 role pairs.
 
 Both kinds are reported: with outside knots present the whole stage always binds with spare knots (no outside knot is
 needed while every tower law is there); "a strict core" below means a sub-collection with every knot needed at the top,
@@ -43,8 +45,9 @@ beside P6^h and with the next layer grown (`census.py`, `census_summary.py`, `ce
 | S6, h = 1 (each of its six copies) | 78 on three tower distinctions | 23 | 44 (46 under (2, 5, 8)) | 9 | 2 (0 under (2, 5, 8)) |
 | S6, h = 2 | 2,889 on three tower distinctions | 572 | 2,255 | 54 | 8 |
 
-- **Harmless:** the grown stage passes the gate and no tower law is implied by the rest, so every order and every
-  cadence of the remaining births passes (ONE-HELD's Lemma 1 with the start fixed); every tower law is still needed at
+- **Harmless:** the grown stage passes the gate and no tower law is implied by the rest, so every order of the
+  remaining births in which each shares a distinction with the stage, and every cadence, passes (ONE-HELD's Lemma 1
+  with the start fixed); every tower law is still needed at
   the top; the top keeps its six words and the readings one layer below keep their 126 (the two layers read; at heights 3 and 4
 the lower layers were not read, and at h = 3 "harmless" means only that P6^4 with the knot passes the gate and every
 tower law is needed at height 3). A knot on three tower
@@ -82,7 +85,7 @@ tower law is needed at height 3). A knot on three tower
 `census2.py`: every two knots on tower distinctions (3,003), every two pair knots sharing their new distinction (630),
 every knot on tower distinctions with every pair knot (2,808).
 
-| Two outside knots | Refused together though each is kept alone | Take a law's place together, neither alone | Cannot be held with the next layer together, neither alone |
+| Two outside knots | Refused together though each is kept and harmless alone (each merely kept: 424, 189, 60) | Take a law's place together, neither alone | Cannot be held with the next layer together, neither alone |
 | --- | ---: | ---: | ---: |
 | both on tower distinctions | 340 | 408 | 6 |
 | two pair knots sharing their new distinction | 189 | 0 | 0 |
@@ -112,13 +115,13 @@ each old with chance b, uniformly among held distinctions, or new) or the regist
 the third old with chance b or new), each kept only through the gate; then the next layer grown (`batch_a.py`,
 `summarize_a.py`; per-cell tables from `out/`, seeds 20261203000 onward, the same in every cell).
 
-| Height | When the outside knots come | Their gate | Samples | Layer grown | Takes a law's place (core through the gate) | Readings changed |
+| Height | When the outside knots come | Their gate | Samples | Layer grown | Takes a law's place (strict core through the gate, the referee's recount) | Readings changed |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| 1 → 2 | before the layer | each birth | 4,000 | 3,651 | 370 (369) | 0 |
-| 1 → 2 | before the layer | one batch | 2,000 | 1,888 | 159 (159) | 0 |
-| 1 → 2 | during the layer | each birth | 2,000 | 1,600 | 71 (71) | 0 |
-| 2 → 3 | before the layer | each birth | 1,000 | 959 | 33 (33) | 0 |
-| 2 → 3 | during the layer | each birth | 400 | 324 | 4 (4) | 0 |
+| 1 → 2 | before the layer | each birth | 4,000 | 3,651 | 369 | 0 |
+| 1 → 2 | before the layer | one batch | 2,000 (65 with no outside knot kept) | 1,888 (1,823 of the 1,935 with all k) | 159 | 0 |
+| 1 → 2 | during the layer | each birth | 2,000 | 1,600 | 65 | 0 |
+| 2 → 3 | before the layer | each birth | 1,000 | 959 | 28 | 0 |
+| 2 → 3 | during the layer | each birth | 400 | 324 | 4 | 0 |
 | 3 → 4 | before the layer | each birth (by Lemma 1) | 60 | 58 | 0 | 0 |
 
 - **Height 3** (W_one(0.6), W_pair(0.6); k = 1, 4, 16; 10 samples a cell): the two lost layers each hold one of the
@@ -126,8 +129,12 @@ the third old with chance b or new), each kept only through the gate; then the n
   passes and the births were not followed one by one.
 - **The cadence of the tower's own births does not matter.** In every sample the layer was grown with the gate read
   after every birth exactly when it was grown with one reading a copy and with one reading for the whole layer, and
-  exactly when the whole grown stage passes the gate; no tower law was ever implied by the rest of a passing grown stage.
-  A342's cadence scaffold is idle here.
+  exactly when the whole grown stage passes the gate (the whole-layer reading is that gate by definition; 43 failures
+  before arrival and the 58 height-3 passes were inferred from it, not followed birth by birth). No tower law outside the
+  starting copy was implied by the rest of a passing grown stage; inside it the referee found three such laws in two
+  passing samples (height 1, W_pair(0.6), k = 16, seed 20261203065: the others imply (0, 9, 19) and (1, 10, 19)), which
+  does not touch completion with the start fixed. The 2,400 during-arrival samples followed one cadence only. A342's
+  cadence scaffold is idle here.
 - **First come, first kept.** In every sample whose layer could not be grown (349 at h = 1, 41 at h = 2) the tower
   grown first refuses one or two of the same outside knots (one in 318 and 40, two in 31 and 1; `control.py`). This
   control cannot fail (a gate that reads sets and only refuses must refuse one of them); the two-sided evidence is the
@@ -138,8 +145,8 @@ the third old with chance b or new), each kept only through the gate; then the n
   lost (W_pair(0.6), k = 16: 37 of 100 against 140 of 200 before at height 1, and 8 of 20 against 42 of 50 at height 2), because the gate then keeps pair knots on two C
   distinctions of unfinished copies, which it refuses beside the finished tower.
 - **Rates fall with height.** Per kept knot on three tower distinctions, 6 of 53 cannot be held with the next layer at
-  h = 1, 36 of 2,049 at h = 2, 216 of about 62,000 at h = 3: 6^h among about 3^(3h+3)/6, a share falling like (2/9)^h
-  under the weighting uniform on such knots.
+  h = 1, 36 of 2,049 at h = 2, 216 of 62,037 at h = 3: under the weighting uniform on kept knots on three tower
+  distinctions the share is about (3/10)(2/9)^h (the referee).
 - **Where losses and law places come from**: with outside knots before the layer, every lost layer holds a knot that
   cannot be held with it (329 of 349 at h = 1, 41 of 41 at h = 2) or a joint pair or triple (the other 20: 13 pairs of
   knots on tower distinctions, 7 triples with two pair knots sharing their new distinction); "no tower law implied by
@@ -155,7 +162,7 @@ permutation (different blocks); and two groups shared (`run_b.py`, `batch_b.py`;
 | Shared | Heights | Configurations | Both complete (gate passes, nothing implied) | One restricts the other | Every law needed at its own top, none at the other's | Only the shared group's readings cross (W_AB = F) |
 | --- | --- | ---: | --- | ---: | --- | --- |
 | one group, same blocks | 1, 2, 3 | 108 (P6) + 54 (S6, mixed) | all | 0 | all | all, at the top and one layer below |
-| one group, different blocks | 2, 3 | 45 | all | 0 | all | top: all (36 joint words: nothing crosses); one layer below: 28 |
+| one group, different blocks | 2, 3 | 45 | all | 0 | all | top: all 45 (36 joint words); one layer below: 28 |
 | two groups | 1, 2 | 18 (P6) + 54 (S6, mixed) | all | 32 (4 of 9 role pairs throughout) | all | all |
 
 - **Neither restricts the other** with one shared group, any roles, any height (`proof.md`: a tower's two unshared
@@ -163,11 +170,14 @@ permutation (different blocks); and two groups shared (`run_b.py`, `batch_b.py`;
   nothing is implied, and the two complete under every order and cadence.
 - **What crosses.** Read by the same blocks, W_AB = F by constant lifts (proved): at the top the joint words are
   NAE(x, y, z) and NAE(z, u, w) sharing z (18), one layer below 2,322, 1,998 or 2,052 by roles, the advisor's hand counts.
-  Read by different blocks, the shared group's two top readings are independent (36 joint words); one layer below more
-  than the readings crosses in 17 of 45, all with the shared group as C in a tower: where a C block's minority member
-  sits.
-- **Two shared groups:** a tower's states take every word on (A, C) and (B, C) but not on (A, B), so one restricts the
-  other exactly when its (A, B) is laid on the other's (B, C) or (C, A).
+  Read by different blocks: for the five random maps sampled the top took all 36 joint words and one layer below more
+  than the readings crossed in 17 of 45, all with the shared group as C in a tower (where a C block's minority member
+  sits); but reversing the letters of every shared C distinction at height 2 leaves all four pairs of shared top
+  readings yet only 26 joint top words (9,090 against 10,530 one layer below; the referee): more than one reading can
+  cross at the top when the blocks differ.
+- **Two shared groups:** a tower's states take every word on (A, C) and (B, C) but not on (A, B), so, with both groups
+  laid by one map keeping A and B positions in step, one restricts the other exactly when its (A, B) is laid on the
+  other's (B, C) or (C, A); exchanging two B positions alone can make (A, B) on (A, B) restrict both ways (the referee).
 - **What the pair makes one layer up:** two knots sharing a distinction, in the program's words a common hub through z,
   not a knot (forgetting x leaves NAE(z, u, w) constrained, so K2 fails). P6^(h+1) is six copies of P6^h touching as P6's
   laws touch, but of its 15 pairs of copies 3 share two groups, 3 share one (C on C, the only one of the nine role pairs
@@ -180,7 +190,7 @@ permutation (different blocks); and two groups shared (`run_b.py`, `batch_b.py`;
 
 | Result | Scaffold it depends on | Tested under another choice | About |
 | --- | --- | --- | --- |
-| The three behaviours and their rule | the tower P6, its copy | S6 under each of its six copies: same behaviours; the rule for lost layers carries over, S6 has other knots that take a law's place | the model, for these two patterns |
+| The three behaviours and their rule | the tower P6, its copy | S6 under each of its six copies: same behaviours; the rule for lost layers carries over (none under (2, 5, 8)); of S6's nine law places six make one law spare and three make two | the model, for these two patterns |
 | The layer grown or not, whatever the tower's cadence | gate after every birth | once a copy, once a layer | the model: decided by the grown stage |
 | How many layers are lost | outside knots before the layer | during the layer: more lost | the order of arrival (first come, first kept) |
 | Rates of loss and of law places | W_one(b), W_pair(b), b, k; one at a time | both weightings, two b, five k, one batch | the weighting: rates only |

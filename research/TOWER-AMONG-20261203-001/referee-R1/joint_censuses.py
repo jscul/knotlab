@@ -184,6 +184,30 @@ def below_masks(final):
     return projections
 
 
+def lemma_controls():
+    # Compare every one-, two- and three-place projection to the advertised law.
+    cases = {
+        'third distinction equals A': ((0,1,2),(0,1,3),(0,2,3)),
+        'distinct third distinction': ((0,1,2),(0,1,3),(2,3,4)),
+        'additional law on third distinction': ((0,1,2),(0,1,3),(2,3,4),(0,1,4)),
+        'intact first tower with endpoint case': BASE + ((0,6,7),),
+    }
+    controls = {}
+    for name,laws in cases.items():
+        n = 1+max(x for t in laws for x in t)
+        states = [v for v in product((0,1),repeat=n) if all(len({v[i] for i in t})>1 for t in laws)]
+        unexpected = []
+        for size in (1,2,3):
+            for t in combinations(range(n),size):
+                got = {tuple(v[i] for i in t) for v in states}
+                expected = {w for w in product((0,1),repeat=size) if t not in laws or len(set(w))>1}
+                if got != expected:
+                    unexpected.append({'distinctions':t,'additionally missing words': sorted(expected-got)})
+        controls[name] = {'states':len(states), 'unexpected restrictions':unexpected}
+    assert [s['states'] for s in controls.values()] == [8,14,12,100]
+    return controls
+
+
 def recount_pairs(limit):
     initial, final = ProjectedGate(False), ProjectedGate(True)
     below = below_masks(final)
@@ -345,6 +369,7 @@ if __name__=='__main__':
     for case in healed:
         case['laying_births'] = lay_in_order(case)
     output={'two_outside_knots':pairs,'healed_by_laying':healed,'during':during(args.pilot),
+            'lemma_controls':lemma_controls(),
             'seconds':round(time.monotonic()-begin,3),'peak_KiB':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss}
     if args.pilot:
         print(json.dumps(output))

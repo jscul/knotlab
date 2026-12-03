@@ -20,6 +20,10 @@ It claims (`decision.md`):
 - **Prove or break** the lower bound and its class, and the claim that holding A and B readings by parts that read their
   own group costs no law; try to find a holding of the C reading (any construction) that the registered gate keeps and
   that loses fewer than 72 laws, or keeps all 216 needed.
+- **The knot across three towers** (`upper.py`, `out/upper.json`): rebuild three P6^2 with each C top held through its
+  own pairs (the 19 births of `HELD-READING-20261203-001/referee-R1/proof_check.py`, mode 'old rows'), the knot on the
+  three outputs, and check every prefix through the gate, the 108 laws needed for the knot's binding, the 36 per tower at
+  its own top, which outside knots are spare, and the fresh-pair control.
 - **Press** every sentence that says more than its rows.
 
 ## Your job

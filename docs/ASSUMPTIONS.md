@@ -7120,6 +7120,7 @@ evidence: results and their status come from the records each entry links.
   distinctions; births that share a distinction with a parent only). Sampled growth with no order supplied. The model is
   not expected to fix a proposal by hand: the open question is which proposals a growth law can supply itself.
 - **History.**
+  - 2026-12-03 · `LEAN-REFUSE-20261203-001` (machine-checked in Lean 4, not refereed): the other side of the comparison this proposal rests on is machine-checked: under the registered gate, growth one knot at a time from one knot never completes a set of laws each implied by the others, so T7's and N7's towers are refused from height 3 under any proposal (outside knots of any shape allowed), and held-pair births stay in their part when the pattern's laws share no pair across parts.
   - 2026-12-03 · `LEAN-TOWER-20261203-001` (machine-checked in Lean 4; refereed, confirmed with fixes, no Block): the tower result under this proposal holds in the Lean kernel at every height, growth and gate clauses matched to ONE-HELD's Theorem 1 (the weighting W_one is outside the theorem): every set of laws of the built tower's shape passes the registered gate, and from any law births on one held distinction reach the whole tower without stalling; also for the second six-law class and every pattern of that shape with two third-group slots per slot. The gate is silent on that shape, so the proposal, not the gate, decides growth there.
   - 2026-12-02 · Entered with `ONE-HELD-20261202-001`.
 

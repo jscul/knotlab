@@ -6262,7 +6262,9 @@ layers on (proved). The reason depends on the pattern: either the tower
 holds a set of laws each forced by the others, and the gate blocks it, or
 its laws share pairs only within small parts, and the proposal cannot join
 them ([one held distinction](research/ONE-HELD-20261202-001/decision.md),
-refereed).
+refereed; both cases checked by machine,
+[the Lean proof](lean/RefusalKernel.lean), for births of one knot at a time
+with the gate read after each).
 The cover can also be laid by a rule that every knot applies to itself each
 round: every distinction gets two new members of its block, shared by every
 knot that holds it, and every knot lays the cover's other laws on them, each

@@ -1,0 +1,33 @@
+{
+  "acceptance_gate": "",
+  "completion_gate": "",
+  "dependencies": [
+    "LEAN-TOWER-20261203-001",
+    "ONE-HELD-20261202-001",
+    "TAKE-UP-20261202-001"
+  ],
+  "dependency_text": "",
+  "fields": {
+    "groups": [
+      "postulates"
+    ],
+    "program": "topology",
+    "takes": [
+      "LEAN-TOWER-20261203-001#1"
+    ]
+  },
+  "id": "LEAN-REFUSE-20261203-001",
+  "kind": "epic",
+  "legacy": {},
+  "objective": "The coordinator's go-ahead of 2026-12-03 on direction 1 of LEAN-TOWER-20261203-001: check in Lean 4 the program's proofs that the registered gate refuses: a self-forcing set blocks every order from one knot (TAKE-UP Lemma 4 at k = 0, ONE-HELD Lemma 1's first half), the eight-law set is self-forcing, a pattern connected by shared pairs with two slots per group has it in its tower from height 3 so the tower cannot grow from one knot (ONE-HELD Theorem 2 first case; TAKE-UP Theorem 6 at k = 0 for T7), and held-pair births stay in their part (Theorem 2 second case). Statements matched to the records; a gap found is a correction. Goal served: G18.",
+  "ownership": {
+    "root": true,
+    "scope_id": "LEAN-REFUSE-20261203-001"
+  },
+  "parent": null,
+  "schema_version": 1,
+  "status": "Complete 2026-12-03, machine-checked (Lean 4 kernel), not refereed (stopped at the coordinator's request): the registered gate's refusals, statements matched to ONE-HELD Theorem 2 and TAKE-UP's refusal at k = 0: a self-forcing set is never completed by single births with every stage kept (any proposal, outside knots of any shape); K(2,2,2) is self-forcing and lies in the tower of any pattern with a pair differing only in each group from height 3, so T7's and N7's towers cannot grow from one knot from height 3; held-pair births stay in their part. publication/knotlab/lean/RefusalKernel.lean.",
+  "status_class": "complete",
+  "stop_rule": "The refusal theorems checked with statements matched, or a gap found and logged.",
+  "title": "Machine-check where the gate refuses, in Lean 4"
+}

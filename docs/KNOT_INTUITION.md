@@ -1346,6 +1346,8 @@ So contact structure gives intrinsic holes, paths and separation, but not
 space. A law that produces space without having it written in is the open
 problem studied by causal sets, quantum graphity and hypergraph rewriting.
 
+**A later reading can need a knot beyond immediate contact.** A freely offered birth used a distinction made by earlier growth. For one reading, deleting any of five original knots released the measured binding. Three of those five shared no three-place knot between the holder and any of their distinctions. The smallest knot through the holder and each such member had four places, giving bond distance three. This remained true of some indispensable original knot for 216 of the 217 minimal ways to read the holder. On the two plain-start examples every indispensable original knot had at least one immediately contacting member. [Reading and spacing](../research/READING-AND-SPACING-20261204-001/decision.md)
+
 ### Holes and knots
 
 The two words are easy to confuse. A system's **free complex** is built from

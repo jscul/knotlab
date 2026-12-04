@@ -424,6 +424,7 @@ evidence: results and their status come from the records each entry links.
 | [A366](#a366--compare-the-last-holder-change-on-the-complete-original-input) | Compare the last holder change on the complete original input | scaffold | Assumed |
 | [A367](#a367--choosing-a-holder-before-opening-its-continuation) | Choosing a holder before opening its continuation | scaffold | Assumed |
 | [A368](#a368--follow-the-same-fresh-distinction-for-one-600-birth-window) | Follow the same fresh distinction for one 600-birth window | scaffold | Assumed |
+| [A369](#a369--separate-an-available-birth-from-a-freely-marked-birth-on-126) | Separate an available birth from a freely marked birth on 126 | scaffold | Assumed |
 
 ## Entries
 
@@ -7700,3 +7701,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Change the continued history or the observation limit for a distinctly labelled study. Keep the marked cohort and both control criteria unchanged when comparing histories.
 - **History.**
   - 2026-12-04 · The owner chose holder 126 and the 600-birth limit. The ongoing random stream, original words and inclusive endpoint were fixed before opening the continuation.
+
+### A369 · Separate an available birth from a freely marked birth on 126
+
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** One check tests counterfactual offers at the saved 875 stage in a fixed order. Another marks the first genuinely accepted birth on 126 omitting 27 in the existing offer stream, without using the counterfactual or future readout. The natural search and marked follow-up have separate 600-birth limits. If the natural search exhausts, the first qualifying first raw draw from a fixed block of up to 100,000 independent seeds at the saved stage starts the marked history.
+- **Why.** The preceding history showed that at least one birth of this kind is necessary. Separating the two selections tests availability and subsequent free growth without substituting an available example into the actual trajectory. [Frozen design](../research/RELEASE-SHARED-27-20261204-001/preregistration.md).
+- **Rests on it.** One inherited layer, its held-pair weighting, the next fresh name, the old-only partial scan when a fresh witness exists, and the two finite windows delimit the results. A first-draw alternative would condition on a successful initial draw. The fixed cohorts of 326 and 230 retain the original input identities.
+- **Challenge.** Use another independently marked qualifying event or a different continuation weighting. Test the unexamined old-only offers if a full count is wanted. Keep the same exact gate, input identities and controlled-use conditions.
+- **History.**
+  - 2026-12-04 · The owner requested both directions. The two selection rules, respective scopes and conditional controls were fixed before testing new offers.

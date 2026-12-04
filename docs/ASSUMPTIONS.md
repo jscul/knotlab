@@ -415,6 +415,7 @@ evidence: results and their status come from the records each entry links.
 | [A357](#a357--growth-one-unit-of-crossings-at-a-time-units-pools-retry-and-order) | Growth one unit of crossings at a time: units, pools, retry and order | scaffold | Assumed |
 | [A358](#a358--the-held-crossing-studys-written-choices-which-crossing-the-holdings-class-and-the-chains-through-the-tower) | The held-crossing study's written choices: which crossing, the holding's class, and the chains through the tower | scaffold | Assumed |
 | [A359](#a359--free-offers-reusing-a-distinction-made-by-growth) | Free offers reusing a distinction made by growth | scaffold | Assumed |
+| [A360](#a360--the-joined-towers-studys-written-choices-the-holding-recipe-the-upper-pattern-and-the-slots-read) | The joined-towers study's written choices: the holding recipe, the upper pattern and the slots read | scaffold | Assumed |
 
 ## Entries
 
@@ -7583,3 +7584,21 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Vary the start, the old-name probability and the cadence. Test the registered readout convention against all functions by comparing two allowed states with the same starting values. Compare alternative determining inputs on the same actual history. The model need not retain a fixed catalogue.
 - **History.**
   - 2026-12-03 · Entered for the owner-selected unguided reuse search.
+
+### A360 · The joined-towers study's written choices: the holding recipe, the upper pattern and the slots read
+
+**Assumed** · 2026-12-03 · scaffold
+
+- **Statement.** `TOWERS-JOINED-20261203-001` holds each P6^2's C top by the 19-birth recipe of HELD-READING's referee
+  (through the tower's own pairs, two written lists), joins nine or 27 such towers by a written upper pattern (P6 or S6,
+  P6^2) of knots on the held tops, reads only the C top of each tower upward, and holds the upper C top by the same recipe.
+- **Why.** The least arrangement that tests whether a layer of knots on held tops carries a layer above it with every law
+  beneath needed.
+- **Rests on it.** The study's stages ([decision](../research/TOWERS-JOINED-20261203-001/decision.md)): one layer up
+  needs every law beneath (9 and 27 towers); the second held level does not carry every law in this design.
+- **Challenge.** Tested: upper pattern S6 at nine (the same); S6 towers (the recipe fails); 40-birth sampling (none). Not
+  tested: interleaved lists (predicted to remove the cost at 27), plain upper A and B slots (predicted to carry every law
+  beneath at any depth), A or B tops held through the tower, the law's own births above held towers. The model is not
+  expected to keep a written recipe or upper pattern.
+- **History.**
+  - 2026-12-03 · Entered with `TOWERS-JOINED-20261203-001`.

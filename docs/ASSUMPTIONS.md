@@ -423,6 +423,7 @@ evidence: results and their status come from the records each entry links.
 | [A365](#a365--looking-for-distance-four-at-every-free-use-in-a-finite-sample) | Looking for distance four at every free use in a finite sample | scaffold | Assumed |
 | [A366](#a366--compare-the-last-holder-change-on-the-complete-original-input) | Compare the last holder change on the complete original input | scaffold | Assumed |
 | [A367](#a367--choosing-a-holder-before-opening-its-continuation) | Choosing a holder before opening its continuation | scaffold | Assumed |
+| [A368](#a368--follow-the-same-fresh-distinction-for-one-600-birth-window) | Follow the same fresh distinction for one 600-birth window | scaffold | Assumed |
 
 ## Entries
 
@@ -7688,3 +7689,14 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-04 · After all 18 originally registered controls failed, the same case received one separately specified unthinned private copy per input-removal order. Only the seven-input copy met the original matching conditions. It reproduced all released assignments and admitted additional joint values with the two other names. [Additional comparison](../research/PROSPECTIVE-HOLDER-20261204-001/full_copy_diagnostic.md).
   - 2026-12-04 · The selection order, independent continuation and finite bounds were fixed before growing the eligible histories.
+
+### A368 · Follow the same fresh distinction for one 600-birth window
+
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** Continue the existing held-pair offer stream that produced 126 at birth 275. Number the next 600 accepted births 276 through 875. The original inputs are the same 27 distinctions throughout. Every complete original word admitting both values at 275 is counted once, including words whose completions subsequently disappear.
+- **Why.** Keeping the same word identities and the same random stream distinguishes resolving a freedom on an existing input from eliminating that input. One cap covers determination and any strictly later free use. [Frozen follow-up](../research/FOLLOW-HOLDER-126-20261204-001/preregistration.md).
+- **Rests on it.** The finite endpoint, timing of reuse, one lower layer and its offer weighting delimit the result. Lower and private deletion panels require a use after determination. Individual dependence on the lower layer and dependence specifically on the birth that introduced 126 require different interventions.
+- **Challenge.** Change the continued history or the observation limit for a distinctly labelled study. Keep the marked cohort and both control criteria unchanged when comparing histories.
+- **History.**
+  - 2026-12-04 · The owner chose holder 126 and the 600-birth limit. The ongoing random stream, original words and inclusive endpoint were fixed before opening the continuation.

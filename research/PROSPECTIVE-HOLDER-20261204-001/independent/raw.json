@@ -1,0 +1,262 @@
+{
+  "selection_sha256": "1f00a5a220dbb63f7e7e7d2657acb8da745e6b08ad29678380e28ce2ed43ccbf",
+  "continuation_sha256": "bbf0430942ac382839ecd7347e5c5b6d24b5f263d3416fbb516ae6dfa513a3f1",
+  "commit_is_direct_successor": true,
+  "starting_layer_original_words": 78230,
+  "domains_at_determination": {
+    "before": 848,
+    "after": 826,
+    "pre_ambiguous": 2,
+    "post_ambiguous": 0,
+    "resolved_pre_ambiguous": 2,
+    "lost_pre_ambiguous": 0,
+    "lost_previously_unique": 22,
+    "counts_pre_to_post_by_output_mask": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        11,
+        412,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        412,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "example_original_masks": {
+      "1->1": 44988,
+      "2->2": 88055,
+      "3->1": 17028695,
+      "1->0": 17030741,
+      "2->0": 43528615,
+      "3->2": 117189032
+    },
+    "before_projection_sha256": "dd8020c1df383ae57019aa2f1a35a0496b594076a6f03e8148fd6f8b49b82f1c",
+    "after_projection_sha256": "ba974f4880526acfac3a3fb81915d9d0b2f26bc84fa8ca025e1cb3807ffe47a8"
+  },
+  "all_prior_word_pair_rows_verified": 848,
+  "all_followup_input_rows_verified": 826,
+  "single_clause_controls_reproduced": true,
+  "local_opposing_word_pairs": [
+    {
+      "left": "000",
+      "right": "000",
+      "passing_holder_values": [],
+      "witness": [
+        "0x3ff1f76f1a10f97cec96bd685103d657",
+        "0x3ed33a6b9a31e96cf89ebd494903d657"
+      ]
+    },
+    {
+      "left": "001",
+      "right": "000",
+      "passing_holder_values": [
+        0
+      ],
+      "witness": [
+        "0x3ff9f77f1a10f97cec96bd685103d657",
+        "0x36d33a6b9a31e96cf89ebd494903d657"
+      ]
+    },
+    {
+      "left": "111",
+      "right": "110",
+      "passing_holder_values": [
+        1
+      ],
+      "witness": [
+        "0x1dfcf73074ca1fbb076142b6b6fc29a8",
+        "0x16d63a20f4ef07a3176942d6aefc29a8"
+      ]
+    },
+    {
+      "left": "111",
+      "right": "111",
+      "passing_holder_values": [],
+      "witness": [
+        "0x1dfcf73074ca1fbb076142b6b6fc29a8",
+        "0x16d63a30f4ef07a3176942d6aefc29a8"
+      ]
+    }
+  ],
+  "continuation": {
+    "status": "first later use verified",
+    "suffix_birth": 1,
+    "absolute_birth": 275,
+    "join": [
+      3,
+      27,
+      126
+    ],
+    "pre_use_sha256": "0714ad0ff0fbe22f11b73935f107f0da0373cf5d8439db4d0b77cb5e5dc8d547",
+    "pre_use_owned_pair": [
+      [
+        3,
+        27
+      ]
+    ],
+    "gates": {
+      "terminal_gate": {
+        "passes": true,
+        "triple_projections": 333375,
+        "models": 259,
+        "uncovered_word_queries": 130
+      },
+      "prefixes_certified_including_start": 276,
+      "old_offers": 175,
+      "fresh_offers": 100,
+      "old_predecessor_queries": 175,
+      "certificate_digest": "95a7c9d8a13dd982cabc2c12f61ccc68396b2cb86c36185e74ab7cffe9ed319c",
+      "raw_sha256": "17eb76a54c89a49ad3ee702df7c1b038aa1fea23165c530235bd0cb0704c838c",
+      "offer_support_checked": true,
+      "rule": "Every terminal required mixed word was present at all earlier prefixes. An equal word can matter earlier only for a future written knot, so for each such knot with all names already held its immediate predecessor was checked. Complementation supplies 111 from 000."
+    },
+    "draw_counts": {
+      "raw_offers": 2,
+      "repeat_offers": 0,
+      "rejected_offers": 1
+    },
+    "suffix_births": 1,
+    "raw_draw_order_and_gate": [
+      {
+        "offer": [
+          11,
+          19,
+          74
+        ],
+        "outcome": "refused",
+        "gate": {
+          "passes": false,
+          "reason": "unavailable required word",
+          "triple": [
+            0,
+            11,
+            20
+          ],
+          "missing_word": [
+            0,
+            0,
+            0
+          ],
+          "models": 140,
+          "uncovered_word_queries": 12
+        }
+      },
+      {
+        "offer": [
+          3,
+          27,
+          126
+        ],
+        "outcome": "accepted",
+        "gate": {
+          "passes": true,
+          "triple_projections": 333375,
+          "models": 259,
+          "uncovered_word_queries": 130
+        }
+      }
+    ],
+    "fresh_126_fixed_original_inputs": {
+      "only_one": 250,
+      "both": 326,
+      "only_zero": 250
+    }
+  },
+  "domains_selection_to_pre_use": {
+    "before": 826,
+    "after": 826,
+    "pre_ambiguous": 0,
+    "post_ambiguous": 0,
+    "resolved_pre_ambiguous": 0,
+    "lost_pre_ambiguous": 0,
+    "lost_previously_unique": 0,
+    "counts_pre_to_post_by_output_mask": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        413,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        413,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "example_original_masks": {
+      "1->1": 44988,
+      "2->2": 88055
+    },
+    "before_projection_sha256": "ba974f4880526acfac3a3fb81915d9d0b2f26bc84fa8ca025e1cb3807ffe47a8",
+    "after_projection_sha256": "ba974f4880526acfac3a3fb81915d9d0b2f26bc84fa8ca025e1cb3807ffe47a8"
+  },
+  "domains_across_use": {
+    "before": 826,
+    "after": 826,
+    "pre_ambiguous": 0,
+    "post_ambiguous": 0,
+    "resolved_pre_ambiguous": 0,
+    "lost_pre_ambiguous": 0,
+    "lost_previously_unique": 0,
+    "counts_pre_to_post_by_output_mask": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        413,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        413,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "example_original_masks": {
+      "1->1": 44988,
+      "2->2": 88055
+    },
+    "before_projection_sha256": "ba974f4880526acfac3a3fb81915d9d0b2f26bc84fa8ca025e1cb3807ffe47a8",
+    "after_projection_sha256": "ba974f4880526acfac3a3fb81915d9d0b2f26bc84fa8ca025e1cb3807ffe47a8"
+  }
+}

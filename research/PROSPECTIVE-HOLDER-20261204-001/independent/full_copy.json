@@ -1,0 +1,222 @@
+{
+  "source_sha256": "f222f99450de9100e1874a6c7139b4a6a9ae58a5c517e78e512cbe00fe6f15b8",
+  "actual_first_use_sha256": "bbf0430942ac382839ecd7347e5c5b6d24b5f263d3416fbb516ae6dfa513a3f1",
+  "orders": {
+    "ascending": {
+      "support": [
+        13,
+        15,
+        16,
+        17,
+        23,
+        24,
+        26
+      ],
+      "realized_words": 56,
+      "actual_indispensable_indices": [
+        5,
+        19,
+        21,
+        24,
+        31
+      ],
+      "repeated_private_pairs": 149,
+      "matched": true,
+      "attempts": [
+        {
+          "funding": "first_original",
+          "sponsor": [
+            [
+              3,
+              16,
+              27
+            ]
+          ],
+          "anchors": [],
+          "held_pairs": [
+            [
+              3,
+              27
+            ]
+          ],
+          "gates": {
+            "before": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                3,
+                17,
+                27
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 198,
+              "uncovered_word_queries": 70
+            },
+            "after": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                3,
+                17,
+                27
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 193,
+              "uncovered_word_queries": 65
+            }
+          },
+          "private_indispensable_indices": [],
+          "whole_release_states_preserved": 8,
+          "written_prefixes_excluding_start": 0
+        },
+        {
+          "funding": "fresh_third",
+          "sponsor": [],
+          "anchors": [
+            [
+              3,
+              27,
+              245
+            ]
+          ],
+          "held_pairs": [
+            [
+              3,
+              27
+            ]
+          ],
+          "gates": {
+            "before": {
+              "passes": true,
+              "triple_projections": 2362041,
+              "models": 367,
+              "uncovered_word_queries": 238
+            },
+            "after": {
+              "passes": true,
+              "triple_projections": 2391444,
+              "models": 366,
+              "uncovered_word_queries": 237
+            }
+          },
+          "private_indispensable_indices": [],
+          "whole_release_states_preserved": 10,
+          "written_prefixes_excluding_start": 564,
+          "prefix_certificate_sha256": "143d6250c0d4620a427f095a4fb6a02a1c241c7f0b1aaa35fb20d04d64a3c612",
+          "broader_support_and_ports": {
+            "counts": {
+              "actual": {
+                "before": 132,
+                "after": 110
+              },
+              "private": {
+                "before": 156,
+                "after": 122
+              }
+            },
+            "differences": {
+              "before": {
+                "example": {
+                  "support_word": "0001111",
+                  "ports": "000",
+                  "actual": false,
+                  "private": true
+                },
+                "symmetric_difference_rows": 24
+              },
+              "after": {
+                "example": {
+                  "support_word": "0001111",
+                  "ports": "001",
+                  "actual": false,
+                  "private": true
+                },
+                "symmetric_difference_rows": 12
+              }
+            }
+          }
+        }
+      ]
+    },
+    "descending": {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        7,
+        10,
+        13,
+        17
+      ],
+      "realized_words": 138,
+      "actual_indispensable_indices": [
+        18,
+        24,
+        26,
+        27
+      ],
+      "repeated_private_pairs": 145,
+      "matched": false,
+      "attempts": [
+        {
+          "funding": "existing",
+          "sponsor": [],
+          "anchors": [],
+          "held_pairs": [
+            [
+              3,
+              27
+            ]
+          ],
+          "gates": {
+            "before": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                7,
+                26,
+                134
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 241,
+              "uncovered_word_queries": 113
+            },
+            "after": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                7,
+                26,
+                134
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 267,
+              "uncovered_word_queries": 139
+            }
+          },
+          "private_indispensable_indices": [],
+          "whole_release_states_preserved": 8,
+          "written_prefixes_excluding_start": 0
+        }
+      ]
+    }
+  }
+}

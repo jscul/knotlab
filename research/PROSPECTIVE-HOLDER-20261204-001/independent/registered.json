@@ -1,0 +1,610 @@
+{
+  "source_sha256": "9986036fb2d14766ceb60681df3017ff17f36efd30022bf24d474e341551f2e3",
+  "actual_first_use_sha256": "bbf0430942ac382839ecd7347e5c5b6d24b5f263d3416fbb516ae6dfa513a3f1",
+  "canonical": {
+    "binding": true,
+    "loss_on_erasure": true,
+    "coexistence": true,
+    "is_knot": true
+  },
+  "actual_raw_words": {
+    "before": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110",
+      "111"
+    ],
+    "after": [
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ]
+  },
+  "matched_registered": false,
+  "private_rejection_counts": {
+    "gate": 10,
+    "boundary": 8
+  },
+  "orders": {
+    "ascending": {
+      "support": [
+        13,
+        15,
+        16,
+        17,
+        23,
+        24,
+        26
+      ],
+      "realized_words": 56,
+      "actual_indispensable_indices": [
+        5,
+        19,
+        21,
+        24,
+        31
+      ],
+      "actual_deletion_assignments_checked": 10,
+      "private_attempts": [
+        {
+          "core": "exact_domain",
+          "core_order": "descending",
+          "funding": "first_original",
+          "private_source_knots": 82,
+          "roster_sha256": "0abe70b9ba0599c071db6402cbff19743d27890cd046503f9d1fb06c3e5cd634",
+          "rejection": {
+            "before_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                3,
+                17,
+                27
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 174,
+              "uncovered_word_queries": 46
+            },
+            "after_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                3,
+                17,
+                27
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 176,
+              "uncovered_word_queries": 48
+            }
+          }
+        },
+        {
+          "core": "exact_domain",
+          "core_order": "descending",
+          "funding": "fresh_third",
+          "private_source_knots": 82,
+          "roster_sha256": "5435479fd1b4351927cc4bd3b3c81757247fcefd1e391ca025b84378fe352de9",
+          "rejection": {
+            "before_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                26,
+                134,
+                149
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 243,
+              "uncovered_word_queries": 115
+            },
+            "after_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                26,
+                134,
+                149
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 255,
+              "uncovered_word_queries": 127
+            }
+          }
+        },
+        {
+          "core": "exact_domain",
+          "core_order": "descending",
+          "funding": "archived_birth_14",
+          "private_source_knots": 82,
+          "roster_sha256": "f28764193713543e2492377c85191c9ae242d6a0dd531d38e7ab024458e0bbfd",
+          "rejection": {
+            "before_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                26,
+                134,
+                149
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 255,
+              "uncovered_word_queries": 127
+            },
+            "after_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                26,
+                134,
+                149
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 259,
+              "uncovered_word_queries": 131
+            }
+          }
+        },
+        {
+          "core": "exact_domain",
+          "core_order": "ascending",
+          "funding": "first_original",
+          "private_source_knots": 118,
+          "roster_sha256": "21d4a6248f1c055305796bec94f69944ef5195b6c3bf11f6e237671f7beea6d2",
+          "rejection": {
+            "before_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                3,
+                17,
+                27
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 188,
+              "uncovered_word_queries": 60
+            },
+            "after_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                3,
+                17,
+                27
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 173,
+              "uncovered_word_queries": 45
+            }
+          }
+        },
+        {
+          "core": "exact_domain",
+          "core_order": "ascending",
+          "funding": "fresh_third",
+          "private_source_knots": 118,
+          "roster_sha256": "36314e4cfbb7fa1f36f7871f46109cdb968c5308109ea1ec072f5c62c4567618",
+          "rejection": {
+            "before_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                26,
+                134,
+                149
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 241,
+              "uncovered_word_queries": 113
+            },
+            "after_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                26,
+                134,
+                149
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 252,
+              "uncovered_word_queries": 124
+            }
+          }
+        },
+        {
+          "core": "exact_domain",
+          "core_order": "ascending",
+          "funding": "archived_birth_14",
+          "private_source_knots": 118,
+          "roster_sha256": "acf1e5bc04f45515fbe16af3593206665153bac94621446fe36fd909b9242f7c",
+          "rejection": {
+            "before_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                26,
+                134,
+                149
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 244,
+              "uncovered_word_queries": 116
+            },
+            "after_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                26,
+                134,
+                149
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 243,
+              "uncovered_word_queries": 115
+            }
+          }
+        },
+        {
+          "core": "intact_outputs",
+          "core_order": "descending",
+          "funding": "first_original",
+          "private_source_knots": 64,
+          "roster_sha256": "eadff0d1d34c2beb9c096457fb03026f7e89313aeca3aa1615e1807dda3dbdff",
+          "rejection": {
+            "before_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                3,
+                17,
+                27
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 182,
+              "uncovered_word_queries": 54
+            },
+            "after_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                3,
+                17,
+                27
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 178,
+              "uncovered_word_queries": 50
+            }
+          }
+        },
+        {
+          "core": "intact_outputs",
+          "core_order": "descending",
+          "funding": "fresh_third",
+          "private_source_knots": 64,
+          "roster_sha256": "eb410348c61c9a787025e3c300cefb1b36463c265d60275c7abfbbd151c9eafe",
+          "rejection": {
+            "context_boundary": {
+              "matches_on_intact_domain": true,
+              "exact_domain": false,
+              "outside_word": "0101111"
+            }
+          }
+        },
+        {
+          "core": "intact_outputs",
+          "core_order": "descending",
+          "funding": "paid_two_births",
+          "private_source_knots": 64,
+          "roster_sha256": "6424c4fc3835888b9b54a11fedb058aa00244f7ed4ef962485c9895a0b85c673",
+          "rejection": {
+            "context_boundary": {
+              "matches_on_intact_domain": true,
+              "exact_domain": false,
+              "outside_word": "0101111"
+            }
+          }
+        },
+        {
+          "core": "intact_outputs",
+          "core_order": "descending",
+          "funding": "archived_birth_14",
+          "private_source_knots": 64,
+          "roster_sha256": "414d5dbe8f67d7dc85d6d0297ee02813d0ded9b99fe2eac588fb3b659e318f8f",
+          "rejection": {
+            "context_boundary": {
+              "matches_on_intact_domain": true,
+              "exact_domain": false,
+              "outside_word": "0101111"
+            }
+          }
+        },
+        {
+          "core": "intact_outputs",
+          "core_order": "ascending",
+          "funding": "first_original",
+          "private_source_knots": 81,
+          "roster_sha256": "a0c6256bacad84f4e1211f70764c8dd96bed87355b2edc34e507f3a7f1682d7c",
+          "rejection": {
+            "before_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                3,
+                17,
+                27
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 166,
+              "uncovered_word_queries": 38
+            },
+            "after_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                3,
+                17,
+                27
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 180,
+              "uncovered_word_queries": 52
+            }
+          }
+        },
+        {
+          "core": "intact_outputs",
+          "core_order": "ascending",
+          "funding": "fresh_third",
+          "private_source_knots": 81,
+          "roster_sha256": "d356baf65195bc8b25294c4a6a20aabe16ececcf7f3b394845f891134a2df4cc",
+          "rejection": {
+            "context_boundary": {
+              "matches_on_intact_domain": true,
+              "exact_domain": false,
+              "outside_word": "0111101"
+            }
+          }
+        },
+        {
+          "core": "intact_outputs",
+          "core_order": "ascending",
+          "funding": "paid_two_births",
+          "private_source_knots": 81,
+          "roster_sha256": "6e14707b29eeb4a83f97fca0001b3908134ef9e8c725ce2c05025536164235e4",
+          "rejection": {
+            "context_boundary": {
+              "matches_on_intact_domain": true,
+              "exact_domain": false,
+              "outside_word": "0111101"
+            }
+          }
+        },
+        {
+          "core": "intact_outputs",
+          "core_order": "ascending",
+          "funding": "archived_birth_14",
+          "private_source_knots": 81,
+          "roster_sha256": "d9ecb9a7eb606fd4d0810de0d62876dfd160cf4ac6511674bb3759ae9dbcf168",
+          "rejection": {
+            "context_boundary": {
+              "matches_on_intact_domain": true,
+              "exact_domain": false,
+              "outside_word": "0101111"
+            }
+          }
+        }
+      ]
+    },
+    "descending": {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        7,
+        10,
+        13,
+        17
+      ],
+      "realized_words": 138,
+      "actual_indispensable_indices": [
+        18,
+        24,
+        26,
+        27
+      ],
+      "actual_deletion_assignments_checked": 8,
+      "private_attempts": [
+        {
+          "core": "exact_domain",
+          "core_order": "descending",
+          "funding": "existing",
+          "private_source_knots": 134,
+          "roster_sha256": "000761088464b818b18fbeacec7b383c57cc19804bd0d199217a74a110f4a61a",
+          "rejection": {
+            "before_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                2,
+                130,
+                141
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 168,
+              "uncovered_word_queries": 40
+            },
+            "after_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                2,
+                130,
+                141
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 157,
+              "uncovered_word_queries": 29
+            }
+          }
+        },
+        {
+          "core": "exact_domain",
+          "core_order": "ascending",
+          "funding": "existing",
+          "private_source_knots": 149,
+          "roster_sha256": "dc1f61a3f16bce01486e97a8b3e3cb6f404a7bc09899e879fc729c7890177c4c",
+          "rejection": {
+            "before_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                7,
+                144,
+                147
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 222,
+              "uncovered_word_queries": 94
+            },
+            "after_gate": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                7,
+                144,
+                147
+              ],
+              "missing_word": [
+                0,
+                0,
+                0
+              ],
+              "models": 223,
+              "uncovered_word_queries": 95
+            }
+          }
+        },
+        {
+          "core": "intact_outputs",
+          "core_order": "descending",
+          "funding": "existing",
+          "private_source_knots": 92,
+          "roster_sha256": "eaf73ffd503f2c5513dc663cfed5a519e83b442b7aed9c0289484962278caefb",
+          "rejection": {
+            "context_boundary": {
+              "matches_on_intact_domain": true,
+              "exact_domain": false,
+              "outside_word": "000101111"
+            }
+          }
+        },
+        {
+          "core": "intact_outputs",
+          "core_order": "ascending",
+          "funding": "existing",
+          "private_source_knots": 107,
+          "roster_sha256": "cdb9a08c0280f370d7840777294e1c33d14d454cc67899432f4cd05e8427905d",
+          "rejection": {
+            "context_boundary": {
+              "matches_on_intact_domain": true,
+              "exact_domain": false,
+              "outside_word": "000101111"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "full_original_input_control": {
+    "realized_words": 826,
+    "deletions_tested": 32,
+    "two_sign_queries": 64,
+    "indispensable_indices": []
+  }
+}

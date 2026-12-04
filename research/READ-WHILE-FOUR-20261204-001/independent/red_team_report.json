@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "experiment_id": "READ-WHILE-FOUR-20261204-001-E001",
+  "gate": "contract_freeze",
+  "tier": "R0",
+  "verdict": "PASS",
+  "reviewer_independence": "separate_implementation_lane",
+  "attack_plan_frozen_before_results": true,
+  "freeze": "cc8a92a67c",
+  "input_digests": [
+    {
+      "path": "/home/jscul/p-vs-np-contact-first/research/READ-WHILE-FOUR-20261204-001/preregistration.md",
+      "sha256": "b716bae214d66d6dab2cad91bc0b91da697c1d59384763d2a505b09ebf53a7f4"
+    },
+    {
+      "path": "/home/jscul/p-vs-np-contact-first/experiments/READ-WHILE-FOUR-20261204-001/READ-WHILE-FOUR-20261204-001-E001_free_overlap/contract.json",
+      "sha256": "5112e2e334c18e359f621e30fa02e3231805468c2d38511547d20a92539de6fd"
+    },
+    {
+      "path": "/home/jscul/p-vs-np-contact-first/research/PAIR-GROW-20261203-001/out/h2_P6_r0_pair_s_k0_R20_1.json",
+      "sha256": "ff6b0c5dd9c9243212b36334f589c06f2472e60db3eafce1d3ce85cd09bbd299"
+    },
+    {
+      "path": "/home/jscul/p-vs-np-contact-first/research/READ-WHILE-FOUR-20261204-001/independent/calibration.json",
+      "sha256": "af082d86a4e8fd79e60a01b6883f7f86b242546c1c48a16851fecef7ffd40582"
+    }
+  ],
+  "attacks": [
+    {
+      "id": "fixed-census",
+      "category": "scope_and_authority",
+      "status": "pass",
+      "severity": "high",
+      "claim_at_risk": "An eligible-use result could be confused with a result on every raw reuse or on all growth histories.",
+      "method": "Bind the roster to 100 fixed seeds and 600 births. Reconstruct each use by raw present holder, first determination and use index. Keep zero eligibility distinct from a tested negative geometry or control.",
+      "evidence_paths": [
+        "../preregistration.md",
+        "calibration.json"
+      ],
+      "required_action": "",
+      "contract_change_required": false
+    },
+    {
+      "id": "blind-proposals",
+      "category": "information_leakage",
+      "status": "pass",
+      "severity": "high",
+      "claim_at_risk": "A future support, geometry or intervention could influence which births are accepted or which support is read.",
+      "method": "Preserve the registered every-birth gate and replay sorted held-pair draws against saved seeds. Verify the real prefix digest and both deterministic pruning orders before checking interventions.",
+      "evidence_paths": [
+        "../preregistration.md",
+        "calibration.json"
+      ],
+      "required_action": "",
+      "contract_change_required": false
+    },
+    {
+      "id": "immutable-keys",
+      "category": "split_integrity",
+      "status": "pass",
+      "severity": "high",
+      "claim_at_risk": "Previously inspected growth or duplicate event keys could enter the new score.",
+      "method": "Bind the exact seed-one base, disjoint new seed namespace, and each (history, use, holder) instead of each join. Count the archived control and first-fresh geometry separately.",
+      "evidence_paths": [
+        "../preregistration.md",
+        "calibration.json"
+      ],
+      "required_action": "",
+      "contract_change_required": false
+    },
+    {
+      "id": "same-knot-and-full-witness",
+      "category": "comparator_fairness",
+      "status": "pass",
+      "severity": "high",
+      "claim_at_risk": "The geometry or deletion could be assigned to a different knot; a private zero could erase the counterexamples.",
+      "method": "Intersect only equal case, birth, holder and starting indices. Require all 32 real/private deletions and each whole signed extension before the private join with exclusion afterward. Distinguish finite templates from an unrestricted control search.",
+      "evidence_paths": [
+        "../preregistration.md",
+        "calibration.json"
+      ],
+      "required_action": "",
+      "contract_change_required": false
+    },
+    {
+      "id": "missing-arity-is-not-negative",
+      "category": "artifact_and_checker",
+      "status": "pass",
+      "severity": "high",
+      "claim_at_risk": "A hidden smaller projected bond, a capped fifth-arity search or a producer-only census could change the scientific classification.",
+      "method": "Require direct constrained proper and inhabited projections with every erasure full. A verified short witness rules out exact four; for positive five-place witnesses exclude every smaller support, including unwritten four-place knots. Replay the stored terminal states against every raw law and bind all joins to the actual pre-use archive.",
+      "evidence_paths": [
+        "../preregistration.md",
+        "calibration.json"
+      ],
+      "required_action": "",
+      "contract_change_required": false
+    }
+  ],
+  "required_actions": [
+    "Verify the accepted prefix and eligibility certificates and preserve the separate timing diagnostic denominator.",
+    "Verify both fresh and predecessor archive schema names in the intervention loader. A producer adapter mismatch was relayed during design review."
+  ],
+  "nonclaims": [
+    "The frozen scope conditions on one grown start and one named proposal weighting.",
+    "The existing matched control and five-place fixtures calibrate correctness; their cases are excluded from the new sample.",
+    "The review checks the design. Scientific promotion depends on raw and outcome replay."
+  ]
+}

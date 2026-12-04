@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 764 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**408 current results** and 5 superseded ones, from 765 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 764 epics with their closures
+- [Epics](#epics): all 765 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2128,6 +2128,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-03 | Towers joined by knots on their held tops (`TOWERS-JOINED-20261203-001`) | — | [folder](research/TOWERS-JOINED-20261203-001/) |
 | 2026-12-03 | Ways along and ways across: the number of directions as a count of ways (`WAYS-ACROSS-20261203-001`) | — | [folder](research/WAYS-ACROSS-20261203-001/) |
 | 2026-12-04 | Can a free binding on a separately grown layer depend on a whole lower knot at bond distance four? (`FOUR-FROM-A-GROWN-LAYER-20261204-001`) | — | [folder](research/FOUR-FROM-A-GROWN-LAYER-20261204-001/) |
+| 2026-12-04 | How the determining birth fixed a freely grown holder (`LAST-HOLDER-CHANGE-20261204-001`) | — | [folder](research/LAST-HOLDER-CHANGE-20261204-001/) |
 | 2026-12-04 | Does a free use need an original knot still wholly at bond distance four? (`READ-WHILE-FOUR-20261204-001`) | — | [folder](research/READ-WHILE-FOUR-20261204-001/) |
 | 2026-12-04 | Can free growth complete a second reading, and how far from its lower support does a holder lie? (`READING-AND-SPACING-20261204-001`) | — | [folder](research/READING-AND-SPACING-20261204-001/) |
 | 2026-12-04 | Can a local repair make a second free birth settle the full reading? (`TWO-FREE-BIRTHS-20261204-001`) | — | [folder](research/TWO-FREE-BIRTHS-20261204-001/) |

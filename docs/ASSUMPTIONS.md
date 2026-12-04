@@ -7712,3 +7712,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Use another independently marked qualifying event or a different continuation weighting. Test the unexamined old-only offers if a full count is wanted. Keep the same exact gate, input identities and controlled-use conditions.
 - **History.**
   - 2026-12-04 · The owner requested both directions. The two selection rules, respective scopes and conditional controls were fixed before testing new offers.
+  - 2026-12-04 · The original stream reached its cap. The first-draw alternative selected its 921st seed. All reported follow-up outcomes concern this single conditioned history. A retrospective comparison counted each different nonholder name once between states agreeing on all 27 original distinctions. It measured the two inputs that first required a joint change. [Study and controls](../research/RELEASE-SHARED-27-20261204-001/decision.md).

@@ -1,0 +1,1300 @@
+{
+  "source": "artifacts/FOLLOW-HOLDER-126-20261204-001/FOLLOW-HOLDER-126-20261204-001-E001_next_reading/growth/history.json",
+  "source_sha256": "ca9c0afe2b35a5863daa1f0e220ac8347dcfe18c4c1316b323d3573dcd4e49f5",
+  "gate_code_sha256": "c65a9038f334be8f11f32e128486fcb94f06481f604f0c72603cdc1319490539",
+  "canonical_six_word_check": {
+    "allowed": [
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ],
+    "binding": true,
+    "coexistence": true,
+    "contact": "c",
+    "erasure": "forgetting",
+    "invisible_in_parts": true,
+    "is_knot": true,
+    "loops": [
+      "A",
+      "B"
+    ],
+    "loss_on_erasure": true,
+    "minimum_width": 3,
+    "notes": [],
+    "pairwise_definable": false,
+    "variables": [
+      "A",
+      "B",
+      "c"
+    ]
+  },
+  "old_stage": {
+    "knots": 907,
+    "distinct_names": 356,
+    "gate_pass": true,
+    "total_triples": 7456420,
+    "gate_queries": {
+      "word_scans": 1,
+      "sat_calls": 552
+    },
+    "starting_input_and_holder_projection": {
+      "before_inputs": 644,
+      "after_inputs": 644,
+      "before_signed_rows": 874,
+      "after_signed_rows": 874,
+      "previously_open_inputs": 230,
+      "still_open_inputs": 230,
+      "categories": {
+        "both_still_open": 230,
+        "unique_unchanged": 414
+      },
+      "changed_originals": []
+    }
+  },
+  "roster": {
+    "fresh": 2,
+    "old": 2364,
+    "pair_channels_fresh": 2,
+    "pair_channels_old": 2425,
+    "file": "roster.json.gz",
+    "file_sha256": "a297ba091fa141e152a8ae3d497bb38b769495a34da4240f808f9d48c64ed85e"
+  },
+  "fresh_iff": {
+    "criterion": "A disjoint old pair co-written with both prospective old ports would forbid two mixed words on that pair and the fresh name.",
+    "only_possible_common_old_law_in_this_case": [
+      3,
+      27,
+      28
+    ],
+    "that_law_is_written": false
+  },
+  "fresh": [
+    {
+      "knot": [
+        3,
+        126,
+        356
+      ],
+      "sponsoring_pairs": [
+        [
+          3,
+          126
+        ]
+      ],
+      "fresh_third": true,
+      "gate_pass": true,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7519610,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 106
+      },
+      "port_states": {
+        "before": {
+          "000": "0x780055f5906821dd81b4bf5094d5d29853c910b2d8f4bef1947881ed828ce08ad69cfda6fef5047",
+          "001": "0x10000000000780055f5906821dd81b4bf5094d5d29853c910b2d8f4bef1947881ed828ce08ad69cfda6fef5047",
+          "010": "0x780055f5906821dd81b4bf5094d5d29853c910b2d8f4bef5947881ed828ce08ad69cfda6fef5047",
+          "011": "0x10000000000780055f5906821dd81b4bf5094d5d29853c910b2d8f4bef5947881ed828ce08ad69cfda6fef5047",
+          "100": "0x1020360a1d49157fb06922cd19b6bb1586d93bdec04e35d68869bc03fc83c539435110466f775aaeb1c01bf",
+          "101": "0x1001020360a1d49157fb06922cd19b6bb1586d93bdec04e35d68869bc03fc83c539435110466f775aaeb1c01bf",
+          "110": "0x10e0746b1d691d7fb061aa0d1b96b93d8edb3e6e804941fe8c6bbd877e83d739010190067f675ea63060dfd",
+          "111": "0x10010e0746b1d691d7fb061aa0d1b96b93d8edb3e6e804941fe8c6bbd877e83d739010190067f675ea63060dfd"
+        },
+        "after": {
+          "001": "0x10000000000780055f5906821dd81b4bf5094d5d29853c910b2d8f4bef1947881ed828ce08ad69cfda6fef5047",
+          "010": "0x780055f5906821dd81b4bf5094d5d29853c910b2d8f4bef5947881ed828ce08ad69cfda6fef5047",
+          "011": "0x10000000000780055f5906821dd81b4bf5094d5d29853c910b2d8f4bef5947881ed828ce08ad69cfda6fef5047",
+          "100": "0x1020360a1d49157fb06922cd19b6bb1586d93bdec04e35d68869bc03fc83c539435110466f775aaeb1c01bf",
+          "101": "0x1001020360a1d49157fb06922cd19b6bb1586d93bdec04e35d68869bc03fc83c539435110466f775aaeb1c01bf",
+          "110": "0x10e0746b1d691d7fb061aa0d1b96b93d8edb3e6e804941fe8c6bbd877e83d739010190067f675ea63060dfd"
+        }
+      },
+      "input_changes": {
+        "before_inputs": 644,
+        "after_inputs": 644,
+        "before_signed_rows": 874,
+        "after_signed_rows": 874,
+        "previously_open_inputs": 230,
+        "still_open_inputs": 230,
+        "categories": {
+          "both_still_open": 230,
+          "unique_unchanged": 414
+        },
+        "changed_originals": []
+      },
+      "opposite_126": {
+        "states_hex": [
+          "0x3f80cd648522017de50760ac037c12310dca8358959d00d149a64845e69c17b1f6328778251002affe",
+          "0x3f80cd648522017de50760ac037c12310dca8358959d00d149e64845e69c17b1f6328778251002affe"
+        ],
+        "common_original_hex": "0x2affe",
+        "differ_only_on_126": true
+      }
+    },
+    {
+      "knot": [
+        28,
+        126,
+        356
+      ],
+      "sponsoring_pairs": [
+        [
+          28,
+          126
+        ]
+      ],
+      "fresh_third": true,
+      "gate_pass": true,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7519610,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 112
+      },
+      "port_states": {
+        "before": {
+          "000": "0x700849f5b04021bf00b69f5090c5d0985fca54b2d0d4b6f1847a81ed828cc0aad69cfda6def5047",
+          "001": "0x10000000000700849f5b04021bf00b69f5090c5d0985fca54b2d0d4b6f1847a81ed828cc0aad69cfda6def5047",
+          "010": "0x700849f5b04021bf00b69f5090c5d0985fca54b2d0d4b6f5847a81ed828cc0aad69cfda6def5047",
+          "011": "0x10000000000700849f5b04021bf00b69f5090c5d0985fca54b2d0d4b6f5847a81ed828cc0aad69cfda6def5047",
+          "100": "0x20005046913c146cd6b204fefa560a80b5418254deba204b38556d148a66845e798151176b296b9215002afff",
+          "101": "0x120005046913c146cd6b204fefa560a80b5418254deba204b38556d148a66845e798151176b296b9215002afff",
+          "110": "0x20005046913c146cd6b204fefa560a80b5418254deba204b38556d148e66845e798151176b296b9215002afff",
+          "111": "0x120005046913c146cd6b204fefa560a80b5418254deba204b38556d148e66845e798151176b296b9215002afff"
+        },
+        "after": {
+          "001": "0x10000000000700849f5b04021bf00b69f5090c5d0985fca54b2d0d4b6f1847a81ed828cc0aad69cfda6def5047",
+          "010": "0x700849f5b04021bf00b69f5090c5d0985fca54b2d0d4b6f5847a81ed828cc0aad69cfda6def5047",
+          "011": "0x10000000000700849f5b04021bf00b69f5090c5d0985fca54b2d0d4b6f5847a81ed828cc0aad69cfda6def5047",
+          "100": "0x20005006913c146cd6b204fefa568a8035c18254deba205b38556d140a66845e798151176b296b9215002afff",
+          "101": "0x120005006913c146cd6b204fefa568a8035c18254deba205b38556d140a66845e798151176b296b9215002afff",
+          "110": "0x20005006913c146cd6b204fefa568a8035c18254deba205b38556d140e66845e798151176b296b9215002afff"
+        }
+      },
+      "input_changes": {
+        "before_inputs": 644,
+        "after_inputs": 644,
+        "before_signed_rows": 874,
+        "after_signed_rows": 874,
+        "previously_open_inputs": 230,
+        "still_open_inputs": 230,
+        "categories": {
+          "both_still_open": 230,
+          "unique_unchanged": 414
+        },
+        "changed_originals": []
+      },
+      "opposite_126": {
+        "states_hex": [
+          "0x3f80cd648522017de50760ac037c12310dca8358959d00d149a64845e69c17b1f6328778251002affe",
+          "0x3f80cd648522017de50760ac037c12310dca8358959d00d149e64845e69c17b1f6328778251002affe"
+        ],
+        "common_original_hex": "0x2affe",
+        "differ_only_on_126": true
+      }
+    }
+  ],
+  "old": [
+    {
+      "knot": [
+        0,
+        3,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          3,
+          126
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 2
+      },
+      "rejection": {
+        "triple": [
+          0,
+          10,
+          22
+        ],
+        "written_after": false,
+        "required_missing_word": "000",
+        "before_state_hex": "0x4000420060006080089e43c6e0606ec2501481947d642a052d9452b8817068c6fede20fdc0d8b15dcb9f202",
+        "actual_after_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        8,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          8
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 2
+      },
+      "rejection": {
+        "triple": [
+          0,
+          10,
+          22
+        ],
+        "written_after": false,
+        "required_missing_word": "000",
+        "before_state_hex": "0x4000420060006080089e43c6e0606ec2501481947d642a052d9452b8817068c6fede20fdc0d8b15dcb9f202",
+        "actual_after_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        9,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          9
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 1
+      },
+      "rejection": {
+        "triple": [
+          0,
+          9,
+          33
+        ],
+        "written_after": false,
+        "required_missing_word": "000",
+        "before_state_hex": "0x1030968a16e81422042121800c36db3182e94b9e484ef4d0807291495dee810e5ae130f47e946d4abfc01bc",
+        "actual_after_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        10,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          10
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 1
+      },
+      "rejection": {
+        "triple": [
+          0,
+          9,
+          33
+        ],
+        "written_after": false,
+        "required_missing_word": "000",
+        "before_state_hex": "0x1030968a16e81422042121800c36db3182e94b9e484ef4d0807291495dee810e5ae130f47e946d4abfc01bc",
+        "actual_after_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        13,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          13
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 1
+      },
+      "rejection": {
+        "triple": [
+          0,
+          2,
+          26
+        ],
+        "written_after": false,
+        "required_missing_word": "011",
+        "before_state_hex": "0x41b0010379b4269c4192f59b0e56b8e87be9286f6a826d5958572f48193a8747a8195818d2bc5510d2f440ffc",
+        "actual_after_words": [
+          "000",
+          "001",
+          "010",
+          "101",
+          "110",
+          "111"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        15,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          15
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 1
+      },
+      "rejection": {
+        "triple": [
+          0,
+          2,
+          26
+        ],
+        "written_after": false,
+        "required_missing_word": "011",
+        "before_state_hex": "0x41b0010379b4269c4192f59b0e56b8e87be9286f6a826d5958572f48193a8747a8195818d2bc5510d2f440ffc",
+        "actual_after_words": [
+          "000",
+          "001",
+          "010",
+          "101",
+          "110",
+          "111"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        20,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          20
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 1
+      },
+      "rejection": {
+        "triple": [
+          0,
+          2,
+          26
+        ],
+        "written_after": false,
+        "required_missing_word": "011",
+        "before_state_hex": "0x41b0010379b4269c4192f59b0e56b8e87be9286f6a826d5958572f48193a8747a8195818d2bc5510d2f440ffc",
+        "actual_after_words": [
+          "000",
+          "001",
+          "010",
+          "101",
+          "110",
+          "111"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        21,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          21
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 2
+      },
+      "rejection": {
+        "triple": [
+          0,
+          21,
+          23
+        ],
+        "written_after": false,
+        "required_missing_word": "001",
+        "before_state_hex": "0x3582007102714c8110014f6106421e4b07420ec4c0d2dde5d5c3f50704d535f250efa5e514494a0b9dc84fc8",
+        "actual_after_words": [
+          "000",
+          "010",
+          "011",
+          "100",
+          "101",
+          "111"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        22,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          22
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 2
+      },
+      "rejection": {
+        "triple": [
+          0,
+          10,
+          22
+        ],
+        "written_after": false,
+        "required_missing_word": "000",
+        "before_state_hex": "0x4000420060006080089e43c6e0606ec2501481947d642a052d9452b8817068c6fede20fdc0d8b15dcb9f202",
+        "actual_after_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        24,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          24
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 2
+      },
+      "rejection": {
+        "triple": [
+          0,
+          10,
+          22
+        ],
+        "written_after": false,
+        "required_missing_word": "000",
+        "before_state_hex": "0x4000420060006080089e43c6e0606ec2501481947d642a052d9452b8817068c6fede20fdc0d8b15dcb9f202",
+        "actual_after_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        28,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          28
+        ],
+        [
+          28,
+          126
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 1
+      },
+      "rejection": {
+        "triple": [
+          0,
+          2,
+          26
+        ],
+        "written_after": false,
+        "required_missing_word": "011",
+        "before_state_hex": "0x41b0010379b4269c4192f59b0e56b8e87be9286f6a826d5958572f48193a8747a8195818d2bc5510d2f440ffc",
+        "actual_after_words": [
+          "000",
+          "001",
+          "010",
+          "101",
+          "110",
+          "111"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        32,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          32
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 7
+      },
+      "rejection": {
+        "triple": [
+          2,
+          9,
+          10
+        ],
+        "written_after": false,
+        "required_missing_word": "001",
+        "before_state_hex": "0x8563014059e82323800d8ac1e740d11fc05f579420bdea8827e295b3f6883d7857a5bfc12d91aaae7148bf443",
+        "actual_after_words": [
+          "000",
+          "010",
+          "011",
+          "100",
+          "101",
+          "111"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        38,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          38
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 2
+      },
+      "rejection": {
+        "triple": [
+          0,
+          10,
+          22
+        ],
+        "written_after": false,
+        "required_missing_word": "000",
+        "before_state_hex": "0x4000420060006080089e43c6e0606ec2501481947d642a052d9452b8817068c6fede20fdc0d8b15dcb9f202",
+        "actual_after_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        39,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          39
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 1
+      },
+      "rejection": {
+        "triple": [
+          0,
+          2,
+          26
+        ],
+        "written_after": false,
+        "required_missing_word": "011",
+        "before_state_hex": "0x41b0010379b4269c4192f59b0e56b8e87be9286f6a826d5958572f48193a8747a8195818d2bc5510d2f440ffc",
+        "actual_after_words": [
+          "000",
+          "001",
+          "010",
+          "101",
+          "110",
+          "111"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        48,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          48
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 2
+      },
+      "rejection": {
+        "triple": [
+          0,
+          27,
+          48
+        ],
+        "written_after": false,
+        "required_missing_word": "010",
+        "before_state_hex": "0x6b0a2084637574166bb235ba027bbf703fa8a84742a20b5778566b4c197e83c73a11249cdafc6f0682a440ffc",
+        "actual_after_words": [
+          "000",
+          "001",
+          "011",
+          "100",
+          "110",
+          "111"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        67,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          67
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 7
+      },
+      "rejection": {
+        "triple": [
+          1,
+          7,
+          16
+        ],
+        "written_after": false,
+        "required_missing_word": "011",
+        "before_state_hex": "0x76b0c1300a630cf8208d79c1862416ca85c28cb2aa36dbe45fa9f18784d6f3a307cf24b09669428b9cc97fc0",
+        "actual_after_words": [
+          "000",
+          "001",
+          "010",
+          "101",
+          "110",
+          "111"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        100,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          100
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 3
+      },
+      "rejection": {
+        "triple": [
+          0,
+          10,
+          52
+        ],
+        "written_after": false,
+        "required_missing_word": "001",
+        "before_state_hex": "0x40049a70c182e0904a9e7772e0e144c2512481b47df42a05a79451e8817c6ac5feda25fd8198b15dcb9f202",
+        "actual_after_words": [
+          "000",
+          "010",
+          "011",
+          "100",
+          "101",
+          "111"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        106,
+        126
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          106
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 1
+      },
+      "rejection": {
+        "triple": [
+          0,
+          9,
+          33
+        ],
+        "written_after": false,
+        "required_missing_word": "000",
+        "before_state_hex": "0x1030968a16e81422042121800c36db3182e94b9e484ef4d0807291495dee810e5ae130f47e946d4abfc01bc",
+        "actual_after_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        126,
+        165
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          165
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 1
+      },
+      "rejection": {
+        "triple": [
+          0,
+          2,
+          26
+        ],
+        "written_after": false,
+        "required_missing_word": "011",
+        "before_state_hex": "0x41b0010379b4269c4192f59b0e56b8e87be9286f6a826d5958572f48193a8747a8195818d2bc5510d2f440ffc",
+        "actual_after_words": [
+          "000",
+          "001",
+          "010",
+          "101",
+          "110",
+          "111"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        126,
+        172
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          172
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 2
+      },
+      "rejection": {
+        "triple": [
+          0,
+          10,
+          22
+        ],
+        "written_after": false,
+        "required_missing_word": "000",
+        "before_state_hex": "0x4000420060006080089e43c6e0606ec2501481947d642a052d9452b8817068c6fede20fdc0d8b15dcb9f202",
+        "actual_after_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        126,
+        177
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          177
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 1
+      },
+      "rejection": {
+        "triple": [
+          0,
+          9,
+          33
+        ],
+        "written_after": false,
+        "required_missing_word": "000",
+        "before_state_hex": "0x1030968a16e81422042121800c36db3182e94b9e484ef4d0807291495dee810e5ae130f47e946d4abfc01bc",
+        "actual_after_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        126,
+        234
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          234
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 2
+      },
+      "rejection": {
+        "triple": [
+          0,
+          10,
+          36
+        ],
+        "written_after": false,
+        "required_missing_word": "000",
+        "before_state_hex": "0xd021970a06d8d42a10f523892c67ba31a2b81b9a4046b4d4a8297859d9cf05025ef072c47e9420d9ff803ba",
+        "actual_after_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        126,
+        239
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          239
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 16
+      },
+      "rejection": {
+        "triple": [
+          3,
+          14,
+          153
+        ],
+        "written_after": false,
+        "required_missing_word": "001",
+        "before_state_hex": "0x14004af94c1564b82be1fd994e8f5782d712daf0c225c0e288b7a7ae3b90cb430d81aedb6bda2623fb037",
+        "actual_after_words": [
+          "000",
+          "010",
+          "011",
+          "100",
+          "101",
+          "111"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        126,
+        250
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          250
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 1
+      },
+      "rejection": {
+        "triple": [
+          0,
+          9,
+          33
+        ],
+        "written_after": false,
+        "required_missing_word": "000",
+        "before_state_hex": "0x1030968a16e81422042121800c36db3182e94b9e484ef4d0807291495dee810e5ae130f47e946d4abfc01bc",
+        "actual_after_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        126,
+        272
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          272
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": false,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 20
+      },
+      "rejection": {
+        "triple": [
+          3,
+          103,
+          124
+        ],
+        "written_after": false,
+        "required_missing_word": "000",
+        "before_state_hex": "0x2040b0081a480829d1389a4def987a3d52e3d3f4d0d5c331b383c4f7a6b53823cf8a0fa1ac8bebf3bc12bd017",
+        "actual_after_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "source": "Independent full-stage scanner, then direct projection SAT."
+      }
+    },
+    {
+      "knot": [
+        0,
+        126,
+        309
+      ],
+      "sponsoring_pairs": [
+        [
+          0,
+          309
+        ]
+      ],
+      "fresh_third": false,
+      "gate_pass": true,
+      "checked_against_875_only": true,
+      "exact_gate_triples_in_stage": 7456420,
+      "gate_queries": {
+        "word_scans": 1,
+        "sat_calls": 108
+      },
+      "port_states": {
+        "before": {
+          "000": "0x43d80016c8d22297ded0708ac437c5215094a0354959544d588a64845e61d9530f692977925d000bffe",
+          "001": "0x43d80216c8d22297ded0708ac437c5215094a0354959544d588a64845e61d9530f692977925d000bffe",
+          "010": "0x43d80016c8d22297ded0708ac437c5215094a0354959544d588e64845e61d9530f692977925d000bffe",
+          "011": "0x43d80216c8d22297ded0708ac437c5215094a0354959544d588e64845e61d9530f692977925d000bffe",
+          "100": "0x4043d80016c8d22297fed0718ac437c5215090a0354959544d588a66875e6159530f692967925d000bfff",
+          "101": "0x4043d80216c8d22297fed0398ac437c5215090a0350959544d588a66875e6159530f692967925d000bfff",
+          "110": "0x4043d80016c8d22297fed0398ac437c5215090a0350959544d588e66875e6159530f692967925d000bfff",
+          "111": "0x4043d80216c8d22297fed0398ac437c5215090a0350959544d588e66875e6159530f692967925d000bfff"
+        },
+        "after": {
+          "001": "0x3f93616ec582017de50520fc0a7652115dca035c159500d5a9a24945ef1b17b1f6108778259000bffe",
+          "010": "0x3f93416ec582017de50520fc0a7652115dca035c159500d5a9e24945ef1b17b1f6108778259000bffe",
+          "011": "0x3f93616ec582017de50520fc0a7652115dca035c159500d5a9e24945ef1b17b1f6108778259000bffe",
+          "100": "0x24003f93416ec582017de50530fc0a7652115d8a035c159500d5a8a26955ef1b17b1f6109678259000bfff",
+          "101": "0x24003f93616ec582017de501b0fd0a7652115d8a035c15950095a8a26955ef1b17b1f6109678259000bfff",
+          "110": "0x24003f93416ec582017de501b0fd0a7652115d8a035c15950095a8e26955ef1b17b1f6109678259000bfff"
+        }
+      },
+      "input_changes": {
+        "before_inputs": 644,
+        "after_inputs": 644,
+        "before_signed_rows": 874,
+        "after_signed_rows": 872,
+        "previously_open_inputs": 230,
+        "still_open_inputs": 228,
+        "categories": {
+          "both_still_open": 228,
+          "unique_unchanged": 414,
+          "resolved_to_0": 1,
+          "resolved_to_1": 1
+        },
+        "changed_originals": [
+          {
+            "original_hex": "0x2d87187",
+            "before": [
+              0,
+              1
+            ],
+            "after": [
+              0
+            ]
+          },
+          {
+            "original_hex": "0x5278e78",
+            "before": [
+              0,
+              1
+            ],
+            "after": [
+              1
+            ]
+          }
+        ]
+      },
+      "opposite_126": {
+        "states_hex": [
+          "0xf0004df5b04021ff00b69d5090c5d0d85fc854b2d2f4b7f1956883cf828ce1aad69cfda6def5047",
+          "0xf0004df5b04021ff00b69d5090c5d0d85fc854b2d2f4b7f5956883cf828ce1aad69cfda6def5047"
+        ],
+        "common_original_hex": "0x5ef5047",
+        "differ_only_on_126": true
+      }
+    }
+  ],
+  "old_limit_this_branch": 48,
+  "old_actually_examined": 26,
+  "old_unexamined": 2338,
+  "first_legal_old": [
+    0,
+    126,
+    309
+  ],
+  "first_legal_old_lexicographic_rank": 26
+}

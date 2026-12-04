@@ -422,6 +422,7 @@ evidence: results and their status come from the records each entry links.
 | [A364](#a364--first-controlled-binding-on-one-independently-seeded-layer) | First controlled binding on one independently seeded layer | scaffold | Assumed |
 | [A365](#a365--looking-for-distance-four-at-every-free-use-in-a-finite-sample) | Looking for distance four at every free use in a finite sample | scaffold | Assumed |
 | [A366](#a366--compare-the-last-holder-change-on-the-complete-original-input) | Compare the last holder change on the complete original input | scaffold | Assumed |
+| [A367](#a367--choosing-a-holder-before-opening-its-continuation) | Choosing a holder before opening its continuation | scaffold | Assumed |
 
 ## Entries
 
@@ -7675,3 +7676,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Restrict the original variables to a preselected smaller set, change the cost of changing groups of grown values, or select holders without knowing whether their later free binding succeeded.
 - **History.**
   - 2026-12-04 · The owner requested a replay of the first determining birth, followed by the same question in another history. Source and observation rule for the second case were fixed before the comparison.
+
+### A367 · Choosing a holder before opening its continuation
+
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** On the independently grown 32-knot starting layer, take the first seed and first accepted birth that determines any grown holder on the full 27 original inputs. Break ties by numerical name. Follow a fresh independent offer stream from the sealed stage to the first use or 600 further births. Both streams use the same held-pair weighting with old-third probability 0.9.
+- **Why.** The two earlier determining cases were selected for later controlled use. This prescription admits an unused holder, an input loss, or a binding released by zero original deletions on equal terms. [Frozen design](../research/PROSPECTIVE-HOLDER-20261204-001/preregistration.md).
+- **Rests on it.** A complete original input is counted once regardless of how many grown states realize it. The ranked block of at most 1,000 histories and the one continuation answer a finite case question.
+- **Challenge.** Change the starting layer, offer weighting, tie ordering or continuation seed while continuing to record each first use, including an unmatched control or a use without a release.
+- **History.**
+  - 2026-12-04 · The selection order, independent continuation and finite bounds were fixed before growing the eligible histories.

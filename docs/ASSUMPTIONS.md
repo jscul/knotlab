@@ -7686,4 +7686,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** A complete original input is counted once regardless of how many grown states realize it. The ranked block of at most 1,000 histories and the one continuation answer a finite case question.
 - **Challenge.** Change the starting layer, offer weighting, tie ordering or continuation seed while continuing to record each first use, including an unmatched control or a use without a release.
 - **History.**
+  - 2026-12-04 · After all 18 originally registered controls failed, the same case received one separately specified unthinned private copy per input-removal order. Only the seven-input copy met the original matching conditions. It reproduced all released assignments and admitted additional joint values with the two other names. [Additional comparison](../research/PROSPECTIVE-HOLDER-20261204-001/full_copy_diagnostic.md).
   - 2026-12-04 · The selection order, independent continuation and finite bounds were fixed before growing the eligible histories.

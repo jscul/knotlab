@@ -1,0 +1,2012 @@
+{
+  "schema_version": 1,
+  "prefix_semantics": "base plus births strictly before use; all other raw names forgotten when projecting",
+  "encoding": "word order matches the ascending support; bit i of a full-state hex mask is the value of raw name i",
+  "controls": [
+    {
+      "name": "written",
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "support": [
+        0,
+        1,
+        2
+      ],
+      "allowed": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "erasure_counts": [
+        4,
+        4,
+        4
+      ],
+      "canonical": {
+        "binding": true,
+        "loss_on_erasure": true,
+        "coexistence": true,
+        "is_knot": true
+      }
+    },
+    {
+      "name": "one_shared_name",
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "support": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "allowed": [
+        "0000",
+        "0001",
+        "0010",
+        "0100",
+        "0101",
+        "0110",
+        "0111",
+        "1000",
+        "1001",
+        "1010",
+        "1011",
+        "1101",
+        "1110",
+        "1111"
+      ],
+      "erasure_counts": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "canonical": {
+        "binding": true,
+        "loss_on_erasure": true,
+        "coexistence": true,
+        "is_knot": true
+      }
+    },
+    {
+      "name": "constrained_proper_subset",
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "support": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "allowed": [
+        "0010",
+        "0100",
+        "0101",
+        "0110",
+        "0111",
+        "1000",
+        "1001",
+        "1010",
+        "1011",
+        "1101"
+      ],
+      "erasure_counts": [
+        8,
+        8,
+        6,
+        6
+      ],
+      "canonical": {
+        "binding": true,
+        "loss_on_erasure": false,
+        "coexistence": true,
+        "is_knot": false
+      }
+    }
+  ],
+  "cases": [
+    {
+      "case": "grown228",
+      "history_file": "artifacts/REUSE-GROWN-20261203-001/REUSE-GROWN-20261203-001-E001_free_births/witness_grown.json",
+      "history_sha256": "21a8c7d8882aa33205f4cfe5c750def5518efbac52a4e6cc010717aef84e7751",
+      "prefix_sha256": "c7922c1db627c3c9e5fd5a3847a9af3ae456efbd40ac69032d0aecf40e0ab487",
+      "panel_file": "artifacts/REUSE-GROWN-20261203-001/REUSE-GROWN-20261203-001-E001_free_births/off_catalogue/verified_matches.json",
+      "panel_sha256": "d61a7a1c329286d789aaea8495efc09be523e2758b6174c9a671c84156bd59cc",
+      "using_birth": 228,
+      "prefix_knots": 260,
+      "prefix_names": 108,
+      "holder": 37,
+      "reading_inputs": [
+        4,
+        8,
+        13,
+        14,
+        16
+      ],
+      "opposite_intact_holder_on_same_inputs": "UNSAT",
+      "indispensable_indices": [
+        3,
+        10,
+        22,
+        31,
+        32
+      ],
+      "pairs": [
+        {
+          "member": 0,
+          "direct": false,
+          "written_triples": [],
+          "two_place_rows": {
+            "00": 0,
+            "01": 2,
+            "10": 3,
+            "11": 1
+          },
+          "third_names_checked": 106,
+          "full_triples": 106,
+          "third_name_to_mask_sha256": "faf361badbfd8663687e9f578decc2c836a29eabe315e9c2f3d86af86dbaf9eb",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 3,
+            "full": 2,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            0,
+            1,
+            4,
+            37
+          ],
+          "allowed_words_to_full_state_index": {
+            "0000": 10,
+            "0001": 2,
+            "0010": 4,
+            "0011": 14,
+            "0100": 0,
+            "0101": 6,
+            "0110": 58,
+            "1001": 59,
+            "1010": 7,
+            "1011": 1,
+            "1100": 15,
+            "1101": 5,
+            "1110": 3,
+            "1111": 11
+          },
+          "erased_projection_sizes": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 3,
+          "upper_distance": 3
+        },
+        {
+          "member": 2,
+          "direct": false,
+          "written_triples": [],
+          "two_place_rows": {
+            "00": 4,
+            "01": 1,
+            "10": 0,
+            "11": 5
+          },
+          "third_names_checked": 106,
+          "full_triples": 106,
+          "third_name_to_mask_sha256": "7ade5b0a1dac128e07c5b80b2fdc98429e5ed124af32e8eb46e038a845e7f15c",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 3,
+            "full": 2,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            0,
+            2,
+            4,
+            37
+          ],
+          "allowed_words_to_full_state_index": {
+            "0000": 10,
+            "0001": 2,
+            "0010": 4,
+            "0011": 14,
+            "0100": 0,
+            "0101": 8,
+            "0110": 62,
+            "1001": 63,
+            "1010": 9,
+            "1011": 1,
+            "1100": 15,
+            "1101": 5,
+            "1110": 3,
+            "1111": 11
+          },
+          "erased_projection_sizes": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 3,
+          "upper_distance": 3
+        },
+        {
+          "member": 6,
+          "direct": false,
+          "written_triples": [],
+          "two_place_rows": {
+            "00": 0,
+            "01": 2,
+            "10": 3,
+            "11": 1
+          },
+          "third_names_checked": 106,
+          "full_triples": 106,
+          "third_name_to_mask_sha256": "502d37c7f5fb2556f1b57c9384fca3e48ae233670ed46806ac78cde4f4c476fb",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 2,
+            "full": 1,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            0,
+            2,
+            6,
+            37
+          ],
+          "allowed_words_to_full_state_index": {
+            "0000": 28,
+            "0001": 2,
+            "0010": 4,
+            "0011": 14,
+            "0100": 0,
+            "0101": 8,
+            "0110": 74,
+            "1001": 75,
+            "1010": 9,
+            "1011": 1,
+            "1100": 15,
+            "1101": 5,
+            "1110": 3,
+            "1111": 29
+          },
+          "erased_projection_sizes": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 3,
+          "upper_distance": 3
+        },
+        {
+          "member": 8,
+          "direct": true,
+          "written_triples": [
+            [
+              8,
+              14,
+              37
+            ],
+            [
+              8,
+              15,
+              37
+            ],
+            [
+              8,
+              24,
+              37
+            ]
+          ],
+          "two_place_rows": {
+            "00": 7,
+            "01": 1,
+            "10": 0,
+            "11": 6
+          },
+          "third_names_checked": 106,
+          "full_triples": 103,
+          "third_name_to_mask_sha256": "ffd8c4d0a0f41612dd4f72873cb8ae1edebeec6ed1ad16ad00c078b87f0c1124",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 0,
+            "full": 0,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            8,
+            14,
+            37
+          ],
+          "allowed_words_to_full_state_index": {
+            "001": 1,
+            "010": 7,
+            "011": 2,
+            "100": 3,
+            "101": 6,
+            "110": 0
+          },
+          "erased_projection_sizes": [
+            4,
+            4,
+            4
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 2,
+          "upper_distance": 2
+        },
+        {
+          "member": 9,
+          "direct": false,
+          "written_triples": [],
+          "two_place_rows": {
+            "00": 0,
+            "01": 2,
+            "10": 3,
+            "11": 1
+          },
+          "third_names_checked": 106,
+          "full_triples": 106,
+          "third_name_to_mask_sha256": "11defe268ca2954c2267f1aea5e61c603e5cc065f164399bb74ac4db1136920e",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 4,
+            "full": 3,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            0,
+            4,
+            9,
+            37
+          ],
+          "allowed_words_to_full_state_index": {
+            "0000": 0,
+            "0001": 2,
+            "0010": 24,
+            "0011": 71,
+            "0100": 62,
+            "0110": 4,
+            "0111": 14,
+            "1000": 15,
+            "1001": 5,
+            "1011": 63,
+            "1100": 70,
+            "1101": 25,
+            "1110": 3,
+            "1111": 1
+          },
+          "erased_projection_sizes": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 3,
+          "upper_distance": 3
+        },
+        {
+          "member": 16,
+          "direct": false,
+          "written_triples": [],
+          "two_place_rows": {
+            "00": 0,
+            "01": 2,
+            "10": 3,
+            "11": 1
+          },
+          "third_names_checked": 106,
+          "full_triples": 106,
+          "third_name_to_mask_sha256": "dbe0d671bc2a5ba7714f742a3687c0d6e27eb50466bdfcebd641426fb655d381",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 4,
+            "full": 3,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            0,
+            4,
+            16,
+            37
+          ],
+          "allowed_words_to_full_state_index": {
+            "0000": 0,
+            "0001": 2,
+            "0010": 24,
+            "0011": 26,
+            "0100": 4,
+            "0101": 14,
+            "0110": 58,
+            "1001": 59,
+            "1010": 15,
+            "1011": 5,
+            "1100": 27,
+            "1101": 25,
+            "1110": 3,
+            "1111": 1
+          },
+          "erased_projection_sizes": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 3,
+          "upper_distance": 3
+        },
+        {
+          "member": 17,
+          "direct": false,
+          "written_triples": [],
+          "two_place_rows": {
+            "00": 0,
+            "01": 5,
+            "10": 4,
+            "11": 1
+          },
+          "third_names_checked": 106,
+          "full_triples": 106,
+          "third_name_to_mask_sha256": "1cb81ac47059b7e19b6b723fefee02fd525c745aa3ef50eb0914d3e5daff0694",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 4,
+            "full": 3,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            0,
+            4,
+            17,
+            37
+          ],
+          "allowed_words_to_full_state_index": {
+            "0000": 0,
+            "0001": 6,
+            "0010": 10,
+            "0011": 2,
+            "0100": 16,
+            "0101": 14,
+            "0110": 4,
+            "1001": 5,
+            "1010": 15,
+            "1011": 17,
+            "1100": 3,
+            "1101": 11,
+            "1110": 7,
+            "1111": 1
+          },
+          "erased_projection_sizes": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 3,
+          "upper_distance": 3
+        },
+        {
+          "member": 20,
+          "direct": false,
+          "written_triples": [],
+          "two_place_rows": {
+            "00": 3,
+            "01": 1,
+            "10": 0,
+            "11": 2
+          },
+          "third_names_checked": 106,
+          "full_triples": 106,
+          "third_name_to_mask_sha256": "7db8ba834a1c5941b107ec13df5757941c72550136cb3cc6e5cb05f645c95b0f",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 2,
+            "full": 1,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            0,
+            2,
+            20,
+            37
+          ],
+          "allowed_words_to_full_state_index": {
+            "0000": 4,
+            "0001": 26,
+            "0010": 16,
+            "0011": 2,
+            "0101": 96,
+            "0110": 0,
+            "0111": 8,
+            "1000": 9,
+            "1001": 1,
+            "1010": 97,
+            "1100": 3,
+            "1101": 17,
+            "1110": 27,
+            "1111": 5
+          },
+          "erased_projection_sizes": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 3,
+          "upper_distance": 3
+        },
+        {
+          "member": 21,
+          "direct": false,
+          "written_triples": [],
+          "two_place_rows": {
+            "00": 3,
+            "01": 1,
+            "10": 0,
+            "11": 2
+          },
+          "third_names_checked": 106,
+          "full_triples": 106,
+          "third_name_to_mask_sha256": "8ba7607a9386d34b6fba8f17aeb704a9c8a716365a89b46aaa394f1aad97b387",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 4,
+            "full": 3,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            0,
+            4,
+            21,
+            37
+          ],
+          "allowed_words_to_full_state_index": {
+            "0001": 72,
+            "0010": 0,
+            "0011": 2,
+            "0100": 18,
+            "0101": 20,
+            "0110": 4,
+            "0111": 14,
+            "1000": 15,
+            "1001": 5,
+            "1010": 21,
+            "1011": 19,
+            "1100": 3,
+            "1101": 1,
+            "1110": 73
+          },
+          "erased_projection_sizes": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 3,
+          "upper_distance": 3
+        },
+        {
+          "member": 22,
+          "direct": false,
+          "written_triples": [],
+          "two_place_rows": {
+            "00": 3,
+            "01": 1,
+            "10": 0,
+            "11": 2
+          },
+          "third_names_checked": 106,
+          "full_triples": 106,
+          "third_name_to_mask_sha256": "ea66d99be18226b15fdc4d8f82fd7b5d65ebf4c9fe3c0a4ad39d543632ee2556",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 1,
+            "full": 0,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            0,
+            1,
+            22,
+            37
+          ],
+          "allowed_words_to_full_state_index": {
+            "0000": 16,
+            "0001": 14,
+            "0010": 4,
+            "0011": 2,
+            "0100": 58,
+            "0110": 0,
+            "0111": 6,
+            "1000": 7,
+            "1001": 1,
+            "1011": 59,
+            "1100": 3,
+            "1101": 5,
+            "1110": 15,
+            "1111": 17
+          },
+          "erased_projection_sizes": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 3,
+          "upper_distance": 3
+        },
+        {
+          "member": 24,
+          "direct": true,
+          "written_triples": [
+            [
+              8,
+              24,
+              37
+            ]
+          ],
+          "two_place_rows": {
+            "00": 0,
+            "01": 5,
+            "10": 4,
+            "11": 1
+          },
+          "third_names_checked": 106,
+          "full_triples": 105,
+          "third_name_to_mask_sha256": "d69cf474285bc8d069a83418831be76ff2b983dbf8aa7b3687d911990797ffa7",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 0,
+            "full": 0,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            8,
+            24,
+            37
+          ],
+          "allowed_words_to_full_state_index": {
+            "001": 5,
+            "010": 7,
+            "011": 1,
+            "100": 0,
+            "101": 6,
+            "110": 4
+          },
+          "erased_projection_sizes": [
+            4,
+            4,
+            4
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 2,
+          "upper_distance": 2
+        }
+      ],
+      "lower_knots": [
+        {
+          "index": 3,
+          "members": [
+            2,
+            9,
+            21
+          ],
+          "lower_distances": [
+            3,
+            3,
+            3
+          ],
+          "upper_distances": [
+            3,
+            3,
+            3
+          ],
+          "all_three_finite_beyond_immediate": true
+        },
+        {
+          "index": 10,
+          "members": [
+            0,
+            9,
+            22
+          ],
+          "lower_distances": [
+            3,
+            3,
+            3
+          ],
+          "upper_distances": [
+            3,
+            3,
+            3
+          ],
+          "all_three_finite_beyond_immediate": true
+        },
+        {
+          "index": 22,
+          "members": [
+            8,
+            16,
+            20
+          ],
+          "lower_distances": [
+            2,
+            3,
+            3
+          ],
+          "upper_distances": [
+            2,
+            3,
+            3
+          ],
+          "all_three_finite_beyond_immediate": false
+        },
+        {
+          "index": 31,
+          "members": [
+            6,
+            17,
+            20
+          ],
+          "lower_distances": [
+            3,
+            3,
+            3
+          ],
+          "upper_distances": [
+            3,
+            3,
+            3
+          ],
+          "all_three_finite_beyond_immediate": true
+        },
+        {
+          "index": 32,
+          "members": [
+            8,
+            16,
+            24
+          ],
+          "lower_distances": [
+            2,
+            3,
+            2
+          ],
+          "upper_distances": [
+            2,
+            3,
+            2
+          ],
+          "all_three_finite_beyond_immediate": false
+        }
+      ],
+      "full_state_hex": [
+        "0x31766fcbd073ac80e674698e",
+        "0xfffce8990342f8c537f198b9671",
+        "0xf8570f67d490ae226ffe4c08",
+        "0xfff07a8f0982b6f51dd9001b3f7",
+        "0x100b854077654bba88ae5e64f58",
+        "0xeff47abf889ab4457751a19b0a7",
+        "0x318e8452be6c4b08f277ef40d2a",
+        "0xce717bad4193b4f70d8810bf2d5",
+        "0x218e8550be6c5b0ae276ffc002c",
+        "0xde717aaf4193a4f51d89003ffd3",
+        "0x198a8550fd2d6bf998a65e65d40",
+        "0xe6757aaf02d294066759a19a2bf",
+        "0x188a8550f56d49cbe226ffe4004",
+        "0xe7757aaf0a92b6341dd9001bffb",
+        "0x298aa501fc767d4a023a7bc06f0",
+        "0xd6755afe038982b5fdc5843f90f",
+        "0x298aa501fc767f4a003a7bc07f0",
+        "0xd6755afe038980b5ffc5843f80f",
+        "0x74bb40528b63d4c14d911cdef8",
+        "0xf8b44bfad749c2b3eb26ee32107",
+        "0x74b38552294bd4d36f19189ef8",
+        "0xf8b4c7aadd6b42b2c90e6e76107",
+        "0x5ca72a7dc9e3768469aefc25c0",
+        "0xfa358d582361c897b965103da3f",
+        "0x15c97aa7f1bb227d1889063ffc0",
+        "0xea3685580e44dd82e776f9c003f",
+        "0x508d6fa6b1ab41b05a4de67ec0a",
+        "0xaf7290594e54be4fa5b219813f5",
+        "0x588d8526b54f4990d86fe674d2a",
+        "0xa7727ad94ab0b66f2790198b2d5",
+        "0x5c8d1ea791bba47d11d9029ffe0",
+        "0xa372e1586e445b82ee26fd6001f",
+        "0x4c8e61a3dc0f7be8479befc2140",
+        "0xb3719e5c23f08417b864103debf",
+        "0xc8e62b7dcbf2778f9226747986",
+        "0xf3719d482340d88706dd98b8679",
+        "0x2c8e6bb1906e52cae354ffca004",
+        "0xd371944e6f91ad351cab0035ffb",
+        "0x2c866fa9d0ef26d2c908ffce004",
+        "0xd37990562f10d92d36f70031ffb",
+        "0x2c866fb9906e52c2e354ffca004",
+        "0xd37990466f91ad3d1cab0035ffb",
+        "0x2c966fa9d0ef26d2c908ffce004",
+        "0xd36990562f10d92d36f70031ffb",
+        "0x2c926ba1f0ef37c20a08ffca440",
+        "0xd36d945e0f10c83df5f70035bbf",
+        "0x2cb26fa1f0ef27d2c808ffce004",
+        "0xd34d905e0f10d82d37f70031ffb",
+        "0x2cb26ba1f0ef37c20a08ffca440",
+        "0xd34d945e0f10c83df5f70035bbf",
+        "0xacb26fa1f0ef27d2c808ffce004",
+        "0x534d905e0f10d82d37f70031ffb",
+        "0xacb26ba1f0ef37c20a08ffca440",
+        "0x534d945e0f10c83df5f70035bbf",
+        "0xa4b46f23b2fd4122425de7de00e",
+        "0x5b4b90dc4d02beddbda21821ff1",
+        "0xacb46fa3b0ef41e2425de7de006",
+        "0x534b905c4f10be1dbda21821ff9",
+        "0x9c257fa711af24e85cc9003ff52",
+        "0x63da8058ee50db17a336ffc00ad",
+        "0x9e2d5ab210bb2134b9f5074f9c0",
+        "0x61d2a54def44decb460af8b063f",
+        "0xb627c8021eb9cb14f97d27409be",
+        "0x49d837fde14634eb0682d8bf641",
+        "0xc52deb9f503b79e06f824fff004",
+        "0x3ad21460afc4861f907db000ffb",
+        "0x9735184d32358c1d355d119dabc",
+        "0x68cae7b2cdca73e2caa2ee62543",
+        "0x97351c4532348c4d745c119debc",
+        "0x68cae3bacdcb73b28ba3ee62143",
+        "0x8c35d0ec4d3b167cfd0f0037197",
+        "0x73ca2f13b2c4e98302f0ffc8e68",
+        "0x8c2d5af7438cb0a57ec1843fe4a",
+        "0x73d2a508bc734f5a813e7bc01b5",
+        "0x9d235eed529ea46d15d8118fad4",
+        "0x62dca112ad615b92ea27ee7052b",
+        "0x9d215aed5293346d159a10bf2d5",
+        "0x62dea512ad6ccb92ea65ef40d2a",
+        "0x9d237fadf4ef26d2c8087fce004",
+        "0x62dc80520b10d92d37f78031ffb",
+        "0x9d277fafb0ff2652c84877ce884",
+        "0x62d880504f00d9ad37b7883177b",
+        "0x9d277eaf90bb277419d9074f9c0",
+        "0x62d881506f44d88be626f8b063f",
+        "0x9d23f6ad4cbb266c1d8a10279d7",
+        "0x62dc0952b344d993e275efd8628",
+        "0x9d21f6af48ba266c5dc8003f9d7",
+        "0x62de0950b745d993a237ffc0628",
+        "0x9d2d7eff438ca0a57fc1853fa0e",
+        "0x62d28100bc735f5a803e7ac05f1",
+        "0x97693a572294bd0536f19189ef8",
+        "0x6896c5a8dd6b42fac90e6e76107",
+        "0x85c8b2a2ec9a37624a9aee425c3",
+        "0x7a374d5d1365c89db56511bda3c",
+        "0xa9c8b2a3fc0a37e2421aeec25c0",
+        "0x56374d5c03f5c81dbde5113da3f",
+        "0xb9601fb571b624c17e40f0bfe04",
+        "0x469fe04a8e49db3e81bf0f401fb",
+        "0xb8254fbe11af40f1fd45c43f907",
+        "0x47dab041ee50bf0e02ba3bc06f8",
+        "0xb8254fee93edc0b34b4de43e80f",
+        "0x47dab0116c123f4cb4b21bc17f0",
+        "0xb8244fff11ffc4b36f40e0bf007",
+        "0x47dbb000ee003b4c90bf1f40ff8"
+      ],
+      "projection_sat_queries": 64,
+      "seconds_including_canonical_cli": 0.394,
+      "post_registered_reading_sensitivity": {
+        "source_file": "artifacts/REUSE-GROWN-20261203-001/REUSE-GROWN-20261203-001-E001_free_births/off_catalogue/grown228_all_minimal.json",
+        "source_sha256": "7f53609e7490b5b0a55f633a377074d2d9bb909df76674dab96c77b73528cf2c",
+        "all_inclusion_minimal_readings": 217,
+        "measured_wholly_distant_ids": [
+          3,
+          10,
+          31
+        ],
+        "readings_needing_each_distant_id": {
+          "3": 206,
+          "10": 207,
+          "31": 153
+        },
+        "readings_needing_any_measured_distant_id": 214,
+        "readings_without_measured_distant_id_and_with_unmeasured_necessity": 2,
+        "readings_needing_no_starting_knot": 1,
+        "possible_count_using_only_primary_distances": [
+          214,
+          216
+        ],
+        "additional_pairs": [
+          {
+            "member": 25,
+            "direct": false,
+            "written_triples": [],
+            "two_place_rows": {
+              "00": 0,
+              "01": 2,
+              "10": 3,
+              "11": 1
+            },
+            "third_names_checked": 106,
+            "full_triples": 106,
+            "third_name_to_mask_sha256": "e390f8f8ae2cc98f6d7e5d33317950b442f55ceded3481bcbc926f3d9f3d7544",
+            "quartet_search": {
+              "ordering": "ascending two extra names, stop at first bond",
+              "constrained_proper_subset_skipped": 0,
+              "projected": 8,
+              "full": 7,
+              "nonfull_failed_erasure": 0
+            },
+            "bond": [
+              0,
+              8,
+              25,
+              37
+            ],
+            "allowed_words_to_full_state_index": {
+              "0000": 8,
+              "0001": 6,
+              "0010": 14,
+              "0011": 1,
+              "0100": 4,
+              "0110": 3,
+              "0111": 46,
+              "1000": 47,
+              "1001": 2,
+              "1011": 5,
+              "1100": 0,
+              "1101": 15,
+              "1110": 7,
+              "1111": 9
+            },
+            "erased_projection_sizes": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            },
+            "lower_distance": 3,
+            "upper_distance": 3
+          }
+        ],
+        "additional_lower_knots": [
+          {
+            "index": 29,
+            "members": [
+              6,
+              16,
+              25
+            ],
+            "lower_distances": [
+              3,
+              3,
+              3
+            ],
+            "upper_distances": [
+              3,
+              3,
+              3
+            ],
+            "all_three_finite_beyond_immediate": true
+          }
+        ],
+        "additional_full_state_hex": [
+          "0x1aef619bb6b51d89003f1d7",
+          "0xffffe5109e64494ae276ffc0e28",
+          "0x1081abf0992b4243fd1003befb",
+          "0xfef7e540f66d4bdbc02effc4104",
+          "0x50812bf0996b6341dd9001bffa",
+          "0xfaf7ed40f66949cbe226ffe4005",
+          "0x87481a572294bf0536f19189ef8",
+          "0x78b7e5a8dd6b40fac90e6e76107",
+          "0x87491a572294bd1db4f1118def8",
+          "0x78b6e5a8dd6b42e24b0eee72107",
+          "0xa7411e44bfb0871f907d3000ff9",
+          "0x58bee1bb404f78e06f82cfff006",
+          "0xb6254e7e93a5c3bdfd65843f90f",
+          "0x49dab1816c5a3c42029a7bc06f0",
+          "0xb6274e2e90bb435ec15c77ce884",
+          "0x49d8b1d16f44bca13ea3883177b",
+          "0xb6234a2476f9433db03f1744dd8",
+          "0x49dcb5db8906bcc24fc0e8bb227",
+          "0xf76081402b00fb8f06cd98b8679",
+          "0x89f7ebfd4ff0470f9326747986",
+          "0xe764aeef02d0d60e6759a19a2bf",
+          "0x189b5110fd2f29f198a65e65d40",
+          "0xe7648eff03f8d40e674581bf02f",
+          "0x189b7100fc072bf198ba7e40fd0",
+          "0xcf6c4efb1102f1eb03c1cabf640",
+          "0x3093b104eefd0e14fc3e35409bf",
+          "0xdf6d5af751b3a57f0199029ffc0",
+          "0x2092a508ae4c5a80fe66fd6003f",
+          "0xdc695bf3610f11e9e686cdbf007",
+          "0x2396a40c9ef0ee1619793240ff8",
+          "0xdd619042ee081b6cd0bf0f401fb",
+          "0x229e6fbd11f7e4932f40f0bfe04",
+          "0xdd6dd193402f39b06f824fff006",
+          "0x22922e6cbfd0c64f907db000ff9",
+          "0xdd6d5bb711af60b30bc142bfe40",
+          "0x2292a448ee509f4cf43ebd401bf",
+          "0xdd6d5bb791af60b30bc142bfe40",
+          "0x2292a4486e509f4cf43ebd401bf",
+          "0xdd6b7ab7f0bba47f0099038ffc0",
+          "0x229485480f445b80ff66fc7003f",
+          "0x58276fa7b0ef40e2425de7de006",
+          "0xa7d890584f10bf1dbda21821ff9",
+          "0x1c237fad7097a47f0598118fad4",
+          "0xe3dc80528f685b80fa67ee7052b",
+          "0x16331f6d32b5841f315c119dabc",
+          "0xe9cce092cd4a7be0cea3ee62543",
+          "0xd8a27affc8e7bea039befc2140",
+          "0xf275d85003718415fc64103debf"
+        ],
+        "readings_initially_unresolved": [
+          {
+            "support": [
+              6,
+              8,
+              11,
+              14,
+              16,
+              17,
+              21,
+              22,
+              26
+            ],
+            "needed_start": [
+              7,
+              18,
+              20,
+              29
+            ],
+            "confirmed_distant_ids": [
+              29
+            ]
+          },
+          {
+            "support": [
+              0,
+              6,
+              8,
+              14,
+              16,
+              17,
+              19,
+              21,
+              22,
+              26
+            ],
+            "needed_start": [
+              5,
+              7,
+              18,
+              20,
+              29
+            ],
+            "confirmed_distant_ids": [
+              29
+            ]
+          }
+        ],
+        "final_possible_count": [
+          216,
+          216
+        ]
+      }
+    },
+    {
+      "case": "plain86",
+      "history_file": "artifacts/REUSE-GROWN-20261203-001/REUSE-GROWN-20261203-001-E001_free_births/witness_plain.json",
+      "history_sha256": "e9c614f74865ed0e38a9f87224511689edd00faa17ce085aa7c62cadcd923665",
+      "prefix_sha256": "85e3c1af0802f0667ba92757607133c6f067de846d1204db4cbedc16a953978b",
+      "panel_file": "artifacts/REUSE-GROWN-20261203-001/REUSE-GROWN-20261203-001-E001_free_births/off_catalogue/verified_matches.json",
+      "panel_sha256": "d61a7a1c329286d789aaea8495efc09be523e2758b6174c9a671c84156bd59cc",
+      "using_birth": 86,
+      "prefix_knots": 121,
+      "prefix_names": 50,
+      "holder": 27,
+      "reading_inputs": [
+        1,
+        15,
+        16,
+        17,
+        23,
+        24
+      ],
+      "opposite_intact_holder_on_same_inputs": "UNSAT",
+      "indispensable_indices": [
+        14,
+        17
+      ],
+      "pairs": [
+        {
+          "member": 8,
+          "direct": true,
+          "written_triples": [
+            [
+              8,
+              23,
+              27
+            ],
+            [
+              8,
+              24,
+              27
+            ]
+          ],
+          "two_place_rows": {
+            "00": 0,
+            "01": 2,
+            "10": 3,
+            "11": 1
+          },
+          "third_names_checked": 48,
+          "full_triples": 46,
+          "third_name_to_mask_sha256": "7741436932c4b052f02bb6ef6416f69f82f206a4a1a23300f55db2a036ff1d08",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 0,
+            "full": 0,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            8,
+            23,
+            27
+          ],
+          "allowed_words_to_full_state_index": {
+            "001": 2,
+            "010": 0,
+            "011": 5,
+            "100": 4,
+            "101": 1,
+            "110": 3
+          },
+          "erased_projection_sizes": [
+            4,
+            4,
+            4
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 2,
+          "upper_distance": 2
+        },
+        {
+          "member": 17,
+          "direct": false,
+          "written_triples": [],
+          "two_place_rows": {
+            "00": 3,
+            "01": 1,
+            "10": 0,
+            "11": 2
+          },
+          "third_names_checked": 48,
+          "full_triples": 48,
+          "third_name_to_mask_sha256": "d188a0afe111882964fb0786a849fe35d3e720aaec7f035da2b65a667c390790",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 48,
+            "full": 47,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            1,
+            2,
+            17,
+            27
+          ],
+          "allowed_words_to_full_state_index": {
+            "0000": 20,
+            "0001": 16,
+            "0010": 12,
+            "0011": 26,
+            "0100": 3,
+            "0101": 1,
+            "0111": 9,
+            "1000": 8,
+            "1010": 0,
+            "1011": 2,
+            "1100": 27,
+            "1101": 13,
+            "1110": 17,
+            "1111": 21
+          },
+          "erased_projection_sizes": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 3,
+          "upper_distance": 3
+        },
+        {
+          "member": 24,
+          "direct": true,
+          "written_triples": [
+            [
+              4,
+              24,
+              27
+            ],
+            [
+              8,
+              24,
+              27
+            ],
+            [
+              15,
+              24,
+              27
+            ]
+          ],
+          "two_place_rows": {
+            "00": 3,
+            "01": 1,
+            "10": 0,
+            "11": 2
+          },
+          "third_names_checked": 48,
+          "full_triples": 45,
+          "third_name_to_mask_sha256": "6778945494c0ddd7611219f55e6e57057e3c90ff07363397765a162385fc6ecb",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 0,
+            "full": 0,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            4,
+            24,
+            27
+          ],
+          "allowed_words_to_full_state_index": {
+            "001": 1,
+            "010": 7,
+            "011": 2,
+            "100": 3,
+            "101": 6,
+            "110": 0
+          },
+          "erased_projection_sizes": [
+            4,
+            4,
+            4
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 2,
+          "upper_distance": 2
+        },
+        {
+          "member": 26,
+          "direct": true,
+          "written_triples": [
+            [
+              16,
+              26,
+              27
+            ]
+          ],
+          "two_place_rows": {
+            "00": 0,
+            "01": 2,
+            "10": 3,
+            "11": 1
+          },
+          "third_names_checked": 48,
+          "full_triples": 47,
+          "third_name_to_mask_sha256": "88aec03ed91613673b2fe1a43b7a4ac0ad7b1f232e6f24e5657ee018d8d8823e",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 0,
+            "full": 0,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            16,
+            26,
+            27
+          ],
+          "allowed_words_to_full_state_index": {
+            "001": 6,
+            "010": 3,
+            "011": 1,
+            "100": 0,
+            "101": 2,
+            "110": 7
+          },
+          "erased_projection_sizes": [
+            4,
+            4,
+            4
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 2,
+          "upper_distance": 2
+        }
+      ],
+      "lower_knots": [
+        {
+          "index": 14,
+          "members": [
+            8,
+            17,
+            26
+          ],
+          "lower_distances": [
+            2,
+            3,
+            2
+          ],
+          "upper_distances": [
+            2,
+            3,
+            2
+          ],
+          "all_three_finite_beyond_immediate": false
+        },
+        {
+          "index": 17,
+          "members": [
+            8,
+            17,
+            24
+          ],
+          "lower_distances": [
+            2,
+            3,
+            2
+          ],
+          "upper_distances": [
+            2,
+            3,
+            2
+          ],
+          "all_three_finite_beyond_immediate": false
+        }
+      ],
+      "full_state_hex": [
+        "0xb4a3bf823a",
+        "0x3ff4b5c407dc5",
+        "0x201ce89037ac2",
+        "0x1fe3176fc853d",
+        "0x201ce8003fbd2",
+        "0x1fe317ffc042d",
+        "0x49ce0802ffda",
+        "0x3b631f7fd0025",
+        "0x241ce81017fc2",
+        "0x1be317efe803d",
+        "0x241ce81837ac2",
+        "0x1be317e7c853d",
+        "0x261e0e3f7a421",
+        "0x19e1f1c085bde",
+        "0x2497077f6cc81",
+        "0x1b68f8809337e",
+        "0x249717ffc1ca1",
+        "0x1b68e8003e35e",
+        "0x249707ffc1ca1",
+        "0x1b68f8003e35e",
+        "0x21574f7fd0020",
+        "0x1ea8b0802ffdf",
+        "0x25770fffc0020",
+        "0x1a88f0003ffdf",
+        "0x21f6073ffa020",
+        "0x1e09f8c005fdf",
+        "0x25f717efe8028",
+        "0x1a08e81017fd7",
+        "0x25f3177fc802c",
+        "0x1a0ce88037fd3",
+        "0x25f317efe802c",
+        "0x1a0ce81017fd3",
+        "0x5e3176fc813c",
+        "0x3a1ce89037ec3",
+        "0x7e317e7c853c",
+        "0x381ce81837ac3",
+        "0x7a3177fe8428",
+        "0x385ce88017bd7",
+        "0x6a195c00dfdc",
+        "0x395e6a3ff2023",
+        "0x6a195802defc",
+        "0x395e6a7fd2103",
+        "0x68195c00dfdc",
+        "0x397e6a3ff2023",
+        "0x601dc400dfde",
+        "0x39fe23bff2021",
+        "0xe01dc400dfde",
+        "0x31fe23bff2021",
+        "0xe09d4802defe",
+        "0x31f62b7fd2101",
+        "0x1a08dc001f7fe",
+        "0x25f723ffe0801",
+        "0x1e09d4802dffe",
+        "0x21f62b7fd2001"
+      ],
+      "projection_sat_queries": 33,
+      "seconds_including_canonical_cli": 0.1362,
+      "post_registered_reading_sensitivity": {
+        "source_file": "artifacts/REUSE-GROWN-20261203-001/REUSE-GROWN-20261203-001-E001_free_births/off_catalogue/plain86_all_minimal.json",
+        "source_sha256": "e8b7d8adfbba172abde1e16fbde09a7d9674f447b611c2511faae8b7ef784e6c",
+        "all_inclusion_minimal_readings": 2,
+        "measured_wholly_distant_ids": [],
+        "readings_needing_each_distant_id": {},
+        "readings_needing_any_measured_distant_id": 0,
+        "readings_without_measured_distant_id_and_with_unmeasured_necessity": 0,
+        "readings_needing_no_starting_knot": 0,
+        "possible_count_using_only_primary_distances": [
+          0,
+          0
+        ],
+        "additional_pairs": [],
+        "additional_lower_knots": [],
+        "additional_full_state_hex": [],
+        "readings_initially_unresolved": [],
+        "final_possible_count": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "case": "plain268",
+      "history_file": "artifacts/REUSE-GROWN-20261203-001/REUSE-GROWN-20261203-001-E001_free_births/witness_alternate_weight.json",
+      "history_sha256": "22378ceb2e567667b0a1568395653b337e24543792bd334e28df4badf0fe4200",
+      "prefix_sha256": "8e6fb77f1165d362650a934679e65f017233f34297bafe0f427de518437703cb",
+      "panel_file": "artifacts/REUSE-GROWN-20261203-001/REUSE-GROWN-20261203-001-E001_free_births/alternate_weight/h1227_ascending.json",
+      "panel_sha256": "f6c795778e497c480e8941660294d455636c368d8f09302ed8b873ef5ca46eda",
+      "using_birth": 268,
+      "prefix_knots": 303,
+      "prefix_names": 170,
+      "holder": 33,
+      "reading_inputs": [
+        8,
+        10,
+        15,
+        18,
+        21,
+        23,
+        24,
+        26
+      ],
+      "opposite_intact_holder_on_same_inputs": "UNSAT",
+      "indispensable_indices": [
+        16
+      ],
+      "pairs": [
+        {
+          "member": 7,
+          "direct": false,
+          "written_triples": [],
+          "two_place_rows": {
+            "00": 0,
+            "01": 2,
+            "10": 3,
+            "11": 1
+          },
+          "third_names_checked": 168,
+          "full_triples": 168,
+          "third_name_to_mask_sha256": "e0ecd7468553372a63179205c6e93ad5d4f3dc454e5a63899288c8955d446a53",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 506,
+            "full": 505,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            3,
+            7,
+            12,
+            33
+          ],
+          "allowed_words_to_full_state_index": {
+            "0000": 44,
+            "0001": 9,
+            "0010": 0,
+            "0011": 18,
+            "0101": 17,
+            "0110": 3,
+            "0111": 12,
+            "1000": 13,
+            "1001": 2,
+            "1010": 16,
+            "1100": 19,
+            "1101": 1,
+            "1110": 8,
+            "1111": 45
+          },
+          "erased_projection_sizes": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 3,
+          "upper_distance": 3
+        },
+        {
+          "member": 16,
+          "direct": false,
+          "written_triples": [],
+          "two_place_rows": {
+            "00": 3,
+            "01": 1,
+            "10": 0,
+            "11": 2
+          },
+          "third_names_checked": 168,
+          "full_triples": 168,
+          "third_name_to_mask_sha256": "24414e9caef57d983a984eeaee37c9d5eb9a6c263515272ace6d8a7688087a01",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 225,
+            "full": 224,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            1,
+            16,
+            33,
+            61
+          ],
+          "allowed_words_to_full_state_index": {
+            "0000": 71,
+            "0001": 4,
+            "0010": 45,
+            "0011": 6,
+            "0100": 0,
+            "0101": 145,
+            "0110": 2,
+            "1001": 3,
+            "1010": 144,
+            "1011": 1,
+            "1100": 7,
+            "1101": 44,
+            "1110": 5,
+            "1111": 70
+          },
+          "erased_projection_sizes": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 3,
+          "upper_distance": 3
+        },
+        {
+          "member": 26,
+          "direct": true,
+          "written_triples": [
+            [
+              8,
+              26,
+              33
+            ],
+            [
+              12,
+              26,
+              33
+            ],
+            [
+              26,
+              33,
+              66
+            ]
+          ],
+          "two_place_rows": {
+            "00": 7,
+            "01": 1,
+            "10": 0,
+            "11": 6
+          },
+          "third_names_checked": 168,
+          "full_triples": 165,
+          "third_name_to_mask_sha256": "4ec769f03a42a48d7acd0ddbf4592cba6baee4fbb607e60f9368b10a41cc2eab",
+          "quartet_search": {
+            "ordering": "ascending two extra names, stop at first bond",
+            "constrained_proper_subset_skipped": 0,
+            "projected": 0,
+            "full": 0,
+            "nonfull_failed_erasure": 0
+          },
+          "bond": [
+            8,
+            26,
+            33
+          ],
+          "allowed_words_to_full_state_index": {
+            "001": 1,
+            "010": 4,
+            "011": 6,
+            "100": 7,
+            "101": 5,
+            "110": 0
+          },
+          "erased_projection_sizes": [
+            4,
+            4,
+            4
+          ],
+          "canonical": {
+            "binding": true,
+            "loss_on_erasure": true,
+            "coexistence": true,
+            "is_knot": true
+          },
+          "lower_distance": 2,
+          "upper_distance": 2
+        }
+      ],
+      "lower_knots": [
+        {
+          "index": 16,
+          "members": [
+            7,
+            16,
+            26
+          ],
+          "lower_distances": [
+            3,
+            3,
+            2
+          ],
+          "upper_distances": [
+            3,
+            3,
+            2
+          ],
+          "all_three_finite_beyond_immediate": false
+        }
+      ],
+      "full_state_hex": [
+        "0x2018084ba15d071828c6628068beed5545",
+        "0x3ffffffffdfe7f7b45ea2f8e7d7399d7f974112aaba",
+        "0xe19250e8289e2de44ef2fca973c26d903ae2d",
+        "0x3fffff1e6daf17d761d21bb10d03568c3d926fc51d2",
+        "0x10000e10250fc0aba29e1499006263181d5f3af604",
+        "0x3effff1efdaf03f545d61eb66ff9d9ce7e2a0c509fb",
+        "0x14000e10250bc0e9b69e3ebb90ebc2122e3e3ec61c",
+        "0x3ebfff1efdaf43f164961c1446f143dedd1c1c139e3",
+        "0x14010e14a50be0aff6b63e879d782733f5fc02beac",
+        "0x3ebfef1eb5af41f500949c1786287d8cc0a03fd4153",
+        "0x94010e14a50fe0ade6b27ce79ff80737f7d902aeac",
+        "0x36bfef1eb5af01f52194d83186007f8c80826fd5153",
+        "0x84119a18a1163a491673beefcb9a9e673ae8035ff4",
+        "0x37bee65e75ee9c5b6e98c411034656198c517fca00b",
+        "0x83119a15a9163ad95273eeff8f1a9f77134903ee9c",
+        "0x37cee65ea56e9c526ad8c110070e56088ecb6fc1163",
+        "0x83119a15a9163adb5272eedf8f1a9f77115803ff5c",
+        "0x37cee65ea56e9c524ad8d112070e56088eea7fc00a3",
+        "0xb009a0889143adbf5776e479a9bdeb36ea2671276",
+        "0x3f4ff65f776ebc5240a8891b86564214c915d98ed89",
+        "0x2b019a108994309af3752e5e8f188f3307fa4bea2e",
+        "0x3d4fe65ef766bcf650c8ad1a170e770ccf805b415d1",
+        "0x2b019a108994309af3752e5e8f188f3317fa4bea2e",
+        "0x3d4fe65ef766bcf650c8ad1a170e770cce805b415d1",
+        "0x2b019a108d94309af3652e5e8f188b3397fa03ee2f",
+        "0x3d4fe65ef726bcf650c9ad1a170e774cc6805fc11d0",
+        "0x2b019a148d94309af3652c5e8f182b3397fa03ee2f",
+        "0x3d4fe65eb726bcf650c9ad3a170e7d4cc6805fc11d0",
+        "0x1280896108d1c1adab0cd463c291c6e6958eec11764",
+        "0x2d7f769ef72e3e5254f32b9c3d6e39196a7113ee89b",
+        "0x12828b6148d1c1bd8d0cd463c2d107c69d0c7c11f60",
+        "0x2d7d749eb72e3e4272f32b9c3d2ef83962f383ee09f",
+        "0x28a9b6108d9c1bdcf4cc4436691834394ad6c30a6a",
+        "0x3d75649ef7263e4230b33bbc996e7cbc6b5293cf595",
+        "0x28a9b6108d1c1b5ef4cc4436691d3c795896c11b62",
+        "0x3d75649ef72e3e4a10b33bbc996e2c386a7693ee49d",
+        "0x28a996208d1c1b5cf4c44476eb9d9c334aa2c50b7a",
+        "0x3d75669df72e3e4a30b3bbb89146263ccb55d3af485",
+        "0x28a89620999c1a6af4c5461e2a94feb348a6ed1166",
+        "0x3d75769df6663e5950b3ab9e1d56b014cb75912ee99",
+        "0x28a9d220999c3a68f5c12d3e6894b0930aa6ef484a",
+        "0x3d7562ddf6663c5970a3ed2c1976b4f6cf55910b7b5",
+        "0x30a8d62299adb268f5c16f3638f1d6937a8fee00a6",
+        "0x3cf5729dd66524d970a3e90c9c70e296c857011ff59",
+        "0x30a8f62399ada268d5c16f3e28f0d7d348cfed0106",
+        "0x3cf5709dc66525d972a3e90c1d70f282cb73012fef9",
+        "0x3890f02798e9b06c5c61ff0478b17685e105fc01de",
+        "0x3c76f0fd867164f93a39e00fb874e897a1efa03fe21",
+        "0x38b0f22798ccb32ec865d5046f307d6dd1c1c13be2",
+        "0x3c74f0dd867334cd1379a2afb90cf82922e3e3ec41d",
+        "0xb8b1fa2f99cc9378c86ad56cef109c6ff2d1412bea",
+        "0x3474e05d066336c8737952a9310ef63900d2ebed415",
+        "0xb8b1fe3d99cc93b8ca6ac46fef189d7ff6d143aa2a",
+        "0x3474e01c266336c4735953b9010e76280092ebc55d5",
+        "0xb8b1fe3d99cc93b8ca6ac46fef189d7fe6d143aaaa",
+        "0x3474e01c266336c4735953b9010e76280192ebc5555",
+        "0xa8b1fe39995c1b9eda68c467ff1dbd6778a0c11b72",
+        "0x3574e01c666a3e46125973b9800e24298875f3ee48d",
+        "0xa8b1fe3999541b9edb6ac467ff1dbd6f38a043dbf2",
+        "0x3574e01c666abe46124953b9800e24290c75fbc240d",
+        "0xa8b0de2999541adcfd63c463ff1db63e2ea06702fe",
+        "0x3574f21d666abe523029c3b9c00e249c1d15f98fd01",
+        "0xa8b0de2999141addf463c463ff1cb63c6ea02706fe",
+        "0x3574f21d666ebe5220b9c3b9c00e349c3915fd8f901",
+        "0xa8a0de29991c1a5df4634662bf9d962e6ea225037e",
+        "0x3575f21d666e3e5a20b9cb99d406269d1915ddafc81",
+        "0x1a8a04c2a8d1d307dff634662beffc21a7eaa2e92b6",
+        "0x2575fb3d572e2cf82009cb99d41003de58155d16d49",
+        "0x1a8a04c2a8d1d307dff634662beefc21a7eaa2e92b6",
+        "0x2575fb3d572e2cf82009cb99d41103de58155d16d49",
+        "0x1a0a8642a8d9d2078cf6347782eeac2424eebed2326",
+        "0x25f579bd57262df87309cb887d1153dbdb11412dcd9",
+        "0x1f2a96c12ad8de03eca6a535c2ffa8f43d55940bfa4",
+        "0x20d5693ed52721fc13595aca3d00570bc2aa6bf405b",
+        "0x172a84c12ad1de07eee4fd3d7befbce12fe2826b6b4",
+        "0x28d57b3ed52e21f8111b02c28410431ed01d7d9494b",
+        "0x172884c12ac1be06faec5139310fb6b981d2ebed614",
+        "0x28d77b3ed53e41f90513aec6cef049467e2d14129eb",
+        "0x172804c12acdbe06fbfc7138390fbc29a2f2e3ec21e",
+        "0x28d7fb3ed53241f904038ec7c6f043d65d0d1c13de1",
+        "0x172804c12acdbe06f3fc7138390fbc29a2f2e3ec21e",
+        "0x28d7fb3ed53241f90c038ec7c6f043d65d0d1c13de1",
+        "0x172846412acdbe06a0a85131900fb47c84d6dfcb386",
+        "0x28d7b9bed53241f95f57aece6ff04b837b292034c79",
+        "0x172866492ac5be0620a85131800fb43c84d6ffcb704",
+        "0x28d799b6d53a41f9df57aece7ff04bc37b2900348fb",
+        "0x172866c96bcebe0e02b87131800f1438a875f7ce00e",
+        "0x28d79936943141f1fd478ece7ff0ebc7578a0831ff1",
+        "0x172866c96bcebe4e00b87131800f143ca855f7cf106",
+        "0x28d79936943141b1ff478ece7ff0ebc357aa0830ef9",
+        "0x172866c96bcebe4e02b87131800f1438a875f7ce00e",
+        "0x28d79936943141b1fd478ece7ff0ebc7578a0831ff1",
+        "0x172866c96bcebe4e02b87131800f1428a875f7ce08e",
+        "0x28d79936943141b1fd478ece7ff0ebd7578a0831f71",
+        "0x172866c96beebe4a00b87131800f143ca855f7cf106",
+        "0x28d79936941141b5ff478ece7ff0ebc357aa0830ef9",
+        "0x172866c96beebe4a02b87131800f1438a875f7ce00e",
+        "0x28d79936941141b5fd478ece7ff0ebc7578a0831ff1",
+        "0x172866c96feebe4a00b87131800f143ca855f7cf106",
+        "0x28d79936901141b5ff478ece7ff0ebc357aa0830ef9",
+        "0x172866c96feebe4a02b87131800f1438a875f7ce00e",
+        "0x28d79936901141b5fd478ece7ff0ebc7578a0831ff1",
+        "0x172866c967eebe4e02b87131800f1428a875f7ce08e",
+        "0x28d79936981141b1fd478ece7ff0ebd7578a0831f71",
+        "0x172866cd67cebe4e00b87131800f143ca855f7cf106",
+        "0x28d79932983141b1ff478ece7ff0ebc357aa0830ef9",
+        "0x172866cd67cebe4e02b87131800f1438a875f7ce00e",
+        "0x28d79932983141b1fd478ece7ff0ebc7578a0831ff1",
+        "0x172866dd67cebe4e00b87131800f143ca855f7cf106",
+        "0x28d79922983141b1ff478ece7ff0ebc357aa0830ef9",
+        "0x172866dd67cebe4e02b87131800f1438a875f7ce00e",
+        "0x28d79922983141b1fd478ece7ff0ebc7578a0831ff1",
+        "0x172c66dd67cebe4e00b87131800f143ca855f7cf106",
+        "0x28d39922983141b1ff478ece7ff0ebc357aa0830ef9",
+        "0x172c66dd67cebe4e02b87131800f1438a875f7ce00e",
+        "0x28d39922983141b1fd478ece7ff0ebc7578a0831ff1",
+        "0x176c66dd67cebe4e00b87131800f143ca855f7cf106",
+        "0x28939922983141b1ff478ece7ff0ebc357aa0830ef9",
+        "0x376c66dd67cebe4e00b87131800f143ca855f7cf106",
+        "0x8939922983141b1ff478ece7ff0ebc357aa0830ef9",
+        "0x376c66dd67cebe4e02b87131800f1438a875f7ce00e",
+        "0x8939922983141b1fd478ece7ff0ebc7578a0831ff1",
+        "0x376ce65d278f9e4e00b9f437800d3d3880a0bfd4114",
+        "0x89319a2d87061b1ff460bc87ff2c2c77f5f402beeb",
+        "0x376ce65da78f1e4e00f9f436800f3d2982a0bfe4094",
+        "0x89319a25870e1b1ff060bc97ff0c2d67d5f401bf6b",
+        "0x376ce65da78f1e4600f9f136800f3c2882a2bfc4194",
+        "0x89319a25870e1b9ff060ec97ff0c3d77d5d403be6b",
+        "0x376c6655e78f9e4610f8511c840e26088a32fbc441d",
+        "0x89399aa187061b9ef07aee37bf1d9f775cd043bbe2",
+        "0x376c6655ef8f9e4610f9511c840e16088a32ffc401c",
+        "0x89399aa107061b9ef06aee37bf1e9f775cd003bfe3",
+        "0x376c6655ef8f9e4610f9511c840e16088a32ffc4018",
+        "0x89399aa107061b9ef06aee37bf1e9f775cd003bfe7",
+        "0x376c66556f8f9e4610f95139800e16388812ffc5110",
+        "0x89399aa907061b9ef06aec67ff1e9c777ed003aeef",
+        "0x376c6655af8f9e4610f9513a800e1c288aa2ffc4010",
+        "0x89399aa507061b9ef06aec57ff1e3d7755d003bfef",
+        "0x376c6655af8f9e4610f9513a800e1c288aa2ffc4090",
+        "0x89399aa507061b9ef06aec57ff1e3d7755d003bf6f",
+        "0x376c6655678b9e4610f85119840e06088832fbc4499",
+        "0x89399aa987461b9ef07aee67bf1f9f777cd043bb66",
+        "0x376c6655678b9e4610b85139800e243c8856dbcf581",
+        "0x89399aa987461b9ef47aec67ff1dbc377a92430a7e",
+        "0x36ec20997f8db7cc6aaa790c71115762fb72012e2fe",
+        "0x913df6680724833955586f38eeea89d048dfed1d01",
+        "0x26ee30b95f9ca7d82a9a6800fd91c3d7f1dd443fa42",
+        "0x1911cf46a0635827d56597ff026e3c280e22bbc05bd",
+        "0x36eab8985f9da7de2a98f299cc09668810c26fd5550",
+        "0x9154767a0625821d5670d6633f69977ef3d902aaaf",
+        "0x36eab8985f9da7de2a98f299cc09668800c26fd5550",
+        "0x9154767a0625821d5670d6633f69977ff3d902aaaf",
+        "0x36eab8985f9da7de2a98f299cc08668800c26fd5550",
+        "0x9154767a0625821d5670d6633f79977ff3d902aaaf",
+        "0x26eb18907f95a7defb88eb985d1953d13b11412ded8",
+        "0x1914e76f806a582104771467a2e6ac2ec4eebed2127",
+        "0x26cb1890ff9dafdebb99ea988c094688328b6fd5140",
+        "0x1934e76f006250214466156773f6b977cd74902aebf",
+        "0x26cb10d07f8fafdebb99c2b9080f5699209befed000",
+        "0x1934ef2f8070502144663d46f7f0a966df641012fff",
+        "0x26cb10907b95af98fb88e3b85d0bd3d13b51412ded8",
+        "0x1934ef6f846a506704771c47a2f42c2ec4aebed2127",
+        "0x2ecb10907bb5af98fba8ab9e7d19d3c17b71012cef8",
+        "0x1134ef6f844a50670457546182e62c3e848efed3107",
+        "0x2ccb0998b3b101bc7b26be9e7569e7e3578a0a317f4",
+        "0x1334f6674c4efe4384d941618a96181ca875f5ce80b",
+        "0x2ccb099cb3b101bc7b26be9e7569e7e3578a0a317f4",
+        "0x1334f6634c4efe4384d941618a96181ca875f5ce80b",
+        "0x2ccb499cb3b101bc7326be9e3569e7e3578a0a317f4",
+        "0x1334b6634c4efe438cd94161ca96181ca875f5ce80b",
+        "0x3c8bc91c9be101b8ea0cfc0b7471c6ffd5ce4c3b664",
+        "0x37436e3641efe4715f303f48b8e39002a31b3c499b",
+        "0x3c0bd1169161019c935c1acb3404420b40aaeaf4c59",
+        "0x3f42ee96e9efe636ca3e534cbfbbdf4bf55150b3a6",
+        "0x340bd11693650994b3dddad9840456080082efd5151",
+        "0xbf42ee96c9af66b4c2225267bfba9f7ff7d102aeae",
+        "0x35055056f36e3e4696d97b9c940c00286a75d3ee48d",
+        "0xafaafa90c91c1b9692684636bf3ffd7958a2c11b72",
+        "0x35054056f26e3e4294b97bbc904e24386a5593cf595",
+        "0xafabfa90d91c1bd6b4684436fb1dbc795aa6c30a6a",
+        "0x350540d6e26e3e4a92b97b98910e26396af383ef495",
+        "0xafabf291d91c1b56d4684676ef1d9c6950c7c10b6a"
+      ],
+      "projection_sat_queries": 96,
+      "seconds_including_canonical_cli": 0.1317
+    }
+  ],
+  "totals": {
+    "distinct_pairs": 18,
+    "incidences": 24,
+    "indispensable_starting_knots": 8,
+    "direct_distinct_pairs": 6,
+    "exact_distinct_pairs": 18,
+    "whole_lower_knots_finite_beyond_immediate": 3
+  }
+}

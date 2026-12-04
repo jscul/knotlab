@@ -1,0 +1,730 @@
+{
+  "offer_receipt_sha256": "7497a9a6b38dae2d3dd47c10af55aed520487fe5ba99d628189454b33c649233",
+  "predictions": {
+    "prediction_sha256": "ed9ce7eb7c6b6446e276bb6b084a3823a766979b7735dc306067f1a7ec65f593",
+    "stages": {
+      "calibration": {
+        "signature_counts": {
+          "neither": 31472,
+          "drop_0_only": 1463,
+          "drop_1_only": 5,
+          "both": 0
+        },
+        "predicted": 1468,
+        "candidate_list_sha256": "ed2f407b2e15f8b08b03af9b9c12fadfe85470bbe5e544f8b31a7cc8b5f4c2c4",
+        "arm_variable_pair_checks": [
+          719,
+          3492
+        ],
+        "legal_known_winners_checked": 9,
+        "archived_offer": [
+          43,
+          51,
+          64
+        ],
+        "archived_offer_local_arms": {
+          "0": {
+            "offer_words": [
+              "111"
+            ],
+            "survives": false
+          },
+          "1": {
+            "offer_words": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "survives": true
+          }
+        },
+        "complementary_word_arms": {
+          "0": {
+            "offer_words": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "survives": true
+          },
+          "1": {
+            "offer_words": [
+              "000"
+            ],
+            "survives": false
+          }
+        }
+      },
+      "closest": {
+        "signature_counts": {
+          "neither": 256686,
+          "drop_0_only": 1837,
+          "drop_1_only": 2013,
+          "both": 27032
+        },
+        "predicted": 3850,
+        "candidate_list_sha256": "21d4788e4d386e452ebd63bc91b32dcad7e47cf621eb7480e59eb5ac3505e1a7",
+        "arm_variable_pair_checks": [
+          2266,
+          2203
+        ],
+        "first_legal_false_positive": {
+          "offer": [
+            1,
+            24,
+            175
+          ],
+          "arms": {
+            "0": {
+              "offer_words": [
+                "000",
+                "001"
+              ],
+              "survives": true
+            },
+            "1": {
+              "offer_words": [
+                "000"
+              ],
+              "survives": false
+            }
+          },
+          "other_input_word": "11100000000011111101100101110000001011100110010101111011111101110100100000011111111010010010"
+        },
+        "independently_checked_gate_winners_of_local_class": 1,
+        "raw_determining_checks": [
+          {
+            "arms": {
+              "0": {
+                "offer_words": [
+                  "110"
+                ],
+                "survives": true
+              },
+              "1": {
+                "offer_words": [
+                  "111"
+                ],
+                "survives": false
+              }
+            },
+            "mixed_word_obstruction": {
+              "offer": [
+                8,
+                53,
+                92
+              ],
+              "earlier_ports": [
+                0,
+                61,
+                69
+              ],
+              "pre_words": [
+                "000",
+                "001",
+                "010",
+                "011",
+                "100",
+                "101",
+                "110",
+                "111"
+              ],
+              "post_words": [
+                "000",
+                "001",
+                "010",
+                "101",
+                "110",
+                "111"
+              ],
+              "lost_mixed_words": [
+                "011",
+                "100"
+              ],
+              "explicit_full_input_losses": {
+                "011": {
+                  "prior_only_output": 1,
+                  "earlier_input_hex": "0xb2517e93ae4fa0b21b81ff0",
+                  "after": "UNSAT"
+                },
+                "100": {
+                  "prior_only_output": 0,
+                  "earlier_input_hex": "0x6dae816c51b05f4de47e00f",
+                  "after": "UNSAT"
+                }
+              },
+              "excluded_from_every_later_legal_continuation": true,
+              "basis": "With additions only and held identities preserved, any later allowed state restricts to a state satisfying the saved laws plus this offer. The mixed words missing on these older names cannot return, even if their triple is later laid because laid NAE triples also require all six mixed words."
+            }
+          },
+          {
+            "arms": {
+              "0": {
+                "offer_words": [
+                  "000"
+                ],
+                "survives": false
+              },
+              "1": {
+                "offer_words": [
+                  "001"
+                ],
+                "survives": true
+              }
+            },
+            "mixed_word_obstruction": {
+              "offer": [
+                37,
+                84,
+                92
+              ],
+              "earlier_ports": [
+                0,
+                17,
+                32
+              ],
+              "pre_words": [
+                "000",
+                "001",
+                "010",
+                "011",
+                "100",
+                "101",
+                "110",
+                "111"
+              ],
+              "post_words": [
+                "000",
+                "001",
+                "010",
+                "101",
+                "110",
+                "111"
+              ],
+              "lost_mixed_words": [
+                "011",
+                "100"
+              ],
+              "explicit_full_input_losses": {
+                "011": {
+                  "prior_only_output": 1,
+                  "earlier_input_hex": "0x9bf71192a5ef23d182bfe60",
+                  "after": "UNSAT"
+                },
+                "100": {
+                  "prior_only_output": 0,
+                  "earlier_input_hex": "0xc440ee6d1e1cfc2e3d4019f",
+                  "after": "UNSAT"
+                }
+              },
+              "excluded_from_every_later_legal_continuation": true,
+              "basis": "With additions only and held identities preserved, any later allowed state restricts to a state satisfying the saved laws plus this offer. The mixed words missing on these older names cannot return, even if their triple is later laid because laid NAE triples also require all six mixed words."
+            }
+          }
+        ]
+      }
+    }
+  },
+  "spacing": {
+    "measurements_sha256": "9936a45261a294cd65573d42363929bce9b818ef6789cca5c3c45d0dcda5dbde",
+    "totals": {
+      "incidences": 24,
+      "indispensable_starting_knots": 8,
+      "distinct_pairs": 18,
+      "direct_distinct_pairs": 6,
+      "exact_distinct_pairs": 18,
+      "whole_lower_knots_finite_beyond_immediate": 3
+    },
+    "controls": {
+      "written": {
+        "kind": "bond",
+        "allowed": 6,
+        "erasures": [
+          4,
+          4,
+          4
+        ]
+      },
+      "one_shared_name": {
+        "kind": "bond",
+        "allowed": 14,
+        "erasures": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "constrained_proper_subset": {
+        "kind": "screened",
+        "allowed": 10,
+        "erasures": [
+          8,
+          8,
+          6,
+          6
+        ]
+      }
+    },
+    "cases": {
+      "grown228": {
+        "prefix_sha256": "c7922c1db627c3c9e5fd5a3847a9af3ae456efbd40ac69032d0aecf40e0ab487",
+        "whole_distant_lower_indices": [
+          3,
+          10,
+          31
+        ],
+        "pairs": [
+          {
+            "pair": [
+              0,
+              37
+            ],
+            "distance": 3,
+            "third_names_checked": 106,
+            "written_supports": 0,
+            "minimum_witness": [
+              0,
+              1,
+              4,
+              37
+            ],
+            "allowed_words": 14
+          },
+          {
+            "pair": [
+              2,
+              37
+            ],
+            "distance": 3,
+            "third_names_checked": 106,
+            "written_supports": 0,
+            "minimum_witness": [
+              0,
+              2,
+              4,
+              37
+            ],
+            "allowed_words": 14
+          },
+          {
+            "pair": [
+              6,
+              37
+            ],
+            "distance": 3,
+            "third_names_checked": 106,
+            "written_supports": 0,
+            "minimum_witness": [
+              0,
+              2,
+              6,
+              37
+            ],
+            "allowed_words": 14
+          },
+          {
+            "pair": [
+              8,
+              37
+            ],
+            "distance": 2,
+            "third_names_checked": 106,
+            "written_supports": 3,
+            "minimum_witness": [
+              8,
+              14,
+              37
+            ],
+            "allowed_words": 6
+          },
+          {
+            "pair": [
+              9,
+              37
+            ],
+            "distance": 3,
+            "third_names_checked": 106,
+            "written_supports": 0,
+            "minimum_witness": [
+              0,
+              4,
+              9,
+              37
+            ],
+            "allowed_words": 14
+          },
+          {
+            "pair": [
+              16,
+              37
+            ],
+            "distance": 3,
+            "third_names_checked": 106,
+            "written_supports": 0,
+            "minimum_witness": [
+              0,
+              4,
+              16,
+              37
+            ],
+            "allowed_words": 14
+          },
+          {
+            "pair": [
+              17,
+              37
+            ],
+            "distance": 3,
+            "third_names_checked": 106,
+            "written_supports": 0,
+            "minimum_witness": [
+              0,
+              4,
+              17,
+              37
+            ],
+            "allowed_words": 14
+          },
+          {
+            "pair": [
+              20,
+              37
+            ],
+            "distance": 3,
+            "third_names_checked": 106,
+            "written_supports": 0,
+            "minimum_witness": [
+              0,
+              2,
+              20,
+              37
+            ],
+            "allowed_words": 14
+          },
+          {
+            "pair": [
+              21,
+              37
+            ],
+            "distance": 3,
+            "third_names_checked": 106,
+            "written_supports": 0,
+            "minimum_witness": [
+              0,
+              4,
+              21,
+              37
+            ],
+            "allowed_words": 14
+          },
+          {
+            "pair": [
+              22,
+              37
+            ],
+            "distance": 3,
+            "third_names_checked": 106,
+            "written_supports": 0,
+            "minimum_witness": [
+              0,
+              1,
+              22,
+              37
+            ],
+            "allowed_words": 14
+          },
+          {
+            "pair": [
+              24,
+              37
+            ],
+            "distance": 2,
+            "third_names_checked": 106,
+            "written_supports": 1,
+            "minimum_witness": [
+              8,
+              24,
+              37
+            ],
+            "allowed_words": 6
+          }
+        ],
+        "stored_states_verified": 104,
+        "reading_sensitivity": {
+          "source_sha256": "7f53609e7490b5b0a55f633a377074d2d9bb909df76674dab96c77b73528cf2c",
+          "readings": 217,
+          "previously_proven": 214,
+          "previously_unresolved": 2,
+          "additional_starting_knots_checked": {
+            "7": {
+              "knot": [
+                1,
+                11,
+                19
+              ],
+              "status": "beyond immediate",
+              "member_checks": [
+                {
+                  "kind": "bond",
+                  "pair": [
+                    1,
+                    37
+                  ],
+                  "bond_distance": 3,
+                  "witness": [
+                    0,
+                    1,
+                    4,
+                    37
+                  ],
+                  "words": [
+                    "0000",
+                    "0001",
+                    "0010",
+                    "0011",
+                    "0100",
+                    "0101",
+                    "0110",
+                    "1001",
+                    "1010",
+                    "1011",
+                    "1100",
+                    "1101",
+                    "1110",
+                    "1111"
+                  ],
+                  "smaller_sizes": {
+                    "3": {
+                      "free": 106
+                    }
+                  }
+                },
+                {
+                  "kind": "bond",
+                  "pair": [
+                    11,
+                    37
+                  ],
+                  "bond_distance": 3,
+                  "witness": [
+                    0,
+                    3,
+                    11,
+                    37
+                  ],
+                  "words": [
+                    "0000",
+                    "0001",
+                    "0010",
+                    "0011",
+                    "0101",
+                    "0110",
+                    "0111",
+                    "1000",
+                    "1001",
+                    "1010",
+                    "1100",
+                    "1101",
+                    "1110",
+                    "1111"
+                  ],
+                  "smaller_sizes": {
+                    "3": {
+                      "free": 106
+                    }
+                  }
+                },
+                {
+                  "kind": "bond",
+                  "pair": [
+                    19,
+                    37
+                  ],
+                  "bond_distance": 3,
+                  "witness": [
+                    0,
+                    1,
+                    19,
+                    37
+                  ],
+                  "words": [
+                    "0000",
+                    "0010",
+                    "0011",
+                    "0100",
+                    "0101",
+                    "0110",
+                    "0111",
+                    "1000",
+                    "1001",
+                    "1010",
+                    "1011",
+                    "1100",
+                    "1101",
+                    "1111"
+                  ],
+                  "smaller_sizes": {
+                    "3": {
+                      "free": 106
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "number_needing_wholly_distant_lower_knot": [
+            216,
+            216
+          ],
+          "with_no_indispensable_starting_knot": 1
+        }
+      },
+      "plain86": {
+        "prefix_sha256": "85e3c1af0802f0667ba92757607133c6f067de846d1204db4cbedc16a953978b",
+        "whole_distant_lower_indices": [],
+        "pairs": [
+          {
+            "pair": [
+              8,
+              27
+            ],
+            "distance": 2,
+            "third_names_checked": 48,
+            "written_supports": 2,
+            "minimum_witness": [
+              8,
+              23,
+              27
+            ],
+            "allowed_words": 6
+          },
+          {
+            "pair": [
+              17,
+              27
+            ],
+            "distance": 3,
+            "third_names_checked": 48,
+            "written_supports": 0,
+            "minimum_witness": [
+              1,
+              2,
+              17,
+              27
+            ],
+            "allowed_words": 14
+          },
+          {
+            "pair": [
+              24,
+              27
+            ],
+            "distance": 2,
+            "third_names_checked": 48,
+            "written_supports": 3,
+            "minimum_witness": [
+              4,
+              24,
+              27
+            ],
+            "allowed_words": 6
+          },
+          {
+            "pair": [
+              26,
+              27
+            ],
+            "distance": 2,
+            "third_names_checked": 48,
+            "written_supports": 1,
+            "minimum_witness": [
+              16,
+              26,
+              27
+            ],
+            "allowed_words": 6
+          }
+        ],
+        "stored_states_verified": 54,
+        "reading_sensitivity": {
+          "source_sha256": "e8b7d8adfbba172abde1e16fbde09a7d9674f447b611c2511faae8b7ef784e6c",
+          "readings": 2,
+          "previously_proven": 0,
+          "previously_unresolved": 0,
+          "additional_starting_knots_checked": {},
+          "number_needing_wholly_distant_lower_knot": [
+            0,
+            0
+          ],
+          "with_no_indispensable_starting_knot": 0
+        }
+      },
+      "plain268": {
+        "prefix_sha256": "8e6fb77f1165d362650a934679e65f017233f34297bafe0f427de518437703cb",
+        "whole_distant_lower_indices": [],
+        "pairs": [
+          {
+            "pair": [
+              7,
+              33
+            ],
+            "distance": 3,
+            "third_names_checked": 168,
+            "written_supports": 0,
+            "minimum_witness": [
+              3,
+              7,
+              12,
+              33
+            ],
+            "allowed_words": 14
+          },
+          {
+            "pair": [
+              16,
+              33
+            ],
+            "distance": 3,
+            "third_names_checked": 168,
+            "written_supports": 0,
+            "minimum_witness": [
+              1,
+              16,
+              33,
+              61
+            ],
+            "allowed_words": 14
+          },
+          {
+            "pair": [
+              26,
+              33
+            ],
+            "distance": 2,
+            "third_names_checked": 168,
+            "written_supports": 3,
+            "minimum_witness": [
+              8,
+              26,
+              33
+            ],
+            "allowed_words": 6
+          }
+        ],
+        "stored_states_verified": 182
+      }
+    }
+  },
+  "seconds_after_menu": 1.269917
+}

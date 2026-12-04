@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "experiment_id": "LAST-HOLDER-CHANGE-20261204-001-E001",
+  "gate": "contract_freeze",
+  "tier": "R0",
+  "verdict": "PASS",
+  "reviewer_independence": "separate_implementation_lane",
+  "attack_plan_frozen_before_results": true,
+  "freeze": "1a54b43213",
+  "input_digests": [
+    {
+      "path": "/home/jscul/p-vs-np-contact-first/research/LAST-HOLDER-CHANGE-20261204-001/preregistration.md",
+      "sha256": "a8e5c36f56fcd543611913feb8dd0e031255eba5e007a8df49d4ce31f37ebddb"
+    },
+    {
+      "path": "/home/jscul/p-vs-np-contact-first/experiments/LAST-HOLDER-CHANGE-20261204-001/LAST-HOLDER-CHANGE-20261204-001-E001_determining_birth/contract.json",
+      "sha256": "70a21a5ef2511252721a7d5b706dd5792b03d17134911e8e09b8c03707dd8a0b"
+    },
+    {
+      "path": "/home/jscul/p-vs-np-contact-first/artifacts/FOUR-FROM-A-GROWN-LAYER-20261204-001/FOUR-FROM-A-GROWN-LAYER-20261204-001-E001_independent_start/growth/selection.json",
+      "sha256": "fcefe92e597029de1f42e53bd889b72b1aeeb1e8b89f36cd59bde084cb1d35a9"
+    }
+  ],
+  "attacks": [
+    {
+      "id": "roster",
+      "category": "scope_and_authority",
+      "status": "pass",
+      "severity": "high",
+      "claim_at_risk": "Later use 379 could contribute constraints to the determining-birth check.",
+      "method": "Bind the exact sealed source and form the two rosters with 363 and 364 births respectively. Compare an archival second history under its separate freeze.",
+      "evidence_paths": [
+        "../preregistration.md"
+      ],
+      "required_action": "",
+      "contract_change_required": false
+    },
+    {
+      "id": "shared-not-pinned",
+      "category": "information_leakage",
+      "status": "pass",
+      "severity": "high",
+      "claim_at_risk": "A representative earlier input or older sign filter could simplify the universal query artificially.",
+      "method": "Keep every original input free and shared between opposite holder completions for the main 64-case table. Apply sign, fixed-input and minimum-cardinality controls only when named.",
+      "evidence_paths": [
+        "../preregistration.md"
+      ],
+      "required_action": "",
+      "contract_change_required": false
+    },
+    {
+      "id": "projection-identity",
+      "category": "split_integrity",
+      "status": "pass",
+      "severity": "high",
+      "claim_at_risk": "A compact root-input map or reordered boundary could mix cases or mistake a locally rejected pair for a discarded original word.",
+      "method": "Check bit order, source hashes, raw pair orientation and every full original input/output class by projection blocking.",
+      "evidence_paths": [
+        "../preregistration.md"
+      ],
+      "required_action": "",
+      "contract_change_required": false
+    },
+    {
+      "id": "and-clauses",
+      "category": "comparator_fairness",
+      "status": "pass",
+      "severity": "high",
+      "claim_at_risk": "Dropping a different law, imposing both clauses in only one copy, or adding an earlier law could misattribute determination.",
+      "method": "Check both forbidden words separately, each complete one-copy intervention, the full shared-input test and literal removal of 364. Read timing as a separate retrospective comparison.",
+      "evidence_paths": [
+        "../preregistration.md"
+      ],
+      "required_action": "",
+      "contract_change_required": false
+    },
+    {
+      "id": "real-witnesses",
+      "category": "artifact_and_checker",
+      "status": "pass",
+      "severity": "high",
+      "claim_at_risk": "Satisfiability and low-Hamming examples could hide omitted laws or report a guessed global mechanism.",
+      "method": "Validate stored models against their exact laws, falsify smaller Hamming bounds and query necessary companions independently. Recheck concrete traces and declared omission and polarity conditions.",
+      "evidence_paths": [
+        "../preregistration.md"
+      ],
+      "required_action": "",
+      "contract_change_required": false
+    }
+  ],
+  "required_actions": [
+    "Independently validate the exact original-word table and both signs.",
+    "Limit the six-place elimination to its specified four-law roster and distinguish possible input loss from unique output selection."
+  ],
+  "nonclaims": [
+    "The registered scope is one fixed archived determining birth.",
+    "The distinct comparison has its own freeze and supplies a contrasting recorded history."
+  ]
+}

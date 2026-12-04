@@ -1,0 +1,139 @@
+{
+  "mechanism_source_sha256": "6e4e7e72db9a684a04d0aad33a2c37451f2d16be5e1dd45e5f764addc6b03f70",
+  "trace_source_sha256": "b3a4f1c6040e5d2fa55325e99ec88f31ade272f8036b5856228179872f41d3f1",
+  "normalized_checks": "both complementary polarities",
+  "four_law_elimination": {
+    "parent_order": [
+      8,
+      29,
+      15,
+      56,
+      40,
+      54
+    ],
+    "local_four_law_elimination": {
+      "all": {
+        "allowed": 62,
+        "excluded": [
+          "000000",
+          "111111"
+        ]
+      },
+      "87": {
+        "allowed": 64,
+        "excluded": []
+      },
+      "161": {
+        "allowed": 64,
+        "excluded": []
+      },
+      "170": {
+        "allowed": 64,
+        "excluded": []
+      },
+      "364": {
+        "allowed": 64,
+        "excluded": []
+      }
+    },
+    "full_roster_parent_projection": {
+      "pre": {
+        "allowed": 52,
+        "erasure_cardinalities": [
+          30,
+          32,
+          30,
+          30,
+          30,
+          30
+        ]
+      },
+      "post": {
+        "allowed": 50,
+        "erasure_cardinalities": [
+          28,
+          32,
+          30,
+          28,
+          30,
+          30
+        ]
+      }
+    }
+  },
+  "inclusion_minimal_cores": {
+    "all_24_original_values_at_normalized_ambiguity": {
+      "laws": 41,
+      "omission_witnesses": 41,
+      "independent_polarity_queries": 2
+    },
+    "six_parent_values_on_losing_side": {
+      "laws": 47,
+      "omission_witnesses": 47,
+      "independent_polarity_queries": 2
+    },
+    "four_parent_values_on_matching_side": {
+      "laws": 28,
+      "omission_witnesses": 28,
+      "independent_polarity_queries": 2
+    },
+    "whole_post_stage": {
+      "laws": 49,
+      "omission_witnesses": 49,
+      "independent_polarity_queries": 1
+    }
+  },
+  "full_stage_individual_necessity": {
+    "count": 23,
+    "all_omissions_checked": 396,
+    "displayed_register": {
+      "starting_indices_zero_based": [
+        23,
+        30
+      ],
+      "accepted_births_one_based": [
+        9,
+        16,
+        32,
+        33,
+        42,
+        53,
+        67,
+        75,
+        81,
+        86,
+        125,
+        143,
+        161,
+        163,
+        170,
+        233,
+        257,
+        278,
+        301,
+        336,
+        364
+      ]
+    }
+  },
+  "trace": {
+    "recorded_input": "000001111111111110000001000",
+    "old_joined_words": [
+      "001",
+      "000"
+    ],
+    "surviving_holder": 0,
+    "trace_pre_birth_laws": true,
+    "failed_literal": [
+      40,
+      0
+    ],
+    "forced_joined_word": "000",
+    "partial_pins_nonempty_and_force_word_in_both_polarities": true
+  },
+  "limits_of_the_conditioned_rule_verified": [
+    "holder_differs_from_original_1",
+    "55_differs_from_60"
+  ],
+  "seconds": 0.028307
+}

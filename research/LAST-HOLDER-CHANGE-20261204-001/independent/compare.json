@@ -1,0 +1,236 @@
+{
+  "freeze": "82e315058e",
+  "source_sha256": "21a8c7d8882aa33205f4cfe5c750def5518efbac52a4e6cc010717aef84e7751",
+  "case": "h0078",
+  "holder": 37,
+  "introduced": 41,
+  "first_determined": 193,
+  "first_registered_pair_end": 194,
+  "new_knot": [
+    43,
+    51,
+    64
+  ],
+  "actual_following_knot": [
+    62,
+    71,
+    87
+  ],
+  "held_pairs_before_each": [
+    [
+      [
+        51,
+        64
+      ]
+    ],
+    [
+      [
+        71,
+        87
+      ]
+    ]
+  ],
+  "gate_receipts": {
+    "192": {
+      "passes": true,
+      "triple_projections": 117480,
+      "models": 216,
+      "uncovered_word_queries": 87
+    },
+    "193": {
+      "passes": true,
+      "triple_projections": 117480,
+      "models": 219,
+      "uncovered_word_queries": 90
+    },
+    "194": {
+      "passes": true,
+      "triple_projections": 117480,
+      "models": 209,
+      "uncovered_word_queries": 80
+    }
+  },
+  "pre_use_sha256": "3526d53b339d60a26efccf4fb3cabbddd978efa398da3cfd8bc7f11e99fbd560",
+  "immediately_after_sha256": "9e42bd4083dc167d38649d6e5cac4602e008e661d539983b14d636097e263a67",
+  "ordered_word_cells": [
+    {
+      "states": [
+        "0x346aee683b3e01bf0e401fb",
+        "0x346ace08b92e43bf0e401fb"
+      ],
+      "input": "110111111000000000100111000",
+      "joined_words": [
+        "000",
+        "000"
+      ],
+      "changed_grown_names": [
+        37,
+        42,
+        48,
+        53,
+        59,
+        65,
+        66,
+        73
+      ],
+      "passing_holder_values": []
+    },
+    {
+      "states": [
+        "0x344ace083b3e89af0e601fb",
+        "0x304ace0839260baf0e601fb"
+      ],
+      "input": "110111111000000001100111000",
+      "joined_words": [
+        "100",
+        "000"
+      ],
+      "changed_grown_names": [
+        37,
+        43,
+        47,
+        48,
+        53,
+        86
+      ],
+      "passing_holder_values": [
+        0
+      ]
+    },
+    {
+      "states": [
+        "0x3fb5319786dba450f19fe04",
+        "0x2bb531d6e4c17650f19fe04"
+      ],
+      "input": "001000000111111110011000111",
+      "joined_words": [
+        "111",
+        "011"
+      ],
+      "changed_grown_names": [
+        37,
+        40,
+        42,
+        43,
+        45,
+        47,
+        48,
+        53,
+        57,
+        58,
+        60,
+        66,
+        86,
+        88
+      ],
+      "passing_holder_values": [
+        1
+      ]
+    },
+    {
+      "states": [
+        "0x3fb531b706d3ac40f1bfe04",
+        "0x2bb531f644c1fe40f1bfe04"
+      ],
+      "input": "001000000111111111011000111",
+      "joined_words": [
+        "111",
+        "111"
+      ],
+      "changed_grown_names": [
+        37,
+        40,
+        42,
+        45,
+        48,
+        53,
+        58,
+        60,
+        66,
+        86,
+        88
+      ],
+      "passing_holder_values": []
+    }
+  ],
+  "unsatisfiable_word_cells": 60,
+  "minimum_changes": {
+    "any_pair": {
+      "minimum": 1,
+      "example": {
+        "states": [
+          "0x3462ee08bb4c50bf0e405fb",
+          "0x3462ee08bb4c52bf0e405fb"
+        ],
+        "input": "110111111010000000100111000",
+        "joined_words": [
+          "000",
+          "000"
+        ],
+        "changed_grown_names": [
+          37
+        ]
+      },
+      "lower_bound": "The opposed holder itself must change."
+    },
+    "exactly_one_passing_arm": {
+      "minimum": 2,
+      "example": {
+        "states": [
+          "0x3462ee08bb4cd0bf0e405fb",
+          "0x3462ee08bb4c52bf0e405fb"
+        ],
+        "input": "110111111010000000100111000",
+        "joined_words": [
+          "100",
+          "000"
+        ],
+        "changed_grown_names": [
+          37,
+          43
+        ]
+      },
+      "lower_bound": "The phased holder and the differing joined name must both change."
+    }
+  },
+  "one_clause_opposition_remains": {
+    "000": true,
+    "111": true
+  },
+  "start_inputs_before": 884,
+  "start_inputs_after_193": 884,
+  "start_inputs_after_194": 884,
+  "ambiguous_before": 26,
+  "resolved_to_0": 13,
+  "resolved_to_1": 13,
+  "removed_previously_ambiguous": 0,
+  "removed_previously_unique": 0,
+  "transition_counts": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      429,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      429,
+      0
+    ],
+    [
+      0,
+      13,
+      13,
+      0
+    ]
+  ],
+  "pre_and_post_map_sha256": "8fb2d4526910955c3118bb3b32143c4d635bbcec85662fce13788770f10408b1",
+  "elapsed_seconds": 0.792755
+}

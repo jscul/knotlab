@@ -414,6 +414,7 @@ evidence: results and their status come from the records each entry links.
 | [A356](#a356--the-held-reading-studys-written-choices-which-readings-are-held-what-is-laid-on-them-and-the-order) | The held-reading study's written choices: which readings are held, what is laid on them, and the order | scaffold | Assumed |
 | [A357](#a357--growth-one-unit-of-crossings-at-a-time-units-pools-retry-and-order) | Growth one unit of crossings at a time: units, pools, retry and order | scaffold | Assumed |
 | [A358](#a358--the-held-crossing-studys-written-choices-which-crossing-the-holdings-class-and-the-chains-through-the-tower) | The held-crossing study's written choices: which crossing, the holding's class, and the chains through the tower | scaffold | Assumed |
+| [A359](#a359--free-offers-reusing-a-distinction-made-by-growth) | Free offers reusing a distinction made by growth | scaffold | Assumed |
 
 ## Entries
 
@@ -7571,3 +7572,14 @@ evidence: results and their status come from the records each entry links.
     against simultaneous removal change the result; the referee's interleaved lists and pair-role order give a whole
     crossing with all 216 laws needed (another role order: 152).
   - 2026-12-03 · Entered with `HOLD-STRICT-20261203-001`.
+
+### A359 · Free offers reusing a distinction made by growth
+
+**Assumed** · 2026-12-03 · scaffold
+
+- **Statement.** The unguided reuse study fixes two 27-name starts, two old-name probabilities under the same held-pair law, the cadence of checking and a finite birth horizon. Its named readings are the nine block and three group majorities, either sign. A second check asks whether any function of the starting distinctions is held. For a diagnostic outside this catalogue, a choice of determining inputs and its continuation outside the original allowed words must be stated. A fresh-pair comparison is built for a reading; a sample comes from the free offers.
+- **Why.** The owner requested both starts, two cadences, another weighting, a lower-deletion and fresh-pair comparison, and a bounded search. The chosen probabilities 0.6 and 0.9 preserve every member of the same proposal support.
+- **Rests on it.** The finite results of REUSE-GROWN-20261203-001. A rate in this study is conditional on its specified starts and weighting.
+- **Challenge.** Vary the start, the old-name probability and the cadence. Test the registered readout convention against all functions by comparing two allowed states with the same starting values. Compare alternative determining inputs on the same actual history. The model need not retain a fixed catalogue.
+- **History.**
+  - 2026-12-03 · Entered for the owner-selected unguided reuse search.

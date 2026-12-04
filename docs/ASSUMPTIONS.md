@@ -421,6 +421,7 @@ evidence: results and their status come from the records each entry links.
 | [A363](#a363--conditioning-the-second-offer-on-a-local-repair) | Conditioning the second offer on a local repair | scaffold | Assumed |
 | [A364](#a364--first-controlled-binding-on-one-independently-seeded-layer) | First controlled binding on one independently seeded layer | scaffold | Assumed |
 | [A365](#a365--looking-for-distance-four-at-every-free-use-in-a-finite-sample) | Looking for distance four at every free use in a finite sample | scaffold | Assumed |
+| [A366](#a366--compare-the-last-holder-change-on-the-complete-original-input) | Compare the last holder change on the complete original input | scaffold | Assumed |
 
 ## Entries
 
@@ -7663,3 +7664,14 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-04 · After the primary census, a timing-only cutoff selected the first fresh holder's first reuse within 12 births and by birth 40, stopping on the first spacing example. An additional diagnostic counted how many other distinctions had to change with that holder at fixed original input. The [outcome](../research/READ-WHILE-FOUR-20261204-001/decision.md) distinguishes those choices from the registered controls.
   - 2026-12-04 · Fixed the sample, reading orders, controls and timing diagnostics before observing its outcomes.
+
+### A366 · Compare the last holder change on the complete original input
+
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** Fix all 27 original distinctions when comparing two allowed states and give every changed grown distinction unit cost. Count different original input words once each. The second case is the named, already deletion-controlled witness on the separately grown 33-knot start. Compare first determining prefixes and report the admitted pair endpoint in a two-birth history.
+- **Why.** This distinguishes resolving a holder value on a surviving original input from removing the input entirely. Counting changed names supplies a concrete example and a checkable minimum. [First replay](../research/LAST-HOLDER-CHANGE-20261204-001/preregistration.md).
+- **Rests on it.** Results apply to the two recorded growth histories, their specified holders and the initial input roster. Counts of input words and counts of full completions answer different questions.
+- **Challenge.** Restrict the original variables to a preselected smaller set, change the cost of changing groups of grown values, or select holders without knowing whether their later free binding succeeded.
+- **History.**
+  - 2026-12-04 · The owner requested a replay of the first determining birth, followed by the same question in another history. Source and observation rule for the second case were fixed before the comparison.

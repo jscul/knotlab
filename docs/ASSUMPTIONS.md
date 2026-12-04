@@ -419,6 +419,7 @@ evidence: results and their status come from the records each entry links.
 | [A361](#a361--conditioning-continued-growth-on-a-first-witnessed-binding) | Conditioning continued growth on a first witnessed binding | scaffold | Assumed |
 | [A362](#a362--one-older-input-for-predicting-a-new-reading) | One older input for predicting a new reading | scaffold | Assumed |
 | [A363](#a363--conditioning-the-second-offer-on-a-local-repair) | Conditioning the second offer on a local repair | scaffold | Assumed |
+| [A364](#a364--first-controlled-binding-on-one-independently-seeded-layer) | First controlled binding on one independently seeded layer | scaffold | Assumed |
 
 ## Entries
 
@@ -7638,3 +7639,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** A first offer outside this class can leave both outputs possible on the chosen word while enabling a later determination. A two-birth certificate covering such a first offer would challenge any extension of the conditional outcome.
 - **History.**
   - 2026-12-04 · Recorded the selection before measuring second offers. Both earlier offer weightings have the same support.
+
+### A364 · First controlled binding on one independently seeded layer
+
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** The distance-four study uses the first archived strict layer on the separately initialized seed-one stream and a fresh ordered set of free histories. It fixes the first binding that passes the deletion and private comparisons by history, birth, holder and input-elimination order, before inspecting any distances.
+- **Why.** The earlier separately seeded layer used the same original growth prescription. A choice made before reading distances lets a definite near miss count as an outcome. [Frozen selection](../research/FOUR-FROM-A-GROWN-LAYER-20261204-001/preregistration.md).
+- **Rests on it.** The exact distances will apply to the intact stage of this binding. The first-controlled rule, original thinning, old-offer weighting, input reduction and private-copy construction set the tested population.
+- **Challenge.** Repeat with an independent growth seed or a different predeclared binding or reading selection rule, while keeping the same deletion and fresh-pair criteria. This study's smaller-bond and five-place controls test the distance criterion.
+- **History.**
+  - 2026-12-04 · Registered the selection before measuring holder to lower-knot distances.

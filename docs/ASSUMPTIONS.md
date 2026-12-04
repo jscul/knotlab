@@ -417,6 +417,8 @@ evidence: results and their status come from the records each entry links.
 | [A359](#a359--free-offers-reusing-a-distinction-made-by-growth) | Free offers reusing a distinction made by growth | scaffold | Assumed |
 | [A360](#a360--the-joined-towers-studys-written-choices-the-holding-recipe-the-upper-pattern-and-the-slots-read) | The joined-towers study's written choices: the holding recipe, the upper pattern and the slots read | scaffold | Assumed |
 | [A361](#a361--conditioning-continued-growth-on-a-first-witnessed-binding) | Conditioning continued growth on a first witnessed binding | scaffold | Assumed |
+| [A362](#a362--one-older-input-for-predicting-a-new-reading) | One older input for predicting a new reading | scaffold | Assumed |
+| [A363](#a363--conditioning-the-second-offer-on-a-local-repair) | Conditioning the second offer on a local repair | scaffold | Assumed |
 
 ## Entries
 
@@ -7614,3 +7616,25 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Use an independent first binding as the start, vary the horizon, compare the two offer weightings, or repeat the reading against other earlier inputs or deletion orders.
 - **History.**
   - 2026-12-03 · Entered for the experiment on a second binding.
+
+### A362 · One older input for predicting a new reading
+
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** A first comparison asks which new knots settle one specified earlier input for a grown distinction at a fixed archived stage. The topology comparison measures the smallest intrinsic bonds from the actual holder to members of individually indispensable starting knots before a later use, under the selected original reading.
+- **Why.** At an earlier birth a complementary pair of input words were the last ambiguous ones. The closest continuation provides a frozen older word on which to test the transfer. The three controlled free-use histories supply deletion panels and intact stages.
+- **Rests on it.** The 124 lawful local resolutions and zero global resolutions are conditional on that chosen word and stage. Three starting knots wholly beyond immediate contact belong to the selected grown reading. [Paired study](../research/READING-AND-SPACING-20261204-001/decision.md).
+- **Challenge.** Compare the local and full-input tests and vary the reading. The comparison covered all 217 minimal grown readings and both readings at the first plain use. Testing a different stage or a wider range of intrinsic distances is open.
+- **History.**
+  - 2026-12-04 · Registered the input, finite population and timing. The local predictor covered both raw determining offers and admitted 124 lawful false positives. The wholly distance-three finding survived on 216 grown readings.
+
+### A363 · Conditioning the second offer on a local repair
+
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** The two-birth follow-up conditions the first free offer on settling one archived ambiguous older input and passing the gate. It enumerates every supported next offer from each of the 124 resulting stages.
+- **Why.** The first census identified a finite population that makes a genuine local change while leaving the new distinction undetermined. It gives a bounded comparison with the full first-offer menu.
+- **Rests on it.** Every outcome is about these 124 choices of first offer and one more birth. [Frozen comparison](../research/TWO-FREE-BIRTHS-20261204-001/preregistration.md).
+- **Challenge.** A first offer outside this class can leave both outputs possible on the chosen word while enabling a later determination. A two-birth certificate covering such a first offer would challenge any extension of the conditional outcome.
+- **History.**
+  - 2026-12-04 · Recorded the selection before measuring second offers. Both earlier offer weightings have the same support.

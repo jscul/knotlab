@@ -420,6 +420,7 @@ evidence: results and their status come from the records each entry links.
 | [A362](#a362--one-older-input-for-predicting-a-new-reading) | One older input for predicting a new reading | scaffold | Assumed |
 | [A363](#a363--conditioning-the-second-offer-on-a-local-repair) | Conditioning the second offer on a local repair | scaffold | Assumed |
 | [A364](#a364--first-controlled-binding-on-one-independently-seeded-layer) | First controlled binding on one independently seeded layer | scaffold | Assumed |
+| [A365](#a365--looking-for-distance-four-at-every-free-use-in-a-finite-sample) | Looking for distance four at every free use in a finite sample | scaffold | Assumed |
 
 ## Entries
 
@@ -7650,3 +7651,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Repeat with an independent growth seed or a different predeclared binding or reading selection rule, while keeping the same deletion and fresh-pair criteria. This study's smaller-bond and five-place controls test the distance criterion.
 - **History.**
   - 2026-12-04 · Registered the selection before measuring holder to lower-knot distances.
+
+### A365 · Looking for distance four at every free use in a finite sample
+
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** The sample fixes the independently grown seed-one layer, 100 ordered random seeds, the 600-birth horizon, a check at every birth and the offer weighting that attempts an existing third distinction with probability 0.9. A lower knot counts only when all three of its distinctions are at bond distance four at the last prefix before the particular free use.
+- **Why.** Scoring every use allows distance four and need to coincide at a different birth from the first controlled use. [Frozen design](../research/READ-WHILE-FOUR-20261204-001/preregistration.md).
+- **Rests on it.** Counts refer to this starting layer and weighting. A controlled release uses the original reading, the two registered orders of input removal and the matched private pair. First-appearance spacing and persistent short bonds only diagnose timing.
+- **Challenge.** Change the independently grown lower layer or the offer weighting while retaining the same-prefix distance and the two single-deletion comparisons.
+- **History.**
+  - 2026-12-04 · Fixed the sample, reading orders, controls and timing diagnostics before observing its outcomes.

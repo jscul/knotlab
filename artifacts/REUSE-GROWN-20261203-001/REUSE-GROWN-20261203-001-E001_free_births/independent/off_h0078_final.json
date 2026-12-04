@@ -1,0 +1,2349 @@
+{
+  "case": "h0078",
+  "start": "grown",
+  "output": 37,
+  "births_sha256": "498a6e193762e5d808c6988e3746cf4926f52447ded102cc50afd8f777b0cb41",
+  "first_seen": 41,
+  "audited_through": 234,
+  "history_check": {
+    "archive": "grown",
+    "weighting": "pair",
+    "cadence": 2,
+    "births": 234,
+    "fresh_names": 84,
+    "proposal_failures": {},
+    "births_without_held_pair": [],
+    "base_gate": {
+      "passes": true,
+      "reason": "kept",
+      "ties": [],
+      "unlaid": [],
+      "other_bonds": []
+    },
+    "admitted_cadence_checks": 117,
+    "admitted_cadence_refusals": {},
+    "single_prefixes_checked": 234,
+    "single_prefix_refusals": {},
+    "endpoint_passes": true,
+    "primary_verified": false,
+    "starting_top": {
+      "words": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "needed_start": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    "signed_terminal_checks": 2016,
+    "holders": [],
+    "events": [],
+    "nearest": {
+      "most_same_block_pairs": 0,
+      "possible_same_block_pairs": 3,
+      "first_raw_only_reuse": {
+        "birth": 14,
+        "knot": [
+          2,
+          23,
+          28
+        ],
+        "reused": [
+          28
+        ],
+        "before": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "after": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "needed_start": []
+      },
+      "births_by_number_of_prior_fresh_names": [
+        60,
+        70,
+        75,
+        29
+      ]
+    }
+  },
+  "joins": [
+    {
+      "birth": 200,
+      "join": [
+        37,
+        53,
+        92
+      ],
+      "fresh_at_join": [
+        92
+      ],
+      "first_reuse_after_join": {
+        "92": 219,
+        "37": 228
+      },
+      "previous_held_pairs": [
+        [
+          37,
+          53
+        ]
+      ],
+      "first_determined_by_all_start_names": 193,
+      "output_varies_at_same_start_values_when_lower_laws_removed": true,
+      "raw_join_projection": {
+        "before": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "after": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "needed_start": [],
+        "deletions_checked": 33,
+        "agreement_witnesses": {},
+        "without_start": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ]
+      },
+      "support_panels": [
+        {
+          "support": [
+            8,
+            14,
+            17,
+            22,
+            24,
+            26
+          ],
+          "orders": [
+            "ascending"
+          ],
+          "input_words": 50,
+          "possible_input_words": 64,
+          "first_determined_by_support": 193,
+          "support_input_words_without_start": 64,
+          "recorded_agreement_support_words": {
+            "3": "101100",
+            "10": "010010",
+            "20": "100100",
+            "22": "100000",
+            "29": "100000",
+            "31": "100000"
+          },
+          "panel": {
+            "before": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "after": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "needed_start": [
+              3,
+              10,
+              20,
+              22,
+              29,
+              31
+            ],
+            "deletions_checked": 33,
+            "agreement_witnesses": {
+              "3": {
+                "law": [
+                  2,
+                  9,
+                  21
+                ],
+                "support_word": "101100",
+                "current_state": "0xf4459805eef8c7057b",
+                "intact_prejoin_state": "0x9042ee482b3c98af0e60dfa",
+                "native_output": 1,
+                "reading": 0
+              },
+              "10": {
+                "law": [
+                  0,
+                  9,
+                  22
+                ],
+                "support_word": "100100",
+                "current_state": "0x620f54d04976ff8410ffb",
+                "intact_prejoin_state": "0xb002fe280f4ec03f2f40df8",
+                "native_output": 1,
+                "reading": 0
+              },
+              "20": {
+                "law": [
+                  5,
+                  13,
+                  22
+                ],
+                "support_word": "100100",
+                "current_state": "0xab794fb2444fa33a7439a6",
+                "intact_prejoin_state": "0xb002fe280f4ec03f2f40df8",
+                "native_output": 1,
+                "reading": 0
+              },
+              "22": {
+                "law": [
+                  8,
+                  16,
+                  20
+                ],
+                "support_word": "100000",
+                "current_state": "0x4d9654c80b737fa110bbf",
+                "intact_prejoin_state": "0xc04ace685f4ef03f2a405fb",
+                "native_output": 1,
+                "reading": 0
+              },
+              "29": {
+                "law": [
+                  6,
+                  16,
+                  25
+                ],
+                "support_word": "100000",
+                "current_state": "0x422f14cd4f727fa010ffb",
+                "intact_prejoin_state": "0xc04ace685f4ef03f2a405fb",
+                "native_output": 1,
+                "reading": 0
+              },
+              "31": {
+                "law": [
+                  6,
+                  17,
+                  20
+                ],
+                "support_word": "100000",
+                "current_state": "0x288f5ec4027b5da0129bf",
+                "intact_prejoin_state": "0xc04ace685f4ef03f2a405fb",
+                "native_output": 1,
+                "reading": 0
+              }
+            },
+            "without_start": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ]
+          },
+          "knotlab": {
+            "cnf_for_projected_words": "A B c; -A -B -c",
+            "allowed": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "binding": true,
+            "coexistence": true,
+            "contact": "c",
+            "erasure": "forgetting",
+            "invisible_in_parts": true,
+            "is_knot": true,
+            "loops": [
+              "A",
+              "B"
+            ],
+            "loss_on_erasure": true,
+            "minimum_width": 3,
+            "notes": [],
+            "pairwise_definable": false,
+            "variables": [
+              "A",
+              "B",
+              "c"
+            ]
+          }
+        },
+        {
+          "support": [
+            4,
+            8,
+            13,
+            14,
+            16
+          ],
+          "orders": [
+            "descending"
+          ],
+          "input_words": 30,
+          "possible_input_words": 32,
+          "first_determined_by_support": 193,
+          "support_input_words_without_start": 32,
+          "recorded_agreement_support_words": {
+            "3": "00110",
+            "10": "00110",
+            "22": "00110",
+            "29": "00110",
+            "31": "00110",
+            "32": "00110"
+          },
+          "panel": {
+            "before": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "after": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "needed_start": [
+              3,
+              10,
+              22,
+              29,
+              31,
+              32
+            ],
+            "deletions_checked": 33,
+            "agreement_witnesses": {
+              "3": {
+                "law": [
+                  2,
+                  9,
+                  21
+                ],
+                "support_word": "00110",
+                "current_state": "0x4a9590fbe447e250338fe84",
+                "intact_prejoin_state": "0x2d23f0ef3ff28908ffce004",
+                "native_output": 1,
+                "reading": 0
+              },
+              "10": {
+                "law": [
+                  0,
+                  9,
+                  22
+                ],
+                "support_word": "00110",
+                "current_state": "0x1046daf7cc2ea007bef404",
+                "intact_prejoin_state": "0x2d23f0ef3ff28908ffce004",
+                "native_output": 1,
+                "reading": 0
+              },
+              "22": {
+                "law": [
+                  8,
+                  16,
+                  20
+                ],
+                "support_word": "00110",
+                "current_state": "0x116e9af79e00e805eef440",
+                "intact_prejoin_state": "0x2d23f0ef3ff28908ffce004",
+                "native_output": 1,
+                "reading": 0
+              },
+              "29": {
+                "law": [
+                  6,
+                  16,
+                  25
+                ],
+                "support_word": "00110",
+                "current_state": "0x517e04f3cb08f82dfef004",
+                "intact_prejoin_state": "0x2d23f0ef3ff28908ffce004",
+                "native_output": 1,
+                "reading": 0
+              },
+              "31": {
+                "law": [
+                  6,
+                  17,
+                  20
+                ],
+                "support_word": "11101",
+                "current_state": "0x4e8f7cc40b735d20129bf",
+                "intact_prejoin_state": "0xd28c4f93b6351d9b00133f7",
+                "native_output": 1,
+                "reading": 0
+              },
+              "32": {
+                "law": [
+                  8,
+                  16,
+                  24
+                ],
+                "support_word": "00110",
+                "current_state": "0x1ab730fba467e2d1038fec0",
+                "intact_prejoin_state": "0x2d23f0ef3ff28908ffce004",
+                "native_output": 1,
+                "reading": 0
+              }
+            },
+            "without_start": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ]
+          },
+          "knotlab": {
+            "cnf_for_projected_words": "A B c; -A -B -c",
+            "allowed": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "binding": true,
+            "coexistence": true,
+            "contact": "c",
+            "erasure": "forgetting",
+            "invisible_in_parts": true,
+            "is_knot": true,
+            "loops": [
+              "A",
+              "B"
+            ],
+            "loss_on_erasure": true,
+            "minimum_width": 3,
+            "notes": [],
+            "pairwise_definable": false,
+            "variables": [
+              "A",
+              "B",
+              "c"
+            ]
+          },
+          "private_controls": {
+            "grown200_original_pair.json": {
+              "phase": "matched private comparator",
+              "source_knot_count": 61,
+              "copied_start_law_indices": [
+                3,
+                10,
+                11,
+                12,
+                15,
+                18,
+                22,
+                24,
+                25,
+                29,
+                31,
+                32
+              ],
+              "renamed_private_distinctions": 41,
+              "repeated_fresh_pairs": [
+                [
+                  6,
+                  25,
+                  96,
+                  109,
+                  2
+                ],
+                [
+                  7,
+                  23,
+                  97,
+                  107,
+                  2
+                ],
+                [
+                  12,
+                  21,
+                  99,
+                  105,
+                  2
+                ],
+                [
+                  12,
+                  22,
+                  99,
+                  106,
+                  2
+                ],
+                [
+                  12,
+                  31,
+                  99,
+                  114,
+                  2
+                ],
+                [
+                  23,
+                  28,
+                  107,
+                  111,
+                  2
+                ],
+                [
+                  29,
+                  34,
+                  112,
+                  117,
+                  2
+                ]
+              ],
+              "partial_input_words": 30,
+              "total_input_words": 32,
+              "private_input_words": 32,
+              "private_outputs_outside_intact_domain": {
+                "00011": [
+                  0,
+                  1
+                ],
+                "11100": [
+                  0,
+                  1
+                ]
+              },
+              "all_input_words_outside_the_intact_domain_are_free": true,
+              "inputs_in_control_context": 30,
+              "before_gate": {
+                "passes": true,
+                "reason": "kept",
+                "ties": [],
+                "unlaid": [],
+                "other_bonds": []
+              },
+              "after_gate": {
+                "passes": true,
+                "reason": "kept",
+                "ties": [],
+                "unlaid": [],
+                "other_bonds": []
+              },
+              "panel": {
+                "before": [
+                  "000",
+                  "001",
+                  "010",
+                  "011",
+                  "100",
+                  "101",
+                  "110",
+                  "111"
+                ],
+                "after": [
+                  "001",
+                  "010",
+                  "011",
+                  "100",
+                  "101",
+                  "110"
+                ],
+                "needed_start": [],
+                "deletions_checked": 33,
+                "agreement_witnesses": {},
+                "without_start": [
+                  "001",
+                  "010",
+                  "011",
+                  "100",
+                  "101",
+                  "110"
+                ]
+              },
+              "preserved_actual_deletion_assignments": {
+                "3": {
+                  "support_word": "00110",
+                  "extends_before_join": true,
+                  "extends_after_join": false
+                },
+                "10": {
+                  "support_word": "00110",
+                  "extends_before_join": true,
+                  "extends_after_join": false
+                },
+                "22": {
+                  "support_word": "00110",
+                  "extends_before_join": true,
+                  "extends_after_join": false
+                },
+                "29": {
+                  "support_word": "00110",
+                  "extends_before_join": true,
+                  "extends_after_join": false
+                },
+                "31": {
+                  "support_word": "00110",
+                  "extends_before_join": true,
+                  "extends_after_join": false
+                },
+                "32": {
+                  "support_word": "00110",
+                  "extends_before_join": true,
+                  "extends_after_join": false
+                }
+              },
+              "retained_offering_law": [
+                14,
+                37,
+                53
+              ],
+              "paid_offer_laws": [],
+              "previous_held_pairs_at_private_join": [
+                [
+                  37,
+                  53
+                ]
+              ],
+              "as_written_order": "Retained nonincident births, retained offering law if any, private laws in source order, paid laws if any, then join",
+              "as_written_prefixes_checked": 250,
+              "as_written_prefix_refusals": {},
+              "w_pair_unreachable_laws_within_control_roster": [
+                [
+                  94,
+                  98,
+                  105
+                ],
+                [
+                  93,
+                  98,
+                  106
+                ],
+                [
+                  13,
+                  95,
+                  108
+                ],
+                [
+                  95,
+                  99,
+                  105
+                ],
+                [
+                  13,
+                  95,
+                  107
+                ],
+                [
+                  4,
+                  99,
+                  106
+                ],
+                [
+                  16,
+                  97,
+                  102
+                ],
+                [
+                  8,
+                  101,
+                  103
+                ],
+                [
+                  16,
+                  96,
+                  109
+                ],
+                [
+                  96,
+                  101,
+                  104
+                ],
+                [
+                  94,
+                  96,
+                  106
+                ],
+                [
+                  93,
+                  99,
+                  105
+                ],
+                [
+                  8,
+                  95,
+                  103
+                ],
+                [
+                  13,
+                  108,
+                  111
+                ],
+                [
+                  94,
+                  107,
+                  111
+                ],
+                [
+                  16,
+                  97,
+                  107
+                ],
+                [
+                  100,
+                  109,
+                  112
+                ],
+                [
+                  14,
+                  97,
+                  110
+                ],
+                [
+                  97,
+                  101,
+                  109
+                ],
+                [
+                  14,
+                  97,
+                  107
+                ],
+                [
+                  99,
+                  110,
+                  114
+                ],
+                [
+                  14,
+                  107,
+                  115
+                ],
+                [
+                  13,
+                  103,
+                  116
+                ],
+                [
+                  13,
+                  98,
+                  113
+                ],
+                [
+                  14,
+                  96,
+                  109
+                ],
+                [
+                  103,
+                  106,
+                  120
+                ],
+                [
+                  13,
+                  107,
+                  120
+                ],
+                [
+                  14,
+                  109,
+                  118
+                ],
+                [
+                  16,
+                  96,
+                  121
+                ],
+                [
+                  13,
+                  102,
+                  122
+                ],
+                [
+                  99,
+                  106,
+                  123
+                ],
+                [
+                  103,
+                  113,
+                  119
+                ],
+                [
+                  37,
+                  114,
+                  121
+                ],
+                [
+                  113,
+                  118,
+                  125
+                ],
+                [
+                  118,
+                  120,
+                  123
+                ],
+                [
+                  109,
+                  113,
+                  126
+                ],
+                [
+                  99,
+                  114,
+                  127
+                ],
+                [
+                  16,
+                  121,
+                  126
+                ],
+                [
+                  95,
+                  97,
+                  124
+                ],
+                [
+                  16,
+                  107,
+                  132
+                ],
+                [
+                  95,
+                  122,
+                  129
+                ],
+                [
+                  107,
+                  117,
+                  128
+                ],
+                [
+                  107,
+                  111,
+                  131
+                ],
+                [
+                  13,
+                  112,
+                  117
+                ],
+                [
+                  106,
+                  125,
+                  127
+                ],
+                [
+                  112,
+                  117,
+                  132
+                ],
+                [
+                  98,
+                  116,
+                  130
+                ],
+                [
+                  102,
+                  129,
+                  133
+                ],
+                [
+                  115,
+                  119,
+                  133
+                ],
+                [
+                  121,
+                  124,
+                  131
+                ]
+              ],
+              "w_pair_unreachable_even_after_retained_births": [
+                [
+                  94,
+                  98,
+                  105
+                ],
+                [
+                  93,
+                  98,
+                  106
+                ],
+                [
+                  13,
+                  95,
+                  108
+                ],
+                [
+                  95,
+                  99,
+                  105
+                ],
+                [
+                  13,
+                  95,
+                  107
+                ],
+                [
+                  4,
+                  99,
+                  106
+                ],
+                [
+                  16,
+                  97,
+                  102
+                ],
+                [
+                  8,
+                  101,
+                  103
+                ],
+                [
+                  16,
+                  96,
+                  109
+                ],
+                [
+                  96,
+                  101,
+                  104
+                ],
+                [
+                  94,
+                  96,
+                  106
+                ],
+                [
+                  93,
+                  99,
+                  105
+                ],
+                [
+                  8,
+                  95,
+                  103
+                ],
+                [
+                  13,
+                  108,
+                  111
+                ],
+                [
+                  94,
+                  107,
+                  111
+                ],
+                [
+                  16,
+                  97,
+                  107
+                ],
+                [
+                  100,
+                  109,
+                  112
+                ],
+                [
+                  14,
+                  97,
+                  110
+                ],
+                [
+                  97,
+                  101,
+                  109
+                ],
+                [
+                  14,
+                  97,
+                  107
+                ],
+                [
+                  99,
+                  110,
+                  114
+                ],
+                [
+                  14,
+                  107,
+                  115
+                ],
+                [
+                  13,
+                  103,
+                  116
+                ],
+                [
+                  13,
+                  98,
+                  113
+                ],
+                [
+                  14,
+                  96,
+                  109
+                ],
+                [
+                  103,
+                  106,
+                  120
+                ],
+                [
+                  13,
+                  107,
+                  120
+                ],
+                [
+                  14,
+                  109,
+                  118
+                ],
+                [
+                  16,
+                  96,
+                  121
+                ],
+                [
+                  13,
+                  102,
+                  122
+                ],
+                [
+                  99,
+                  106,
+                  123
+                ],
+                [
+                  103,
+                  113,
+                  119
+                ],
+                [
+                  37,
+                  114,
+                  121
+                ],
+                [
+                  113,
+                  118,
+                  125
+                ],
+                [
+                  118,
+                  120,
+                  123
+                ],
+                [
+                  109,
+                  113,
+                  126
+                ],
+                [
+                  99,
+                  114,
+                  127
+                ],
+                [
+                  16,
+                  121,
+                  126
+                ],
+                [
+                  95,
+                  97,
+                  124
+                ],
+                [
+                  16,
+                  107,
+                  132
+                ],
+                [
+                  95,
+                  122,
+                  129
+                ],
+                [
+                  107,
+                  117,
+                  128
+                ],
+                [
+                  107,
+                  111,
+                  131
+                ],
+                [
+                  13,
+                  112,
+                  117
+                ],
+                [
+                  106,
+                  125,
+                  127
+                ],
+                [
+                  112,
+                  117,
+                  132
+                ],
+                [
+                  98,
+                  116,
+                  130
+                ],
+                [
+                  102,
+                  129,
+                  133
+                ],
+                [
+                  115,
+                  119,
+                  133
+                ],
+                [
+                  121,
+                  124,
+                  131
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "fresh_name_reuses": [
+        {
+          "name": 92,
+          "birth": 219,
+          "knot": [
+            54,
+            58,
+            92
+          ],
+          "determined_by_start_before_reuse": false
+        }
+      ]
+    },
+    {
+      "birth": 228,
+      "join": [
+        37,
+        48,
+        53
+      ],
+      "fresh_at_join": [],
+      "first_reuse_after_join": {
+        "37": 233
+      },
+      "previous_held_pairs": [
+        [
+          37,
+          48
+        ],
+        [
+          37,
+          53
+        ]
+      ],
+      "first_determined_by_all_start_names": 193,
+      "output_varies_at_same_start_values_when_lower_laws_removed": true,
+      "raw_join_projection": {
+        "before": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "after": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "needed_start": [],
+        "deletions_checked": 33,
+        "agreement_witnesses": {},
+        "without_start": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ]
+      },
+      "support_panels": [
+        {
+          "support": [
+            8,
+            14,
+            17,
+            22,
+            24,
+            26
+          ],
+          "orders": [
+            "ascending"
+          ],
+          "input_words": 50,
+          "possible_input_words": 64,
+          "first_determined_by_support": 193,
+          "support_input_words_without_start": 64,
+          "recorded_agreement_support_words": {
+            "3": "010010",
+            "10": "010010",
+            "20": "100100",
+            "22": "100000",
+            "29": "100000",
+            "31": "100000"
+          },
+          "panel": {
+            "before": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "after": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "needed_start": [
+              3,
+              10,
+              20,
+              22,
+              29,
+              31
+            ],
+            "deletions_checked": 33,
+            "agreement_witnesses": {
+              "3": {
+                "law": [
+                  2,
+                  9,
+                  21
+                ],
+                "support_word": "101100",
+                "current_state": "0x191404f4419826eaf8c7057b",
+                "intact_prejoin_state": "0x6bc28042ee487b3c98af0e605fb",
+                "native_output": 1,
+                "reading": 0
+              },
+              "10": {
+                "law": [
+                  0,
+                  9,
+                  22
+                ],
+                "support_word": "101100",
+                "current_state": "0x1422f04d9814eef8c3077b",
+                "intact_prejoin_state": "0x6bc28042ee487b3c98af0e605fb",
+                "native_output": 1,
+                "reading": 0
+              },
+              "20": {
+                "law": [
+                  5,
+                  13,
+                  22
+                ],
+                "support_word": "100100",
+                "current_state": "0x2487f6be9cfb0444fb32a7439a6",
+                "intact_prejoin_state": "0x67c2b402fe680f4ec03f2f40df8",
+                "native_output": 1,
+                "reading": 0
+              },
+              "22": {
+                "law": [
+                  8,
+                  16,
+                  20
+                ],
+                "support_word": "100000",
+                "current_state": "0x378776eb1254840f737fa110bbf",
+                "intact_prejoin_state": "0x6b62804aee685f4ef03f2a405fb",
+                "native_output": 1,
+                "reading": 0
+              },
+              "29": {
+                "law": [
+                  6,
+                  16,
+                  25
+                ],
+                "support_word": "100000",
+                "current_state": "0x2384a6ea9f50c14f527fa010ffb",
+                "intact_prejoin_state": "0x6b62804aee685f4ef03f2a405fb",
+                "native_output": 1,
+                "reading": 0
+              },
+              "31": {
+                "law": [
+                  6,
+                  17,
+                  20
+                ],
+                "support_word": "100000",
+                "current_state": "0x2786b4ca1b70840f737d2010bbf",
+                "intact_prejoin_state": "0x6b62804aee685f4ef03f2a405fb",
+                "native_output": 1,
+                "reading": 0
+              }
+            },
+            "without_start": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ]
+          },
+          "knotlab": {
+            "cnf_for_projected_words": "A B c; -A -B -c",
+            "allowed": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "binding": true,
+            "coexistence": true,
+            "contact": "c",
+            "erasure": "forgetting",
+            "invisible_in_parts": true,
+            "is_knot": true,
+            "loops": [
+              "A",
+              "B"
+            ],
+            "loss_on_erasure": true,
+            "minimum_width": 3,
+            "notes": [],
+            "pairwise_definable": false,
+            "variables": [
+              "A",
+              "B",
+              "c"
+            ]
+          }
+        },
+        {
+          "support": [
+            4,
+            8,
+            13,
+            14,
+            16
+          ],
+          "orders": [
+            "descending"
+          ],
+          "input_words": 30,
+          "possible_input_words": 32,
+          "first_determined_by_support": 193,
+          "support_input_words_without_start": 32,
+          "recorded_agreement_support_words": {
+            "3": "00110",
+            "10": "00110",
+            "22": "00110",
+            "31": "11101",
+            "32": "00110"
+          },
+          "panel": {
+            "before": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "after": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "needed_start": [
+              3,
+              10,
+              22,
+              31,
+              32
+            ],
+            "deletions_checked": 33,
+            "agreement_witnesses": {
+              "3": {
+                "law": [
+                  2,
+                  9,
+                  21
+                ],
+                "support_word": "00110",
+                "current_state": "0x20ab570bfe443e210738fe84",
+                "intact_prejoin_state": "0x2a962fa1f0ef26f28908ffce004",
+                "native_output": 1,
+                "reading": 0
+              },
+              "10": {
+                "law": [
+                  0,
+                  9,
+                  22
+                ],
+                "support_word": "00110",
+                "current_state": "0x20ba574bf6542e21073cfc84",
+                "intact_prejoin_state": "0x2a962fa1f0ef26f28908ffce004",
+                "native_output": 1,
+                "reading": 0
+              },
+              "22": {
+                "law": [
+                  8,
+                  16,
+                  20
+                ],
+                "support_word": "00110",
+                "current_state": "0x4b03b069bf31e00e805eef440",
+                "intact_prejoin_state": "0x2a962fa1f0ef26f28908ffce004",
+                "native_output": 1,
+                "reading": 0
+              },
+              "31": {
+                "law": [
+                  6,
+                  17,
+                  20
+                ],
+                "support_word": "00110",
+                "current_state": "0xa0bb570bf35e00e805fef440",
+                "intact_prejoin_state": "0x2a962fa1f0ef26f28908ffce004",
+                "native_output": 1,
+                "reading": 0
+              },
+              "32": {
+                "law": [
+                  8,
+                  16,
+                  24
+                ],
+                "support_word": "00110",
+                "current_state": "0x158e1ab712fba44572d1038fee0",
+                "intact_prejoin_state": "0x2a962fa1f0ef26f28908ffce004",
+                "native_output": 1,
+                "reading": 0
+              }
+            },
+            "without_start": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ]
+          },
+          "knotlab": {
+            "cnf_for_projected_words": "A B c; -A -B -c",
+            "allowed": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "binding": true,
+            "coexistence": true,
+            "contact": "c",
+            "erasure": "forgetting",
+            "invisible_in_parts": true,
+            "is_knot": true,
+            "loops": [
+              "A",
+              "B"
+            ],
+            "loss_on_erasure": true,
+            "minimum_width": 3,
+            "notes": [],
+            "pairwise_definable": false,
+            "variables": [
+              "A",
+              "B",
+              "c"
+            ]
+          },
+          "private_controls": {
+            "grown228_paid_pair.json": {
+              "phase": "matched private comparator",
+              "source_knot_count": 61,
+              "copied_start_law_indices": [
+                3,
+                10,
+                11,
+                12,
+                15,
+                18,
+                22,
+                24,
+                25,
+                29,
+                31,
+                32
+              ],
+              "renamed_private_distinctions": 41,
+              "repeated_fresh_pairs": [
+                [
+                  6,
+                  25,
+                  111,
+                  124,
+                  2
+                ],
+                [
+                  7,
+                  23,
+                  112,
+                  122,
+                  2
+                ],
+                [
+                  12,
+                  21,
+                  114,
+                  120,
+                  2
+                ],
+                [
+                  12,
+                  22,
+                  114,
+                  121,
+                  2
+                ],
+                [
+                  12,
+                  31,
+                  114,
+                  129,
+                  2
+                ],
+                [
+                  23,
+                  28,
+                  122,
+                  126,
+                  2
+                ],
+                [
+                  29,
+                  34,
+                  127,
+                  132,
+                  2
+                ]
+              ],
+              "partial_input_words": 30,
+              "total_input_words": 32,
+              "private_input_words": 32,
+              "private_outputs_outside_intact_domain": {
+                "00011": [
+                  0,
+                  1
+                ],
+                "11100": [
+                  0,
+                  1
+                ]
+              },
+              "all_input_words_outside_the_intact_domain_are_free": true,
+              "inputs_in_control_context": 30,
+              "before_gate": {
+                "passes": true,
+                "reason": "kept",
+                "ties": [],
+                "unlaid": [],
+                "other_bonds": []
+              },
+              "after_gate": {
+                "passes": true,
+                "reason": "kept",
+                "ties": [],
+                "unlaid": [],
+                "other_bonds": []
+              },
+              "panel": {
+                "before": [
+                  "000",
+                  "001",
+                  "010",
+                  "011",
+                  "100",
+                  "101",
+                  "110",
+                  "111"
+                ],
+                "after": [
+                  "001",
+                  "010",
+                  "011",
+                  "100",
+                  "101",
+                  "110"
+                ],
+                "needed_start": [],
+                "deletions_checked": 33,
+                "agreement_witnesses": {},
+                "without_start": [
+                  "001",
+                  "010",
+                  "011",
+                  "100",
+                  "101",
+                  "110"
+                ]
+              },
+              "preserved_actual_deletion_assignments": {
+                "3": {
+                  "support_word": "00110",
+                  "extends_before_join": true,
+                  "extends_after_join": false
+                },
+                "10": {
+                  "support_word": "00110",
+                  "extends_before_join": true,
+                  "extends_after_join": false
+                },
+                "22": {
+                  "support_word": "00110",
+                  "extends_before_join": true,
+                  "extends_after_join": false
+                },
+                "31": {
+                  "support_word": "11101",
+                  "extends_before_join": true,
+                  "extends_after_join": false
+                },
+                "32": {
+                  "support_word": "00110",
+                  "extends_before_join": true,
+                  "extends_after_join": false
+                }
+              },
+              "retained_offering_law": null,
+              "paid_offer_laws": [
+                {
+                  "law": [
+                    4,
+                    37,
+                    149
+                  ],
+                  "already_held_pairs": [
+                    [
+                      4,
+                      37
+                    ]
+                  ],
+                  "registered_gate": {
+                    "passes": true,
+                    "reason": "kept",
+                    "ties": [],
+                    "unlaid": [],
+                    "other_bonds": []
+                  }
+                },
+                {
+                  "law": [
+                    37,
+                    48,
+                    149
+                  ],
+                  "already_held_pairs": [
+                    [
+                      37,
+                      149
+                    ]
+                  ],
+                  "registered_gate": {
+                    "passes": true,
+                    "reason": "kept",
+                    "ties": [],
+                    "unlaid": [],
+                    "other_bonds": []
+                  }
+                }
+              ],
+              "previous_held_pairs_at_private_join": [
+                [
+                  37,
+                  48
+                ]
+              ],
+              "as_written_order": "Retained nonincident births, retained offering law if any, private laws in source order, paid laws if any, then join",
+              "as_written_prefixes_checked": 278,
+              "as_written_prefix_refusals": {},
+              "w_pair_unreachable_laws_within_control_roster": [
+                [
+                  109,
+                  113,
+                  120
+                ],
+                [
+                  108,
+                  113,
+                  121
+                ],
+                [
+                  13,
+                  110,
+                  123
+                ],
+                [
+                  110,
+                  114,
+                  120
+                ],
+                [
+                  13,
+                  110,
+                  122
+                ],
+                [
+                  4,
+                  114,
+                  121
+                ],
+                [
+                  16,
+                  112,
+                  117
+                ],
+                [
+                  8,
+                  116,
+                  118
+                ],
+                [
+                  16,
+                  111,
+                  124
+                ],
+                [
+                  111,
+                  116,
+                  119
+                ],
+                [
+                  109,
+                  111,
+                  121
+                ],
+                [
+                  108,
+                  114,
+                  120
+                ],
+                [
+                  8,
+                  110,
+                  118
+                ],
+                [
+                  13,
+                  123,
+                  126
+                ],
+                [
+                  109,
+                  122,
+                  126
+                ],
+                [
+                  16,
+                  112,
+                  122
+                ],
+                [
+                  115,
+                  124,
+                  127
+                ],
+                [
+                  14,
+                  112,
+                  125
+                ],
+                [
+                  112,
+                  116,
+                  124
+                ],
+                [
+                  14,
+                  112,
+                  122
+                ],
+                [
+                  114,
+                  125,
+                  129
+                ],
+                [
+                  14,
+                  122,
+                  130
+                ],
+                [
+                  13,
+                  118,
+                  131
+                ],
+                [
+                  13,
+                  113,
+                  128
+                ],
+                [
+                  14,
+                  111,
+                  124
+                ],
+                [
+                  118,
+                  121,
+                  135
+                ],
+                [
+                  13,
+                  122,
+                  135
+                ],
+                [
+                  14,
+                  124,
+                  133
+                ],
+                [
+                  16,
+                  111,
+                  136
+                ],
+                [
+                  13,
+                  117,
+                  137
+                ],
+                [
+                  114,
+                  121,
+                  138
+                ],
+                [
+                  118,
+                  128,
+                  134
+                ],
+                [
+                  37,
+                  129,
+                  136
+                ],
+                [
+                  128,
+                  133,
+                  140
+                ],
+                [
+                  133,
+                  135,
+                  138
+                ],
+                [
+                  124,
+                  128,
+                  141
+                ],
+                [
+                  114,
+                  129,
+                  142
+                ],
+                [
+                  16,
+                  136,
+                  141
+                ],
+                [
+                  110,
+                  112,
+                  139
+                ],
+                [
+                  16,
+                  122,
+                  147
+                ],
+                [
+                  110,
+                  137,
+                  144
+                ],
+                [
+                  122,
+                  132,
+                  143
+                ],
+                [
+                  122,
+                  126,
+                  146
+                ],
+                [
+                  13,
+                  127,
+                  132
+                ],
+                [
+                  121,
+                  140,
+                  142
+                ],
+                [
+                  127,
+                  132,
+                  147
+                ],
+                [
+                  113,
+                  131,
+                  145
+                ],
+                [
+                  117,
+                  144,
+                  148
+                ],
+                [
+                  130,
+                  134,
+                  148
+                ],
+                [
+                  136,
+                  139,
+                  146
+                ]
+              ],
+              "w_pair_unreachable_even_after_retained_births": [
+                [
+                  109,
+                  113,
+                  120
+                ],
+                [
+                  108,
+                  113,
+                  121
+                ],
+                [
+                  13,
+                  110,
+                  123
+                ],
+                [
+                  110,
+                  114,
+                  120
+                ],
+                [
+                  13,
+                  110,
+                  122
+                ],
+                [
+                  4,
+                  114,
+                  121
+                ],
+                [
+                  16,
+                  112,
+                  117
+                ],
+                [
+                  8,
+                  116,
+                  118
+                ],
+                [
+                  16,
+                  111,
+                  124
+                ],
+                [
+                  111,
+                  116,
+                  119
+                ],
+                [
+                  109,
+                  111,
+                  121
+                ],
+                [
+                  108,
+                  114,
+                  120
+                ],
+                [
+                  8,
+                  110,
+                  118
+                ],
+                [
+                  13,
+                  123,
+                  126
+                ],
+                [
+                  109,
+                  122,
+                  126
+                ],
+                [
+                  16,
+                  112,
+                  122
+                ],
+                [
+                  115,
+                  124,
+                  127
+                ],
+                [
+                  14,
+                  112,
+                  125
+                ],
+                [
+                  112,
+                  116,
+                  124
+                ],
+                [
+                  14,
+                  112,
+                  122
+                ],
+                [
+                  114,
+                  125,
+                  129
+                ],
+                [
+                  14,
+                  122,
+                  130
+                ],
+                [
+                  13,
+                  118,
+                  131
+                ],
+                [
+                  13,
+                  113,
+                  128
+                ],
+                [
+                  14,
+                  111,
+                  124
+                ],
+                [
+                  118,
+                  121,
+                  135
+                ],
+                [
+                  13,
+                  122,
+                  135
+                ],
+                [
+                  14,
+                  124,
+                  133
+                ],
+                [
+                  16,
+                  111,
+                  136
+                ],
+                [
+                  13,
+                  117,
+                  137
+                ],
+                [
+                  114,
+                  121,
+                  138
+                ],
+                [
+                  118,
+                  128,
+                  134
+                ],
+                [
+                  37,
+                  129,
+                  136
+                ],
+                [
+                  128,
+                  133,
+                  140
+                ],
+                [
+                  133,
+                  135,
+                  138
+                ],
+                [
+                  124,
+                  128,
+                  141
+                ],
+                [
+                  114,
+                  129,
+                  142
+                ],
+                [
+                  16,
+                  136,
+                  141
+                ],
+                [
+                  110,
+                  112,
+                  139
+                ],
+                [
+                  16,
+                  122,
+                  147
+                ],
+                [
+                  110,
+                  137,
+                  144
+                ],
+                [
+                  122,
+                  132,
+                  143
+                ],
+                [
+                  122,
+                  126,
+                  146
+                ],
+                [
+                  13,
+                  127,
+                  132
+                ],
+                [
+                  121,
+                  140,
+                  142
+                ],
+                [
+                  127,
+                  132,
+                  147
+                ],
+                [
+                  113,
+                  131,
+                  145
+                ],
+                [
+                  117,
+                  144,
+                  148
+                ],
+                [
+                  130,
+                  134,
+                  148
+                ],
+                [
+                  136,
+                  139,
+                  146
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "fresh_name_reuses": [],
+      "alternate_support": {
+        "support": [
+          6,
+          8,
+          13,
+          14,
+          16,
+          21,
+          22,
+          26
+        ],
+        "input_words": 82,
+        "possible_input_words": 256,
+        "first_determined_by_support": 193,
+        "individually_minimal": true,
+        "panel": {
+          "before": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ],
+          "after": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ],
+          "needed_start": [],
+          "deletions_checked": 33,
+          "agreement_witnesses": {},
+          "without_start": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ]
+        }
+      }
+    }
+  ]
+}

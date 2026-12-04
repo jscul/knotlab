@@ -1,0 +1,407 @@
+{
+  "weighting": "W_pair",
+  "old_probability": 0.6,
+  "support_rule": "At each pre-join prefix use all 27 starting names in a same-word two-copy test. Drop each name if opposite outputs remain impossible. Use ascending and descending orders separately. Never inspect a deletion to choose a support.",
+  "cases": {
+    "h1097": {
+      "start": "plain",
+      "cadence": 1,
+      "output": 38,
+      "first_use": 455,
+      "join": [
+        38,
+        41,
+        266
+      ],
+      "born": 16,
+      "determined_by_all_start": 439,
+      "saved_candidates_match_main_archive": true,
+      "actual_pair_proposal_failures": {},
+      "actual_gate_prefixes": {
+        "end_gate": true,
+        "prefixes_certified": 455,
+        "unlaid_just_before_birth_at": []
+      },
+      "by_order": {
+        "ascending": {
+          "support": [
+            6,
+            8,
+            11,
+            12,
+            13,
+            14,
+            19,
+            26
+          ],
+          "actual_necessary": [
+            3,
+            22,
+            28,
+            32,
+            33
+          ],
+          "single_start_deletions": 36,
+          "input_words": 102,
+          "possible_input_words": 256,
+          "first_determined_by_support": 439,
+          "other_join_names_in_reading_support": [],
+          "before": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ],
+          "after": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ],
+          "recorded_deletion_words": {
+            "3": "00110110",
+            "22": "00001111",
+            "28": "00001101",
+            "32": "00001101",
+            "33": "11111010"
+          },
+          "private": {
+            "matched": false,
+            "source_file": "h1097_ascending.json",
+            "before": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "after": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "single_start_deletions": 36,
+            "necessary": [],
+            "gates_before_after": {
+              "before": true,
+              "after": true
+            },
+            "all_written_gate_prefixes": {
+              "end_gate": true,
+              "prefixes_certified": 626,
+              "unlaid_just_before_birth_at": []
+            },
+            "join_offered_by_pairs": [
+              [
+                38,
+                41
+              ]
+            ],
+            "unreachable_control_laws_by_pair_within_roster": 122,
+            "unreachable_after_granting_retained_births": 110,
+            "control_support_words_realized_before_join": 3,
+            "control_support_words_realized_after_join": 0,
+            "control_extensions_matching_all_other_names_before_join": 3,
+            "deleted_witness_agreements_replayed_independently": 5,
+            "private_laws": 186,
+            "duplicated_archived_lower_laws": [],
+            "canonical_knot": {
+              "cnf_for_projected_words": "A B c; -A -B -c",
+              "allowed": [
+                "001",
+                "010",
+                "011",
+                "100",
+                "101",
+                "110"
+              ],
+              "binding": true,
+              "coexistence": true,
+              "contact": "c",
+              "erasure": "forgetting",
+              "invisible_in_parts": true,
+              "is_knot": true,
+              "loops": [
+                "A",
+                "B"
+              ],
+              "loss_on_erasure": true,
+              "minimum_width": 3,
+              "notes": [],
+              "pairwise_definable": false,
+              "variables": [
+                "A",
+                "B",
+                "c"
+              ]
+            }
+          }
+        },
+        "descending": {
+          "support": [
+            1,
+            2,
+            4,
+            6,
+            8,
+            12,
+            14,
+            19
+          ],
+          "actual_necessary": [
+            3,
+            10,
+            14,
+            15,
+            17,
+            20,
+            22,
+            28,
+            33
+          ],
+          "single_start_deletions": 36,
+          "input_words": 140,
+          "possible_input_words": 256,
+          "first_determined_by_support": 439,
+          "other_join_names_in_reading_support": [],
+          "before": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ],
+          "after": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ],
+          "recorded_deletion_words": {
+            "3": "10100111",
+            "10": "01000010",
+            "14": "11111101",
+            "15": "00011000",
+            "17": "00000011",
+            "20": "10100111",
+            "22": "01100011",
+            "28": "10011101",
+            "33": "10011101"
+          }
+        }
+      }
+    },
+    "h1227": {
+      "start": "plain",
+      "cadence": 2,
+      "output": 33,
+      "first_use": 268,
+      "join": [
+        14,
+        23,
+        33
+      ],
+      "born": 10,
+      "determined_by_all_start": 212,
+      "saved_candidates_match_main_archive": true,
+      "actual_pair_proposal_failures": {},
+      "actual_gate_prefixes": {
+        "end_gate": true,
+        "prefixes_certified": 268,
+        "unlaid_just_before_birth_at": []
+      },
+      "by_order": {
+        "ascending": {
+          "support": [
+            8,
+            10,
+            15,
+            18,
+            21,
+            23,
+            24,
+            26
+          ],
+          "actual_necessary": [
+            16
+          ],
+          "single_start_deletions": 36,
+          "input_words": 142,
+          "possible_input_words": 256,
+          "first_determined_by_support": 212,
+          "other_join_names_in_reading_support": [
+            23
+          ],
+          "before": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ],
+          "after": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ],
+          "recorded_deletion_words": {
+            "16": "01100001"
+          },
+          "private": {
+            "matched": true,
+            "source_file": "h1227_ascending.json",
+            "before": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "after": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "single_start_deletions": 36,
+            "necessary": [],
+            "gates_before_after": {
+              "before": true,
+              "after": true
+            },
+            "all_written_gate_prefixes": {
+              "end_gate": true,
+              "prefixes_certified": 340,
+              "unlaid_just_before_birth_at": []
+            },
+            "join_offered_by_pairs": [
+              [
+                14,
+                23
+              ],
+              [
+                23,
+                33
+              ]
+            ],
+            "unreachable_control_laws_by_pair_within_roster": 50,
+            "unreachable_after_granting_retained_births": 49,
+            "control_support_words_realized_before_join": 1,
+            "control_support_words_realized_after_join": 0,
+            "control_extensions_matching_all_other_names_before_join": 1,
+            "deleted_witness_agreements_replayed_independently": 1,
+            "private_laws": 85,
+            "duplicated_archived_lower_laws": [],
+            "canonical_knot": {
+              "cnf_for_projected_words": "A B c; -A -B -c",
+              "allowed": [
+                "001",
+                "010",
+                "011",
+                "100",
+                "101",
+                "110"
+              ],
+              "binding": true,
+              "coexistence": true,
+              "contact": "c",
+              "erasure": "forgetting",
+              "invisible_in_parts": true,
+              "is_knot": true,
+              "loops": [
+                "A",
+                "B"
+              ],
+              "loss_on_erasure": true,
+              "minimum_width": 3,
+              "notes": [],
+              "pairwise_definable": false,
+              "variables": [
+                "A",
+                "B",
+                "c"
+              ]
+            }
+          }
+        },
+        "descending": {
+          "support": [
+            1,
+            3,
+            4,
+            6,
+            8,
+            9,
+            15,
+            23,
+            26
+          ],
+          "actual_necessary": [
+            12,
+            16,
+            22
+          ],
+          "single_start_deletions": 36,
+          "input_words": 258,
+          "possible_input_words": 512,
+          "first_determined_by_support": 233,
+          "other_join_names_in_reading_support": [
+            23
+          ],
+          "before": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ],
+          "after": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ],
+          "recorded_deletion_words": {
+            "12": "110101101",
+            "16": "110101101",
+            "22": "000001101"
+          }
+        }
+      }
+    }
+  },
+  "stop": "first actual-use comparator preserving the deleted state's support word and other ports"
+}

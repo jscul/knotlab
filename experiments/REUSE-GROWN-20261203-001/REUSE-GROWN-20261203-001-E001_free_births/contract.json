@@ -1,0 +1,17 @@
+{
+  "experiment_id": "REUSE-GROWN-20261203-001-E001",
+  "ticket": "REUSE-GROWN-20261203-001",
+  "status": "Frozen",
+  "branch": "code_analysis",
+  "evidence_stage": "exploratory",
+  "question": "Can a free held-pair birth reuse a previously made reading with a later binding requiring a starting knot?",
+  "preregistration": "research/REUSE-GROWN-20261203-001/preregistration.md",
+  "inputs": "Two archived strict 27-name starts, older-name probabilities 0.6 and 0.9, every-birth and two-birth gates.",
+  "forbidden_inputs": "The proposer gets no groups, readouts, prescribed joins, deletion scores, future state or desired shape. No hand-built tower.",
+  "primary_observable": "A new name held a signed start reading at a prior prefix. Using it gives a free-to-NAE projection on substitution; at least one starting deletion frees the binding, and zero do so with the private fresh-pair control. Distinguish mixed endpoints and wholly start-determined endpoints. Two-copy checking also examines all other functions of the start.",
+  "cheapest_meaningful_control": "Same event and signed reading under independent private-pair holding; actual projection and every lower deletion. Calibrate using preserved constructed positives and literal-only reuse.",
+  "resource_budget": "250 per cell, 2,000 histories collectively, 600 accepted births each unless a witness ends the search. Twelve workers, 8 GiB. No towers joined.",
+  "first_executable_signal": "An end-to-end case with reproducible births, prefix-gate diagnostics, exact semantic reading and same-start twin certificates.",
+  "stop_rule": "One verified witness with its control, or 2,000 histories. Audit the full prefix, proposal support and continuation for a witness. Report nearest misses at cap.",
+  "nonclaims": "Finite exploration cannot exclude other histories or establish indefinite recursion."
+}

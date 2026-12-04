@@ -1,0 +1,795 @@
+{
+  "method": {
+    "bindings and erasures": "Eight-row majority encoding and exact satisfiability checks.",
+    "registered gate": "Opposite group constants witness every required word except 000 and 111 on unlisted three-group triples. Check 000 exactly. Complement symmetry gives 111.",
+    "upper states": "Count exactly by first-group assignments, partitioning second-group assignments by the number of free third-group bits. Constant lifts realise all upper states. Binding excludes other readouts.",
+    "A357 support argument for strict gate-passing substitutions": [
+      "Any subset still passes the gate. Final witnesses keep all required words except 000 and 111 at omitted knots of the substitution. A top-equal single-deletion witness violates its deleted knot, so that witness and its complement supply both words at every omitted knot.",
+      "Every substitution knot belongs to its own unit's pool and passes the check at k = 0. A unit cannot finish with a proper subset of its substitution knots. If it did, supplying the full local covers of every other unit would bind all crossings and thus the top while omitting a knot needed at the top.",
+      "The finite sequence of offers that picks just these knots in each unit has positive probability and needs no retry. Thinning keeps the whole strict substitution."
+    ],
+    "independence": "Reconstructed from the source definitions and stored knot lists. Imported no study code."
+  },
+  "controls": {
+    "unexpected knot detected": [
+      0,
+      3,
+      6
+    ],
+    "direct check of state count": 126,
+    "local covers bind": [
+      "P6",
+      "S6",
+      "F5",
+      "C7"
+    ]
+  },
+  "coverage": {
+    "original rows matched": 6,
+    "upper-state counts matching study logs": 13,
+    "identical earlier rows": {
+      "plain:P6": "CHECK-ABOVE-20261203-001/out/supplied.json",
+      "held48": "CHECK-ABOVE-20261203-001/out/supplied.json",
+      "least27": "CHECK-ABOVE-20261203-001/out/supplied.json",
+      "h3_h2_P6_r0_pair_s_full_R20_13_r0_pair_s_k0_R20_52.json": "PAIR-GROW-20261203-001/out/subst.json",
+      "h3_h2_P6_r0_pair_s_k0_R20_11_r0_cross_s_k0_R20_51.json": "PAIR-GROW-20261203-001/out/subst.json",
+      "h3_h2_P6_r0_pair_s_k0_R20_11_r1_pair_s_k0_R20_31.json": "PAIR-GROW-20261203-001/out/subst.json",
+      "h3_h2_P6_r0_pair_s_k0_R20_11_r2_pair_s_k0_R20_32.json": "PAIR-GROW-20261203-001/out/subst.json"
+    },
+    "plain patterns already strict through height three": {
+      "source": "ONE-HELD-20261202-001/decision.md",
+      "matching representatives": {
+        "S6": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            5,
+            8
+          ]
+        ],
+        "P6": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            7
+          ],
+          [
+            2,
+            5,
+            8
+          ]
+        ],
+        "C7": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            2,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            7
+          ],
+          [
+            2,
+            5,
+            8
+          ]
+        ],
+        "F5": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            1,
+            3,
+            7
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "layer above": "plain:P6",
+      "its knots": 36,
+      "substitution knots": 216,
+      "top bound": true,
+      "needed at the top": 216,
+      "spare at the top": [],
+      "parents of spare knots": [],
+      "crossings": {
+        "1": {
+          "bound": 6,
+          "total": 6
+        },
+        "2": {
+          "bound": 36,
+          "total": 36
+        }
+      },
+      "strict": true,
+      "gate": true,
+      "positive probability under A357": true,
+      "gate queries": 19467,
+      "extra knots forced by substitution": [],
+      "states of the layer above": 507174,
+      "states of the layer above realised": 507174,
+      "states of the layer above lost": 0,
+      "constant lift certified": true,
+      "seconds": 0.0604
+    },
+    {
+      "layer above": "plain:S6",
+      "its knots": 36,
+      "substitution knots": 216,
+      "top bound": true,
+      "needed at the top": 216,
+      "spare at the top": [],
+      "parents of spare knots": [],
+      "crossings": {
+        "1": {
+          "bound": 6,
+          "total": 6
+        },
+        "2": {
+          "bound": 36,
+          "total": 36
+        }
+      },
+      "strict": true,
+      "gate": true,
+      "positive probability under A357": true,
+      "gate queries": 19467,
+      "extra knots forced by substitution": [],
+      "states of the layer above": 629978,
+      "states of the layer above realised": 629978,
+      "states of the layer above lost": 0,
+      "constant lift certified": true,
+      "seconds": 0.0694
+    },
+    {
+      "layer above": "plain:F5",
+      "its knots": 25,
+      "substitution knots": 125,
+      "top bound": true,
+      "needed at the top": 125,
+      "spare at the top": [],
+      "parents of spare knots": [],
+      "crossings": {
+        "1": {
+          "bound": 5,
+          "total": 5
+        },
+        "2": {
+          "bound": 25,
+          "total": 25
+        }
+      },
+      "strict": true,
+      "gate": true,
+      "positive probability under A357": true,
+      "gate queries": 19558,
+      "extra knots forced by substitution": [],
+      "states of the layer above": 172494,
+      "states of the layer above realised": 172494,
+      "states of the layer above lost": 0,
+      "constant lift certified": true,
+      "seconds": 0.078
+    },
+    {
+      "layer above": "plain:C7",
+      "its knots": 49,
+      "substitution knots": 343,
+      "top bound": true,
+      "needed at the top": 343,
+      "spare at the top": [],
+      "parents of spare knots": [],
+      "crossings": {
+        "1": {
+          "bound": 7,
+          "total": 7
+        },
+        "2": {
+          "bound": 49,
+          "total": 49
+        }
+      },
+      "strict": true,
+      "gate": true,
+      "positive probability under A357": true,
+      "gate queries": 19340,
+      "extra knots forced by substitution": [],
+      "states of the layer above": 52648,
+      "states of the layer above realised": 52648,
+      "states of the layer above lost": 0,
+      "constant lift certified": true,
+      "seconds": 0.1574
+    },
+    {
+      "layer above": "least27",
+      "its knots": 27,
+      "substitution knots": 162,
+      "top bound": true,
+      "needed at the top": 162,
+      "spare at the top": [],
+      "parents of spare knots": [],
+      "crossings": {
+        "1": {
+          "bound": 6,
+          "total": 6
+        },
+        "2": {
+          "bound": 27,
+          "total": 27
+        }
+      },
+      "strict": true,
+      "gate": true,
+      "positive probability under A357": true,
+      "gate queries": 19521,
+      "extra knots forced by substitution": [],
+      "states of the layer above": 109706,
+      "states of the layer above realised": 109706,
+      "states of the layer above lost": 0,
+      "constant lift certified": true,
+      "seconds": 0.1406
+    },
+    {
+      "layer above": "held48",
+      "its knots": 48,
+      "substitution knots": 288,
+      "top bound": true,
+      "needed at the top": 288,
+      "spare at the top": [],
+      "parents of spare knots": [],
+      "crossings": {
+        "1": {
+          "bound": 6,
+          "total": 6
+        },
+        "2": {
+          "bound": 48,
+          "total": 48
+        }
+      },
+      "strict": true,
+      "gate": true,
+      "positive probability under A357": true,
+      "gate queries": 19395,
+      "extra knots forced by substitution": [],
+      "states of the layer above": 74286,
+      "states of the layer above realised": 74286,
+      "states of the layer above lost": 0,
+      "constant lift certified": true,
+      "seconds": 0.1467
+    },
+    {
+      "layer above": "plainplus:P6",
+      "its knots": 37,
+      "substitution knots": 222,
+      "top bound": true,
+      "needed at the top": 216,
+      "spare at the top": [
+        [
+          0,
+          30,
+          72
+        ],
+        [
+          0,
+          30,
+          73
+        ],
+        [
+          1,
+          31,
+          73
+        ],
+        [
+          1,
+          31,
+          74
+        ],
+        [
+          2,
+          32,
+          72
+        ],
+        [
+          2,
+          32,
+          74
+        ]
+      ],
+      "parents of spare knots": [
+        [
+          0,
+          10,
+          24
+        ]
+      ],
+      "crossings": {
+        "1": {
+          "bound": 6,
+          "total": 6
+        },
+        "2": {
+          "bound": 37,
+          "total": 37
+        }
+      },
+      "strict": false,
+      "gate": true,
+      "positive probability under A357": null,
+      "gate queries": 19461,
+      "extra knots forced by substitution": [],
+      "states of the layer above": 387616,
+      "states of the layer above realised": 387616,
+      "states of the layer above lost": 0,
+      "constant lift certified": true,
+      "seconds": 0.0685
+    },
+    {
+      "layer above": "h3_h2_P6_r0_pair_s_full_R20_13_r0_pair_s_k0_R20_52.json",
+      "its knots": 35,
+      "substitution knots": 210,
+      "top bound": true,
+      "needed at the top": 210,
+      "spare at the top": [],
+      "parents of spare knots": [],
+      "crossings": {
+        "1": {
+          "bound": 6,
+          "total": 6
+        },
+        "2": {
+          "bound": 35,
+          "total": 35
+        }
+      },
+      "strict": true,
+      "gate": true,
+      "positive probability under A357": true,
+      "gate queries": 19473,
+      "extra knots forced by substitution": [],
+      "states of the layer above": 75968,
+      "states of the layer above realised": 75968,
+      "states of the layer above lost": 0,
+      "constant lift certified": true,
+      "seconds": 0.1625
+    },
+    {
+      "layer above": "h3_h2_P6_r0_pair_s_k0_R20_11_r0_cross_s_k0_R20_51.json",
+      "its knots": 33,
+      "substitution knots": 198,
+      "top bound": true,
+      "needed at the top": 168,
+      "spare at the top": [
+        [
+          0,
+          33,
+          63
+        ],
+        [
+          0,
+          33,
+          64
+        ],
+        [
+          1,
+          34,
+          64
+        ],
+        [
+          1,
+          34,
+          65
+        ],
+        [
+          2,
+          35,
+          63
+        ],
+        [
+          2,
+          35,
+          65
+        ],
+        [
+          6,
+          30,
+          66
+        ],
+        [
+          6,
+          30,
+          67
+        ],
+        [
+          7,
+          31,
+          67
+        ],
+        [
+          7,
+          31,
+          68
+        ],
+        [
+          8,
+          32,
+          66
+        ],
+        [
+          8,
+          32,
+          68
+        ],
+        [
+          9,
+          36,
+          63
+        ],
+        [
+          9,
+          36,
+          64
+        ],
+        [
+          10,
+          37,
+          64
+        ],
+        [
+          10,
+          37,
+          65
+        ],
+        [
+          11,
+          38,
+          63
+        ],
+        [
+          11,
+          38,
+          65
+        ],
+        [
+          21,
+          51,
+          60
+        ],
+        [
+          21,
+          51,
+          61
+        ],
+        [
+          22,
+          52,
+          61
+        ],
+        [
+          22,
+          52,
+          62
+        ],
+        [
+          23,
+          53,
+          60
+        ],
+        [
+          23,
+          53,
+          62
+        ],
+        [
+          24,
+          48,
+          60
+        ],
+        [
+          24,
+          48,
+          61
+        ],
+        [
+          25,
+          49,
+          61
+        ],
+        [
+          25,
+          49,
+          62
+        ],
+        [
+          26,
+          50,
+          60
+        ],
+        [
+          26,
+          50,
+          62
+        ]
+      ],
+      "parents of spare knots": [
+        [
+          0,
+          11,
+          21
+        ],
+        [
+          2,
+          10,
+          22
+        ],
+        [
+          3,
+          12,
+          21
+        ],
+        [
+          7,
+          17,
+          20
+        ],
+        [
+          8,
+          16,
+          20
+        ]
+      ],
+      "crossings": {
+        "1": {
+          "bound": 6,
+          "total": 6
+        },
+        "2": {
+          "bound": 33,
+          "total": 33
+        }
+      },
+      "strict": false,
+      "gate": true,
+      "positive probability under A357": null,
+      "gate queries": 19485,
+      "extra knots forced by substitution": [],
+      "states of the layer above": 68744,
+      "states of the layer above realised": 68744,
+      "states of the layer above lost": 0,
+      "constant lift certified": true,
+      "seconds": 0.2162
+    },
+    {
+      "layer above": "h3_h2_P6_r0_pair_s_k0_R20_11_r1_pair_s_k0_R20_31.json",
+      "its knots": 33,
+      "substitution knots": 198,
+      "top bound": true,
+      "needed at the top": 192,
+      "spare at the top": [
+        [
+          21,
+          51,
+          72
+        ],
+        [
+          21,
+          51,
+          73
+        ],
+        [
+          22,
+          52,
+          73
+        ],
+        [
+          22,
+          52,
+          74
+        ],
+        [
+          23,
+          53,
+          72
+        ],
+        [
+          23,
+          53,
+          74
+        ]
+      ],
+      "parents of spare knots": [
+        [
+          7,
+          17,
+          24
+        ]
+      ],
+      "crossings": {
+        "1": {
+          "bound": 6,
+          "total": 6
+        },
+        "2": {
+          "bound": 33,
+          "total": 33
+        }
+      },
+      "strict": false,
+      "gate": true,
+      "positive probability under A357": null,
+      "gate queries": 19485,
+      "extra knots forced by substitution": [],
+      "states of the layer above": 86494,
+      "states of the layer above realised": 86494,
+      "states of the layer above lost": 0,
+      "constant lift certified": true,
+      "seconds": 0.1163
+    },
+    {
+      "layer above": "h3_h2_P6_r0_pair_s_k0_R20_11_r2_pair_s_k0_R20_32.json",
+      "its knots": 33,
+      "substitution knots": 198,
+      "top bound": true,
+      "needed at the top": 192,
+      "spare at the top": [
+        [
+          18,
+          45,
+          54
+        ],
+        [
+          18,
+          45,
+          55
+        ],
+        [
+          19,
+          46,
+          55
+        ],
+        [
+          19,
+          46,
+          56
+        ],
+        [
+          20,
+          47,
+          54
+        ],
+        [
+          20,
+          47,
+          56
+        ]
+      ],
+      "parents of spare knots": [
+        [
+          6,
+          15,
+          18
+        ]
+      ],
+      "crossings": {
+        "1": {
+          "bound": 6,
+          "total": 6
+        },
+        "2": {
+          "bound": 33,
+          "total": 33
+        }
+      },
+      "strict": false,
+      "gate": true,
+      "positive probability under A357": null,
+      "gate queries": 19485,
+      "extra knots forced by substitution": [],
+      "states of the layer above": 98394,
+      "states of the layer above realised": 98394,
+      "states of the layer above lost": 0,
+      "constant lift certified": true,
+      "seconds": 0.1122
+    }
+  ],
+  "not run": [
+    "Growth histories and proposal probabilities",
+    "Any fourth height",
+    "Other upper layers or other covers"
+  ],
+  "execution": {
+    "processes": 1,
+    "memory cap MiB": 1800,
+    "smoke seconds": 0.27,
+    "estimated seconds": 2.0,
+    "elapsed seconds": 1.3629,
+    "peak RSS KiB": 21692
+  }
+}

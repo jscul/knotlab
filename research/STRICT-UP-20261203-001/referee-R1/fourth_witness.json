@@ -1,0 +1,228 @@
+{
+  "method": {
+    "candidate order": "Strict, finished bound-arm runs in lexicographic file order and numeric run order. Use each run's first cover.",
+    "top": "Full-stage satisfiability with all knots, then with each knot deleted in sorted order. Check the all-zero top, as complement gives the all-one top. A listed witness has bit v set for distinction v.",
+    "bindings": "For a positive certificate, verify that the first cover binds its majority readings and the upper stage binds its crossings and top. Every layer 3 crossing owns a full first-cover copy, so the substitution inherits these bindings.",
+    "gate": "For a positive certificate, check that both factors pass the registered gate. A three-group triple absent from the substitution has either an absent parent triple or an absent suffix triple. Lift a monochromatic witness from the upper factor by constant blocks in the first case. Repeat a witness of the first cover by suffix in every block of each group in the second case. Opposite group constants supply all other required words.",
+    "growth": "If a substitution is strict and passes the gate, every subset passes the gate by the single-deletion witnesses and complement. Every desired knot belongs to the pool of its parent crossing and passes the check at k = 0. A unit cannot finish early on a proper subset of these knots, since adding every other unit's complete local covers would then bind the top while a needed knot was missing. Offering these knots in unit order would finish without retry, and thinning would keep every knot. No saved candidate met the strictness condition."
+  },
+  "results": [
+    {
+      "layer above": "h3_plain_P6_k0_1.json#2",
+      "upper input SHA-256": "c1e15a253c67abe0285ee5e104cc1adfabf01947388502185768bab8f360e136",
+      "its knots": 170,
+      "substitution knots": 1020,
+      "top bound": true,
+      "strict": false,
+      "deletions checked": 1,
+      "first spare knot": [
+        0,
+        81,
+        192
+      ],
+      "its parent": [
+        0,
+        27,
+        64
+      ],
+      "seconds": 0.8969
+    },
+    {
+      "layer above": "h3_plain_P6_k0_1.json#3",
+      "upper input SHA-256": "c1e15a253c67abe0285ee5e104cc1adfabf01947388502185768bab8f360e136",
+      "its knots": 170,
+      "substitution knots": 1020,
+      "top bound": true,
+      "strict": false,
+      "deletions checked": 567,
+      "first spare knot": [
+        45,
+        126,
+        219
+      ],
+      "its parent": [
+        15,
+        42,
+        73
+      ],
+      "seconds": 2.8537
+    },
+    {
+      "layer above": "h3_plain_P6_k0_2.json#0",
+      "upper input SHA-256": "b34327fba7de3c13e377238a6659cde3d62fd0289f081d0e77bdb09533ff7f43",
+      "its knots": 175,
+      "substitution knots": 1050,
+      "top bound": true,
+      "strict": false,
+      "deletions checked": 7,
+      "first spare knot": [
+        0,
+        84,
+        162
+      ],
+      "its parent": [
+        0,
+        28,
+        54
+      ],
+      "seconds": 1.0495
+    },
+    {
+      "layer above": "h3_plain_P6_k0_2.json#1",
+      "upper input SHA-256": "b34327fba7de3c13e377238a6659cde3d62fd0289f081d0e77bdb09533ff7f43",
+      "its knots": 170,
+      "substitution knots": 1020,
+      "top bound": true,
+      "strict": false,
+      "deletions checked": 13,
+      "first spare knot": [
+        0,
+        87,
+        201
+      ],
+      "its parent": [
+        0,
+        29,
+        67
+      ],
+      "seconds": 1.1777
+    },
+    {
+      "layer above": "h3_plain_P6_k0_2.json#2",
+      "upper input SHA-256": "b34327fba7de3c13e377238a6659cde3d62fd0289f081d0e77bdb09533ff7f43",
+      "its knots": 171,
+      "substitution knots": 1026,
+      "top bound": true,
+      "strict": false,
+      "deletions checked": 763,
+      "first spare knot": [
+        60,
+        138,
+        216
+      ],
+      "its parent": [
+        20,
+        46,
+        72
+      ],
+      "seconds": 5.3228
+    },
+    {
+      "layer above": "h3_plain_P6_k0_2.json#3",
+      "upper input SHA-256": "b34327fba7de3c13e377238a6659cde3d62fd0289f081d0e77bdb09533ff7f43",
+      "its knots": 180,
+      "substitution knots": 1080,
+      "top bound": true,
+      "strict": false,
+      "deletions checked": 117,
+      "first spare knot": [
+        9,
+        90,
+        186
+      ],
+      "its parent": [
+        3,
+        30,
+        62
+      ],
+      "seconds": 1.1828
+    },
+    {
+      "layer above": "h3_plain_S6_k0_5.json#0",
+      "upper input SHA-256": "dde1c00248f3555ed18cdac5080983e1226d0713551b87a6241af1d88b67b464",
+      "its knots": 182,
+      "substitution knots": 1092,
+      "top bound": true,
+      "strict": false,
+      "deletions checked": 51,
+      "first spare knot": [
+        3,
+        87,
+        174
+      ],
+      "its parent": [
+        1,
+        29,
+        58
+      ],
+      "seconds": 0.2059
+    },
+    {
+      "layer above": "h3_plain_S6_k0_5.json#1",
+      "upper input SHA-256": "dde1c00248f3555ed18cdac5080983e1226d0713551b87a6241af1d88b67b464",
+      "its knots": 174,
+      "substitution knots": 1044,
+      "top bound": true,
+      "strict": false,
+      "deletions checked": 29,
+      "first spare knot": [
+        3,
+        81,
+        189
+      ],
+      "its parent": [
+        1,
+        27,
+        63
+      ],
+      "seconds": 0.1615
+    },
+    {
+      "layer above": "h3_plain_S6_k0_5.json#2",
+      "upper input SHA-256": "dde1c00248f3555ed18cdac5080983e1226d0713551b87a6241af1d88b67b464",
+      "its knots": 167,
+      "substitution knots": 1002,
+      "top bound": true,
+      "strict": false,
+      "deletions checked": 459,
+      "first spare knot": [
+        36,
+        117,
+        198
+      ],
+      "its parent": [
+        12,
+        39,
+        66
+      ],
+      "seconds": 0.5113
+    },
+    {
+      "layer above": "h3_plain_S6_k0_5.json#3",
+      "upper input SHA-256": "dde1c00248f3555ed18cdac5080983e1226d0713551b87a6241af1d88b67b464",
+      "its knots": 177,
+      "substitution knots": 1062,
+      "top bound": true,
+      "strict": false,
+      "deletions checked": 152,
+      "first spare knot": [
+        12,
+        93,
+        196
+      ],
+      "its parent": [
+        4,
+        31,
+        65
+      ],
+      "seconds": 0.1227
+    }
+  ],
+  "not run": {
+    "remaining saved candidates": [],
+    "other work": [
+      "Random growth",
+      "Proposal probabilities",
+      "Later deletions after the first spare knot",
+      "Full binding and gate certificate after a spare knot was found"
+    ]
+  },
+  "execution": {
+    "processes": 1,
+    "memory cap MiB": 1800,
+    "pilot seconds": 0.94,
+    "estimated seconds": 20.0,
+    "elapsed seconds": 13.4899,
+    "peak RSS KiB": 40444
+  }
+}

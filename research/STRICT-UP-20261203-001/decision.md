@@ -2,25 +2,30 @@
 
 `STRICT-UP-20261203-001`. An exploratory study at the coordinator's go-ahead (the advisor's direction 1 after
 `PAIR-GROW-20261203-001`); PAIR-GROW's law (`pairgrow.py`, A357) run beneath layers above of different kinds. Outputs in
-`out/`. **Referee pending.** The advisor predicted the outcome beneath P6² before the run (PAIR-GROW's close) and, at
+`out/`. **Refereed** ([referee-R1/report.md](referee-R1/report.md)): confirmed with fixes, no Block to the sampled
+height-3 result, **a Block to the claim that strict growth needs a completion at every crossing**; folded in below
+(3 December 2026, `docs/CORRECTIONS.md`). The advisor predicted the outcome beneath P6² before the run (PAIR-GROW's close) and, at
 this close, broke the thread's first explanation and proposed the criterion used below (`docs/ADVISOR_HIVEMIND.md`).
 
 **Answer: growing height 3 pair by pair ends strict beneath P6² and S6², and not beneath F5², the 27-knot least layer
 or PAIR-GROW's grown layers. With the bound: beneath P6² 8 of 8 layers finish, 6 strict after thinning and 2 strict up
 to two forced knots each (A339's reading (d)); beneath S6² 4 of 4, all strict; beneath F5² and the 27-knot layer 4 of
-4 each, none strict (9 to 43 knots needed for a crossing but spare at the top); beneath C7² none finishes. What
-separates the layers above, read without naming groups: whether every crossing has a **completion** (a state of the
+4 each, none strict in the samples (9 to 43 knots needed for a crossing but spare at the top); beneath C7² none
+finishes. These are sampled rates: strict growth is possible under the same law beneath F5², the 27-knot layer and C7²
+too (the referee: the written substitutions there are legal birth orders of 125, 162 and 343 births, every prefix
+through the gate, each unit stopping on its last birth, each with positive chance under the even weighting). What
+separates the layers above in the samples, read without naming groups: whether every crossing has a **completion** (a state of the
 layer above breaking that crossing, keeping every other knot, with the top equal, in which every other knot holding one
 of its distinctions has its other two unequal). P6² and S6² have one at all 36 crossings; F5² at 9 of 25, the 27-knot
 layer 12 of 27, C7² 5 of 49, PAIR-GROW's grown layers 6 or 7 of 33 to 35. Beneath F5², the 27-knot layer and a P6²
 with one knot added, every spare knot lies in the need set of a crossing without a completion; but beneath PAIR-GROW's
-grown layers 17 spare knots lie in need sets of crossings with one, so the criterion separates layers here without
-being a crossing-by-crossing mechanism. The written substitution is strict beneath every supplied layer, so the
-contrast (carried by F5² and the 27-knot layer) is growth's. The strict height-3 layers have completions at only 11 to
-23 of their 167 to 182 crossings, so by the same reading a fourth layer grown beneath them would keep spare knots, if
-it finished at all (their units reach 12 to 22 crossings). The check keeps every state of the layer above; the
-no-check control beneath P6² and S6² ends strict as often but loses 672 to 36,000 of the states above in 5 of its 6
-layers.**
+grown layers 17 spare knots lie in need sets of crossings with one, all at crossings sharing a pair, which the
+advisor's argument excluded. The written substitution is strict in the six supplied rows (not beneath P6² plus one
+knot, where its 6 spare knots are the added crossing's cover). The ten strict bound-arm height-3 layers have
+completions at only 11 to 23 of their 167 to 182 crossings; whether a fourth layer grown beneath them keeps spare knots
+is not measured (the referee found a spare knot in each of ten written substitutions beneath them). The check keeps
+every state of the layer above by construction; the no-check control was strict in 3 of 4 beneath P6² and 1 of 2
+beneath S6² and lost 672 to 36,000 of the states above in 5 of its 6 layers.**
 
 - **The law** (A357; nothing new written). Units of crossings sharing two distinctions; births on any knot of the
   unit's pool, drawn evenly over the legal ones, under the registered gate on the whole stage and the check at k = 0 (the
@@ -41,24 +46,32 @@ layers.**
   unit of 3).
 - **The thread's first explanation fails** (computed; `private.py`, `completion.py`). "Every unit owns its group-0 and
   group-1 distinctions" holds of P6² and S6² only, but it names groups: P6² with groups 1 and 2 exchanged has 0 of 9
-  such units, and growth beneath it is growth beneath P6² renamed. And beneath P6² with one knot added (two units no
+  such units; with the bound the pools correspond and the referee reproduced all eight seeded histories by carrying the
+  offer order across (re-sorting the offers changes the thinnings), while without the bound the first pool grows from
+  243 to 972 offers. HELD-TIE's 48-knot stage is a single unit, private with nothing outside it. And beneath P6² with one knot added (two units no
   longer owning their distinctions), all 6 layers finish with 5 or 6 spare knots each, every one in the need set of the
   added knot, which is itself spare at the top of its layer above; the two units that lost the property stay strict.
-- **The completion criterion** (the advisor's, computed; `completion.py`). One SAT call per crossing, naming no group.
+- **The completion criterion** (the advisor's, computed; `completion.py`). One completion decision per crossing (both
+  values queried), naming no group.
   All crossings have one in P6² and S6², all but the added knot in P6² plus one knot, and few elsewhere (above). In the
   thinned layers: beneath P6² and S6² (bound) no knot is spare except forced ones; beneath F5², the 27-knot layer and
   P6² plus one knot every spare knot lies in the need set of a crossing without a completion (259 knots); beneath
-  PAIR-GROW's grown layers 17 of 384 spare knots lie in need sets of crossings with one, so the advisor's argument
-  ("if a crossing has a completion, every knot in its need set is needed at the top") fails as stated there; and in the
-  S6² control (knots off the crossings, outside the argument) 2.
+  PAIR-GROW's grown layers 17 of 384 spare knots lie in need sets of crossings with one (14 of 343 under pair growth,
+  3 of 41 under single crossings), all at crossings sharing a pair with another, which the advisor's argument excluded,
+  so the argument in its unrestricted form ("if a crossing has a completion, every knot in its need set is needed at
+  the top") fails, and in its stated form is not contradicted; beneath F5² all 217 need-set memberships meeting its
+  premises are needed at the top (the referee); and in the S6² control (knots off the crossings, outside the argument)
+  2.
 - **The covers are not the obstacle** (computed; `subst.py`). P6's or the pattern's cover beneath every knot is strict
-  beneath all six supplied layers; the contrast with growth is carried by F5² and the 27-knot layer (the other four
-  substitutions are plain towers or not grown beneath). Beneath PAIR-GROW's grown layers the substitution is strict
+  in the six supplied rows (known before for the plain towers and the 27- and 48-knot layers), and is itself a legal,
+  finishing, strict order of this law beneath F5², the 27-knot layer and C7² (the referee); beneath P6² plus one knot
+  it keeps 6 spare knots (the added crossing's cover). Beneath PAIR-GROW's grown layers the substitution is strict
   beneath one of four.
 - **The strict layers are new and lack the property** (computed; `nextup.py`, `completion4.py`). The 14 strict
   height-3 layers (10 from the bound arm) have 14 different Weisfeiler-Lehman hashes (14 classes up to relabelling) and
   none is the plain P6³ or S6³ (216 knots). Read as layers above for a fourth layer, the ten bound-arm ones have
-  completions at 11 to 23 of their 167 to 182 crossings, and units of up to 12 to 22 crossings.
+  completions at 11 to 23 of their 167 to 182 crossings (the four strict controls 4 to 21 of 182 to 187), and units of
+  up to 12 to 22 crossings; the written substitution beneath each of the ten keeps a spare knot (the referee).
 
 ## Counts
 
@@ -79,8 +92,9 @@ layers.**
 ## Scaffolds (A357; nothing new written)
 
 The law's pieces are PAIR-GROW's (A357); this study varies only the layer above (samples, A347, one of them built here
-by adding a knot). The bound against the control: the control ends strict as often beneath P6² and S6² but loses
-states of the layer above, so the check's part is the exact realisation, not strictness. Thinning is close to forcing
+by adding a knot). The bound against the control: 6 of 8 against 3 of 4 strict beneath P6², 4 of 4 against 1 of 2
+beneath S6²; the control loses states of the layer above (no loss under the bound follows by construction), so the
+check's part is the exact realisation. Thinning is close to forcing
 strictness at height 2 but not here (beneath F5² and the 27-knot layer it keeps knots needed for a crossing but spare
 at the top), so strictness beneath P6² and S6² is about the layer above. Not varied: the retry cap, the order, the
 unit definition.
@@ -88,16 +102,18 @@ unit definition.
 ## On the coordinator's question, plainly
 
 What carries "every knot needed" up a height? Not the covers: the plain cover beneath every knot is strict beneath
-every supplied layer. For growth it is the layer above. Beneath the plain layers of P6 and S6, where every crossing
-can be broken alone with the top equal in a way its neighbours accept, the grown layer is strict. Beneath layers where
-most crossings cannot (F5², the 27-knot layer, the grown layers), the grown layer binds but keeps spare knots. The
-strict layers grown beneath P6² do not have that property themselves, so the law makes a strict layer from a suitable
-one but not a suitable one from itself: the next height would be expected to lose strictness again. My first
+every supplied layer. In the samples it was the layer above: beneath the plain layers of P6 and S6, where every
+crossing can be broken alone with the top equal in a way its neighbours accept, every grown layer was strict (up to
+forced knots); beneath layers where most crossings cannot (F5², the 27-knot layer, the grown layers), none was. That is
+a rate, not a rule: strict layers are legal outcomes of the same law beneath F5², the 27-knot layer and C7² too (the
+written substitutions, the referee). The strict layers grown beneath P6² lack the property themselves, and even the
+written substitution beneath them keeps a spare knot, so the next height may lose strictness again; that was not
+measured. My first
 explanation (each group of crossings owning its first two distinctions) was wrong; it depended on which groups are
 named.
 
-What this does not show: why the criterion separates (the per-crossing argument fails beneath grown layers); a fourth
-height; growth beneath HELD-TIE's 48-knot stage; other unit definitions or retry caps.
+What this does not show: that strict growth needs the property (it does not: strict orders exist beneath every layer
+tried); why the samples separate this way; a fourth height; growth beneath HELD-TIE's 48-knot stage; other unit definitions or retry caps.
 
 ## Intuitions (not evidence)
 
@@ -112,7 +128,7 @@ height; growth beneath HELD-TIE's 48-knot stage; other unit definitions or retry
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt — what carries strictness up | **Status:** Answered (referee pending) | Strict beneath P6² and S6² (12 of 12 up to forced knots), never beneath F5², the 27-knot layer or grown layers; the layers above that give strict growth have a completion at every crossing |
+| This attempt — what carries strictness up | **Status:** Answered (refereed, R1 confirmed with fixes; a Block to necessity) | In the samples strict beneath P6² and S6² (12 of 12 up to forced knots), never beneath F5², the 27-knot layer or grown layers; strict orders exist beneath all of them; the layers above that gave strict growth have a completion at every crossing |
 | Local direction — the second height | Narrowed | A strict second height is grown beneath a suitable supplied layer; the grown strict layers are not suitable themselves (completions at 6 to 13% of crossings) |
 | Broader exploration — a tower grown by a law, every height | Not reached | The property that carries strictness up is not made by growth, so strictness lasts one height above a plain layer |
 | Long-term goal — G18 (something new at each height) | Capability gained, one height | A strict second height grown by a law, new each run, beneath P6² and S6² |
@@ -143,12 +159,17 @@ The thread's checks of the advisor's directions:
   (all spare knots beneath the added knot) overturned the thread's "private units"; its completion criterion holds
   as a census and fails as a per-crossing mechanism (17 counterexamples it did not foresee).
 
-**Corrections:** one, logged in `docs/CORRECTIONS.md`: the thread reported in the thread that "each group of crossings
+**Corrections:** after the referee (R1), a Block and five narrowings, logged as one entry (the Block first): strict
+growth does not need a completion at every crossing (strict orders exist beneath F5², the 27-knot layer and C7²), so
+"for growth it is the layer above" holds of the samples only; the substitution rows, the control counts, the renaming,
+the 17 counterexamples (all at crossings sharing a pair) and the fourth-height prediction narrowed. Before it, one,
+logged in `docs/CORRECTIONS.md`: the thread reported in the thread that "each group of crossings
 owns its first two distinctions outright" is what separates the layers; it depends on which groups are named (P6²
 renamed has none such) and fails the one-knot test; the separating reading is the completion at every crossing. Not a
 block.
 **Goals:** G18 checkpoint row added (a strict second height grown beneath P6² and S6²; the property not reproduced).
 **Assumptions:** none added (the law is A357's; the layers above are samples, A347).
 **Scaffolds:** the law's pieces (A357); thinning (here it does not force strictness); the layers above (supplied, one
-built). Results claimed about the model: growth beneath a layer with completions at every crossing ends strict, beneath
-others it keeps spare knots; about the scaffolds: the rates and the retry.
+built). Results claimed about the model: in the samples, growth beneath a layer with completions at every crossing ends
+strict and beneath the others keeps spare knots, while strict outcomes are possible beneath all of them; about the
+scaffolds: the rates and the retry.

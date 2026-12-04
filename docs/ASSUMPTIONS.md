@@ -416,6 +416,7 @@ evidence: results and their status come from the records each entry links.
 | [A358](#a358--the-held-crossing-studys-written-choices-which-crossing-the-holdings-class-and-the-chains-through-the-tower) | The held-crossing study's written choices: which crossing, the holding's class, and the chains through the tower | scaffold | Assumed |
 | [A359](#a359--free-offers-reusing-a-distinction-made-by-growth) | Free offers reusing a distinction made by growth | scaffold | Assumed |
 | [A360](#a360--the-joined-towers-studys-written-choices-the-holding-recipe-the-upper-pattern-and-the-slots-read) | The joined-towers study's written choices: the holding recipe, the upper pattern and the slots read | scaffold | Assumed |
+| [A361](#a361--conditioning-continued-growth-on-a-first-witnessed-binding) | Conditioning continued growth on a first witnessed binding | scaffold | Assumed |
 
 ## Entries
 
@@ -7602,3 +7603,14 @@ evidence: results and their status come from the records each entry links.
   expected to keep a written recipe or upper pattern.
 - **History.**
   - 2026-12-03 · Entered with `TOWERS-JOINED-20261203-001`.
+
+### A361 · Conditioning continued growth on a first witnessed binding
+
+**Assumed** · 2026-12-03 · scaffold
+
+- **Statement.** The second-binding study starts every free continuation at the same verified birth 200, reads the new distinction 92 against distinctions already present before that birth, and ends each sampled continuation after 400 further births. It compares two old-third offer weightings with the same gate after every birth. The next-knot proposer sees none of the chosen readings. The finite explanation at birth 193 keeps the five earlier inputs used in the first witness and compares them with the full original start.
+- **Why.** Conditioning saves the cost of finding the first binding again, and keeping the earlier input pool fixed lets two agreeing states decide whether a new reading was held. See [the study design](../research/SECOND-BINDING-20261203-001/preregistration.md).
+- **Rests on it.** Any frequency or finite negative is conditional on that chosen prefix, name, budget and weighting. A deletion-minimal explanation can depend on the order used to remove earlier knots.
+- **Challenge.** Use an independent first binding as the start, vary the horizon, compare the two offer weightings, or repeat the reading against other earlier inputs or deletion orders.
+- **History.**
+  - 2026-12-03 · Entered for the experiment on a second binding.

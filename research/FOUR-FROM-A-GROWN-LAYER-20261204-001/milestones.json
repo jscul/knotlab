@@ -1,0 +1,6034 @@
+{
+  "source_sha256": "fcefe92e597029de1f42e53bd889b72b1aeeb1e8b89f36cd59bde084cb1d35a9",
+  "holder": 27,
+  "first_appears": 9,
+  "first_determined_on_originals": {
+    "after_birth": 364,
+    "opposite_outputs_before": [
+      "0x4044610d64ec12012e68b03e565e32de881ffe0",
+      "0xd8de4fc3217ae6a707276ce2aee081ffe0"
+    ],
+    "inputs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ]
+  },
+  "first_determined_on_selected_inputs": {
+    "after_birth": 364,
+    "opposite_outputs_before": [
+      "0x4044010926ac12102e68303ed65c32de881ffe0",
+      "0x98da67c32123eea707276ce2aee081ffe0"
+    ],
+    "inputs": [
+      1,
+      14,
+      15,
+      16,
+      19,
+      23
+    ]
+  },
+  "scope": "Retrospective timing on this holder; earlier distances alone establish no controlled binding.",
+  "stages": [
+    {
+      "after_birth": 9,
+      "names": 28,
+      "originals": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "pairs": [
+        {
+          "holder": 27,
+          "member": 0,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 5,
+              "full_by_checked_models": 200,
+              "returned_for_exact_projection": 120,
+              "exact_projection_results": {
+                "full": 120
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 4,
+          "upper_distance": 4,
+          "bond": {
+            "support": [
+              0,
+              6,
+              10,
+              25,
+              27
+            ],
+            "allowed_mask": "0xff7ffeff",
+            "allowed_words_to_state_index": {
+              "00000": 104,
+              "00001": 106,
+              "00010": 12,
+              "00011": 14,
+              "00100": 0,
+              "00101": 2,
+              "00110": 96,
+              "00111": 126,
+              "01001": 172,
+              "01010": 24,
+              "01011": 26,
+              "01100": 132,
+              "01101": 134,
+              "01110": 52,
+              "01111": 54,
+              "10000": 55,
+              "10001": 53,
+              "10010": 135,
+              "10011": 133,
+              "10100": 27,
+              "10101": 25,
+              "10110": 173,
+              "11000": 127,
+              "11001": 97,
+              "11010": 3,
+              "11011": 1,
+              "11100": 15,
+              "11101": 13,
+              "11110": 107,
+              "11111": 105
+            },
+            "erasure_masks": [
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.427223
+        },
+        {
+          "holder": 27,
+          "member": 1,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 5,
+              "full_by_checked_models": 301,
+              "returned_for_exact_projection": 19,
+              "exact_projection_results": {
+                "full": 19
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 4,
+          "upper_distance": 4,
+          "bond": {
+            "support": [
+              1,
+              8,
+              9,
+              25,
+              27
+            ],
+            "allowed_mask": "0xff7ffeff",
+            "allowed_words_to_state_index": {
+              "00000": 55,
+              "00001": 53,
+              "00010": 3,
+              "00011": 1,
+              "00100": 59,
+              "00101": 57,
+              "00110": 12,
+              "00111": 14,
+              "01001": 216,
+              "01010": 115,
+              "01011": 113,
+              "01100": 4,
+              "01101": 6,
+              "01110": 107,
+              "01111": 105,
+              "10000": 104,
+              "10001": 106,
+              "10010": 7,
+              "10011": 5,
+              "10100": 112,
+              "10101": 114,
+              "10110": 217,
+              "11000": 15,
+              "11001": 13,
+              "11010": 56,
+              "11011": 58,
+              "11100": 0,
+              "11101": 2,
+              "11110": 52,
+              "11111": 54
+            },
+            "erasure_masks": [
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.040476
+        },
+        {
+          "holder": 27,
+          "member": 2,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 5,
+              "full_by_checked_models": 318,
+              "returned_for_exact_projection": 2,
+              "exact_projection_results": {
+                "full": 2
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 2600,
+              "blocked_by_proper_subset": 149,
+              "full_by_checked_models": 2138,
+              "returned_for_exact_projection": 313,
+              "exact_projection_results": {
+                "full": 261,
+                "proper_subset_constrained": 52
+              },
+              "exhaustive_negative": true
+            }
+          ],
+          "six_place_positive_probe": {
+            "structural_projections": 1,
+            "exhaustive": false
+          },
+          "status": "exact",
+          "lower_distance": 5,
+          "upper_distance": 5,
+          "infinite": false,
+          "bond": {
+            "support": [
+              1,
+              2,
+              6,
+              19,
+              25,
+              27
+            ],
+            "allowed_mask": "0xfffffff7efffffff",
+            "allowed_words_to_state_index": {
+              "000000": 8,
+              "000001": 10,
+              "000010": 12,
+              "000011": 14,
+              "000100": 87,
+              "000101": 85,
+              "000110": 118,
+              "000111": 120,
+              "001000": 146,
+              "001001": 148,
+              "001010": 24,
+              "001011": 26,
+              "001100": 132,
+              "001101": 134,
+              "001110": 3,
+              "001111": 1,
+              "010000": 4,
+              "010001": 6,
+              "010010": 96,
+              "010011": 184,
+              "010100": 304,
+              "010101": 192,
+              "010110": 186,
+              "010111": 188,
+              "011000": 117,
+              "011001": 123,
+              "011010": 115,
+              "011011": 113,
+              "011101": 536,
+              "011110": 174,
+              "011111": 176,
+              "100000": 177,
+              "100001": 175,
+              "100010": 537,
+              "100100": 112,
+              "100101": 114,
+              "100110": 122,
+              "100111": 116,
+              "101000": 189,
+              "101001": 187,
+              "101010": 193,
+              "101011": 305,
+              "101100": 185,
+              "101101": 97,
+              "101110": 7,
+              "101111": 5,
+              "110000": 0,
+              "110001": 2,
+              "110010": 135,
+              "110011": 133,
+              "110100": 27,
+              "110101": 25,
+              "110110": 149,
+              "110111": 147,
+              "111000": 121,
+              "111001": 119,
+              "111010": 84,
+              "111011": 86,
+              "111100": 15,
+              "111101": 13,
+              "111110": 11,
+              "111111": 9
+            },
+            "erasure_masks": [
+              "0xffffffff",
+              "0xffffffff",
+              "0xffffffff",
+              "0xffffffff",
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.064032
+        },
+        {
+          "holder": 27,
+          "member": 3,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              3,
+              14,
+              15,
+              27
+            ],
+            "allowed_mask": "0xeff7",
+            "allowed_words_to_state_index": {
+              "0000": 3,
+              "0001": 1,
+              "0010": 12,
+              "0100": 64,
+              "0101": 66,
+              "0110": 55,
+              "0111": 53,
+              "1000": 52,
+              "1001": 54,
+              "1010": 67,
+              "1011": 65,
+              "1101": 13,
+              "1110": 0,
+              "1111": 2
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.038888
+        },
+        {
+          "holder": 27,
+          "member": 4,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 6,
+              "full_by_checked_models": 319,
+              "returned_for_exact_projection": 0,
+              "exact_projection_results": {},
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 4,
+          "upper_distance": 4,
+          "bond": {
+            "support": [
+              4,
+              7,
+              12,
+              25,
+              27
+            ],
+            "allowed_mask": "0xff7ffeff",
+            "allowed_words_to_state_index": {
+              "00000": 117,
+              "00001": 123,
+              "00010": 16,
+              "00011": 18,
+              "00100": 100,
+              "00101": 98,
+              "00110": 3,
+              "00111": 1,
+              "01001": 267,
+              "01010": 92,
+              "01011": 94,
+              "01100": 15,
+              "01101": 13,
+              "01110": 128,
+              "01111": 130,
+              "10000": 131,
+              "10001": 129,
+              "10010": 12,
+              "10011": 14,
+              "10100": 95,
+              "10101": 93,
+              "10110": 266,
+              "11000": 0,
+              "11001": 2,
+              "11010": 99,
+              "11011": 101,
+              "11100": 19,
+              "11101": 17,
+              "11110": 122,
+              "11111": 116
+            },
+            "erasure_masks": [
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.038613
+        },
+        {
+          "holder": 27,
+          "member": 5,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              5,
+              14,
+              15,
+              27
+            ],
+            "allowed_mask": "0xeff7",
+            "allowed_words_to_state_index": {
+              "0000": 3,
+              "0001": 1,
+              "0010": 152,
+              "0100": 64,
+              "0101": 13,
+              "0110": 15,
+              "0111": 17,
+              "1000": 16,
+              "1001": 14,
+              "1010": 12,
+              "1011": 65,
+              "1101": 153,
+              "1110": 0,
+              "1111": 2
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.035997
+        },
+        {
+          "holder": 27,
+          "member": 6,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              6,
+              20,
+              25,
+              27
+            ],
+            "allowed_mask": "0xeff7",
+            "allowed_words_to_state_index": {
+              "0000": 0,
+              "0001": 2,
+              "0010": 164,
+              "0100": 55,
+              "0101": 53,
+              "0110": 12,
+              "0111": 14,
+              "1000": 15,
+              "1001": 13,
+              "1010": 52,
+              "1011": 54,
+              "1101": 165,
+              "1110": 3,
+              "1111": 1
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.034667
+        },
+        {
+          "holder": 27,
+          "member": 7,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              7,
+              25,
+              26,
+              27
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 95,
+              "0001": 93,
+              "0010": 100,
+              "0011": 98,
+              "0100": 12,
+              "0110": 3,
+              "0111": 1,
+              "1000": 0,
+              "1001": 2,
+              "1011": 13,
+              "1100": 99,
+              "1101": 101,
+              "1110": 92,
+              "1111": 94
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.036144
+        },
+        {
+          "holder": 27,
+          "member": 8,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              8,
+              18,
+              25,
+              27
+            ],
+            "allowed_mask": "0xeff7",
+            "allowed_words_to_state_index": {
+              "0000": 59,
+              "0001": 57,
+              "0010": 152,
+              "0100": 55,
+              "0101": 53,
+              "0110": 3,
+              "0111": 1,
+              "1000": 0,
+              "1001": 2,
+              "1010": 52,
+              "1011": 54,
+              "1101": 153,
+              "1110": 56,
+              "1111": 58
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.033512
+        },
+        {
+          "holder": 27,
+          "member": 9,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 6,
+              "full_by_checked_models": 319,
+              "returned_for_exact_projection": 0,
+              "exact_projection_results": {},
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 4,
+          "upper_distance": 4,
+          "bond": {
+            "support": [
+              1,
+              8,
+              9,
+              25,
+              27
+            ],
+            "allowed_mask": "0xff7ffeff",
+            "allowed_words_to_state_index": {
+              "00000": 55,
+              "00001": 53,
+              "00010": 3,
+              "00011": 1,
+              "00100": 59,
+              "00101": 57,
+              "00110": 12,
+              "00111": 14,
+              "01001": 216,
+              "01010": 115,
+              "01011": 113,
+              "01100": 4,
+              "01101": 6,
+              "01110": 107,
+              "01111": 105,
+              "10000": 104,
+              "10001": 106,
+              "10010": 7,
+              "10011": 5,
+              "10100": 112,
+              "10101": 114,
+              "10110": 217,
+              "11000": 15,
+              "11001": 13,
+              "11010": 56,
+              "11011": 58,
+              "11100": 0,
+              "11101": 2,
+              "11110": 52,
+              "11111": 54
+            },
+            "erasure_masks": [
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.036284
+        },
+        {
+          "holder": 27,
+          "member": 10,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 6,
+              "full_by_checked_models": 319,
+              "returned_for_exact_projection": 0,
+              "exact_projection_results": {},
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 4,
+          "upper_distance": 4,
+          "bond": {
+            "support": [
+              0,
+              6,
+              10,
+              25,
+              27
+            ],
+            "allowed_mask": "0xff7ffeff",
+            "allowed_words_to_state_index": {
+              "00000": 104,
+              "00001": 106,
+              "00010": 12,
+              "00011": 14,
+              "00100": 0,
+              "00101": 2,
+              "00110": 96,
+              "00111": 126,
+              "01001": 172,
+              "01010": 24,
+              "01011": 26,
+              "01100": 132,
+              "01101": 134,
+              "01110": 52,
+              "01111": 54,
+              "10000": 55,
+              "10001": 53,
+              "10010": 135,
+              "10011": 133,
+              "10100": 27,
+              "10101": 25,
+              "10110": 173,
+              "11000": 127,
+              "11001": 97,
+              "11010": 3,
+              "11011": 1,
+              "11100": 15,
+              "11101": 13,
+              "11110": 107,
+              "11111": 105
+            },
+            "erasure_masks": [
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.037021
+        },
+        {
+          "holder": 27,
+          "member": 11,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 5,
+              "full_by_checked_models": 320,
+              "returned_for_exact_projection": 0,
+              "exact_projection_results": {},
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 4,
+          "upper_distance": 4,
+          "bond": {
+            "support": [
+              1,
+              6,
+              11,
+              25,
+              27
+            ],
+            "allowed_mask": "0xff7ffeff",
+            "allowed_words_to_state_index": {
+              "00000": 55,
+              "00001": 53,
+              "00010": 96,
+              "00011": 120,
+              "00100": 4,
+              "00101": 6,
+              "00110": 12,
+              "00111": 14,
+              "01001": 214,
+              "01010": 48,
+              "01011": 50,
+              "01100": 117,
+              "01101": 123,
+              "01110": 3,
+              "01111": 1,
+              "10000": 0,
+              "10001": 2,
+              "10010": 122,
+              "10011": 116,
+              "10100": 51,
+              "10101": 49,
+              "10110": 215,
+              "11000": 15,
+              "11001": 13,
+              "11010": 7,
+              "11011": 5,
+              "11100": 121,
+              "11101": 97,
+              "11110": 52,
+              "11111": 54
+            },
+            "erasure_masks": [
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.042576
+        },
+        {
+          "holder": 27,
+          "member": 12,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 6,
+              "full_by_checked_models": 319,
+              "returned_for_exact_projection": 0,
+              "exact_projection_results": {},
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 4,
+          "upper_distance": 4,
+          "bond": {
+            "support": [
+              12,
+              14,
+              15,
+              23,
+              27
+            ],
+            "allowed_mask": "0xff7ffeff",
+            "allowed_words_to_state_index": {
+              "00000": 52,
+              "00001": 54,
+              "00010": 16,
+              "00011": 14,
+              "00100": 75,
+              "00101": 73,
+              "00110": 12,
+              "00111": 129,
+              "01001": 153,
+              "01010": 64,
+              "01011": 66,
+              "01100": 0,
+              "01101": 2,
+              "01110": 127,
+              "01111": 125,
+              "10000": 124,
+              "10001": 126,
+              "10010": 3,
+              "10011": 1,
+              "10100": 67,
+              "10101": 65,
+              "10110": 152,
+              "11000": 128,
+              "11001": 13,
+              "11010": 72,
+              "11011": 74,
+              "11100": 15,
+              "11101": 17,
+              "11110": 55,
+              "11111": 53
+            },
+            "erasure_masks": [
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.035987
+        },
+        {
+          "holder": 27,
+          "member": 13,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 5,
+              "full_by_checked_models": 320,
+              "returned_for_exact_projection": 0,
+              "exact_projection_results": {},
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 4,
+          "upper_distance": 4,
+          "bond": {
+            "support": [
+              4,
+              7,
+              13,
+              25,
+              27
+            ],
+            "allowed_mask": "0xff7ffeff",
+            "allowed_words_to_state_index": {
+              "00000": 112,
+              "00001": 114,
+              "00010": 16,
+              "00011": 18,
+              "00100": 100,
+              "00101": 98,
+              "00110": 3,
+              "00111": 1,
+              "01001": 214,
+              "01010": 245,
+              "01011": 393,
+              "01100": 15,
+              "01101": 13,
+              "01110": 92,
+              "01111": 94,
+              "10000": 95,
+              "10001": 93,
+              "10010": 12,
+              "10011": 14,
+              "10100": 392,
+              "10101": 244,
+              "10110": 215,
+              "11000": 0,
+              "11001": 2,
+              "11010": 99,
+              "11011": 101,
+              "11100": 19,
+              "11101": 17,
+              "11110": 115,
+              "11111": 113
+            },
+            "erasure_masks": [
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.035772
+        },
+        {
+          "holder": 27,
+          "member": 14,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              3,
+              14,
+              15,
+              27
+            ],
+            "allowed_mask": "0xeff7",
+            "allowed_words_to_state_index": {
+              "0000": 3,
+              "0001": 1,
+              "0010": 12,
+              "0100": 64,
+              "0101": 66,
+              "0110": 55,
+              "0111": 53,
+              "1000": 52,
+              "1001": 54,
+              "1010": 67,
+              "1011": 65,
+              "1101": 13,
+              "1110": 0,
+              "1111": 2
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.034478
+        },
+        {
+          "holder": 27,
+          "member": 15,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 24,
+                "bond": 1
+              },
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 2,
+          "upper_distance": 2,
+          "bond": {
+            "support": [
+              15,
+              25,
+              27
+            ],
+            "allowed_mask": "0x7e",
+            "allowed_words_to_state_index": {
+              "001": 13,
+              "010": 3,
+              "011": 1,
+              "100": 0,
+              "101": 2,
+              "110": 12
+            },
+            "erasure_masks": [
+              "0xf",
+              "0xf",
+              "0xf"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.034312
+        },
+        {
+          "holder": 27,
+          "member": 16,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              7,
+              15,
+              16,
+              27
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 16,
+              "0001": 14,
+              "0010": 3,
+              "0011": 1,
+              "0100": 12,
+              "0110": 95,
+              "0111": 93,
+              "1000": 92,
+              "1001": 94,
+              "1011": 13,
+              "1100": 0,
+              "1101": 2,
+              "1110": 15,
+              "1111": 17
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.034078
+        },
+        {
+          "holder": 27,
+          "member": 17,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 5,
+              "full_by_checked_models": 320,
+              "returned_for_exact_projection": 0,
+              "exact_projection_results": {},
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 4,
+          "upper_distance": 4,
+          "bond": {
+            "support": [
+              3,
+              5,
+              15,
+              17,
+              27
+            ],
+            "allowed_mask": "0xfffe7fff",
+            "allowed_words_to_state_index": {
+              "00000": 64,
+              "00001": 66,
+              "00010": 3,
+              "00011": 1,
+              "00100": 112,
+              "00101": 114,
+              "00110": 55,
+              "00111": 53,
+              "01000": 56,
+              "01001": 58,
+              "01010": 16,
+              "01011": 14,
+              "01100": 91,
+              "01101": 89,
+              "01110": 12,
+              "10001": 13,
+              "10010": 88,
+              "10011": 90,
+              "10100": 15,
+              "10101": 17,
+              "10110": 59,
+              "10111": 57,
+              "11000": 52,
+              "11001": 54,
+              "11010": 115,
+              "11011": 113,
+              "11100": 0,
+              "11101": 2,
+              "11110": 67,
+              "11111": 65
+            },
+            "erasure_masks": [
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.038813
+        },
+        {
+          "holder": 27,
+          "member": 18,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              8,
+              18,
+              25,
+              27
+            ],
+            "allowed_mask": "0xeff7",
+            "allowed_words_to_state_index": {
+              "0000": 59,
+              "0001": 57,
+              "0010": 152,
+              "0100": 55,
+              "0101": 53,
+              "0110": 3,
+              "0111": 1,
+              "1000": 0,
+              "1001": 2,
+              "1010": 52,
+              "1011": 54,
+              "1101": 153,
+              "1110": 56,
+              "1111": 58
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.03433
+        },
+        {
+          "holder": 27,
+          "member": 19,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 5,
+              "full_by_checked_models": 320,
+              "returned_for_exact_projection": 0,
+              "exact_projection_results": {},
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 4,
+          "upper_distance": 4,
+          "bond": {
+            "support": [
+              17,
+              18,
+              19,
+              25,
+              27
+            ],
+            "allowed_mask": "0xff7ffeff",
+            "allowed_words_to_state_index": {
+              "00000": 0,
+              "00001": 2,
+              "00010": 157,
+              "00011": 159,
+              "00100": 15,
+              "00101": 13,
+              "00110": 52,
+              "00111": 54,
+              "01001": 153,
+              "01010": 303,
+              "01011": 301,
+              "01100": 269,
+              "01101": 192,
+              "01110": 56,
+              "01111": 58,
+              "10000": 59,
+              "10001": 57,
+              "10010": 193,
+              "10011": 268,
+              "10100": 300,
+              "10101": 302,
+              "10110": 152,
+              "11000": 55,
+              "11001": 53,
+              "11010": 12,
+              "11011": 14,
+              "11100": 158,
+              "11101": 156,
+              "11110": 3,
+              "11111": 1
+            },
+            "erasure_masks": [
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.035405
+        },
+        {
+          "holder": 27,
+          "member": 20,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              6,
+              20,
+              25,
+              27
+            ],
+            "allowed_mask": "0xeff7",
+            "allowed_words_to_state_index": {
+              "0000": 0,
+              "0001": 2,
+              "0010": 164,
+              "0100": 55,
+              "0101": 53,
+              "0110": 12,
+              "0111": 14,
+              "1000": 15,
+              "1001": 13,
+              "1010": 52,
+              "1011": 54,
+              "1101": 165,
+              "1110": 3,
+              "1111": 1
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.04087
+        },
+        {
+          "holder": 27,
+          "member": 21,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 4,
+              "full_by_checked_models": 321,
+              "returned_for_exact_projection": 0,
+              "exact_projection_results": {},
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 4,
+          "upper_distance": 4,
+          "bond": {
+            "support": [
+              0,
+              3,
+              15,
+              21,
+              27
+            ],
+            "allowed_mask": "0xff7ffeff",
+            "allowed_words_to_state_index": {
+              "00000": 160,
+              "00001": 162,
+              "00010": 16,
+              "00011": 14,
+              "00100": 96,
+              "00101": 98,
+              "00110": 12,
+              "00111": 106,
+              "01001": 511,
+              "01010": 52,
+              "01011": 54,
+              "01100": 0,
+              "01101": 2,
+              "01110": 158,
+              "01111": 156,
+              "10000": 157,
+              "10001": 159,
+              "10010": 3,
+              "10011": 1,
+              "10100": 55,
+              "10101": 53,
+              "10110": 510,
+              "11000": 107,
+              "11001": 13,
+              "11010": 99,
+              "11011": 97,
+              "11100": 15,
+              "11101": 17,
+              "11110": 163,
+              "11111": 161
+            },
+            "erasure_masks": [
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.036659
+        },
+        {
+          "holder": 27,
+          "member": 22,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 5,
+              "full_by_checked_models": 320,
+              "returned_for_exact_projection": 0,
+              "exact_projection_results": {},
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 4,
+          "upper_distance": 4,
+          "bond": {
+            "support": [
+              3,
+              5,
+              15,
+              22,
+              27
+            ],
+            "allowed_mask": "0xfffe7fff",
+            "allowed_words_to_state_index": {
+              "00000": 128,
+              "00001": 130,
+              "00010": 3,
+              "00011": 1,
+              "00100": 112,
+              "00101": 114,
+              "00110": 55,
+              "00111": 53,
+              "01000": 103,
+              "01001": 101,
+              "01010": 16,
+              "01011": 14,
+              "01100": 91,
+              "01101": 89,
+              "01110": 12,
+              "10001": 13,
+              "10010": 88,
+              "10011": 90,
+              "10100": 15,
+              "10101": 17,
+              "10110": 100,
+              "10111": 102,
+              "11000": 52,
+              "11001": 54,
+              "11010": 115,
+              "11011": 113,
+              "11100": 0,
+              "11101": 2,
+              "11110": 131,
+              "11111": 129
+            },
+            "erasure_masks": [
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.038251
+        },
+        {
+          "holder": 27,
+          "member": 23,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "verified model cover and SAT",
+              "structural_checks": 0,
+              "scanned": 325,
+              "blocked_by_proper_subset": 9,
+              "full_by_checked_models": 316,
+              "returned_for_exact_projection": 0,
+              "exact_projection_results": {},
+              "exhaustive_negative": true
+            },
+            {
+              "size": 5,
+              "rooted_supports": 2600,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 4,
+          "upper_distance": 4,
+          "bond": {
+            "support": [
+              12,
+              14,
+              15,
+              23,
+              27
+            ],
+            "allowed_mask": "0xff7ffeff",
+            "allowed_words_to_state_index": {
+              "00000": 52,
+              "00001": 54,
+              "00010": 16,
+              "00011": 14,
+              "00100": 75,
+              "00101": 73,
+              "00110": 12,
+              "00111": 129,
+              "01001": 153,
+              "01010": 64,
+              "01011": 66,
+              "01100": 0,
+              "01101": 2,
+              "01110": 127,
+              "01111": 125,
+              "10000": 124,
+              "10001": 126,
+              "10010": 3,
+              "10011": 1,
+              "10100": 67,
+              "10101": 65,
+              "10110": 152,
+              "11000": 128,
+              "11001": 13,
+              "11010": 72,
+              "11011": 74,
+              "11100": 15,
+              "11101": 17,
+              "11110": 55,
+              "11111": 53
+            },
+            "erasure_masks": [
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff",
+              "0xffff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.038921
+        },
+        {
+          "holder": 27,
+          "member": 24,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              8,
+              24,
+              25,
+              27
+            ],
+            "allowed_mask": "0xeff7",
+            "allowed_words_to_state_index": {
+              "0000": 55,
+              "0001": 53,
+              "0010": 12,
+              "0100": 104,
+              "0101": 106,
+              "0110": 3,
+              "0111": 1,
+              "1000": 0,
+              "1001": 2,
+              "1010": 107,
+              "1011": 105,
+              "1101": 13,
+              "1110": 52,
+              "1111": 54
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.034845
+        },
+        {
+          "holder": 27,
+          "member": 25,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 15,
+                "bond": 1
+              },
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 2,
+          "upper_distance": 2,
+          "bond": {
+            "support": [
+              15,
+              25,
+              27
+            ],
+            "allowed_mask": "0x7e",
+            "allowed_words_to_state_index": {
+              "001": 13,
+              "010": 3,
+              "011": 1,
+              "100": 0,
+              "101": 2,
+              "110": 12
+            },
+            "erasure_masks": [
+              "0xf",
+              "0xf",
+              "0xf"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.03398
+        },
+        {
+          "holder": 27,
+          "member": 26,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 26,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 26
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 325,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              7,
+              25,
+              26,
+              27
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 95,
+              "0001": 93,
+              "0010": 100,
+              "0011": 98,
+              "0100": 12,
+              "0110": 3,
+              "0111": 1,
+              "1000": 0,
+              "1001": 2,
+              "1011": 13,
+              "1100": 99,
+              "1101": 101,
+              "1110": 92,
+              "1111": 94
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.034331
+        }
+      ],
+      "all_four_knot_indices": [
+        3,
+        5,
+        6,
+        9,
+        16,
+        19
+      ],
+      "unresolved_knot_indices": [],
+      "member_distances": {
+        "4": 13,
+        "5": 1,
+        "3": 11,
+        "2": 2
+      },
+      "name_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "full_state_hex": [
+        "0xc7be",
+        "0xfff3841",
+        "0x800c7be",
+        "0x7ff3841",
+        "0xcfbc",
+        "0xfff3043",
+        "0x800cfbc",
+        "0x7ff3043",
+        "0xcfb8",
+        "0xfff3047",
+        "0x800cfb8",
+        "0x7ff3047",
+        "0x2f68a30",
+        "0xd0975cf",
+        "0xff60a30",
+        "0x9f5cf",
+        "0x7f60a20",
+        "0x809f5df",
+        "0xff60a20",
+        "0x9f5df",
+        "0x7f60a00",
+        "0x809f5ff",
+        "0xff60a00",
+        "0x9f5ff",
+        "0x7f60a40",
+        "0x809f5bf",
+        "0xff60a40",
+        "0x9f5bf",
+        "0x7fe0840",
+        "0x801f7bf",
+        "0xffe0840",
+        "0x1f7bf",
+        "0x7fe1840",
+        "0x801e7bf",
+        "0xffe1840",
+        "0x1e7bf",
+        "0x7fe3840",
+        "0x801c7bf",
+        "0xffe3840",
+        "0x1c7bf",
+        "0x7ff3840",
+        "0x800c7bf",
+        "0xfff3840",
+        "0xc7bf",
+        "0x7ff3042",
+        "0x800cfbd",
+        "0xfff3042",
+        "0xcfbd",
+        "0x7ff3040",
+        "0x800cfbf",
+        "0xfff3040",
+        "0xcfbf",
+        "0x7290f7a",
+        "0x8d6f085",
+        "0xf290f7a",
+        "0xd6f085",
+        "0x7fc0176",
+        "0x803fe89",
+        "0xffc0176",
+        "0x3fe89",
+        "0x7fc0166",
+        "0x803fe99",
+        "0xffc0166",
+        "0x3fe99",
+        "0x7fc4146",
+        "0x803beb9",
+        "0xffc4146",
+        "0x3beb9",
+        "0x7fc4046",
+        "0x803bfb9",
+        "0xffc4046",
+        "0x3bfb9",
+        "0x7fc5046",
+        "0x803afb9",
+        "0xffc5046",
+        "0x3afb9",
+        "0x7fc7046",
+        "0x8038fb9",
+        "0xffc7046",
+        "0x38fb9",
+        "0x7fd7046",
+        "0x8028fb9",
+        "0xffd7046",
+        "0x28fb9",
+        "0x7f77046",
+        "0x8088fb9",
+        "0xff77046",
+        "0x88fb9",
+        "0x7f7204e",
+        "0x808dfb1",
+        "0xff7204e",
+        "0x8dfb1",
+        "0x7f620c6",
+        "0x809df39",
+        "0xff620c6",
+        "0x9df39",
+        "0x6d6f404",
+        "0x9290bfb",
+        "0xcd7f404",
+        "0x3280bfb",
+        "0x457fc0c",
+        "0xba803f3",
+        "0xc57fc0c",
+        "0x3a803f3",
+        "0x573f006",
+        "0xa8c0ff9",
+        "0xd73f006",
+        "0x28c0ff9",
+        "0x567fc04",
+        "0xa9803fb",
+        "0xd67fc04",
+        "0x29803fb",
+        "0x5b9d202",
+        "0xa462dfd",
+        "0xdb9d202",
+        "0x2462dfd",
+        "0xab813b2",
+        "0x547ec4d",
+        "0x7fe0290",
+        "0x801fd6f",
+        "0xffe0290",
+        "0x1fd6f",
+        "0x2b813b2",
+        "0xd47ec4d",
+        "0x2383fb0",
+        "0xdc7c04f",
+        "0xa383fb0",
+        "0x5c7c04f",
+        "0x2387f80",
+        "0xdc7807f",
+        "0xa387f80",
+        "0x5c7807f",
+        "0x28ffc0",
+        "0xfd7003f",
+        "0x828ffc0",
+        "0x7d7003f",
+        "0x8ffc0",
+        "0xff7003f",
+        "0x808ffc0",
+        "0x7f7003f",
+        "0x9ffc0",
+        "0xff6003f",
+        "0x809ffc0",
+        "0x7f6003f",
+        "0x809ff40",
+        "0x7f600bf",
+        "0x3ff40",
+        "0xffc00bf",
+        "0x803ff40",
+        "0x7fc00bf",
+        "0x803fe40",
+        "0x7fc01bf",
+        "0x2fbb002",
+        "0xd044ffd",
+        "0xbfe3082",
+        "0x401cf7d",
+        "0xcffa02a",
+        "0x3005fd5",
+        "0x4ffa02a",
+        "0xb005fd5",
+        "0x6cd7d40",
+        "0x93282bf",
+        "0xecd7d40",
+        "0x13282bf",
+        "0x287fe00",
+        "0xd7801ff",
+        "0x887fe00",
+        "0x77801ff",
+        "0x107fe00",
+        "0xef801ff",
+        "0x907fe00",
+        "0x6f801ff",
+        "0x9767ac0",
+        "0x689853f",
+        "0x3fe30c4",
+        "0xc01cf3b",
+        "0xbfe30c4",
+        "0x401cf3b",
+        "0x176f88c",
+        "0xe890773",
+        "0x976f88c",
+        "0x6890773",
+        "0x7f6a00c",
+        "0x8095ff3",
+        "0xff6200c",
+        "0x9dff3",
+        "0x6fc212c",
+        "0x903ded3",
+        "0xefc212c",
+        "0x103ded3",
+        "0x6fca02c",
+        "0x9035fd3",
+        "0xcfda02c",
+        "0x3025fd3",
+        "0x407fc0d",
+        "0xbf803f2",
+        "0xc07fc0d",
+        "0x3f803f2",
+        "0x173fa0c",
+        "0xe8c05f3",
+        "0x973fa0c",
+        "0x68c05f3",
+        "0x7efa809",
+        "0x81057f6",
+        "0xfef2849",
+        "0x10d7b6",
+        "0x3fbb200",
+        "0xc044dff",
+        "0xaf833a0",
+        "0x507cc5f",
+        "0x98f7a0",
+        "0xf67085f",
+        "0x898f7a0",
+        "0x767085f",
+        "0xdf853c0",
+        "0x207ac3f",
+        "0xdfc51c0",
+        "0x203ae3f",
+        "0xdf851c2",
+        "0x207ae3d",
+        "0x579ca18",
+        "0xa8635e7",
+        "0x523ce1e",
+        "0xadc31e1",
+        "0xd23ce1e",
+        "0x2dc31e1",
+        "0x523ce1a",
+        "0xadc31e5",
+        "0xd23ce1a",
+        "0x2dc31e5",
+        "0x503ce1a",
+        "0xafc31e5",
+        "0xd03ce1a",
+        "0x2fc31e5",
+        "0x103de1a",
+        "0xefc21e5",
+        "0x903de1a",
+        "0x6fc21e5",
+        "0x7ff8818",
+        "0x80077e7",
+        "0xfff0818",
+        "0xf7e7",
+        "0x277ac3c",
+        "0xd8853c3",
+        "0x877ac3c",
+        "0x78853c3",
+        "0x21ff2c",
+        "0xfde00d3",
+        "0x821ff2c",
+        "0x7de00d3",
+        "0x21ff6c",
+        "0xfde0093",
+        "0x821ff6c",
+        "0x7de0093",
+        "0x1ff6c",
+        "0xffe0093",
+        "0x2fc39e0",
+        "0xd03c61f",
+        "0xf3f086",
+        "0xf0c0f79",
+        "0x8f3f086",
+        "0x70c0f79",
+        "0xf2f186",
+        "0xf0d0e79",
+        "0x8f2f186",
+        "0x70d0e79",
+        "0x223b736",
+        "0xddc48c9",
+        "0xa2237f6",
+        "0x5ddc809",
+        "0x22237f6",
+        "0xdddc809",
+        "0x2263ff4",
+        "0xdd9c00b",
+        "0xa263ff4",
+        "0x5d9c00b",
+        "0x2dc75c4",
+        "0xd238a3b",
+        "0xadc75c4",
+        "0x5238a3b",
+        "0x33073c6",
+        "0xccf8c39",
+        "0xb3073c6",
+        "0x4cf8c39",
+        "0x28877c2",
+        "0xd77883d",
+        "0xa8877c2",
+        "0x577883d",
+        "0x4f9a02e",
+        "0xb065fd1",
+        "0xcf9a02e",
+        "0x3065fd1",
+        "0x579e00e",
+        "0xa861ff1",
+        "0xd79e00e",
+        "0x2861ff1",
+        "0x103f60e",
+        "0xefc09f1",
+        "0x903f60e",
+        "0x6fc09f1",
+        "0xfb8238",
+        "0xf047dc7",
+        "0x8fb8238",
+        "0x7047dc7",
+        "0x4ff803c",
+        "0xb007fc3",
+        "0xcff803c",
+        "0x3007fc3",
+        "0x4ff802c",
+        "0xb007fd3",
+        "0xcff802c",
+        "0x3007fd3",
+        "0x1738abc",
+        "0xe8c7543",
+        "0x9738abc",
+        "0x68c7543",
+        "0x48f8c39",
+        "0xb7073c6",
+        "0xc8f8c39",
+        "0x37073c6",
+        "0x567883d",
+        "0xa9877c2",
+        "0xd67883d",
+        "0x29877c2",
+        "0x7d71005",
+        "0x828effa",
+        "0xfd71005",
+        "0x28effa",
+        "0xd738a3c",
+        "0x28c75c3",
+        "0x5378e3c",
+        "0xac871c3",
+        "0xd378e3c",
+        "0x2c871c3",
+        "0x1ff69",
+        "0xffe0096",
+        "0x801ff69",
+        "0x7fe0096",
+        "0x6cd2d69",
+        "0x932d296",
+        "0x6cc2d69",
+        "0x933d296",
+        "0x7cf2849",
+        "0x830d7b6",
+        "0x49ff48",
+        "0xfb600b7",
+        "0x849ff48",
+        "0x7b600b7",
+        "0x48ffc8",
+        "0xfb70037",
+        "0x2782fb8",
+        "0xd87d047",
+        "0x6fc09b8",
+        "0x903f647",
+        "0xefc09b8",
+        "0x103f647",
+        "0x6fc8838",
+        "0x90377c7",
+        "0xdfdc800",
+        "0x20237ff",
+        "0x5fdc800",
+        "0xa0237ff",
+        "0x48d843b",
+        "0xb727bc4",
+        "0xc8d843b",
+        "0x3727bc4",
+        "0x173fa08",
+        "0xe8c05f7",
+        "0x973fa08",
+        "0x68c05f7",
+        "0x973fe08",
+        "0x68c01f7",
+        "0x173fa00",
+        "0xe8c05ff",
+        "0x5fde000",
+        "0xa021fff",
+        "0xdfde000",
+        "0x2021fff",
+        "0x23c3fb8",
+        "0xdc3c047",
+        "0xa3c3fb8",
+        "0x5c3c047",
+        "0x2361ff8",
+        "0xdc9e007",
+        "0xa361ff8",
+        "0x5c9e007",
+        "0x2860ff9",
+        "0xd79f006",
+        "0xa860ff9",
+        "0x579f006",
+        "0x7f44bc0",
+        "0x80bb43f",
+        "0x21ef78",
+        "0xfde1087",
+        "0x821ef78",
+        "0x7de1087",
+        "0xdf04bc8",
+        "0x20fb437",
+        "0x7fb801a",
+        "0x8047fe5",
+        "0xff801ba",
+        "0x7fe45",
+        "0xecc0de9",
+        "0x133f216",
+        "0x6cc0de9",
+        "0x933f216",
+        "0xd7c4bd8",
+        "0x283b427",
+        "0x87c2ff8",
+        "0x783d007",
+        "0x28c3fe1",
+        "0xd73c01e",
+        "0xa8c3fe1",
+        "0x573c01e",
+        "0x2f63bc0",
+        "0xd09c43f",
+        "0xaf63bc0",
+        "0x509c43f",
+        "0x529ce7a",
+        "0xad63185",
+        "0xd29ce7a",
+        "0x2d63185",
+        "0x89f563",
+        "0xf760a9c",
+        "0x889f563",
+        "0x7760a9c",
+        "0x589807b",
+        "0xa767f84",
+        "0x6cfbc01",
+        "0x93043fe",
+        "0xf670e58",
+        "0x98f1a7",
+        "0xb8f3a2",
+        "0xf470c5d",
+        "0x8b8f3a2",
+        "0x7470c5d",
+        "0xaf23bc0",
+        "0x50dc43f",
+        "0x43dce38",
+        "0xbc231c7",
+        "0xc3dce38",
+        "0x3c231c7",
+        "0x77f8e18",
+        "0x88071e7",
+        "0x3760fb8",
+        "0xc89f047",
+        "0x678e78",
+        "0xf987187",
+        "0xcef8879",
+        "0x3107786",
+        "0x7ff0839",
+        "0x800f7c6",
+        "0x7fc0979",
+        "0x803f686",
+        "0xffc0979",
+        "0x3f686",
+        "0x7fc08f9",
+        "0x803f706",
+        "0xf8f182",
+        "0xf070e7d",
+        "0x8f8f182",
+        "0x7070e7d",
+        "0xc9f183",
+        "0xf360e7c",
+        "0x8c9f183",
+        "0x7360e7c",
+        "0x6c871c3",
+        "0x9378e3c",
+        "0xec871c3",
+        "0x1378e3c",
+        "0xf6fa80",
+        "0xf09057f",
+        "0x8f6fa80",
+        "0x709057f",
+        "0xf3fa80",
+        "0xf0c057f",
+        "0x8f3fa80",
+        "0x70c057f",
+        "0xcc971c3",
+        "0x3368e3c",
+        "0x77e0ad8",
+        "0x881f527",
+        "0x6dcfc00",
+        "0x92303ff",
+        "0x8d6fe80",
+        "0x729017f",
+        "0x7dc7081",
+        "0x8238f7e",
+        "0xfdc7081",
+        "0x238f7e",
+        "0x3f67a80",
+        "0xc09857f",
+        "0x1f2fa80",
+        "0xe0d057f",
+        "0x9f2fa80",
+        "0x60d057f",
+        "0x79cd003",
+        "0x8632ffc",
+        "0xf9c5003",
+        "0x63affc",
+        "0xcdc75c0",
+        "0x3238a3f",
+        "0x8dc7dc0",
+        "0x723823f",
+        "0xcdba02b",
+        "0x3245fd4",
+        "0x4bb803b",
+        "0xb447fc4",
+        "0xcbb803b",
+        "0x3447fc4",
+        "0x3fbb003",
+        "0xc044ffc",
+        "0x28bb423",
+        "0xd744bdc",
+        "0x88b863b",
+        "0x77479c4",
+        "0xd8f780",
+        "0xf27087f",
+        "0xb280bfb",
+        "0x4d7f404",
+        "0xff843c2",
+        "0x7bc3d",
+        "0x7f05bc0",
+        "0x80fa43f",
+        "0xff05bc0",
+        "0xfa43f",
+        "0x7770a58",
+        "0x888f5a7",
+        "0xb747b80",
+        "0x48b847f",
+        "0xb7e0ab8",
+        "0x481f547",
+        "0x3567e80",
+        "0xca9817f",
+        "0xb567e80",
+        "0x4a9817f",
+        "0x8dc75c4",
+        "0x7238a3b"
+      ],
+      "blockers": [
+        {
+          "support": [
+            0,
+            6,
+            10,
+            25,
+            27
+          ],
+          "missing_word": "01000"
+        },
+        {
+          "support": [
+            1,
+            8,
+            9,
+            25,
+            27
+          ],
+          "missing_word": "01000"
+        },
+        {
+          "support": [
+            0,
+            2,
+            19,
+            20
+          ],
+          "missing_word": "0110"
+        },
+        {
+          "support": [
+            0,
+            2,
+            19,
+            22
+          ],
+          "missing_word": "0110"
+        },
+        {
+          "support": [
+            0,
+            2,
+            20,
+            23
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            0,
+            2,
+            22,
+            23
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            1,
+            2,
+            9,
+            11
+          ],
+          "missing_word": "0110"
+        },
+        {
+          "support": [
+            1,
+            2,
+            11,
+            18
+          ],
+          "missing_word": "0100"
+        },
+        {
+          "support": [
+            1,
+            2,
+            11,
+            22
+          ],
+          "missing_word": "0100"
+        },
+        {
+          "support": [
+            1,
+            2,
+            18,
+            19
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            1,
+            2,
+            18,
+            23
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            1,
+            2,
+            19,
+            20
+          ],
+          "missing_word": "0110"
+        },
+        {
+          "support": [
+            1,
+            2,
+            19,
+            22
+          ],
+          "missing_word": "0110"
+        },
+        {
+          "support": [
+            1,
+            2,
+            19,
+            23
+          ],
+          "missing_word": "0110"
+        },
+        {
+          "support": [
+            1,
+            2,
+            20,
+            23
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            1,
+            2,
+            22,
+            23
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            3,
+            9,
+            12
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            3,
+            9,
+            26
+          ],
+          "missing_word": "0100"
+        },
+        {
+          "support": [
+            2,
+            3,
+            11,
+            12
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            3,
+            12,
+            26
+          ],
+          "missing_word": "0111"
+        },
+        {
+          "support": [
+            3,
+            14,
+            15,
+            27
+          ],
+          "missing_word": "0011"
+        },
+        {
+          "support": [
+            2,
+            3,
+            23,
+            26
+          ],
+          "missing_word": "0001"
+        },
+        {
+          "support": [
+            2,
+            4,
+            9,
+            12
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            4,
+            9,
+            13
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            4,
+            9,
+            14
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            4,
+            9,
+            26
+          ],
+          "missing_word": "0100"
+        },
+        {
+          "support": [
+            2,
+            4,
+            10,
+            13
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            4,
+            11,
+            13
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            4,
+            11,
+            14
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            4,
+            12,
+            23
+          ],
+          "missing_word": "0000"
+        },
+        {
+          "support": [
+            2,
+            4,
+            23,
+            26
+          ],
+          "missing_word": "0001"
+        },
+        {
+          "support": [
+            5,
+            14,
+            15,
+            27
+          ],
+          "missing_word": "0011"
+        },
+        {
+          "support": [
+            6,
+            20,
+            25,
+            27
+          ],
+          "missing_word": "0011"
+        },
+        {
+          "support": [
+            7,
+            15,
+            16,
+            27
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            7,
+            16,
+            26,
+            27
+          ],
+          "missing_word": "0001"
+        },
+        {
+          "support": [
+            7,
+            25,
+            26,
+            27
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            8,
+            9,
+            17
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            8,
+            11,
+            17
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            8,
+            18,
+            25,
+            27
+          ],
+          "missing_word": "0011"
+        },
+        {
+          "support": [
+            8,
+            24,
+            25,
+            27
+          ],
+          "missing_word": "0011"
+        },
+        {
+          "support": [
+            2,
+            9,
+            10,
+            21
+          ],
+          "missing_word": "0011"
+        },
+        {
+          "support": [
+            2,
+            9,
+            10,
+            24
+          ],
+          "missing_word": "0011"
+        },
+        {
+          "support": [
+            2,
+            9,
+            11,
+            18
+          ],
+          "missing_word": "0010"
+        },
+        {
+          "support": [
+            2,
+            9,
+            12,
+            26
+          ],
+          "missing_word": "0000"
+        },
+        {
+          "support": [
+            2,
+            9,
+            14,
+            17
+          ],
+          "missing_word": "0011"
+        },
+        {
+          "support": [
+            2,
+            10,
+            11,
+            21
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            10,
+            11,
+            24
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            10,
+            19,
+            21
+          ],
+          "missing_word": "0000"
+        },
+        {
+          "support": [
+            2,
+            11,
+            14,
+            17
+          ],
+          "missing_word": "0011"
+        },
+        {
+          "support": [
+            2,
+            12,
+            23,
+            26
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            13,
+            19,
+            26
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            13,
+            23,
+            26
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            15,
+            16,
+            26,
+            27
+          ],
+          "missing_word": "0100"
+        },
+        {
+          "support": [
+            16,
+            25,
+            26,
+            27
+          ],
+          "missing_word": "0010"
+        },
+        {
+          "support": [
+            1,
+            2,
+            6,
+            19,
+            25,
+            27
+          ],
+          "missing_word": "011100"
+        },
+        {
+          "support": [
+            4,
+            7,
+            12,
+            25,
+            27
+          ],
+          "missing_word": "01000"
+        },
+        {
+          "support": [
+            1,
+            6,
+            11,
+            25,
+            27
+          ],
+          "missing_word": "01000"
+        },
+        {
+          "support": [
+            12,
+            14,
+            15,
+            23,
+            27
+          ],
+          "missing_word": "01000"
+        },
+        {
+          "support": [
+            4,
+            7,
+            13,
+            25,
+            27
+          ],
+          "missing_word": "01000"
+        },
+        {
+          "support": [
+            3,
+            5,
+            15,
+            17,
+            27
+          ],
+          "missing_word": "01111"
+        },
+        {
+          "support": [
+            17,
+            18,
+            19,
+            25,
+            27
+          ],
+          "missing_word": "01000"
+        },
+        {
+          "support": [
+            0,
+            3,
+            15,
+            21,
+            27
+          ],
+          "missing_word": "01000"
+        },
+        {
+          "support": [
+            3,
+            5,
+            15,
+            22,
+            27
+          ],
+          "missing_word": "01111"
+        }
+      ]
+    },
+    {
+      "after_birth": 364,
+      "names": 161,
+      "originals": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "pairs": [
+        {
+          "holder": 27,
+          "member": 0,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              0,
+              19,
+              21,
+              27
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 0,
+              "0001": 2,
+              "0010": 38,
+              "0011": 28,
+              "0100": 14,
+              "0110": 22,
+              "0111": 24,
+              "1000": 25,
+              "1001": 23,
+              "1011": 15,
+              "1100": 29,
+              "1101": 39,
+              "1110": 3,
+              "1111": 1
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.042448
+        },
+        {
+          "holder": 27,
+          "member": 1,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 14,
+                "bond": 1
+              },
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 2,
+          "upper_distance": 2,
+          "bond": {
+            "support": [
+              1,
+              15,
+              27
+            ],
+            "allowed_mask": "0x7e",
+            "allowed_words_to_state_index": {
+              "001": 1,
+              "010": 3,
+              "011": 9,
+              "100": 8,
+              "101": 2,
+              "110": 0
+            },
+            "erasure_masks": [
+              "0xf",
+              "0xf",
+              "0xf"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.034535
+        },
+        {
+          "holder": 27,
+          "member": 2,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              2,
+              8,
+              9,
+              27
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 7,
+              "0001": 9,
+              "0010": 22,
+              "0011": 24,
+              "0100": 26,
+              "0110": 0,
+              "0111": 2,
+              "1000": 3,
+              "1001": 1,
+              "1011": 27,
+              "1100": 25,
+              "1101": 23,
+              "1110": 8,
+              "1111": 6
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.036158
+        },
+        {
+          "holder": 27,
+          "member": 3,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              3,
+              19,
+              26,
+              27
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 4,
+              "0001": 6,
+              "0010": 25,
+              "0011": 23,
+              "0100": 14,
+              "0110": 3,
+              "0111": 1,
+              "1000": 0,
+              "1001": 2,
+              "1011": 15,
+              "1100": 22,
+              "1101": 24,
+              "1110": 7,
+              "1111": 5
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.039293
+        },
+        {
+          "holder": 27,
+          "member": 4,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              4,
+              15,
+              27,
+              110
+            ],
+            "allowed_mask": "0xfdbf",
+            "allowed_words_to_state_index": {
+              "0000": 17,
+              "0001": 8,
+              "0010": 2,
+              "0011": 6,
+              "0100": 0,
+              "0101": 4,
+              "0111": 11,
+              "1000": 10,
+              "1010": 5,
+              "1011": 1,
+              "1100": 7,
+              "1101": 3,
+              "1110": 9,
+              "1111": 16
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.035002
+        },
+        {
+          "holder": 27,
+          "member": 5,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              5,
+              17,
+              19,
+              27
+            ],
+            "allowed_mask": "0xeff7",
+            "allowed_words_to_state_index": {
+              "0000": 8,
+              "0001": 12,
+              "0010": 14,
+              "0100": 18,
+              "0101": 16,
+              "0110": 3,
+              "0111": 1,
+              "1000": 0,
+              "1001": 2,
+              "1010": 17,
+              "1011": 19,
+              "1101": 15,
+              "1110": 13,
+              "1111": 9
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.036985
+        },
+        {
+          "holder": 27,
+          "member": 6,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              1,
+              6,
+              20,
+              27
+            ],
+            "allowed_mask": "0xfdbf",
+            "allowed_words_to_state_index": {
+              "0000": 29,
+              "0001": 16,
+              "0010": 3,
+              "0011": 1,
+              "0100": 4,
+              "0101": 6,
+              "0111": 19,
+              "1000": 18,
+              "1010": 7,
+              "1011": 5,
+              "1100": 0,
+              "1101": 2,
+              "1110": 17,
+              "1111": 28
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.037794
+        },
+        {
+          "holder": 27,
+          "member": 7,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              1,
+              7,
+              25,
+              27
+            ],
+            "allowed_mask": "0xfdbf",
+            "allowed_words_to_state_index": {
+              "0000": 29,
+              "0001": 9,
+              "0010": 3,
+              "0011": 1,
+              "0100": 4,
+              "0101": 6,
+              "0111": 36,
+              "1000": 37,
+              "1010": 7,
+              "1011": 5,
+              "1100": 0,
+              "1101": 2,
+              "1110": 8,
+              "1111": 28
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.036739
+        },
+        {
+          "holder": 27,
+          "member": 8,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 18,
+                "bond": 1
+              },
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 2,
+          "upper_distance": 2,
+          "bond": {
+            "support": [
+              8,
+              19,
+              27
+            ],
+            "allowed_mask": "0x7e",
+            "allowed_words_to_state_index": {
+              "001": 15,
+              "010": 3,
+              "011": 1,
+              "100": 0,
+              "101": 2,
+              "110": 14
+            },
+            "erasure_masks": [
+              "0xf",
+              "0xf",
+              "0xf"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.036308
+        },
+        {
+          "holder": 27,
+          "member": 9,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              9,
+              15,
+              18,
+              27
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 25,
+              "0001": 23,
+              "0010": 17,
+              "0011": 1,
+              "0100": 41,
+              "0110": 3,
+              "0111": 9,
+              "1000": 8,
+              "1001": 2,
+              "1011": 40,
+              "1100": 0,
+              "1101": 16,
+              "1110": 22,
+              "1111": 24
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.037442
+        },
+        {
+          "holder": 27,
+          "member": 10,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              10,
+              15,
+              22,
+              27
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 34,
+              "0001": 90,
+              "0010": 17,
+              "0011": 1,
+              "0100": 37,
+              "0110": 3,
+              "0111": 9,
+              "1000": 8,
+              "1001": 2,
+              "1011": 36,
+              "1100": 0,
+              "1101": 16,
+              "1110": 91,
+              "1111": 35
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.036175
+        },
+        {
+          "holder": 27,
+          "member": 11,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              11,
+              15,
+              20,
+              27
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 92,
+              "0001": 15,
+              "0010": 17,
+              "0011": 1,
+              "0100": 41,
+              "0110": 3,
+              "0111": 9,
+              "1000": 8,
+              "1001": 2,
+              "1011": 40,
+              "1100": 0,
+              "1101": 16,
+              "1110": 14,
+              "1111": 93
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.035953
+        },
+        {
+          "holder": 27,
+          "member": 12,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              1,
+              4,
+              12,
+              27
+            ],
+            "allowed_mask": "0xfdbf",
+            "allowed_words_to_state_index": {
+              "0000": 13,
+              "0001": 11,
+              "0010": 4,
+              "0011": 6,
+              "0100": 3,
+              "0101": 1,
+              "0111": 16,
+              "1000": 17,
+              "1010": 0,
+              "1011": 2,
+              "1100": 7,
+              "1101": 5,
+              "1110": 10,
+              "1111": 12
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.038271
+        },
+        {
+          "holder": 27,
+          "member": 13,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              13,
+              15,
+              27,
+              59
+            ],
+            "allowed_mask": "0xfdbf",
+            "allowed_words_to_state_index": {
+              "0000": 17,
+              "0001": 114,
+              "0010": 71,
+              "0011": 1,
+              "0100": 37,
+              "0101": 3,
+              "0111": 9,
+              "1000": 8,
+              "1010": 2,
+              "1011": 36,
+              "1100": 0,
+              "1101": 70,
+              "1110": 115,
+              "1111": 16
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.038385
+        },
+        {
+          "holder": 27,
+          "member": 14,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 18,
+                "bond": 1
+              },
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 2,
+          "upper_distance": 2,
+          "bond": {
+            "support": [
+              14,
+              19,
+              27
+            ],
+            "allowed_mask": "0x7e",
+            "allowed_words_to_state_index": {
+              "001": 15,
+              "010": 3,
+              "011": 1,
+              "100": 0,
+              "101": 2,
+              "110": 14
+            },
+            "erasure_masks": [
+              "0xf",
+              "0xf",
+              "0xf"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.03416
+        },
+        {
+          "holder": 27,
+          "member": 15,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1,
+                "bond": 1
+              },
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 2,
+          "upper_distance": 2,
+          "bond": {
+            "support": [
+              1,
+              15,
+              27
+            ],
+            "allowed_mask": "0x7e",
+            "allowed_words_to_state_index": {
+              "001": 1,
+              "010": 3,
+              "011": 9,
+              "100": 8,
+              "101": 2,
+              "110": 0
+            },
+            "erasure_masks": [
+              "0xf",
+              "0xf",
+              "0xf"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.035019
+        },
+        {
+          "holder": 27,
+          "member": 16,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              16,
+              19,
+              20,
+              27
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 0,
+              "0001": 36,
+              "0010": 38,
+              "0011": 28,
+              "0100": 120,
+              "0110": 3,
+              "0111": 19,
+              "1000": 18,
+              "1001": 2,
+              "1011": 121,
+              "1100": 29,
+              "1101": 39,
+              "1110": 37,
+              "1111": 1
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.035941
+        },
+        {
+          "holder": 27,
+          "member": 17,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              1,
+              11,
+              17,
+              27
+            ],
+            "allowed_mask": "0xfdbf",
+            "allowed_words_to_state_index": {
+              "0000": 33,
+              "0001": 19,
+              "0010": 3,
+              "0011": 1,
+              "0100": 4,
+              "0101": 6,
+              "0111": 16,
+              "1000": 17,
+              "1010": 7,
+              "1011": 5,
+              "1100": 0,
+              "1101": 2,
+              "1110": 18,
+              "1111": 32
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.036172
+        },
+        {
+          "holder": 27,
+          "member": 18,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              9,
+              15,
+              18,
+              27
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 25,
+              "0001": 23,
+              "0010": 17,
+              "0011": 1,
+              "0100": 41,
+              "0110": 3,
+              "0111": 9,
+              "1000": 8,
+              "1001": 2,
+              "1011": 40,
+              "1100": 0,
+              "1101": 16,
+              "1110": 22,
+              "1111": 24
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.03839
+        },
+        {
+          "holder": 27,
+          "member": 19,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 8,
+                "bond": 1
+              },
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 2,
+          "upper_distance": 2,
+          "bond": {
+            "support": [
+              8,
+              19,
+              27
+            ],
+            "allowed_mask": "0x7e",
+            "allowed_words_to_state_index": {
+              "001": 15,
+              "010": 3,
+              "011": 1,
+              "100": 0,
+              "101": 2,
+              "110": 14
+            },
+            "erasure_masks": [
+              "0xf",
+              "0xf",
+              "0xf"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.037302
+        },
+        {
+          "holder": 27,
+          "member": 20,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 14,
+                "bond": 1
+              },
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 2,
+          "upper_distance": 2,
+          "bond": {
+            "support": [
+              14,
+              20,
+              27
+            ],
+            "allowed_mask": "0x7e",
+            "allowed_words_to_state_index": {
+              "001": 15,
+              "010": 3,
+              "011": 1,
+              "100": 0,
+              "101": 2,
+              "110": 14
+            },
+            "erasure_masks": [
+              "0xf",
+              "0xf",
+              "0xf"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.03359
+        },
+        {
+          "holder": 27,
+          "member": 21,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              8,
+              21,
+              27,
+              56
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 29,
+              "0001": 37,
+              "0010": 45,
+              "0011": 27,
+              "0100": 3,
+              "0110": 1,
+              "0111": 15,
+              "1000": 14,
+              "1001": 0,
+              "1011": 2,
+              "1100": 26,
+              "1101": 44,
+              "1110": 36,
+              "1111": 28
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.037872
+        },
+        {
+          "holder": 27,
+          "member": 22,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              10,
+              15,
+              22,
+              27
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 34,
+              "0001": 90,
+              "0010": 17,
+              "0011": 1,
+              "0100": 37,
+              "0110": 3,
+              "0111": 9,
+              "1000": 8,
+              "1001": 2,
+              "1011": 36,
+              "1100": 0,
+              "1101": 16,
+              "1110": 91,
+              "1111": 35
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.036349
+        },
+        {
+          "holder": 27,
+          "member": 23,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              11,
+              15,
+              23,
+              27
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 38,
+              "0001": 71,
+              "0010": 17,
+              "0011": 1,
+              "0100": 41,
+              "0110": 3,
+              "0111": 9,
+              "1000": 8,
+              "1001": 2,
+              "1011": 40,
+              "1100": 0,
+              "1101": 16,
+              "1110": 70,
+              "1111": 39
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.03438
+        },
+        {
+          "holder": 27,
+          "member": 24,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              15,
+              24,
+              27,
+              41
+            ],
+            "allowed_mask": "0xfbdf",
+            "allowed_words_to_state_index": {
+              "0000": 101,
+              "0001": 8,
+              "0010": 28,
+              "0011": 2,
+              "0100": 17,
+              "0110": 1,
+              "0111": 68,
+              "1000": 69,
+              "1001": 0,
+              "1011": 16,
+              "1100": 3,
+              "1101": 29,
+              "1110": 9,
+              "1111": 100
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.034203
+        },
+        {
+          "holder": 27,
+          "member": 25,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 15,
+                "bond": 1
+              },
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 2,
+          "upper_distance": 2,
+          "bond": {
+            "support": [
+              15,
+              25,
+              27
+            ],
+            "allowed_mask": "0x7e",
+            "allowed_words_to_state_index": {
+              "001": 2,
+              "010": 8,
+              "011": 1,
+              "100": 0,
+              "101": 9,
+              "110": 3
+            },
+            "erasure_masks": [
+              "0xf",
+              "0xf",
+              "0xf"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.033853
+        },
+        {
+          "holder": 27,
+          "member": 26,
+          "ranks": [
+            {
+              "size": 2,
+              "rooted_supports": 1,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 1
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 3,
+              "rooted_supports": 159,
+              "method": "direct SAT projection",
+              "counts": {
+                "full": 159
+              },
+              "exhaustive_negative": true
+            },
+            {
+              "size": 4,
+              "rooted_supports": 12561,
+              "method": "written knots sharing a name, then exact SAT projection",
+              "structural_checks": 1,
+              "exhaustive_negative": false
+            }
+          ],
+          "status": "exact",
+          "infinite": false,
+          "lower_distance": 3,
+          "upper_distance": 3,
+          "bond": {
+            "support": [
+              1,
+              7,
+              26,
+              27
+            ],
+            "allowed_mask": "0xfdbf",
+            "allowed_words_to_state_index": {
+              "0000": 22,
+              "0001": 20,
+              "0010": 3,
+              "0011": 1,
+              "0100": 4,
+              "0101": 6,
+              "0111": 19,
+              "1000": 18,
+              "1010": 7,
+              "1011": 5,
+              "1100": 0,
+              "1101": 2,
+              "1110": 21,
+              "1111": 23
+            },
+            "erasure_masks": [
+              "0xff",
+              "0xff",
+              "0xff",
+              "0xff"
+            ],
+            "canonical": {
+              "binding": true,
+              "loss_on_erasure": true,
+              "coexistence": true,
+              "is_knot": true
+            }
+          },
+          "seconds": 0.034004
+        }
+      ],
+      "all_four_knot_indices": [],
+      "unresolved_knot_indices": [],
+      "member_distances": {
+        "3": 20,
+        "2": 7
+      },
+      "name_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160
+      ],
+      "full_state_hex": [
+        "0x15f655b92de3ecbf07a535e7a6e000ffea",
+        "0x1ffffffea09aa46d21c1340f85aca18591fff0015",
+        "0x10024017f645b92d836cbf07f535c320a8017fea",
+        "0x1effdbfe809ba46d27c9340f80aca3cdf57fe8015",
+        "0x110020895d647f929a3eeb707253de3bee000ffe0",
+        "0xeffdf76a29b806d65c1148f8dac21c411fff001f",
+        "0x110024815d667f9298367a207b5fdc32dc8017fe4",
+        "0xeffdb7ea299806d67c985df84a023cd237fe801b",
+        "0x118024815d667f9298367ba07b5f5c327c2007fc6",
+        "0xe7fdb7ea299806d67c9845f84a0a3cd83dff8039",
+        "0x118024817d267b8298367ba07b5f5c32782007fd6",
+        "0xe7fdb7e82d9847d67c9845f84a0a3cd87dff8029",
+        "0x118024817d267b8298367ba07f5f5c32188017fd6",
+        "0xe7fdb7e82d9847d67c9845f80a0a3cde77fe8029",
+        "0x138820c15d64bf939a3eebb07a4fdc3aec018ff80",
+        "0xc77df3ea29b406c65c1144f85b023c513fe7007f",
+        "0x138824815d64af02982e7a807edfdc3298803ff94",
+        "0xc77db7ea29b50fd67d1857f812023cd677fc006b",
+        "0x138824855d64c923982a77807e5f5c2218203ff16",
+        "0xc77db7aa29b36dc67d5887f81a0a3dde7dfc00e9",
+        "0x138824855d64a903982e72807edf5c3298803ff14",
+        "0xc77db7aa29b56fc67d18d7f8120a3cd677fc00eb",
+        "0x131e021c196da7cdf6c8c6560889a9edef2fe8238",
+        "0xce1fde3e6925832093739a9f776561210d017dc7",
+        "0x131e063c196de76de4c9c6570c89a1a58f8ff8238",
+        "0xce1f9c3e69218921b3639a8f3765e5a707007dc7",
+        "0x1b0f167c15213ffdf4ecea729b454ee2fd2f831e2",
+        "0x4f0e983eadec0020b13158d64bab11d02d07ce1d",
+        "0x1b0f742c9da2663c7064394fd5765ec01aaf631c6",
+        "0x4f08bd3625d99c38f9bc6b02a89a13fe5509ce39",
+        "0x1b0f340c9d637ffc5474fb617b674ec0783f87382",
+        "0x4f0cbf3629c8003ab8b049e8498b13f87c078c7d",
+        "0x1b8f2504fd266b865026d9f05f735c1a029037fda",
+        "0x470dafb02d99479afd9260fa08ca3e5fd6fc8025",
+        "0x13cb250575667bfc70f3a7a07b656fc4797b85382",
+        "0xc34dafa8a9984038f0c585f849a903b86847ac7d",
+        "0x17fb64817d763ff25076f1a07be7daf450e647dc4",
+        "0x8049b7e8289c00daf890e5f8418250baf19b823b",
+        "0x1feb20817d764ffafa74bba17967fed45077471c6",
+        "0x14df7e8289b005058b445e8698012baf88b8e39",
+        "0x17fbf6a165626e1c29f8d09bf5b6ca5da3ff61a80",
+        "0x804095e9a9d91e3d6072f640a4935a25c009e57f",
+        "0x17fbd2c965e77fdd6f79a5b3316ee2dd757fc5002",
+        "0x8042d369a18802290865a4cce911d228a803affd",
+        "0x15fb108965677fddef7137ab717fe6d17577471c6",
+        "0xa04ef769a988022108ec8548e80192e8a88b8e39",
+        "0x15fb10816d673fd7937473a873ffdaf450c647dc4",
+        "0xa04ef7e9298c0286c8b8c578c00250baf39b823b",
+        "0x1deb30816d676edffb7437a9717ffed45077471c6",
+        "0x214cf7e92989120048bc8568e80012baf88b8e39",
+        "0x1deb30816d476edffb7437a9717ffed45077471c6",
+        "0x214cf7e92b89120048bc8568e80012baf88b8e39",
+        "0x1deb70816d472ed7917471a873ffdaf450e647dc4",
+        "0x2148f7e92b8d1286e8b8e578c00250baf19b823b",
+        "0x1deb30816c476edffb7437a9717ffed45077471c6",
+        "0x214cf7e93b89120048bc8568e80012baf88b8e39",
+        "0x1deb70816c472ed7d07471a873ffdaf450e647dc4",
+        "0x2148f7e93b8d1282f8b8e578c00250baf19b823b",
+        "0x1deb30836d476edfda743ba9717ffcd45077471c6",
+        "0x214cf7c92b89120258bc4568e80032baf88b8e39",
+        "0x1deb70836d472ed7d07439a873ffd8f450e647dc4",
+        "0x2148f7c92b8d1282f8bc6578c00270baf19b823b",
+        "0xc3bdbe10159aefde3c9544388a9a3c5d5dff802c",
+        "0x13c4241efea651021c36abbc77565c3a2a2007fd3",
+        "0xc3bdbf901d9affde7c9d45380a9a3cde57fe8028",
+        "0x13c42406fe26500218362bac7f565c321a8017fd7",
+        "0xc3bdbf901dbb7dde7d1c43781a8a3dde5dfc00e8",
+        "0x13c42406fe244822182e3bc87e575c221a203ff17",
+        "0xc3bdaf901dbb7dce7d5c8778180b3f5d7dfc00e8",
+        "0x13c42506fe244823182a37887e7f4c0a28203ff17",
+        "0x82b8ac909e4bfb2173e6a7032d6de22de081ffe0",
+        "0x17d47536f61b404de8c1958fcd2921dd21f7e001f",
+        "0x80fcc2bd9eda786956a496e5cd29c380a80fbe39",
+        "0x17f033d4261258796a95b691a32d63c7f57f041c6",
+        "0x180ff62b99a22f46106ee878c496982caaa861ff1",
+        "0x7f009d4665dd0b9ef9117873b6967d355579e00e",
+        "0x101ff7a981e2667421ead05ac4b2ca4da3ff61a80",
+        "0xfe008567e1d998bde152fa53b4d35b25c009e57f",
+        "0x123fd3b981e1763527f9c47ae082c66de77fc8a20",
+        "0xdc02c467e1e89cad8063b851f7d39921880375df",
+        "0x23fd6a800bb7c6525f9c473a181a365d3fed0871",
+        "0x1dc02957ff44839ada063b8c5e7e5c9a2c012f78e",
+        "0x63fd3f802db55cd67d195178128a3dd657fe000b",
+        "0x19c02c07fd24aa32982e6ae87ed75c229a801fff4",
+        "0x63fdbf802db954d67c1140781a8a3d5d5dff802d",
+        "0x19c02407fd246ab2983eebf87e575c2a2a2007fd2",
+        "0x28f5e614d62ad1f083678a8ff5edcb29c8017fc4",
+        "0x1d70a19eb29d52e0f7c9875700a1234d637fe803b",
+        "0x63f5ee00873bf6d29796423a18df3e5d1ffc00b4",
+        "0x19c0a11ff78c4092d6869bdc5e720c1a2e003ff4b",
+        "0xc857ce12d72897a482775819f7e58d21898371c7",
+        "0x137a831ed28d7685b7d88a7e6081a72de767c8e38",
+        "0xc813cc52d7309fb58377ba1bb6e54d2587897147",
+        "0x137ec33ad28cf604a7c8845e4491ab2da78768eb8",
+        "0xc313ec0287a3ded79796423a18d31e5d1ffc00b5",
+        "0x13cec13fd785c21286869bdc5e72ce1a2e003ff4a",
+        "0xc313e603a5a01ed696154078d8d314411fff003f",
+        "0x13cec19fc5a5fe12969eabf87272cebbee000ffc0",
+        "0xc313e703ada2d6d69c9c452858133ed83fff0039",
+        "0x13cec18fc525d29296363bad7a7ecc127c000ffc6",
+        "0xc31be703adaa16563c98556808113edc3dff8039",
+        "0x13ce418fc5255e9a9c367aa97f7eec123c2007fc6",
+        "0xc31be723ada8167e901150f8dcd318411f7f003f",
+        "0x13ce418dc5257e9816feeaf07232ce7bee080ffc0",
+        "0xc33beb23ad3e76529c19497dd8d6163a1ffe0810",
+        "0x13cc414dc52c189ad63e6b6822729e9c5e001f7ef",
+        "0xc33daaa1ad9e76527c9b517908d83ebf57fe8031",
+        "0x13cc2555e526189ad8364ae86f727c140a8017fce",
+        "0x837daba8ad9e6e527c9855780aa80ede63fe8238",
+        "0x17c825457526191ad8367aa87f557f1219c017dc7",
+        "0xe338a980bd57eb927d9a703208dd5edd57fcc004",
+        "0x11cc7567f42a8146d82658fcdf722a122a8033ffb",
+        "0xe339ab80bd5feb927d946432089f7e5d5dfd802c",
+        "0x11cc6547f42a0146d826b9bcdf76081a2a2027fd3",
+        "0xe339bb822d9d2ed67d18777a1a1a7cd637fc003b",
+        "0x11cc6447dd262d12982e78885e5e58329c803ffc4",
+        "0xa37b3b802d8d62427c0945e86b0ab6fa39f28ab8",
+        "0x15c84c47fd2729dbd83f6ba1794f54905c60d7547",
+        "0x217f73882d8d6243080945e86b2aa6eaa8f28bb8",
+        "0x1de808c77d2729dbcf7f6ba1794d55915570d7447",
+        "0x24fe2598d60bf12126eea305b46de7aec088ffe0",
+        "0x1db01da6729f40eded9115cfa4b9218513f77001f",
+        "0x104ff2398de22d76106ee878d7d69a22aaa823fe1",
+        "0xfb00dc6721dd289ef911787282965dd5557dc01e",
+        "0x1057f73bc9ba25469026c87dc5b2a91aa29030ff9",
+        "0xfa808c43645dab96fd937823a4d56e55d6fcf006",
+        "0x10d7e19fedb241429226a9bcd776c81a222227fd2",
+        "0xf281e60124dbebd6dd95643288937e5ddddd802d",
+        "0x1457b3fd65b2597caf71e63b93266247fd7d801e3",
+        "0xba84c029a4da683508e19c46cd99db802827fe1c",
+        "0x167383d460319989afd9c6b22b89e53fe5549ce18",
+        "0x98c7c2b9fce66765026394dd4761ac01aab631e7",
+        "0x136324767e16988288000fac4f567c320a8016ffe",
+        "0xc9cdb8981e9677d77fff053b0a983cdf57fe9001"
+      ],
+      "blockers": [
+        {
+          "support": [
+            0,
+            19,
+            21,
+            27
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            2,
+            8,
+            9,
+            27
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            3,
+            19,
+            26,
+            27
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            4,
+            15,
+            27,
+            110
+          ],
+          "missing_word": "0110"
+        },
+        {
+          "support": [
+            5,
+            17,
+            19,
+            27
+          ],
+          "missing_word": "0011"
+        },
+        {
+          "support": [
+            1,
+            6,
+            20,
+            27
+          ],
+          "missing_word": "0110"
+        },
+        {
+          "support": [
+            1,
+            7,
+            25,
+            27
+          ],
+          "missing_word": "0110"
+        },
+        {
+          "support": [
+            9,
+            15,
+            18,
+            27
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            10,
+            15,
+            22,
+            27
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            11,
+            15,
+            20,
+            27
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            1,
+            4,
+            12,
+            27
+          ],
+          "missing_word": "0110"
+        },
+        {
+          "support": [
+            13,
+            15,
+            27,
+            59
+          ],
+          "missing_word": "0110"
+        },
+        {
+          "support": [
+            16,
+            19,
+            20,
+            27
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            1,
+            11,
+            17,
+            27
+          ],
+          "missing_word": "0110"
+        },
+        {
+          "support": [
+            8,
+            21,
+            27,
+            56
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            11,
+            15,
+            23,
+            27
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            15,
+            24,
+            27,
+            41
+          ],
+          "missing_word": "0101"
+        },
+        {
+          "support": [
+            1,
+            7,
+            26,
+            27
+          ],
+          "missing_word": "0110"
+        }
+      ]
+    }
+  ]
+}

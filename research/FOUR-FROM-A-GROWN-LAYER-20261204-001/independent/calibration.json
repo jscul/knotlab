@@ -1,0 +1,459 @@
+{
+  "regenerated_start": {
+    "source": "research/PAIR-GROW-20261203-001/out/h2_P6_r0_pair_s_k0_R20_1.json",
+    "source_sha256": "ff6b0c5dd9c9243212b36334f589c06f2472e60db3eafce1d3ce85cd09bbd299",
+    "source_algorithm_sha256": "109bedec9b4bf0f6c9677c194b6cd6b199c9e2a13dad15859157e033ae07ea07",
+    "run": 0,
+    "seed": 1,
+    "unit_attempts": [
+      1,
+      1,
+      2
+    ],
+    "grown_count": 54,
+    "thinned_count": 32,
+    "prior_stream_11_count": 33,
+    "ordered_roster_sha256": "aca5be93ba4df62845baf6b89607a23fc5061a5020dd486095bc8736128af93b",
+    "sorted_roster_sha256": "2795efbfb057d0114134922cd22abf74d2f4a32f8891be46deb3be906706e781",
+    "different_singleton_classes": [
+      [
+        "out/h2_P6_r0_pair_s_k0_R20_1.json#0"
+      ],
+      [
+        "out/h2_P6_r0_pair_s_k0_R20_11.json#0"
+      ]
+    ],
+    "upper": {
+      "prescribed_six": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          2,
+          5,
+          8
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "block_reading_words": 126,
+      "block_words_sha256": "2d25ef357e82628a11e4956820dd358bb78439fb35482d0b131907573cf407b6",
+      "top_words": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "top_indispensable": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    "initial_gate": {
+      "terminal_gate": {
+        "passes": true,
+        "triple_projections": 2925,
+        "models": 131,
+        "uncovered_word_queries": 2
+      },
+      "prefixes_certified_including_start": 1,
+      "old_offers": 0,
+      "fresh_offers": 0,
+      "old_predecessor_queries": 0,
+      "certificate_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw_sha256": "aca5be93ba4df62845baf6b89607a23fc5061a5020dd486095bc8736128af93b",
+      "offer_support_checked": true,
+      "rule": "Every terminal required mixed word was present at all earlier prefixes. An equal word can matter earlier only for a future written knot, so for each such knot with all names already held its immediate predecessor was checked. Complementation supplies 111 from 000."
+    }
+  },
+  "spacing_controls": {
+    "five_place": {
+      "pair": [
+        0,
+        4
+      ],
+      "kind": "bond",
+      "bond_distance": 4,
+      "smaller_sizes": {
+        "3": {
+          "full": 5,
+          "screened": 0,
+          "checked": 5
+        },
+        "4": {
+          "full": 8,
+          "screened": 2,
+          "checked": 10
+        }
+      },
+      "bond": {
+        "support": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "words": [
+          "00000",
+          "00001",
+          "00010",
+          "00011",
+          "00101",
+          "00110",
+          "00111",
+          "01000",
+          "01001",
+          "01010",
+          "01011",
+          "01100",
+          "01101",
+          "01110",
+          "01111",
+          "10000",
+          "10001",
+          "10010",
+          "10011",
+          "10100",
+          "10101",
+          "10110",
+          "10111",
+          "11000",
+          "11001",
+          "11010",
+          "11100",
+          "11101",
+          "11110",
+          "11111"
+        ],
+        "erasures": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "kind": "bond",
+        "canonical": {
+          "binding": true,
+          "loss_on_erasure": true,
+          "coexistence": true,
+          "is_knot": true
+        }
+      }
+    },
+    "nearer": {
+      "pair": [
+        0,
+        2
+      ],
+      "kind": "bond",
+      "bond_distance": 3,
+      "smaller_sizes": {
+        "3": {
+          "full": 5,
+          "screened": 0,
+          "checked": 5
+        }
+      },
+      "bond": {
+        "support": [
+          0,
+          1,
+          2,
+          6
+        ],
+        "words": [
+          "0000",
+          "0001",
+          "0010",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "erasures": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "kind": "bond",
+        "canonical": {
+          "binding": true,
+          "loss_on_erasure": true,
+          "coexistence": true,
+          "is_knot": true
+        }
+      }
+    },
+    "screened": {
+      "support": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "words": [
+        "0001",
+        "0011",
+        "0100",
+        "0101",
+        "0110",
+        "0111",
+        "1000",
+        "1001",
+        "1010",
+        "1011",
+        "1100",
+        "1110"
+      ],
+      "erasures": [
+        8,
+        8,
+        6,
+        8
+      ],
+      "kind": "screened"
+    },
+    "disconnected": {
+      "pair": [
+        0,
+        7
+      ],
+      "kind": "bound only",
+      "no_bond_through_arity": 5,
+      "checked_sizes": {
+        "3": {
+          "full": 8,
+          "screened": 0,
+          "checked": 8
+        },
+        "4": {
+          "full": 26,
+          "screened": 2,
+          "checked": 28
+        },
+        "5": {
+          "full": 41,
+          "screened": 15,
+          "checked": 56
+        }
+      }
+    }
+  },
+  "historical_binding_control": {
+    "holder": 37,
+    "use": 228,
+    "support": [
+      4,
+      8,
+      13,
+      14,
+      16
+    ],
+    "actual": {
+      "before": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "after": [
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110"
+      ],
+      "indispensable": [
+        3,
+        10,
+        22,
+        31,
+        32
+      ],
+      "deletions": 33,
+      "released": {
+        "3": {
+          "000": {
+            "state_hex": "0x16025efd50b7a4691390538fac4",
+            "support_word": "00110"
+          },
+          "111": {
+            "state_hex": "0x160195406f043bb81cafcc7057b",
+            "support_word": "11001"
+          }
+        },
+        "10": {
+          "000": {
+            "state_hex": "0x4a42bd0164ea7cc2ea00fbef404",
+            "support_word": "00110"
+          },
+          "111": {
+            "state_hex": "0x4a48a5406f44fab11caf8c3077b",
+            "support_word": "11001"
+          }
+        },
+        "22": {
+          "000": {
+            "state_hex": "0x4aca2110edaf79e08e805eef440",
+            "support_word": "00110"
+          },
+          "111": {
+            "state_hex": "0x2a86244b9644ca1bf17fa110bbf",
+            "support_word": "11001"
+          }
+        },
+        "31": {
+          "000": {
+            "state_hex": "0xcda2111e4af79e08e825fef440",
+            "support_word": "00110"
+          },
+          "111": {
+            "state_hex": "0xcdaa111e4a77bf08ca25fed640",
+            "support_word": "00010"
+          }
+        },
+        "32": {
+          "000": {
+            "state_hex": "0x1cda3ab770bba467a291038fec0",
+            "support_word": "00110"
+          },
+          "111": {
+            "state_hex": "0x28d0a508ed045bb28d2efc7011f",
+            "support_word": "11001"
+          }
+        }
+      }
+    },
+    "private": {
+      "held_pairs_at_join": [
+        [
+          37,
+          48
+        ]
+      ],
+      "all_real_deletions_retained_before_private_join": {
+        "3": "00110",
+        "10": "00110",
+        "22": "00110",
+        "31": "11101",
+        "32": "00110"
+      },
+      "actual_words_matched": 30,
+      "other_words_realized": [],
+      "gate": {
+        "pre_and_post": [
+          {
+            "passes": true,
+            "triple_projections": 551300,
+            "models": 226,
+            "uncovered_word_queries": 97
+          },
+          {
+            "passes": true,
+            "triple_projections": 551300,
+            "models": 237,
+            "uncovered_word_queries": 108
+          }
+        ]
+      },
+      "panel": {
+        "before": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "after": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "indispensable": [],
+        "deletions": 33,
+        "released": {}
+      }
+    },
+    "declared_scope": "The old control used pre/post gates. The new design additionally checks every written diagnostic prefix.",
+    "invalid_original_as_control_rejected": "The control does not reproduce eight-to-six with zero lower releases",
+    "canonical_actual": {
+      "binding": true,
+      "loss_on_erasure": true,
+      "coexistence": true,
+      "is_knot": true
+    }
+  }
+}

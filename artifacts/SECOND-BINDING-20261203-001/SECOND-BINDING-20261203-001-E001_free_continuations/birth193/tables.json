@@ -1,0 +1,693 @@
+{
+  "original_history": "artifacts/REUSE-GROWN-20261203-001/REUSE-GROWN-20261203-001-E001_free_births/witness_grown.json",
+  "join": [
+    43,
+    51,
+    64
+  ],
+  "input_names_in_order": [
+    4,
+    8,
+    13,
+    14,
+    16
+  ],
+  "output_name": 37,
+  "before_laws": 225,
+  "after_laws": 226,
+  "inputs_by_number_of_allowed_outputs": {
+    "1_to_1": [
+      "00000",
+      "00001",
+      "00010",
+      "00100",
+      "00101",
+      "00110",
+      "01000",
+      "01001",
+      "01010",
+      "01011",
+      "01100",
+      "01101",
+      "01110",
+      "01111",
+      "10000",
+      "10001",
+      "10010",
+      "10011",
+      "10100",
+      "10101",
+      "10110",
+      "10111",
+      "11001",
+      "11010",
+      "11011",
+      "11101",
+      "11110",
+      "11111"
+    ],
+    "0_to_0": [
+      "00011",
+      "11100"
+    ],
+    "2_to_1": [
+      "00111",
+      "11000"
+    ]
+  },
+  "states_agreeing_on_all_27_original_names_and_differing_on_37": {
+    "both_before": {
+      "left_hex": "0x28e693b3419bf0f401fb",
+      "right_hex": "0x2ee28796e42bf0f401fb",
+      "same_starting_values": "110111111000000000101111000",
+      "five_inputs": "11000",
+      "left_193": "000",
+      "right_193": "000"
+    },
+    "one_before_one_after": {
+      "left_hex": "0x1b9d11b786fba550f19fa04",
+      "right_hex": "0x1bdd11b7a4cb6750f19fa04",
+      "same_starting_values": "001000000101111110011000111",
+      "five_inputs": "00111",
+      "left_193": "111",
+      "right_193": "011"
+    },
+    "both_after": null
+  },
+  "rows": [
+    {
+      "inputs": "00000",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "00001",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "000",
+          "010",
+          "100",
+          "110"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "00010",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "100",
+          "101",
+          "110",
+          "111"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "00011",
+      "before": [],
+      "after": [],
+      "triple_words_before": {
+        "0": [],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "00100",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "001",
+          "010",
+          "011",
+          "101",
+          "110",
+          "111"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "00101",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "00110",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "101",
+          "110"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "00111",
+      "before": [
+        "0",
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [
+          "111"
+        ],
+        "1": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ]
+      },
+      "opposite_outputs_on_same_input": {
+        "rejected_hex": "0x3fbd11f784fba550f19fa04",
+        "retained_hex": "0x3fbf93f7842a6751a19f20f"
+      }
+    },
+    {
+      "inputs": "01000",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "100",
+          "110"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "01001",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "010",
+          "110"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "01010",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "110",
+          "111"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "01011",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "010",
+          "110"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "01100",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "001",
+          "010",
+          "011",
+          "101",
+          "110",
+          "111"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "01101",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "010",
+          "011",
+          "110",
+          "111"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "01110",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "001",
+          "101",
+          "110"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "01111",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "001",
+          "010",
+          "011",
+          "110",
+          "111"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "10000",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "000",
+          "001",
+          "100",
+          "101",
+          "110"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "10001",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "001",
+          "010",
+          "110"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "10010",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "000",
+          "001",
+          "100",
+          "101"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "10011",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "000",
+          "001",
+          "010",
+          "100",
+          "101",
+          "110"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "10100",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "001",
+          "101"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "10101",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "000",
+          "001"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "10110",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "001",
+          "101"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "10111",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "001",
+          "011"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "11000",
+      "before": [
+        "0",
+        "1"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "1": [
+          "000"
+        ]
+      },
+      "opposite_outputs_on_same_input": {
+        "rejected_hex": "0x2002ce087b4c52bf0e405fb",
+        "retained_hex": "0x328ddeb12f16193b3240ff8"
+      }
+    },
+    {
+      "inputs": "11001",
+      "before": [
+        "1"
+      ],
+      "after": [
+        "1"
+      ],
+      "triple_words_before": {
+        "0": [],
+        "1": [
+          "001",
+          "010"
+        ]
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "11010",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "11011",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "000",
+          "001",
+          "010",
+          "100",
+          "101",
+          "110"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "11100",
+      "before": [],
+      "after": [],
+      "triple_words_before": {
+        "0": [],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "11101",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "000",
+          "001",
+          "010",
+          "011"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "11110",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "001",
+          "011",
+          "101",
+          "111"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    },
+    {
+      "inputs": "11111",
+      "before": [
+        "0"
+      ],
+      "after": [
+        "0"
+      ],
+      "triple_words_before": {
+        "0": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "1": []
+      },
+      "opposite_outputs_on_same_input": null
+    }
+  ]
+}

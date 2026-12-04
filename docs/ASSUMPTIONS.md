@@ -7661,4 +7661,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Counts refer to this starting layer and weighting. A controlled release uses the original reading, the two registered orders of input removal and the matched private pair. First-appearance spacing and persistent short bonds only diagnose timing.
 - **Challenge.** Change the independently grown lower layer or the offer weighting while retaining the same-prefix distance and the two single-deletion comparisons.
 - **History.**
+  - 2026-12-04 · After the primary census, a timing-only cutoff selected the first fresh holder's first reuse within 12 births and by birth 40, stopping on the first spacing example. An additional diagnostic counted how many other distinctions had to change with that holder at fixed original input. The [outcome](../research/READ-WHILE-FOUR-20261204-001/decision.md) distinguishes those choices from the registered controls.
   - 2026-12-04 · Fixed the sample, reading orders, controls and timing diagnostics before observing its outcomes.

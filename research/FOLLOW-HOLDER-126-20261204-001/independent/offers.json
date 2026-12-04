@@ -1,0 +1,116 @@
+{
+  "growth_seal_commit": "a120f685bef626a8b3ae4564256df448c35e37ca",
+  "growth_sha256": "ca9c0afe2b35a5863daa1f0e220ac8347dcfe18c4c1316b323d3573dcd4e49f5",
+  "seed_order_and_trace": {
+    "initial_seed": 202612040700000,
+    "raw_offers": 2279,
+    "counts": {
+      "rejected_three_held_laws": 326,
+      "rejected_offers": 1652,
+      "local_3_law": 326,
+      "accepted_fresh": 230,
+      "accepted_births": 601,
+      "rejected_word_scan": 1326,
+      "exact_projection": 1322,
+      "accepted_word_scan": 371,
+      "repeat_offers": 26,
+      "persistent_missing_word": 4
+    },
+    "all_rejected_offers_independently_certified": true,
+    "rejection_certificate_sha256": "455fb8f6ec655ca326b072fd12557392410b5bd426cd719dc12f28fe04acb6f4",
+    "representative_rejected_offers": [
+      {
+        "raw_offer": 1,
+        "accepted_before": 0,
+        "proposal": [
+          11,
+          19,
+          74
+        ],
+        "kind": "local_3_law",
+        "obstruction": {
+          "triple": [
+            2,
+            9,
+            11
+          ],
+          "missing_word": "001",
+          "laws": [
+            [
+              2,
+              9,
+              19
+            ],
+            [
+              2,
+              9,
+              74
+            ],
+            [
+              11,
+              19,
+              74
+            ]
+          ]
+        }
+      },
+      {
+        "raw_offer": 3,
+        "accepted_before": 1,
+        "proposal": [
+          37,
+          40,
+          46
+        ],
+        "kind": "local_3_law",
+        "obstruction": {
+          "triple": [
+            37,
+            40,
+            49
+          ],
+          "missing_word": "001",
+          "laws": [
+            [
+              23,
+              37,
+              40
+            ],
+            [
+              37,
+              40,
+              46
+            ],
+            [
+              23,
+              46,
+              49
+            ]
+          ]
+        }
+      },
+      {
+        "raw_offer": 4,
+        "accepted_before": 1,
+        "proposal": [
+          66,
+          108,
+          121
+        ],
+        "kind": "exact_projection",
+        "obstruction": {
+          "passes": false,
+          "reason": "unavailable required word",
+          "triple": [
+            12,
+            13,
+            35
+          ],
+          "missing_word": "011",
+          "models": 214,
+          "uncovered_word_queries": 86
+        }
+      }
+    ]
+  }
+}

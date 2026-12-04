@@ -1,0 +1,276 @@
+{
+  "growth_sha256": "ca9c0afe2b35a5863daa1f0e220ac8347dcfe18c4c1316b323d3573dcd4e49f5",
+  "input_source_sha256": "bbd690a4c49627b05f36d8e3dc9a9bf4c62a5b7466a59834cf72e1e1f2b022be",
+  "original_names": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "holder": 126,
+  "starting_birth": 275,
+  "determining_birth": null,
+  "first_later_use": null,
+  "endpoint": 875,
+  "initial_counts": {
+    "both": 326,
+    "only_zero": 250,
+    "only_one": 250
+  },
+  "milestones": {
+    "275": {
+      "initially_open": {
+        "absent": 0,
+        "0": 0,
+        "1": 0,
+        "both": 326
+      },
+      "initially_single": {
+        "absent": 0,
+        "0": 250,
+        "1": 250,
+        "both": 0
+      }
+    },
+    "375": {
+      "initially_open": {
+        "absent": 22,
+        "0": 29,
+        "1": 29,
+        "both": 246
+      },
+      "initially_single": {
+        "absent": 54,
+        "0": 223,
+        "1": 223,
+        "both": 0
+      }
+    },
+    "475": {
+      "initially_open": {
+        "absent": 28,
+        "0": 29,
+        "1": 29,
+        "both": 240
+      },
+      "initially_single": {
+        "absent": 60,
+        "0": 220,
+        "1": 220,
+        "both": 0
+      }
+    },
+    "575": {
+      "initially_open": {
+        "absent": 32,
+        "0": 29,
+        "1": 29,
+        "both": 236
+      },
+      "initially_single": {
+        "absent": 76,
+        "0": 212,
+        "1": 212,
+        "both": 0
+      }
+    },
+    "675": {
+      "initially_open": {
+        "absent": 32,
+        "0": 29,
+        "1": 29,
+        "both": 236
+      },
+      "initially_single": {
+        "absent": 106,
+        "0": 197,
+        "1": 197,
+        "both": 0
+      }
+    },
+    "775": {
+      "initially_open": {
+        "absent": 40,
+        "0": 25,
+        "1": 25,
+        "both": 236
+      },
+      "initially_single": {
+        "absent": 134,
+        "0": 183,
+        "1": 183,
+        "both": 0
+      }
+    },
+    "875": {
+      "initially_open": {
+        "absent": 46,
+        "0": 25,
+        "1": 25,
+        "both": 230
+      },
+      "initially_single": {
+        "absent": 136,
+        "0": 182,
+        "1": 182,
+        "both": 0
+      }
+    }
+  },
+  "initially_open_final": {
+    "absent": 46,
+    "0": 25,
+    "1": 25,
+    "both": 230
+  },
+  "lost_without_a_single_valued_prefix": 38,
+  "resolved_at_an_earlier_prefix_then_lost": 8,
+  "open_cohort_sign_losses_by_birth": [
+    [
+      278,
+      0,
+      10
+    ],
+    [
+      278,
+      1,
+      10
+    ],
+    [
+      281,
+      0,
+      6
+    ],
+    [
+      281,
+      1,
+      6
+    ],
+    [
+      313,
+      0,
+      29
+    ],
+    [
+      313,
+      1,
+      29
+    ],
+    [
+      318,
+      0,
+      6
+    ],
+    [
+      318,
+      1,
+      6
+    ],
+    [
+      389,
+      0,
+      4
+    ],
+    [
+      389,
+      1,
+      4
+    ],
+    [
+      397,
+      0,
+      2
+    ],
+    [
+      397,
+      1,
+      2
+    ],
+    [
+      543,
+      0,
+      4
+    ],
+    [
+      543,
+      1,
+      4
+    ],
+    [
+      704,
+      0,
+      4
+    ],
+    [
+      704,
+      1,
+      4
+    ],
+    [
+      866,
+      0,
+      6
+    ],
+    [
+      866,
+      1,
+      6
+    ]
+  ],
+  "solo_at_endpoint": {
+    "joined_pairs": [
+      [
+        3,
+        27
+      ],
+      [
+        27,
+        28
+      ]
+    ],
+    "solo_possible": 230,
+    "requires_some_other_change": 0,
+    "examples": {
+      "only_126_changes": {
+        "original": "0x000afbc",
+        "holder0_state": "0x120002300001088423014da04561acc25cc20c966a0657b58046f480a78847c6079533b74eb77925d000afbc",
+        "holder1_state": "0x120002300001088423014da04561acc25cc20c966a0657b58046f480e78847c6079533b74eb77925d000afbc",
+        "changed_names": [
+          126
+        ]
+      }
+    }
+  },
+  "rows_uncompressed_sha256": "9a1938baeda2bec30dd3887f0f2b1001b7417afd0b1fe7a467397d6c8add954e",
+  "all_input_columns": [
+    "raw_original_input",
+    "mask_at_275",
+    "first_loss_of_0",
+    "first_loss_of_1",
+    "solo_at_endpoint"
+  ],
+  "all_input_encoding": "Masks 1,2,3 signify only 0, only 1, both. Loss 275 means the sign was already absent. Null means no loss by the recorded endpoint. Solo is null when both signs do not survive."
+}

@@ -1,0 +1,100 @@
+{
+  "source": "artifacts/FOLLOW-HOLDER-126-20261204-001/FOLLOW-HOLDER-126-20261204-001-E001_next_reading/growth/history.json",
+  "source_sha256": "ca9c0afe2b35a5863daa1f0e220ac8347dcfe18c4c1316b323d3573dcd4e49f5",
+  "holder": 126,
+  "births_observed_after_introduction": 600,
+  "terminal_birth": 875,
+  "appearances": [
+    {
+      "birth": 275,
+      "knot": [
+        3,
+        27,
+        126
+      ]
+    },
+    {
+      "birth": 313,
+      "knot": [
+        27,
+        28,
+        126
+      ]
+    }
+  ],
+  "terminal_proof": {
+    "all_laws_checked_per_state": 907,
+    "states_hex": [
+      "0xdde4d767cb3516dcda2bb5feb0538fd42deca35dd0b2354149746d588a668f7e7179533f696967925d000bfff",
+      "0xdde4d767cb3516dcda2bb5feb0538fd42deca35dd0b2354149746d588e668f7e7179533f696967925d000bfff"
+    ],
+    "same_original_word_hex": "0xbfff",
+    "only_differing_name": 126,
+    "certified_undetermined_prefixes_inclusive": [
+      275,
+      875
+    ]
+  },
+  "reason": "The same two states satisfy every earlier prefix by restriction. Birth 313 used 126 while it was still undetermined.",
+  "first_determination": null,
+  "first_later_use_of_a_determined_holder": null,
+  "status_of_both_support_orders_and_birth275_lineage_check": "untested",
+  "orders": {
+    "ascending": {
+      "support": null,
+      "actual_lower_releases": null,
+      "registered_private_lower_releases": null,
+      "full_copy_private_lower_releases": null
+    },
+    "descending": {
+      "support": null,
+      "actual_lower_releases": null,
+      "registered_private_lower_releases": null,
+      "full_copy_private_lower_releases": null
+    }
+  },
+  "removal_of_birth275": {
+    "effect_on_determined_reading": null,
+    "effect_on_eligible_binding": null
+  },
+  "local_rule": {
+    "conditional_on_a_state_of_all_905_remaining_laws": true,
+    "input_order": [
+      3,
+      27,
+      28
+    ],
+    "allowed_126_by_input": {
+      "000": [
+        1
+      ],
+      "001": [
+        1
+      ],
+      "010": [
+        0,
+        1
+      ],
+      "011": [
+        0
+      ],
+      "100": [
+        1
+      ],
+      "101": [
+        0,
+        1
+      ],
+      "110": [
+        0
+      ],
+      "111": [
+        0
+      ]
+    },
+    "every_remaining_state_extends_with_126_opposite_27": true,
+    "a_second_value_iff": "3 and 28 both differ from 27",
+    "27_already_determined_at_274": true,
+    "consequence": "For every ambiguous full original word, some pair of states differs only on 126."
+  }
+}

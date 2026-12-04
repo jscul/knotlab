@@ -1,0 +1,161 @@
+{
+  "history_sha256": "ca9c0afe2b35a5863daa1f0e220ac8347dcfe18c4c1316b323d3573dcd4e49f5",
+  "conditional_on_other_laws": true,
+  "input_order": [
+    3,
+    27,
+    28
+  ],
+  "allowed_126": {
+    "000": [
+      1
+    ],
+    "001": [
+      1
+    ],
+    "010": [
+      0,
+      1
+    ],
+    "011": [
+      0
+    ],
+    "100": [
+      1
+    ],
+    "101": [
+      0,
+      1
+    ],
+    "110": [
+      0
+    ],
+    "111": [
+      0
+    ]
+  },
+  "equivalent_original_domains": [
+    {
+      "step": 275,
+      "incident_knots": [
+        [
+          3,
+          27,
+          126
+        ]
+      ],
+      "other_laws": 306,
+      "feasible_original_words_with_or_without_the_incident_knots": 826,
+      "all_checked_words": 826,
+      "initially_open": {
+        "absent": 0,
+        "0": 0,
+        "1": 0,
+        "both": 326
+      }
+    },
+    {
+      "step": 312,
+      "incident_knots": [
+        [
+          3,
+          27,
+          126
+        ]
+      ],
+      "other_laws": 343,
+      "feasible_original_words_with_or_without_the_incident_knots": 808,
+      "all_checked_words": 826,
+      "initially_open": {
+        "absent": 16,
+        "0": 0,
+        "1": 0,
+        "both": 310
+      }
+    },
+    {
+      "step": 313,
+      "incident_knots": [
+        [
+          3,
+          27,
+          126
+        ],
+        [
+          27,
+          28,
+          126
+        ]
+      ],
+      "other_laws": 343,
+      "feasible_original_words_with_or_without_the_incident_knots": 808,
+      "all_checked_words": 826,
+      "initially_open": {
+        "absent": 16,
+        "0": 29,
+        "1": 29,
+        "both": 252
+      }
+    },
+    {
+      "step": 875,
+      "incident_knots": [
+        [
+          3,
+          27,
+          126
+        ],
+        [
+          27,
+          28,
+          126
+        ]
+      ],
+      "other_laws": 905,
+      "feasible_original_words_with_or_without_the_incident_knots": 644,
+      "all_checked_words": 826,
+      "initially_open": {
+        "absent": 46,
+        "0": 25,
+        "1": 25,
+        "both": 230
+      }
+    }
+  ],
+  "first_resolution_of_an_initially_ambiguous_input": {
+    "313": 58
+  },
+  "both_values_lost_at_the_same_birth": {
+    "281": 6,
+    "543": 4,
+    "278": 10,
+    "397": 2,
+    "866": 6,
+    "389": 4,
+    "318": 6
+  },
+  "an_already_resolved_input_later_lost": {
+    "704": 8
+  },
+  "terminal_equal_then_flip_examples": [
+    {
+      "from_27_and_126": [
+        0,
+        0
+      ],
+      "original": "0x000bffe",
+      "before": "0x3f83c96dc582017de54520ec837c52310d080759159504d5c9a64847e71c17b1b6328778251000bffe",
+      "after_changing_only_126": "0x3f83c96dc582017de54520ec837c52310d080759159504d5c9e64847e71c17b1b6328778251000bffe"
+    },
+    {
+      "from_27_and_126": [
+        1,
+        1
+      ],
+      "original": "0x003d777",
+      "before": "0x68004003f93c1668d8605fce50530a4057cd331498967799795fcc5eaee494fef9915a164b09ebd094803d777",
+      "after_changing_only_126": "0x68004003f93c1668d8605fce50530a4057cd331498967799795fcc5eaae494fef9915a164b09ebd094803d777"
+    }
+  ],
+  "necessary_change_to_incidence": "While every law on 126 contains 27, a faithful founding triple admits a state with 27=126. Flipping 126 alone makes those two opposite and leaves every incident knot mixed. The original word is unchanged. A knot containing 126 and omitting 27 is therefore necessary before determination is possible."
+}

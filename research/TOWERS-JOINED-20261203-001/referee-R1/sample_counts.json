@@ -1,0 +1,306 @@
+{
+  "raw recount": {
+    "rows": 4000,
+    "per weighting": {
+      "one(0.3)": {
+        "source sha256": "d7bd7554d5773113e2af57086408e1bb8522ac1bd2590263e6cfd4197953489e",
+        "rows": 1000,
+        "seeds": [
+          20261204000,
+          20261204999
+        ],
+        "kept counts": {
+          "40": 1000
+        },
+        "refused range": [
+          0,
+          6
+        ],
+        "refused sum": 1002,
+        "timing range in seconds": [
+          0.47,
+          2.23
+        ],
+        "stages with a held reading": 0,
+        "held readings by sign": {},
+        "recipe overlap counts": {
+          "0": 687,
+          "1": 313
+        },
+        "seeds at overlap three or more": [],
+        "largest recipe overlap": 1
+      },
+      "one(0.6)": {
+        "source sha256": "efcd6ef02c78385a28e4a2fecda140c1131aa89637cefde4aa7d329f912eb845",
+        "rows": 1000,
+        "seeds": [
+          20261204000,
+          20261204999
+        ],
+        "kept counts": {
+          "40": 1000
+        },
+        "refused range": [
+          0,
+          16
+        ],
+        "refused sum": 3747,
+        "timing range in seconds": [
+          0.25,
+          1.38
+        ],
+        "stages with a held reading": 0,
+        "held readings by sign": {},
+        "recipe overlap counts": {
+          "0": 481,
+          "1": 513,
+          "2": 6
+        },
+        "seeds at overlap three or more": [],
+        "largest recipe overlap": 2
+      },
+      "pair(0.3)": {
+        "source sha256": "d186f02d0563caf11310323ebbc942a79168d8161c4ea11a335d1829bfb3a71c",
+        "rows": 1000,
+        "seeds": [
+          20261204000,
+          20261204999
+        ],
+        "kept counts": {
+          "40": 1000
+        },
+        "refused range": [
+          0,
+          11
+        ],
+        "refused sum": 3531,
+        "timing range in seconds": [
+          0.24,
+          0.96
+        ],
+        "stages with a held reading": 0,
+        "held readings by sign": {},
+        "recipe overlap counts": {
+          "0": 54,
+          "1": 919,
+          "2": 27
+        },
+        "seeds at overlap three or more": [],
+        "largest recipe overlap": 2
+      },
+      "pair(0.6)": {
+        "source sha256": "df384a9faa39b1c230b28181496a052498f7aa33de6cadf2dfb8ae01a45ece53",
+        "rows": 1000,
+        "seeds": [
+          20261204000,
+          20261204999
+        ],
+        "kept counts": {
+          "40": 1000
+        },
+        "refused range": [
+          1,
+          27
+        ],
+        "refused sum": 10382,
+        "timing range in seconds": [
+          0.22,
+          1.0
+        ],
+        "stages with a held reading": 0,
+        "held readings by sign": {},
+        "recipe overlap counts": {
+          "0": 88,
+          "1": 850,
+          "2": 60,
+          "3": 2
+        },
+        "seeds at overlap three or more": [
+          20261204136,
+          20261204148
+        ],
+        "largest recipe overlap": 3
+      }
+    },
+    "stages with a held reading": 0,
+    "recipe overlap counts": {
+      "0": 1310,
+      "1": 2595,
+      "2": 93,
+      "3": 2
+    }
+  },
+  "controls": {
+    "gate truth table checks": {
+      "one fresh accepted": 1305,
+      "two fresh checked": 207,
+      "one fresh refused": 714,
+      "all old accepted": 496,
+      "all old refused": 750
+    },
+    "19 recipe prefixes passed": true,
+    "40 birth positive control legal under either weighting": [
+      [
+        27,
+        11,
+        "equal"
+      ]
+    ],
+    "positive reading on the recipe": [
+      [
+        27,
+        11,
+        "equal"
+      ]
+    ],
+    "reading with output sign reversed": [
+      [
+        27,
+        11,
+        "opposite"
+      ]
+    ],
+    "reading after deletion of the last recipe knot": []
+  },
+  "replay": {
+    "per weighting": {
+      "one(0.3)": {
+        "rows checked": 1000,
+        "rows not run": 0,
+        "first and last replayed seeds": [
+          20261204000,
+          20261204999
+        ],
+        "distinct histories": 1000,
+        "distinction count range": [
+          73,
+          98
+        ],
+        "attempt count range": [
+          40,
+          48
+        ],
+        "repeat count range": [
+          0,
+          5
+        ],
+        "seconds": 19.427,
+        "rows with a mismatch": []
+      },
+      "one(0.6)": {
+        "rows checked": 1000,
+        "rows not run": 0,
+        "first and last replayed seeds": [
+          20261204000,
+          20261204999
+        ],
+        "distinct histories": 1000,
+        "distinction count range": [
+          50,
+          75
+        ],
+        "attempt count range": [
+          40,
+          58
+        ],
+        "repeat count range": [
+          0,
+          9
+        ],
+        "seconds": 35.769,
+        "rows with a mismatch": []
+      },
+      "pair(0.3)": {
+        "rows checked": 1000,
+        "rows not run": 0,
+        "first and last replayed seeds": [
+          20261204000,
+          20261204999
+        ],
+        "distinct histories": 1000,
+        "distinction count range": [
+          49,
+          65
+        ],
+        "attempt count range": [
+          40,
+          54
+        ],
+        "repeat count range": [
+          0,
+          6
+        ],
+        "seconds": 26.963,
+        "rows with a mismatch": []
+      },
+      "pair(0.6)": {
+        "rows checked": 1000,
+        "rows not run": 0,
+        "first and last replayed seeds": [
+          20261204000,
+          20261204999
+        ],
+        "distinct histories": 1000,
+        "distinction count range": [
+          41,
+          56
+        ],
+        "attempt count range": [
+          41,
+          71
+        ],
+        "repeat count range": [
+          0,
+          11
+        ],
+        "seconds": 46.872,
+        "rows with a mismatch": []
+      }
+    },
+    "cross-weighting comparisons at identical seeds": {
+      "one(0.3) with one(0.6)": {
+        "row pairs": 1000,
+        "same first kept birth": 453,
+        "same full history": 0
+      },
+      "one(0.3) with pair(0.3)": {
+        "row pairs": 1000,
+        "same first kept birth": 0,
+        "same full history": 0
+      },
+      "one(0.3) with pair(0.6)": {
+        "row pairs": 1000,
+        "same first kept birth": 0,
+        "same full history": 0
+      },
+      "one(0.6) with pair(0.3)": {
+        "row pairs": 1000,
+        "same first kept birth": 1,
+        "same full history": 0
+      },
+      "one(0.6) with pair(0.6)": {
+        "row pairs": 1000,
+        "same first kept birth": 1,
+        "same full history": 0
+      },
+      "pair(0.3) with pair(0.6)": {
+        "row pairs": 1000,
+        "same first kept birth": 666,
+        "same full history": 0
+      }
+    },
+    "fields excluded from replay comparison": [
+      "seconds"
+    ]
+  },
+  "runtime": {
+    "elapsed seconds": 129.742,
+    "peak resident KiB": 82700,
+    "additional control and four-seed smoke seconds": 1.458
+  },
+  "interpretation": {
+    "seed reuse": "All four weightings reuse the same 1,000 integer seeds. Treat weighting cells separately.",
+    "zero count": "Conditional on independent draws within one weighting, zero in 1,000 gives a one-sided 95 percent upper rate of 1 minus 0.05 raised to 1/1000, about 0.00299.",
+    "control scope": "The 40-birth budget allows the 19-birth recipe. Replay of that recipe is a positive reading check. No sampled hit gives no usable estimate at the recipe scale, and scanning 12 readings addresses only the declared target family."
+  }
+}

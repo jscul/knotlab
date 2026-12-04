@@ -74,3 +74,40 @@ Both results are finite computations with independently authored checks inside t
 
 **Basket:** Further-reaching first meetings in the widening-roster study remain a separate spacing problem. The 124 local repairs give a direct comparison for the present repeated-binding question.
 
+The subsequent [two-birth census](../TWO-FREE-BIRTHS-20261204-001/decision.md) exhausted all 35,714,838 ordered possibilities after these 124 first choices with zero legal determinations. [B342](../../docs/RESEARCH_GOALS.md) records the separate question about distance four on a new grown start.
+
+## Final report as sent
+
+2026-12-04 11:55 PST
+
+**Both studies are complete. Free growth produced a binding that needs a lower knot beyond the holder’s immediate contacts.** That is a substantive result for the topology question. Whether growth can repeat this dependence one layer higher remains open.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| One more birth in the closest saved history | Obstructed | **0 of 287,568** possible offers legally made the distinction introduced at birth 200 readable from the earlier inputs. [One-birth census](/home/jscul/p-vs-np-contact-first/research/READING-AND-SPACING-20261204-001/decision.md:12) |
+| Two births, with the first settling one specified input | Obstructed | Across all 124 such legal first offers and every possible second offer, **0 of 35,714,838** ordered pairs completed the reading legally. [Two-birth census](/home/jscul/p-vs-np-contact-first/research/TWO-FREE-BIRTHS-20261204-001/decision.md) |
+| Intrinsic spacing in the three verified bindings | Verified on the grown start | **Three of five** indispensable starting knots had all three members at bond distance three from the holder. Neither plain-start binding had a whole indispensable knot that far away. [Spacing measurements](/home/jscul/p-vs-np-contact-first/research/READING-AND-SPACING-20261204-001/decision.md:29) |
+
+At birth 228, for example, deleting the starting knot `(2,9,21)` released the binding through distinction 37. No three-place knot joined 37 to any of those three distinctions. For each one, a four-place knot did. The fresh-pair control gave **0 releases in 33 deletions**. Across **216 of 217** minimal ways of reading that same holder, at least one wholly distance-three starting knot was necessary. The remaining reading had no individually indispensable starting knot. [Deletion controls](/home/jscul/p-vs-np-contact-first/research/REUSE-GROWN-20261203-001/decision.md) · [Reading comparison](/home/jscul/p-vs-np-contact-first/research/READING-AND-SPACING-20261204-001/decision.md:29)
+
+The prediction from the earlier success included all nine legal completions there among its candidates. At the new stage it identified 124 legal offers that settled one input, yet each left another input ambiguous. Across the two censuses, only four distinct offers ever fixed the output on *every* surviving input. Each erased a combination the law requires on three older distinctions. Those four births are permanently ruled out along this branch. Other first offers and longer histories remain open. [Prediction test](/home/jscul/p-vs-np-contact-first/research/READING-AND-SPACING-20261204-001/decision.md:25) · [Why the four offers fail](/home/jscul/p-vs-np-contact-first/research/TWO-FREE-BIRTHS-20261204-001/decision.md:14)
+
+**Next step:** Continue — selected: #1.
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Test how far indispensable support reaches on an independent grown start | 3/3 — Barrier | 2/3 — Testable | Fix one controlled binding → certify a whole knot at bond distance four or exhaust its indispensable knots | Selected · awaiting go-ahead |
+| 2 | Test two births that each leave the same input ambiguous | 2/3 — Substantial | 2/3 — Testable | Find complementary exclusions → a legal joint resolution or exhaustion of the chosen offers | Alternative · deferred |
+
+**STOP** on the tested endpoint. I recommend the independent-start spacing test because it tests whether the effect repeats on a different grown layer and whether indispensable support can reach farther.
+
+**Corrections:** None.
+
+**Goals:** G1 gains a verified link between dependence and intrinsic spacing. G18 gains a conditional obstruction to repeated binding.
+
+**Assumptions:** The two-birth census covers the 124 first choices that settled the same specified input.
+
+**Scaffolds:** The starts and input readings came from the archive. Growth chose the joins. Separate implementations replayed both studies. The planned advisor review was unavailable due to its usage limit.
+
+**Basket:** [B342 records the independent-start test](/home/jscul/p-vs-np-contact-first/docs/RESEARCH_GOALS.md:2273).
+

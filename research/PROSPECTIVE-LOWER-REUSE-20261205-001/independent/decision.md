@@ -5,7 +5,7 @@
 | Fully matched repeat | **Status:** Failed | Zero of eight enrolled 96-birth continuations met every registered condition |
 | Controlled later use | Five partial uses | Three indirect readings and two direct readings preserve some original inputs on each sign |
 | Closest complete physical case | One, with an unpaid comparison | Group 6 preserves 68 of 68 original inputs per sign, and the lower-omitted history loses a payer at birth 24 |
-| G18 Comparing growth laws | Capability gained | The lower-dependent restriction was used in five independently drawn, matched readings |
+| G18 Comparing growth laws | Capability gained | Two freely drawn births on separate lower layers produced five matched readings |
 
 The independent donor replay recovered the first eligible seed in all eight groups and found that all 28 pairs of new donors differ under the registered relabelling test. The eight starts have 30 to 36 written knots. All eight sources were selected at the first accepted upper birth, before any later draw. Reading all 17,550 possible original quartets on each first birth yielded 170 canonical formations and 369 restoring choices of a quartet and a starting knot. Four groups passed over one earlier unfundable candidate. Every selected source and paid template agrees with the sealed enrollment. [Donors](donors_reconciled.json) · [Enrollment](enrollment_reconciled.json)
 

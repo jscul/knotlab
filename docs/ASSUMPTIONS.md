@@ -7796,6 +7796,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The attribution concerns these two actual births, the 54 source-defined words and this one history.
 - **Challenge.** Follow the new reading to its own next free use on the same inputs, or test its dependence on the original knots when some original pins are freed.
 - **History.**
+  - 2026-12-04 · The first later use of 157 selected the pair (21,157) held by birth 397. The pair already differed on all twelve preselected originals. Every state survived. All 110 surviving inputs of the wider 112 newly fixing 157 also kept their joint choices. [First-use result](../research/FIRST-USE-157-20261204-001/decision.md)
   - 2026-12-04 · Tested the stated first challenge in a new frozen study. Keep the twelve full inputs fixed for 157 at 397 and take its first later accepted use through birth 798, even when a partner is fresh. Record an extension of an old state separately from restricting existing distinctions. [Frozen first-use design](../research/FIRST-USE-157-20261204-001/preregistration.md)
   - 2026-12-04 · On 12 of the 54 frozen source inputs, removing only 198 with 397 retained restored the excluded value of 157, including both inputs chosen before 198. [Same-input result at 397](../research/SAME-INPUT-397-20261204-001/decision.md)
   - 2026-12-04 · Named the two births and the full signed source cohort before opening the new upper tables.

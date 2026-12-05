@@ -40,7 +40,7 @@ For direction 1 the minimum is already **three or four** both for the source sig
 
 **Corrections:** None. The earlier zero applied to the first eligible reading.
 
-**Goals:** G18 Comparing growth laws gained a matched witness of three individual lower necessities carried from 397 to 446. B349 is answered.
+**Goals:** G18 Comparing growth laws gained a matched witness of three individual lower necessities carried from 397 to 446. B349 is answered. B350 records the three-versus-four test.
 
 **Assumptions:** A375 fixes the support selection and comparison, and A376 supplies the original anchors. The advisor and fallback reached the account limit. An independent referee rebuilt the actual and private panels.
 

@@ -457,6 +457,7 @@ evidence: results and their status come from the records each entry links.
 | [A399](#a399--change-only-the-first-refused-payer-in-a-known-continuation) | Change only the first refused payer in a known continuation | scaffold | Assumed |
 | [A400](#a400--offer-a-single-next-knot-when-a-known-holder-first-exists) | Offer a single next knot when a known holder first exists | scaffold | Assumed |
 | [A401](#a401--start-free-continuations-from-a-marked-reading-on-a-second-lower-layer) | Start free continuations from a marked reading on a second lower layer | scaffold | Assumed |
+| [A402](#a402--mark-the-first-eligible-two-generation-source-on-a-freely-drawn-history) | Mark the first eligible two-generation source on a freely drawn history | scaffold | Assumed |
 
 ## Entries
 
@@ -8114,3 +8115,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · The second free stream met the signed test at 114. Both private choices passed at the source and the final holder was born after the mark. The earlier reading was selected from a known prefix. [Witness](../research/FREE-TWO-GENERATION-20261205-001/decision.md)
   - 2026-12-05 · Fixed before any fresh future was opened. [Free growth on a second layer](../research/FREE-TWO-GENERATION-20261205-001/preregistration.md)
+
+### A402 · Mark the first eligible two-generation source on a freely drawn history
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Select each lower layer using its growth and structural tests alone. Follow one physical stream through its first funded original restriction, its first repeat, its first fully eligible intermediate reading and that reading's subsequent uses. Count every enrolled lower start, even when no reading qualifies.
+- **Why.** A free transfer already exists on a historically chosen reading. Choosing the lower layers first tests occurrence of the whole sequence.
+- **Rests on it.** The finite test on eight ordered starts under the inherited held-pair weighting, stage windows, source order and paid comparisons.
+- **Challenge.** Separate the signed condition from payer failures and the absence of a repeat; a study retaining overlapping sources could challenge the first-source rule.
+- **History.**
+  - 2026-12-05 · Registered before drawing any fresh donor or upper offer. [Source-first study](../research/FROM-UNSELECTED-LAYERS-20261205-001/preregistration.md)

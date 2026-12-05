@@ -1,0 +1,541 @@
+{
+  "control_gates": {
+    "path": "control-gates.json.gz",
+    "sha256": "8a006691919c10f1c60c124eb41133bdda9fae304c4e15428c7601ff0dd11a57"
+  },
+  "counts": {
+    "lawful": 1,
+    "paid_input_pairs_tried": 1,
+    "paid_orientations_tried": 1,
+    "raw_candidate_pairs": 10,
+    "refusals": 3,
+    "signed_inputs_read": 302
+  },
+  "first_rank": 1,
+  "last_rank": 4,
+  "lawful": 1,
+  "menu_size": 200,
+  "offered": 4,
+  "recorded_births": [
+    [
+      8,
+      9,
+      18
+    ],
+    [
+      6,
+      14,
+      25
+    ],
+    [
+      8,
+      15,
+      19
+    ],
+    [
+      0,
+      9,
+      27
+    ],
+    [
+      8,
+      9,
+      26
+    ],
+    [
+      4,
+      8,
+      25
+    ],
+    [
+      2,
+      4,
+      23
+    ],
+    [
+      9,
+      25,
+      27
+    ],
+    [
+      4,
+      10,
+      13
+    ],
+    [
+      14,
+      15,
+      18
+    ],
+    [
+      8,
+      15,
+      28
+    ],
+    [
+      2,
+      4,
+      18
+    ],
+    [
+      14,
+      16,
+      18
+    ],
+    [
+      6,
+      10,
+      17
+    ],
+    [
+      14,
+      15,
+      21
+    ],
+    [
+      15,
+      21,
+      28
+    ],
+    [
+      7,
+      20,
+      23
+    ],
+    [
+      2,
+      9,
+      29
+    ],
+    [
+      15,
+      25,
+      30
+    ],
+    [
+      7,
+      10,
+      17
+    ],
+    [
+      3,
+      25,
+      30
+    ],
+    [
+      10,
+      14,
+      22
+    ],
+    [
+      5,
+      24,
+      30
+    ],
+    [
+      5,
+      22,
+      28
+    ],
+    [
+      5,
+      27,
+      30
+    ],
+    [
+      0,
+      10,
+      30
+    ]
+  ],
+  "source": {
+    "path": "start.json.gz",
+    "sha256": "a547cf2b18db4c6cc2e3bbac9eac2274a021b5a154576a99306ff5687da6c21a"
+  },
+  "stop": "first_controlled_case",
+  "ticket": "INDIRECT-27-20261205-001",
+  "trials": [
+    {
+      "controls": [],
+      "gate": {
+        "path": "actual/rank-001.json.gz",
+        "sha256": "519401a2b20e1ab63c53c4173f6b7ca3ed6d82686172ab3880fb7315ba7ad952"
+      },
+      "knot": [
+        0,
+        3,
+        30
+      ],
+      "legal": false,
+      "rank": 1
+    },
+    {
+      "controls": [],
+      "gate": {
+        "path": "actual/rank-002.json.gz",
+        "sha256": "97591ceae26e53f830e9dd04015219aac57ac584d2a7f831fcac0eef1329a3c9"
+      },
+      "knot": [
+        0,
+        5,
+        30
+      ],
+      "legal": false,
+      "rank": 2
+    },
+    {
+      "controls": [],
+      "gate": {
+        "path": "actual/rank-003.json.gz",
+        "sha256": "c43bbf0684a2392d1d6ad5f1167d0083fd63a8fca8d75df17ed961e1cbab11c9"
+      },
+      "knot": [
+        0,
+        9,
+        30
+      ],
+      "legal": false,
+      "rank": 3
+    },
+    {
+      "candidate_pairs": 10,
+      "controls": [
+        {
+          "inputs": [
+            772796,
+            133444931
+          ],
+          "path": "paid/rank-004-u00bcabc.json.gz",
+          "sha256": "4f749aaaa666fb8574823f6745ed7178ca71378a33167a42074f12ba930bb723",
+          "status": "matched"
+        }
+      ],
+      "counts": {
+        "indirect_resolution": 20,
+        "input_ceases_to_have_a_completion": 0,
+        "only_30_fixed": 4,
+        "other_loss": 0,
+        "resolution_with_other_30_values": 0,
+        "unchanged": 278
+      },
+      "gate": {
+        "path": "actual/rank-004.json.gz",
+        "sha256": "a8614699030c5bdb385ff16244d2d17cbfeae078a8d617dcba7b7b347c1c7168"
+      },
+      "knot": [
+        0,
+        10,
+        30
+      ],
+      "legal": true,
+      "physical": {
+        "path": "readings/rank-004.json.gz",
+        "sha256": "715826e06546c0c46f235bd19816894d438a5911e6a699e9d235a44e6e90dd7a"
+      },
+      "rank": 4,
+      "true_omission": {
+        "path": "cut/rank-004.json.gz",
+        "sha256": "839ab51674db40ed3da17b9326f16ab141286881ca685670056663b37e42f9e8"
+      }
+    }
+  ],
+  "witness": {
+    "anchor_pair": [
+      1,
+      18
+    ],
+    "candidate": {
+      "J": [
+        5,
+        27,
+        30
+      ],
+      "arm_rank": 4,
+      "axes": [
+        27,
+        30
+      ],
+      "bins": [
+        {
+          "after_27": [
+            "0"
+          ],
+          "after_30": [
+            "1"
+          ],
+          "after_witnesses": {
+            "01": "0x400bcabc"
+          },
+          "after_words": [
+            "01"
+          ],
+          "at_24_words": [
+            "00",
+            "01",
+            "10",
+            "11"
+          ],
+          "before_27": [
+            "0",
+            "1"
+          ],
+          "before_30": [
+            "0",
+            "1"
+          ],
+          "before_loss_to_intact_survival_changed_names": [
+            27,
+            30
+          ],
+          "before_witnesses": {
+            "00": "0xbcabc",
+            "01": "0x400bcabc",
+            "10": "0x80bcabc"
+          },
+          "before_words": [
+            "00",
+            "01",
+            "10"
+          ],
+          "bit5": 1,
+          "intact_survival_to_cut_restoration_changed_names": [
+            27
+          ],
+          "live": true,
+          "lost_27": 1,
+          "lost_before_state_hex": "0x80bcabc",
+          "omitted_J_27": [
+            "0",
+            "1"
+          ],
+          "omitted_J_30": [
+            "1"
+          ],
+          "omitted_J_witnesses": {
+            "01": "0x400bcabc",
+            "11": "0x480bcabc"
+          },
+          "omitted_J_words": [
+            "01",
+            "11"
+          ],
+          "original": 772796,
+          "original_hex": "0xbcabc",
+          "outcome": "indirect_resolution",
+          "passes": true,
+          "raw_resolution": true,
+          "restored_state_hex": "0x480bcabc",
+          "surviving_27": 0,
+          "surviving_state_hex": "0x400bcabc"
+        },
+        {
+          "after_27": [
+            "1"
+          ],
+          "after_30": [
+            "0"
+          ],
+          "after_witnesses": {
+            "10": "0x2ff43543"
+          },
+          "after_words": [
+            "10"
+          ],
+          "at_24_words": [
+            "00",
+            "01",
+            "10",
+            "11"
+          ],
+          "before_27": [
+            "0",
+            "1"
+          ],
+          "before_30": [
+            "0",
+            "1"
+          ],
+          "before_loss_to_intact_survival_changed_names": [
+            27,
+            30
+          ],
+          "before_witnesses": {
+            "01": "0x67f43543",
+            "10": "0x2ff43543",
+            "11": "0x6ff43543"
+          },
+          "before_words": [
+            "01",
+            "10",
+            "11"
+          ],
+          "bit5": 0,
+          "intact_survival_to_cut_restoration_changed_names": [
+            27
+          ],
+          "live": true,
+          "lost_27": 0,
+          "lost_before_state_hex": "0x67f43543",
+          "omitted_J_27": [
+            "0",
+            "1"
+          ],
+          "omitted_J_30": [
+            "0"
+          ],
+          "omitted_J_witnesses": {
+            "00": "0x27f43543",
+            "10": "0x2ff43543"
+          },
+          "omitted_J_words": [
+            "00",
+            "10"
+          ],
+          "original": 133444931,
+          "original_hex": "0x7f43543",
+          "outcome": "indirect_resolution",
+          "passes": true,
+          "raw_resolution": true,
+          "restored_state_hex": "0x27f43543",
+          "surviving_27": 1,
+          "surviving_state_hex": "0x2ff43543"
+        }
+      ],
+      "candidate_birth": 26,
+      "complete_stage_sha256": "1b3003b78b1039d49dc1bf1f6366903b5b19fec084b8c2610caceca69328160b",
+      "funding": {
+        "actual": {
+          "aliases": [
+            {
+              "donors": [
+                {
+                  "index": 6,
+                  "knot": [
+                    0,
+                    10,
+                    19
+                  ],
+                  "origin": "start"
+                }
+              ],
+              "held_pair": [
+                0,
+                10
+              ],
+              "third": 30
+            }
+          ],
+          "before_sha256": "bcbacd41ee0238913adba19915c3433b93915c1b1b237d7ffd939189364f3392",
+          "funded": true
+        },
+        "common_pairs": [
+          [
+            0,
+            10
+          ]
+        ],
+        "omit_J": {
+          "aliases": [
+            {
+              "donors": [
+                {
+                  "index": 6,
+                  "knot": [
+                    0,
+                    10,
+                    19
+                  ],
+                  "origin": "start"
+                }
+              ],
+              "held_pair": [
+                0,
+                10
+              ],
+              "third": 30
+            }
+          ],
+          "before_sha256": "10e7cb0552b514273e7d202e505dda43c92c80ec104bfd718b23bf53791dc0e6",
+          "funded": true,
+          "omitted": [
+            5,
+            27,
+            30
+          ]
+        }
+      },
+      "knot": [
+        0,
+        10,
+        30
+      ],
+      "original_inputs": [
+        772796,
+        133444931
+      ],
+      "representative": 772796,
+      "stage24_sha256": "10e7cb0552b514273e7d202e505dda43c92c80ec104bfd718b23bf53791dc0e6",
+      "stage25_sha256": "bcbacd41ee0238913adba19915c3433b93915c1b1b237d7ffd939189364f3392"
+    },
+    "counts": {
+      "indirect_resolution": 20,
+      "input_ceases_to_have_a_completion": 0,
+      "only_30_fixed": 4,
+      "other_loss": 0,
+      "resolution_with_other_30_values": 0,
+      "unchanged": 278
+    },
+    "counts_by_value_of_5": {
+      "0": {
+        "indirect_resolution": 10,
+        "only_30_fixed": 2,
+        "unchanged": 139
+      },
+      "1": {
+        "indirect_resolution": 10,
+        "only_30_fixed": 2,
+        "unchanged": 139
+      }
+    },
+    "knot": [
+      0,
+      10,
+      30
+    ],
+    "orientation": [
+      1,
+      18
+    ],
+    "paid": {
+      "path": "paid/rank-004-u00bcabc.json.gz",
+      "sha256": "4f749aaaa666fb8574823f6745ed7178ca71378a33167a42074f12ba930bb723"
+    },
+    "payer": [
+      0,
+      10
+    ],
+    "rank": 4,
+    "source_laws": [
+      [
+        1,
+        18,
+        31
+      ],
+      [
+        1,
+        31,
+        32
+      ],
+      [
+        27,
+        31,
+        32
+      ],
+      [
+        27,
+        30,
+        31
+      ]
+    ]
+  }
+}

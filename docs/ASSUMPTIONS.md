@@ -448,6 +448,7 @@ evidence: results and their status come from the records each entry links.
 | [A390](#a390--prepay-the-only-lost-original-pair-at-source-formation-on-fresh-layers) | Prepay the only lost original pair at source formation on fresh layers | scaffold | Assumed |
 | [A391](#a391--require-a-separately-payable-earlier-upper-birth-in-a-reused-source) | Require a separately payable earlier upper birth in a reused source | scaffold | Assumed |
 | [A392](#a392--pay-only-the-actually-drawn-real-pairs-in-the-known-introducing-comparison) | Pay only the actually drawn real pairs in the known introducing comparison | scaffold | Assumed |
+| [A393](#a393--direct-membership-and-full-original-input-survival-under-actual-payment) | Direct membership and full original input survival under actual payment | scaffold | Assumed |
 
 ## Entries
 
@@ -8006,3 +8007,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Fixed on the existing birth-101 case before testing these two private writes. [Plan](../research/PAID-AND-DEEP-REUSE-20261205-001/actual_payment/plan.md)
   - 2026-12-05 · The single fixed two-write comparison passed the 89 subsequent real births through 101 on their actual payers. All three deletion-and-reinstatement tests passed with five intact supporting inputs per sign. This validates one known history under actual payment. [Study](../research/PAID-AND-DEEP-REUSE-20261205-001/decision.md)
+
+### A393 · Direct membership and full original input survival under actual payment
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Fix the smaller-endpoint two-write introducing comparison on eight untouched seed groups. Count a complete direct use when the new knot contains the holder, the target falls from 16 words to 14, both signed losses are exclusive under three separate deletions, every supporting original input survives, and the actual payer is shared at the later birth.
+- **Why.** The known deeper use passed this payment retrospectively and acted on a holder outside the freely born knot.
+- **Rests on it.** The prospective direct-use count depends on the full-signature criterion, group order, selection of the first eligible source and a 64+96 observation window under the existing offer weighting.
+- **Challenge.** Report less restrictive direct cases and indirect repetitions on exactly the same histories. Compare first failure and overlapping omission tests, keeping all original inputs and actual births fixed.
+- **History.**
+  - 2026-12-05 · Frozen before the cohort was opened. [Study design](../research/DIRECT-DEEP-REUSE-20261205-001/preregistration.md)

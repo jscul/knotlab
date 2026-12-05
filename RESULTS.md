@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 794 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**408 current results** and 5 superseded ones, from 795 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 794 epics with their closures
+- [Epics](#epics): all 795 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2151,6 +2151,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-04 | How many starting knots suffice for the reading of 157 and its free use at 446? (`THREE-AT-446-20261204-001`) | — | [folder](research/THREE-AT-446-20261204-001/) |
 | 2026-12-04 | Can a local repair make a second free birth settle the full reading? (`TWO-FREE-BIRTHS-20261204-001`) | — | [folder](research/TWO-FREE-BIRTHS-20261204-001/) |
 | 2026-12-04 | Did the first later use of 30 bind the conditional reading made at birth 198? (`USE-CONDITIONAL-30-20261204-001`) | — | [folder](research/USE-CONDITIONAL-30-20261204-001/) |
+| 2026-12-05 | Can a later free knot directly settle a holder using a source that needs an earlier grown distinction? (`DIRECT-DEEP-REUSE-20261205-001`) | — | [folder](research/DIRECT-DEEP-REUSE-20261205-001/) |
 | 2026-12-05 | Can an offer using 30 settle holder 27 on a surviving input without containing it? (`INDIRECT-27-20261205-001`) | — | [folder](research/INDIRECT-27-20261205-001/) |
 | 2026-12-05 | Do prospective paid controls verify complete reuse, and can a reused source itself need an earlier upper birth? (`PAID-AND-DEEP-REUSE-20261205-001`) | — | [folder](research/PAID-AND-DEEP-REUSE-20261205-001/) |
 | 2026-12-05 | Can freely drawn later growth reuse a lower-dependent relation on a new layer while the same original input survives? (`PROSPECTIVE-LOWER-REUSE-20261205-001`) | — | [folder](research/PROSPECTIVE-LOWER-REUSE-20261205-001/) |

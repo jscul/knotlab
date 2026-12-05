@@ -177,8 +177,13 @@ def same_states(case, core, h, ledger, witnesses):
     only_copy = native.members(copied) - set(case.support)
     assert all(v >= case.width for v in only_copy) and h not in only_copy
     mask = sum(1 << v for v in only_copy)
-    snapshots = {t: int(record["states_by_sign_hex"][str(t)], 16)
-                 for (_, t), record in zip(case.anchors, core["standalone_checks"])}
+    snapshots = {}
+    for (_, t), record in zip(case.anchors, core["standalone_checks"], strict=True):
+        # The builder uses integer sign keys in memory; JSON preserves them as strings.
+        by_sign = {int(k): v for k, v in record["states_by_sign_hex"].items()}
+        if record["holder_mask"] != 1 << t or set(by_sign) != {t}:
+            raise ValueError("Source witness does not match the frozen sign of its anchor")
+        snapshots[t] = int(by_sign[t], 16)
     assert all(native.contains(snapshots[t], copied) and ((snapshots[t] >> q) & 1) == t for t in snapshots)
     fixed_raw = case.births[:-1]
     pre = fixed_raw + copied + tuple(z["law"] for z in ledger[:2])

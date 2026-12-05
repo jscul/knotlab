@@ -26,7 +26,7 @@ With every original value pinned, removing a satisfied starting knot cannot admi
 
 **Corrections:** None.
 
-**Goals:** G18 Comparing growth laws gained a verified dependence from the first determining birth to the final reading. B347 reached its positive stop.
+**Goals:** G18 Comparing growth laws gained a verified dependence from the first determining birth to the final reading. B347 reached its positive stop. The controlled starting-knot question is filed as B348.
 
 **Assumptions:** A376 fixes the original pair and the single omission on the saved roster. The advisor and its fallback both reached the account limit. A separate referee reconstructed the history and endpoint.
 

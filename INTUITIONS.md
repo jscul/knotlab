@@ -259,8 +259,9 @@ states:
 
 Each new variable doubles the count, so n variables have 2^n joint states.
 
-Take the state `010`. Reading only (A, B) gives the word `01`. Reading the
-same state in the order (B, A) gives `10`.
+Each **letter** in `010` records the value of one distinction. Reading only
+(A, B) gives the **word** `01`. Reading the same state in the order (B, A)
+gives `10`.
 
 Suppose all eight states are allowed at one growth stage. A new knot then
 requires the three values to include both `0` and `1`. The three-letter word
@@ -6694,8 +6695,8 @@ that earlier records used in two senses.
   and `1` as ●, then ○● records the same two values as `01` (lesson 1.1).
 - **Word.** A finite sequence of letters in a stated order. For a reading,
   name the distinctions in order first. On (A, B), the word `01` gives A
-  the value 0 and B the value 1. A word is **allowed** at a growth stage
-  when at least one allowed joint state at that stage has those values.
+  the value 0 and B the value 1. An **allowed word** at a growth stage is one
+  that at least one allowed joint state at that stage realizes.
   Several joint states can give the same word. A forbidden word still names
   a combination of values we can test (lesson 1.1).
 - **Flip graph.** The states of some variables, two of them linked when they

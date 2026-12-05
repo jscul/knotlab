@@ -7932,3 +7932,5 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Frozen before any new physical offer was evaluated.
   - 2026-12-05 · Before scoring, a free-port check ruled out the initial private comparison at its genuine fork. The frozen revision uses four sponsors and reads the two chosen hidden names after every birth at which they exist. [Registered amendment](../research/TWO-HIDDEN-LOWER-20261205-001/registered_amendment.md)
+  - 2026-12-05 · The registered five-name reading carried a newly formed four-name knot. The earlier open value of 27 varied across complete original inputs. The original comparison used a source supplied by the deleted starting knot, motivating a separate same-case check of payment. [Study record](../research/TWO-HIDDEN-LOWER-20261205-001/decision.md)
+  - 2026-12-05 · The alternate control source (7,15) passed all 18 payments and unconditioned gates in the intact and both single-omission histories. Both target words survived the substitute throughout. [Receipts](../research/TWO-HIDDEN-LOWER-20261205-001/control_replay.json)

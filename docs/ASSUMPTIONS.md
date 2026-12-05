@@ -447,6 +447,7 @@ evidence: results and their status come from the records each entry links.
 | [A389](#a389--supply-a-lost-real-paying-pair-with-two-private-births) | Supply a lost real paying pair with two private births | scaffold | Assumed |
 | [A390](#a390--prepay-the-only-lost-original-pair-at-source-formation-on-fresh-layers) | Prepay the only lost original pair at source formation on fresh layers | scaffold | Assumed |
 | [A391](#a391--require-a-separately-payable-earlier-upper-birth-in-a-reused-source) | Require a separately payable earlier upper birth in a reused source | scaffold | Assumed |
+| [A392](#a392--pay-only-the-actually-drawn-real-pairs-in-the-known-introducing-comparison) | Pay only the actually drawn real pairs in the known introducing comparison | scaffold | Assumed |
 
 ## Entries
 
@@ -7982,6 +7983,7 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare the original and revised paid histories on the very same physical births, and record every cohort with no eligible source.
 - **History.**
   - 2026-12-05 · Fixed before either set of evaluation seeds was opened.
+  - 2026-12-05 · One prospective full match in four opened histories, under both payment designs. The extra payment caused a separate whole-stage refusal at 59. [Study](../research/PAID-AND-DEEP-REUSE-20261205-001/decision.md)
 
 ### A391 · Require a separately payable earlier upper birth in a reused source
 **Assumed** · 2026-12-05 · scaffold
@@ -7992,3 +7994,15 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Retain static and paid cuts and check whether the old forbidden words exhaust all routes back to the later target; compare a full match against a surviving subset.
 - **History.**
   - 2026-12-05 · Fixed before either set of evaluation seeds was opened.
+  - 2026-12-05 · Zero of eight paid three-cut uses. The sole raw three-cut use preserved five of five original inputs per sign. The required early donor for (20,28) conflicts at birth 72 with any distinct earlier third name. [Study](../research/PAID-AND-DEEP-REUSE-20261205-001/decision.md)
+
+### A392 · Pay only the actually drawn real pairs in the known introducing comparison
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** In one retrospective check, replace the introducing birth with two charged writes sharing the smaller original endpoint and one private distinction. Require the actual physical payer and whole-stage legality throughout. Other available choices of payer may differ.
+- **Why.** The stricter all-pairs neutral comparison in the fresh search first lost a required private reading at birth 72.
+- **Rests on it.** Any possible positive applies to this known history and this weaker criterion for matching the two growth histories.
+- **Challenge.** Compare strict all-pair payment on precisely the same history, or choose the two-write rule before an untouched history.
+- **History.**
+  - 2026-12-05 · Fixed on the existing birth-101 case before testing these two private writes. [Plan](../research/PAID-AND-DEEP-REUSE-20261205-001/actual_payment/plan.md)
+  - 2026-12-05 · The single fixed two-write comparison passed the 89 subsequent real births through 101 on their actual payers. All three deletion-and-reinstatement tests passed with five intact supporting inputs per sign. This validates one known history under actual payment. [Study](../research/PAID-AND-DEEP-REUSE-20261205-001/decision.md)

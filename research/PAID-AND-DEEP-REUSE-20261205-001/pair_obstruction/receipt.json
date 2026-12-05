@@ -1,0 +1,978 @@
+{
+  "kind": "retrospective finite obstruction on sealed deep group 7 only",
+  "stop_seal": "c2b08e02c07b3114dd287c3e85d60734d93c67c6",
+  "sources": [
+    {
+      "path": "artifacts/PAID-AND-DEEP-REUSE-20261205-001/PAID-AND-DEEP-REUSE-20261205-001-E001_two_arms/donors/deep-7.json",
+      "sha256": "f9be21319d182ca91ee12c5732cc4713e18fcff37cafab3bc3c9ebc23f7560f6"
+    },
+    {
+      "path": "artifacts/PAID-AND-DEEP-REUSE-20261205-001/PAID-AND-DEEP-REUSE-20261205-001-E001_two_arms/later/deep-7.json",
+      "sha256": "999731500ead4ba529113491334ce6b8c1e916bf824b87022bee48903628327b"
+    },
+    {
+      "path": "artifacts/PAID-AND-DEEP-REUSE-20261205-001/PAID-AND-DEEP-REUSE-20261205-001-E001_two_arms/later-readings/deep-7.json.gz",
+      "sha256": "886cdba7ecac3cddea0a1d90158b485a8331392fdbf3230be2db6129f5838e02"
+    }
+  ],
+  "actual_base_laws": 31,
+  "source_birth": 26,
+  "physical_ids": {
+    "a": 10,
+    "b": 20,
+    "g": 28,
+    "x": 42
+  },
+  "registered_private_ids": {
+    "a": 10,
+    "b": 20,
+    "g": 30,
+    "x": 44,
+    "d": 29,
+    "other_private": 28
+  },
+  "actual_events": {
+    "11": {
+      "raw_draw": 23,
+      "birth": 11,
+      "held_pair": [
+        6,
+        20
+      ],
+      "third": 10,
+      "knot": [
+        6,
+        10,
+        20
+      ],
+      "verdict": "accepted",
+      "gate_reason": "word_scan",
+      "payer_roster_indices": [
+        29
+      ],
+      "stage_sha256": "da423778bed6462fe7f7a75ae0710c272f8fc69c33a5f69e8c1be23f332c1108"
+    },
+    "12": {
+      "raw_draw": 25,
+      "birth": 12,
+      "held_pair": [
+        10,
+        20
+      ],
+      "third": 28,
+      "knot": [
+        10,
+        20,
+        28
+      ],
+      "verdict": "accepted",
+      "gate_reason": "fresh",
+      "payer_roster_indices": [
+        41
+      ],
+      "stage_sha256": "91bcd2bd9826819e0f4871601fe314bbc5eeaad4e1a2cf71d59a60330dd26e76"
+    },
+    "59": {
+      "raw_draw": 178,
+      "birth": 59,
+      "held_pair": [
+        10,
+        20
+      ],
+      "third": 42,
+      "knot": [
+        10,
+        20,
+        42
+      ],
+      "verdict": "accepted",
+      "gate_reason": "fresh",
+      "payer_roster_indices": [
+        41,
+        42
+      ],
+      "stage_sha256": "5bf030d7b5202ad137e10cd9b5b377cfd21ea8520dcdbcc72ca02b58780f2705"
+    },
+    "72": {
+      "raw_draw": 219,
+      "birth": 72,
+      "held_pair": [
+        10,
+        42
+      ],
+      "third": 28,
+      "knot": [
+        10,
+        28,
+        42
+      ],
+      "verdict": "accepted",
+      "gate_reason": "word_scan",
+      "payer_roster_indices": [
+        89
+      ],
+      "stage_sha256": "0131bf5aa1979662b433103320a02058aaf76d4e44cf6843cc0e9728e799dae7"
+    }
+  },
+  "birth_72_chosen_payers": {
+    "actual": [
+      10,
+      42
+    ],
+    "bare_omit_J": [
+      10,
+      42
+    ],
+    "private_image": [
+      10,
+      44
+    ]
+  },
+  "available_early_public_thirds_other_than_a_b": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "retained_private_core": [
+    [
+      20,
+      29,
+      30
+    ],
+    [
+      10,
+      20,
+      44
+    ],
+    [
+      10,
+      30,
+      44
+    ]
+  ],
+  "private_gate_axes": [
+    10,
+    29,
+    44
+  ],
+  "signed_actual_private_stages": {
+    "before": {
+      "stage_laws": 105,
+      "stage_sha256": "19f4f96d66416e109439b4de0e0b426182bbbfa43148825a8c863a0e7f983e4b",
+      "full_width": 51,
+      "axes": [
+        10,
+        29,
+        44
+      ],
+      "possible": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "complete_states": {
+        "000": "0x13fc00f6",
+        "001": "0x100013fc00f6",
+        "010": "0xbfbd802f",
+        "011": "0x1000bfbd802f",
+        "100": "0x9fbd842f",
+        "101": "0x1078ce8405fe",
+        "110": "0x78ee8405fe",
+        "111": "0x1078ee8405fe"
+      }
+    },
+    "after_attempt": {
+      "stage_laws": 106,
+      "stage_sha256": "6f7640ca5d657c7a264e5d56c2e00aec4a5afe4953a662812cf6a5a97a12e498",
+      "full_width": 51,
+      "axes": [
+        10,
+        29,
+        44
+      ],
+      "possible": [
+        "000",
+        "001",
+        "011",
+        "100",
+        "110",
+        "111"
+      ],
+      "complete_states": {
+        "000": "0x43fc00f6",
+        "001": "0x100043fc00f6",
+        "010": null,
+        "011": "0x100063ec00f6",
+        "100": "0x39ca8484fe",
+        "101": null,
+        "110": "0x69a8838e7c",
+        "111": "0x1069a8838e7c"
+      }
+    },
+    "without_private_donor": {
+      "stage_laws": 105,
+      "stage_sha256": "71e3572df2684947665ced2e73fcb7d612d5e8cbae93dbb7dcf8ae8164e0db37",
+      "full_width": 51,
+      "axes": [
+        10,
+        29,
+        44
+      ],
+      "possible": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "complete_states": {
+        "000": "0x43fc00f6",
+        "001": "0x100043fc00f6",
+        "010": "0x277fc00ab",
+        "011": "0x100277fc00ab",
+        "100": "0x80217fd0429",
+        "101": "0x3942207c40ed0",
+        "110": "0x3842227c40ed0",
+        "111": "0x3942227c40ed0"
+      }
+    },
+    "without_59": {
+      "stage_laws": 105,
+      "stage_sha256": "bfb0e95f6d4a8a2eddd4afbce31870eda07d9ce745d038f1609f2ec3c886d692",
+      "full_width": 51,
+      "axes": [
+        10,
+        29,
+        44
+      ],
+      "possible": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "complete_states": {
+        "000": "0x43ec00f6",
+        "001": "0x100043ec00f6",
+        "010": "0x63ec00f6",
+        "011": "0x100063ec00f6",
+        "100": "0x823b4a04aef8",
+        "101": "0x192730a17ae39",
+        "110": "0x182732a17ae39",
+        "111": "0x192732a17ae39"
+      }
+    },
+    "without_72": {
+      "stage_laws": 105,
+      "stage_sha256": "19f4f96d66416e109439b4de0e0b426182bbbfa43148825a8c863a0e7f983e4b",
+      "full_width": 51,
+      "axes": [
+        10,
+        29,
+        44
+      ],
+      "possible": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "complete_states": {
+        "000": "0x13fc00f6",
+        "001": "0x100013fc00f6",
+        "010": "0xbfbd802f",
+        "011": "0x1000bfbd802f",
+        "100": "0x9fbd842f",
+        "101": "0x1078ce8405fe",
+        "110": "0x78ee8405fe",
+        "111": "0x1078ee8405fe"
+      }
+    }
+  },
+  "single_omissions_are_static": true,
+  "before_after_real": {
+    "intact_71": {
+      "J": {
+        "stage_laws": 102,
+        "stage_sha256": "889de758bfe7e071e9390ff24de130b61b75e7d05d18ec9538e7eaf31cf35708",
+        "full_width": 49,
+        "axes": [
+          10,
+          20,
+          28
+        ],
+        "possible": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "complete_states": {
+          "000": null,
+          "001": "0x40013ec00f6",
+          "010": "0x40003fc00f6",
+          "011": "0x40013fc00f6",
+          "100": "0xa50a07c40ed0",
+          "101": "0xb40a5802befc",
+          "110": "0xf0086d938e1c",
+          "111": null
+        }
+      },
+      "birth72": {
+        "stage_laws": 102,
+        "stage_sha256": "889de758bfe7e071e9390ff24de130b61b75e7d05d18ec9538e7eaf31cf35708",
+        "full_width": 49,
+        "axes": [
+          10,
+          28,
+          42
+        ],
+        "possible": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "complete_states": {
+          "000": "0x3fc00f6",
+          "001": "0x40003fc00f6",
+          "010": "0x13fc00f6",
+          "011": "0x40013fc00f6",
+          "100": "0xa7bc04ae",
+          "101": "0x408afa7843e",
+          "110": "0x215a96c40ff0",
+          "111": "0x255a96c40ff0"
+        }
+      }
+    },
+    "intact_72": {
+      "J": {
+        "stage_laws": 103,
+        "stage_sha256": "0131bf5aa1979662b433103320a02058aaf76d4e44cf6843cc0e9728e799dae7",
+        "full_width": 49,
+        "axes": [
+          10,
+          20,
+          28
+        ],
+        "possible": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "complete_states": {
+          "000": null,
+          "001": "0x40013ec00f6",
+          "010": "0x40003fc00f6",
+          "011": "0x40013fc00f6",
+          "100": "0xa50a07c40ed0",
+          "101": "0xb00a5802befc",
+          "110": "0xf0086d938e1c",
+          "111": null
+        }
+      },
+      "birth72": {
+        "stage_laws": 103,
+        "stage_sha256": "0131bf5aa1979662b433103320a02058aaf76d4e44cf6843cc0e9728e799dae7",
+        "full_width": 49,
+        "axes": [
+          10,
+          28,
+          42
+        ],
+        "possible": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "complete_states": {
+          "000": null,
+          "001": "0x40003fc00f6",
+          "010": "0x13fc00f6",
+          "011": "0x40013fc00f6",
+          "100": "0xa7bc04ae",
+          "101": "0x408afa7843e",
+          "110": "0x215a96c40ff0",
+          "111": null
+        }
+      }
+    },
+    "literal_omit_J_71": {
+      "J": {
+        "stage_laws": 101,
+        "stage_sha256": "67057a13ef0b72f62f5b548eb1de5484623132f00fcfb00bf76ef2c2eaa34e3f",
+        "full_width": 49,
+        "axes": [
+          10,
+          20,
+          28
+        ],
+        "possible": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "complete_states": {
+          "000": "0x40003ec00f6",
+          "001": "0x40013ec00f6",
+          "010": "0x40003fc00f6",
+          "011": "0x40013fc00f6",
+          "100": "0x1a50207c40ed0",
+          "101": "0x1a55216c40ff0",
+          "110": "0x1a35205db7e00",
+          "111": "0x18000bdbe840e"
+        }
+      },
+      "birth72": {
+        "stage_laws": 101,
+        "stage_sha256": "67057a13ef0b72f62f5b548eb1de5484623132f00fcfb00bf76ef2c2eaa34e3f",
+        "full_width": 49,
+        "axes": [
+          10,
+          28,
+          42
+        ],
+        "possible": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "complete_states": {
+          "000": "0x3fc00f6",
+          "001": "0x40003fc00f6",
+          "010": "0x13fc00f6",
+          "011": "0x40013fc00f6",
+          "100": "0xa7bc04ae",
+          "101": "0x408afa7843e",
+          "110": "0x215a96c40ff0",
+          "111": "0x255a96c40ff0"
+        }
+      }
+    },
+    "literal_omit_J_72": {
+      "J": {
+        "stage_laws": 102,
+        "stage_sha256": "2485cc21ca3e129da6cdb6d8fa32312011b41fe6d47ffc86ae4b13809d9a4d5d",
+        "full_width": 49,
+        "axes": [
+          10,
+          20,
+          28
+        ],
+        "possible": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "complete_states": {
+          "000": "0x40003ec00f6",
+          "001": "0x40013ec00f6",
+          "010": "0x40003fc00f6",
+          "011": "0x40013fc00f6",
+          "100": "0x1a50207c40ed0",
+          "101": "0x1a15216c40ff0",
+          "110": "0x1a35205db7e00",
+          "111": "0x18000bdbe840e"
+        }
+      },
+      "birth72": {
+        "stage_laws": 102,
+        "stage_sha256": "2485cc21ca3e129da6cdb6d8fa32312011b41fe6d47ffc86ae4b13809d9a4d5d",
+        "full_width": 49,
+        "axes": [
+          10,
+          28,
+          42
+        ],
+        "possible": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "complete_states": {
+          "000": null,
+          "001": "0x40003ec00f6",
+          "010": "0x13fc00f6",
+          "011": "0x40013fc00f6",
+          "100": "0xa7bc04ae",
+          "101": "0x408afa7843e",
+          "110": "0x4088f8029cfe",
+          "111": null
+        }
+      }
+    }
+  },
+  "actual_payments": {
+    "72": {
+      "retained_births": 60,
+      "actual_pair_unavailable_bare_omit_J": [],
+      "drawn_20_28": [],
+      "drawn_10_28": [],
+      "additional_written_laws_containing_20_28": []
+    },
+    "122": {
+      "retained_births": 110,
+      "actual_pair_unavailable_bare_omit_J": [],
+      "drawn_20_28": [],
+      "drawn_10_28": [],
+      "additional_written_laws_containing_20_28": []
+    }
+  },
+  "enrollment_signed_J_switches": {
+    "0100": {
+      "real": "0xfebf852d",
+      "paid_restorations": [
+        "0x3cebf852d"
+      ],
+      "with_J": [],
+      "old_quartet_word": "0100"
+    },
+    "1011": {
+      "real": "0xefc00ad2",
+      "paid_restorations": [
+        "0x3bfc00ad2"
+      ],
+      "with_J": [],
+      "old_quartet_word": "1011"
+    }
+  },
+  "abstract": {
+    "state_order": [
+      "a",
+      "b",
+      "g",
+      "d",
+      "x"
+    ],
+    "target_order": [
+      "a",
+      "d",
+      "x"
+    ],
+    "laws": [
+      [
+        "b",
+        "g",
+        "d"
+      ],
+      [
+        "a",
+        "b",
+        "x"
+      ],
+      [
+        "a",
+        "g",
+        "x"
+      ]
+    ],
+    "positive_count": 14,
+    "all_32": [
+      {
+        "assignment": "00000",
+        "law_bits": "000"
+      },
+      {
+        "assignment": "00001",
+        "law_bits": "011"
+      },
+      {
+        "assignment": "00010",
+        "law_bits": "100"
+      },
+      {
+        "assignment": "00011",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "00100",
+        "law_bits": "101"
+      },
+      {
+        "assignment": "00101",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "00110",
+        "law_bits": "101"
+      },
+      {
+        "assignment": "00111",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "01000",
+        "law_bits": "110"
+      },
+      {
+        "assignment": "01001",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "01010",
+        "law_bits": "110"
+      },
+      {
+        "assignment": "01011",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "01100",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "01101",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "01110",
+        "law_bits": "011"
+      },
+      {
+        "assignment": "01111",
+        "law_bits": "011"
+      },
+      {
+        "assignment": "10000",
+        "law_bits": "011"
+      },
+      {
+        "assignment": "10001",
+        "law_bits": "011"
+      },
+      {
+        "assignment": "10010",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "10011",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "10100",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "10101",
+        "law_bits": "110"
+      },
+      {
+        "assignment": "10110",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "10111",
+        "law_bits": "110"
+      },
+      {
+        "assignment": "11000",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "11001",
+        "law_bits": "101"
+      },
+      {
+        "assignment": "11010",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "11011",
+        "law_bits": "101"
+      },
+      {
+        "assignment": "11100",
+        "law_bits": "111"
+      },
+      {
+        "assignment": "11101",
+        "law_bits": "100"
+      },
+      {
+        "assignment": "11110",
+        "law_bits": "011"
+      },
+      {
+        "assignment": "11111",
+        "law_bits": "000"
+      }
+    ],
+    "target_counts": {
+      "000": 1,
+      "001": 3,
+      "010": 0,
+      "011": 3,
+      "100": 3,
+      "101": 0,
+      "110": 3,
+      "111": 1
+    },
+    "minimality_proper_subsets": [
+      {
+        "retained_law_indices": [],
+        "states": 32,
+        "hole_witnesses": {
+          "010": "00010",
+          "101": "10001"
+        }
+      },
+      {
+        "retained_law_indices": [
+          0
+        ],
+        "states": 24,
+        "hole_witnesses": {
+          "010": "00010",
+          "101": "10101"
+        }
+      },
+      {
+        "retained_law_indices": [
+          1
+        ],
+        "states": 24,
+        "hole_witnesses": {
+          "010": "01010",
+          "101": "10001"
+        }
+      },
+      {
+        "retained_law_indices": [
+          2
+        ],
+        "states": 24,
+        "hole_witnesses": {
+          "010": "00110",
+          "101": "10001"
+        }
+      },
+      {
+        "retained_law_indices": [
+          0,
+          1
+        ],
+        "states": 18,
+        "hole_witnesses": {
+          "010": "01010",
+          "101": "10101"
+        }
+      },
+      {
+        "retained_law_indices": [
+          0,
+          2
+        ],
+        "states": 18,
+        "hole_witnesses": {
+          "010": "00110",
+          "101": "11001"
+        }
+      },
+      {
+        "retained_law_indices": [
+          1,
+          2
+        ],
+        "states": 20,
+        "hole_witnesses": {
+          "010": "01110",
+          "101": "10001"
+        }
+      }
+    ],
+    "two_law_overlap_types": {
+      "0": {
+        "laws": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "isolated_test_names": 3,
+        "triples_checked": 84
+      },
+      "1": {
+        "laws": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            3,
+            4
+          ]
+        ],
+        "isolated_test_names": 3,
+        "triples_checked": 56
+      },
+      "2": {
+        "laws": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "isolated_test_names": 3,
+        "triples_checked": 35
+      }
+    },
+    "would_writing_target_recover_mixed_words": false,
+    "target_counts_after_writing_target": {
+      "000": 0,
+      "001": 3,
+      "010": 0,
+      "011": 3,
+      "100": 3,
+      "101": 0,
+      "110": 3,
+      "111": 0
+    },
+    "still_required_missing_if_target_written": [
+      "010",
+      "101"
+    ],
+    "exceptional_d": {
+      "a": {
+        "state_order": [
+          "a",
+          "b",
+          "g",
+          "x"
+        ],
+        "states": [
+          "0011",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1100"
+        ],
+        "passes_local_gate": true,
+        "J_words": {
+          "000": 0,
+          "001": 1,
+          "010": 1,
+          "011": 2,
+          "100": 2,
+          "101": 1,
+          "110": 1,
+          "111": 0
+        }
+      },
+      "x": {
+        "state_order": [
+          "a",
+          "b",
+          "g",
+          "x"
+        ],
+        "states": [
+          "0001",
+          "0011",
+          "0101",
+          "0110",
+          "1001",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "passes_local_gate": true,
+        "J_words": {
+          "000": 1,
+          "001": 1,
+          "010": 1,
+          "011": 1,
+          "100": 1,
+          "101": 1,
+          "110": 1,
+          "111": 1
+        }
+      }
+    }
+  }
+}

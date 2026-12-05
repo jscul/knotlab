@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "ticket": "PAID-AND-DEEP-REUSE-20261205-001",
+  "experiment_id": "PAID-AND-DEEP-REUSE-20261205-001-E001",
+  "preregistration": "360999ea067b8600305d8593a3e2b07616526e8a",
+  "implementation": "7cc8fc2a421128f7c72f7d7c1add94971ecc365c",
+  "donors": "f96a9d6960e9e2ee0bbd2278d9a811a7cbaab7ff",
+  "source_seal": "3ff6930aca9081dce3c02046c24b0a9a065f8067",
+  "paid_scientific_seal": "d12c64d86ade55352cd094408544f6138c171104",
+  "scientific_seal": "c2b08e02c07b3114dd287c3e85d60734d93c67c6",
+  "retrospective_design": "98b64742b660784ed13616b48f6e4d5eef20f885",
+  "paid_replay_and_obstruction": "2486c76cd56ce7cf481c61092d4b61627b694ac2",
+  "independent_replay": "7a4c11b3f2f80575170b2e7b15aa5f98d50d185e",
+  "stop": "Prospective revised payment stops at its first independently verified complete direct use after opening four of eight enrolled groups. The deeper all-pairs search exhausts all eight 96-birth windows. The separate known-history actual-payer replay stops at its single fixed endpoint.",
+  "evidence_class": "Finite prospective exploratory samples, independent exact donor, chronology, source, signed-state and cohort replay, a finite local obstruction, and one separately fixed retrospective payment comparison.",
+  "primary": {
+    "paid": {
+      "enrolled": 8,
+      "opened": 4,
+      "accepted": 378,
+      "readings": 19900,
+      "loss_pairs": 45,
+      "verified": 1,
+      "both_payment_controls": true,
+      "use_birth": 92,
+      "all_intact_originals_per_sign": 23
+    },
+    "deep": {
+      "enrolled": 8,
+      "opened": 8,
+      "accepted": 768,
+      "readings": 66868,
+      "loss_pairs": 135,
+      "raw_three_cuts": 1,
+      "verified_with_all_pairs": 0,
+      "use_birth": 101,
+      "first_failure": 72,
+      "direct": false,
+      "all_intact_originals_per_sign": 5
+    }
+  },
+  "known_history": {
+    "supplementary_actual_payer_comparison": true,
+    "first_full_study_result_unchanged": true,
+    "drawn_real_payments_after_J_through_N": 89,
+    "J_cut_additional_originals_per_sign_at_N": 1
+  },
+  "unsupported": [
+    "frequency outside the two registered samples",
+    "prospective replication of the alternative introducing comparison",
+    "a direct deeper birth on the affected holder",
+    "indefinite recursion",
+    "all starting knots essential to these later uses"
+  ],
+  "sha256": {
+    "experiments/PAID-AND-DEEP-REUSE-20261205-001/PAID-AND-DEEP-REUSE-20261205-001-E001_two_arms/contract.json": "a54095595f2776fdfb9d632332219ee76a58f1a31847cfb898821bdfd2f6fdf9",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/preregistration.md": "588eb21de5bb4ba82000f43e98aa9da4f0106d730f0261781a91cdd214965e4e",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/calibration.json": "5d338b4990148142286edc00ff829f69f6a1b7f771f5ef03979f55b24dfd3f9d",
+    "artifacts/PAID-AND-DEEP-REUSE-20261205-001/PAID-AND-DEEP-REUSE-20261205-001-E001_two_arms/donor-summary.json": "7103087516cba751cc540ae5f9ac0b26bc074c972011aeb8053021c9920388dc",
+    "artifacts/PAID-AND-DEEP-REUSE-20261205-001/PAID-AND-DEEP-REUSE-20261205-001-E001_two_arms/enrollment-summary.json": "ce020342610fb43edd789c2f3225872f4d32b3cb59ad2fbeec9cceae817150f9",
+    "artifacts/PAID-AND-DEEP-REUSE-20261205-001/PAID-AND-DEEP-REUSE-20261205-001-E001_two_arms/result.json": "d3cf1cd36abb1813581a3fef984e152387c025f8f899366f9e4d6d8d23831fbf",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/decision.md": "f41d4b5bbd96985dcf923a0160b45615fae5212562bcf31e927fe07bbeadeb7b",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/native_readings.json": "d620da64684969c9077e8df282dd28946969468e6a3cebe54fed2182fafe26a7",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/independent/decision.md": "c884d07a35403e805252817957d7ab5838d0d59133132ab957035f6e1af0fffe",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/independent/later_deep_verified.json": "21d5a755111fde5e394689eb19dc814fbac4c804188a28e1d1e0a22adf6f199a",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/independent/later_paid_verified.json": "122a08870d1ad6ea2433791f5edb6b94f44de2bf8be27c4bcc6f5872821a9987",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/independent_payments/decision.md": "e3a4f9242cf3fe7c0741e4f9c15be4185f29df6e5ce505ed3b537624bb0a2d7d",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/independent_payments/source_replay.json.gz": "035802eaaf468a85147cc4686d5d4e0ef4279e23a241614f267d82f0824da561",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/independent_payments/paid_replay.json.gz": "81ace69a169488fc4abfde0090ee401592db255143c34dc113db1c6d0cddc0d6",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/independent_payments/deep_replay.json.gz": "62129e536aac114805b4922335576ed7d9630b3a952a01c4ec2fdc1eee6f6486",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/pair_obstruction/receipt.json": "77f0b4cc0e157e2f773e939630e1fb0b9f3f701b2013bf00e591dddda4a0d205",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/pair_obstruction/finding.md": "6afd735d0fa8a21002bdf00a2fc691eb37d1e83d1e9d21bb2032007025bcd0c2",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/actual_payment/plan.md": "58ec5c1700d5ba3009805cc418f6a052900b9c9afb52e6b0cc6488ea19217ba1",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/actual_payment/receipt.json.gz": "a521272c8af5056b4b1d919bd1ff0f89ea548ada6466f20924c26e87cddf5785",
+    "research/PAID-AND-DEEP-REUSE-20261205-001/actual_payment/independent.json": "7595a0cd345e262e0c1bb7daea3c866b04144764507b90edee0a55e1e03ebe12"
+  }
+}

@@ -1,0 +1,780 @@
+{
+  "scope": "Historical and synthetic calibration without a new scored proposal",
+  "synthetic": {
+    "all_four_chronological_gates": true,
+    "all_four_payers": true,
+    "distinct_exact_physical_rows_with_lift": 12,
+    "one_private_missed_words": [
+      {
+        "names": [
+          2,
+          3,
+          4
+        ],
+        "word": "011"
+      },
+      {
+        "names": [
+          2,
+          3,
+          4
+        ],
+        "word": "100"
+      }
+    ]
+  },
+  "archive": {
+    "seal": "8f568f215f42f27f21cfda89fc700beea1f885d2",
+    "J": 4,
+    "literal_J": [
+      0,
+      9,
+      27
+    ],
+    "J_payer": [
+      0,
+      9
+    ],
+    "physical_holder_map": [
+      27,
+      29
+    ],
+    "all_pre_J_source_thirds": [
+      {
+        "third": 18,
+        "writes": [
+          [
+            0,
+            18,
+            27
+          ],
+          [
+            9,
+            18,
+            28
+          ],
+          [
+            0,
+            27,
+            29
+          ],
+          [
+            9,
+            28,
+            29
+          ]
+        ],
+        "steps": [
+          {
+            "write": [
+              0,
+              18,
+              27
+            ],
+            "payer": [
+              0,
+              18
+            ],
+            "donor_indices": [
+              5
+            ],
+            "gate": {
+              "passes": true,
+              "all_triple_projections": 3276,
+              "uncovered_word_queries": 2,
+              "retained_models": 134
+            }
+          },
+          {
+            "write": [
+              9,
+              18,
+              28
+            ],
+            "payer": [
+              9,
+              18
+            ],
+            "donor_indices": [
+              5,
+              32
+            ],
+            "gate": {
+              "passes": true,
+              "all_triple_projections": 3654,
+              "uncovered_word_queries": 0,
+              "retained_models": 132
+            }
+          },
+          {
+            "write": [
+              0,
+              27,
+              29
+            ],
+            "payer": [
+              0,
+              27
+            ],
+            "donor_indices": [
+              35
+            ],
+            "gate": {
+              "passes": true,
+              "all_triple_projections": 4060,
+              "uncovered_word_queries": 1,
+              "retained_models": 133
+            }
+          },
+          {
+            "write": [
+              9,
+              28,
+              29
+            ],
+            "payer": [
+              9,
+              28
+            ],
+            "donor_indices": [
+              36
+            ],
+            "gate": {
+              "passes": true,
+              "all_triple_projections": 4060,
+              "uncovered_word_queries": 2,
+              "retained_models": 134
+            }
+          }
+        ],
+        "all_chronological_payers_and_gates": true,
+        "exact_physical_pair_set_preserved": true
+      },
+      {
+        "third": 22,
+        "writes": [
+          [
+            0,
+            22,
+            27
+          ],
+          [
+            9,
+            22,
+            28
+          ],
+          [
+            0,
+            27,
+            29
+          ],
+          [
+            9,
+            28,
+            29
+          ]
+        ],
+        "steps": [
+          {
+            "write": [
+              0,
+              22,
+              27
+            ],
+            "payer": [
+              0,
+              22
+            ],
+            "donor_indices": [
+              4,
+              9
+            ],
+            "gate": {
+              "passes": true,
+              "all_triple_projections": 3276,
+              "uncovered_word_queries": 1,
+              "retained_models": 133
+            }
+          },
+          {
+            "write": [
+              9,
+              22,
+              28
+            ],
+            "payer": [
+              9,
+              22
+            ],
+            "donor_indices": [
+              4
+            ],
+            "gate": {
+              "passes": true,
+              "all_triple_projections": 3654,
+              "uncovered_word_queries": 2,
+              "retained_models": 134
+            }
+          },
+          {
+            "write": [
+              0,
+              27,
+              29
+            ],
+            "payer": [
+              0,
+              27
+            ],
+            "donor_indices": [
+              35
+            ],
+            "gate": {
+              "passes": true,
+              "all_triple_projections": 4060,
+              "uncovered_word_queries": 0,
+              "retained_models": 132
+            }
+          },
+          {
+            "write": [
+              9,
+              28,
+              29
+            ],
+            "payer": [
+              9,
+              28
+            ],
+            "donor_indices": [
+              36
+            ],
+            "gate": {
+              "passes": true,
+              "all_triple_projections": 4060,
+              "uncovered_word_queries": 0,
+              "retained_models": 132
+            }
+          }
+        ],
+        "all_chronological_payers_and_gates": true,
+        "exact_physical_pair_set_preserved": true
+      }
+    ],
+    "first_common_third": 18,
+    "retained_archived_writes": [
+      {
+        "real_birth": 5,
+        "mapped_write": [
+          8,
+          9,
+          26
+        ],
+        "payable_pairs": [
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            26
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4060,
+          "uncovered_word_queries": 1,
+          "retained_models": 133
+        }
+      },
+      {
+        "real_birth": 6,
+        "mapped_write": [
+          4,
+          8,
+          25
+        ],
+        "payable_pairs": [
+          [
+            4,
+            25
+          ],
+          [
+            8,
+            25
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4060,
+          "uncovered_word_queries": 2,
+          "retained_models": 134
+        }
+      },
+      {
+        "real_birth": 7,
+        "mapped_write": [
+          2,
+          4,
+          23
+        ],
+        "payable_pairs": [
+          [
+            2,
+            23
+          ],
+          [
+            4,
+            23
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4060,
+          "uncovered_word_queries": 3,
+          "retained_models": 135
+        }
+      },
+      {
+        "real_birth": 8,
+        "mapped_write": [
+          9,
+          25,
+          29
+        ],
+        "payable_pairs": [
+          [
+            9,
+            29
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4060,
+          "uncovered_word_queries": 0,
+          "retained_models": 132
+        }
+      },
+      {
+        "real_birth": 9,
+        "mapped_write": [
+          4,
+          10,
+          13
+        ],
+        "payable_pairs": [
+          [
+            4,
+            13
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4060,
+          "uncovered_word_queries": 5,
+          "retained_models": 137
+        }
+      },
+      {
+        "real_birth": 10,
+        "mapped_write": [
+          14,
+          15,
+          18
+        ],
+        "payable_pairs": [
+          [
+            15,
+            18
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4060,
+          "uncovered_word_queries": 4,
+          "retained_models": 136
+        }
+      },
+      {
+        "real_birth": 11,
+        "mapped_write": [
+          8,
+          15,
+          30
+        ],
+        "payable_pairs": [
+          [
+            8,
+            15
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4495,
+          "uncovered_word_queries": 3,
+          "retained_models": 135
+        }
+      },
+      {
+        "real_birth": 12,
+        "mapped_write": [
+          2,
+          4,
+          18
+        ],
+        "payable_pairs": [
+          [
+            2,
+            4
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4495,
+          "uncovered_word_queries": 4,
+          "retained_models": 136
+        }
+      },
+      {
+        "real_birth": 13,
+        "mapped_write": [
+          14,
+          16,
+          18
+        ],
+        "payable_pairs": [
+          [
+            14,
+            18
+          ],
+          [
+            16,
+            18
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4495,
+          "uncovered_word_queries": 2,
+          "retained_models": 134
+        }
+      },
+      {
+        "real_birth": 14,
+        "mapped_write": [
+          6,
+          10,
+          17
+        ],
+        "payable_pairs": [
+          [
+            6,
+            17
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4495,
+          "uncovered_word_queries": 6,
+          "retained_models": 138
+        }
+      },
+      {
+        "real_birth": 15,
+        "mapped_write": [
+          14,
+          15,
+          21
+        ],
+        "payable_pairs": [
+          [
+            14,
+            15
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4495,
+          "uncovered_word_queries": 8,
+          "retained_models": 140
+        }
+      },
+      {
+        "real_birth": 16,
+        "mapped_write": [
+          15,
+          21,
+          30
+        ],
+        "payable_pairs": [
+          [
+            15,
+            21
+          ],
+          [
+            15,
+            30
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4495,
+          "uncovered_word_queries": 8,
+          "retained_models": 140
+        }
+      },
+      {
+        "real_birth": 17,
+        "mapped_write": [
+          7,
+          20,
+          23
+        ],
+        "payable_pairs": [
+          [
+            7,
+            20
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4495,
+          "uncovered_word_queries": 11,
+          "retained_models": 143
+        }
+      },
+      {
+        "real_birth": 18,
+        "mapped_write": [
+          2,
+          9,
+          31
+        ],
+        "payable_pairs": [
+          [
+            2,
+            9
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 4960,
+          "uncovered_word_queries": 9,
+          "retained_models": 141
+        }
+      },
+      {
+        "real_birth": 19,
+        "mapped_write": [
+          15,
+          25,
+          32
+        ],
+        "payable_pairs": [
+          [
+            15,
+            25
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 5456,
+          "uncovered_word_queries": 8,
+          "retained_models": 140
+        }
+      },
+      {
+        "real_birth": 20,
+        "mapped_write": [
+          7,
+          10,
+          17
+        ],
+        "payable_pairs": [
+          [
+            7,
+            17
+          ],
+          [
+            10,
+            17
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 5456,
+          "uncovered_word_queries": 5,
+          "retained_models": 137
+        }
+      },
+      {
+        "real_birth": 21,
+        "mapped_write": [
+          3,
+          25,
+          32
+        ],
+        "payable_pairs": [
+          [
+            3,
+            25
+          ],
+          [
+            25,
+            32
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 5456,
+          "uncovered_word_queries": 5,
+          "retained_models": 137
+        }
+      },
+      {
+        "real_birth": 22,
+        "mapped_write": [
+          10,
+          14,
+          22
+        ],
+        "payable_pairs": [
+          [
+            10,
+            22
+          ],
+          [
+            14,
+            22
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 5456,
+          "uncovered_word_queries": 10,
+          "retained_models": 142
+        }
+      },
+      {
+        "real_birth": 23,
+        "mapped_write": [
+          5,
+          24,
+          32
+        ],
+        "payable_pairs": [
+          [
+            5,
+            24
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 5456,
+          "uncovered_word_queries": 9,
+          "retained_models": 141
+        }
+      },
+      {
+        "real_birth": 24,
+        "mapped_write": [
+          5,
+          22,
+          30
+        ],
+        "payable_pairs": [
+          [
+            5,
+            22
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 5456,
+          "uncovered_word_queries": 15,
+          "retained_models": 147
+        }
+      },
+      {
+        "real_birth": 25,
+        "mapped_write": [
+          5,
+          29,
+          32
+        ],
+        "payable_pairs": [
+          [
+            5,
+            32
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 5456,
+          "uncovered_word_queries": 9,
+          "retained_models": 141
+        }
+      },
+      {
+        "real_birth": 26,
+        "mapped_write": [
+          0,
+          10,
+          32
+        ],
+        "payable_pairs": [
+          [
+            0,
+            10
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 5456,
+          "uncovered_word_queries": 14,
+          "retained_models": 146
+        }
+      },
+      {
+        "real_birth": 27,
+        "mapped_write": [
+          15,
+          19,
+          29
+        ],
+        "payable_pairs": [
+          [
+            15,
+            19
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 5456,
+          "uncovered_word_queries": 16,
+          "retained_models": 148
+        }
+      },
+      {
+        "real_birth": 28,
+        "mapped_write": [
+          2,
+          15,
+          30
+        ],
+        "payable_pairs": [
+          [
+            15,
+            30
+          ]
+        ],
+        "stage_gate": {
+          "passes": true,
+          "all_triple_projections": 5456,
+          "uncovered_word_queries": 14,
+          "retained_models": 146
+        }
+      }
+    ]
+  }
+}

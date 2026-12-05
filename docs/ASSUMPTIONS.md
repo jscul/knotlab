@@ -429,6 +429,7 @@ evidence: results and their status come from the records each entry links.
 | [A371](#a371--follow-a-prespecified-pair-of-original-inputs-under-the-unchanged-free-stream) | Follow a prespecified pair of original inputs under the unchanged free stream | scaffold | Assumed |
 | [A372](#a372--vary-the-original-values-held-fixed-when-testing-a-conditional-determination) | Vary the original values held fixed when testing a conditional determination | scaffold | Assumed |
 | [A373](#a373--select-a-jointly-changing-holder-and-two-original-words-before-a-separate-continuation) | Select a jointly changing holder and two original words before a separate continuation | scaffold | Assumed |
+| [A374](#a374--one-free-continuation-from-the-conditional-determination-of-30) | One free continuation from the conditional determination of 30 | scaffold | Assumed |
 
 ## Entries
 
@@ -7761,3 +7762,14 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-04 · The first selected case resolved 48 births later. The deciding knots placed opposite demands on 55. The earlier knot includes the holder. Retrospective reading found 17 other newly fixed input pairs where two holder-omitting knots placed opposed demands on 58. [Completed studies](../research/LOWER-AND-REPEAT-20261204-001/decision.md).
   - 2026-12-04 · Layer, setup seeds, direct non-solo check, selection order, four-way causal test and 600-birth limit frozen before new offers.
+
+### A374 · One free continuation from the conditional determination of 30
+
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** Follow holder 30 on the one saved 33-knot layer, using the same stream, through the first accepted use strictly after all surviving original inputs determine it, or 600 more accepted births. On such a use choose sufficient original readings by increasing and decreasing pin-removal order, then use individual and paired original-knot deletions and the specified private pairs.
+- **Why.** Fix the holder and clock before seeing later uses, with an explicit way to separate input erasure, determination and reuse. [Frozen study](../research/FOLLOW-HOLDER-30-20261204-001/preregistration.md)
+- **Rests on it.** This history and these specific lower-deletion comparisons.
+- **Challenge.** Preselect another independent history or vary the support order and private realization on a qualified case.
+- **History.**
+  - 2026-12-04 · Recorded at the selection of the prospective first use.

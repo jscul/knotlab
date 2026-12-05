@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "ticket": "REPAIR-QUARTET-24-20261205-001",
+  "experiment_id": "REPAIR-QUARTET-24-20261205-001-E001",
+  "evidence_class": "Two registered fixed-history comparisons with literal states, exhaustive single-name roster, complete-state extension tests and independent replay.",
+  "design_commit": "cbf21ce5eee372d2a2ec3c3bf207d9d2cfc8451e",
+  "registered_choices_commit": "53920337b8ced8209ba8877a9abc8e8f7a4babd4",
+  "producer_commit": "525fc0bf10c558dfbbcdef5499517f19d3b70f4b",
+  "primary_evidence_commit": "345c401869b52b813092d44f15e55d219164fef7",
+  "independent_replay_commit": "15482adee1706bbb14d6248bb860245d2edd842b",
+  "actual_terminal_birth": 24,
+  "quartet_order": [
+    3,
+    22,
+    28,
+    24
+  ],
+  "intact_post24_excludes": [
+    "0001",
+    "1110"
+  ],
+  "actual_single_omissions": [
+    "birth 23 only",
+    "starting knot (3,14,22) only, with birth 23 retained"
+  ],
+  "holder_swap": {
+    "source_distinction": 14,
+    "private_holder": 43,
+    "off_counts_after_24": [
+      16,
+      16
+    ],
+    "on_counts_after_24": [
+      14,
+      14
+    ],
+    "all_restored_full_states_extend_off_and_fail_on": true,
+    "all_intact_complete_states_extend_on": false,
+    "intact_counterexample": "0x17be4e20",
+    "confusable_restored_state": "0x412b43b7",
+    "same_visible_word": "00011",
+    "visible_order": [
+      3,
+      6,
+      22,
+      5,
+      24
+    ]
+  },
+  "same_grown_holder": {
+    "source_distinction": 30,
+    "private_holder": 57,
+    "issued": 25,
+    "chronologically_legal": 24,
+    "both_contexts_match": 0,
+    "matching_intact_only": [
+      25
+    ],
+    "matching_lower_omission": [],
+    "structurally_refused": [
+      14
+    ],
+    "untested": [],
+    "nearest_off_lower_signatures_rejected": 8,
+    "nearest_off_lower_signatures_realized": 56
+  },
+  "scientific_stop": "The first test stopped at its verified full quartet switch. The second exhausted all 25 single-name comparisons. Neither tested a further birth.",
+  "independent_agreement": true,
+  "independent_stages": 2950,
+  "verified_model_occurrences": 34434,
+  "verified_full_state_comparison_rows": 14626,
+  "sha256": {
+    "research/REPAIR-QUARTET-24-20261205-001/preregistration.md": "0281b95362589d6c49cc8fb21a6ed88800c74a433e84ac5c67a760eecf7d0ddf",
+    "research/REPAIR-QUARTET-24-20261205-001/decision.md": "95a4010ae5673f21584566d5617c5681389f146982135407dc559ee34bcabe25",
+    "experiments/REPAIR-QUARTET-24-20261205-001/REPAIR-QUARTET-24-20261205-001-E001_paired_controls/contract.json": "f3f209cf89a367f4a2d6ab5ddc3716044602178b21a6c0cd9334bc749f68ecdf",
+    "artifacts/REPAIR-QUARTET-24-20261205-001/REPAIR-QUARTET-24-20261205-001-E001_paired_controls/result.json": "64ff7f04ac4a5e4098a9602d1e9b800d6e51461fce6e3e73486f0f5f64ce07eb",
+    "artifacts/REPAIR-QUARTET-24-20261205-001/REPAIR-QUARTET-24-20261205-001-E001_paired_controls/funding/calibration.json": "edc51b18b90b52e98a9e041deb6ca05c4cca7289623608c5ca1d6d8e9061658c",
+    "artifacts/REPAIR-QUARTET-24-20261205-001/REPAIR-QUARTET-24-20261205-001-E001_paired_controls/readings/archived_calibration.json": "e915802108760b50c8991a556444fb7a33cbcbc1a153c1c8f094249d206ab8e4",
+    "artifacts/REPAIR-QUARTET-24-20261205-001/REPAIR-QUARTET-24-20261205-001-E001_paired_controls/funding/verified_receipts.json": "195fa610bc21b6d31b00c572bacef8921b171ebbdacc70358b4e0279a19093db",
+    "artifacts/REPAIR-QUARTET-24-20261205-001/REPAIR-QUARTET-24-20261205-001-E001_paired_controls/canonical_readings.json": "cad801d6192cd9b172e372874c326d9ce2f76245dbba397550d7f51e4dbb2b66",
+    "research/REPAIR-QUARTET-24-20261205-001/explanation/inherited.json": "b59bc93460aac0aef4da097525a11385084ab7540b0a3ea4456a9cf1c2bac888",
+    "research/REPAIR-QUARTET-24-20261205-001/explanation/scored.json": "3d01b7c685e99ac97e1398b0198df4a2327887521c9ee85966cf31d19c07042d",
+    "research/REPAIR-QUARTET-24-20261205-001/independent/receipt.json": "a91956e5f222d1f6671f98a7401f2397b694d2cd9893bb9e2452dca2293edbc8",
+    "research/REPAIR-QUARTET-24-20261205-001/independent/sealed_reconciliation.json": "ba8282ea5872125abcdad805e5d1eaa547dd6637e33bde9260cabf7ad18cba96",
+    "research/REPAIR-QUARTET-24-20261205-001/independent/decision.md": "8eafb0c67ccfbe14ce96b88a1d5c9711adc4698f4f2d12aa89290002f43d0417"
+  }
+}

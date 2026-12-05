@@ -1,0 +1,309 @@
+{
+  "status": "Fixed-case census on one chosen counterfactual",
+  "source_history": "artifacts/RELEASE-SHARED-27-20261204-001/RELEASE-SHARED-27-20261204-001-E001_endpoint_and_continuation/stream/followup.json",
+  "source_history_sha256": "c3974655971c44566ab55394618161085b3f9a139b54730f3783c621421ec2e8",
+  "source_original_ledger_sha256": "104afd8f821a2d6c3e8190ebfcf5d1d74f99fa67e9bdd7014749ecb1862ddec9",
+  "frozen_contract_sha256": "e15623131b1e65dc65fc6293acbda65f29748ad40112c703041009289b2310c1",
+  "pre_stage_sha256": "d4356e9409e88c12bb70ce94c61e456b7ea6304a77e21f2b237be1a845200b95",
+  "post_stage_sha256": "cc5e5a9054c524c85a853322c06153e0167bc13f7c2486c552e70b6835c8e339",
+  "selection_receipt": {
+    "path": "artifacts/FIX-JOINT-126-20261204-001/FIX-JOINT-126-20261204-001-E001_one_birth/search/selection.json",
+    "sha256": "9e10100db2a59bbd43604bfb5d62418d8ce4faa717e70b937a2c400b9c5eca1e"
+  },
+  "offer": [
+    126,
+    324,
+    514
+  ],
+  "sponsoring_held_pairs": [
+    [
+      324,
+      514
+    ]
+  ],
+  "holder": 126,
+  "pre_knots": 1508,
+  "post_knots": 1509,
+  "pre_names": 577,
+  "post_names": 577,
+  "cohort_definition": "All 826 original input identities feasible at birth 275. Independently blocking the original 27 names and the holder in the raw stage enumerated all reachable pairs without the 826 as input.",
+  "census": {
+    "mask_values": [
+      "absent",
+      "only_0",
+      "only_1",
+      "both"
+    ],
+    "pre_by_post_counts": [
+      [
+        216,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        239,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        239,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        130
+      ]
+    ],
+    "before": {
+      "absent": 216,
+      "only_0": 239,
+      "only_1": 239,
+      "both": 132,
+      "feasible": 610,
+      "original_and_holder_combinations": 742
+    },
+    "after": {
+      "absent": 216,
+      "only_0": 240,
+      "only_1": 240,
+      "both": 130,
+      "feasible": 610,
+      "original_and_holder_combinations": 740
+    },
+    "whole_feasible_inputs_disappeared": 0,
+    "formerly_ambiguous_resolved_on_surviving_input": 2,
+    "formerly_ambiguous_lost_entirely": 0,
+    "formerly_ambiguous_still_both": 130,
+    "formerly_unique_inputs_lost": 0,
+    "formerly_unique_retained": 478
+  },
+  "target_outcomes": [
+    {
+      "original_word": 45053,
+      "original_hex": "0x000affd",
+      "before": "both",
+      "after": "only_0",
+      "retained": true,
+      "resolved": true
+    },
+    {
+      "original_word": 134172674,
+      "original_hex": "0x7ff5002",
+      "before": "both",
+      "after": "only_1",
+      "retained": true,
+      "resolved": true
+    }
+  ],
+  "target_conditional_ports": [
+    {
+      "original_input_hex": "0x000affd",
+      "original_word_in_name_order": "101111111111010100000000000",
+      "complement_input_hex": "0x7ff5002",
+      "holder": 126,
+      "offer": [
+        126,
+        324,
+        514
+      ],
+      "pre_holder_signs": [
+        0,
+        1
+      ],
+      "post_holder_signs": [
+        0
+      ],
+      "input_survives": true,
+      "pre_state_names": 577,
+      "post_state_names": 577,
+      "pre_fresh_extension": null,
+      "by_holder_sign": {
+        "0": {
+          "before": {
+            "words": [
+              "010",
+              "011"
+            ],
+            "states_by_word": {
+              "010": {
+                "state_hex": "0x10003000020000022004284f50a00620040049ca6848f810844d0a145d72f347623553edd22b25fe10d79ec03dcc202565a22d4349564f498a628f7c2059431f716967925d000affd"
+              },
+              "011": {
+                "state_hex": "0x10013000020000026004284f50a00620040049ce6848f83084490a145d72d347633553edd22b25fe10d79ec03dcc222565a22d4369564f498a628e7c6019431f716967925d000affd"
+              }
+            }
+          },
+          "after": {
+            "words": [
+              "010",
+              "011"
+            ],
+            "states_by_word": {
+              "010": {
+                "state_hex": "0x10003000020000022004284f50a00620040049ca6848f810844d0a145d72f347623553edd22b25fe10d79ec03dcc202565a22d4349564f498a628f7c2059431f716967925d000affd"
+              },
+              "011": {
+                "state_hex": "0x10013000020000026004284f50a00620040049ce6848f83084490a145d72d347633553edd22b25fe10d79ec03dcc222565a22d4369564f498a628e7c6019431f716967925d000affd"
+              }
+            }
+          }
+        },
+        "1": {
+          "before": {
+            "words": [
+              "111"
+            ],
+            "states_by_word": {
+              "111": {
+                "state_hex": "0x1021300402001002600528cd50284633041049ce6c08f830a4490a777ca4d347eb3557eddeab25fe54571ec8bd45233467a26d4179564f0c8e668cde7891511b7329679256000affd"
+              }
+            }
+          },
+          "after": {
+            "words": [],
+            "states_by_word": {}
+          }
+        }
+      },
+      "eliminated_signs": {
+        "1": "only_111"
+      },
+      "checks": {
+        "all_models_verified": true,
+        "conditional_nae_restriction": true,
+        "complement_symmetry": true,
+        "sat_word_queries": 32
+      }
+    },
+    {
+      "original_input_hex": "0x7ff5002",
+      "original_word_in_name_order": "010000000000101011111111111",
+      "complement_input_hex": "0x000affd",
+      "holder": 126,
+      "offer": [
+        126,
+        324,
+        514
+      ],
+      "pre_holder_signs": [
+        0,
+        1
+      ],
+      "post_holder_signs": [
+        1
+      ],
+      "input_survives": true,
+      "pre_state_names": 577,
+      "post_state_names": 577,
+      "pre_fresh_extension": null,
+      "by_holder_sign": {
+        "0": {
+          "before": {
+            "words": [
+              "000"
+            ],
+            "states_by_word": {
+              "000": {
+                "state_hex": "0x489c0012001a010ba4acadefb123aa43197c82c97c36f18833c52cb0466b8321613aef21afa8e93b40b0d8219055fb3a062be0fb718d7b23867e8ee08cd6987dadfff5002"
+              }
+            }
+          },
+          "after": {
+            "words": [],
+            "states_by_word": {}
+          }
+        },
+        "1": {
+          "before": {
+            "words": [
+              "100",
+              "101"
+            ],
+            "states_by_word": {
+              "100": {
+                "state_hex": "0xa000050489c0250121a0109acc4adcfb121a203113c80c97836f1a832832cf05e6b8b222918ea01afa8e13b40badcb39855fbac062bb0bbf58d7b818e76bee08cd6986daafff5002"
+              },
+              "101": {
+                "state_hex": "0xa000050489c225052180109ac84a5dfb121a203117c80e97832f1a832810cf056eb89012d18ea21afa8e1bb40f2dca39a55fb3e262bf0bf758d7a83cc3684e08ed6987da6fff5002"
+              }
+            }
+          },
+          "after": {
+            "words": [
+              "100",
+              "101"
+            ],
+            "states_by_word": {
+              "100": {
+                "state_hex": "0x200004448980050121809092e8425acb5268a43117c84d95826f0a81a1138f046ebc901ef1a6a21efa8e1bf50b0dca39a55fb3a862bf0bb758d7b838e5684e08cd6987daefff5002"
+              },
+              "101": {
+                "state_hex": "0x200004448982050521809092e8425bcb5268a43117c84f95822f0a81a1118f046ebc901ef1a6a21efa8e1bf50f0dca39a55fb3aa629f0bf758d7a83ec1684e08ed6987da6fff5002"
+              }
+            }
+          }
+        }
+      },
+      "eliminated_signs": {
+        "0": "only_000"
+      },
+      "checks": {
+        "all_models_verified": true,
+        "conditional_nae_restriction": true,
+        "complement_symmetry": true,
+        "sat_word_queries": 32
+      }
+    }
+  ],
+  "unconditional_offered_knot_words": {
+    "before": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110",
+      "111"
+    ],
+    "after": [
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ]
+  },
+  "global_twin_before": {
+    "globally_determined": false,
+    "opposing_states_hex": [
+      "0x2000030c8982150d29c0080ac8409c3a1778285137080e97bb0f42a160b08b814c0a917215c4921ede0f53fd036dc8b1045dbf6b68bb2ab719d7881df8eafe09cd6986daaffd5000",
+      "0x9803d1c2980289aef4a983a1458287317080ed72b0f4a817a309b80cc3ab13a95c4921e5a9f43f4096dfe72055dbf4b68bf2ab75897aa3de3eaee09cd6986deaffd5000"
+    ],
+    "common_original_hex": "0x7fd5000"
+  },
+  "global_twin_after": {
+    "globally_determined": false,
+    "opposing_states_hex": [
+      "0x2000030c8982150d29c0080ac8409c3a1778285137080e97bb0f42a160b08b814c0a917215c4921ede0f53fd036dc8b1045dbf6b68bb2ab719d7881df8eafe09cd6986daaffd5000",
+      "0x9803d1c2980289aef4a983a1458287317080ed72b0f4a817a309b80cc3ab13a95c4921e5a9f43f4096dfe72055dbf4b68bf2ab75897aa3de3eaee09cd6986deaffd5000"
+    ],
+    "common_original_hex": "0x7fd5000"
+  },
+  "word_masks_file": "word_masks.json.gz",
+  "word_masks_sha256_uncompressed": "c69693a09f18d43741180b92465bb4c6f6f486de708fbcc0b5bb24a2516ebc2e",
+  "word_mask_columns": [
+    "27-bit original input with name 0 least significant",
+    "pre sign mask",
+    "post sign mask"
+  ],
+  "producer_sha256": "0962bbcd93430a1149a5928f253e1d22216e0a91ee7adb58d076cc9c1c0252ee",
+  "target_producer_sha256": "28c15cab58f05e43e62503d6cfe54b56bd4ef208dace947e0c53517a95d0ca4c"
+}

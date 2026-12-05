@@ -1,0 +1,173 @@
+{
+  "ticket": "FIX-JOINT-126-20261204-001",
+  "experiment_id": "FIX-JOINT-126-20261204-001-E001",
+  "evidence_class": "Independently verified constructive finite result from a registered counterfactual search. Existence at one stage, first candidate in the specified screened order.",
+  "design_commit": "5c2fd44c15969779524669e39cecdf18fe079fb5",
+  "selection_commit": "d37bd619b72234f7072826101f34174e9410071b",
+  "sealed_stage": 1476,
+  "prior_ticket": "RELEASE-SHARED-27-20261204-001",
+  "counterfactual_birth": 1477,
+  "holder": 126,
+  "stage_names": 577,
+  "pre_knots": 1508,
+  "post_knots": 1509,
+  "native_offer": [
+    126,
+    324,
+    514
+  ],
+  "sponsoring_pairs": [
+    [
+      324,
+      514
+    ]
+  ],
+  "first_sponsoring_births": [
+    {
+      "pair": [
+        324,
+        514
+      ],
+      "birth": 1350,
+      "actual_knot": [
+        90,
+        324,
+        514
+      ]
+    }
+  ],
+  "native_distinct_offers": 1637768,
+  "fresh_offers_excluded_by_extension": 2936,
+  "signed_screen_eligible": 65320,
+  "reached_by_order": 21,
+  "prior_gate_failures": 20,
+  "untested_past_stop": 65299,
+  "whole_stage_triple_count": 31850400,
+  "conditional_words": {
+    "0xaffd": {
+      "fixed_to": 0,
+      "before": {
+        "0": [
+          "010",
+          "011"
+        ],
+        "1": [
+          "111"
+        ]
+      },
+      "after": {
+        "0": [
+          "010",
+          "011"
+        ],
+        "1": []
+      }
+    },
+    "0x7ff5002": {
+      "fixed_to": 1,
+      "before": {
+        "0": [
+          "000"
+        ],
+        "1": [
+          "100",
+          "101"
+        ]
+      },
+      "after": {
+        "0": [],
+        "1": [
+          "100",
+          "101"
+        ]
+      }
+    }
+  },
+  "original_census": {
+    "mask_values": [
+      "absent",
+      "only_0",
+      "only_1",
+      "both"
+    ],
+    "pre_by_post_counts": [
+      [
+        216,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        239,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        239,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        130
+      ]
+    ],
+    "before": {
+      "absent": 216,
+      "only_0": 239,
+      "only_1": 239,
+      "both": 132,
+      "feasible": 610,
+      "original_and_holder_combinations": 742
+    },
+    "after": {
+      "absent": 216,
+      "only_0": 240,
+      "only_1": 240,
+      "both": 130,
+      "feasible": 610,
+      "original_and_holder_combinations": 740
+    },
+    "whole_feasible_inputs_disappeared": 0,
+    "formerly_ambiguous_resolved_on_surviving_input": 2,
+    "formerly_ambiguous_lost_entirely": 0,
+    "formerly_ambiguous_still_both": 130,
+    "formerly_unique_inputs_lost": 0,
+    "formerly_unique_retained": 478
+  },
+  "original_rows_changed": [
+    [
+      "0xaffd",
+      3,
+      1
+    ],
+    [
+      "0x7ff5002",
+      3,
+      2
+    ]
+  ],
+  "all_remaining_open_inputs_allow_solo_change": true,
+  "globally_determined": false,
+  "lower_deletion_and_fresh_pair_controls": "No subsequent use of a globally determined holder in this single-offer search. Untested.",
+  "first_stage_with_witness_port_pattern": 1295,
+  "observed_history_table_changes": 1,
+  "history_and_solo_evidence_file": "history_of_offer.json",
+  "evidence_sha256": {
+    "history_of_offer.json": "3c12f69f1c94b439ecd4a31e4446ac166aa5ea454e7a9105ce264ab5d48c2dab",
+    "projection/summary.json": "c2c4a01f74de9ff6b31d00a8029acffe7d7deeb6466ad74db77d25242b2d5b46",
+    "projection/word_masks.json.gz": "4de06ca5d2f3df29e2b4ec5b0bfc563fb7d75d229ac17317f3f4993e14fdcd52",
+    "search/classes.json": "dcd20f1c0e51d4c9761edc577b0b4d6a672c4b366d51c395e29e03152fb0618b",
+    "search/selection.json": "9e10100db2a59bbd43604bfb5d62418d8ce4faa717e70b937a2c400b9c5eca1e",
+    "search/summary.json": "acdb4d49f5142777b344b0af0fb1da46b9578f716209182d97a8aaa72e7c8751"
+  },
+  "independent_sha256": {
+    "audit.json": "017048e331c97718d731cf2975df637435d8f9f0e7f3e6cb2abb894ece7d082d",
+    "baseline.json": "54f02369976fb66733bd74a88d21e8242b2feded94ed80b0ff63706d761a247c",
+    "filter.json": "81f0129d6d12e49302eac04964967634da04e151ebbfd8bcbca2734384be958f"
+  }
+}

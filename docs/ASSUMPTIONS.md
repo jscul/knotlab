@@ -8018,6 +8018,7 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Report less restrictive direct cases and indirect repetitions on exactly the same histories. Compare first failure and overlapping omission tests, keeping all original inputs and actual births fixed.
 - **History.**
   - 2026-12-05 · Frozen before the cohort was opened. [Study design](../research/DIRECT-DEEP-REUSE-20261205-001/preregistration.md)
+  - 2026-12-05 · Eight of eight sources enrolled. Zero registered single-source direct cases in 768 later births. The 49 direct 16-to-14 readings with full input survival came from 37 distinct births. [Study](../research/DIRECT-DEEP-REUSE-20261205-001/decision.md)
 
 ### A394 · Trace a second birth that excludes the same two source words
 **Assumed** · 2026-12-05 · scaffold
@@ -8028,3 +8029,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Fix the rule on fresh histories or reject this comparison at its first unpaid or unlawful step. The original single-deletion sample remains a separate measurement.
 - **History.**
   - 2026-12-05 · Fixed on the completed eight-history sample before testing the two paid K omissions. [Comparison](../research/DIRECT-DEEP-REUSE-20261205-001/paired_source/plan.md)
+  - 2026-12-05 · On the known direct birth 99, the first repeat was birth 22. All four fixed comparisons reached 99 on the actual final payer. Either source birth sufficed. Removing both effects restored each target word on 17 extra inputs and reinstating the earlier exclusions removed every restoration. A prospective repeat remains open. [Study](../research/DIRECT-DEEP-REUSE-20261205-001/decision.md)

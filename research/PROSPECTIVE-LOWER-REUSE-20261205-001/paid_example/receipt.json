@@ -1,0 +1,138 @@
+{
+  "seal": "205ebdbc6c475c4e595f9eeefed7f463042c886f",
+  "readings_sha256": "73118fd34d6dc96964b0eb7a2fa545b4aa29e9da64d037d564b1ae7c2858b3d3",
+  "growth_sha256": "2758182ce95ffe152ddd821e3cd9286b9fff96ed1c8ea6b8f3a4f1415314ac7a",
+  "source_axes": [
+    3,
+    16,
+    23,
+    26
+  ],
+  "source_forbidden": [
+    "0110",
+    "1001"
+  ],
+  "later_axes": [
+    3,
+    16,
+    42,
+    26
+  ],
+  "later_before": [
+    "0000",
+    "0001",
+    "0010",
+    "0011",
+    "0100",
+    "0101",
+    "0110",
+    "0111",
+    "1000",
+    "1001",
+    "1010",
+    "1011",
+    "1100",
+    "1101",
+    "1110",
+    "1111"
+  ],
+  "later_after": [
+    "0000",
+    "0001",
+    "0010",
+    "0011",
+    "0101",
+    "0110",
+    "0111",
+    "1000",
+    "1001",
+    "1010",
+    "1100",
+    "1101",
+    "1110",
+    "1111"
+  ],
+  "later_forbidden": [
+    "0100",
+    "1011"
+  ],
+  "both_cuts": {
+    "omit_M": {
+      "restored": [
+        "0100",
+        "1011"
+      ],
+      "still_possible_with_Q_reimposed": []
+    },
+    "omit_starting": {
+      "restored": [
+        "0100",
+        "1011"
+      ],
+      "still_possible_with_Q_reimposed": []
+    }
+  },
+  "original_input_counts": {
+    "0100": {
+      "before": 326,
+      "survives": 282,
+      "survives_by_flipping_only_42": 282
+    },
+    "1011": {
+      "before": 326,
+      "survives": 282,
+      "survives_by_flipping_only_42": 282
+    }
+  },
+  "surviving_positive_sign_example": {
+    "complete_original_word_in_order_0_through_26": "111010111010011010100000000",
+    "before_full_state_hex": "0x125a80565d7",
+    "after_full_state_hex": "0x525a80565d7",
+    "values_before": {
+      "3": 0,
+      "4": 1,
+      "7": 1,
+      "12": 0,
+      "16": 1,
+      "23": 0,
+      "26": 0,
+      "35": 0,
+      "42": 0
+    }
+  },
+  "removed_positive_sign_example": {
+    "complete_original_word_in_order_0_through_26": "110000010110011111000100000",
+    "before_full_state_hex": "0x3bb5823e683",
+    "after_full_state_hex": null,
+    "values_before": {
+      "3": 0,
+      "4": 0,
+      "7": 1,
+      "12": 0,
+      "16": 1,
+      "23": 0,
+      "26": 0,
+      "35": 1,
+      "42": 0
+    }
+  },
+  "payment": {
+    "drawn_at_birth_1": [
+      13,
+      23
+    ],
+    "drawn_at_birth_56": [
+      3,
+      23
+    ],
+    "common_at_birth_56": [
+      3,
+      23
+    ],
+    "previously_written_knot": [
+      3,
+      13,
+      23
+    ]
+  }
+}

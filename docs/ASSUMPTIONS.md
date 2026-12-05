@@ -441,6 +441,7 @@ evidence: results and their status come from the records each entry links.
 | [A383](#a383--hold-one-complete-starting-input-fixed-across-the-actual-birth) | Hold one complete starting input fixed across the actual birth | scaffold | Assumed |
 | [A384](#a384--use-100-unselected-two-birth-continuations-of-one-saved-start) | Use 100 unselected two-birth continuations of one saved start | scaffold | Assumed |
 | [A385](#a385--test-indirect-resolution-from-one-chosen-joining-birth-with-an-independently-paid-substitute) | Test indirect resolution from one chosen joining birth with an independently paid substitute | scaffold | Assumed |
+| [A386](#a386--leave-two-grown-distinctions-unobserved-for-three-separate-erasures) | Leave two grown distinctions unobserved for three separate erasures | scaffold | Assumed |
 
 ## Entries
 
@@ -7920,3 +7921,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Registered before any offer for the next birth was scored.
   - 2026-12-05 · The first eligible signed pair passed the independently paid substitute, including every complete real state in all four histories. Other input pairs received the ordinary deletion only under the stopping rule. [Result](../research/INDIRECT-27-20261205-001/decision.md)
+
+### A386 · Leave two grown distinctions unobserved for three separate erasures
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Use the fixed 26-birth history, distinct payable offers on 27 and two original names, and the original names of those three joining births as the visible reading. Leave 27, 30, and every other unwatched name free. In the matched control replace one operand of the last offer by a separately funded private distinction.
+- **Why.** Each erasure must restore the same signed visible word. A fresh-pair comparison tests that the actual final joining requirement made a difference on that word. [Registration](../research/TWO-HIDDEN-LOWER-20261205-001/preregistration.md)
+- **Rests on it.** A starting-knot erasure can change the unwatched original input. Physical birth selection, source names in the control, order, and visible names are fixed by this study. Reading a larger word and being a canonical knot are separate claims.
+- **Challenge.** Keep the same loss and change the paid source, the paid parent, or the visible names. For historical reachability, check that each retained birth still has a payer in the shortened sequence.
+- **History.**
+  - 2026-12-05 · Frozen before any new physical offer was evaluated.

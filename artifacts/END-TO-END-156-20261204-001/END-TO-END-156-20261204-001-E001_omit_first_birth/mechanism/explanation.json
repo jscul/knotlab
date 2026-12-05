@@ -1,0 +1,223 @@
+{
+  "history_sha256": "a40ff425e2c507d37a7b5bfea353cb7c00bc054c8492dadf72de9c8056ccf350",
+  "selection_sha256": "bb1677e51e5432fad510d57c95806804555677e04c63d1e9360eab7f8ef1c09b",
+  "original_names": 27,
+  "active_names": 201,
+  "intact_laws": 479,
+  "remaining_laws": 478,
+  "port_order": [
+    21,
+    30,
+    55,
+    58,
+    75,
+    156,
+    157,
+    172
+  ],
+  "cited_births": {
+    "33": [
+      3,
+      15,
+      33
+    ],
+    "35": [
+      24,
+      28,
+      33
+    ],
+    "50": [
+      10,
+      37,
+      41
+    ],
+    "63": [
+      5,
+      14,
+      36
+    ],
+    "67": [
+      22,
+      41,
+      48
+    ],
+    "89": [
+      19,
+      37,
+      48
+    ],
+    "104": [
+      5,
+      30,
+      55
+    ],
+    "107": [
+      17,
+      48,
+      58
+    ],
+    "160": [
+      24,
+      36,
+      73
+    ],
+    "175": [
+      28,
+      73,
+      90
+    ],
+    "198": [
+      11,
+      55,
+      58
+    ],
+    "234": [
+      11,
+      75,
+      90
+    ],
+    "397": [
+      21,
+      30,
+      157
+    ],
+    "442": [
+      21,
+      157,
+      172
+    ],
+    "446": [
+      75,
+      156,
+      157
+    ]
+  },
+  "rows": [
+    {
+      "original": "0x003e73f",
+      "regained_156": 1,
+      "local_proof": {
+        "both_arms_fix": {
+          "75": 1,
+          "58": 0
+        },
+        "assuming_opposite_58": {
+          "58": 1,
+          "48": 0,
+          "41": 1,
+          "37": 1,
+          "forbidden_at_birth_50": "111"
+        },
+        "intact_implications": {
+          "21": 0,
+          "30": 0,
+          "55": 1,
+          "58": 0,
+          "75": 1,
+          "156": 0,
+          "157": 1
+        },
+        "omit_198_with_regained_156_implications": {
+          "21": 0,
+          "30": 1,
+          "55": 0,
+          "58": 0,
+          "75": 1,
+          "156": 1,
+          "157": 0,
+          "172": 1
+        },
+        "unavoidable_differences": [
+          30,
+          55,
+          156,
+          157
+        ]
+      },
+      "closest_complete_pair": {
+        "intact_446_hex": "0x380201100201274e3c1284c2192598a2e819f1a443803e73f",
+        "without_only_198_hex": "0x380201100101274e3c1284c2192598a2e811f1a447803e73f",
+        "port_words_intact_recovered": [
+          "00101011",
+          "01001101"
+        ],
+        "exact_changed_names": [
+          30,
+          55,
+          156,
+          157
+        ],
+        "minimum_grown_names": 4,
+        "at_most_three": {
+          "Minicard_native": "UNSAT",
+          "Cadical195_sequential_counter": "UNSAT"
+        },
+        "at_most_four": "SAT",
+        "recovered_state_violates_only_birth": 198
+      }
+    },
+    {
+      "original": "0x7fc18c0",
+      "regained_156": 0,
+      "local_proof": {
+        "both_arms_fix": {
+          "75": 0,
+          "58": 1
+        },
+        "assuming_opposite_58": {
+          "58": 0,
+          "48": 1,
+          "41": 0,
+          "37": 0,
+          "forbidden_at_birth_50": "000"
+        },
+        "intact_implications": {
+          "21": 1,
+          "30": 1,
+          "55": 0,
+          "58": 1,
+          "75": 0,
+          "156": 1,
+          "157": 0
+        },
+        "omit_198_with_regained_156_implications": {
+          "21": 1,
+          "30": 0,
+          "55": 1,
+          "58": 1,
+          "75": 0,
+          "156": 0,
+          "157": 1,
+          "172": 0
+        },
+        "unavoidable_differences": [
+          30,
+          55,
+          156,
+          157
+        ]
+      },
+      "closest_complete_pair": {
+        "intact_446_hex": "0x44080004994e5833c884719c4eda2353f2e60e2bbc7fc18c0",
+        "without_only_198_hex": "0x440800049a4e5833c884719c4eda2353f2ee0e2bb87fc18c0",
+        "port_words_intact_recovered": [
+          "11010100",
+          "10110010"
+        ],
+        "exact_changed_names": [
+          30,
+          55,
+          156,
+          157
+        ],
+        "minimum_grown_names": 4,
+        "at_most_three": {
+          "Minicard_native": "UNSAT",
+          "Cadical195_sequential_counter": "UNSAT"
+        },
+        "at_most_four": "SAT",
+        "recovered_state_violates_only_birth": 198
+      }
+    }
+  ]
+}

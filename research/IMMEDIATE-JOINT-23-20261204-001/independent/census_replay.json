@@ -1,0 +1,208 @@
+{
+  "scientific_seal": "1844850f5bc5d19baea3e481e50096bd73b65d08",
+  "design": "a6aa6e533b0baba344e7bd342a3601f6984b77c2",
+  "checked_input_sha256": {
+    "artifacts/IMMEDIATE-JOINT-23-20261204-001/IMMEDIATE-JOINT-23-20261204-001-E001_one_birth/result.json": "40c635d9aeeebbe1d6c18b4953f75b57226be4cae1b15101f42e46de201a6e7e",
+    "artifacts/IMMEDIATE-JOINT-23-20261204-001/IMMEDIATE-JOINT-23-20261204-001-E001_one_birth/offers/roster.json.gz": "212ca18a2b25b4da9500af53b042f22044e829b1f49cb73ede16df82de62d847",
+    "artifacts/IMMEDIATE-JOINT-23-20261204-001/IMMEDIATE-JOINT-23-20261204-001-E001_one_birth/offers/syntax.json": "76e50b5838cd29f2073c69dfe82d7fa89b9063839cd16bb90a7d6d09a9cc23e0",
+    "artifacts/IMMEDIATE-JOINT-23-20261204-001/IMMEDIATE-JOINT-23-20261204-001-E001_one_birth/offers/evaluated_gates.json.gz": "3f80a88ae7427e40e42b1031f1d113bc5843feeb15dceb76b69df8a1cc2235f6",
+    "artifacts/IMMEDIATE-JOINT-23-20261204-001/IMMEDIATE-JOINT-23-20261204-001-E001_one_birth/scored/readings.json.gz": "b8839434c9c1e8f527ca7d727c73650878a5b57ff2f4cd0c46ee71cfa2f2a275",
+    "artifacts/IMMEDIATE-JOINT-23-20261204-001/IMMEDIATE-JOINT-23-20261204-001-E001_one_birth/scored/losses.json.gz": "ad8d65e35f943a3e43c2a7c6ef84b28b732559f7eea52e62efab5ef90c1577ad"
+  },
+  "source": {
+    "source_seal": "8e7b0dc56a014e5ccb82543681983cabec91cb13",
+    "candidate_sha256": "f64ce5cf9f797b5dd715574153d6311f015de08d00aa58a26061879f948b42f6",
+    "birth_23_stage_sha256": "e17b4261618c0bf430769f9fb113d5ab60c84cbd3e6097baf9284e92d08f3b21",
+    "source_accepted_clock": 23,
+    "source_raw_clock": 52,
+    "rng_restore": {
+      "raw_clock": 52,
+      "accepted_clock": 23,
+      "dispositions": {
+        "rejected": 24,
+        "rejected_three_held_laws": 17,
+        "accepted": 23,
+        "accepted_word_scan": 19,
+        "accepted_fresh": 4,
+        "repeat": 5,
+        "rejected_word_scan": 7
+      },
+      "refusal_certificates_checked": 24,
+      "raw_trace_digest": "fbd44fe2da3208bace05b6432a4d268751ead5a8f2a4fc486403abcead1f04db",
+      "last_raw_proposal": [
+        52,
+        23,
+        [
+          5,
+          24
+        ],
+        30,
+        [
+          5,
+          24,
+          30
+        ],
+        "accepted",
+        "word_scan"
+      ],
+      "rng_state_sha256": "3ada6517aa5187a5bf2d355cf3726c94cd3d74774338e964fdad89f424bba6fc"
+    }
+  },
+  "tested_through_rank": 1206,
+  "syntax_funded_triples": 2472,
+  "syntax_funding_aliases": 3083,
+  "syntax_fresh_offers": 112,
+  "higher_offer_gates_and_readings_unopened": 1266,
+  "exact_gate_verification": {
+    "negative_independently_checked_RUP": 897,
+    "negative_independently_checked_RUP_raw_certificates": 1213,
+    "all_required_words_covered_by_concrete_states": 309,
+    "all_required_words_covered_by_concrete_states_raw_certificates": 52290
+  },
+  "aggregate": {
+    "tested_funded_triples": 1206,
+    "tested_funding_aliases": 1484,
+    "gate_refusals": 897,
+    "gate_legal_triples": 309,
+    "gate_legal_funding_aliases": 408,
+    "unary_readings": 927,
+    "binary_readings": 26883,
+    "legal_arms_with_empty_bin": 0,
+    "signed_losses": 245,
+    "losses_binary": 242,
+    "losses_in_previous_incidence_screen": 70,
+    "losses_restored_on_both_signs_birth23": 46,
+    "losses_restored_on_both_signs_lower13": 215,
+    "legal_arms_with_signed_loss": 84,
+    "strict_losses_in_scored_arms": 1,
+    "losses_unary": 3
+  },
+  "loss_outcomes": {
+    "one_cut_release": 169,
+    "two_cut_release_outside_old_joint": 45,
+    "no_cut_release": 30,
+    "strict_two_cut_release": 1
+  },
+  "sole_raw_positive": {
+    "rank": 1206,
+    "offer": [
+      5,
+      22,
+      28
+    ],
+    "reading": [
+      28,
+      24
+    ],
+    "lost": [
+      "01",
+      "10"
+    ],
+    "independent_raw_cut_words": {
+      "axes": [
+        28,
+        24
+      ],
+      "after_birth": 24,
+      "same_actual_later_knot": [
+        5,
+        22,
+        28
+      ],
+      "both_necessary_through_old_pair": true,
+      "bins": [
+        {
+          "anchor_hex": "0xd1f7",
+          "licensed_source_sign": 1,
+          "lost_word": "01",
+          "before_full_state_hex": "0x4101fbd7",
+          "intact_after_exclusion": null,
+          "omit_23": {
+            "restored": true,
+            "all_restorations_require_equal_source_pair": true,
+            "equal_source_pair_restores": true,
+            "same_later_law_retained": [
+              5,
+              22,
+              28
+            ],
+            "raw_release_or_exclusion": {
+              "state_hex": "0x41204ff0"
+            },
+            "J_reimposed_release_or_exclusion": {
+              "unsat": null
+            },
+            "old_equal_pair_release_or_exclusion": {
+              "state_hex": "0x41204ff0"
+            }
+          },
+          "omit_lower_13": {
+            "restored": true,
+            "all_restorations_require_equal_source_pair": true,
+            "equal_source_pair_restores": true,
+            "same_later_law_retained": [
+              5,
+              22,
+              28
+            ],
+            "raw_release_or_exclusion": {
+              "state_hex": "0x7b48e60"
+            },
+            "J_reimposed_release_or_exclusion": {
+              "unsat": null
+            },
+            "old_equal_pair_release_or_exclusion": {
+              "state_hex": "0x7b48e60"
+            }
+          }
+        },
+        {
+          "anchor_hex": "0x7ff2e08",
+          "licensed_source_sign": 0,
+          "lost_word": "10",
+          "before_full_state_hex": "0x3efe0428",
+          "intact_after_exclusion": null,
+          "omit_23": {
+            "restored": true,
+            "all_restorations_require_equal_source_pair": true,
+            "equal_source_pair_restores": true,
+            "same_later_law_retained": [
+              5,
+              22,
+              28
+            ],
+            "raw_release_or_exclusion": {
+              "state_hex": "0x3edeb808"
+            },
+            "J_reimposed_release_or_exclusion": {
+              "unsat": null
+            },
+            "old_equal_pair_release_or_exclusion": {
+              "state_hex": "0x3edeb808"
+            }
+          },
+          "omit_lower_13": {
+            "restored": true,
+            "all_restorations_require_equal_source_pair": true,
+            "equal_source_pair_restores": true,
+            "same_later_law_retained": [
+              5,
+              22,
+              28
+            ],
+            "raw_release_or_exclusion": {
+              "state_hex": "0x505bfa18"
+            },
+            "J_reimposed_release_or_exclusion": {
+              "unsat": null
+            },
+            "old_equal_pair_release_or_exclusion": {
+              "state_hex": "0x505bfa18"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "seconds": 1.7852893059607595
+}

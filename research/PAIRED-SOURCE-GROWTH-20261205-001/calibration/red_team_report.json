@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "experiment_id": "PAIRED-SOURCE-GROWTH-20261205-001-E001_free",
+  "gate": "contract_freeze",
+  "tier": "R0",
+  "reviewer_independence": "separate_implementation_lane",
+  "attack_plan_frozen_before_results": true,
+  "verdict": "PASS",
+  "design_commit": "28a624135df28ececc62a16b935475b630a71b5f",
+  "input_digests": [
+    {"path": "../preregistration.md", "sha256": "a47cf6eb882f62ea47356685f61d4808150640f6cd42129774f4414106e69ea3"},
+    {"path": "../../../experiments/PAIRED-SOURCE-GROWTH-20261205-001/PAIRED-SOURCE-GROWTH-20261205-001-E001_free/contract.json", "sha256": "fd7d388fa0a24c4afdb2402b2c2b06a7135f7246d213be63eb716e11acc5e583"},
+    {"path": "logical.py", "sha256": "253c27d9d00ff67e861647e83e79d17d605543ce4a78c62f579c219166208dbc"},
+    {"path": "logical.json", "sha256": "87019c4cd88913522f91728547ea3732ec6e103b30374a89d0c7c788ff777068"},
+    {"path": "paid_fixture.json", "sha256": "a775e80fb763923f03b3028d499574320f954666ed4ec49a50aff549d295eada"},
+    {"path": "../../DIRECT-DEEP-REUSE-20261205-001/paired_source/receipt.json.gz", "sha256": "d12b9e5edcaec66822181e3726134855194bdd52fbd6a36e32ce1308fd69e8e7"}
+  ],
+  "attacks": [
+    {"id": "source_scope", "category": "scope_and_authority", "status": "pass", "severity": "high",
+     "claim_at_risk": "An earlier hand-selected history or a source discovered with the target already known could enter the fresh count.",
+     "method": "Verify the frozen eight group identities and three separate stopping windows. Bind every calibration input to the preceding closed experiment.",
+     "evidence_paths": ["../preregistration.md", "logical.json"], "required_action": "", "contract_change_required": false},
+    {"id": "source_future", "category": "information_leakage", "status": "pass", "severity": "critical",
+     "claim_at_risk": "The later target could influence M, K or its private replacement.",
+     "method": "Under the frozen design M and all source payments are sealed first. Discover K from a two-word query with M omitted. Pass the checker an actual stream truncated directly at K and require the same choice. A later refusal cannot replace K.",
+     "evidence_paths": ["../preregistration.md", "logical.py", "logical.json"], "required_action": "", "contract_change_required": false},
+    {"id": "archived_sample", "category": "split_integrity", "status": "pass", "severity": "high",
+     "claim_at_risk": "Replaying known births 35 or 99 could contribute to the fresh sample.",
+     "method": "Read only the previous archive via Git, identify the positive and a chronological contrast, and keep inherited donor checks, new seed ranges and all three seals in the fresh design.",
+     "evidence_paths": ["logical.py", "../preregistration.md"], "required_action": "", "contract_change_required": false},
+    {"id": "switch_payments", "category": "comparator_fairness", "status": "pass", "severity": "critical",
+     "claim_at_risk": "A static positive, changed alias or retrofitted private sponsor could stand in for a continuously funded comparison.",
+     "method": "Compare the unpaid literal double deletion at 20 with its previously funded substitute, the six endpoint payers, and the permitted alternative in the D arm before M. The contract fixes both K-skipped reference payers, the actual final payer, and the chronological discipline for J.",
+     "evidence_paths": ["assessment.md", "paid_fixture.json", "../../DIRECT-DEEP-REUSE-20261205-001/paired_source/receipt.json.gz",
+                        "../../DIRECT-DEEP-REUSE-20261205-001/independent_payments/paired_source_decision.md", "../preregistration.md"],
+     "required_action": "", "contract_change_required": false},
+    {"id": "signed_readout", "category": "artifact_and_checker", "status": "pass", "severity": "high",
+     "claim_at_risk": "Direct incidence or one witness in the double omission could pass a misclassified case.",
+     "method": "Use independent CaDiCaL clauses, four physical source settings, separate D and J cuts, both target signs, complete-original blocking and Q reimposition. Compare a fully restored case to an earlier direct case with an open Q but closed target and two J bypasses.",
+     "evidence_paths": ["logical.json", "assessment.md"], "required_action": "", "contract_change_required": false},
+    {"id": "later_reclosure", "category": "causal_alternatives", "status": "pass", "severity": "high",
+     "claim_at_risk": "An additional retained law can reclose Q after the locked K, or Q may stay open while a target never uses its lost word.",
+     "method": "Track signed Q liveness in the joint omission through N. Once both words vanish, the reinstatement is redundant by monotonicity. Birth 35 instead keeps Q globally open in the double omission while its target has no restoration.",
+     "evidence_paths": ["../preregistration.md", "logical.json"], "required_action": "", "contract_change_required": false}
+  ],
+  "required_actions": [],
+  "nonclaims": [
+    "This R0 check assesses the frozen scientific design and the closed historical fixtures. It does not score new trajectories.",
+    "K's detection uses only its source word pair; the decision to test the old history at 99 was retrospective.",
+    "A passing target shows context-specific alternative sufficient source births under the registered comparison, without establishing unique global minimality, prevalence, or unbounded recursion."
+  ]
+}

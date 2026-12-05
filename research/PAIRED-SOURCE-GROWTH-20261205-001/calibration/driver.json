@@ -1,0 +1,162 @@
+{
+  "prior_history_only": true,
+  "physical_adapter": {
+    "reference_rosters": 203,
+    "archive_and_earlier_match_found": true,
+    "checkpoint_births": [
+      18,
+      22,
+      99
+    ],
+    "exact_raw_and_accepted_ledgers": true,
+    "raw_offers_at_stops": [
+      33,
+      40,
+      275
+    ],
+    "seconds": 0.7189136819215491
+  },
+  "target_driver": {
+    "selected": [
+      22
+    ],
+    "checks": [
+      {
+        "birth": 35,
+        "axes": [
+          28,
+          1,
+          6,
+          10
+        ],
+        "knot": [
+          8,
+          20,
+          28
+        ],
+        "holder": 28,
+        "slot": 0,
+        "signs": [
+          "0101",
+          "1010"
+        ],
+        "primary": false,
+        "direct": true,
+        "exact_16_to_14": true,
+        "same_input": false,
+        "all_survive": false,
+        "restoring_cuts": [
+          "omit_J"
+        ],
+        "exclusive": [],
+        "singles_absent": true,
+        "raw_passes": false,
+        "full_raw": false,
+        "paid_passes": true,
+        "actual_at_N": {
+          "keep_M_K": true,
+          "omit_M": true,
+          "omit_D": true,
+          "omit_J": true,
+          "omit_K": true,
+          "omit_M_K": true
+        },
+        "all_six_actual_at_N": true,
+        "all_actual_post_M": true,
+        "double_Q_after": [
+          "0101",
+          "1010"
+        ],
+        "double_Q_both_available": true,
+        "survivors_and_supports": [
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "drawn_pair": [
+          20,
+          28
+        ],
+        "status": "missing_strict_restoration",
+        "failed_paid_arms": []
+      },
+      {
+        "birth": 99,
+        "axes": [
+          0,
+          1,
+          45,
+          10
+        ],
+        "knot": [
+          11,
+          42,
+          45
+        ],
+        "holder": 45,
+        "slot": 2,
+        "signs": [
+          "0111",
+          "1000"
+        ],
+        "primary": true,
+        "direct": true,
+        "exact_16_to_14": true,
+        "same_input": true,
+        "all_survive": true,
+        "restoring_cuts": [
+          "omit_M_K",
+          "omit_D",
+          "omit_J"
+        ],
+        "exclusive": [
+          "omit_M_K",
+          "omit_D",
+          "omit_J"
+        ],
+        "singles_absent": true,
+        "raw_passes": true,
+        "full_raw": true,
+        "paid_passes": true,
+        "actual_at_N": {
+          "keep_M_K": true,
+          "omit_M": true,
+          "omit_D": true,
+          "omit_J": true,
+          "omit_K": true,
+          "omit_M_K": true
+        },
+        "all_six_actual_at_N": true,
+        "all_actual_post_M": true,
+        "double_Q_after": [
+          "0101",
+          "1010"
+        ],
+        "double_Q_both_available": true,
+        "survivors_and_supports": [
+          [
+            34,
+            34
+          ],
+          [
+            34,
+            34
+          ]
+        ],
+        "drawn_pair": [
+          42,
+          45
+        ],
+        "status": "primary",
+        "failed_paid_arms": []
+      }
+    ],
+    "elapsed_seconds": 5.6902203699573874
+  },
+  "budget": "Historic donor and M/K/N regeneration under one second, 81 comparison writes and two full target checks under 10 seconds. Previous full 96-birth census per history generally took seconds to tens of seconds. Allow 3 GiB per case and at most four simultaneous source workers with serial donors and qualified future uses. Budget excludes any ninth group."
+}

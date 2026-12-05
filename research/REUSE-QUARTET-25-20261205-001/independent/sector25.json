@@ -1,0 +1,251 @@
+{
+  "evidence_scope": "Post-stop observation on the one saved winner. No other offer or control measured.",
+  "science_revision": "10642e14d8eee4e10ad0c7b4612c02177c040788",
+  "fixed_offer": [
+    3,
+    24,
+    30
+  ],
+  "retained_names": [
+    3,
+    22,
+    28
+  ],
+  "sector_axes": [
+    25,
+    30
+  ],
+  "sector_direct_queries": 16,
+  "sector_complete_models": {
+    "before_25": {
+      "0": {
+        "00": null,
+        "01": "0x4000d3f7",
+        "10": "0x213d237",
+        "11": null
+      },
+      "1": {
+        "00": null,
+        "01": "0x5de421cf",
+        "10": "0x1fe421cf",
+        "11": null
+      }
+    },
+    "after_25": {
+      "0": {
+        "00": null,
+        "01": "0x4000d3f7",
+        "10": null,
+        "11": null
+      },
+      "1": {
+        "00": null,
+        "01": null,
+        "10": "0x1fc7b00f",
+        "11": null
+      }
+    }
+  },
+  "two_copy_check_at_fixed_all_starting_values": {
+    "0": {
+      "retained_word": "000",
+      "shared_names": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28
+      ],
+      "left_30": 0,
+      "right_30": 1,
+      "separate_before_25_names": [
+        27,
+        29,
+        30
+      ],
+      "same_start_opposing_pair_exists": false,
+      "independent_exclusion": {
+        "method": "direct_unit_propagation",
+        "formula_sha256": "dc4da999404cfd72fc1b19412f1bc6faea9407a49c767438f29286712551150b"
+      }
+    },
+    "1": {
+      "retained_word": "111",
+      "shared_names": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28
+      ],
+      "left_30": 0,
+      "right_30": 1,
+      "separate_before_25_names": [
+        27,
+        29,
+        30
+      ],
+      "same_start_opposing_pair_exists": false,
+      "independent_exclusion": {
+        "method": "direct_unit_propagation",
+        "formula_sha256": "d38b87ec8a9ebd0a9ccf89cb45dc897039b00e0990e11f9b6171e5a97601fd5c"
+      }
+    }
+  },
+  "two_copy_input_survival_with_all_later_values_free": {
+    "0": {
+      "before_25_target_word": "0000",
+      "only_shared_names": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "all_grown_names_free_in_after_25_copy": true,
+      "any_input_supporting_lost_word_survives": false,
+      "pre_25_forcing_axes": [
+        15,
+        24,
+        25
+      ],
+      "pre_25_forcing_states": {
+        "101": "0x21bf227"
+      },
+      "holder_forcing_birth_19": [
+        15,
+        25,
+        30
+      ],
+      "independent_exclusion": {
+        "method": "Lingeling_DRUP_checked_by_unit_propagation",
+        "formula_sha256": "5c303621c2d2e38d558a2f02e022580f761f90e287e0bdddd9b102b96c448dcd",
+        "proof_sha256": "16a31ad190360b3cd9c4328964f2787121bd37a0dfb4ee5a718342c66a959f10",
+        "additions_through_empty": 26,
+        "deletions_through_empty": 0
+      }
+    },
+    "1": {
+      "before_25_target_word": "1111",
+      "only_shared_names": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "all_grown_names_free_in_after_25_copy": true,
+      "any_input_supporting_lost_word_survives": false,
+      "pre_25_forcing_axes": [
+        15,
+        24,
+        25
+      ],
+      "pre_25_forcing_states": {
+        "010": "0x7de40dd8"
+      },
+      "holder_forcing_birth_19": [
+        15,
+        25,
+        30
+      ],
+      "independent_exclusion": {
+        "method": "Lingeling_DRUP_checked_by_unit_propagation",
+        "formula_sha256": "e3f4d45e252a4112beb931a67d1e7632ae2ceb8f43c8d3fa6adce36a53542906",
+        "proof_sha256": "f048e6ef1ea953676f14ffc5eceeddfb8fd6cd772b3ec9976857f75489941b99",
+        "additions_through_empty": 21,
+        "deletions_through_empty": 0
+      }
+    }
+  }
+}

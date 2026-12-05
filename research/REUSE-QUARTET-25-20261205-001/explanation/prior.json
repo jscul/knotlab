@@ -1,0 +1,136 @@
+{
+  "archived_case_sha256": "e88b534d7f3ec237e269cbe3acd06309b269ca9bd6b66df17604349fc38c9ddd",
+  "old_quartet_order": [
+    3,
+    22,
+    28,
+    24
+  ],
+  "old_missing": [
+    "0001",
+    "1110"
+  ],
+  "only_nonextendible_intact_snapshot_sectors": {
+    "0011": {
+      "old_interface_word": "01001",
+      "actual_complete_state": "0x173e4e30"
+    },
+    "1100": {
+      "old_interface_word": "10110",
+      "actual_complete_state": "0x68c1b1cf"
+    }
+  },
+  "three_retained_old_names_universal_requirement": {
+    "3": {
+      "retained_old_names": [
+        22,
+        28,
+        24
+      ],
+      "in_scope_holders": [
+        27,
+        29,
+        30
+      ],
+      "forbidden_words_on_the_retained_names": [
+        "001",
+        "110"
+      ],
+      "overlap_with_intact_states_lost_in_the_inherited_private_ON": [],
+      "all_attached_intact_pre_snapshots_extend": true
+    },
+    "22": {
+      "retained_old_names": [
+        3,
+        28,
+        24
+      ],
+      "in_scope_holders": [
+        27,
+        29,
+        30
+      ],
+      "forbidden_words_on_the_retained_names": [
+        "001",
+        "110"
+      ],
+      "overlap_with_intact_states_lost_in_the_inherited_private_ON": [],
+      "all_attached_intact_pre_snapshots_extend": true
+    },
+    "28": {
+      "retained_old_names": [
+        3,
+        22,
+        24
+      ],
+      "in_scope_holders": [
+        27,
+        29,
+        30
+      ],
+      "forbidden_words_on_the_retained_names": [
+        "001",
+        "110"
+      ],
+      "overlap_with_intact_states_lost_in_the_inherited_private_ON": [
+        "001",
+        "110"
+      ],
+      "all_attached_intact_pre_snapshots_extend": false
+    },
+    "24": {
+      "retained_old_names": [
+        3,
+        22,
+        28
+      ],
+      "in_scope_holders": [
+        27,
+        29,
+        30
+      ],
+      "forbidden_words_on_the_retained_names": [
+        "000",
+        "111"
+      ],
+      "overlap_with_intact_states_lost_in_the_inherited_private_ON": [],
+      "all_attached_intact_pre_snapshots_extend": true
+    }
+  },
+  "separate_paid_switches": {
+    "0001": {
+      "real_omit24": {
+        "five": 0,
+        "24": 1,
+        "signed_private_q": 1,
+        "private_join23_accepts_either_q": true,
+        "raw_law24_would_be_all_equal": true
+      },
+      "real_omit13": {
+        "five": 1,
+        "24": 1,
+        "signed_private_q": 1,
+        "raw_law24_is_mixed": true,
+        "final_private_join23_would_be_all_equal": true
+      }
+    },
+    "1110": {
+      "real_omit24": {
+        "five": 1,
+        "24": 0,
+        "signed_private_q": 0,
+        "private_join23_accepts_either_q": true,
+        "raw_law24_would_be_all_equal": true
+      },
+      "real_omit13": {
+        "five": 0,
+        "24": 0,
+        "signed_private_q": 0,
+        "raw_law24_is_mixed": true,
+        "final_private_join23_would_be_all_equal": true
+      }
+    }
+  },
+  "forced_flip": "The three retained old values of a new lost word agree with at most one old forbidden word F. Where they agree, every surviving intact pre-25 realization of that word has dropped old name j opposite F[j]; every actual restoration attributable solely to the old quartet has j=F[j]. A restoration with the pre-25 sign is a bypass.",
+  "interpretation": "Rejecting an exact omitted-24 post-state by restoring real 24 follows from its literal violation of that law. The projected later loss, paid pre-state extension, both proper erasure tests and absence of any restoration outside the old forbidden sectors carry the evidence."
+}

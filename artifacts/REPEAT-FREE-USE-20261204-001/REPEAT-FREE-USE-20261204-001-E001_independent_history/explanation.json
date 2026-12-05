@@ -1,0 +1,174 @@
+{
+  "actual_paying_pair": [
+    5,
+    24
+  ],
+  "earlier_starting_knots_holding_pair": [
+    [
+      12,
+      [
+        5,
+        12,
+        24
+      ]
+    ]
+  ],
+  "semantics": "Retained names are free coordinates in a fixed-history deletion. The critical start alone does not fund the registered use.",
+  "candidate_sha256": "f64ce5cf9f797b5dd715574153d6311f015de08d00aa58a26061879f948b42f6",
+  "role": "post-stop explanation on the fixed witness",
+  "source_chain": [
+    [
+      3,
+      14,
+      22
+    ],
+    [
+      6,
+      14,
+      25
+    ],
+    [
+      3,
+      25,
+      30
+    ]
+  ],
+  "signed_unique_intermediates": [
+    {
+      "pin_word": "010",
+      "forced_14_25_30": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "pin_word": "101",
+      "forced_14_25_30": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "critical_start_index": 13,
+  "starting_subset_endpoint_tables": {
+    "all": {
+      "before": [
+        [
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        [
+          "000",
+          "001",
+          "010",
+          "011"
+        ]
+      ],
+      "after": [
+        [
+          "100",
+          "101",
+          "110"
+        ],
+        [
+          "001",
+          "010",
+          "011"
+        ]
+      ]
+    },
+    "only_critical": {
+      "before": [
+        [
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        [
+          "000",
+          "001",
+          "010",
+          "011"
+        ]
+      ],
+      "after": [
+        [
+          "100",
+          "101",
+          "110"
+        ],
+        [
+          "001",
+          "010",
+          "011"
+        ]
+      ]
+    },
+    "all_except_critical": {
+      "before": [
+        [
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        [
+          "000",
+          "001",
+          "010",
+          "011"
+        ]
+      ],
+      "after": [
+        [
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        [
+          "000",
+          "001",
+          "010",
+          "011"
+        ]
+      ]
+    },
+    "none": {
+      "before": [
+        [
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        [
+          "000",
+          "001",
+          "010",
+          "011"
+        ]
+      ],
+      "after": [
+        [
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        [
+          "000",
+          "001",
+          "010",
+          "011"
+        ]
+      ]
+    }
+  },
+  "consequence": "All 23 actual grown constraints and the intact source reference held fixed. For any subset of the 32 actual starting constraints, the signed later binding is present exactly when the subset contains the critical starting knot. Every mixed word survives in the full roster; the three-link implication suffices alone. Both equal words return with every other starting knot present, and still occur after further removals."
+}

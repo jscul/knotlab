@@ -7822,4 +7822,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** A positive demonstrates existence within the chosen law. A miss concerns this seeded history and the stated finite reader.
 - **Challenge.** Change the seed or the signed input and pin selection separately. Compare determining births outside the reader and later uses whose partner choices were already partly constrained.
 - **History.**
+  - 2026-12-04 · The first eligible free use released on one actual deletion and on zero private deletions among 32. One start and its weighting were tested. [Controlled outcome](../research/REPEAT-FREE-USE-20261204-001/decision.md)
   - 2026-12-04 · The donor order, growth weighting, source, use, starting-knot deletion and full-state comparison were frozen before opening the new history.

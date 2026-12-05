@@ -46,6 +46,12 @@ def run():
     inputs = [(None, [w for w, _ in case.anchors].index(target), m, ref)
               for _, target, _, m, ref in archived.examples()]
     complete = new.same_states(case, core, h, ledger, inputs)
+    # The match entry point consumes cores before JSON serialization. Exercise
+    # those integer sign keys as well as the archived JSON strings.
+    in_memory = {**core, "standalone_checks": [
+        {**row, "states_by_sign_hex": {int(k): val for k, val in row["states_by_sign_hex"].items()}}
+        for row in core["standalone_checks"]]}
+    assert new.same_states(case, in_memory, h, ledger, inputs) == complete
     assert len(complete) == 6
     for now, old in zip(complete, expected["complete_examples"], strict=True):
         assert now["raw_hex"] == old["full_raw_hex"] and now["reference_hex"] == old["full_reference_hex"]

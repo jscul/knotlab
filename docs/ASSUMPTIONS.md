@@ -445,6 +445,8 @@ evidence: results and their status come from the records each entry links.
 | [A387](#a387--test-later-use-by-restoring-the-exact-missing-source-words) | Test later use by restoring the exact missing source words | scaffold | Assumed |
 | [A388](#a388--select-a-payable-four-name-restriction-before-later-free-growth) | Select a payable four-name restriction before later free growth | scaffold | Assumed |
 | [A389](#a389--supply-a-lost-real-paying-pair-with-two-private-births) | Supply a lost real paying pair with two private births | scaffold | Assumed |
+| [A390](#a390--prepay-the-only-lost-original-pair-at-source-formation-on-fresh-layers) | Prepay the only lost original pair at source formation on fresh layers | scaffold | Assumed |
+| [A391](#a391--require-a-separately-payable-earlier-upper-birth-in-a-reused-source) | Require a separately payable earlier upper birth in a reused source | scaffold | Assumed |
 
 ## Entries
 
@@ -7970,3 +7972,23 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Recorded after the prospective endpoints were known and before opening the separate matched control.
   - 2026-12-05 · The uniquely missing original pair was paid at the source using one fresh name and two legal knots. All 61 suffix births kept the same payer in every arm, and 68/68 complete original inputs per sign survived on the known history. The eight-history prospective verdict is unchanged. [Study](../research/PROSPECTIVE-LOWER-REUSE-20261205-001/decision.md)
+
+### A390 · Prepay the only lost original pair at source formation on fresh layers
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** With eight fixed groups, enroll the first otherwise funded lower-dependent four-name source with exactly one lost real pair of D. Choose the first legal two-birth comparison that restores that pair on one private name before seeing later draws.
+- **Why.** A revised payment recovered all supporting inputs on a known free history. Freezing the revision on a new sample tests its transfer. [Prospective study](../research/PAID-AND-DEEP-REUSE-20261205-001/preregistration.md)
+- **Rests on it.** Fresh lower generator, 179-layer comparison, source ranking and 64/96 windows, 9/10 old-name weighting, single missing pair and later direct all-input criterion.
+- **Challenge.** Compare the original and revised paid histories on the very same physical births, and record every cohort with no eligible source.
+- **History.**
+  - 2026-12-05 · Fixed before either set of evaluation seeds was opened.
+
+### A391 · Require a separately payable earlier upper birth in a reused source
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Independently enroll a four-name source on an old grown operand when removing its introducing birth restores both source words. Replace that single birth by four paid comparison knots using two private names, preserving the old real pairs and every real state.
+- **Why.** The preceding first-eligible sources all formed before any grown name existed. An earlier introducing-birth intervention tests the role of growth in making the source itself. [Prospective study](../research/PAID-AND-DEEP-REUSE-20261205-001/preregistration.md)
+- **Rests on it.** Separate eight-group sample, numerical source and payer-companion order, 64/96 windows and the source, lower and introducing-birth cuts; a later same-input positive may be indirect.
+- **Challenge.** Retain static and paid cuts and check whether the old forbidden words exhaust all routes back to the later target; compare a full match against a surviving subset.
+- **History.**
+  - 2026-12-05 · Fixed before either set of evaluation seeds was opened.

@@ -39,3 +39,38 @@ The source was an independently grown 30-knot lower layer whose intermediate rea
 There were 482 offers over the two reached streams. All seven exact losses on post-99 holders preserved the original inputs. Birth 107 passed the immediate test alone. On the first stream the introducing-birth comparison could no longer pay at 105. The remaining six streams and the rest of the second stream were unopened under the first-witness rule. The 360 additional target readings using holders already present at enrollment yielded six exact losses, including one immediate-only use. The result establishes conditional finite existence under unsteered later growth; the frequency across independently enrolled lower layers remains open. [Summary of the reached sample](../../artifacts/FREE-TWO-GENERATION-20261205-001/FREE-TWO-GENERATION-20261205-001-E001_free/summary.json)
 
 Reproduce from the workspace root with `.venv/bin/python -B research/FREE-TWO-GENERATION-20261205-001/witness.py` for the source, 114 physical prefixes, input sets and birth-107 comparison. The primary scorer and independent implementation replay the two reached streams. Historical calibration recovered the offered positive and the immediate-only, older-only and neither outcomes on prior prefixes. Both advisor models reached their usage limit before the freeze; independent source, chronology and endpoint checks were performed. [Calibration](calibration/assessment.md) · [Independent record](independent/decision.md)
+
+## Final report as sent
+
+2026-12-05 15:29 PST
+
+**Yes. On a second independently grown lower layer, a freely drawn knot needed both a reading made by growth and the earlier knots that sustained it.** We marked the reading at birth 99 before distinctions 58 and 60 existed. Birth 104 introduced 60. Its first later use came at **birth 114**, when growth drew `(17,58,60)` on the pair `(17,60)`. The first continuation ran 96 births. The second reached the witness on its 15th birth, and the search stopped. [Full history](https://github.com/jscul/knotlab/blob/main/research/FREE-TWO-GENERATION-20261205-001/witness.json) · [Independent replay](https://github.com/jscul/knotlab/blob/main/research/FREE-TWO-GENERATION-20261205-001/independent/decision.md)
+
+Just before 114, whenever distinctions 1, 45 and 10 were all zero, earlier knots forced 17 and 58 to zero. **60 could still be zero or one.** The new knot forbade three equal values, so 60 had to be one. Reversing all the values explains the other loss. This removed exactly `0000` and `1111` on `(60,1,45,10)`. All **24 original inputs per word** survived, and in every affected state 60 could flip alone. [Checked mechanism](https://github.com/jscul/knotlab/blob/main/research/FREE-TWO-GENERATION-20261205-001/calibration/winner.md)
+
+| Scope | Verdict | What the deletion showed |
+| --- | --- | --- |
+| Reading made at 99 | Needed | Removing 99 restored each word on 32 original inputs. The matched fresh-pair control agreed. |
+| Older births 18 and 22 | Jointly needed | Removing either alone restored zero. Removing both restored 16 inputs per word. |
+| Starting knot `(1,11,21)` | Individually needed | Removing it restored six inputs per word. |
+| Birth 13, which introduced distinction 28 | Individually needed | Removing it restored two inputs per word. |
+| G18, comparing growth laws | Capability gained | Both generations mattered at a freely drawn birth on a second lower layer. |
+
+The restored inputs were different from the 24 intact inputs. Reimposing just the restriction made at 99 closed every restoration. In the three older deletions, reimposing just the original restriction also closed every restoration. All nine distinct comparison histories accepted the actual later payers. Checking all 30 starting knots individually, seven deletions reopened both words. Only `(1,11,21)` had all its restorations closed by either earlier reading alone. [Signed deletion checks](https://github.com/jscul/knotlab/blob/main/research/FREE-TWO-GENERATION-20261205-001/decision.md)
+
+**Next step:** Research directions. I’d prioritize **#1**. We chose this lower layer because its reading at 99 was already known. Choosing the layer before that reading exists would test whether growth supplies the whole sequence in one history.
+
+| # | Direction | Payoff | Concreteness | First step → stop | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Enroll the lower layer before either reading forms | 3/3 | 2/3 | Mark the first qualifying reading as it appears → one verified transfer or eight starts, counting starts that produce no source | Recommended |
+| 2 | Test whether the reading at 114 can itself be reused | 3/3 | 2/3 | Fix its deletion and fresh-pair controls before new growth → one deeper witness or eight 96-birth continuations | Alternative |
+
+**Corrections:** None. Both advisor models reached their usage limit. The independent checker verified all 482 offers and 616 tested readings.
+
+**Goals:** G18, comparing growth laws, now has a two-generation witness whose final birth was freely drawn.
+
+**Assumptions:** The result is conditional on one previously identified source and the registered 9-in-10 preference for existing distinctions. Its frequency across lower layers remains open.
+
+**Scaffolds:** A401 records the chosen source, four-name reading and matched controls.
+
+**Basket:** #1 is B381. #2 is B382.

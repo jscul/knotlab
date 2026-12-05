@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "ticket": "FIRST-USE-157-20261204-001",
+  "experiment_id": "FIRST-USE-157-20261204-001-E001",
+  "evidence_class": "Finite preregistered first-use test on twelve complete original inputs in a sealed freely grown history. Independently reconstructed. Contextual all-input census and a Boolean explanation for the same selected use.",
+  "design_commit": "b36b762c92dc11b2a06cf4a7f384bc1c90b76045",
+  "evidence_commit": "db6164f3598f2d89abeead3111025f7160fb94ef",
+  "previous_history_commit": "17e9be5d001fd974c0f25c1cc2fbe09a75c11e4d",
+  "previous_source_commit": "8ee42b2f2d32219ae50d925a1b07b5ebd6588b63",
+  "previous_ticket": "SAME-INPUT-397-20261204-001",
+  "source": {
+    "birth": 397,
+    "holder": 157,
+    "originals": 12,
+    "signed_roster_sha256": "5af3bfcea5ade4fb201ebb7aad46564d79b4851afc6b78ba329747d917457423",
+    "earlier_holder_fixed_at_198": 30,
+    "fixed_157_sign": "opposite to the source sign of 30 and original 21"
+  },
+  "chronology": {
+    "first_accepted_use": 442,
+    "offer": [
+      1606,
+      442,
+      [
+        21,
+        157
+      ],
+      172,
+      [
+        21,
+        157,
+        172
+      ],
+      "accepted",
+      "word_scan"
+    ],
+    "intervening_accepted": 44,
+    "previous_sponsor": [
+      {
+        "birth": 397,
+        "knot": [
+          21,
+          30,
+          157
+        ]
+      }
+    ],
+    "prior_offers_involving_157": [
+      [
+        1588,
+        435,
+        [
+          10,
+          75
+        ],
+        157,
+        [
+          10,
+          75,
+          157
+        ],
+        "rejected",
+        "word_scan"
+      ],
+      [
+        1606,
+        442,
+        [
+          21,
+          157
+        ],
+        172,
+        [
+          21,
+          157,
+          172
+        ],
+        "accepted",
+        "word_scan"
+      ]
+    ],
+    "raw_verdicts": {
+      "accepted": 442,
+      "rejected": 1092,
+      "repeat": 72
+    },
+    "refusal_checks": {
+      "rejections_checked": 1092,
+      "previous_word_SAT_checks": 1092,
+      "after_offer_word_UNSAT_checks": 1092
+    },
+    "names_first_appeared": [
+      [
+        21,
+        0
+      ],
+      [
+        157,
+        351
+      ],
+      [
+        172,
+        376
+      ]
+    ]
+  },
+  "primary": {
+    "ports": [
+      157,
+      21,
+      172
+    ],
+    "fresh_names": [],
+    "counts": {
+      "absent_before": 0,
+      "survived": 12,
+      "erased_at_use": 0,
+      "survived_with_loss": 0,
+      "survived_unchanged": 12,
+      "signed_joint_words_before": 24,
+      "signed_joint_words_after": 24,
+      "signed_joint_words_lost": 0,
+      "whole_inputs_with_equal_word_exposed": 0,
+      "partner_21_already_fixed": 12,
+      "partner_21_still_open": 0,
+      "partner_21_newly_fixed_existing": 0,
+      "partner_21_fresh_born_fixed": 0,
+      "partner_172_already_fixed": 0,
+      "partner_172_still_open": 12,
+      "partner_172_newly_fixed_existing": 0,
+      "partner_172_fresh_born_fixed": 0
+    },
+    "signed_157_21_172_before_and_after": {
+      "six_originals_21_zero": [
+        "100",
+        "101"
+      ],
+      "six_originals_21_one": [
+        "010",
+        "011"
+      ]
+    },
+    "unchanged_states_differing_only_at_172": 12,
+    "omit_397": {
+      "status": "inapplicable",
+      "source_originals_with_a_lost_signed_word": 0,
+      "one_bit_restoration_tested": false
+    }
+  },
+  "context": {
+    "total": {
+      "original_and_pair_rows_after": 1512,
+      "original_and_pair_rows_before": 1898,
+      "originals_after": 566,
+      "originals_before": 566,
+      "originals_erased": 0,
+      "originals_losing_a_triple": 386
+    },
+    "all_inputs_first_fixing_157_at_397": {
+      "after": 110,
+      "at_source": 112,
+      "before": 110,
+      "losing_a_triple": 0
+    },
+    "number_of_signs_before_after_and_count": {
+      "157": [
+        [
+          1,
+          1,
+          130
+        ],
+        [
+          2,
+          2,
+          436
+        ]
+      ],
+      "172": [
+        [
+          1,
+          1,
+          56
+        ],
+        [
+          2,
+          2,
+          510
+        ]
+      ]
+    },
+    "binary_identity": {
+      "new_determinations_by_fixed_x": [
+        45,
+        45
+      ],
+      "prior_relations_checked": 512
+    }
+  },
+  "explanation": "On the twelve source originals the prefix requires 21 and 157 to differ. The new knot already holds for either third. More generally, for a fixed original x, if NAE(x,h,y) newly fixes y then the surviving value is opposite x; NAE(x,y,z) is hence satisfied for every z on every surviving such input.",
+  "validation": {
+    "canonical_unconditioned_442": [
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ],
+    "primary_states_and_negatives": {
+      "path": "artifacts/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/replay/states.json.gz",
+      "sha256": "7fc326802ce1fe6ef83523ab67fcc620c9417f276915d19918ae57e1ff571314"
+    },
+    "independent_inputs": 12,
+    "all_source_context_compared": 566,
+    "all_accepted_prefixes": 442
+  },
+  "scaffolds": [
+    "A376",
+    "One independently grown 33-knot layer, one freely offered saved history, all 27 original names",
+    "Twelve inputs and their signs fixed before opening the first accepted later incidence",
+    "No omit-397 intervention triggered because the source words lost no completion."
+  ],
+  "file_sha256": {
+    "artifacts/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/context.json": "bf9929b022dd102324ff2e3b6c750b341bc8e778164b78a11e5b1af2e87a0b77",
+    "artifacts/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/mechanism/first_use.json": "fd8c9fbf750ae064b6cdbe0e4fbce6db2ce96982e6535ef3f348240e717be445",
+    "artifacts/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/mechanism/one_pair.json": "b2238cb95db9d97d1314be999b943cea30d1533c892387fe9fc2c02f375d0af5",
+    "artifacts/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/replay/chronology.json": "3fcbc6d3d5e3335bb628a12042881b8ee22eff4a7d31da4ae7d4d82efcde85d6",
+    "artifacts/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/replay/pilot.json": "394fe7c1138f1a8960cb9dbf01736690d7f54b9a4a2672df996d66a16c9d6fa0",
+    "artifacts/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/replay/primary.json": "294eefe7df10aad8a0f9711bb51da091da1930a71cab5024150aaa70eeff27fc",
+    "artifacts/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/replay/source.json": "ab624929ae9cb4f222bebb31f2bc41a17d6c109a56e0670302fccffb00763b7d",
+    "artifacts/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/replay/states.json.gz": "7fc326802ce1fe6ef83523ab67fcc620c9417f276915d19918ae57e1ff571314",
+    "research/FIRST-USE-157-20261204-001/independent/context_receipt.json": "4ef88f059c246dbfbba7b6fb65baf245385ff3d985d19c76fcaba3fb87a09f44",
+    "research/FIRST-USE-157-20261204-001/independent/issued_receipt.json": "8db501f8a5c28ebc01f08857cf3d7efa8dfff9ceb31442ae0fa34e8f22086918",
+    "research/FIRST-USE-157-20261204-001/independent/receipt.json": "d1d0b1f3fdbf4aac0b21675bafd503288a37a8991a44a029b0e9f0f27a09176a"
+  },
+  "source_sha256": {
+    "experiments/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/context.py": "5af209e2c67cc922247c419cd02a3e14c699435694f48bc1622d0430d5a24da8",
+    "experiments/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/contract.json": "5351124c94983d25c336d3648b6a38e2afbc1fe7b2e465365fe4ec841a9bd73f",
+    "experiments/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/mechanism/first_use.py": "a3a27cc3a93e343eae9ef1860c0dd09a2e2da9d3bd0e17c60203f7fe895ea2ed",
+    "experiments/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/mechanism/one_pair.py": "3a653a49c181ac64058046b5e5d2080a1f47ad38ed3d5961f692276ba29a503f",
+    "experiments/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/replay/first_use.py": "68b990a0f43239aaa2f5752a27437e57d43600c83be99876ef20641565e81194",
+    "experiments/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/replay/omit_397.py": "99b7c1db327f673222c9fd75daf94b8075e3ffc0b98579a7605988975f0d38fe",
+    "experiments/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/replay/prefix.py": "cffaa986e65738d11d0f661a57c9862c1386275c2d6538c24e5e5ef0497322d8",
+    "experiments/FIRST-USE-157-20261204-001/FIRST-USE-157-20261204-001-E001_first_later_use/replay/source.py": "84bffc1e3d0da86e24d0613db930caf51ff52a0ad31abde0d2ab733874ef8229",
+    "research/FIRST-USE-157-20261204-001/independent/audit.py": "b7c9c31a5f3ed4696b931294ef9d432083ba29a1b72ec81a03f7cdf5028d5498",
+    "research/FIRST-USE-157-20261204-001/independent/check_artifacts.py": "0bffb7a2baa567e52d969ced2fa40fd76860a7f1fddad6d0ebbb24b2967d18eb",
+    "research/FIRST-USE-157-20261204-001/independent/context.py": "220adb81229663c461dbe8294dc64c1097fce3d9230a959b11317e3148273e46",
+    "research/FIRST-USE-157-20261204-001/preregistration.md": "8d6b9f581c733d2daa7d9580fab86164a60642ad1410b79bd22826e5242577ca"
+  }
+}

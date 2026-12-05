@@ -1,0 +1,107 @@
+{
+  "quartet": [
+    3,
+    22,
+    28,
+    24
+  ],
+  "primary_sha256": "64ff7f04ac4a5e4098a9602d1e9b800d6e51461fce6e3e73486f0f5f64ce07eb",
+  "source": "Finite projection of the issued tables, with erasure by forgetting. The phases and omissions label separate measurements.",
+  "relations": [
+    {
+      "excluded": [],
+      "cnf": "x3 ~x3",
+      "canonical": {
+        "allowed": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "binding": false,
+        "coexistence": true,
+        "contact": "x24",
+        "erasure": "forgetting",
+        "invisible_in_parts": true,
+        "is_knot": false,
+        "loops": [
+          "x3",
+          "x22",
+          "x28"
+        ],
+        "loss_on_erasure": true,
+        "minimum_width": 0,
+        "notes": [
+          "the relation allows every joint state, so nothing binds"
+        ],
+        "pairwise_definable": true,
+        "variables": [
+          "x3",
+          "x22",
+          "x28",
+          "x24"
+        ]
+      },
+      "measured_tables": 322
+    },
+    {
+      "excluded": [
+        "0001",
+        "1110"
+      ],
+      "cnf": "x3 x22 x28 ~x24;~x3 ~x22 ~x28 x24",
+      "canonical": {
+        "allowed": [
+          "0000",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1111"
+        ],
+        "binding": true,
+        "coexistence": true,
+        "contact": "x24",
+        "erasure": "forgetting",
+        "invisible_in_parts": true,
+        "is_knot": true,
+        "loops": [
+          "x3",
+          "x22",
+          "x28"
+        ],
+        "loss_on_erasure": true,
+        "minimum_width": 4,
+        "notes": [],
+        "pairwise_definable": false,
+        "variables": [
+          "x3",
+          "x22",
+          "x28",
+          "x24"
+        ]
+      },
+      "measured_tables": 28
+    }
+  ]
+}

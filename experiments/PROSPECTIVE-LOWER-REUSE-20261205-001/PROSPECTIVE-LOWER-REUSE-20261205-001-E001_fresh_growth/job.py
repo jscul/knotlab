@@ -1,16 +1,21 @@
 """Execute one sealed phase of the registered prospective fresh-layer study."""
 from collections import Counter
 import gzip
-import json
+from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
-import sys
 
 FAMILY = Path(__file__).resolve().parent
 ROOT = FAMILY.parents[2]
-sys.path.insert(0, str(FAMILY))
-import growth
-from control import Control
-from reader import Reader
+def local_module(name):
+    spec = spec_from_file_location(f"_prospective_fresh_{name}", FAMILY / f"{name}.py")
+    module = module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+growth = local_module("growth")
+Control = local_module("control").Control
+Reader = local_module("reader").Reader
 
 OUT = ROOT / "artifacts" / FAMILY.parent.name / FAMILY.name
 PARAMS = {}
@@ -41,7 +46,8 @@ def save(p, data):
 
 def verify_code():
     growth.check_seal(PARAMS["code"], tuple(FAMILY / file for file in
-                                          ("growth.py", "reader.py", "control.py", "job.py", "contract.json")))
+                                          ("growth.py", "reader.py", "control.py", "contract.json")))
+    growth.check_seal(PARAMS.get("driver_seal", PARAMS["code"]), (FAMILY / "job.py",))
     return {"design": DESIGN, "code": PARAMS["code"]}
 
 

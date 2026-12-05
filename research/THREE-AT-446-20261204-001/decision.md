@@ -46,7 +46,7 @@ Direction 2 tests the reach of G18 beyond this single archived history. Its boun
 
 **Corrections:** None. The earlier complete fresh-pair match was established for single omissions. The simultaneous thirty-knot omission has a different result.
 
-**Goals:** G18 Comparing growth laws now has an exact minimum for both a grown reading and its later free use. B350 is answered.
+**Goals:** G18 Comparing growth laws now has an exact minimum for both a grown reading and its later free use. B350 is answered. B351 records the fresh-sponsor test.
 
 **Assumptions:** A375 and A376 specify the reading, the complementary original anchors and the existing comparison. The intervention retains every grown law while changing the starting layer. The advisor and its fallback reached their account limit. Independent replay checked both endpoints and the control.
 

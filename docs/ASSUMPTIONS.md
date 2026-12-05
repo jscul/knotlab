@@ -440,6 +440,7 @@ evidence: results and their status come from the records each entry links.
 | [A382](#a382--recognize-reuse-by-a-controlled-four-name-loss-at-the-next-free-offer) | Recognize reuse by a controlled four-name loss at the next free offer | scaffold | Assumed |
 | [A383](#a383--hold-one-complete-starting-input-fixed-across-the-actual-birth) | Hold one complete starting input fixed across the actual birth | scaffold | Assumed |
 | [A384](#a384--use-100-unselected-two-birth-continuations-of-one-saved-start) | Use 100 unselected two-birth continuations of one saved start | scaffold | Assumed |
+| [A385](#a385--test-indirect-resolution-from-one-chosen-joining-birth-with-an-independently-paid-substitute) | Test indirect resolution from one chosen joining birth with an independently paid substitute | scaffold | Assumed |
 
 ## Entries
 
@@ -7908,3 +7909,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Registered before the new offers or sampling were scored.
   - 2026-12-05 · All 100 fixed seeds completed both births. All first readings remained fully open. The only changed final table excluded four words because (3,22,28) was written directly. [Study record](../research/UNSELECTED-TWO-BIRTHS-20261205-001/decision.md)
+
+### A385 · Test indirect resolution from one chosen joining birth with an independently paid substitute
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Use the fixed 25-birth stage ending in (5,27,30) and the 302 original inputs where 27 and 30 are both still open. Enumerate 200 eligible old-name offers using 30 and omitting 27 in numeric order. Compare deletion of the real joining knot with a substitute funded by two fresh distinctions on separate old anchors.
+- **Why.** A choice of 27 lost on a surviving complete input can be attributed to the earlier joining knot and checked in a physically payable comparison. [Registration](../research/INDIRECT-27-20261205-001/preregistration.md)
+- **Rests on it.** The substituted requirement matches the original only on the selected input pair. The parent, menu, input filter, ordering and substitute were specified.
+- **Challenge.** Repeat from an independently selected joining birth or independently vary the control source. An unselected weighting is needed to estimate a frequency.
+- **History.**
+  - 2026-12-05 · Registered before any offer for the next birth was scored.

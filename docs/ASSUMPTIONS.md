@@ -7736,3 +7736,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare another independently selected history or choose a complete original pair before observing its joint changes. Preserve the same distinction between resolution and disappearance.
 - **History.**
   - 2026-12-04 · Following the owner's selection, the starting stage, random stream, four signed reads and 600-birth stopping rule were frozen before the first new raw draw.
+  - 2026-12-04 · The first resolution came at unmodified birth 2035, the 559th additional birth. Each target survived and 126 became fixed to opposite values. All 560 input words feasible just beforehand survived, and 122 still allowed 126 to change alone. [Completed study](../research/FREE-FIX-JOINT-126-20261204-001/decision.md).

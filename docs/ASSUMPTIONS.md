@@ -8042,6 +8042,7 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Keep the full record of missing repeats, further re-exclusions, single and joint restorations, lower and introducing controls, lost payers and near misses under the fixed choices. Compare direct and indirect cases.
 - **History.**
   - 2026-12-05 · Fixed before new histories were opened. [Prospective study](../research/PAIRED-SOURCE-GROWTH-20261205-001/preregistration.md)
+  - 2026-12-05 · All eight histories formed a source. Four repeated it within 64 births. In 384 subsequent births each repeated pair had one later direct use depending exclusively on its joint removal. One passed all signed logical and input gates. The lower-deletion comparison had stopped at birth 41. Only ten post-repeat births lay in the full signed and paid observation window. [Study](../research/PAIRED-SOURCE-GROWTH-20261205-001/decision.md)
 
 ### A396 · Replay the earlier missing-pair payment at the prospective direct use
 **Assumed** · 2026-12-05 · scaffold
@@ -8052,3 +8053,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Stop at refusal of the previously fixed source template, at the first failing write of a branch, or at the observed direct use. Verify real and private states independently.
 - **History.**
   - 2026-12-05 · Fixed before running the alternative on this source. [Payment sensitivity](../research/PAIRED-SOURCE-GROWTH-20261205-001/source_payment/plan.md)
+  - 2026-12-05 · The earlier payment algorithm declined the source before any companion trial. It requires exactly one missing pair. Removing (2,9,22) at the first source removed both (2,22) and (9,22). The physical history drew only (9,22) through birth 51. [Study](../research/PAIRED-SOURCE-GROWTH-20261205-001/decision.md)

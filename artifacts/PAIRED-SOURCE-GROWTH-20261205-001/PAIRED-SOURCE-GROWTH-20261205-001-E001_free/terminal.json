@@ -1,0 +1,564 @@
+{
+  "schema_version": 1,
+  "ticket": "PAIRED-SOURCE-GROWTH-20261205-001",
+  "experiment_id": "PAIRED-SOURCE-GROWTH-20261205-001-E001",
+  "preregistration": "28a624135df28ececc62a16b935475b630a71b5f",
+  "implementation": "8b592a07d54615ba085e8ff3536ecbdb5beb626b",
+  "donors": "89ea3155a063b30952846670e4765a7aa3dd2ad2",
+  "first_source_seal": "beb10acf04e50b442364660be9ece2a5e0d7a828",
+  "second_source_seal": "581a98ef4b4ea8eab826f8fdfe0fd73ef6487d7b",
+  "scientific_seal": "55734fa180593362cf7ee8ef0c31ce4f3a72f5ad",
+  "retrospective_design": "d49d1b40de5c57752e5c99976cf9e9418b9b874c",
+  "independent_replay": "b0532cfeeceda5b346c14f76332eba23f3329cbe",
+  "stop": "Eight dispositions. All eight enrolled first sources, four exhausted 64 further accepted births without a repeat, and the four K-selected windows exhausted all 96 accepted later births. The distinct sensitivity stopped at the first source without a supplement.",
+  "evidence_class": "Prospective finite exploratory sample plus independent complete physical, signed, cohort and payment replays. Separately specified retrospective payment sensitivity and finite conditional reading of the operands.",
+  "primary": {
+    "opened": [
+      {
+        "group": 1,
+        "M": 22,
+        "K": 30,
+        "end": 126,
+        "births": 96,
+        "draws": 534,
+        "coverage": {
+          "readings": 8616,
+          "direct_readings": 392
+        },
+        "first_failure": {
+          "omit_D": {
+            "birth": 41,
+            "status": "reference_payer_unavailable"
+          },
+          "omit_J": {
+            "birth": 69,
+            "status": "whole_stage_gate_failed"
+          },
+          "omit_M_K": {
+            "birth": 94,
+            "status": "reference_payer_unavailable"
+          }
+        },
+        "first_double_reclosure": {
+          "birth": 75,
+          "knot": [
+            32,
+            39,
+            45
+          ],
+          "before": [
+            "0000",
+            "1111"
+          ],
+          "after": []
+        }
+      },
+      {
+        "group": 2,
+        "M": 14,
+        "K": 40,
+        "end": 136,
+        "births": 96,
+        "draws": 444,
+        "coverage": {
+          "readings": 10412,
+          "direct_readings": 416
+        },
+        "first_failure": {
+          "omit_D": {
+            "birth": 25,
+            "status": "reference_payer_unavailable"
+          },
+          "omit_J": {
+            "birth": 62,
+            "status": "whole_stage_gate_failed"
+          }
+        },
+        "first_double_reclosure": {
+          "birth": 68,
+          "knot": [
+            16,
+            25,
+            39
+          ],
+          "before": [
+            "0111",
+            "1000"
+          ],
+          "after": []
+        }
+      },
+      {
+        "group": 4,
+        "M": 3,
+        "K": 35,
+        "end": 131,
+        "births": 96,
+        "draws": 462,
+        "coverage": {
+          "readings": 9112,
+          "direct_readings": 432
+        },
+        "first_failure": {
+          "omit_M": {
+            "birth": 7,
+            "status": "reference_payer_unavailable"
+          },
+          "omit_J": {
+            "birth": 20,
+            "status": "specified_pair_unavailable"
+          },
+          "omit_M_K": {
+            "birth": 7,
+            "status": "reference_payer_unavailable"
+          },
+          "omit_D": {
+            "birth": 57,
+            "status": "reference_payer_unavailable"
+          }
+        },
+        "first_double_reclosure": null
+      },
+      {
+        "group": 7,
+        "M": 11,
+        "K": 38,
+        "end": 134,
+        "births": 96,
+        "draws": 308,
+        "coverage": {
+          "readings": 10772,
+          "direct_readings": 528
+        },
+        "first_failure": {
+          "omit_M": {
+            "birth": 23,
+            "status": "reference_payer_unavailable"
+          },
+          "omit_J": {
+            "birth": 33,
+            "status": "specified_pair_unavailable"
+          },
+          "omit_M_K": {
+            "birth": 23,
+            "status": "reference_payer_unavailable"
+          }
+        },
+        "first_double_reclosure": {
+          "birth": 77,
+          "knot": [
+            8,
+            30,
+            44
+          ],
+          "before": [
+            "0110",
+            "1001"
+          ],
+          "after": []
+        }
+      }
+    ],
+    "unopened_selected": [],
+    "later_births": 384,
+    "later_draws": 1748,
+    "readings": 38912,
+    "direct_readings": 1768,
+    "all_losses": {
+      "readings": 80,
+      "births": 41,
+      "histories": [
+        1,
+        2,
+        4,
+        7
+      ]
+    },
+    "counts": {
+      "direct": {
+        "losses": {
+          "readings": 41,
+          "births": 35,
+          "histories": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "shape_and_survival": {
+          "readings": 33,
+          "births": 28,
+          "histories": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "double_Q_alive": {
+          "readings": 19,
+          "births": 18,
+          "histories": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "single_erasures_ineffective": {
+          "readings": 24,
+          "births": 21,
+          "histories": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "joint_restores": {
+          "readings": 21,
+          "births": 19,
+          "histories": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "joint_exclusive": {
+          "readings": 4,
+          "births": 4,
+          "histories": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "both_sources_necessary_to_restore_exclusively": {
+          "readings": 4,
+          "births": 4,
+          "histories": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "complete_logical_cuts": {
+          "readings": 2,
+          "births": 2,
+          "histories": [
+            1,
+            7
+          ]
+        },
+        "strict_with_surviving_inputs": {
+          "readings": 2,
+          "births": 2,
+          "histories": [
+            1,
+            7
+          ]
+        },
+        "full_raw": {
+          "readings": 1,
+          "births": 1,
+          "histories": [
+            1
+          ]
+        },
+        "primary": {
+          "readings": 0,
+          "births": 0,
+          "histories": []
+        },
+        "exclusive_omit_M_K": {
+          "readings": 4,
+          "births": 4,
+          "histories": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "exclusive_omit_D": {
+          "readings": 9,
+          "births": 8,
+          "histories": [
+            1,
+            7
+          ]
+        },
+        "exclusive_omit_J": {
+          "readings": 4,
+          "births": 4,
+          "histories": [
+            1,
+            7
+          ]
+        },
+        "exclusive_omit_M_K+omit_D": {
+          "readings": 2,
+          "births": 2,
+          "histories": [
+            1,
+            7
+          ]
+        },
+        "exclusive_omit_M_K+omit_J": {
+          "readings": 2,
+          "births": 2,
+          "histories": [
+            1,
+            7
+          ]
+        },
+        "exclusive_omit_D+omit_J": {
+          "readings": 4,
+          "births": 4,
+          "histories": [
+            1,
+            7
+          ]
+        },
+        "exclusive_omit_M_K+omit_D+omit_J": {
+          "readings": 2,
+          "births": 2,
+          "histories": [
+            1,
+            7
+          ]
+        }
+      },
+      "indirect": {
+        "losses": {
+          "readings": 39,
+          "births": 12,
+          "histories": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "shape_and_survival": {
+          "readings": 6,
+          "births": 3,
+          "histories": [
+            1,
+            2
+          ]
+        },
+        "double_Q_alive": {
+          "readings": 6,
+          "births": 4,
+          "histories": [
+            2,
+            4
+          ]
+        },
+        "single_erasures_ineffective": {
+          "readings": 16,
+          "births": 9,
+          "histories": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "joint_restores": {
+          "readings": 23,
+          "births": 6,
+          "histories": [
+            2,
+            4,
+            7
+          ]
+        },
+        "joint_exclusive": {
+          "readings": 0,
+          "births": 0,
+          "histories": []
+        },
+        "both_sources_necessary_to_restore_exclusively": {
+          "readings": 0,
+          "births": 0,
+          "histories": []
+        },
+        "complete_logical_cuts": {
+          "readings": 0,
+          "births": 0,
+          "histories": []
+        },
+        "strict_with_surviving_inputs": {
+          "readings": 0,
+          "births": 0,
+          "histories": []
+        },
+        "full_raw": {
+          "readings": 0,
+          "births": 0,
+          "histories": []
+        },
+        "primary": {
+          "readings": 0,
+          "births": 0,
+          "histories": []
+        },
+        "exclusive_omit_M_K": {
+          "readings": 0,
+          "births": 0,
+          "histories": []
+        },
+        "exclusive_omit_D": {
+          "readings": 0,
+          "births": 0,
+          "histories": []
+        },
+        "exclusive_omit_J": {
+          "readings": 6,
+          "births": 1,
+          "histories": [
+            7
+          ]
+        },
+        "exclusive_omit_M_K+omit_D": {
+          "readings": 0,
+          "births": 0,
+          "histories": []
+        },
+        "exclusive_omit_M_K+omit_J": {
+          "readings": 0,
+          "births": 0,
+          "histories": []
+        },
+        "exclusive_omit_D+omit_J": {
+          "readings": 0,
+          "births": 0,
+          "histories": []
+        },
+        "exclusive_omit_M_K+omit_D+omit_J": {
+          "readings": 0,
+          "births": 0,
+          "histories": []
+        }
+      }
+    },
+    "decision": null
+  },
+  "M": [
+    32,
+    22,
+    14,
+    22,
+    3,
+    31,
+    11,
+    11
+  ],
+  "K": [
+    null,
+    30,
+    40,
+    null,
+    35,
+    null,
+    null,
+    38
+  ],
+  "other_observations": {
+    "canonical_relations": 88,
+    "actual_shared_and_all_source_conditions_at_N": 10,
+    "exclusive_paired_source_direct_uses": [
+      {
+        "group": 1,
+        "birth": 51
+      },
+      {
+        "group": 2,
+        "birth": 50
+      },
+      {
+        "group": 4,
+        "birth": 62
+      },
+      {
+        "group": 7,
+        "birth": 74
+      }
+    ],
+    "four_source_controls_paid_at_target_groups": [
+      1,
+      2
+    ],
+    "whole_raw_case": {
+      "group": 1,
+      "M": 22,
+      "K": 30,
+      "N": 51,
+      "holder": 32,
+      "all_inputs_per_sign": 14,
+      "restoring_inputs_per_sign": 20,
+      "first_D_payment_refusal": 41,
+      "drawn_lower_pair": [
+        9,
+        22
+      ],
+      "only_donor": [
+        2,
+        9,
+        22
+      ],
+      "lower_pairs_missing_at_M": [
+        [
+          2,
+          22
+        ],
+        [
+          9,
+          22
+        ]
+      ],
+      "paid_arms_reaching_N": 5
+    },
+    "sensitivity_at_source": "requires_exactly_one_missing_D_pair"
+  },
+  "assumptions": [
+    "A395",
+    "A396"
+  ],
+  "closed": "B374",
+  "new_separate_studies": [
+    "B375",
+    "B376"
+  ],
+  "sha256": {
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/preregistration.md": "a47cf6eb882f62ea47356685f61d4808150640f6cd42129774f4414106e69ea3",
+    "experiments/PAIRED-SOURCE-GROWTH-20261205-001/PAIRED-SOURCE-GROWTH-20261205-001-E001_free/contract.json": "fd7d388fa0a24c4afdb2402b2c2b06a7135f7246d213be63eb716e11acc5e583",
+    "artifacts/PAIRED-SOURCE-GROWTH-20261205-001/PAIRED-SOURCE-GROWTH-20261205-001-E001_free/result.json": "dc67e93df60bc0ab0ff721d5eb98aec1e42b9953999c9c9116ff1a5f47f26c3b",
+    "artifacts/PAIRED-SOURCE-GROWTH-20261205-001/PAIRED-SOURCE-GROWTH-20261205-001-E001_free/donor-summary.json": "8f65020abf47e12535dbbc278d6af77007b5a2ef65ee0dff1e1fb1488dfe9295",
+    "artifacts/PAIRED-SOURCE-GROWTH-20261205-001/PAIRED-SOURCE-GROWTH-20261205-001-E001_free/enrollment-summary.json": "7480378eec74bf51bc6e2d5352d929feb7e26eb07357d771705b5966f6d25414",
+    "artifacts/PAIRED-SOURCE-GROWTH-20261205-001/PAIRED-SOURCE-GROWTH-20261205-001-E001_free/repeat-summary.json": "c1f3f62760a2dde3253d4d960461c2a6d4ae7cd57a3a1e2cca627f721d0414a1",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/calibration/red_team_report.json": "09fce55ab087b81a42a8d0a767277c52c109796fd24c69b54c35155b9869599a",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/native_readings.json": "da0e32d9be15d5944c800ce739f4fe1635187499fa494f7ecc0a8cb7655dee7e",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/independent/aggregate_checked.json": "2ea5945b150ffc0097225f728d738ec970701c4ed8f9c793a548aeba1bfdd3fe",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/independent/later_checked.json": "3e19b77e4d3948ddc92bfda1d8d69249188365f954473e69b30aa4b44e328cdb",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/independent/sources_checked.json": "6117f2b3021ae4c228712ef15e15611a01bd4a56174711aa66190849d129b960",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/independent/repeats_checked.json": "38e929d4c5061a22c6a4c52a629ff5897b3260ed2f32a619ee513943353e857f",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/payment_audit/repeats_replay.json.gz": "038e1d4ed63088e153b97156d4def795201b5082202bdf3e7c2f6aa731266be0",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/payment_audit/sources_replay.json.gz": "327c9083d1fe6fec6dbebe7223c1f21123a7b01b7ed583735a6ac1ac2094237d",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/payment_audit/later_replay.json.gz": "6b0fea3ce513f61588b1869b205fe65ba269dfc28397406c43e2b17c38caafbd",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/payment_audit/birth51_originals.json.gz": "034840252df630cf8f4929c6f6557af7d4d72f2b78730e52341d3292ea5f3656",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/availability/counts.json": "3ebd707740412d95ea7c58b762e8c122099c366d7b5bafd7edf2a0a7b96edd4e",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/availability/payments.json.gz": "d89822e06673c9c57be581ea36071970fb4b868e80c634fbce00526cc8360e57",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/availability/physical.json.gz": "2176cbb9cdb2d4eb9f59fa231867b7b0fdaa09ff7781851c91df0ed33d3556e3",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/source_payment/plan.md": "e9af3723d38225d5c720ce67470e39032dfdbde504931e600db09ecd3f2c1e28",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/source_payment/receipt.json.gz": "e002823d63d227c164715826ce274527d069f1931db12ff83113a37babed1547",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/payment_audit/revised_source_only.json.gz": "fe126f4021e18283587d7b29b9e58f7a05fb62c789d16af1a8f412657407c3f5",
+    "research/PAIRED-SOURCE-GROWTH-20261205-001/birth51.json": "170b0afab42d8facbbfd35219ba5aba3e45bcd3914369145fee28cc9289863e9"
+  }
+}

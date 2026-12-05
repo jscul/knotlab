@@ -7871,3 +7871,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Test additional shared names or a different lawful private construction. Any new agreement is a supplied control, and needs its own legal-prefix and state checks.
 - **History.**
   - 2026-12-05 · Registered both menus and their separate stops before either comparison was scored.
+  - 2026-12-05 · Swapping the holder reproduced both four-name switches and excluded an intact state. No single additional shared name worked with the grown holder. Sharing 25 recovered only the intact comparison and lost lower-omission states even before the final join. [The two quartet controls](../research/REPAIR-QUARTET-24-20261205-001/decision.md)

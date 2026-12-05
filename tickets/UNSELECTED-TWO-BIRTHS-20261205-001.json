@@ -1,0 +1,32 @@
+{
+  "acceptance_gate": "Freeze all 100 seeds, weighting, observation times, targets, interventions, and full denominator before the first draw.",
+  "completion_gate": "Generate and independently replay every two-birth history, including draws that never form the required first quartet.",
+  "dependencies": [
+    "REUSE-QUARTET-25-20261205-001",
+    "REPEAT-FREE-USE-20261204-001"
+  ],
+  "dependency_text": "Exact growth sampler, original stage through birth 23, earlier quartet and its two registered cuts and independent paid controls.",
+  "fields": {
+    "groups": [
+      "postulates"
+    ],
+    "program": "topology",
+    "takes": [
+      "REUSE-QUARTET-25-20261205-001#2"
+    ]
+  },
+  "id": "UNSELECTED-TWO-BIRTHS-20261205-001",
+  "kind": "ticket",
+  "legacy": {},
+  "objective": "At the saved independently grown stage after 23 upper births, draw two accepted unsteered births at each of 100 distinct prespecified seeds and count how many form and use the specified quartet under the established controls.",
+  "ownership": {
+    "root": true,
+    "scope_id": "UNSELECTED-TWO-BIRTHS-20261205-001"
+  },
+  "parent": null,
+  "schema_version": 1,
+  "status": "Planned",
+  "status_class": "planned",
+  "stop_rule": "Exactly two accepted births in each of the 100 frozen histories. Complete all 100 regardless of discoveries.",
+  "title": "Can two unselected births form and use the same four-name knot?"
+}

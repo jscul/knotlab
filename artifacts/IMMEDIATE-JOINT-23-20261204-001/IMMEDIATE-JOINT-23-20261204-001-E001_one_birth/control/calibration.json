@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "study_cases_read": 0,
+  "historical": {
+    "file": "artifacts/REUSE-JOINT-23-20261204-001/REUSE-JOINT-23-20261204-001-E001_later_free_use/control/calibration.json",
+    "sha256": "5c92991318afd638c116285f55f611035c11a08394ff3ffa7e68798cf3ad32eb",
+    "exact_match": true,
+    "historical_placements": [
+      "chronological",
+      "fixed_endpoint"
+    ],
+    "historical_paid_endpoints_per_placement": [
+      2,
+      2
+    ],
+    "predecessor_synthetic_checks": 8
+  },
+  "only_second_payer": {
+    "actual": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        4
+      ]
+    ],
+    "supplied": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ]
+    ],
+    "law": [
+      0,
+      1,
+      2
+    ],
+    "aliases": [
+      {
+        "held_pair": [
+          0,
+          1
+        ],
+        "third": 2,
+        "donor_knots": [
+          [
+            0,
+            1,
+            3
+          ]
+        ]
+      },
+      {
+        "held_pair": [
+          0,
+          2
+        ],
+        "third": 1,
+        "donor_knots": [
+          [
+            0,
+            2,
+            4
+          ]
+        ]
+      }
+    ],
+    "funding": [
+      {
+        "birth": 24,
+        "raw_draw": null,
+        "raw_law": [
+          0,
+          1,
+          2
+        ],
+        "raw_held_pair": [
+          0,
+          1
+        ],
+        "raw_third": 2,
+        "law": [
+          0,
+          1,
+          2
+        ],
+        "held_pair": [
+          0,
+          1
+        ],
+        "third": 2,
+        "fresh": [],
+        "recorded_pair_witness": null,
+        "all_held_pairs": [
+          [
+            0,
+            2
+          ]
+        ],
+        "funded": false,
+        "reason": "the recorded offered pair is no longer held"
+      },
+      {
+        "birth": 24,
+        "raw_draw": null,
+        "raw_law": [
+          0,
+          1,
+          2
+        ],
+        "raw_held_pair": [
+          0,
+          2
+        ],
+        "raw_third": 1,
+        "law": [
+          0,
+          1,
+          2
+        ],
+        "held_pair": [
+          0,
+          2
+        ],
+        "third": 1,
+        "fresh": [],
+        "recorded_pair_witness": [
+          0,
+          2,
+          4
+        ],
+        "all_held_pairs": [
+          [
+            0,
+            2
+          ]
+        ],
+        "funded": true,
+        "reason": null
+      }
+    ],
+    "second_payer_selection": {
+      "qualified": true,
+      "qualified_placement": "chronological",
+      "selected_paying_pair": [
+        0,
+        2
+      ],
+      "aliases": [
+        {
+          "held_pair": [
+            0,
+            1
+          ],
+          "third": 2,
+          "chronological_qualified": false,
+          "endpoint_qualified": null
+        },
+        {
+          "held_pair": [
+            0,
+            2
+          ],
+          "third": 1,
+          "chronological_qualified": true,
+          "endpoint_qualified": null
+        }
+      ]
+    },
+    "first_payer_stop": {
+      "qualified": true,
+      "qualified_placement": "chronological",
+      "selected_paying_pair": [
+        0,
+        1
+      ],
+      "aliases": [
+        {
+          "held_pair": [
+            0,
+            1
+          ],
+          "third": 2,
+          "chronological_qualified": true,
+          "endpoint_qualified": null
+        },
+        {
+          "held_pair": [
+            0,
+            2
+          ],
+          "third": 1,
+          "chronological_qualified": null,
+          "endpoint_qualified": null
+        }
+      ]
+    },
+    "law_level_endpoint": {
+      "qualified": true,
+      "qualified_placement": "fixed_endpoint",
+      "selected_paying_pair": [
+        0,
+        1
+      ],
+      "aliases": [
+        {
+          "held_pair": [
+            0,
+            1
+          ],
+          "third": 2,
+          "chronological_qualified": false,
+          "endpoint_qualified": true
+        },
+        {
+          "held_pair": [
+            0,
+            2
+          ],
+          "third": 1,
+          "chronological_qualified": false,
+          "endpoint_qualified": true
+        }
+      ]
+    }
+  },
+  "distinct_laws_at_one_birth": {
+    "stage": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        4,
+        5
+      ]
+    ],
+    "shared_payer": [
+      1,
+      2
+    ],
+    "rows": [
+      {
+        "offer": {
+          "birth": 24,
+          "knot": [
+            1,
+            2,
+            4
+          ],
+          "held_pair": [
+            1,
+            2
+          ],
+          "third": 4,
+          "verdict": "accepted"
+        },
+        "funded": true,
+        "faithful": false,
+        "first_missing_literal_word": [
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "gate": {
+          "prefixes_certified": 0,
+          "last_passing_certificate": {
+            "passes": true,
+            "endpoint": {
+              "passes": true,
+              "triple_projections": 20,
+              "models": 129,
+              "uncovered_word_queries": 0
+            },
+            "all_prefixes": null
+          },
+          "first_failure": {
+            "suffix_index": 1,
+            "passes": false,
+            "endpoint": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                1,
+                2,
+                5
+              ],
+              "missing_word": [
+                0,
+                0,
+                1
+              ],
+              "models": 129,
+              "uncovered_word_queries": 1
+            },
+            "all_prefixes": null
+          }
+        }
+      },
+      {
+        "offer": {
+          "birth": 24,
+          "knot": [
+            1,
+            2,
+            3
+          ],
+          "held_pair": [
+            1,
+            2
+          ],
+          "third": 3,
+          "verdict": "accepted"
+        },
+        "funded": true,
+        "faithful": true,
+        "first_missing_literal_word": null,
+        "gate": {
+          "prefixes_certified": 1,
+          "last_passing_certificate": {
+            "passes": true,
+            "endpoint": {
+              "passes": true,
+              "triple_projections": 20,
+              "models": 129,
+              "uncovered_word_queries": 0
+            },
+            "all_prefixes": {
+              "prefixes_certified": 1,
+              "future_laws_tested": 1,
+              "failures": []
+            }
+          },
+          "first_failure": null
+        }
+      },
+      {
+        "offer": {
+          "birth": 24,
+          "knot": [
+            1,
+            2,
+            4
+          ],
+          "held_pair": [
+            1,
+            2
+          ],
+          "third": 4,
+          "verdict": "accepted"
+        },
+        "funded": true,
+        "faithful": false,
+        "first_missing_literal_word": [
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "gate": {
+          "prefixes_certified": 0,
+          "last_passing_certificate": {
+            "passes": true,
+            "endpoint": {
+              "passes": true,
+              "triple_projections": 20,
+              "models": 129,
+              "uncovered_word_queries": 0
+            },
+            "all_prefixes": null
+          },
+          "first_failure": {
+            "suffix_index": 1,
+            "passes": false,
+            "endpoint": {
+              "passes": false,
+              "reason": "unavailable required word",
+              "triple": [
+                1,
+                2,
+                5
+              ],
+              "missing_word": [
+                0,
+                0,
+                1
+              ],
+              "models": 129,
+              "uncovered_word_queries": 1
+            },
+            "all_prefixes": null
+          }
+        }
+      }
+    ],
+    "misapplied_alias_rejected": true
+  }
+}

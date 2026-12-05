@@ -433,6 +433,7 @@ evidence: results and their status come from the records each entry links.
 | [A375](#a375--read-birth-348-on-original-pins-chosen-at-the-earlier-determination-of-30) | Read birth 348 on original pins chosen at the earlier determination of 30 | scaffold | Assumed |
 | [A376](#a376--attribute-one-saved-free-use-on-the-exact-original-inputs-of-its-proposed-source) | Attribute one saved free use on the exact original inputs of its proposed source | scaffold | Assumed |
 | [A377](#a377--choose-signed-readings-at-their-determining-birth-in-an-independent-growth-history) | Choose signed readings at their determining birth in an independent growth history | scaffold | Assumed |
+| [A378](#a378--read-a-further-free-use-through-the-joint-choice-lost-at-birth-23) | Read a further free use through the joint choice lost at birth 23 | scaffold | Assumed |
 
 ## Entries
 
@@ -7824,3 +7825,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-04 · The first eligible free use released on one actual deletion and on zero private deletions among 32. One start and its weighting were tested. [Controlled outcome](../research/REPEAT-FREE-USE-20261204-001/decision.md)
   - 2026-12-04 · The donor order, growth weighting, source, use, starting-knot deletion and full-state comparison were frozen before opening the new history.
+
+### A378 · Read a further free use through the joint choice lost at birth 23
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** Keep the three source pins and the pair (5,24) fixed. Read newly lost choices of other old grown holders, either individually or together with an old distinction incident to the later birth, including cases in which the holder is the incident name. Credit each cut only when it restores the same signed choice exclusively through the missing pair. Compare a fixed supplied private source and three paid offers on both pin patterns.
+- **Why.** The two earlier partners each stayed open separately, so a later recovery must identify the joint choice on which it depends. [Registered test](../research/REUSE-JOINT-23-20261204-001/preregistration.md)
+- **Rests on it.** The result concerns one continuing free history and this signed observation. The ability to generate a full alternate paid history is measured separately.
+- **Challenge.** Change the pin patterns, broaden the binary screen to two nonincident names or wider readings, or repeat on another already verified use.
+- **History.**
+  - 2026-12-04 · The reader, exact continuation, two single omissions and funded controls were fixed before the next offer.

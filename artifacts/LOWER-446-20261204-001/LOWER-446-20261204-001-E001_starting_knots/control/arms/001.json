@@ -1,0 +1,597 @@
+{
+  "context": "full raw 445",
+  "order": "descending",
+  "core_file": "core-397-descending.json",
+  "core_sha256": "406b965ca1ceb948b7b95c77943895efa728c41ecd18d29bee84a533db228ed6",
+  "sponsor_kind": "translated 351",
+  "actual_companion": 104,
+  "sponsor_laws": [
+    [
+      75,
+      104,
+      224
+    ]
+  ],
+  "ledger": [
+    {
+      "law": [
+        75,
+        104,
+        224
+      ],
+      "held_pairs_before": [
+        [
+          75,
+          104
+        ]
+      ]
+    },
+    {
+      "law": [
+        75,
+        156,
+        224
+      ],
+      "held_pairs_before": [
+        [
+          75,
+          224
+        ]
+      ]
+    }
+  ],
+  "all_sponsor_offers_funded": true,
+  "q": 224,
+  "upper": [
+    75,
+    156,
+    224
+  ],
+  "pre_sha256": "ef65608018c17aed541960ed01a811267e8273e461139a01f51a92be2b0d67b3",
+  "post_sha256": "83b92291a351020520d80e5c155f2dfd63278eb918ff3564adab30af54785100",
+  "all_actual_release_states": {
+    "passes": true,
+    "tested_bins": 66,
+    "argument": "No actual released state has raw 104=t; with 75=q=t the translated sponsor therefore always extends."
+  },
+  "unrestricted": {
+    "before": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110",
+      "111"
+    ],
+    "after": [
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ]
+  },
+  "literal_signed": {
+    "before": [
+      [
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      [
+        "000",
+        "001",
+        "010",
+        "011"
+      ]
+    ],
+    "after": [
+      [
+        "100",
+        "101",
+        "110"
+      ],
+      [
+        "001",
+        "010",
+        "011"
+      ]
+    ]
+  },
+  "substituted_signed": {
+    "before": [
+      [
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      [
+        "000",
+        "001",
+        "010",
+        "011"
+      ]
+    ],
+    "after": [
+      [
+        "100",
+        "101",
+        "110"
+      ],
+      [
+        "001",
+        "010",
+        "011"
+      ]
+    ]
+  },
+  "same_cut_complete_states": [],
+  "whole_before": {
+    "passes": true,
+    "laws": 507,
+    "names": 225,
+    "counts": {
+      "word_scans": 1,
+      "sat_calls": 253
+    }
+  },
+  "whole_after": {
+    "passes": true,
+    "laws": 508,
+    "names": 225,
+    "counts": {
+      "word_scans": 1,
+      "sat_calls": 228
+    }
+  },
+  "independent_whole_after": {
+    "passes": true,
+    "triple_projections": 1873200,
+    "models": 307,
+    "uncovered_word_queries": 178
+  },
+  "all_written_prefixes": {
+    "prefixes_certified": 475,
+    "future_laws_tested": 286,
+    "failures": []
+  },
+  "constructed_source_funding": {
+    "rows": [
+      {
+        "source_index": 1,
+        "law": [
+          23,
+          201,
+          208
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          201,
+          208
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 4,
+        "law": [
+          202,
+          208,
+          213
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          202,
+          213
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 5,
+        "law": [
+          203,
+          208,
+          215
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          203,
+          215
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 10,
+        "law": [
+          205,
+          210,
+          215
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          205,
+          210
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 20,
+        "law": [
+          204,
+          209,
+          216
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          204,
+          209,
+          216
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 21,
+        "law": [
+          24,
+          206,
+          211
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          206,
+          211
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 26,
+        "law": [
+          206,
+          211,
+          213
+        ],
+        "held_pairs_before": [
+          [
+            206,
+            211
+          ]
+        ],
+        "fresh_names": [],
+        "funded_with_next_fresh_rule": true
+      },
+      {
+        "source_index": 31,
+        "law": [
+          207,
+          211,
+          214
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          207,
+          214
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 35,
+        "law": [
+          26,
+          202,
+          216
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 36,
+        "law": [
+          201,
+          204,
+          206
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 37,
+        "law": [
+          11,
+          207,
+          215
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 38,
+        "law": [
+          26,
+          204,
+          211
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 39,
+        "law": [
+          10,
+          201,
+          215
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 41,
+        "law": [
+          207,
+          211,
+          213
+        ],
+        "held_pairs_before": [
+          [
+            207,
+            211
+          ],
+          [
+            211,
+            213
+          ]
+        ],
+        "fresh_names": [],
+        "funded_with_next_fresh_rule": true
+      },
+      {
+        "source_index": 43,
+        "law": [
+          10,
+          206,
+          212
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          212
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 51,
+        "law": [
+          207,
+          210,
+          216
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 53,
+        "law": [
+          23,
+          212,
+          213
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 59,
+        "law": [
+          10,
+          212,
+          218
+        ],
+        "held_pairs_before": [
+          [
+            10,
+            212
+          ]
+        ],
+        "fresh_names": [
+          218
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 64,
+        "law": [
+          23,
+          205,
+          218
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 66,
+        "law": [
+          203,
+          206,
+          214
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 89,
+        "law": [
+          25,
+          209,
+          220
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          220
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 91,
+        "law": [
+          10,
+          217,
+          219
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          217,
+          219
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 92,
+        "law": [
+          10,
+          216,
+          220
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 121,
+        "law": [
+          213,
+          219,
+          221
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          221
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 136,
+        "law": [
+          205,
+          217,
+          222
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          222
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 139,
+        "law": [
+          212,
+          221,
+          223
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          223
+        ],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 230,
+        "law": [
+          11,
+          222,
+          223
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [],
+        "funded_with_next_fresh_rule": false
+      },
+      {
+        "source_index": 429,
+        "law": [
+          215,
+          217,
+          224
+        ],
+        "held_pairs_before": [],
+        "fresh_names": [
+          224
+        ],
+        "funded_with_next_fresh_rule": false
+      }
+    ],
+    "total": 28,
+    "already_held_pair_in_recorded_order": 3,
+    "funded_and_fresh_name_order_in_recorded_order": 2,
+    "cannot_be_paid_even_reordering_these_source_laws": [
+      1,
+      4,
+      5,
+      10,
+      20,
+      21,
+      26,
+      31,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      43,
+      51,
+      53,
+      59,
+      64,
+      66,
+      89,
+      91,
+      92,
+      121,
+      136,
+      139,
+      230,
+      429
+    ]
+  },
+  "canonical_after": {
+    "allowed": [
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ],
+    "binding": true,
+    "coexistence": true,
+    "contact": "c",
+    "erasure": "forgetting",
+    "invisible_in_parts": true,
+    "is_knot": true,
+    "loops": [
+      "A",
+      "B"
+    ],
+    "loss_on_erasure": true,
+    "minimum_width": 3,
+    "notes": [],
+    "pairwise_definable": false,
+    "variables": [
+      "A",
+      "B",
+      "c"
+    ]
+  },
+  "matched": true,
+  "reason": "all construction criteria passed before private scoring"
+}

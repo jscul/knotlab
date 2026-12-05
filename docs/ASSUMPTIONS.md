@@ -438,6 +438,8 @@ evidence: results and their status come from the records each entry links.
 | [A380](#a380--test-the-whole-quartet-with-the-same-three-names-shared) | Test the whole quartet with the same three names shared | scaffold | Assumed |
 | [A381](#a381--compare-a-different-holder-and-one-extra-shared-source-name) | Compare a different holder and one extra shared source name | scaffold | Assumed |
 | [A382](#a382--recognize-reuse-by-a-controlled-four-name-loss-at-the-next-free-offer) | Recognize reuse by a controlled four-name loss at the next free offer | scaffold | Assumed |
+| [A383](#a383--hold-one-complete-starting-input-fixed-across-the-actual-birth) | Hold one complete starting input fixed across the actual birth | scaffold | Assumed |
+| [A384](#a384--use-100-unselected-two-birth-continuations-of-one-saved-start) | Use 100 unselected two-birth continuations of one saved start | scaffold | Assumed |
 
 ## Entries
 
@@ -7884,3 +7886,23 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Registered the observation, both distinct controls and the stop before scoring.
   - 2026-12-05 · Offer 834 passed both deletion and paid comparisons for both missing words. All 20 five-name assignments predicted by the two relations occurred. The 28 complete starting inputs supporting the two lost words had no surviving continuation. [A later birth uses the four-name knot](../research/REUSE-QUARTET-25-20261205-001/decision.md)
+
+### A383 · Hold one complete starting input fixed across the actual birth
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Require the previous 12 readings and two deletion and paid controls. On both signs compare pre-birth choice and a post-birth surviving sibling on the identical 27 original values and three retained values. Allow other grown values to vary independently.
+- **Why.** The earlier successful use eliminated all its lost-word inputs. A holder changing on a surviving input is a different observable. [Registration](../research/SURVIVING-INPUT-25-20261205-001/preregistration.md)
+- **Rests on it.** The same-input condition applies within the actual before and after pair. A state released by deleting the entirely original lower knot has a different starting input.
+- **Challenge.** Try a different grown starting history or a quartet with a different earlier paid source.
+- **History.**
+  - 2026-12-05 · Registered before the new offers or sampling were scored.
+
+### A384 · Use 100 unselected two-birth continuations of one saved start
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Use the 100 consecutively numbered seeds beginning 202612050363000. Draw two accepted births with the published held-pair weighting and 0.9 existing-third proposal. Read one fixed old quartet for formation and 12 readings for use.
+- **Why.** A chosen legal path establishes existence. This sample measures the two-step outcome when neither selected birth is chosen for the earlier reading. [Registration](../research/UNSELECTED-TWO-BIRTHS-20261205-001/preregistration.md)
+- **Rests on it.** The sample is conditional on one 23-birth start, one weighting, one fixed earlier relation and three observed grown holders. Count each seed once.
+- **Challenge.** Change the start, weighting, seed list or watched readings under a separate design.
+- **History.**
+  - 2026-12-05 · Registered before the new offers or sampling were scored.

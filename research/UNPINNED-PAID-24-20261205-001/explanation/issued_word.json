@@ -1,0 +1,69 @@
+{
+  "issued_quartet_word": "0001",
+  "quartet_order": [
+    3,
+    22,
+    28,
+    24
+  ],
+  "pin_assignment_used_only_as_witness": "000",
+  "reference_name_map": "v stays v on 3,6,22; otherwise v becomes 60+v",
+  "examples": [
+    {
+      "actual_static_omission": "omit23",
+      "complete_restored_actual": "0x412b43b7",
+      "raw_birth23_present_in_actual_omission": false,
+      "raw_birth23_present_in_chronological_private_stage": false,
+      "real_lower13_present_in_that_private_stage": true,
+      "physical_30": 1,
+      "raw_5_24": "11",
+      "shared_3_6_22": "000",
+      "h": 0,
+      "independent_intact_reference": "0x563e4e30",
+      "reference_holder": 1,
+      "lifts_of_identical_raw_and_reference_states": {
+        "0": {
+          "standalone_source_state": "0x213d237",
+          "complete_with_intact_reference": "0x563e4e300227a4fc12b43b7",
+          "two_sponsors_pass": true,
+          "private_final_join_pass": true
+        },
+        "1": {
+          "standalone_source_state": "0x563e4e30",
+          "complete_with_intact_reference": "0x563e4e30567c9cc412b43b7",
+          "two_sponsors_pass": true,
+          "private_final_join_pass": false
+        }
+      }
+    },
+    {
+      "actual_static_omission": "omit13",
+      "complete_restored_actual": "0x7b78e20",
+      "raw_birth23_present_in_actual_omission": true,
+      "raw_birth23_present_in_chronological_private_stage": false,
+      "real_lower13_present_in_that_private_stage": false,
+      "physical_30": 0,
+      "raw_5_24": "11",
+      "shared_3_6_22": "000",
+      "h": 0,
+      "independent_intact_reference": "0x563e4e30",
+      "reference_holder": 1,
+      "lifts_of_identical_raw_and_reference_states": {
+        "0": {
+          "standalone_source_state": "0x213d237",
+          "complete_with_intact_reference": "0x563e4e300227a4f87b78e20",
+          "two_sponsors_pass": true,
+          "private_final_join_pass": true
+        },
+        "1": {
+          "standalone_source_state": "0x563e4e30",
+          "complete_with_intact_reference": "0x563e4e30567c9cc07b78e20",
+          "two_sponsors_pass": true,
+          "private_final_join_pass": false
+        }
+      }
+    }
+  ],
+  "projected_switch": "A complete raw state extends before the private join exactly when the separate source admits at least one q on its shared (3,6,22) assignment. Choose h opposite to raw 5 so both sponsors always pass. With the join present, at least one allowed q must make (5,24,q) mixed. A disallowed q assignment cannot remove a word if another q admits it.",
+  "intact_extension": "Every intact actual state projects to an allowed private state by copying its own birth-21 state, using q=physical30 and h opposite to 5. The private comparison can admit additional words when a different, independently admissible q on the same shared pins satisfies its join."
+}

@@ -8067,6 +8067,7 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare both pair dispositions, earlier surviving controls and every reached legal prefix.
 - **History.**
   - 2026-12-05 · Fixed before the experiment. [Design](../research/REQUEST-AND-FURTHER-USE-20261205-001/preregistration.md)
+  - 2026-12-05 · Both source choices were independently lawful, the first drawn missing pair selected (9,22) and the matched lower payment and uniform sensitivity passed through 51. The earlier source-only refusal remains valid under its original rule. [Study](../research/REQUEST-AND-FURTHER-USE-20261205-001/decision.md)
 
 ### A398 · Read a further use on a fixed grown reading
 **Assumed** · 2026-12-05 · scaffold
@@ -8077,6 +8078,7 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Record indirect and direct losses, post-51 holder introductions, ancestral cuts, both neutral comparisons, and first payment refusals.
 - **History.**
   - 2026-12-05 · Fixed before the experiment. [Design](../research/REQUEST-AND-FURTHER-USE-20261205-001/preregistration.md)
+  - 2026-12-05 · Eight conditional suffixes reached 96 births each. One fully surviving direct use required R in the literal cut; both its exact-draw controls had stopped at 75. Pinning retained 32 detected two other readings where an original survived only by changing that retained distinction. [Study](../research/REQUEST-AND-FURTHER-USE-20261205-001/decision.md)
 
 ### A399 · Change only the first refused payer in a known continuation
 **Assumed** · 2026-12-05 · scaffold
@@ -8087,3 +8089,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Require every subsequent actual payer, the matched true and private controls, exact signed restorations and an independent replay.
 - **History.**
   - 2026-12-05 · Both fresh-sample outcomes and the first refusal were already known. [Sensitivity plan](../research/REQUEST-AND-FURTHER-USE-20261205-001/one_change/plan.md)
+  - 2026-12-05 · The unique alternative at 75 let all four histories reach 101 on every subsequent physical payer. At 101 both immediate controls restored eight original inputs per sign exclusively through R. Joint source removal and introducing-knot removal failed the ancestral condition. [Study](../research/REQUEST-AND-FURTHER-USE-20261205-001/decision.md)

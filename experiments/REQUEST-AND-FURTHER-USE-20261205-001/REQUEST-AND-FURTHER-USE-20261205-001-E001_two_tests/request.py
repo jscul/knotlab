@@ -55,10 +55,9 @@ def recorded(seal, path):
 
 
 def check_plan(seal):
-    path = RECORD / "plan.md"
+    path = RECORD.parent / "preregistration.md"
     raw = git_bytes(seal, str(path.relative_to(ROOT)))
-    require(path.read_bytes() == raw and OUTCOME_SEAL.encode() in raw,
-            "The supplied plan seal does not bind this fixed history")
+    require(path.read_bytes() == raw, "The supplied plan seal differs from the registered plan")
     return {"seal": seal, "sha256": sha256(raw).hexdigest()}
 
 
@@ -296,22 +295,38 @@ def frozen_actual_rows(base, real, events, width_at_M):
         width += int(funding["fresh"])
 
 
-def first_request(base, real, events, frozen, index):
-    """Use the plain D deletion's held real names, never a comparison verdict."""
+def shadow_requests(book, base, real, events, frozen, index):
+    """Advance the sealed shadows, selecting only from the plain D deletion."""
     rows = []
-    missing = {tuple(row["pair"]) for row in frozen["dispositions"]}
+    dispositions = {tuple(row["pair"]): row for row in frozen["dispositions"]}
+    shadows = {}
+    for pair, decision in dispositions.items():
+        if not decision["passes"]:
+            shadows[pair] = {}
+            continue
+        rosters, choice = decision["rosters"], decision["selection"]
+        shadows[pair] = {"intact": baseline_arm("intact", rosters["actual"], frozen["context"], choice),
+                         "omit_D": baseline_arm("omit_D", rosters["omit_starting"], frozen["context"], choice)}
+    request, chosen = None, None
     for age, law, drawn, width, actual_before in frozen_actual_rows(base, real, events, frozen["context"]["width"]):
-        cut = actual_before[:index] + actual_before[index + 1:]
-        funding = paid.old.funding(cut, law, width, drawn)
-        available = paid.public_pairs(funding)
-        checked = {"birth": age, "knot": law, "actual_drawn_pair": drawn, "drawn_held_in_plain_D": drawn in available,
-                   "plain_D_aliases": funding["aliases"], "some_alias_available": bool(available),
-                   "physical_stage_sha256": events[age - 1]["stage_sha256"]}
-        rows.append(checked)
-        if drawn not in available:
-            require(drawn in missing, "A pair not missing at M cannot be lost by this unchanged single deletion")
-            return checked, rows
-    return None, rows
+        if request is None:
+            cut = actual_before[:index] + actual_before[index + 1:]
+            funding = paid.old.funding(cut, law, width, drawn)
+            available = paid.public_pairs(funding)
+            checked = {"birth": age, "knot": law, "actual_drawn_pair": drawn, "drawn_held_in_plain_D": drawn in available,
+                       "plain_D_aliases": funding["aliases"], "some_alias_available": bool(available),
+                       "physical_stage_sha256": events[age - 1]["stage_sha256"]}
+            rows.append(checked)
+            if drawn not in available:
+                require(drawn in dispositions, "A pair not missing at M cannot be lost by this unchanged single deletion")
+                request, chosen = checked, drawn
+        for pair, arms in shadows.items():
+            if chosen is not None and pair != chosen:
+                continue
+            for arm in arms.values():
+                exact_payer = age == END or (request is not None and age == request["birth"])
+                arm.retain(book, age, law, drawn, width, require_drawn=exact_payer)
+    return request, rows, shadows
 
 
 def suffix(book, base, real, events, width_at_M, arms, *, trigger=None, reference_forks=False):
@@ -480,19 +495,21 @@ def replay(plan_seal, source_seal):
     require(frozen["source_inputs"] == source_refs and frozen["M_stage_sha256"] == exact.stamp(base + births),
             "The frozen dispositions have a different source")
     real, events, loss, old, prior_D_failure, raw_refs = suffix_inputs(births, offers)
-    request, ledger = first_request(base, real, events, frozen, source["starting_index"])
+    book = paid.old.GateBook()
+    request, ledger, shadows = shadow_requests(book, base, real, events, frozen, source["starting_index"])
     width_at_M = frozen["context"]["width"]
     source_j, J_proof = initial_J(base, births, offers, source, sealed["source_decision"]["J_choice"])
     old_paid = frozen["baseline_rosters"]
     # Retain the original five histories with their fixed actual and M-neutral references.
     primary = {"intact": baseline_arm("intact", old_paid["actual"], frozen["context"]),
                "omit_M": baseline_arm("omit_M", old_paid["omit_M"], frozen["context"]), "omit_J": source_j}
-    book = paid.old.GateBook()
     request_age = request["birth"] if request else None
     report = {"plan_seal": plan_seal, "dispositions": disposition_ref, "raw_inputs": raw_refs,
               "original_registered_matches": 0, "original_registered_D_failure": prior_D_failure,
               "source": SOURCE, "repeat": REPEAT, "target_birth": END, "request_search": ledger, "request": request,
-              "registered_raw_result": old["summary"], "paid_passes": False, "J_source_proof": J_proof}
+              "registered_raw_result": old["summary"], "paid_passes": False, "J_source_proof": J_proof,
+              "pair_shadows": [{"pair": pair, "chronology": chronological_summary(arms, request_age)}
+                               for pair, arms in shadows.items()]}
     for age, law, _, _, before in frozen_actual_rows(base, real, events, width_at_M):
         checked = book.check(before + (law,))
         require(checked["passes"] and checked["ordered_stage_sha256"] == events[age - 1]["stage_sha256"],
@@ -512,12 +529,8 @@ def replay(plan_seal, source_seal):
         report["chosen_context"] = {"passes": False, "first_failure": {"birth": SOURCE, "reason": decision["status"]}}
         return report
     pair_source, choice = decision["rosters"], decision["selection"]
-    selected = {
-        "intact": baseline_arm("intact", pair_source["actual"], frozen["context"], choice),
-        "omit_D": baseline_arm("omit_D", pair_source["omit_starting"], frozen["context"], choice),
-    }
-    full_selected = suffix(book, base, real, events, width_at_M, selected, trigger=request_age)
-    primary.update(requested_intact=full_selected["intact"], omit_D=full_selected["omit_D"])
+    selected = shadows[request["actual_drawn_pair"]]
+    primary.update(requested_intact=selected["intact"], omit_D=selected["omit_D"])
     targets = target_report(base, real, source, sealed["source_decision"]["founder"], primary, loss, old)
     approved = all(legal_end(arm) for arm in primary.values())
     paid_failures = sorted((arm.first_failure for arm in primary.values() if arm.first_failure), key=lambda row: row["birth"])

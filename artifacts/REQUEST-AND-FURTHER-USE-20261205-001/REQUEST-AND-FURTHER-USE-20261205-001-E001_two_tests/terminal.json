@@ -1,0 +1,554 @@
+{
+  "schema_version": 1,
+  "ticket": "REQUEST-AND-FURTHER-USE-20261205-001",
+  "experiment_id": "REQUEST-AND-FURTHER-USE-20261205-001-E001",
+  "closed": true,
+  "evidence_class": "Independent finite computations, a known-source payment replay and an eight-stream conditional sample. One separately fixed single-payer sensitivity on a known near miss.",
+  "preregistration": "1865be41f100416b3ee205ed5c7f5e4cf2a77a4f",
+  "source_lock": "c2546362d29c8423c29a0393013d2d131738a925",
+  "fresh_code": "26ae6d9941b86ff7fbf46e8e8e016c25e1862bd6",
+  "scientific_seal": "1bf063ebf602413cba3251bb4f72175bc6d577b6",
+  "post_cap_design": "3beabcf38bd9de531c3ace083cbf651c2e09d737",
+  "stop": "Historical request reached 51. Eight conditional continuations each reached 96 new accepted births. The one-payer sensitivity ended at 101.",
+  "request": {
+    "status": "matched_paid_at_51",
+    "selected_pair": [
+      9,
+      22
+    ],
+    "actual_request": {
+      "birth": 41,
+      "knot": [
+        9,
+        22,
+        36
+      ],
+      "actual_drawn_pair": [
+        9,
+        22
+      ],
+      "drawn_held_in_plain_D": false,
+      "plain_D_aliases": [],
+      "some_alias_available": false,
+      "physical_stage_sha256": "88f69b373853a11586463afc51bf911ddb384cb77f65caab657d1602103052c3"
+    },
+    "target": 51,
+    "histories": [
+      "intact",
+      "omit_M",
+      "omit_J",
+      "omit_K",
+      "omit_M_K",
+      "requested_intact",
+      "omit_D"
+    ],
+    "original_inputs_per_sign": {
+      "0010": 14,
+      "1101": 14
+    },
+    "uniform_all_six": true
+  },
+  "further": {
+    "census": [
+      {
+        "group": 0,
+        "seed": 202612052376000,
+        "births": 96,
+        "raw_draws": 355,
+        "counts": {
+          "panels": 11876,
+          "direct": 456,
+          "changed": 4,
+          "changed_direct": 4,
+          "lost_words": 8,
+          "lost_words_direct": 8,
+          "exact": 4,
+          "exact_direct": 4
+        },
+        "bare_failure": 116,
+        "private_failures": {
+          "true": null,
+          "null": 116
+        },
+        "closest": [
+          {
+            "birth": 60,
+            "holder": 38,
+            "axes": [
+              0,
+              3,
+              38,
+              15
+            ],
+            "words": [
+              "0010",
+              "1101"
+            ],
+            "slot": 2,
+            "law": [
+              8,
+              9,
+              38
+            ],
+            "payer": [
+              9,
+              38
+            ],
+            "direct": true,
+            "original_survival": true,
+            "raw_local": false,
+            "primary": false,
+            "ancestry_raw": true,
+            "supports": {
+              "0010": {
+                "sibling": 14
+              },
+              "1101": {
+                "sibling": 14
+              }
+            },
+            "omit51_restores": false,
+            "omit51_only_R": false,
+            "restores_per_sign": {}
+          }
+        ]
+      },
+      {
+        "group": 1,
+        "seed": 202612052376001,
+        "births": 96,
+        "raw_draws": 373,
+        "counts": {
+          "panels": 11284,
+          "direct": 468,
+          "changed": 3,
+          "changed_direct": 1,
+          "lost_words": 6,
+          "lost_words_direct": 2,
+          "exact": 3,
+          "exact_direct": 1
+        },
+        "bare_failure": null,
+        "private_failures": {
+          "true": null,
+          "null": 75
+        },
+        "closest": []
+      },
+      {
+        "group": 2,
+        "seed": 202612052376002,
+        "births": 96,
+        "raw_draws": 446,
+        "counts": {
+          "panels": 11136,
+          "direct": 468,
+          "changed": 5,
+          "changed_direct": 3,
+          "lost_words": 10,
+          "lost_words_direct": 6,
+          "exact": 5,
+          "exact_direct": 3
+        },
+        "bare_failure": 75,
+        "private_failures": {
+          "true": null,
+          "null": 75
+        },
+        "closest": [
+          {
+            "birth": 55,
+            "holder": 35,
+            "axes": [
+              35,
+              3,
+              32,
+              15
+            ],
+            "words": [
+              "0010",
+              "1101"
+            ],
+            "slot": 0,
+            "law": [
+              5,
+              15,
+              35
+            ],
+            "payer": [
+              15,
+              35
+            ],
+            "direct": true,
+            "original_survival": true,
+            "raw_local": false,
+            "primary": false,
+            "ancestry_raw": false,
+            "supports": {
+              "0010": {
+                "sibling": 28
+              },
+              "1101": {
+                "sibling": 28
+              }
+            },
+            "omit51_restores": true,
+            "omit51_only_R": false,
+            "restores_per_sign": {
+              "0010": 12,
+              "1101": 12
+            }
+          },
+          {
+            "birth": 101,
+            "holder": 46,
+            "axes": [
+              0,
+              3,
+              32,
+              46
+            ],
+            "words": [
+              "0011",
+              "1100"
+            ],
+            "slot": 3,
+            "law": [
+              9,
+              34,
+              46
+            ],
+            "payer": [
+              9,
+              34
+            ],
+            "direct": true,
+            "original_survival": true,
+            "raw_local": true,
+            "primary": false,
+            "ancestry_raw": false,
+            "supports": {
+              "0011": {
+                "sibling": 18
+              },
+              "1100": {
+                "sibling": 18
+              }
+            },
+            "omit51_restores": true,
+            "omit51_only_R": true,
+            "restores_per_sign": {
+              "0011": 8,
+              "1100": 8
+            }
+          }
+        ]
+      },
+      {
+        "group": 3,
+        "seed": 202612052376003,
+        "births": 96,
+        "raw_draws": 378,
+        "counts": {
+          "panels": 10884,
+          "direct": 508,
+          "changed": 2,
+          "changed_direct": 2,
+          "lost_words": 4,
+          "lost_words_direct": 4,
+          "exact": 2,
+          "exact_direct": 2
+        },
+        "bare_failure": 84,
+        "private_failures": {
+          "true": null,
+          "null": 84
+        },
+        "closest": []
+      },
+      {
+        "group": 4,
+        "seed": 202612052376004,
+        "births": 96,
+        "raw_draws": 306,
+        "counts": {
+          "panels": 12000,
+          "direct": 484,
+          "changed": 23,
+          "changed_direct": 7,
+          "lost_words": 46,
+          "lost_words_direct": 14,
+          "exact": 23,
+          "exact_direct": 7
+        },
+        "bare_failure": 137,
+        "private_failures": {
+          "true": null,
+          "null": 137
+        },
+        "closest": [
+          {
+            "birth": 87,
+            "holder": 52,
+            "axes": [
+              0,
+              3,
+              52,
+              15
+            ],
+            "words": [
+              "0010",
+              "1101"
+            ],
+            "slot": 2,
+            "law": [
+              8,
+              9,
+              52
+            ],
+            "payer": [
+              8,
+              9
+            ],
+            "direct": true,
+            "original_survival": true,
+            "raw_local": false,
+            "primary": false,
+            "ancestry_raw": true,
+            "supports": {
+              "0010": {
+                "sibling": 6
+              },
+              "1101": {
+                "sibling": 6
+              }
+            },
+            "omit51_restores": false,
+            "omit51_only_R": false,
+            "restores_per_sign": {}
+          }
+        ]
+      },
+      {
+        "group": 5,
+        "seed": 202612052376005,
+        "births": 96,
+        "raw_draws": 322,
+        "counts": {
+          "panels": 11332,
+          "direct": 492,
+          "changed": 1,
+          "changed_direct": 1,
+          "lost_words": 2,
+          "lost_words_direct": 2,
+          "exact": 1,
+          "exact_direct": 1
+        },
+        "bare_failure": 79,
+        "private_failures": {
+          "true": null,
+          "null": 79
+        },
+        "closest": []
+      },
+      {
+        "group": 6,
+        "seed": 202612052376006,
+        "births": 96,
+        "raw_draws": 403,
+        "counts": {
+          "panels": 11372,
+          "direct": 440,
+          "changed": 5,
+          "changed_direct": 3,
+          "lost_words": 10,
+          "lost_words_direct": 6,
+          "exact": 5,
+          "exact_direct": 3
+        },
+        "bare_failure": 88,
+        "private_failures": {
+          "true": null,
+          "null": 88
+        },
+        "closest": []
+      },
+      {
+        "group": 7,
+        "seed": 202612052376007,
+        "births": 96,
+        "raw_draws": 371,
+        "counts": {
+          "panels": 12476,
+          "direct": 488,
+          "changed": 1,
+          "changed_direct": 1,
+          "lost_words": 2,
+          "lost_words_direct": 2,
+          "exact": 1,
+          "exact_direct": 1
+        },
+        "bare_failure": 65,
+        "private_failures": {
+          "true": null,
+          "null": 65
+        },
+        "closest": []
+      }
+    ],
+    "totals": {
+      "panels": 92360,
+      "direct": 3804,
+      "changed": 44,
+      "changed_direct": 22,
+      "lost_words": 88,
+      "lost_words_direct": 44,
+      "exact": 44,
+      "exact_direct": 22,
+      "original_survival_direct": 18,
+      "both_restore_at_51_cut": 6,
+      "restores_only_through_R_at_51_cut": 5,
+      "direct_restored": 2,
+      "raw_local": 1,
+      "registered_paid": 0
+    },
+    "new_births": 768,
+    "raw_draws": 2954,
+    "raw_local": [
+      {
+        "group": 2,
+        "birth": 101,
+        "holder": 46,
+        "axes": [
+          0,
+          3,
+          32,
+          46
+        ],
+        "words": [
+          "0011",
+          "1100"
+        ],
+        "slot": 3,
+        "law": [
+          9,
+          34,
+          46
+        ],
+        "payer": [
+          9,
+          34
+        ],
+        "direct": true,
+        "original_survival": true,
+        "raw_local": true,
+        "primary": false,
+        "ancestry_raw": false,
+        "supports": {
+          "0011": {
+            "sibling": 18
+          },
+          "1100": {
+            "sibling": 18
+          }
+        },
+        "omit51_restores": true,
+        "omit51_only_R": true,
+        "restores_per_sign": {
+          "0011": 8,
+          "1100": 8
+        }
+      }
+    ]
+  },
+  "sensitivity": {
+    "local_paid": true,
+    "ancestral": false,
+    "age75": {
+      "birth": 75,
+      "real_knot": [
+        6,
+        19,
+        32
+      ],
+      "drawn": [
+        19,
+        32
+      ],
+      "alternative": [
+        6,
+        19
+      ],
+      "original_physical_donors": [
+        82
+      ],
+      "donors_after_51_omitted": {
+        "(6, 19)": [
+          23
+        ],
+        "(6, 32)": [],
+        "(19, 32)": []
+      }
+    },
+    "cohorts": {
+      "0011": 18,
+      "1100": 18
+    },
+    "restorations": {
+      "0011": 8,
+      "1100": 8
+    },
+    "whole_stage_certificates_in_independent_replay": 206
+  },
+  "original_source_window": {
+    "eligible_prefixes": 247,
+    "eligible_direct_panels": 1012,
+    "third_group_first_loss": {
+      "omit_51": null,
+      "MK": {
+        "birth": 80,
+        "law": [
+          16,
+          25,
+          33
+        ]
+      },
+      "D": null,
+      "J": {
+        "birth": 80,
+        "law": [
+          16,
+          25,
+          33
+        ]
+      }
+    }
+  },
+  "canonical_relations_checked": 45,
+  "assumptions": [
+    "A397",
+    "A398",
+    "A399"
+  ],
+  "sha256": {
+    "experiments/REQUEST-AND-FURTHER-USE-20261205-001/REQUEST-AND-FURTHER-USE-20261205-001-E001_two_tests/contract.json": "e7ec0f833dbfe0a06fdf1ed7be54538166eb516f6045408e31b3b7c12bd3f1a7",
+    "experiments/REQUEST-AND-FURTHER-USE-20261205-001/REQUEST-AND-FURTHER-USE-20261205-001-E001_two_tests/branches.py": "89aa37c54691e5cb8eaf486dfbb3d1563bc10d0f1f6a7c568d83c20de2f6878c",
+    "experiments/REQUEST-AND-FURTHER-USE-20261205-001/REQUEST-AND-FURTHER-USE-20261205-001-E001_two_tests/further.py": "aa32dbe3cfdceaac2e36a274cc1ab2ed504e467639b96a4d6c6c49111fec48a8",
+    "experiments/REQUEST-AND-FURTHER-USE-20261205-001/REQUEST-AND-FURTHER-USE-20261205-001-E001_two_tests/fresh_pair.py": "31c8fbff6c24925e302e43c495efe17c69ec4f0fff70506c5e7ead663ee4a66c",
+    "experiments/REQUEST-AND-FURTHER-USE-20261205-001/REQUEST-AND-FURTHER-USE-20261205-001-E001_two_tests/request.py": "c98e7e31d2bcae683abf7bbfd5840618d031d838838a181d72caa8b72c4f79c9",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/preregistration.md": "6c3ec141c1faa4a0205e34d8dbfa812b3d5d114c56535a3849423e630f052049",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/request/source.json.gz": "2da7fe2d4ea87012ab5218e9f44b78230b30c9100446f301818c06b6dc4e7a2d",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/request/receipt.json.gz": "fbe6ebaba311bbac47c5a13a614bffedaff511845cfc48959ed7e54b636bfb54",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/independent_request/source_replay.json.gz": "444046f683a7276a8815d7a481e4ad8087c1e24148a6b1a8f7100a3282bb9beb",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/independent_request/later_replay.json.gz": "6f6d4c3da21cd9bd1fa774f00e9fa6cd453939bd3fb1b3a1898221089d5ec248",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/independent_request/further_ancestry_0_1_2_3_4_5_6_7.json.gz": "9026cc01597d217834e81fe256bd9ce3e8debfc5048106614f13a8a9a49725c3",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/request/ancestry.json.gz": "464bd7b720507e954c7a6f2ff03567a0aa9ac7224beddec6db3634bc3e612d14",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/independent_further/further_checked.json": "01221a8de59266bf4c041197cdbddb560ad5143fefb98a77bca0d4d7190ab37c",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/independent_further/ancestral_timing.json": "6e39431127f9387a9b2caa907b8ab61bdad4efcd57059aabfdf2a9369cec6298",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/one_change/plan.md": "16fef76c8b08ed4126152d9e67db515575acd7a929764f3560f5c9f610eb5f8f",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/one_change/result.json.gz": "6c3e8a97333de4048bdec9006579316b317787d74674c4c0712133288aaacfc5",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/calibration/one_change.json.gz": "feb9ed0a6b540e15a50ba980c5df6cd9d09c50d3befd55a36f7634deb54f2064",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/native_readings.json": "8bbee62d65c3c4796218b1aaffbc311f5740a6773c5c85211274117b67feb0a9",
+    "research/REQUEST-AND-FURTHER-USE-20261205-001/source_windows.json": "444e64f5f761f7c7180d02a99b2c4e85314154788e317bbe9c405e62d5f1c57a"
+  }
+}

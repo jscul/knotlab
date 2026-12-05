@@ -1,0 +1,227 @@
+{
+  "source": "/home/jscul/p-vs-np-contact-first/artifacts/USE-CONDITIONAL-30-20261204-001/USE-CONDITIONAL-30-20261204-001-E001_birth_348/all_bindings.json",
+  "source_sha256": "7fbaa2179a061b0eaa6962c1ca57f2d532e1e6c77cf06573a2abee71e76a8af1",
+  "artifact_seal": "03d5866fc3915f2a30abdcb3822150d01ca4a2f8",
+  "all_minimum_per_bin_counts_replayed": 275,
+  "source_qualifying_pins": 32982278,
+  "eligible_minimum": {
+    "index": 13,
+    "support": [
+      10,
+      11,
+      12,
+      18
+    ],
+    "before": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110",
+      "111"
+    ],
+    "after": [
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ],
+    "eligible": true
+  },
+  "full_eligible_pin_sets": [
+    [
+      10,
+      11,
+      12,
+      18
+    ],
+    [
+      8,
+      10,
+      11,
+      12,
+      18
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      18
+    ],
+    [
+      10,
+      11,
+      12,
+      14,
+      18
+    ],
+    [
+      8,
+      9,
+      10,
+      11,
+      12,
+      18
+    ],
+    [
+      8,
+      10,
+      11,
+      12,
+      14,
+      18
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      14,
+      18
+    ],
+    [
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      18
+    ]
+  ],
+  "independently_solved_refinement_count": 8,
+  "maximal_eligible_pin_names": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    18
+  ],
+  "optional_refinement_names": [
+    8,
+    9,
+    14
+  ],
+  "full_projection_sizes": [
+    1112,
+    1032
+  ],
+  "original_words_losing_an_actual_join_word_in_selected_bins": [
+    {
+      "original_word": 522815,
+      "original_mask_hex": "0x7fa3f",
+      "bin": 1,
+      "lost_join_words": [
+        "111"
+      ],
+      "before_join_words": [
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "after_join_words": [
+        "100",
+        "101",
+        "110"
+      ],
+      "before_model_for_each_lost_word": {
+        "111": "0x40055eb9938483993d19e8b810b1be07807fa3f"
+      }
+    },
+    {
+      "original_word": 133694912,
+      "original_mask_hex": "0x7f805c0",
+      "bin": 0,
+      "lost_join_words": [
+        "000"
+      ],
+      "before_join_words": [
+        "000",
+        "001",
+        "010",
+        "011"
+      ],
+      "after_join_words": [
+        "001",
+        "010",
+        "011"
+      ],
+      "before_model_for_each_lost_word": {
+        "000": "0x235ae14d7c73dc4ec2e610479f5e41f87f805c0"
+      }
+    }
+  ],
+  "original_domain_size_preserved": 610,
+  "separate_chronology_for_the_affected_original_words": [
+    {
+      "original_word_hex": "0x7fa3f",
+      "read_holder_since_birth": 23,
+      "earliest_fixed_birth": 73,
+      "actual_knot_at_first_fixed_birth": [
+        10,
+        22,
+        30
+      ],
+      "fixed_sign": 1,
+      "explicit_models_immediately_before_fix": {
+        "0": "0xbe41807fa3f",
+        "1": "0xbe45807fa3f"
+      },
+      "exact_signs_at_197": [
+        1
+      ],
+      "direct_original_pair_forcers_by_198": [
+        {
+          "birth": 73,
+          "knot": [
+            10,
+            22,
+            30
+          ],
+          "other_original_values": "00",
+          "forced_holder": 1
+        }
+      ],
+      "every_prefix_checked": 176
+    },
+    {
+      "original_word_hex": "0x7f805c0",
+      "read_holder_since_birth": 23,
+      "earliest_fixed_birth": 73,
+      "actual_knot_at_first_fixed_birth": [
+        10,
+        22,
+        30
+      ],
+      "fixed_sign": 0,
+      "explicit_models_immediately_before_fix": {
+        "0": "0x641b87f805c0",
+        "1": "0x641bc7f805c0"
+      },
+      "exact_signs_at_197": [
+        0
+      ],
+      "direct_original_pair_forcers_by_198": [
+        {
+          "birth": 73,
+          "knot": [
+            10,
+            22,
+            30
+          ],
+          "other_original_values": "11",
+          "forced_holder": 0
+        }
+      ],
+      "every_prefix_checked": 176
+    }
+  ]
+}

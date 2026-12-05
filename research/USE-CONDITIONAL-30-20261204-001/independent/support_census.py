@@ -1,6 +1,7 @@
 """Exact support enumeration from only the two archived determination stages."""
 
 from collections import Counter
+from functools import cache
 import json
 
 from pysat.solvers import Glucose4
@@ -56,6 +57,23 @@ def prove_coverage(deltas, claimed):
     return {"positive_difference_clauses":len(deltas),"negative_minimum_blockers":len(claimed),"counterexample_result":"UNSAT"}
 
 
+def all_qualifying_count(deltas):
+    """Count by disjoint variable branches on a positive hitting-set formula."""
+    @cache
+    def count(rest, universe):
+        if not rest:
+            return 1 << universe.bit_count()
+        if rest[0] == 0:
+            return 0
+        pivot = rest[0] & -rest[0]
+        active = universe ^ pivot
+        kept = tuple(d for d in rest if not d & pivot)
+        stripped = tuple(sorted({d & ~pivot for d in rest}))
+        return count(kept,active) + count(stripped,active)
+
+    return count(tuple(sorted(deltas)),(1 << len(INPUTS))-1)
+
+
 def closed_selection():
     source = json.loads(git_bytes(OLD_ARTIFACT / "replication/followup.json",FOLLOWUP_SEAL,FOLLOWUP_SHA))
     base,births = exact.raw_knots(source["base"]),exact.raw_knots(source["births"])
@@ -69,5 +87,5 @@ def closed_selection():
     require(set(order)==set(minima), "A greedy selected support is not among exact inclusion minima")
     report = {"archive_sha256":FOLLOWUP_SHA,"raw_unwanted_differences":len(raw),"inclusion_minimal_differences":len(reduced),
               "depth_by_size":dict(sorted(Counter(map(len,minima)).items())),"sorted_minima":minima,"ranked_supports":order,
-              "raw_difference_sha256":exact.stamp(raw),"minimum_coverage":check}
+              "raw_difference_sha256":exact.stamp(raw),"minimum_coverage":check,"count_of_all_qualifying_supports":all_qualifying_count(reduced)}
     return order,report

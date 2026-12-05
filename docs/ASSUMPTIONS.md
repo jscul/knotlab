@@ -449,6 +449,7 @@ evidence: results and their status come from the records each entry links.
 | [A391](#a391--require-a-separately-payable-earlier-upper-birth-in-a-reused-source) | Require a separately payable earlier upper birth in a reused source | scaffold | Assumed |
 | [A392](#a392--pay-only-the-actually-drawn-real-pairs-in-the-known-introducing-comparison) | Pay only the actually drawn real pairs in the known introducing comparison | scaffold | Assumed |
 | [A393](#a393--direct-membership-and-full-original-input-survival-under-actual-payment) | Direct membership and full original input survival under actual payment | scaffold | Assumed |
+| [A394](#a394--trace-a-second-birth-that-excludes-the-same-two-source-words) | Trace a second birth that excludes the same two source words | scaffold | Assumed |
 
 ## Entries
 
@@ -8017,3 +8018,13 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Report less restrictive direct cases and indirect repetitions on exactly the same histories. Compare first failure and overlapping omission tests, keeping all original inputs and actual births fixed.
 - **History.**
   - 2026-12-05 · Frozen before the cohort was opened. [Study design](../research/DIRECT-DEEP-REUSE-20261205-001/preregistration.md)
+
+### A394 · Trace a second birth that excludes the same two source words
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** On one known later use, omit the first source birth and identify the first later loss of the same two original words before consulting any subsequent prefix in that trace. Replay the already enrolled source payment, both with that second birth retained and with it omitted.
+- **Why.** A later birth can make the single omission of an earlier source ineffective. The literal double omission can also remove a payer for a retained growth step.
+- **Rests on it.** Any stronger causal interpretation from the paired omission is retrospective and depends on the fixed source choice, matched state lifts, each earlier payment and the whole-stage gates.
+- **Challenge.** Fix the rule on fresh histories or reject this comparison at its first unpaid or unlawful step. The original single-deletion sample remains a separate measurement.
+- **History.**
+  - 2026-12-05 · Fixed on the completed eight-history sample before testing the two paid K omissions. [Comparison](../research/DIRECT-DEEP-REUSE-20261205-001/paired_source/plan.md)

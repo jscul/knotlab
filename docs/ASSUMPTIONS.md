@@ -452,6 +452,8 @@ evidence: results and their status come from the records each entry links.
 | [A394](#a394--trace-a-second-birth-that-excludes-the-same-two-source-words) | Trace a second birth that excludes the same two source words | scaffold | Assumed |
 | [A395](#a395--choose-the-first-repeated-exclusion-before-direct-reuse) | Choose the first repeated exclusion before direct reuse | scaffold | Assumed |
 | [A396](#a396--replay-the-earlier-missing-pair-payment-at-the-prospective-direct-use) | Replay the earlier missing-pair payment at the prospective direct use | scaffold | Assumed |
+| [A397](#a397--let-the-first-unpaid-draw-select-a-lower-comparison) | Let the first unpaid draw select a lower comparison | scaffold | Assumed |
+| [A398](#a398--read-a-further-use-on-a-fixed-grown-reading) | Read a further use on a fixed grown reading | scaffold | Assumed |
 
 ## Entries
 
@@ -8054,3 +8056,23 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Fixed before running the alternative on this source. [Payment sensitivity](../research/PAIRED-SOURCE-GROWTH-20261205-001/source_payment/plan.md)
   - 2026-12-05 · The earlier payment algorithm declined the source before any companion trial. It requires exactly one missing pair. Removing (2,9,22) at the first source removed both (2,22) and (9,22). The physical history drew only (9,22) through birth 51. [Study](../research/PAIRED-SOURCE-GROWTH-20261205-001/decision.md)
+
+### A397 · Let the first unpaid draw select a lower comparison
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** At source 22 prepare one neutral template per missing lower pair and select by the first actual accepted still-unpaid draw. Compare matched true and lower omissions, then the uniform-supplement sensitivity.
+- **Why.** The earlier source policy refused two missing pairs before the known use spent one.
+- **Rests on it.** The calibration at 51 and the chosen historical payer policy.
+- **Challenge.** Compare both pair dispositions, earlier surviving controls and every reached legal prefix.
+- **History.**
+  - 2026-12-05 · Fixed before the experiment. [Design](../research/REQUEST-AND-FURTHER-USE-20261205-001/preregistration.md)
+
+### A398 · Read a further use on a fixed grown reading
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Read (0,3,32,15) in eight conditional continuations, admitting one changed slot and a pre-existing grown holder in the new birth. Pin all unchanged entries and all 27 original distinctions.
+- **Why.** A repeatable signed test can separate loss of an input from loss of a holder value on that input.
+- **Rests on it.** One fixed lower layer, 9/10 old-name proposals, 96-birth windows, immediate deletion and matched private pair.
+- **Challenge.** Record indirect and direct losses, post-51 holder introductions, ancestral cuts, both neutral comparisons, and first payment refusals.
+- **History.**
+  - 2026-12-05 · Fixed before the experiment. [Design](../research/REQUEST-AND-FURTHER-USE-20261205-001/preregistration.md)

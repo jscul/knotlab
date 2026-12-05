@@ -7772,4 +7772,6 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** This history and these specific lower-deletion comparisons.
 - **Challenge.** Preselect another independent history or vary the support order and private realization on a qualified case.
 - **History.**
+  - 2026-12-04 · The same stream reached the cap with 80 open original inputs. Five knots used 30 while it remained open, so the strict later-use controls were untested. The two-companion explanation was checked after the stop. [Result](../research/FOLLOW-HOLDER-30-20261204-001/decision.md)
   - 2026-12-04 · Recorded at the selection of the prospective first use.
+

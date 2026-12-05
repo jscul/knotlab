@@ -7931,3 +7931,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Keep the same loss and change the paid source, the paid parent, or the visible names. For historical reachability, check that each retained birth still has a payer in the shortened sequence.
 - **History.**
   - 2026-12-05 · Frozen before any new physical offer was evaluated.
+  - 2026-12-05 · Before scoring, a free-port check ruled out the initial private comparison at its genuine fork. The frozen revision uses four sponsors and reads the two chosen hidden names after every birth at which they exist. [Registered amendment](../research/TWO-HIDDEN-LOWER-20261205-001/registered_amendment.md)

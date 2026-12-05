@@ -435,6 +435,7 @@ evidence: results and their status come from the records each entry links.
 | [A377](#a377--choose-signed-readings-at-their-determining-birth-in-an-independent-growth-history) | Choose signed readings at their determining birth in an independent growth history | scaffold | Assumed |
 | [A378](#a378--read-a-further-free-use-through-the-joint-choice-lost-at-birth-23) | Read a further free use through the joint choice lost at birth 23 | scaffold | Assumed |
 | [A379](#a379--search-the-paid-next-births-from-a-single-saved-stage) | Search the paid next births from a single saved stage | scaffold | Assumed |
+| [A380](#a380--test-the-whole-quartet-with-the-same-three-names-shared) | Test the whole quartet with the same three names shared | scaffold | Assumed |
 
 ## Entries
 
@@ -7848,3 +7849,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-04 · The search stopped at the first passing offer. The winning holder is incident to it. On each registered pin pattern, 100 complete surviving original inputs lost one holder value. With all pins free, the four-name relation passes K1–K3. [Immediate-use result](../research/IMMEDIATE-JOINT-23-20261204-001/decision.md)
   - 2026-12-04 · Registered the sorted one-step offers, every paying pair, and an expanded two-name reading before scoring. The private comparison and the two original pin patterns are inherited.
+
+### A380 · Test the whole quartet with the same three names shared
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Measure exactly (3,22,28,24) across the actual history and its funded chronological private comparison. The copy shares the three identities 3, 6 and 22. All their values and both holders are free, except for the four measured values in each word.
+- **Why.** The actual whole-quartet relation and the two previously chosen signed controls are established separately. Removing the fixed signs tests what information their interface carries. [Registered comparison](../research/UNPINNED-PAID-24-20261205-001/preregistration.md)
+- **Rests on it.** This tests equality of the original four-distinction observation with this copy and both actual omissions. A match is a statement about the measured words. A mismatch is a counterexample for the supplied copy.
+- **Challenge.** Keep a different already grown distinction in common, or test another naturally attained source under the same procedure.
+- **History.**
+  - 2026-12-05 · Registered the free three-name interface, the comparison order and the two lower contexts in advance.

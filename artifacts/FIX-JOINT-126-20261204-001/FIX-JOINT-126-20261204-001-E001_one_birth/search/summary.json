@@ -1,0 +1,503 @@
+{
+  "source_sha256": "c3974655971c44566ab55394618161085b3f9a139b54730f3783c621421ec2e8",
+  "gate_source_sha256": "c65a9038f334be8f11f32e128486fcb94f06481f604f0c72603cdc1319490539",
+  "unchanged_1476_stage_gate": {
+    "passed": true,
+    "queries": {
+      "word_scans": 1,
+      "sat_calls": 848
+    }
+  },
+  "classes_sha256": "dcd20f1c0e51d4c9761edc577b0b4d6a672c4b366d51c395e29e03152fb0618b",
+  "menu": {
+    "old_unwritten_distinct": 1634832,
+    "fresh_distinct": 2936,
+    "all_native_distinct": 1637768,
+    "native_held_pairs": 2936,
+    "old_pair_third_channels_after_repeats_removed": 1683676,
+    "held_pair_wedges": 53882,
+    "held_pair_triangles": 2022,
+    "fresh_cannot_fix_existing_input": 2936,
+    "old_exact_screen": {
+      "neither_disappears": 1540496,
+      "only_1_disappears": 52947,
+      "only_0_disappears": 12373,
+      "both_disappear": 29016
+    },
+    "passing_exact_screen_by_list": {
+      "A": 38385,
+      "B": 26104,
+      "C": 831
+    }
+  },
+  "registered_gate_budget": 384,
+  "ranked_candidates": 65320,
+  "reached": 21,
+  "remaining_untested": 65299,
+  "reached_by_list": {
+    "A": 7,
+    "B": 7,
+    "C": 7
+  },
+  "untested_by_list": {
+    "A": 38378,
+    "B": 26097,
+    "C": 824
+  },
+  "registered_checks": [
+    {
+      "rank": 1,
+      "list": "A",
+      "within_list": 1,
+      "knot": [
+        240,
+        263,
+        298
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          23,
+          36,
+          164
+        ],
+        "missing_required_word": "010",
+        "written_after": false,
+        "pre_full_state_hex": "0x20b2070240afd008991dc550cc4675106041826120142701513efff960df63f5a13e69d40b15fe56631265ec4520846c367d4a2857b64d8e0078eac9b9da0f3b09eab154003ff45"
+      }
+    },
+    {
+      "rank": 2,
+      "list": "B",
+      "within_list": 1,
+      "knot": [
+        17,
+        87,
+        271
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          2,
+          3,
+          4
+        ],
+        "missing_required_word": "001",
+        "written_after": false,
+        "pre_full_state_hex": "0x1040822363002f10089f1de551cd06f15275618472080627026b3ee2b74b5efbf54136a2d0291fd872695b55e67924205425b1e76d669a57ae26187ac4b91e0fff816ba615033fe10"
+      }
+    },
+    {
+      "rank": 3,
+      "list": "C",
+      "within_list": 1,
+      "knot": [
+        3,
+        126,
+        141
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          2,
+          74
+        ],
+        "missing_required_word": "011",
+        "written_after": false,
+        "pre_full_state_hex": "0x1883aa0f6a016a22cefe8ce841ae47d14220a9c4f6a8f324624b42f1fe1ceac4f33c651f57a3319e12529f81798bc84e62800d5358542faf157e9fd7290101df92ac751ea63660dfc"
+      }
+    },
+    {
+      "rank": 4,
+      "list": "A",
+      "within_list": 2,
+      "knot": [
+        36,
+        77,
+        217
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          9,
+          45
+        ],
+        "missing_required_word": "001",
+        "written_after": false,
+        "pre_full_state_hex": "0x1c83aa0f6a016a26cefe8ce841ae47d14220a9c4f6a8f924224b42f1fe1ceac4f33c651f57b3319e12539f813d8bc84e6280095378546faf057e9fd7290101df92ad671ea63460dfc"
+      }
+    },
+    {
+      "rank": 5,
+      "list": "B",
+      "within_list": 2,
+      "knot": [
+        23,
+        307,
+        470
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          2,
+          9,
+          158
+        ],
+        "missing_required_word": "000",
+        "written_after": false,
+        "pre_full_state_hex": "0x1c96993b4c8142dd89aec8e0cda608c38777e21d93f333cd5fb4a29146eb0dbf12dfe1d7285d9cf1df2c953b5092de6bb04bd6b6827031a315917811d7e6ef7bb0d2940b6b7fca008"
+      }
+    },
+    {
+      "rank": 6,
+      "list": "C",
+      "within_list": 2,
+      "knot": [
+        59,
+        100,
+        126
+      ],
+      "killed_at_first_target": 0,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          19,
+          48
+        ],
+        "missing_required_word": "010",
+        "written_after": false,
+        "pre_full_state_hex": "0x1c9a91331c00548c899e6ce751460aa3436f6798feab1a0ccd6faec6c37a7efb188b32ab9a619dfc0a79db5ca1792a2964ad64ae47255b500a6bcf5c347c730b7521630259018ffa8"
+      }
+    },
+    {
+      "rank": 7,
+      "list": "A",
+      "within_list": 3,
+      "knot": [
+        32,
+        68,
+        569
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          1,
+          85,
+          260
+        ],
+        "missing_required_word": "010",
+        "written_after": false,
+        "pre_full_state_hex": "0x1cdab90c98087004cdb35ca051a64fe00defa9dc86a6bf24294144189f3ada8f7287e09535f0f41e166559927a8a80a76c1a2d537c7e7f46491ad305861fd85cd2dd4cfcc3f440f78"
+      }
+    },
+    {
+      "rank": 8,
+      "list": "B",
+      "within_list": 3,
+      "knot": [
+        19,
+        42,
+        233
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          22,
+          359
+        ],
+        "missing_required_word": "001",
+        "written_after": false,
+        "pre_full_state_hex": "0x1ed2932b19107604cdb359e619e68bf145fd61de936606ad4b712c9aa7628c9879c7a6c3918d93d072e04940e25104a12c3db0ea2d67d687ee00787ac4bdaeedbd918aad514b3fe00"
+      }
+    },
+    {
+      "rank": 9,
+      "list": "C",
+      "within_list": 3,
+      "knot": [
+        126,
+        144,
+        173
+      ],
+      "killed_at_first_target": 0,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          2,
+          26
+        ],
+        "missing_required_word": "011",
+        "written_after": false,
+        "pre_full_state_hex": "0x1ed3b62e1a50f2428fa154f81484cff04e88a8decea6df286343045ce8b0ab877ba726dc17d6701f127638a03fab28eb6e022d5958d44f48593287c7aa59501cd2bc5510d2f440ffc"
+      }
+    },
+    {
+      "rank": 10,
+      "list": "A",
+      "within_list": 4,
+      "knot": [
+        38,
+        195,
+        211
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          1,
+          141
+        ],
+        "missing_required_word": "011",
+        "written_after": false,
+        "pre_full_state_hex": "0xe19b74e1a5bead29fbe563a1484c58cf9848a2bcfb45d48614ac0695875a797069659dc76d0782380623efc8422d9dbda644ef4508aa3f851d9ef87036ad0228c7e947decaf83186"
+      }
+    },
+    {
+      "rank": 11,
+      "list": "B",
+      "within_list": 4,
+      "knot": [
+        16,
+        236,
+        271
+      ],
+      "killed_at_first_target": 0,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          2,
+          3,
+          4
+        ],
+        "missing_required_word": "001",
+        "written_after": false,
+        "pre_full_state_hex": "0x1e5586637a924e1a9fbf5b7711c787f173a560a3d60816084b6fa862b74a84db35473ea0c0291fc022795b50e371260150a5b1e72d279a57be6f9f7ac4b91e0dff816be615033fe10"
+      }
+    },
+    {
+      "rank": 12,
+      "list": "C",
+      "within_list": 4,
+      "knot": [
+        126,
+        144,
+        153
+      ],
+      "killed_at_first_target": 0,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          2,
+          26
+        ],
+        "missing_required_word": "011",
+        "written_after": false,
+        "pre_full_state_hex": "0xed3be24124a0812dfb756b53484c7b01b8f88e1cf22d5206947827c0834a2876f077e3c67f2751b203638807ba8a14f62812d5958dc0f481938e787ab19581ed2fed430c2f400ffc"
+      }
+    },
+    {
+      "rank": 13,
+      "list": "A",
+      "within_list": 5,
+      "knot": [
+        32,
+        68,
+        91
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          1,
+          141
+        ],
+        "missing_required_word": "011",
+        "written_after": false,
+        "pre_full_state_hex": "0xe99bf441a4b08d29fbe563d3484c58499878a23cfb45d48694ec0691135a79706165b9c66d0783381223efe8022dbdbdae44ef45088a3f851d9ef87036ad0228c7e943decaf83186"
+      }
+    },
+    {
+      "rank": 14,
+      "list": "B",
+      "within_list": 5,
+      "knot": [
+        12,
+        119,
+        192
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          1,
+          141
+        ],
+        "missing_required_word": "011",
+        "written_after": false,
+        "pre_full_state_hex": "0xe99bf441a4b08d29fbe563d3484c58499878a23cfb45d48694ec0691135a79706165b9c66d0783381223efe8022dbdbdae44ef45088a3f851d9ef87036ad0228c7e943decaf83186"
+      }
+    },
+    {
+      "rank": 15,
+      "list": "C",
+      "within_list": 5,
+      "knot": [
+        126,
+        144,
+        148
+      ],
+      "killed_at_first_target": 0,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          9,
+          25
+        ],
+        "missing_required_word": "000",
+        "written_after": false,
+        "pre_full_state_hex": "0xf998f4c18db00d1dfb85618ac94a1d4b19f822795d425e55932f0a8921d048c06d2cd56bdc07821ff80a5bf50b2d7d2d85fdad4b6f9b0b6f5857883ef86ace08b5498eda2dff5042"
+      }
+    },
+    {
+      "rank": 16,
+      "list": "A",
+      "within_list": 6,
+      "knot": [
+        77,
+        78,
+        195
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          9,
+          56
+        ],
+        "missing_required_word": "000",
+        "written_after": false,
+        "pre_full_state_hex": "0x1d918f0d099b0a8bdb7cead46d86c794ad8408a2f6e4d98cf04f80215e1cebd4661e6c1d7ea3339b091ed7f121eacf0a63e02f215e042baf947e839e29650194beee755e262762dbc"
+      }
+    },
+    {
+      "rank": 17,
+      "list": "B",
+      "within_list": 6,
+      "knot": [
+        21,
+        90,
+        137
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          1,
+          141
+        ],
+        "missing_required_word": "011",
+        "written_after": false,
+        "pre_full_state_hex": "0xdb98f4d281f2a9bd37ce276ed96c58cf18482265bf4d9cef1daa021545d57944616789df6f02020894297ff20e6c99b9ae002f4b600e3b9551dee8f417ec0a22c7e943d6caf83186"
+      }
+    },
+    {
+      "rank": 18,
+      "list": "C",
+      "within_list": 6,
+      "knot": [
+        126,
+        136,
+        284
+      ],
+      "killed_at_first_target": 0,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          35,
+          65
+        ],
+        "missing_required_word": "011",
+        "written_after": false,
+        "pre_full_state_hex": "0xfb98f4d689f2ad9d778c250ad96e5dcb1958a2711d435e7d992b0b89615048c46d6c955fdc22825dbc085b340f2c592985f9a50b675f0b7f485788bcda68ce4ab5498fda6dff5042"
+      }
+    },
+    {
+      "rank": 19,
+      "list": "A",
+      "within_list": 7,
+      "knot": [
+        37,
+        76,
+        95
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          1,
+          141
+        ],
+        "missing_required_word": "011",
+        "written_after": false,
+        "pre_full_state_hex": "0xfb90f4d601f2adbd37cc350ac96e58cb1858a275bf47dcf519aa029955557904696d8d576d02021c94287ff20e6cddbdb6c4af4b60063b1551dee8f416ec0a22c7e947d6caf83186"
+      }
+    },
+    {
+      "rank": 20,
+      "list": "B",
+      "within_list": 7,
+      "knot": [
+        19,
+        73,
+        253
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": false,
+      "gate_failure": {
+        "triple": [
+          0,
+          10,
+          22
+        ],
+        "missing_required_word": "000",
+        "written_after": false,
+        "pre_full_state_hex": "0x7d8c771403c2f5b911e6f51bf15adacb1954a677b141cdfd99aad2291e51f9b4cc396e0d44abe61efa8e17e867024919c7d762887258051f8817868d5fede22ed409af15dcb9f202"
+      }
+    },
+    {
+      "rank": 21,
+      "list": "C",
+      "within_list": 7,
+      "knot": [
+        126,
+        324,
+        514
+      ],
+      "killed_at_first_target": 1,
+      "gate_pass": true
+    }
+  ],
+  "selection_sha256": "9e10100db2a59bbd43604bfb5d62418d8ce4faa717e70b937a2c400b9c5eca1e",
+  "stop_reason": "first legal candidate"
+}

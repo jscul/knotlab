@@ -1,0 +1,1104 @@
+{
+  "only_archived": true,
+  "source": {
+    "birth": 18,
+    "law": [
+      3,
+      7,
+      28
+    ],
+    "axes": [
+      0,
+      1,
+      6,
+      10
+    ],
+    "forbidden": [
+      "0101",
+      "1010"
+    ],
+    "lower_index": 4,
+    "lower_law": [
+      1,
+      11,
+      21
+    ],
+    "prior_introduction": {
+      "birth": 13,
+      "holder": 28,
+      "erased": [
+        20,
+        27,
+        28
+      ]
+    }
+  },
+  "first_replacement": {
+    "birth": 22,
+    "knot": [
+      6,
+      13,
+      21
+    ],
+    "old_Q": [
+      0,
+      1,
+      6,
+      10
+    ],
+    "old_excluded": [
+      "0101",
+      "1010"
+    ],
+    "last_M_omitted_releases": {
+      "0101": "0x15039eba",
+      "1010": "0x4ffca041"
+    },
+    "first_M_omitted_exclusions": {
+      "0101": null,
+      "1010": null
+    }
+  },
+  "source_prefix_signs": [
+    {
+      "birth": 18,
+      "cut_stage_sha256": "e3b38231fd2890c7012175cab1de85a88c16f71fe877ba659a3edb916f4a015a",
+      "signed_states_omit_M": {
+        "0101": "0x11038eba",
+        "1010": "0xffc8051"
+      }
+    },
+    {
+      "birth": 19,
+      "cut_stage_sha256": "19747f3b7a517c08820efadbd70532fe6adb11ed1e47ab60a7f5ac06abbc4b43",
+      "signed_states_omit_M": {
+        "0101": "0x1103feaa",
+        "1010": "0xbfc7041"
+      }
+    },
+    {
+      "birth": 20,
+      "cut_stage_sha256": "00c78819aaa3c24dbd3728cf7f9cbb424133cc2f9253acc8657abe59cf741602",
+      "signed_states_omit_M": {
+        "0101": "0x15039eba",
+        "1010": "0x4ffca041"
+      }
+    },
+    {
+      "birth": 21,
+      "cut_stage_sha256": "e9702c8c06f275ef35502b40005b1840cc7eab9e54b451a6fec508aed1594b85",
+      "signed_states_omit_M": {
+        "0101": "0x15039eba",
+        "1010": "0x4ffca041"
+      }
+    },
+    {
+      "birth": 22,
+      "cut_stage_sha256": "093bd77e1fd24d10cc033f1c7246ebaa0312753b5629778781ed8b56e1e9217d",
+      "signed_states_omit_M": {
+        "0101": null,
+        "1010": null
+      }
+    }
+  ],
+  "literal_double_cut_live_through": 99,
+  "known_direct_result": {
+    "birth": 99,
+    "knot": [
+      11,
+      42,
+      45
+    ],
+    "axes": [
+      0,
+      1,
+      45,
+      10
+    ],
+    "holder": 45,
+    "slot": 2,
+    "signed_lost": [
+      "0111",
+      "1000"
+    ],
+    "before": [
+      "0000",
+      "0001",
+      "0010",
+      "0011",
+      "0100",
+      "0101",
+      "0110",
+      "0111",
+      "1000",
+      "1001",
+      "1010",
+      "1011",
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+    ],
+    "after": [
+      "0000",
+      "0001",
+      "0010",
+      "0011",
+      "0100",
+      "0101",
+      "0110",
+      "1001",
+      "1010",
+      "1011",
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+    ],
+    "cuts": {
+      "omit_M": {
+        "removed_knots": [
+          [
+            3,
+            7,
+            28
+          ]
+        ],
+        "roster_sha256": "b023c232636c30cf7d444e0f2fc6c3a65af9db3924b153f5a768b0c9b2667e33",
+        "signed": {
+          "0111": {
+            "possible": false,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "0101"
+            ],
+            "models": {
+              "complete_restore": null,
+              "old_Q_bypass": null
+            }
+          },
+          "1000": {
+            "possible": false,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "1010"
+            ],
+            "models": {
+              "complete_restore": null,
+              "old_Q_bypass": null
+            }
+          }
+        },
+        "both_restore": false,
+        "exclusive_via_Q": false
+      },
+      "omit_K": {
+        "removed_knots": [
+          [
+            6,
+            13,
+            21
+          ]
+        ],
+        "roster_sha256": "6328379c8336d937425c11cfb8b25eb67398f71ca57bd6454233f8855838c22e",
+        "signed": {
+          "0111": {
+            "possible": false,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "0101"
+            ],
+            "models": {
+              "complete_restore": null,
+              "old_Q_bypass": null
+            }
+          },
+          "1000": {
+            "possible": false,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "1010"
+            ],
+            "models": {
+              "complete_restore": null,
+              "old_Q_bypass": null
+            }
+          }
+        },
+        "both_restore": false,
+        "exclusive_via_Q": false
+      },
+      "omit_M_K": {
+        "removed_knots": [
+          [
+            3,
+            7,
+            28
+          ],
+          [
+            6,
+            13,
+            21
+          ]
+        ],
+        "roster_sha256": "79353ecd5739b6113c5ea56824b19567dd37920db087a4c60680bdd51252ced2",
+        "signed": {
+          "0111": {
+            "possible": true,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "0101"
+            ],
+            "models": {
+              "complete_restore": {
+                "complete_state_hex": "0x20330af0078eba",
+                "source_word": "0101",
+                "violated_removed_laws": [
+                  [
+                    3,
+                    7,
+                    28
+                  ],
+                  [
+                    6,
+                    13,
+                    21
+                  ]
+                ],
+                "raw_removed_words": [
+                  "111",
+                  "000"
+                ]
+              },
+              "old_Q_bypass": null,
+              "0101": {
+                "complete_state_hex": "0x20330af0078eba",
+                "source_word": "0101",
+                "violated_removed_laws": [
+                  [
+                    3,
+                    7,
+                    28
+                  ],
+                  [
+                    6,
+                    13,
+                    21
+                  ]
+                ],
+                "raw_removed_words": [
+                  "111",
+                  "000"
+                ]
+              }
+            }
+          },
+          "1000": {
+            "possible": true,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "1010"
+            ],
+            "models": {
+              "complete_restore": {
+                "complete_state_hex": "0x15046ea4ffcb045",
+                "source_word": "1010",
+                "violated_removed_laws": [
+                  [
+                    3,
+                    7,
+                    28
+                  ],
+                  [
+                    6,
+                    13,
+                    21
+                  ]
+                ],
+                "raw_removed_words": [
+                  "000",
+                  "111"
+                ]
+              },
+              "old_Q_bypass": null,
+              "1010": {
+                "complete_state_hex": "0x15046ea4ffcb045",
+                "source_word": "1010",
+                "violated_removed_laws": [
+                  [
+                    3,
+                    7,
+                    28
+                  ],
+                  [
+                    6,
+                    13,
+                    21
+                  ]
+                ],
+                "raw_removed_words": [
+                  "000",
+                  "111"
+                ]
+              }
+            }
+          }
+        },
+        "both_restore": true,
+        "exclusive_via_Q": true
+      },
+      "omit_D": {
+        "removed_knots": [
+          [
+            1,
+            11,
+            21
+          ]
+        ],
+        "roster_sha256": "08194790ec820ea092ad4a4aadb350e639d503a8624fed847b10f0256099fc12",
+        "signed": {
+          "0111": {
+            "possible": true,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "0101"
+            ],
+            "models": {
+              "complete_restore": {
+                "complete_state_hex": "0x3111f0238f3e",
+                "source_word": "0101",
+                "violated_removed_laws": [
+                  [
+                    1,
+                    11,
+                    21
+                  ]
+                ],
+                "raw_removed_words": [
+                  "111"
+                ]
+              },
+              "old_Q_bypass": null,
+              "0101": {
+                "complete_state_hex": "0x3111f0238f3e",
+                "source_word": "0101",
+                "violated_removed_laws": [
+                  [
+                    1,
+                    11,
+                    21
+                  ]
+                ],
+                "raw_removed_words": [
+                  "111"
+                ]
+              }
+            }
+          },
+          "1000": {
+            "possible": true,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "1010"
+            ],
+            "models": {
+              "complete_restore": {
+                "complete_state_hex": "0x14544ec0bdc70c5",
+                "source_word": "1010",
+                "violated_removed_laws": [
+                  [
+                    1,
+                    11,
+                    21
+                  ]
+                ],
+                "raw_removed_words": [
+                  "000"
+                ]
+              },
+              "old_Q_bypass": null,
+              "1010": {
+                "complete_state_hex": "0x14544ec0bdc70c5",
+                "source_word": "1010",
+                "violated_removed_laws": [
+                  [
+                    1,
+                    11,
+                    21
+                  ]
+                ],
+                "raw_removed_words": [
+                  "000"
+                ]
+              }
+            }
+          }
+        },
+        "both_restore": true,
+        "exclusive_via_Q": true
+      },
+      "omit_J": {
+        "removed_knots": [
+          [
+            20,
+            27,
+            28
+          ]
+        ],
+        "roster_sha256": "1f312719c79b9aa5cc86c9cfb81bcc00dc8de6593e0f9954060e3dd896db50dd",
+        "signed": {
+          "0111": {
+            "possible": true,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "0101"
+            ],
+            "models": {
+              "complete_restore": {
+                "complete_state_hex": "0x330ec003afbe",
+                "source_word": "0101",
+                "violated_removed_laws": [
+                  [
+                    20,
+                    27,
+                    28
+                  ]
+                ],
+                "raw_removed_words": [
+                  "000"
+                ]
+              },
+              "old_Q_bypass": null,
+              "0101": {
+                "complete_state_hex": "0x330ec003afbe",
+                "source_word": "0101",
+                "violated_removed_laws": [
+                  [
+                    20,
+                    27,
+                    28
+                  ]
+                ],
+                "raw_removed_words": [
+                  "000"
+                ]
+              }
+            }
+          },
+          "1000": {
+            "possible": true,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "1010"
+            ],
+            "models": {
+              "complete_restore": {
+                "complete_state_hex": "0x144446e3ffc5045",
+                "source_word": "1010",
+                "violated_removed_laws": [
+                  [
+                    20,
+                    27,
+                    28
+                  ]
+                ],
+                "raw_removed_words": [
+                  "111"
+                ]
+              },
+              "old_Q_bypass": null,
+              "1010": {
+                "complete_state_hex": "0x144446e3ffc5045",
+                "source_word": "1010",
+                "violated_removed_laws": [
+                  [
+                    20,
+                    27,
+                    28
+                  ]
+                ],
+                "raw_removed_words": [
+                  "111"
+                ]
+              }
+            }
+          }
+        },
+        "both_restore": true,
+        "exclusive_via_Q": true
+      }
+    },
+    "cohorts": {
+      "0111": {
+        "lost": "0111",
+        "sibling": "0101",
+        "inputs_before": 34,
+        "surviving_inputs": 34,
+        "erased_inputs": 0,
+        "before_originals_sha256": "54c625ee4767159d38fbc50e559177415a2f2587b09dcb395b4bd76a06d21a46",
+        "surviving_originals_sha256": "54c625ee4767159d38fbc50e559177415a2f2587b09dcb395b4bd76a06d21a46",
+        "representative_unchanged_input": {
+          "original_hex": "0x5df6",
+          "pre": "0x2a3f11b8005df6",
+          "post": "0x2a1f11b8005df6"
+        },
+        "representative_erased_input": null,
+        "all_supports_survive": true
+      },
+      "1000": {
+        "lost": "1000",
+        "sibling": "1010",
+        "inputs_before": 34,
+        "surviving_inputs": 34,
+        "erased_inputs": 0,
+        "before_originals_sha256": "1049d1c041bc17dd49ed663621195907828070b756ea7b6208386d803d401770",
+        "surviving_originals_sha256": "1049d1c041bc17dd49ed663621195907828070b756ea7b6208386d803d401770",
+        "representative_unchanged_input": {
+          "original_hex": "0x2fb7005",
+          "pre": "0x57407c12fb7005",
+          "post": "0x57e07c12fb7005"
+        },
+        "representative_erased_input": null,
+        "all_supports_survive": true
+      }
+    },
+    "distinct_intact_and_restored_originals": {
+      "0111": {
+        "intact_full_originals": [
+          "0x5df6",
+          "0x8ffa",
+          "0x8ffe",
+          "0x9dfe",
+          "0xaffa",
+          "0xaffe",
+          "0xddf6",
+          "0x25df6",
+          "0x28ffa",
+          "0x28ffe",
+          "0x29dfe",
+          "0x2affa",
+          "0x2affe",
+          "0x2ddf6",
+          "0x48ffa",
+          "0x4affa",
+          "0x1008ffa",
+          "0x1008ffe",
+          "0x1009dfe",
+          "0x100affa",
+          "0x100affe",
+          "0x1048ffa",
+          "0x104affa",
+          "0x4008ffa",
+          "0x4008ffe",
+          "0x4009dfe",
+          "0x4028ffa",
+          "0x4028ffe",
+          "0x4029dfe",
+          "0x4048ffa",
+          "0x5008ffa",
+          "0x5008ffe",
+          "0x5009dfe",
+          "0x5048ffa"
+        ],
+        "restored": {
+          "omit_M_K": {
+            "count": 17,
+            "ids": [
+              "0x34fba",
+              "0x34fbe",
+              "0x38eba",
+              "0x38ebe",
+              "0x38fba",
+              "0x38fbe",
+              "0x3ceba",
+              "0x3cebe",
+              "0x3cfba",
+              "0x3cfbe",
+              "0x78eba",
+              "0x7ceba",
+              "0x4038eba",
+              "0x4038ebe",
+              "0x4038fba",
+              "0x4038fbe",
+              "0x4078eba"
+            ],
+            "with_same_intact_full_original": 0
+          },
+          "omit_D": {
+            "count": 6,
+            "ids": [
+              "0x238f3a",
+              "0x238f3e",
+              "0x278e3a",
+              "0x4238f3a",
+              "0x4238f3e",
+              "0x4278e3a"
+            ],
+            "with_same_intact_full_original": 0
+          },
+          "omit_J": {
+            "count": 2,
+            "ids": [
+              "0x3afba",
+              "0x3afbe"
+            ],
+            "with_same_intact_full_original": 0
+          }
+        }
+      },
+      "1000": {
+        "intact_full_originals": [
+          "0x2fb7005",
+          "0x2ff6201",
+          "0x2ff7001",
+          "0x2ff7005",
+          "0x3fb7005",
+          "0x3fd6201",
+          "0x3fd7001",
+          "0x3fd7005",
+          "0x3ff6201",
+          "0x3ff7001",
+          "0x3ff7005",
+          "0x6fb5005",
+          "0x6fb7005",
+          "0x6ff5001",
+          "0x6ff5005",
+          "0x6ff6201",
+          "0x6ff7001",
+          "0x6ff7005",
+          "0x7fb5005",
+          "0x7fb7005",
+          "0x7fd2209",
+          "0x7fd5001",
+          "0x7fd5005",
+          "0x7fd6201",
+          "0x7fd7001",
+          "0x7fd7005",
+          "0x7fda209",
+          "0x7ff2209",
+          "0x7ff5001",
+          "0x7ff5005",
+          "0x7ff6201",
+          "0x7ff7001",
+          "0x7ff7005",
+          "0x7ffa209"
+        ],
+        "restored": {
+          "omit_M_K": {
+            "count": 17,
+            "ids": [
+              "0x3f87145",
+              "0x3fc7041",
+              "0x3fc7045",
+              "0x3fc7141",
+              "0x3fc7145",
+              "0x7f83145",
+              "0x7f87145",
+              "0x7fc3041",
+              "0x7fc3045",
+              "0x7fc3141",
+              "0x7fc3145",
+              "0x7fc7041",
+              "0x7fc7045",
+              "0x7fc7141",
+              "0x7fc7145",
+              "0x7fcb041",
+              "0x7fcb045"
+            ],
+            "with_same_intact_full_original": 0
+          },
+          "omit_D": {
+            "count": 6,
+            "ids": [
+              "0x3d871c5",
+              "0x3dc70c1",
+              "0x3dc70c5",
+              "0x7d871c5",
+              "0x7dc70c1",
+              "0x7dc70c5"
+            ],
+            "with_same_intact_full_original": 0
+          },
+          "omit_J": {
+            "count": 2,
+            "ids": [
+              "0x7fc5041",
+              "0x7fc5045"
+            ],
+            "with_same_intact_full_original": 0
+          }
+        }
+      }
+    },
+    "neither_single_source_cut_restores_but_joint_does": true,
+    "joint_D_J_exclusive": true,
+    "some_originals_survive_each_sign": true,
+    "all_originals_survive_each_sign": true,
+    "exact_16_to_14": true,
+    "direct": true,
+    "raw_exclusive_same_input": true,
+    "raw_full_direct": true
+  },
+  "archived_b35_with_allowed_Q_bypass": {
+    "birth": 35,
+    "knot": [
+      8,
+      20,
+      28
+    ],
+    "axes": [
+      28,
+      1,
+      6,
+      10
+    ],
+    "holder": 28,
+    "slot": 0,
+    "signed_lost": [
+      "0101",
+      "1010"
+    ],
+    "before": [
+      "0000",
+      "0001",
+      "0010",
+      "0011",
+      "0100",
+      "0101",
+      "0110",
+      "0111",
+      "1000",
+      "1001",
+      "1010",
+      "1011",
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+    ],
+    "after": [
+      "0000",
+      "0001",
+      "0010",
+      "0011",
+      "0100",
+      "0110",
+      "0111",
+      "1000",
+      "1001",
+      "1011",
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+    ],
+    "cuts": {
+      "omit_M": {
+        "removed_knots": [
+          [
+            3,
+            7,
+            28
+          ]
+        ],
+        "roster_sha256": "e5badab68748a59a9cb80a2cbc9495980fc1d6cdad45fd2671d4936767fa800b",
+        "signed": {
+          "0101": {
+            "possible": false,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "0101"
+            ],
+            "models": {
+              "complete_restore": null,
+              "old_Q_bypass": null
+            }
+          },
+          "1010": {
+            "possible": false,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "1010"
+            ],
+            "models": {
+              "complete_restore": null,
+              "old_Q_bypass": null
+            }
+          }
+        },
+        "both_restore": false,
+        "exclusive_via_Q": false
+      },
+      "omit_K": {
+        "removed_knots": [
+          [
+            6,
+            13,
+            21
+          ]
+        ],
+        "roster_sha256": "fd9870d8afc21b59fa993c4c1631383f94649907a884bbe4f722257f47965ad2",
+        "signed": {
+          "0101": {
+            "possible": false,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "0101"
+            ],
+            "models": {
+              "complete_restore": null,
+              "old_Q_bypass": null
+            }
+          },
+          "1010": {
+            "possible": false,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "1010"
+            ],
+            "models": {
+              "complete_restore": null,
+              "old_Q_bypass": null
+            }
+          }
+        },
+        "both_restore": false,
+        "exclusive_via_Q": false
+      },
+      "omit_M_K": {
+        "removed_knots": [
+          [
+            3,
+            7,
+            28
+          ],
+          [
+            6,
+            13,
+            21
+          ]
+        ],
+        "roster_sha256": "cb4d4150ef1a59b0d3710dfb571abcd2f8244d57d44901f07cbe317354024ed9",
+        "signed": {
+          "0101": {
+            "possible": false,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "0101"
+            ],
+            "models": {
+              "complete_restore": null,
+              "old_Q_bypass": null
+            }
+          },
+          "1010": {
+            "possible": false,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "1010"
+            ],
+            "models": {
+              "complete_restore": null,
+              "old_Q_bypass": null
+            }
+          }
+        },
+        "both_restore": false,
+        "exclusive_via_Q": false
+      },
+      "omit_D": {
+        "removed_knots": [
+          [
+            1,
+            11,
+            21
+          ]
+        ],
+        "roster_sha256": "d33e67542bb69e529415a3a9281d71a213fe74fed28b7c1f6179daf28b0df315",
+        "signed": {
+          "0101": {
+            "possible": false,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "0101"
+            ],
+            "models": {
+              "complete_restore": null,
+              "old_Q_bypass": null
+            }
+          },
+          "1010": {
+            "possible": false,
+            "possible_after_only_Q_reimposition": false,
+            "compatible_old_exclusions": [
+              "1010"
+            ],
+            "models": {
+              "complete_restore": null,
+              "old_Q_bypass": null
+            }
+          }
+        },
+        "both_restore": false,
+        "exclusive_via_Q": false
+      },
+      "omit_J": {
+        "removed_knots": [
+          [
+            20,
+            27,
+            28
+          ]
+        ],
+        "roster_sha256": "a5c62df2f2546e790db17c839f8c364c639ed8fade7ac398ec917712e66ac8a4",
+        "signed": {
+          "0101": {
+            "possible": true,
+            "possible_after_only_Q_reimposition": true,
+            "compatible_old_exclusions": [
+              "0101"
+            ],
+            "models": {
+              "complete_restore": {
+                "complete_state_hex": "0x12003af3b",
+                "source_word": "1101",
+                "violated_removed_laws": [
+                  [
+                    20,
+                    27,
+                    28
+                  ]
+                ],
+                "raw_removed_words": [
+                  "000"
+                ]
+              },
+              "old_Q_bypass": {
+                "complete_state_hex": "0x12003af3b",
+                "source_word": "1101",
+                "violated_removed_laws": [
+                  [
+                    20,
+                    27,
+                    28
+                  ]
+                ],
+                "raw_removed_words": [
+                  "000"
+                ]
+              },
+              "0101": {
+                "complete_state_hex": "0x12003afba",
+                "source_word": "0101",
+                "violated_removed_laws": [
+                  [
+                    20,
+                    27,
+                    28
+                  ]
+                ],
+                "raw_removed_words": [
+                  "000"
+                ]
+              }
+            }
+          },
+          "1010": {
+            "possible": true,
+            "possible_after_only_Q_reimposition": true,
+            "compatible_old_exclusions": [
+              "1010"
+            ],
+            "models": {
+              "complete_restore": {
+                "complete_state_hex": "0x3bdc28f0",
+                "source_word": "0010",
+                "violated_removed_laws": [
+                  [
+                    20,
+                    27,
+                    28
+                  ]
+                ],
+                "raw_removed_words": [
+                  "111"
+                ]
+              },
+              "old_Q_bypass": {
+                "complete_state_hex": "0x15bfc8070",
+                "source_word": "0010",
+                "violated_removed_laws": [
+                  [
+                    20,
+                    27,
+                    28
+                  ]
+                ],
+                "raw_removed_words": [
+                  "111"
+                ]
+              },
+              "1010": {
+                "complete_state_hex": "0x3ffc0051",
+                "source_word": "1010",
+                "violated_removed_laws": [
+                  [
+                    20,
+                    27,
+                    28
+                  ]
+                ],
+                "raw_removed_words": [
+                  "111"
+                ]
+              }
+            }
+          }
+        },
+        "both_restore": true,
+        "exclusive_via_Q": false
+      }
+    },
+    "cohorts": {
+      "0101": {
+        "lost": "0101",
+        "sibling": "1101",
+        "inputs_before": 5,
+        "surviving_inputs": 0,
+        "erased_inputs": 5,
+        "before_originals_sha256": "1ab1cb9a0a702f8a30120534adda9a585c1fa163cbf6312083e14b3cb7986f7a",
+        "surviving_originals_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "representative_unchanged_input": null,
+        "representative_erased_input": {
+          "original_hex": "0x302a63f",
+          "pre": "0x56b02a63f"
+        },
+        "all_supports_survive": false
+      },
+      "1010": {
+        "lost": "1010",
+        "sibling": "0010",
+        "inputs_before": 5,
+        "surviving_inputs": 0,
+        "erased_inputs": 5,
+        "before_originals_sha256": "ecf90bd18b7d27d2b5698b441dab9e6416b868f1db0cd037a7b82fb84d0d2360",
+        "surviving_originals_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "representative_unchanged_input": null,
+        "representative_erased_input": {
+          "original_hex": "0x4f951c4",
+          "pre": "0x94f951c4"
+        },
+        "all_supports_survive": false
+      }
+    },
+    "distinct_intact_and_restored_originals": null,
+    "neither_single_source_cut_restores_but_joint_does": false,
+    "joint_D_J_exclusive": false,
+    "some_originals_survive_each_sign": false,
+    "all_originals_survive_each_sign": false,
+    "exact_16_to_14": true,
+    "direct": true,
+    "raw_exclusive_same_input": false,
+    "raw_full_direct": false
+  }
+}

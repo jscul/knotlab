@@ -1,0 +1,3166 @@
+{
+  "freeze": "28a624135df28ececc62a16b935475b630a71b5f",
+  "donors": "89ea3155a063b30952846670e4765a7aa3dd2ad2",
+  "source_seal": "beb10acf04e50b442364660be9ece2a5e0d7a828",
+  "repeat_seal": "581a98ef4b4ea8eab826f8fdfe0fd73ef6487d7b",
+  "outcome_seal": "55734fa180593362cf7ee8ef0c31ce4f3a72f5ad",
+  "eligible_K_groups": [
+    1,
+    2,
+    4,
+    7
+  ],
+  "opened_later_groups": [
+    1,
+    2,
+    4,
+    7
+  ],
+  "counts": {
+    "later_births": 384,
+    "fresh_births": 133,
+    "all_opportunities": 38912,
+    "direct_opportunities": 1768,
+    "scored_reading_panels": 38912,
+    "loss_pairs": 80,
+    "signed_literal_cut_queries": 800,
+    "losses_direct": 41,
+    "losses_exact_16_to_14": 80,
+    "losses_neither_single_source_cut_restores_but_joint_does": 4,
+    "losses_joint_D_J_exclusive": 2,
+    "losses_raw_exclusive_same_input": 2,
+    "losses_raw_full_direct": 1
+  },
+  "groups": [
+    {
+      "group": 1,
+      "M": 22,
+      "K": 30,
+      "terminal_birth": 126,
+      "counts": {
+        "later_births": 96,
+        "fresh_births": 33,
+        "all_opportunities": 8616,
+        "direct_opportunities": 392,
+        "scored_reading_panels": 8616,
+        "loss_pairs": 9,
+        "signed_literal_cut_queries": 90,
+        "losses_direct": 7,
+        "losses_exact_16_to_14": 9,
+        "losses_neither_single_source_cut_restores_but_joint_does": 1,
+        "losses_joint_D_J_exclusive": 1,
+        "losses_raw_exclusive_same_input": 1,
+        "losses_raw_full_direct": 1
+      },
+      "first_subsequent_double_exclusion": {
+        "birth": 75,
+        "physical_knot": [
+          32,
+          39,
+          45
+        ],
+        "before_releasing_states": {
+          "0000": "0x238b57a73604",
+          "1111": "0x810885cc9fb"
+        },
+        "after": {
+          "0000": null,
+          "1111": null
+        }
+      },
+      "best_reached_cases": [
+        {
+          "score": {
+            "birth": 51,
+            "axes": [
+              0,
+              3,
+              32,
+              15
+            ],
+            "knot": [
+              7,
+              19,
+              32
+            ],
+            "holder": 32,
+            "slot": 2,
+            "signs": [
+              "0010",
+              "1101"
+            ],
+            "primary": false,
+            "direct": true,
+            "exact_16_to_14": true,
+            "same_input": true,
+            "all_survive": true,
+            "restoring_cuts": [
+              "omit_M_K",
+              "omit_D",
+              "omit_J"
+            ],
+            "exclusive": [
+              "omit_M_K",
+              "omit_D",
+              "omit_J"
+            ],
+            "singles_absent": true,
+            "raw_passes": true,
+            "full_raw": true,
+            "paid_passes": false,
+            "actual_at_N": {
+              "keep_M_K": true,
+              "omit_M": true,
+              "omit_D": false,
+              "omit_J": true,
+              "omit_K": true,
+              "omit_M_K": true
+            },
+            "all_six_actual_at_N": false,
+            "all_actual_post_M": false,
+            "double_Q_after": [
+              "0000",
+              "1111"
+            ],
+            "double_Q_both_available": true,
+            "survivors_and_supports": [
+              [
+                14,
+                14
+              ],
+              [
+                14,
+                14
+              ]
+            ],
+            "drawn_pair": [
+              7,
+              19
+            ],
+            "status": "raw_full_payments_failed",
+            "failed_paid_arms": [
+              "omit_D"
+            ],
+            "offer": [
+              7,
+              19
+            ],
+            "before": 16,
+            "after": 14
+          },
+          "physical": {
+            "birth": 51,
+            "knot": [
+              7,
+              19,
+              32
+            ],
+            "axes": [
+              0,
+              3,
+              32,
+              15
+            ],
+            "holder": 32,
+            "slot": 2,
+            "signed_lost": [
+              "0010",
+              "1101"
+            ],
+            "before": [
+              "0000",
+              "0001",
+              "0010",
+              "0011",
+              "0100",
+              "0101",
+              "0110",
+              "0111",
+              "1000",
+              "1001",
+              "1010",
+              "1011",
+              "1100",
+              "1101",
+              "1110",
+              "1111"
+            ],
+            "after": [
+              "0000",
+              "0001",
+              "0011",
+              "0100",
+              "0101",
+              "0110",
+              "0111",
+              "1000",
+              "1001",
+              "1010",
+              "1011",
+              "1100",
+              "1110",
+              "1111"
+            ],
+            "cuts": {
+              "omit_M": {
+                "removed_knots": [
+                  [
+                    13,
+                    23,
+                    30
+                  ]
+                ],
+                "roster_sha256": "d3dc463b6584521ebf4d10d6865cfafb257da052ba6606655b7ec9a4814ad0a3",
+                "signed": {
+                  "0010": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0000"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  },
+                  "1101": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1111"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  }
+                },
+                "both_restore": false,
+                "exclusive_via_Q": false
+              },
+              "omit_K": {
+                "removed_knots": [
+                  [
+                    12,
+                    23,
+                    30
+                  ]
+                ],
+                "roster_sha256": "763c2218f2d7175658187f8dc0993253d79d8b1da727ce2eebfa4c9a7be7a287",
+                "signed": {
+                  "0010": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0000"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  },
+                  "1101": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1111"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  }
+                },
+                "both_restore": false,
+                "exclusive_via_Q": false
+              },
+              "omit_M_K": {
+                "removed_knots": [
+                  [
+                    13,
+                    23,
+                    30
+                  ],
+                  [
+                    12,
+                    23,
+                    30
+                  ]
+                ],
+                "roster_sha256": "b775fcd7493c73e75ec74875fd6c0fccf3bafd48e8b20ee5b19db4fe3f3ca7aa",
+                "signed": {
+                  "0010": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0000"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0xab76a37604",
+                        "source_word": "0000",
+                        "violated_removed_laws": [
+                          [
+                            13,
+                            23,
+                            30
+                          ],
+                          [
+                            12,
+                            23,
+                            30
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111",
+                          "111"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "0000": {
+                        "complete_state_hex": "0xab76a37604",
+                        "source_word": "0000",
+                        "violated_removed_laws": [
+                          [
+                            13,
+                            23,
+                            30
+                          ],
+                          [
+                            12,
+                            23,
+                            30
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111",
+                          "111"
+                        ]
+                      }
+                    }
+                  },
+                  "1101": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1111"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x54a95081fb",
+                        "source_word": "1111",
+                        "violated_removed_laws": [
+                          [
+                            13,
+                            23,
+                            30
+                          ],
+                          [
+                            12,
+                            23,
+                            30
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000",
+                          "000"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "1111": {
+                        "complete_state_hex": "0x54a95081fb",
+                        "source_word": "1111",
+                        "violated_removed_laws": [
+                          [
+                            13,
+                            23,
+                            30
+                          ],
+                          [
+                            12,
+                            23,
+                            30
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000",
+                          "000"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "both_restore": true,
+                "exclusive_via_Q": true
+              },
+              "omit_D": {
+                "removed_knots": [
+                  [
+                    2,
+                    9,
+                    22
+                  ]
+                ],
+                "roster_sha256": "b0cea344b7f8ad4429a2344f16e6f3ec3c95162c7becbb30f8215e0a293f892b",
+                "signed": {
+                  "0010": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0000"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x177c30634",
+                        "source_word": "0000",
+                        "violated_removed_laws": [
+                          [
+                            2,
+                            9,
+                            22
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "0000": {
+                        "complete_state_hex": "0x177c30634",
+                        "source_word": "0000",
+                        "violated_removed_laws": [
+                          [
+                            2,
+                            9,
+                            22
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111"
+                        ]
+                      }
+                    }
+                  },
+                  "1101": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1111"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x10a818f9eb",
+                        "source_word": "1111",
+                        "violated_removed_laws": [
+                          [
+                            2,
+                            9,
+                            22
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "1111": {
+                        "complete_state_hex": "0x10a818f9eb",
+                        "source_word": "1111",
+                        "violated_removed_laws": [
+                          [
+                            2,
+                            9,
+                            22
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "both_restore": true,
+                "exclusive_via_Q": true
+              },
+              "omit_J": {
+                "removed_knots": [
+                  [
+                    7,
+                    15,
+                    30
+                  ]
+                ],
+                "roster_sha256": "665472f453aea10d29d5496a83d7835e475c0c0cc129da5ae4d4d4350ca9c59d",
+                "signed": {
+                  "0010": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0000"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0xab16af7e04",
+                        "source_word": "0000",
+                        "violated_removed_laws": [
+                          [
+                            7,
+                            15,
+                            30
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "0000": {
+                        "complete_state_hex": "0xab16af7e04",
+                        "source_word": "0000",
+                        "violated_removed_laws": [
+                          [
+                            7,
+                            15,
+                            30
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000"
+                        ]
+                      }
+                    }
+                  },
+                  "1101": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1111"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x54e95081fb",
+                        "source_word": "1111",
+                        "violated_removed_laws": [
+                          [
+                            7,
+                            15,
+                            30
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "1111": {
+                        "complete_state_hex": "0x54e95081fb",
+                        "source_word": "1111",
+                        "violated_removed_laws": [
+                          [
+                            7,
+                            15,
+                            30
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "both_restore": true,
+                "exclusive_via_Q": true
+              }
+            },
+            "cohorts": {
+              "0010": {
+                "lost": "0010",
+                "sibling": "0000",
+                "inputs_before": 14,
+                "surviving_inputs": 14,
+                "erased_inputs": 0,
+                "before_originals_sha256": "7b2b5f79492d3a14d5bc3e4fa3128bbf69add1a2faec4e547fcc52828087041f",
+                "surviving_originals_sha256": "7b2b5f79492d3a14d5bc3e4fa3128bbf69add1a2faec4e547fcc52828087041f",
+                "representative_unchanged_input": {
+                  "original_hex": "0xb7fb0",
+                  "pre": "0x1300b7fb0",
+                  "post": "0xae300b7fb0"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              },
+              "1101": {
+                "lost": "1101",
+                "sibling": "1111",
+                "inputs_before": 14,
+                "surviving_inputs": 14,
+                "erased_inputs": 0,
+                "before_originals_sha256": "0d4a3fbe3aef4ebe4c78ba75f4ebd2fae2eebe1b017a4ad8c5273e16800815b8",
+                "surviving_originals_sha256": "0d4a3fbe3aef4ebe4c78ba75f4ebd2fae2eebe1b017a4ad8c5273e16800815b8",
+                "representative_unchanged_input": {
+                  "original_hex": "0x5018c7f",
+                  "pre": "0x5045018c7f",
+                  "post": "0x5145018c7f"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              }
+            },
+            "distinct_intact_and_restored_originals": {
+              "0010": {
+                "intact_full_originals": [
+                  "0xb7fb0",
+                  "0x2b7fa0",
+                  "0x4b7fb0",
+                  "0x6b7fa0",
+                  "0xab7780",
+                  "0xeb7780",
+                  "0x20b7fb0",
+                  "0x22b7fa0",
+                  "0x23e7ba0",
+                  "0x24b7fb0",
+                  "0x26b7fa0",
+                  "0x27e7ba0",
+                  "0x2be7380",
+                  "0x2fe7380"
+                ],
+                "restored": {
+                  "omit_M_K": {
+                    "count": 20,
+                    "ids": [
+                      "0x6a33604",
+                      "0x6a37604",
+                      "0x6a73604",
+                      "0x6a73e04",
+                      "0x6a77604",
+                      "0x6a77e04",
+                      "0x6af3604",
+                      "0x6af3e04",
+                      "0x6af7604",
+                      "0x6af7e04",
+                      "0x7a33604",
+                      "0x7a37604",
+                      "0x7a73604",
+                      "0x7a73e04",
+                      "0x7a77604",
+                      "0x7a77e04",
+                      "0x7af3604",
+                      "0x7af3e04",
+                      "0x7af7604",
+                      "0x7af7e04"
+                    ],
+                    "with_same_intact_full_original": 0
+                  },
+                  "omit_D": {
+                    "count": 20,
+                    "ids": [
+                      "0x7c30614",
+                      "0x7c30634",
+                      "0x7c70614",
+                      "0x7c70634",
+                      "0x7c70e14",
+                      "0x7c70e34",
+                      "0x7cf0614",
+                      "0x7cf0634",
+                      "0x7cf0e14",
+                      "0x7cf0e34",
+                      "0x7e30614",
+                      "0x7e30634",
+                      "0x7e70614",
+                      "0x7e70634",
+                      "0x7e70e14",
+                      "0x7e70e34",
+                      "0x7ef0614",
+                      "0x7ef0634",
+                      "0x7ef0e14",
+                      "0x7ef0e34"
+                    ],
+                    "with_same_intact_full_original": 0
+                  },
+                  "omit_J": {
+                    "count": 20,
+                    "ids": [
+                      "0x6a33604",
+                      "0x6a37604",
+                      "0x6a73604",
+                      "0x6a73e04",
+                      "0x6a77604",
+                      "0x6a77e04",
+                      "0x6af3604",
+                      "0x6af3e04",
+                      "0x6af7604",
+                      "0x6af7e04",
+                      "0x7a33604",
+                      "0x7a37604",
+                      "0x7a73604",
+                      "0x7a73e04",
+                      "0x7a77604",
+                      "0x7a77e04",
+                      "0x7af3604",
+                      "0x7af3e04",
+                      "0x7af7604",
+                      "0x7af7e04"
+                    ],
+                    "with_same_intact_full_original": 0
+                  }
+                }
+              },
+              "1101": {
+                "intact_full_originals": [
+                  "0x5018c7f",
+                  "0x5418c7f",
+                  "0x581845f",
+                  "0x594805f",
+                  "0x5b4804f",
+                  "0x5c1845f",
+                  "0x5d4805f",
+                  "0x5f4804f",
+                  "0x714887f",
+                  "0x754887f",
+                  "0x794805f",
+                  "0x7b4804f",
+                  "0x7d4805f",
+                  "0x7f4804f"
+                ],
+                "restored": {
+                  "omit_M_K": {
+                    "count": 20,
+                    "ids": [
+                      "0x5081fb",
+                      "0x5089fb",
+                      "0x50c1fb",
+                      "0x50c9fb",
+                      "0x5881fb",
+                      "0x5889fb",
+                      "0x58c1fb",
+                      "0x58c9fb",
+                      "0x5c89fb",
+                      "0x5cc9fb",
+                      "0x15081fb",
+                      "0x15089fb",
+                      "0x150c1fb",
+                      "0x150c9fb",
+                      "0x15881fb",
+                      "0x15889fb",
+                      "0x158c1fb",
+                      "0x158c9fb",
+                      "0x15c89fb",
+                      "0x15cc9fb"
+                    ],
+                    "with_same_intact_full_original": 0
+                  },
+                  "omit_D": {
+                    "count": 20,
+                    "ids": [
+                      "0x10f1cb",
+                      "0x10f1eb",
+                      "0x10f9cb",
+                      "0x10f9eb",
+                      "0x18f1cb",
+                      "0x18f1eb",
+                      "0x18f9cb",
+                      "0x18f9eb",
+                      "0x1cf9cb",
+                      "0x1cf9eb",
+                      "0x30f1cb",
+                      "0x30f1eb",
+                      "0x30f9cb",
+                      "0x30f9eb",
+                      "0x38f1cb",
+                      "0x38f1eb",
+                      "0x38f9cb",
+                      "0x38f9eb",
+                      "0x3cf9cb",
+                      "0x3cf9eb"
+                    ],
+                    "with_same_intact_full_original": 0
+                  },
+                  "omit_J": {
+                    "count": 20,
+                    "ids": [
+                      "0x5081fb",
+                      "0x5089fb",
+                      "0x50c1fb",
+                      "0x50c9fb",
+                      "0x5881fb",
+                      "0x5889fb",
+                      "0x58c1fb",
+                      "0x58c9fb",
+                      "0x5c89fb",
+                      "0x5cc9fb",
+                      "0x15081fb",
+                      "0x15089fb",
+                      "0x150c1fb",
+                      "0x150c9fb",
+                      "0x15881fb",
+                      "0x15889fb",
+                      "0x158c1fb",
+                      "0x158c9fb",
+                      "0x15c89fb",
+                      "0x15cc9fb"
+                    ],
+                    "with_same_intact_full_original": 0
+                  }
+                }
+              }
+            },
+            "neither_single_source_cut_restores_but_joint_does": true,
+            "joint_D_J_exclusive": true,
+            "some_originals_survive_each_sign": true,
+            "all_originals_survive_each_sign": true,
+            "exact_16_to_14": true,
+            "direct": true,
+            "raw_exclusive_same_input": true,
+            "raw_full_direct": true
+          }
+        }
+      ],
+      "first_reported_private_failures": {
+        "omit_D": {
+          "birth": 41,
+          "knot": [
+            9,
+            22,
+            36
+          ],
+          "mapped_knot": [
+            9,
+            22,
+            39
+          ],
+          "reference_payer": null,
+          "mapped_drawn_payer": [
+            9,
+            22
+          ],
+          "actual_pair_held": false,
+          "actual_pair_used": false,
+          "funding": {
+            "aliases": [],
+            "chosen": null,
+            "original_pair_retained": false,
+            "fresh": true,
+            "width_before": 39,
+            "passes": false
+          },
+          "before_sha256": "2d91135bb9160cc8549502a8f561dd648e19b1bd3dfb3e7da4b36bc347d47a46",
+          "passes": false,
+          "status": "reference_payer_unavailable"
+        },
+        "omit_J": {
+          "birth": 69,
+          "knot": [
+            15,
+            25,
+            30
+          ],
+          "mapped_knot": [
+            15,
+            25,
+            31
+          ],
+          "actual_pair_held": true,
+          "actual_pair_used": false,
+          "passes": false,
+          "status": "whole_stage_gate_failed",
+          "proof": {
+            "role": "retain_real",
+            "knot": [
+              15,
+              25,
+              31
+            ],
+            "intended_payer": [
+              15,
+              25
+            ],
+            "funding": {
+              "aliases": [
+                {
+                  "held_pair": [
+                    15,
+                    25
+                  ],
+                  "third": 31,
+                  "donors": [
+                    {
+                      "index": 25,
+                      "knot": [
+                        7,
+                        15,
+                        25
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "chosen": [
+                15,
+                25
+              ],
+              "original_pair_retained": true,
+              "fresh": false,
+              "width_before": 47,
+              "passes": true
+            },
+            "before_sha256": "bdbd91b5a0ff25b7d8fa40b9c8c9b00e271f06c9d4d35e82fe8ac44234735b61",
+            "passes": false,
+            "status": "whole_stage_gate_failed",
+            "gate": {
+              "passes": false,
+              "gate_key": "9c1fc7f60f25bf562d2b01692b6e5febfbae15632d38632ae14a7b329253d7e8",
+              "ordered_stage_sha256": "e769d1e0f2b439d0286eb0a6857e441af306da5f6af186b7153662b4c85e04c3",
+              "missing_triple": [
+                7,
+                25,
+                30
+              ],
+              "missing_word": "010"
+            },
+            "birth": 69,
+            "real_knot": [
+              15,
+              25,
+              30
+            ],
+            "real_payer": [
+              15,
+              25
+            ],
+            "real_payer_available": true,
+            "common_public_pairs": [
+              [
+                15,
+                25
+              ]
+            ]
+          }
+        },
+        "omit_M_K": {
+          "birth": 94,
+          "knot": [
+            14,
+            23,
+            30
+          ],
+          "mapped_knot": [
+            14,
+            23,
+            30
+          ],
+          "reference_payer": [
+            23,
+            30
+          ],
+          "mapped_drawn_payer": [
+            23,
+            30
+          ],
+          "actual_pair_held": false,
+          "actual_pair_used": false,
+          "funding": {
+            "aliases": [],
+            "chosen": null,
+            "original_pair_retained": false,
+            "fresh": false,
+            "width_before": 59,
+            "passes": false
+          },
+          "before_sha256": "78405d781f679962117427318565ab44cb06201aae6667aa7842929cde1f3ad5",
+          "passes": false,
+          "status": "reference_payer_unavailable"
+        }
+      },
+      "issued_physical_models_checked": {
+        "issued_saved_raw_states": 6348,
+        "full_physical_or_reimposed_tables": 432,
+        "saved_original_cohort_states": 34
+      },
+      "winner": null,
+      "details": {
+        "file": "later_group_1.json.gz",
+        "sha256": "c53d22f280c03b1d00fe5579100ea678bcaeba14534833e1148b3eec0e842f33"
+      }
+    },
+    {
+      "group": 2,
+      "M": 14,
+      "K": 40,
+      "terminal_birth": 136,
+      "counts": {
+        "later_births": 96,
+        "fresh_births": 34,
+        "all_opportunities": 10412,
+        "direct_opportunities": 416,
+        "scored_reading_panels": 10412,
+        "loss_pairs": 27,
+        "signed_literal_cut_queries": 270,
+        "losses_direct": 15,
+        "losses_exact_16_to_14": 27,
+        "losses_neither_single_source_cut_restores_but_joint_does": 1,
+        "losses_joint_D_J_exclusive": 0,
+        "losses_raw_exclusive_same_input": 0,
+        "losses_raw_full_direct": 0
+      },
+      "first_subsequent_double_exclusion": {
+        "birth": 68,
+        "physical_knot": [
+          16,
+          25,
+          39
+        ],
+        "before_releasing_states": {
+          "0111": "0x1a95263fe80",
+          "1000": "0x32ed1c017f"
+        },
+        "after": {
+          "0111": null,
+          "1000": null
+        }
+      },
+      "best_reached_cases": [
+        {
+          "score": {
+            "birth": 50,
+            "axes": [
+              39,
+              7,
+              15,
+              25
+            ],
+            "knot": [
+              4,
+              25,
+              39
+            ],
+            "holder": 39,
+            "slot": 0,
+            "signs": [
+              "0000",
+              "1111"
+            ],
+            "primary": false,
+            "direct": true,
+            "exact_16_to_14": true,
+            "same_input": true,
+            "all_survive": true,
+            "restoring_cuts": [
+              "omit_M_K",
+              "omit_J"
+            ],
+            "exclusive": [
+              "omit_M_K"
+            ],
+            "singles_absent": true,
+            "raw_passes": false,
+            "full_raw": false,
+            "paid_passes": false,
+            "actual_at_N": {
+              "keep_M_K": true,
+              "omit_M": true,
+              "omit_D": false,
+              "omit_J": true,
+              "omit_K": true,
+              "omit_M_K": true
+            },
+            "all_six_actual_at_N": false,
+            "all_actual_post_M": true,
+            "double_Q_after": [
+              "0111",
+              "1000"
+            ],
+            "double_Q_both_available": true,
+            "survivors_and_supports": [
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "drawn_pair": [
+              4,
+              25
+            ],
+            "status": "missing_strict_restoration",
+            "failed_paid_arms": [
+              "omit_D"
+            ],
+            "offer": [
+              4,
+              25
+            ],
+            "before": 16,
+            "after": 14
+          },
+          "physical": {
+            "birth": 50,
+            "knot": [
+              4,
+              25,
+              39
+            ],
+            "axes": [
+              39,
+              7,
+              15,
+              25
+            ],
+            "holder": 39,
+            "slot": 0,
+            "signed_lost": [
+              "0000",
+              "1111"
+            ],
+            "before": [
+              "0000",
+              "0001",
+              "0010",
+              "0011",
+              "0100",
+              "0101",
+              "0110",
+              "0111",
+              "1000",
+              "1001",
+              "1010",
+              "1011",
+              "1100",
+              "1101",
+              "1110",
+              "1111"
+            ],
+            "after": [
+              "0001",
+              "0010",
+              "0011",
+              "0100",
+              "0101",
+              "0110",
+              "0111",
+              "1000",
+              "1001",
+              "1010",
+              "1011",
+              "1100",
+              "1101",
+              "1110"
+            ],
+            "cuts": {
+              "omit_M": {
+                "removed_knots": [
+                  [
+                    7,
+                    15,
+                    28
+                  ]
+                ],
+                "roster_sha256": "fc83164a804a0232c1f81af9e8740812c87919e07001b0a1fba5108cad056bbd",
+                "signed": {
+                  "0000": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1000"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  },
+                  "1111": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0111"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  }
+                },
+                "both_restore": false,
+                "exclusive_via_Q": false
+              },
+              "omit_K": {
+                "removed_knots": [
+                  [
+                    13,
+                    15,
+                    25
+                  ]
+                ],
+                "roster_sha256": "2952337a2a47cd778b50118130a704fb5692cabf16dd7b00acfd15c888b00c3c",
+                "signed": {
+                  "0000": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1000"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  },
+                  "1111": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0111"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  }
+                },
+                "both_restore": false,
+                "exclusive_via_Q": false
+              },
+              "omit_M_K": {
+                "removed_knots": [
+                  [
+                    7,
+                    15,
+                    28
+                  ],
+                  [
+                    13,
+                    15,
+                    25
+                  ]
+                ],
+                "roster_sha256": "e0cce1d10202df34c325fa79a79448f0a4a84e90b2c0421d117e3bf61c863dc0",
+                "signed": {
+                  "0000": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1000"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x14ad1c017f",
+                        "source_word": "1000",
+                        "violated_removed_laws": [
+                          [
+                            7,
+                            15,
+                            28
+                          ],
+                          [
+                            13,
+                            15,
+                            25
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000",
+                          "000"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "1000": {
+                        "complete_state_hex": "0x14ad1c017f",
+                        "source_word": "1000",
+                        "violated_removed_laws": [
+                          [
+                            7,
+                            15,
+                            28
+                          ],
+                          [
+                            13,
+                            15,
+                            25
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000",
+                          "000"
+                        ]
+                      }
+                    }
+                  },
+                  "1111": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0111"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x1a712e3fe80",
+                        "source_word": "0111",
+                        "violated_removed_laws": [
+                          [
+                            7,
+                            15,
+                            28
+                          ],
+                          [
+                            13,
+                            15,
+                            25
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111",
+                          "111"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "0111": {
+                        "complete_state_hex": "0x1a712e3fe80",
+                        "source_word": "0111",
+                        "violated_removed_laws": [
+                          [
+                            7,
+                            15,
+                            28
+                          ],
+                          [
+                            13,
+                            15,
+                            25
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111",
+                          "111"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "both_restore": true,
+                "exclusive_via_Q": true
+              },
+              "omit_D": {
+                "removed_knots": [
+                  [
+                    3,
+                    14,
+                    24
+                  ]
+                ],
+                "roster_sha256": "44fa70ffc59dd48b71b080525d8417e09bbe4e1cfb1b97d5b187c976220dda06",
+                "signed": {
+                  "0000": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1000"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  },
+                  "1111": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0111"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  }
+                },
+                "both_restore": false,
+                "exclusive_via_Q": false
+              },
+              "omit_J": {
+                "removed_knots": [
+                  [
+                    6,
+                    20,
+                    28
+                  ]
+                ],
+                "roster_sha256": "aa99f89a9ce47de511bbfcdfa23e8d8dd4886ef333e5d8034601cd089f6337c7",
+                "signed": {
+                  "0000": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": true,
+                    "compatible_old_exclusions": [
+                      "1000"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x10fddc2175",
+                        "source_word": "0000",
+                        "violated_removed_laws": [
+                          [
+                            6,
+                            20,
+                            28
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111"
+                        ]
+                      },
+                      "old_Q_bypass": {
+                        "complete_state_hex": "0x10fddc2175",
+                        "source_word": "0000",
+                        "violated_removed_laws": [
+                          [
+                            6,
+                            20,
+                            28
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111"
+                        ]
+                      }
+                    }
+                  },
+                  "1111": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": true,
+                    "compatible_old_exclusions": [
+                      "0111"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x1824203dead",
+                        "source_word": "1111",
+                        "violated_removed_laws": [
+                          [
+                            6,
+                            20,
+                            28
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000"
+                        ]
+                      },
+                      "old_Q_bypass": {
+                        "complete_state_hex": "0x1824203dead",
+                        "source_word": "1111",
+                        "violated_removed_laws": [
+                          [
+                            6,
+                            20,
+                            28
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "both_restore": true,
+                "exclusive_via_Q": false
+              }
+            },
+            "cohorts": {
+              "0000": {
+                "lost": "0000",
+                "sibling": "1000",
+                "inputs_before": 4,
+                "surviving_inputs": 4,
+                "erased_inputs": 0,
+                "before_originals_sha256": "c6ee8ef3be648a14e0b3869feb419c8d71753f3255f8c8a15e2211c49826f413",
+                "surviving_originals_sha256": "c6ee8ef3be648a14e0b3869feb419c8d71753f3255f8c8a15e2211c49826f413",
+                "representative_unchanged_input": {
+                  "original_hex": "0x54c7e41",
+                  "pre": "0x103d4c7e41",
+                  "post": "0x903d4c7e41"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              },
+              "1111": {
+                "lost": "1111",
+                "sibling": "0111",
+                "inputs_before": 4,
+                "surviving_inputs": 4,
+                "erased_inputs": 0,
+                "before_originals_sha256": "b1f474e4c9a84ab2252edae7424dc86b5c155bf7dfc7cfa53dbf23cca3a61e86",
+                "surviving_originals_sha256": "b1f474e4c9a84ab2252edae7424dc86b5c155bf7dfc7cfa53dbf23cca3a61e86",
+                "representative_unchanged_input": {
+                  "original_hex": "0x213c8bf",
+                  "pre": "0xea4213c8bf",
+                  "post": "0x6ac213c8bf"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              }
+            },
+            "distinct_intact_and_restored_originals": null,
+            "neither_single_source_cut_restores_but_joint_does": true,
+            "joint_D_J_exclusive": false,
+            "some_originals_survive_each_sign": true,
+            "all_originals_survive_each_sign": true,
+            "exact_16_to_14": true,
+            "direct": true,
+            "raw_exclusive_same_input": false,
+            "raw_full_direct": false
+          }
+        }
+      ],
+      "first_reported_private_failures": {
+        "omit_D": {
+          "birth": 25,
+          "knot": [
+            3,
+            24,
+            32
+          ],
+          "mapped_knot": [
+            3,
+            24,
+            35
+          ],
+          "reference_payer": null,
+          "mapped_drawn_payer": [
+            3,
+            24
+          ],
+          "actual_pair_held": false,
+          "actual_pair_used": false,
+          "funding": {
+            "aliases": [],
+            "chosen": null,
+            "original_pair_retained": false,
+            "fresh": true,
+            "width_before": 35,
+            "passes": false
+          },
+          "before_sha256": "b94bf960a356e18c7bdbc86692e8ba3aca85aa3008b12fdbf92532f7a4e8862f",
+          "passes": false,
+          "status": "reference_payer_unavailable"
+        },
+        "omit_J": {
+          "birth": 62,
+          "knot": [
+            12,
+            20,
+            28
+          ],
+          "mapped_knot": [
+            12,
+            20,
+            29
+          ],
+          "actual_pair_held": true,
+          "actual_pair_used": false,
+          "passes": false,
+          "status": "whole_stage_gate_failed",
+          "proof": {
+            "role": "retain_real",
+            "knot": [
+              12,
+              20,
+              29
+            ],
+            "intended_payer": [
+              12,
+              29
+            ],
+            "funding": {
+              "aliases": [
+                {
+                  "held_pair": [
+                    12,
+                    29
+                  ],
+                  "third": 20,
+                  "donors": [
+                    {
+                      "index": 59,
+                      "knot": [
+                        3,
+                        12,
+                        29
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "chosen": [
+                12,
+                29
+              ],
+              "original_pair_retained": true,
+              "fresh": false,
+              "width_before": 44,
+              "passes": true
+            },
+            "before_sha256": "c74c8752af6d6e7a6182fd4027d69f2c7a564881f2a015834a4194858dc3bc10",
+            "passes": false,
+            "status": "whole_stage_gate_failed",
+            "gate": {
+              "passes": false,
+              "gate_key": "bd77c47297ee95360a68012b1eb09dc457a327232af5d965d63c3a21d9b1b263",
+              "ordered_stage_sha256": "7d574ab854a36192635fce084be7e0eb69e6d3efbfe383c7b19caeb8deb26336",
+              "missing_triple": [
+                6,
+                12,
+                28
+              ],
+              "missing_word": "010"
+            },
+            "birth": 62,
+            "real_knot": [
+              12,
+              20,
+              28
+            ],
+            "real_payer": [
+              12,
+              28
+            ],
+            "real_payer_available": true,
+            "common_public_pairs": [
+              [
+                12,
+                28
+              ]
+            ]
+          }
+        }
+      },
+      "issued_physical_models_checked": {
+        "issued_saved_raw_states": 18944,
+        "full_physical_or_reimposed_tables": 1296,
+        "saved_original_cohort_states": 102
+      },
+      "winner": null,
+      "details": {
+        "file": "later_group_2.json.gz",
+        "sha256": "f36bc29b1181b6b1b5c5234e30e3fff1aac8c49afc7c216285c656a840646c21"
+      }
+    },
+    {
+      "group": 4,
+      "M": 3,
+      "K": 35,
+      "terminal_birth": 131,
+      "counts": {
+        "later_births": 96,
+        "fresh_births": 35,
+        "all_opportunities": 9112,
+        "direct_opportunities": 432,
+        "scored_reading_panels": 9112,
+        "loss_pairs": 10,
+        "signed_literal_cut_queries": 100,
+        "losses_direct": 6,
+        "losses_exact_16_to_14": 10,
+        "losses_neither_single_source_cut_restores_but_joint_does": 1,
+        "losses_joint_D_J_exclusive": 0,
+        "losses_raw_exclusive_same_input": 0,
+        "losses_raw_full_direct": 0
+      },
+      "first_subsequent_double_exclusion": null,
+      "best_reached_cases": [
+        {
+          "score": {
+            "birth": 62,
+            "axes": [
+              33,
+              10,
+              11,
+              21
+            ],
+            "knot": [
+              3,
+              18,
+              33
+            ],
+            "holder": 33,
+            "slot": 0,
+            "signs": [
+              "0100",
+              "1011"
+            ],
+            "primary": false,
+            "direct": true,
+            "exact_16_to_14": true,
+            "same_input": true,
+            "all_survive": true,
+            "restoring_cuts": [
+              "omit_M_K",
+              "omit_D"
+            ],
+            "exclusive": [
+              "omit_M_K"
+            ],
+            "singles_absent": true,
+            "raw_passes": false,
+            "full_raw": false,
+            "paid_passes": false,
+            "actual_at_N": {
+              "keep_M_K": true,
+              "omit_M": false,
+              "omit_D": false,
+              "omit_J": false,
+              "omit_K": true,
+              "omit_M_K": false
+            },
+            "all_six_actual_at_N": false,
+            "all_actual_post_M": false,
+            "double_Q_after": [
+              "0100",
+              "1011"
+            ],
+            "double_Q_both_available": true,
+            "survivors_and_supports": [
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "drawn_pair": [
+              3,
+              18
+            ],
+            "status": "missing_strict_restoration",
+            "failed_paid_arms": [
+              "omit_D",
+              "omit_J",
+              "omit_M",
+              "omit_M_K"
+            ],
+            "offer": [
+              3,
+              18
+            ],
+            "before": 16,
+            "after": 14
+          },
+          "physical": {
+            "birth": 62,
+            "knot": [
+              3,
+              18,
+              33
+            ],
+            "axes": [
+              33,
+              10,
+              11,
+              21
+            ],
+            "holder": 33,
+            "slot": 0,
+            "signed_lost": [
+              "0100",
+              "1011"
+            ],
+            "before": [
+              "0000",
+              "0001",
+              "0010",
+              "0011",
+              "0100",
+              "0101",
+              "0110",
+              "0111",
+              "1000",
+              "1001",
+              "1010",
+              "1011",
+              "1100",
+              "1101",
+              "1110",
+              "1111"
+            ],
+            "after": [
+              "0000",
+              "0001",
+              "0010",
+              "0011",
+              "0101",
+              "0110",
+              "0111",
+              "1000",
+              "1001",
+              "1010",
+              "1100",
+              "1101",
+              "1110",
+              "1111"
+            ],
+            "cuts": {
+              "omit_M": {
+                "removed_knots": [
+                  [
+                    11,
+                    21,
+                    27
+                  ]
+                ],
+                "roster_sha256": "d1b8b19dd8b2148c8f1b1779c06e63f96f7a93d5d884c682eda8489ac6238baa",
+                "signed": {
+                  "0100": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0100"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  },
+                  "1011": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1011"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  }
+                },
+                "both_restore": false,
+                "exclusive_via_Q": false
+              },
+              "omit_K": {
+                "removed_knots": [
+                  [
+                    1,
+                    12,
+                    18
+                  ]
+                ],
+                "roster_sha256": "e8e26577f2663ab350fdc7995e029bb9a7f4bca562eddb0130ffa7145e84c19c",
+                "signed": {
+                  "0100": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0100"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  },
+                  "1011": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1011"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  }
+                },
+                "both_restore": false,
+                "exclusive_via_Q": false
+              },
+              "omit_M_K": {
+                "removed_knots": [
+                  [
+                    11,
+                    21,
+                    27
+                  ],
+                  [
+                    1,
+                    12,
+                    18
+                  ]
+                ],
+                "roster_sha256": "ef7247b1bc6fbfc18e58ec37dd961571fbe48a9380c7960e4212b88d4a104428",
+                "signed": {
+                  "0100": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0100"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x564d0d847dc",
+                        "source_word": "0100",
+                        "violated_removed_laws": [
+                          [
+                            11,
+                            21,
+                            27
+                          ],
+                          [
+                            1,
+                            12,
+                            18
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000",
+                          "000"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "0100": {
+                        "complete_state_hex": "0x564d0d847dc",
+                        "source_word": "0100",
+                        "violated_removed_laws": [
+                          [
+                            11,
+                            21,
+                            27
+                          ],
+                          [
+                            1,
+                            12,
+                            18
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000",
+                          "000"
+                        ]
+                      }
+                    }
+                  },
+                  "1011": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1011"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0xb2d27b823",
+                        "source_word": "1011",
+                        "violated_removed_laws": [
+                          [
+                            11,
+                            21,
+                            27
+                          ],
+                          [
+                            1,
+                            12,
+                            18
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111",
+                          "111"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "1011": {
+                        "complete_state_hex": "0xb2d27b823",
+                        "source_word": "1011",
+                        "violated_removed_laws": [
+                          [
+                            11,
+                            21,
+                            27
+                          ],
+                          [
+                            1,
+                            12,
+                            18
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111",
+                          "111"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "both_restore": true,
+                "exclusive_via_Q": true
+              },
+              "omit_D": {
+                "removed_knots": [
+                  [
+                    2,
+                    10,
+                    18
+                  ]
+                ],
+                "roster_sha256": "83d3d52d7da6fcc592bf51025f0300cdd68bcd22b94b42d63ca6dcb90f3a2b73",
+                "signed": {
+                  "0100": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": true,
+                    "compatible_old_exclusions": [
+                      "0100"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x4dde8ff405",
+                        "source_word": "1100",
+                        "violated_removed_laws": [
+                          [
+                            2,
+                            10,
+                            18
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111"
+                        ]
+                      },
+                      "old_Q_bypass": {
+                        "complete_state_hex": "0x4dde8ff405",
+                        "source_word": "1100",
+                        "violated_removed_laws": [
+                          [
+                            2,
+                            10,
+                            18
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111"
+                        ]
+                      }
+                    }
+                  },
+                  "1011": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": true,
+                    "compatible_old_exclusions": [
+                      "1011"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x71261700bfa",
+                        "source_word": "0011",
+                        "violated_removed_laws": [
+                          [
+                            2,
+                            10,
+                            18
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000"
+                        ]
+                      },
+                      "old_Q_bypass": {
+                        "complete_state_hex": "0x31a61302bfa",
+                        "source_word": "0011",
+                        "violated_removed_laws": [
+                          [
+                            2,
+                            10,
+                            18
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "both_restore": true,
+                "exclusive_via_Q": false
+              },
+              "omit_J": {
+                "removed_knots": [
+                  [
+                    9,
+                    23,
+                    27
+                  ]
+                ],
+                "roster_sha256": "2ac3aa52389cff447f517a2a65fa9a43077eff82319f3cafc869258b9cbccd89",
+                "signed": {
+                  "0100": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0100"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  },
+                  "1011": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1011"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  }
+                },
+                "both_restore": false,
+                "exclusive_via_Q": false
+              }
+            },
+            "cohorts": {
+              "0100": {
+                "lost": "0100",
+                "sibling": "1100",
+                "inputs_before": 4,
+                "surviving_inputs": 4,
+                "erased_inputs": 0,
+                "before_originals_sha256": "180038261ec10e75431593669fdd7e5c9dd7ee7025c1ea483960d4a89741af9c",
+                "surviving_originals_sha256": "180038261ec10e75431593669fdd7e5c9dd7ee7025c1ea483960d4a89741af9c",
+                "representative_unchanged_input": {
+                  "original_hex": "0x68bd405",
+                  "pre": "0x4d9e8bd405",
+                  "post": "0xefde8bd405"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              },
+              "1011": {
+                "lost": "1011",
+                "sibling": "0011",
+                "inputs_before": 4,
+                "surviving_inputs": 4,
+                "erased_inputs": 0,
+                "before_originals_sha256": "7da5b1d5115177dd021fd035a759583c060f3c17b80ff69e150515b135803dc7",
+                "surviving_originals_sha256": "7da5b1d5115177dd021fd035a759583c060f3c17b80ff69e150515b135803dc7",
+                "representative_unchanged_input": {
+                  "original_hex": "0x1340bfa",
+                  "pre": "0x70a21340bfa",
+                  "post": "0x70821340bfa"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              }
+            },
+            "distinct_intact_and_restored_originals": null,
+            "neither_single_source_cut_restores_but_joint_does": true,
+            "joint_D_J_exclusive": false,
+            "some_originals_survive_each_sign": true,
+            "all_originals_survive_each_sign": true,
+            "exact_16_to_14": true,
+            "direct": true,
+            "raw_exclusive_same_input": false,
+            "raw_full_direct": false
+          }
+        }
+      ],
+      "first_reported_private_failures": {
+        "omit_M": {
+          "birth": 7,
+          "knot": [
+            3,
+            21,
+            27
+          ],
+          "mapped_knot": [
+            3,
+            21,
+            27
+          ],
+          "reference_payer": null,
+          "mapped_drawn_payer": [
+            21,
+            27
+          ],
+          "actual_pair_held": false,
+          "actual_pair_used": false,
+          "funding": {
+            "aliases": [],
+            "chosen": null,
+            "original_pair_retained": false,
+            "fresh": false,
+            "width_before": 31,
+            "passes": false
+          },
+          "before_sha256": "4955d75c841f541c3ab25ada4c5746aa70b149ab86554dc9effd191329f9ae8b",
+          "passes": false,
+          "status": "reference_payer_unavailable"
+        },
+        "omit_J": {
+          "birth": 20,
+          "knot": [
+            5,
+            23,
+            27
+          ],
+          "mapped_knot": [
+            5,
+            23,
+            28
+          ],
+          "actual_pair_held": false,
+          "actual_pair_used": false,
+          "passes": false,
+          "status": "specified_pair_unavailable",
+          "proof": {
+            "role": "retain_real",
+            "knot": [
+              5,
+              23,
+              28
+            ],
+            "intended_payer": [
+              23,
+              28
+            ],
+            "funding": {
+              "aliases": [],
+              "chosen": null,
+              "original_pair_retained": false,
+              "fresh": false,
+              "width_before": 32,
+              "passes": false
+            },
+            "before_sha256": "1f19e3f1f266f377aafb345fa83156e365bafcc4c0a802758beff761fc5a6aa2",
+            "passes": false,
+            "status": "specified_pair_unavailable",
+            "birth": 20,
+            "real_knot": [
+              5,
+              23,
+              27
+            ],
+            "real_payer": [
+              23,
+              27
+            ],
+            "real_payer_available": false,
+            "common_public_pairs": []
+          }
+        },
+        "omit_M_K": {
+          "birth": 7,
+          "knot": [
+            3,
+            21,
+            27
+          ],
+          "mapped_knot": [
+            3,
+            21,
+            27
+          ],
+          "reference_payer": null,
+          "mapped_drawn_payer": [
+            21,
+            27
+          ],
+          "actual_pair_held": false,
+          "actual_pair_used": false,
+          "funding": {
+            "aliases": [],
+            "chosen": null,
+            "original_pair_retained": false,
+            "fresh": false,
+            "width_before": 31,
+            "passes": false
+          },
+          "before_sha256": "4955d75c841f541c3ab25ada4c5746aa70b149ab86554dc9effd191329f9ae8b",
+          "passes": false,
+          "status": "reference_payer_unavailable"
+        },
+        "omit_D": {
+          "birth": 57,
+          "knot": [
+            2,
+            18,
+            36
+          ],
+          "mapped_knot": [
+            2,
+            18,
+            39
+          ],
+          "reference_payer": null,
+          "mapped_drawn_payer": [
+            2,
+            18
+          ],
+          "actual_pair_held": false,
+          "actual_pair_used": false,
+          "funding": {
+            "aliases": [],
+            "chosen": null,
+            "original_pair_retained": false,
+            "fresh": false,
+            "width_before": 44,
+            "passes": false
+          },
+          "before_sha256": "7b4e9574eda6b34ed5d2e831829b0442b6db1553793cc4ba0bccf132d6cf4d5f",
+          "passes": false,
+          "status": "reference_payer_unavailable"
+        }
+      },
+      "issued_physical_models_checked": {
+        "issued_saved_raw_states": 7046,
+        "full_physical_or_reimposed_tables": 480,
+        "saved_original_cohort_states": 40
+      },
+      "winner": null,
+      "details": {
+        "file": "later_group_4.json.gz",
+        "sha256": "5dbebafafac4f3784af90dc4a3041a4b5fb9e1d4de84c8534d17af52e43ecf0d"
+      }
+    },
+    {
+      "group": 7,
+      "M": 11,
+      "K": 38,
+      "terminal_birth": 134,
+      "counts": {
+        "later_births": 96,
+        "fresh_births": 31,
+        "all_opportunities": 10772,
+        "direct_opportunities": 528,
+        "scored_reading_panels": 10772,
+        "loss_pairs": 34,
+        "signed_literal_cut_queries": 340,
+        "losses_direct": 13,
+        "losses_exact_16_to_14": 34,
+        "losses_neither_single_source_cut_restores_but_joint_does": 1,
+        "losses_joint_D_J_exclusive": 1,
+        "losses_raw_exclusive_same_input": 1,
+        "losses_raw_full_direct": 0
+      },
+      "first_subsequent_double_exclusion": {
+        "birth": 77,
+        "physical_knot": [
+          8,
+          30,
+          44
+        ],
+        "before_releasing_states": {
+          "0110": "0xa8922de885a",
+          "1001": "0x553ac823f715"
+        },
+        "after": {
+          "0110": null,
+          "1001": null
+        }
+      },
+      "best_reached_cases": [
+        {
+          "score": {
+            "birth": 74,
+            "axes": [
+              33,
+              1,
+              19,
+              21
+            ],
+            "knot": [
+              20,
+              33,
+              36
+            ],
+            "holder": 33,
+            "slot": 0,
+            "signs": [
+              "0110",
+              "1001"
+            ],
+            "primary": false,
+            "direct": true,
+            "exact_16_to_14": true,
+            "same_input": true,
+            "all_survive": false,
+            "restoring_cuts": [
+              "omit_M_K",
+              "omit_D",
+              "omit_J"
+            ],
+            "exclusive": [
+              "omit_M_K",
+              "omit_D",
+              "omit_J"
+            ],
+            "singles_absent": true,
+            "raw_passes": true,
+            "full_raw": false,
+            "paid_passes": false,
+            "actual_at_N": {
+              "keep_M_K": true,
+              "omit_M": false,
+              "omit_D": true,
+              "omit_J": false,
+              "omit_K": true,
+              "omit_M_K": false
+            },
+            "all_six_actual_at_N": false,
+            "all_actual_post_M": false,
+            "double_Q_after": [
+              "0110",
+              "1001"
+            ],
+            "double_Q_both_available": true,
+            "survivors_and_supports": [
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "drawn_pair": [
+              20,
+              36
+            ],
+            "status": "strict_partial",
+            "failed_paid_arms": [
+              "omit_J",
+              "omit_M",
+              "omit_M_K"
+            ],
+            "offer": [
+              20,
+              36
+            ],
+            "before": 16,
+            "after": 14
+          },
+          "physical": {
+            "birth": 74,
+            "knot": [
+              20,
+              33,
+              36
+            ],
+            "axes": [
+              33,
+              1,
+              19,
+              21
+            ],
+            "holder": 33,
+            "slot": 0,
+            "signed_lost": [
+              "0110",
+              "1001"
+            ],
+            "before": [
+              "0000",
+              "0001",
+              "0010",
+              "0011",
+              "0100",
+              "0101",
+              "0110",
+              "0111",
+              "1000",
+              "1001",
+              "1010",
+              "1011",
+              "1100",
+              "1101",
+              "1110",
+              "1111"
+            ],
+            "after": [
+              "0000",
+              "0001",
+              "0010",
+              "0011",
+              "0100",
+              "0101",
+              "0111",
+              "1000",
+              "1010",
+              "1011",
+              "1100",
+              "1101",
+              "1110",
+              "1111"
+            ],
+            "cuts": {
+              "omit_M": {
+                "removed_knots": [
+                  [
+                    1,
+                    19,
+                    29
+                  ]
+                ],
+                "roster_sha256": "d0d7b6e2a3ebf87b7ac8c9390c16cb52886fab1e15a7df7950bedb99847cedb6",
+                "signed": {
+                  "0110": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0110"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  },
+                  "1001": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1001"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  }
+                },
+                "both_restore": false,
+                "exclusive_via_Q": false
+              },
+              "omit_K": {
+                "removed_knots": [
+                  [
+                    8,
+                    33,
+                    37
+                  ]
+                ],
+                "roster_sha256": "eb5c99b4ac16155d02855440af709ae0978b6ca75b4634b62515294df89e2c08",
+                "signed": {
+                  "0110": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0110"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  },
+                  "1001": {
+                    "possible": false,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1001"
+                    ],
+                    "models": {
+                      "complete_restore": null,
+                      "old_Q_bypass": null
+                    }
+                  }
+                },
+                "both_restore": false,
+                "exclusive_via_Q": false
+              },
+              "omit_M_K": {
+                "removed_knots": [
+                  [
+                    1,
+                    19,
+                    29
+                  ],
+                  [
+                    8,
+                    33,
+                    37
+                  ]
+                ],
+                "roster_sha256": "3cd3751675cecb3c99a61b64b66467b0fbb747e0c552aacd3d6a5555f0a64305",
+                "signed": {
+                  "0110": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0110"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0xa8922de885a",
+                        "source_word": "0110",
+                        "violated_removed_laws": [
+                          [
+                            1,
+                            19,
+                            29
+                          ],
+                          [
+                            8,
+                            33,
+                            37
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111",
+                          "000"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "0110": {
+                        "complete_state_hex": "0xa8922de885a",
+                        "source_word": "0110",
+                        "violated_removed_laws": [
+                          [
+                            1,
+                            19,
+                            29
+                          ],
+                          [
+                            8,
+                            33,
+                            37
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111",
+                          "000"
+                        ]
+                      }
+                    }
+                  },
+                  "1001": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1001"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x557ac921f715",
+                        "source_word": "1001",
+                        "violated_removed_laws": [
+                          [
+                            1,
+                            19,
+                            29
+                          ],
+                          [
+                            8,
+                            33,
+                            37
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000",
+                          "111"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "1001": {
+                        "complete_state_hex": "0x557ac921f715",
+                        "source_word": "1001",
+                        "violated_removed_laws": [
+                          [
+                            1,
+                            19,
+                            29
+                          ],
+                          [
+                            8,
+                            33,
+                            37
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000",
+                          "111"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "both_restore": true,
+                "exclusive_via_Q": true
+              },
+              "omit_D": {
+                "removed_knots": [
+                  [
+                    0,
+                    10,
+                    20
+                  ]
+                ],
+                "roster_sha256": "94c64064ebc201851b9e4235407fd100cbc5fe40a7532649319bf0d0e6bb8daf",
+                "signed": {
+                  "0110": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0110"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x172f0970c0afe",
+                        "source_word": "0110",
+                        "violated_removed_laws": [
+                          [
+                            0,
+                            10,
+                            20
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "0110": {
+                        "complete_state_hex": "0x172f0970c0afe",
+                        "source_word": "0110",
+                        "violated_removed_laws": [
+                          [
+                            0,
+                            10,
+                            20
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000"
+                        ]
+                      }
+                    }
+                  },
+                  "1001": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1001"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0x2d0b78f3f501",
+                        "source_word": "1001",
+                        "violated_removed_laws": [
+                          [
+                            0,
+                            10,
+                            20
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "1001": {
+                        "complete_state_hex": "0x2d0b78f3f501",
+                        "source_word": "1001",
+                        "violated_removed_laws": [
+                          [
+                            0,
+                            10,
+                            20
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "both_restore": true,
+                "exclusive_via_Q": true
+              },
+              "omit_J": {
+                "removed_knots": [
+                  [
+                    9,
+                    21,
+                    29
+                  ]
+                ],
+                "roster_sha256": "73d11d88b3e2c358d8d88f58e4b8d095ad97a3c5280c1b6ed155ac4c3ead98e7",
+                "signed": {
+                  "0110": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "0110"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0xaa407de882a",
+                        "source_word": "0110",
+                        "violated_removed_laws": [
+                          [
+                            9,
+                            21,
+                            29
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "0110": {
+                        "complete_state_hex": "0xaa407de882a",
+                        "source_word": "0110",
+                        "violated_removed_laws": [
+                          [
+                            9,
+                            21,
+                            29
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "000"
+                        ]
+                      }
+                    }
+                  },
+                  "1001": {
+                    "possible": true,
+                    "possible_after_only_Q_reimposition": false,
+                    "compatible_old_exclusions": [
+                      "1001"
+                    ],
+                    "models": {
+                      "complete_restore": {
+                        "complete_state_hex": "0xd1fa023f731",
+                        "source_word": "1001",
+                        "violated_removed_laws": [
+                          [
+                            9,
+                            21,
+                            29
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111"
+                        ]
+                      },
+                      "old_Q_bypass": null,
+                      "1001": {
+                        "complete_state_hex": "0xd1fa023f731",
+                        "source_word": "1001",
+                        "violated_removed_laws": [
+                          [
+                            9,
+                            21,
+                            29
+                          ]
+                        ],
+                        "raw_removed_words": [
+                          "111"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "both_restore": true,
+                "exclusive_via_Q": true
+              }
+            },
+            "cohorts": {
+              "0110": {
+                "lost": "0110",
+                "sibling": "1110",
+                "inputs_before": 4,
+                "surviving_inputs": 2,
+                "erased_inputs": 2,
+                "before_originals_sha256": "25e2ce93979dd3eb0e4bc00fd14bd72ef46f91516ca62051014ce0ce7a7c3e08",
+                "surviving_originals_sha256": "01098ba2aeb225be5905d18a0f5d152d9a97b0e7ecbbbb6d390a8a56a3ddf99f",
+                "representative_unchanged_input": {
+                  "original_hex": "0x20bfa27",
+                  "pre": "0x56a8820bfa27",
+                  "post": "0x54aa820bfa27"
+                },
+                "representative_erased_input": {
+                  "original_hex": "0x30bfa27",
+                  "pre": "0x56a8830bfa27"
+                },
+                "all_supports_survive": false
+              },
+              "1001": {
+                "lost": "1001",
+                "sibling": "0001",
+                "inputs_before": 4,
+                "surviving_inputs": 2,
+                "erased_inputs": 2,
+                "before_originals_sha256": "8d0c052e5dbf58db0d11e8f65dddaef0dcc92cbac343b12c349b243b99117b4b",
+                "surviving_originals_sha256": "28fb8264cf8d491f31a3fc4eee03d522e8a85c1e2ba9984e7f24969720989978",
+                "representative_unchanged_input": {
+                  "original_hex": "0x1f405d8",
+                  "pre": "0x2ab1379f405d8",
+                  "post": "0x2ab5179f405d8"
+                },
+                "representative_erased_input": {
+                  "original_hex": "0xf405d8",
+                  "pre": "0x2ab1378f405d8"
+                },
+                "all_supports_survive": false
+              }
+            },
+            "distinct_intact_and_restored_originals": {
+              "0110": {
+                "intact_full_originals": [
+                  "0x20bfa27",
+                  "0x30bfa27",
+                  "0x60bfa27",
+                  "0x70bfa27"
+                ],
+                "restored": {
+                  "omit_M_K": {
+                    "count": 18,
+                    "ids": [
+                      "0x2de08da",
+                      "0x2de08fa",
+                      "0x2de885a",
+                      "0x2de887a",
+                      "0x6de08ca",
+                      "0x6de08da",
+                      "0x6de08ea",
+                      "0x6de08fa",
+                      "0x7dc084a",
+                      "0x7dc085a",
+                      "0x7dc086a",
+                      "0x7dc087a",
+                      "0x7dc08ca",
+                      "0x7dc08da",
+                      "0x7dc08ea",
+                      "0x7dc08fa",
+                      "0x7de882a",
+                      "0x7de883a"
+                    ],
+                    "with_same_intact_full_original": 0
+                  },
+                  "omit_D": {
+                    "count": 2,
+                    "ids": [
+                      "0x70c0a7e",
+                      "0x70c0afe"
+                    ],
+                    "with_same_intact_full_original": 0
+                  },
+                  "omit_J": {
+                    "count": 10,
+                    "ids": [
+                      "0x6de08ca",
+                      "0x6de08ea",
+                      "0x7dc084a",
+                      "0x7dc084e",
+                      "0x7dc086a",
+                      "0x7dc08ca",
+                      "0x7dc08ce",
+                      "0x7dc08ea",
+                      "0x7de882a",
+                      "0x7df882a"
+                    ],
+                    "with_same_intact_full_original": 0
+                  }
+                }
+              },
+              "1001": {
+                "intact_full_originals": [
+                  "0xf405d8",
+                  "0x1f405d8",
+                  "0x4f405d8",
+                  "0x5f405d8"
+                ],
+                "restored": {
+                  "omit_M_K": {
+                    "count": 18,
+                    "ids": [
+                      "0x2177c5",
+                      "0x2177d5",
+                      "0x23f705",
+                      "0x23f715",
+                      "0x23f725",
+                      "0x23f735",
+                      "0x23f785",
+                      "0x23f795",
+                      "0x23f7a5",
+                      "0x23f7b5",
+                      "0x121f705",
+                      "0x121f715",
+                      "0x121f725",
+                      "0x121f735",
+                      "0x5217785",
+                      "0x52177a5",
+                      "0x521f705",
+                      "0x521f725"
+                    ],
+                    "with_same_intact_full_original": 0
+                  },
+                  "omit_D": {
+                    "count": 2,
+                    "ids": [
+                      "0xf3f501",
+                      "0xf3f581"
+                    ],
+                    "with_same_intact_full_original": 0
+                  },
+                  "omit_J": {
+                    "count": 10,
+                    "ids": [
+                      "0x2077d5",
+                      "0x2177d5",
+                      "0x23f715",
+                      "0x23f731",
+                      "0x23f735",
+                      "0x23f795",
+                      "0x23f7b1",
+                      "0x23f7b5",
+                      "0x121f715",
+                      "0x121f735"
+                    ],
+                    "with_same_intact_full_original": 0
+                  }
+                }
+              }
+            },
+            "neither_single_source_cut_restores_but_joint_does": true,
+            "joint_D_J_exclusive": true,
+            "some_originals_survive_each_sign": true,
+            "all_originals_survive_each_sign": false,
+            "exact_16_to_14": true,
+            "direct": true,
+            "raw_exclusive_same_input": true,
+            "raw_full_direct": false
+          }
+        }
+      ],
+      "first_reported_private_failures": {
+        "omit_M": {
+          "birth": 23,
+          "knot": [
+            19,
+            29,
+            37
+          ],
+          "mapped_knot": [
+            19,
+            29,
+            40
+          ],
+          "reference_payer": null,
+          "mapped_drawn_payer": [
+            19,
+            29
+          ],
+          "actual_pair_held": false,
+          "actual_pair_used": false,
+          "funding": {
+            "aliases": [],
+            "chosen": null,
+            "original_pair_retained": false,
+            "fresh": true,
+            "width_before": 40,
+            "passes": false
+          },
+          "before_sha256": "c3fd3c579ccb8ca60f4078f25c90df9cd55b0745a2dca58314125b42fba89616",
+          "passes": false,
+          "status": "reference_payer_unavailable"
+        },
+        "omit_J": {
+          "birth": 33,
+          "knot": [
+            21,
+            29,
+            39
+          ],
+          "mapped_knot": [
+            21,
+            30,
+            40
+          ],
+          "actual_pair_held": false,
+          "actual_pair_used": false,
+          "passes": false,
+          "status": "specified_pair_unavailable",
+          "proof": {
+            "role": "retain_real",
+            "knot": [
+              21,
+              30,
+              40
+            ],
+            "intended_payer": [
+              21,
+              30
+            ],
+            "funding": {
+              "aliases": [],
+              "chosen": null,
+              "original_pair_retained": false,
+              "fresh": true,
+              "width_before": 40,
+              "passes": false
+            },
+            "before_sha256": "48757e17a4b28781d15d2e6115849155eb076b5d4a9d760ba1941f5a644b07da",
+            "passes": false,
+            "status": "specified_pair_unavailable",
+            "birth": 33,
+            "real_knot": [
+              21,
+              29,
+              39
+            ],
+            "real_payer": [
+              21,
+              29
+            ],
+            "real_payer_available": false,
+            "common_public_pairs": []
+          }
+        },
+        "omit_M_K": {
+          "birth": 23,
+          "knot": [
+            19,
+            29,
+            37
+          ],
+          "mapped_knot": [
+            19,
+            29,
+            40
+          ],
+          "reference_payer": null,
+          "mapped_drawn_payer": [
+            19,
+            29
+          ],
+          "actual_pair_held": false,
+          "actual_pair_used": false,
+          "funding": {
+            "aliases": [],
+            "chosen": null,
+            "original_pair_retained": false,
+            "fresh": true,
+            "width_before": 40,
+            "passes": false
+          },
+          "before_sha256": "c3fd3c579ccb8ca60f4078f25c90df9cd55b0745a2dca58314125b42fba89616",
+          "passes": false,
+          "status": "reference_payer_unavailable"
+        }
+      },
+      "issued_physical_models_checked": {
+        "issued_saved_raw_states": 24142,
+        "full_physical_or_reimposed_tables": 1632,
+        "saved_original_cohort_states": 102
+      },
+      "winner": null,
+      "details": {
+        "file": "later_group_7.json.gz",
+        "sha256": "b19e173c94014ca9e83ee13671700c21fda140693c0fd8436a8045368d3967b1"
+      }
+    }
+  ],
+  "decision": null
+}

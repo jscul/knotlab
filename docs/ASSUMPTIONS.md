@@ -7784,4 +7784,6 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The conditional use, matched comparison and attribution to birth 198 in this one history.
 - **Challenge.** Require the binding to remove a state on an exact original word where 198 fixed the holder, test another preselected use, or vary the private realization while preserving the observed states.
 - **History.**
+  - 2026-12-04 · Eight pin choices qualify at birth 348, including only one inclusion-minimal choice. One lower knot and one additional pair freed the conditional binding against no private releases. On both full inputs actually affected, removing birth 73 restored the excluded word and removing 198 did not. [Result](../research/USE-CONDITIONAL-30-20261204-001/decision.md)
   - 2026-12-04 · Selected one use and two original words. The pin choices and their ranking were sealed before scoring the upper binding.
+

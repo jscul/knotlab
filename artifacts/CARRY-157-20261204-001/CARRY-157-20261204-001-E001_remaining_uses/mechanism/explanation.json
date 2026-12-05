@@ -1,0 +1,504 @@
+{
+  "stage": 446,
+  "joining": [
+    75,
+    156,
+    157
+  ],
+  "history_sha256": "a40ff425e2c507d37a7b5bfea353cb7c00bc054c8492dadf72de9c8056ccf350",
+  "signed_source_sha256": "ab624929ae9cb4f222bebb31f2bc41a17d6c109a56e0670302fccffb00763b7d",
+  "cohort_sha256": "5af3bfcea5ade4fb201ebb7aad46564d79b4851afc6b78ba329747d917457423",
+  "partner_order": [
+    75,
+    156
+  ],
+  "source_chain_steps": {
+    "75_equals_held": [
+      {
+        "birth": 33,
+        "knot": [
+          3,
+          15,
+          33
+        ],
+        "infer": 33
+      },
+      {
+        "birth": 35,
+        "knot": [
+          24,
+          28,
+          33
+        ],
+        "infer": 28
+      },
+      {
+        "birth": 63,
+        "knot": [
+          5,
+          14,
+          36
+        ],
+        "infer": 36
+      },
+      {
+        "birth": 160,
+        "knot": [
+          24,
+          36,
+          73
+        ],
+        "infer": 73
+      },
+      {
+        "birth": 175,
+        "knot": [
+          28,
+          73,
+          90
+        ],
+        "infer": 90
+      },
+      {
+        "birth": 234,
+        "knot": [
+          11,
+          75,
+          90
+        ],
+        "infer": 75
+      }
+    ],
+    "75_opposes_held": [
+      {
+        "birth": 40,
+        "knot": [
+          4,
+          16,
+          31
+        ],
+        "infer": 31
+      },
+      {
+        "birth": 74,
+        "knot": [
+          9,
+          31,
+          39
+        ],
+        "infer": 39
+      },
+      {
+        "birth": 145,
+        "knot": [
+          10,
+          39,
+          75
+        ],
+        "infer": 75
+      }
+    ],
+    "156_opposes_held": [
+      {
+        "birth": 33,
+        "knot": [
+          3,
+          15,
+          33
+        ],
+        "infer": 33
+      },
+      {
+        "birth": 35,
+        "knot": [
+          24,
+          28,
+          33
+        ],
+        "infer": 28
+      },
+      {
+        "birth": 84,
+        "knot": [
+          1,
+          28,
+          45
+        ],
+        "infer": 45
+      },
+      {
+        "birth": 64,
+        "knot": [
+          18,
+          44,
+          45
+        ],
+        "infer": 44
+      },
+      {
+        "birth": 385,
+        "knot": [
+          12,
+          44,
+          156
+        ],
+        "infer": 156
+      }
+    ]
+  },
+  "selected_input_comparison": {
+    "individual_and_joint": [
+      "0x003e73f",
+      "0x7fc18c0"
+    ],
+    "joint_only": [
+      "0x003a73f",
+      "0x7fc58c0"
+    ],
+    "initial_difference_each_same_sign_pair": [
+      14
+    ]
+  },
+  "rows": [
+    {
+      "original": "0x003a53f",
+      "held_157": 1,
+      "reference_at_397": "0x3bfb6a85374cf05bc6932ce1bc0cea1d71ad43803a53f",
+      "pre_witness_by_75_156_word": {
+        "00": "0x1dfbe7ffbf72b7ff9c725bf639ade1ac0ceb1d71ad43803a53f",
+        "01": "0x1dfbe7ffbf73b3ff9c725bf639ade1ac0ceb1d71ad43803a53f"
+      },
+      "post_75_156_words": [
+        "00",
+        "01"
+      ],
+      "newly_fixed": [],
+      "earlier_forcings": [
+        {
+          "chain": "75_opposes_held",
+          "fixed_at": 145,
+          "opposite_state_at_previous_birth": "0xffef1df1fdc3803a53f"
+        }
+      ]
+    },
+    {
+      "original": "0x003a73f",
+      "held_157": 1,
+      "reference_at_397": "0x3bfb6a85374cf05b42d37ce19c08681d71ad43803a73f",
+      "pre_witness_by_75_156_word": {
+        "00": "0x1dbbe7ffbf72b1af9c725b42f0fd619c08691d71ad43803a73f",
+        "01": "0x1dbbe7ffbf73b1af9c725b42f0fd619c08691d71ad43803a73f",
+        "10": "0x1dbbe7ffbf76b1af8c725b42e2f9219ca8691d71a543803a73f",
+        "11": "0x1dbbe7ffbf77b1af8c725b42e2f9219ca8691d71a543803a73f"
+      },
+      "post_75_156_words": [
+        "00",
+        "01",
+        "10"
+      ],
+      "newly_fixed": [],
+      "earlier_forcings": [],
+      "one_bit_trials": [
+        {
+          "pre_172": 0,
+          "pre_real": "0x1dbbe7febb67b1af8c325b42e2f9219ca8691d71e543803a73f",
+          "after_flipping_157": "0x1dbbe7febb65b1af8c325b42e2f9219ca8691d71e543803a73f",
+          "violated_births_in_intact_446": [
+            397,
+            442
+          ]
+        },
+        {
+          "pre_172": 1,
+          "pre_real": "0x1dbbe7ffbb67b1af8c325b42e2f9219ca8691d71e543803a73f",
+          "after_flipping_157": "0x1dbbe7ffbb65b1af8c325b42e2f9219ca8691d71e543803a73f",
+          "violated_births_in_intact_446": [
+            397
+          ]
+        }
+      ],
+      "minimum_changed_names_for_exact_equal_recovery": 1
+    },
+    {
+      "original": "0x003b53f",
+      "held_157": 1,
+      "reference_at_397": "0x3bfb6a85374cf05bc6932ce1bc0cea1d71ad43803b53f",
+      "pre_witness_by_75_156_word": {
+        "00": "0x1dbbe7ffbb62b5af8c725bc6b2a9e1bc0ceb1d71ed43803b53f"
+      },
+      "post_75_156_words": [
+        "00"
+      ],
+      "newly_fixed": [],
+      "earlier_forcings": [
+        {
+          "chain": "75_opposes_held",
+          "fixed_at": 145,
+          "opposite_state_at_previous_birth": "0xffef1df1fdc3803b53f"
+        },
+        {
+          "chain": "156_opposes_held",
+          "fixed_at": 385,
+          "opposite_state_at_previous_birth": "0x7ff7bb7ffdef25ad4bbace3ac0cfb1d718f03803b53f"
+        }
+      ]
+    },
+    {
+      "original": "0x003b73f",
+      "held_157": 1,
+      "reference_at_397": "0x3bfb6a85374cf05b42d37ce19c08681d71ad43803b73f",
+      "pre_witness_by_75_156_word": {
+        "00": "0x1dbbe7ffbb62b5af8c725b42f2f9619c08691d71ad43803b73f",
+        "10": "0x1dbbe7ffbb66b5af8c725b42e2f9219ca8691d71a443803b73f"
+      },
+      "post_75_156_words": [
+        "00",
+        "10"
+      ],
+      "newly_fixed": [],
+      "earlier_forcings": [
+        {
+          "chain": "156_opposes_held",
+          "fixed_at": 385,
+          "opposite_state_at_previous_birth": "0x7ff7bb5bfdef25a40f3fc639c08791d718f03803b73f"
+        }
+      ]
+    },
+    {
+      "original": "0x003e73f",
+      "held_157": 1,
+      "reference_at_397": "0x3bfb6a85274cf05bc6c339219ca8e819f1a443803e73f",
+      "pre_witness_by_75_156_word": {
+        "10": "0x1dbbe7ffbb66b5af8c725b42e2f9219ca8691d71a443803e73f",
+        "11": "0x1dbbe7ffbb67b1af8c725b42e2f9219ca8691d71a443803e73f"
+      },
+      "post_75_156_words": [
+        "10"
+      ],
+      "newly_fixed": [
+        156
+      ],
+      "earlier_forcings": [
+        {
+          "chain": "75_equals_held",
+          "fixed_at": 234,
+          "opposite_state_at_previous_birth": "0xcefffba1dd38691d71fc43803e73f"
+        }
+      ],
+      "one_bit_trials": [
+        {
+          "pre_172": 0,
+          "pre_real": "0x1dbbe7febb67b1af8c325b42e2f9219ca8691d71e443803e73f",
+          "after_flipping_157": "0x1dbbe7febb65b1af8c325b42e2f9219ca8691d71e443803e73f",
+          "violated_births_in_intact_446": [
+            397,
+            442
+          ]
+        },
+        {
+          "pre_172": 1,
+          "pre_real": "0x1dbbe7ffbb67b1af8c325b42e2f9219ca8691d71e443803e73f",
+          "after_flipping_157": "0x1dbbe7ffbb65b1af8c325b42e2f9219ca8691d71e443803e73f",
+          "violated_births_in_intact_446": [
+            397
+          ]
+        }
+      ],
+      "minimum_changed_names_for_exact_equal_recovery": 1
+    },
+    {
+      "original": "0x003f73f",
+      "held_157": 1,
+      "reference_at_397": "0x3bbb6a852f4cf25b86c339259ca8e819f1a443803f73f",
+      "pre_witness_by_75_156_word": {
+        "10": "0x1dbbe7ffbb66b1af8c325b42e2f9219ca8691d71e443803f73f"
+      },
+      "post_75_156_words": [
+        "10"
+      ],
+      "newly_fixed": [],
+      "earlier_forcings": [
+        {
+          "chain": "75_equals_held",
+          "fixed_at": 234,
+          "opposite_state_at_previous_birth": "0xcefffba1dd38691d71fc43803f73f"
+        },
+        {
+          "chain": "156_opposes_held",
+          "fixed_at": 385,
+          "opposite_state_at_previous_birth": "0x7ff6bb5afcef21a08e2f1259caa691d718443803f73f"
+        }
+      ]
+    },
+    {
+      "original": "0x7fc08c0",
+      "held_157": 0,
+      "reference_at_397": "0x76e6adee50f10cac3f1c86de6657d7e60e5bbc7fc08c0",
+      "pre_witness_by_75_156_word": {
+        "01": "0x1f43fdfeabe5bed89102ed733dc6de2e5d57e60e4bbc7fc08c0"
+      },
+      "post_75_156_words": [
+        "01"
+      ],
+      "newly_fixed": [],
+      "earlier_forcings": [
+        {
+          "chain": "75_equals_held",
+          "fixed_at": 234,
+          "opposite_state_at_previous_birth": "0xffbeb6dac79ad6e68e537c7fc08c0"
+        },
+        {
+          "chain": "156_opposes_held",
+          "fixed_at": 385,
+          "opposite_state_at_previous_birth": "0x7fffabedad1e6ac393c86de2e5f97e60e0bbc7fc08c0"
+        }
+      ]
+    },
+    {
+      "original": "0x7fc18c0",
+      "held_157": 0,
+      "reference_at_397": "0x74e69deed0b30eac3b1cc6de665717e60e5bbc7fc18c0",
+      "pre_witness_by_75_156_word": {
+        "00": "0x1f43fdfeabe4bed89102ed733dc6de2e5d57e60e4bbc7fc18c0",
+        "01": "0x1f43fdfeabe5bed89102ed733dc6de2e5d57e60e4bbc7fc18c0"
+      },
+      "post_75_156_words": [
+        "01"
+      ],
+      "newly_fixed": [
+        156
+      ],
+      "earlier_forcings": [
+        {
+          "chain": "75_equals_held",
+          "fixed_at": 234,
+          "opposite_state_at_previous_birth": "0xffbeb6dac7dad6e68e533c7fc18c0"
+        }
+      ],
+      "one_bit_trials": [
+        {
+          "pre_172": 1,
+          "pre_real": "0x1f43fdffaff4bed8b142ed733dc6de265d57e60e0bbc7fc18c0",
+          "after_flipping_157": "0x1f43fdffaff6bed8b142ed733dc6de265d57e60e0bbc7fc18c0",
+          "violated_births_in_intact_446": [
+            397,
+            442
+          ]
+        },
+        {
+          "pre_172": 0,
+          "pre_real": "0x1f43fdfeaff4bed8b142ed733dc6de265d57e60e0bbc7fc18c0",
+          "after_flipping_157": "0x1f43fdfeaff6bed8b142ed733dc6de265d57e60e0bbc7fc18c0",
+          "violated_births_in_intact_446": [
+            397
+          ]
+        }
+      ],
+      "minimum_changed_names_for_exact_equal_recovery": 1
+    },
+    {
+      "original": "0x7fc48c0",
+      "held_157": 0,
+      "reference_at_397": "0x74e69deac0f31facbf0c861e66f797e28e523c7fc48c0",
+      "pre_witness_by_75_156_word": {
+        "01": "0x1f43fdfcafd1bed8b1c2edf73d86de265d97e20e0bbc7fc48c0",
+        "11": "0x1f43fdfcafd1bbd8f0c3eff72d829e26fd97e28e12bc7fc48c0"
+      },
+      "post_75_156_words": [
+        "01",
+        "11"
+      ],
+      "newly_fixed": [],
+      "earlier_forcings": [
+        {
+          "chain": "156_opposes_held",
+          "fixed_at": 385,
+          "opposite_state_at_previous_birth": "0x5ffdabedaf1e6acb93c86de265f97e20e0bbc7fc48c0"
+        }
+      ]
+    },
+    {
+      "original": "0x7fc4ac0",
+      "held_157": 0,
+      "reference_at_397": "0x74e69deac0f31fac3b4cd61e47f315e28e52bc7fc4ac0",
+      "pre_witness_by_75_156_word": {
+        "11": "0x1f47fdfcafd5f8d8f18bed736dd21e07f915e28e123e7fc4ac0"
+      },
+      "post_75_156_words": [
+        "11"
+      ],
+      "newly_fixed": [],
+      "earlier_forcings": [
+        {
+          "chain": "75_opposes_held",
+          "fixed_at": 145,
+          "opposite_state_at_previous_birth": "0x7b25ea8ed3f87fc4ac0"
+        },
+        {
+          "chain": "156_opposes_held",
+          "fixed_at": 385,
+          "opposite_state_at_previous_birth": "0x5ffdefedaf1aeac296cd61e07fb15e28e023e7fc4ac0"
+        }
+      ]
+    },
+    {
+      "original": "0x7fc58c0",
+      "held_157": 0,
+      "reference_at_397": "0x74e69deac0b31facbf0c831e66f797e28e523c7fc58c0",
+      "pre_witness_by_75_156_word": {
+        "00": "0x1f47fdfcafd0fed8f183edf73d86de275d97e20e5abc7fc58c0",
+        "01": "0x1f47fdfcafd1fed8f183edf73d86de275d97e20e5abc7fc58c0",
+        "10": "0x1f47fdfcafc0fed8f183edf72d869e27fd97e28e52bc7fc58c0",
+        "11": "0x1f47fdfcafc1fed8f183edf72d869e27fd97e28e52bc7fc58c0"
+      },
+      "post_75_156_words": [
+        "01",
+        "10",
+        "11"
+      ],
+      "newly_fixed": [],
+      "earlier_forcings": [],
+      "one_bit_trials": [
+        {
+          "pre_172": 1,
+          "pre_real": "0x1f47fdfdafd0fed8f1c3edf73d86de275d97e20e1abc7fc58c0",
+          "after_flipping_157": "0x1f47fdfdafd2fed8f1c3edf73d86de275d97e20e1abc7fc58c0",
+          "violated_births_in_intact_446": [
+            397,
+            442
+          ]
+        },
+        {
+          "pre_172": 0,
+          "pre_real": "0x1f47fdfcafd0fed8f1c3edf73d86de275d97e20e1abc7fc58c0",
+          "after_flipping_157": "0x1f47fdfcafd2fed8f1c3edf73d86de275d97e20e1abc7fc58c0",
+          "violated_births_in_intact_446": [
+            397
+          ]
+        }
+      ],
+      "minimum_changed_names_for_exact_equal_recovery": 1
+    },
+    {
+      "original": "0x7fc5ac0",
+      "held_157": 0,
+      "reference_at_397": "0x74e69deac0b31fac3b4cd31e47f315e28e52bc7fc5ac0",
+      "pre_witness_by_75_156_word": {
+        "10": "0x1f47fdfcafc4fcd8f18bed736dd61e07f915e28e523e7fc5ac0",
+        "11": "0x1f47fdfcafc5fcd8f18bed736dd61e07f915e28e523e7fc5ac0"
+      },
+      "post_75_156_words": [
+        "10",
+        "11"
+      ],
+      "newly_fixed": [],
+      "earlier_forcings": [
+        {
+          "chain": "75_opposes_held",
+          "fixed_at": 145,
+          "opposite_state_at_previous_birth": "0x7b25ea8ed3b87fc5ac0"
+        }
+      ]
+    }
+  ]
+}

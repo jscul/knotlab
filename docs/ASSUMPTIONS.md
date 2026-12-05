@@ -454,6 +454,7 @@ evidence: results and their status come from the records each entry links.
 | [A396](#a396--replay-the-earlier-missing-pair-payment-at-the-prospective-direct-use) | Replay the earlier missing-pair payment at the prospective direct use | scaffold | Assumed |
 | [A397](#a397--let-the-first-unpaid-draw-select-a-lower-comparison) | Let the first unpaid draw select a lower comparison | scaffold | Assumed |
 | [A398](#a398--read-a-further-use-on-a-fixed-grown-reading) | Read a further use on a fixed grown reading | scaffold | Assumed |
+| [A399](#a399--change-only-the-first-refused-payer-in-a-known-continuation) | Change only the first refused payer in a known continuation | scaffold | Assumed |
 
 ## Entries
 
@@ -8076,3 +8077,13 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Record indirect and direct losses, post-51 holder introductions, ancestral cuts, both neutral comparisons, and first payment refusals.
 - **History.**
   - 2026-12-05 · Fixed before the experiment. [Design](../research/REQUEST-AND-FURTHER-USE-20261205-001/preregistration.md)
+
+### A399 · Change only the first refused payer in a known continuation
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** In the known third continuation use the sole alternate original pair (6,19) on the unchanged knot at 75. Keep every other actual offer through 101.
+- **Why.** One direct further use passed the logical test after its exact payer comparisons had stopped at 75.
+- **Rests on it.** Only the retrospective legal-history reading of this specific prefix.
+- **Challenge.** Require every subsequent actual payer, the matched true and private controls, exact signed restorations and an independent replay.
+- **History.**
+  - 2026-12-05 · Both fresh-sample outcomes and the first refusal were already known. [Sensitivity plan](../research/REQUEST-AND-FURTHER-USE-20261205-001/one_change/plan.md)

@@ -7846,4 +7846,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The one-step witness or census measures availability under this observation. The numeric order decides which witness is reported first. It supplies no frequency under a weighting.
 - **Challenge.** Repeat on another independently earned restriction, choose complete surviving original inputs, or inspect wider joint readings.
 - **History.**
+  - 2026-12-04 · The search stopped at the first passing offer. The winning holder is incident to it. On each registered pin pattern, 100 complete surviving original inputs lost one holder value. With all pins free, the four-name relation passes K1–K3. [Immediate-use result](../research/IMMEDIATE-JOINT-23-20261204-001/decision.md)
   - 2026-12-04 · Registered the sorted one-step offers, every paying pair, and an expanded two-name reading before scoring. The private comparison and the two original pin patterns are inherited.

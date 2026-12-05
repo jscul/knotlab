@@ -7858,4 +7858,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** This tests equality of the original four-distinction observation with this copy and both actual omissions. A match is a statement about the measured words. A mismatch is a counterexample for the supplied copy.
 - **Challenge.** Keep a different already grown distinction in common, or test another naturally attained source under the same procedure.
 - **History.**
+  - 2026-12-05 · Under the free shared inputs the private final knot admits all 16 quartet values. At 000 and 111 its holder has an extra allowed sign. In the same comparison architecture a successful copy needs a written (3,22,q) to keep both original sign calibrations. [Unpinned paid comparison](../research/UNPINNED-PAID-24-20261205-001/decision.md)
   - 2026-12-05 · Registered the free three-name interface, the comparison order and the two lower contexts in advance.

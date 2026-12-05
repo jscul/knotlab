@@ -1,0 +1,870 @@
+{
+  "synthetic_payer_fails_before_gate": {
+    "law": [
+      1,
+      2,
+      4
+    ],
+    "payer": [
+      1,
+      4
+    ],
+    "donors": [],
+    "before_sha256": "29915505ba80d596880cf44d1cb434fce4dc6f2205480953c55189ad4cd12272",
+    "passes": false,
+    "reason": "drawn_pair_unavailable",
+    "birth": 2,
+    "role": "retained"
+  },
+  "synthetic_gate_fails_with_exact_drawn_pair_held": {
+    "law": [
+      1,
+      2,
+      4
+    ],
+    "payer": [
+      1,
+      2
+    ],
+    "donors": [
+      0
+    ],
+    "before_sha256": "29915505ba80d596880cf44d1cb434fce4dc6f2205480953c55189ad4cd12272",
+    "passes": false,
+    "gate": {
+      "passes": false,
+      "triple": [
+        0,
+        2,
+        3
+      ],
+      "missing_word": "010",
+      "laid": false,
+      "inspected_through_first_failure": 4,
+      "uncovered_word_queries": 1,
+      "retained_models": 132
+    },
+    "reason": "required_word_absent",
+    "birth": 2,
+    "role": "retained"
+  },
+  "all_synthetic_missing_words": [
+    {
+      "names": [
+        0,
+        2,
+        3
+      ],
+      "word": "010"
+    },
+    {
+      "names": [
+        0,
+        2,
+        3
+      ],
+      "word": "101"
+    },
+    {
+      "names": [
+        1,
+        2,
+        3
+      ],
+      "word": "001"
+    },
+    {
+      "names": [
+        1,
+        2,
+        3
+      ],
+      "word": "110"
+    }
+  ],
+  "archived_seals": [
+    "3ff6930aca9081dce3c02046c24b0a9a065f8067",
+    "c2b08e02c07b3114dd287c3e85d60734d93c67c6"
+  ],
+  "archived_birth": 101,
+  "archived_introducing_birth": 12,
+  "archived_legal_private_and_retained_steps": 91,
+  "archived_raw": {
+    "birth": 101,
+    "law": [
+      4,
+      33,
+      60
+    ],
+    "holder": 35,
+    "slot": 3,
+    "axes": [
+      1,
+      8,
+      9,
+      35
+    ],
+    "signed_loss": [
+      "0101",
+      "1010"
+    ],
+    "signed_cuts": {
+      "omit_M": {
+        "cut_law": [
+          9,
+          24,
+          28
+        ],
+        "signed": {
+          "0101": {
+            "possible": true,
+            "any_witness": "0x1823992e37853d",
+            "compatible_old_forbidden_words": [
+              "0100"
+            ],
+            "routes_through_old_forbidden_words": {
+              "0100": "0x1823992e37853d"
+            },
+            "possible_after_reimposing_only_old_relation": false,
+            "allowed_old_word_bypass": null
+          },
+          "1010": {
+            "possible": true,
+            "any_witness": "0x17c15d26d1c87ac2",
+            "compatible_old_forbidden_words": [
+              "1011"
+            ],
+            "routes_through_old_forbidden_words": {
+              "1011": "0x17c15d26d1c87ac2"
+            },
+            "possible_after_reimposing_only_old_relation": false,
+            "allowed_old_word_bypass": null
+          }
+        },
+        "both_restore": true,
+        "only_via_old_relation": true
+      },
+      "omit_starting": {
+        "cut_law": [
+          1,
+          9,
+          20
+        ],
+        "signed": {
+          "0101": {
+            "possible": true,
+            "any_witness": "0x11203993c27853d",
+            "compatible_old_forbidden_words": [
+              "0100"
+            ],
+            "routes_through_old_forbidden_words": {
+              "0100": "0x11203993c27853d"
+            },
+            "possible_after_reimposing_only_old_relation": false,
+            "allowed_old_word_bypass": null
+          },
+          "1010": {
+            "possible": true,
+            "any_witness": "0x12e3c5c643d87ac2",
+            "compatible_old_forbidden_words": [
+              "1011"
+            ],
+            "routes_through_old_forbidden_words": {
+              "1011": "0x12e3c5c643d87ac2"
+            },
+            "possible_after_reimposing_only_old_relation": false,
+            "allowed_old_word_bypass": null
+          }
+        },
+        "both_restore": true,
+        "only_via_old_relation": true
+      },
+      "omit_J": {
+        "cut_law": [
+          10,
+          20,
+          28
+        ],
+        "signed": {
+          "0101": {
+            "possible": true,
+            "any_witness": "0x11003993c37853d",
+            "compatible_old_forbidden_words": [
+              "0100"
+            ],
+            "routes_through_old_forbidden_words": {
+              "0100": "0x11003993c37853d"
+            },
+            "possible_after_reimposing_only_old_relation": false,
+            "allowed_old_word_bypass": null
+          },
+          "1010": {
+            "possible": true,
+            "any_witness": "0x12e1dd0643c87ac2",
+            "compatible_old_forbidden_words": [
+              "1011"
+            ],
+            "routes_through_old_forbidden_words": {
+              "1011": "0x12e1dd0643c87ac2"
+            },
+            "possible_after_reimposing_only_old_relation": false,
+            "allowed_old_word_bypass": null
+          }
+        },
+        "both_restore": true,
+        "only_via_old_relation": true
+      }
+    },
+    "exact_input_cohorts": {
+      "0101": {
+        "lost": "0101",
+        "sibling": "0100",
+        "inputs_before": 5,
+        "surviving_inputs": 5,
+        "erased_inputs": 0,
+        "before_originals_sha256": "be96d4c76390bd4074029b490a9a4c9f6b28c6b29cdc2a0d7db83d8a40b79db5",
+        "surviving_originals_sha256": "be96d4c76390bd4074029b490a9a4c9f6b28c6b29cdc2a0d7db83d8a40b79db5",
+        "representative_unchanged_input": {
+          "original_hex": "0x6f401e4",
+          "pre": "0x36876f401e4",
+          "post": "0x1d7903d436f401e4"
+        },
+        "representative_erased_input": null,
+        "all_supports_survive": true
+      },
+      "1010": {
+        "lost": "1010",
+        "sibling": "1011",
+        "inputs_before": 5,
+        "surviving_inputs": 5,
+        "erased_inputs": 0,
+        "before_originals_sha256": "88869f0d9011f605e6e5e0aacec0be1ed5a9530c1dbbd9f4bb47a19c12ae9b56",
+        "surviving_originals_sha256": "88869f0d9011f605e6e5e0aacec0be1ed5a9530c1dbbd9f4bb47a19c12ae9b56",
+        "representative_unchanged_input": {
+          "original_hex": "0xbbe3b",
+          "pre": "0x12c708b6d80bbe3b",
+          "post": "0x204583ac80bbe3b"
+        },
+        "representative_erased_input": null,
+        "all_supports_survive": true
+      }
+    },
+    "new_canonical_16_to_14": true,
+    "holder_in_actual_offer": false,
+    "all_survive_on_both_signs": true,
+    "raw_two_cut_same_input": true,
+    "raw_strict_and_same_input": true,
+    "raw_strong": false
+  },
+  "archived_paid": {
+    "actual_common_pair_in_J_comparison": [
+      4,
+      33
+    ],
+    "complete_matched_tables": {
+      "target": {
+        "before": {
+          "intact": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "cut": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "paid_omit_J": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "paid_with_J": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "cut_and_Q": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "paid_with_Q": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ]
+        },
+        "after": {
+          "intact": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "cut": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "paid_omit_J": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "paid_with_J": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "cut_and_Q": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "paid_with_Q": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ]
+        }
+      },
+      "source": {
+        "before": {
+          "intact": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "cut": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "paid_omit_J": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "paid_with_J": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "cut_and_Q": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "paid_with_Q": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ]
+        },
+        "after": {
+          "intact": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "cut": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "paid_omit_J": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "paid_with_J": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "cut_and_Q": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "paid_with_Q": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ]
+        }
+      }
+    },
+    "both_signed_J_switches": {
+      "0101": {
+        "complete_real": "0x11003993c37853d",
+        "all_exact_paid_extensions": [
+          "0x22007326c37853d"
+        ],
+        "extensions_with_J_reinstated": []
+      },
+      "1010": {
+        "complete_real": "0x12e1dd0643c87ac2",
+        "all_exact_paid_extensions": [
+          "0x25c3ba0c93c87ac2"
+        ],
+        "extensions_with_J_reinstated": []
+      }
+    }
+  },
+  "archived_direct_bypass_result": {
+    "birth": 29,
+    "law": [
+      18,
+      24,
+      30
+    ],
+    "holder": 30,
+    "slot": 1,
+    "axes": [
+      1,
+      30,
+      9,
+      22
+    ],
+    "signed_loss": [
+      "0100",
+      "1011"
+    ],
+    "signed_cuts": {
+      "omit_M": {
+        "cut_law": [
+          9,
+          24,
+          28
+        ],
+        "signed": {
+          "0100": {
+            "possible": true,
+            "any_witness": "0x6eb5842d",
+            "compatible_old_forbidden_words": [
+              "0100"
+            ],
+            "routes_through_old_forbidden_words": {
+              "0100": "0x6eb5852d"
+            },
+            "possible_after_reimposing_only_old_relation": true,
+            "allowed_old_word_bypass": "0x6eb5842d"
+          },
+          "1011": {
+            "possible": true,
+            "any_witness": "0x3fc05ac2",
+            "compatible_old_forbidden_words": [
+              "1011"
+            ],
+            "routes_through_old_forbidden_words": {
+              "1011": "0x3fc05ac2"
+            },
+            "possible_after_reimposing_only_old_relation": true,
+            "allowed_old_word_bypass": "0x3fc05bc2"
+          }
+        },
+        "both_restore": true,
+        "only_via_old_relation": false
+      },
+      "omit_starting": {
+        "cut_law": [
+          1,
+          9,
+          20
+        ],
+        "signed": {
+          "0100": {
+            "possible": true,
+            "any_witness": "0x7ca7843d",
+            "compatible_old_forbidden_words": [
+              "0100"
+            ],
+            "routes_through_old_forbidden_words": {
+              "0100": "0x7ca7853d"
+            },
+            "possible_after_reimposing_only_old_relation": true,
+            "allowed_old_word_bypass": "0x7ca7843d"
+          },
+          "1011": {
+            "possible": true,
+            "any_witness": "0x2dd05ac2",
+            "compatible_old_forbidden_words": [
+              "1011"
+            ],
+            "routes_through_old_forbidden_words": {
+              "1011": "0x2dd05ac2"
+            },
+            "possible_after_reimposing_only_old_relation": true,
+            "allowed_old_word_bypass": "0x2dd05bc2"
+          }
+        },
+        "both_restore": true,
+        "only_via_old_relation": false
+      },
+      "omit_J": {
+        "cut_law": [
+          10,
+          20,
+          28
+        ],
+        "signed": {
+          "0100": {
+            "possible": true,
+            "any_witness": "0x7eb5842d",
+            "compatible_old_forbidden_words": [
+              "0100"
+            ],
+            "routes_through_old_forbidden_words": {
+              "0100": "0x7eb5852d"
+            },
+            "possible_after_reimposing_only_old_relation": true,
+            "allowed_old_word_bypass": "0x7eb5842d"
+          },
+          "1011": {
+            "possible": true,
+            "any_witness": "0x2fc05ac2",
+            "compatible_old_forbidden_words": [
+              "1011"
+            ],
+            "routes_through_old_forbidden_words": {
+              "1011": "0x2fc05ac2"
+            },
+            "possible_after_reimposing_only_old_relation": true,
+            "allowed_old_word_bypass": "0x2fc05bc2"
+          }
+        },
+        "both_restore": true,
+        "only_via_old_relation": false
+      }
+    },
+    "exact_input_cohorts": {
+      "0100": {
+        "lost": "0100",
+        "sibling": "0000",
+        "inputs_before": 26,
+        "surviving_inputs": 26,
+        "erased_inputs": 0,
+        "before_originals_sha256": "2f0a0a228e867520bf082cf945db8a971e09abd5d8f50b530ca55a902f2685e1",
+        "surviving_originals_sha256": "2f0a0a228e867520bf082cf945db8a971e09abd5d8f50b530ca55a902f2685e1",
+        "representative_unchanged_input": {
+          "original_hex": "0x137a41d",
+          "pre": "0x16937a41d",
+          "post": "0x12937a41d"
+        },
+        "representative_erased_input": null,
+        "all_supports_survive": true
+      },
+      "1011": {
+        "lost": "1011",
+        "sibling": "1111",
+        "inputs_before": 26,
+        "surviving_inputs": 26,
+        "erased_inputs": 0,
+        "before_originals_sha256": "c22ca1150727e158d30412aac18a8e712ec39f9bb18c2367646fd76d0262ca7e",
+        "surviving_originals_sha256": "c22ca1150727e158d30412aac18a8e712ec39f9bb18c2367646fd76d0262ca7e",
+        "representative_unchanged_input": {
+          "original_hex": "0x407bf2",
+          "pre": "0x10407bf2",
+          "post": "0x50407bf2"
+        },
+        "representative_erased_input": null,
+        "all_supports_survive": true
+      }
+    },
+    "new_canonical_16_to_14": true,
+    "holder_in_actual_offer": true,
+    "all_survive_on_both_signs": true,
+    "raw_two_cut_same_input": false,
+    "raw_strict_and_same_input": false,
+    "raw_strong": false
+  }
+}

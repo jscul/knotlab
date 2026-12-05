@@ -1,0 +1,1869 @@
+{
+  "design": "480ae3c608120f307caa37cc31348b387b278c50",
+  "donors": "e7901c38b6db53d7c8e4b4181c33341c5aa3dd1b",
+  "enrollment": "ffce4f21f5d5a473a8d9edc598561c3afd1c6fc2",
+  "outcome": "fc18fbfec51c7dc89f395eb28b792bc6d3f6120f",
+  "enrolled_groups": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "later_groups": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "not_opened": [],
+  "counts": {
+    "accepted_births": 768,
+    "fresh_births": 278,
+    "all_later_readings": 62284,
+    "lost_complementary_pairs": 116,
+    "2_restoring_cuts": 18,
+    "0_exclusive_restoring_cuts": 95,
+    "signed_cut_queries": 696,
+    "direct_holder_losses": 75,
+    "new_canonical_losses": 99,
+    "raw_two_cut_with_surviving_signed_inputs": 0,
+    "raw_strict_with_surviving_signed_inputs": 0,
+    "raw_strong_losses": 0,
+    "0_restoring_cuts": 62,
+    "direct_panels": 3112,
+    "one_or_more_restorations": 48,
+    "J_outcome_J_restores_with_bypass": 8,
+    "raw_three": 0,
+    "paid_three": 0,
+    "full_raw_direct": 0,
+    "primary": 0,
+    "new_loss": 64,
+    "J_outcome_J_does_not_restore": 94,
+    "2_exclusive_restoring_cuts": 9,
+    "1_restoring_cuts": 33,
+    "3_restoring_cuts": 3,
+    "1_exclusive_restoring_cuts": 11,
+    "J_outcome_M_or_D_not_exclusive": 13,
+    "two_restorations_with_bypass": 3,
+    "3_exclusive_restoring_cuts": 1,
+    "two_strict_restorations_without_fixed_input": 1,
+    "J_outcome_no_same_original_input_on_each_sign": 1
+  },
+  "groups": [
+    {
+      "group": 0,
+      "terminal_birth": 130,
+      "closest_physical_cases": [],
+      "earliest_comparison_failures": {
+        "standard_M_D": {
+          "actual": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 62196,
+              "uncovered_word_queries": 39,
+              "retained_models": 171
+            }
+          },
+          "omit_M": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 62196,
+              "uncovered_word_queries": 38,
+              "retained_models": 170
+            }
+          },
+          "omit_starting": {
+            "first_unpaid_birth": 58,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 62196,
+              "uncovered_word_queries": 31,
+              "retained_models": 163
+            }
+          }
+        },
+        "J": null
+      },
+      "decision": null,
+      "counts": {
+        "accepted_births": 96,
+        "fresh_births": 37,
+        "all_later_readings": 9128,
+        "lost_complementary_pairs": 7,
+        "2_restoring_cuts": 2,
+        "0_exclusive_restoring_cuts": 7,
+        "signed_cut_queries": 42,
+        "direct_holder_losses": 5,
+        "new_canonical_losses": 7,
+        "raw_two_cut_with_surviving_signed_inputs": 0,
+        "raw_strict_with_surviving_signed_inputs": 0,
+        "raw_strong_losses": 0,
+        "0_restoring_cuts": 5,
+        "direct_panels": 420,
+        "one_or_more_restorations": 2,
+        "J_outcome_J_restores_with_bypass": 2,
+        "raw_three": 0,
+        "paid_three": 0,
+        "full_raw_direct": 0,
+        "primary": 0,
+        "new_loss": 5,
+        "J_outcome_J_does_not_restore": 5
+      },
+      "whole_physical_dispositions": {
+        "accepted": 130,
+        "rejected": 316,
+        "repeat": 33
+      },
+      "witnesses_checked": {
+        "actual_pre_loss_states": 14,
+        "saved_cohort_states": 30,
+        "saved_M_D_states": 10,
+        "saved_J_states": 8
+      },
+      "detailed_receipt": {
+        "filename": "later_group_0.json.gz",
+        "sha256": "d49f29c80952a1473d95b391ae71d65529ebd9847c032cc74e5a337b9bcf7073"
+      }
+    },
+    {
+      "group": 1,
+      "terminal_birth": 106,
+      "closest_physical_cases": [
+        {
+          "loss": {
+            "birth": 53,
+            "knot": [
+              5,
+              28,
+              30
+            ],
+            "axes": [
+              1,
+              28,
+              9,
+              13
+            ],
+            "holder": 28,
+            "slot": 1,
+            "signs": [
+              "0100",
+              "1011"
+            ],
+            "before": 16,
+            "after": 14,
+            "direct": true,
+            "exact_16_to_14": true,
+            "survivors_and_supports": [
+              [
+                6,
+                6
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "same_input": true,
+            "all_survive": true,
+            "restore": [
+              "M",
+              "J"
+            ],
+            "exclusive": [
+              "M",
+              "J"
+            ],
+            "raw_three": false,
+            "full_raw_direct": false,
+            "baseline_paid": null,
+            "J_status": "M_or_D_not_exclusive",
+            "J_raw_status": "M_or_D_not_exclusive",
+            "paid_three": false,
+            "drawn_pair": [
+              5,
+              30
+            ],
+            "drawn_held_in_baseline_at_N": true,
+            "baseline_chronology": false,
+            "J_chronology": false,
+            "drawn_held_in_J_at_N": null,
+            "primary": false
+          },
+          "witnesses": {
+            "birth": 53,
+            "loss": [
+              "0100",
+              "1011"
+            ],
+            "readout": [
+              1,
+              28,
+              9,
+              13
+            ],
+            "same_input": {
+              "0100": {
+                "lost": "0100",
+                "sibling": "0000",
+                "inputs_before": 6,
+                "surviving_inputs": 6,
+                "erased_inputs": 0,
+                "before_originals_sha256": "7fc0ffb5db065cd7b2ddaa07ae4d7a2260f429190b1e403300fd57af893a1367",
+                "surviving_originals_sha256": "7fc0ffb5db065cd7b2ddaa07ae4d7a2260f429190b1e403300fd57af893a1367",
+                "representative_unchanged_input": {
+                  "original_hex": "0x6cc1de0",
+                  "pre": "0x682d6cc1de0",
+                  "post": "0x622c6cc1de0"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              },
+              "1011": {
+                "lost": "1011",
+                "sibling": "1111",
+                "inputs_before": 6,
+                "surviving_inputs": 6,
+                "erased_inputs": 0,
+                "before_originals_sha256": "0634732d2f68309b4addab0013c1d02ee5f2a6175aee5b811a0bcda34a6d714e",
+                "surviving_originals_sha256": "0634732d2f68309b4addab0013c1d02ee5f2a6175aee5b811a0bcda34a6d714e",
+                "representative_unchanged_input": {
+                  "original_hex": "0x23e29f",
+                  "pre": "0x262823e29f",
+                  "post": "0x363823e29f"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              }
+            },
+            "native_finite_check": {
+              "allowed_count": 14,
+              "is_knot": true,
+              "native_report": {
+                "allowed": [
+                  "0000",
+                  "0001",
+                  "0010",
+                  "0011",
+                  "0101",
+                  "0110",
+                  "0111",
+                  "1000",
+                  "1001",
+                  "1010",
+                  "1100",
+                  "1101",
+                  "1110",
+                  "1111"
+                ],
+                "binding": true,
+                "coexistence": true,
+                "contact": "v13",
+                "erasure": "forgetting",
+                "invisible_in_parts": true,
+                "is_knot": true,
+                "loops": [
+                  "v1",
+                  "v28",
+                  "v9"
+                ],
+                "loss_on_erasure": true,
+                "minimum_width": 4,
+                "notes": [],
+                "pairwise_definable": false,
+                "variables": [
+                  "v1",
+                  "v28",
+                  "v9",
+                  "v13"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "loss": {
+            "birth": 70,
+            "knot": [
+              1,
+              19,
+              38
+            ],
+            "axes": [
+              1,
+              5,
+              38,
+              13
+            ],
+            "holder": 38,
+            "slot": 2,
+            "signs": [
+              "0000",
+              "1111"
+            ],
+            "before": 16,
+            "after": 14,
+            "direct": true,
+            "exact_16_to_14": true,
+            "survivors_and_supports": [
+              [
+                6,
+                6
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "same_input": true,
+            "all_survive": true,
+            "restore": [
+              "M",
+              "D",
+              "J"
+            ],
+            "exclusive": [
+              "M",
+              "J"
+            ],
+            "raw_three": false,
+            "full_raw_direct": false,
+            "baseline_paid": null,
+            "J_status": "M_or_D_not_exclusive",
+            "J_raw_status": "M_or_D_not_exclusive",
+            "paid_three": false,
+            "drawn_pair": [
+              1,
+              19
+            ],
+            "drawn_held_in_baseline_at_N": true,
+            "baseline_chronology": false,
+            "J_chronology": false,
+            "drawn_held_in_J_at_N": null,
+            "primary": false
+          },
+          "witnesses": {
+            "birth": 70,
+            "loss": [
+              "0000",
+              "1111"
+            ],
+            "readout": [
+              1,
+              5,
+              38,
+              13
+            ],
+            "same_input": {
+              "0000": {
+                "lost": "0000",
+                "sibling": "0010",
+                "inputs_before": 6,
+                "surviving_inputs": 6,
+                "erased_inputs": 0,
+                "before_originals_sha256": "d41e4c1e9b7abdf260800cf7f99d567ebed62a8d56d234bf1e6b7a94a13f9374",
+                "surviving_originals_sha256": "d41e4c1e9b7abdf260800cf7f99d567ebed62a8d56d234bf1e6b7a94a13f9374",
+                "representative_unchanged_input": {
+                  "original_hex": "0x403c61d",
+                  "pre": "0x48b3c03c61d",
+                  "post": "0x46b3c03c61d"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              },
+              "1111": {
+                "lost": "1111",
+                "sibling": "1101",
+                "inputs_before": 6,
+                "surviving_inputs": 6,
+                "erased_inputs": 0,
+                "before_originals_sha256": "7b5c6afdd075d8ccf79e40e4d03b0422cc693fd070c9382d3ada794ee9fa914f",
+                "surviving_originals_sha256": "7b5c6afdd075d8ccf79e40e4d03b0422cc693fd070c9382d3ada794ee9fa914f",
+                "representative_unchanged_input": {
+                  "original_hex": "0x2fc31e2",
+                  "pre": "0x4344c2fc31e2",
+                  "post": "0x4304c2fc31e2"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              }
+            },
+            "native_finite_check": {
+              "allowed_count": 14,
+              "is_knot": true,
+              "native_report": {
+                "allowed": [
+                  "0001",
+                  "0010",
+                  "0011",
+                  "0100",
+                  "0101",
+                  "0110",
+                  "0111",
+                  "1000",
+                  "1001",
+                  "1010",
+                  "1011",
+                  "1100",
+                  "1101",
+                  "1110"
+                ],
+                "binding": true,
+                "coexistence": true,
+                "contact": "v13",
+                "erasure": "forgetting",
+                "invisible_in_parts": true,
+                "is_knot": true,
+                "loops": [
+                  "v1",
+                  "v5",
+                  "v38"
+                ],
+                "loss_on_erasure": true,
+                "minimum_width": 4,
+                "notes": [],
+                "pairwise_definable": false,
+                "variables": [
+                  "v1",
+                  "v5",
+                  "v38",
+                  "v13"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "loss": {
+            "birth": 91,
+            "knot": [
+              5,
+              30,
+              44
+            ],
+            "axes": [
+              1,
+              44,
+              9,
+              13
+            ],
+            "holder": 44,
+            "slot": 1,
+            "signs": [
+              "0100",
+              "1011"
+            ],
+            "before": 16,
+            "after": 14,
+            "direct": true,
+            "exact_16_to_14": true,
+            "survivors_and_supports": [
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "same_input": true,
+            "all_survive": true,
+            "restore": [
+              "M",
+              "J"
+            ],
+            "exclusive": [
+              "M",
+              "J"
+            ],
+            "raw_three": false,
+            "full_raw_direct": false,
+            "baseline_paid": null,
+            "J_status": "M_or_D_not_exclusive",
+            "J_raw_status": "M_or_D_not_exclusive",
+            "paid_three": false,
+            "drawn_pair": [
+              5,
+              44
+            ],
+            "drawn_held_in_baseline_at_N": true,
+            "baseline_chronology": false,
+            "J_chronology": false,
+            "drawn_held_in_J_at_N": null,
+            "primary": false
+          },
+          "witnesses": {
+            "birth": 91,
+            "loss": [
+              "0100",
+              "1011"
+            ],
+            "readout": [
+              1,
+              44,
+              9,
+              13
+            ],
+            "same_input": {
+              "0100": {
+                "lost": "0100",
+                "sibling": "0000",
+                "inputs_before": 4,
+                "surviving_inputs": 4,
+                "erased_inputs": 0,
+                "before_originals_sha256": "f94f763a4212ebb094217987f792dbb3df3cdbe9a7514b51cbd44c0ee161e780",
+                "surviving_originals_sha256": "f94f763a4212ebb094217987f792dbb3df3cdbe9a7514b51cbd44c0ee161e780",
+                "representative_unchanged_input": {
+                  "original_hex": "0x6cc1de0",
+                  "pre": "0x9c86c6cc1de0",
+                  "post": "0x208d82c6cc1de0"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              },
+              "1011": {
+                "lost": "1011",
+                "sibling": "1111",
+                "inputs_before": 4,
+                "surviving_inputs": 4,
+                "erased_inputs": 0,
+                "before_originals_sha256": "d57da898f32cc8a59affe233968c37309ab6def82305664e05674a2c4e618189",
+                "surviving_originals_sha256": "d57da898f32cc8a59affe233968c37309ab6def82305664e05674a2c4e618189",
+                "representative_unchanged_input": {
+                  "original_hex": "0x23e29f",
+                  "pre": "0x220283823e29f",
+                  "post": "0x8230303823e29f"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              }
+            },
+            "native_finite_check": {
+              "allowed_count": 14,
+              "is_knot": true,
+              "native_report": {
+                "allowed": [
+                  "0000",
+                  "0001",
+                  "0010",
+                  "0011",
+                  "0101",
+                  "0110",
+                  "0111",
+                  "1000",
+                  "1001",
+                  "1010",
+                  "1100",
+                  "1101",
+                  "1110",
+                  "1111"
+                ],
+                "binding": true,
+                "coexistence": true,
+                "contact": "v13",
+                "erasure": "forgetting",
+                "invisible_in_parts": true,
+                "is_knot": true,
+                "loops": [
+                  "v1",
+                  "v44",
+                  "v9"
+                ],
+                "loss_on_erasure": true,
+                "minimum_width": 4,
+                "notes": [],
+                "pairwise_definable": false,
+                "variables": [
+                  "v1",
+                  "v44",
+                  "v9",
+                  "v13"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "earliest_comparison_failures": {
+        "standard_M_D": {
+          "actual": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 47905,
+              "uncovered_word_queries": 36,
+              "retained_models": 168
+            }
+          },
+          "omit_M": {
+            "first_unpaid_birth": 23,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 47905,
+              "uncovered_word_queries": 33,
+              "retained_models": 165
+            }
+          },
+          "omit_starting": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 47905,
+              "uncovered_word_queries": 35,
+              "retained_models": 167
+            }
+          }
+        },
+        "J": {
+          "law": [
+            18,
+            28,
+            37
+          ],
+          "payer": [
+            18,
+            28
+          ],
+          "donors": [],
+          "before_sha256": "adb103a86dd0433746dfdbb8628fd7e9fe1206a280a8a7cbe619b0be2dafa4a4",
+          "passes": false,
+          "reason": "drawn_pair_unavailable",
+          "birth": 41,
+          "role": "retained"
+        }
+      },
+      "decision": null,
+      "counts": {
+        "accepted_births": 96,
+        "fresh_births": 36,
+        "all_later_readings": 6768,
+        "lost_complementary_pairs": 16,
+        "2_restoring_cuts": 4,
+        "2_exclusive_restoring_cuts": 5,
+        "signed_cut_queries": 96,
+        "direct_holder_losses": 13,
+        "new_canonical_losses": 13,
+        "raw_two_cut_with_surviving_signed_inputs": 0,
+        "raw_strict_with_surviving_signed_inputs": 0,
+        "raw_strong_losses": 0,
+        "0_restoring_cuts": 6,
+        "0_exclusive_restoring_cuts": 10,
+        "1_restoring_cuts": 4,
+        "3_restoring_cuts": 2,
+        "1_exclusive_restoring_cuts": 1,
+        "direct_panels": 316,
+        "one_or_more_restorations": 8,
+        "J_outcome_M_or_D_not_exclusive": 5,
+        "raw_three": 0,
+        "paid_three": 0,
+        "full_raw_direct": 0,
+        "primary": 0,
+        "new_loss": 6,
+        "J_outcome_J_does_not_restore": 10,
+        "two_restorations_with_bypass": 2,
+        "J_outcome_J_restores_with_bypass": 1
+      },
+      "whole_physical_dispositions": {
+        "repeat": 36,
+        "accepted": 106,
+        "rejected": 225
+      },
+      "witnesses_checked": {
+        "actual_pre_loss_states": 32,
+        "saved_cohort_states": 68,
+        "saved_M_D_states": 48,
+        "saved_J_states": 24
+      },
+      "detailed_receipt": {
+        "filename": "later_group_1.json.gz",
+        "sha256": "9eed1877ac7b1bcaf0f61f1f503f6aa4760f20fc080bd1c4561dc96d85c90189"
+      }
+    },
+    {
+      "group": 2,
+      "terminal_birth": 118,
+      "closest_physical_cases": [],
+      "earliest_comparison_failures": {
+        "standard_M_D": {
+          "actual": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 57155,
+              "uncovered_word_queries": 37,
+              "retained_models": 169
+            }
+          },
+          "omit_M": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 57155,
+              "uncovered_word_queries": 31,
+              "retained_models": 163
+            }
+          },
+          "omit_starting": {
+            "first_unpaid_birth": 46,
+            "first_gate_failure": 51,
+            "terminal_gate": {
+              "passes": false,
+              "triple": [
+                2,
+                10,
+                23
+              ],
+              "missing_word": "000",
+              "laid": false,
+              "inspected_through_first_failure": 5222,
+              "uncovered_word_queries": 8,
+              "retained_models": 139
+            }
+          }
+        },
+        "J": {
+          "law": [
+            23,
+            29,
+            34
+          ],
+          "payer": [
+            23,
+            34
+          ],
+          "donors": [],
+          "before_sha256": "540ef1ecf5cd6f5ef5cd8a8ab6b1f23280af54f0d4ecf9208087cfe406a15da3",
+          "passes": false,
+          "reason": "drawn_pair_unavailable",
+          "birth": 24,
+          "role": "retained"
+        }
+      },
+      "decision": null,
+      "counts": {
+        "accepted_births": 96,
+        "fresh_births": 34,
+        "all_later_readings": 8568,
+        "lost_complementary_pairs": 23,
+        "2_restoring_cuts": 3,
+        "1_exclusive_restoring_cuts": 2,
+        "signed_cut_queries": 138,
+        "direct_holder_losses": 10,
+        "new_canonical_losses": 23,
+        "raw_two_cut_with_surviving_signed_inputs": 0,
+        "raw_strict_with_surviving_signed_inputs": 0,
+        "raw_strong_losses": 0,
+        "0_exclusive_restoring_cuts": 21,
+        "0_restoring_cuts": 8,
+        "1_restoring_cuts": 12,
+        "direct_panels": 420,
+        "one_or_more_restorations": 14,
+        "J_outcome_M_or_D_not_exclusive": 2,
+        "raw_three": 0,
+        "paid_three": 0,
+        "full_raw_direct": 0,
+        "primary": 0,
+        "two_restorations_with_bypass": 1,
+        "J_outcome_J_does_not_restore": 21,
+        "new_loss": 8
+      },
+      "whole_physical_dispositions": {
+        "accepted": 118,
+        "repeat": 27,
+        "rejected": 170
+      },
+      "witnesses_checked": {
+        "actual_pre_loss_states": 46,
+        "saved_cohort_states": 78,
+        "saved_M_D_states": 78,
+        "saved_J_states": 8
+      },
+      "detailed_receipt": {
+        "filename": "later_group_2.json.gz",
+        "sha256": "a8153b373943d76d7e63fbf23d6993aaf4b2bf18781be65739ca5e03cd14a6b1"
+      }
+    },
+    {
+      "group": 3,
+      "terminal_birth": 119,
+      "closest_physical_cases": [],
+      "earliest_comparison_failures": {
+        "standard_M_D": {
+          "actual": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 59640,
+              "uncovered_word_queries": 60,
+              "retained_models": 192
+            }
+          },
+          "omit_M": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 59640,
+              "uncovered_word_queries": 41,
+              "retained_models": 173
+            }
+          },
+          "omit_starting": {
+            "first_unpaid_birth": 77,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 59640,
+              "uncovered_word_queries": 43,
+              "retained_models": 175
+            }
+          }
+        },
+        "J": {
+          "law": [
+            17,
+            29,
+            38
+          ],
+          "payer": [
+            17,
+            29
+          ],
+          "donors": [],
+          "before_sha256": "1dc0c1313f1224a8b3a1db67f4006526502911f0922b3b32610859f922a3349b",
+          "passes": false,
+          "reason": "drawn_pair_unavailable",
+          "birth": 35,
+          "role": "retained"
+        }
+      },
+      "decision": null,
+      "counts": {
+        "accepted_births": 96,
+        "fresh_births": 35,
+        "all_later_readings": 8648,
+        "lost_complementary_pairs": 10,
+        "0_restoring_cuts": 10,
+        "0_exclusive_restoring_cuts": 10,
+        "signed_cut_queries": 60,
+        "direct_holder_losses": 10,
+        "new_canonical_losses": 6,
+        "raw_two_cut_with_surviving_signed_inputs": 0,
+        "raw_strict_with_surviving_signed_inputs": 0,
+        "raw_strong_losses": 0,
+        "direct_panels": 428,
+        "new_loss": 10,
+        "J_outcome_J_does_not_restore": 10,
+        "raw_three": 0,
+        "paid_three": 0,
+        "full_raw_direct": 0,
+        "primary": 0
+      },
+      "whole_physical_dispositions": {
+        "accepted": 119,
+        "repeat": 38,
+        "rejected": 242
+      },
+      "witnesses_checked": {
+        "actual_pre_loss_states": 20,
+        "saved_cohort_states": 52,
+        "saved_M_D_states": 0,
+        "saved_J_states": 0
+      },
+      "detailed_receipt": {
+        "filename": "later_group_3.json.gz",
+        "sha256": "1ae455a92da5061689fa58dff0d2a51e064a760f40a1ed804b4fbc05ae63fdd8"
+      }
+    },
+    {
+      "group": 4,
+      "terminal_birth": 109,
+      "closest_physical_cases": [],
+      "earliest_comparison_failures": {
+        "standard_M_D": {
+          "actual": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 37820,
+              "uncovered_word_queries": 42,
+              "retained_models": 174
+            }
+          },
+          "omit_M": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 37820,
+              "uncovered_word_queries": 46,
+              "retained_models": 178
+            }
+          },
+          "omit_starting": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 37820,
+              "uncovered_word_queries": 41,
+              "retained_models": 173
+            }
+          }
+        },
+        "J": {
+          "law": [
+            18,
+            26,
+            28
+          ],
+          "payer": [
+            18,
+            28
+          ],
+          "donors": [],
+          "before_sha256": "47c5f494309eeb6f9f0c8f94617706b7de033b8976c86d9ba17998d249528fc8",
+          "passes": false,
+          "reason": "drawn_pair_unavailable",
+          "birth": 23,
+          "role": "retained"
+        }
+      },
+      "decision": null,
+      "counts": {
+        "accepted_births": 96,
+        "fresh_births": 31,
+        "all_later_readings": 5752,
+        "lost_complementary_pairs": 17,
+        "2_restoring_cuts": 2,
+        "1_exclusive_restoring_cuts": 2,
+        "signed_cut_queries": 102,
+        "direct_holder_losses": 10,
+        "new_canonical_losses": 13,
+        "raw_two_cut_with_surviving_signed_inputs": 0,
+        "raw_strict_with_surviving_signed_inputs": 0,
+        "raw_strong_losses": 0,
+        "0_restoring_cuts": 4,
+        "0_exclusive_restoring_cuts": 15,
+        "1_restoring_cuts": 11,
+        "direct_panels": 328,
+        "one_or_more_restorations": 13,
+        "J_outcome_M_or_D_not_exclusive": 1,
+        "raw_three": 0,
+        "paid_three": 0,
+        "full_raw_direct": 0,
+        "primary": 0,
+        "new_loss": 4,
+        "J_outcome_J_does_not_restore": 15,
+        "J_outcome_J_restores_with_bypass": 1
+      },
+      "whole_physical_dispositions": {
+        "accepted": 109,
+        "repeat": 33,
+        "rejected": 253
+      },
+      "witnesses_checked": {
+        "actual_pre_loss_states": 34,
+        "saved_cohort_states": 52,
+        "saved_M_D_states": 74,
+        "saved_J_states": 8
+      },
+      "detailed_receipt": {
+        "filename": "later_group_4.json.gz",
+        "sha256": "05399717a926ec1db90730bb1659f57ccb2b7e50ebe793aa3917f119de1cf87a"
+      }
+    },
+    {
+      "group": 5,
+      "terminal_birth": 107,
+      "closest_physical_cases": [
+        {
+          "loss": {
+            "birth": 75,
+            "knot": [
+              10,
+              25,
+              48
+            ],
+            "axes": [
+              6,
+              7,
+              18,
+              37
+            ],
+            "holder": 37,
+            "slot": 3,
+            "signs": [
+              "0000",
+              "1111"
+            ],
+            "before": 16,
+            "after": 14,
+            "direct": false,
+            "exact_16_to_14": true,
+            "survivors_and_supports": [
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "same_input": false,
+            "all_survive": false,
+            "restore": [
+              "M",
+              "D",
+              "J"
+            ],
+            "exclusive": [
+              "M",
+              "D",
+              "J"
+            ],
+            "raw_three": false,
+            "full_raw_direct": false,
+            "baseline_paid": null,
+            "J_status": "no_same_original_input_on_each_sign",
+            "J_raw_status": "no_same_original_input_on_each_sign",
+            "paid_three": false,
+            "drawn_pair": [
+              10,
+              25
+            ],
+            "drawn_held_in_baseline_at_N": true,
+            "baseline_chronology": false,
+            "J_chronology": true,
+            "drawn_held_in_J_at_N": true,
+            "primary": false
+          },
+          "witnesses": {
+            "birth": 75,
+            "loss": [
+              "0000",
+              "1111"
+            ],
+            "readout": [
+              6,
+              7,
+              18,
+              37
+            ],
+            "same_input": {
+              "0000": {
+                "lost": "0000",
+                "sibling": "0001",
+                "inputs_before": 4,
+                "surviving_inputs": 0,
+                "erased_inputs": 4,
+                "before_originals_sha256": "2a9156dc43ce9eaabe795d6f9807bd911b900b9dfce85c75e73cb2234fab10ad",
+                "surviving_originals_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "representative_unchanged_input": null,
+                "representative_erased_input": {
+                  "original_hex": "0xc3813f",
+                  "pre": "0x6b4850c3813f"
+                },
+                "all_supports_survive": false
+              },
+              "1111": {
+                "lost": "1111",
+                "sibling": "1110",
+                "inputs_before": 4,
+                "surviving_inputs": 0,
+                "erased_inputs": 4,
+                "before_originals_sha256": "b5c1fa161824079444dbda3d080f7562357f1d62f98c2b137fb01a18798e7280",
+                "surviving_originals_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "representative_unchanged_input": null,
+                "representative_erased_input": {
+                  "original_hex": "0x70e7ec0",
+                  "pre": "0x194a7af0e7ec0"
+                },
+                "all_supports_survive": false
+              }
+            },
+            "native_finite_check": {
+              "allowed_count": 14,
+              "is_knot": true,
+              "native_report": {
+                "allowed": [
+                  "0001",
+                  "0010",
+                  "0011",
+                  "0100",
+                  "0101",
+                  "0110",
+                  "0111",
+                  "1000",
+                  "1001",
+                  "1010",
+                  "1011",
+                  "1100",
+                  "1101",
+                  "1110"
+                ],
+                "binding": true,
+                "coexistence": true,
+                "contact": "v37",
+                "erasure": "forgetting",
+                "invisible_in_parts": true,
+                "is_knot": true,
+                "loops": [
+                  "v6",
+                  "v7",
+                  "v18"
+                ],
+                "loss_on_erasure": true,
+                "minimum_width": 4,
+                "notes": [],
+                "pairwise_definable": false,
+                "variables": [
+                  "v6",
+                  "v7",
+                  "v18",
+                  "v37"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "loss": {
+            "birth": 92,
+            "knot": [
+              5,
+              46,
+              52
+            ],
+            "axes": [
+              6,
+              52,
+              18,
+              24
+            ],
+            "holder": 52,
+            "slot": 1,
+            "signs": [
+              "0101",
+              "1010"
+            ],
+            "before": 16,
+            "after": 14,
+            "direct": true,
+            "exact_16_to_14": true,
+            "survivors_and_supports": [
+              [
+                7,
+                7
+              ],
+              [
+                7,
+                7
+              ]
+            ],
+            "same_input": true,
+            "all_survive": true,
+            "restore": [
+              "M",
+              "J"
+            ],
+            "exclusive": [
+              "M",
+              "J"
+            ],
+            "raw_three": false,
+            "full_raw_direct": false,
+            "baseline_paid": null,
+            "J_status": "M_or_D_not_exclusive",
+            "J_raw_status": "M_or_D_not_exclusive",
+            "paid_three": false,
+            "drawn_pair": [
+              5,
+              52
+            ],
+            "drawn_held_in_baseline_at_N": true,
+            "baseline_chronology": false,
+            "J_chronology": false,
+            "drawn_held_in_J_at_N": null,
+            "primary": false
+          },
+          "witnesses": {
+            "birth": 92,
+            "loss": [
+              "0101",
+              "1010"
+            ],
+            "readout": [
+              6,
+              52,
+              18,
+              24
+            ],
+            "same_input": {
+              "0101": {
+                "lost": "0101",
+                "sibling": "0001",
+                "inputs_before": 7,
+                "surviving_inputs": 7,
+                "erased_inputs": 0,
+                "before_originals_sha256": "5b88046d72c32014fd8672c07b85a8b6c92c9127d0e9246488184014f1a67f24",
+                "surviving_originals_sha256": "5b88046d72c32014fd8672c07b85a8b6c92c9127d0e9246488184014f1a67f24",
+                "representative_unchanged_input": {
+                  "original_hex": "0x11085bd",
+                  "pre": "0x104bf2711085bd",
+                  "post": "0x1626a42511085bd"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              },
+              "1010": {
+                "lost": "1010",
+                "sibling": "1110",
+                "inputs_before": 7,
+                "surviving_inputs": 7,
+                "erased_inputs": 0,
+                "before_originals_sha256": "890263fab18912158e351dcb98ded39f301d9e1ee037df1d4f7289dd25ca157e",
+                "surviving_originals_sha256": "890263fab18912158e351dcb98ded39f301d9e1ee037df1d4f7289dd25ca157e",
+                "representative_unchanged_input": {
+                  "original_hex": "0x28f5e50",
+                  "pre": "0x801a72aa8f5e50",
+                  "post": "0x901a72aa8f5e50"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              }
+            },
+            "native_finite_check": {
+              "allowed_count": 14,
+              "is_knot": true,
+              "native_report": {
+                "allowed": [
+                  "0000",
+                  "0001",
+                  "0010",
+                  "0011",
+                  "0100",
+                  "0110",
+                  "0111",
+                  "1000",
+                  "1001",
+                  "1011",
+                  "1100",
+                  "1101",
+                  "1110",
+                  "1111"
+                ],
+                "binding": true,
+                "coexistence": true,
+                "contact": "v24",
+                "erasure": "forgetting",
+                "invisible_in_parts": true,
+                "is_knot": true,
+                "loops": [
+                  "v6",
+                  "v52",
+                  "v18"
+                ],
+                "loss_on_erasure": true,
+                "minimum_width": 4,
+                "notes": [],
+                "pairwise_definable": false,
+                "variables": [
+                  "v6",
+                  "v52",
+                  "v18",
+                  "v24"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "loss": {
+            "birth": 103,
+            "knot": [
+              8,
+              24,
+              49
+            ],
+            "axes": [
+              6,
+              49,
+              18,
+              24
+            ],
+            "holder": 49,
+            "slot": 1,
+            "signs": [
+              "0101",
+              "1010"
+            ],
+            "before": 16,
+            "after": 14,
+            "direct": true,
+            "exact_16_to_14": true,
+            "survivors_and_supports": [
+              [
+                7,
+                7
+              ],
+              [
+                7,
+                7
+              ]
+            ],
+            "same_input": true,
+            "all_survive": true,
+            "restore": [
+              "M",
+              "J"
+            ],
+            "exclusive": [
+              "M",
+              "J"
+            ],
+            "raw_three": false,
+            "full_raw_direct": false,
+            "baseline_paid": null,
+            "J_status": "M_or_D_not_exclusive",
+            "J_raw_status": "M_or_D_not_exclusive",
+            "paid_three": false,
+            "drawn_pair": [
+              8,
+              24
+            ],
+            "drawn_held_in_baseline_at_N": true,
+            "baseline_chronology": false,
+            "J_chronology": false,
+            "drawn_held_in_J_at_N": null,
+            "primary": false
+          },
+          "witnesses": {
+            "birth": 103,
+            "loss": [
+              "0101",
+              "1010"
+            ],
+            "readout": [
+              6,
+              49,
+              18,
+              24
+            ],
+            "same_input": {
+              "0101": {
+                "lost": "0101",
+                "sibling": "0001",
+                "inputs_before": 7,
+                "surviving_inputs": 7,
+                "erased_inputs": 0,
+                "before_originals_sha256": "5b88046d72c32014fd8672c07b85a8b6c92c9127d0e9246488184014f1a67f24",
+                "surviving_originals_sha256": "5b88046d72c32014fd8672c07b85a8b6c92c9127d0e9246488184014f1a67f24",
+                "representative_unchanged_input": {
+                  "original_hex": "0x11085bd",
+                  "pre": "0x2a426fc2511085bd",
+                  "post": "0x2a406fc2511085bd"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              },
+              "1010": {
+                "lost": "1010",
+                "sibling": "1110",
+                "inputs_before": 7,
+                "surviving_inputs": 7,
+                "erased_inputs": 0,
+                "before_originals_sha256": "890263fab18912158e351dcb98ded39f301d9e1ee037df1d4f7289dd25ca157e",
+                "surviving_originals_sha256": "890263fab18912158e351dcb98ded39f301d9e1ee037df1d4f7289dd25ca157e",
+                "representative_unchanged_input": {
+                  "original_hex": "0x28f5e50",
+                  "pre": "0xc981af2aa8f5e50",
+                  "post": "0xc9a1af2aa8f5e50"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              }
+            },
+            "native_finite_check": {
+              "allowed_count": 14,
+              "is_knot": true,
+              "native_report": {
+                "allowed": [
+                  "0000",
+                  "0001",
+                  "0010",
+                  "0011",
+                  "0100",
+                  "0110",
+                  "0111",
+                  "1000",
+                  "1001",
+                  "1011",
+                  "1100",
+                  "1101",
+                  "1110",
+                  "1111"
+                ],
+                "binding": true,
+                "coexistence": true,
+                "contact": "v24",
+                "erasure": "forgetting",
+                "invisible_in_parts": true,
+                "is_knot": true,
+                "loops": [
+                  "v6",
+                  "v49",
+                  "v18"
+                ],
+                "loss_on_erasure": true,
+                "minimum_width": 4,
+                "notes": [],
+                "pairwise_definable": false,
+                "variables": [
+                  "v6",
+                  "v49",
+                  "v18",
+                  "v24"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "earliest_comparison_failures": {
+        "standard_M_D": {
+          "actual": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 45760,
+              "uncovered_word_queries": 21,
+              "retained_models": 153
+            }
+          },
+          "omit_M": {
+            "first_unpaid_birth": 38,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 45760,
+              "uncovered_word_queries": 33,
+              "retained_models": 165
+            }
+          },
+          "omit_starting": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 45760,
+              "uncovered_word_queries": 25,
+              "retained_models": 157
+            }
+          }
+        },
+        "J": {
+          "law": [
+            24,
+            29,
+            56
+          ],
+          "payer": [
+            24,
+            29
+          ],
+          "donors": [],
+          "before_sha256": "91b706b5430acb97b3b99b3797f21475e51f060f418f26598eb4577bd7413a0e",
+          "passes": false,
+          "reason": "drawn_pair_unavailable",
+          "birth": 88,
+          "role": "retained"
+        }
+      },
+      "decision": null,
+      "counts": {
+        "accepted_births": 96,
+        "fresh_births": 32,
+        "all_later_readings": 7064,
+        "lost_complementary_pairs": 12,
+        "0_restoring_cuts": 8,
+        "0_exclusive_restoring_cuts": 8,
+        "signed_cut_queries": 72,
+        "direct_holder_losses": 8,
+        "new_canonical_losses": 8,
+        "raw_two_cut_with_surviving_signed_inputs": 0,
+        "raw_strict_with_surviving_signed_inputs": 0,
+        "raw_strong_losses": 0,
+        "3_restoring_cuts": 1,
+        "3_exclusive_restoring_cuts": 1,
+        "2_restoring_cuts": 3,
+        "2_exclusive_restoring_cuts": 3,
+        "direct_panels": 340,
+        "new_loss": 8,
+        "J_outcome_J_does_not_restore": 8,
+        "raw_three": 0,
+        "paid_three": 0,
+        "full_raw_direct": 0,
+        "primary": 0,
+        "two_strict_restorations_without_fixed_input": 1,
+        "J_outcome_no_same_original_input_on_each_sign": 1,
+        "one_or_more_restorations": 3,
+        "J_outcome_M_or_D_not_exclusive": 3
+      },
+      "whole_physical_dispositions": {
+        "accepted": 107,
+        "repeat": 24,
+        "rejected": 171
+      },
+      "witnesses_checked": {
+        "actual_pre_loss_states": 24,
+        "saved_cohort_states": 52,
+        "saved_M_D_states": 20,
+        "saved_J_states": 16
+      },
+      "detailed_receipt": {
+        "filename": "later_group_5.json.gz",
+        "sha256": "0a025aaa8e7f4076e0b9b5cb050d8c9b37a5d60a69cbb4f4ad7b7435f66a9aa3"
+      }
+    },
+    {
+      "group": 6,
+      "terminal_birth": 114,
+      "closest_physical_cases": [
+        {
+          "loss": {
+            "birth": 99,
+            "knot": [
+              11,
+              42,
+              45
+            ],
+            "axes": [
+              0,
+              1,
+              45,
+              10
+            ],
+            "holder": 45,
+            "slot": 2,
+            "signs": [
+              "0111",
+              "1000"
+            ],
+            "before": 16,
+            "after": 14,
+            "direct": true,
+            "exact_16_to_14": true,
+            "survivors_and_supports": [
+              [
+                34,
+                34
+              ],
+              [
+                34,
+                34
+              ]
+            ],
+            "same_input": true,
+            "all_survive": true,
+            "restore": [
+              "D",
+              "J"
+            ],
+            "exclusive": [
+              "D",
+              "J"
+            ],
+            "raw_three": false,
+            "full_raw_direct": false,
+            "baseline_paid": null,
+            "J_status": "M_or_D_not_exclusive",
+            "J_raw_status": "M_or_D_not_exclusive",
+            "paid_three": false,
+            "drawn_pair": [
+              42,
+              45
+            ],
+            "drawn_held_in_baseline_at_N": true,
+            "baseline_chronology": true,
+            "J_chronology": true,
+            "drawn_held_in_J_at_N": true,
+            "primary": false
+          },
+          "witnesses": {
+            "birth": 99,
+            "loss": [
+              "0111",
+              "1000"
+            ],
+            "readout": [
+              0,
+              1,
+              45,
+              10
+            ],
+            "same_input": {
+              "0111": {
+                "lost": "0111",
+                "sibling": "0101",
+                "inputs_before": 34,
+                "surviving_inputs": 34,
+                "erased_inputs": 0,
+                "before_originals_sha256": "54c625ee4767159d38fbc50e559177415a2f2587b09dcb395b4bd76a06d21a46",
+                "surviving_originals_sha256": "54c625ee4767159d38fbc50e559177415a2f2587b09dcb395b4bd76a06d21a46",
+                "representative_unchanged_input": {
+                  "original_hex": "0x5df6",
+                  "pre": "0x2a3f11b8005df6",
+                  "post": "0x2a1f11b8005df6"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              },
+              "1000": {
+                "lost": "1000",
+                "sibling": "1010",
+                "inputs_before": 34,
+                "surviving_inputs": 34,
+                "erased_inputs": 0,
+                "before_originals_sha256": "1049d1c041bc17dd49ed663621195907828070b756ea7b6208386d803d401770",
+                "surviving_originals_sha256": "1049d1c041bc17dd49ed663621195907828070b756ea7b6208386d803d401770",
+                "representative_unchanged_input": {
+                  "original_hex": "0x2fb7005",
+                  "pre": "0x57407c12fb7005",
+                  "post": "0x57e07c12fb7005"
+                },
+                "representative_erased_input": null,
+                "all_supports_survive": true
+              }
+            },
+            "native_finite_check": {
+              "allowed_count": 14,
+              "is_knot": true,
+              "native_report": {
+                "allowed": [
+                  "0000",
+                  "0001",
+                  "0010",
+                  "0011",
+                  "0100",
+                  "0101",
+                  "0110",
+                  "1001",
+                  "1010",
+                  "1011",
+                  "1100",
+                  "1101",
+                  "1110",
+                  "1111"
+                ],
+                "binding": true,
+                "coexistence": true,
+                "contact": "v10",
+                "erasure": "forgetting",
+                "invisible_in_parts": true,
+                "is_knot": true,
+                "loops": [
+                  "v0",
+                  "v1",
+                  "v45"
+                ],
+                "loss_on_erasure": true,
+                "minimum_width": 4,
+                "notes": [],
+                "pairwise_definable": false,
+                "variables": [
+                  "v0",
+                  "v1",
+                  "v45",
+                  "v10"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "earliest_comparison_failures": {
+        "standard_M_D": {
+          "actual": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 47905,
+              "uncovered_word_queries": 40,
+              "retained_models": 172
+            }
+          },
+          "omit_M": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 47905,
+              "uncovered_word_queries": 46,
+              "retained_models": 178
+            }
+          },
+          "omit_starting": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 47905,
+              "uncovered_word_queries": 30,
+              "retained_models": 162
+            }
+          }
+        },
+        "J": null
+      },
+      "decision": null,
+      "counts": {
+        "accepted_births": 96,
+        "fresh_births": 34,
+        "all_later_readings": 7396,
+        "lost_complementary_pairs": 9,
+        "1_restoring_cuts": 3,
+        "0_exclusive_restoring_cuts": 3,
+        "signed_cut_queries": 54,
+        "direct_holder_losses": 7,
+        "new_canonical_losses": 9,
+        "raw_two_cut_with_surviving_signed_inputs": 0,
+        "raw_strict_with_surviving_signed_inputs": 0,
+        "raw_strong_losses": 0,
+        "2_restoring_cuts": 4,
+        "1_exclusive_restoring_cuts": 5,
+        "0_restoring_cuts": 2,
+        "2_exclusive_restoring_cuts": 1,
+        "direct_panels": 392,
+        "new_loss": 4,
+        "J_outcome_J_restores_with_bypass": 4,
+        "raw_three": 0,
+        "paid_three": 0,
+        "full_raw_direct": 0,
+        "primary": 0,
+        "one_or_more_restorations": 5,
+        "J_outcome_J_does_not_restore": 3,
+        "J_outcome_M_or_D_not_exclusive": 2
+      },
+      "whole_physical_dispositions": {
+        "rejected": 219,
+        "repeat": 30,
+        "accepted": 114
+      },
+      "witnesses_checked": {
+        "actual_pre_loss_states": 18,
+        "saved_cohort_states": 34,
+        "saved_M_D_states": 20,
+        "saved_J_states": 32
+      },
+      "detailed_receipt": {
+        "filename": "later_group_6.json.gz",
+        "sha256": "94266107884e6e5c4923efcb2dcccd3e945645ba51afb946d4b5064bdf173afe"
+      }
+    },
+    {
+      "group": 7,
+      "terminal_birth": 127,
+      "closest_physical_cases": [],
+      "earliest_comparison_failures": {
+        "standard_M_D": {
+          "actual": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 67525,
+              "uncovered_word_queries": 51,
+              "retained_models": 183
+            }
+          },
+          "omit_M": {
+            "first_unpaid_birth": null,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 67525,
+              "uncovered_word_queries": 35,
+              "retained_models": 167
+            }
+          },
+          "omit_starting": {
+            "first_unpaid_birth": 49,
+            "first_gate_failure": null,
+            "terminal_gate": {
+              "passes": true,
+              "all_triple_projections": 67525,
+              "uncovered_word_queries": 46,
+              "retained_models": 178
+            }
+          }
+        },
+        "J": null
+      },
+      "decision": null,
+      "counts": {
+        "accepted_births": 96,
+        "fresh_births": 39,
+        "all_later_readings": 8960,
+        "lost_complementary_pairs": 22,
+        "0_restoring_cuts": 19,
+        "0_exclusive_restoring_cuts": 21,
+        "signed_cut_queries": 132,
+        "direct_holder_losses": 12,
+        "new_canonical_losses": 20,
+        "raw_two_cut_with_surviving_signed_inputs": 0,
+        "raw_strict_with_surviving_signed_inputs": 0,
+        "raw_strong_losses": 0,
+        "1_restoring_cuts": 3,
+        "1_exclusive_restoring_cuts": 1,
+        "direct_panels": 468,
+        "new_loss": 19,
+        "J_outcome_J_does_not_restore": 22,
+        "raw_three": 0,
+        "paid_three": 0,
+        "full_raw_direct": 0,
+        "primary": 0,
+        "one_or_more_restorations": 3
+      },
+      "whole_physical_dispositions": {
+        "rejected": 278,
+        "accepted": 127,
+        "repeat": 43
+      },
+      "witnesses_checked": {
+        "actual_pre_loss_states": 44,
+        "saved_cohort_states": 80,
+        "saved_M_D_states": 12,
+        "saved_J_states": 0
+      },
+      "detailed_receipt": {
+        "filename": "later_group_7.json.gz",
+        "sha256": "0dd4e9330b9a3a4cf2930c33cf33e3d72f5dc029dd2652023f0b73347b2fc2fd"
+      }
+    }
+  ],
+  "first_full_direct": null
+}

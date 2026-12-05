@@ -1,0 +1,1104 @@
+{
+  "scope": "Retrospective on the sealed group-6 near case. Separate from the registered eight-history verdict.",
+  "seals": {
+    "donor": "e7901c38b6db53d7c8e4b4181c33341c5aa3dd1b",
+    "source": "ffce4f21f5d5a473a8d9edc598561c3afd1c6fc2",
+    "outcome": "fc18fbfec51c7dc89f395eb28b792bc6d3f6120f"
+  },
+  "source_Q": [
+    0,
+    1,
+    6,
+    10
+  ],
+  "excluded": [
+    "0101",
+    "1010"
+  ],
+  "actual_M": [
+    18,
+    [
+      3,
+      7,
+      28
+    ]
+  ],
+  "actual_replacing_birth": [
+    22,
+    [
+      6,
+      13,
+      21
+    ]
+  ],
+  "N": [
+    99,
+    [
+      11,
+      42,
+      45
+    ]
+  ],
+  "measured_target": [
+    0,
+    1,
+    45,
+    10
+  ],
+  "lost_target_words": [
+    "0111",
+    "1000"
+  ],
+  "unchanged": {
+    "D": [
+      1,
+      11,
+      21
+    ],
+    "J": [
+      20,
+      27,
+      28
+    ],
+    "actual_N": [
+      11,
+      42,
+      45
+    ]
+  },
+  "omit_18_earliest_Q_exclusion": [
+    {
+      "age": 18,
+      "law_entering_age": null,
+      "both_excluded": false,
+      "states": {
+        "0101": "0x11038eba",
+        "1010": "0xffc8051"
+      }
+    },
+    {
+      "age": 19,
+      "law_entering_age": [
+        4,
+        14,
+        30
+      ],
+      "both_excluded": false,
+      "states": {
+        "0101": "0x1103feaa",
+        "1010": "0xbfc7041"
+      }
+    },
+    {
+      "age": 20,
+      "law_entering_age": [
+        3,
+        13,
+        28
+      ],
+      "both_excluded": false,
+      "states": {
+        "0101": "0x15039eba",
+        "1010": "0x4ffca041"
+      }
+    },
+    {
+      "age": 21,
+      "law_entering_age": [
+        2,
+        5,
+        18
+      ],
+      "both_excluded": false,
+      "states": {
+        "0101": "0x15039eba",
+        "1010": "0x4ffca041"
+      }
+    },
+    {
+      "age": 22,
+      "law_entering_age": [
+        6,
+        13,
+        21
+      ],
+      "both_excluded": true,
+      "states": {
+        "0101": null,
+        "1010": null
+      }
+    }
+  ],
+  "static_keep_N_endpoints": {
+    "actual": {
+      "removed_physical_births": [],
+      "physical_witnesses": {},
+      "with_old_Q_exclusions": {
+        "0111": false,
+        "1000": false
+      },
+      "roster_sha256": "b6ff40d5f36fb2c623f2c02592beac011d4b8c4a999ee0b6cdbb001df18ac7c3"
+    },
+    "omit_18_only": {
+      "removed_physical_births": [
+        18
+      ],
+      "physical_witnesses": {},
+      "with_old_Q_exclusions": {
+        "0111": false,
+        "1000": false
+      },
+      "roster_sha256": "b023c232636c30cf7d444e0f2fc6c3a65af9db3924b153f5a768b0c9b2667e33"
+    },
+    "omit_22_only": {
+      "removed_physical_births": [
+        22
+      ],
+      "physical_witnesses": {},
+      "with_old_Q_exclusions": {
+        "0111": false,
+        "1000": false
+      },
+      "roster_sha256": "6328379c8336d937425c11cfb8b25eb67398f71ca57bd6454233f8855838c22e"
+    },
+    "omit_both": {
+      "removed_physical_births": [
+        18,
+        22
+      ],
+      "physical_witnesses": {
+        "0111": {
+          "complete_state_hex": "0x20330af0078eba",
+          "old_Q_word": "0101",
+          "both_removed_laws_are_equal": [
+            "111",
+            "000"
+          ]
+        },
+        "1000": {
+          "complete_state_hex": "0x251c6e94ffcb041",
+          "old_Q_word": "1010",
+          "both_removed_laws_are_equal": [
+            "000",
+            "111"
+          ]
+        }
+      },
+      "with_old_Q_exclusions": {
+        "0111": false,
+        "1000": false
+      },
+      "roster_sha256": "79353ecd5739b6113c5ea56824b19567dd37920db087a4c60680bdd51252ced2"
+    }
+  },
+  "joint_omission_same_drawn_payment_replay": {
+    "required_retained_births": 97,
+    "attempted_retained_births": 19,
+    "lawfully_replayed_births": 18,
+    "first_failure": {
+      "real_birth": 20,
+      "all_available_real_payers": [],
+      "drawn_payer_donors_in_actual": [
+        {
+          "knot": [
+            3,
+            7,
+            28
+          ],
+          "starting_index": null,
+          "real_birth": 18
+        }
+      ],
+      "law": [
+        3,
+        13,
+        28
+      ],
+      "payer": [
+        3,
+        28
+      ],
+      "donors": [],
+      "before_sha256": "19747f3b7a517c08820efadbd70532fe6adb11ed1e47ab60a7f5ac06abbc4b43",
+      "passes": false,
+      "reason": "drawn_pair_unavailable"
+    },
+    "terminal_after_last_lawful_stage_sha256": "19747f3b7a517c08820efadbd70532fe6adb11ed1e47ab60a7f5ac06abbc4b43",
+    "all_reached_steps": [
+      {
+        "real_birth": 1,
+        "all_available_real_payers": [
+          [
+            0,
+            21
+          ],
+          [
+            5,
+            21
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              5,
+              13,
+              21
+            ],
+            "starting_index": 13,
+            "real_birth": null
+          }
+        ],
+        "law": [
+          0,
+          5,
+          21
+        ],
+        "payer": [
+          5,
+          21
+        ],
+        "donors": [
+          13
+        ],
+        "before_sha256": "29aa41fa6541630f7ca19d732b13026ecaf48145820ac1bee2419ff64d03b05d",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 2925,
+          "uncovered_word_queries": 3,
+          "retained_models": 135
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 2,
+        "all_available_real_payers": [
+          [
+            7,
+            19
+          ],
+          [
+            9,
+            19
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              7,
+              17,
+              19
+            ],
+            "starting_index": 24,
+            "real_birth": null
+          },
+          {
+            "knot": [
+              7,
+              15,
+              19
+            ],
+            "starting_index": 27,
+            "real_birth": null
+          }
+        ],
+        "law": [
+          7,
+          9,
+          19
+        ],
+        "payer": [
+          7,
+          19
+        ],
+        "donors": [
+          24,
+          27
+        ],
+        "before_sha256": "652cdd414d441c02d195da040e9c68a74748a5b2fc7014432d2d6e65cbadb858",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 2925,
+          "uncovered_word_queries": 3,
+          "retained_models": 135
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 3,
+        "all_available_real_payers": [
+          [
+            1,
+            20
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              1,
+              10,
+              20
+            ],
+            "starting_index": 1,
+            "real_birth": null
+          }
+        ],
+        "law": [
+          1,
+          20,
+          27
+        ],
+        "payer": [
+          1,
+          20
+        ],
+        "donors": [
+          1
+        ],
+        "before_sha256": "579b316906d9ad2efeb9d47ad2a16b1041a7ffb361fa8ee341755b5ac09d76a5",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3276,
+          "uncovered_word_queries": 2,
+          "retained_models": 134
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 4,
+        "all_available_real_payers": [
+          [
+            9,
+            19
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              2,
+              9,
+              19
+            ],
+            "starting_index": 0,
+            "real_birth": null
+          },
+          {
+            "knot": [
+              7,
+              9,
+              19
+            ],
+            "starting_index": null,
+            "real_birth": 2
+          }
+        ],
+        "law": [
+          6,
+          9,
+          19
+        ],
+        "payer": [
+          9,
+          19
+        ],
+        "donors": [
+          0,
+          31
+        ],
+        "before_sha256": "13bd1a91980955ca529a3fc50831e17076cade62144a074006a3a779af3159c5",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3276,
+          "uncovered_word_queries": 0,
+          "retained_models": 132
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 5,
+        "all_available_real_payers": [
+          [
+            3,
+            25
+          ],
+          [
+            7,
+            25
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              3,
+              14,
+              25
+            ],
+            "starting_index": 15,
+            "real_birth": null
+          }
+        ],
+        "law": [
+          3,
+          7,
+          25
+        ],
+        "payer": [
+          3,
+          25
+        ],
+        "donors": [
+          15
+        ],
+        "before_sha256": "e6d6681f1b7c1f28c2c8b200e4bb5dcd546e0edcec48164c5495f90d1a3ede9e",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3276,
+          "uncovered_word_queries": 7,
+          "retained_models": 139
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 6,
+        "all_available_real_payers": [
+          [
+            3,
+            25
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              3,
+              14,
+              25
+            ],
+            "starting_index": 15,
+            "real_birth": null
+          },
+          {
+            "knot": [
+              3,
+              7,
+              25
+            ],
+            "starting_index": null,
+            "real_birth": 5
+          }
+        ],
+        "law": [
+          3,
+          6,
+          25
+        ],
+        "payer": [
+          3,
+          25
+        ],
+        "donors": [
+          15,
+          34
+        ],
+        "before_sha256": "4831f21c7cc032ff4134ac5035486974310f8f8c8326fa4a86578af05a40ba39",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3276,
+          "uncovered_word_queries": 5,
+          "retained_models": 137
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 7,
+        "all_available_real_payers": [
+          [
+            7,
+            15
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              7,
+              15,
+              19
+            ],
+            "starting_index": 27,
+            "real_birth": null
+          }
+        ],
+        "law": [
+          0,
+          7,
+          15
+        ],
+        "payer": [
+          7,
+          15
+        ],
+        "donors": [
+          27
+        ],
+        "before_sha256": "f95c2c9dc325fd38d83a4cd03b83eac4658ea9dcdbcee0bf2cbd3b067da8e109",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3276,
+          "uncovered_word_queries": 6,
+          "retained_models": 138
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 8,
+        "all_available_real_payers": [
+          [
+            1,
+            22
+          ],
+          [
+            1,
+            27
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              1,
+              20,
+              27
+            ],
+            "starting_index": null,
+            "real_birth": 3
+          }
+        ],
+        "law": [
+          1,
+          22,
+          27
+        ],
+        "payer": [
+          1,
+          27
+        ],
+        "donors": [
+          32
+        ],
+        "before_sha256": "5dc0fadf31beeac480bcf94006fdf531a5abd4c81cb36de4b80e1ca8eb431a98",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3276,
+          "uncovered_word_queries": 3,
+          "retained_models": 135
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 9,
+        "all_available_real_payers": [
+          [
+            6,
+            16
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              6,
+              16,
+              24
+            ],
+            "starting_index": 26,
+            "real_birth": null
+          }
+        ],
+        "law": [
+          6,
+          10,
+          16
+        ],
+        "payer": [
+          6,
+          16
+        ],
+        "donors": [
+          26
+        ],
+        "before_sha256": "862348e6545de3b75eff863918eb21df9f80c34839b8ceba9af000cca94b4650",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3276,
+          "uncovered_word_queries": 5,
+          "retained_models": 137
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 10,
+        "all_available_real_payers": [
+          [
+            1,
+            27
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              1,
+              20,
+              27
+            ],
+            "starting_index": null,
+            "real_birth": 3
+          },
+          {
+            "knot": [
+              1,
+              22,
+              27
+            ],
+            "starting_index": null,
+            "real_birth": 8
+          }
+        ],
+        "law": [
+          1,
+          16,
+          27
+        ],
+        "payer": [
+          1,
+          27
+        ],
+        "donors": [
+          32,
+          37
+        ],
+        "before_sha256": "c68d688292562471efd910b84746c9ffc9ddb80e6c1c2d97958d404d52b0cf52",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3276,
+          "uncovered_word_queries": 4,
+          "retained_models": 136
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 11,
+        "all_available_real_payers": [
+          [
+            14,
+            25
+          ],
+          [
+            15,
+            25
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              3,
+              14,
+              25
+            ],
+            "starting_index": 15,
+            "real_birth": null
+          }
+        ],
+        "law": [
+          14,
+          15,
+          25
+        ],
+        "payer": [
+          14,
+          25
+        ],
+        "donors": [
+          15
+        ],
+        "before_sha256": "6f7225e3ad85606e83e0f23f4b8ec958c3d5f8d4253e1cd3a13acfeaf8a27eb3",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3276,
+          "uncovered_word_queries": 2,
+          "retained_models": 134
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 12,
+        "all_available_real_payers": [
+          [
+            12,
+            25
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              4,
+              12,
+              25
+            ],
+            "starting_index": 18,
+            "real_birth": null
+          }
+        ],
+        "law": [
+          10,
+          12,
+          25
+        ],
+        "payer": [
+          12,
+          25
+        ],
+        "donors": [
+          18
+        ],
+        "before_sha256": "bf3249074562e33e2865e181354afdfee349afdf6cff5031ea4ba1ff4f25a0a3",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3276,
+          "uncovered_word_queries": 6,
+          "retained_models": 138
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 13,
+        "all_available_real_payers": [
+          [
+            20,
+            27
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              1,
+              20,
+              27
+            ],
+            "starting_index": null,
+            "real_birth": 3
+          }
+        ],
+        "law": [
+          20,
+          27,
+          28
+        ],
+        "payer": [
+          20,
+          27
+        ],
+        "donors": [
+          32
+        ],
+        "before_sha256": "6e73b557241aa02091f45f41691684142cb4edd404fd7f20c9e8ae0573ec5cae",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3654,
+          "uncovered_word_queries": 2,
+          "retained_models": 134
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 14,
+        "all_available_real_payers": [
+          [
+            2,
+            18
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              2,
+              11,
+              18
+            ],
+            "starting_index": 8,
+            "real_birth": null
+          }
+        ],
+        "law": [
+          2,
+          3,
+          18
+        ],
+        "payer": [
+          2,
+          18
+        ],
+        "donors": [
+          8
+        ],
+        "before_sha256": "89d7983aa12ff2b484cb1f58f249acd0b2a046d2bca8b4282973c00896ce803d",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3654,
+          "uncovered_word_queries": 6,
+          "retained_models": 138
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 15,
+        "all_available_real_payers": [
+          [
+            1,
+            21
+          ],
+          [
+            13,
+            21
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              1,
+              11,
+              21
+            ],
+            "starting_index": 4,
+            "real_birth": null
+          }
+        ],
+        "law": [
+          1,
+          13,
+          21
+        ],
+        "payer": [
+          1,
+          21
+        ],
+        "donors": [
+          4
+        ],
+        "before_sha256": "7543ae6c768ef6cf0c647dfbf39486990d7559b690643901d67220e426d11770",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3654,
+          "uncovered_word_queries": 3,
+          "retained_models": 135
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 16,
+        "all_available_real_payers": [
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            21
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              0,
+              11,
+              21
+            ],
+            "starting_index": 9,
+            "real_birth": null
+          },
+          {
+            "knot": [
+              0,
+              5,
+              21
+            ],
+            "starting_index": null,
+            "real_birth": 1
+          }
+        ],
+        "law": [
+          0,
+          7,
+          21
+        ],
+        "payer": [
+          0,
+          21
+        ],
+        "donors": [
+          9,
+          30
+        ],
+        "before_sha256": "de48a329e367fc61dce0e00d487e215261f9afba7ae1d992671f497150221368",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 3654,
+          "uncovered_word_queries": 5,
+          "retained_models": 137
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 17,
+        "all_available_real_payers": [
+          [
+            9,
+            19
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              2,
+              9,
+              19
+            ],
+            "starting_index": 0,
+            "real_birth": null
+          },
+          {
+            "knot": [
+              7,
+              9,
+              19
+            ],
+            "starting_index": null,
+            "real_birth": 2
+          },
+          {
+            "knot": [
+              6,
+              9,
+              19
+            ],
+            "starting_index": null,
+            "real_birth": 4
+          }
+        ],
+        "law": [
+          9,
+          19,
+          29
+        ],
+        "payer": [
+          9,
+          19
+        ],
+        "donors": [
+          0,
+          31,
+          33
+        ],
+        "before_sha256": "25522c1f190612fa1e8a3bf34070812d2cb2d5f0cd6cedfef871f448eb177f89",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 4060,
+          "uncovered_word_queries": 5,
+          "retained_models": 137
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 19,
+        "all_available_real_payers": [
+          [
+            4,
+            14
+          ]
+        ],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              4,
+              14,
+              22
+            ],
+            "starting_index": 16,
+            "real_birth": null
+          },
+          {
+            "knot": [
+              4,
+              14,
+              24
+            ],
+            "starting_index": 17,
+            "real_birth": null
+          }
+        ],
+        "law": [
+          4,
+          14,
+          30
+        ],
+        "payer": [
+          4,
+          14
+        ],
+        "donors": [
+          16,
+          17
+        ],
+        "before_sha256": "e3b38231fd2890c7012175cab1de85a88c16f71fe877ba659a3edb916f4a015a",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 4495,
+          "uncovered_word_queries": 7,
+          "retained_models": 139
+        },
+        "reason": null
+      },
+      {
+        "real_birth": 20,
+        "all_available_real_payers": [],
+        "drawn_payer_donors_in_actual": [
+          {
+            "knot": [
+              3,
+              7,
+              28
+            ],
+            "starting_index": null,
+            "real_birth": 18
+          }
+        ],
+        "law": [
+          3,
+          13,
+          28
+        ],
+        "payer": [
+          3,
+          28
+        ],
+        "donors": [],
+        "before_sha256": "19747f3b7a517c08820efadbd70532fe6adb11ed1e47ab60a7f5ac06abbc4b43",
+        "passes": false,
+        "reason": "drawn_pair_unavailable"
+      }
+    ]
+  }
+}

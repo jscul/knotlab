@@ -47,7 +47,7 @@ Direction 2 isolates the supplied choice of 104. Setting the fresh value opposit
 
 **Corrections:** None. The partial match established for the old sponsor remains in the record.
 
-**Goals:** G18 Comparing growth laws gains a legal full-state control for the three-knot intervention at 446. B351 is answered.
+**Goals:** G18 Comparing growth laws gains a legal full-state control for the three-knot intervention at 446. B351 is answered. B352 records independent replication.
 
 **Assumptions:** A375 fixes the four-pin comparison and A376 supplies its two anchors. The advisor and its fallback reached their account limit. Independent replay verified the growth checks and state matching.
 

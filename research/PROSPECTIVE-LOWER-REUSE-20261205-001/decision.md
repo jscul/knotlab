@@ -76,17 +76,20 @@ The first direction directly tested whether removing the starting knot had chang
 | Full survival under the original control | 0 of 8 histories | Birth 62 preserved all 68 inputs per sign, but deleting its required starting knot also removed the only pair that could pay for birth 24. |
 | Same history with the revised control | 136 of 136 verified | Two legal comparison births supplied that pair while preserving every previous state. All 61 subsequent births kept their original payers. |
 
-At birth 62, the new knot ruled out `0100` and `1011` on the reading of distinction 35 with three original distinctions. Removing either the source birth or the required starting knot brought both words back. Forbidding just the two earlier source words removed them again. That is the evidence that the later birth used **that particular exclusion**. An independent replay checked every intervening birth and all 136 inputs. [Independent replay](https://github.com/jscul/knotlab/blob/main/research/PROSPECTIVE-LOWER-REUSE-20261205-001/payment_sensitivity_independent/decision.md) · [Full study](https://github.com/jscul/knotlab/blob/main/research/PROSPECTIVE-LOWER-REUSE-20261205-001/decision.md)
+At birth 62, the new knot `(5,9,35)` ruled out `0100` and `1011` on `(0,8,9,35)`. Removing either the source birth or the required starting knot brought both words back. Forbidding just the two earlier source words removed them again. That is the evidence that the later birth used **that particular exclusion**. An independent replay checked every intervening birth and all 136 inputs. [Independent replay](https://github.com/jscul/knotlab/blob/main/research/PROSPECTIVE-LOWER-REUSE-20261205-001/payment_sensitivity_independent/decision.md) · [Full study](https://github.com/jscul/knotlab/blob/main/research/PROSPECTIVE-LOWER-REUSE-20261205-001/decision.md)
 
 **Next step:** Continue. The payment check in #1 is complete. I’d prioritize #2 on fresh histories.
 
 | # | Direction | Payoff | Concreteness | First step → stop when | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Explain the missed full example | 3/3 | 3/3 | Restore the missing payer → replay through birth 62 | Completed |
+| 1 | Explain the missed full example | 3/3 | 3/3 | Restore the missing payer → replay through birth 62 | Selected · completed |
 | 2 | Test the revised control prospectively | 3/3 | 3/3 | Fix it before any new draws → first full repeat or a declared cap | Recommended next |
 | 3 | Test one deeper step of recursion | 3/3 | 2/3 | Require the source itself to need an earlier grown distinction → controlled later use or cap | Alternative |
 
-**Corrections:** The five readings came from two independently drawn births. A runner import was also fixed before the first upper draw.  
-**Goals:** G18 now has evidence that free growth can reuse a specific lower-dependent exclusion on the same complete inputs.  
-**Assumptions:** The eight histories used one offer weighting and the first eligible source on each layer.  
+**Corrections:** The five readings came from two independently drawn births. A runner import was also fixed before the first upper draw.
+
+**Goals:** G18 now has evidence that free growth can reuse a specific lower-dependent exclusion on the same complete inputs.
+
+**Assumptions:** The eight histories used one offer weighting and the first eligible source on each layer.
+
 **Scaffolds:** All eight sources arose at upper birth 1 using original names. Whether the source can itself require a previously grown upper distinction remains open.

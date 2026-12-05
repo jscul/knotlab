@@ -7958,6 +7958,7 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Separate missed enrollment, missing payment, alternate restoration and lost inputs. Another weighting, source ordering or transparent funding construction can change eligibility.
 - **History.**
   - 2026-12-05 · Declared before any new donor or upper birth was generated.
+  - 2026-12-05 · All eight independently drawn layers enrolled at the first upper birth. Five paid partial readings occurred on two histories. The sole raw full match lost chronological funding in its lower omission at birth 24. [Study](../research/PROSPECTIVE-LOWER-REUSE-20261205-001/decision.md)
 
 ### A389 · Supply a lost real paying pair with two private births
 **Assumed** · 2026-12-05 · scaffold
@@ -7968,3 +7969,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Check for missing words in any earlier or later private prefix and for a failure of the two additions to preserve the complete real states. A prospective application requires fixing the rule before opening a new sample.
 - **History.**
   - 2026-12-05 · Recorded after the prospective endpoints were known and before opening the separate matched control.
+  - 2026-12-05 · The uniquely missing original pair was paid at the source using one fresh name and two legal knots. All 61 suffix births kept the same payer in every arm, and 68/68 complete original inputs per sign survived on the known history. The eight-history prospective verdict is unchanged. [Study](../research/PROSPECTIVE-LOWER-REUSE-20261205-001/decision.md)

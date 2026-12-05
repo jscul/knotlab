@@ -1,0 +1,168 @@
+{
+  "seal": "e2b77955942aee5d1c9916815f7df02e25badaa4",
+  "frozen_design": "aff6b65a7b5c5adf08e54a64ebb6e78582a18e16",
+  "history_sha256": "c9f245a5d1c71f6a72912e368a47ca3ec1d1ee30c5c70231edd75ed3fcfb636f",
+  "frozen_old_source": {
+    "source_seal": "8e7b0dc56a014e5ccb82543681983cabec91cb13",
+    "candidate_sha256": "f64ce5cf9f797b5dd715574153d6311f015de08d00aa58a26061879f948b42f6",
+    "birth_23_stage_sha256": "e17b4261618c0bf430769f9fb113d5ab60c84cbd3e6097baf9284e92d08f3b21",
+    "source_accepted_clock": 23,
+    "source_raw_clock": 52,
+    "rng_restore": {
+      "raw_clock": 52,
+      "accepted_clock": 23,
+      "dispositions": {
+        "rejected": 24,
+        "rejected_three_held_laws": 17,
+        "accepted": 23,
+        "accepted_word_scan": 19,
+        "accepted_fresh": 4,
+        "repeat": 5,
+        "rejected_word_scan": 7
+      },
+      "refusal_certificates_checked": 24,
+      "raw_trace_digest": "fbd44fe2da3208bace05b6432a4d268751ead5a8f2a4fc486403abcead1f04db",
+      "last_raw_proposal": [
+        52,
+        23,
+        [
+          5,
+          24
+        ],
+        30,
+        [
+          5,
+          24,
+          30
+        ],
+        "accepted",
+        "word_scan"
+      ],
+      "rng_state_sha256": "3ada6517aa5187a5bf2d355cf3726c94cd3d74774338e964fdad89f424bba6fc"
+    }
+  },
+  "known_22_to_23": {
+    "axes": [
+      5,
+      24,
+      30
+    ],
+    "birth_22": [
+      {
+        "anchor": "0xd1f7",
+        "pins": "010",
+        "source_sign": 1,
+        "words": [
+          "001",
+          "011",
+          "101",
+          "111"
+        ],
+        "states": {
+          "001": "0x4000f3c7",
+          "011": "0x4100f3c7",
+          "101": "0x4000f3e7",
+          "111": "0x412043f7"
+        }
+      },
+      {
+        "anchor": "0x7ff2e08",
+        "pins": "101",
+        "source_sign": 0,
+        "words": [
+          "000",
+          "010",
+          "100",
+          "110"
+        ],
+        "states": {
+          "000": "0x656b00f",
+          "010": "0x756b00f",
+          "100": "0x2d78e38",
+          "110": "0x3d78e38"
+        }
+      }
+    ],
+    "birth_23": [
+      {
+        "anchor": "0xd1f7",
+        "pins": "010",
+        "source_sign": 1,
+        "words": [
+          "001",
+          "011",
+          "101"
+        ],
+        "states": {
+          "001": "0x4000f3c7",
+          "011": "0x4100f3c7",
+          "101": "0x4000f3e7"
+        }
+      },
+      {
+        "anchor": "0x7ff2e08",
+        "pins": "101",
+        "source_sign": 0,
+        "words": [
+          "010",
+          "100",
+          "110"
+        ],
+        "states": {
+          "010": "0x7c7b00f",
+          "100": "0x67b823e",
+          "110": "0x77b823e"
+        }
+      }
+    ]
+  },
+  "raw_rng_draws_and_exact_refusals": {
+    "raw_clock": 2319,
+    "accepted_clock": 623,
+    "dispositions": {
+      "rejected": 1620,
+      "rejected_three_held_laws": 512,
+      "accepted": 623,
+      "accepted_word_scan": 388,
+      "accepted_fresh": 235,
+      "repeat": 76,
+      "rejected_word_scan": 1108
+    },
+    "refusal_certificates_checked": 1620,
+    "raw_trace_digest": "f92d3b861beee5b6946bb4acf5ecc289e4e721d48d18e0a03a8925634ae0a64b",
+    "last_raw_proposal": [
+      2319,
+      623,
+      [
+        25,
+        200
+      ],
+      261,
+      [
+        25,
+        200,
+        261
+      ],
+      "accepted",
+      "fresh"
+    ],
+    "rng_state_sha256": "af3e91c951108c1bafb1ee7e960f35e92ab4c39e2eaa80de3972af272dd94238"
+  },
+  "every_single_actual_prefix": {
+    "initial_and_accepted_stages": 624,
+    "all_held_predecessor_certificates": 388,
+    "predecessor_witness_digest": "fce36f4ea2bea0209e54ee6a204133518edd9b435d5b26f9fb4da3dbccfeeeaf",
+    "terminal_gate": {
+      "passes": true,
+      "all_triple_projections": 2963220,
+      "uncovered_word_queries": 227,
+      "retained_models": 359
+    },
+    "base_and_births_sha256": "5966586499b039a7ed07fe9049d549c17b1f995471d1f1edae0e827bb6ac5d0e"
+  },
+  "continuation_draws_from_53": 2267,
+  "continuation_exact_refusals": 1596,
+  "later_accepted_births": 600,
+  "stop_age": 623,
+  "restored_old_gate_bank_byte_commitment": true
+}

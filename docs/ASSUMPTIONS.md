@@ -431,6 +431,7 @@ evidence: results and their status come from the records each entry links.
 | [A373](#a373--select-a-jointly-changing-holder-and-two-original-words-before-a-separate-continuation) | Select a jointly changing holder and two original words before a separate continuation | scaffold | Assumed |
 | [A374](#a374--one-free-continuation-from-the-conditional-determination-of-30) | One free continuation from the conditional determination of 30 | scaffold | Assumed |
 | [A375](#a375--read-birth-348-on-original-pins-chosen-at-the-earlier-determination-of-30) | Read birth 348 on original pins chosen at the earlier determination of 30 | scaffold | Assumed |
+| [A376](#a376--attribute-one-saved-free-use-on-the-exact-original-inputs-of-its-proposed-source) | Attribute one saved free use on the exact original inputs of its proposed source | scaffold | Assumed |
 
 ## Entries
 
@@ -7787,3 +7788,12 @@ evidence: results and their status come from the records each entry links.
   - 2026-12-04 · Eight pin choices qualify at birth 348, including only one inclusion-minimal choice. One lower knot and one additional pair freed the conditional binding against no private releases. On both full inputs actually affected, removing birth 73 restored the excluded word and removing 198 did not. [Result](../research/USE-CONDITIONAL-30-20261204-001/decision.md)
   - 2026-12-04 · Selected one use and two original words. The pin choices and their ranking were sealed before scoring the upper binding.
 
+### A376 · Attribute one saved free use on the exact original inputs of its proposed source
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** Score birth 397 on the complete signed original inputs fixed at 198, without dropping original pins. A causal use restores the same equal word in a comparison that keeps 397, omits only 198 and supplies the unchanged earlier reading from a copy sharing only all original names.
+- **Why.** The previous use changed two full original inputs that had first been fixed by a different birth. [Frozen design](../research/SAME-INPUT-397-20261204-001/preregistration.md)
+- **Rests on it.** The attribution concerns these two actual births, the 54 source-defined words and this one history.
+- **Challenge.** Follow the new reading to its own next free use on the same inputs, or test its dependence on the original knots when some original pins are freed.
+- **History.**
+  - 2026-12-04 · Named the two births and the full signed source cohort before opening the new upper tables.

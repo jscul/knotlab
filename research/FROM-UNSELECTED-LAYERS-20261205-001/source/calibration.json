@@ -1,0 +1,353 @@
+{
+  "calibrations": [
+    {
+      "source": "PAIRED-SOURCE-GROWTH-20261205-001",
+      "group": 1,
+      "references": [
+        {
+          "path": "artifacts/PAIRED-SOURCE-GROWTH-20261205-001/PAIRED-SOURCE-GROWTH-20261205-001-E001_free/donors/group-1.json",
+          "seal": "55734fa180593362cf7ee8ef0c31ce4f3a72f5ad",
+          "sha256": "a5ef5dd38d2ecb820db020b2a3a17bc83a2c409ec3e51c04d1a2df419dee9e97"
+        },
+        {
+          "path": "artifacts/PAIRED-SOURCE-GROWTH-20261205-001/PAIRED-SOURCE-GROWTH-20261205-001-E001_free/later/group-1.json",
+          "seal": "55734fa180593362cf7ee8ef0c31ce4f3a72f5ad",
+          "sha256": "20dcdf250a6aac5e32b588a1161f5862ab8044067f47c9dafe2917e3c9a05c7a"
+        }
+      ],
+      "marks": [
+        {
+          "phase": "M",
+          "birth": 22,
+          "knot": [
+            13,
+            23,
+            30
+          ],
+          "stage_sha256": "93cf748702a1c03723c32cb9b440a7b297384d4a71b5bf883642f3212ed1b194",
+          "Q": [
+            0,
+            3,
+            8,
+            15
+          ],
+          "Q_words": [
+            "0000",
+            "1111"
+          ],
+          "D_index": 5,
+          "J": 16,
+          "g": 30
+        },
+        {
+          "phase": "K",
+          "birth": 30,
+          "knot": [
+            12,
+            23,
+            30
+          ],
+          "stage_sha256": "afe8a6c6cb0dd671fb6c50c9ca99ff1f4816e295915693a5cb90697d0c7ce25c",
+          "payer": [
+            23,
+            30
+          ]
+        },
+        {
+          "phase": "N",
+          "birth": 51,
+          "knot": [
+            7,
+            19,
+            32
+          ],
+          "stage_sha256": "e56856a375d7d8fa5fbc4ff708de8021e73bcc1fd040cd4cdf57670ebdb6374a",
+          "holder": 32,
+          "slot": 2,
+          "axes": [
+            0,
+            3,
+            32,
+            15
+          ],
+          "words": [
+            "0010",
+            "1101"
+          ],
+          "payer": [
+            7,
+            19
+          ],
+          "lower_route": "first_request_shadow"
+        }
+      ],
+      "checked_through": 51,
+      "physical_stage_sha256": "e56856a375d7d8fa5fbc4ff708de8021e73bcc1fd040cd4cdf57670ebdb6374a",
+      "required_payers": {
+        "intact": true,
+        "omit_M": true,
+        "omit_K": true,
+        "omit_M_K": true,
+        "omit_D": true,
+        "omit_J": true,
+        "requested_intact": true
+      },
+      "frozen_D_route": {
+        "kind": "first_request_shadow",
+        "requested_pair": [
+          9,
+          22
+        ],
+        "trigger_birth": 41
+      },
+      "first_D_request_paid": true,
+      "counted_readings": {
+        "M_candidates": 1964,
+        "N_actual_payment_prefixes": 21,
+        "N_Q_live_prefixes": 21,
+        "N_actual_payment_and_Q_live_prefixes": 21,
+        "N_births": 21,
+        "N_direct_panels": 52,
+        "N_exact": 1,
+        "N_all_original_siblings": 1,
+        "N_raw_full": 1,
+        "N_ancestral_paid": 1,
+        "N_fully_paid": 1
+      },
+      "cohorts": [
+        [
+          14,
+          14
+        ],
+        [
+          14,
+          14
+        ]
+      ],
+      "restored_originals": {
+        "omit_M_K": [
+          20,
+          20
+        ],
+        "omit_D": [
+          20,
+          20
+        ],
+        "omit_J": [
+          20,
+          20
+        ]
+      },
+      "fresh_pair": {
+        "rank": 7,
+        "anchors": [
+          4,
+          6
+        ],
+        "private_names": [
+          40,
+          41
+        ],
+        "drawn_third": 32,
+        "true_knot": [
+          7,
+          19,
+          32
+        ],
+        "null_knot": [
+          32,
+          40,
+          41
+        ]
+      },
+      "first_Q_closures": {},
+      "paid_stage_sha256": {
+        "physical": "e56856a375d7d8fa5fbc4ff708de8021e73bcc1fd040cd4cdf57670ebdb6374a",
+        "intact": "5d52cef96070e9496cc8a25cdbe7cac78c46750b80f99faf47e5f7725c793c21",
+        "omit_M": "916c69d30f895960533623819a20a43aa49674024e8a253039c808a43ad9bed7",
+        "omit_K": "4a80db25d63fce809dccdca8c3398f9edab7ed421862e343c5a3470075925540",
+        "omit_M_K": "351a5b40bcac51eeda98a9c50987f438d56f147d775059b1a0e6fb26508d186a",
+        "omit_J": "839e3789922388b3af855ee16505b9ac9983136abcb743198f354f2ed468f793",
+        "matched_intact": "01ef70a92628e21d99462f3312a989a096f3e2c9b5761aa2a34e7aa37cd30832",
+        "omit_D": "9c5f5f6ea7db592ccda5288b6bc20be0efdb3e1f264921e2c484554f99633916",
+        "omit_51": "dd71f6743174b2387227fc8f4a6797f34c7ddb248f6edac7d79196637fe42962",
+        "fresh_true": "b4eda90d850e063abb0e6df44637a07fb54c3172eab799291e6b045b8382a0b0",
+        "fresh_null": "f89bb893bf40dcf9f70aedb6c817879a7e41c851f96991da9eb38f9af7e4926c"
+      },
+      "new_draws": 0,
+      "seconds": 4.459
+    },
+    {
+      "source": "DIRECT-DEEP-REUSE-20261205-001",
+      "group": 6,
+      "references": [
+        {
+          "path": "artifacts/DIRECT-DEEP-REUSE-20261205-001/DIRECT-DEEP-REUSE-20261205-001-E001_direct/donors/group-6.json",
+          "seal": "fc18fbfec51c7dc89f395eb28b792bc6d3f6120f",
+          "sha256": "f488b876c23becceb52207185a81ca7a434cd327904b896227c4aff574e4b243"
+        },
+        {
+          "path": "artifacts/DIRECT-DEEP-REUSE-20261205-001/DIRECT-DEEP-REUSE-20261205-001-E001_direct/later/group-6.json",
+          "seal": "fc18fbfec51c7dc89f395eb28b792bc6d3f6120f",
+          "sha256": "90f277d172dc3993284f0ce2247369e84f25e35b7bc67e66451d17d630938ef1"
+        }
+      ],
+      "marks": [
+        {
+          "phase": "M",
+          "birth": 18,
+          "knot": [
+            3,
+            7,
+            28
+          ],
+          "stage_sha256": "3be4c341ff7ac2a45535d3d014878e21ef016e4e545fba659d7e1d5b0dc6f2c9",
+          "Q": [
+            0,
+            1,
+            6,
+            10
+          ],
+          "Q_words": [
+            "0101",
+            "1010"
+          ],
+          "D_index": 4,
+          "J": 13,
+          "g": 28
+        },
+        {
+          "phase": "K",
+          "birth": 22,
+          "knot": [
+            6,
+            13,
+            21
+          ],
+          "stage_sha256": "82ec6158196551282a7325b2db6b44ca48d29a509d45761a5a034f7bbb3a48ff",
+          "payer": [
+            13,
+            21
+          ]
+        },
+        {
+          "phase": "N",
+          "birth": 99,
+          "knot": [
+            11,
+            42,
+            45
+          ],
+          "stage_sha256": "b6ff40d5f36fb2c623f2c02592beac011d4b8c4a999ee0b6cdbb001df18ac7c3",
+          "holder": 45,
+          "slot": 2,
+          "axes": [
+            0,
+            1,
+            45,
+            10
+          ],
+          "words": [
+            "0111",
+            "1000"
+          ],
+          "payer": [
+            42,
+            45
+          ],
+          "lower_route": "baseline_lower"
+        }
+      ],
+      "checked_through": 99,
+      "physical_stage_sha256": "b6ff40d5f36fb2c623f2c02592beac011d4b8c4a999ee0b6cdbb001df18ac7c3",
+      "required_payers": {
+        "intact": true,
+        "omit_M": true,
+        "omit_K": true,
+        "omit_M_K": true,
+        "omit_D": true,
+        "omit_J": true
+      },
+      "frozen_D_route": {
+        "kind": "baseline_lower",
+        "requested_pair": null,
+        "trigger_birth": null
+      },
+      "first_D_request_paid": false,
+      "counted_readings": {
+        "M_candidates": 1184,
+        "N_actual_payment_prefixes": 77,
+        "N_Q_live_prefixes": 77,
+        "N_actual_payment_and_Q_live_prefixes": 77,
+        "N_births": 77,
+        "N_direct_panels": 316,
+        "N_exact": 6,
+        "N_all_original_siblings": 4,
+        "N_raw_full": 1,
+        "N_ancestral_paid": 1,
+        "N_fully_paid": 1
+      },
+      "cohorts": [
+        [
+          34,
+          34
+        ],
+        [
+          34,
+          34
+        ]
+      ],
+      "restored_originals": {
+        "omit_M_K": [
+          17,
+          17
+        ],
+        "omit_D": [
+          6,
+          6
+        ],
+        "omit_J": [
+          2,
+          2
+        ]
+      },
+      "fresh_pair": {
+        "rank": 6,
+        "anchors": [
+          4,
+          8
+        ],
+        "private_names": [
+          58,
+          59
+        ],
+        "drawn_third": 11,
+        "true_knot": [
+          11,
+          42,
+          45
+        ],
+        "null_knot": [
+          11,
+          58,
+          59
+        ]
+      },
+      "first_Q_closures": {},
+      "paid_stage_sha256": {
+        "physical": "b6ff40d5f36fb2c623f2c02592beac011d4b8c4a999ee0b6cdbb001df18ac7c3",
+        "intact": "8afda5e9b6e8254eaf1dc9d9bb6630eb828babb8d459be0f106f90961902d875",
+        "omit_M": "e082f0099fb2b62649ec701d8789bdbe63add1226cf4ffe0276596990e84d475",
+        "omit_K": "f1df8e5ab988b349dd81f8f958e1aac3c0c21b9ea17a7cf720caab5951cd21f7",
+        "omit_M_K": "f6d0d9b565b154b1db5f0553798cda26dee84fe57557ffd4cd31ac04324e4b40",
+        "omit_D": "edef61fc7c45888d046bc09489391737d1951655905f4dedf29674c6ab512766",
+        "omit_J": "629da4ee9bd288fba7ce4660558e2cf0bbde86f01d1527c894f9e4af84251f26",
+        "omit_51": "57ee89c58f935bcd33d7d04bbf05dac7aecfc2938528031673aba79c2c98f8ed",
+        "fresh_true": "da7513ab1d8ab81868a96ea5d760671a02bf1c220592877c94ed483c7d5f95d3",
+        "fresh_null": "311e3b6654d02593ea52e4f8d8c5eee8494f38468ddfaf4c1073ae7a4361d2c8"
+      },
+      "new_draws": 0,
+      "seconds": 6.395
+    }
+  ]
+}

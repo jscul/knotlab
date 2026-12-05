@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "ticket": "FOLLOW-HOLDER-30-20261204-001",
+  "experiment_id": "FOLLOW-HOLDER-30-20261204-001-E001",
+  "evidence_class": "Finite prospective free continuation and exact original-input reads with independent replay. Five-knot explanation and two-companion truth tables were selected after the stop.",
+  "design_commit": "2c9f1da626d530a435acad6e30d4b94b79ab5891",
+  "source_study": "LOWER-AND-REPEAT-20261204-001",
+  "source_history_commit": "0880501f5ab72b1f157b62edba58d87a89214f80",
+  "sealed_history_commit": "17e9be5d001fd974c0f25c1cc2fbe09a75c11e4d",
+  "scaffold": "A374",
+  "primary": {
+    "holder": 30,
+    "original_distinctions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "original_lower_knots": 33,
+    "seed": 202612040900000,
+    "starting_birth": 198,
+    "endpoint_birth": 798,
+    "stop": "cap_open",
+    "global_determination": null,
+    "first_strictly_later_use": null,
+    "accepted_births_containing_30": [
+      {
+        "birth": 348,
+        "knot": [
+          30,
+          44,
+          74
+        ],
+        "contains_holder": true,
+        "signed_cases_lost": 0,
+        "feasible_before": 610,
+        "feasible_after": 610,
+        "open_before": 102,
+        "open_after": 102,
+        "open_to_fixed": 0,
+        "open_to_absent": 0,
+        "fixed_to_absent": 0
+      },
+      {
+        "birth": 397,
+        "knot": [
+          21,
+          30,
+          157
+        ],
+        "contains_holder": true,
+        "signed_cases_lost": 0,
+        "feasible_before": 584,
+        "feasible_after": 584,
+        "open_before": 98,
+        "open_after": 98,
+        "open_to_fixed": 0,
+        "open_to_absent": 0,
+        "fixed_to_absent": 0
+      },
+      {
+        "birth": 422,
+        "knot": [
+          30,
+          74,
+          191
+        ],
+        "contains_holder": true,
+        "signed_cases_lost": 0,
+        "feasible_before": 574,
+        "feasible_after": 574,
+        "open_before": 98,
+        "open_after": 98,
+        "open_to_fixed": 0,
+        "open_to_absent": 0,
+        "fixed_to_absent": 0
+      },
+      {
+        "birth": 424,
+        "knot": [
+          22,
+          30,
+          193
+        ],
+        "contains_holder": true,
+        "signed_cases_lost": 0,
+        "feasible_before": 574,
+        "feasible_after": 574,
+        "open_before": 98,
+        "open_after": 98,
+        "open_to_fixed": 0,
+        "open_to_absent": 0,
+        "fixed_to_absent": 0
+      },
+      {
+        "birth": 483,
+        "knot": [
+          10,
+          30,
+          211
+        ],
+        "contains_holder": true,
+        "signed_cases_lost": 0,
+        "feasible_before": 566,
+        "feasible_after": 566,
+        "open_before": 96,
+        "open_after": 96,
+        "open_to_fixed": 0,
+        "open_to_absent": 0,
+        "fixed_to_absent": 0
+      }
+    ],
+    "draws": {
+      "raw_offers": 2005,
+      "repeat_offers": 34,
+      "accepted_births": 600,
+      "rejected_offers": 1371,
+      "accepted_fresh": 237,
+      "accepted_word_scan": 363,
+      "rejected_three_held_laws": 303,
+      "rejected_word_scan": 1068
+    },
+    "stages_examined": 601,
+    "admission_gates": {
+      "endpoint": {
+        "passes": true,
+        "unconditional_triples": 6378736,
+        "packed_witnesses": 384,
+        "sat_calls": 466
+      },
+      "individual_prefixes": {
+        "prefixes_certified": 798,
+        "future_laws_tested": 487,
+        "failures": []
+      },
+      "held_pair_support": {
+        "offers": 798,
+        "counts": {
+          "all_names_already_held": 487,
+          "with_fresh_name": 311
+        },
+        "failures": {},
+        "terminal_names": 338
+      }
+    },
+    "fates_by_original_cohort": {
+      "fixed_0": {
+        "absent": 125,
+        "fixed_0": 192,
+        "fixed_1": 0,
+        "open": 0
+      },
+      "fixed_1": {
+        "absent": 125,
+        "fixed_0": 0,
+        "fixed_1": 192,
+        "open": 0
+      },
+      "open": {
+        "absent": 24,
+        "fixed_0": 8,
+        "fixed_1": 8,
+        "open": 80
+      }
+    },
+    "original_words_initial_then_final": [
+      754,
+      480
+    ],
+    "open_words_initial_then_final": [
+      120,
+      80
+    ],
+    "signed_cases_initial_then_final": [
+      874,
+      560
+    ],
+    "initially_open_then_erased": {
+      "total": 24,
+      "both_signs_lost_at_same_birth": 6,
+      "temporarily_resolved_then_erased": 18,
+      "first_resolution_histogram_among_erased_inputs": [
+        [
+          278,
+          4
+        ],
+        [
+          314,
+          10
+        ],
+        [
+          379,
+          2
+        ],
+        [
+          493,
+          2
+        ]
+      ]
+    },
+    "earlier_selected_inputs": [
+      [
+        "0x3a53f",
+        1,
+        null,
+        198,
+        1
+      ],
+      [
+        "0x7fc5ac0",
+        2,
+        198,
+        null,
+        2
+      ]
+    ],
+    "lower_and_private_controls": {
+      "status": "untested: no eligible use",
+      "orders": [
+        "ascending",
+        "descending"
+      ],
+      "single_starting_laws_per_order_if_triggered": 33,
+      "unordered_pairs_per_order_if_triggered": 528,
+      "actual_releasing_singles": null,
+      "actual_minimal_releasing_pairs": null,
+      "matched_private_singles": null,
+      "matched_private_pairs": null,
+      "support_selection_applied": false,
+      "private_roster_constructed": false
+    },
+    "ending_opposition": {
+      "determined_on_all_feasible_originals": false,
+      "width": 338,
+      "original_word_hex": "0x3f801d2",
+      "full_states_by_holder_sign": [
+        "0x400243737ce2120eb4c2cd3b40203ec226f1b28dbafd63eb103bc1b5d46c7a75657ef064bb03f801d2",
+        "0x53527ca11e4fb4c2ca7a533016ca2c72b0dcfadde7aa102ec5b5d66caa7d457ed8661bc3f801d2"
+      ]
+    }
+  },
+  "explanation_after_seal": {
+    "eight_births_fixing_at_least_one_original_input": [
+      278,
+      314,
+      345,
+      379,
+      431,
+      493,
+      635,
+      675
+    ],
+    "solo_change_first_impossible": 104,
+    "five_actual_births": [
+      23,
+      73,
+      59,
+      88,
+      104
+    ],
+    "five_actual_knots": [
+      [
+        5,
+        22,
+        30
+      ],
+      [
+        10,
+        22,
+        30
+      ],
+      [
+        10,
+        30,
+        37
+      ],
+      [
+        30,
+        37,
+        55
+      ],
+      [
+        5,
+        30,
+        55
+      ]
+    ],
+    "rule_on_open_originals": "Let b be original 5. Original 10 also equals b, original 22 differs. Distinction 30 equals b exactly when 37 and 55 both differ from b.",
+    "individual_sufficiency": {
+      "198": {
+        "55_alone_only": 78,
+        "both_needed_among_these_two": 42
+      },
+      "798": {
+        "37_alone_only": 8,
+        "55_alone_only": 52,
+        "both_needed_among_these_two": 20
+      }
+    },
+    "full_four_input_combinations_of_normalized_NAND": {
+      "198": 16,
+      "798": 6
+    },
+    "normalization": "For each of 30,37,55 write 0 when equal to original name 5 and 1 when different; output is 0 only on inputs 11."
+  },
+  "review": {
+    "original_input_identities_verified": 754,
+    "signed_feasible_models_at_798": 560,
+    "raw_continuation_draws_replayed": 2005,
+    "all_open_input_stage_tables_verified": {
+      "198": 120,
+      "798": 80
+    },
+    "five_law_entries_verified": 32,
+    "raw_replay_receipt": "research/FOLLOW-HOLDER-30-20261204-001/independent/terminal_receipt.json",
+    "table_receipt": "research/FOLLOW-HOLDER-30-20261204-001/independent/companion_reading.json"
+  },
+  "file_sha256": {
+    "artifacts/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/five_knot_reading.json": "307a7ef546a48d4d17f0bd8570acc76dca4517dd062b4438379d118dd44c7f2b",
+    "artifacts/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/intervention/census/baseline.json": "f27d2b679e850d888a533f72fd63f7a79dc6ade653aad854fad4a93db4e115d0",
+    "artifacts/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/intervention/census/birth-0798.json": "a216aaa8326dc366c73682e98c392e72c1bfb89476dc1538c9a7ce89489a439e",
+    "artifacts/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/intervention/eligibility.json": "ab9b68392f631084be1ee2c1898054f621ef0e741408016de8d990cb7fa86ccb",
+    "artifacts/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/intervention/solo_obstruction.json": "09118cebb2f7b4cd2c13b5af05db4814ef8867b3b750d8e9ff732f9f751a4d6d",
+    "artifacts/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/signed_history.json": "abf201dd7f37b83626c36b159173aff6170abffcb68b6c0a5d1592b2ea85ed5c",
+    "artifacts/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/stream/cap_residual.json.gz": "7c24b9d0ff1d170eb7709c374bcb78f030650564e271ca3ee0edc0de9b7cc526",
+    "artifacts/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/stream/phase1_offers.json.gz": "71c75b891ceeebe83f08e880a9220fcd4d8062696d906a173413c269e236d23d",
+    "artifacts/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/stream/phase1_readings.json.gz": "21f9cc48ccadc4a36f00d55f608cd5646e9bb0a75636a0256d2378cd5bc950e2",
+    "artifacts/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/stream/phase1_refusals.json.gz": "bb4b11afcd25ad8e0631d0534f7282b6d2447e0810fd88312e2e716f152bbe7c",
+    "artifacts/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/stream/pilot.json": "0f7391f1aec83e037053ebdf34e484aa9009f955ccf029d86421725cd966f490",
+    "artifacts/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/stream/terminal.json": "a40ff425e2c507d37a7b5bfea353cb7c00bc054c8492dadf72de9c8056ccf350",
+    "research/FOLLOW-HOLDER-30-20261204-001/independent/baseline.json": "1b428df1f5a941b23ec037711fe5036a55cab0930ab7f9422f4a439bd5ed4741",
+    "research/FOLLOW-HOLDER-30-20261204-001/independent/companion_reading.json": "4c8b1a0ef18ba0f8f0cc7d18a8b0ef9a6754c7b1ca83c460bf303d67276189a6",
+    "research/FOLLOW-HOLDER-30-20261204-001/independent/terminal_receipt.json": "02c654d66228e06ffb3936205e9b3246505e649af8636040fe60b510a63ca4bc"
+  },
+  "source_sha256": {
+    "experiments/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/contract.json": "8741454d9d9ad13c10390f44204f6dfb634f3ed4800e9cc0b0975b6af0ff89ef",
+    "experiments/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/five_knot_reading.py": "ef4a4acb0e9f63307923032642a22dab76e03a238920f6ac4158fbeee27d5200",
+    "experiments/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/intervention/census.py": "3ca363e57bc17a22124bd3143f7b5f21bdf1f66fca8319cf47a1fed31a21a834",
+    "experiments/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/intervention/eligibility.py": "eacbe6d290c2865f235d29b2c24ceb9abafa91393b76f8e7efb683eae0658557",
+    "experiments/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/intervention/solo_obstruction.py": "2ad5f002541bbedfa972a823df78b1e7ee455ecaf718405c4df5ceff54b9ee76",
+    "experiments/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/signed_history.py": "ff5c7945c28c48c9c2d82d8636ecdc4294988295b4c519ece3f79624e09db612",
+    "experiments/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/stream/chronology.py": "c5295204e5573f602150ebd25c9fa5b117f929dd48f8197af09159571b6ba199",
+    "experiments/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/stream/opposition.py": "80c3f50bf5dc811e67228d2e9f048fe129ee94a884a3a1ea1fe032a2cc788214",
+    "research/FOLLOW-HOLDER-30-20261204-001/independent/companion_reading.py": "f9899200f16de241eadf28de2cf24c3c03ea56dc76200a4b74fdb1389c79d6ac",
+    "research/FOLLOW-HOLDER-30-20261204-001/independent/issued.py": "7553a8cf6c430d100db9dea0ba005c3fe221f8138b76d11d7e576c4b9706d349",
+    "research/FOLLOW-HOLDER-30-20261204-001/independent/replay_core.py": "a04ccbd0ede87b9621f6201ae1b1351d633b7f912a265c5591016434067b3b11",
+    "research/FOLLOW-HOLDER-30-20261204-001/preregistration.md": "779174fe113537b4d2af29749c2dc0244770ba53929748341b82f472317bf38e"
+  }
+}

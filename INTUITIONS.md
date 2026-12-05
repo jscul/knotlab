@@ -259,6 +259,14 @@ states:
 
 Each new variable doubles the count, so n variables have 2^n joint states.
 
+Take the state `010`. Reading only (A, B) gives the word `01`. Reading the
+same state in the order (B, A) gives `10`.
+
+Suppose all eight states are allowed at one growth stage. A new knot then
+requires the three values to include both `0` and `1`. The three-letter word
+`000` is now forbidden. The two-letter word `00` on (A, B) is still allowed
+because the complete state `001` gives A and B those values.
+
 **The cube of states.** Link two states when they differ in exactly one
 variable. The eight states and their twelve links form the **flip graph** of
 three variables. It helps to draw it, and the usual drawing is a cube, the
@@ -6682,13 +6690,14 @@ that earlier records used in two senses.
   (lesson 1.1). The guide calls it a state for short.
 - **Letter.** One symbol from the set used to write a word. For a reading of
   distinctions the letters are `0` and `1`. Each records which alternative
-  holds for the distinction named at that position.
+  holds for the distinction named at that position. If we print `0` as ○
+  and `1` as ●, then ○● records the same two values as `01` (lesson 1.1).
 - **Word.** A finite sequence of letters in a stated order. For a reading,
   name the distinctions in order first. On (A, B), the word `01` gives A
   the value 0 and B the value 1. A word is **allowed** at a growth stage
   when at least one allowed joint state at that stage has those values.
   Several joint states can give the same word. A forbidden word still names
-  a combination of values we can test.
+  a combination of values we can test (lesson 1.1).
 - **Flip graph.** The states of some variables, two of them linked when they
   differ in exactly one variable. The guide draws the flip graph of three
   variables as the cube of states, and the cube is only that drawing

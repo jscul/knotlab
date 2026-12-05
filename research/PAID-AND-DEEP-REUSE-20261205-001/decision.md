@@ -69,3 +69,37 @@ Across the 135 deeper losses, the introducing deletion failed to restore both wo
 **Assumptions:** A390 fixes the extra source payment, A391 requires the unused available pairs as well as the used one, and A392 records the retrospective actual-payer comparison. Both advisor versions returned the account usage limit. Independent scientific replays cover the decisive results.
 
 **Scaffolds:** The lower-layer generator, the 9/10 existing-name offer weighting, the first eligible source, the reading and the legal comparison births were supplied. The physical upper births were freely drawn. These finite examples establish individual dependencies under this law. Indefinitely repeated recursion and dependence on the entire lower layer remain open.
+
+**Basket:** First meetings that keep a dependency across more growth and the proposal to use the same growth rule at every layer remain open on the postulates line. B373 records a direct deeper-use test.
+
+## Final report as sent
+
+2026-12-05 12:26 PST
+
+**Yes. We found a free growth history in which a later binding depended on a distinction that growth had made earlier.** Birth 12 introduced distinction 28. Birth 26 used 28 to exclude two four-letter words. At birth 101, that exclusion settled distinction 35. Deleting birth 12, birth 26, or one specific starting knot separately brought back both missing words in the later reading. [Full study and independent checks](https://github.com/jscul/knotlab/blob/main/research/PAID-AND-DEEP-REUSE-20261205-001/decision.md)
+
+| Question | Result | What passed |
+| --- | --- | --- |
+| **#2. Does the revised payment work on fresh growth?** | **Yes, prospectively.** | At birth 92 in the fourth opened history, the new knot directly used distinction 46. All 23 original inputs per sign survived. Both the original and revised payments passed. The other four enrolled histories stayed unopened at the stop. |
+| **#3. Can the source itself need earlier growth?** | **Yes in one history, with a qualification about the control.** | All eight histories formed such a source. Across 768 later births, one passed all three deletions. The payment control fixed in advance failed at birth 72. A separate replay preserved every payment the history actually used and passed through birth 101. |
+
+What “settled” means here is concrete. Fix the original distinctions `(1,8,9)` at `(0,1,0)`. Before birth 101, distinction 35 could take either value on each of five complete original inputs. Afterward, it had to be 0 on those same five inputs. The complementary case kept five of five as well. Birth 101 was `(4,33,60)`, so its effect on 35 was **indirect**. [Signed input checks](https://github.com/jscul/knotlab/blob/main/research/PAID-AND-DEEP-REUSE-20261205-001/actual_payment/independent.json)
+
+The qualification matters. The original control had to keep the pair `(20,28)` available, although the history never used it for payment. At birth 72, keeping that pair made two required words impossible, whoever supplied it. The successful replay kept all 89 payments actually drawn after birth 12. We chose that comparison after seeing the history. [Proof of the refusal](https://github.com/jscul/knotlab/blob/main/research/PAID-AND-DEEP-REUSE-20261205-001/pair_obstruction/finding.md) · [Replay design](https://github.com/jscul/knotlab/blob/main/research/PAID-AND-DEEP-REUSE-20261205-001/actual_payment/plan.md)
+
+**Next step:** Both searches reached their stops. I’d prioritize a **direct deeper use** on fresh growth.
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Explain the failed deeper control | 3/3 | 3/3 | Isolate the refusal at 72 and replay through 101 | Completed |
+| 2 | Find a deeper use that directly contains the holder | 3/3 | 2/3 | Fix the actual-payment control before new growth → first verified case or eight histories | Recorded as B373 |
+
+**Corrections:** No prior scientific claim changed.
+
+**Goals:** G18 now has a finite example of two successive dependencies in free growth. Indefinitely repeated recursion remains open.
+
+**Assumptions:** The samples used one offer weighting, with a 9/10 chance of offering an existing distinction.
+
+**Scaffolds:** The starting layers, the rule for choosing a reading, and the comparison births were supplied. Growth chose the upper births.
+
+**Basket:** Using one growth rule at every layer remains a separate route to the broader recursion question.

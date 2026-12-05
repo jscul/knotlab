@@ -7883,3 +7883,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Test a different free history or observation and an independently funded reference. Directly reimpose only the actual earlier quartet on each cut to check the paid result.
 - **History.**
   - 2026-12-05 · Registered the observation, both distinct controls and the stop before scoring.
+  - 2026-12-05 · Offer 834 passed both deletion and paid comparisons for both missing words. All 20 five-name assignments predicted by the two relations occurred. The 28 complete starting inputs supporting the two lost words had no surviving continuation. [A later birth uses the four-name knot](../research/REUSE-QUARTET-25-20261205-001/decision.md)

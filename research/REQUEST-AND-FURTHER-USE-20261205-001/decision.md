@@ -27,3 +27,39 @@ The first continuation supplied the converse example at birth 60. All seven paid
 The experiment is a finite computation. The prospective sample is conditional on one grown lower layer, one selected parent history and the fixed reading R. The first missing-pair experiment and the single-payer sensitivity concern previously seen histories. The independent checks used separate offer reconstruction, payment bookkeeping and exact signed-state queries. Both Fable advisor versions returned an account limit before the two design freezes. The independent design audit used an already re-supplied missing pair and a planted case where an original input survives only by changing a retained grown distinction. [Registered design](preregistration.md) · [Design audit](calibration/assessment.md) · [Machine-readable outcome](../../artifacts/REQUEST-AND-FURTHER-USE-20261205-001/REQUEST-AND-FURTHER-USE-20261205-001-E001_two_tests/terminal.json)
 
 To reproduce the conditional result, replay the seven chronological comparison histories at 51 and the stored suffixes according to the two independent replay notes above. The experiment scorer and seeds were fixed before the first new draw. The one-payer comparison accepts only the original third continuation and the single alternate at 75. The two registered stop conditions are complete. No further sampled histories or proposed one-step births form part of this result.
+
+## Final report as sent
+
+2026-12-05 14:25 PST
+
+**Birth 51 passed the lower-layer test. Birth 101 then used the reading that 51 made.** The second result has an important qualification. Across 768 births in eight fresh continuations, **zero** passed every control with the exact pairs originally drawn. One later birth passed when a replay changed a single earlier payer. [Study and independent checks](https://github.com/jscul/knotlab/blob/main/research/REQUEST-AND-FURTHER-USE-20261205-001/decision.md)
+
+| Scope | Verdict | What the checks showed |
+| --- | --- | --- |
+| Birth 51 on the saved history | Verified | The first missing pair actually requested, `(9,22)` at 41, funded the lower-deletion control through 51. |
+| Further use of the birth-51 reading | Verified in one legal replay | At 101, all 18 supporting original inputs per lost word kept distinction 32 fixed and allowed 46 to reverse. |
+| Dependence on both generations | Open | Removing the two older source births together restored neither word at 101. |
+| G18 Comparing growth laws | Capability gained | Growth made a reading whose exclusion mattered to a later free birth. |
+
+At **51**, all 14 original inputs per lost word survived. Deleting the designated starting knot restored each word on 20 inputs. The joint deletion of the two source births and the separate deletion of the introducing knot gave the same counts. [Birth-51 replay](https://github.com/jscul/knotlab/blob/main/research/REQUEST-AND-FURTHER-USE-20261205-001/independent_request/decision.md)
+
+At **101**, the third continuation lost `0011` and `1100` on `(0,3,32,46)`. Removing birth 51 brought each word back on eight inputs. Reimposing **only the two exclusions that 51 had made** eliminated both again. The payment difference occurred at 75. Its drawn pair `(19,32)` depended on birth 51, but the starting layer already held `(6,19)` and could pay for the same knot. Changing just that pair let the intact, deleted, and matched fresh-pair histories all reach 101 on every subsequent original payer. [Signed states and payers](https://github.com/jscul/knotlab/blob/main/research/REQUEST-AND-FURTHER-USE-20261205-001/independent_further/group_2_near_cases.json) · [One-change replay](https://github.com/jscul/knotlab/blob/main/research/REQUEST-AND-FURTHER-USE-20261205-001/one_change/result.json.gz)
+
+**Birth 80 explains where the older dependence ended.** With the two older sources removed, either returning word forced `(16,25,33)` to be all zeros or all ones. Birth 80 wrote that knot and ruled out exactly those possibilities. The immediate deletion of 51 still allowed mixed values. This gives a specific growth point where the two explanations diverge. [Births 79 and 80](https://github.com/jscul/knotlab/blob/main/research/REQUEST-AND-FURTHER-USE-20261205-001/independent_further/ancestral_timing.json)
+
+**Next step:** Research directions — both requested studies reached their stops. I’d prioritize #1 for a new study.
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can one birth need both generations while both can still matter? | 3/3 — Barrier | 3/3 — Ready | At the saved stage just after 46 appeared at 71, test 280 possible offers for 261 distinct knots containing it → first fully controlled use or exhaust the list | Alternative · deferred |
+| 2 | Does a knot close the older return the same way on another lower layer? | 2/3 — Substantial | 2/3 — Testable | Follow one independently grown start → first selective loss like birth 80 or 96 births | Alternative · deferred |
+
+**Corrections:** None. The advisor was unavailable. Independent replays verified both results.
+
+**Goals:** G18 gained a checked example of immediate reuse. Dependence across both generations remains open.
+
+**Assumptions:** A397–A399 record the payment choices and the fixed reading.
+
+**Scaffolds:** All eight continuations shared one lower layer and one birth-51 prefix, with a 9/10 weighting for offering an existing third distinction.
+
+**Basket:** #1 is B377 and #2 is B378.

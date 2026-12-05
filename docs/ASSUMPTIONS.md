@@ -7748,6 +7748,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** A release refers to a partial reading, and may enter through a previously impossible complete input. The two orders and the rules for private-pair matching define the finite test.
 - **Challenge.** Try freely chosen original supports or realize the same partial reading with another admitted private construction. A later actual use of a completely determined holder would test a different form of dependence.
 - **History.**
+  - 2026-12-04 · Two four-name supports retained the determination. No single deletion released it. Two or four simultaneous pairs did, compared with zero of 496 in each matched full-context private control. [Completed studies](../research/LOWER-AND-REPEAT-20261204-001/decision.md).
   - 2026-12-04 · Two intact pin-removal orders, directed lower deletions, raw-state preservation and private control gate requirements frozen before scoring.
 
 ### A373 · Select a jointly changing holder and two original words before a separate continuation
@@ -7758,4 +7759,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** This is a single selected case under held-pair weighting with probability 0.9 of an old third. The layer, numerical ordering, checkpoint interval and limit determine which opportunity is observed.
 - **Challenge.** Vary the layer, checkpoint and word order independently, or choose a word or holder without conditioning on a jointly changing pair.
 - **History.**
+  - 2026-12-04 · The first selected case resolved 48 births later. The deciding knots placed opposite demands on 55. The earlier knot includes the holder. Retrospective reading found 17 other newly fixed input pairs where two holder-omitting knots placed opposed demands on 58. [Completed studies](../research/LOWER-AND-REPEAT-20261204-001/decision.md).
   - 2026-12-04 · Layer, setup seeds, direct non-solo check, selection order, four-way causal test and 600-birth limit frozen before new offers.

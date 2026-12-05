@@ -7896,6 +7896,7 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Try a different grown starting history or a quartet with a different earlier paid source.
 - **History.**
   - 2026-12-05 · Registered before the new offers or sampling were scored.
+  - 2026-12-05 · The two- and three-copy tests agreed. Five offers settled a holder on a surviving complete input. No newly scored offer passed both strict actual omissions. [Study record](../research/SURVIVING-INPUT-25-20261205-001/decision.md)
 
 ### A384 · Use 100 unselected two-birth continuations of one saved start
 **Assumed** · 2026-12-05 · scaffold
@@ -7906,3 +7907,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Change the start, weighting, seed list or watched readings under a separate design.
 - **History.**
   - 2026-12-05 · Registered before the new offers or sampling were scored.
+  - 2026-12-05 · All 100 fixed seeds completed both births. All first readings remained fully open. The only changed final table excluded four words because (3,22,28) was written directly. [Study record](../research/UNSELECTED-TWO-BIRTHS-20261205-001/decision.md)

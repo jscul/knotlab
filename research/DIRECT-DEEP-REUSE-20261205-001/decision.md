@@ -61,3 +61,37 @@ The first direction tests whether a free history can sustain and use a restricti
 **Scaffolds:** The lower-layer filter, choice of reading and neutral private replacements were supplied.
 
 **Basket:** B373 completed. B374 records the prospective two-source question. The new sample is outside B373's stop.
+
+## Final report as sent
+
+2026-12-05 13:30 PST
+
+**None of the eight fresh histories met the registered test.** The seventh showed how a later knot can depend on an earlier restriction even after growth has found a second way to enforce it.
+
+| Scope | Verdict | Evidence |
+| --- | --- | --- |
+| Direct use needing one particular source birth | **Status:** Bounded miss | 0 of 8 histories across 768 later births |
+| Direct settling of a holder | Observed in all eight | 49 readings at 37 births kept every supporting original input |
+| Direct use with two earlier sources | Verified retrospectively | Either birth 18 or birth 22 sustained the restriction at birth 99 |
+| G18 · Comparing growth laws | Finite capability gained | A lower knot remained necessary after the source exclusion was established twice |
+
+At birth 99, fix original distinctions `(0,1,10)` at `(0,1,1)`. Holder 45 could take either value on each of 34 complete original inputs. The new knot contained 45 and forced it to 0 on all 34. Reversing the original values forced it to 1 on another 34. [Study and signed replay](https://github.com/jscul/knotlab/blob/main/research/DIRECT-DEEP-REUSE-20261205-001/decision.md)
+
+With birth 18 neutralized, the two original words it had excluded came back. Four births later, 22 excluded them again. Removing both effects restored each lost target word at 99 on **17 additional original inputs**. Forbidding just the two old words again removed every restoration. Removing the starting knot alone or the birth that introduced distinction 28 also reopened both target words. All six comparisons reached 99 using the pair growth actually drew. [Four-way comparison](https://github.com/jscul/knotlab/blob/main/research/DIRECT-DEEP-REUSE-20261205-001/paired_source/finding.md)
+
+**Next step:** Continue with #1 as a separate study. Choosing both sources before seeing the later use would test the part we learned retrospectively.
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Choose both source births before a later use | 3/3 · Tests persistence | 2/3 · One known case | Select the first repeated exclusion → one verified direct use or eight fresh histories | Recommended |
+| 2 | Find other ways to reopen the same word at 99 | 2/3 · Explains one history | 3/3 · Exact replay | Test earlier births singly and in pairs → fixed search limit | Deferred |
+
+**Corrections:** None.
+
+**Goals:** G18 gains one direct example. Repetition across further layers remains open.
+
+**Assumptions:** The sample used the registered 9/10 weighting for offering an existing distinction.
+
+**Scaffolds:** We chose the reading and the neutral payment control. Growth chose the physical births.
+
+**Basket:** B373 closed at eight histories. B374 records the prospective two-source test.

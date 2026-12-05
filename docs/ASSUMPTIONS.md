@@ -456,6 +456,7 @@ evidence: results and their status come from the records each entry links.
 | [A398](#a398--read-a-further-use-on-a-fixed-grown-reading) | Read a further use on a fixed grown reading | scaffold | Assumed |
 | [A399](#a399--change-only-the-first-refused-payer-in-a-known-continuation) | Change only the first refused payer in a known continuation | scaffold | Assumed |
 | [A400](#a400--offer-a-single-next-knot-when-a-known-holder-first-exists) | Offer a single next knot when a known holder first exists | scaffold | Assumed |
+| [A401](#a401--start-free-continuations-from-a-marked-reading-on-a-second-lower-layer) | Start free continuations from a marked reading on a second lower layer | scaffold | Assumed |
 
 ## Entries
 
@@ -8102,3 +8103,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Fixed before the first proposed birth was scored. [One-step study](../research/BOTH-GENERATIONS-AT-71-20261205-001/preregistration.md)
   - 2026-12-05 · The chosen stage allowed a fully paid witness on offer 134. The returning original inputs matched the earlier source sets under all four restoring cuts. This establishes finite feasibility. [Study and witness](../research/BOTH-GENERATIONS-AT-71-20261205-001/decision.md)
+
+### A401 · Start free continuations from a marked reading on a second lower layer
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Use the previously grown 30-knot layer whose recorded birth 99 excluded two words, mark every later-born holder as it appears, and draw eight fresh futures with the registered nine-in-ten preference for existing names. Preselect the returning signed readings and strictly retain each actual future payer.
+- **Why.** A past enumeration established that one last birth can inherit both earlier generations. A separately grown source allows the final birth and its holder to arise freely.
+- **Rests on it.** The conditional test of recurrence on one named parent under this weighting.
+- **Challenge.** Compare uses of older holders, the two ways to keep a real name in the private control at 99, and the exclusion seen under each individual deletion. A broader frequency claim would need independent source enrollment.
+- **History.**
+  - 2026-12-05 · Fixed before any fresh future was opened. [Free growth on a second layer](../research/FREE-TWO-GENERATION-20261205-001/preregistration.md)

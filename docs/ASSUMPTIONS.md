@@ -434,6 +434,7 @@ evidence: results and their status come from the records each entry links.
 | [A376](#a376--attribute-one-saved-free-use-on-the-exact-original-inputs-of-its-proposed-source) | Attribute one saved free use on the exact original inputs of its proposed source | scaffold | Assumed |
 | [A377](#a377--choose-signed-readings-at-their-determining-birth-in-an-independent-growth-history) | Choose signed readings at their determining birth in an independent growth history | scaffold | Assumed |
 | [A378](#a378--read-a-further-free-use-through-the-joint-choice-lost-at-birth-23) | Read a further free use through the joint choice lost at birth 23 | scaffold | Assumed |
+| [A379](#a379--search-the-paid-next-births-from-a-single-saved-stage) | Search the paid next births from a single saved stage | scaffold | Assumed |
 
 ## Entries
 
@@ -7836,3 +7837,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-04 · From 34 onward the old exclusion follows with both earlier laws absent. In the ten intervening births an expanded one- and two-name screen also found no transfer. [Result](../research/REUSE-JOINT-23-20261204-001/decision.md)
   - 2026-12-04 · The reader, exact continuation, two single omissions and funded controls were fixed before the next offer.
+
+### A379 · Search the paid next births from a single saved stage
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** Return to the same 55 knots after every alternative. Collapse different paying pairs into their one real unordered triple for the growth gate, then test the real paying pairs separately when payment in the private comparison could differ. Read all unary and two-name choices involving another old grown holder, including those absent from the new knot.
+- **Why.** The independently grown layer and its first 23 births already exhibited an actual joint restriction. Changing just the next paid birth isolates whether its prompt use was available. [Registered test](../research/IMMEDIATE-JOINT-23-20261204-001/preregistration.md)
+- **Rests on it.** The one-step witness or census measures availability under this observation. The numeric order decides which witness is reported first. It supplies no frequency under a weighting.
+- **Challenge.** Repeat on another independently earned restriction, choose complete surviving original inputs, or inspect wider joint readings.
+- **History.**
+  - 2026-12-04 · Registered the sorted one-step offers, every paying pair, and an expanded two-name reading before scoring. The private comparison and the two original pin patterns are inherited.

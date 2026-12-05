@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "ticket": "PROSPECTIVE-LOWER-REUSE-20261205-001",
+  "experiment_id": "PROSPECTIVE-LOWER-REUSE-20261205-001-E001",
+  "branch": "code_analysis",
+  "evidence_stage": "exploratory",
+  "status": "Frozen",
+  "input_revision": "ca29e47d8019eff293f43e58a9ef9ebd5fbe08af",
+  "preregistration": "research/PROSPECTIVE-LOWER-REUSE-20261205-001/preregistration.md",
+  "input_sha256": {
+    "research/PROSPECTIVE-LOWER-REUSE-20261205-001/preregistration.md": "376b19c460317beafd610bc8c15b1467ac90be6fd6fea39014b303d19c7a6259",
+    "artifacts/REUSE-LOWER-QUARTET-20261205-001/REUSE-LOWER-QUARTET-20261205-001-E001_next_use/terminal.json": "6bc8f922e8e8e757bcfad05b61dd6edf561234d4523902751f6bc783208c33f1",
+    "artifacts/TWO-HIDDEN-LOWER-20261205-001/TWO-HIDDEN-LOWER-20261205-001-E001_starting_knot/terminal.json": "53e741f8a6feb5fe639fef44da80aa71f12ffd6a0bf354dfd920795f2203a48d",
+    "artifacts/REPEAT-FREE-USE-20261204-001/REPEAT-FREE-USE-20261204-001-E001_independent_history/terminal.json": "adbb4eee9503445d8e42d4de940211bba3783614924c14dd0d628a1a92b2faea",
+    "artifacts/UNSELECTED-TWO-BIRTHS-20261205-001/UNSELECTED-TWO-BIRTHS-20261205-001-E001_two_draws/terminal.json": "ba90dfc6952226ca0ccfbe535193fb895d0ac330b7ada7f110d7f58382be7dca",
+    "artifacts/SURVIVING-INPUT-25-20261205-001/SURVIVING-INPUT-25-20261205-001-E001_fixed_input/terminal.json": "a177bd6357ad258fe8b283d2d3fbec6364f6dc77d569759df61a0a2b8107ec6a",
+    "artifacts/REUSE-LOWER-QUARTET-20261205-001/REUSE-LOWER-QUARTET-20261205-001-E001_next_use/result.json": "69fba7e4be77691ca6d4f00488e20b9ffa95913c887372e6e161f476481305a0",
+    "artifacts/REUSE-LOWER-QUARTET-20261205-001/REUSE-LOWER-QUARTET-20261205-001-E001_next_use/start.json.gz": "d671a35bab4f3daee2e15778766c45ba4cb1872378bfd6b2ea3e054a182d09a6",
+    "artifacts/REPEAT-FREE-USE-20261204-001/REPEAT-FREE-USE-20261204-001-E001_independent_history/growth/origin.json": "286aa6273999c8a714e8108e823bd3437509d300ff54bf5aaf6289d8c1c782cc",
+    "experiments/REPEAT-FREE-USE-20261204-001/REPEAT-FREE-USE-20261204-001-E001_independent_history/growth/history_growth.py": "b91dfa818b6a1b230084891c4a063c2299db9b89f3b7f85a644890bf799feb3c",
+    "experiments/REPEAT-FREE-USE-20261204-001/REPEAT-FREE-USE-20261204-001-E001_independent_history/growth/verify_origin.py": "58003c7abf255bc91e784cdc786d2c89702b77d94e5f273da09a18741f56601b",
+    "experiments/REPEAT-FREE-USE-20261204-001/REPEAT-FREE-USE-20261204-001-E001_independent_history/growth/origin.py": "c333857c8d255fe186393855007fb57dddfd7ea5873a36c0aa808145190e7b42",
+    "research/PAIR-GROW-20261203-001/pairgrow.py": "109bedec9b4bf0f6c9677c194b6cd6b199c9e2a13dad15859157e033ae07ea07",
+    "research/PAIR-GROW-20261203-001/out/iso_h2.json": "726f7a4ab1b3efedd2cf2b375f07c8ee2d25eca1bda2600bff21bf995541d6f4"
+  },
+  "question": "Can a freely drawn later birth on an independent lower use a prospectively enrolled lower-dependent quartet on surviving complete original inputs?",
+  "inputs": "Eight blinded donor groups, original registered donor and upper generators, all original quartets at source and one grown-name substitution per target.",
+  "forbidden_inputs": "Selection on any later use, hand-specified next births, paid rescue with future pairs, changing a seed or the enrolled source after seeing a continuation.",
+  "primary_observable": "Same signed target words newly lost, restored exclusively via the source in both separate cuts, surviving on the same complete original inputs, with a chronologically matched paid comparison.",
+  "cheapest_meaningful_control": "Two separate omissions, literal reimposition of the two forbidden words, and the registered three-arm private comparison with common endpoint payer.",
+  "resource_budget": "Eight groups with up to eight donor attempts, 64 accepted births to enroll, 96 more per enrolled stream. Record every reached lower, formation, use, and failure.",
+  "first_executable_signal": "Recover the known donor and its physical chronological draws. Recognize the archived full repeat and its bypass. Test private/real fresh-name separation.",
+  "stop_rule": "First independently verified fully matched 16-to-14 direct-holder use with every supporting input on both signs surviving, or exhaustion of the eight windows.",
+  "nonclaims": "One exploratory weighting and source/target enrollment rule. No frequency, general obstruction, or proof of recursive closure.",
+  "growth": {
+    "donor_seed_groups": [
+      [
+        202612051370000,
+        202612051370001,
+        202612051370002,
+        202612051370003,
+        202612051370004,
+        202612051370005,
+        202612051370006,
+        202612051370007
+      ],
+      [
+        202612051370008,
+        202612051370009,
+        202612051370010,
+        202612051370011,
+        202612051370012,
+        202612051370013,
+        202612051370014,
+        202612051370015
+      ],
+      [
+        202612051370016,
+        202612051370017,
+        202612051370018,
+        202612051370019,
+        202612051370020,
+        202612051370021,
+        202612051370022,
+        202612051370023
+      ],
+      [
+        202612051370024,
+        202612051370025,
+        202612051370026,
+        202612051370027,
+        202612051370028,
+        202612051370029,
+        202612051370030,
+        202612051370031
+      ],
+      [
+        202612051370032,
+        202612051370033,
+        202612051370034,
+        202612051370035,
+        202612051370036,
+        202612051370037,
+        202612051370038,
+        202612051370039
+      ],
+      [
+        202612051370040,
+        202612051370041,
+        202612051370042,
+        202612051370043,
+        202612051370044,
+        202612051370045,
+        202612051370046,
+        202612051370047
+      ],
+      [
+        202612051370048,
+        202612051370049,
+        202612051370050,
+        202612051370051,
+        202612051370052,
+        202612051370053,
+        202612051370054,
+        202612051370055
+      ],
+      [
+        202612051370056,
+        202612051370057,
+        202612051370058,
+        202612051370059,
+        202612051370060,
+        202612051370061,
+        202612051370062,
+        202612051370063
+      ]
+    ],
+    "upper_seeds": [
+      202612052370000,
+      202612052370001,
+      202612052370002,
+      202612052370003,
+      202612052370004,
+      202612052370005,
+      202612052370006,
+      202612052370007
+    ],
+    "enrollment_cap": 64,
+    "use_cap": 96
+  }
+}

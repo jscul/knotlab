@@ -443,6 +443,7 @@ evidence: results and their status come from the records each entry links.
 | [A385](#a385--test-indirect-resolution-from-one-chosen-joining-birth-with-an-independently-paid-substitute) | Test indirect resolution from one chosen joining birth with an independently paid substitute | scaffold | Assumed |
 | [A386](#a386--leave-two-grown-distinctions-unobserved-for-three-separate-erasures) | Leave two grown distinctions unobserved for three separate erasures | scaffold | Assumed |
 | [A387](#a387--test-later-use-by-restoring-the-exact-missing-source-words) | Test later use by restoring the exact missing source words | scaffold | Assumed |
+| [A388](#a388--select-a-payable-four-name-restriction-before-later-free-growth) | Select a payable four-name restriction before later free growth | scaffold | Assumed |
 
 ## Entries
 
@@ -7946,3 +7947,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Fixed before scoring a later offer.
   - 2026-12-05 · Both source cuts returned the same two signed target words exclusively through old forbidden words at offer 130. A prior case restored both through allowed old words as well. The matched branches retained a common real payer. [Signed comparisons](../research/REUSE-LOWER-QUARTET-20261205-001/decision.md)
+
+### A388 · Select a payable four-name restriction before later free growth
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** On eight seeded groups of freshly generated lower layers, monitor all four-name original readings and enroll the first fully restored source with a funded private comparison. Monitor each one-place replacement by a grown name for up to 96 later births under the inherited 9/10 old-name weighting.
+- **Why.** Free sampling after enrollment tests whether the same-input use transfers beyond the single earlier source and its ordered list of next offers. [Prospective design](../research/PROSPECTIVE-LOWER-REUSE-20261205-001/preregistration.md)
+- **Rests on it.** Donor law and thinning, old catalogue exclusion, seed groups, 64-birth enrollment, source and sponsor tie order, three fresh private names, target family, fully surviving original inputs, and the finite observation windows.
+- **Challenge.** Separate missed enrollment, missing payment, alternate restoration and lost inputs. Another weighting, source ordering or transparent funding construction can change eligibility.
+- **History.**
+  - 2026-12-05 · Declared before any new donor or upper birth was generated.

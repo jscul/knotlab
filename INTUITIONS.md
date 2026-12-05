@@ -245,8 +245,8 @@ these rules.
 **Variables.** A variable names a distinction. The guide writes the
 distinctions that loops bring (lesson 1.4) as capital letters, such as A and B,
 the contact between loops as c, helper variables called witnesses (lesson 1.6)
-as w, and any other variables as x, y and z. The letters are only names, and
-renaming them changes nothing.
+as w, and any other variables as x, y and z. Renaming a variable preserves
+the joint states it describes.
 
 **Joint states.** A joint state, or just a state, gives every variable a value.
 A state is written as its values in a fixed order, so with the order A, B, c
@@ -313,9 +313,9 @@ more: a place is a slot in a rule, and a pair is two of them.
 logician's "if A, then B", and it rules out one case only: A = 1 with B = 0. It
 says nothing when A = 0. It is not a step in time, a cause or a computation.
 
-**Clauses and CNFs.** A clause is an "or" of letters, each of which may be
-negated, such as ¬A ∨ ¬B ∨ c. Each letter in a clause is a **literal**, and the
-number of literals is the clause's **width**. A clause rules out exactly one
+**Clauses and CNFs.** A **literal** is a variable or its negation. A clause
+is an "or" of literals, such as ¬A ∨ ¬B ∨ c. The number of literals is the
+clause's **width**. A clause rules out exactly one
 assignment of its own variables, the one that makes every literal false: ¬A ∨
 ¬B ∨ c rules out A = 1, B = 1, c = 0 and allows the other seven states. A list
 of clauses that must all hold is a **CNF**, and a CNF whose clauses have at
@@ -6680,6 +6680,15 @@ that earlier records used in two senses.
   (lesson 2.4: an interpretation, under challenge as assumption A97).
 - **Joint state.** A value for every variable, written as a string such as 110
   (lesson 1.1). The guide calls it a state for short.
+- **Letter.** One symbol from the set used to write a word. For a reading of
+  distinctions the letters are `0` and `1`. Each records which alternative
+  holds for the distinction named at that position.
+- **Word.** A finite sequence of letters in a stated order. For a reading,
+  name the distinctions in order first. On (A, B), the word `01` gives A
+  the value 0 and B the value 1. A word is **allowed** at a growth stage
+  when at least one allowed joint state at that stage has those values.
+  Several joint states can give the same word. A forbidden word still names
+  a combination of values we can test.
 - **Flip graph.** The states of some variables, two of them linked when they
   differ in exactly one variable. The guide draws the flip graph of three
   variables as the cube of states, and the cube is only that drawing
@@ -6698,14 +6707,14 @@ that earlier records used in two senses.
   **unconstrained**, and any other set **constrained** (lesson 1.2). The
   intuition: the rules say nothing about a free set, since whatever it does,
   the other variables can go along with it.
-- **Clause.** An "or" of letters, each possibly negated, such as
+- **Clause.** An "or" of variables or their negations, such as
   `¬A ∨ ¬B ∨ c`. It rules out one assignment of its own variables, and a list
   of clauses that must all hold is a **CNF** (lesson 1.2).
 - **Place.** One of the distinctions a rule names: a slot in the rule (lesson
   1.2). A rule that names two distinctions is a two-place rule, and one that
   names three is a three-place rule. A knot's places are the distinctions it
   binds; the smallest knot has three, the two loops' distinctions and their
-  contact. The intuition: count the letters in the rule.
+  contact. The intuition: count the distinct variables the rule names.
 - **Pair.** Two distinctions taken together (lesson 1.2). A two-place rule
   says something about one pair. It does not mean two loops: the two loops of
   the smallest knot are a pair of its three places, and what binds them is a

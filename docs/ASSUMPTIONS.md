@@ -442,6 +442,7 @@ evidence: results and their status come from the records each entry links.
 | [A384](#a384--use-100-unselected-two-birth-continuations-of-one-saved-start) | Use 100 unselected two-birth continuations of one saved start | scaffold | Assumed |
 | [A385](#a385--test-indirect-resolution-from-one-chosen-joining-birth-with-an-independently-paid-substitute) | Test indirect resolution from one chosen joining birth with an independently paid substitute | scaffold | Assumed |
 | [A386](#a386--leave-two-grown-distinctions-unobserved-for-three-separate-erasures) | Leave two grown distinctions unobserved for three separate erasures | scaffold | Assumed |
+| [A387](#a387--test-later-use-by-restoring-the-exact-missing-source-words) | Test later use by restoring the exact missing source words | scaffold | Assumed |
 
 ## Entries
 
@@ -7934,3 +7935,13 @@ evidence: results and their status come from the records each entry links.
   - 2026-12-05 · Before scoring, a free-port check ruled out the initial private comparison at its genuine fork. The frozen revision uses four sponsors and reads the two chosen hidden names after every birth at which they exist. [Registered amendment](../research/TWO-HIDDEN-LOWER-20261205-001/registered_amendment.md)
   - 2026-12-05 · The registered five-name reading carried a newly formed four-name knot. The earlier open value of 27 varied across complete original inputs. The original comparison used a source supplied by the deleted starting knot, motivating a separate same-case check of payment. [Study record](../research/TWO-HIDDEN-LOWER-20261205-001/decision.md)
   - 2026-12-05 · The alternate control source (7,15) passed all 18 payments and unconditioned gates in the intact and both single-omission histories. Both target words survived the substitute throughout. [Receipts](../research/TWO-HIDDEN-LOWER-20261205-001/control_replay.json)
+
+### A387 · Test later use by restoring the exact missing source words
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** From one grown lower-dependent four-name knot, hold the parent and two separate source deletions fixed, read one replaced letter at a time, and require the same signed target loss to return in each cut only through the old relation’s two forbidden words. Compare the first 200 eligible physical offers in a fixed order, with the same final birth on a common paid pair in the matched controls.
+- **Why.** Both erasures may restore possibilities through some other effect of a missing knot. Reimposing exactly the two old excluded words tests that explanation directly. [Design](../research/REUSE-LOWER-QUARTET-20261205-001/preregistration.md)
+- **Rests on it.** This test concerns the chosen source quartet, two erasures, old-name offer order, and choice of 16 target readings. The paid lift uses four extra sponsor knots on three fresh names and an existing holder.
+- **Challenge.** Compare the result for a differently ordered menu or another grown source. Directly verify the full original input, all signed receipts, and the projection of each paid branch.
+- **History.**
+  - 2026-12-05 · Fixed before scoring a later offer.

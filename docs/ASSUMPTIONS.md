@@ -432,6 +432,7 @@ evidence: results and their status come from the records each entry links.
 | [A374](#a374--one-free-continuation-from-the-conditional-determination-of-30) | One free continuation from the conditional determination of 30 | scaffold | Assumed |
 | [A375](#a375--read-birth-348-on-original-pins-chosen-at-the-earlier-determination-of-30) | Read birth 348 on original pins chosen at the earlier determination of 30 | scaffold | Assumed |
 | [A376](#a376--attribute-one-saved-free-use-on-the-exact-original-inputs-of-its-proposed-source) | Attribute one saved free use on the exact original inputs of its proposed source | scaffold | Assumed |
+| [A377](#a377--choose-signed-readings-at-their-determining-birth-in-an-independent-growth-history) | Choose signed readings at their determining birth in an independent growth history | scaffold | Assumed |
 
 ## Entries
 
@@ -7812,3 +7813,13 @@ evidence: results and their status come from the records each entry links.
   - 2026-12-04 · Tested the stated first challenge in a new frozen study. Keep the twelve full inputs fixed for 157 at 397 and take its first later accepted use through birth 798, even when a partner is fresh. Record an extension of an old state separately from restricting existing distinctions. [Frozen first-use design](../research/FIRST-USE-157-20261204-001/preregistration.md)
   - 2026-12-04 · On 12 of the 54 frozen source inputs, removing only 198 with 397 retained restored the excluded value of 157, including both inputs chosen before 198. [Same-input result at 397](../research/SAME-INPUT-397-20261204-001/decision.md)
   - 2026-12-04 · Named the two births and the full signed source cohort before opening the new upper tables.
+
+### A377 · Choose signed readings at their determining birth in an independent growth history
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** Select one newly grown all-needed starting layer, one held-pair trajectory weighted 0.9 toward existing thirds, and the first eligible later use of a directly determined grown holder. The observer caps the complementary original inputs and source-only pin choices. A matched release is measured against an intact reference and a funded private comparison.
+- **Why.** Fixing every choice before the next birth keeps later success from selecting its own source. [Registered choices](../research/REPEAT-FREE-USE-20261204-001/preregistration.md)
+- **Rests on it.** A positive demonstrates existence within the chosen law. A miss concerns this seeded history and the stated finite reader.
+- **Challenge.** Change the seed or the signed input and pin selection separately. Compare determining births outside the reader and later uses whose partner choices were already partly constrained.
+- **History.**
+  - 2026-12-04 · The donor order, growth weighting, source, use, starting-knot deletion and full-state comparison were frozen before opening the new history.

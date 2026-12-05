@@ -1,0 +1,35 @@
+{
+  "acceptance_gate": "Restore the exact saved raw offer stream and gate. Read both holder signs on both original inputs after each new accepted birth.",
+  "completion_gate": "Report the first resolving or erasing birth or the inclusive cap, verify its eligibility, keep the full raw trace, and separate rejected near misses from actual births.",
+  "dependencies": [
+    "FIX-JOINT-126-20261204-001",
+    "RELEASE-SHARED-27-20261204-001",
+    "FOLLOW-HOLDER-126-20261204-001",
+    "REUSE-GROWN-20261203-001",
+    "SECOND-BINDING-20261203-001"
+  ],
+  "dependency_text": "The actual 1476 branch, native proposer and gate, and previous fixed-input conditional and comparison evidence.",
+  "fields": {
+    "groups": [
+      "postulates"
+    ],
+    "program": "topology",
+    "takes": [
+      "FIX-JOINT-126-20261204-001#1"
+    ]
+  },
+  "id": "FREE-FIX-JOINT-126-20261204-001",
+  "kind": "ticket",
+  "legacy": {},
+  "objective": "Resume the same free stream from the actual 1476 stage and find the first fixing or loss of the pair of selected original inputs, or classify both inputs at 600 accepted births.",
+  "ownership": {
+    "root": true,
+    "scope_id": "FREE-FIX-JOINT-126-20261204-001"
+  },
+  "parent": null,
+  "schema_version": 1,
+  "status": "Registered original stream from 1476 to first target resolution, input loss or 600 further accepted births.",
+  "status_class": "active",
+  "stop_rule": "First accepted birth 1477 through 2076 resolving both complementary words on surviving inputs, first loss of them, or birth 2076 inclusive; one unchanged stream.",
+  "title": "Does the free stream resolve the two original inputs after birth 1476?"
+}

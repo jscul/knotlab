@@ -1,0 +1,18 @@
+{
+  "experiment_id": "FREE-FIX-JOINT-126-20261204-001-E001",
+  "ticket": "FREE-FIX-JOINT-126-20261204-001",
+  "status": "Frozen",
+  "branch": "code_analysis",
+  "evidence_stage": "exploratory",
+  "preregistration": "research/FREE-FIX-JOINT-126-20261204-001/preregistration.md",
+  "question": "Does the original free stream after birth 1476 fix 126 on the two complementary, jointly changing original inputs before losing them or reaching 600 accepted births?",
+  "inputs": "Unaltered 1476 state, its conditioned branch seed and all 2321 earlier raw draws, registered proposal and gate, both exact 27-bit original words.",
+  "forbidden_inputs": "No alternative seed or new conditioning, insertion of the earlier counterfactual, proposal filter on the target signs or accepted birth beyond the stop.",
+  "primary_observable": "First accepted prefix where the two original inputs have complementary unique holder values or disappear; otherwise both remain open at 2076.",
+  "cheapest_meaningful_control": "Check both holder signs independently on both pinned original words at every prefix, retain proof of original input survival, and verify archived RNG continuation and free proposal selection.",
+  "resource_budget": "One unchanged stream, up to 600 added accepted births. The earlier 600-birth run with gate and prefix replay used about 32 seconds. No second history.",
+  "first_executable_signal": "Verified exact resumption with initial 3/3 sign masks and an actual new raw draw, followed by the first event or fixed cap.",
+  "stop_rule": "First genuine resolution, disappearance of the original inputs, or 600 further accepted births, including the event check at birth 2076.",
+  "nonclaims": "A single continued history cannot determine a frequency. A target-specific unique value does not establish a global second reading.",
+  "history_sha256": "c3974655971c44566ab55394618161085b3f9a139b54730f3783c621421ec2e8"
+}

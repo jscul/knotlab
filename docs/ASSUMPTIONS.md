@@ -8112,4 +8112,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The conditional test of recurrence on one named parent under this weighting.
 - **Challenge.** Compare uses of older holders, the two ways to keep a real name in the private control at 99, and the exclusion seen under each individual deletion. A broader frequency claim would need independent source enrollment.
 - **History.**
+  - 2026-12-05 · The second free stream met the signed test at 114. Both private choices passed at the source and the final holder was born after the mark. The earlier reading was selected from a known prefix. [Witness](../research/FREE-TWO-GENERATION-20261205-001/decision.md)
   - 2026-12-05 · Fixed before any fresh future was opened. [Free growth on a second layer](../research/FREE-TWO-GENERATION-20261205-001/preregistration.md)

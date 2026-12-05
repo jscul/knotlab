@@ -1,0 +1,829 @@
+{
+  "N114": [
+    17,
+    58,
+    60
+  ],
+  "actual_payer": [
+    17,
+    60
+  ],
+  "archives": {
+    "donor": [
+      "artifacts/DIRECT-DEEP-REUSE-20261205-001/DIRECT-DEEP-REUSE-20261205-001-E001_direct/donors/group-6.json",
+      "f488b876c23becceb52207185a81ca7a434cd327904b896227c4aff574e4b243"
+    ],
+    "history": [
+      "artifacts/DIRECT-DEEP-REUSE-20261205-001/DIRECT-DEEP-REUSE-20261205-001-E001_direct/later/group-6.json",
+      "90f277d172dc3993284f0ce2247369e84f25e35b7bc67e66451d17d630938ef1"
+    ],
+    "reading": [
+      "artifacts/FREE-TWO-GENERATION-20261205-001/FREE-TWO-GENERATION-20261205-001-E001_free/readings/group-1.json.gz",
+      "11dc5fdf7adfcae5a309e8e1fac5f2411daac175ed56f56cffee4d429ac2cd26"
+    ],
+    "upper": [
+      "artifacts/FREE-TWO-GENERATION-20261205-001/FREE-TWO-GENERATION-20261205-001-E001_free/physical/group-1.json",
+      "749bbe77a68a6a33fdaa9b0ba4efa276b5766787b5af63c0aa418f24052d50ad"
+    ]
+  },
+  "payer_birth": 104,
+  "post_stage_sha256": "7dbdc9e839c04d71991ed687375fd45ba15f314a43a92b5a1251f7596a569216",
+  "pre_stage_sha256": "0c9d5394f28813033eb9f2097076ef1ac62cc8a5ba22e4b9e856047f07a25541",
+  "proofs_under_R0000": {
+    "17_zero": {
+      "first_forced_at": 102,
+      "opposite_model_at_101": "0xa44c0e847ffaa08",
+      "units": [
+        {
+          "forces": [
+            19,
+            1
+          ],
+          "knot": [
+            1,
+            10,
+            19
+          ],
+          "law": "l7",
+          "premises": {
+            "1": 0,
+            "10": 0
+          }
+        },
+        {
+          "forces": [
+            17,
+            0
+          ],
+          "knot": [
+            7,
+            17,
+            19
+          ],
+          "law": "l24",
+          "premises": {
+            "7": 1,
+            "19": 1
+          }
+        }
+      ]
+    },
+    "21_one": {
+      "assumed_21_zero_units": [
+        {
+          "forces": [
+            19,
+            1
+          ],
+          "knot": [
+            1,
+            10,
+            19
+          ],
+          "law": "l7",
+          "premises": {
+            "1": 0,
+            "10": 0
+          }
+        },
+        {
+          "forces": [
+            5,
+            1
+          ],
+          "knot": [
+            0,
+            5,
+            21
+          ],
+          "law": "b1",
+          "premises": {
+            "0": 0,
+            "21": 0
+          }
+        },
+        {
+          "forces": [
+            9,
+            0
+          ],
+          "knot": [
+            7,
+            9,
+            19
+          ],
+          "law": "b2",
+          "premises": {
+            "7": 1,
+            "19": 1
+          }
+        },
+        {
+          "forces": [
+            22,
+            1
+          ],
+          "knot": [
+            1,
+            9,
+            22
+          ],
+          "law": "l2",
+          "premises": {
+            "1": 0,
+            "9": 0
+          }
+        },
+        {
+          "forces": [
+            12,
+            0
+          ],
+          "knot": [
+            5,
+            12,
+            22
+          ],
+          "law": "l12",
+          "premises": {
+            "5": 1,
+            "22": 1
+          }
+        }
+      ],
+      "conflict": {
+        "forbidden_word": "000",
+        "knot": [
+          9,
+          12,
+          45
+        ],
+        "law": "b62"
+      }
+    },
+    "58_zero": {
+      "first_forced_at": 107,
+      "opposite_model_at_106": "0x400c76585f9718c",
+      "units": [
+        {
+          "forces": [
+            58,
+            0
+          ],
+          "knot": [
+            7,
+            21,
+            58
+          ],
+          "law": "b107",
+          "premises": {
+            "7": 1,
+            "21": 1
+          }
+        }
+      ]
+    },
+    "7_one": {
+      "conflict": {
+        "forbidden_word": "111",
+        "knot": [
+          15,
+          20,
+          47
+        ],
+        "law": "b102"
+      },
+      "if_7_zero_then_47_one": true,
+      "units": [
+        {
+          "forces": [
+            15,
+            1
+          ],
+          "knot": [
+            0,
+            7,
+            15
+          ],
+          "law": "b7",
+          "premises": {
+            "0": 0,
+            "7": 0
+          }
+        },
+        {
+          "forces": [
+            20,
+            1
+          ],
+          "knot": [
+            1,
+            10,
+            20
+          ],
+          "law": "l1",
+          "premises": {
+            "1": 0,
+            "10": 0
+          }
+        }
+      ]
+    },
+    "7_zero_forces_47_one": {
+      "assume_4_one": {
+        "conflict": {
+          "forbidden_word": "111",
+          "knot": [
+            4,
+            14,
+            30
+          ],
+          "law": "b19"
+        },
+        "units": [
+          {
+            "forces": [
+              26,
+              0
+            ],
+            "knot": [
+              4,
+              13,
+              26
+            ],
+            "law": "l19",
+            "premises": {
+              "4": 1,
+              "13": 1
+            }
+          },
+          {
+            "forces": [
+              14,
+              1
+            ],
+            "knot": [
+              5,
+              14,
+              26
+            ],
+            "law": "l11",
+            "premises": {
+              "5": 0,
+              "26": 0
+            }
+          }
+        ]
+      },
+      "irredundant_sufficient_core_under_R_7zero_47zero": {
+        "b16": [
+          0,
+          7,
+          21
+        ],
+        "b18": [
+          3,
+          7,
+          28
+        ],
+        "b19": [
+          4,
+          14,
+          30
+        ],
+        "b24": [
+          3,
+          12,
+          25
+        ],
+        "b25": [
+          0,
+          7,
+          30
+        ],
+        "b31": [
+          19,
+          29,
+          30
+        ],
+        "b41": [
+          19,
+          28,
+          30
+        ],
+        "b62": [
+          9,
+          12,
+          45
+        ],
+        "b69": [
+          4,
+          25,
+          47
+        ],
+        "b74": [
+          2,
+          4,
+          47
+        ],
+        "b88": [
+          13,
+          29,
+          45
+        ],
+        "l0": [
+          2,
+          9,
+          19
+        ],
+        "l11": [
+          5,
+          14,
+          26
+        ],
+        "l13": [
+          5,
+          13,
+          21
+        ],
+        "l19": [
+          4,
+          13,
+          26
+        ],
+        "l7": [
+          1,
+          10,
+          19
+        ]
+      },
+      "pins": {
+        "0": 0,
+        "1": 0,
+        "7": 0,
+        "10": 0,
+        "45": 0
+      },
+      "shared_unit_steps": [
+        {
+          "forces": [
+            19,
+            1
+          ],
+          "knot": [
+            1,
+            10,
+            19
+          ],
+          "law": "l7",
+          "premises": {
+            "1": 0,
+            "10": 0
+          }
+        },
+        {
+          "forces": [
+            21,
+            1
+          ],
+          "knot": [
+            0,
+            7,
+            21
+          ],
+          "law": "b16",
+          "premises": {
+            "0": 0,
+            "7": 0
+          }
+        },
+        {
+          "forces": [
+            30,
+            1
+          ],
+          "knot": [
+            0,
+            7,
+            30
+          ],
+          "law": "b25",
+          "premises": {
+            "0": 0,
+            "7": 0
+          }
+        },
+        {
+          "forces": [
+            29,
+            0
+          ],
+          "knot": [
+            19,
+            29,
+            30
+          ],
+          "law": "b31",
+          "premises": {
+            "19": 1,
+            "30": 1
+          }
+        },
+        {
+          "forces": [
+            13,
+            1
+          ],
+          "knot": [
+            13,
+            29,
+            45
+          ],
+          "law": "b88",
+          "premises": {
+            "29": 0,
+            "45": 0
+          }
+        },
+        {
+          "forces": [
+            5,
+            0
+          ],
+          "knot": [
+            5,
+            13,
+            21
+          ],
+          "law": "l13",
+          "premises": {
+            "13": 1,
+            "21": 1
+          }
+        },
+        {
+          "forces": [
+            28,
+            0
+          ],
+          "knot": [
+            19,
+            28,
+            30
+          ],
+          "law": "b41",
+          "premises": {
+            "19": 1,
+            "30": 1
+          }
+        },
+        {
+          "forces": [
+            3,
+            1
+          ],
+          "knot": [
+            3,
+            7,
+            28
+          ],
+          "law": "b18",
+          "premises": {
+            "7": 0,
+            "28": 0
+          }
+        }
+      ],
+      "with_4_zero_assume_47_zero": {
+        "conflict": {
+          "forbidden_word": "111",
+          "knot": [
+            3,
+            12,
+            25
+          ],
+          "law": "b24"
+        },
+        "units": [
+          {
+            "forces": [
+              25,
+              1
+            ],
+            "knot": [
+              4,
+              25,
+              47
+            ],
+            "law": "b69",
+            "premises": {
+              "4": 0,
+              "47": 0
+            }
+          },
+          {
+            "forces": [
+              2,
+              1
+            ],
+            "knot": [
+              2,
+              4,
+              47
+            ],
+            "law": "b74",
+            "premises": {
+              "4": 0,
+              "47": 0
+            }
+          },
+          {
+            "forces": [
+              9,
+              0
+            ],
+            "knot": [
+              2,
+              9,
+              19
+            ],
+            "law": "l0",
+            "premises": {
+              "2": 1,
+              "19": 1
+            }
+          },
+          {
+            "forces": [
+              12,
+              1
+            ],
+            "knot": [
+              9,
+              12,
+              45
+            ],
+            "law": "b62",
+            "premises": {
+              "9": 0,
+              "45": 0
+            }
+          }
+        ]
+      }
+    },
+    "common_R_pins": {
+      "0": 0,
+      "1": 0,
+      "10": 0,
+      "45": 0
+    }
+  },
+  "reading": [
+    60,
+    1,
+    45,
+    10
+  ],
+  "releases": {
+    "R1000_requires_Q1010_with_N_retained_in_ancestral_cuts": true,
+    "common_irredundant_17_core_under_target_only": {
+      "b102": [
+        15,
+        20,
+        47
+      ],
+      "b12": [
+        10,
+        12,
+        25
+      ],
+      "b16": [
+        0,
+        7,
+        21
+      ],
+      "b23": [
+        4,
+        8,
+        25
+      ],
+      "b25": [
+        0,
+        7,
+        30
+      ],
+      "b29": [
+        11,
+        20,
+        32
+      ],
+      "b31": [
+        19,
+        29,
+        30
+      ],
+      "b32": [
+        11,
+        21,
+        34
+      ],
+      "b34": [
+        15,
+        25,
+        31
+      ],
+      "b44": [
+        0,
+        23,
+        31
+      ],
+      "b52": [
+        16,
+        25,
+        42
+      ],
+      "b53": [
+        18,
+        32,
+        34
+      ],
+      "b7": [
+        0,
+        7,
+        15
+      ],
+      "b74": [
+        2,
+        4,
+        47
+      ],
+      "b88": [
+        13,
+        29,
+        45
+      ],
+      "b9": [
+        6,
+        10,
+        16
+      ],
+      "b99": [
+        11,
+        42,
+        45
+      ],
+      "l1": [
+        1,
+        10,
+        20
+      ],
+      "l11": [
+        5,
+        14,
+        26
+      ],
+      "l12": [
+        5,
+        12,
+        22
+      ],
+      "l13": [
+        5,
+        13,
+        21
+      ],
+      "l14": [
+        4,
+        12,
+        23
+      ],
+      "l16": [
+        4,
+        14,
+        22
+      ],
+      "l19": [
+        4,
+        13,
+        26
+      ],
+      "l21": [
+        8,
+        15,
+        20
+      ],
+      "l24": [
+        7,
+        17,
+        19
+      ],
+      "l29": [
+        6,
+        17,
+        20
+      ],
+      "l3": [
+        0,
+        11,
+        23
+      ],
+      "l6": [
+        1,
+        10,
+        23
+      ],
+      "l7": [
+        1,
+        10,
+        19
+      ],
+      "l8": [
+        2,
+        11,
+        18
+      ]
+    },
+    "one_joint_state_per_cut_and_sign": {
+      "omit_99": {
+        "Q_word_for_0000": "1000",
+        "R_word_for_0000": "1000",
+        "b100_word": "101",
+        "b107_word": "011",
+        "released_after_114_word_on_17_58_60": "110",
+        "states_0000_1111": [
+          "0x755c0e847ff2209",
+          "0x78aa3f17b800ddf6"
+        ]
+      },
+      "omit_D": {
+        "Q_word_for_0000": "1010",
+        "R_word_for_0000": "1000",
+        "b100_word": "101",
+        "b107_word": "101",
+        "released_after_114_word_on_17_58_60": "010",
+        "states_0000_1111": [
+          "0x654446ec0fdc70c5",
+          "0x1abbb913f0238f3a"
+        ]
+      },
+      "omit_J": {
+        "Q_word_for_0000": "1010",
+        "R_word_for_0000": "1000",
+        "b100_word": "101",
+        "b107_word": "011",
+        "released_after_114_word_on_17_58_60": "010",
+        "states_0000_1111": [
+          "0x2454c4693ffc5045",
+          "0x5bab3b96c003afba"
+        ]
+      },
+      "omit_M_K": {
+        "Q_word_for_0000": "1010",
+        "R_word_for_0000": "1000",
+        "b100_word": "101",
+        "b107_word": "011",
+        "released_after_114_word_on_17_58_60": "010",
+        "states_0000_1111": [
+          "0x2402c6650ff87145",
+          "0x5bfd399af0078eba"
+        ]
+      }
+    },
+    "why_17_stays_zero_on_that_ancestral_release": [
+      {
+        "forces": [
+          20,
+          1
+        ],
+        "knot": [
+          1,
+          10,
+          20
+        ],
+        "law": "l1",
+        "premises": {
+          "1": 0,
+          "10": 0
+        }
+      },
+      {
+        "forces": [
+          17,
+          0
+        ],
+        "knot": [
+          6,
+          17,
+          20
+        ],
+        "law": "l29",
+        "premises": {
+          "6": 1,
+          "20": 1
+        }
+      }
+    ]
+  },
+  "seal": "893320812319eeeca43a27f781730c11c1330d80"
+}

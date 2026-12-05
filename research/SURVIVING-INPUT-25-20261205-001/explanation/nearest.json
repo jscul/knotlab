@@ -1,0 +1,234 @@
+{
+  "offer_rank": 1244,
+  "new_law": [
+    5,
+    27,
+    30
+  ],
+  "old_quartet": [
+    3,
+    22,
+    28,
+    24
+  ],
+  "new_quartet": [
+    3,
+    22,
+    28,
+    27
+  ],
+  "all_original_inputs_without_conditioning_the_retained_triple": {
+    "distinct_original_inputs_before": 8608,
+    "distinct_original_inputs_after": 7284,
+    "changes_in_allowed_holder_signs_by_input": {
+      "0 to 0": 2770,
+      "0 to empty": 662,
+      "01 to 0": 329,
+      "01 to 01": 1086,
+      "01 to 1": 329,
+      "1 to 1": 2770,
+      "1 to empty": 662
+    },
+    "for_inputs_absent_from_the_post_sector": {
+      "no_post_state_anywhere": 1324
+    },
+    "number_resolved_with_a_one_name_change_witness": 658,
+    "one_resolving_input": {
+      "original_hex": "0x4ff8",
+      "all_bits_except_27_identical": true,
+      "lost_pre_state": "0x58004ff8",
+      "sibling_post_state": "0x50004ff8",
+      "earlier_partner_values_on_this_input_in_order_5_30": "11",
+      "pre_5_27_30": "111",
+      "post_5_27_30": "101"
+    }
+  },
+  "at_measured_triples": {
+    "000": {
+      "distinct_original_inputs_before": 388,
+      "distinct_original_inputs_after": 247,
+      "changes_in_allowed_holder_signs_by_input": {
+        "0 to 0": 153,
+        "01 to 0": 94,
+        "1 to empty": 141
+      },
+      "for_inputs_absent_from_the_post_sector": {
+        "no_post_state_anywhere": 141
+      },
+      "number_resolved_with_a_one_name_change_witness": 94,
+      "one_resolving_input": {
+        "original_hex": "0xdff0",
+        "all_bits_except_27_identical": true,
+        "lost_pre_state": "0x4800dff0",
+        "sibling_post_state": "0x4000dff0",
+        "earlier_partner_values_on_this_input_in_order_5_30": "11",
+        "pre_5_27_30": "111",
+        "post_5_27_30": "101"
+      },
+      "retained_3_22_28": "000"
+    },
+    "111": {
+      "distinct_original_inputs_before": 388,
+      "distinct_original_inputs_after": 247,
+      "changes_in_allowed_holder_signs_by_input": {
+        "0 to empty": 141,
+        "01 to 1": 94,
+        "1 to 1": 153
+      },
+      "for_inputs_absent_from_the_post_sector": {
+        "no_post_state_anywhere": 141
+      },
+      "number_resolved_with_a_one_name_change_witness": 94,
+      "one_resolving_input": {
+        "original_hex": "0x756b00d",
+        "all_bits_except_27_identical": true,
+        "lost_pre_state": "0x1756b00d",
+        "sibling_post_state": "0x1f56b00d",
+        "earlier_partner_values_on_this_input_in_order_5_30": "00",
+        "pre_5_27_30": "000",
+        "post_5_27_30": "010"
+      },
+      "retained_3_22_28": "111"
+    }
+  },
+  "signed_complete_cut_partitions": {
+    "000": {
+      "omit_birth24": {
+        "new_word": "0001",
+        "number_of_complete_restorations": 832,
+        "distinct_originals_union": 440,
+        "distinct_originals_by_old_word": {
+          "0000": 258,
+          "0001": 182
+        },
+        "all_restorations_by_old_quartet_and_partner_values": [
+          {
+            "old_quartet": "0000",
+            "old_forbidden": false,
+            "partners_5_30": "01",
+            "number_of_complete_raw_states": 482,
+            "number_of_distinct_original_inputs": 258,
+            "example_original": "0xf1c7",
+            "example_full_state": "0x4800f1c7"
+          },
+          {
+            "old_quartet": "0001",
+            "old_forbidden": true,
+            "partners_5_30": "00",
+            "number_of_complete_raw_states": 16,
+            "number_of_distinct_original_inputs": 8,
+            "example_original": "0x33b7107",
+            "example_full_state": "0xb3b7107"
+          },
+          {
+            "old_quartet": "0001",
+            "old_forbidden": true,
+            "partners_5_30": "01",
+            "number_of_complete_raw_states": 334,
+            "number_of_distinct_original_inputs": 182,
+            "example_original": "0x100f1c7",
+            "example_full_state": "0x4900f1c7"
+          }
+        ]
+      },
+      "omit_starting_knot13": {
+        "new_word": "0001",
+        "number_of_complete_restorations": 162,
+        "distinct_originals_union": 83,
+        "distinct_originals_by_old_word": {
+          "0000": 65,
+          "0001": 18
+        },
+        "all_restorations_by_old_quartet_and_partner_values": [
+          {
+            "old_quartet": "0000",
+            "old_forbidden": false,
+            "partners_5_30": "10",
+            "number_of_complete_raw_states": 126,
+            "number_of_distinct_original_inputs": 65,
+            "example_original": "0x22415e5",
+            "example_full_state": "0xa2415e5"
+          },
+          {
+            "old_quartet": "0001",
+            "old_forbidden": true,
+            "partners_5_30": "10",
+            "number_of_complete_raw_states": 36,
+            "number_of_distinct_original_inputs": 18,
+            "example_original": "0x7a405e5",
+            "example_full_state": "0xfa405e5"
+          }
+        ]
+      }
+    },
+    "111": {
+      "omit_birth24": {
+        "new_word": "1110",
+        "number_of_complete_restorations": 832,
+        "distinct_originals_union": 440,
+        "distinct_originals_by_old_word": {
+          "1110": 182,
+          "1111": 258
+        },
+        "all_restorations_by_old_quartet_and_partner_values": [
+          {
+            "old_quartet": "1110",
+            "old_forbidden": true,
+            "partners_5_30": "10",
+            "number_of_complete_raw_states": 334,
+            "number_of_distinct_original_inputs": 182,
+            "example_original": "0x418ef8",
+            "example_full_state": "0x10418ef8"
+          },
+          {
+            "old_quartet": "1110",
+            "old_forbidden": true,
+            "partners_5_30": "11",
+            "number_of_complete_raw_states": 16,
+            "number_of_distinct_original_inputs": 8,
+            "example_original": "0x418ef8",
+            "example_full_state": "0x50418ef8"
+          },
+          {
+            "old_quartet": "1111",
+            "old_forbidden": false,
+            "partners_5_30": "10",
+            "number_of_complete_raw_states": 482,
+            "number_of_distinct_original_inputs": 258,
+            "example_original": "0x1418ef8",
+            "example_full_state": "0x11418ef8"
+          }
+        ]
+      },
+      "omit_starting_knot13": {
+        "new_word": "1110",
+        "number_of_complete_restorations": 162,
+        "distinct_originals_union": 83,
+        "distinct_originals_by_old_word": {
+          "1110": 18,
+          "1111": 65
+        },
+        "all_restorations_by_old_quartet_and_partner_values": [
+          {
+            "old_quartet": "1110",
+            "old_forbidden": true,
+            "partners_5_30": "01",
+            "number_of_complete_raw_states": 36,
+            "number_of_distinct_original_inputs": 18,
+            "example_original": "0x487bd8",
+            "example_full_state": "0x50487bd8"
+          },
+          {
+            "old_quartet": "1111",
+            "old_forbidden": false,
+            "partners_5_30": "01",
+            "number_of_complete_raw_states": 126,
+            "number_of_distinct_original_inputs": 65,
+            "example_original": "0x1486bd8",
+            "example_full_state": "0x51486bd8"
+          }
+        ]
+      }
+    }
+  }
+}

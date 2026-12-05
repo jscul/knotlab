@@ -7834,4 +7834,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The result concerns one continuing free history and this signed observation. The ability to generate a full alternate paid history is measured separately.
 - **Challenge.** Change the pin patterns, broaden the binary screen to two nonincident names or wider readings, or repeat on another already verified use.
 - **History.**
+  - 2026-12-04 · From 34 onward the old exclusion follows with both earlier laws absent. In the ten intervening births an expanded one- and two-name screen also found no transfer. [Result](../research/REUSE-JOINT-23-20261204-001/decision.md)
   - 2026-12-04 · The reader, exact continuation, two single omissions and funded controls were fixed before the next offer.

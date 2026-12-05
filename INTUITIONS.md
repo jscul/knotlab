@@ -17,7 +17,7 @@ interpretation, not a result, and it is under test. Lesson 2.4 states it in
 the guide's words, once the knot it speaks of has been defined, and shows how
 the later lessons on distance and dimension hang from it.
 
-The page is written as a textbook, to be read in order. Its eleven chapters are
+The page is written as a textbook, to be read in order. Its thirteen chapters are
 divided into lessons, and each lesson builds on the ones before it. Each
 chapter opens with a lesson numbered 0, its introduction: an index of the
 chapter's lessons, a line or two on each, and under it the chapter's
@@ -145,6 +145,13 @@ PYTHONPATH=tools python3 -m knotlab demo
   - [12.1 A fact held by the whole and by no part](#121-a-fact-held-by-the-whole-and-by-no-part)
   - [12.2 The same again in a grown ring](#122-the-same-again-in-a-grown-ring)
   - [12.3 Whether it happens again, one pattern up](#123-whether-it-happens-again-one-pattern-up)
+  - [12.4 Two kinds of contradiction](#124-two-kinds-of-contradiction)
+- [Chapter 13. Possibilities and impossibilities](#chapter-13-possibilities-and-impossibilities)
+  - [13.0 Introduction](#130-introduction)
+  - [13.1 What could be otherwise?](#131-what-could-be-otherwise)
+  - [13.2 How a word becomes impossible](#132-how-a-word-becomes-impossible)
+  - [13.3 Reading one distinction as the answer](#133-reading-one-distinction-as-the-answer)
+  - [13.4 Is this logic itself?](#134-is-this-logic-itself)
 - [Glossary](#glossary)
 
 ## Chapter 1. Bits and rules
@@ -6665,6 +6672,145 @@ the growth law, which comes before the knots' logic, owes the whole a state.
 rules: a equals b, b equals c, a differs from c. Which rule is at fault? Any
 two of them allow a state, and all three allow none, so no single rule is: the
 fault belongs to the three together.
+
+## Chapter 13. Possibilities and impossibilities
+
+### 13.0 Introduction
+
+**The lessons.**
+
+- [13.1 What could be otherwise?](#131-what-could-be-otherwise) uses two lamps to distinguish a fact in one state from a consequence of the rules.
+- [13.2 How a word becomes impossible](#132-how-a-word-becomes-impossible) follows a word that still had a completion at one birth and lost its last one at another.
+- [13.3 Reading one distinction as the answer](#133-reading-one-distinction-as-the-answer) asks a grown knot for an output and compares its answers with those of a supplied adder.
+- [13.4 Is this logic itself?](#134-is-this-logic-itself) asks how far a description in terms of possibilities can take us.
+
+**The intuition.** To ask whether a conclusion follows, try to keep the
+assumptions and make the conclusion false. If you can do it, you have found
+something that could be otherwise. If you can show why every attempt must
+fail, you have learned a necessity. Growth lets us ask a further question.
+Which birth made something impossible that was possible before?
+
+### 13.1 What could be otherwise?
+
+**Two lamps.** A and B obey one rule. At least one lamp must be on. Use the letters
+`0` for off and `1` for on, and read A first. The allowed states are
+`01`, `10` and `11`. In state `10` it is true that B is off. A person who
+has seen only that state might think the rule requires B to be off whenever
+A is on. State `11` is a **countermodel**. It obeys the rule, has A on, and
+makes the proposed conclusion false.
+
+Hold the assumptions fixed and suppose at least one state satisfies them.
+A claim is **possible** if it is true in some allowed state, **necessary**
+if it is true in every allowed state, and **impossible** if it is true in
+none. A necessary claim is therefore possible. A claim can also be possible
+with its opposite possible too. With just the lamp rule, “both are on” is
+possible, “at least one is on” is necessary, and “both are off” is
+impossible. The rule holds across the states. The value we happened to see
+at B belongs to one state.
+
+**A conclusion that follows.** Now suppose we also know A is off. Only `01` remains, so B must be on.
+This is **classical entailment**. The assumptions entail “B is on” exactly
+when there is no state in which the assumptions hold and B is off. More
+generally, a conclusion follows when the premises together with its negation
+have no model. The nonempty starting set matters for the reading of
+“necessary” here. If we insist that both lamps are off while keeping the
+original rule, there is no allowed state at all. Classical entailment then
+has no countermodel to any conclusion, including either claim about B.
+[Stanford Encyclopedia of Philosophy, “Logical Consequence,” section 3.1](https://plato.stanford.edu/entries/logical-consequence/#ModeTheoAccoLogiCons)
+
+### 13.2 How a word becomes impossible
+
+**The word to follow.** In one independently checked growth history, read the four distinctions named
+(5,10,15,19), in that order. The word `0111` says that distinction 5 has
+value 0 and distinctions 10, 15 and 19 all have value 1. The other
+distinctions still need values. The word is possible as long as at least
+one assignment to all of them satisfies every knot present. Here each
+written three-name knot requires its three values to include both a 0 and
+a 1. A birth number counts an addition to this history. A distinction
+number names something whose value we can read.
+
+| Growth stage | Try to complete `0111` |
+| --- | --- |
+| Birth 19 introduces distinction 30 in (15,25,30). | The earlier knots already require distinction 25 to be 1 on this word. With 15 and 25 both 1, only 30=0 will do. |
+| Birth 25 adds (5,27,30). | Now 5 and 30 are both 0, so 27 must be 1. A complete allowed state still realizes the word. |
+| Birth 27 adds (15,19,27). | Since 15 and 19 are both 1, the new knot requires 27=0. Every completion that survived the earlier knot requires 27=1. The last completion is gone. |
+
+**Forget one distinction.** Exchange every 0 and 1 in that argument and the word `1000` disappears
+too. Before birth 27 all sixteen words were possible. After it the other
+fourteen still occur. For example, forget 15 in `0111`. The values left on
+(5,10,19) are `011`, and they still occur in the allowed word `0101`.
+Forget any one of the four distinctions and all eight words on the remaining
+three still occur. That is how the four together pass the knot test.
+The dependence on the older history was checked as
+well. With the new birth retained, omitting birth 25 alone restores both
+words. In a separate check, omitting the starting knot (6,15,19) alone
+also restores both. Each omission allows the unobserved values to change.
+[The grown quartet and its three deletion tests](research/TWO-HIDDEN-LOWER-20261205-001/decision.md)
+
+### 13.3 Reading one distinction as the answer
+
+**Try both endings.** Use (5,10,15) as the input and read 19 as the output. For input `011`,
+try both endings. The word `0110` has a completion and `0111` has none,
+so the answer must be 0. All eight inputs have at least one answer.
+
+| Input on (5,10,15) | Possible values of 19 after birth 27 |
+| --- | --- |
+| `011` | 0 |
+| `100` | 1 |
+| `000`, `001`, `010`, `101`, `110`, `111` | Both 0 and 1 |
+
+The input `010` is a counterexample to the idea that a knot always
+determines an output. Both `0100` and `0101` occur. A device asked to emit
+one answer on that input would need a way to choose. The growth produced
+a restriction with two forced answers out of eight inputs. We chose the
+input names and the output name when we read it. [Verified input and output reading](research/TWO-HIDDEN-LOWER-20261205-001/decision.md)
+
+In one legal continuation, birth 28 ruled out `0101` and `1010` on
+(5,10,28,19), with grown distinction 28 now read as the output. Each of the
+84 complete original inputs that admitted `0101` had allowed both values
+of 28 and survived with only 1. The 84 complementary inputs that admitted
+`1010` likewise survived with only 0. [The birth and its same-input check](research/REUSE-LOWER-QUARTET-20261205-001/decision.md)
+
+**A sum with one answer.** Compare the supplied four-bit adder in lesson 4.2. Give it `1001` and
+`0111`, nine and seven. Adding the rightmost ones gives 0 and a carry of
+1. That carry passes through the next two places and out of the fourth,
+so the four sum bits are `0000` and the final carry gives `10000`, sixteen.
+The adder has requirements for each step. Starting from the input facts,
+adding each fact those requirements force gives the sum in the least world
+on every one of the 256 input pairs. Here both the circuit and the method
+of following it were supplied. The quartet's two forced answers arose
+when a permitted birth was added to an earlier history. A repeatable
+procedure grown for adding numbers would be a further achievement.
+[Lesson 4.2, Requirement and choice](#42-requirement-and-choice)
+
+### 13.4 Is this logic itself?
+
+For the question “What follows from these assumptions?”, a substantial
+part of the answer is yes. Once a claim has a meaning in each state,
+classical consequence asks exactly whether a countermodel is possible.
+One allowed state settles a claim of possibility. For a claim of
+impossibility we need a reason covering every completion. In the growth
+example two requirements on the same distinction give that reason in a
+few lines. A finite table can also settle the question by checking every
+row.
+
+**Two devices.** Consider a distinction that can have value 0 or 1. One device keeps its
+value on the next step. Another flips it. A list of allowed values at a
+single observation reads `0`, `1` for both devices. Start each at 0 and
+the first produces 0 next while the second produces 1. To tell them apart
+in terms of possibilities, name two successive observations and read them
+in order. Keeping admits `00` and `11`. Flipping admits `01` and `10`.
+We had to say what counted as a step and which changes each device
+could make. Likewise, seeing that an answer is permitted leaves open
+which procedure finds it or which history produces it.
+
+**An open intuition.** Perhaps we understand a piece of logic when we can
+say what could be otherwise, what must hold, and what makes the difference.
+The lamps show how far that goes for inference. The quartet shows how a
+new knot can change the answer to the same question. Whether every aspect of
+logic can be recovered from possibilities alone is open. Even for these
+small examples, someone must specify the distinctions, the assumptions
+and the question before a list of possible words can answer it.
 
 ## Glossary
 

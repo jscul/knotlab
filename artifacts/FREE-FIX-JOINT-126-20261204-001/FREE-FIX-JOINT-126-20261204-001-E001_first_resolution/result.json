@@ -1,0 +1,245 @@
+{
+  "ticket": "FREE-FIX-JOINT-126-20261204-001",
+  "experiment_id": "FREE-FIX-JOINT-126-20261204-001-E001",
+  "status": "Completed",
+  "evidence_class": "Independently replayed single finite continuation under a prospective stopping rule, with retrospective removal of the two observed grown knots from the terminal roster.",
+  "design_commit": "ef9f2d1bfa4373545b715f811c86c0a5a7cde7fb",
+  "terminal_seal_commit": "5729c8be9c59a04b05dce5b01c655d8208f34942",
+  "prior_actual_history_ticket": "RELEASE-SHARED-27-20261204-001",
+  "prior_counterfactual_ticket": "FIX-JOINT-126-20261204-001",
+  "holder": 126,
+  "original_count": 27,
+  "original_knot_count": 32,
+  "target_original_inputs": [
+    "0x000affd",
+    "0x7ff5002"
+  ],
+  "branch_seed": 202612040800920,
+  "raw_draws_replayed_to_start": 2321,
+  "start_birth": 1476,
+  "registered_inclusive_cap": 2076,
+  "terminal_birth": 2035,
+  "first_resolution": 2035,
+  "first_complete_target_loss": null,
+  "additional_accepted_births": 559,
+  "raw_draw_at_stop": 4647,
+  "actual_knot": [
+    39,
+    79,
+    777
+  ],
+  "sponsoring_pairs": [
+    [
+      39,
+      79
+    ]
+  ],
+  "complete_target_mask_convention": {
+    "0": "absent",
+    "1": "only_0",
+    "2": "only_1",
+    "3": "both"
+  },
+  "target_masks_before": [
+    3,
+    3
+  ],
+  "target_masks_after": [
+    1,
+    2
+  ],
+  "new_draws": {
+    "raw_offers": 2326,
+    "repeat_offers": 13,
+    "accepted_births": 559,
+    "rejected_offers": 1754,
+    "accepted_fresh": 214,
+    "accepted_word_scan": 345,
+    "rejected_three_held_laws": 161,
+    "rejected_word_scan": 1593
+  },
+  "effects_of_each_kind_of_offer": {
+    "accepted": {
+      "both_open": 558,
+      "resolved_on_both_inputs": 1
+    },
+    "rejected": {
+      "both_open": 1629,
+      "both_original_inputs_erased": 35,
+      "resolved_on_both_inputs": 90
+    },
+    "repeat": {
+      "repeat": 13
+    }
+  },
+  "previous_counterfactual_appearances": 0,
+  "terminal_knots": 2067,
+  "terminal_names": 791,
+  "terminal_stage_sha256": "63414b9559777020282bda6832680dc86f88c09e01ba351b90332e61f9481024",
+  "whole_stage_unconditional_triples": 82173035,
+  "new_accepted_prefixes_independently_verified": 559,
+  "independent_signed_queries": 2240,
+  "original_input_census": {
+    "1476": {
+      "absent": 216,
+      "only_0": 239,
+      "only_1": 239,
+      "both": 132,
+      "feasible": 610,
+      "original_and_holder_combinations": 742
+    },
+    "2034": {
+      "absent": 266,
+      "only_0": 218,
+      "only_1": 218,
+      "both": 124,
+      "feasible": 560,
+      "original_and_holder_combinations": 684
+    },
+    "2035": {
+      "absent": 266,
+      "only_0": 219,
+      "only_1": 219,
+      "both": 122,
+      "feasible": 560,
+      "original_and_holder_combinations": 682
+    }
+  },
+  "original_words_checked": 826,
+  "solo_126_at_terminal": {
+    "open_words": 122,
+    "all_other_names_held_fixed": 122,
+    "remaining_joint_original_words": []
+  },
+  "counterfactual_comparison": {
+    "target_sign_masks_actual": [
+      1,
+      2
+    ],
+    "target_sign_masks_counterfactual": [
+      1,
+      2
+    ],
+    "same_reading_on_both_targets": true,
+    "same_domain_and_reading_on_all_826": false,
+    "identical_masks_on_826": 774,
+    "common_feasible_inputs": 560,
+    "different_sign_sets_on_common_feasible_inputs": 2,
+    "only_in_counterfactual_domain": 50,
+    "only_in_actual_domain": 0
+  },
+  "lower_layer_and_fresh_pair_controls": {
+    "first_global_determination_in_window": null,
+    "actual_later_eligible_use_in_observed_window": null,
+    "actual_lower_releases": null,
+    "matched_private_lower_releases": null,
+    "reason": "126 still varies on a fixed surviving original input."
+  },
+  "minimum_other_changes_while_targets_open": {
+    "birth_1476": 13,
+    "birth_2034": {
+      "0xaffd": 19,
+      "0x7ff5002": 19
+    }
+  },
+  "removing_the_two_grown_knots": {
+    "births": [
+      1993,
+      2035
+    ],
+    "knots": [
+      [
+        362,
+        473,
+        777
+      ],
+      [
+        39,
+        79,
+        777
+      ]
+    ],
+    "other_retained_knots": 2065,
+    "six_name_order": [
+      126,
+      39,
+      79,
+      362,
+      473,
+      777
+    ],
+    "on_each_lost_value": [
+      {
+        "original_input": "0x000affd",
+        "holder": 1,
+        "allowed_words": {
+          "both_withdrawn": [
+            "100110",
+            "100111"
+          ],
+          "only_1993": [
+            "100110"
+          ],
+          "only_2035": [
+            "100111"
+          ],
+          "both_retained": []
+        }
+      },
+      {
+        "original_input": "0x7ff5002",
+        "holder": 0,
+        "allowed_words": {
+          "both_withdrawn": [
+            "011000",
+            "011001"
+          ],
+          "only_1993": [
+            "011001"
+          ],
+          "only_2035": [
+            "011000"
+          ],
+          "both_retained": []
+        }
+      }
+    ],
+    "scope": "Fixed complete original input and terminal constraint roster. Removing a grown knot is a retrospective intervention."
+  },
+  "design_review": "The project advisor returned its account limit before design freeze. Independent code and signed-state checks were completed.",
+  "scope_of_claim": "Existence in this particular unchanged free stream under its inherited weighting. Holder 126 still varies on 122 surviving original inputs.",
+  "sha256": {
+    "artifacts/FREE-FIX-JOINT-126-20261204-001/FREE-FIX-JOINT-126-20261204-001-E001_first_resolution/binding_history.json": "cf9d71e8208f3e482d5bf619615e5acbefccf70f31b0ba5db32a35609a68a6a1",
+    "artifacts/FREE-FIX-JOINT-126-20261204-001/FREE-FIX-JOINT-126-20261204-001-E001_first_resolution/offer_effects.json": "14cff95bfa8373622f436f0fe7d09dde44b7509f266120944a0865abc7568dff",
+    "artifacts/FREE-FIX-JOINT-126-20261204-001/FREE-FIX-JOINT-126-20261204-001-E001_first_resolution/reading/solo.json": "5087f2555b57e17034a34b0dcebf1a7aee79d2e2cb1a26e405410bcc909b66c7",
+    "artifacts/FREE-FIX-JOINT-126-20261204-001/FREE-FIX-JOINT-126-20261204-001-E001_first_resolution/reading/summary.json": "fc21ce6fb4769fe848df2ccf3760e7b90061eddd6ef116329f30856d68c2f430",
+    "artifacts/FREE-FIX-JOINT-126-20261204-001/FREE-FIX-JOINT-126-20261204-001-E001_first_resolution/reading/word_masks.json.gz": "e5b560b46954f19a5a22a8c3f471d3593de1b9b25bd22fa6700eddfac60cc869",
+    "artifacts/FREE-FIX-JOINT-126-20261204-001/FREE-FIX-JOINT-126-20261204-001-E001_first_resolution/stream/history.json": "516dfaaefa8629046db10d809c5076f44525cab2aa6c56de35f644288ffd7da4",
+    "artifacts/FREE-FIX-JOINT-126-20261204-001/FREE-FIX-JOINT-126-20261204-001-E001_first_resolution/stream/offers.json.gz": "cd523804908bb8e089143d2abc10f3c8fe634a727f17706efa55d9e8425f7f07",
+    "artifacts/FREE-FIX-JOINT-126-20261204-001/FREE-FIX-JOINT-126-20261204-001-E001_first_resolution/stream/pilot.json": "9a88c170b7f2165b4c7e8112c1363253893259d83a896412e3fc80224b21eab9",
+    "artifacts/FREE-FIX-JOINT-126-20261204-001/FREE-FIX-JOINT-126-20261204-001-E001_first_resolution/stream/refusals.json.gz": "b86ecdf64e116fe66695f189634d58bafa4a412af5ab7079319c67dfead68413",
+    "artifacts/FREE-FIX-JOINT-126-20261204-001/FREE-FIX-JOINT-126-20261204-001-E001_first_resolution/stream/target_states.json.gz": "392868edab3f28e16d6420d275b8045423a4dfe4e3811b855eda3650bd62a0c5",
+    "research/FREE-FIX-JOINT-126-20261204-001/independent/baseline.json": "96a0f02fe78ffc86e9eb101921c5f41e20bce725c9c432c06d38a494f797ea2b",
+    "research/FREE-FIX-JOINT-126-20261204-001/independent/clock.json": "0ee1d0ade5e5c10e245aea7a4e8c7c72efc0860aa15352d1e3165b9d21b0dd12",
+    "research/FREE-FIX-JOINT-126-20261204-001/independent/historical_ports.json": "bc4bdecc91c359fb27fa31345034b8da892a1c29f27e89bfde5c745fb1c31e73",
+    "research/FREE-FIX-JOINT-126-20261204-001/independent/offers.json": "9e497d64fab7375cdf0ccc0978b3858fba55be92243f0a33039d1f6198b30985",
+    "research/FREE-FIX-JOINT-126-20261204-001/independent/paired_demands.json": "8f0475f96550a868f4bbe95a9fcb93c6ec699f33528ed81ea35951852c785e1b",
+    "research/FREE-FIX-JOINT-126-20261204-001/independent/pre_event_minimum.json": "28fba9d974b9ce69499c03f2a7c695197080554b8195c4666bbe12763b571c3a",
+    "research/FREE-FIX-JOINT-126-20261204-001/independent/publication_check.json": "edb98ca722d64ed4b9f2e46ed7d2933e0db8db5f141db03c8406d5b5db410a7f",
+    "research/FREE-FIX-JOINT-126-20261204-001/independent/removal_1993.json": "e57165ff6621417848108986c4d2a9d61655bb2373d6aa0a219cbb9bd839773c",
+    "research/FREE-FIX-JOINT-126-20261204-001/independent/words.json": "c1bda7149762ab2141e4703aac6789dbe0a2e096c9919055ee77a9ed49358af3"
+  },
+  "local_rule_check": {
+    "interpretation": "For the named knots alone, a common distinction has no allowed value exactly when the other pairs include both 00 and 11. Other constraints may further reduce the possibilities.",
+    "enumeration": {
+      "2": {
+        "pair_words": 16,
+        "pair_words_without_a_shared_value": 2
+      },
+      "3": {
+        "pair_words": 64,
+        "pair_words_without_a_shared_value": 18
+      }
+    }
+  }
+}

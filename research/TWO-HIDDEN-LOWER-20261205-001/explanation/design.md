@@ -1,0 +1,26 @@
+# Which earlier law can matter to a lower-knot restoration?
+
+Fix the outer values on (0,10,5,*a*,*b*) and write *x* for 5 and *y*=1−*x*. Let *S* be the set of pairs (27,30) that the background through birth 24 admits on these values. Let *S′* be the set when the nominated starting knot alone is removed. All other raw names are quantified away. The three subsequent laws depend only on this outer word and the two hidden names. Their restrictions on *S* are therefore exact.
+
+The earlier law *J*=(5,27,30) forbids just (*x*,*x*). The earlier law *L*=(0,10,30) fixes 30 when 0=10 and otherwise permits either sign. The later law *M*=(*a*,*b*,27) must have *a*=*b* to exclude a word that was previously possible. Suppose removing *M*, one earlier law, or the starting knot individually restores the word.
+
+| Earlier law individually necessary | Forced outer signs | Required hidden pairs, in order (27,30) | Role of the other earlier law |
+|---|---|---|---|
+| *J* | *a*=*b*=*y*, and 0≠10 | *S* admits (*x*,*x*) but excludes (*x*,*y*), which *S′* adds. Removing *M* must permit 27=*y*. | *L* accepts both signs of 30 on the entire outer word. |
+| *L* | 0=10=5=*a*=*b*=*x* | *S* admits (*x*,*y*) and (*y*,*x*) but excludes (*y*,*y*), which *S′* adds. | *J* accepts every pair permitted by *L* alone and every pair permitted by *M* alone on this word. |
+
+For the first row, an assignment restored by deleting *J* must use its only forbidden pair (*x*,*x*). Deleting the lower knot while retaining *J* and *M* then requires (*x*,*y*). Thus *L* has to permit both signs of 30. For the second row, removing *L* and removing the lower knot must supply opposite signs of 30 while *M* fixes 27. To permit both, *J* requires that fixed 27 be *y*. Removing *M* then requires 27=*x*, so *J* also requires *L* to fix 30=*y*. The two rows cannot describe the same outer word. All 32 outer assignments and all 81 inclusions of background pair sets were checked. [Finite classification and examples](binary_roles.json)
+
+## Distinguishing correlation from fixing one sign
+
+Replace *S* by the product of its separate available signs for 27 and 30. If the word is still excluded, keeping a single marginal restriction suffices in this background. For example with *x*=0, *L* permissive, and *M* requiring 27=0, take *S*={00,10} and *S′*={00,10,01}. All three deletions restore the word, although 30 had only the value 0 in the intact background. In the *J*-necessary row, the product releases the word precisely when 30 also took *y* elsewhere in *S*. In the *L*-necessary row both marginal signs of both names are present, so the product always releases the word. [Mask checks](binary_roles.py)
+
+The latter is correlation after pooling starting inputs. Through birth 24, every real law mentions at most one of 27 and 30 or any other grown name. Their signs are independently combinable when the entire original input is held fixed. If the two cross pairs in the *L*-necessary row occurred on the same original input, (*y*,*y*) would already occur. They therefore require distinct original inputs. Every restoration from a single starting-knot omission additionally violates that knot on the original names and has no intact realization of its complete starting input. [Earlier exhaustive input check](../../SURVIVING-INPUT-25-20261205-001/explanation/argument.md)
+
+## What the visible projections can establish
+
+With five distinct visible identities, *J*, *L* and *M* alone already exclude 00100 and 11011, in order (0,10,5,*a*,*b*). A word restored by deleting a starting knot must lie elsewhere. In the *L*-necessary row, flipping only 5 in the missing uniform word reaches one of the two exclusions imposed by the upper laws alone. In the *J*-necessary row, flipping the one among 0 and 10 that equals *x* does the same. Forgetting that name still leaves a forbidden four-name word. Thus no such five-name result can pass K2. All three single deletions restore that smaller word as well, because each restores a complete assignment on the five names.
+
+The growth rule preserves every previously allowed word on one, two or three visible names when *M* is added. Visible triples are all original. Unwritten triples remain free and old written triples retain every mixed word. Consequently the newly excluded four-name word has all its proper subwords available. Whether the **whole** four-name relation passes K2 can also depend on other words. K2 holds precisely when the four names contain no already-written triple. Its pre-birth table determines whether it is a newly formed knot or an earlier knot gaining exclusions.
+
+If *a* or *b* equals 0 or 10 and neither is 5, forgetting the same distinct name yields at most three remaining identities, so the growth rule precludes a newly missing word. If *M* includes original 5, its active sign requires 27=*y*, so only *L* can be the necessary earlier law. The proposed flip of 5 would then change an operand of *M* as well. If the other partner is a fourth original identity, the algebra can permit a four-name knot on the uniform missing word. If the other partner is 0 or 10, the observation has only three identities to begin with. [Every identification of the two partners with the earlier names](repeated_names.json)

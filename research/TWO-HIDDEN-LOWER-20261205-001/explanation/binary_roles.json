@@ -1,0 +1,268 @@
+{
+  "outer_order": [
+    "0",
+    "10",
+    "5",
+    "a",
+    "b"
+  ],
+  "hidden_pair_order": [
+    27,
+    30
+  ],
+  "outer_assignments": 32,
+  "background_subset_and_widening_pairs_per_outer_word": 81,
+  "bare_upper_forbidden": [
+    "00100",
+    "11011"
+  ],
+  "all_permitting_outer_words": {
+    "00000": {
+      "necessary_earlier": "L",
+      "outer_position_to_forget": 2,
+      "still_forbidden_sibling_under_bare_upper_laws": "00100",
+      "example_per_background_class": {
+        "product_of_background_marginals_restores": {
+          "background_pairs": [
+            "01",
+            "10"
+          ],
+          "after_removing_lower": [
+            "01",
+            "10",
+            "11"
+          ],
+          "without_M": [
+            "01"
+          ],
+          "without_earlier": [
+            "10"
+          ],
+          "without_lower": [
+            "11"
+          ]
+        }
+      }
+    },
+    "01011": {
+      "necessary_earlier": "J",
+      "outer_position_to_forget": 0,
+      "still_forbidden_sibling_under_bare_upper_laws": "11011",
+      "example_per_background_class": {
+        "one_background_marginal_already_excludes": {
+          "background_pairs": [
+            "00",
+            "10"
+          ],
+          "after_removing_lower": [
+            "00",
+            "01",
+            "10"
+          ],
+          "without_M": [
+            "10"
+          ],
+          "without_earlier": [
+            "00"
+          ],
+          "without_lower": [
+            "01"
+          ]
+        },
+        "product_of_background_marginals_restores": {
+          "background_pairs": [
+            "00",
+            "11"
+          ],
+          "after_removing_lower": [
+            "00",
+            "01",
+            "11"
+          ],
+          "without_M": [
+            "11"
+          ],
+          "without_earlier": [
+            "00"
+          ],
+          "without_lower": [
+            "01"
+          ]
+        }
+      }
+    },
+    "01100": {
+      "necessary_earlier": "J",
+      "outer_position_to_forget": 1,
+      "still_forbidden_sibling_under_bare_upper_laws": "00100",
+      "example_per_background_class": {
+        "product_of_background_marginals_restores": {
+          "background_pairs": [
+            "00",
+            "11"
+          ],
+          "after_removing_lower": [
+            "00",
+            "10",
+            "11"
+          ],
+          "without_M": [
+            "00"
+          ],
+          "without_earlier": [
+            "11"
+          ],
+          "without_lower": [
+            "10"
+          ]
+        },
+        "one_background_marginal_already_excludes": {
+          "background_pairs": [
+            "01",
+            "11"
+          ],
+          "after_removing_lower": [
+            "01",
+            "10",
+            "11"
+          ],
+          "without_M": [
+            "01"
+          ],
+          "without_earlier": [
+            "11"
+          ],
+          "without_lower": [
+            "10"
+          ]
+        }
+      }
+    },
+    "10011": {
+      "necessary_earlier": "J",
+      "outer_position_to_forget": 1,
+      "still_forbidden_sibling_under_bare_upper_laws": "11011",
+      "example_per_background_class": {
+        "one_background_marginal_already_excludes": {
+          "background_pairs": [
+            "00",
+            "10"
+          ],
+          "after_removing_lower": [
+            "00",
+            "01",
+            "10"
+          ],
+          "without_M": [
+            "10"
+          ],
+          "without_earlier": [
+            "00"
+          ],
+          "without_lower": [
+            "01"
+          ]
+        },
+        "product_of_background_marginals_restores": {
+          "background_pairs": [
+            "00",
+            "11"
+          ],
+          "after_removing_lower": [
+            "00",
+            "01",
+            "11"
+          ],
+          "without_M": [
+            "11"
+          ],
+          "without_earlier": [
+            "00"
+          ],
+          "without_lower": [
+            "01"
+          ]
+        }
+      }
+    },
+    "10100": {
+      "necessary_earlier": "J",
+      "outer_position_to_forget": 0,
+      "still_forbidden_sibling_under_bare_upper_laws": "00100",
+      "example_per_background_class": {
+        "product_of_background_marginals_restores": {
+          "background_pairs": [
+            "00",
+            "11"
+          ],
+          "after_removing_lower": [
+            "00",
+            "10",
+            "11"
+          ],
+          "without_M": [
+            "00"
+          ],
+          "without_earlier": [
+            "11"
+          ],
+          "without_lower": [
+            "10"
+          ]
+        },
+        "one_background_marginal_already_excludes": {
+          "background_pairs": [
+            "01",
+            "11"
+          ],
+          "after_removing_lower": [
+            "01",
+            "10",
+            "11"
+          ],
+          "without_M": [
+            "01"
+          ],
+          "without_earlier": [
+            "11"
+          ],
+          "without_lower": [
+            "10"
+          ]
+        }
+      }
+    },
+    "11111": {
+      "necessary_earlier": "L",
+      "outer_position_to_forget": 2,
+      "still_forbidden_sibling_under_bare_upper_laws": "11011",
+      "example_per_background_class": {
+        "product_of_background_marginals_restores": {
+          "background_pairs": [
+            "01",
+            "10"
+          ],
+          "after_removing_lower": [
+            "00",
+            "01",
+            "10"
+          ],
+          "without_M": [
+            "10"
+          ],
+          "without_earlier": [
+            "01"
+          ],
+          "without_lower": [
+            "00"
+          ]
+        }
+      }
+    }
+  },
+  "abstract_mask_counts_with_no_sampling_interpretation": {
+    "J: one_background_marginal_already_excludes": 8,
+    "J: product_of_background_marginals_restores": 12,
+    "L: product_of_background_marginals_restores": 6
+  }
+}

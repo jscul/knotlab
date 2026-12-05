@@ -1,0 +1,160 @@
+{
+  "tested_exactly_the_eight_sufficient_laws": {
+    "starting_16": {
+      "law": [
+        5,
+        13,
+        21
+      ],
+      "observations": {
+        "00111": {
+          "opposite_30_returns": false,
+          "complete_state": null
+        },
+        "11000": {
+          "opposite_30_returns": false,
+          "complete_state": null
+        }
+      }
+    },
+    "starting_29": {
+      "law": [
+        6,
+        15,
+        19
+      ],
+      "observations": {
+        "00111": {
+          "opposite_30_returns": true,
+          "complete_state": "0x6dec8cd8"
+        },
+        "11000": {
+          "opposite_30_returns": true,
+          "complete_state": "0x1a137127"
+        }
+      }
+    },
+    "birth_2": {
+      "law": [
+        6,
+        14,
+        25
+      ],
+      "observations": {
+        "00111": {
+          "opposite_30_returns": true,
+          "complete_state": "0x6dfe8418"
+        },
+        "11000": {
+          "opposite_30_returns": true,
+          "complete_state": "0x3a967165"
+        }
+      }
+    },
+    "birth_3": {
+      "law": [
+        8,
+        15,
+        19
+      ],
+      "observations": {
+        "00111": {
+          "opposite_30_returns": false,
+          "complete_state": null
+        },
+        "11000": {
+          "opposite_30_returns": false,
+          "complete_state": null
+        }
+      }
+    },
+    "birth_6": {
+      "law": [
+        4,
+        8,
+        25
+      ],
+      "observations": {
+        "00111": {
+          "opposite_30_returns": true,
+          "complete_state": "0x5d09fe8c"
+        },
+        "11000": {
+          "opposite_30_returns": true,
+          "complete_state": "0x2ef60173"
+        }
+      }
+    },
+    "birth_9": {
+      "law": [
+        4,
+        10,
+        13
+      ],
+      "observations": {
+        "00111": {
+          "opposite_30_returns": true,
+          "complete_state": "0x791bfe1a"
+        },
+        "11000": {
+          "opposite_30_returns": true,
+          "complete_state": "0x2ef60163"
+        }
+      }
+    },
+    "birth_15": {
+      "law": [
+        14,
+        15,
+        21
+      ],
+      "observations": {
+        "00111": {
+          "opposite_30_returns": false,
+          "complete_state": null
+        },
+        "11000": {
+          "opposite_30_returns": false,
+          "complete_state": null
+        }
+      }
+    },
+    "birth_19": {
+      "law": [
+        15,
+        25,
+        30
+      ],
+      "observations": {
+        "00111": {
+          "opposite_30_returns": true,
+          "complete_state": "0x6ffc8c10"
+        },
+        "11000": {
+          "opposite_30_returns": true,
+          "complete_state": "0x388471ef"
+        }
+      }
+    }
+  },
+  "individually_necessary_in_full_prefix_through_26": [
+    "birth_19",
+    "birth_2",
+    "birth_6",
+    "birth_9",
+    "starting_29"
+  ],
+  "why_all_others_are_covered": "The eight-law sufficiency certificate remains intact if any law outside these eight is omitted.",
+  "old_background_complete_input_counts": {
+    "00111": {
+      "27_zero_only": 212,
+      "27_one_only": 130,
+      "27_both": 0
+    },
+    "11000": {
+      "27_zero_only": 130,
+      "27_one_only": 212,
+      "27_both": 0
+    }
+  }
+}

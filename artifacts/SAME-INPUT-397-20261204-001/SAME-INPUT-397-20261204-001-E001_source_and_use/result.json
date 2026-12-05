@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "ticket": "SAME-INPUT-397-20261204-001",
+  "experiment_id": "SAME-INPUT-397-20261204-001-E001",
+  "evidence_class": "Finite preregistered same-input search and static single-birth intervention on one recorded free history. Independently recomputed. The partner explanation and the all-input 157 comparison are additional analyses of the same event.",
+  "design_commit": {
+    "commit": "b064ec24b41a983d818febafe699d4a9e658b6b0",
+    "preregistration": {
+      "path": "research/SAME-INPUT-397-20261204-001/preregistration.md",
+      "sha256": "1500f22ce71e0db19e0b3e05bd7d77d893bfb89d7fc18a5386f504b3c513d7cc"
+    },
+    "contract": {
+      "path": "experiments/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/contract.json",
+      "sha256": "5e7059bd5e8c992000e4251427d771a21a03cfb9785ba5e762fa8eb391054647"
+    }
+  },
+  "primary_evidence_commit": "8ee42b2f2d32219ae50d925a1b07b5ebd6588b63",
+  "saved_history": {
+    "path": "artifacts/FOLLOW-HOLDER-30-20261204-001/FOLLOW-HOLDER-30-20261204-001-E001_determination_and_use/stream/terminal.json",
+    "sha256": "a40ff425e2c507d37a7b5bfea353cb7c00bc054c8492dadf72de9c8056ccf350"
+  },
+  "previous_history_commit": "17e9be5d001fd974c0f25c1cc2fbe09a75c11e4d",
+  "primary": {
+    "source": {
+      "birth": 198,
+      "knot": [
+        11,
+        55,
+        58
+      ],
+      "holder": 30,
+      "newly_fixed_full_inputs": 54,
+      "signed_source_digest": "3a3ee1abc1df2be92c89f7876de9ec4478f06eb37978ebd3fb30232d9cc68e48"
+    },
+    "free_use": {
+      "birth": 397,
+      "raw_offer": [
+        1474,
+        397,
+        [
+          21,
+          30
+        ],
+        157,
+        [
+          21,
+          30,
+          157
+        ],
+        "accepted",
+        "word_scan"
+      ],
+      "triple_order": [
+        30,
+        21,
+        157
+      ],
+      "birth_of_157": 351,
+      "birth_holding_21_and_30": 24
+    },
+    "source_partition": {
+      "absent_before": 10,
+      "erased_at_397": 0,
+      "surviving_no_loss": 32,
+      "surviving_lost_equal": 12
+    },
+    "source_exposure": {
+      "absent_before": 10,
+      "bit_21_differs": 32,
+      "157_cannot_take_licensed_sign": 0,
+      "licensed_equal_present": 12
+    },
+    "exposed_originals_and_source_signs": [
+      [
+        "0x003a53f",
+        0
+      ],
+      [
+        "0x003a73f",
+        0
+      ],
+      [
+        "0x003b53f",
+        0
+      ],
+      [
+        "0x003b73f",
+        0
+      ],
+      [
+        "0x003e73f",
+        0
+      ],
+      [
+        "0x003f73f",
+        0
+      ],
+      [
+        "0x7fc08c0",
+        1
+      ],
+      [
+        "0x7fc18c0",
+        1
+      ],
+      [
+        "0x7fc48c0",
+        1
+      ],
+      [
+        "0x7fc4ac0",
+        1
+      ],
+      [
+        "0x7fc58c0",
+        1
+      ],
+      [
+        "0x7fc5ac0",
+        1
+      ]
+    ],
+    "named_anchors": [
+      {
+        "hex": "0x003a53f",
+        "licensed_sign": 0,
+        "before_words": [
+          "000",
+          "001"
+        ],
+        "after_words": [
+          "001"
+        ],
+        "lost": [
+          "000"
+        ]
+      },
+      {
+        "hex": "0x7fc5ac0",
+        "licensed_sign": 1,
+        "before_words": [
+          "110",
+          "111"
+        ],
+        "after_words": [
+          "110"
+        ],
+        "lost": [
+          "111"
+        ]
+      }
+    ],
+    "matched_intervention": "Omit only 198, retain 397, compare the intact-source 30 and actual (21,157) on the same complete original input. With 157 equal to the former source sign s, every returned actual state has 30=1-s and violates the omitted 198.",
+    "omission_counts": {
+      "overlap_words": 12,
+      "complement_pairs": 6,
+      "physical_inputs_by_roster": {
+        "actual396": 12,
+        "actual397": 12,
+        "omitted_actual397": 12
+      },
+      "licensed_equal_words_by_roster": {
+        "actual396": 12,
+        "actual397": 0,
+        "omitted_actual397": 12
+      },
+      "released": 12,
+      "physical_inputs_erased_at_397": 0,
+      "physical_inputs_restored_after_omission": 0,
+      "literal_queries": 168
+    }
+  },
+  "successor": {
+    "source_sign": "s is the value of 30 first fixed at 198. On every exposed input, original 21=s.",
+    "all_twelve": {
+      "396_without_198": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "396_intact": [
+        "00",
+        "01"
+      ],
+      "397_without_198": [
+        "01",
+        "10",
+        "11"
+      ],
+      "397_intact": [
+        "01"
+      ]
+    },
+    "normalization": "Pair order (30,157), with 0 meaning equals s and 1 differs from s.",
+    "before_397": "Every one of the twelve had a pair of allowed states differing only at 157."
+  },
+  "context": {
+    "intact_originals_396": {
+      "feasible_full_originals": 584,
+      "signed_original_outputs": 682,
+      "fixed_0": 243,
+      "fixed_1": 243,
+      "fixed_total": 486,
+      "open": 98
+    },
+    "intact_originals_397": {
+      "feasible_full_originals": 584,
+      "signed_original_outputs": 682,
+      "fixed_0": 243,
+      "fixed_1": 243,
+      "fixed_total": 486,
+      "open": 98
+    },
+    "all_originals_losing_one_triple": 210,
+    "affected_outside_source": 198,
+    "global_marginal_transitions": {
+      "30": [
+        [
+          1,
+          1,
+          486
+        ],
+        [
+          2,
+          2,
+          98
+        ]
+      ],
+      "157": [
+        [
+          1,
+          1,
+          18
+        ],
+        [
+          2,
+          1,
+          112
+        ],
+        [
+          2,
+          2,
+          454
+        ]
+      ]
+    }
+  },
+  "tests": {
+    "prefixes": 397,
+    "rejected_offers_rechecked": 1008,
+    "all_54_replayed": true,
+    "literal_omission_queries": 168,
+    "checked_witnesses": {
+      "complete_source_rows": 54,
+      "full_source_to_use_state_witnesses_checked": 164,
+      "global_exact_projection_state_witnesses_checked": 2482
+    },
+    "signed_omission_witnesses": 108,
+    "unconditioned_397_relation": "NAE on the three existing names, all six mixed words. Canonical K1\u2013K3 passes. Conditioning on specific original inputs gives the narrower reported tables."
+  },
+  "scaffolds": [
+    "A376",
+    "One independently grown layer of 33 knots, one archived weighting and history",
+    "Complete assignments to 27 original names, frozen source at 198 and one nominated use at 397",
+    "An intact 198 reference shares only the original names with the changed 397 roster. The omission holds the other recorded laws fixed."
+  ],
+  "file_sha256": {
+    "artifacts/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/mechanism/partner_core.json": "74b5cf7d16bc9d5bf977e3fa76374c6fda5d28451fd50755a5aa648e0ff8dc0d",
+    "artifacts/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/mechanism/partners.json": "86ca6b9558929248fb1633551e8e4ce5fef6b776419be78e1b5ef2c93a71f2cd",
+    "artifacts/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/mechanism/source.json": "0e9bd3b6f3ab555cda2935c1be9b659fa01f80e36d0a0eced516815a2fc7c8c2",
+    "artifacts/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/replay/all_originals.json.gz": "69718fc594580db239acea22f27f501d548338c066658790b7ded628181269c2",
+    "artifacts/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/replay/combined.json": "bcc350dc7babce9ef1d6c73475c241f73c6cf2fad04256a35b0782c464e369ec",
+    "artifacts/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/replay/pilot.json": "a42f2deeeb46005479aed513d092e932562e3842c2a68b25ac289dd373f664e2",
+    "artifacts/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/replay/primary.json": "6780fd67a38365bb2a0fc97de9380d4ef6bc5cb1541b0a1867f73faea5dc330e",
+    "artifacts/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/replay/source.json": "d45ecb89531a3c7a59e1de697851d0085871b92950a3d4caa1a96e804b77b5e0",
+    "artifacts/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/replay/source_to_use.json.gz": "9afe78d99649fc954d12299a1dbccfb035e7ecd9365d36aebe2622a4ca2d91b8",
+    "artifacts/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/replay/static_omission.json": "99b5c887c816eb7bef36ae5ec4026e2446991b14d657d167678d186097440799",
+    "artifacts/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/successor_reading.json": "46866114b11d364842116f646f3c18a120820d9ff8080b240befa4dd789f0a68",
+    "research/SAME-INPUT-397-20261204-001/independent/issued_witnesses_receipt.json": "c03cdbf68b2fd110518c47cac1f6f7179b3fd0f6e451e047b2b09ff6a719b629",
+    "research/SAME-INPUT-397-20261204-001/independent/old_source_receipt.json": "7fb02df9328bcfd7932dc4b038a6ffa4428ebbcff75b02aaa3d1214b44a1cf1e",
+    "research/SAME-INPUT-397-20261204-001/independent/same_input_receipt.json": "07a889cd3e28655f8242ff9e055879a0d1c179b030a75be607eee16c43be5b4e",
+    "research/SAME-INPUT-397-20261204-001/independent/successor_receipt.json": "eb0168c0df5f820f01e81595a7f78facc37550d7eacedb0e13d8c9a7727164b3"
+  },
+  "source_sha256": {
+    "experiments/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/contract.json": "5e7059bd5e8c992000e4251427d771a21a03cfb9785ba5e762fa8eb391054647",
+    "experiments/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/mechanism/partner_core.py": "bb31ce0557f03189af117b4fbd7b9d6030484dde0a88dd1abec42fa8d2ef1251",
+    "experiments/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/mechanism/partners.py": "4ba5e6ad1b15c800901884231d91718badc9bed8f22b1aff4b7ec7938e97660f",
+    "experiments/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/mechanism/source.py": "373558e4f26986efed106380ca78ed17a70a086b4f431f4906cf601203db372a",
+    "experiments/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/replay/same_input.py": "ca4be8f93ecf940e1298bf3d28c678c9e20c1fbcd8823b29531a27ab9524b174",
+    "experiments/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/replay/source_words.py": "b28a59f337a4fa75b22565cb77ac07f4835362ad45df7a8d7c8bb6da2921adf7",
+    "experiments/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/replay/static_omission.py": "2cd23c5b0bd8f57e66d9cf48c399342e3acfe5a5ccb79b98950083087660196a",
+    "experiments/SAME-INPUT-397-20261204-001/SAME-INPUT-397-20261204-001-E001_source_and_use/successor_reading.py": "1dc93be5a3b7154f037e6f1687ee2909f82728f00898b9ef4de954de56ea9525",
+    "research/SAME-INPUT-397-20261204-001/independent/check_issued.py": "6d1aca350d292eb1780f66956707ac702f414ddbc11e3b98a007bcf3871840c0",
+    "research/SAME-INPUT-397-20261204-001/independent/same_input_audit.py": "3f32dc6a6e1fabfb1de61408be1eef7c6df6ada114945b9c3795457f6108c4d8",
+    "research/SAME-INPUT-397-20261204-001/independent/successor.py": "a7f55093e9ad391706742b28d6b9c17bd98df11c737d89fda68a81a2a5f398c3",
+    "research/SAME-INPUT-397-20261204-001/preregistration.md": "1500f22ce71e0db19e0b3e05bd7d77d893bfb89d7fc18a5386f504b3c513d7cc"
+  }
+}

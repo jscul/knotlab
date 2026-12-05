@@ -451,6 +451,7 @@ evidence: results and their status come from the records each entry links.
 | [A393](#a393--direct-membership-and-full-original-input-survival-under-actual-payment) | Direct membership and full original input survival under actual payment | scaffold | Assumed |
 | [A394](#a394--trace-a-second-birth-that-excludes-the-same-two-source-words) | Trace a second birth that excludes the same two source words | scaffold | Assumed |
 | [A395](#a395--choose-the-first-repeated-exclusion-before-direct-reuse) | Choose the first repeated exclusion before direct reuse | scaffold | Assumed |
+| [A396](#a396--replay-the-earlier-missing-pair-payment-at-the-prospective-direct-use) | Replay the earlier missing-pair payment at the prospective direct use | scaffold | Assumed |
 
 ## Entries
 
@@ -8041,3 +8042,13 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Keep the full record of missing repeats, further re-exclusions, single and joint restorations, lower and introducing controls, lost payers and near misses under the fixed choices. Compare direct and indirect cases.
 - **History.**
   - 2026-12-05 · Fixed before new histories were opened. [Prospective study](../research/PAIRED-SOURCE-GROWTH-20261205-001/preregistration.md)
+
+### A396 · Replay the earlier missing-pair payment at the prospective direct use
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** On the one prospective full logical case, use the previously published missing-lower-pair payment from the first-source prefix. Test all six paid comparisons on the original subsequent laws up to the direct birth.
+- **Why.** The lower deletion lost the sole payer for an actual fresh birth while the other five comparisons reached the use.
+- **Rests on it.** A positive would be specific to this alternative private payment chosen for a known near miss. The prospective payment result remains zero.
+- **Challenge.** Stop at refusal of the previously fixed source template, at the first failing write of a branch, or at the observed direct use. Verify real and private states independently.
+- **History.**
+  - 2026-12-05 · Fixed before running the alternative on this source. [Payment sensitivity](../research/PAIRED-SOURCE-GROWTH-20261205-001/source_payment/plan.md)

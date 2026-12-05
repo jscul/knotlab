@@ -444,6 +444,7 @@ evidence: results and their status come from the records each entry links.
 | [A386](#a386--leave-two-grown-distinctions-unobserved-for-three-separate-erasures) | Leave two grown distinctions unobserved for three separate erasures | scaffold | Assumed |
 | [A387](#a387--test-later-use-by-restoring-the-exact-missing-source-words) | Test later use by restoring the exact missing source words | scaffold | Assumed |
 | [A388](#a388--select-a-payable-four-name-restriction-before-later-free-growth) | Select a payable four-name restriction before later free growth | scaffold | Assumed |
+| [A389](#a389--supply-a-lost-real-paying-pair-with-two-private-births) | Supply a lost real paying pair with two private births | scaffold | Assumed |
 
 ## Entries
 
@@ -7957,3 +7958,13 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Separate missed enrollment, missing payment, alternate restoration and lost inputs. Another weighting, source ordering or transparent funding construction can change eligibility.
 - **History.**
   - 2026-12-05 · Declared before any new donor or upper birth was generated.
+
+### A389 · Supply a lost real paying pair with two private births
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** In a retrospective comparison on one enrolled source with just one lost real pair (x,y), introduce one private name z on an available pair (x,c) and then add (x,y,z) on (x,z) in every comparison arm. Select the first source-legal orientation and companion by numeric order, and preserve the subsequent physical offers.
+- **Why.** Removing a necessary starting knot can take away a pair needed to pay for an unrelated intervening birth. Setting z opposite x makes both added knots compatible with every preexisting complete state. [Comparison plan](../research/PROSPECTIVE-LOWER-REUSE-20261205-001/payment_sensitivity_plan.md)
+- **Rests on it.** This measures the sensitivity of one previously identified physical use to the choice of private comparison, with chronological payer, whole-stage and original-state checks.
+- **Challenge.** Check for missing words in any earlier or later private prefix and for a failure of the two additions to preserve the complete real states. A prospective application requires fixing the rule before opening a new sample.
+- **History.**
+  - 2026-12-05 · Recorded after the prospective endpoints were known and before opening the separate matched control.

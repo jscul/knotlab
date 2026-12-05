@@ -1,0 +1,416 @@
+{
+  "classification": "Pre-continuation archived and synthetic tests. No new physical draws or new payment arms scored.",
+  "physical_source": {
+    "donor": {
+      "revision": "55734fa180593362cf7ee8ef0c31ce4f3a72f5ad",
+      "path": "artifacts/PAIRED-SOURCE-GROWTH-20261205-001/PAIRED-SOURCE-GROWTH-20261205-001-E001_free/donors/group-1.json",
+      "sha256": "a5ef5dd38d2ecb820db020b2a3a17bc83a2c409ec3e51c04d1a2df419dee9e97"
+    },
+    "physical_history": {
+      "revision": "55734fa180593362cf7ee8ef0c31ce4f3a72f5ad",
+      "path": "artifacts/PAIRED-SOURCE-GROWTH-20261205-001/PAIRED-SOURCE-GROWTH-20261205-001-E001_free/later/group-1.json",
+      "sha256": "20dcdf250a6aac5e32b588a1161f5862ab8044067f47c9dafe2917e3c9a05c7a"
+    },
+    "last_referenced_birth": 51,
+    "source_order": [
+      0,
+      3,
+      32,
+      15
+    ],
+    "source_forbidden": [
+      "0010",
+      "1101"
+    ],
+    "numerically_sorted_axes": [
+      0,
+      3,
+      15,
+      32
+    ],
+    "numerically_sorted_forbidden": [
+      "0001",
+      "1110"
+    ],
+    "old_source_order": [
+      0,
+      3,
+      8,
+      15
+    ],
+    "old_source_forbidden": [
+      "0000",
+      "1111"
+    ],
+    "base_knots": 32,
+    "real_name_count": 40,
+    "holder32_incidence_through_source": [
+      24,
+      25,
+      51
+    ],
+    "physical51_pre_payer_roster_indices": {
+      "(7, 19)": [
+        39
+      ],
+      "(7, 32)": [],
+      "(19, 32)": []
+    },
+    "physical51_payer": [
+      7,
+      19
+    ],
+    "stage_readings": {
+      "intact50": {
+        "stage_sha256": "dd71f6743174b2387227fc8f4a6797f34c7ddb248f6edac7d79196637fe42962",
+        "R_signed_models": {
+          "0010": "0x1300b7fb0",
+          "1101": "0x1045418c7f"
+        },
+        "R_signed_models_after_reimposing_old_Q": {
+          "0010": "0x1300b7fb0",
+          "1101": "0x1045018c7f"
+        },
+        "Q_signed_models": {}
+      },
+      "intact51": {
+        "stage_sha256": "e56856a375d7d8fa5fbc4ff708de8021e73bcc1fd040cd4cdf57670ebdb6374a",
+        "R_signed_models": {},
+        "R_signed_models_after_reimposing_old_Q": {},
+        "Q_signed_models": {}
+      },
+      "omit_M": {
+        "stage_sha256": "d3dc463b6584521ebf4d10d6865cfafb257da052ba6606655b7ec9a4814ad0a3",
+        "R_signed_models": {},
+        "R_signed_models_after_reimposing_old_Q": {},
+        "Q_signed_models": {}
+      },
+      "omit_K": {
+        "stage_sha256": "763c2218f2d7175658187f8dc0993253d79d8b1da727ce2eebfa4c9a7be7a287",
+        "R_signed_models": {},
+        "R_signed_models_after_reimposing_old_Q": {},
+        "Q_signed_models": {}
+      },
+      "omit_M_K": {
+        "stage_sha256": "b775fcd7493c73e75ec74875fd6c0fccf3bafd48e8b20ee5b19db4fe3f3ca7aa",
+        "R_signed_models": {
+          "0010": "0xab76a37604",
+          "1101": "0x54a95081fb"
+        },
+        "R_signed_models_after_reimposing_old_Q": {},
+        "Q_signed_models": {
+          "0000": "0x8b77a33604",
+          "1111": "0x14a95081fb"
+        }
+      },
+      "omit_D": {
+        "stage_sha256": "b0cea344b7f8ad4429a2344f16e6f3ec3c95162c7becbb30f8215e0a293f892b",
+        "R_signed_models": {
+          "0010": "0x177c30634",
+          "1101": "0x10b810f1cb"
+        },
+        "R_signed_models_after_reimposing_old_Q": {},
+        "Q_signed_models": {
+          "0000": "0x157c70634",
+          "1111": "0x14b818f1cb"
+        }
+      },
+      "omit_J": {
+        "stage_sha256": "665472f453aea10d29d5496a83d7835e475c0c0cc129da5ae4d4d4350ca9c59d",
+        "R_signed_models": {
+          "0010": "0xab16af7e04",
+          "1101": "0x54e95081fb"
+        },
+        "R_signed_models_after_reimposing_old_Q": {},
+        "Q_signed_models": {
+          "0000": "0x8b37a33604",
+          "1111": "0xe950c1fb"
+        }
+      }
+    },
+    "signed_originals": {
+      "0010": {
+        "before_count": 14,
+        "after_sibling_on_identical_originals": 14,
+        "intact_support_sha256": "7b2b5f79492d3a14d5bc3e4fa3128bbf69add1a2faec4e547fcc52828087041f",
+        "intact_original_8": 1,
+        "after_each_separate_ancestral_cut": {
+          "omit_M_K": {
+            "count": 20,
+            "set_sha256": "581d7eab0b168b0b3670cf9cc3c3d5e2c48882696001befdf9076ddd01139f56",
+            "original_hex": "0x6a37604",
+            "full_state": "0xab76a37604",
+            "original_8": 0,
+            "Q": "0000"
+          },
+          "omit_D": {
+            "count": 20,
+            "set_sha256": "594c7455659265f322374b07f756643ddc56ae3a1228a0f47723e35da448aca7",
+            "original_hex": "0x7c30634",
+            "full_state": "0x177c30634",
+            "original_8": 0,
+            "Q": "0000"
+          },
+          "omit_J": {
+            "count": 20,
+            "set_sha256": "581d7eab0b168b0b3670cf9cc3c3d5e2c48882696001befdf9076ddd01139f56",
+            "original_hex": "0x6af7e04",
+            "full_state": "0xab16af7e04",
+            "original_8": 0,
+            "Q": "0000"
+          }
+        }
+      },
+      "1101": {
+        "before_count": 14,
+        "after_sibling_on_identical_originals": 14,
+        "intact_support_sha256": "0d4a3fbe3aef4ebe4c78ba75f4ebd2fae2eebe1b017a4ad8c5273e16800815b8",
+        "intact_original_8": 0,
+        "after_each_separate_ancestral_cut": {
+          "omit_M_K": {
+            "count": 20,
+            "set_sha256": "c5a22785c66b6fc992f0ab1afa8f9de1d0df522a3c3bb3bc5063e21bfc19c36f",
+            "original_hex": "0x158c1fb",
+            "full_state": "0x14a958c1fb",
+            "original_8": 1,
+            "Q": "1111"
+          },
+          "omit_D": {
+            "count": 20,
+            "set_sha256": "e2b7238853a046ede7aa0121f4c1cef67be7c8a98f4768f60282659374c11cf6",
+            "original_hex": "0x10f9eb",
+            "full_state": "0x50a810f9eb",
+            "original_8": 1,
+            "Q": "1111"
+          },
+          "omit_J": {
+            "count": 20,
+            "set_sha256": "c5a22785c66b6fc992f0ab1afa8f9de1d0df522a3c3bb3bc5063e21bfc19c36f",
+            "original_hex": "0x158c1fb",
+            "full_state": "0xe958c1fb",
+            "original_8": 1,
+            "Q": "1111"
+          }
+        }
+      }
+    }
+  },
+  "wrong_same_input_test": {
+    "name_order": [
+      "i",
+      "j",
+      "o",
+      "retained_grown",
+      "new_holder",
+      "P",
+      "S"
+    ],
+    "added_NAE": [
+      "new_holder",
+      "P",
+      "S"
+    ],
+    "signed_results": {
+      "0001": {
+        "support": 2,
+        "wrong_original_and_holder_only": 2,
+        "correct_full_target_sibling": 1,
+        "surviving_original_inputs": 2,
+        "genuinely_erased": 0,
+        "original_requiring_retained_grown_change": [
+          0,
+          0,
+          0
+        ],
+        "new_holder_values_after_shift": [
+          0,
+          1
+        ],
+        "full_before": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "full_after_with_retained_grown_changed": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "1110": {
+        "support": 2,
+        "wrong_original_and_holder_only": 2,
+        "correct_full_target_sibling": 1,
+        "surviving_original_inputs": 2,
+        "genuinely_erased": 0,
+        "original_requiring_retained_grown_change": [
+          1,
+          1,
+          1
+        ],
+        "new_holder_values_after_shift": [
+          0,
+          1
+        ],
+        "full_before": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "full_after_with_retained_grown_changed": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "surviving_original_with_only_the_old_holder_sign": {
+    "name_order": [
+      "i",
+      "j",
+      "o",
+      "retained_grown",
+      "new_holder",
+      "P",
+      "S"
+    ],
+    "added_NAE": [
+      "new_holder",
+      "P",
+      "S"
+    ],
+    "signed_results": {
+      "0001": {
+        "support": 2,
+        "wrong_original_and_holder_only": 1,
+        "correct_full_target_sibling": 1,
+        "surviving_original_inputs": 2,
+        "genuinely_erased": 0,
+        "original_requiring_retained_grown_change": [
+          0,
+          0,
+          0
+        ],
+        "new_holder_values_after_shift": [
+          1
+        ],
+        "full_before": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "full_after_with_retained_grown_changed": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "1110": {
+        "support": 2,
+        "wrong_original_and_holder_only": 1,
+        "correct_full_target_sibling": 1,
+        "surviving_original_inputs": 2,
+        "genuinely_erased": 0,
+        "original_requiring_retained_grown_change": [
+          1,
+          1,
+          1
+        ],
+        "new_holder_values_after_shift": [
+          0
+        ],
+        "full_before": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "full_after_with_retained_grown_changed": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "abstract_paid_null": {
+    "abstract_name_order": [
+      "a",
+      "b",
+      "actual_operand_7",
+      "actual_operand_19",
+      "real_32",
+      "private_p",
+      "private_q"
+    ],
+    "source_payers_supplied": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "u",
+        "v"
+      ]
+    ],
+    "generic_gates": {
+      "first_sponsor": {
+        "full_states": 96,
+        "real_projection": 32,
+        "triples_tested": 35
+      },
+      "both_sponsors": {
+        "full_states": 80,
+        "real_projection": 32,
+        "triples_tested": 35
+      },
+      "physical_after_sponsors": {
+        "full_states": 60,
+        "real_projection": 24,
+        "triples_tested": 35
+      },
+      "neutral_after_sponsors": {
+        "full_states": 64,
+        "real_projection": 32,
+        "triples_tested": 35
+      }
+    },
+    "second_sponsor_and_neutral_share": [
+      "p",
+      "q"
+    ],
+    "formula": "p=1-a and q=1-h extend every real state before and after neutralization."
+  }
+}

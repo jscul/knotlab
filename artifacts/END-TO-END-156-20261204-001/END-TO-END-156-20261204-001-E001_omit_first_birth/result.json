@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "ticket": "END-TO-END-156-20261204-001",
+  "experiment_id": "END-TO-END-156-20261204-001-E001",
+  "evidence_class": "Preregistered single omission at a fixed endpoint of one saved growth history. Independent literal replay, complete satisfying states and verified exclusions on the two complementary originals.",
+  "design_commit": "2c9566a453f5d4a811ff83d8a69182d1b6a21b83",
+  "primary_evidence_commit": "3049584f228c064010bb0e6d4b8df30453d80d5b",
+  "dependencies": [
+    "CARRY-157-20261204-001",
+    "FIRST-USE-157-20261204-001",
+    "SAME-INPUT-397-20261204-001",
+    "FOLLOW-HOLDER-30-20261204-001",
+    "LOWER-AND-REPEAT-20261204-001",
+    "PAIR-GROW-20261203-001"
+  ],
+  "source": {
+    "history_commit": "17e9be5d001fd974c0f25c1cc2fbe09a75c11e4d",
+    "selection_commit": "6026234f43b1290701cfedabf5855bef6f6b1bc6",
+    "original_count": 27,
+    "starting_knots": 33,
+    "complete_accepted_prefixes_checked": 446,
+    "originals_are_complements": true
+  },
+  "comparison": {
+    "end_birth": 446,
+    "omitted_births": [
+      198
+    ],
+    "omitted_triple": [
+      11,
+      55,
+      58
+    ],
+    "intact_knots": 479,
+    "knots_without_198": 478,
+    "retained_later_births": {
+      "397": [
+        21,
+        30,
+        157
+      ],
+      "442": [
+        21,
+        157,
+        172
+      ],
+      "446": [
+        75,
+        156,
+        157
+      ]
+    }
+  },
+  "named_distinctions_in_order": [
+    30,
+    157,
+    75,
+    156,
+    172
+  ],
+  "signed_outcomes": {
+    "0x003e73f": {
+      "156_intact": [
+        0
+      ],
+      "156_without_198": [
+        0,
+        1
+      ],
+      "restored": 1,
+      "intact_words": [
+        "01100",
+        "01101"
+      ],
+      "words_without_198": [
+        "01100",
+        "01101",
+        "10101",
+        "10111",
+        "11100",
+        "11101"
+      ],
+      "returning_words": [
+        "10111"
+      ],
+      "minimum_changes": 4,
+      "individually_required_changes": [
+        30,
+        55,
+        156,
+        157
+      ],
+      "172_kept_in_attaining_pair": 1
+    },
+    "0x7fc18c0": {
+      "156_intact": [
+        1
+      ],
+      "156_without_198": [
+        0,
+        1
+      ],
+      "restored": 0,
+      "intact_words": [
+        "10010",
+        "10011"
+      ],
+      "words_without_198": [
+        "00010",
+        "00011",
+        "01000",
+        "01010",
+        "10010",
+        "10011"
+      ],
+      "returning_words": [
+        "01000"
+      ],
+      "minimum_changes": 4,
+      "individually_required_changes": [
+        30,
+        55,
+        156,
+        157
+      ],
+      "172_kept_in_attaining_pair": 0
+    }
+  },
+  "certified_cells": {
+    "total": 128,
+    "feasible": 16,
+    "excluded": 112
+  },
+  "stop": "Both preselected complete originals and the single omission exhausted. No new growth or starting-knot deletion.",
+  "files_sha256": {
+    "artifacts/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/mechanism/explanation.json": "ba227ef59a5b0d25e871d246a0dd0ae3aa7ccc91a1afdb74329c08dc85fd515b",
+    "artifacts/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/reading_rules.json": "d1637383d6360d851107c1907f8e8086acd02319acb1713d7e86f249de30a0eb",
+    "artifacts/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/replay/intact_446.json": "a47e3ce5fafd4e7dddb87a32c32989cdc9deaec214791efec517220696ecef6a",
+    "artifacts/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/replay/negative_proofs.json.gz": "674683dddfab83641cbb03ad2cbd5137dca51f389a7f5364b973282a41827e56",
+    "artifacts/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/replay/omitted_198.json": "ad2d284003cb3dbb98aa9396999c25b42c0ceeb7b0ffff17fb24598dd43ab164",
+    "artifacts/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/replay/pilot.json": "3b051505ed58cf10d0af96a2e7149bf636857c748dcbc8167f16c7eb13a34799",
+    "artifacts/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/replay/primary.json": "c90bd51117abe4e68c208318b64bae11bc030610a55d920ab453f9e9efecc2a5",
+    "artifacts/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/replay/proof_receipt.json": "75153411173fb370a5b8a3f2255655570a9bc8fa9cbceef212f8b48e04b05bb0",
+    "experiments/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/contract.json": "def5d3ba12bf3f3010be2bf937ac267ded44e5fd73ba5a31b77a0529f831697e",
+    "experiments/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/mechanism/explain.py": "4ec74606fda74c7f20a2a98683d40e0c88b91e78c705cf3a95c006edccff83b7",
+    "experiments/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/reading_rules.py": "4608f612b2af56c9c6e17140cd48a928a94e70b5c32617be675da89dad020b7b",
+    "experiments/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/replay/endpoint.py": "16070d26a52e59ec0ddad80f376fc602f94bed63002118174b8fca5fbf9f1137",
+    "experiments/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/replay/negative_proofs.py": "d7e002b191d61ec726f58e16d4c455f77aac8e574cbc809287a19c688516cece",
+    "experiments/END-TO-END-156-20261204-001/END-TO-END-156-20261204-001-E001_omit_first_birth/replay/table_proofs.py": "03592619b9c6d03b27586681515cc640429ecd0b471f6b4a924d2583f03a3358",
+    "research/END-TO-END-156-20261204-001/independent/check_issued.py": "540527eb775b43fb72ee5a34ffc1e1758ae89de07947d90430cc68932468dac0",
+    "research/END-TO-END-156-20261204-001/independent/end_to_end.py": "36a51cf6b3fb40ec24940dd38fac3eec70ada804debf3cc045686b1adc8a4a14",
+    "research/END-TO-END-156-20261204-001/independent/end_to_end_receipt.json": "9f6f30dff615e2e0b07d364295d5c478b011bf58cef462ef8a63d264395ec957",
+    "research/END-TO-END-156-20261204-001/independent/issued_receipt.json": "7e5c6fa60f11ffc24972121ccda63d1db98c5c5a956eed5d13881a09e3498b44",
+    "research/END-TO-END-156-20261204-001/preregistration.md": "b201e8a0347ef9191746b40495e98d4248cafd7bed3d46143c080091fd668695"
+  }
+}

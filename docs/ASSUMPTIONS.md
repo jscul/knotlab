@@ -430,6 +430,7 @@ evidence: results and their status come from the records each entry links.
 | [A372](#a372--vary-the-original-values-held-fixed-when-testing-a-conditional-determination) | Vary the original values held fixed when testing a conditional determination | scaffold | Assumed |
 | [A373](#a373--select-a-jointly-changing-holder-and-two-original-words-before-a-separate-continuation) | Select a jointly changing holder and two original words before a separate continuation | scaffold | Assumed |
 | [A374](#a374--one-free-continuation-from-the-conditional-determination-of-30) | One free continuation from the conditional determination of 30 | scaffold | Assumed |
+| [A375](#a375--read-birth-348-on-original-pins-chosen-at-the-earlier-determination-of-30) | Read birth 348 on original pins chosen at the earlier determination of 30 | scaffold | Assumed |
 
 ## Entries
 
@@ -7775,3 +7776,12 @@ evidence: results and their status come from the records each entry links.
   - 2026-12-04 · The same stream reached the cap with 80 open original inputs. Five knots used 30 while it remained open, so the strict later-use controls were untested. The two-companion explanation was checked after the stop. [Result](../research/FOLLOW-HOLDER-30-20261204-001/decision.md)
   - 2026-12-04 · Recorded at the selection of the prospective first use.
 
+### A375 · Read birth 348 on original pins chosen at the earlier determination of 30
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** Fix birth 348 and the two original words selected before 198. Free one common subset of the 27 original pins, retaining the oppositely signed bins from 198. Consider all inclusion-minimal admissible choices and take the first eligible one in fixed order. Compare a single eligible use with actual lower-law deletions and a previously held private pair on the same bins.
+- **Why.** The later birth is selected by the already recorded history. Source-only pins keep its outcome from deciding which original reading to credit. [Frozen design](../research/USE-CONDITIONAL-30-20261204-001/preregistration.md)
+- **Rests on it.** The conditional use, matched comparison and attribution to birth 198 in this one history.
+- **Challenge.** Require the binding to remove a state on an exact original word where 198 fixed the holder, test another preselected use, or vary the private realization while preserving the observed states.
+- **History.**
+  - 2026-12-04 · Selected one use and two original words. The pin choices and their ranking were sealed before scoring the upper binding.

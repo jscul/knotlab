@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 778 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**408 current results** and 5 superseded ones, from 779 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 778 epics with their closures
+- [Epics](#epics): all 779 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2127,6 +2127,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-03 | A tower among neighbour knots, and two towers that touch (`TOWER-AMONG-20261203-001`) | — | [folder](research/TOWER-AMONG-20261203-001/) |
 | 2026-12-03 | Towers joined by knots on their held tops (`TOWERS-JOINED-20261203-001`) | — | [folder](research/TOWERS-JOINED-20261203-001/) |
 | 2026-12-03 | Ways along and ways across: the number of directions as a count of ways (`WAYS-ACROSS-20261203-001`) | — | [folder](research/WAYS-ACROSS-20261203-001/) |
+| 2026-12-04 | Can any remaining eligible reading at birth 446 need one starting knot? (`ALL-READINGS-446-20261204-001`) | — | [folder](research/ALL-READINGS-446-20261204-001/) |
 | 2026-12-04 | Can a later free use of 157 fix another grown distinction on the same original inputs? (`CARRY-157-20261204-001`) | — | [folder](research/CARRY-157-20261204-001/) |
 | 2026-12-04 | Does the value of 156 at birth 446 still depend on birth 198? (`END-TO-END-156-20261204-001`) | — | [folder](research/END-TO-END-156-20261204-001/) |
 | 2026-12-04 | Can distinction 157 pass its newly fixed value on at its first later free use? (`FIRST-USE-157-20261204-001`) | — | [folder](research/FIRST-USE-157-20261204-001/) |

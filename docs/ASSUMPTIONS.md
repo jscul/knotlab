@@ -437,6 +437,7 @@ evidence: results and their status come from the records each entry links.
 | [A379](#a379--search-the-paid-next-births-from-a-single-saved-stage) | Search the paid next births from a single saved stage | scaffold | Assumed |
 | [A380](#a380--test-the-whole-quartet-with-the-same-three-names-shared) | Test the whole quartet with the same three names shared | scaffold | Assumed |
 | [A381](#a381--compare-a-different-holder-and-one-extra-shared-source-name) | Compare a different holder and one extra shared source name | scaffold | Assumed |
+| [A382](#a382--recognize-reuse-by-a-controlled-four-name-loss-at-the-next-free-offer) | Recognize reuse by a controlled four-name loss at the next free offer | scaffold | Assumed |
 
 ## Entries
 
@@ -7872,3 +7873,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Registered both menus and their separate stops before either comparison was scored.
   - 2026-12-05 · Swapping the holder reproduced both four-name switches and excluded an intact state. No single additional shared name worked with the grown holder. Sharing 25 recovered only the intact comparison and lost lower-omission states even before the final join. [The two quartet controls](../research/REPAIR-QUARTET-24-20261205-001/decision.md)
+
+### A382 · Recognize reuse by a controlled four-name loss at the next free offer
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** After the fixed 24-birth history, count a later use on one of 12 specified four-name readings when both actual omissions restore the same lost word only on a previously forbidden quartet word. Require the corresponding paid chronological switches and preservation of every intact state on the three retained values.
+- **Why.** A matching quartet alone can lose an intact complete state. Two separate omission comparisons and the independent reference test whether the earlier restriction accounts for the release. [Registration](../research/REUSE-QUARTET-25-20261205-001/preregistration.md)
+- **Rests on it.** This tests the existing 31 names and three other grown holders, the specified starting-knot deletion, a private copy and the lexicographic offer order. Growth supplies an eligible birth. The observer supplies the watched readings and the control.
+- **Challenge.** Test a different free history or observation and an independently funded reference. Directly reimpose only the actual earlier quartet on each cut to check the paid result.
+- **History.**
+  - 2026-12-05 · Registered the observation, both distinct controls and the stop before scoring.

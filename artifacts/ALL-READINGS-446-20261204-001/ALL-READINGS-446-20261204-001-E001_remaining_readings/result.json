@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "ticket": "ALL-READINGS-446-20261204-001",
+  "experiment_id": "ALL-READINGS-446-20261204-001-E001",
+  "evidence_class": "Finite, frozen ordered search in one independently grown history with a selection-blind matched fresh-pair comparison and an independent literal replay.",
+  "design_commit": "f86cd75e348159379de9eb95f2365d5c9baa456f",
+  "prior_rank_list_commit": "22e55d0150f347ca06f7a7d7a5a1461477e73ae0",
+  "actual_stop_commit": "35e75447b13ed485d5cc97757984accf8a0456bd",
+  "private_selection_commit": "78ea9560957efb4200425ba4196df68d52a47fa1",
+  "primary_evidence_commit": "375dd9248b02275347364621ba2646ea0e8f7ea6",
+  "dependencies": [
+    "LOWER-446-20261204-001",
+    "FOLLOW-HOLDER-30-20261204-001",
+    "SAME-INPUT-397-20261204-001",
+    "CARRY-157-20261204-001",
+    "END-TO-END-156-20261204-001",
+    "USE-CONDITIONAL-30-20261204-001",
+    "LOWER-AND-REPEAT-20261204-001",
+    "PAIR-GROW-20261203-001"
+  ],
+  "population": {
+    "eligible_minimal_readings": 301,
+    "rank_one_closed_in_prior_study": true,
+    "remaining_before_search": 300,
+    "ordered_list_sha256": "807003bbcebe0074f0fde74e361d75b50669ffa10b70a44b8ff93cc282ec51c7",
+    "visited_ranks": [
+      2,
+      3
+    ],
+    "remaining_after_stop": 298,
+    "starting_knots_per_panel": 33
+  },
+  "observable": {
+    "word_order": [
+      "intact reference 157 through birth 397",
+      "actual 75",
+      "actual 156"
+    ],
+    "retained_original_pins": [
+      0,
+      9,
+      10,
+      11
+    ],
+    "anchor_originals_hex": [
+      "0x3e73f",
+      "0x7fc18c0"
+    ],
+    "reference_signs": [
+      1,
+      0
+    ],
+    "intact_originals_per_bin": [
+      4,
+      4
+    ],
+    "before_446": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110",
+      "111"
+    ],
+    "after_446": [
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110"
+    ]
+  },
+  "outcome": {
+    "rank_two_single_releases": 0,
+    "first_matched_rank": 3,
+    "actual_single_releases": 3,
+    "actual_releasing_indices": [
+      1,
+      4,
+      7
+    ],
+    "actual_releasing_knots": [
+      [
+        0,
+        9,
+        23
+      ],
+      [
+        1,
+        9,
+        19
+      ],
+      [
+        1,
+        11,
+        20
+      ]
+    ],
+    "restored_words_per_positive_cut": [
+      "000",
+      "111"
+    ],
+    "new_originals_per_positive_cut_and_sign": 1,
+    "fully_pinned_anchor_releases": 0,
+    "source_397_releasing_indices": [
+      1,
+      4,
+      7
+    ],
+    "minimal_lower_subset_size_bounds": {
+      "source_397": [
+        3,
+        4
+      ],
+      "use_446": [
+        3,
+        4
+      ]
+    },
+    "small_sufficient_subset_start_indices": [
+      1,
+      2,
+      4,
+      7
+    ]
+  },
+  "control": {
+    "private_holder": 227,
+    "constructed_source_knots": 30,
+    "source_knots_meeting_both_offer_conditions_in_order": 6,
+    "private_sponsor": [
+      75,
+      104,
+      227
+    ],
+    "private_join": [
+      75,
+      156,
+      227
+    ],
+    "written_prefixes_passing": 477,
+    "same_cut_actual_states_checked": 6,
+    "raw_names_fixed_per_state": 201,
+    "same_states_extend_before": 6,
+    "same_states_extend_after_with_private_holder_free": 0,
+    "individual_lower_deletions": 33,
+    "private_releasing_indices": [],
+    "signed_actual_sponsor_checks": 66,
+    "sponsor_pair_first_held_at_birth": 208
+  },
+  "scientific_stop": "First verified match at original rank 3. The remaining 298 eligible readings received no deletion score. No other omission combinations were searched.",
+  "files_sha256": {
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/actual/pilot.json": "38f4d2945a68d065d1204460a3d8ee82344db66e2bd7337ff5776deb9539a852",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/actual/rank-0003/deletion_states.json.gz": "f1fb3672657572499de5cb79e1b8ac22eda33b62a92e0992c8c36c136f6df1a3",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/actual/rank-0003/deletions.json": "e15802ff3db7bfc2c45f31d34499d25f83bb4e4cb3fb6b6a1f9b5b785e8b4810",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/actual/rank-0003/literal_baseline.json.gz": "bdc1d9f8b5338f258face0bea4725fabd9d8e550677086af091a1401e7cbaf9e",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/actual/rank-0003/selection.json": "da3892fbe1d6af4c1c256dd10e27e7e4ab6859bbd9eb687960cf77420c45694e",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/actual/scan-after-0001.json.gz": "6f58147d3214df1f673b8d4894eec0320924e0eb28a6a768ed816a7691eeb2df",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/rank-003/arms/001.json": "bd01551ad296a741d086c405d5ee733c1d43d9621d9a6e4604f6bbc30d5d44aa",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/rank-003/cores/core-397-ascending.json": "c0eac377b6c34df641d19f35d0749243ba86bf5775d8267c88e3024fd8e3cb39",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/rank-003/cores/core-397-descending.json": "e7d19bd20e61721257da75286a1dd594c8a31923404df17b17bf9f2504758dec",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/rank-003/cores/core-397-full.json": "48f6c9a8dec8afda45270e7ff45e98d89019cbf26c3059ac9eb5dafddce47c8b",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/rank-003/cores/roster-397.json": "ecc92027a87e8b1a7bc4e54a291ecbc078fc4f9e712a37522a90b3b9e975f7d5",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/rank-003/deletions.json": "4fc733136c8375e3c6da0137e699e9486463876b50e06ecf452c581c8265dc8c",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/rank-003/selection.json": "76a0856ccfea07427be3b8b63dea5f5769e30b271d066f2ce1fc588748261039",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/returning_originals.json": "392f36b6110bf9cd69f4c4622cde5d828c5b3c806d436083a86adba9c45ac0db",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/source_and_use.json": "289fe4fc71e0ad940fae0fca4d351fc213de043be03b5db5337879beb1aa8a7f",
+    "experiments/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/actual/full_panel.py": "8cfdf0cc345b1b9e4b1d4209f04278d57e68c1b667c4328b3d816891fb68672a",
+    "experiments/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/actual/panel_scan.py": "d507feb1c609ae56ef6c6232a0c6ef1c2c5c803e83dca46ca2f1c86fb9e006dc",
+    "experiments/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/contract.json": "459b2b21d5013ea5770c335940dbe1b77d710fd5555a52c1adc81940ab6da37f",
+    "experiments/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/compare.py": "d93d4c91b636133f463251fac076709420c52fd30700c368c33cadf4f9b8f943",
+    "experiments/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/source.py": "54dc7692a11b96e4c6c459e2769ab412e8b644e5470e7b3b97078d0e65c09e25",
+    "experiments/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/returning_originals.py": "44c587e7e27489133964673bbdeb9faec927f981653bbe871535d4f3bbf7995d",
+    "experiments/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/source_and_use.py": "0452903579bd585f74d9ee4b271c02128041dcbd8909775c4418bef111875d12",
+    "research/ALL-READINGS-446-20261204-001/independent/first_physical_scan_receipt.json": "0216eebf87d14e49f28f74b21f8cbb3b73c5812e0da68d6a9fd12e78ac96f820",
+    "research/ALL-READINGS-446-20261204-001/independent/issued_actual.py": "77f57d30440757db5beb9417677214f14686f53eb40b35b24c6f6a151400a31c",
+    "research/ALL-READINGS-446-20261204-001/independent/issued_actual_receipt.json": "e74011d9f34ded135b126fc07e1aabbf03a7ca430c546c09e4732ab8bbfcbcb7",
+    "research/ALL-READINGS-446-20261204-001/independent/issued_match.py": "bf8016b6a4f6b2150925aac3da0ae4e5e43b106a7fbfac0b92e6a38623490586",
+    "research/ALL-READINGS-446-20261204-001/independent/issued_match_receipt.json": "f313f6664901dee8455794f62132dde51e86223f4c4856c54438bcdbff7b2592",
+    "research/ALL-READINGS-446-20261204-001/independent/literal_scan.py": "619f37c23e1310235949d2bba2ba4f53696ac971215bafbc56886d376d8a3ad9",
+    "research/ALL-READINGS-446-20261204-001/preregistration.md": "4bb6df8f465d194dbaa80ea420de8c4c099864c77aba77b0dc2d204c946d7ad3"
+  }
+}

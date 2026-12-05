@@ -72,3 +72,37 @@ The first direction would separate needing the lower knot's restriction from nee
 **Scaffolds:** The lower-layer filter, choice of reading and private payment comparisons were supplied. The physical births and their actual payers were drawn freely.
 
 **Basket:** B374 completed. B375 records the first-request payment test. B376 records the candidate for another level of reuse.
+
+## Final report as sent
+
+2026-12-05 13:54 PST
+
+**We could choose both source births before seeing the later use.** Four of eight fresh histories grew a second source for the same exclusion. In each of those four, a later free knot directly settled a holder. Removing either source alone kept the two lost words impossible. Removing both restored them, and reinstating just the earlier exclusion removed them again. [Study and independent replay](https://github.com/jscul/knotlab/blob/main/research/PAIRED-SOURCE-GROWTH-20261205-001/decision.md)
+
+| Scope | Verdict | Evidence |
+| --- | --- | --- |
+| Direct use of two preselected sources | Verified in the deletion test | Four uses on four independently grown layers |
+| Payment for the source comparisons | Verified in two histories | All four source comparisons reached the direct use |
+| Full registered test, including the lower knot | **0 of 8 histories** | The closest case passed five of six paid comparisons |
+| G18 · Comparing growth laws | Finite capability gained | A second source grew using a pair supplied by the first |
+
+On the second layer, **birth 30 drew a pair that only birth 22 had supplied**. With 22 neutralized, the comparison could still make birth 30 using a different legal pair. At birth 51, fixing three original distinctions to `000` forced holder 32 to 0 on all 14 original inputs where it had previously been free. Reversing the three values forced it to 1 on another 14. [Birth history and allowed values](https://github.com/jscul/knotlab/blob/main/research/PAIRED-SOURCE-GROWTH-20261205-001/birth51.json)
+
+The missing comparison has an exact explanation. At birth 41, growth introduced distinction 36 on `(9,22)`. Only the deleted lower knot held that pair. The older payment rule also stopped: removing the lower knot had erased **two** pairs, although growth requested only one of them through birth 51. Across the four later windows, just 10 of 384 births still had all six comparisons available and both original words recoverable under every required deletion. [Payment replay](https://github.com/jscul/knotlab/blob/main/research/PAIRED-SOURCE-GROWTH-20261205-001/payment_audit/revised_source_only.md) · [Opportunity counts](https://github.com/jscul/knotlab/blob/main/research/PAIRED-SOURCE-GROWTH-20261205-001/availability/finding.md)
+
+**Next step:** Continue with #1. It tests the one missing comparison on the saved history.
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Pay the missing pair growth actually requests | 3/3 · Resolves lower dependence at 51 | 3/3 · Exact failed payment | Prepare one comparison per missing pair at 22, select by the first actual request → first refusal or birth 51 | Recommended |
+| 2 | See whether the reading made at 51 is itself reused | 3/3 · Another level of reuse | 2/3 · One candidate reading | Fix the reading before fresh continuations → one verified use or eight continuations | Deferred |
+
+**Corrections:** None.
+
+**Goals:** G18 gains prospective evidence for direct reuse of a repeated exclusion. Dependence through further layers remains open.
+
+**Assumptions:** Eight histories under the registered 9/10 existing-distinction weighting. The older payment rule was tried separately after birth 51 was known.
+
+**Scaffolds:** We supplied the reading and payment controls. Growth chose the physical births and their payers.
+
+**Basket:** B374 closed. B375 records the payment test and B376 the further-use test.

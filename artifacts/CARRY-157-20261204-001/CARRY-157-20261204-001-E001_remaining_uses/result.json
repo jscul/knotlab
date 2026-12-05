@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "ticket": "CARRY-157-20261204-001",
+  "experiment_id": "CARRY-157-20261204-001-E001",
+  "evidence_class": "One chronological, preregistered positive stop on a previously saved freely grown history with independent literal reconstruction. Comparisons of all feasible original inputs and the earlier partner laws explain this same stop.",
+  "design_commit": "42b3ff5511b2fa20dd2495f22739456426b0f9c3",
+  "primary_evidence_commit": "6026234f43b1290701cfedabf5855bef6f6b1bc6",
+  "previous_family": "FIRST-USE-157-20261204-001",
+  "source_family": "SAME-INPUT-397-20261204-001",
+  "source": {
+    "selected_count": 12,
+    "signed_cohort_sha256": "5af3bfcea5ade4fb201ebb7aad46564d79b4851afc6b78ba329747d917457423",
+    "originals_width": 27,
+    "source_birth": 397,
+    "reused_holder": 157,
+    "first_previously_checked_use": 442
+  },
+  "stop": {
+    "last_birth": 446,
+    "last_raw_draw": 1621,
+    "incidences_after_442": [
+      446
+    ],
+    "accepted_after_442": 4,
+    "raw_window_dispositions": {
+      "rejected": 10,
+      "accepted": 4,
+      "repeat": 1
+    },
+    "actual_offer": [
+      1621,
+      446,
+      [
+        75,
+        157
+      ],
+      156,
+      [
+        75,
+        156,
+        157
+      ],
+      "accepted",
+      "word_scan"
+    ],
+    "prior_sponsor": [
+      {
+        "birth": 351,
+        "knot": [
+          75,
+          104,
+          157
+        ]
+      }
+    ],
+    "operand_origins": {
+      "157": {
+        "kind": "previously_grown",
+        "first_birth": 351
+      },
+      "75": {
+        "kind": "previously_grown",
+        "first_birth": 145
+      },
+      "156": {
+        "kind": "previously_grown",
+        "first_birth": 349
+      }
+    },
+    "all_accepted_prefixes": 446,
+    "all_refusals": {
+      "rejections_checked": 1102,
+      "previous_word_SAT_checks": 1102,
+      "after_offer_word_UNSAT_checks": 1102
+    },
+    "status": "first verified marginal return. No later use examined."
+  },
+  "primary": {
+    "counts_on_twelve": {
+      "unchanged": 8,
+      "joint_only": 2,
+      "grown_fix": 2
+    },
+    "all_survived": true,
+    "intervention": "Withhold only 397 and keep 198, 442, every other pre-use law and the actual use 446. Intact 397 shares only original names with the changed current copy.",
+    "newly_fixed_existing_partner_cases": [
+      {
+        "birth": 446,
+        "original_hex": "0x003e73f",
+        "sign_157": 1,
+        "partner": 156,
+        "lost_value": 1,
+        "lost_partner_value_returned": true,
+        "other_partner": 75,
+        "other_partner_values_when_lost_value_returns": [
+          1
+        ],
+        "other_partner_in_return_witness": 1,
+        "physical_holder_signs_on_return": [
+          0
+        ],
+        "full_equal_tuple_returned": true
+      },
+      {
+        "birth": 446,
+        "original_hex": "0x7fc18c0",
+        "sign_157": 0,
+        "partner": 156,
+        "lost_value": 0,
+        "lost_partner_value_returned": true,
+        "other_partner": 75,
+        "other_partner_values_when_lost_value_returns": [
+          0
+        ],
+        "other_partner_in_return_witness": 0,
+        "physical_holder_signs_on_return": [
+          1
+        ],
+        "full_equal_tuple_returned": true
+      }
+    ],
+    "joint_only_originals": [
+      "0x003a73f",
+      "0x7fc58c0"
+    ],
+    "unrestricted_loss_of_partner_sign_restored": 2,
+    "same_signed_tuple_restored_on_winners": 2,
+    "same_signed_tuple_restored_on_all_exposed": 4,
+    "marginal_only_returns": 0,
+    "route": "For each winning original a complete pre-use state with physical (157,75,156)=(t,t,t) can be changed only at 157 into an allowed current state under omission (1-t,t,t)."
+  },
+  "context": {
+    "all_feasible_originals": {
+      "after": 566,
+      "before": 566,
+      "survived_with_loss": 338,
+      "unchanged": 228
+    },
+    "all_original_and_triple_rows": {
+      "after": 1276,
+      "before": 1628
+    },
+    "all_origin_changes_in_number_of_signs": {
+      "75": [
+        [
+          1,
+          1,
+          372
+        ],
+        [
+          2,
+          2,
+          194
+        ]
+      ],
+      "156": [
+        [
+          1,
+          1,
+          400
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          164
+        ]
+      ],
+      "157": [
+        [
+          1,
+          1,
+          130
+        ],
+        [
+          2,
+          1,
+          86
+        ],
+        [
+          2,
+          2,
+          350
+        ]
+      ]
+    }
+  },
+  "comparison_of_neighbors": {
+    "individual_and_joint": [
+      "0x003e73f",
+      "0x7fc18c0"
+    ],
+    "joint_only": [
+      "0x003a73f",
+      "0x7fc58c0"
+    ],
+    "initial_difference_each_same_sign_pair": [
+      14
+    ]
+  },
+  "adjacent_dependencies": "Both tested on the same complementary pair. Direct 198-to-446 endpoint necessity was not tested.",
+  "scaffolds": [
+    "A376",
+    "Twelve fixed complete original inputs, a single archived free stream on one 33-knot independently grown layer",
+    "Registered chronological stop at the first existing partner whose lost value returns",
+    "One static omission and an intact source copy shared only on original names"
+  ],
+  "tests": {
+    "canonical_mixed_relation_passed": true,
+    "independent_receipts": [
+      "research/CARRY-157-20261204-001/independent/carry_receipt.json",
+      "research/CARRY-157-20261204-001/independent/context_receipt.json",
+      "research/CARRY-157-20261204-001/independent/issued_receipt.json"
+    ],
+    "independent_global_156_winners": [
+      [
+        "0x3e73f",
+        0
+      ],
+      [
+        "0x7fc18c0",
+        1
+      ]
+    ]
+  },
+  "file_sha256": {
+    "artifacts/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/context.json": "b257973eec27a8e0dfecbff8856298565efd75be7ff12413b286813a74e2d122",
+    "artifacts/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/mechanism/explanation.json": "b63b7f3072ff0a2a79a7d25f08a9cd14c60a03e1cbc4516f20204cf6548fca65",
+    "artifacts/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/certification_timing.json": "13d794385d47d7f9c33c0775ef74fc60043f4dcbf8b43fdf3e18d91628ce7cef",
+    "artifacts/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/interventions.json.gz": "451d85f78be8349813e43d5f534cb66d6a96f9ff7bbad92ca032837b6212bac2",
+    "artifacts/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/pilot.json": "3dd2ef2a43fae776510cfd6565ab057a74d7be7809ce1d954bede2482d1593f4",
+    "artifacts/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/primary.json": "bb1677e51e5432fad510d57c95806804555677e04c63d1e9360eab7f8ef1c09b",
+    "artifacts/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/scan.json": "dd892519e1516f0198cf747b7776d27d912fdeebc5500c32574b71a28e5fee7b",
+    "artifacts/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/scanned_raw.json.gz": "4282634244a82248304fc580f8e42abf2616e45e144e84200994dbfbe1071837",
+    "artifacts/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/source_controls.json.gz": "48db0dc6985588a03d20b208a939e98d0a9876bca33fcee82ca8772dc1f78969",
+    "artifacts/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/source_survival.json.gz": "45fcf816ff40275f694e056758927f66519f6d8be927341f0cad239e1e964352",
+    "artifacts/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/use_states.json.gz": "0acae7039b99474df0e738a42bde975289546825be272aa63a1355d8269ecae1",
+    "artifacts/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/validated_chronology.json": "ce7f19a91b694d01f79c1575a1400879ac97c8a32e394495c0133e9f28ec3b45",
+    "research/CARRY-157-20261204-001/independent/carry_receipt.json": "544c305346c081223c833b1382365aca2fe05ba5e313ee69e76085036fe24c99",
+    "research/CARRY-157-20261204-001/independent/context_receipt.json": "c460ffb1e532c0dddc4183e814290ece72cfb9d61d74fd8c5905e5f2418754b1",
+    "research/CARRY-157-20261204-001/independent/issued_receipt.json": "1df121d4a2a2c4c6698a2f6faf88aa44bfcd0dfa65961194eb482ddcd4093bbe"
+  },
+  "source_sha256": {
+    "experiments/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/context.py": "e701ed083a9f27468203d61c9a29261503c2b09db7c008697998057f5338f232",
+    "experiments/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/contract.json": "24343eba67bff635a2e2a4a5b1c24893db73b912b5c2c2ae51a65ff55dc33dd2",
+    "experiments/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/mechanism/explain.py": "3e6a02f4e305ddee200033fc9ff3aa809aa283e66f3192a8d052636dc65cfae7",
+    "experiments/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/carry_source.py": "0fe945b77f1e7ce23c8ff2669e61fd3a7d1b984ea6fdda6b01097dc7c7fe43dc",
+    "experiments/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/certify.py": "766abf3785a2079193f16f1ce3e89b815e54dba1c6d0948bd58a97c6f7755de8",
+    "experiments/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/compare_omission.py": "0404a4a3213f9075910ea671c701e81e495f95283db6b4ec969528f98c8e06ae",
+    "experiments/CARRY-157-20261204-001/CARRY-157-20261204-001-E001_remaining_uses/replay/scan.py": "b09d5954a0d1f7101e6c50bb7da63bb224fbbffd51bece3908801cb77bef6d88",
+    "research/CARRY-157-20261204-001/independent/carry_referee.py": "eaaf40627fe958bad786e7cf135962509714214ca832c14a1cc7ac9b14d942a2",
+    "research/CARRY-157-20261204-001/independent/issued_check.py": "8555962df1adc311d65f1311b3d2ede73bcd724b9542f51be2054a753ba85c8c",
+    "research/CARRY-157-20261204-001/independent/whole_context.py": "08c57bf9e9a188fdb43f0836ca0a0c86bd2310f1753f9a4a31020b710a4cf6ce",
+    "research/CARRY-157-20261204-001/preregistration.md": "54f78dfa36c6c79930b79f0a1152f9fb3f124dec707b60d0757ab87023057bcd"
+  }
+}

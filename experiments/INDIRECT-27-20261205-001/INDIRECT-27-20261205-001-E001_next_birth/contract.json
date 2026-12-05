@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "ticket": "INDIRECT-27-20261205-001",
+  "experiment_id": "INDIRECT-27-20261205-001-E001",
+  "branch": "code_analysis",
+  "evidence_stage": "exploratory",
+  "status": "Frozen",
+  "preregistration": "research/INDIRECT-27-20261205-001/preregistration.md",
+  "input_revision": "12fa72fe00a3e1232f3a086011cb03423f24f181",
+  "input_sha256": {
+    "research/INDIRECT-27-20261205-001/preregistration.md": "c5bcf02d5e3f0f6a670f1f65829f27d0ba14d5473f831353b4c809e7e1a16c55",
+    "research/SURVIVING-INPUT-25-20261205-001/explanation/pre_use.py": "8615142657665e7e4c0c3cc8ffe56f47db001d975ff212d17f90004bf0ff62a9",
+    "research/SURVIVING-INPUT-25-20261205-001/explanation/partner_reading.json": "3ba3a7d75a0e087a9c7b18987c404b9d8b9c9a82c2be6502d3aa921b65b5921f",
+    "research/SURVIVING-INPUT-25-20261205-001/decision.md": "eba3eea8859e3e23b7c1bc043764495f65e1c716d7748625df0648201d0a236e",
+    "artifacts/SURVIVING-INPUT-25-20261205-001/SURVIVING-INPUT-25-20261205-001-E001_fixed_input/terminal.json": "a177bd6357ad258fe8b283d2d3fbec6364f6dc77d569759df61a0a2b8107ec6a",
+    "artifacts/SURVIVING-INPUT-25-20261205-001/SURVIVING-INPUT-25-20261205-001-E001_fixed_input/actual-gates.json.gz": "5284076d32bad46427c2b18c994cdf3e81dc91c3156a8904e36d25dbea929362",
+    "artifacts/IMMEDIATE-JOINT-23-20261204-001/IMMEDIATE-JOINT-23-20261204-001-E001_one_birth/comparisons/0001-rank-1206/actual.json": "953647a8bd56a78c02e753ec886cdc3eac477cf14d5c1ba1e8afa601def8ac7d",
+    "experiments/IMMEDIATE-JOINT-23-20261204-001/IMMEDIATE-JOINT-23-20261204-001-E001_one_birth/offers/word_gate.py": "feb2ec3c368cf4bdb0835f9e4e1e3d6d61153db37e65b4553160042adff1785e"
+  },
+  "question": "Can an immediate old-name birth on 30 settle 27 on an original input that survives, through the earlier knot (5,27,30)?",
+  "inputs": "200 old-name offers, 302 original inputs in 151 complementary pairs from the fixed physical parent, paid substitutes using two fresh distinctions",
+  "forbidden_inputs": "Future states, pinned growth-law gates, later offers after a complete case, changed input across real interventions, substitute anchors shared with 5 or L.",
+  "primary_observable": "A signed pair of surviving inputs with singleton (27,30), matched restoration on deletion, and exact projected real assignments in all four paid arms before and after L.",
+  "cheapest_meaningful_control": "Remove J alone while retaining L and its payer. Introduce independently paid K and switch it on/off in both histories; require zero extra real states from deleting J with K present.",
+  "first_executable_signal": "Rebuild the old parent and signed 302-input table; replay the archived J gate and a planted positive and negative.",
+  "resource_budget": "The archived 302-input read costs 2.7 ms and stage reconstruction 1.9 seconds. Whole-stage and private spending bounded by the frozen 200-offer menu and eligible anchors; cache repeated checks. Run serially with memory cap and monitor time.",
+  "stop_rule": "First verified full case in physical, input, anchor and orientation order, or exhaustion at rank 200.",
+  "first_rank": 1,
+  "last_rank": 200,
+  "original_bit_order": "0 least significant",
+  "joining_knot": [
+    5,
+    27,
+    30
+  ],
+  "watched_pair": [
+    27,
+    30
+  ],
+  "nonclaims": "One selected parent and menu, existential reachable birth, controlled substitutions only at the compared original inputs."
+}

@@ -425,6 +425,7 @@ evidence: results and their status come from the records each entry links.
 | [A367](#a367--choosing-a-holder-before-opening-its-continuation) | Choosing a holder before opening its continuation | scaffold | Assumed |
 | [A368](#a368--follow-the-same-fresh-distinction-for-one-600-birth-window) | Follow the same fresh distinction for one 600-birth window | scaffold | Assumed |
 | [A369](#a369--separate-an-available-birth-from-a-freely-marked-birth-on-126) | Separate an available birth from a freely marked birth on 126 | scaffold | Assumed |
+| [A370](#a370--testing-one-legal-birth-on-two-complementary-original-inputs) | Testing one legal birth on two complementary original inputs | scaffold | Assumed |
 
 ## Entries
 
@@ -7713,3 +7714,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-04 · The owner requested both directions. The two selection rules, respective scopes and conditional controls were fixed before testing new offers.
   - 2026-12-04 · The original stream reached its cap. The first-draw alternative selected its 921st seed. All reported follow-up outcomes concern this single conditioned history. A retrospective comparison counted each different nonholder name once between states agreeing on all 27 original distinctions. It measured the two inputs that first required a joint change. [Study and controls](../research/RELEASE-SHARED-27-20261204-001/decision.md).
+
+### A370 · Testing one legal birth on two complementary original inputs
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** Pin the two complementary 27-bit original inputs at birth 1476 that allow both signs of 126 only if other distinctions change with it. At that saved stage order possible single births in three lists and examine up to 384 possible sign-fixing offers by the whole-stage check. Each offer starts from the same saved stage.
+- **Why.** The pair defines one exact test of whether growth permits a birth that keeps both complete original inputs while fixing 126. Starting the order with a knot omitting both 126 and the original names includes indirect restrictions in the question. [Frozen study](../research/FIX-JOINT-126-20261204-001/preregistration.md).
+- **Rests on it.** The first witness depends on the ordering. Existence at this named stage requires one verified legal example. Negative coverage has the limit of the tested prefix. Conditioning the search on losing one holder sign supplies no frequency of free births.
+- **Challenge.** Change the stage or the two pinned inputs, or measure unconditioned future offers under a stated weighting. A single newly fixed input and global determination of the holder have different tests.
+- **History.**
+  - 2026-12-04 · The owner chose the single-birth direction. The exact sign filter, three lists, digest ordering and finite limit were committed before any new offer was tested.

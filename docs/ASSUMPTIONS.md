@@ -455,6 +455,7 @@ evidence: results and their status come from the records each entry links.
 | [A397](#a397--let-the-first-unpaid-draw-select-a-lower-comparison) | Let the first unpaid draw select a lower comparison | scaffold | Assumed |
 | [A398](#a398--read-a-further-use-on-a-fixed-grown-reading) | Read a further use on a fixed grown reading | scaffold | Assumed |
 | [A399](#a399--change-only-the-first-refused-payer-in-a-known-continuation) | Change only the first refused payer in a known continuation | scaffold | Assumed |
+| [A400](#a400--offer-a-single-next-knot-when-a-known-holder-first-exists) | Offer a single next knot when a known holder first exists | scaffold | Assumed |
 
 ## Entries
 
@@ -8090,3 +8091,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Both fresh-sample outcomes and the first refusal were already known. [Sensitivity plan](../research/REQUEST-AND-FURTHER-USE-20261205-001/one_change/plan.md)
   - 2026-12-05 · The unique alternative at 75 let all four histories reach 101 on every subsequent physical payer. At 101 both immediate controls restored eight original inputs per sign exclusively through R. Joint source removal and introducing-knot removal failed the ancestral condition. [Study](../research/REQUEST-AND-FURTHER-USE-20261205-001/decision.md)
+
+### A400 · Offer a single next knot when a known holder first exists
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** From the known stage after birth 71, offer each existing-name knot containing holder 46 on each actually held pair. Use sorted knot then payer order and one replacement of the fixed reading at a time.
+- **Why.** The previous free history showed a further use after two older returning words had already closed. Here all four restoring cuts still admit those words.
+- **Rests on it.** The finite feasibility claim at one historically chosen stage, for four readouts and matched payment controls.
+- **Challenge.** Separate original-input, projection and payment failures, compare aliases, and use the same signed test on a separately selected start before generalizing.
+- **History.**
+  - 2026-12-05 · Fixed before the first proposed birth was scored. [One-step study](../research/BOTH-GENERATIONS-AT-71-20261205-001/preregistration.md)

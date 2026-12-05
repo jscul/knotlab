@@ -426,6 +426,7 @@ evidence: results and their status come from the records each entry links.
 | [A368](#a368--follow-the-same-fresh-distinction-for-one-600-birth-window) | Follow the same fresh distinction for one 600-birth window | scaffold | Assumed |
 | [A369](#a369--separate-an-available-birth-from-a-freely-marked-birth-on-126) | Separate an available birth from a freely marked birth on 126 | scaffold | Assumed |
 | [A370](#a370--testing-one-legal-birth-on-two-complementary-original-inputs) | Testing one legal birth on two complementary original inputs | scaffold | Assumed |
+| [A371](#a371--follow-a-prespecified-pair-of-original-inputs-under-the-unchanged-free-stream) | Follow a prespecified pair of original inputs under the unchanged free stream | scaffold | Assumed |
 
 ## Entries
 
@@ -7725,3 +7726,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-04 · The owner chose the single-birth direction. The exact sign filter, three lists, digest ordering and finite limit were committed before any new offer was tested.
   - 2026-12-04 · The first passing choice was (126,324,514), rank 21. All 610 original inputs survived and only the named complementary pair lost a holder value. Order determines the first offer selected. The finite witness was independently checked. [Completed study](../research/FIX-JOINT-126-20261204-001/decision.md).
+
+### A371 · Follow a prespecified pair of original inputs under the unchanged free stream
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** At the unmodified 1476 stage follow one already selected free random stream for up to 600 further accepted births. Read both signs of holder 126 on the same two complementary 27-bit original inputs after each accepted birth, and stop at the first resolution, disappearance of the inputs, or the cap.
+- **Why.** Those two inputs required other distinctions to change with 126. A prior targeted legal offer showed that growth could resolve them. Fixing the inputs in advance lets the freely sampled proposals decide whether this occurs. [Registered study](../research/FREE-FIX-JOINT-126-20261204-001/preregistration.md).
+- **Rests on it.** This is one history under the inherited held-pair weighting, conditioned at its older first draw at birth 876. The chosen words and 600-birth horizon set the observation. A refused proposal is evidence about an available change of the target signs only under the hypothetical addition of the proposal.
+- **Challenge.** Compare another independently selected history or choose a complete original pair before observing its joint changes. Preserve the same distinction between resolution and disappearance.
+- **History.**
+  - 2026-12-04 · Following the owner's selection, the starting stage, random stream, four signed reads and 600-birth stopping rule were frozen before the first new raw draw.

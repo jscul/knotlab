@@ -1,0 +1,843 @@
+{
+  "schema_version": 1,
+  "source_file": "artifacts/FREE-FIX-JOINT-126-20261204-001/FREE-FIX-JOINT-126-20261204-001-E001_first_resolution/stream/history.json",
+  "source_sha256": "516dfaaefa8629046db10d809c5076f44525cab2aa6c56de35f644288ffd7da4",
+  "holder": 126,
+  "join": [
+    39,
+    79,
+    777
+  ],
+  "scoring": {
+    "rank": 32,
+    "drops": 16,
+    "order": "ascending",
+    "support": [
+      1,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ]
+  },
+  "support": [
+    1,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "targets_hex": [
+    "0xaffd",
+    "0x7ff5002"
+  ],
+  "stage_before_sha256": "acb8eae4e80ecec32fc04c9dda8893be65ff2d9bb5c068342587d48c4d3e6f58",
+  "stage_after_sha256": "63414b9559777020282bda6832680dc86f88c09e01ba351b90332e61f9481024",
+  "ports_in_order": [
+    126,
+    39,
+    79,
+    777
+  ],
+  "intact": {
+    "before": {
+      "holder_masks": [
+        3,
+        3
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x10480200040120020b004040100c0712110000009c1c58727d62d08d344b0244bf2eed56ac4650aa0a2b000041ce6a28fa20a4e909d5d9e0d36379a132c9d269b5fe54739a542dc5211561a22d4869544f488a229f7ee039531f790967925d000bffd",
+          "0x210480210051169220b080240180c8713108102009d3e5872754ad8ad340f8244bf2eef65a8d4582b423b001041ce6e887820844d0bf7fca0d367f1b576cddeab35fe50d71ec4ad45200467a22d4379544f0d8e629cde78b1411f7b29679256000affd"
+        ],
+        [
+          "0x5847d930040603058c08070c42a965932e94c35813d8c6bcd31604a88007364d9af2d98dac52ba6d4a98fa38586519b7482c978b0f48913c33cb00c6a8222a15cfa01af28e13f40baddb39155f3bc0629b0fa718d7b21866ebee08cd6986da9fff5002",
+          "0x58475930040603058c00070c42a965836e94d35893d8c6b8d31680a88007364d92f619ad8c529aed4a98fa3858651937480c978f4f4ab12833cb00c6a8a22a95cfa01af28e13fc03addb39915f3bc0629b0ba758d7b818e66bee08cd6986daafff5002"
+        ]
+      ]
+    },
+    "after": {
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x10680200040120020b8040c4100c0712110000009c1c5c727d62508d344b0244bf2eed56ac4650aa0a2b020041ce6a28f820a4e90995d9e0d36379a132c9d269b5fe54739a542dc4211561a22d4869544f488a229f7ee039531f794967925d000bffd",
+          null
+        ],
+        [
+          null,
+          "0x5845483054045304ac000508ea2d65036c14924cb3d8c668c3d6c0e800165e49b26554ad8c5098efea19ff1313213917482e97890f4a9b2033078dde88f42bd90ea05ef21e1bf4093dd969955daec2629b0bef59579838ea6bce08e96886da2fff5003"
+        ]
+      ]
+    }
+  },
+  "bins": [
+    {
+      "bin_index": 0,
+      "target_hex": "0xaffd",
+      "licensed_holder": 0,
+      "support_word": "00000000000"
+    },
+    {
+      "bin_index": 1,
+      "target_hex": "0x7ff5002",
+      "licensed_holder": 1,
+      "support_word": "11111111111"
+    }
+  ],
+  "intact_four_place_words": {
+    "before": [
+      [
+        "0000",
+        "0001",
+        "0010",
+        "0011",
+        "1000"
+      ],
+      [
+        "0111",
+        "1100",
+        "1101",
+        "1110",
+        "1111"
+      ]
+    ],
+    "after": [
+      [
+        "0001",
+        "0010",
+        "0011"
+      ],
+      [
+        "1100",
+        "1101",
+        "1110"
+      ]
+    ]
+  },
+  "deletions": [
+    {
+      "index": 0,
+      "knot": [
+        0,
+        10,
+        20
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x10680200040120020b8040c4100c0712110000009c1c5c727d62508d344b0244bf2eed56ac4650aa0a2b020041ce6a28f820a4e90995d9e0d36379a132c9d269b5fe54739a542dc4211561a22d4869544f488a229f7ee039531f794967925d000bffd",
+          null
+        ],
+        [
+          null,
+          "0x5845583054044304ac000508e82d65036c14925cb3d8c668d3d6d0e800165e49926554ad8c5298efea19ff1312213917c82e97890f4a9b28330f8dde88b43bd90ea05ef21e1bf4093dd969955d2ec2629b0bef59579838ea6bce08e96886da2fff5003"
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "knot": [
+        2,
+        9,
+        19
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x3947f830407c3209919e250cc815f4436094c315f9d1c5ed879475c86344183463eae09de8c6750fb8e61d2c1358a6a885a08a4ed8d055170fb33790dbaa9c2732598013bda402ccc212d63a0253a59040f4a0a3b9f3ea079530f74cf47925d000bfbd",
+          null
+        ],
+        [
+          null,
+          "0x585d5930442e210d9c080700ca2d35830894d34df310c0a8c396c0a8248f5c9db27f11298c609add7a5ccf1e53a11115c80cd7194f46912172cb84c4b8b222d50ea01ad29e1ab40beddfb9b55dbbc0629b0ba759d7b818e66bce084d6986daafff5002"
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "knot": [
+        2,
+        11,
+        23
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x7e1edb30217f220991d81704c11194c22395c335c155c1c59d9471882f4d303661f2ab1bfb6677057cbe142cc55886e8a5818a5ef8947497eef33280f3aab8275b5da017a5a60ad6e2b2922a025be59000f480a7b8f7c3079730f74eb770259000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x5e5d5b30353641069d407708a32d1d213895d2dcc05240d07192d8f28c9f9c8fb4b855e08612aaec1a154f56f9e11915684e75910fbdda21b3c0c967bcd623d844a05f38da1b740b3d7b2985f929c36fbb0b7f5c46b810fa6acd4831488eda2fff4043"
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "knot": [
+        0,
+        9,
+        22
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x375fcb353176548331fc740ca3059c71310d809141c349c731d07ddadf44d8a64da8e6d1ead7650e9423142e8c52eec837e2284090b94e8f8db43f3b537c8d6af05fe10d39ac42dcd2244e2e2254a79544f4d8a628f7e6139410f7329679255000bffd",
+          null
+        ],
+        [
+          null,
+          "0x165d4bb5352645842c446408a32d3c31180511c953820a327192fe7adc1ed9cf9c3d56e984518afbc611f7b74c2379575a6e7581070b9ba85140887f00540fd8a4a65fe81a1bf4291ded6d8dfda58367df0b5f5c460836da68ce08b30a87da6fff5043"
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "knot": [
+        1,
+        9,
+        18
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x375fcbb53174548021fc6c0c21049c71110d018109830f1731d07f5ad74cd9a44d09e6d5ead5651a9423b52fa412eec897e2284092a94f8e05343f3b437c9d6ab25fe50d39ac42dc52244e3e22d4a79544f4d8a628c7e61a9410f7b29679255000bffd",
+          null
+        ],
+        [
+          null,
+          "0x125d5bb5352445842c444c08292c3c311d0511c91b820e327192fe7adc1ed9cd9c0d56ed84518afbc611f7b76c237957ca6e7581070b9ba85140887f00141fd8a6a65fe81a1bf4291ded6d8dfda58367df0b5f5c460836da68ce08b30a87da6fff5043"
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "knot": [
+        0,
+        10,
+        21
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x135fcbb53174548021fc4c0c29049c711105018109830f1731d47f5ad74cd9a44d09e6d5ead5651b9423b52fa412eee08fe2284092894f8e05343f3b437c9d6ab25fe50d39ac42dc52244e3e22d4a79544f4d8a628c7e61a9410f7b29679255000bffd",
+          null
+        ],
+        [
+          null,
+          "0x125d5bb5352445842c444c08292c3c311f0511cd1b820e327996fe7ad41ed9cd9d0d56ed84518af3c611f7b764237957ca6e7581070b9ba85140887f00141fd8a6a65fe81a1bf4291ded6d9dfda58367df0b5f5c460837da68ce08b30a87da6fff5043"
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "knot": [
+        1,
+        11,
+        23
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x135ecbb53174548021fc4c0c29049c711305018509830f1739d47f5ad74cd9a44d09e6d5ead565139423b52fa412eee08fe2284092894f8e05343f3b437c9d6ab25fe50d39ac42dc52244e3e22d4a79544f4d8a628c7e71a9410f7b29679255000bffd",
+          null
+        ],
+        [
+          null,
+          "0x125c5bb5352445842c444c08292c3c311f0511cd1b820e327996fe7ad41ed9cd9d0d56ed84518af3c611f7b764237957ca6e7581070b9ba85140887f00141fd8a6a65fe81a1bf4291ded6d9dfda58367df0b5f5c460837da68ce08b30a87da6fff5043"
+        ]
+      ]
+    },
+    {
+      "index": 7,
+      "knot": [
+        1,
+        11,
+        20
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x135ecbb53174548021fc4c0c29049c711305018509830f1739d47f5ad74cd9a44d09e6d5ead565139423b52fa412eee08fe2284092894f8e05343f3b437c9d6ab25fe50d39ac42dc52244e3e22d4a79544f4d8a628c7e71a9410f7b29679255000bffd",
+          null
+        ],
+        [
+          null,
+          "0x125c4bb5352445842c444c082b2c3d311f0511cd1b820e327996fe7ad41ed9cd9d0d56ed84518af3c611b7b7642379574a6e7581070b8ba85148887f00540fd8a6a65fe81a1bf4291ded6d9dfda5836fdf0b5f5c460837da68ce08b30a87da6fff5043"
+        ]
+      ]
+    },
+    {
+      "index": 8,
+      "knot": [
+        2,
+        11,
+        19
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x135ecbb53174548021fc4c0c29049c711305018509830f1739d47f5ad74cd9a44d09e6d5ead565139423b42fa412eee00fe2284092894f8e05343f3b437c9d6af25fe50d39ac42dc52244e3e22d4a79544f4d8a628c7e71a9410f7b29679255000bffd",
+          null
+        ],
+        [
+          null,
+          "0x125c4bb5352445842c444c082b2c3c311f0511cd1b820e327996fe7ad41ed9cd9d0d56ed84518af3c611b7b7642379574a6e7581070b9ba85140887f00540fd8a6a65fe81a1bf4291ded6d9dfda5836fdf0b5f5c460837da68ce08b30a87da6fff5043"
+        ]
+      ]
+    },
+    {
+      "index": 9,
+      "knot": [
+        1,
+        10,
+        22
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x135ecbb53174548021fc4c0c29049c711305018509830f1739d47f5ad74cd9a44d09e6d5ead565139423b52fa412eee08fe2284092894f8e05343f3b437c9d6ab25fe50d39ac42dc52244e3e22d4a79544f4d8a628c7e71a9410f7b29679255000bffd",
+          null
+        ],
+        [
+          null,
+          "0x125c4bb5352445842c444c082b2c3c311f0511cd1b820e327996fe7ad41ed9cd9d0d56ed84518af3c611b7b7642379574a6e7581070b9ba85140887f00540fd8a6a65fe81a1bf4291ded6d9dfda5836fdf0b5f5c460837da68ce08b30a87da6fff5043"
+        ]
+      ]
+    },
+    {
+      "index": 10,
+      "knot": [
+        2,
+        9,
+        23
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x135ecbb53174548021fc4c0c29049c711305018509830f1739d47f5ad74cd9a44d09e6d5ead565139423b42fa412eee00fe2284092894f8e05343f3b437c9d6af25fe50d39ac42dc52244e3e22d4a79544f4d8a628c7e71a9410f7b29679255000bffd",
+          null
+        ],
+        [
+          null,
+          "0x125c4bb5352445842c444c082b2c3c311f0511cd1b820e327996fe7ad41ed9cd9d0d56ed84518af3c611b7b7642379574a6e7581070b9ba85140887f00540fd8a6a65fe81a1bf4291ded6d9dfda5836fdf0b5f5c460837da68ce08b30a87da6fff5043"
+        ]
+      ]
+    },
+    {
+      "index": 11,
+      "knot": [
+        4,
+        13,
+        26
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x135ecbb53174548021fc4c0c29049c711305018509830f1739d47f5ad74cd9a44d09e6d5ead565139423b42fa412eee00fe2284092894f8e05343f3b437c9d6af25fe50d39ac42dc52244e3e22d4a79544f4d8a628c7e71a9410f7b29679255000bffd",
+          null
+        ],
+        [
+          null,
+          "0x125c4bb5352445842c444c082b2c3c311f0511cd1b820e327996fe7ad41ed9cd9d0d56ed84518af3c611b7b7642379574a6e7581070b9ba85140887f00540fd8a6a65fe81a1bf4291ded6d9dfda5836fdf0b5f5c460837da68ce08b30a87da6fff5043"
+        ]
+      ]
+    },
+    {
+      "index": 12,
+      "knot": [
+        5,
+        12,
+        26
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x135ecbb53174548021fc4c0c29049c711305018509830f1739d47f5ad74cd9a44d09e6d5ead565139423b52fa412eee08fe2284092894f8e05343f3b437c9d6ab25fe50d39ac42dc52244e3e22d4a79544f4d8a628c7e71a9410f7b29679255000bffd",
+          null
+        ],
+        [
+          null,
+          "0x125c4bb5352445842c444c082b2c3c311f0511cd1b820e327996fe7ad41ed9cd9d0d56ed84518af3c611b7b7642379574a6e7581070b9ba85140887f00540fd8a6a65fe81a1bf4291ded6d9dfda5836fdf0b5f5c460837da68ce08b30a87da6fff5043"
+        ]
+      ]
+    },
+    {
+      "index": 13,
+      "knot": [
+        5,
+        14,
+        25
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x135ecbb53174548021fc4c0c29049c711305018509830f1739d47f5ad74cd9a44d09e6d5ead565139423b52fa412eee08fe2284092894f8e05343f3b437c9d6ab25fe50d39ac42dc52244e3e22d4a79544f4d8a628c7e71a9410f7b29679255000bffd",
+          null
+        ],
+        [
+          null,
+          "0x125c4bb5352445842c444c082b2c3c311f0511cd1b820e327996fe7ad41ed9cd9d0d56ed84518af3c611b7b7642379574a6e7581070b9ba85140887f00540fd8a6a65fe81a1bf4291ded6d9dfda5836fdf0b5f5c460837da68ce08b30a87da6fff5043"
+        ]
+      ]
+    },
+    {
+      "index": 14,
+      "knot": [
+        5,
+        14,
+        22
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x135ecbb53174548021fc4c0c29049c711305018509830f1739d47f5ad74cd9a44d09e6d5ead565139423b52fa412eee08fe2284092894f8e05343f3b437c9d6ab25fe50d39ac42dc52244e3e22d4a79544f4d8a628c7e71a9410f7b29679255000bffd",
+          null
+        ],
+        [
+          null,
+          "0x5a5d5bb474044104ac404d0c682d35130e9593cda3800e38d9d6c238040a3dcd920d14ad8c5198ffca98ff17b2297917c84eb78b074a8b38110f0dfe28b43b918eb05ef60e13f4092ddd61955fbec2629b0baf5957883cea6bee08cd6986daafff5002"
+        ]
+      ]
+    },
+    {
+      "index": 15,
+      "knot": [
+        4,
+        14,
+        23
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x3a1fdb34605c3209b1dc4d0c4005945333958395e9c1cd8d85946798274c383463daa81df8c7750eb8fe5d2c9258a6a88581aa47f0d045170e3b37987ba89c273359a0152da402dcc210d63a0257a59040f4a0a3b9f7ea079530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x5a1d5b30241e230d9d404708c22d15836b95d35df140c8a8c596c2b82c0f3c5fb2fe19298c629aed6ad84f1c5b691137c80cb71f6d4691313a4b84c4b8a22a950fa01a128e13740beddbb181593bc1629b0ba759d7b818e76bee484d6986daafff5002"
+        ]
+      ]
+    },
+    {
+      "index": 16,
+      "knot": [
+        4,
+        12,
+        22
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x7e1fca30205e320991d8470cc20194c37395c315f1c1c98d859467982f4c383663faa919f8e6750cb8fe5c0c13d8a6a80581aa5ff8d445170ebb3788fbe884277b59a015ada402cec212922a0253a59040f4a0a3b9f7ea079530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x5e1d5a30241e230d9d404708ca2d15836f95d35df140c8a8c596c2b82c8f3c5fb2ee19298c629acd6adc4e1c5be91117480cb71f6d5691317acb84cce8b022954fa01a128e13340beddbb181593bc1629b0ba759d7b818e76bee48cd6986daafff5002"
+        ]
+      ]
+    },
+    {
+      "index": 17,
+      "knot": [
+        3,
+        14,
+        25
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x7e1fca30205e320991d8470cca0194c36395c311f1c1c98d859467882f4c383663eaa919e8e6750cb8fe5c0c1bdc86a80581aa5ef8d445170ebb3788fbe884277b59a017ada402cec212922a0253a59040f4a0a3b9f7ea079530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x5e1d5a30241e230d9d404708ca2915836f95d359f150c8a8c596c2a82c8f3e5fb2e619298c629acd6adc4e1c5bed1117480cb71f6d5691317acb84c4f8b222954fa01a128e13340beddbb181593bc16a9b0ba759d7b818e76bee484d6986daafff5002"
+        ]
+      ]
+    },
+    {
+      "index": 18,
+      "knot": [
+        5,
+        13,
+        24
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x7e1fca30205e320991d8470cca1194c37395c311f1d1c98d859467882f443a3663e2a919f8e6750cb8fe5c0c1bdc86a80581aa5ff8d445170ebb3780fbea84277b59a015ada402cec212922a0253a59040f4a0a3b9f7ea079530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x5e1d5a30241e230d9d404708ca2d15836f95d359f150c8a8c596c2a82c873e5fb2e619298c629acd6adc4e1c5bed1117480cb71f6d5691317acb84c4f8b222954fa01a128e13340beddbb181593bc1629b0ba759d7b818e76bee484d6986daafff5002"
+        ]
+      ]
+    },
+    {
+      "index": 19,
+      "knot": [
+        4,
+        13,
+        23
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x3e1fca30205e320991dc470cca1594c37395c311f1d1c98d859467882f443a3663e2a919f8e6750cb8fe5c0c1bdc86a80581aa5ff8d445170ebb3780fbea84277359a015ada402cec212962a0253a59040f4a0a3b9f7ea079530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x5e1d5a30241e230d9d404708ca2d15836f95d359f150c8a8c596c2a82c873e5fb2e619298c629acd6adc4e1c5bed1117480cb71f6d5691317acb84c4f8b222954fa01a128e13340beddbb181593bc1629b0ba759d7b818e76bee484d6986daafff5002"
+        ]
+      ]
+    },
+    {
+      "index": 20,
+      "knot": [
+        3,
+        12,
+        23
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x7e1fca30205e320991d8470cca1194c37395c311f1d1c98d859467882f443a3663e2a919f8e6750cb8fe5c0c1bdc86a80581aa5ff8d445170ebb3780fbea84277b59a015ada402cec212922a0253a59040f4a0a3b9f7ea079530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x5e1d5a30241e230d9d404708ca2d15836f95d359f150c8a8c596c2a82c873e5fb2e619298c629acd6adc4e1c5bed1117480cb71f6d5691317acb84c4f8b222954fa01a128e13340beddbb181593bc1629b0ba759d7b818e76bee484d6986daafff5002"
+        ]
+      ]
+    },
+    {
+      "index": 21,
+      "knot": [
+        4,
+        12,
+        26
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x7e1fca30205e320991d8470cca1194c37395c311f1d1c98d859467882f443a3663e2a919f8e6750cb8fe5c0c1bdc86a80581aa5ff8d445170ebb3780fbea84277b59a015ada402cec212922a0253a59040f4a0a3b9f7ea079530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x5e1d5a30241e230d9d404708ca2d15836f95d359f150c8a8c596c2a82c873e5fb2e619298c629acd6adc4e1c5bed1117480cb71f6d5691317acb84c4f8b222954fa01a128e13340beddbb181593bc1629b0ba759d7b818e76bee484d6986daafff5002"
+        ]
+      ]
+    },
+    {
+      "index": 22,
+      "knot": [
+        8,
+        17,
+        26
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x7e1fca30205e320991d8470cca0194c37395c311f1d1c98d859467882f443a3663e2a919f8e6750cb8fe5c0c1bdc86a80581aa5ff8d445170ebb3788fbe884277b59a015ada402cec212922a0253a59040f4a0a3b9f7ea079530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x5e1d5a30241e230d9d404708ca2d15836f95d359f150c8a8c596c2a82c873e5fb2e619298c629acd6adc4e1c5bed1117480cb71f6d5691317acb84c4f8b222954fa01a128e13340beddbb181593bc1629b0ba759d7b818e76bee484d6986daafff5002"
+        ]
+      ]
+    },
+    {
+      "index": 23,
+      "knot": [
+        7,
+        15,
+        26
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x7e1fca30205e320991d8470cca0194c37395c311f1d1c98d859467882f443a3663e2a919f8e6750cb8fe5c0c1bdc86a80581aa5ff8d445170ebb3788fbe884277b59a015ada402cec212922a0253a59040f4a0a3b9f7ea079530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x5e1f5b91260e290d9c4a470cca2d15830a95d1c8f31828a8c094c6280c864e9bb2371929842892f9f258cf1e5ba13915480cf7196f46816152cb006ca8b342f52fa21eda8e5bf50b6dceb9a55db369629b0bb75dd6b831e5684e084f6987daefff5002"
+        ]
+      ]
+    },
+    {
+      "index": 24,
+      "knot": [
+        8,
+        15,
+        24
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x2f1ff311225e3a0991dee70cc00594c30295c390f599e98d841427882f4448b263faa819e8ae7719b0ee9d080b58a6a88581aa56f8d445570ebb3788fba9dc273359a017ade403cec206962a02533d9040f4a0a3b9f7ea059531f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0xc1f7b91260e290d9c4ee70cc02d15830a95d3c8f71ae8a8c0108628048e4c9bb27f1929842892f9f25ccf1a4ba13915c80cf7916f4681e152cb0444b8b356f527a21efa8e5bb50b0dcebdb55db369629b0bb759d7b838e4684e084d6987daefff5002"
+        ]
+      ]
+    },
+    {
+      "index": 25,
+      "knot": [
+        7,
+        16,
+        18
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x2c1ff311205e2a0991dee70cc01594c30295c391f59be98d94102788274c48b243faa819e8ae7719b0fe9d080a58a6a88581aa56f8d445df0ebb3780fbabdc273359a017ade403cec206962a02533d9040f4a0a3b9f7ea059530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0xc1f7b91260e290d9c4ee70cc02d15830a95d3c8f79ae0a8d0108628048e4c9b927f1929842892f9f25cef1a4aa13915c80cf7916f4681e852cb0444b8b356f527a21efa8e5bb50b0dcebdb55db369629b0bb759d7b838e4684e08cd6987daefff5002"
+        ]
+      ]
+    },
+    {
+      "index": 26,
+      "knot": [
+        6,
+        15,
+        20
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x2c1ff311205e2a0991dee70cc00594c30295c390f59be98d94102788274c48b243faa819e8ae7719b0fe9d080258a6a88581aa56f8d445df0ebb3788fba9dc273359a017ade403cec206963a02533d9040f4a0a3b9f7ea059531f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x4c1f7b91260e290d9c4ee70cc02d15830a95d1c8f79ae0a8d01086280c8e4c9b927f1929842892f9f25caf1a4aa13915c80cf7196f4681e852cb0444b8b356f527a21eda8e5bb50b4dceb9a55db3696a9b0bb759d7b838e5684e08cd6987daefff5002"
+        ]
+      ]
+    },
+    {
+      "index": 27,
+      "knot": [
+        8,
+        17,
+        19
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x6c1ff311205e2a0991dee70cc00194c30295c311f599e98d941027882f4c48b243faa819e8ae7719b0fe9d080a58a6a88581aa5ef8d445df0ebb3788fba9dc273b59a017ade403cec206922a02533d9040f4a0a3b9f7ea059530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x4c1f7b91260e290d9c4ae70dc02915830a95d1c8f798e0a8d01086282c8e4cdb927f1929842892d9e25cbf1a4aa13917c80cf7196f4681e852cb0444b8b356f52fa21eda8e5bb50b4dceb9a55db3296a9b0bb759d7b838e5684e08cd6987daefff5002"
+        ]
+      ]
+    },
+    {
+      "index": 28,
+      "knot": [
+        6,
+        15,
+        25
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x6d1ff311225e2a0991dae70dc00194c30295c311f599e98d941027882f4c48b243faa919e8ae7718b0ee9d080ad8a6a88581aa5ef8d445df0ebb3788fba9d4273b59a017ade403cec206922a02533d9040f4a0a3b9f7ea059530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x4c1f7b91260e290d9c4ae70dc02915830a95d1c8f798e8a8d01086282c8e4cdb927f1929842892d9e25cbf1a4aa13917c80cf7196f4681e852cb044ca8b156f52fa21eda8e5bb50b4dceb9a55db3296a9b0bb759d7b838e5684e08cd6987daefff5002"
+        ]
+      ]
+    },
+    {
+      "index": 29,
+      "knot": [
+        8,
+        16,
+        20
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x6c1ff311205e2a0991dae70dc00194c30295c311f599e98d941027882f4c48b243faa819e8ae7719b0fe9d080a58a6a88581aa5ef8d445df0ebb3788fba9dc273b59a017ade403cec206922a02533d9040f4a0a3b9f7ea059530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x4c1f7b91260e290d9c4ae70dc02d15830a95d1c8f798e8a8d01086282c8e4cdb927f1929842892d9e25cff1a4aa13917c80cf7196f4681e852cb044ca8b156f52fa21eda8e5bb50b4dceb9a55db329629b0bb759d7b838e5684e08cd6987daefff5002"
+        ]
+      ]
+    },
+    {
+      "index": 30,
+      "knot": [
+        7,
+        16,
+        25
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x6c1ff311205e2a0991dae70dc00194c30295c311f599e98d941027882f4c48b243faa919e8ae7718b0fedd080ad8a6a88581aa5ef8d445df0ebb3788fba9d4273b59a017ade403cec206922a02533d9040f4a0a3b9f7ea059530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x4c1f7b91260e290d9c4ae70dc02d15830a95d1c8f798e0a8d01086282c8e4cdb927f1929842892d9e25cff1a4aa13917c80cf7196f4681e852cb0444b8b356f52fa21eda8e5bb50b4dceb9a55db329629b0bb759d7b838e5684e08cd6987daefff5002"
+        ]
+      ]
+    },
+    {
+      "index": 31,
+      "knot": [
+        8,
+        15,
+        18
+      ],
+      "holder_masks": [
+        1,
+        2
+      ],
+      "states_by_bin_then_holder": [
+        [
+          "0x6c1ff311205e2a0991dae70dc00194c30295c311f599e98d941027882f4c48b243faa819e8ae7719b0fe9d080a58a6a88581aa5ef8d445df0ebb3788fba9dc273b59a017ade403cec206922a02533d9040f4a0a3b9f7ea059530f74cf57925d000bfbc",
+          null
+        ],
+        [
+          null,
+          "0x4c1f7b91260e290d9c4ae70dc02915830a95d1c8f798e0a8d01086282c8e4cdb927f1929842892d9e25cbf1a4aa13917c80cf7196f4681e852cb0444b8b356f52fa21eda8e5bb50b4dceb9a55db3296a9b0bb759d7b838e5684e08cd6987daefff5002"
+        ]
+      ]
+    }
+  ],
+  "released_start_by_bin": [
+    [],
+    []
+  ],
+  "release_witnesses": []
+}

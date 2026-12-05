@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "ticket": "LOWER-AND-REPEAT-20261204-001",
+  "experiment_id": "LOWER-AND-REPEAT-20261204-001-E001",
+  "evidence_class": "Finite signed-state and deletion results, independently reproduced. Two frozen tests with marked retrospective diagnostics.",
+  "design_commit": "31889e8a619d14081424a01756a69ed834e4c408",
+  "sealed_second_selection_commit": "e0b0119c9640ee13c6216be3ec5e1f49cc4a8329",
+  "sealed_second_terminal_commit": "0880501f5ab72b1f157b62edba58d87a89214f80",
+  "prior_design_and_result": "FREE-FIX-JOINT-126-20261204-001",
+  "previous_terminal_history_sha256": "516dfaaefa8629046db10d809c5076f44525cab2aa6c56de35f644288ffd7da4",
+  "registered_lower": {
+    "actual_event": 2035,
+    "holder": 126,
+    "new_knot": [
+      39,
+      79,
+      777
+    ],
+    "original_knots": 32,
+    "distinct_visited_supports": 47,
+    "single_deletion_rosters": 1504,
+    "positive_supports": [],
+    "tested_excluded_signs": 3008,
+    "matching_private_zero_on_both_final_supports": true,
+    "number_of_refined_supports_covered_by_inclusion": 14680064
+  },
+  "retrospective_simultaneous_lower_deletions": {
+    "decision_after_single_deletion_result": "9ab08993a5",
+    "pair_census_decision_after_first_minimum": "0afe85119e",
+    "counts_and_minimum_pairs": {
+      "ascending": {
+        "four_original_names": [
+          1,
+          17,
+          25,
+          26
+        ],
+        "feasible_intact_words_in_each_bin": 22,
+        "minimum_simultaneous_deletions": 2,
+        "all_original_pairs_tested": 496,
+        "actual_releasing_original_indices_zero_based": [
+          [
+            6,
+            7
+          ],
+          [
+            30,
+            31
+          ]
+        ],
+        "original_knots_of_releasing_pairs": [
+          [
+            [
+              1,
+              11,
+              23
+            ],
+            [
+              1,
+              11,
+              20
+            ]
+          ],
+          [
+            [
+              7,
+              16,
+              25
+            ],
+            [
+              8,
+              15,
+              18
+            ]
+          ]
+        ],
+        "private_releasing_pairs": [],
+        "qualified_control": "arm-46-01.json",
+        "released_states_preserved_before_and_excluded_after": 4,
+        "control_passed": true
+      },
+      "descending": {
+        "four_original_names": [
+          0,
+          1,
+          2,
+          17
+        ],
+        "feasible_intact_words_in_each_bin": 10,
+        "minimum_simultaneous_deletions": 2,
+        "all_original_pairs_tested": 496,
+        "actual_releasing_original_indices_zero_based": [
+          [
+            5,
+            27
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            30,
+            31
+          ]
+        ],
+        "original_knots_of_releasing_pairs": [
+          [
+            [
+              0,
+              10,
+              21
+            ],
+            [
+              8,
+              17,
+              19
+            ]
+          ],
+          [
+            [
+              1,
+              11,
+              23
+            ],
+            [
+              1,
+              11,
+              20
+            ]
+          ],
+          [
+            [
+              4,
+              13,
+              26
+            ],
+            [
+              8,
+              17,
+              26
+            ]
+          ],
+          [
+            [
+              7,
+              16,
+              25
+            ],
+            [
+              8,
+              15,
+              18
+            ]
+          ]
+        ],
+        "private_releasing_pairs": [],
+        "qualified_control": "arm-47-01.json",
+        "released_states_preserved_before_and_excluded_after": 8,
+        "control_passed": true
+      }
+    },
+    "private_comparison": "Both first qualified controls keep all earlier real laws and all 791 old names. Tests hold each restored actual full state fixed before and after the private join."
+  },
+  "registered_replication": {
+    "source_layer_knots": 33,
+    "original_inputs": 27,
+    "independent_layer_seed": 11,
+    "layer_row_zero_based": 1,
+    "free_history_seed": 202612040900000,
+    "holder": 30,
+    "targets": [
+      "0x003a53f",
+      "0x7fc5ac0"
+    ],
+    "selection_birth": 150,
+    "raw_setup_draws": 570,
+    "checkpoints_used": 1,
+    "terminal_birth": 198,
+    "new_accepted": 48,
+    "registered_cap": 750,
+    "outcome": "resolved",
+    "target_masks_just_before": [
+      3,
+      3
+    ],
+    "terminal_masks": [
+      1,
+      2
+    ],
+    "earlier_knot": [
+      5,
+      30,
+      55
+    ],
+    "earlier_birth": 104,
+    "resolving_knot": [
+      11,
+      55,
+      58
+    ],
+    "shared_distinction": 55,
+    "new_draws": {
+      "raw_offers": 183,
+      "repeat_offers": 7,
+      "accepted_births": 48,
+      "rejected_offers": 128,
+      "accepted_fresh": 20,
+      "accepted_word_scan": 28,
+      "rejected_three_held_laws": 52,
+      "rejected_word_scan": 76
+    },
+    "earlier_candidates": 15,
+    "matches_on_selected_pair": [
+      104
+    ],
+    "both_omit_holder_on_selected_pair": false,
+    "strict_indirect_matches_on_selected_pair": 0,
+    "terminal_stage_sha256": "d7f67260cf4678374acdaee1570fe69b70e24bc248a391eed859888d3f74a3ce"
+  },
+  "retrospective_endpoint": {
+    "by_birth": {
+      "197": {
+        "feasible_full_originals": 754,
+        "signed_original_outputs": 928,
+        "fixed_0": 290,
+        "fixed_1": 290,
+        "fixed_total": 580,
+        "open": 174
+      },
+      "198": {
+        "feasible_full_originals": 754,
+        "signed_original_outputs": 874,
+        "fixed_0": 317,
+        "fixed_1": 317,
+        "fixed_total": 634,
+        "open": 120
+      }
+    },
+    "complete_original_words_lost": 0,
+    "newly_fixed_words": 54,
+    "complementary_pairs_examined": 27,
+    "candidate_pair_comparisons": 405,
+    "opposing_demands_on_newly_fixed_pairs": {
+      "match_104": 27,
+      "match_any_other_candidate": 17,
+      "match_any_with_both_knots_omitting_holder": 17,
+      "unexplained": 0,
+      "only_104": 10,
+      "104_and_another": 17,
+      "other_only": 0,
+      "no_match_but_single_deletion_restored": 0
+    },
+    "earlier_birth_142": [
+      13,
+      23,
+      58
+    ],
+    "shared_name_for_142": 58,
+    "separate_literal_signed_projection_checks": 810,
+    "three_grown_knots_alone": {
+      "knots": [
+        [
+          5,
+          30,
+          55
+        ],
+        [
+          13,
+          23,
+          58
+        ],
+        [
+          11,
+          55,
+          58
+        ]
+      ],
+      "projected_name_order": [
+        5,
+        11,
+        13,
+        23,
+        30
+      ],
+      "quantified_names": [
+        55,
+        58
+      ],
+      "five_bit_assignments_examined": 32,
+      "excluded_words": [
+        "01000",
+        "10111"
+      ],
+      "strict_pair_count_reproduced_by_excluded_words": 17
+    }
+  },
+  "qualification": "Original release examples use newly permitted full original words inside partially fixed input sets. The registered second input pair does not pass the both-omit-holder test. The other 17 pairs were found after the endpoint was known. The study stops before any later use of a globally determined holder.",
+  "review": "The external project advisor reported an account limit. Independent implementations checked the former history, all legal private controls used in the counts, prospective selection and stopping, the new causal table and the full endpoint census.",
+  "file_sha256": {
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/all_lower_diagnostic.json": "f899b6627bc9c409c51f26aa1660abc8ae63e85b5032939b4e2e2fdb1027f1cf",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/paths.json": "4e4fd8b393a7cf8696004f096148d011f016f8088cd51efaad6c0498254a3118",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-01.json": "a2092f06ee468ee15ebfc2a05bd970bb2b2b2f9451464a961c533c8f473dc569",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-02.json": "ff85badf83014035548ba3ee10b0c4b4ddc266252ee405b05fd63969fc302d57",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-03.json": "9cf17f3f96a0aac7385cee301d4aa155322fc01323f82d0484ae5b3970cd7701",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-04.json": "33b3abc5e9feccad7ff74e9179e9e69072b69065e285e95d8bd084e72b28222c",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-05.json": "4c050b18b25f7652bc8d596db15c4530fc0bf376b651eed08d54c42a2c2c2edc",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-06.json": "f28d700b9b1867a964119bd45dcbbbf82d80ea29d977e82dab03ab504acb8f4a",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-07.json": "7e843b1f920aeada9a62d1f5c7d4bef42202fc132e074a0a663c9ad78237efd0",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-08.json": "8377bd20fcd81b1dd9672010a60579333c228ccb71093c5b9b374da726b40c01",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-09.json": "a886003586df5b3d8a6b71c1c01bd85ccbc14488c262e9de8bec0f5545488605",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-10.json": "590b6592b198a919a31d6179135df7f4a12ff976f7aab79a13069102795ac619",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-11.json": "e9f6a093005ca27fb13866ea910444f1e40c38755987af2e51fb61990611c87a",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-12.json": "642494ef2d0db15cef90b3cdb912f77986a5c00cb4f23da58edbbcd6fbec6f05",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-13.json": "340eeecb2f6ea102e9336ecbd24cdfe63b4d97ab3b7aa85dd36a8e7d0eed4d28",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-14.json": "3b7373aad835b930490572e83d691a81064a827f556d26a06484eca2d31f0f9f",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-15.json": "ca2b32ad6921e9a5814c762039e1c1de6d02da290e2bf24c9e32a9a021cba5ea",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-16.json": "3277296d3ec731627ab0eaf6d2ec3545381b48d45b245131681a44f0c6eb6be7",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-17.json": "683d4dc1508b7e1982aceddc584289289a6b506330abb905e97a75a53e47eb48",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-18.json": "f4fd50d674f9b1cf7f9398243fe7f21652a5380f0a30481fc6ee729dd94a681c",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-19.json": "4730541bd1b57dce0a39d9036cb936ea3cb2dd2f397fbd8d9c587f4f2050f93d",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-20.json": "724074ff7c3f5953aeb2b521a42602fb3d1638134f238eedf958ad3cd29c8f24",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-21.json": "9bda007cc62216e0c8cbaf9701f6d4a422a10bb6acf2182cbeceb0e7716b5fdc",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-22.json": "28edb6352cbbf9359b3b8e5c5ac8185b07c30582d6ba0c8f05d7a9fb68a019ca",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-23.json": "418ed1cb561c639cacf69fc5eda64f8efae51bfa57dcf002fa9348e080b29401",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-24.json": "c319398573133a4439d53c94b556bcc9ac0a9ea97c384fe5ed67557afa194198",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-25.json": "230df025d23ddbe136bc0ec3e29f4f75eefe978bb58ed16ff39a048f9e2a86e8",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-26.json": "18a82ee47f6f9b6f275a7441b5aa3cddbc2caa22a9a9595406c4fbce342b3eb1",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-27.json": "8518d3a88a085f7c8a81dd6747762cab08cfe24151369a80ff55419d1d48f88d",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-28.json": "be0584d7e86c9235786a18d6cd75a29ed33e45067f6cd341b6701dc31ef93603",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-29.json": "e4b523f8f42593257dcb06d77df2e9537d76ac6f038beeb2b2190abf3a95c15c",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-30.json": "e41ffd55f1b1ae6d14a52cf94d6df56632270bb6fc82d25629ff7dc3e136a7ab",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-31.json": "97d6cc3b7dd5c7169171c1a05cd0d50bcb20dbfb658a859145f88110900cd1f5",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-32.json": "f0d07e490f719f6e563f17fe8a7dde72025ac091ebb3f7a58b899048e09c28c4",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-33.json": "7812792707106e1b4536830b8783bb0c919b68d8cd3a2d6591f7ad43fddc3c59",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-34.json": "2d17a34fe3d3543b606e53cecfed2d8ba7c1bbe29eeed591f172332378316169",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-35.json": "87ce2237566a99b1d34a75fb3e50863ed834dd059684d53a7a9d5f0f3fdf3181",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-36.json": "e88d3619d10572f7a0fc69750c37b1680ee822b8405c85a6adb41be662d89588",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-37.json": "53c01c1c9d481591df47e83612d25940bc2fbe55f0dc2fcffd66d3e17e6a21c1",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-38.json": "847f48f70d8d147422d2fb31160fd8491e8d787753f810a7c34b36fa12a409e7",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-39.json": "802a12659db8925c23de1958cebef35fcf78d8a59d5f59137ece50289ac00d92",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-40.json": "f7ff67ab68c1edeb960b9f05bda2999a1bea9ca58cd47f55636fb5fe5cd47078",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-41.json": "fcdf295d137b620b68b988a4cb8a10bb56d1e60c8f4059a364681a6ff0ab35af",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-42.json": "eb61235d04f24027c3cc8b34fa565e70c3448c89692ca92ff56555119b5c1616",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-43.json": "c46164ed7b4379a1573cbbd694d38122f2736049180a3c434005ee61f0966e54",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-44.json": "f840fe2d1d99fbe67c1d4e8d1e82843fa6c4467b8d9dbb064f438f4edf58dee4",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-45.json": "91ace4d3fe3d08fee9b4a8221a90bd39ca7e5c449942b29412066c2a57f375e0",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-46.json": "0f417dfb743ba241b768fe3ed817213c9c5d4484383aad1cb78881a7d27ce946",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual/support-47.json": "2227ec04c4db4bf20eeea3e930aa7bd3ec1f5ffcabd0a16a2c766b19c7ac9933",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/controls/arm-46-01.json": "53aae84e3cb72f1782aeaab60e4465af3b09d94447880f9043682c10c0cb6e1d",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/controls/arm-46-02.json": "88d57923f3ade2fb0c56f849295313d3834c3ebce44ad578535cb51b1978039d",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/controls/arm-46-03.json": "86cdde5b6be7b49f06870330c4102ee3760d4a1640cee933795500ab4210f9f0",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/controls/arm-47-01.json": "2c3b3b616831a3bb6ccf57bcd91ffd48b6155be78483702e6d0708d5e8c388c7",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/controls/core-46-ascending.json": "ba223d69243b15f18656fe00ac2e21c742cbbb64951a083780191f3616dd55af",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/controls/core-46-descending.json": "de36fb9e254da2ebdfcf08a3e6e163b32fb40d4421f1c35909cf55fa7f64ae36",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/controls/core-47-ascending.json": "57243cac235a34dd45b312f1205f6786506333e5e517750e89b71e8cd56e84d5",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/controls/core-47-descending.json": "4c8dd1dd9e638ce8194404baa669a96b810c2df1b751e3164789255e96dcfe71",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/controls/pilot-47-01.json": "c02c79be257228129ffa33b4340a488c6ed8d46cbc78e14b52300cc0295a2c44",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/controls/support-46.json": "fe0042bab506261ea6a4ca611fd68b1062bc69e2ccacd100de3c93dc05b91480",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/controls/support-47.json": "cb7267647d6df2d8f6a638bedbf4d16640d38d9eed2ca38756f5a980d6630b3a",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/summary.json": "d6119aedd10ffb59923203269e381e88d61d3e435eb9a5ac76d4f1396beaad97",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/timing.json": "b1a6fd63de301bb43065c2a2bcbee98868ee906e330fb57007a2becb7c3264a5",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/private_pair_deletions.json": "8b70c5b0c671e2ccbf186b0761e14d72b92cc973304be31acb41e1092a91cdf2",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/causal.json": "b25173ad03b7f9182447baa94338881c6e07997ad4c149fe55877f07c5192d13",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/endpoint_census.json": "7e04fce2f1ee68ac1591c676cf26c29b181b779557dcaacef67cd920db00e596",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/endpoint_mechanisms.json": "5dd06f46dfe6c86fa4fc531b922f1d0796cb62a56802a3bdb4566cda98e7fd63",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/followup.json": "ab256c6415f8364be2fba11608ec1a1f4cc4f60756ac1da01f58c4f901c61511",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/followup_refusals.json.gz": "99dbea6d2bba611a8aeec1c74f35c270a02538db9da9d4d6051af1157c811550",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/followup_trace.json.gz": "12cdb8f0f06b94d0fa162e904009f3ef41aaf15e5737cd7fb3191d48dfc4262f",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/origin.json": "0f99569f14f458ad948c19a88ed1efd31bb108329b9113af0fa85edc77409ad5",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/pilot.json": "043514ccacdc79d144df6134f93b389cf5b3e10f1cdd3be3c20a96a9b3bae07d",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/setup.json": "b40710839ed5e643cd654b56659d1f2e5445a76df57dd7c8624ad05d50c0e286",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/setup_trace.json.gz": "fbd89dd63503745bf13d7d76f631a4abafc101a90aae245571810fb4a0892dd7",
+    "artifacts/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/target_states.json.gz": "d409010dba74c5d74c6487415634262f6d3f2093cab5f65abf21a76a8ba89c2d",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/issued_checks.json": "cc592e7449be69cd61190bddcf1130c81268a1178d7c883120af48c2b92c3c25",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/lower_actual.json": "d502e053baf691c5a681321af62a4558feec2b3e34a1725ae514e352afe5fc93",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/pair_deletions.json": "76a889c0ccc49090ddf245ef3c452a10a71c64ce61b543c70826d1f238273da5",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/private_pair_46_01.json": "d57c046512524a8d3e39e5871e25e15bb9e57f0a82496672b843b03297500da0",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/private_pair_47_01.json": "d3fa89efe0b0ed4e7c9c92cde97af00384b2dbc729a69f36944a51e6618bfabc",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/replication_followup.json": "dfccb416a317a8175a42acc538840663901e38552530964fe5883db2b404a82e",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/replication_setup.json": "c6e67176403b259c9de9e529c1682ee955f15af0d20850d7d5dcec080871dd4c"
+  },
+  "source_sha256": {
+    "experiments/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/all_lower_diagnostic.py": "c7ac2936de43f0e260d9a3b07bb35dd535de86a81cfe0f88dadb77b101d171ef",
+    "experiments/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/contract.json": "1d84254407a171f167909a2369ef8d7008d8c2b4d843124816540a935c225be3",
+    "experiments/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/actual.py": "ec3c52d6e49d28ca60d5649d97f67246c6e1424200a2f6e80612fe0ecdf6e067",
+    "experiments/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/comparator.py": "980071eb9002601913785d3f3eea777b32f3711bda7159068abcd82e916926e7",
+    "experiments/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/private_core.py": "ddd4d79bab4a7ee52a49d06212582d01d96ce7688e6e6a344672f2ef476ba0bb",
+    "experiments/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/lower/study.py": "89ee3b2be1d70e83aae7f8ebaee86bb147fc4a8a3d84ee7d5fb39a320aae395a",
+    "experiments/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/private_pair_deletions.py": "2c0885c334f398fc4d11ed9e4d9c03a16c69e6e7b1cb8430286a58fc2aa06f5b",
+    "experiments/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/causal.py": "0ac7dcddd69ad4347b18be6cab5137adbf6c0be01cba461a01c89d5896545793",
+    "experiments/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/endpoint_census.py": "bf9be533f7d917843d6cce3ce6f51f1e9c58ebd1e31c1ee75c27a40cece1f8cc",
+    "experiments/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/endpoint_mechanisms.py": "5b031bc10acc0c5827d8c805951986904a08e1697b9a601750a8e1021b37d704",
+    "experiments/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/follow.py": "eba4c6a82f4ae91bd7f6dba5916816e09495b20338050d9cec8232fd7c33d0a0",
+    "experiments/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/prospective.py": "234c27e20586c20f0934fcaa9e8624359391a42b46908fc8b37c0492707acf3f",
+    "experiments/LOWER-AND-REPEAT-20261204-001/LOWER-AND-REPEAT-20261204-001-E001_two_tests/replication/run.py": "60f18b3c295706d7c22d2eadecc881f69943e737d8f23cf7dbfbd3e9dd48f5b8",
+    "research/LOWER-AND-REPEAT-20261204-001/all_lower_diagnostic.md": "64eba251810542aad7b707c6290969e4ef1c22756817b90e0399343c402f39fe",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/controls_audit.py": "34d792b7623646e53ffecaeddb2a89f8bd320b6152700f43b66d36c5130974dc",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/followup_audit.py": "c59f36d2874ff28df39b09359fee87860116ede514b58c9b834aa870acee9873",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/issued_checks.py": "00a374d1367c82ef10781b8f905fde4d658abc085b310d137c5f7c2ea00b3a7e",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/lower.py": "42efec8f6a267194349909a9f6f993910c3c5a2dc382d6af7750f0339b81fbdb",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/pair_deletions.py": "05317c7eaf5334db4fa1b8d3b0af12d5e7c97dca97069073c6ce80f3378f354d",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/replication.py": "b673822d131867e1448ddae0ed23483da8fdc44465bda18f1c54df5b3a50a727",
+    "research/LOWER-AND-REPEAT-20261204-001/independent/transfer_core.py": "fb414934ec47f5e516b708e5824e8832b1a6eff8a559080eba10cd00551bf246",
+    "research/LOWER-AND-REPEAT-20261204-001/preregistration.md": "5bc00095ceecff47e5cea0d6ac45019d51502c2c2aa05e5f83f482df07b2b7b1"
+  }
+}

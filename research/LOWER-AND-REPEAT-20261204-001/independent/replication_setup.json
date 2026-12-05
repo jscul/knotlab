@@ -1,0 +1,256 @@
+{
+  "setup_sha256": "b40710839ed5e643cd654b56659d1f2e5445a76df57dd7c8624ad05d50c0e286",
+  "setup_seal": "e0b0119c9640ee13c6216be3ec5e1f49cc4a8329",
+  "independent_origin": {
+    "source_sha256": "a7cdb2721704fdd54cb45cc4324ea4f837ae9b9e9f08370de29b15afdcf72a00",
+    "stream_seed": 11,
+    "zero_based_archive_row": 1,
+    "strict_lower_knots": 33,
+    "earlier_isomorphism_class": 105,
+    "independent_isomorphism_class": 109,
+    "base_sha256": "e5ffdb137935794a733266aac12e9f0a51700f303fdd507522607b48302894f6"
+  },
+  "expected_next_raw_draw": 571,
+  "complete_raw_setup_replay": [
+    {
+      "seed_index": 0,
+      "accepted_prefixes": {
+        "accepted_prefixes": 150,
+        "all_old_predecessor_checks": 96,
+        "old_predecessor_sha256": "1be58a7fb3d074b354393e2b260c22b3482501e7d9b421df477b34da71bc98c8",
+        "terminal_gate": {
+          "passes": true,
+          "triple_tables_examined": 85320,
+          "direct_queries": 52,
+          "saved_complement_pairs": 248,
+          "older_triples_preserved_by_a_fresh_extension": false
+        }
+      },
+      "draw_replay": {
+        "draw_and_disposition_counts": {
+          "raw_offers": 570,
+          "repeat_offers": 48,
+          "accepted_births": 150,
+          "rejected_offers": 372,
+          "accepted_fresh": 54,
+          "accepted_word_scan": 96,
+          "rejected_three_held_laws": 203,
+          "rejected_word_scan": 169
+        },
+        "all_refusal_words_queried_before_and_after": 372,
+        "examples": [
+          {
+            "draw": 8,
+            "next_birth": 8,
+            "offer": [
+              10,
+              21,
+              23
+            ],
+            "missing_word": "100",
+            "affected_triple": [
+              9,
+              10,
+              21
+            ]
+          },
+          {
+            "draw": 13,
+            "next_birth": 10,
+            "offer": [
+              12,
+              14,
+              25
+            ],
+            "missing_word": "010",
+            "affected_triple": [
+              14,
+              22,
+              25
+            ]
+          },
+          {
+            "draw": 16,
+            "next_birth": 11,
+            "offer": [
+              0,
+              1,
+              9
+            ],
+            "missing_word": "001",
+            "affected_triple": [
+              0,
+              9,
+              11
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "all_observed_scheduled_checkpoints": [
+    {
+      "seed_index": 0,
+      "birth": 150,
+      "eligibility": {
+        "source_feasible_originals": [
+          226155,
+          228203,
+          237887,
+          238015,
+          238399,
+          238911,
+          239423,
+          239935,
+          240063,
+          240447,
+          240959,
+          241470,
+          241471,
+          241983,
+          242111,
+          242495,
+          243007,
+          243519,
+          244031,
+          244159,
+          244543,
+          245055,
+          245566,
+          245567,
+          254271,
+          254399,
+          254783,
+          255295,
+          255807,
+          256319,
+          256447,
+          256831,
+          257343,
+          257854,
+          257855,
+          258351,
+          258367,
+          258415,
+          258479,
+          258495,
+          258543,
+          258863,
+          258879,
+          258923,
+          258927,
+          259375,
+          259391,
+          259887,
+          259903,
+          260111,
+          260127,
+          260175,
+          260239,
+          260255,
+          260303,
+          260399,
+          260415,
+          260463,
+          260527,
+          260543,
+          260591,
+          260623,
+          260639,
+          260683
+        ],
+        "grown_holders_in_order": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "count_before_inclusive": {
+          "eligible_order_positions_visited": 274,
+          "not_open": 126,
+          "impossible_by_common_original": 80,
+          "solo_change_possible": 67
+        },
+        "chosen": {
+          "word_position": 6,
+          "original_words": [
+            238911,
+            133978816
+          ],
+          "holder": 30,
+          "independent_pair_proof": [
+            {
+              "raw_original": 238911,
+              "independent_completions_hex": [
+                "0x1f7fcf1df1fdc3803a53f",
+                "0x1f7fcf15f1fdc7803a53f"
+              ],
+              "fixed_others_change_impossible": true
+            },
+            {
+              "raw_original": 133978816,
+              "independent_completions_hex": [
+                "0x17fb05ea8ef3b87fc5ac0",
+                "0x17fb05e28e73bc7fc5ac0"
+              ],
+              "fixed_others_change_impossible": true
+            }
+          ]
+        }
+      },
+      "stage_sha256": "2e73cb26163b3ce198957e5cda919cb65120d513c6a07975bda16f24a52a4e40"
+    }
+  ],
+  "sealed_raw_rng_verified": true,
+  "packed_gate_state_metadata_hash_verified": true
+}

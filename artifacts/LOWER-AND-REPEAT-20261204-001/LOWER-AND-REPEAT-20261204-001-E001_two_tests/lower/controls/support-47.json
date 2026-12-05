@@ -1,0 +1,121 @@
+{
+  "rank": 47,
+  "support": [
+    0,
+    1,
+    2,
+    17
+  ],
+  "bins_in_source": [
+    {
+      "bin_index": 0,
+      "target_hex": "0xaffd",
+      "licensed_holder": 0,
+      "support_word": "1010"
+    },
+    {
+      "bin_index": 1,
+      "target_hex": "0x7ff5002",
+      "licensed_holder": 1,
+      "support_word": "0101"
+    }
+  ],
+  "actual_wrong_sign_laws_by_bin": [
+    [],
+    []
+  ],
+  "real_release_count_for_matching": 0,
+  "intact_table_sizes_before_after": {
+    "before": [
+      5,
+      5
+    ],
+    "after": [
+      3,
+      3
+    ]
+  },
+  "cores": [
+    {
+      "constructor_order": "descending",
+      "source_laws": 95,
+      "file": "core-47-descending.json",
+      "same_as_order": null,
+      "sha256": "4c8dd1dd9e638ce8194404baa669a96b810c2df1b751e3164789255e96dcfe71"
+    },
+    {
+      "constructor_order": "ascending",
+      "source_laws": 678,
+      "file": "core-47-ascending.json",
+      "same_as_order": null,
+      "sha256": "57243cac235a34dd45b312f1205f6786506333e5e517750e89b71e8cd56e84d5"
+    }
+  ],
+  "arms": [
+    {
+      "arm": 1,
+      "file": "arm-47-01.json",
+      "core_order": "descending",
+      "source_laws": 95,
+      "context": "full",
+      "sponsor_mode": "relabeled earliest actual sponsor",
+      "matched": true,
+      "failed_conditions": [],
+      "wrong_sign_laws_by_bin": [
+        [],
+        []
+      ],
+      "before_gate": true,
+      "after_gate": true
+    }
+  ],
+  "matched_arms": [
+    1
+  ],
+  "possible_registered_rosters": 8,
+  "untested_after_first_match": [
+    {
+      "arm": 2,
+      "core_order": "descending",
+      "context": "full",
+      "sponsorship": "one fresh sponsor third"
+    },
+    {
+      "arm": 3,
+      "core_order": "descending",
+      "context": "lower",
+      "sponsorship": "relabeled earliest actual sponsor"
+    },
+    {
+      "arm": 4,
+      "core_order": "descending",
+      "context": "lower",
+      "sponsorship": "one fresh sponsor third"
+    },
+    {
+      "arm": 5,
+      "core_order": "ascending",
+      "context": "full",
+      "sponsorship": "relabeled earliest actual sponsor"
+    },
+    {
+      "arm": 6,
+      "core_order": "ascending",
+      "context": "full",
+      "sponsorship": "one fresh sponsor third"
+    },
+    {
+      "arm": 7,
+      "core_order": "ascending",
+      "context": "lower",
+      "sponsorship": "relabeled earliest actual sponsor"
+    },
+    {
+      "arm": 8,
+      "core_order": "ascending",
+      "context": "lower",
+      "sponsorship": "one fresh sponsor third"
+    }
+  ],
+  "stopping_rule": "First fully matched comparator suffices on each final actual-zero support. Previously completed secondary contexts are preserved as diagnostics."
+}

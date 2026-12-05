@@ -1,0 +1,119 @@
+{
+  "rank": 46,
+  "support": [
+    1,
+    17,
+    25,
+    26
+  ],
+  "bins_in_source": [
+    {
+      "bin_index": 0,
+      "target_hex": "0xaffd",
+      "licensed_holder": 0,
+      "support_word": "0000"
+    },
+    {
+      "bin_index": 1,
+      "target_hex": "0x7ff5002",
+      "licensed_holder": 1,
+      "support_word": "1111"
+    }
+  ],
+  "actual_wrong_sign_laws_by_bin": [
+    [],
+    []
+  ],
+  "real_release_count_for_matching": 0,
+  "intact_table_sizes_before_after": {
+    "before": [
+      7,
+      7
+    ],
+    "after": [
+      5,
+      5
+    ]
+  },
+  "cores": [
+    {
+      "constructor_order": "descending",
+      "source_laws": 98,
+      "file": "core-46-descending.json",
+      "same_as_order": null,
+      "sha256": "de36fb9e254da2ebdfcf08a3e6e163b32fb40d4421f1c35909cf55fa7f64ae36"
+    },
+    {
+      "constructor_order": "ascending",
+      "source_laws": 899,
+      "file": "core-46-ascending.json",
+      "same_as_order": null,
+      "sha256": "ba223d69243b15f18656fe00ac2e21c742cbbb64951a083780191f3616dd55af"
+    }
+  ],
+  "arms": [
+    {
+      "arm": 1,
+      "file": "arm-46-01.json",
+      "core_order": "descending",
+      "source_laws": 98,
+      "context": "full",
+      "sponsor_mode": "already present",
+      "matched": true,
+      "failed_conditions": [],
+      "wrong_sign_laws_by_bin": [
+        [],
+        []
+      ],
+      "before_gate": true,
+      "after_gate": true
+    },
+    {
+      "arm": 2,
+      "file": "arm-46-02.json",
+      "core_order": "descending",
+      "source_laws": 98,
+      "context": "lower",
+      "sponsor_mode": "already present",
+      "matched": true,
+      "failed_conditions": [],
+      "wrong_sign_laws_by_bin": [
+        [],
+        []
+      ],
+      "before_gate": true,
+      "after_gate": true
+    },
+    {
+      "arm": 3,
+      "file": "arm-46-03.json",
+      "core_order": "ascending",
+      "source_laws": 899,
+      "context": "full",
+      "sponsor_mode": "already present",
+      "matched": true,
+      "failed_conditions": [],
+      "wrong_sign_laws_by_bin": [
+        [],
+        []
+      ],
+      "before_gate": true,
+      "after_gate": true
+    }
+  ],
+  "matched_arms": [
+    1,
+    2,
+    3
+  ],
+  "possible_registered_rosters": 4,
+  "untested_after_first_match": [
+    {
+      "arm": 4,
+      "core_order": "ascending",
+      "context": "lower",
+      "sponsorship": "already present"
+    }
+  ],
+  "stopping_rule": "First fully matched comparator suffices on each final actual-zero support. Previously completed secondary contexts are preserved as diagnostics."
+}

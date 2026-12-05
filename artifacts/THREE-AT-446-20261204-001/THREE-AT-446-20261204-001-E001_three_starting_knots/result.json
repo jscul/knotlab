@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "ticket": "THREE-AT-446-20261204-001",
+  "experiment_id": "THREE-AT-446-20261204-001-E001",
+  "evidence_class": "Exact finite comparisons under a frozen intervention, with literal independent replay and checked witnesses.",
+  "design_commit": "7bf0970d5c506a36eccd4a20266f2222eafb6141",
+  "primary_evidence_commit": "a944963921eb7db392eb1d48142850a35f2f5065",
+  "inputs_revision": "9803e6089a1b1fdff1ebf80117c0de57d52bb114",
+  "dependencies": [
+    "ALL-READINGS-446-20261204-001",
+    "LOWER-446-20261204-001",
+    "FOLLOW-HOLDER-30-20261204-001",
+    "SAME-INPUT-397-20261204-001",
+    "PAIR-GROW-20261203-001"
+  ],
+  "boundary": "One independently grown layer and one supplied four-pin reading of its archived history. Hold all grown laws fixed and keep the source reference intact.",
+  "observable": {
+    "pins": [
+      0,
+      9,
+      10,
+      11
+    ],
+    "anchor_words": [
+      "1110",
+      "0001"
+    ],
+    "reference_signs": [
+      1,
+      0
+    ],
+    "word_order": [
+      "intact-reference 157",
+      "actual 75",
+      "actual 156"
+    ]
+  },
+  "starting_rosters": {
+    "new_three": [
+      [
+        0,
+        9,
+        23
+      ],
+      [
+        1,
+        9,
+        19
+      ],
+      [
+        1,
+        11,
+        20
+      ]
+    ],
+    "known_four": [
+      [
+        0,
+        9,
+        23
+      ],
+      [
+        0,
+        9,
+        20
+      ],
+      [
+        1,
+        9,
+        19
+      ],
+      [
+        1,
+        11,
+        20
+      ]
+    ],
+    "intact": 33
+  },
+  "source_and_use": {
+    "minimum_starting_knots": {
+      "source_397": 4,
+      "substituted_binding_446": 4
+    },
+    "three_physical_signs_at_397": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "four_physical_signs_at_397": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "reference_joint_word_counts_445_446": {
+      "three": [
+        8,
+        8
+      ],
+      "four": [
+        8,
+        6
+      ],
+      "intact": [
+        8,
+        6
+      ],
+      "private_under_three": [
+        8,
+        6
+      ]
+    },
+    "physical_joint_word_counts_445_446_under_three": [
+      8,
+      6
+    ],
+    "canonical_after": {
+      "three_reference": {
+        "measured_words": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "is_knot": false
+      },
+      "four_reference": {
+        "measured_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "is_knot": true
+      },
+      "three_physical": {
+        "measured_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "is_knot": true
+      },
+      "private_reference": {
+        "measured_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "is_knot": true
+      }
+    },
+    "uniqueness_among_four_member_sets_tested": false
+  },
+  "private_control": {
+    "copied_source_knots": 30,
+    "sponsor": [
+      75,
+      104,
+      227
+    ],
+    "private_join": [
+      75,
+      156,
+      227
+    ],
+    "matches_every_actual_release": false,
+    "exact_full_state_condition": "104 differs from the intact sign t. Both values of 104 occur on each signed bin.",
+    "issued_raw_states_checked": 2,
+    "complete_raw_values_per_state": 201,
+    "extend_before": 2,
+    "extend_after_free_private_holder": 0
+  },
+  "mechanism": {
+    "original_physical_157_occurrences_through_397": [
+      351,
+      397
+    ],
+    "all_equal_release_implies": {
+      "75": "t",
+      "156": "t",
+      "157": "1-t",
+      "21": "1-t",
+      "30": "t"
+    },
+    "flip_only_physical_157_in_the_same_prefix_through_397": "Allowed iff 104=1-t. If 104=t only birth 351 fails. Same condition as the private sponsor.",
+    "tested_saved_sectors": 4,
+    "both_signs_of_157_on_each_fully_specified_issued_original_at_397": true
+  },
+  "scientific_stop": "Both minimum sizes and the exact coverage of the one preselected private comparison are resolved. Other fourth choices and new histories were outside the registered test.",
+  "files_sha256": {
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/actual/four_full_states.json.gz": "d8261580c90c9a49e9076cc6d55fc4c5f5b3d914e1290bf6e63208734bb0ad09",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/actual/intact.json": "37173f5e216ddd370a16e62a70301f6497bb83c6f390127fee9fdf15ce79ebcb",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/actual/intact_full_states.json.gz": "b898b1f0200d4a6aab81002546a36a391a7368b856bb1abc4b6a8682fcb38dc8",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/actual/pilot.json": "1f065a86d8b7196a901b0cb926f23b676a8ee95e5a4c4a1e03e7000726bd600a",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/actual/primary.json": "2b302aa971d2d3ce2f790eba5ea0f4601c78789d6229d7c8ee094203d8b4e7f9",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/actual/three_full_states.json.gz": "7fa71dbcd7b0e3eb3667a35ecd9407f3d7484d5eb0d05e461567867876136d19",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/control/supplied_witnesses.json": "c894232da1791a4e370838b128d95183c651554443bf2ff539382d2bc3f59cc4",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/control/tables.json": "99b422b00951390c0915409628b0e05633cc7b0f892763f2c2d3349deceae7f4",
+    "experiments/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/actual/three_start.py": "bed6519a62c37334de148de672a588dbe2a50937c1e4c94651e6cefe76c68439",
+    "experiments/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/contract.json": "b4a3d074685561e76bfab5f74a7b141d45ceb52484e5834b11096b28fe209c78",
+    "experiments/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/control/compare.py": "fa0a8c7106f1662aab3cf84212e0e974c4206168788f226cc04d765272965288",
+    "research/THREE-AT-446-20261204-001/independent/actual_replay.json": "c2d1f6ed99a5ee9e6b3f4ed2235e7d041d3f66abc9980ddc59acec0424bc265c",
+    "research/THREE-AT-446-20261204-001/independent/private_replay.py": "9b6316e37244ee5c7e35670376c27e46e3987e94a348f12f0fde442ac95049fb",
+    "research/THREE-AT-446-20261204-001/independent/sealed_replay.json": "69367f531cfdcaf89a15ff35e2e9e6a24c4122a1af6838aadec3e182626f8f3a",
+    "research/THREE-AT-446-20261204-001/independent/static_three.py": "d4d8e50dc4fe216acd4e94ae1cb38012a86602773f9254cb6f3d36456caa7a52",
+    "research/THREE-AT-446-20261204-001/preregistration.md": "593a20931345e6a087b0bdde5962ee4342e78feb9e5333c02e23c7cbb2450955"
+  }
+}

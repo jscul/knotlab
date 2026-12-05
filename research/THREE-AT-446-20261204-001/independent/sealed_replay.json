@@ -1,0 +1,554 @@
+{
+  "scientific_revision": "a944963921eb7db392eb1d48142850a35f2f5065",
+  "frozen_design": "7bf0970d5c506a36eccd4a20266f2222eafb6141",
+  "solver": "Kissat 4.0.4 with independent unit propagation on decisive negatives, and Glucose 4 for stored actual model tables",
+  "inputs_sha256": {
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/actual/rank-0003/selection.json": "da3892fbe1d6af4c1c256dd10e27e7e4ab6859bbd9eb687960cf77420c45694e",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/actual/rank-0003/deletions.json": "e15802ff3db7bfc2c45f31d34499d25f83bb4e4cb3fb6b6a1f9b5b785e8b4810",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/source_and_use.json": "289fe4fc71e0ad940fae0fca4d351fc213de043be03b5db5337879beb1aa8a7f",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/actual/primary.json": "2b302aa971d2d3ce2f790eba5ea0f4601c78789d6229d7c8ee094203d8b4e7f9",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/actual/intact.json": "37173f5e216ddd370a16e62a70301f6497bb83c6f390127fee9fdf15ce79ebcb",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/actual/intact_full_states.json.gz": "b898b1f0200d4a6aab81002546a36a391a7368b856bb1abc4b6a8682fcb38dc8",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/actual/three_full_states.json.gz": "7fa71dbcd7b0e3eb3667a35ecd9407f3d7484d5eb0d05e461567867876136d19",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/actual/four_full_states.json.gz": "d8261580c90c9a49e9076cc6d55fc4c5f5b3d914e1290bf6e63208734bb0ad09",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/rank-003/selection.json": "76a0856ccfea07427be3b8b63dea5f5769e30b271d066f2ce1fc588748261039",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/rank-003/arms/001.json": "bd01551ad296a741d086c405d5ee733c1d43d9621d9a6e4604f6bbc30d5d44aa",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/rank-003/cores/core-397-ascending.json": "c0eac377b6c34df641d19f35d0749243ba86bf5775d8267c88e3024fd8e3cb39",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/control/tables.json": "99b422b00951390c0915409628b0e05633cc7b0f892763f2c2d3349deceae7f4",
+    "artifacts/THREE-AT-446-20261204-001/THREE-AT-446-20261204-001-E001_three_starting_knots/control/supplied_witnesses.json": "c894232da1791a4e370838b128d95183c651554443bf2ff539382d2bc3f59cc4"
+  },
+  "independent_prior_actual_replay_sha256": "c2d1f6ed99a5ee9e6b3f4ed2235e7d041d3f66abc9980ddc59acec0424bc265c",
+  "minima": {
+    "source_397": 4,
+    "substituted_binding_446": 4
+  },
+  "actual_witness_census": {
+    "physical_full_states": 36,
+    "literal_joint_full_states": 50,
+    "negative_joint_queries": 142,
+    "unconditional_full_states": 42
+  },
+  "control_before": [
+    {
+      "anchor_hex": "0x3e73f",
+      "licensed_sign": 1,
+      "joint_witnesses_verified": 6,
+      "impossible_five_bit_words": 26,
+      "reference_75_156": [
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "q_75_156": [
+        "100",
+        "101",
+        "110",
+        "111"
+      ],
+      "physical157_75_156": [
+        "010",
+        "011",
+        "100",
+        "101",
+        "110",
+        "111"
+      ]
+    },
+    {
+      "anchor_hex": "0x7fc18c0",
+      "licensed_sign": 0,
+      "joint_witnesses_verified": 6,
+      "impossible_five_bit_words": 26,
+      "reference_75_156": [
+        "000",
+        "001",
+        "010",
+        "011"
+      ],
+      "q_75_156": [
+        "000",
+        "001",
+        "010",
+        "011"
+      ],
+      "physical157_75_156": [
+        "000",
+        "001",
+        "010",
+        "011",
+        "100",
+        "101"
+      ]
+    }
+  ],
+  "control_after": [
+    {
+      "anchor_hex": "0x3e73f",
+      "licensed_sign": 1,
+      "joint_witnesses_verified": 4,
+      "impossible_five_bit_words": 28,
+      "reference_75_156": [
+        "100",
+        "101",
+        "110"
+      ],
+      "q_75_156": [
+        "100",
+        "101",
+        "110"
+      ],
+      "physical157_75_156": [
+        "010",
+        "100",
+        "101",
+        "110"
+      ]
+    },
+    {
+      "anchor_hex": "0x7fc18c0",
+      "licensed_sign": 0,
+      "joint_witnesses_verified": 4,
+      "impossible_five_bit_words": 28,
+      "reference_75_156": [
+        "001",
+        "010",
+        "011"
+      ],
+      "q_75_156": [
+        "001",
+        "010",
+        "011"
+      ],
+      "physical157_75_156": [
+        "001",
+        "010",
+        "011",
+        "101"
+      ]
+    }
+  ],
+  "actual_release_classes_in_each_bin": [
+    {
+      "anchor_hex": "0x3e73f",
+      "reference_sign": 1,
+      "classes": [
+        {
+          "raw_104": 0,
+          "exists": true,
+          "compatible_before": true,
+          "issued_witness_replayed": {
+            "licensed_sign": 1,
+            "class_raw_104": 0,
+            "raw_complete_state_hex": "0x500029300194441e11ce02cc7956c6681d0475eb44d71c0769",
+            "all_201_old_and_all_reference_values_pinned": true,
+            "full_original_word_hex": "0x71c0769",
+            "profiles": [
+              {
+                "phase": "before",
+                "queries": [
+                  {
+                    "private_holder_query": "with_q_t",
+                    "exists": true,
+                    "unsat_certificate": null
+                  },
+                  {
+                    "private_holder_query": "with_q_free",
+                    "exists": true,
+                    "unsat_certificate": null
+                  }
+                ]
+              },
+              {
+                "phase": "after",
+                "queries": [
+                  {
+                    "private_holder_query": "with_q_t",
+                    "exists": false,
+                    "unsat_certificate": {
+                      "method": "direct_unit_propagation",
+                      "formula_sha256": "55af7ce7f38aef60c0c4294813ebf1b8d803e81e231510da41a546e9b03ff44e"
+                    }
+                  },
+                  {
+                    "private_holder_query": "with_q_free",
+                    "exists": false,
+                    "unsat_certificate": {
+                      "method": "Lingeling_DRUP_checked_by_unit_propagation",
+                      "formula_sha256": "35d065a7fe91317a7f23d2c1930c25b1fa0188fde87b4b9a7f432d66c13e7df9",
+                      "proof_sha256": "275f2311393755ceccf2cf89cc3d5d2883a91c6d68ed339afc033d78d3d923d2",
+                      "additions_through_empty": 26,
+                      "deletions_through_empty": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "independent_result": {
+            "state_hex": "0x65244420f1864a41186a24a3140d03ae30887007427dc1002939b5dc0419930802e4595247eaf60477eb44d41c0729"
+          }
+        },
+        {
+          "raw_104": 1,
+          "exists": true,
+          "compatible_before": false,
+          "issued_witness_replayed": {
+            "licensed_sign": 1,
+            "class_raw_104": 1,
+            "raw_complete_state_hex": "0xd1092d332596441c51cb02c55b564488fd8475c944d51c2729",
+            "all_201_old_and_all_reference_values_pinned": true,
+            "full_original_word_hex": "0x51c2729",
+            "profiles": [
+              {
+                "phase": "before",
+                "queries": [
+                  {
+                    "private_holder_query": "with_q_t",
+                    "exists": false,
+                    "unsat_certificate": {
+                      "method": "direct_unit_propagation",
+                      "formula_sha256": "986b16b643953c0500ae567d25d1731fa5c07adb1255adca4a5295ad9d427d6f"
+                    }
+                  },
+                  {
+                    "private_holder_query": "with_q_free",
+                    "exists": false,
+                    "unsat_certificate": {
+                      "method": "Lingeling_DRUP_checked_by_unit_propagation",
+                      "formula_sha256": "7f7bcfc3dee0845b73fed8b2e3255d25ea0b1362e03c788256944d913c4a3b4d",
+                      "proof_sha256": "275f2311393755ceccf2cf89cc3d5d2883a91c6d68ed339afc033d78d3d923d2",
+                      "additions_through_empty": 26,
+                      "deletions_through_empty": 1
+                    }
+                  }
+                ]
+              },
+              {
+                "phase": "after",
+                "queries": [
+                  {
+                    "private_holder_query": "with_q_t",
+                    "exists": false,
+                    "unsat_certificate": {
+                      "method": "direct_unit_propagation",
+                      "formula_sha256": "43ffede2c74a95b5b5db4a185c75480409d1290227babaa5e1328e5279434a55"
+                    }
+                  },
+                  {
+                    "private_holder_query": "with_q_free",
+                    "exists": false,
+                    "unsat_certificate": {
+                      "method": "Lingeling_DRUP_checked_by_unit_propagation",
+                      "formula_sha256": "c71c11abc6120e5274f645f69d26737f1dec074389f4f6d3f9582b12c374ffe4",
+                      "proof_sha256": "275f2311393755ceccf2cf89cc3d5d2883a91c6d68ed339afc033d78d3d923d2",
+                      "additions_through_empty": 26,
+                      "deletions_through_empty": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "independent_result": {
+            "state_hex": "0x65244420f1864a41186a24a3140d03ae30887007427d91092d730516441c418900c552564488fd8475c944d51c2729"
+          }
+        }
+      ]
+    },
+    {
+      "anchor_hex": "0x7fc18c0",
+      "reference_sign": 0,
+      "classes": [
+        {
+          "raw_104": 1,
+          "exists": true,
+          "compatible_before": true,
+          "issued_witness_replayed": {
+            "licensed_sign": 0,
+            "class_raw_104": 1,
+            "raw_complete_state_hex": "0xb5093447222273e06853eb11d6ac288569f28914bb09e1e8d6",
+            "all_201_old_and_all_reference_values_pinned": true,
+            "full_original_word_hex": "0x1e1e8d6",
+            "profiles": [
+              {
+                "phase": "before",
+                "queries": [
+                  {
+                    "private_holder_query": "with_q_t",
+                    "exists": true,
+                    "unsat_certificate": null
+                  },
+                  {
+                    "private_holder_query": "with_q_free",
+                    "exists": true,
+                    "unsat_certificate": null
+                  }
+                ]
+              },
+              {
+                "phase": "after",
+                "queries": [
+                  {
+                    "private_holder_query": "with_q_t",
+                    "exists": false,
+                    "unsat_certificate": {
+                      "method": "direct_unit_propagation",
+                      "formula_sha256": "b729d410f47b72014f5e262d331db2c8be3d3d7c27713a87aa32fe550ccbc778"
+                    }
+                  },
+                  {
+                    "private_holder_query": "with_q_free",
+                    "exists": false,
+                    "unsat_certificate": {
+                      "method": "Lingeling_DRUP_checked_by_unit_propagation",
+                      "formula_sha256": "5e787761a8492179df726c2d8d593db41b7819aedd382ba32166c235053fb1cc",
+                      "proof_sha256": "fd602cf447e2ecd5f8dc7e491181fc5e4764d72d5d592726a0741cd25a9d834e",
+                      "additions_through_empty": 22,
+                      "deletions_through_empty": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "independent_result": {
+            "state_hex": "0x20092214b06293c9ea3a1db4c6a12dc41c1778ff80180244090440268b3e3aa35fd19c7a8193702eb8a16bb2ae3c8d2"
+          }
+        },
+        {
+          "raw_104": 0,
+          "exists": true,
+          "compatible_before": false,
+          "issued_witness_replayed": {
+            "licensed_sign": 0,
+            "class_raw_104": 0,
+            "raw_complete_state_hex": "0x244094442268b3e3aa57ff1886a83b3702fb8a16bb2ae3c8d6",
+            "all_201_old_and_all_reference_values_pinned": true,
+            "full_original_word_hex": "0x2e3c8d6",
+            "profiles": [
+              {
+                "phase": "before",
+                "queries": [
+                  {
+                    "private_holder_query": "with_q_t",
+                    "exists": false,
+                    "unsat_certificate": {
+                      "method": "direct_unit_propagation",
+                      "formula_sha256": "0fd31dbff65240e8d565e5edd4e945a5168920fc80595b56bac12dfac33994fd"
+                    }
+                  },
+                  {
+                    "private_holder_query": "with_q_free",
+                    "exists": false,
+                    "unsat_certificate": {
+                      "method": "Lingeling_DRUP_checked_by_unit_propagation",
+                      "formula_sha256": "fba8815ef6c0959429953659e3fc1648c149810a6cd76adc18e85f315950a8b9",
+                      "proof_sha256": "fd602cf447e2ecd5f8dc7e491181fc5e4764d72d5d592726a0741cd25a9d834e",
+                      "additions_through_empty": 22,
+                      "deletions_through_empty": 0
+                    }
+                  }
+                ]
+              },
+              {
+                "phase": "after",
+                "queries": [
+                  {
+                    "private_holder_query": "with_q_t",
+                    "exists": false,
+                    "unsat_certificate": {
+                      "method": "direct_unit_propagation",
+                      "formula_sha256": "94b8e6611524a07f1a970bb4e2303158dd34dbec0eceeb2aeefb969b23a531e3"
+                    }
+                  },
+                  {
+                    "private_holder_query": "with_q_free",
+                    "exists": false,
+                    "unsat_certificate": {
+                      "method": "Lingeling_DRUP_checked_by_unit_propagation",
+                      "formula_sha256": "e110df8d5d070aa2daa4a05863cc10d8c047a487727f0dd30d6d25f1deb6fbd4",
+                      "proof_sha256": "fd602cf447e2ecd5f8dc7e491181fc5e4764d72d5d592726a0741cd25a9d834e",
+                      "additions_through_empty": 22,
+                      "deletions_through_empty": 0
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "independent_result": {
+            "state_hex": "0x20092214b06293c9ea3a1db4c6a12dc41c1778ff80180244090440268b3e3aa35ff18c6a81b3702eb8a16bb2ae3c8d2"
+          }
+        }
+      ]
+    }
+  ],
+  "every_actual_assignment_matched_before_private_join": false,
+  "exact_pre_join_extension_condition": "104 equals 1 minus the licensed sign. The isolated q copy shares only the four fixed pins and gives q=t. The sponsor admits exactly the class with the opposite 104 value. No actual return survives the final private knot.",
+  "supplied_complete_actual_witnesses": [
+    {
+      "licensed_sign": 1,
+      "class_raw_104": 0,
+      "raw_complete_state_hex": "0x580009308594441e514e02cc7956c668dd1574eb44d71e1729",
+      "all_201_old_and_all_reference_values_pinned": true,
+      "full_original_word_hex": "0x71e1729",
+      "profiles": [
+        {
+          "phase": "before",
+          "queries": [
+            {
+              "private_holder_query": "with_q_t",
+              "exists": true,
+              "unsat_certificate": null
+            },
+            {
+              "private_holder_query": "with_q_free",
+              "exists": true,
+              "unsat_certificate": null
+            }
+          ]
+        },
+        {
+          "phase": "after",
+          "queries": [
+            {
+              "private_holder_query": "with_q_t",
+              "exists": false,
+              "unsat_certificate": {
+                "method": "direct_unit_propagation",
+                "formula_sha256": "347fcf33f2a08f9f0feb86fc4c267ef58f664054a25c4ce2d70827c74ef35792"
+              }
+            },
+            {
+              "private_holder_query": "with_q_free",
+              "exists": false,
+              "unsat_certificate": {
+                "method": "Lingeling_DRUP_checked_by_unit_propagation",
+                "formula_sha256": "d4a87579524864144ac8984ac71f2aef3747652509a7b877a5a8080e15a19d79",
+                "proof_sha256": "275f2311393755ceccf2cf89cc3d5d2883a91c6d68ed339afc033d78d3d923d2",
+                "additions_through_empty": 26,
+                "deletions_through_empty": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "licensed_sign": 0,
+      "class_raw_104": 1,
+      "raw_complete_state_hex": "0x1245594448a68b3e7ae15fd3986a9391702fb8b14bb2ae1f8d6",
+      "all_201_old_and_all_reference_values_pinned": true,
+      "full_original_word_hex": "0x2e1f8d6",
+      "profiles": [
+        {
+          "phase": "before",
+          "queries": [
+            {
+              "private_holder_query": "with_q_t",
+              "exists": true,
+              "unsat_certificate": null
+            },
+            {
+              "private_holder_query": "with_q_free",
+              "exists": true,
+              "unsat_certificate": null
+            }
+          ]
+        },
+        {
+          "phase": "after",
+          "queries": [
+            {
+              "private_holder_query": "with_q_t",
+              "exists": false,
+              "unsat_certificate": {
+                "method": "direct_unit_propagation",
+                "formula_sha256": "cf71f394b935e5327afebe7351efe3a22c68b490c373b881b13a930eb70560d5"
+              }
+            },
+            {
+              "private_holder_query": "with_q_free",
+              "exists": false,
+              "unsat_certificate": {
+                "method": "Lingeling_DRUP_checked_by_unit_propagation",
+                "formula_sha256": "6bf030c3a6bf1d7931de2b7c6e823c86303dbe7af6107c2a965bd8b06577507b",
+                "proof_sha256": "fd602cf447e2ecd5f8dc7e491181fc5e4764d72d5d592726a0741cd25a9d834e",
+                "additions_through_empty": 22,
+                "deletions_through_empty": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "supplied_extend_before": 2,
+  "supplied_extend_after_q_free": 0,
+  "same_assignment_solo_flip_at_397": {
+    "physical_157_incidence_through_397": [
+      [
+        351,
+        [
+          75,
+          104,
+          157
+        ]
+      ],
+      [
+        397,
+        [
+          21,
+          30,
+          157
+        ]
+      ]
+    ],
+    "birth_7": [
+      0,
+      10,
+      21
+    ],
+    "birth_446": [
+      75,
+      156,
+      157
+    ],
+    "saved_witnesses": [
+      {
+        "reference_sign": 1,
+        "raw_104": 0,
+        "same_397_assignment_hex": "0x9300194441e11ce02cc7956c6681d0475eb44d71c0769",
+        "only_157_flipped_hex": "0x93001b4441e11ce02cc7956c6681d0475eb44d71c0769",
+        "violated_births_after_flip": []
+      },
+      {
+        "reference_sign": 1,
+        "raw_104": 1,
+        "same_397_assignment_hex": "0xd332596441c51cb02c55b564488fd8475c944d51c2729",
+        "only_157_flipped_hex": "0xd3325b6441c51cb02c55b564488fd8475c944d51c2729",
+        "violated_births_after_flip": [
+          351
+        ]
+      },
+      {
+        "reference_sign": 0,
+        "raw_104": 1,
+        "same_397_assignment_hex": "0x447222273e06853eb11d6ac288569f28914bb09e1e8d6",
+        "only_157_flipped_hex": "0x447220273e06853eb11d6ac288569f28914bb09e1e8d6",
+        "violated_births_after_flip": []
+      },
+      {
+        "reference_sign": 0,
+        "raw_104": 0,
+        "same_397_assignment_hex": "0x4442268b3e3aa57ff1886a83b3702fb8a16bb2ae3c8d6",
+        "only_157_flipped_hex": "0x4442248b3e3aa57ff1886a83b3702fb8a16bb2ae3c8d6",
+        "violated_births_after_flip": [
+          351
+        ]
+      }
+    ],
+    "deduction": "The same pins give 0=10=t. Birth 7 forces 21=1-t. The actual equal-word release has 75=156=t, so birth 446 forces 157=1-t. Birth 397 forces 30=t, and stays mixed after 157 alone changes to t. Birth 351 then holds exactly when 104=1-t."
+  }
+}

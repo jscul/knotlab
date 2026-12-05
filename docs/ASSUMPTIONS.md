@@ -450,6 +450,7 @@ evidence: results and their status come from the records each entry links.
 | [A392](#a392--pay-only-the-actually-drawn-real-pairs-in-the-known-introducing-comparison) | Pay only the actually drawn real pairs in the known introducing comparison | scaffold | Assumed |
 | [A393](#a393--direct-membership-and-full-original-input-survival-under-actual-payment) | Direct membership and full original input survival under actual payment | scaffold | Assumed |
 | [A394](#a394--trace-a-second-birth-that-excludes-the-same-two-source-words) | Trace a second birth that excludes the same two source words | scaffold | Assumed |
+| [A395](#a395--choose-the-first-repeated-exclusion-before-direct-reuse) | Choose the first repeated exclusion before direct reuse | scaffold | Assumed |
 
 ## Entries
 
@@ -8030,3 +8031,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Fixed on the completed eight-history sample before testing the two paid K omissions. [Comparison](../research/DIRECT-DEEP-REUSE-20261205-001/paired_source/plan.md)
   - 2026-12-05 · On the known direct birth 99, the first repeat was birth 22. All four fixed comparisons reached 99 on the actual final payer. Either source birth sufficed. Removing both effects restored each target word on 17 extra inputs and reinstating the earlier exclusions removed every restoration. A prospective repeat remains open. [Study](../research/DIRECT-DEEP-REUSE-20261205-001/decision.md)
+
+### A395 · Choose the first repeated exclusion before direct reuse
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** On each new lower layer choose the first eligible source and the first later re-exclusion of its two original words with that source deleted. Lock every disposition before considering later uses.
+- **Why.** A known direct use admitted two sufficient source births. Its later target helped choose that history.
+- **Rests on it.** The new sample depends on the first-repeat rule, the three finite windows, the 9/10 existing-name offer weighting, the four paid source comparisons and the two lower controls.
+- **Challenge.** Keep the full record of missing repeats, further re-exclusions, single and joint restorations, lower and introducing controls, lost payers and near misses under the fixed choices. Compare direct and indirect cases.
+- **History.**
+  - 2026-12-05 · Fixed before new histories were opened. [Prospective study](../research/PAIRED-SOURCE-GROWTH-20261205-001/preregistration.md)

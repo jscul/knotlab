@@ -1,7 +1,6 @@
 """Diagnose signed one-birth losses from constraints on individual names at the preceding stage."""
-from collections import Counter, defaultdict
+from collections import defaultdict
 from contextlib import ExitStack
-from functools import lru_cache
 import gzip
 from hashlib import sha256
 from itertools import combinations, product
@@ -268,6 +267,8 @@ def kills_and_keeps(cols,h,axes,slot,w):
             u.intersection_update(p["fixed"])
         reductions[name]=sorted(u)
     reasons=[]
+    if contexts["intact/raw"]["example"] is None:
+        reasons.append({"reason":"the proposed lost sign was already impossible before the new knot"})
     if len(u)<2:
         reasons.append({"reason":"fewer than two distinct names can exclude the intact target and every bypass",
                         "number_of_names":len(u)})

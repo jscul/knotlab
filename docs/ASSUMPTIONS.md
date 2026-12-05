@@ -8101,3 +8101,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Separate original-input, projection and payment failures, compare aliases, and use the same signed test on a separately selected start before generalizing.
 - **History.**
   - 2026-12-05 · Fixed before the first proposed birth was scored. [One-step study](../research/BOTH-GENERATIONS-AT-71-20261205-001/preregistration.md)
+  - 2026-12-05 · The chosen stage allowed a fully paid witness on offer 134. The returning original inputs matched the earlier source sets under all four restoring cuts. This establishes finite feasibility. [Study and witness](../research/BOTH-GENERATIONS-AT-71-20261205-001/decision.md)

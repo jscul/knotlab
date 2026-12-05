@@ -427,6 +427,8 @@ evidence: results and their status come from the records each entry links.
 | [A369](#a369--separate-an-available-birth-from-a-freely-marked-birth-on-126) | Separate an available birth from a freely marked birth on 126 | scaffold | Assumed |
 | [A370](#a370--testing-one-legal-birth-on-two-complementary-original-inputs) | Testing one legal birth on two complementary original inputs | scaffold | Assumed |
 | [A371](#a371--follow-a-prespecified-pair-of-original-inputs-under-the-unchanged-free-stream) | Follow a prespecified pair of original inputs under the unchanged free stream | scaffold | Assumed |
+| [A372](#a372--vary-the-original-values-held-fixed-when-testing-a-conditional-determination) | Vary the original values held fixed when testing a conditional determination | scaffold | Assumed |
+| [A373](#a373--select-a-jointly-changing-holder-and-two-original-words-before-a-separate-continuation) | Select a jointly changing holder and two original words before a separate continuation | scaffold | Assumed |
 
 ## Entries
 
@@ -7737,3 +7739,23 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-04 · Following the owner's selection, the starting stage, random stream, four signed reads and 600-birth stopping rule were frozen before the first new raw draw.
   - 2026-12-04 · The first resolution came at unmodified birth 2035, the 559th additional birth. Each target survived and 126 became fixed to opposite values. All 560 input words feasible just beforehand survived, and 122 still allowed 126 to change alone. [Completed study](../research/FREE-FIX-JOINT-126-20261204-001/decision.md).
+
+### A372 · Vary the original values held fixed when testing a conditional determination
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** Two prespecified opposite orders remove original pins while two sets of inputs keep the same open-to-fixed event. Single lower deletions are compared with a privately grown reading that matches both sets and all real release assignments.
+- **Why.** Full original words already satisfy their lower knots. Freeing values makes the contribution of a lower knot observable while keeping the two sets anchored to the earlier event. [Registered studies](../research/LOWER-AND-REPEAT-20261204-001/preregistration.md).
+- **Rests on it.** A release refers to a partial reading, and may enter through a previously impossible complete input. The two orders and the rules for private-pair matching define the finite test.
+- **Challenge.** Try freely chosen original supports or realize the same partial reading with another admitted private construction. A later actual use of a completely determined holder would test a different form of dependence.
+- **History.**
+  - 2026-12-04 · Two intact pin-removal orders, directed lower deletions, raw-state preservation and private control gate requirements frozen before scoring.
+
+### A373 · Select a jointly changing holder and two original words before a separate continuation
+**Assumed** · 2026-12-04 · scaffold
+
+- **Statement.** On an independently grown layer take the first eligible holder and complementary original pair from a fixed order of fresh seeds, checkpoints, words and grown names. Seal the prefix, then follow the unchanged free proposer for up to 600 additional births.
+- **Why.** Checking the shared distinction and its two opposing requirements after prospective selection tests whether they recur away from the first layer. [Registered studies](../research/LOWER-AND-REPEAT-20261204-001/preregistration.md).
+- **Rests on it.** This is a single selected case under held-pair weighting with probability 0.9 of an old third. The layer, numerical ordering, checkpoint interval and limit determine which opportunity is observed.
+- **Challenge.** Vary the layer, checkpoint and word order independently, or choose a word or holder without conditioning on a jointly changing pair.
+- **History.**
+  - 2026-12-04 · Layer, setup seeds, direct non-solo check, selection order, four-way causal test and 600-birth limit frozen before new offers.

@@ -7945,3 +7945,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare the result for a differently ordered menu or another grown source. Directly verify the full original input, all signed receipts, and the projection of each paid branch.
 - **History.**
   - 2026-12-05 · Fixed before scoring a later offer.
+  - 2026-12-05 · Both source cuts returned the same two signed target words exclusively through old forbidden words at offer 130. A prior case restored both through allowed old words as well. The matched branches retained a common real payer. [Signed comparisons](../research/REUSE-LOWER-QUARTET-20261205-001/decision.md)

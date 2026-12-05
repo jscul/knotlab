@@ -1,0 +1,428 @@
+{
+  "prefix": {
+    "physical_stage_sha256": "5d9923804a8bb14b7fd48407590ec64f957d7a864755598674a5bf11f0e26e23",
+    "coverage": {
+      "physical_births": 71,
+      "registered_ancestral_arms": 7,
+      "registered_literal_and_matched_arms": 3,
+      "total_rosters": 11,
+      "same_actual_payer_births_per_comparison_from_52": 20
+    },
+    "rosters": {
+      "physical": "5d9923804a8bb14b7fd48407590ec64f957d7a864755598674a5bf11f0e26e23",
+      "intact": "e4eb55c5de87cc16425bdf9efda66a52db1751117a51b6da1c065aefdb80b0b4",
+      "omit_M": "5dcb949591568b1672a16eb5740b874049ed3230465540e76076999646268113",
+      "omit_K": "019f06316459d0b5376a06d611ffa07972eba9a2bb3e327fd0a0e7a269fcce9f",
+      "omit_M_K": "1b5680ac20833b9af26a85a170471941df56d1f0a978ffdb6795a27821a17be5",
+      "omit_J": "ace84739dc647a0b67feb3c38c86c80b2709d3b484a4795609c16c076841d2e9",
+      "requested_intact": "f15f339b49e18bd8eb1856664c37e873ec7a495f2d0d48c335bf23cb5cd57afa",
+      "omit_D": "0cf76e1a2556c9b79a4319d1b0cd71e340c242d30a9e3ba79c66c24d92d1784d",
+      "omit_51": "bdc44724865baf03a05079fe9fb328e9a49ba2150b2a130c96816b946f8b3c54",
+      "fresh_true": "d448acb13e9c750659565362b90cee645efcd15a9727bd0a7bf35490aae823b6",
+      "fresh_null": "6887025e21f044c8aac6bde3ec7198d7aa46c17d0ccc465d43b69f0e19986119"
+    }
+  },
+  "bound": 134,
+  "counts": {
+    "payer_labels": {
+      "tested": 134,
+      "physical": 25,
+      "all_eleven": 25
+    },
+    "distinct_knots": {
+      "tested": 125,
+      "physical": 22,
+      "any_all_eleven": 22
+    },
+    "label_readings": {
+      "tested": 100,
+      "paid_both": 1,
+      "exact": 4,
+      "fixed_input": 4,
+      "immediate": 1,
+      "older": 2,
+      "same_input_immediate": 1,
+      "same_input_older": 2,
+      "both_cuts": 1,
+      "both_raw": 1,
+      "paid_immediate": 1,
+      "paid_older": 2
+    },
+    "knot_readings": {
+      "tested": 88,
+      "paid_both": 1,
+      "exact": 4,
+      "fixed_input": 4,
+      "immediate": 1,
+      "older": 2,
+      "same_input_immediate": 1,
+      "same_input_older": 2,
+      "both_cuts": 1,
+      "both_raw": 1
+    }
+  },
+  "by_arm": {
+    "physical": {
+      "whole_stage_gate_failed": 109,
+      "passed": 25
+    },
+    "intact": {
+      "whole_stage_gate_failed": 109,
+      "passed": 25
+    },
+    "omit_M": {
+      "whole_stage_gate_failed": 109,
+      "passed": 25
+    },
+    "omit_K": {
+      "whole_stage_gate_failed": 90,
+      "passed": 44
+    },
+    "omit_M_K": {
+      "whole_stage_gate_failed": 84,
+      "passed": 50
+    },
+    "omit_J": {
+      "whole_stage_gate_failed": 83,
+      "passed": 51
+    },
+    "requested_intact": {
+      "whole_stage_gate_failed": 109,
+      "passed": 25
+    },
+    "omit_D": {
+      "whole_stage_gate_failed": 107,
+      "passed": 26,
+      "actual_payer_unavailable": 1
+    },
+    "omit_51": {
+      "whole_stage_gate_failed": 107,
+      "passed": 26,
+      "actual_payer_unavailable": 1
+    },
+    "fresh_true": {
+      "whole_stage_gate_failed": 109,
+      "passed": 25
+    },
+    "fresh_null": {
+      "whole_stage_gate_failed": 107,
+      "passed": 26,
+      "actual_payer_unavailable": 1
+    }
+  },
+  "by_slot": {
+    "0": {
+      "tested": 22,
+      "paid_both": 0
+    },
+    "1": {
+      "tested": 22,
+      "paid_both": 0
+    },
+    "2": {
+      "tested": 22,
+      "paid_both": 0,
+      "exact": 2,
+      "fixed_input": 2,
+      "immediate": 0,
+      "older": 1,
+      "same_input_immediate": 0,
+      "same_input_older": 1,
+      "both_cuts": 0,
+      "both_raw": 0
+    },
+    "3": {
+      "tested": 22,
+      "paid_both": 1,
+      "exact": 2,
+      "fixed_input": 2,
+      "immediate": 1,
+      "older": 1,
+      "same_input_immediate": 1,
+      "same_input_older": 1,
+      "both_cuts": 1,
+      "both_raw": 1
+    }
+  },
+  "exact_readings": [
+    {
+      "rank": 126,
+      "knot": [
+        8,
+        9,
+        46
+      ],
+      "slot": 2,
+      "axes": [
+        0,
+        3,
+        46,
+        15
+      ],
+      "words": [
+        "0010",
+        "1101"
+      ],
+      "cohorts": [
+        20,
+        20
+      ],
+      "conditions": {
+        "siblings": true,
+        "immediate": false,
+        "single_sources": true,
+        "MK": true,
+        "D": true,
+        "J": true
+      },
+      "cut_summary": {
+        "omit_51": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "M": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "K": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "MK": {
+          "restores": true,
+          "only_R": true,
+          "only_Q": true
+        },
+        "D": {
+          "restores": true,
+          "only_R": true,
+          "only_Q": true
+        },
+        "J": {
+          "restores": true,
+          "only_R": true,
+          "only_Q": true
+        }
+      },
+      "all_gates_some_label": true
+    },
+    {
+      "rank": 126,
+      "knot": [
+        8,
+        9,
+        46
+      ],
+      "slot": 3,
+      "axes": [
+        0,
+        3,
+        32,
+        46
+      ],
+      "words": [
+        "0001",
+        "1110"
+      ],
+      "cohorts": [
+        34,
+        34
+      ],
+      "conditions": {
+        "siblings": true,
+        "immediate": false,
+        "single_sources": true,
+        "MK": false,
+        "D": false,
+        "J": false
+      },
+      "cut_summary": {
+        "omit_51": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "M": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "K": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "MK": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "D": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "J": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        }
+      },
+      "all_gates_some_label": true
+    },
+    {
+      "rank": 134,
+      "knot": [
+        9,
+        15,
+        46
+      ],
+      "slot": 2,
+      "axes": [
+        0,
+        3,
+        46,
+        15
+      ],
+      "words": [
+        "0011",
+        "1100"
+      ],
+      "cohorts": [
+        44,
+        44
+      ],
+      "conditions": {
+        "siblings": true,
+        "immediate": false,
+        "single_sources": true,
+        "MK": false,
+        "D": false,
+        "J": false
+      },
+      "cut_summary": {
+        "omit_51": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "M": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "K": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "MK": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "D": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "J": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        }
+      },
+      "all_gates_some_label": true
+    },
+    {
+      "rank": 134,
+      "knot": [
+        9,
+        15,
+        46
+      ],
+      "slot": 3,
+      "axes": [
+        0,
+        3,
+        32,
+        46
+      ],
+      "words": [
+        "0011",
+        "1100"
+      ],
+      "cohorts": [
+        36,
+        36
+      ],
+      "conditions": {
+        "siblings": true,
+        "immediate": true,
+        "single_sources": true,
+        "MK": true,
+        "D": true,
+        "J": true
+      },
+      "cut_summary": {
+        "omit_51": {
+          "restores": true,
+          "only_R": true,
+          "only_Q": false
+        },
+        "M": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "K": {
+          "restores": false,
+          "only_R": false,
+          "only_Q": false
+        },
+        "MK": {
+          "restores": true,
+          "only_R": true,
+          "only_Q": true
+        },
+        "D": {
+          "restores": true,
+          "only_R": true,
+          "only_Q": true
+        },
+        "J": {
+          "restores": true,
+          "only_R": true,
+          "only_Q": true
+        }
+      },
+      "all_gates_some_label": true
+    }
+  ],
+  "winner": {
+    "rank": 134,
+    "knot": [
+      9,
+      15,
+      46
+    ],
+    "payer": [
+      15,
+      46
+    ],
+    "slot": 3,
+    "axes": [
+      0,
+      3,
+      32,
+      46
+    ],
+    "words": [
+      "0011",
+      "1100"
+    ]
+  }
+}

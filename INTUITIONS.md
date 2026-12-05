@@ -6692,8 +6692,9 @@ Which birth made something impossible that was possible before?
 
 ### 13.1 What could be otherwise?
 
-**Two lamps.** A and B obey one rule. At least one lamp must be on. Use the letters
-`0` for off and `1` for on, and read A first. The allowed states are
+**Two lamps.** A and B obey one rule. At least one lamp must be on. Use the
+[letters](https://prespatial.org/intuitions/glossary#letter) `0` for off and
+`1` for on, and read A first. The allowed states are
 `01`, `10` and `11`. In state `10` it is true that B is off. A person who
 has seen only that state might think the rule requires B to be off whenever
 A is on. State `11` is a **countermodel**. It obeys the rule, has A on, and
@@ -6721,10 +6722,11 @@ has no countermodel to any conclusion, including either claim about B.
 ### 13.2 How a word becomes impossible
 
 **The word to follow.** In one independently checked growth history, read the four distinctions named
-(5,10,15,19), in that order. The word `0111` says that distinction 5 has
-value 0 and distinctions 10, 15 and 19 all have value 1. The other
-distinctions still need values. The word is possible as long as at least
-one assignment to all of them satisfies every knot present. Here each
+(5,10,15,19), in that order. The [word](https://prespatial.org/intuitions/glossary#word)
+`0111` says that distinction 5 has value 0 and distinctions 10, 15 and 19
+all have value 1. The other distinctions still need values. The word is
+possible as long as at least one assignment to all of them satisfies every
+knot present. Here each
 written three-name knot requires its three values to include both a 0 and
 a 1. A birth number counts an addition to this history. A distinction
 number names something whose value we can read.
@@ -6733,7 +6735,7 @@ number names something whose value we can read.
 | --- | --- |
 | Birth 19 introduces distinction 30 in (15,25,30). | The earlier knots already require distinction 25 to be 1 on this word. With 15 and 25 both 1, only 30=0 will do. |
 | Birth 25 adds (5,27,30). | Now 5 and 30 are both 0, so 27 must be 1. A complete allowed state still realizes the word. |
-| Birth 27 adds (15,19,27). | Since 15 and 19 are both 1, the new knot requires 27=0. Every completion that survived the earlier knot requires 27=1. The last completion is gone. |
+| Birth 27 adds (15,19,27). | Since 15 and 19 are both 1, the new knot requires 27=0. Every completion that survived the earlier knot requires 27=1. Birth 27 rules out every remaining completion of `0111`. |
 
 **Forget one distinction.** Exchange every 0 and 1 in that argument and the word `1000` disappears
 too. Before birth 27 all sixteen words were possible. After it the other
@@ -6766,10 +6768,11 @@ a restriction with two forced answers out of eight inputs. We chose the
 input names and the output name when we read it. [Verified input and output reading](research/TWO-HIDDEN-LOWER-20261205-001/decision.md)
 
 In one legal continuation, birth 28 ruled out `0101` and `1010` on
-(5,10,28,19), with grown distinction 28 now read as the output. Each of the
-84 complete original inputs that admitted `0101` had allowed both values
-of 28 and survived with only 1. The 84 complementary inputs that admitted
-`1010` likewise survived with only 0. [The birth and its same-input check](research/REUSE-LOWER-QUARTET-20261205-001/decision.md)
+(5,10,28,19). Here the output is the third letter, the value of distinction
+28. Each of the 84 complete original inputs that admitted `0101` had allowed
+both values of this grown distinction and survived with only 1. The 84
+complementary inputs that admitted `1010` likewise survived with only 0.
+[The birth and its same-input check](research/REUSE-LOWER-QUARTET-20261205-001/decision.md)
 
 **A sum with one answer.** Compare the supplied four-bit adder in lesson 4.2. Give it `1001` and
 `0111`, nine and seven. Adding the rightmost ones gives 0 and a carry of

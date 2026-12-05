@@ -7919,3 +7919,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Repeat from an independently selected joining birth or independently vary the control source. An unselected weighting is needed to estimate a frequency.
 - **History.**
   - 2026-12-05 · Registered before any offer for the next birth was scored.
+  - 2026-12-05 · The first eligible signed pair passed the independently paid substitute, including every complete real state in all four histories. Other input pairs received the ordinary deletion only under the stopping rule. [Result](../research/INDIRECT-27-20261205-001/decision.md)

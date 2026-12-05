@@ -436,6 +436,7 @@ evidence: results and their status come from the records each entry links.
 | [A378](#a378--read-a-further-free-use-through-the-joint-choice-lost-at-birth-23) | Read a further free use through the joint choice lost at birth 23 | scaffold | Assumed |
 | [A379](#a379--search-the-paid-next-births-from-a-single-saved-stage) | Search the paid next births from a single saved stage | scaffold | Assumed |
 | [A380](#a380--test-the-whole-quartet-with-the-same-three-names-shared) | Test the whole quartet with the same three names shared | scaffold | Assumed |
+| [A381](#a381--compare-a-different-holder-and-one-extra-shared-source-name) | Compare a different holder and one extra shared source name | scaffold | Assumed |
 
 ## Entries
 
@@ -7860,3 +7861,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Under the free shared inputs the private final knot admits all 16 quartet values. At 000 and 111 its holder has an extra allowed sign. In the same comparison architecture a successful copy needs a written (3,22,q) to keep both original sign calibrations. [Unpinned paid comparison](../research/UNPINNED-PAID-24-20261205-001/decision.md)
   - 2026-12-05 · Registered the free three-name interface, the comparison order and the two lower contexts in advance.
+
+### A381 · Compare a different holder and one extra shared source name
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** In one unpinned comparison read the copy of starting distinction 14 while sharing (3,6,22). In a second keep the copied grown holder 30 and share one extra name from the fixed 25-name menu. Preserve both chronological lower contexts, the paid-law roles, the real (5,22,28), and a reference sharing only the original three names.
+- **Why.** The earlier comparison admitted the two excluded quartet words on unpinned inputs. These alternatives separately test whether the choice of holder or the information shared with its copy accounts for that failure. [Registration](../research/REPAIR-QUARTET-24-20261205-001/preregistration.md)
+- **Rests on it.** The results describe these fixed paid histories and source interfaces. Four-name projection fidelity and complete actual-state preservation are measured separately.
+- **Challenge.** Test additional shared names or a different lawful private construction. Any new agreement is a supplied control, and needs its own legal-prefix and state checks.
+- **History.**
+  - 2026-12-05 · Registered both menus and their separate stops before either comparison was scored.

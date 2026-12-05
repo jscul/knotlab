@@ -1,0 +1,174 @@
+{
+  "frozen_design": "96eb9738214d2c00da15c1f1084de720715fc9bd",
+  "previous_calibration_scope_seal": "d36eb884ee1b14f826745f25cdcf5c6a4eb58e5a",
+  "prior_artifact_hashes": {
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/actual/rank-0003/selection.json": "da3892fbe1d6af4c1c256dd10e27e7e4ab6859bbd9eb687960cf77420c45694e",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/actual/rank-0003/deletions.json": "e15802ff3db7bfc2c45f31d34499d25f83bb4e4cb3fb6b6a1f9b5b785e8b4810",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/source_and_use.json": "289fe4fc71e0ad940fae0fca4d351fc213de043be03b5db5337879beb1aa8a7f",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/rank-003/selection.json": "76a0856ccfea07427be3b8b63dea5f5769e30b271d066f2ce1fc588748261039",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/rank-003/cores/core-397-ascending.json": "c0eac377b6c34df641d19f35d0749243ba86bf5775d8267c88e3024fd8e3cb39",
+    "artifacts/ALL-READINGS-446-20261204-001/ALL-READINGS-446-20261204-001-E001_remaining_readings/control/rank-003/arms/001.json": "bd01551ad296a741d086c405d5ee733c1d43d9621d9a6e4604f6bbc30d5d44aa"
+  },
+  "used_growth_births_at_control": 445,
+  "actual_base_indices": [
+    1,
+    4,
+    7
+  ],
+  "source_pins": [
+    0,
+    9,
+    10,
+    11
+  ],
+  "earliest_hypothetical_failing_stage": null,
+  "defect_inherited_before_new_offers": false,
+  "intact_445_positive_gate": {
+    "passes": true,
+    "all_triple_projections": 1333300,
+    "uncovered_word_queries": 179,
+    "retained_models": 311
+  },
+  "registered_same_triple_inheritance_rechecks": [],
+  "intact_with_archived_core_positive_gate": {
+    "passes": true,
+    "all_triple_projections": 1949476,
+    "uncovered_word_queries": 168,
+    "retained_models": 300
+  },
+  "registered_stage_order_checked": [
+    {
+      "stage": "reduced_actual_445",
+      "laws": 448,
+      "names": 201,
+      "roster_sha256": "dc24a3d7d0d0ddb5c340de1f52f40c2f4b3909b8891a3892fb55552b80cb004e",
+      "gate": {
+        "passes": true,
+        "removed_originals_checked": 30,
+        "all_triple_projections": 1333300,
+        "exact_positive_basis": "Every other required word survives from the certified full roster. The removed equal words were checked directly, up to global complement."
+      }
+    },
+    {
+      "stage": "reduced_raw_445_plus_archived_core",
+      "laws": 478,
+      "names": 228,
+      "roster_sha256": "597ac15abc72a721e931f1beee82e97c885fb97ce6678dda0cf90a18b6ed0e5d",
+      "gate": {
+        "passes": true,
+        "removed_originals_checked": 30,
+        "all_triple_projections": 1949476,
+        "exact_positive_basis": "Every other required word survives from the certified full roster. The removed equal words were checked directly, up to global complement."
+      }
+    },
+    {
+      "stage": "fresh_sponsor_first",
+      "laws": 479,
+      "names": 229,
+      "roster_sha256": "6dce5b7f629270e6ab69fea9d0a8063fb1837066013beac921fc7d3cd7d6a4b3",
+      "gate": {
+        "passes": true,
+        "all_triple_projections": 1975354,
+        "uncovered_word_queries": 131,
+        "retained_models": 263,
+        "fresh_extension_incidence_cross_check": {
+          "passes": true,
+          "method": "fresh_extension_double_incidence",
+          "old_pair_candidates_examined": 25425,
+          "all_triple_projections": 1975354,
+          "reason": "Every old realization extends. For any required word with h, a donor can take the opposite sign unless both are fixed to agree with h by two written laws on the same other pair."
+        }
+      },
+      "native_offer": {
+        "proposal": [
+          75,
+          104,
+          228
+        ],
+        "specified_held_pair": [
+          75,
+          104
+        ],
+        "introduces": [
+          228
+        ],
+        "existing_sponsor_knots": [
+          [
+            75,
+            80,
+            104
+          ],
+          [
+            75,
+            104,
+            157
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "fresh_sponsor_second",
+      "laws": 480,
+      "names": 229,
+      "roster_sha256": "3037bcaeee25055433fb0fe946c90da907a1a4f131731991c5db1d436f21e450",
+      "gate": {
+        "passes": true,
+        "all_triple_projections": 1975354,
+        "uncovered_word_queries": 121,
+        "retained_models": 253
+      },
+      "native_offer": {
+        "proposal": [
+          75,
+          227,
+          228
+        ],
+        "specified_held_pair": [
+          75,
+          228
+        ],
+        "introduces": [],
+        "existing_sponsor_knots": [
+          [
+            75,
+            104,
+            228
+          ]
+        ]
+      }
+    },
+    {
+      "stage": "private_final_join",
+      "laws": 481,
+      "names": 229,
+      "roster_sha256": "b948999d1539442a465eef04c1cc5b2be696ff36442d785b6cf0a326a0317ad6",
+      "gate": {
+        "passes": true,
+        "all_triple_projections": 1975354,
+        "uncovered_word_queries": 122,
+        "retained_models": 254
+      },
+      "native_offer": {
+        "proposal": [
+          75,
+          156,
+          227
+        ],
+        "specified_held_pair": [
+          75,
+          227
+        ],
+        "introduces": [],
+        "existing_sponsor_knots": [
+          [
+            75,
+            227,
+            228
+          ]
+        ]
+      }
+    }
+  ],
+  "status": "all_qualification_gates_pass",
+  "comparison_eligible": true
+}

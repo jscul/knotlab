@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "ticket": "FRESH-SPONSOR-446-20261204-001",
+  "experiment_id": "FRESH-SPONSOR-446-20261204-001-E001",
+  "evidence_class": "Frozen deterministic comparison on one observed history with model certificates and independent reconstruction.",
+  "design_commit": "96eb9738214d2c00da15c1f1084de720715fc9bd",
+  "primary_evidence_commit": "b4ac7e8e24c7d2f2c5e5a19a7d4391d46855876c",
+  "input_revision": "5c5390edaa3f66ae48556bef70410c90413ca550",
+  "dependencies": [
+    "THREE-AT-446-20261204-001",
+    "ALL-READINGS-446-20261204-001",
+    "LOWER-446-20261204-001",
+    "FOLLOW-HOLDER-30-20261204-001",
+    "PAIR-GROW-20261203-001"
+  ],
+  "retained_actual_starting_knots": [
+    [
+      0,
+      9,
+      23
+    ],
+    [
+      1,
+      9,
+      19
+    ],
+    [
+      1,
+      11,
+      20
+    ]
+  ],
+  "old_raw_values": 201,
+  "reference_values": 180,
+  "shared_pins": [
+    0,
+    9,
+    10,
+    11
+  ],
+  "bin_order": [
+    "1110",
+    "0001"
+  ],
+  "intact_reference_signs": [
+    1,
+    0
+  ],
+  "private_source_laws": 30,
+  "private_holder": 227,
+  "new_distinction": 228,
+  "candidate": [
+    [
+      75,
+      104,
+      228
+    ],
+    [
+      75,
+      227,
+      228
+    ],
+    [
+      75,
+      156,
+      227
+    ]
+  ],
+  "held_pairs": [
+    [
+      75,
+      104
+    ],
+    [
+      75,
+      228
+    ],
+    [
+      75,
+      227
+    ]
+  ],
+  "unconstrained_growth_gate": {
+    "stages": [
+      [
+        "supplied_predecessor",
+        478,
+        228,
+        true
+      ],
+      [
+        "reduced_raw_445",
+        448,
+        201,
+        true
+      ],
+      [
+        "first_sponsor",
+        479,
+        229,
+        true
+      ],
+      [
+        "second_sponsor",
+        480,
+        229,
+        true
+      ],
+      [
+        "final_join",
+        481,
+        229,
+        true
+      ]
+    ],
+    "all_three_offers_funded_and_legal": true,
+    "post_base_prefixes_certified": 478,
+    "triple_projections_per_new_stage": 1975354,
+    "final_required_words": 15801870
+  },
+  "observed_word_order": [
+    "intact 397 reference 157",
+    "actual 75",
+    "actual 156"
+  ],
+  "pre_final_words": [
+    "000",
+    "001",
+    "010",
+    "011",
+    "100",
+    "101",
+    "110",
+    "111"
+  ],
+  "post_final_words": [
+    "001",
+    "010",
+    "011",
+    "100",
+    "101",
+    "110"
+  ],
+  "exact_extension": "On either signed bin the copied source can extend any old assignment with q=t. Fresh 228=1\u221275 satisfies both sponsor knots for all values of 104 and q. When 75=156=t, its final join with q forbids every extension.",
+  "two_sponsor_laws_alone_preserve_every_preexisting_assignment": true,
+  "all_actual_releases_extend_through_both_sponsors": true,
+  "no_actual_release_extends_after_final_join": true,
+  "signed_complete_cases": [
+    {
+      "reference_and_raw_partners": 0,
+      "actual_104": 0,
+      "old_sponsor_extends_before_join": false,
+      "allowed_228_after_first": [
+        1
+      ],
+      "allowed_228_after_second": [
+        1
+      ],
+      "allowed_228_after_final": []
+    },
+    {
+      "reference_and_raw_partners": 0,
+      "actual_104": 1,
+      "old_sponsor_extends_before_join": true,
+      "allowed_228_after_first": [
+        0,
+        1
+      ],
+      "allowed_228_after_second": [
+        1
+      ],
+      "allowed_228_after_final": []
+    },
+    {
+      "reference_and_raw_partners": 1,
+      "actual_104": 0,
+      "old_sponsor_extends_before_join": true,
+      "allowed_228_after_first": [
+        0,
+        1
+      ],
+      "allowed_228_after_second": [
+        0
+      ],
+      "allowed_228_after_final": []
+    },
+    {
+      "reference_and_raw_partners": 1,
+      "actual_104": 1,
+      "old_sponsor_extends_before_join": false,
+      "allowed_228_after_first": [
+        0
+      ],
+      "allowed_228_after_second": [
+        0
+      ],
+      "allowed_228_after_final": []
+    }
+  ],
+  "replayed_raw_and_reference_examples": 6,
+  "fresh_examples_reaching_join": 6,
+  "fresh_examples_surviving_join": 0,
+  "translated_old_examples_reaching_join": 4,
+  "scope": "One saved history on the retained three starting knots. The 30-law private source and the order of three new proposals are supplied. All three new proposals are licensed by the existing growth law.",
+  "scientific_stop": "The one fixed candidate passed every growth and full-state requirement on both signs.",
+  "files_sha256": {
+    "artifacts/FRESH-SPONSOR-446-20261204-001/FRESH-SPONSOR-446-20261204-001-E001_fresh_sponsor/control/comparison.json": "6115a859d684ffd6374490be945eaa507fca025eb3b06e8c545d59bf298786d4",
+    "artifacts/FRESH-SPONSOR-446-20261204-001/FRESH-SPONSOR-446-20261204-001-E001_fresh_sponsor/gate/gates.json": "b08f9a76a34373e34789f5805580ee3cd7e75b16d90459fecbbf0426b42b735e",
+    "artifacts/FRESH-SPONSOR-446-20261204-001/FRESH-SPONSOR-446-20261204-001-E001_fresh_sponsor/gate/model_coverage.json.gz": "1996401d89e8d05fb69d02cd77fd3d9805e3f407891c27d24b789ff8b16dd2f9",
+    "artifacts/FRESH-SPONSOR-446-20261204-001/FRESH-SPONSOR-446-20261204-001-E001_fresh_sponsor/gate/pilot.json": "67929a400025e2b90afe310a82edaa4aeabf18b9879bce02aaeead8e144ce710",
+    "artifacts/FRESH-SPONSOR-446-20261204-001/FRESH-SPONSOR-446-20261204-001-E001_fresh_sponsor/gate/prefix_states.json.gz": "292df360b0cedb0f913c934e93c0a4c161abd7ad916d452f41daa6bf9e76df34",
+    "artifacts/FRESH-SPONSOR-446-20261204-001/FRESH-SPONSOR-446-20261204-001-E001_fresh_sponsor/gate/verified.json": "6b8eee8959820329e4a13df49a8a785dce8bbeee6ed8dae87cc20bd3c38eda0c",
+    "experiments/FRESH-SPONSOR-446-20261204-001/FRESH-SPONSOR-446-20261204-001-E001_fresh_sponsor/contract.json": "c05ecd711e8c689f926a8c656e5266262f8392f4c17856402036a502f8b7657f",
+    "experiments/FRESH-SPONSOR-446-20261204-001/FRESH-SPONSOR-446-20261204-001-E001_fresh_sponsor/control/compare.py": "382e1cf38de21d5ac819a42903c9bc53aaae1df930fbe95ec63e1bd59d80d9f4",
+    "experiments/FRESH-SPONSOR-446-20261204-001/FRESH-SPONSOR-446-20261204-001-E001_fresh_sponsor/gate/coverage.py": "e1c2085aeef8f20b3e9ffb821f98de394af26f20dc44d539ef1f542fafc9ca83",
+    "experiments/FRESH-SPONSOR-446-20261204-001/FRESH-SPONSOR-446-20261204-001-E001_fresh_sponsor/gate/gates.py": "440e0b4400e33646b7c7bfb96e97ce5ff3abd06ded9c8a4672629880e5c3d90a",
+    "experiments/FRESH-SPONSOR-446-20261204-001/FRESH-SPONSOR-446-20261204-001-E001_fresh_sponsor/gate/verify_gates.py": "d15e710a05d7bbebce84769c8231fcd159c64be9cccc433324866a4f2ce80090",
+    "research/FRESH-SPONSOR-446-20261204-001/independent/gate_replay.json": "c53e6d5007eabbaf7131e8de854cab9c2156be73d3e2dd212ce4be494056082b",
+    "research/FRESH-SPONSOR-446-20261204-001/independent/gate_replay.py": "82bc2f4c04cfaa27132781c624f3cc95c19ba178184267ad704c01a586351b82",
+    "research/FRESH-SPONSOR-446-20261204-001/independent/sealed_replay.json": "3b0a7cd193db7d53c37930f172b0a302240e218d01ffa2963a7cd0ffa126b957",
+    "research/FRESH-SPONSOR-446-20261204-001/independent/signed_replay.py": "9eeecb8149bbb7f8bbb58fe97a1c912d4e103dfed5454d666ecbd54b53482eec",
+    "research/FRESH-SPONSOR-446-20261204-001/preregistration.md": "06d1cfb4e17c6e024a485fd80e32b50769807ac4f405af1598486c52c88d0e13"
+  }
+}

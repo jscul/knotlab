@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**411 current results** and 5 superseded ones, from 806 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**411 current results** and 5 superseded ones, from 807 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 806 epics with their closures
+- [Epics](#epics): all 807 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2182,4 +2182,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-05 | Does the chronological paid control reproduce the whole unpinned four-name knot? (`UNPINNED-PAID-24-20261205-001`) | — | [folder](research/UNPINNED-PAID-24-20261205-001/) |
 | 2026-12-05 | Can two unselected births form and use the same four-name knot? (`UNSELECTED-TWO-BIRTHS-20261205-001`) | — | [folder](research/UNSELECTED-TWO-BIRTHS-20261205-001/) |
 | 2026-12-05 | How often does growth pass a lower-dependent reading up, and when is the next level new? (`WEIGHTED-PASSING-20261205-001`) | [closure](proofs/WEIGHTED-PASSING-20261205-001Z/WEIGHTED-PASSING-20261205-001Z-P001_synthesis/proof.md) | [folder](research/WEIGHTED-PASSING-20261205-001/) |
+| 2026-12-06 | Can a reading change kind, or two independently grown readings become jointly necessary? (`CHANGING-READINGS-20261206-001`) | — | [folder](research/CHANGING-READINGS-20261206-001/) |
 

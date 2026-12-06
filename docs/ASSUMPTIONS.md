@@ -460,6 +460,7 @@ evidence: results and their status come from the records each entry links.
 | [A402](#a402--mark-the-first-eligible-two-generation-source-on-a-freely-drawn-history) | Mark the first eligible two-generation source on a freely drawn history | scaffold | Assumed |
 | [A403](#a403--fork-freely-from-the-actual-birth-immediately-before-the-third-layers-repeat) | Fork freely from the actual birth immediately before the third layer’s repeat | scaffold | Assumed |
 | [A404](#a404--keep-the-seventh-future-fixed-through-the-repeat-at-46-and-change-one-original-slot) | Keep the seventh future fixed through the repeat at 46 and change one original slot | scaffold | Assumed |
+| [A405](#a405--keep-grown-44-on-a-reading-formed-at-birth-58) | Keep grown 44 on a reading formed at birth 58 | scaffold | Assumed |
 
 ## Entries
 
@@ -8150,3 +8151,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Three retained-slot losses and 17 replacement losses in eight futures. Four replacement readings passed the signed and paid deletion tests but had no shared returning originals left intact. In a separately labeled attribution, all 34 individual lower deletions identified (3,13,25) as necessary to the new sixth history’s reading at 77. Its lower comparison cannot be prepared at 24 and recorded payment fails at 32. A saved source at 58 clears the signed test. [Results](../research/ONE-READING-AFTER-46-20261205-001/decision.md)
   - 2026-12-05 · Declared before a new draw. [Selected source and paired alternative](../research/ONE-READING-AFTER-46-20261205-001/preregistration.md)
+
+### A405 · Keep grown 44 on a reading formed at birth 58
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Fix (3,4,44,25) at birth 58 of the seventh saved history on the third enrolled layer. At a free later birth retain 44 and replace a single original name with a genuinely reused new holder. Keep all eleven enrolled actual-pair comparison histories.
+- **Why.** The immediate and older cuts support matching signs here and the immediate return keeps its original input. The previous marked reading at 46 had an exact signed obstruction.
+- **Rests on it.** Any witness is conditional on the same stage, the nine-in-ten existing-third preference, the marked Q and R, and exact signed restoration with chronological fresh-pair controls.
+- **Challenge.** Compare the earlier governing-seven payment criterion on the same histories. Test whether the three sparse returning cohorts remain open until an eligible holder is actually reused. The earlier source at 46 and the older positive at 114 exercise different starting choices.
+- **History.**
+  - 2026-12-05 · Declared before fresh draws. [Study and controls](../research/FREE-READING-FROM-58-20261205-001/preregistration.md)

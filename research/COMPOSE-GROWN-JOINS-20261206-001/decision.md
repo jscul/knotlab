@@ -41,7 +41,7 @@ The first choice directly tests whether the obstruction comes from J. It would e
 
 ## Final report as sent
 
-2026-12-06 10:33:32 UTC
+2026-12-06 10:37:59 UTC
 
 **Two separately grown joins can bind a seven-letter word in nine legal births.** The successful joins shared one original name. Requiring them to share the same two original names was enough to block the construction on the independently grown layer J.
 
@@ -70,7 +70,7 @@ The two-name census found **zero native changes from 16 words to 12** in 395,820
 
 **Corrections:** None.
 
-**Goals:** The composition goal is complete. G18 gains a verified join of joins.
+**Goals:** The composition goal finished in 40 minutes. G18 gains a verified join of joins.
 
 **Assumptions:** A347, A433 and A434 record which earlier readings count for width and which original inputs must agree.
 

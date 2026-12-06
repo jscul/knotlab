@@ -495,6 +495,9 @@ evidence: results and their status come from the records each entry links.
 | [A437](#a437--when-a-growing-lower-counts-in-the-size-comparison) | When a growing lower counts in the size comparison | scaffold | Assumed |
 | [A438](#a438--which-new-payer-and-which-eight-parts-qualify-as-supply) | Which new payer and which eight parts qualify as supply | reading | Assumed |
 | [A439](#a439--which-steps-apart-and-which-matches-measure-an-older-impossibility) | Which steps apart and which matches measure an older impossibility | scaffold | Assumed |
+| [A440](#a440--which-sixteen-original-causes-are-searched-together) | Which sixteen original causes are searched together | scaffold | Assumed |
+| [A441](#a441--which-other-readings-are-checked-on-each-paid-history) | Which other readings are checked on each paid history | scaffold | Assumed |
+| [A442](#a442--how-knots-per-name-are-compared-with-size-on-existing-histories) | How knots per name are compared with size on existing histories | scaffold | Assumed |
 
 ## Entries
 
@@ -8561,3 +8564,35 @@ evidence: results and their status come from the records each entry links.
   - 2026-12-06 · The fixed samples weigh physical signed spellings within each lower. All sixteen steps were recorded. A single hidden step suffices for a paid reading, and the measured fractions fluctuate across minimum steps. With both parents retaining each measured original, a shared hidden identity cannot pay the attribution. The zero-step replacement cases in this sample also fail, on separate exact grounds. A supplementary retrospective replay fixes one whole earlier successful history and every archived payer and private sponsor before comparing the first thirteen eligible lower prefixes. The later sixteen-cause diagnostic keeps the measured originals of both registered parents and one common original, as in the conditional composition rule. [One grown lower supplies eight causes](../research/GROWN-LOWER-SUPPLY-20261206-001/decision.md).
   - 2026-12-06 · Fixed after advisor review and before the separation counts. [Design](../research/GROWN-LOWER-SUPPLY-20261206-001D/preregistration.md).
 
+### A440 · Which sixteen original causes are searched together
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** On the same 80-name native lower, use two fresh fixed lists of eight million nominal draws. Pair newly found eight-cause spellings first with the previously paid parents, then the remaining old spellings, then each other. Require one shared measured original, sixteen different original cuts and every joint original word.
+- **Why.** This compares actual lower identities while keeping discovery and adjudication separate.
+- **Rests on it.** The bounds of a refusal and the conditional claim about thinning while retaining all sixteen knots.
+- **Challenge.** Change how original roles are grown or enrolled, the overlap or the lower. Keep all sixteen returns and the actual payments.
+- **History.**
+  - 2026-12-06 · Frozen after advisor review. [Registered comparison](../research/SIXTEEN-CAUSES-20261206-001A/preregistration.md).
+
+### A441 · Which other readings are checked on each paid history
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Change one measured original for another original or earlier grown name, or add or forget one name, on each of the 214 registered third-level histories. Keep the grown output on all replacements.
+- **Why.** Changing what is read can reveal further losses in an identical physical birth.
+- **Rests on it.** The counts of histories and measured sets that admit a new reading class.
+- **Challenge.** Vary two or more measured names or sample histories under another weighting. Grade both parent interventions and each lost pair separately.
+- **History.**
+  - 2026-12-06 · Frozen after advisor review. [Registered comparison](../research/SIXTEEN-CAUSES-20261206-001B/preregistration.md).
+
+### A442 · How knots per name are compared with size on existing histories
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Compare original-word blocking with the number of written lower knots per appearing distinction. Use fixed within-history changes and hold out whole lower histories. Keep thinned and unthinned rosters and any missing signed denominators visible.
+- **Why.** Two prefixes on one history can give exactly the same readings, and candidate supply changes with the prefix.
+- **Rests on it.** How far the freezing intuition can be tested with the existing three lower histories.
+- **Challenge.** Obtain independently grown comparisons at matched size or density, with the same original roles and thinning rule.
+- **History.**
+  - 2026-12-06 · Frozen after advisor review. [Registered comparison](../research/SIXTEEN-CAUSES-20261206-001C/preregistration.md).

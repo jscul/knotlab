@@ -1,0 +1,4028 @@
+{
+  "authority": {
+    "terminal_revision": "db5a613c93",
+    "terminal_sha256": "3df24e4db1a35f517610ffc4a5b57f7f21a1e89426d81dbdd3c277826cef720d",
+    "contract_revision": "dd5a5478a2",
+    "contract_path": "experiments/CHANGING-READINGS-20261206-001D/CHANGING-READINGS-20261206-001D-E001_two_slots/contract.json",
+    "contract_sha256": "d135cebc1f75e0fda8f65fcdb5a70767d28dbe425696a260ec14b45db0979268",
+    "preregistration_path": "research/CHANGING-READINGS-20261206-001D/preregistration.md",
+    "preregistration_sha256": "d633362a96758e0a4df1a7ddcf1aaaf61e3a7ab71da1377b5a2917439f1acacb",
+    "terminal_legacy_preregistration_sha256_hashes": "contract.json"
+  },
+  "method": "CaDiCaL guarded pair inequalities and literal signed closed-stage SAT",
+  "scope": "only the four closed two-name starts; no additional draws or new histories",
+  "groups": {
+    "4:68": {
+      "held_pairs": 195,
+      "counts": {
+        "ordered_introduction_pairs_times_retained_set": 230490,
+        "common_old_state_eliminates_masks": 457692,
+        "already_restricted_prefix_retained_settings": 629,
+        "target_masks_examined_after_filter": 2188,
+        "closing_triples_before_full_table": 18
+      },
+      "raw": [
+        {
+          "introductions": [
+            [
+              1,
+              9,
+              48
+            ],
+            [
+              1,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              9
+            ],
+            [
+              1,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            16,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              16
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                1,
+                9,
+                49
+              ],
+              "word": "001",
+              "expected": true,
+              "complement": "110",
+              "queries": 6094
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              1,
+              16,
+              48
+            ],
+            [
+              1,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              16
+            ],
+            [
+              1,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            16,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                16,
+                48
+              ],
+              49
+            ],
+            [
+              [
+                48,
+                49
+              ],
+              16
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              1,
+              16,
+              48
+            ],
+            [
+              16,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              16
+            ],
+            [
+              16,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            1,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                1,
+                48
+              ],
+              49
+            ],
+            [
+              [
+                48,
+                49
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              1,
+              22,
+              48
+            ],
+            [
+              1,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              22
+            ],
+            [
+              1,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            16,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              16
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              1,
+              23,
+              48
+            ],
+            [
+              1,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              23
+            ],
+            [
+              1,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            16,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              16
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              1,
+              39,
+              48
+            ],
+            [
+              1,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              39
+            ],
+            [
+              1,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            16,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              16
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                1,
+                39,
+                49
+              ],
+              "word": "001",
+              "expected": true,
+              "complement": "110",
+              "queries": 9034
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              1,
+              44,
+              48
+            ],
+            [
+              1,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              44
+            ],
+            [
+              1,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            16,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              16
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              3,
+              16,
+              48
+            ],
+            [
+              16,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              3,
+              16
+            ],
+            [
+              16,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            1,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              6,
+              16,
+              48
+            ],
+            [
+              16,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              6,
+              16
+            ],
+            [
+              16,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            1,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              8,
+              16,
+              48
+            ],
+            [
+              16,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              8,
+              16
+            ],
+            [
+              16,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            1,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              9,
+              16,
+              48
+            ],
+            [
+              16,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              9,
+              16
+            ],
+            [
+              16,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            1,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                16,
+                49
+              ],
+              "word": "001",
+              "expected": true,
+              "complement": "110",
+              "queries": 36766
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              12,
+              16,
+              48
+            ],
+            [
+              16,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              12,
+              16
+            ],
+            [
+              16,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            1,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              16,
+              18,
+              48
+            ],
+            [
+              16,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              16,
+              18
+            ],
+            [
+              16,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            1,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              16,
+              19,
+              48
+            ],
+            [
+              16,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              16,
+              19
+            ],
+            [
+              16,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            1,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              16,
+              24,
+              48
+            ],
+            [
+              16,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              16,
+              24
+            ],
+            [
+              16,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            1,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              16,
+              27,
+              48
+            ],
+            [
+              16,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              16,
+              27
+            ],
+            [
+              16,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            1,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              16,
+              37,
+              48
+            ],
+            [
+              16,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              16,
+              37
+            ],
+            [
+              16,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            1,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              16,
+              39,
+              48
+            ],
+            [
+              16,
+              48,
+              49
+            ]
+          ],
+          "intro_payers": [
+            [
+              16,
+              39
+            ],
+            [
+              16,
+              48
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            48,
+            49
+          ],
+          "closing": [
+            1,
+            48,
+            49
+          ],
+          "spellings": [
+            [
+              [
+                48,
+                49
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 73696
+            },
+            {
+              "passes": true,
+              "queries": 78400
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                48,
+                49
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 38880
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              48,
+              49
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        }
+      ],
+      "source_file": "artifacts/GROWN-RECURSION-20261205-001L/GROWN-RECURSION-20261205-001L-E001_free_marks/sources/group-4.json.gz",
+      "source_sha256": "a2fed45e990ce163e56d883f6cae2ba0ea08eee41d3358c0b1319335cbe60b26",
+      "physical": {
+        "births_verified": 68,
+        "all_prefix_gates_by_monotonicity": 69,
+        "old_name_uniform_checks": 47,
+        "end_gate": {
+          "passes": true,
+          "queries": 69184
+        },
+        "before": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "after": [
+          "0000",
+          "0001",
+          "0010",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "axes": [
+          39,
+          5,
+          9,
+          19
+        ],
+        "missing": [
+          "0011",
+          "1100"
+        ],
+        "stage_sha256": "5807490561c2d735c12bc91c0b6e5f229b262b131a468d01026516d4280f58c8",
+        "actual_last": {
+          "raw_draw": 160,
+          "birth": 68,
+          "held_pair": [
+            1,
+            39
+          ],
+          "third": 44,
+          "knot": [
+            1,
+            39,
+            44
+          ],
+          "verdict": "accepted",
+          "gate_reason": "word_scan",
+          "payer_roster_indices": [
+            96
+          ],
+          "stage_sha256": "5807490561c2d735c12bc91c0b6e5f229b262b131a468d01026516d4280f58c8"
+        }
+      },
+      "seconds": 21.97970774699934,
+      "distinct_raw_paths": 18,
+      "paying_spellings": 20,
+      "exact_four_loss": 0
+    },
+    "5:49": {
+      "held_pairs": 165,
+      "counts": {
+        "ordered_introduction_pairs_times_retained_set": 165330,
+        "common_old_state_eliminates_masks": 327236,
+        "already_restricted_prefix_retained_settings": 884,
+        "target_masks_examined_after_filter": 1820,
+        "closing_triples_before_full_table": 0
+      },
+      "raw": [],
+      "source_file": "artifacts/GROWN-RECURSION-20261205-001L/GROWN-RECURSION-20261205-001L-E001_free_marks/sources/group-5.json.gz",
+      "source_sha256": "36f55bb6f0b01d681125b8449301f7373fa0d2724801b90b2e8bb6c52a33821b",
+      "physical": {
+        "births_verified": 49,
+        "all_prefix_gates_by_monotonicity": 50,
+        "old_name_uniform_checks": 33,
+        "end_gate": {
+          "passes": true,
+          "queries": 49364
+        },
+        "before": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "after": [
+          "0000",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1111"
+        ],
+        "axes": [
+          1,
+          11,
+          19,
+          38
+        ],
+        "missing": [
+          "0001",
+          "1110"
+        ],
+        "stage_sha256": "ea1c5b5c001ddb167c6d85761bd318410986d13d90ea0e61e26caea7635bf5fb",
+        "actual_last": {
+          "raw_draw": 144,
+          "birth": 49,
+          "held_pair": [
+            7,
+            38
+          ],
+          "third": 22,
+          "knot": [
+            7,
+            22,
+            38
+          ],
+          "verdict": "accepted",
+          "gate_reason": "word_scan",
+          "payer_roster_indices": [
+            71
+          ],
+          "stage_sha256": "ea1c5b5c001ddb167c6d85761bd318410986d13d90ea0e61e26caea7635bf5fb"
+        }
+      },
+      "seconds": 2.4559946180088446,
+      "distinct_raw_paths": 0,
+      "paying_spellings": 0,
+      "exact_four_loss": 0
+    },
+    "4:80": {
+      "held_pairs": 218,
+      "counts": {
+        "ordered_introduction_pairs_times_retained_set": 287760,
+        "common_old_state_eliminates_masks": 571828,
+        "already_restricted_prefix_retained_settings": 675,
+        "target_masks_examined_after_filter": 2488,
+        "closing_triples_before_full_table": 20
+      },
+      "raw": [
+        {
+          "introductions": [
+            [
+              1,
+              9,
+              53
+            ],
+            [
+              1,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              9
+            ],
+            [
+              1,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            16,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              16
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                1,
+                9,
+                54
+              ],
+              "word": "001",
+              "expected": true,
+              "complement": "110",
+              "queries": 7274
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              1,
+              16,
+              53
+            ],
+            [
+              1,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              16
+            ],
+            [
+              1,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            16,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                16,
+                53
+              ],
+              54
+            ],
+            [
+              [
+                53,
+                54
+              ],
+              16
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              1,
+              16,
+              53
+            ],
+            [
+              16,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              16
+            ],
+            [
+              16,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            1,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                1,
+                53
+              ],
+              54
+            ],
+            [
+              [
+                53,
+                54
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              1,
+              22,
+              53
+            ],
+            [
+              1,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              22
+            ],
+            [
+              1,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            16,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              16
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              1,
+              23,
+              53
+            ],
+            [
+              1,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              23
+            ],
+            [
+              1,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            16,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              16
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              1,
+              39,
+              53
+            ],
+            [
+              1,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              39
+            ],
+            [
+              1,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            16,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              16
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                1,
+                39,
+                54
+              ],
+              "word": "001",
+              "expected": true,
+              "complement": "110",
+              "queries": 10814
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              1,
+              44,
+              53
+            ],
+            [
+              1,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              44
+            ],
+            [
+              1,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            16,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              16
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              1,
+              51,
+              53
+            ],
+            [
+              1,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              1,
+              51
+            ],
+            [
+              1,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            16,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              16
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                1,
+                51,
+                54
+              ],
+              "word": "001",
+              "expected": true,
+              "complement": "110",
+              "queries": 11222
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              3,
+              16,
+              53
+            ],
+            [
+              16,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              3,
+              16
+            ],
+            [
+              16,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            1,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              6,
+              16,
+              53
+            ],
+            [
+              16,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              6,
+              16
+            ],
+            [
+              16,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            1,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              8,
+              16,
+              53
+            ],
+            [
+              16,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              8,
+              16
+            ],
+            [
+              16,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            1,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              9,
+              16,
+              53
+            ],
+            [
+              16,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              9,
+              16
+            ],
+            [
+              16,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            1,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                16,
+                54
+              ],
+              "word": "001",
+              "expected": true,
+              "complement": "110",
+              "queries": 45366
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              12,
+              16,
+              53
+            ],
+            [
+              16,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              12,
+              16
+            ],
+            [
+              16,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            1,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              16,
+              18,
+              53
+            ],
+            [
+              16,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              16,
+              18
+            ],
+            [
+              16,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            1,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              16,
+              19,
+              53
+            ],
+            [
+              16,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              16,
+              19
+            ],
+            [
+              16,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            1,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              16,
+              24,
+              53
+            ],
+            [
+              16,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              16,
+              24
+            ],
+            [
+              16,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            1,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              16,
+              27,
+              53
+            ],
+            [
+              16,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              16,
+              27
+            ],
+            [
+              16,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            1,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              16,
+              37,
+              53
+            ],
+            [
+              16,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              16,
+              37
+            ],
+            [
+              16,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            1,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              16,
+              39,
+              53
+            ],
+            [
+              16,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              16,
+              39
+            ],
+            [
+              16,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            1,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        },
+        {
+          "introductions": [
+            [
+              16,
+              51,
+              53
+            ],
+            [
+              16,
+              53,
+              54
+            ]
+          ],
+          "intro_payers": [
+            [
+              16,
+              51
+            ],
+            [
+              16,
+              53
+            ]
+          ],
+          "target": [
+            39,
+            9,
+            53,
+            54
+          ],
+          "closing": [
+            1,
+            53,
+            54
+          ],
+          "spellings": [
+            [
+              [
+                53,
+                54
+              ],
+              1
+            ]
+          ],
+          "requested": [
+            "0100",
+            "0111",
+            "1000",
+            "1011"
+          ],
+          "missing": [
+            "0011",
+            "0100",
+            "0111",
+            "1000",
+            "1011",
+            "1100"
+          ],
+          "extra": [
+            "0011",
+            "1100"
+          ],
+          "chronological_gates": [
+            {
+              "passes": true,
+              "queries": 99216
+            },
+            {
+              "passes": true,
+              "queries": 104940
+            },
+            {
+              "passes": false,
+              "triple": [
+                9,
+                53,
+                54
+              ],
+              "word": "011",
+              "expected": true,
+              "complement": "100",
+              "queries": 48180
+            }
+          ],
+          "common_missing_triple": {
+            "names": [
+              9,
+              53,
+              54
+            ],
+            "words": [
+              "011",
+              "100"
+            ]
+          }
+        }
+      ],
+      "source_file": "research/GROWN-RECURSION-20261205-001L/next_source/source.json.gz",
+      "source_sha256": "2d3ec4963beb199f6155d9306bea94b9686727fe66b4f5250729b415778dab6b",
+      "physical": {
+        "births_verified": 80,
+        "all_prefix_gates_by_monotonicity": 81,
+        "old_name_uniform_checks": 54,
+        "end_gate": {
+          "passes": true,
+          "queries": 93704
+        },
+        "before": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "after": [
+          "0000",
+          "0001",
+          "0010",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "axes": [
+          39,
+          48,
+          9,
+          19
+        ],
+        "missing": [
+          "0011",
+          "1100"
+        ],
+        "stage_sha256": "b27bf55fa09f6e32eebf6fc5837587d116ae46707ece543c9d3db1be6a4a9070",
+        "actual_last": {
+          "raw_draw": 49,
+          "birth": 80,
+          "held_pair": [
+            33,
+            48
+          ],
+          "third": 40,
+          "knot": [
+            33,
+            40,
+            48
+          ],
+          "verdict": "accepted",
+          "gate_reason": "word_scan",
+          "payer_roster_indices": [
+            101
+          ],
+          "stage_sha256": "b27bf55fa09f6e32eebf6fc5837587d116ae46707ece543c9d3db1be6a4a9070",
+          "absolute_birth": 80,
+          "local_birth": 12,
+          "birth_offset": 68
+        }
+      },
+      "seconds": 36.466324675944634,
+      "distinct_raw_paths": 20,
+      "paying_spellings": 22,
+      "exact_four_loss": 0
+    },
+    "5:58": {
+      "held_pairs": 181,
+      "counts": {
+        "ordered_introduction_pairs_times_retained_set": 198738,
+        "common_old_state_eliminates_masks": 393064,
+        "already_restricted_prefix_retained_settings": 1233,
+        "target_masks_examined_after_filter": 2056,
+        "closing_triples_before_full_table": 0
+      },
+      "raw": [],
+      "source_file": "research/GROWN-RECURSION-20261205-001T/calibration/science_source.json",
+      "source_sha256": "7593bc94854b0cbe9148eb668864f4344378eb701dbb3f367dc6dbaaeb071dcd",
+      "physical": {
+        "births_verified": 58,
+        "all_prefix_gates_by_monotonicity": 59,
+        "old_name_uniform_checks": 39,
+        "end_gate": {
+          "passes": true,
+          "queries": 60720
+        },
+        "before": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "after": [
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110"
+        ],
+        "axes": [
+          28,
+          32,
+          35,
+          45
+        ],
+        "missing": [
+          "0000",
+          "1111"
+        ],
+        "stage_sha256": "e49f2d5a0b58f4c74102de11d06a1cff58f27a1699df53a6879d64258a0160f0",
+        "actual_last": {
+          "raw_draw": 27,
+          "birth": 58,
+          "held_pair": [
+            35,
+            45
+          ],
+          "third": 29,
+          "knot": [
+            29,
+            35,
+            45
+          ],
+          "verdict": "accepted",
+          "gate_reason": "word_scan",
+          "payer_roster_indices": [
+            87
+          ],
+          "stage_sha256": "e49f2d5a0b58f4c74102de11d06a1cff58f27a1699df53a6879d64258a0160f0",
+          "absolute_birth": 58,
+          "local_birth": 9,
+          "birth_offset": 49
+        }
+      },
+      "seconds": 3.25772837002296,
+      "distinct_raw_paths": 0,
+      "paying_spellings": 0,
+      "exact_four_loss": 0
+    }
+  },
+  "max_rss_kib": 677032,
+  "new_physical_draws": 0
+}

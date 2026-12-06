@@ -1,0 +1,623 @@
+{
+  "archived_boundary_sha256": "0ac9ca6447fd962dd08ae6fdc175ec28401b2e3b620fbe40e87c17de549291b3",
+  "projection_masks": {
+    "signed_masks": 256,
+    "all_proper_projections_open": 31,
+    "by_absence_count_unrestricted": {
+      "0": 1,
+      "2": 8,
+      "4": 12,
+      "6": 8,
+      "8": 2
+    },
+    "per_earlier_pair_retained_set": {
+      "2": {
+        "0": 1,
+        "2": 4,
+        "4": 2
+      },
+      "3": {
+        "0": 1,
+        "2": 2
+      }
+    },
+    "classes": {
+      "equal incoming at retained 00/11": {
+        "excluded": [
+          "0000",
+          "0011",
+          "1100",
+          "1111"
+        ],
+        "canonical": {
+          "allowed": [
+            "0001",
+            "0010",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1101",
+            "1110"
+          ],
+          "binding": true,
+          "coexistence": true,
+          "contact": "k",
+          "erasure": "forgetting",
+          "invisible_in_parts": true,
+          "is_knot": true,
+          "loops": [
+            "r",
+            "s",
+            "h"
+          ],
+          "loss_on_erasure": true,
+          "minimum_width": 4,
+          "notes": [],
+          "pairwise_definable": false,
+          "variables": [
+            "r",
+            "s",
+            "h",
+            "k"
+          ]
+        }
+      },
+      "opposite incoming at retained 00/11": {
+        "excluded": [
+          "0001",
+          "0010",
+          "1101",
+          "1110"
+        ],
+        "canonical": {
+          "allowed": [
+            "0000",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1111"
+          ],
+          "binding": true,
+          "coexistence": true,
+          "contact": "k",
+          "erasure": "forgetting",
+          "invisible_in_parts": true,
+          "is_knot": true,
+          "loops": [
+            "r",
+            "s",
+            "h"
+          ],
+          "loss_on_erasure": true,
+          "minimum_width": 4,
+          "notes": [],
+          "pairwise_definable": false,
+          "variables": [
+            "r",
+            "s",
+            "h",
+            "k"
+          ]
+        }
+      }
+    }
+  },
+  "native_already_restricted": {
+    "stage_gates": [
+      {
+        "active": [
+          "a",
+          "c",
+          "x"
+        ],
+        "laws": [
+          "acx"
+        ],
+        "triples_checked": 1,
+        "allowed_states": 6
+      },
+      {
+        "active": [
+          "a",
+          "c",
+          "d",
+          "x"
+        ],
+        "laws": [
+          "acx",
+          "adx"
+        ],
+        "triples_checked": 4,
+        "allowed_states": 10
+      },
+      {
+        "active": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "x"
+        ],
+        "laws": [
+          "acx",
+          "adx",
+          "bcx"
+        ],
+        "triples_checked": 10,
+        "allowed_states": 16
+      },
+      {
+        "active": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "x"
+        ],
+        "laws": [
+          "acx",
+          "adx",
+          "bcx",
+          "bdx"
+        ],
+        "triples_checked": 10,
+        "allowed_states": 14
+      }
+    ],
+    "before": [
+      "0000",
+      "0001",
+      "0010",
+      "0011",
+      "0100",
+      "0101",
+      "0111",
+      "1000",
+      "1010",
+      "1011",
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+    ],
+    "after": [
+      "0000",
+      "0001",
+      "0010",
+      "0011",
+      "0100",
+      "0111",
+      "1000",
+      "1011",
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+    ],
+    "already_missing": [
+      "0110",
+      "1001"
+    ],
+    "new_missing": [
+      "0101",
+      "1010"
+    ],
+    "canonical_endpoint": {
+      "allowed": [
+        "0000",
+        "0001",
+        "0010",
+        "0011",
+        "0100",
+        "0111",
+        "1000",
+        "1011",
+        "1100",
+        "1101",
+        "1110",
+        "1111"
+      ],
+      "binding": true,
+      "coexistence": true,
+      "contact": "k",
+      "erasure": "forgetting",
+      "invisible_in_parts": true,
+      "is_knot": true,
+      "loops": [
+        "r",
+        "s",
+        "h"
+      ],
+      "loss_on_erasure": true,
+      "minimum_width": 4,
+      "notes": [],
+      "pairwise_definable": false,
+      "variables": [
+        "r",
+        "s",
+        "h",
+        "k"
+      ]
+    }
+  },
+  "conditional_abstract": {
+    "prefixes": [
+      {
+        "active": [
+          "c",
+          "m",
+          "p",
+          "r",
+          "s",
+          "u",
+          "v",
+          "w",
+          "y",
+          "z"
+        ],
+        "laws": [
+          "rsm",
+          "cuv",
+          "zwp"
+        ],
+        "triples_checked": 120,
+        "allowed_states": 372,
+        "Q": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      {
+        "active": [
+          "c",
+          "m",
+          "p",
+          "r",
+          "s",
+          "u",
+          "v",
+          "w",
+          "y",
+          "z"
+        ],
+        "laws": [
+          "rsm",
+          "cuv",
+          "zwp",
+          "zwm"
+        ],
+        "triples_checked": 120,
+        "allowed_states": 300,
+        "Q": [
+          "0000",
+          "0001",
+          "0010",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      {
+        "active": [
+          "c",
+          "h",
+          "m",
+          "p",
+          "r",
+          "s",
+          "u",
+          "v",
+          "w",
+          "y",
+          "z"
+        ],
+        "laws": [
+          "rsm",
+          "cuv",
+          "zwp",
+          "zwm",
+          "cuh"
+        ],
+        "triples_checked": 165,
+        "allowed_states": 500,
+        "Q": [
+          "0000",
+          "0001",
+          "0010",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      {
+        "active": [
+          "c",
+          "h",
+          "k",
+          "m",
+          "p",
+          "r",
+          "s",
+          "u",
+          "v",
+          "w",
+          "y",
+          "z"
+        ],
+        "laws": [
+          "rsm",
+          "cuv",
+          "zwp",
+          "zwm",
+          "cuh",
+          "chk"
+        ],
+        "triples_checked": 220,
+        "allowed_states": 800,
+        "Q": [
+          "0000",
+          "0001",
+          "0010",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "target": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      {
+        "active": [
+          "c",
+          "h",
+          "k",
+          "m",
+          "p",
+          "r",
+          "s",
+          "u",
+          "v",
+          "w",
+          "y",
+          "z"
+        ],
+        "laws": [
+          "rsm",
+          "cuv",
+          "zwp",
+          "zwm",
+          "cuh",
+          "chk",
+          "hky"
+        ],
+        "triples_checked": 220,
+        "allowed_states": 620,
+        "Q": [
+          "0000",
+          "0001",
+          "0010",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "target": [
+          "0001",
+          "0010",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1101",
+          "1110"
+        ]
+      }
+    ],
+    "cuts": {
+      "starting_law": {
+        "returned": [
+          "0000",
+          "0011",
+          "1100",
+          "1111"
+        ],
+        "after_reimposing_source": []
+      },
+      "mark": {
+        "returned": [
+          "0000",
+          "0011",
+          "1100",
+          "1111"
+        ],
+        "after_reimposing_source": []
+      },
+      "closing": {
+        "returned": [
+          "0000",
+          "0011",
+          "1100",
+          "1111"
+        ],
+        "after_reimposing_source": [
+          "0000",
+          "0011",
+          "1100",
+          "1111"
+        ]
+      },
+      "first_introduction": {
+        "returned": [],
+        "after_reimposing_source": []
+      },
+      "second_introduction": {
+        "returned": [
+          "0000",
+          "0011",
+          "1100",
+          "1111"
+        ],
+        "after_reimposing_source": [
+          "0000",
+          "0011",
+          "1100",
+          "1111"
+        ]
+      }
+    },
+    "new_missing": [
+      "0000",
+      "0011",
+      "1100",
+      "1111"
+    ],
+    "without_supplied_six_name_rule": [
+      "0000",
+      "0001",
+      "0010",
+      "0011",
+      "0100",
+      "0101",
+      "0110",
+      "0111",
+      "1000",
+      "1001",
+      "1010",
+      "1011",
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+    ],
+    "old_six_name_words_excluded_by_premise": [
+      "000000",
+      "000001",
+      "000010",
+      "001100",
+      "001101",
+      "001110",
+      "110001",
+      "110010",
+      "110011",
+      "111101",
+      "111110",
+      "111111"
+    ],
+    "canonical_target": {
+      "allowed": [
+        "0001",
+        "0010",
+        "0100",
+        "0101",
+        "0110",
+        "0111",
+        "1000",
+        "1001",
+        "1010",
+        "1011",
+        "1101",
+        "1110"
+      ],
+      "binding": true,
+      "coexistence": true,
+      "contact": "k",
+      "erasure": "forgetting",
+      "invisible_in_parts": true,
+      "is_knot": true,
+      "loops": [
+        "r",
+        "s",
+        "h"
+      ],
+      "loss_on_erasure": true,
+      "minimum_width": 4,
+      "notes": [],
+      "pairwise_definable": false,
+      "variables": [
+        "r",
+        "s",
+        "h",
+        "k"
+      ]
+    },
+    "background_has_all_six_five_projections_open": false,
+    "native_lower_formation_and_matched_intro_supplied": false
+  },
+  "new_physical_draws": 0
+}

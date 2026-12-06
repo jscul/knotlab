@@ -1,0 +1,66 @@
+{
+  "knots list": {
+    "prefix": 21,
+    "write": [
+      4,
+      14,
+      22
+    ],
+    "allowed_before": 256,
+    "allowed_after": 240,
+    "newly_lost": [
+      "01000000",
+      "01000001",
+      "01001000",
+      "01001001",
+      "01010000",
+      "01010001",
+      "01011000",
+      "01011001",
+      "10100110",
+      "10100111",
+      "10101110",
+      "10101111",
+      "10110110",
+      "10110111",
+      "10111110",
+      "10111111"
+    ],
+    "flipped_words_survive": false,
+    "proper_projection_sizes": [
+      120,
+      128,
+      128,
+      120,
+      120,
+      128,
+      128,
+      128
+    ]
+  },
+  "thinned list": {
+    "prefix": 30,
+    "write": [
+      8,
+      15,
+      19
+    ],
+    "allowed_before": 256,
+    "allowed_after": 254,
+    "newly_lost": [
+      "01010001",
+      "10101110"
+    ],
+    "flipped_words_survive": true,
+    "proper_projection_sizes": [
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128
+    ]
+  }
+}

@@ -461,6 +461,7 @@ evidence: results and their status come from the records each entry links.
 | [A403](#a403--fork-freely-from-the-actual-birth-immediately-before-the-third-layers-repeat) | Fork freely from the actual birth immediately before the third layer’s repeat | scaffold | Assumed |
 | [A404](#a404--keep-the-seventh-future-fixed-through-the-repeat-at-46-and-change-one-original-slot) | Keep the seventh future fixed through the repeat at 46 and change one original slot | scaffold | Assumed |
 | [A405](#a405--keep-grown-44-on-a-reading-formed-at-birth-58) | Keep grown 44 on a reading formed at birth 58 | scaffold | Assumed |
+| [A406](#a406--keep-both-grown-distinctions-at-the-selected-legal-birth-65) | Keep both grown distinctions at the selected legal birth 65 | scaffold | Assumed |
 
 ## Entries
 
@@ -8162,3 +8163,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Zero sampled witnesses under both the eleven- and seven-history tests. In a later static comparison of 217 potential closing knots on eligible recorded holders, 40 passed the signed test and 38 had a fully legal payer. Three passed both, with four payer choices. The owned conditional prefix and the unoffered final choice delimit the existential result. [Results](../research/FREE-READING-FROM-58-20261205-001/decision.md)
   - 2026-12-05 · Declared before fresh draws. [Study and controls](../research/FREE-READING-FROM-58-20261205-001/preregistration.md)
+
+### A406 · Keep both grown distinctions at the selected legal birth 65
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Supply the earliest verified alternative to the observed 65th birth. Retain grown 46 and 44 on subsequent readings, substituting a strictly later reused distinction for 4 or 25. Enroll the fourteen chronological comparisons at this source.
+- **Why.** The recorded lower, introducing and later omissions have sign-compatible restoring inputs. Both immediate grown values can be tested on the same original input within their own omission.
+- **Rests on it.** Observed next uses and their sampling counts depend on this prefix, the inherited offer weighting, the two reading choices, separate original inputs per removal, and full chronological payment. The earlier choice at 65 came from inspecting reached histories.
+- **Challenge.** Compare ten governing histories with all fourteen, compare restoration at 58 with fixing the same original, new holder and 46 there, and distinguish free offers from static alternatives on the reached stages. A different source or a prospective choice of holder tests transport beyond this experiment.
+- **History.**
+  - 2026-12-05 · Registered before opening the eight new seeds. [Study and controls](../research/FREE-READING-AFTER-65-20261205-001/preregistration.md)

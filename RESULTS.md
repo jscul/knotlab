@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**421 current results** and 5 superseded ones, from 811 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**423 current results** and 5 superseded ones, from 811 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,7 +24,7 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 136 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 138 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
@@ -1011,6 +1011,12 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-06 · One registered growth history supplies an eleven-letter reading with eight native lower causes** (`GROWN-LOWER-SUPPLY-20261206-001-D005`).
   The same legal 24-birth upper on a 47-name history first loses its prime eleven-letter complementary pair when the eighth credited knot is born, and a second native history admits a fourteen-letter reading. One step between hidden names suffices with the seven others fixed and is necessary even for ordinary reinstatement when both registered parents retain all original measurements.
   [proof P001](proofs/GROWN-LOWER-SUPPLY-20261206-001W/GROWN-LOWER-SUPPLY-20261206-001W-P001_native_eight/proof.md), [epic closure](proofs/GROWN-LOWER-SUPPLY-20261206-001Z/GROWN-LOWER-SUPPLY-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · An eleven-letter native reading accumulates two differently caused complementary pairs** (`SIXTEEN-CAUSES-20261206-001-D001`).
+  The proper eleven-letter reading first loses a pair at the formation of its grown letter, then loses a different pair in a two-parent paid close. Only the later pair requires both nominated closings and all eight assigned lower causes.
+  [proof P001](proofs/SIXTEEN-CAUSES-20261206-001P/SIXTEEN-CAUSES-20261206-001P-P001_two_pair_class/proof.md), [epic closure](proofs/SIXTEEN-CAUSES-20261206-001Z/SIXTEEN-CAUSES-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · One paid closing birth can change a fully open reading into a proper two-pair reading** (`SIXTEEN-CAUSES-20261206-001-D002`).
+  Ten changes of one measured letter across eight enrolled paid histories give complete full-to-four-word-loss transitions in one birth, with every proper projection full. An independent physical replay covers each of the nineteen alternate two-pair endpoints on histories with separately grown parents.
+  [proof P001](proofs/SIXTEEN-CAUSES-20261206-001W/SIXTEEN-CAUSES-20261206-001W-P001_multiple_new_pairs/proof.md), [epic closure](proofs/SIXTEEN-CAUSES-20261206-001Z/SIXTEEN-CAUSES-20261206-001Z-P001_synthesis/proof.md)
 
 ## Space from a law: moves, signs, gaskets, rulers and circles
 
@@ -2216,5 +2222,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-06 | Can two separately grown joins bind a longer word? (`COMPOSE-GROWN-JOINS-20261206-001`) | [closure](proofs/COMPOSE-GROWN-JOINS-20261206-001Z/COMPOSE-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/COMPOSE-GROWN-JOINS-20261206-001/) |
 | 2026-12-06 | Does newness compound beyond two levels? (`DEEPER-GROWN-JOINS-20261206-001`) | [closure](proofs/DEEPER-GROWN-JOINS-20261206-001Z/DEEPER-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/DEEPER-GROWN-JOINS-20261206-001/) |
 | 2026-12-06 | Can one grown start supply two independent four-cause readings? (`GROWN-LOWER-SUPPLY-20261206-001`) | [closure](proofs/GROWN-LOWER-SUPPLY-20261206-001Z/GROWN-LOWER-SUPPLY-20261206-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-LOWER-SUPPLY-20261206-001/) |
-| 2026-12-06 | Can growth from one start supply sixteen compatible lower causes? (`SIXTEEN-CAUSES-20261206-001`) | — | [folder](research/SIXTEEN-CAUSES-20261206-001/) |
+| 2026-12-06 | Can growth from one start supply sixteen compatible lower causes? (`SIXTEEN-CAUSES-20261206-001`) | [closure](proofs/SIXTEEN-CAUSES-20261206-001Z/SIXTEEN-CAUSES-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SIXTEEN-CAUSES-20261206-001/) |
 

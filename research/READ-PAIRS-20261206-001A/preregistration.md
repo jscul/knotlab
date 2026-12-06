@@ -1,0 +1,10 @@
+# Exact payer census
+Use the inputs, action alphabet, saturation rule and stop in the [instrument](../READ-PAIRS-20261206-001/instrument.md). Every stage through the stated cap is included. Store a reference to a lossless canonical rooted roster at each distance for every candidate. Deduplicate only by exact equality or a checked bijection. When one orbit is stored once, preserve its exact maps to the six uniform-seed spellings. Record actuations with fresh and with old thirds separately. Register multiple occurrences of the same bootstrap prefix as such when reporting denominators.
+
+## Timing and cap
+
+The pilot timed 8, 18 and 32 written stages for all six uniform spellings at 0.0087, 0.0337 and 0.1031 seconds, respectively. These included 48, 157 and 366 candidate-pair observations per representative, each at ten radii. With the distinct-seed control through 32 the small run took 0.1225 seconds and 17 MiB maximum resident memory. Freeze 578 consecutive prefixes (eight rings) for both the uniform and separately labelled starts, reporting the nested 98- and 242-knot prefixes as controls. Stage one is the single knot, and the decision at stage 578 is included. Predicted total a few minutes, ceiling about an hour. If resource estimates change substantially during the first 98 or 242 prefixes, report the completed preregistered subset and its limits. At least one late targeted case will check whether the radius-ten view omits relevant information outside it.
+
+## Prior work
+
+The nine-value study measured faithful labelled growth from a uniform seed and a different stored-bit growth rule on square-site births. Neither tested the nine-value physical decisions after all birth labels were erased. The prior study of growth on anonymous patterns supplied the test for indistinguishable rooted views. Exact native growth, fresh and old-third controls, the complete permitted bootstrap menu, and an independent permutation check on the smallest frames are available here. A further independent check will reconstruct rooted classes and compare an archived panel.

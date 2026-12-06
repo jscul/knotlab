@@ -462,6 +462,7 @@ evidence: results and their status come from the records each entry links.
 | [A404](#a404--keep-the-seventh-future-fixed-through-the-repeat-at-46-and-change-one-original-slot) | Keep the seventh future fixed through the repeat at 46 and change one original slot | scaffold | Assumed |
 | [A405](#a405--keep-grown-44-on-a-reading-formed-at-birth-58) | Keep grown 44 on a reading formed at birth 58 | scaffold | Assumed |
 | [A406](#a406--keep-both-grown-distinctions-at-the-selected-legal-birth-65) | Keep both grown distinctions at the selected legal birth 65 | scaffold | Assumed |
+| [A407](#a407--read-four-grown-distinctions-from-the-selected-legal-birth-99) | Read four grown distinctions from the selected legal birth 99 | scaffold | Assumed |
 
 ## Entries
 
@@ -8174,3 +8175,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Eight histories from this selected 65 gave 276 unchanged readings. Of 54 same-stage alternative closing knots, one met every signed and paid test. The actual payer at 99 could take third 46, although it drew 34. The ten- and fourteen-history readings agree on the sole fully verified alternative. A source-only check of the resulting 99 found exactly two outside names opposite the three equal grown values. [Results](../research/FREE-READING-AFTER-65-20261205-001/decision.md)
   - 2026-12-05 · Registered before opening the eight new seeds. [Study and controls](../research/FREE-READING-AFTER-65-20261205-001/preregistration.md)
+
+### A407 · Read four grown distinctions from the selected legal birth 99
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Condition the first four-grown test on the 34-knot lower layer and the legal alternative 99 after the legal alternative 65. Keep 46,44,58 and replace only original 4 with a new holder h on a later actual free use. Retain all seventeen histories under the registered offer weighting.
+- **Why.** This source is the verified one-original case. Its latest matched replacement and the required signed returns exist. Distinctions 3 and 25 give two known ways to supply the opposite value, with different possible extraneous returns under deletion.
+- **Rests on it.** Any conditional observation is about this history and declared controls. The choice of the observed reading, enrolling the earlier 65 mate in the primary, and the choice of initial source are challengeable.
+- **Challenge.** Compare the five-omission core, the primary also retaining the 65 mate and the strongest result also retaining the 58 mate. Record all lawful mechanisms, including those using neither named outside reference. Test spontaneous selection independently on a source without either supplied write.
+- **History.**
+  - 2026-12-05 · Enrolled before fresh draws. [Registered test](../research/GROWN-RECURSION-20261205-001A/preregistration.md)

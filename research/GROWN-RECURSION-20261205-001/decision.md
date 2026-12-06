@@ -1,0 +1,21 @@
+# Can growth make the next level itself?
+
+The program asks whether logic can form intrinsic relative structure. Under G18, comparing growth laws, this campaign asks a narrower question: can the registered law create a distinction, use it to form a new binding and repeat that operation, while the later binding still needs what grew below? A reading is the set of combinations permitted on named distinctions. An all-grown reading uses four names that were introduced during growth.
+
+The strongest target is one prospective, replayable history from an independently grown lower layer. Mark the first qualifying reading by a rule fixed before its future is visible. Require actual successive offers to produce a higher reading on grown distinctions whose same missing word returns on removing the relevant earlier birth and a designated lower knot, with complete-original sibling and matched fresh-pair controls at the required marks. Record which earlier formation choices were observed, supplied or selected retrospectively. A success independent of all selected training prefixes or replicated on another lower start adds evidence about generality. Arbitrarily many repeatable levels would require a further construction or theorem.
+
+Two questions have separate answers. A free reuse can be genuine while its reading still includes original names. A reading can have only grown names while its earlier ancestry includes a supplied lawful choice. Distinguish a next use actually drawn, one legal alternative identified on a recorded stage, and a rule that can be applied uniformly. A result about one designated lower knot concerns that knot. Test every lower knot if making a claim about the whole lower layer.
+
+## Evidence at adoption
+
+The [drawn use at 114](../FREE-TWO-GENERATION-20261205-001/decision.md) is a finite free continuation from a marked history on another independently grown layer. Its target retained original names. The [two lawful transfers](../FREE-READING-AFTER-65-20261205-001/one_birth/finding.md) show a common mechanism with 91 of 91 surviving original inputs per sign, separate signed lower and earlier dependencies, and fourteen paid comparisons. Transfers at 65 and 99 were available on the actual pairs and were identified after inspecting the reached histories. All 276 watched readings in the last eight genuine streams kept the same words. The [source for the first all-grown test](../FREE-READING-AFTER-65-20261205-001/next_source/finding.md) already has the new local matched control.
+
+## How the campaign decides what to run
+
+Work through every distinct direction on this objective with maximum payoff and concreteness, including leads exposed by later results. Payoff is 3/3 when either answer would resolve a missing part of the stated target, remove an intervention, explain a repeatable mechanism, or eliminate a mechanism class. Concreteness is 3/3 when the start, legal offers, observable, discriminating controls, independent check and a resource-bounded stop are executable. A 3/3-payoff idea with a remaining feasibility question receives its cheapest decisive feasibility check. At each stop, record the changed inference and compare the best alternative. More seeds at an unchanged obstruction or another manually chosen generation alone do not earn automatic renewal.
+
+Complete the campaign on an independently verified north-star history, a checked obstruction covering the stated goal, or an audited frontier after exhausting every distinct qualifying direction. In the last case explain exactly what remains open and what evidence would reopen it. A bounded sample with no witness settles only what happened in that sample.
+
+## Current work
+
+The first eligible direction is [a free use on four grown distinctions](../GROWN-RECURSION-20261205-001A/preregistration.md). It trades the last remaining original name for a subsequently grown holder. The source at 99 has two supplied choices and is a conditional test. In parallel the earlier observed 58 offers a separate test of unsteered reuse: register viable uses before each offer, then follow the first qualifying one actually drawn. A pilot on sealed older histories must establish that the prospective observation and cost are sound before that direction is rated ready. This program does not change the tower studies running elsewhere.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 804 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**408 current results** and 5 superseded ones, from 805 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 804 epics with their closures
+- [Epics](#epics): all 805 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2158,6 +2158,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-05 | Can a free birth need both the grown distinction at 58 and the designated starting knot? (`FREE-READING-FROM-58-20261205-001`) | — | [folder](research/FREE-READING-FROM-58-20261205-001/) |
 | 2026-12-05 | Can a freely drawn knot on another lower layer inherit both generations of a marked reading? (`FREE-TWO-GENERATION-20261205-001`) | — | [folder](research/FREE-TWO-GENERATION-20261205-001/) |
 | 2026-12-05 | Can one free history on a prospectively enrolled lower layer make and reuse both generations? (`FROM-UNSELECTED-LAYERS-20261205-001`) | — | [folder](research/FROM-UNSELECTED-LAYERS-20261205-001/) |
+| 2026-12-05 | Can growth make a reusable higher-level reading that still needs the grown layer below? (`GROWN-RECURSION-20261205-001`) | — | [folder](research/GROWN-RECURSION-20261205-001/) |
 | 2026-12-05 | Can an offer using 30 settle holder 27 on a surviving input without containing it? (`INDIRECT-27-20261205-001`) | — | [folder](research/INDIRECT-27-20261205-001/) |
 | 2026-12-05 | Can one free reading after birth 46 require both the grown value and the starting knot? (`ONE-READING-AFTER-46-20261205-001`) | — | [folder](research/ONE-READING-AFTER-46-20261205-001/) |
 | 2026-12-05 | Do prospective paid controls verify complete reuse, and can a reused source itself need an earlier upper birth? (`PAID-AND-DEEP-REUSE-20261205-001`) | — | [folder](research/PAID-AND-DEEP-REUSE-20261205-001/) |

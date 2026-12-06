@@ -7584,6 +7584,16 @@ that earlier records used in two senses.
 - **Step ball.** The distinctions within r steps of one distinction: a count
   on the meeting pattern (lesson 7.3). A ball, unqualified, is measured by
   bond distance.
+- **Splitting set and splitting count.** A splitting set is a set of
+  distinctions whose removal separates two specified groups in the meeting
+  pattern, or leaves every remaining connected part within a stated size
+  limit. Say which distinctions may be removed. The **splitting count** is
+  the fewest that suffice. Zero means the condition already holds. When no
+  eligible set suffices, the count has no finite value. Two names that share
+  a knot still share it for this test when a third name is removed. A
+  **balanced splitting count** states the size limit as a fraction of the
+  original number of distinctions. The literature calls such a set a vertex
+  separator.
 - **Block; descent; finite-reader state.** In patterns placed by maps on
   addresses (lesson 4.8), the addresses one address is sent to by the maps form its
   orbit (the literature's word, as for a state under shifts; see Harmony). A **block**

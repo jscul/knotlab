@@ -7347,6 +7347,7 @@ evidence: results and their status come from the records each entry links.
   Either would regrade the four studies.
   Keep the same names and states, allow only a single global sign reversal, or give a legal two-part construction surviving the original funding and independence checks. Either can distinguish levels that the present test treats alike. The grade concerns structure. The probability assigned to a sample is a separate question.
 - **History.**
+  - 2026-12-06 · On explicitly supplied compatible lower copies, the twelve-letter reading binds both seven-letter parents and exceeds each parent in the number of necessary letters. The same relative increase repeats at every finite depth. The enrolled single-lower families cannot supply the eight independent causes. [Finite-depth result](../research/DEEPER-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · On the J lower a seven-name top exceeds both five-name sources and binds their separately derived outputs. An eight-name prime word already appeared during formation of the lower, so the comparison against all earlier words fails here. [Composed joins](../research/COMPOSE-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · Added the owner’s cross-width proposal and the declared comparison scope. [Instrument](../research/COMPOSE-GROWN-JOINS-20261206-001/instrument.md).
   - 2026-12-05 · The owner specified the two ways a level can be new. The independently checked alternating schedule and joined towers give contrasting tests of the criterion. [Growth frontier](../research/GROWN-RECURSION-20261205-001/decision.md) · [Joined towers](../research/TOWERS-JOINED-20261203-001/decision.md)
@@ -8505,6 +8506,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The comparison of the three actual nine- and ten-birth histories, the later use of their outputs, and the eight-part continuation.
 - **Challenge.** Require every return to follow entirely from the old measured reading, or allow a newly introduced letter to count at its first exposure. Grade the same physical histories again.
 - **History.**
+  - 2026-12-06 · Two births past the archived nine on J suffice in the registered replacement-word family. All 110 eligible surviving complete originals per sign retain the opposite output. The alternative ten-birth ordering does so on all 395 per sign and carries an output whose companion permits repetition. [Finite-depth result](../research/DEEPER-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · Adopted before the searches with the Codex advisor. [Instrument](../research/DEEPER-GROWN-JOINS-20261206-001/instrument.md).
 
 ### A436 · Which lower supplies count at greater depth
@@ -8516,4 +8518,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The finite search’s coverage, the width and cause counts in the conditional finite-depth construction, and how the two are interpreted in G18.
 - **Challenge.** Grow the missing part inside a single history, allow legal cross-part knots that retain the signed returns, or change the held-pair ranking. Check the full payment and original-input controls again.
 - **History.**
+  - 2026-12-06 · J has 76 held original pairs and the unique highest-ranked alternate has 83. Both lack eight compatible independent causes for the registered parent forms. Two separately supplied copies meeting at original 11 pass all 41 paid controls, and the two new births iterate at every finite depth on the stated supply. [Finite-depth result](../research/DEEPER-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · Registered the one-name overlap, paid upper forms, and distinct supplied-copy comparison. [Enrolled comparison](../research/DEEPER-GROWN-JOINS-20261206-001B/preregistration.md) · [Supplied copies](../research/DEEPER-GROWN-JOINS-20261206-001/independent_supply.md).

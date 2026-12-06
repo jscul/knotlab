@@ -459,6 +459,7 @@ evidence: results and their status come from the records each entry links.
 | [A401](#a401--start-free-continuations-from-a-marked-reading-on-a-second-lower-layer) | Start free continuations from a marked reading on a second lower layer | scaffold | Assumed |
 | [A402](#a402--mark-the-first-eligible-two-generation-source-on-a-freely-drawn-history) | Mark the first eligible two-generation source on a freely drawn history | scaffold | Assumed |
 | [A403](#a403--fork-freely-from-the-actual-birth-immediately-before-the-third-layers-repeat) | Fork freely from the actual birth immediately before the third layer’s repeat | scaffold | Assumed |
+| [A404](#a404--keep-the-seventh-future-fixed-through-the-repeat-at-46-and-change-one-original-slot) | Keep the seventh future fixed through the repeat at 46 and change one original slot | scaffold | Assumed |
 
 ## Entries
 
@@ -8138,3 +8139,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · Seven free repeats at this prefix, one retaining the three required deletions and all actual payments for 47 births, zero qualified intermediates. Compared with the earlier eight starts, the introducing deletion can remain live. Retrospective checks fixed the birth-46 reading and measured retention of its grown distinction on the actual 47 births, checking all 31 readings on the five distinctions at 77. The same original values were also compared at archived 114. These choices describe the recorded histories. [Evidence and limits](../research/FREE-FROM-BIRTH-24-20261205-001/decision.md)
   - 2026-12-05 · Frozen before opening a fresh proposal stream. [Free futures from birth 24](../research/FREE-FROM-BIRTH-24-20261205-001/preregistration.md)
+
+### A404 · Keep the seventh future fixed through the repeat at 46 and change one original slot
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Hold the actual seventh future of the third enrolled lower layer through 46 and read (3,4,29,25). Keep 29 in the target while replacing an original slot with a later-born holder. Use the matched fresh pair when deleting 46 and the previously selected paid lower and introducing deletions.
+- **Why.** Two separate readings of actual birth 77 displayed the two effects. The source signed test was then found to prevent a single reading on its three retained slots from combining them.
+- **Rests on it.** The eight streams measure free offers at one fixed source with a nine-in-ten preference for an old third distinction. Birth and holder order and signed restoration through R and Q determine the conditional endpoints.
+- **Challenge.** On the same eight streams replace 29 itself and let the original input survive while both grown values reverse. As a different source on the recorded layer, check the signed sectors at 58 for retaining 44. Persistence of both signs and payment must be shown for any promoted case.
+- **History.**
+  - 2026-12-05 · Declared before a new draw. [Selected source and paired alternative](../research/ONE-READING-AFTER-46-20261205-001/preregistration.md)

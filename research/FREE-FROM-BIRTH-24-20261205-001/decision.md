@@ -71,6 +71,10 @@ The familiar calculation here is variable elimination. Keep a four-distinction w
 
 In the [earlier verified history at 114](../FREE-TWO-GENERATION-20261205-001/decision.md), removing 99 returned 32 inputs per word, and all 32 admitted an intact completion. On the restored word `0000` on (60,1,45,10), those intact completions all forced grown 45 from 0 to 1. Each original could keep the returning value of 60. The complementary sign reversed 45. The matched fresh-pair replacement returned exactly the same original inputs. The starting-knot deletion returned six originals per sign there, and the introducing deletion returned two. Those came from other complete original inputs, as the older forbidden original reading requires. This gives both effects at one earlier birth and a way to distinguish why each near miss on the new layer fell short. [Paired complete states](independent/original_domain_referee.json)
 
+## Subsequent check of proposed direction 1
+
+Before drawing any new offer from 46, the two remaining source knots (3,13,25) and (4,13,29) were found to force a value of 29 opposite to the immediate restoration on the same sign. This rules out the proposed same-word result in every continuation retaining 29 in the three selected slots. The sample counts and the two different readings at 77 stand. [Two-knot check and corrected scope](../ONE-READING-AFTER-46-20261205-001/preregistration.md)
+
 ## Final report as sent
 
 2026-12-05 17:05 PST

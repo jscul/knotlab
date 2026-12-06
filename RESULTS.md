@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**413 current results** and 5 superseded ones, from 808 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**415 current results** and 5 superseded ones, from 808 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,7 +24,7 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 128 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 130 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
@@ -987,6 +987,12 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-06 · Four legal births suffice to bind two independently grown upper parts** (`CHANGING-READINGS-20261206-001-D002`).
   A first paying birth that removes a joint word and needs a different original lower knot in each of two separately grown parts requires at least four upper births from a fixed lower. An independently grown lower attains four, with each side releasing its own closing operand under deletion and with the matched fresh controls intact.
   [proof P001](proofs/CHANGING-READINGS-20261206-001J/CHANGING-READINGS-20261206-001J-P001_first_joint/proof.md), [epic closure](proofs/CHANGING-READINGS-20261206-001Z/CHANGING-READINGS-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · A held output can lack the pair needed for its next birth** (`COMPOSE-GROWN-JOINS-20261206-001-D001`).
+  A forced binary distinction occurring in a single not-all-equal knot has both of its previous paying neighbors opposite on that surviving input, so it cannot pay a monochromatic violation there. A four-write separately grown join can instead force a grown output while holding a same-sign payer.
+  [proof P001](proofs/COMPOSE-GROWN-JOINS-20261206-001P/COMPOSE-GROWN-JOINS-20261206-001P-P001_proper_words/proof.md), [epic closure](proofs/COMPOSE-GROWN-JOINS-20261206-001Z/COMPOSE-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · Two separately derived joins can produce a seven-name prime word needing four lower knots** (`COMPOSE-GROWN-JOINS-20261206-001-D002`).
+  A nine-birth history whose two public pairs share one original name changes a seven-name reading from 128 words to 126, needs the two earlier joins and four distinct lower knots, and permits four-to-three output variation at a fixed original. The registered identical-pair nine- and ten-write alternatives fail on J, and all-original top words lack a same-input sibling on the lost word.
+  [proof P001](proofs/COMPOSE-GROWN-JOINS-20261206-001T/COMPOSE-GROWN-JOINS-20261206-001T-P001_four_parts/proof.md), [epic closure](proofs/COMPOSE-GROWN-JOINS-20261206-001Z/COMPOSE-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md)
 
 ## Space from a law: moves, signs, gaskets, rulers and circles
 
@@ -2189,5 +2195,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-05 | Can two unselected births form and use the same four-name knot? (`UNSELECTED-TWO-BIRTHS-20261205-001`) | — | [folder](research/UNSELECTED-TWO-BIRTHS-20261205-001/) |
 | 2026-12-05 | How often does growth pass a lower-dependent reading up, and when is the next level new? (`WEIGHTED-PASSING-20261205-001`) | [closure](proofs/WEIGHTED-PASSING-20261205-001Z/WEIGHTED-PASSING-20261205-001Z-P001_synthesis/proof.md) | [folder](research/WEIGHTED-PASSING-20261205-001/) |
 | 2026-12-06 | Can a reading change kind, or two independently grown readings become jointly necessary? (`CHANGING-READINGS-20261206-001`) | [closure](proofs/CHANGING-READINGS-20261206-001Z/CHANGING-READINGS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/CHANGING-READINGS-20261206-001/) |
-| 2026-12-06 | Can two separately grown joins bind a longer word? (`COMPOSE-GROWN-JOINS-20261206-001`) | — | [folder](research/COMPOSE-GROWN-JOINS-20261206-001/) |
+| 2026-12-06 | Can two separately grown joins bind a longer word? (`COMPOSE-GROWN-JOINS-20261206-001`) | [closure](proofs/COMPOSE-GROWN-JOINS-20261206-001Z/COMPOSE-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/COMPOSE-GROWN-JOINS-20261206-001/) |
 

@@ -1,0 +1,660 @@
+{
+  "schema": 1,
+  "study": "SPLITTING-COUNTS-20261206-001C",
+  "patterns": [
+    {
+      "key": "patch_32_24",
+      "kind": "weave_patch",
+      "args": [
+        32,
+        24
+      ],
+      "cohort": "fixed-weave"
+    },
+    {
+      "key": "patch_48_12",
+      "kind": "weave_patch",
+      "args": [
+        48,
+        12
+      ],
+      "cohort": "fixed-weave"
+    },
+    {
+      "key": "closed_48_0_6",
+      "kind": "closed_weave",
+      "args": [
+        48,
+        0,
+        6
+      ],
+      "cohort": "fixed-weave"
+    },
+    {
+      "key": "closed_72_0_12",
+      "kind": "closed_weave",
+      "args": [
+        72,
+        0,
+        12
+      ],
+      "cohort": "fixed-weave"
+    },
+    {
+      "key": "closed_96_0_16",
+      "kind": "closed_weave",
+      "args": [
+        96,
+        0,
+        16
+      ],
+      "cohort": "fixed-weave"
+    },
+    {
+      "key": "closed_24_0_24",
+      "kind": "closed_weave",
+      "args": [
+        24,
+        0,
+        24
+      ],
+      "cohort": "fixed-weave"
+    },
+    {
+      "key": "chain_96",
+      "kind": "chain",
+      "args": [
+        96
+      ],
+      "cohort": "fixed-rule-pattern"
+    },
+    {
+      "key": "chain_256",
+      "kind": "chain",
+      "args": [
+        256
+      ],
+      "cohort": "fixed-rule-pattern"
+    },
+    {
+      "key": "tree_12",
+      "kind": "knot_tree",
+      "args": [
+        12
+      ],
+      "cohort": "fixed-rule-pattern"
+    },
+    {
+      "key": "petersen_cycle_24",
+      "kind": "expander_cycle",
+      "args": [
+        24
+      ],
+      "cohort": "fixed-finite-cell-joining"
+    },
+    {
+      "key": "ordinary_named_0_founder",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        0,
+        "parity",
+        "founder"
+      ],
+      "cohort": "ordinary-named-founder"
+    },
+    {
+      "key": "ordinary_named_0_parity_active",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        0,
+        "parity",
+        "active"
+      ],
+      "cohort": "ordinary-named-active"
+    },
+    {
+      "key": "ordinary_named_0_parity_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        0,
+        "parity",
+        "accumulated"
+      ],
+      "cohort": "ordinary-named-accumulated"
+    },
+    {
+      "key": "ordinary_named_0_nae_active",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        0,
+        "nae",
+        "active"
+      ],
+      "cohort": "ordinary-named-active"
+    },
+    {
+      "key": "ordinary_named_0_nae_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        0,
+        "nae",
+        "accumulated"
+      ],
+      "cohort": "ordinary-named-accumulated"
+    },
+    {
+      "key": "ordinary_named_1_founder",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        1,
+        "parity",
+        "founder"
+      ],
+      "cohort": "ordinary-named-founder"
+    },
+    {
+      "key": "ordinary_named_1_parity_active",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        1,
+        "parity",
+        "active"
+      ],
+      "cohort": "ordinary-named-active"
+    },
+    {
+      "key": "ordinary_named_1_parity_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        1,
+        "parity",
+        "accumulated"
+      ],
+      "cohort": "ordinary-named-accumulated"
+    },
+    {
+      "key": "ordinary_named_1_nae_active",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        1,
+        "nae",
+        "active"
+      ],
+      "cohort": "ordinary-named-active"
+    },
+    {
+      "key": "ordinary_named_1_nae_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        1,
+        "nae",
+        "accumulated"
+      ],
+      "cohort": "ordinary-named-accumulated"
+    },
+    {
+      "key": "ordinary_named_2_founder",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        2,
+        "parity",
+        "founder"
+      ],
+      "cohort": "ordinary-named-founder"
+    },
+    {
+      "key": "ordinary_named_2_parity_active",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        2,
+        "parity",
+        "active"
+      ],
+      "cohort": "ordinary-named-active"
+    },
+    {
+      "key": "ordinary_named_2_parity_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        2,
+        "parity",
+        "accumulated"
+      ],
+      "cohort": "ordinary-named-accumulated"
+    },
+    {
+      "key": "ordinary_named_2_nae_active",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        2,
+        "nae",
+        "active"
+      ],
+      "cohort": "ordinary-named-active"
+    },
+    {
+      "key": "ordinary_named_2_nae_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        2,
+        "nae",
+        "accumulated"
+      ],
+      "cohort": "ordinary-named-accumulated"
+    },
+    {
+      "key": "ordinary_named_3_founder",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        3,
+        "parity",
+        "founder"
+      ],
+      "cohort": "ordinary-named-founder"
+    },
+    {
+      "key": "ordinary_named_3_parity_active",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        3,
+        "parity",
+        "active"
+      ],
+      "cohort": "ordinary-named-active"
+    },
+    {
+      "key": "ordinary_named_3_parity_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        3,
+        "parity",
+        "accumulated"
+      ],
+      "cohort": "ordinary-named-accumulated"
+    },
+    {
+      "key": "ordinary_named_3_nae_active",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        3,
+        "nae",
+        "active"
+      ],
+      "cohort": "ordinary-named-active"
+    },
+    {
+      "key": "ordinary_named_3_nae_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "named",
+        3,
+        "nae",
+        "accumulated"
+      ],
+      "cohort": "ordinary-named-accumulated"
+    },
+    {
+      "key": "ordinary_weighted_0_founder",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        0,
+        "parity",
+        "founder"
+      ],
+      "cohort": "ordinary-weighted-founder"
+    },
+    {
+      "key": "ordinary_weighted_0_parity_active",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        0,
+        "parity",
+        "active"
+      ],
+      "cohort": "ordinary-weighted-active"
+    },
+    {
+      "key": "ordinary_weighted_0_parity_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        0,
+        "parity",
+        "accumulated"
+      ],
+      "cohort": "ordinary-weighted-accumulated"
+    },
+    {
+      "key": "ordinary_weighted_0_nae_active",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        0,
+        "nae",
+        "active"
+      ],
+      "cohort": "ordinary-weighted-active"
+    },
+    {
+      "key": "ordinary_weighted_0_nae_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        0,
+        "nae",
+        "accumulated"
+      ],
+      "cohort": "ordinary-weighted-accumulated"
+    },
+    {
+      "key": "ordinary_weighted_1_founder",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        1,
+        "parity",
+        "founder"
+      ],
+      "cohort": "ordinary-weighted-founder"
+    },
+    {
+      "key": "ordinary_weighted_1_parity_active",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        1,
+        "parity",
+        "active"
+      ],
+      "cohort": "ordinary-weighted-active"
+    },
+    {
+      "key": "ordinary_weighted_1_parity_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        1,
+        "parity",
+        "accumulated"
+      ],
+      "cohort": "ordinary-weighted-accumulated"
+    },
+    {
+      "key": "ordinary_weighted_1_nae_active",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        1,
+        "nae",
+        "active"
+      ],
+      "cohort": "ordinary-weighted-active"
+    },
+    {
+      "key": "ordinary_weighted_1_nae_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        1,
+        "nae",
+        "accumulated"
+      ],
+      "cohort": "ordinary-weighted-accumulated"
+    },
+    {
+      "key": "ordinary_weighted_2_founder",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        2,
+        "parity",
+        "founder"
+      ],
+      "cohort": "ordinary-weighted-founder"
+    },
+    {
+      "key": "ordinary_weighted_2_parity_active",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        2,
+        "parity",
+        "active"
+      ],
+      "cohort": "ordinary-weighted-active"
+    },
+    {
+      "key": "ordinary_weighted_2_parity_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        2,
+        "parity",
+        "accumulated"
+      ],
+      "cohort": "ordinary-weighted-accumulated"
+    },
+    {
+      "key": "ordinary_weighted_2_nae_active",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        2,
+        "nae",
+        "active"
+      ],
+      "cohort": "ordinary-weighted-active"
+    },
+    {
+      "key": "ordinary_weighted_2_nae_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        2,
+        "nae",
+        "accumulated"
+      ],
+      "cohort": "ordinary-weighted-accumulated"
+    },
+    {
+      "key": "ordinary_weighted_3_founder",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        3,
+        "parity",
+        "founder"
+      ],
+      "cohort": "ordinary-weighted-founder"
+    },
+    {
+      "key": "ordinary_weighted_3_parity_active",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        3,
+        "parity",
+        "active"
+      ],
+      "cohort": "ordinary-weighted-active"
+    },
+    {
+      "key": "ordinary_weighted_3_parity_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        3,
+        "parity",
+        "accumulated"
+      ],
+      "cohort": "ordinary-weighted-accumulated"
+    },
+    {
+      "key": "ordinary_weighted_3_nae_active",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        3,
+        "nae",
+        "active"
+      ],
+      "cohort": "ordinary-weighted-active"
+    },
+    {
+      "key": "ordinary_weighted_3_nae_accumulated",
+      "kind": "ordinary",
+      "args": [
+        "weighted",
+        3,
+        "nae",
+        "accumulated"
+      ],
+      "cohort": "ordinary-weighted-accumulated"
+    },
+    {
+      "key": "w_pair_h0000",
+      "kind": "w_pair",
+      "args": [
+        0,
+        600
+      ],
+      "cohort": "held-pair-growth"
+    },
+    {
+      "key": "w_pair_h0001",
+      "kind": "w_pair",
+      "args": [
+        1,
+        600
+      ],
+      "cohort": "held-pair-growth"
+    },
+    {
+      "key": "w_pair_h0002",
+      "kind": "w_pair",
+      "args": [
+        2,
+        600
+      ],
+      "cohort": "held-pair-growth"
+    },
+    {
+      "key": "w_pair_h0003",
+      "kind": "w_pair",
+      "args": [
+        3,
+        600
+      ],
+      "cohort": "held-pair-growth"
+    },
+    {
+      "key": "pairgrow_0_raw",
+      "kind": "pairgrow",
+      "args": [
+        0,
+        "raw"
+      ],
+      "cohort": "group-growth-raw"
+    },
+    {
+      "key": "pairgrow_0_thinned",
+      "kind": "pairgrow",
+      "args": [
+        0,
+        "thinned"
+      ],
+      "cohort": "group-growth-thinned"
+    },
+    {
+      "key": "pairgrow_2_raw",
+      "kind": "pairgrow",
+      "args": [
+        2,
+        "raw"
+      ],
+      "cohort": "group-growth-raw"
+    },
+    {
+      "key": "pairgrow_2_thinned",
+      "kind": "pairgrow",
+      "args": [
+        2,
+        "thinned"
+      ],
+      "cohort": "group-growth-thinned"
+    },
+    {
+      "key": "cubic_12",
+      "kind": "cubic",
+      "args": [
+        12
+      ],
+      "cohort": "deterministic-native-growth"
+    },
+    {
+      "key": "cubic_28",
+      "kind": "cubic",
+      "args": [
+        28
+      ],
+      "cohort": "deterministic-native-growth"
+    },
+    {
+      "key": "band_chosen_3_16",
+      "kind": "band_tube",
+      "args": [
+        3,
+        16,
+        2,
+        "chosen",
+        1
+      ],
+      "cohort": "reached-update-law-reading"
+    },
+    {
+      "key": "band_parallel_24_24",
+      "kind": "band_tube",
+      "args": [
+        24,
+        24,
+        2,
+        "parallel",
+        1
+      ],
+      "cohort": "reached-update-law-reading"
+    },
+    {
+      "key": "band_literal_3_64",
+      "kind": "band_tube",
+      "args": [
+        3,
+        64,
+        2,
+        "supplied",
+        4
+      ],
+      "cohort": "supplied-update-law-reading"
+    }
+  ]
+}

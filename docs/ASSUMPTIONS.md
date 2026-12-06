@@ -463,6 +463,7 @@ evidence: results and their status come from the records each entry links.
 | [A405](#a405--keep-grown-44-on-a-reading-formed-at-birth-58) | Keep grown 44 on a reading formed at birth 58 | scaffold | Assumed |
 | [A406](#a406--keep-both-grown-distinctions-at-the-selected-legal-birth-65) | Keep both grown distinctions at the selected legal birth 65 | scaffold | Assumed |
 | [A407](#a407--read-four-grown-distinctions-from-the-selected-legal-birth-99) | Read four grown distinctions from the selected legal birth 99 | scaffold | Assumed |
+| [A408](#a408--prospectively-mark-the-first-actual-transfer-from-the-observed-58) | Prospectively mark the first actual transfer from the observed 58 | scaffold | Assumed |
 
 ## Entries
 
@@ -8185,3 +8186,13 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare the five-omission core, the primary also retaining the 65 mate and the strongest result also retaining the 58 mate. Record all lawful mechanisms, including those using neither named outside reference. Test spontaneous selection independently on a source without either supplied write.
 - **History.**
   - 2026-12-05 · Enrolled before fresh draws. [Registered test](../research/GROWN-RECURSION-20261205-001A/preregistration.md)
+
+### A408 · Prospectively mark the first actual transfer from the observed 58
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Fix one earlier observed mark on the independently grown 34-knot lower layer. Enumerate every fully qualified spelling before each offer, enroll the first actual transfer and keep its controls and the same generator for a later actual use.
+- **Why.** This tests spontaneous selection under the same weighting that supplied two particular legal continuations. Counting the offers available at every reached stage gives a denominator even when none is selected.
+- **Rests on it.** The selected source, finite cap, two generations, particular sibling and paid comparisons, and first-mark rule. The first mark of the new run is prospective; the choice of the earlier 58 was retrospective.
+- **Challenge.** Compare the exact pre-offer census with an independent physical replay and the two archived positives. An independently grown new starting history and another offer weighting would test generality.
+- **History.**
+  - 2026-12-05 · Declared before new draws. [Registered study](../research/GROWN-RECURSION-20261205-001B/preregistration.md)

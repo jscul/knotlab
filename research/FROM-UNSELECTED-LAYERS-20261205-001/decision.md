@@ -76,7 +76,7 @@ In the last row, every restored state of 0110 gave (0,21,22) the values 000 and 
 
 2026-12-05 16:19 PST
 
-**None of the eight independently grown lower layers produced a complete two-generation witness. We did find the exact birth where the same drawn pair could have kept the earlier dependence alive.**
+**None of the eight independently grown lower layers produced a complete two-generation witness. The clearest lead is a choice growth could have made at birth 25.**
 
 | Scope | Verdict | Evidence |
 |---|---|---|
@@ -85,9 +85,9 @@ In the last row, every restored state of 0110 gave (0,21,22) the values 000 and 
 | Later free reuse | No window opened | All 288 births after the repeats were checked. None reached the intermediate fresh-pair test |
 | G18 Comparing growth laws | A growth choice isolated | One lawful change of the third distinction preserved the required dependence |
 
-On the third layer, birth 24 ruled out `0110` and `1001`. Deleting birth 20, which had introduced one of the distinctions used at 24, brought each word back on two complete original inputs. At birth 25, growth drew pair **(0,21)** and third **22**. Every state restoring `0110` then read `000` on that triple. The new knot ruled them all out. [Eight-history result](https://github.com/jscul/knotlab/blob/main/research/FROM-UNSELECTED-LAYERS-20261205-001/decision.md)
+On the third layer, birth 24 ruled out `0110` and `1001` on (3,4,18,25). Deleting birth 20, which had introduced one of the distinctions used at 24, brought each word back on two complete original inputs. At birth 25, growth drew pair **(0,21)** and third **22**. Every state restoring `0110` then read `000` on that triple. The new knot ruled them all out. [Eight-history result](https://github.com/jscul/knotlab/blob/main/research/FROM-UNSELECTED-LAYERS-20261205-001/decision.md)
 
-**The same pair could legally have drawn 28.** Those exact states read `001` on (0,21,28), so both original inputs survived. The complementary word survived on both of its inputs too. This choice still repeated the exclusion made at 24, and every active comparison could pay for that step on (0,21). It was the only alternative on the actually drawn pair across the three repeat points that preserved both required deletions. We checked this one step on the saved prefix. Its later use remains open. [Independent paid replay](https://github.com/jscul/knotlab/blob/main/research/FROM-UNSELECTED-LAYERS-20261205-001/independent/same_pair_referee.json)
+**The same pair could legally have drawn 28.** Those same states read `001` on (0,21,28). Both original inputs per word survived when birth 20 was deleted, and all 29 per word survived when the starting knot was deleted. Every active comparison could pay for the repeat on (0,21). The three growth points admitted 24, 3, and 13 legal repeats that preserved both deletions. This was the only one using the pair actually drawn. We checked the alternative through birth 25. Its later use remains open. [Independent paid replay](https://github.com/jscul/knotlab/blob/main/research/FROM-UNSELECTED-LAYERS-20261205-001/independent/same_pair_referee.json)
 
 The closest actual later use came at birth 121. Deleting the starting knot returned two original inputs per word, and reimposing just the old exclusion removed both. Deleting birth 20 still released neither word. [Signed near misses](https://github.com/jscul/knotlab/blob/main/research/FROM-UNSELECTED-LAYERS-20261205-001/calibration/closest.md)
 
@@ -98,7 +98,7 @@ The closest actual later use came at birth 121. Deleting the starting knot retur
 | 1 | Let growth choose freely from birth 24 | 3/3 | 3/3 | Keep the first 24 births fixed and leave pair and third free → one verified transfer or eight continuations | Recommended |
 | 2 | Follow a second original reading on the same eight histories | 3/3 | 2/3 | Mark it in birth order → one qualified intermediate or all eight recorded ends | Alternative |
 
-**Corrections:** None to prior results. After a runner import was fixed before the first upper offer, independent replay verified all 2,960 offers and 843 accepted births.
+**Corrections:** None to prior results. A runner import failed before the first upper offer. Independent replay verified all 2,960 offers and 843 accepted births.
 
 **Goals:** G18 now has both a free transfer from a previously identified reading and an explanation for why the three new repeats lost a necessary dependence.
 

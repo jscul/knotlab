@@ -24,7 +24,7 @@ For G3, the classical proof-width implication needs a balanced bound on **every 
 | 1 | Close the splitting-count test | 3/3 — settles both decisions | 3/3 — direct checks | Apply both kill rules → record limits and stop | Selected · started |
 | 2 | Compare possible values on equally small splitting sets | 2/3 — could explain dependence | 2/3 — two controls differ | Fix the shared value → test joint extension | Alternative · deferred |
 
-**STOP.** The radial run took 3 minutes 12 seconds. The study is closed.  
+**STOP.** The study closed in 33 minutes. The radial run took 3 minutes 12 seconds.  
 **Corrections:** The timing pilot used 48 branches. The frozen note counted 96.  
 **Goals:** G1 remains open. The registered G18 predictor is retired on these lowers.  
 **Assumptions:** A448–A450 record the endpoint, exchange and balance choices.  
@@ -32,7 +32,7 @@ For G3, the classical proof-width implication needs a balanced bound on **every 
 
 ## Final report as sent
 
-2026-12-06 17:54 UTC
+2026-12-06 17:56 UTC
 
 **Splitting measures something beyond step-ball growth on some grown patterns. It did not explain where newness stopped compounding on the archived lowers.** A small splitting count alone cannot identify a space. The chain, the branching knot tree and the supplied copies sharing distinction 11 all balance after removing one name.
 
@@ -58,7 +58,7 @@ For G3, the classical proof-width implication needs a balanced bound on **every 
 | 1 | Close the splitting-count test | 3/3 — settles both decisions | 3/3 — direct checks | Apply both kill rules → record limits and stop | Selected · started |
 | 2 | Compare possible values on equally small splitting sets | 2/3 — could explain dependence | 2/3 — two controls differ | Fix the shared value → test joint extension | Alternative · deferred |
 
-**STOP.** The radial run took 3 minutes 12 seconds. The study is closed.  
+**STOP.** The study closed in 33 minutes. The radial run took 3 minutes 12 seconds.  
 **Corrections:** The timing pilot used 48 branches. The frozen note counted 96.  
 **Goals:** G1 remains open. The registered G18 predictor is retired on these lowers.  
 **Assumptions:** A448–A450 record the endpoint, exchange and balance choices.  

@@ -7345,6 +7345,7 @@ evidence: results and their status come from the records each entry links.
   Either would regrade the four studies.
   Keep the same names and states, allow only a single global sign reversal, or give a legal two-part construction surviving the original funding and independence checks. Either can distinguish levels that the present test treats alike. The grade concerns structure. The probability assigned to a sample is a separate question.
 - **History.**
+  - 2026-12-06 · On the J lower a seven-name top exceeds both five-name sources and binds their separately derived outputs. An eight-name prime word already appeared during formation of the lower, so the comparison against all earlier words fails here. [Composed joins](../research/COMPOSE-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · Added the owner’s cross-width proposal and the declared comparison scope. [Instrument](../research/COMPOSE-GROWN-JOINS-20261206-001/instrument.md).
   - 2026-12-05 · The owner specified the two ways a level can be new. The independently checked alternating schedule and joined towers give contrasting tests of the criterion. [Growth frontier](../research/GROWN-RECURSION-20261205-001/decision.md) · [Joined towers](../research/TOWERS-JOINED-20261203-001/decision.md)
   - 2026-12-03 · `TOWER-AMONG-20261203-001` (exploratory, referee pending): the open clause tested for the strict tower
@@ -7360,7 +7361,6 @@ evidence: results and their status come from the records each entry links.
     is that it is possible under the law, not how rare it is; rarity is a note, never a grade; the untested point that
     a supplied start sits alone added.
   - 2026-12-03 · Entered on the coordinator's decision after the owner's question.
-
 
 ### A348 · What stands apart in a tower: a part the rest never restricts, closed under growth
 
@@ -8480,6 +8480,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The comparison of five-, six- and seven-name readings under the owner's proposed criterion. The full-state truth table and lower deletions are independent checks.
 - **Challenge.** Demand a global bound over every lower reading, admit other ancestral word comparisons or find that the longer word has a forbidden proper projection.
 - **History.**
+  - 2026-12-06 · Checked both scopes. The two parents have proper five-name readings. The nine-birth top reading is proper on seven. A prime eight-name word already exists on the enrolled lower and a separate one arose at its original birth 55. [Composed joins](../research/COMPOSE-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · Chosen before searching with the Codex advisor. [Instrument](../research/COMPOSE-GROWN-JOINS-20261206-001/instrument.md).
 
 ### A434 · Test two separately derived joins on the same original setting
@@ -8490,4 +8491,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The first holdable-output and two-join tests on the enrolled J lower, with three fresh names per separately constructed four-write upper and the designated actual pairs.
 - **Challenge.** Share a different number of original measurements, require separately grown lower rosters, allow a longer native preparation or compare an explicitly overlapping public setting. All of the designated lower withdrawals must remain independently payable.
 - **History.**
+  - 2026-12-06 · On the same two public names, no registered nine- or ten-birth history on J restores the same lost word under each of four separate lower omissions. Sharing one public name permits a top birth that needs four distinct lower knots. At fixed original inputs the pair of outputs can lose one possibility. The disappeared all-original word has no intact same-original sibling. [Composed joins](../research/COMPOSE-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · Recorded the measured widths, chronological search forms, common lower and matched controls. [Instrument](../research/COMPOSE-GROWN-JOINS-20261206-001/instrument.md).

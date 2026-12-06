@@ -38,3 +38,40 @@ The first choice directly tests whether the obstruction comes from J. It would e
 **Scaffolds:** One independently grown J lower, specified paid histories, selected measured names and matched fresh pairs. There was no frequency sampling.
 
 **Basket:** A second lower with four separately releasable parts at the identical public pair is the next candidate.
+
+## Final report as sent
+
+2026-12-06 10:33:32 UTC
+
+**Two separately grown joins can bind a seven-letter word in nine legal births.** The successful joins shared one original name. Requiring them to share the same two original names was enough to block the construction on the independently grown layer J.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Composing two joins | **Partially successful** | One shared original name sufficed. |
+| Identical public pair on J | Exhausted for the registered nine- and ten-birth forms | All 1,404 signed settings were checked. |
+| Passing up a single reading | Open beyond the census | Two replacements can change the reading on a supplied lower relation. |
+| G18 · Comparing growth laws | Capability gained | One upper birth needs both earlier joins and four different knots in the original layer. |
+
+The five-birth join **can** hold an output. When it does, its paying neighbors have the opposite value, so two untouched copies cannot fund the proposed top. The four-birth replacement supplies a usable output. At birth nine, both joins force their outputs to 1 on `0001111`. The third value is already 1. The new knot excludes exactly that word and its complement, `1110000`. Forget any one letter and all 64 shorter words remain possible. Removing either earlier join or any one of four lower knots restores the same word. Both signs passed the matched fresh-pair controls. In the literature’s terms, resolving on the two grown outputs gives exactly the seven-letter exclusion. [Construction and proof](https://github.com/jscul/knotlab/blob/main/proofs/COMPOSE-GROWN-JOINS-20261206-001T/COMPOSE-GROWN-JOINS-20261206-001T-P001_four_parts/proof.md)
+
+**Seven exceeds both five-name parents.** An eight-letter prime word had already arisen at birth 55 below them, so this meets A347’s binding criterion and the width comparison with the immediate parents. At 84,548 of 96,732 fixed original inputs, the grown output pairs went from four possibilities to three. The lost seven-letter word itself measured only originals. Each sign had 249 supporting original inputs, and every one lost all completions. [Eight-letter witness](https://github.com/jscul/knotlab/blob/main/research/COMPOSE-GROWN-JOINS-20261206-001P/ambient/finding.md) · [Fixed-input census](https://github.com/jscul/knotlab/blob/main/research/COMPOSE-GROWN-JOINS-20261206-001/upper_inputs/census.json)
+
+The two-name census found **zero native changes from 16 words to 12** in 395,820 shortest choices and 486,498 checks at later growth points. The supplied example does lose two complementary pairs while every three-name reading stays free. A native example above one reading remains open. [Two-name census](https://github.com/jscul/knotlab/blob/main/research/COMPOSE-GROWN-JOINS-20261206-001P/two_names/decision.md)
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Test the identical public pair on other grown lowers | 3/3 | 3/3 | Check the existing 256 lowers in order → first paid witness or exhaustion | Selected · awaiting go-ahead |
+| 2 | Keep a grown letter in the lost top word | 3/3 | 2/3 | Add one grown measurement → a surviving alternative at the same original input and four lower returns, or exhaust that form | Alternative · deferred |
+| 3 | Predict another top word by resolution | 2/3 | 3/3 | Derive it from two source readings → agreement or counterexample | Alternative · deferred |
+
+**STOP** on J. I recommend #1 because the last six candidates all failed for the same reason. Two parts relied on hidden name 23, and one lower deletion still left it forced. The existing lowers let us test whether that obstruction persists. [Identical-pair proof](https://github.com/jscul/knotlab/blob/main/research/COMPOSE-GROWN-JOINS-20261206-001/referee/primary.md)
+
+**Corrections:** None.
+
+**Goals:** The composition goal is complete. G18 gains a verified join of joins.
+
+**Assumptions:** A347, A433 and A434 record which earlier readings count for width and which original inputs must agree.
+
+**Scaffolds:** One grown lower, specified legal birth patterns and selected readings. No frequency sampling.

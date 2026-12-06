@@ -61,14 +61,18 @@ def readers():
     return physical, source, receiving
 
 
+def file_reference(path, payload):
+    return {"path": str(path.relative_to(ROOT)) if path.is_relative_to(ROOT) else str(path),
+            "file_sha256": sha256(payload).hexdigest()}
+
+
 def write(path, value):
     encoded = json.dumps(value, separators=(",", ":"), allow_nan=False).encode()
     payload = gzip.compress(encoded, mtime=0) if path.suffix == ".gz" else encoded
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("xb") as dest:
         dest.write(payload)
-    return {"path": str(path.relative_to(ROOT)) if path.is_relative_to(ROOT) else str(path),
-            "file_sha256": sha256(payload).hexdigest()}
+    return file_reference(path, payload)
 
 
 def donor_path(output, group):
@@ -216,7 +220,65 @@ def price_phase(phase, reader, donor, authority, destination, parent, physical):
     return tape, receipt["totals"] | {"disposition": disposition, "menu_receipt": ref}, disposition
 
 
-def upper(group, arm, design, code, donor_seal, output):
+PREFIX_FILES = ("M.json", "M-prices.json.gz", "M-payment.json.gz", "R.json", "R-menus.json.gz")
+
+
+def rehydrate(engine, reader, destination, prefix_seal, expected_authority=None):
+    """Rebuild the exact already-issued reader from sealed physical marks, with no draws."""
+    paths = {name: destination / name for name in PREFIX_FILES}
+    engine.check_seal(prefix_seal, tuple(paths.values()))
+    require(set(path.name for path in destination.iterdir()) == set(PREFIX_FILES),
+            "Recovery is limited to the sealed initial and higher marks with no receiving tape")
+    refs, records = {}, {}
+    for name, path in paths.items():
+        body = path.read_bytes()
+        refs[name] = file_reference(path, body)
+        records[name] = json.loads(gzip.decompress(body) if path.suffix == ".gz" else body)
+    m, r = (records[name] for name in ("M.json", "R.json"))
+    authority = m["authority"]
+    if expected_authority:
+        require({k: v for k, v in authority.items() if k != "upper_code"} ==
+                {k: v for k, v in expected_authority.items() if k != "upper_code"}, "The recovered prefix has a different native authority")
+    check_output(["git", "merge-base", "--is-ancestor", authority["upper_code"], prefix_seal], cwd=ROOT)
+    require(r["authority"] == authority and r["parent_sha256"] == engine.digest(m) and r["seed"] == m["seed"] == authority["upper_seed"]
+            and r["donor_sha256"] == m["donor_sha256"] and r["raw"][:len(m["raw"])] == m["raw"]
+            and r["accepted_events"][:m["terminal_birth"]] == m["accepted_events"], "The issued R tape lacks its original M checkpoint")
+    before = reader.stage
+    decision = None
+    for knot, offer in zip(m["births"], m["accepted_events"], strict=True):
+        require(decision is None, "A second offer followed the first recovered M")
+        law = tuple(knot)
+        before += (law,)
+        decision = reader.observe(offer["birth"], law, before, offer=offer)
+    initial = initial_phase(m, reader.core.base, m["decision"])
+    evidence = source_payment(reader)
+    require(engine.digest(decision) == engine.digest(m["decision"]) and engine.digest(reader.stage) == m["stage_sha256"]
+            and engine.digest(initial) == engine.digest(records["M-prices.json.gz"])
+            and engine.digest(evidence) == engine.digest(records["M-payment.json.gz"]), "The recovered M reader, pricing or payment changed")
+
+    prospective = pricing.DualMenus("R", reader, reader.age + 64, engine.digest)
+    decision = None
+    for knot, offer in zip(r["births"][reader.age:], r["accepted_events"][reader.age:], strict=True):
+        require(decision is None, "A second offer followed the first recovered R")
+        law = tuple(knot)
+        before += (law,)
+        decision = prospective.observe(offer["birth"], law, before, offer=offer)
+    replayed = prospective.receipt(r)
+    issued = records["R-menus.json.gz"]
+    for receipt in (replayed, issued):
+        for menu in receipt["menus"]:
+            del menu["menu_elapsed_seconds"]
+    keys = ("phase", "menus", "raw_to_menu", "totals", "irreversible", "disagreements", "raw_sha256")
+    require(engine.digest(decision) == engine.digest(r["decision"]) and engine.digest(reader.stage) == r["stage_sha256"]
+            and issued["disposition"]["status"] == "complete_actual_mark" and not replayed["disagreements"]
+            and all(engine.digest(replayed[k]) == engine.digest(issued[k]) for k in keys),
+            "The recovered R changed its complete pre-offer menus, prices, or signed comparisons")
+    return {"M": m, "R": r, "M_prices": initial, "M_payment": evidence, "R_totals": issued["totals"],
+            "R_disposition": issued["disposition"], "refs": refs, "prefix_seal": prefix_seal,
+            "reader_origin_sha256": engine.digest(reader.origin()), "replayed_raw_draws": 0}
+
+
+def upper(group, arm, design, code, donor_seal, output, *, prefix_seal=None):
     started = perf_counter()
     physical = physical_module()
     engine = physical.registered()
@@ -227,7 +289,7 @@ def upper(group, arm, design, code, donor_seal, output):
     donor = engine.read(donor_path(output, group))
     base = physical.checked_donor(donor, authority)
     destination = stop_path(output, group, arm).parent
-    require(not destination.exists(), "A prospective arm already has output; preserve its issued chronology")
+    require(not destination.exists() or prefix_seal, "A prospective arm already has output; preserve its issued chronology")
     shared = {"group": group, "arm": arm, "authority": authority, "lower_donor_seal": donor_seal,
               "donor_sha256": engine.digest(donor), "enrolled_lower": base is not None, "inherited_science_code": J_CODE}
     marks = {"M": None, "R": None, "U": None}
@@ -239,25 +301,43 @@ def upper(group, arm, design, code, donor_seal, output):
         return result
 
     reader = j_source.Source(base)
-    tape = physical.phase("M", donor, authority, reader.observe, destination / "M.json")
+    recovered = rehydrate(engine, reader, destination, prefix_seal, authority) if prefix_seal else None
+    if recovered:
+        tape = recovered["M"]
+        require(engine.digest(donor) == tape["donor_sha256"], "The recovered upper tapes have a different lower input")
+        authority = tape["authority"]
+        shared.update(authority=authority, integrated_upper_code=code, recovered_prefix_seal=prefix_seal)
+        recovery = {"prefix_seal": prefix_seal, "files": recovered["refs"], "new_raw_draws_to_recover": 0,
+                    "last_raw_draw": tape["raw"][-1][0], "last_issued_R_raw_draw": recovered["R"]["raw"][-1][0],
+                    "pending_receiving_origin_sha256": recovered["reader_origin_sha256"], "seconds": perf_counter() - started}
+        recovery_ref = write(destination / "checkpoint-recovery.json", recovery)
+    else:
+        tape = physical.phase("M", donor, authority, reader.observe, destination / "M.json")
     m, ledger = tape["decision"], tape
     source_evidence = None
-    initial = initial_phase(tape, base, m)
-    phases["M"] = initial["totals"] | {"price_receipt": write(destination / "M-prices.json.gz", initial)}
+    initial = recovered["M_prices"] if recovered else initial_phase(tape, base, m)
+    initial_ref = recovered["refs"]["M-prices.json.gz"] if recovered else write(destination / "M-prices.json.gz", initial)
+    phases["M"] = initial["totals"] | {"price_receipt": initial_ref}
     disposition = {"status": "cap", "phase": "M", "birth": tape["terminal_birth"]}
     if m:
         age = m["birth"]
-        require(m["phase"] == "M" and age == reader.age == tape["terminal_birth"], "The physical M differs from the J source")
+        require(m["phase"] == "M" and age == tape["terminal_birth"] and engine.digest(m) == engine.digest(reader.M),
+                "The physical M differs from the J source")
         marks["M"] = mark_summary(m, tape["accepted_events"][-1], tuple(base) + tuple(map(tuple, tape["births"][:-1])))
         require(marks["M"]["actual_spelling_prices_both_kernels"] == initial["actual_M_spelling_price"], "The actual M price changed")
-        source_evidence = source_payment(reader)
-        phases["M"]["source_payment"] = write(destination / "M-payment.json.gz", source_evidence)
+        source_evidence = recovered["M_payment"] if recovered else source_payment(reader)
+        phases["M"]["source_payment"] = (recovered["refs"]["M-payment.json.gz"] if recovered
+                                         else write(destination / "M-payment.json.gz", source_evidence))
         phases["M"]["disposition"] = {"status": "complete_actual_mark", "phase": "M", "birth": age}
-        candidate, phases["R"], disposition = price_phase("R", reader, donor, authority, destination, tape, physical)
+        if recovered:
+            candidate, disposition = recovered["R"], recovered["R_disposition"]
+            phases["R"] = recovered["R_totals"] | {"disposition": disposition, "menu_receipt": recovered["refs"]["R-menus.json.gz"]}
+        else:
+            candidate, phases["R"], disposition = price_phase("R", reader, donor, authority, destination, tape, physical)
         ledger = candidate or ledger
         if disposition["status"] == "complete_actual_mark":
             r = candidate["decision"]
-            require(r == reader.R and r["birth"] == candidate["terminal_birth"], "R differs from the issued native mark")
+            require(engine.digest(r) == engine.digest(reader.R) and r["birth"] == candidate["terminal_birth"], "R differs from the issued native mark")
             marks["R"] = mark_summary(r, candidate["accepted_events"][-1], tuple(base) + tuple(map(tuple, candidate["births"][:-1])))
             origin = reader.origin()
             require(origin["birth"] == reader.age and engine.digest(origin["stage"]) == candidate["stage_sha256"],
@@ -269,7 +349,8 @@ def upper(group, arm, design, code, donor_seal, output):
             phases["use"]["readings"] = write(destination / "use-readings.json.gz", receiving.receipts())
             if disposition["status"] == "complete_actual_mark":
                 use = last["decision"]
-                require(use == receiving.decision and use["birth"] == last["terminal_birth"], "U differs from the issued native mark")
+                require(engine.digest(use) == engine.digest(receiving.decision)
+                        and use["birth"] == last["terminal_birth"], "U differs from the issued native mark")
                 marks["U"] = mark_summary(use, last["accepted_events"][-1], tuple(base) + tuple(map(tuple, last["births"][:-1])))
                 disposition = {**disposition, "status": "provisional_complete_U_pending_independent_replay"}
                 endpoint = {"origin": origin, "stage": receiving.stage, "cuts": receiving.cuts, "real_birth": receiving.age,
@@ -288,6 +369,8 @@ def upper(group, arm, design, code, donor_seal, output):
               "stage_sha256": ledger["stage_sha256"], "source_receipt": source_ref, "historical_payers": historical_payments(reader, source_evidence),
               "three_or_four_grown_primary": any(row and row["three_or_four_grown_reading"] for row in marks.values()),
               "seconds": perf_counter() - started}
+    if recovered:
+        result["checkpoint_recovery"] = recovery_ref
     write(destination / "stop.json", result)
     return result
 
@@ -361,8 +444,10 @@ def main():
     parser.add_argument("--design-seal")
     parser.add_argument("--code-seal")
     parser.add_argument("--donor-seal")
+    parser.add_argument("--prefix-seal", help="Sealed already-issued M/R prefix for one explicit upper recovery")
     parser.add_argument("--output", type=Path, default=ARTIFACTS)
     args = parser.parse_args()
+    require(args.prefix_seal is None or args.phase == "upper", "Only one named upper arm may recover an issued prefix")
     output = args.output.resolve()
     enforce_budget()
     if args.phase == "aggregate":
@@ -378,7 +463,7 @@ def main():
         inputs = (args.design_seal, args.code_seal, args.donor_seal, output)
         if args.phase == "upper":
             require(args.group in GROUPS and args.arm in ARMS, "An upper arm will use only its registered seed")
-            result = upper(args.group, args.arm, *inputs)
+            result = upper(args.group, args.arm, *inputs, prefix_seal=args.prefix_seal)
         else:
             require(args.phase == "cohort" or args.group in GROUPS, "Missing paired group")
             groups = GROUPS if args.phase == "cohort" else (args.group,)

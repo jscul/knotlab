@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**411 current results** and 5 superseded ones, from 807 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**413 current results** and 5 superseded ones, from 807 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,7 +24,7 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 126 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 128 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
@@ -981,6 +981,12 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-05 · Two writes on grown distinctions suffice to transfer a lower-dependent reading** (`GROWN-RECURSION-20261205-001-D003`).
   On a lawfully reached source, two successive writes using only grown distinctions transfer a reading that still needs the earlier binding and the same lower knot. Both intermediate writes involving originals can be removed together while preserving the signed restorations, original-input comparisons and matched payments.
   [proof P001](proofs/GROWN-RECURSION-20261205-001U/GROWN-RECURSION-20261205-001U-P001_grown_pair/proof.md), [epic closure](proofs/GROWN-RECURSION-20261205-001Z/GROWN-RECURSION-20261205-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · One earlier missing pair can supply only one pair after a single replacement** (`CHANGING-READINGS-20261206-001-D001`).
+  When three of four measured distinctions persist and their joint projection stays fully open, at most one complementary pair of target words can be lost exclusively through one earlier missing complementary pair. Two replacements allow exactly two four-loss patterns at the retained setting.
+  [proof P001](proofs/CHANGING-READINGS-20261206-001P/CHANGING-READINGS-20261206-001P-P001_one_replacement/proof.md), [epic closure](proofs/CHANGING-READINGS-20261206-001Z/CHANGING-READINGS-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · Four legal births suffice to bind two independently grown upper parts** (`CHANGING-READINGS-20261206-001-D002`).
+  A first paying birth that removes a joint word and needs a different original lower knot in each of two separately grown parts requires at least four upper births from a fixed lower. An independently grown lower attains four, with each side releasing its own closing operand under deletion and with the matched fresh controls intact.
+  [proof P001](proofs/CHANGING-READINGS-20261206-001J/CHANGING-READINGS-20261206-001J-P001_first_joint/proof.md), [epic closure](proofs/CHANGING-READINGS-20261206-001Z/CHANGING-READINGS-20261206-001Z-P001_synthesis/proof.md)
 
 ## Space from a law: moves, signs, gaskets, rulers and circles
 
@@ -2182,5 +2188,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-05 | Does the chronological paid control reproduce the whole unpinned four-name knot? (`UNPINNED-PAID-24-20261205-001`) | — | [folder](research/UNPINNED-PAID-24-20261205-001/) |
 | 2026-12-05 | Can two unselected births form and use the same four-name knot? (`UNSELECTED-TWO-BIRTHS-20261205-001`) | — | [folder](research/UNSELECTED-TWO-BIRTHS-20261205-001/) |
 | 2026-12-05 | How often does growth pass a lower-dependent reading up, and when is the next level new? (`WEIGHTED-PASSING-20261205-001`) | [closure](proofs/WEIGHTED-PASSING-20261205-001Z/WEIGHTED-PASSING-20261205-001Z-P001_synthesis/proof.md) | [folder](research/WEIGHTED-PASSING-20261205-001/) |
-| 2026-12-06 | Can a reading change kind, or two independently grown readings become jointly necessary? (`CHANGING-READINGS-20261206-001`) | — | [folder](research/CHANGING-READINGS-20261206-001/) |
+| 2026-12-06 | Can a reading change kind, or two independently grown readings become jointly necessary? (`CHANGING-READINGS-20261206-001`) | [closure](proofs/CHANGING-READINGS-20261206-001Z/CHANGING-READINGS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/CHANGING-READINGS-20261206-001/) |
 

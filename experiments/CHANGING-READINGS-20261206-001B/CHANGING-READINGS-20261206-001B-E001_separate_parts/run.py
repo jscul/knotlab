@@ -9,7 +9,7 @@ from pathlib import Path
 from subprocess import check_output
 from time import perf_counter
 
-from reading import ROOT
+from reading import ROOT, compare
 from template import occurrences, raw_probability, registered_cases, score, score_spelling, spellings
 from grown_inputs import ancestry, at, digest, require
 
@@ -18,6 +18,7 @@ HERE = Path(__file__).resolve().parent
 TICKET = HERE.parent.name
 OUTPUT = ROOT / "artifacts" / TICKET / HERE.name
 DESIGN = "dd5a5478a2064a6173def2f80a51959ce73c820e"
+IMPLEMENTATION = "fe004e48c0b89856faf9822238bed9a3e959c919"
 J_DONORS = "da460c2d9ee8286ef9a3f38826939674cb9eb4f8"
 J_SCIENCE = "a60f12fef512fb645a2182d53ef657e3d030c4ff"
 WEIGHTED = "0f709a270c4041c04c4294622c688d5f18342c05"
@@ -34,12 +35,19 @@ def lower(group=0):
 
 
 def design():
-    ancestry(J_DONORS, J_SCIENCE, WEIGHTED, DESIGN)
+    ancestry(J_DONORS, J_SCIENCE, WEIGHTED, DESIGN, IMPLEMENTATION)
     path = f"research/{TICKET}/preregistration.md"
     raw = check_output(["git", "show", f"{DESIGN}:{path}"], cwd=ROOT)
     require((ROOT / path).read_bytes() == raw, "The frozen scientific design changed")
-    sources = {f.name: sha256(f.read_bytes()).hexdigest() for f in sorted(HERE.glob("*.py"))}
-    return {"seal": DESIGN, "path": path, "sha256": sha256(raw).hexdigest(), "executed_code": sources}
+    names = ("observer.py", "reading.py", "shortest.py", "template.py")
+    sources = {name: sha256((HERE / name).read_bytes()).hexdigest() for name in names}
+    for name in names:
+        code_path = (HERE / name).relative_to(ROOT)
+        registered = check_output(["git", "show", f"{IMPLEMENTATION}:{code_path}"], cwd=ROOT)
+        require(sha256(registered).hexdigest() == sources[name], f"The sealed recognition module changed: {name}")
+    sources["run.py"] = sha256(Path(__file__).read_bytes()).hexdigest()
+    return {"seal": DESIGN, "path": path, "sha256": sha256(raw).hexdigest(), "implementation_seal": IMPLEMENTATION,
+            "executed_code": sources}
 
 
 def issue(name, output, seconds):
@@ -47,8 +55,13 @@ def issue(name, output, seconds):
     path = OUTPUT / name
     result = {"evidence": output, "seconds": seconds}
     if path.exists():
-        require(json.loads(gzip.decompress(path.read_bytes()))["evidence"] == json.loads(json.dumps(output)),
-                "A previous scientific receipt under this name differs")
+        old = json.loads(gzip.decompress(path.read_bytes()))["evidence"]
+        reproduction = json.loads(json.dumps(output))
+        old_binding, new_binding = old.pop("frozen_design"), reproduction.pop("frozen_design")
+        unchanged = ("seal", "path", "sha256")
+        require(old == reproduction and all(old_binding[k] == new_binding[k] for k in unchanged)
+                and all(old_binding["executed_code"][k] == v for k, v in new_binding["executed_code"].items() if k != "run.py"),
+                "The sealed primary receipt cannot be reproduced under the same design and scientific implementation")
     else:
         temporary = path.with_suffix(".tmp")
         temporary.write_bytes(gzip.compress(json.dumps(result, separators=(",", ":"), allow_nan=False).encode() + b"\n", mtime=0))
@@ -115,9 +128,11 @@ def actual(authority):
     rows = []
     for group in range(8):
         base, source = lower(group)
+        donor, verified_source = at(J_DONORS, source["path"])
         document, physical = at(J_SCIENCE, f"{J_PATH}/streams/group-{group}/M.json")
         events = document["accepted_events"][:4]
-        require(len(events) == 4 and digest(base) == document["donor_sha256"], "A historical upper prefix uses another admitted lower")
+        require(len(events) == 4 and source == verified_source and digest(donor) == document["donor_sha256"]
+                and donor["authority"] == document["authority"], "A historical upper prefix uses another admitted lower")
         raw = document["raw"][:events[-1]["raw_draw"]]
         accepted = [row for row in raw if row[5] == "accepted"]
         for e, r in zip(events, accepted, strict=True):
@@ -129,13 +144,39 @@ def actual(authority):
             "status_counts": dict(Counter(r["fourth_accepted_birth"]["status"] for r in rows)), "new_raw_draws": 0}
 
 
+def controls(authority):
+    older = "0adafa4e50c1862010328b23ec63c929c19e85dd"
+    previous, evidence = at(older, "research/WEIGHTED-PASSING-20261205-001/grading/calibration.json.gz")
+    original = previous["evidence"]["archive_source"]
+    saved, actual_ref = at(original["revision"], original["path"])
+    require(actual_ref == original, "The archived earlier actual history changed")
+    tape = saved["origin"]
+    comparisons = []
+    for row in previous["evidence"]["calibrations"][1:]:
+        primary = row["part_search"]["primary_output_binding"]["pair_searches"]
+        finding = next(p for p in primary if p["status"] == "verified_new")
+        measured = compare(tape["base"], tape["events"][:row["birth"]], parts=finding["witness"]["parts"],
+                           joined=finding["outputs"], axes=row["axes"])
+        require(not measured["passes"], "An older output-binding grade was mistaken for this new criterion")
+        comparisons.append({"birth": row["birth"], "farther_binding_grade": row["grade"], "this_test": measured})
+    tower, ref = at("396ad96ce415322c32de1071e312952a65cbe61d", "research/HOLD-STRICT-20261203-001/referee-R1/upper_counts.json")
+    fields = tower["builds"]["old rows"]["upper.json fields"]
+    require(fields["three C top readings bound"] and not fields["three C top readings bound without the upper knot"]
+            and fields["tower laws needed for the knot one layer up (of 108)"] == 108,
+            "The independent composed-tower lower necessity calibration changed")
+    return {"frozen_design": authority, "previous_replay": evidence, "actual_source": actual_ref, "actual_68_and_80": comparisons,
+            "constructed_towers": {"receipt": ref, "individually_necessary_lower_knots": 108,
+                                   "separate_starts_and_controlled_join": True, "entered_registered_J_search": False}, "new_raw_draws": 0}
+
+
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("templates", "rosters", "actual"))
+    parser.add_argument("mode", choices=("templates", "rosters", "actual", "controls"))
     options = parser.parse_args()
     authority = design()
     task = {"templates": ("reference.json.gz", templates, "filter_counts"), "rosters": ("lower_support.json.gz", all_rosters, "method_counts"),
-            "actual": ("archived_draws.json.gz", actual, "status_counts")}
+            "actual": ("archived_draws.json.gz", actual, "status_counts"),
+            "controls": ("controls.json.gz", controls, "constructed_towers")}
     name, selected, field = task[options.mode]
     started = perf_counter()
     result = selected(authority)

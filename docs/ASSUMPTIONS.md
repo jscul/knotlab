@@ -7353,6 +7353,7 @@ evidence: results and their status come from the records each entry links.
   Either would regrade the four studies.
   Keep the same names and states, allow only a single global sign reversal, or give a legal two-part construction surviving the original funding and independence checks. Either can distinguish levels that the present test treats alike. The grade concerns structure. The probability assigned to a sample is a separate question.
 - **History.**
+  - 2026-12-06 · Birth 24 on the nominated 81-name upper meets the two clauses separately. Its eleven-letter reading has two missing complementary pairs, and only its newly lost pair requires both parent closings and all eight assigned lowers. Changing one measured letter reveals eight native third-level histories in which a fully open reading loses two pairs in a single actual birth. The experiment does not isolate transfer from a sole earlier reading. [Sixteen causes and reading class](../research/SIXTEEN-CAUSES-20261206-001/decision.md).
   - 2026-12-06 · One native growth history supplies all eight separately needed original knots by 47 names. On a second history two eight-letter parents compose into a fourteen-letter reading. The lower counts as a sample. Targeted upper histories prove existence, while their frequency and supply at still greater native depth remain open. [One grown lower supplies eight causes](../research/GROWN-LOWER-SUPPLY-20261206-001/decision.md).
   - 2026-12-06 · On explicitly supplied compatible lower copies, the twelve-letter reading binds both seven-letter parents and exceeds each parent in the number of necessary letters. The same relative increase repeats at every finite depth. The enrolled single-lower families cannot supply the eight independent causes. [Finite-depth result](../research/DEEPER-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · On the J lower a seven-name top exceeds both five-name sources and binds their separately derived outputs. An eight-name prime word already appeared during formation of the lower, so the comparison against all earlier words fails here. [Composed joins](../research/COMPOSE-GROWN-JOINS-20261206-001/decision.md).
@@ -8490,6 +8491,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The comparison of five-, six- and seven-name readings under the owner's proposed criterion. The full-state truth table and lower deletions are independent checks.
 - **Challenge.** Demand a global bound over every lower reading, admit other ancestral word comparisons or find that the longer word has a forbidden proper projection.
 - **History.**
+  - 2026-12-06 · The eleven-letter table lost its older and newer complementary pairs at different births. All four missing words are prime. The new pair needs both direct parents while the old pair has a different pattern of signed lower returns. Count a word’s causes on its own measured names and with its own physical interventions. [Sixteen causes and reading class](../research/SIXTEEN-CAUSES-20261206-001/decision.md).
   - 2026-12-06 · Checked both scopes. The two parents have proper five-name readings. The nine-birth top reading is proper on seven. A prime eight-name word already exists on the enrolled lower and a separate one arose at its original birth 55. [Composed joins](../research/COMPOSE-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · Chosen before searching with the Codex advisor. [Instrument](../research/COMPOSE-GROWN-JOINS-20261206-001/instrument.md).
 
@@ -8573,6 +8575,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The bounds of a refusal and the conditional claim about thinning while retaining all sixteen knots.
 - **Challenge.** Change how original roles are grown or enrolled, the overlap or the lower. Keep all sixteen returns and the actual payments.
 - **History.**
+  - 2026-12-06 · The prespecified new list contained 2,564,790 physical pairs, with 53,529 satisfying the one-common-original and sixteen-different-causes conditions. One or two old knots certify every refusal. In 48,586 of the first 50,000 those knots belong to the very sixteen the spelling needs. [Sixteen causes and reading class](../research/SIXTEEN-CAUSES-20261206-001/decision.md).
   - 2026-12-06 · Frozen after advisor review. [Registered comparison](../research/SIXTEEN-CAUSES-20261206-001A/preregistration.md).
 
 ### A441 · Which other readings are checked on each paid history
@@ -8584,6 +8587,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The counts of histories and measured sets that admit a new reading class.
 - **Challenge.** Vary two or more measured names or sample histories under another weighting. Grade both parent interventions and each lost pair separately.
 - **History.**
+  - 2026-12-06 · Across 214 actual tapes, 19 one-name replacements on eleven histories end with four missing words and every proper part free. Ten replacements on eight histories acquire all four at one birth. Keeping the originally nominated measurement or measuring a different original or grown name changes what that same birth reveals. [Sixteen causes and reading class](../research/SIXTEEN-CAUSES-20261206-001/decision.md).
   - 2026-12-06 · Frozen after advisor review. [Registered comparison](../research/SIXTEEN-CAUSES-20261206-001B/preregistration.md).
 
 ### A442 · How knots per name are compared with size on existing histories
@@ -8595,4 +8599,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** How far the freezing intuition can be tested with the existing three lower histories.
 - **Challenge.** Obtain independently grown comparisons at matched size or density, with the same original roles and thinning rule.
 - **History.**
+  - 2026-12-06 · The simple baseline had lower error in both held-out comparisons. Knots per name lost the matched native changes and narrowly beat name count on seven frames before sensitivity checks. The archive contains no comparable signed measurement immediately before thinning on either complete lower. [Sixteen causes and reading class](../research/SIXTEEN-CAUSES-20261206-001/decision.md).
   - 2026-12-06 · Frozen after advisor review. [Registered comparison](../research/SIXTEEN-CAUSES-20261206-001C/preregistration.md).

@@ -1,0 +1,97 @@
+{
+  "by_block": [
+    {
+      "block": "new_new",
+      "count": 2597,
+      "exclusive_hit": false
+    },
+    {
+      "block": "new_new",
+      "count": 23718,
+      "exclusive_hit": true
+    },
+    {
+      "block": "other_old_new",
+      "count": 1813,
+      "exclusive_hit": false
+    },
+    {
+      "block": "other_old_new",
+      "count": 18357,
+      "exclusive_hit": true
+    },
+    {
+      "block": "paid_old_new",
+      "count": 642,
+      "exclusive_hit": false
+    },
+    {
+      "block": "paid_old_new",
+      "count": 6402,
+      "exclusive_hit": true
+    }
+  ],
+  "by_type": [
+    {
+      "cause": "contained_original_knot",
+      "count": 2668,
+      "exclusive_hit": false
+    },
+    {
+      "cause": "contained_original_knot",
+      "count": 48327,
+      "exclusive_hit": true
+    },
+    {
+      "cause": "opposite_demands_on_hidden_original",
+      "count": 2384,
+      "exclusive_hit": false
+    },
+    {
+      "cause": "opposite_demands_on_hidden_original",
+      "count": 150,
+      "exclusive_hit": true
+    }
+  ],
+  "counts": {
+    "exclusive_cross": 48477,
+    "inclusive_cross": 48483,
+    "physical": 53529,
+    "shared_cross": 47
+  },
+  "elapsed_s": 1.244,
+  "equal_weight_distinct_panels": {
+    "group_clear": 0.0745554587718369,
+    "observed_clear": 0.08957033624468119,
+    "whole_clear": 0.0883273199312516
+  },
+  "exact_small_controls": [
+    {
+      "label_maps": 72,
+      "no_cross": 8,
+      "probability": "1/9"
+    },
+    {
+      "label_maps": 2400,
+      "no_cross": 216,
+      "probability": "9/100"
+    }
+  ],
+  "group_sizes": [
+    26,
+    27,
+    27
+  ],
+  "observed_clear_fraction": 0.09437874796839096,
+  "observed_no_exclusive": 5052,
+  "predicted_clear_fractions": {
+    "group": 0.07440939927229039,
+    "whole": 0.08840697537097292
+  },
+  "source_sha256": {
+    "artifacts/GROWN-LOWER-SUPPLY-20261206-001B/GROWN-LOWER-SUPPLY-20261206-001B-E001_size_and_supply/growth-2.json": "0360fec0a8966d7670780b22b4aa8315705e39c4c339524c7753f4329df44092",
+    "artifacts/SIXTEEN-CAUSES-20261206-001A/SIXTEEN-CAUSES-20261206-001A-E001_sixteen_roles/enrollment.json.gz": "0d4d2d785a33ed0bc03d42d40b1f0b36810a637b2b334343009018d80e4b1956",
+    "artifacts/SIXTEEN-CAUSES-20261206-001A/SIXTEEN-CAUSES-20261206-001A-E001_sixteen_roles/scan.json.gz": "48a9f4812ed5095642706b3f83347e7421b89420ff578a239165f0faacc8e92d"
+  },
+  "weighting": "Every enrolled physical pair gets one vote. Distinct-panel sensitivity first averages spellings within each panel."
+}

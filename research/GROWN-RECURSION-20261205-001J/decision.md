@@ -1,0 +1,16 @@
+# Which opportunities free growth actually took on eight independent layers
+
+All eight new lower layers were enrolled before any upper offers and passed every one of the 255 individual lower-knot deletion tests. Each reached its first original reading. Two freely drew a qualifying higher reading. Neither drew the qualifying next use in its 47-birth window. The 690 accepted births arose from 2,068 raw offers in eight uninterrupted upper streams. [Prospective cohort and receipts](../../artifacts/GROWN-RECURSION-20261205-001J/GROWN-RECURSION-20261205-001J-E001_unselected/summary.json) · [Lower layers and deletion checks](independent/lower_replay.json.gz)
+
+| Stage being watched | Stages observed | Stages with a qualifying offer | Raw offers | Offers at a qualifying stage | Qualifying draws |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Forming the higher reading | 470 | 177 | 1,499 | 542 | 2 |
+| Using the higher reading | 94 | 9 | 332 | 32 | 0 |
+
+The first higher reading was drawn at birth 68 on the fifth enrolled layer. The new knot joined (1,39,44) on the actual pair (1,39), removing 0011 and 1100 from (39,5,9,19). The pre-offer menu contained 64 qualifying spellings with total raw weight 6/965. Its later free window had nine stages with legal opportunities. The last such stage offered 133 complete spellings. The actually drawn birth 78 used (9,22) for (9,22,52). The lower-omission comparison could no longer pay that exact pair. For the source's earlier history the omission of the original marking birth had used an alternate payer at birth 12, as allowed by the earlier recorded source convention.
+
+The second higher reading was drawn at birth 49 on the sixth layer. The knot (7,22,38) used (7,38) and removed 0001 and 1110 from (1,11,19,38). It had no eligible spellings during its receiving window. At 56 payment failed in the literal omission of the new source mark and in its matched neutral arm. The two failures explain why later physical writes cannot repair those same chronological comparisons. A missed chance at one of the nine earlier available stages has a different recorded cause. [Payment conventions](source_payment.md)
+
+The cohort fixed the first funded original reading and higher source. An intervening redundant repeat was unnecessary for the test. Comparing 542 raw offers at eligible first-stage menus and 32 at eligible second-stage menus measures opportunity on these actual trajectories. It does not make either count a number of successful offers or a general population probability. This registered lowering of the number of required historical interventions has its own ancestry gate. The older archive at 107 failed an additional earlier joint return requirement of the earlier study while passing this study's signed conditions.
+
+Independent regeneration recovered all eight lower donors and all upper histories. It checked each pre-offer menu on both phases and the actual charged spellings. Before birth 70 on the first enrolled higher source, four fully qualifying alternatives were available, and the actual draw added fresh 49 instead. [First marked stream](independent/group-4.json.gz) · [Second marked stream](independent/group-5.json.gz)

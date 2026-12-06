@@ -1,0 +1,577 @@
+{
+  "bound_archives": {
+    "research/GROWN-RECURSION-20261205-001H/calibration/fork.json.gz": [
+      "ec3aea5c0ea58d8fd3afae83da7ff7229ae88aa0",
+      "dcbb60d4a406c02716cd5ddbe6787e794d9a1346280d7b72401cc38c6ab2c5a7"
+    ],
+    "artifacts/GROWN-RECURSION-20261205-001I/GROWN-RECURSION-20261205-001I-E001_next_grown/census.json.gz": [
+      "f65c305929f2dd6817129c06769202d6f6cff8ac",
+      "2d386077d7f8b74acdaf6acd31e20198f6d6f8c4498f3c9856ea2c341f6a7d0c"
+    ],
+    "research/GROWN-RECURSION-20261205-001E/calibration/logic.json": [
+      "4605b02a6563c327ec794da38647d3f912d1f107",
+      "d178661c6b2c0a81dcf838708d6fae97796a939be3052f041309db41d122d6a2"
+    ]
+  },
+  "independent_receipt": {
+    "path": "research/GROWN-RECURSION-20261205-001K/independent/receipt.json",
+    "sha256": "5a0b5a826b32df000d7c25ff3fbd2844c6bee71faba1dfcacbd74dde6eb2d220"
+  },
+  "finite_controls": {
+    "shared_truth_table": [
+      [
+        0,
+        0,
+        0,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        true
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        false
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        true
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        true
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        true
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        true
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        false
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        false
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        true
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        true
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        true
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        true
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        false
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        true
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        false
+      ]
+    ],
+    "general_elimination_table": [
+      [
+        0,
+        0,
+        0,
+        0,
+        true
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        true
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        true
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        false
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        true
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        true
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        true
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        true
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        true
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        true
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        true
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        true
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        false
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        true
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        true
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        true
+      ]
+    ],
+    "intro_projection_control": {
+      "anchor_free": [
+        16,
+        14
+      ],
+      "anchor_fixed_to_x": [
+        14,
+        14
+      ]
+    },
+    "outside_partner_examples": [
+      [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "knotlab": {
+    "allowed": [
+      "0001",
+      "0010",
+      "0011",
+      "0100",
+      "0101",
+      "0110",
+      "0111",
+      "1000",
+      "1001",
+      "1010",
+      "1011",
+      "1100",
+      "1101",
+      "1110"
+    ],
+    "binding": true,
+    "coexistence": true,
+    "contact": "V",
+    "erasure": "forgetting",
+    "invisible_in_parts": true,
+    "is_knot": true,
+    "loops": [
+      "A",
+      "B",
+      "C"
+    ],
+    "loss_on_erasure": true,
+    "minimum_width": 4,
+    "notes": [],
+    "pairwise_definable": false,
+    "variables": [
+      "A",
+      "B",
+      "C",
+      "V"
+    ]
+  },
+  "six_archived_witnesses": [
+    {
+      "intro": [
+        1,
+        47,
+        48
+      ],
+      "close": [
+        44,
+        47,
+        48
+      ],
+      "signs": {
+        "0000": {
+          "returns": [
+            26,
+            21,
+            85,
+            8,
+            1,
+            1
+          ],
+          "siblings": 37,
+          "newest": 26,
+          "pre_same_new": 20
+        },
+        "1111": {
+          "returns": [
+            26,
+            21,
+            85,
+            8,
+            1,
+            1
+          ],
+          "siblings": 37,
+          "newest": 26,
+          "pre_same_new": 20
+        }
+      }
+    },
+    {
+      "intro": [
+        1,
+        47,
+        48
+      ],
+      "close": [
+        45,
+        47,
+        48
+      ],
+      "signs": {
+        "0000": {
+          "returns": [
+            26,
+            21,
+            85,
+            8,
+            1,
+            1
+          ],
+          "siblings": 37,
+          "newest": 26,
+          "pre_same_new": 20
+        },
+        "1111": {
+          "returns": [
+            26,
+            21,
+            85,
+            8,
+            1,
+            1
+          ],
+          "siblings": 37,
+          "newest": 26,
+          "pre_same_new": 20
+        }
+      }
+    },
+    {
+      "intro": [
+        1,
+        47,
+        48
+      ],
+      "close": [
+        46,
+        47,
+        48
+      ],
+      "signs": {
+        "0000": {
+          "returns": [
+            26,
+            21,
+            85,
+            8,
+            1,
+            1
+          ],
+          "siblings": 37,
+          "newest": 26,
+          "pre_same_new": 20
+        },
+        "1111": {
+          "returns": [
+            26,
+            21,
+            85,
+            8,
+            1,
+            1
+          ],
+          "siblings": 37,
+          "newest": 26,
+          "pre_same_new": 20
+        }
+      }
+    },
+    {
+      "intro": [
+        19,
+        47,
+        48
+      ],
+      "close": [
+        44,
+        47,
+        48
+      ],
+      "signs": {
+        "0000": {
+          "returns": [
+            26,
+            21,
+            85,
+            8,
+            1,
+            1
+          ],
+          "siblings": 23,
+          "newest": 26,
+          "pre_same_new": 6
+        },
+        "1111": {
+          "returns": [
+            26,
+            21,
+            85,
+            8,
+            1,
+            1
+          ],
+          "siblings": 23,
+          "newest": 26,
+          "pre_same_new": 6
+        }
+      }
+    },
+    {
+      "intro": [
+        19,
+        47,
+        48
+      ],
+      "close": [
+        45,
+        47,
+        48
+      ],
+      "signs": {
+        "0000": {
+          "returns": [
+            26,
+            21,
+            85,
+            8,
+            1,
+            1
+          ],
+          "siblings": 23,
+          "newest": 26,
+          "pre_same_new": 6
+        },
+        "1111": {
+          "returns": [
+            26,
+            21,
+            85,
+            8,
+            1,
+            1
+          ],
+          "siblings": 23,
+          "newest": 26,
+          "pre_same_new": 6
+        }
+      }
+    },
+    {
+      "intro": [
+        19,
+        47,
+        48
+      ],
+      "close": [
+        46,
+        47,
+        48
+      ],
+      "signs": {
+        "0000": {
+          "returns": [
+            26,
+            21,
+            85,
+            8,
+            1,
+            1
+          ],
+          "siblings": 23,
+          "newest": 26,
+          "pre_same_new": 6
+        },
+        "1111": {
+          "returns": [
+            26,
+            21,
+            85,
+            8,
+            1,
+            1
+          ],
+          "siblings": 23,
+          "newest": 26,
+          "pre_same_new": 6
+        }
+      }
+    }
+  ],
+  "payment_counterexamples": [
+    [
+      4,
+      47
+    ],
+    [
+      26,
+      47
+    ]
+  ],
+  "whole_stage_counterexample": {
+    "triple": [
+      4,
+      26,
+      48
+    ],
+    "lost_word": "001"
+  },
+  "proof_authority": "Uniform argument is given in proof.md. These are finite checks and archive reconstruction.",
+  "new_growth_offers": 0
+}

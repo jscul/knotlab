@@ -6,7 +6,7 @@
   "proof": "GROWN-RECURSION-20261205-001K-P001",
   "ticket": "GROWN-RECURSION-20261205-001K",
   "title": "Transfer at fixed inputs and the obstruction to repeating the same closing rule",
-  "status": "Partial",
+  "status": "Proved",
   "claim": "For any Boolean relation on the old variables, adjoining NAE(a,u,v) and NAE(x,u,v) with fresh v gives a statewise bijection from x=t,u=1-t to x=t,v=t, preserving every old coordinate. When the three retained coordinates all have value t and the transferred relation forces v=1-t, a later NAE(x,v,w) with the same retained x is identically true there. The pointwise transfer does not assert admissible payment or whole-stage legality.",
   "dependencies": ["GROWN-RECURSION-20261205-001I"],
   "epistemic_classification": {
@@ -18,19 +18,40 @@
   "external_novelty": "unassessed",
   "standard_statement": "Condition a Boolean relation on x=t and extend it by two ternary not-all-equal constraints sharing an old variable u and a fresh variable v. Determine the exact projection when v=t, then characterize whether the same closing constraint can change a subsequent relation on the same retained coordinates.",
   "nearest_known_result": "Boolean existential variable elimination. The local comparison is the exact two-constraint calculation in GROWN-RECURSION-20261205-001E; here the two pairs share u and the new variable is pinned before projection.",
-  "remaining_obligations": [
-    "Prove the full-state correspondence, the two-word transfer, and the same-input sibling and reversal consequences.",
-    "Prove the limited same-form repetition obstruction and give content-changing controls.",
-    "Check the sealed I witnesses and the E comparison. Keep funding and the whole-stage gate separate.",
-    "Record executable finite checks and independent scrutiny before promotion."
-  ],
+  "remaining_obligations": [],
   "safe_to_conclude": {
-    "conditional_two_law_correspondence": false,
-    "conditional_same_form_obstruction": false,
+    "conditional_two_law_correspondence": true,
+    "conditional_same_form_obstruction": true,
     "whole_stage_legality_implied": false,
     "recursion_to_unbounded_depth": false
   },
   "paths": {
-    "manifest": "proofs/GROWN-RECURSION-20261205-001K/GROWN-RECURSION-20261205-001K-P001_transfer/manifest.json"
+    "manifest": "proofs/GROWN-RECURSION-20261205-001K/GROWN-RECURSION-20261205-001K-P001_transfer/manifest.json",
+    "plan": "proofs/GROWN-RECURSION-20261205-001K/GROWN-RECURSION-20261205-001K-P001_transfer/plan.md",
+    "prior_art": "research/GROWN-RECURSION-20261205-001K/prior.md",
+    "proof": "proofs/GROWN-RECURSION-20261205-001K/GROWN-RECURSION-20261205-001K-P001_transfer/proof.md",
+    "check": "proofs/GROWN-RECURSION-20261205-001K/GROWN-RECURSION-20261205-001K-P001_transfer/check.py",
+    "result": "proofs/GROWN-RECURSION-20261205-001K/GROWN-RECURSION-20261205-001K-P001_transfer/result.json",
+    "independent_check": "research/GROWN-RECURSION-20261205-001K/independent/check.py",
+    "independent_receipt": "research/GROWN-RECURSION-20261205-001K/independent/receipt.json"
+  },
+  "scientific_referee": {
+    "uniform_claim": "Proved symbolically by the fixed-value identity and the pointwise redundancy of the next closing law.",
+    "finite_check_level": "V2-independent-reimplementation-or-kernel",
+    "provenance": "The coordinating Codex thread independently wrote and exercised the local exhaustive Boolean check. Finite reconstruction of the H and I results in the proof family's check is separate from that check. Neither is external review of the symbolic proof.",
+    "old_relations_checked_independently": 65536,
+    "fixed_repeat_subrelations_checked_independently": 8
+  },
+  "bound_evidence": {
+    "proofs/GROWN-RECURSION-20261205-001K/GROWN-RECURSION-20261205-001K-P001_transfer/proof.md": "0e952feb47d951237f06392f882094c2a880c7c47783bd86f175416ff8465d8d",
+    "proofs/GROWN-RECURSION-20261205-001K/GROWN-RECURSION-20261205-001K-P001_transfer/plan.md": "9c1a7f192fb846d5fb30ddb8f73127e88f75c6918c826e39b78151a40fd2f257",
+    "proofs/GROWN-RECURSION-20261205-001K/GROWN-RECURSION-20261205-001K-P001_transfer/check.py": "1b3b22969e805af7d4c8f9a9ae568c9e3967fefc8fd902e8f6d56d858a320946",
+    "proofs/GROWN-RECURSION-20261205-001K/GROWN-RECURSION-20261205-001K-P001_transfer/result.json": "5e6cba5bdb255a7ac319f1d163d1a0fe16fc0f04bd8fd9032d083031ffed835f",
+    "research/GROWN-RECURSION-20261205-001K/prior.md": "54bf6ae8ff820bfc582394fa389d28fb36e63a05ce608dd264222b687823fec2",
+    "research/GROWN-RECURSION-20261205-001K/independent/check.py": "e9802884d16ef88aeb8cc6a8fb4b39a931a2d8961a9e8ac0b1f776da91fb3514",
+    "research/GROWN-RECURSION-20261205-001K/independent/receipt.json": "5a0b5a826b32df000d7c25ff3fbd2844c6bee71faba1dfcacbd74dde6eb2d220",
+    "research/GROWN-RECURSION-20261205-001H/calibration/fork.json.gz": "dcbb60d4a406c02716cd5ddbe6787e794d9a1346280d7b72401cc38c6ab2c5a7",
+    "artifacts/GROWN-RECURSION-20261205-001I/GROWN-RECURSION-20261205-001I-E001_next_grown/census.json.gz": "2d386077d7f8b74acdaf6acd31e20198f6d6f8c4498f3c9856ea2c341f6a7d0c",
+    "research/GROWN-RECURSION-20261205-001E/calibration/logic.json": "d178661c6b2c0a81dcf838708d6fae97796a939be3052f041309db41d122d6a2"
   }
 }

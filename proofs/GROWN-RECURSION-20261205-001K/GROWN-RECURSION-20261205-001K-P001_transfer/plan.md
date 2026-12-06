@@ -1,0 +1,7 @@
+# Proof plan
+
+For an arbitrary finite Boolean relation, determine which full old assignments extend when a fresh variable is fixed to the value of one retained variable and the extension obeys two ternary not-all-equal constraints. Then determine what the same proposal form can change after the transferred relation has forced the new variable to oppose each of the three retained variables on their equal-value assignments.
+
+Use a four-row truth table at the pinned value to prove the complete-state bijection. Read the retained triple without pins to test the 14-word conclusion and all three-name projections. Compare the first introduction with the completed pair of writes to check preservation of the original supporting assignments. Check the same-old-input reversal in both directions, and keep the pre-write sensitivity separate. Prove the same-form obstruction pointwise. Change the closing partner and the fixed-value premise in content-changing controls.
+
+Cross-check the six closed histories using their exact original-assignment receipts and the earlier signed cuts. Compare the algebra with the fixed two-write repair and its variable-elimination calculation. Preserve the distinction between an exact relation on the read names, an unchanged projection onto all old names, and whole-stage legality with the same payer. Stop after proving and checking this mechanism and its stated obstruction. [Prior comparison](../../../research/GROWN-RECURSION-20261205-001K/prior.md)

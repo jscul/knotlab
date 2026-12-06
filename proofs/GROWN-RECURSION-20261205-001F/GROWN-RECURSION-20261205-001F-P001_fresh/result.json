@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "artifact_id": "GROWN-RECURSION-20261205-001F-P001",
+  "status": "Proved",
+  "scope": "Finite Boolean systems of simple three-name NAE constraints, faithful before one write on a genuinely fresh name. Payment requires a held pair separately.",
+  "claim": "On a finite faithful binary roster of distinct three-name not-all-equal constraints, adjoining the only knot on a fresh h at p,q preserves faithfulness if and only if no old pair has both p and q as written thirds. Such a pair permanently forbids a later knot on p,q,h when h is distinct from the common pair and the two original supporting laws remain.",
+  "safe_conclusion": "The test exactly characterizes one fresh write on a faithful roster. The reported mixed-word obstruction remains sufficient in every continuation retaining its five distinct names and three constraints.",
+  "new_triples": {
+    "written": "six mixed words",
+    "unwritten_on_each_common_support_pair": "exactly 001 and 110 are absent in order (u,v,h)",
+    "other_unwritten": "all eight words"
+  },
+  "old_projections": "Every old state extends; all old projection sets are identical.",
+  "scope_limits": [
+    "An already occurring holder can fail with no common supporting pair for the two paying names.",
+    "Identifying the old holder with a member of the common pair can yield a legal write.",
+    "The theorem does not establish a recurrence, an occurrence probability, a complexity classification or an efficient general SAT method."
+  ],
+  "epistemic_classification": {
+    "primary": "uniform-family-theorem",
+    "secondary": "inherited-consequence"
+  },
+  "source_contribution": 0,
+  "novelty": "known-overlap-found",
+  "external_novelty": "unassessed",
+  "correction": {
+    "verdict": "Narrowing",
+    "record": "research/GROWN-RECURSION-20261205-001F/correction.md"
+  },
+  "scientific_referee": {
+    "uniform_claim": "proved symbolically by classifying the fixed-pair fibers",
+    "finite_check_level": "V2-independent-reimplementation-or-kernel",
+    "provenance": "Two separately assigned AI reviewers in this research task. One independently reconstructed the overlap and premise cases. The other used a separately authored literal C++ truth-table enumeration. Neither is external human review or a proof-kernel certification.",
+    "checks": {
+      "boundary_referee": "proofs/GROWN-RECURSION-20261205-001F/GROWN-RECURSION-20261205-001F-P001_fresh/independent/referee.md",
+      "point_examples": "proofs/GROWN-RECURSION-20261205-001F/GROWN-RECURSION-20261205-001F-P001_fresh/independent/receipt.json",
+      "six_name_referee": "research/GROWN-RECURSION-20261205-001F/independent/audit.md",
+      "six_name_source": "research/GROWN-RECURSION-20261205-001F/independent/exhaustive.cpp",
+      "six_name_receipt": "research/GROWN-RECURSION-20261205-001F/independent/width6.json"
+    }
+  },
+  "six_old_names": {
+    "checked_old_rosters": 1048576,
+    "faithful_old_rosters": 8809,
+    "faithful_held_pair_extensions": 86625,
+    "faithful_held_pass": 66255,
+    "faithful_held_refused": 20370,
+    "mismatches": 0
+  },
+  "remaining_obligations": [],
+  "bound_evidence": {
+    "proofs/GROWN-RECURSION-20261205-001F/GROWN-RECURSION-20261205-001F-P001_fresh/proof.md": "24ce6742c7effa11072a31ddc8eb32224be1d5e777f22e9b0dfd4cadafd290db",
+    "proofs/GROWN-RECURSION-20261205-001F/GROWN-RECURSION-20261205-001F-P001_fresh/plan.md": "d08bbbb3c88548465988e88dfbb15bffd171cb9b33236b5969a50161d5e5dddb",
+    "research/GROWN-RECURSION-20261205-001F/prior.md": "8f3ab8a9850af0bf6625faa57f33b29a8821dbff4bc46f79801c48f8b31c9f05",
+    "research/GROWN-RECURSION-20261205-001F/correction.md": "4da7be50467da9b11512f3c32214dbffa83358a8d2fb1f433ed80c39b67582f9",
+    "proofs/GROWN-RECURSION-20261205-001F/GROWN-RECURSION-20261205-001F-P001_fresh/independent/referee.md": "71bf51f52a725a7c27de50e0667af500f000fda302f05038f2633604dbd89e2d",
+    "proofs/GROWN-RECURSION-20261205-001F/GROWN-RECURSION-20261205-001F-P001_fresh/independent/check.py": "a9772ae14ca7aca56f727683315934ad6ac84ae4c6c0f369d2805eee57ea5fbd",
+    "proofs/GROWN-RECURSION-20261205-001F/GROWN-RECURSION-20261205-001F-P001_fresh/independent/receipt.json": "f75864267675105ec350ccdd4f6f0e9b0194b4af841e42fe9e3b3a9b7895df91",
+    "research/GROWN-RECURSION-20261205-001F/independent/audit.md": "9bcb61a7379db172fff8bce7f9f407a3f7da52898dbfbc253784adbde588a842",
+    "research/GROWN-RECURSION-20261205-001F/independent/exhaustive.cpp": "2d7a5c6e1ae0f80c44b20d9225de7e460ce9901fe63b6c35e61e3b273bb9ee9d",
+    "research/GROWN-RECURSION-20261205-001F/independent/width6.json": "1b33ca2379a803abb07e222d58bb549a734cf77556ac8afd6338c30a4ee9aa22",
+    "research/GROWN-RECURSION-20261205-001F/independent/controls.py": "675facf0e7de46824d4a403e21ea59bf400754f5af7025d8017b246450b83f05",
+    "research/GROWN-RECURSION-20261205-001F/independent/controls.json": "c52d7a765130530625a097b05e064a68180af817c5b7b78af7c845eb76d51203",
+    "research/GROWN-RECURSION-20261205-001A/mechanism/assessment.md": "11ce7531689f2cee3daa4be48af97624bb176f235165b4c980b06423ec2f9765"
+  }
+}

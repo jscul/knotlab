@@ -6848,6 +6848,16 @@ that earlier records used in two senses.
   that at least one allowed joint state at that stage realizes.
   Several joint states can give the same word. A forbidden word still names
   a combination of values we can test (lesson 1.1).
+- **Reading.** Name some distinctions in order at a specified stage of growth.
+  Their reading tells which words occur on those names in at least one allowed
+  joint state. For example, if A and B must differ, the reading on (A,B)
+  allows `01` and `10`. A **reading of four grown distinctions** names four
+  distinctions introduced after the stated start. Earlier records shorten
+  this to “four-grown.”
+- **Original input.** One word that gives a value to every distinction of the
+  starting layer, in its declared order. Holding an original input fixed
+  lets the later distinctions vary while every starting value stays the
+  same. Deleting a starting knot can make additional original inputs possible.
 - **Flip graph.** The states of some variables, two of them linked when they
   differ in exactly one variable. The guide draws the flip graph of three
   variables as the cube of states, and the cube is only that drawing
@@ -7302,6 +7312,20 @@ that earlier records used in two senses.
   rounds, in births or, in lesson 7.3, in moves; every count names its unit.
   Not the process line's "born" and "birth rule" for bands and cells of a
   network of rings of cells, kept in that record's words.
+- **Paying pair.** In growth that offers a held pair and a third distinction,
+  the paying pair is the two distinctions actually chosen together. They
+  must already occur together in a knot. Several earlier knots can hold the
+  same pair. Where a record says “payer,” specify the paying pair or the
+  earlier knot that holds it, as appropriate.
+- **Transfer.** A later birth passes a reading up when a word it rules out
+  on a new list of distinctions depends on an earlier exclusion. Removing
+  the earlier binding must bring the later word back through the corresponding
+  earlier word. A claim that the transfer also needs a lower knot checks
+  that deletion separately and compares the complete original inputs. The
+  growth studies also check that each retained birth can still use its
+  paying pair and test a matched replacement with fresh distinctions.
+  Say “the later birth using the new distinction” for what older records
+  called a “receiving use.” Such a birth can occur with every word still allowed.
 - **Junction; parent.** The growth records' word for a knot of a growing
   structure: the knots of the start and every knot a growth law makes are its
   junctions, and lesson 8.1 says "a junction is simply a knot". In the growth
@@ -7704,6 +7728,7 @@ that earlier records used in two senses.
   | open | of a distinction, free on its own (lesson 1.4) | the unjoined end of a chain or string: loose end; an open chain: chain |
   | atom | the knot ¬A ∨ ¬B ∨ c (lesson 1.5) | an end piece of a three-regular contradiction: Fano piece; a closed knot space less a point, grown in place of a line (the learning line's torus or Fano atom): piece |
   | knot | a relation constrained as a whole and free in every part (lesson 2.1) | a knotted rope: classical knot |
+  | holder | an earlier knot holding a distinction, as in “holder step” | a later or earlier distinction on a reading in the growth records: the newly introduced distinction, the replaced distinction, or a retained distinction |
   | junction | a knot of a growing structure, the start's knots included: the growth records' word, kept beside "knot" as a second word for the same things in the growth lessons (lesson 8.1; glossary, "Junction; parent") | (no other sense) |
   | law | a rule put everywhere in a pattern (lesson 4.6) | a regularity the allowed states force: bond |
   | smallest bond | the bond with the fewest distinctions (lesson 4.6) | the knot that excludes the fewest states: weakest bond |

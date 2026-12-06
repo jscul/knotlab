@@ -14,6 +14,8 @@ dimensions, since space is what it is trying to build: the glossary's table
 "Words for space" gives the literature's name for each object, and its table
 "One word, one meaning" the words earlier records used in two senses.
 
+For growth studies, use the glossary entries Reading, Original input, Paying pair and Transfer. Say which distinction is introduced, retained or replaced, and use “holder step” for the established step between knots.
+
 | Term | Working definition |
 | --- | --- |
 | Substrate | The declared objects, states, native laws, observations, restrictions, transports, and recodings available to a model. |

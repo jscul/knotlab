@@ -1,0 +1,1337 @@
+{
+  "seal": "c35ee4534c1badeaa9ecb8d5e8bd1fcae1f826d7",
+  "group": 6,
+  "birth": 58,
+  "K": {
+    "birth": 46,
+    "knot": [
+      4,
+      13,
+      29
+    ]
+  },
+  "ordered_loss": {
+    "holder": 44,
+    "slot": 2,
+    "axes": [
+      3,
+      4,
+      44,
+      25
+    ],
+    "before": [
+      "0000",
+      "0001",
+      "0010",
+      "0011",
+      "0100",
+      "0101",
+      "0110",
+      "0111",
+      "1000",
+      "1001",
+      "1010",
+      "1011",
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+    ],
+    "after": [
+      "0000",
+      "0001",
+      "0010",
+      "0011",
+      "0100",
+      "0101",
+      "0111",
+      "1000",
+      "1010",
+      "1011",
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+    ],
+    "changed": 2,
+    "losses": [
+      "0110",
+      "1001"
+    ],
+    "canonical": true
+  },
+  "exact_lost_inputs": {
+    "0110": {
+      "original_classes": {
+        "65233": "same",
+        "65265": "same",
+        "65521": "same",
+        "65489": "same",
+        "65491": "same",
+        "65523": "same",
+        "64499": "same",
+        "64467": "same",
+        "64211": "same",
+        "64243": "same",
+        "65267": "same",
+        "65235": "same"
+      },
+      "counts": {
+        "same": 12
+      },
+      "witnesses": {
+        "same": {
+          "original": "0xfed1",
+          "before": "0x11059800fed1",
+          "after": "0xf859800fed1",
+          "read_after": "0100"
+        }
+      },
+      "same_fixed_sibling_for_all": true
+    },
+    "1001": {
+      "original_classes": {
+        "134152206": "same",
+        "134152238": "same",
+        "134152494": "same",
+        "134152462": "same",
+        "134152460": "same",
+        "134152492": "same",
+        "134152236": "same",
+        "134152204": "same",
+        "134153260": "same",
+        "134153516": "same",
+        "134153484": "same",
+        "134153228": "same"
+      },
+      "counts": {
+        "same": 12
+      },
+      "witnesses": {
+        "same": {
+          "original": "0x7ff000e",
+          "before": "0x4067ff000e",
+          "after": "0x104067ff000e",
+          "read_after": "1011"
+        }
+      },
+      "same_fixed_sibling_for_all": true
+    }
+  },
+  "both_signs_restored_exact_originals": {
+    "omit_M": {
+      "0110": {
+        "forbidden_Q": [],
+        "allowed_Q": []
+      },
+      "1001": {
+        "forbidden_Q": [],
+        "allowed_Q": []
+      }
+    },
+    "omit_K": {
+      "0110": {
+        "forbidden_Q": [],
+        "allowed_Q": [
+          "0x83ef31",
+          "0x83efb1",
+          "0x93e3b3",
+          "0x93ef30",
+          "0x93efb0",
+          "0x9be333",
+          "0x9bef30"
+        ]
+      },
+      "1001": {
+        "forbidden_Q": [],
+        "allowed_Q": [
+          "0x76410cf",
+          "0x7641ccc",
+          "0x76c104f",
+          "0x76c10cf",
+          "0x76c1c4c",
+          "0x77c104e",
+          "0x77c10ce"
+        ]
+      }
+    },
+    "omit_M_K": {
+      "0110": {
+        "forbidden_Q": [
+          "0x97ee30",
+          "0x9fee30"
+        ],
+        "allowed_Q": [
+          "0x83ee31",
+          "0x83ef31",
+          "0x83efb1",
+          "0x93e3b3",
+          "0x93ee30",
+          "0x93ef30",
+          "0x93efb0",
+          "0x9be333",
+          "0x9bee30",
+          "0x9bef30"
+        ]
+      },
+      "1001": {
+        "forbidden_Q": [
+          "0x76011cf",
+          "0x76811cf"
+        ],
+        "allowed_Q": [
+          "0x76410cf",
+          "0x76411cf",
+          "0x7641ccc",
+          "0x76c104f",
+          "0x76c10cf",
+          "0x76c11cf",
+          "0x76c1c4c",
+          "0x77c104e",
+          "0x77c10ce",
+          "0x77c11ce"
+        ]
+      }
+    },
+    "omit_D": {
+      "0110": {
+        "forbidden_Q": [
+          "0xbfe032"
+        ],
+        "allowed_Q": []
+      },
+      "1001": {
+        "forbidden_Q": [
+          "0x7401fcd"
+        ],
+        "allowed_Q": []
+      }
+    },
+    "omit_J": {
+      "0110": {
+        "forbidden_Q": [
+          "0x97ee30",
+          "0x9fee30"
+        ],
+        "allowed_Q": []
+      },
+      "1001": {
+        "forbidden_Q": [
+          "0x76011cf",
+          "0x76811cf"
+        ],
+        "allowed_Q": []
+      }
+    }
+  },
+  "paid_signed_comparisons": {
+    "intact": {
+      "proved_layout": {
+        "complete_lift_rows": 8,
+        "extra_private_laws": [
+          [
+            8,
+            11,
+            30
+          ],
+          [
+            11,
+            30,
+            31
+          ],
+          [
+            30,
+            31,
+            32
+          ],
+          [
+            28,
+            31,
+            32
+          ]
+        ],
+        "roster_sha256": "97233aa08ce8085286c7c7b8b6cf6aa23e8c43f5a0e0cf4a4b08f2dddbe651f8"
+      },
+      "results": {
+        "open": {
+          "possible": [],
+          "full_witnesses": {}
+        },
+        "Q": {
+          "possible": [],
+          "full_witnesses": {}
+        }
+      }
+    },
+    "omit_M": {
+      "proved_layout": {
+        "complete_lift_rows": 8,
+        "extra_private_laws": [
+          [
+            8,
+            11,
+            30
+          ],
+          [
+            11,
+            30,
+            31
+          ],
+          [
+            30,
+            31,
+            32
+          ],
+          [
+            28,
+            31,
+            32
+          ],
+          [
+            8,
+            28,
+            32
+          ]
+        ],
+        "roster_sha256": "19f9651debecb4fd3b009b87f6a0eee8fc7114ed1326595cf15f260aed36fde6"
+      },
+      "results": {
+        "open": {
+          "possible": [],
+          "full_witnesses": {}
+        },
+        "Q": {
+          "possible": [],
+          "full_witnesses": {}
+        }
+      }
+    },
+    "omit_D": {
+      "proved_layout": {
+        "complete_lift_rows": 64,
+        "extra_private_laws": [
+          [
+            8,
+            11,
+            30
+          ],
+          [
+            11,
+            30,
+            31
+          ],
+          [
+            30,
+            31,
+            32
+          ],
+          [
+            28,
+            31,
+            32
+          ],
+          [
+            2,
+            13,
+            33
+          ],
+          [
+            13,
+            21,
+            33
+          ]
+        ],
+        "roster_sha256": "c36ed6f363ba348743922fb798247bdcc09ce24488b8862cd3127bd19c69cd5d"
+      },
+      "results": {
+        "open": {
+          "possible": [
+            "0110",
+            "1001"
+          ],
+          "full_witnesses": {
+            "0110": {
+              "raw": "0x1dcc40bfe032",
+              "fixed_lift": "0x1dcc540bfe032",
+              "any_paid": "0x1dcc4c0bfe032"
+            },
+            "1001": {
+              "raw": "0x623bf401fcd",
+              "fixed_lift": "0x623abf401fcd",
+              "any_paid": "0x623abf401fcd"
+            }
+          }
+        },
+        "Q": {
+          "possible": [],
+          "full_witnesses": {}
+        }
+      }
+    },
+    "omit_J": {
+      "proved_layout": {
+        "complete_lift_rows": 8,
+        "extra_private_laws": [
+          [
+            14,
+            23,
+            28
+          ],
+          [
+            14,
+            28,
+            29
+          ]
+        ],
+        "roster_sha256": "7c522ec292a5b37ea0fab1fc8731c420b234457c920f3861313156911642ec24"
+      },
+      "results": {
+        "open": {
+          "possible": [
+            "0110",
+            "1001"
+          ],
+          "full_witnesses": {
+            "0110": {
+              "raw": "0x1dcc989fee30",
+              "fixed_lift": "0x3b99289fee30",
+              "any_paid": "0x3b99289fee30"
+            },
+            "1001": {
+              "raw": "0x603676011cf",
+              "fixed_lift": "0xc06d76011cf",
+              "any_paid": "0xc06d76011cf"
+            }
+          }
+        },
+        "Q": {
+          "possible": [],
+          "full_witnesses": {}
+        }
+      }
+    },
+    "omit_K": {
+      "proved_layout": {
+        "complete_lift_rows": 8,
+        "extra_private_laws": [
+          [
+            8,
+            11,
+            30
+          ],
+          [
+            11,
+            30,
+            31
+          ],
+          [
+            30,
+            31,
+            32
+          ],
+          [
+            28,
+            31,
+            32
+          ]
+        ],
+        "roster_sha256": "b3f5271cb034c8f40642a7eb4ef5b1cf3d222fc2cd75a5f5587386e2dc04191a"
+      },
+      "results": {
+        "open": {
+          "possible": [
+            "0110",
+            "1001"
+          ],
+          "full_witnesses": {
+            "0110": {
+              "raw": "0x17d2a093e3b3",
+              "fixed_lift": "0xbe956093e3b3",
+              "any_paid": "0xbe34a093e3b3"
+            },
+            "1001": {
+              "raw": "0x213577c104e",
+              "fixed_lift": "0x109ad77c104e",
+              "any_paid": "0x103ad77c104e"
+            }
+          }
+        },
+        "Q": {
+          "possible": [
+            "0110",
+            "1001"
+          ],
+          "full_witnesses": {
+            "0110": {
+              "raw": "0x1dcce89bef30",
+              "fixed_lift": "0xee67289bef30",
+              "any_paid": "0xee67289bef30"
+            },
+            "1001": {
+              "raw": "0x80d5f6c1c4c",
+              "fixed_lift": "0x406a9f6c1c4c",
+              "any_paid": "0x426f1f6c1c4c"
+            }
+          }
+        }
+      }
+    },
+    "omit_M_K": {
+      "proved_layout": {
+        "complete_lift_rows": 8,
+        "extra_private_laws": [
+          [
+            8,
+            11,
+            30
+          ],
+          [
+            11,
+            30,
+            31
+          ],
+          [
+            30,
+            31,
+            32
+          ],
+          [
+            28,
+            31,
+            32
+          ],
+          [
+            8,
+            28,
+            32
+          ]
+        ],
+        "roster_sha256": "90160d03aa4a00f78f57fba12b86a2d9df03b335e358b5717cf847d7395717d9"
+      },
+      "results": {
+        "open": {
+          "possible": [
+            "0110",
+            "1001"
+          ],
+          "full_witnesses": {
+            "0110": {
+              "raw": "0x17d2a093e3b3",
+              "fixed_lift": "0xbe956093e3b3",
+              "any_paid": "0xbe34a093e3b3"
+            },
+            "1001": {
+              "raw": "0x213577c104e",
+              "fixed_lift": "0x109ad77c104e",
+              "any_paid": "0x103ad77c104e"
+            }
+          }
+        },
+        "Q": {
+          "possible": [
+            "0110",
+            "1001"
+          ],
+          "full_witnesses": {
+            "0110": {
+              "raw": "0x1dcce89bef30",
+              "fixed_lift": "0xee67289bef30",
+              "any_paid": "0xee67289bef30"
+            },
+            "1001": {
+              "raw": "0x80d5f6c1c4c",
+              "fixed_lift": "0x406a9f6c1c4c",
+              "any_paid": "0x426f1f6c1c4c"
+            }
+          }
+        }
+      }
+    },
+    "requested_intact": {
+      "proved_layout": {
+        "complete_lift_rows": 64,
+        "extra_private_laws": [
+          [
+            8,
+            11,
+            30
+          ],
+          [
+            11,
+            30,
+            31
+          ],
+          [
+            30,
+            31,
+            32
+          ],
+          [
+            28,
+            31,
+            32
+          ],
+          [
+            2,
+            13,
+            33
+          ],
+          [
+            13,
+            21,
+            33
+          ]
+        ],
+        "roster_sha256": "339e0d60b483b40a9d7ae4429cb08453503037fda8032b819fa5616941160cfe"
+      },
+      "results": {
+        "open": {
+          "possible": [],
+          "full_witnesses": {}
+        },
+        "Q": {
+          "possible": [],
+          "full_witnesses": {}
+        }
+      }
+    }
+  },
+  "paid_at_58": {
+    "birth": 58,
+    "law": [
+      6,
+      15,
+      44
+    ],
+    "pair": [
+      6,
+      15
+    ],
+    "original_references": {
+      "intact": {
+        "law": [
+          6,
+          15,
+          44
+        ],
+        "payer": [
+          6,
+          15
+        ],
+        "donors": [
+          22,
+          36,
+          81
+        ],
+        "before_sha256": "43d27e9c404923da082176b035baadda11ec0135c40d6e9510b89c962b1108bc",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 17296,
+          "uncovered_word_queries": 20,
+          "retained_models": 152
+        },
+        "reason": null,
+        "birth": 58,
+        "drawn": [
+          6,
+          15
+        ],
+        "mapped_drawn": [
+          6,
+          15
+        ],
+        "all_choices": [
+          [
+            6,
+            15
+          ],
+          [
+            6,
+            47
+          ]
+        ],
+        "drew_actual": true
+      },
+      "omit_M": {
+        "law": [
+          6,
+          15,
+          44
+        ],
+        "payer": [
+          6,
+          15
+        ],
+        "donors": [
+          22,
+          36,
+          81
+        ],
+        "before_sha256": "42ffec04709789b6d1a026ad623c14c3658a80d02757efd02d4d422b8944b65e",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 17296,
+          "uncovered_word_queries": 19,
+          "retained_models": 151
+        },
+        "reason": null,
+        "birth": 58,
+        "drawn": [
+          6,
+          15
+        ],
+        "mapped_drawn": [
+          6,
+          15
+        ],
+        "all_choices": [
+          [
+            6,
+            15
+          ],
+          [
+            6,
+            47
+          ]
+        ],
+        "drew_actual": true
+      },
+      "omit_D": {
+        "birth": 58,
+        "already_refused": 26,
+        "passes": false
+      },
+      "omit_J": {
+        "law": [
+          6,
+          15,
+          44
+        ],
+        "payer": [
+          6,
+          15
+        ],
+        "donors": [
+          23,
+          37,
+          78
+        ],
+        "before_sha256": "e4ed742bdd6e79a2f7c208c66d24196d0a0a8693c30079532638bc6120a0415d",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 15180,
+          "uncovered_word_queries": 21,
+          "retained_models": 153
+        },
+        "reason": null,
+        "birth": 58,
+        "drawn": [
+          6,
+          15
+        ],
+        "mapped_drawn": [
+          6,
+          15
+        ],
+        "all_choices": [
+          [
+            6,
+            15
+          ],
+          [
+            6,
+            45
+          ]
+        ],
+        "drew_actual": true
+      },
+      "omit_K": {
+        "law": [
+          6,
+          15,
+          44
+        ],
+        "payer": [
+          6,
+          15
+        ],
+        "donors": [
+          22,
+          36,
+          81
+        ],
+        "before_sha256": "664b7607a8113ce77b0ea96bfa94796b3a0cb30268ccdce32dddd3f88c246698",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 17296,
+          "uncovered_word_queries": 24,
+          "retained_models": 156
+        },
+        "reason": null,
+        "birth": 58,
+        "drawn": [
+          6,
+          15
+        ],
+        "mapped_drawn": [
+          6,
+          15
+        ],
+        "all_choices": [
+          [
+            6,
+            15
+          ],
+          [
+            6,
+            47
+          ]
+        ],
+        "drew_actual": true
+      },
+      "omit_M_K": {
+        "law": [
+          6,
+          15,
+          44
+        ],
+        "payer": [
+          6,
+          15
+        ],
+        "donors": [
+          22,
+          36,
+          81
+        ],
+        "before_sha256": "4285054a8ec798361260fe25f9f48c0b350bb2c8453ce7585477a116f99b4811",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 17296,
+          "uncovered_word_queries": 17,
+          "retained_models": 149
+        },
+        "reason": null,
+        "birth": 58,
+        "drawn": [
+          6,
+          15
+        ],
+        "mapped_drawn": [
+          6,
+          15
+        ],
+        "all_choices": [
+          [
+            6,
+            15
+          ],
+          [
+            6,
+            47
+          ]
+        ],
+        "drew_actual": true
+      }
+    },
+    "selected_comparisons": {
+      "intact": {
+        "law": [
+          6,
+          15,
+          44
+        ],
+        "payer": [
+          6,
+          15
+        ],
+        "donors": [
+          22,
+          36,
+          81
+        ],
+        "before_sha256": "43d27e9c404923da082176b035baadda11ec0135c40d6e9510b89c962b1108bc",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 17296,
+          "uncovered_word_queries": 20,
+          "retained_models": 152
+        },
+        "reason": null,
+        "birth": 58,
+        "drawn": [
+          6,
+          15
+        ],
+        "mapped_drawn": [
+          6,
+          15
+        ],
+        "all_choices": [
+          [
+            6,
+            15
+          ],
+          [
+            6,
+            47
+          ]
+        ],
+        "drew_actual": true
+      },
+      "omit_M": {
+        "law": [
+          6,
+          15,
+          44
+        ],
+        "payer": [
+          6,
+          15
+        ],
+        "donors": [
+          22,
+          36,
+          81
+        ],
+        "before_sha256": "42ffec04709789b6d1a026ad623c14c3658a80d02757efd02d4d422b8944b65e",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 17296,
+          "uncovered_word_queries": 19,
+          "retained_models": 151
+        },
+        "reason": null,
+        "birth": 58,
+        "drawn": [
+          6,
+          15
+        ],
+        "mapped_drawn": [
+          6,
+          15
+        ],
+        "all_choices": [
+          [
+            6,
+            15
+          ],
+          [
+            6,
+            47
+          ]
+        ],
+        "drew_actual": true
+      },
+      "omit_D": {
+        "law": [
+          6,
+          15,
+          44
+        ],
+        "payer": [
+          6,
+          15
+        ],
+        "donors": [
+          22,
+          36,
+          82
+        ],
+        "before_sha256": "e91531596632d476b370ff37a9da6a0af5c922714db2be58fc8322b06816037b",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 18424,
+          "uncovered_word_queries": 22,
+          "retained_models": 154
+        },
+        "reason": null,
+        "birth": 58,
+        "drawn": [
+          6,
+          15
+        ],
+        "mapped_drawn": [
+          6,
+          15
+        ],
+        "all_choices": [
+          [
+            6,
+            15
+          ],
+          [
+            6,
+            48
+          ]
+        ],
+        "drew_actual": true
+      },
+      "omit_J": {
+        "law": [
+          6,
+          15,
+          44
+        ],
+        "payer": [
+          6,
+          15
+        ],
+        "donors": [
+          23,
+          37,
+          78
+        ],
+        "before_sha256": "e4ed742bdd6e79a2f7c208c66d24196d0a0a8693c30079532638bc6120a0415d",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 15180,
+          "uncovered_word_queries": 21,
+          "retained_models": 153
+        },
+        "reason": null,
+        "birth": 58,
+        "drawn": [
+          6,
+          15
+        ],
+        "mapped_drawn": [
+          6,
+          15
+        ],
+        "all_choices": [
+          [
+            6,
+            15
+          ],
+          [
+            6,
+            45
+          ]
+        ],
+        "drew_actual": true
+      },
+      "omit_K": {
+        "law": [
+          6,
+          15,
+          44
+        ],
+        "payer": [
+          6,
+          15
+        ],
+        "donors": [
+          22,
+          36,
+          81
+        ],
+        "before_sha256": "664b7607a8113ce77b0ea96bfa94796b3a0cb30268ccdce32dddd3f88c246698",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 17296,
+          "uncovered_word_queries": 24,
+          "retained_models": 156
+        },
+        "reason": null,
+        "birth": 58,
+        "drawn": [
+          6,
+          15
+        ],
+        "mapped_drawn": [
+          6,
+          15
+        ],
+        "all_choices": [
+          [
+            6,
+            15
+          ],
+          [
+            6,
+            47
+          ]
+        ],
+        "drew_actual": true
+      },
+      "omit_M_K": {
+        "law": [
+          6,
+          15,
+          44
+        ],
+        "payer": [
+          6,
+          15
+        ],
+        "donors": [
+          22,
+          36,
+          81
+        ],
+        "before_sha256": "4285054a8ec798361260fe25f9f48c0b350bb2c8453ce7585477a116f99b4811",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 17296,
+          "uncovered_word_queries": 17,
+          "retained_models": 149
+        },
+        "reason": null,
+        "birth": 58,
+        "drawn": [
+          6,
+          15
+        ],
+        "mapped_drawn": [
+          6,
+          15
+        ],
+        "all_choices": [
+          [
+            6,
+            15
+          ],
+          [
+            6,
+            47
+          ]
+        ],
+        "drew_actual": true
+      },
+      "requested_intact": {
+        "law": [
+          6,
+          15,
+          44
+        ],
+        "payer": [
+          6,
+          15
+        ],
+        "donors": [
+          22,
+          36,
+          83
+        ],
+        "before_sha256": "d20c0ccf7186227fd23515ce5166e2ad072f7e10d60f97eef4ed37b9e993c373",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 18424,
+          "uncovered_word_queries": 24,
+          "retained_models": 156
+        },
+        "reason": null,
+        "birth": 58,
+        "drawn": [
+          6,
+          15
+        ],
+        "mapped_drawn": [
+          6,
+          15
+        ],
+        "all_choices": [
+          [
+            6,
+            15
+          ],
+          [
+            6,
+            48
+          ]
+        ],
+        "drew_actual": true
+      }
+    },
+    "first_request_here": false
+  },
+  "D_request_by_58": {
+    "birth": 26,
+    "law": [
+      13,
+      21,
+      31
+    ],
+    "pair": [
+      13,
+      21
+    ],
+    "literal_D_before_sha256": "f814611a24cee5332f0dd09992b3a1475880feb6e64b07e87941a7f5b75b87cd",
+    "some_literal_alias": false,
+    "shadow_reached": true,
+    "selected_first_write": {
+      "intact": {
+        "law": [
+          13,
+          21,
+          31
+        ],
+        "payer": [
+          13,
+          21
+        ],
+        "donors": [
+          56,
+          63
+        ],
+        "before_sha256": "770dcdf6504cdd855508bb5662747f3ac19d9769fed8b0e9a69405a7f0766bfb",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 7140,
+          "uncovered_word_queries": 12,
+          "retained_models": 144
+        },
+        "reason": null,
+        "birth": 26,
+        "drawn": [
+          13,
+          21
+        ],
+        "mapped_drawn": [
+          13,
+          21
+        ],
+        "all_choices": [
+          [
+            13,
+            21
+          ]
+        ],
+        "drew_actual": true
+      },
+      "omit_D": {
+        "law": [
+          13,
+          21,
+          31
+        ],
+        "payer": [
+          13,
+          21
+        ],
+        "donors": [
+          62
+        ],
+        "before_sha256": "9eaabd39e0cd71673e1b7acee62d60977a2aed5f3c9e9767ca6b031cc3907d48",
+        "passes": true,
+        "gate": {
+          "passes": true,
+          "all_triple_projections": 7140,
+          "uncovered_word_queries": 19,
+          "retained_models": 151
+        },
+        "reason": null,
+        "birth": 26,
+        "drawn": [
+          13,
+          21
+        ],
+        "mapped_drawn": [
+          13,
+          21
+        ],
+        "all_choices": [
+          [
+            13,
+            21
+          ]
+        ],
+        "drew_actual": true
+      }
+    }
+  },
+  "literal_Q_closure_checks": {
+    "93": {
+      "accepted_knot": [
+        21,
+        31,
+        41
+      ],
+      "literal_Q": {
+        "omit_M": {
+          "0110": null,
+          "1001": null
+        },
+        "omit_K": {
+          "0110": null,
+          "1001": null
+        },
+        "omit_M_K": {
+          "0110": "0x29ece89fee30",
+          "1001": "0x32233176011cf"
+        },
+        "omit_D": {
+          "0110": "0x414d9c40bfe032",
+          "1001": "0x120333bf401fcd"
+        },
+        "omit_J": {
+          "0110": "0x29ec989fee30",
+          "1001": "0x32033e76811cf"
+        }
+      }
+    },
+    "94": {
+      "accepted_knot": [
+        14,
+        38,
+        40
+      ],
+      "literal_Q": {
+        "omit_M": {
+          "0110": null,
+          "1001": null
+        },
+        "omit_K": {
+          "0110": null,
+          "1001": null
+        },
+        "omit_M_K": {
+          "0110": null,
+          "1001": null
+        },
+        "omit_D": {
+          "0110": "0x414d9c40bfe032",
+          "1001": "0x120333bf401fcd"
+        },
+        "omit_J": {
+          "0110": null,
+          "1001": null
+        }
+      }
+    }
+  },
+  "first_28_incidence_b25_value_of_30": {
+    "omit_M": {
+      "0110": {
+        "1": "0x4897ee30"
+      },
+      "1001": {
+        "0": "0x176011cf"
+      }
+    },
+    "omit_J": {
+      "0110": {
+        "0": "0x1897ee30",
+        "1": "0x5897ee30"
+      },
+      "1001": {
+        "0": "0x76011cf",
+        "1": "0x476011cf"
+      }
+    }
+  }
+}

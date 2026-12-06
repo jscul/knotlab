@@ -29,3 +29,37 @@ The first new birth gives the grown output two possibilities on the same complet
 **Scaffolds:** Prescribed upper births, a fixed family of readings and separately supplied copies for the theorem. No frequency estimate.
 
 **Basket:** B395, the grown output, is complete. The earlier identical-pair check (COMPOSE-GROWN-JOINS-20261206-001#1) remains deferred. The other G18 candidates on first meetings and the loss of a link concern different questions.
+
+## Final report as sent
+
+2026-12-06 11:18 UTC
+
+**Yes. With separately supplied lower parts, newness compounds at every finite depth.** In the verified third level, 22 legal births bind two seven-letter readings into a twelve-letter one. A particular word and its complement disappear. Forget any one letter and every combination of the other eleven is possible. Removing either parent’s closing knot or any one of eight distinct lower knots restores that same word. All 41 matched fresh-pair controls passed. Whether growth from one start can supply all eight parts remains open. [Proof](https://github.com/jscul/knotlab/blob/main/proofs/DEEPER-GROWN-JOINS-20261206-001P/DEEPER-GROWN-JOINS-20261206-001P-P001_surviving_output/proof.md) · [41 matched controls](https://github.com/jscul/knotlab/blob/main/research/DEEPER-GROWN-JOINS-20261206-001/recursive/paid.md)
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Make the earlier join usable again | Successful | Two more births suffice after the original nine. A ten-birth ordering keeps the opposite grown value on all 395 eligible complete original inputs per sign, with all four lower causes. [Histories](https://github.com/jscul/knotlab/blob/main/research/DEEPER-GROWN-JOINS-20261206-001/first_output.md) |
+| Compose on one enrolled lower | Exhausted for the registered histories | On J every parent pair shares at least two measured originals. On the lower with the most held pairs among the 256 (83), all 22,976 comparisons sharing exactly one original reused the same lower knot, and none had a compatible complete original input. [Census](https://github.com/jscul/knotlab/blob/main/research/DEEPER-GROWN-JOINS-20261206-001/supply/decision.md) |
+| Compose on separately supplied lowers | Proved at every finite depth | With the copies sharing one original, the reading widths grow **7 → 12 → 22**, and the individually necessary lower knots grow **4 → 8 → 16**. |
+| G18 · Comparing growth laws | Capability gained | We know how the law can keep composing. The open question is how growth produces compatible parts in one history. |
+
+The repeatable step takes two births. The first leaves a new letter free on the same original input. When both parents force their outputs to the same value, the second birth excludes that value for the new letter. The surviving letter can play the same role at the next level.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Grow a second part from one start | 3/3 | 3/3 | Try every held pair containing original 11 on J. Keep both connecting births → first usable new pair preserving the four lower returns, or exhaustion. | Selected · awaiting go-ahead |
+| 2 | Relate missing-word width to refutation width | 2/3 | 3/3 | Extend the checked seven- and twelve-letter refutations → a proof for the family or the first failed step. | Alternative · deferred |
+
+**STOP** on the two fixed lower menus. I recommend #1 because it tests the missing supply directly. For #2, fixing either missing word already gives a contradiction using clauses at most three letters wide in both checked examples. The wider reading therefore gives no lower bound above three on the refutation width of those pinned examples. [Resolution intuition and checked examples](https://github.com/jscul/knotlab/blob/main/research/DEEPER-GROWN-JOINS-20261206-001/intuition.md)
+
+**Corrections:** None to earlier results.
+
+**Goals:** G18 advanced. The finite-depth goal closed in 37 minutes, and the result is published.
+
+**Assumptions:** A347 compares each level with its direct parents. A435 records the same-original test. A436 distinguishes the two lower supplies.
+
+**Scaffolds:** The proof supplies original layers sharing only one name and prescribes the upper births. No frequency sampling.
+
+**Basket:** The grown-output question B395 is complete. The identical-pair robustness check remains deferred.

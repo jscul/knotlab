@@ -498,6 +498,9 @@ evidence: results and their status come from the records each entry links.
 | [A440](#a440--which-sixteen-original-causes-are-searched-together) | Which sixteen original causes are searched together | scaffold | Assumed |
 | [A441](#a441--which-other-readings-are-checked-on-each-paid-history) | Which other readings are checked on each paid history | scaffold | Assumed |
 | [A442](#a442--how-knots-per-name-are-compared-with-size-on-existing-histories) | How knots per name are compared with size on existing histories | scaffold | Assumed |
+| [A443](#a443--how-lawful-removal-orders-are-compared-on-one-grown-history) | How lawful removal orders are compared on one grown history | scaffold | Assumed |
+| [A444](#a444--how-a-hidden-name-hitting-a-measured-name-is-weighted) | How a hidden name hitting a measured name is weighted | scaffold | Assumed |
+| [A445](#a445--how-one-next-height-lower-and-its-sixteen-role-screen-are-bounded) | How one next-height lower and its sixteen-role screen are bounded | scaffold | Assumed |
 
 ## Entries
 
@@ -8601,3 +8604,36 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-06 · The simple baseline had lower error in both held-out comparisons. Knots per name lost the matched native changes and narrowly beat name count on seven frames before sensitivity checks. The archive contains no comparable signed measurement immediately before thinning on either complete lower. [Sixteen causes and reading class](../research/SIXTEEN-CAUSES-20261206-001/decision.md).
   - 2026-12-06 · Frozen after advisor review. [Registered comparison](../research/SIXTEEN-CAUSES-20261206-001C/preregistration.md).
+
+### A443 · How lawful removal orders are compared on one grown history
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Follow the 1,414 unresolved spellings from the first 50,000 pairs on the 80-name lower. Compare sixteen ordinary orders and fixed orders offering other knots for removal first, preserving the registered legal check at every removal.
+- **Why.** This asks whether the same growth can supply sixteen compatible causes when a different order leaves different lower knots.
+- **Rests on it.** Coverage of the removal comparison and interpretation of a first full joint original reading.
+- **Challenge.** Change the early registered pair bank or use other lower histories. Preserve physical knot identities and distinguish an open original reading from a paid fourth level.
+- **History.**
+  - 2026-12-06 · Frozen after consultation with the advisor. [Registered test](../research/ALTERNATE-THINNINGS-20261206-001A/preregistration.md).
+
+### A444 · How a hidden name hitting a measured name is weighted
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Compare native lower histories with uniform relabellings preserving their two measured sets, their own hidden roles and the shared measured name. Repeat the 80-name comparison within each of its three growth groups.
+- **Why.** A model for collisions can be checked separately from testing a word on an actual grown lower.
+- **Rests on it.** The numerical size predictions for the named relabellings and their comparison with actual obstructions.
+- **Challenge.** Change the relabelling weighting or acquire matched independent native histories. Test attributed lower knots and signed forcing separately.
+- **History.**
+  - 2026-12-06 · Frozen after consultation with the advisor. [Registered test](../research/ALTERNATE-THINNINGS-20261206-001B/preregistration.md).
+
+### A445 · How one next-height lower and its sixteen-role screen are bounded
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Use one named seed, the earlier native 165-knot donor and the registered height-four growth and retry law. Price role enumeration and compare a finite, ordered set on the last completed unit, recording the unbuilt tail.
+- **Why.** A retry can end the history below its nominal name capacity. Counting reached names and timing actual role checks measures what this next height supplies.
+- **Rests on it.** The scope of a single native higher-lower growth history and its role census.
+- **Challenge.** Grow a different seed or donor and repeat under a different public-pair or draw order, reporting retained names and actual role coverage.
+- **History.**
+  - 2026-12-06 · Frozen after consultation with the advisor. [Registered test](../research/ALTERNATE-THINNINGS-20261206-001C/preregistration.md).

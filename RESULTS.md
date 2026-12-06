@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**425 current results** and 5 superseded ones, from 814 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**426 current results** and 5 superseded ones, from 814 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,7 +24,7 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 140 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 141 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
@@ -1023,6 +1023,9 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-06 · One paid closing birth can change a fully open reading into a proper two-pair reading** (`SIXTEEN-CAUSES-20261206-001-D002`).
   Ten changes of one measured letter across eight enrolled paid histories give complete full-to-four-word-loss transitions in one birth, with every proper projection full. An independent physical replay covers each of the nineteen alternate two-pair endpoints on histories with separately grown parents.
   [proof P001](proofs/SIXTEEN-CAUSES-20261206-001W/SIXTEEN-CAUSES-20261206-001W-P001_multiple_new_pairs/proof.md), [epic closure](proofs/SIXTEEN-CAUSES-20261206-001Z/SIXTEEN-CAUSES-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · A cubic-law radial splitting needs 464 names where an entire intermediate sphere needs 754** (`SPLITTING-COUNTS-20261206-001-D001`).
+  At this fixed reading, 464 eligible names separate the protected sets, and 464 routes disjoint in the eligible names require at least that many. The smallest intermediate whole sphere contains 754, separating the least radial splitting count from the whole-sphere bound on this growth law.
+  [proof P001](proofs/SPLITTING-COUNTS-20261206-001P/SPLITTING-COUNTS-20261206-001P-P001_referee/proof.md), [epic closure](proofs/SPLITTING-COUNTS-20261206-001Z/SPLITTING-COUNTS-20261206-001Z-P001_synthesis/proof.md)
 
 ## Space from a law: moves, signs, gaskets, rulers and circles
 
@@ -2231,5 +2234,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-06 | Can one grown start supply two independent four-cause readings? (`GROWN-LOWER-SUPPLY-20261206-001`) | [closure](proofs/GROWN-LOWER-SUPPLY-20261206-001Z/GROWN-LOWER-SUPPLY-20261206-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-LOWER-SUPPLY-20261206-001/) |
 | 2026-12-06 | Can any remaining spelling survive every necessary lower test on this history? (`LAST-TWENTY-TWO-20261206-001`) | [closure](proofs/LAST-TWENTY-TWO-20261206-001Z/LAST-TWENTY-TWO-20261206-001Z-P001_synthesis/proof.md) | [folder](research/LAST-TWENTY-TWO-20261206-001/) |
 | 2026-12-06 | Can growth from one start supply sixteen compatible lower causes? (`SIXTEEN-CAUSES-20261206-001`) | [closure](proofs/SIXTEEN-CAUSES-20261206-001Z/SIXTEEN-CAUSES-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SIXTEEN-CAUSES-20261206-001/) |
-| 2026-12-06 | Can a splitting count distinguish space or predict a further level? (`SPLITTING-COUNTS-20261206-001`) | — | [folder](research/SPLITTING-COUNTS-20261206-001/) |
+| 2026-12-06 | Can a splitting count distinguish space or predict a further level? (`SPLITTING-COUNTS-20261206-001`) | [closure](proofs/SPLITTING-COUNTS-20261206-001Z/SPLITTING-COUNTS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SPLITTING-COUNTS-20261206-001/) |
 

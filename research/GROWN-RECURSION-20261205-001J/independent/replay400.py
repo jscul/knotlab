@@ -284,7 +284,7 @@ def run_group(group, donor_seal, upper_seal, *, source_only=False, resume_source
                 receiving_readings(receiver, read("use-readings.json.gz"))
                 receiving_proof = {"steps": receiver.steps, "winner": receiver.mark,
                                    "exact_payer_sensitivity": source.sensitivity() if receiver.mark else None}
-                if receiver.mark:
+                if receiver.mark or resume_source:
                     receiving_proof["complete_original_paid_controls"] = receiver.complete_original_paid_controls
         if "source-readings.json.gz" in names and not source_only:
             source_readings(source, read("source-readings.json.gz"))

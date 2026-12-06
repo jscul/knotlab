@@ -198,8 +198,19 @@ def archived_pilot():
                 {"elapsed_s": perf_counter() - began, "lower_s": lower_s, "upper_s": upper_s, "earliest_M_s": perf_counter() - mark_start})
 
 
+def lower_replay(closed):
+    paths = [f"{ARTIFACT}/donors/group-{g}.json" for g in GROUPS]
+    first, _ = sealed(closed, paths[0])
+    authority = first["authority"]
+    start = perf_counter()
+    report, _, _ = read_donors(authority["design"], authority["physical_code"], closed, paths)
+    return save("lower_replay.json.gz", report, {"elapsed_s": perf_counter() - start})
+
+
 if __name__ == "__main__":
     p = ArgumentParser(description=__doc__)
-    p.add_argument("--archived-inputs", action="store_true", required=True)
-    p.parse_args()
-    print(json.dumps(archived_pilot(), separators=(",", ":")))
+    routes = p.add_mutually_exclusive_group(required=True)
+    routes.add_argument("--archived-inputs", action="store_true")
+    routes.add_argument("--lower-seal")
+    options = p.parse_args()
+    print(json.dumps(archived_pilot() if options.archived_inputs else lower_replay(options.lower_seal), separators=(",", ":")))

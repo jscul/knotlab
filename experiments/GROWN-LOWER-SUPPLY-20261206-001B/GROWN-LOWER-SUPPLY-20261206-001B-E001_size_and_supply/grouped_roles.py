@@ -4,13 +4,16 @@ from argparse import ArgumentParser
 from bisect import bisect_left, bisect_right
 from collections import Counter, defaultdict
 from functools import lru_cache
+from itertools import product
 import json
 from math import comb
 from pathlib import Path
 import resource
 from time import perf_counter
 
-from screen_supply import (FirstJoin, Section, describe_parent, digest, first_source_rows, flags, holds_pair, indices,
+from pysat.solvers import Glucose4
+
+from screen_supply import (FirstJoin, Section, describe_parent, digest, first_source_rows, holds_pair, indices,
                            joined_masks, lower_roster, pair_donors, parents_on, public_window, raw_blocks, read_input,
                            require, signed_states, source_snapshot, variants_on, write_output)
 
@@ -104,12 +107,14 @@ class MeasuredGroup:
         by_cut = defaultdict(int)
         by_bundle = defaultdict(lambda: [0, 0])
         c_jobs = defaultdict(int)
+        replacements = defaultdict(int)
         family_number = {'A': 0, 'C': 1}
         for off, variant_id in enumerate(ids):
             bit = 1 << off
             v = variants[variant_id]
             family = family_number[v.family]
             p = parents[v.parent]
+            replacements[v.replaced] |= bit
             active[family] |= bit
             physical_cuts = tuple(sorted(p.cuts))
             by_bundle[physical_cuts][family] |= bit
@@ -128,6 +133,7 @@ class MeasuredGroup:
         self.a_jobs = tuple(sorted(((cut, blob & active[0]) for cut, blob in by_cut.items() if blob & active[0]),
                                   key=lambda row: (-row[1].bit_count(), row[0])))
         self.c_jobs = tuple(sorted(c_jobs.items(), key=lambda row: (-row[1].bit_count(), row[0])))
+        self.replacements = dict(replacements)
 
     def cut_forbidden(self, cuts):
         missing = 0
@@ -342,13 +348,20 @@ def certificate(rank, kind, shared, i, j, zero, one, variants, parents, cohorts,
     fixed = pins_from(zero, one)
     original_word = ''.join(str(b) for _, b in fixed)
     h1, h2 = ({h for s in row.leaves for _, h in s.feeds} for _, row in rows)
+    replacements = tuple((v.replaced, 1-dict(p.pins)[v.replaced]) for v, p in rows if v.family == 'A')
+    extra_zero, extra_one = masks(replacements)
+    appended = cohorts.model(zero | extra_zero, one | extra_one) if ((zero | extra_zero) & (one | extra_one)) == 0 else None
     return {'rank': rank, 'case_id': f'{root_id}-eight-{rank:08d}', 'family': kind, 'shared_public': shared,
             'signed_original_pins': fixed, 'relative_sign': 1, 'complete_originals_hex': signed_states(full, width),
             'signed_original_words': [original_word, original_word.translate(str.maketrans('01', '10'))],
             'signed_output_values': [[0, 0], [1, 1]], 'cut_originals_hex': witnesses,
             'parents': [describe_parent(v, p) for v, p in rows],
             'original_footprints_intersection': sorted(rows[0][1].footprint & rows[1][1].footprint),
-            'earlier_hidden_names_intersection': sorted(h1 & h2), 'physical_variant_indices': (i, j)}
+            'earlier_hidden_names_intersection': sorted(h1 & h2), 'physical_variant_indices': (i, j),
+            'older_A_closing_intact_sensitivity': {'required_replaced_original_values': replacements,
+                                                   'compatible': appended is not None,
+                                                   'originals_hex': None if appended is None else signed_states(appended, width),
+                                                   'used_for_signed_supply': False}}
 
 
 def first_certificate(winner, groups, variants, parents, cohorts, counts, root_id, width):
@@ -508,7 +521,10 @@ class OriginalPanels:
                 row = {'status': 'incomplete_original_panel', 'forbidden_original_pins': missing, 'subsumed': False}
                 break
             if row is None:
-                row = {'status': 'complete_original_panel', 'normal_sign_assignments_checked': 1 << (len(axes)-1)}
+                independent = independently_full(self.cohorts.ref.base, axes)
+                require(independent == 1 << len(axes), 'The independent exact projection disagrees with grouped completeness')
+                row = {'status': 'complete_original_panel', 'normal_sign_assignments_checked': 1 << (len(axes)-1),
+                       'independent_Glucose4_allowed_count': independent}
         self.results[names] = row
         return row
 
@@ -531,7 +547,29 @@ def structural_ranks(targets, variants, parents):
     raise ValueError('A grouped certificate has no registered raw rank')
 
 
-def proper_handoff(board, parents, variants, root_id, n, limit=1, excluded=(), family_order=False):
+def independently_full(base, axes):
+    formula = [[sign*(v+1) for v in row] for row in base for sign in (1, -1)]
+    with Glucose4(bootstrap_with=formula) as solver:
+        return sum(solver.solve(assumptions=[(v+1)*(2*b-1) for v, b in zip(axes, word, strict=True)])
+                   for word in product((0, 1), repeat=len(axes)))
+
+
+def first_A_legal(g, h, left, right, z, o, cohorts, variants, parents, family):
+    """Additional intact feasibility for the two carried older A closings."""
+    choices = []
+    for (a, lm), (b, rm) in product(g.replacements.items(), h.replacements.items()):
+        this_left = tuple(bits & lm for bits in left)
+        this_right = tuple(bits & rm for bits in right)
+        if not disjoint_counts(g, h, this_left, this_right)[KINDS.index(family)]:
+            continue
+        opposite = (1 << a if a is not None else 0) | (1 << b if b is not None else 0)
+        if cohorts.intact(z | opposite, o):
+            choices.append(first_for(g, h, this_left, this_right, variants, parents, family))
+    return min(choices, default=None)
+
+
+def proper_handoff(board, parents, variants, root_id, n, limit=1, excluded=(), family_order=False, require_A=False, edge_limit=None,
+                   earlier_cores=()):
     """Exhaust only group edges whose original union contains no written knot."""
     groups = groups_of(parents, variants)
     matching = Matching(groups)
@@ -542,13 +580,39 @@ def proper_handoff(board, parents, variants, root_id, n, limit=1, excluded=(), f
     signed = []
     chosen = set(excluded)
     names = tuple(g.zero | g.one for g in groups)
-    own_bad = sum(1 << i for i, owner in enumerate(names) if any(owner & row == row for row in cohorts.row_names))
-    original_bad = lru_cache(maxsize=2048)(lambda index: panel_conflicts(index, names, own_bad, matching, cohorts.row_names))
+    proved_masks = []
+    for core in earlier_cores:
+        z, o = masks(core)
+        require(bool(z | o) and not (z & o) and not cohorts.intact(z, o), 'A reused original projection core is not a proved obstruction')
+        proved_masks.append(z | o)
+    blocked_names = tuple(sorted(set((*cohorts.row_names, *proved_masks))))
+    own_bad = sum(1 << i for i, owner in enumerate(names) if any(owner & row == row for row in blocked_names))
+    original_bad = lru_cache(maxsize=2048)(lambda index: panel_conflicts(index, names, own_bad, matching, blocked_names))
     miss = lru_cache(maxsize=2048)(lambda index: matching.incompatible(groups[index], cohorts.row_names))
     family_presence = tuple(sum(1 << i for i, g in enumerate(groups) if g.mass[f]) for f in (0, 1))
     started = perf_counter()
     identified = []
+    truncated = []
+    phase_counts = {}
+    if earlier_cores:
+        for family in (ORDER if family_order else (None,)):
+            total = 0
+            for index, g in enumerate(groups):
+                if (own_bad >> index) & 1:
+                    continue
+                allowed_families = family_partners(family, g.mass, family_presence)
+                if not allowed_families:
+                    continue
+                enough = allowed_families & ~original_bad(index)
+                for shared in g.public:
+                    value = int(bool(g.one & (1 << shared)))
+                    allowed = matching.shared[shared, value] & enough & ~matching.overlap_mask(g, shared)
+                    total += (allowed >> (index+1)).bit_count()
+            phase_counts[family or 'all'] = {'eligible_residual_edges': total, 'opened': 0}
+        print(json.dumps({'stage': 'residual_core_population', 'roster': root_id, 'groups': len(groups),
+                          'validated_cores': len(earlier_cores), 'phase_counts': phase_counts}), flush=True)
     for family in (ORDER if family_order else (None,)):
+        phase_edges = 0
         family_slot = None if family is None else KINDS.index(family)
         for index, g in enumerate(groups):
             if (own_bad >> index) & 1:
@@ -561,7 +625,10 @@ def proper_handoff(board, parents, variants, root_id, n, limit=1, excluded=(), f
                 value = int(bool(g.one & (1 << shared)))
                 allowed = matching.shared[shared, value] & allowed_families & ~matching.overlap_mask(g, shared) & ~blocked
                 for offset in indices(allowed >> (index+1)):
+                    if edge_limit is not None and phase_edges == edge_limit:
+                        break
                     j = index+1+offset
+                    phase_edges += 1
                     counts['aligned_group_edges_without_a_written_original_triple'] += 1
                     require(((sign_blocks >> j) & 1) == 0, 'A written row survives the original-only filter')
                     other = groups[j]
@@ -583,7 +650,12 @@ def proper_handoff(board, parents, variants, root_id, n, limit=1, excluded=(), f
                     if measured['status'] != 'complete_original_panel':
                         continue
                     kind = family or next(k for k in ORDER if good[KINDS.index(k)])
-                    a, b = first_for(g, other, left, right, variants, parents, kind)
+                    passing = (first_A_legal(g, other, left, right, z, o, cohorts, variants, parents, kind) if require_A else
+                               first_for(g, other, left, right, variants, parents, kind))
+                    if passing is None:
+                        counts['full_original_signed_groups_blocked_by_earlier_A_closing'] += 1
+                        continue
+                    a, b = passing
                     identified.append(((ORDER.index(kind), (shared, value), a, b), z, o, panel, measured))
                     chosen.add(panel)
                     print(json.dumps({'stage': 'fully_free_original_panel', 'roster': root_id, 'family': kind,
@@ -592,14 +664,21 @@ def proper_handoff(board, parents, variants, root_id, n, limit=1, excluded=(), f
                         break
                 if len(identified) == limit:
                     break
+                if edge_limit is not None and phase_edges == edge_limit:
+                    break
             if index % 256 == 0:
                 print(json.dumps({'stage': 'original_panels_only', 'roster': root_id, 'family': family, 'group': index, 'groups': len(groups),
                                   'signed_settings': counts['signed_parent_group_pairs'], 'unsigned_panels': len(panels.results),
                                   'seconds': perf_counter()-started}), flush=True)
             if len(identified) == limit:
                 break
+            if edge_limit is not None and phase_edges == edge_limit:
+                truncated.append({'family': family, 'group_index': index, 'edge_limit': edge_limit})
+                break
         if len(identified) == limit:
+            phase_counts.setdefault(family or 'all', {})['opened'] = phase_edges
             break
+        phase_counts.setdefault(family or 'all', {})['opened'] = phase_edges
     certificates = []
     if identified:
         ranks = structural_ranks([v[0] for v in identified], variants, parents)
@@ -614,8 +693,11 @@ def proper_handoff(board, parents, variants, root_id, n, limit=1, excluded=(), f
     counts['signed_passes_saved'] = len(certificates)
     tables = {'signed_group_settings': profiles, 'unsigned_original_panels': signed,
               'group_index_definition': 'groups_of: first occurrence in original variants_on order',
-              'original_panels_exhausted': len(identified) < limit, 'panel_order': ORDER if family_order else 'group_then_shared_public',
-              'new_panel_limit': limit, 'earlier_unsigned_panels_excluded': tuple(tuple(indices(panel)) for panel in sorted(excluded))}
+              'original_panels_exhausted': len(identified) < limit and not truncated,
+              'panel_order': ORDER if family_order else 'group_then_shared_public',
+              'new_panel_limit': limit, 'earlier_unsigned_panels_excluded': tuple(tuple(indices(panel)) for panel in sorted(excluded)),
+              'required_additional_A_intact_for_handoff_only': require_A, 'truncated_families': truncated,
+              'proven_lower_obstruction_cores_excluded': earlier_cores, 'residual_family_coverage': phase_counts}
     return dict(counts), certificates, tables
 
 
@@ -638,6 +720,40 @@ def panel_conflicts(index, names, own_bad, matching, rows):
                 containing &= matching.named[v]
             blocked |= containing
     return blocked
+
+
+def grouped_existence(board, parents, variants, root_id, n, edge_limit):
+    """A bounded measured-group existence probe, separate from the registered physical prefix."""
+    groups = groups_of(parents, variants)
+    matching = Matching(groups)
+    cohorts = Cohorts(board)
+    counts = Counter()
+    for i, left in enumerate(groups):
+        bad = matching.incompatible(left, cohorts.row_names)
+        for token, j, opposite in matching.comparisons(i, left):
+            if opposite:
+                continue
+            if counts['aligned_group_edges_checked'] == edge_limit:
+                return dict(counts), [], {'group_edge_limit': edge_limit, 'stop': 'group_edge_limit'}
+            counts['aligned_group_edges_checked'] += 1
+            if (bad >> j) & 1:
+                continue
+            right = groups[j]
+            z, o = left.zero | right.zero, left.one | right.one
+            if not cohorts.intact(z, o):
+                continue
+            l, r = left.viable(z, o, cohorts), right.viable(z, o, cohorts)
+            signed = disjoint_counts(left, right, l, r)
+            if not any(signed):
+                continue
+            family = next(k for k in ORDER if signed[KINDS.index(k)])
+            a, b = first_for(left, right, l, r, variants, parents, family)
+            rank, = structural_ranks(((ORDER.index(family), token, a, b),), variants, parents)
+            result = certificate(rank, family, token, a, b, z, o, variants, parents, cohorts, root_id, n)
+            result['proper_original_projection_separate_diagnostic'] = proper_original_diagnostic(result, cohorts, board.base)
+            counts['signed_passes_saved'] = 1
+            return dict(counts), [result], {'group_edge_limit': edge_limit, 'stop': 'first_signed_group', 'spellings_in_group': dict(zip(KINDS, signed, strict=True))}
+    return dict(counts), [], {'group_edge_limit': edge_limit, 'stop': 'all_aligned_group_edges'}
 
 
 def evaluate(board, parents, variants, root_id, n):
@@ -739,9 +855,14 @@ def main():
     ap.add_argument('--proper-handoff', action='store_true')
     ap.add_argument('--proper-limit', type=int, default=1)
     ap.add_argument('--exclude-panels', type=Path)
+    ap.add_argument('--proper-edge-limit', type=int)
+    ap.add_argument('--obstruction-receipt', type=Path)
+    ap.add_argument('--require-A-intact-for-handoff', action='store_true')
+    ap.add_argument('--signed-group-probe', type=int)
     ap.add_argument('--output', type=Path, required=True)
     args = ap.parse_args()
     require(args.raw_prefix_limit is None or (args.handoff_limit is not None and args.raw_prefix_limit > 0), 'An ordered handoff needs a positive raw prefix')
+    require(sum(bool(x) for x in (args.proper_handoff, args.handoff_limit, args.signed_group_probe)) <= 1, 'Choose one handoff frame')
     require(args.output.name.startswith('grouped_') and args.output.suffixes[-2:] == ['.json', '.gz'], 'Use an owned grouped receipt path')
     overall = perf_counter()
     base, n, root_id, binding = source_snapshot(args.input, args.activation, args.target)
@@ -758,9 +879,34 @@ def main():
         print(json.dumps({'stage': 'parents', 'roster': root_id, 'rows': len(parents), 'variants': len(variants),
                           'seconds': second-overall, 'peak_rss_kib': resource.getrusage(resource.RUSAGE_SELF).ru_maxrss}), flush=True)
         extra = {}
-        if args.proper_handoff:
+        if args.signed_group_probe is not None:
+            require(args.signed_group_probe > 0, 'The existence probe needs a positive group bound')
+            counts, certificates, extra = grouped_existence(board, parents, variants, root_id, n, args.signed_group_probe)
+        elif args.proper_handoff:
             require(args.handoff_limit is None, 'Choose an ordered signed or a proper-original handoff')
-            counts, certificates, extra = proper_handoff(board, parents, variants, root_id, n)
+            require(0 < args.proper_limit <= 8 and (args.proper_edge_limit is None or args.proper_edge_limit > 0), 'Invalid proper-panel budget')
+            excluded = set()
+            cores = ()
+            reference = None
+            if args.exclude_panels:
+                other, _ = read_input(args.exclude_panels)
+                require(other['base_sha256'] == digest(base), 'An earlier panel receipt belongs to another lower')
+                for case in other['passing_candidates']:
+                    readout = case['proper_original_projection_separate_diagnostic']
+                    axes = readout['axes']
+                    require(readout.get('independent_Glucose4_allowed_count') == 1 << len(axes), 'An excluded panel lacks an independent completeness check')
+                    excluded.add(sum(1 << v for v in axes))
+            if args.obstruction_receipt:
+                other, ref_digest = read_input(args.obstruction_receipt)
+                require(other['base_sha256'] == digest(base), 'An original obstruction belongs to a different lower')
+                cores = tuple(sorted({tuple(map(tuple, p['forbidden_original_pins'])) for p in other['unsigned_original_panels']
+                                      if p['status'] == 'incomplete_original_panel'}))
+                require(bool(cores), 'The earlier receipt supplies no proved obstructing core')
+                reference = {'path': str(args.obstruction_receipt), 'sha256': ref_digest, 'reused_cores': len(cores)}
+            counts, certificates, extra = proper_handoff(board, parents, variants, root_id, n, args.proper_limit, excluded,
+                                                        args.proper_limit > 1 or args.obstruction_receipt is not None, args.require_A_intact_for_handoff,
+                                                        args.proper_edge_limit, cores)
+            extra['reused_original_obstruction_receipt'] = reference
         elif args.handoff_limit is None:
             counts, certificates = evaluate(board, parents, variants, root_id, n)
         else:
@@ -772,9 +918,10 @@ def main():
               'first_source_counts': first_counts, 'parent_counts': parent_counts, 'candidate_variants': dict(Counter(v.family for v in variants)),
               'counts': counts, 'ordered_certificates': certificates, 'new_draws': 0, 'native_upper_writes': 0,
               'timing_seconds': timings, 'peak_rss_kib': resource.getrusage(resource.RUSAGE_SELF).ru_maxrss, **extra}
-    if args.handoff_limit is not None or args.proper_handoff:
+    if args.handoff_limit is not None or args.proper_handoff or args.signed_group_probe is not None:
         from screen_validate import check_positive
-        scope = 'proper_original_grouped_diagnostic' if args.proper_handoff else 'exact_original_order_grouped_handoff_prefix'
+        scope = ('proper_original_grouped_diagnostic' if args.proper_handoff else 'grouped_existence_probe'
+                 if args.signed_group_probe is not None else 'exact_original_order_grouped_handoff_prefix')
         report.update(passing_candidates=certificates, fully_classified_signed_menu=False, scope=scope,
                       raw_growth_draws=0, native_upper_candidates_opened=0, handoff_raw_prefix_limit=args.raw_prefix_limit)
         for row in certificates:

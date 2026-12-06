@@ -1,0 +1,128 @@
+{
+  "prior_closed_inputs": {
+    "path": "/home/jscul/p-vs-np-contact-first/research/DEEPER-GROWN-JOINS-20261206-001/recursive/two_copies.json",
+    "sha256": "89d800ddfd8712b5c613995fe5575422c4ef81132e0583bd34313e2125f2c67b"
+  },
+  "calibration_only": true,
+  "new_growth_draws": 0,
+  "new_physical_chronologies": 0,
+  "original_width": 53,
+  "parent": {
+    "final_forks": 7,
+    "earlier_forks": 6,
+    "nested_forks": 12
+  },
+  "top": {
+    "final_forks": 11,
+    "earlier_forks": 10,
+    "nested_forks": 20
+  },
+  "signed_table": {
+    "passes": true,
+    "stage": null,
+    "signed": [
+      {
+        "word": "001110001110",
+        "before": "0x2449ff837c7fe06f8",
+        "after": null
+      },
+      {
+        "word": "110001110001",
+        "before": "0xdbb7e4fa0af93ec15",
+        "after": null
+      }
+    ],
+    "before_count": 4096,
+    "after_count": 4094,
+    "before_missing": [],
+    "after_missing": [
+      "001110001110",
+      "110001110001"
+    ],
+    "newly_excluded": [
+      "001110001110",
+      "110001110001"
+    ],
+    "newly_excluded_exactly_signed_pair": true,
+    "before_full": true,
+    "maximal_proper_missing_words": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "width": 12,
+    "canonical_K1_K2_K3": true
+  },
+  "independent": {
+    "passes": true,
+    "solver": "Glucose4",
+    "independent_signed_checks": 24,
+    "canonical": {
+      "loops": [
+        "v0",
+        "v2",
+        "v3",
+        "v5",
+        "v7",
+        "v11",
+        "v27",
+        "v29",
+        "v30",
+        "v32",
+        "v34"
+      ],
+      "contact": "v67",
+      "erasure": "forgetting",
+      "binding": true,
+      "loss_on_erasure": true,
+      "coexistence": true,
+      "invisible_in_parts": true,
+      "pairwise_definable": false,
+      "minimum_width": 12,
+      "notes": [],
+      "is_knot": true,
+      "allowed_count": 4094
+    }
+  },
+  "synthetic_original_projection_refusal": {
+    "method": "whole_original_projection_sat",
+    "original_axes": [
+      0,
+      1,
+      2
+    ],
+    "missing": "001",
+    "complement": "110",
+    "tried_complement_representatives": 2
+  },
+  "written_original_projection_refusal": {
+    "method": "contained_original_knot",
+    "omitting_measured_h_still_leaves_pinned_names": [
+      2,
+      10,
+      19
+    ],
+    "missing": "000",
+    "complement": "111",
+    "original_axes": [
+      2,
+      10,
+      19
+    ]
+  },
+  "parent_raw_seconds": 0.006310165976174176,
+  "parent_paid_seconds": 1.4389454260235652,
+  "top_raw_seconds": 0.04439096001442522,
+  "top_paid_seconds": 4.2208675830625,
+  "independent_seconds": 0.0964895150391385,
+  "peak_rss_kib": 33112
+}

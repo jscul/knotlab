@@ -494,6 +494,7 @@ evidence: results and their status come from the records each entry links.
 | [A436](#a436--which-lower-supplies-count-at-greater-depth) | Which lower supplies count at greater depth | scaffold | Assumed |
 | [A437](#a437--when-a-growing-lower-counts-in-the-size-comparison) | When a growing lower counts in the size comparison | scaffold | Assumed |
 | [A438](#a438--which-new-payer-and-which-eight-parts-qualify-as-supply) | Which new payer and which eight parts qualify as supply | reading | Assumed |
+| [A439](#a439--which-steps-apart-and-which-matches-measure-an-older-impossibility) | Which steps apart and which matches measure an older impossibility | scaffold | Assumed |
 
 ## Entries
 
@@ -8544,3 +8545,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Require both new values to vary on one old signed input, change the parent overlap, or enumerate the remaining public-pair ranks and physical spellings. Keep the signed deletion and matched comparisons.
 - **History.**
   - 2026-12-06 · Adopted with the advisor for the one-start test. [Connecting pair](../research/GROWN-LOWER-SUPPLY-20261206-001A/preregistration.md) · [Paid top](../research/GROWN-LOWER-SUPPLY-20261206-001C/preregistration.md).
+
+### A439 · Which steps apart and which matches measure an older impossibility
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Count each signed physical spelling once within the same lower history. Count an older impossibility whenever any word on the top's measured original names has no extension. Compare the smallest of the sixteen cross-parent step counts on the four hidden feeder names from each side. Record all sixteen and repeat after removing the shared public original from the possible routes.
+- **Why.** Each credited spelling has eight distinct original cuts and a nominated original word that is possible. A different older word suffices to prevent the new reading from having every proper part free.
+- **Rests on it.** The size and separation comparison. Two native prefixes with isomorphic supplies share their measurement. The representative draws estimate fractions among signed physical roles within a lower.
+- **Challenge.** Weight different measured name sets equally, compare a different summary of all sixteen steps, or test the actual forced values on both sides with the shared original fixed. These choices can distinguish reuse of the same obstacle from a change in causal supply.
+- **History.**
+  - 2026-12-06 · Fixed after advisor review and before the separation counts. [Design](../research/GROWN-LOWER-SUPPLY-20261206-001D/preregistration.md).

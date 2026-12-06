@@ -1,0 +1,2 @@
+# Nine values on a single ternary seed
+Standard statement: lift the deterministic growth of the oriented square spiral to shells of triangular faces, with a uniform finite-radius rule, from one labelled face. The marked alphabet, additional physical steps and payoff are explicit. Nearest prior work: November's residue-labelled square-board proof; the new obligation is a single faithful ternary birth per physical step with correct reuse of already present corners. Prospective proof target; see the final checked argument when complete.

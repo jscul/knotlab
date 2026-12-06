@@ -1,0 +1,305 @@
+{
+  "solver": "Minisat22",
+  "small_controls": {
+    "shared_third": {
+      "rows": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "payer": [
+        1,
+        3
+      ],
+      "original_size": 8,
+      "strict_signed_returns": [
+        {
+          "sign": 0,
+          "cut": 0,
+          "witness_hex": "0x10"
+        },
+        {
+          "sign": 0,
+          "cut": 1,
+          "witness_hex": "0x8"
+        },
+        {
+          "sign": 1,
+          "cut": 0,
+          "witness_hex": "0xf"
+        },
+        {
+          "sign": 1,
+          "cut": 1,
+          "witness_hex": "0x17"
+        }
+      ],
+      "whole_stage_all_ternary_words": true
+    },
+    "independent_measured_third": {
+      "rows": [
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          7
+        ],
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "payer": [
+        2,
+        5
+      ],
+      "original_size": 30,
+      "missing": [
+        "00100",
+        "11011"
+      ],
+      "whole_stage_all_ternary_words": true
+    },
+    "repeated_hidden_name": {
+      "rows": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "uncrossed_returns": [
+        {
+          "word": "001",
+          "cut": 0,
+          "uncrossed_return_hex": "0x14"
+        },
+        {
+          "word": "001",
+          "cut": 1,
+          "uncrossed_return_hex": "0x1c"
+        },
+        {
+          "word": "110",
+          "cut": 0,
+          "uncrossed_return_hex": "0xb"
+        },
+        {
+          "word": "110",
+          "cut": 1,
+          "uncrossed_return_hex": "0x3"
+        }
+      ],
+      "crossed_returns": 0
+    }
+  },
+  "archived_calibration": {
+    "source": "research/DEEPER-GROWN-JOINS-20261206-001/recursive/two_copies.json",
+    "source_sha256": "89d800ddfd8712b5c613995fe5575422c4ef81132e0583bd34313e2125f2c67b",
+    "original_axes": [
+      0,
+      2,
+      11,
+      3,
+      5,
+      7,
+      27,
+      29,
+      30,
+      32,
+      34
+    ],
+    "hidden_by_parent": [
+      [
+        21,
+        19,
+        22,
+        18
+      ],
+      [
+        47,
+        45,
+        48,
+        44
+      ]
+    ],
+    "shortest_cross_cooccurrence": [
+      18,
+      11,
+      44
+    ],
+    "cross_cooccurrence_excluding_measured_intermediaries": null,
+    "original_projection": {
+      "count": 2048,
+      "missing": []
+    },
+    "side_projections_allowing_hidden_opposite_shared_original": [
+      {
+        "hidden_name": 21,
+        "possible_opposite_shared_name": 64
+      },
+      {
+        "hidden_name": 19,
+        "possible_opposite_shared_name": 64
+      },
+      {
+        "hidden_name": 22,
+        "possible_opposite_shared_name": 64
+      },
+      {
+        "hidden_name": 18,
+        "possible_opposite_shared_name": 64
+      },
+      {
+        "hidden_name": 47,
+        "possible_opposite_shared_name": 64
+      },
+      {
+        "hidden_name": 45,
+        "possible_opposite_shared_name": 64
+      },
+      {
+        "hidden_name": 48,
+        "possible_opposite_shared_name": 64
+      },
+      {
+        "hidden_name": 44,
+        "possible_opposite_shared_name": 64
+      }
+    ],
+    "strict_original_returns": [
+      {
+        "original_word": "00011100111",
+        "intact_hex": "0x1b01fd06c03fa",
+        "intact_hidden": "11111111",
+        "returns": [
+          {
+            "lower_index": 5,
+            "hidden_values": "01111111",
+            "input_hex": "0x1b01fd04c03fa"
+          },
+          {
+            "lower_index": 10,
+            "hidden_values": "10111111",
+            "input_hex": "0x1b01fd06407f8"
+          },
+          {
+            "lower_index": 3,
+            "hidden_values": "11011111",
+            "input_hex": "0x1b01fd02c03fa"
+          },
+          {
+            "lower_index": 9,
+            "hidden_values": "11101111",
+            "input_hex": "0x1b01fd06803fa"
+          },
+          {
+            "lower_index": 36,
+            "hidden_values": "11110111",
+            "input_hex": "0x1301fd06c03fa"
+          },
+          {
+            "lower_index": 41,
+            "hidden_values": "11111011",
+            "input_hex": "0x1903fc06c03fa"
+          },
+          {
+            "lower_index": 34,
+            "hidden_values": "11111101",
+            "input_hex": "0xb01fd06c03fa"
+          },
+          {
+            "lower_index": 40,
+            "hidden_values": "11111110",
+            "input_hex": "0x1a01fd06c03fa"
+          }
+        ]
+      },
+      {
+        "original_word": "11100011000",
+        "intact_hex": "0x7c83801f907",
+        "intact_hidden": "00000000",
+        "returns": [
+          {
+            "lower_index": 5,
+            "hidden_values": "10000000",
+            "input_hex": "0x7c83821fd05"
+          },
+          {
+            "lower_index": 10,
+            "hidden_values": "01000000",
+            "input_hex": "0x7c8380bf807"
+          },
+          {
+            "lower_index": 3,
+            "hidden_values": "00100000",
+            "input_hex": "0x7c83841f907"
+          },
+          {
+            "lower_index": 9,
+            "hidden_values": "00010000",
+            "input_hex": "0x7c83807f807"
+          },
+          {
+            "lower_index": 36,
+            "hidden_values": "00001000",
+            "input_hex": "0x87e82801f907"
+          },
+          {
+            "lower_index": 41,
+            "hidden_values": "00000100",
+            "input_hex": "0x2fc03801f907"
+          },
+          {
+            "lower_index": 34,
+            "hidden_values": "00000010",
+            "input_hex": "0x107c83801f907"
+          },
+          {
+            "lower_index": 40,
+            "hidden_values": "00000001",
+            "input_hex": "0x1fc03801f907"
+          }
+        ]
+      }
+    ],
+    "archived_top_before": {
+      "count": 4096,
+      "missing": []
+    },
+    "archived_top_after": {
+      "count": 4094,
+      "missing": [
+        "000111001110",
+        "111000110001"
+      ]
+    }
+  }
+}

@@ -22,7 +22,7 @@ When the private measurements do separate, any two locally possible words agreei
 | 1 | Close this fixed-history search | 2/3 — settles this case | 3/3 — all 22 checked | Record the exclusions and separation test → stop | Selected · started |
 | 2 | Compare joint words on different grown parts | 2/3 — could explain another loss | 2/3 — exact test available | Fix the shared original → identify a locally possible pair that fails jointly | Alternative · deferred |
 
-**STOP.** Both tests are complete. No successor goal was started.
+**STOP.** Both tests finished in 24 minutes. No successor goal was started.
 
 **Corrections:** None.  
 **Goals:** The fixed-history depth-four line is closed.  
@@ -31,7 +31,7 @@ When the private measurements do separate, any two locally possible words agreei
 
 ## Final report as sent
 
-2026-12-06 15:48 UTC
+2026-12-06 15:50 UTC
 
 **None of the last 22 spellings can produce a paid fourth level under any legal removal order.** That closes the first 50,000 registered spellings on the 292-knot history with their original sources. The independent referee checked all 22 exclusions. Each fails a necessary lower-layer test, so none reached the paid upper test. [All-orders proof](https://github.com/jscul/knotlab/blob/main/proofs/LAST-TWENTY-TWO-20261206-001Q/LAST-TWENTY-TWO-20261206-001Q-P001_roster_constraints/proof.md)
 
@@ -55,7 +55,7 @@ When the private measurements do separate, any two locally possible words agreei
 | 1 | Close this fixed-history search | 2/3 — settles this case | 3/3 — all 22 checked | Record the exclusions and separation test → stop | Selected · started |
 | 2 | Compare joint words on different grown parts | 2/3 — could explain another loss | 2/3 — exact test available | Fix the shared original → identify a locally possible pair that fails jointly | Alternative · deferred |
 
-**STOP.** Both tests are complete. No successor goal was started.
+**STOP.** Both tests finished in 24 minutes. No successor goal was started.
 
 **Corrections:** None.  
 **Goals:** The fixed-history depth-four line is closed.  

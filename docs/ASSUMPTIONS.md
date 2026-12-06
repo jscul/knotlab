@@ -471,6 +471,7 @@ evidence: results and their status come from the records each entry links.
 | [A413](#a413--one-free-continuation-from-the-first-verified-wholly-grown-reading) | One free continuation from the first verified wholly grown reading | scaffold | Assumed |
 | [A414](#a414--test-the-first-possible-reuse-of-the-first-wholly-grown-reading) | Test the first possible reuse of the first wholly grown reading | scaffold | Assumed |
 | [A415](#a415--enroll-two-actual-growth-choices-on-independently-chosen-new-lower-layers) | Enroll two actual growth choices on independently chosen new lower layers | scaffold | Assumed |
+| [A416](#a416--balance-fresh-continuations-across-the-complete-independent-marked-population) | Balance fresh continuations across the complete independent marked population | scaffold | Assumed |
 
 ## Entries
 
@@ -8273,3 +8274,13 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare the registered observations with their exact pre-offer weights and the existing eight independent layers requiring a repeat. Assign any genuinely different weighting its own sampling claim.
 - **History.**
   - 2026-12-05 · Recorded before opening any new layer or stream. [Two prospective choices](../research/GROWN-RECURSION-20261205-001J/preregistration.md) · [Payment at each phase](../research/GROWN-RECURSION-20261205-001J/source_payment.md)
+
+### A416 · Balance fresh continuations across the complete independent marked population
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Retain both actually enrolled higher marks from the preceding eight-layer cohort. Resample only the unforced future from the real and matched states at each mark, alternating in the preassigned order and stopping at the first independently verified receiving use or sixteen spent suffixes.
+- **Why.** One historical future afforded 32 offers at qualified stages while the other afforded none. Including both tests the second selection without choosing the promising source by its downstream history.
+- **Rests on it.** Results describe conditional futures of these two marked sources, the original offer weighting, earlier registered payer convention and the 47-birth suffix windows. They do not estimate the unconditional frequency of higher levels.
+- **Challenge.** Compare the exposure of these new suffixes with their original futures. A future claim about population frequency requires more independently enrolled lower layers under a fresh prospective sampling rule.
+- **History.**
+  - 2026-12-05 · Set before using the sixteen new suffix seeds. [Balanced free continuations](../research/GROWN-RECURSION-20261205-001L/preregistration.md)

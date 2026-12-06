@@ -1,16 +1,24 @@
 """One lower selection or one continuing, causally stopped upper history per case."""
 import gzip
 import json
+from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
-import sys
 from time import perf_counter
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 RECORD = ROOT / "research" / HERE.parent.name
 OUT = ROOT / "artifacts" / HERE.parent.name / HERE.name
-sys.path.insert(0, str(HERE))
-import growth
+
+
+def study_module(name):
+    spec = spec_from_file_location(f"_unselected_layer_job_{name}", HERE / f"{name}.py")
+    module = module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+growth = study_module("growth")
 
 DESIGN = "58ad3182d078d1cb22baa75b1fe819b2199fe8db"
 PARAMS = {}
@@ -60,8 +68,8 @@ def lower(group):
 
 
 def upper(group):
-    import source
-    import transfer
+    source = study_module("source")
+    transfer = study_module("transfer")
 
     engine = growth.registered()
     code = PARAMS["code"]

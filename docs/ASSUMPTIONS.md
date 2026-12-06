@@ -472,6 +472,8 @@ evidence: results and their status come from the records each entry links.
 | [A414](#a414--test-the-first-possible-reuse-of-the-first-wholly-grown-reading) | Test the first possible reuse of the first wholly grown reading | scaffold | Assumed |
 | [A415](#a415--enroll-two-actual-growth-choices-on-independently-chosen-new-lower-layers) | Enroll two actual growth choices on independently chosen new lower layers | scaffold | Assumed |
 | [A416](#a416--balance-fresh-continuations-across-the-complete-independent-marked-population) | Balance fresh continuations across the complete independent marked population | scaffold | Assumed |
+| [A417](#a417--follow-the-identical-stream-through-successive-original-replacements) | Follow the identical stream through successive original replacements | scaffold | Assumed |
+| [A418](#a418--require-the-identical-payer-on-every-retained-historical-write) | Require the identical payer on every retained historical write | scaffold | Assumed |
 
 ## Entries
 
@@ -8284,3 +8286,23 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare the exposure of these new suffixes with their original futures. A future claim about population frequency requires more independently enrolled lower layers under a fresh prospective sampling rule.
 - **History.**
   - 2026-12-05 · Set before using the sixteen new suffix seeds. [Balanced free continuations](../research/GROWN-RECURSION-20261205-001L/preregistration.md)
+
+### A417 · Follow the identical stream through successive original replacements
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Take the earliest paid use on either remaining original slot at the drawn birth 80. Each new holder must grow after its source mark. Reuse the identical physical tape for up to 47 further accepted births at each eligible level.
+- **Why.** This isolates continued growth on the already acquired reading, across a transition from two to three and four grown names.
+- **Rests on it.** One conditionally enrolled start, its inherited historical pair exception, separate signed restoration at each omission and fixed-original mates for the matching holder.
+- **Challenge.** Compare future prospectively formed sources and alternative readings or weighings. A change of random seed at each mark would address conditional accessibility separately.
+- **History.**
+  - 2026-12-05 · The design sealed these choices before the first new proposal. [Registered comparison](../research/GROWN-RECURSION-20261205-001M/preregistration.md)
+
+### A418 · Require the identical payer on every retained historical write
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Select the one previously enrolled mark whose entire paid past satisfies the strict condition and all seven of its still-unopened, previously assigned futures. Stop at the first independently verified receiving draw or exhaustion.
+- **Why.** An earlier comparison at the other enrolled mark used a different pair at birth 12. Its future cannot test this stronger question.
+- **Rests on it.** The ordered prospective suffixes of this one mark, their 47-birth windows and the original offer weighting.
+- **Challenge.** A second strict source selected before its own future could distinguish source effects from the upper offer weighting.
+- **History.**
+  - 2026-12-05 · The design sealed these choices before the first new proposal. [Registered comparison](../research/GROWN-RECURSION-20261205-001N/preregistration.md)

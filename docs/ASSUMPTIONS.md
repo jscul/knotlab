@@ -8672,6 +8672,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The archive comparison of separation, hidden-name overlap and lower size as predictors of every original word.
 - **Challenge.** Use a different native history or compare conditional word extension on connected and separated lowers. Compare paired supplied controls and equal-history weights.
 - **History.**
+  - 2026-12-06 · The least number of formerly adjacent hidden originals needed to separate the two sides ranges from five to 41 on the seven mixed native frames. The preregistered three positive classes give the same predictions as the training-history mean. [Splitting-count study](../research/SPLITTING-COUNTS-20261206-001/decision.md).
   - 2026-12-06 · Every one of 214 paid native successes and 785 sampled fourth-level failures retained a common component after fixing the shared original. With individually full private readings separation of their complete measured names suffices. The paid extra knot on two copies preserves all 2,048 words even after it connects them. The native comparison shows no separation signal. [All-orders and separation record](../research/LAST-TWENTY-TWO-20261206-001/decision.md).
   - 2026-12-06 · Chosen with the advisor before scoring. [Registered test](../research/LAST-TWENTY-TWO-20261206-001B/preregistration.md).
 
@@ -8684,6 +8685,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The comparison against the training-history mean under the earlier whole-history folds.
 - **Challenge.** Use the protected-terminal comparison or register exact integers or other bins before an independent archive is scored.
 - **History.**
+  - 2026-12-06 · On all seven mixed native frames the hidden count occupies only the class of three or more. Across 61,096 native fourth-level failures just two lack a direct contact between private measured names. The two supplied count-one controls have different joint-word outcomes. [Splitting-count study](../research/SPLITTING-COUNTS-20261206-001/decision.md).
   - 2026-12-06 · Registered for the bounded comparison. [Splitting study](../research/SPLITTING-COUNTS-20261206-001B/preregistration.md).
 
 ### A449 · Comparing radial splits to step spheres
@@ -8695,6 +8697,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The finite test of agreement between splitting counts and step-ball growth, with exchange conditioning and missing support reported.
 - **Challenge.** Change terminal conventions, increase independent histories, or use a different fixed degree-preserving exchange weighting with representative reach.
 - **History.**
+  - 2026-12-06 · Six ordinary-growth cells and 42 cubic-growth cells exceeded each available informative envelope. At cubic physical name 2471, r=8, the actual gap of 290 exceeded the largest of 32 gaps with the step spheres fixed, 169. All 32 unrestricted exchanges lost that radius. [Splitting-count study](../research/SPLITTING-COUNTS-20261206-001/decision.md).
   - 2026-12-06 · Registered for the bounded comparison. [Splitting study](../research/SPLITTING-COUNTS-20261206-001C/preregistration.md).
 
 ### A450 · What size counts as a balanced split
@@ -8706,4 +8709,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** All whole-pattern splitting counts in this finite test.
 - **Challenge.** Register a different balance fraction or compare every subpattern as the classical width theorem requires.
 - **History.**
+  - 2026-12-06 · Among 34 registered connected components, 32 have exact balanced minima, including the reached bands, both chains, the knot tree and six weaves. Both cubic samples have certified intervals. Thirteen eligible components of the unconditional comparison remain bracketed. [Splitting-count study](../research/SPLITTING-COUNTS-20261206-001/decision.md).
   - 2026-12-06 · Registered for the bounded comparison. [Splitting study](../research/SPLITTING-COUNTS-20261206-001D/preregistration.md).

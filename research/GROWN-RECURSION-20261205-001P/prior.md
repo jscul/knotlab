@@ -1,0 +1,5 @@
+# Why this comparison is separate from the earlier partner screen
+
+The conditional relation for one new holder comes from two ternary not-all-equal constraints. With an old assignment fixed and the new value pinned to s, each old pair must contain a value different from s. This derives directly from the two constraints, including when the pairs overlap. Earlier work used the same calculation for shared-holder transfer and for a fixed repaired prefix. [Earlier fixed-value identity](../GROWN-RECURSION-20261205-001K/prior.md) · [Two old pairs and a common new name](../GROWN-RECURSION-20261205-001E/calibration/logic.md)
+
+The earlier archival screen at 66 shared the retiring name in both upper writes. The present test permits an introducing payer that omits it and any legally payable wholly grown closing triple. It further checks which earlier allowed states survive deleting that specific source close. Its added content is an exact statement on six saved rosters under the original-helper condition. It tests no general complexity bound. [The earlier source-only screen](../GROWN-RECURSION-20261205-001/frontier_comparison.md)

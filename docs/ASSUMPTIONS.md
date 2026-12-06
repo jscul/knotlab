@@ -465,6 +465,7 @@ evidence: results and their status come from the records each entry links.
 | [A407](#a407--read-four-grown-distinctions-from-the-selected-legal-birth-99) | Read four grown distinctions from the selected legal birth 99 | scaffold | Assumed |
 | [A408](#a408--prospectively-mark-the-first-actual-transfer-from-the-observed-58) | Prospectively mark the first actual transfer from the observed 58 | scaffold | Assumed |
 | [A409](#a409--count-every-next-offer-at-the-prebirth-stages-reached-from-99) | Count every next offer at the prebirth stages reached from 99 | scaffold | Assumed |
+| [A410](#a410--restrict-the-first-transfer-tests-to-the-shortest-accepted-histories) | Restrict the first transfer tests to the shortest accepted histories | scaffold | Assumed |
 
 ## Entries
 
@@ -8207,3 +8208,13 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare with the actual-use-only census, verify completeness through a second enumeration, and test the fixed partner obstructions on every extension by checking their minimal logical reason.
 - **History.**
   - 2026-12-05 · Declared before the full enumeration. [All-holder study](../research/GROWN-RECURSION-20261205-001C/preregistration.md)
+
+### A410 · Restrict the first transfer tests to the shortest accepted histories
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** At each generation allow precisely one accepted birth to introduce its fresh holder and the next accepted birth to make the qualifying transfer. Price each disjoint contiguous raw spelling by the given weighting.
+- **Why.** A qualifying first transfer was already available at the first possible use. At this minimum both the donors and the receiving occurrences can be exhaustively enumerated without choosing a favorable grouping.
+- **Rests on it.** The fixed observed 58, strict post-mark holder age, same-source matched controls and the short-window read. Exact mass of a contiguous raw path and mass after allowing arbitrary redraws are different quantities.
+- **Challenge.** Compare with the complete prospective eight-window study, prove the minimum, test a family with intervening accepted writes, and independently check the enumeration and masses.
+- **History.**
+  - 2026-12-05 · Declared before the enumeration. [Shortest histories](../research/GROWN-RECURSION-20261205-001D/preregistration.md)

@@ -474,6 +474,7 @@ evidence: results and their status come from the records each entry links.
 | [A416](#a416--balance-fresh-continuations-across-the-complete-independent-marked-population) | Balance fresh continuations across the complete independent marked population | scaffold | Assumed |
 | [A417](#a417--follow-the-identical-stream-through-successive-original-replacements) | Follow the identical stream through successive original replacements | scaffold | Assumed |
 | [A418](#a418--require-the-identical-payer-on-every-retained-historical-write) | Require the identical payer on every retained historical write | scaffold | Assumed |
+| [A419](#a419--alternate-two-fixed-closing-partners-after-the-first-wholly-grown-transfer) | Alternate two fixed closing partners after the first wholly grown transfer | scaffold | Assumed |
 
 ## Entries
 
@@ -8306,3 +8307,13 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** A second strict source selected before its own future could distinguish source effects from the upper offer weighting.
 - **History.**
   - 2026-12-05 · The design sealed these choices before the first new proposal. [Registered comparison](../research/GROWN-RECURSION-20261205-001N/preregistration.md)
+
+### A419 · Alternate two fixed closing partners after the first wholly grown transfer
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Start with the first verified legal transfer at birth 66, keep the three grown names 45,44,46 and always introduce the next holder on (1,current holder). At alternating steps, prescribe one partner from the original names 4,20,26 and one among the three retained grown names. Test all nine fixed choices.
+- **Why.** Reusing the same retained partner immediately is provably redundant on the equal retained values. Each of the nine choices supplies a concrete different test in the same registered growth law.
+- **Rests on it.** A certified rule or obstruction concerns these choices on this ancestry and these signed, chronological and matched original-input comparisons. The original partner supplied on alternating steps and the proposal selection remain visible.
+- **Challenge.** Change the fixed partner across the nine cases. Compare the resulting family with an unaltered free stream that chooses its own partners, or test a different permitted introduction with an independently predicted signed outcome.
+- **History.**
+  - 2026-12-05 · Specified before measuring new transfer rungs. [Fixed partners and stopping rule](../proofs/GROWN-RECURSION-20261205-001O/GROWN-RECURSION-20261205-001O-P001_alternating/plan.md)

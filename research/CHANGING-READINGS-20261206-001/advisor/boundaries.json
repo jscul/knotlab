@@ -1,0 +1,333 @@
+{
+  "overlap_masks": {
+    "2": {
+      "source_pairs_and_overlap_choices": 48,
+      "masks_by_missing_words_per_choice": {
+        "0": 1,
+        "2": 4,
+        "4": 2
+      }
+    },
+    "3": {
+      "source_pairs_and_overlap_choices": 32,
+      "masks_by_missing_words_per_choice": {
+        "0": 1,
+        "2": 2
+      }
+    }
+  },
+  "native_endpoint_with_inherited_holes": {
+    "prefixes": [
+      {
+        "written": [
+          "acx"
+        ],
+        "payer_of_last": null,
+        "native_gate": true,
+        "four_words": null
+      },
+      {
+        "written": [
+          "acx",
+          "adx"
+        ],
+        "payer_of_last": "ax",
+        "native_gate": true,
+        "four_words": null
+      },
+      {
+        "written": [
+          "acx",
+          "adx",
+          "bcx"
+        ],
+        "payer_of_last": "cx",
+        "native_gate": true,
+        "four_words": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0111",
+          "1000",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      {
+        "written": [
+          "acx",
+          "adx",
+          "bcx",
+          "bdx"
+        ],
+        "payer_of_last": "bx",
+        "native_gate": true,
+        "four_words": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0111",
+          "1000",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      }
+    ],
+    "already_absent_before_close": [
+      "0110",
+      "1001"
+    ],
+    "newly_absent_at_close": [
+      "0101",
+      "1010"
+    ]
+  },
+  "two_slot_abstract_boundary": {
+    "old_supplied_six_name_relation": "(r=s and c=y) implies z=w=1-r",
+    "scheduled_written_relations_and_payers": [
+      [
+        "zwm",
+        "zw"
+      ],
+      [
+        "cuh",
+        "cu"
+      ],
+      [
+        "chk",
+        "ch"
+      ],
+      [
+        "hky",
+        "hk"
+      ]
+    ],
+    "prefixes": [
+      {
+        "age_relative_to_mark": -1,
+        "roster": [
+          "rsm",
+          "cuv",
+          "zwp"
+        ],
+        "all_ternary_projections_as_written": true,
+        "tables": {
+          "source": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ]
+        }
+      },
+      {
+        "age_relative_to_mark": 0,
+        "roster": [
+          "rsm",
+          "cuv",
+          "zwp",
+          "zwm"
+        ],
+        "all_ternary_projections_as_written": true,
+        "tables": {
+          "source": [
+            "0000",
+            "0001",
+            "0010",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1101",
+            "1110",
+            "1111"
+          ]
+        }
+      },
+      {
+        "age_relative_to_mark": 1,
+        "roster": [
+          "rsm",
+          "cuv",
+          "zwp",
+          "zwm",
+          "cuh"
+        ],
+        "all_ternary_projections_as_written": true,
+        "tables": {
+          "source": [
+            "0000",
+            "0001",
+            "0010",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1101",
+            "1110",
+            "1111"
+          ]
+        }
+      },
+      {
+        "age_relative_to_mark": 2,
+        "roster": [
+          "rsm",
+          "cuv",
+          "zwp",
+          "zwm",
+          "cuh",
+          "chk"
+        ],
+        "all_ternary_projections_as_written": true,
+        "tables": {
+          "source": [
+            "0000",
+            "0001",
+            "0010",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "target": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ]
+        }
+      },
+      {
+        "age_relative_to_mark": 3,
+        "roster": [
+          "rsm",
+          "cuv",
+          "zwp",
+          "zwm",
+          "cuh",
+          "chk",
+          "hky"
+        ],
+        "all_ternary_projections_as_written": true,
+        "tables": {
+          "source": [
+            "0000",
+            "0001",
+            "0010",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "target": [
+            "0001",
+            "0010",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1101",
+            "1110"
+          ]
+        }
+      }
+    ],
+    "cuts": {
+      "starting_law": {
+        "returned": [
+          "0000",
+          "0011",
+          "1100",
+          "1111"
+        ],
+        "after_reimposing_source": []
+      },
+      "mark": {
+        "returned": [
+          "0000",
+          "0011",
+          "1100",
+          "1111"
+        ],
+        "after_reimposing_source": []
+      },
+      "closing": {
+        "returned": [
+          "0000",
+          "0011",
+          "1100",
+          "1111"
+        ],
+        "after_reimposing_source": [
+          "0000",
+          "0011",
+          "1100",
+          "1111"
+        ]
+      }
+    }
+  }
+}

@@ -485,6 +485,9 @@ evidence: results and their status come from the records each entry links.
 | [A427](#a427--continue-the-one-prospectively-identified-four-grown-source-on-its-original-future) | Continue the one prospectively identified four-grown source on its original future | scaffold | Assumed |
 | [A428](#a428--two-guided-draws-for-estimating-how-often-growth-passes-a-reading-up) | Two guided draws for estimating how often growth passes a reading up | scaffold | Assumed |
 | [A429](#a429--count-the-first-eligible-reading-on-each-sampled-lower-history-within-a-fixed-number-of-offers) | Count the first eligible reading on each sampled lower history within a fixed number of offers | scaffold | Assumed |
+| [A430](#a430--tell-which-newly-excluded-words-depend-on-a-single-earlier-reading) | Tell which newly excluded words depend on a single earlier reading | scaffold | Assumed |
+| [A431](#a431--recognize-when-one-birth-needs-two-separately-grown-parts) | Recognize when one birth needs two separately grown parts | scaffold | Assumed |
+| [A432](#a432--frequency-of-a-joint-birth-on-the-fixed-lower-collection) | Frequency of a joint birth on the fixed lower collection | scaffold | Assumed |
 
 ## Entries
 
@@ -8430,3 +8433,33 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Change the lower population, eligible replacements or horizon, and compare the resulting probability and the fraction meeting A347. An unexamined separate history is unresolved.
 - **History.**
   - 2026-12-05 · Added for this bounded sampling registration. [Study and definitions](../research/WEIGHTED-PASSING-20261205-001/decision.md)
+
+### A430 · Tell which newly excluded words depend on a single earlier reading
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** A newly missing word depends solely on an earlier reading if deleting its source restores the word and imposing just the earlier reading removes every restored completion. Common distinctions have the same identity and values in both readings. Every three-name part of a measured four-name knot stays open.
+- **Why.** A full loss and a loss added to an already restricted reading can have different causes.
+- **Rests on it.** The one-name obstruction and the signed two-name shortest searches under A347. The distinct paid and original-input controls still apply.
+- **Challenge.** Allow a second earlier source or a prior restriction, replace more measured names, or find the first qualifying change on a longer enrolled history.
+- **History.**
+  - 2026-12-06 · Registered for [the study of changed readings](../research/CHANGING-READINGS-20261206-001/decision.md).
+
+### A431 · Recognize when one birth needs two separately grown parts
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Each operand has a separate replay before their first joint birth, paid by the original pairs. At a shared setting the birth removes a word on private contributions from both parts. A different original knot in each part must restore the word when deleted individually, through its own operand. The private measured distinction may be original or grown.
+- **Why.** The full lower cut can release different complete original inputs in each part. Their shared readout can agree.
+- **Rests on it.** The four-birth proof of minimum and the ordinary-frequency observer on four names with two other original distinctions. A common lower is admitted.
+- **Challenge.** Require separately grown lower layers, exclusively private grown observations, or measure a different number of names and compare.
+- **History.**
+  - 2026-12-06 · Registered for [the study of changed readings](../research/CHANGING-READINGS-20261206-001/decision.md).
+
+### A432 · Frequency of a joint birth on the fixed lower collection
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Give the 256 recorded independent lower layers equal weight. Follow a new ordinary upper on each to 32 accepted births or 512 raw offers. Reuse weighted older uppers only through documented stops. Separately sample 32 distinct-paid-history choices with replacement per lower from one registered four-raw-offer family, charging their native proposal probabilities.
+- **Why.** The two clocks and the four-offer family answer distinct questions about the same native weighting.
+- **Rests on it.** The uncertainty intervals cover this fixed population. Candidate roles for an identical physical paid history are combined, with capped cases kept as possible.
+- **Challenge.** Change the lower population, observe a longer physical clock or add other first-four families and measure the additional weight.
+- **History.**
+  - 2026-12-06 · Registered for [the study of changed readings](../research/CHANGING-READINGS-20261206-001/decision.md).

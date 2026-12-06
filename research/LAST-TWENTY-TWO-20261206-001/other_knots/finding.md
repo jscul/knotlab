@@ -1,0 +1,16 @@
+# Which missing words need any of the other lower knots?
+
+On the 80-name lower, some pairs lose a word only when lower knots outside their sixteen credited causes are present. Among the first 50,000 spellings on this history, their sixteen causes already rule out a word in 48,586 cases. In the other 1,414 the sixteen alone admit every word and the intact 165-knot lower rules one out. This gives an exact partition of that earlier list. The comparison here follows individual words as well. [Earlier short exclusions](../../SIXTEEN-CAUSES-20261206-001/thinning/finding.md) · [Full projections of the remaining sixteen-knot sets](../../ALTERNATE-THINNINGS-20261206-001A/finding.md)
+
+From 53,529 recorded eligible physical pairs on the same lower, take 256 having a hidden name measured by the opposite parent and 256 without such a name, under the frozen sampling order. Each parent, considered on its own, permits every word on its measured originals. For each pair, take a joint word missing from the full lower and its complement. Both have complete original extensions when each parent is read separately at the same value of their shared name. None of the 1,024 signed joint words extends on the full lower. The direct replay checked all 2,048 separate complete assignments against the 165 knots, every impossible joint word in physical name order, and the archived whole-word readings for both parents. [Rule for selecting spellings](../../LAST-TWENTY-TWO-20261206-001B/preregistration.md) · [Signed assignments and missing words](receipts.json.gz) · [Independent replay](replay.json)
+
+| Hidden name measured by the opposite parent | Eligible pairs | Sample | Sixteen causes alone lose a word | Sixteen alone allow every word | Private measurements separate on the sixteen |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Yes | 48,483 | 256 | 254 | 2 | 0 |
+| No | 5,046 | 256 | 195 | 61 | 25 |
+
+Row counts use the two separately selected groups. Among the 63 spellings with a full reading on the sixteen alone, the recorded word and its complement have literal extensions there. At least one of the other 149 knots is needed to exclude that word on this lower. A parent's hidden name being measured by the other side explains many local refusals. Some can already be certified on the sixteen without that event. [Selection and projection](test_words.py) · [Replay in physical names](replay.py)
+
+For a concrete example, the two parents of physical pair 2,546,645 share original 8. Their private measurements do separate after fixing 8 on the sixteen-knot system, where all their words combine. On the complete lower there is also the knot (26,48,56). One parent measures 56 and the other measures 26 and 48. Each accepts its part of the all-zero word at shared value zero. The extra knot forbids those three zeros together. Complementing the values gives the same check at shared value one. This is one literal way for additional knots to remove a combination, even when the required knots alone permit it. [Original measurement order and models](receipts.json.gz)
+
+The two-case timing, including archive loading and ordering all candidates, took 0.56 seconds. The full 512 took 0.73 seconds. [Timing unit](pilot.json)

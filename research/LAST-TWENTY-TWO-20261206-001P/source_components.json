@@ -1,0 +1,164 @@
+{
+  "supplied_exception": {
+    "original_names": {
+      "r": 0,
+      "p": 1,
+      "q": 2,
+      "s": 3,
+      "t": 4,
+      "a": 5,
+      "b": 6,
+      "x": 7,
+      "y": 8
+    },
+    "rows": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        7
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        8
+      ]
+    ],
+    "role_releases": [
+      {
+        "cut_one_based": 1,
+        "public": [
+          1,
+          2
+        ],
+        "measured": 5,
+        "hidden": 0
+      },
+      {
+        "cut_one_based": 4,
+        "public": [
+          3,
+          4
+        ],
+        "measured": 6,
+        "hidden": 0
+      }
+    ],
+    "all_intact_ternary_words_checked": 672,
+    "components_after_r": {
+      "1": 1,
+      "2": 1,
+      "7": 1,
+      "5": 5,
+      "6": 5,
+      "3": 3,
+      "4": 3,
+      "8": 3
+    },
+    "left_measured": [
+      0,
+      1,
+      5
+    ],
+    "right_measured": [
+      0,
+      3,
+      6
+    ],
+    "slices": [
+      {
+        "shared": 0,
+        "left": 4,
+        "right": 4,
+        "joint": 12,
+        "absent": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "shared": 1,
+        "left": 4,
+        "right": 4,
+        "joint": 12,
+        "absent": [
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "actual_spelling_signatures": {
+    "cases": 22,
+    "occurrences": {
+      "source_occurrences": 352,
+      "shared_is_h": 0,
+      "shared_is_public": 114,
+      "shared_is_measured_feeder": 20,
+      "sides": 44
+    },
+    "distinct_signed_releasing_feeders": 87,
+    "native_ternary_equal_queries": 18954,
+    "distinct_own_original_panels": 20,
+    "own_projection_words_including_complements": 25088
+  },
+  "cpu_seconds": 0.3702
+}

@@ -1,0 +1,34 @@
+# Longer missing words force at least one physical omission
+
+Fix the 292 written knots in the shared chronological predecessor. The names are the 81 physical originals before thinning. For each of the 22 residual spellings, let (E) be its measured originals and let (D) be its sixteen designated physical causes. A candidate contains (D), retains the occurrence of each name in (E), and satisfies all 31 inherited coarse knots when each coarse value is read by majority on its three original children. The same-source comparison also requires the nominated feeder implications and the original payer for each feeder in the intact lower and every specified single-cut comparison. The inherited protocol fixes that upper recipe. [Registration](../../../research/LAST-TWENTY-TWO-20261206-001A/preregistration.md) · [Frozen ranks and physical comparison](../../../research/LAST-TWENTY-TWO-20261206-001/instrument.md)
+
+## Every possible omission is covered by a checked word
+
+For a measured set to allow all words, every written knot wholly measured by (E) must be absent. Its all-zero word would otherwise be lost. Remove these knots from the 292 to obtain the first maximum (M). Every candidate is contained in (M).
+
+At any maximum (U\subseteq M), suppose a set of rows (S\subseteq U) forbids a signed word on some names of (E). Every subroster containing (S) still forbids that word. Thus a successful descendant of (U) must omit some row in (S\setminus D). Branch over each such row (s), giving the maximum (U\setminus\{s\}). This covers descendants that omit several rows too. A support contained in (D) closes the branch directly. Each branch reduces the number of rows in its maximum, so this is a finite descent. The cases already proved when the computation reaches its recorded limit remain valid. An unopened child prevents a proof at its parent. [Literal solver](solve.py) · [Independent branch and signed-word checker](verify.py)
+
+A complete physical state of (U) that violates an inherited coarse knot remains a state of every descendant. A state that gives a wrong hidden feeder value on the enrolled public and measured feeder settings also survives every subsequent deletion. The latter excludes the specified source. If the original payer pair has no donor in (U) or in (U) after the specified single cut, no descendant can supply that old payer for the same recipe. A missing measured original cannot reappear. These tests justify the terminal nodes with their exact scopes. Deleting more knots can allow a previously unavailable signed return, so absence of a positive return on a maximum is insufficient to close a branch.
+
+A row (r\in U\setminus D) is compulsory in that branch when the same test rejects (U\setminus\{r\}). If a missing word follows from the required and compulsory physical rows with the inherited coarse laws, the branch also closes without more splitting. Adding the enrolled feeder implications as necessary clauses gives a separate same-source test. Both tests normalize all physical pins and verify their complements.
+
+## The earlier four-row branch closes
+
+At rank 7,892 the earlier calculation exhibited four rows forbidding the all-zero word on originals `(26,49,50,56,77)`. Each of those four rows is necessary for that particular small certificate. Removing one row from the four-row system opens all 32 words. The actual branch maximum had already omitted raw positions 228, 232, 270, 284 and 291. It contains another four-row support.
+
+| Raw position | Knot | Consequence when `(26,48,50,56,77)` reads all zero |
+| --- | --- | --- |
+| 243 | `(24,48,56)` | `24=1` |
+| 249 | `(26,50,54)` | `54=1` |
+| 253 | `(26,51,77)` | `51=1` |
+| 221 | `(24,51,54)` | Excludes those three ones |
+
+Row 249 is protected. Each of the only three possible first omissions, 221, 243 and 253, leads to a closed child in the new tree. Omitting 221 or 243 leaves the earlier four-row certificate. Omitting 253 leads to a new certificate on raw positions 243, 281, 289 and 292. This proves exclusion of the earlier open branch while preserving its distinction from the whole rank. The root tree also closes the other branches of 7,892. [Previously open branch](../../../research/ALTERNATE-THINNINGS-20261206-001/next/first_longer.json) · [Complete rank certificate, nodes 4, 5, 16 and 85](../../../research/LAST-TWENTY-TWO-20261206-001A/certificate/case-7892.json.gz)
+
+## Which grade the certificates establish
+
+The literal traversal checked 736,368 maximum rosters across all 22 ranks. Fifteen roots closed. Rank 48,440 closed using only measured words and inherited coarse laws. The other fourteen closed trees use at least one actual feeder or payer condition. The seven cutoffs are 9,070, 9,071, 33,420, 33,421, 33,448, 33,449 and 48,422. They remain open in this traversal. The separate search over physical row retention certified all 22 at the fixed-source grade, with an independent replay of all 22 propositional refutations. [Literal verification](../../../research/LAST-TWENTY-TWO-20261206-001A/certificate/literal_verification.json) · [Independent retention proofs](../../LAST-TWENTY-TWO-20261206-001Q/LAST-TWENTY-TWO-20261206-001Q-P001_roster_constraints/recheck.json)
+
+At the first maximum of each of ranks 9,070 and 9,071, 65 additional rows are compulsory by the inherited bindings alone. The actual feeder and payer conditions add positions `{30,61,87,219}` at 9,070 and `{30,59,87,219,256}` at 9,071. A later checked maximum at 9,070 has a ten-row word support. Seven rows are compulsory for coarse binding and two for a payer, leaving only the 291 omission. A later checked maximum at 9,071 has a thirteen-row support. Row 290 is designated, eight are compulsory for coarse binding, and two are compulsory for a feeder or payer. The only remaining alternatives are 259 and 261. Those three child branches are independently closed in the saved literal trees. These local certificates explain useful reductions within the two capped roots. [Compulsory rows, signed models and local cases](../../../research/LAST-TWENTY-TWO-20261206-001A/compulsory_examples.json.gz)
+
+The separate compulsory-row proof gives sixteen original-only exclusions among the 22. Its set contains every original-only exclusion established by this traversal and by the separate retention proofs. Within these new certificates, the fixed-source proof is the available grade for ranks 9,070, 9,071, 33,420, 33,421, 33,448 and 39,651. Together with the precise earlier results, 49,969 of the first 50,000 physical spellings have an original-only exclusion, and all 50,000 have a fixed-source exclusion on this predecessor. These statements allow other original measurements, causal roles and growth histories outside the registered list. [Independent compulsory-row comparison](../../../research/LAST-TWENTY-TWO-20261206-001P/compulsory.json.gz) · [Earlier coverage](../../../research/ALTERNATE-THINNINGS-20261206-001/next/coverage.json)

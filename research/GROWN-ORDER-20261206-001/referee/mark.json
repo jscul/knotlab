@@ -1,0 +1,762 @@
+{
+  "early_D": {
+    "protected_history": [
+      {
+        "roster": [
+          "ABC"
+        ],
+        "menu": {
+          "AB": "fresh",
+          "AC": "fresh",
+          "BC": "fresh"
+        },
+        "new_row": "ACD",
+        "possible_payments": [
+          "AC"
+        ],
+        "binary_states": 6
+      },
+      {
+        "roster": [
+          "ABC",
+          "ACD"
+        ],
+        "menu": {
+          "AB": "fresh",
+          "BC": "fresh",
+          "AD": "fresh",
+          "CD": "fresh"
+        },
+        "new_row": "ABF",
+        "possible_payments": [
+          "AB"
+        ],
+        "binary_states": 10
+      },
+      {
+        "roster": [
+          "ABC",
+          "ABF",
+          "ACD"
+        ],
+        "menu": {
+          "BF": "fresh",
+          "CD": "fresh"
+        },
+        "new_row": "BFG",
+        "possible_payments": [
+          "BF"
+        ],
+        "binary_states": 16
+      },
+      {
+        "roster": [
+          "ABC",
+          "ABF",
+          "ACD",
+          "BFG"
+        ],
+        "menu": {
+          "BC": "fresh",
+          "AF": "fresh"
+        },
+        "new_row": "BCE",
+        "possible_payments": [
+          "BC"
+        ],
+        "binary_states": 26
+      }
+    ],
+    "marked": {
+      "roster": [
+        "ABC",
+        "ABF",
+        "ACD",
+        "BCE",
+        "BFG"
+      ],
+      "menu": {
+        "BE": "fresh"
+      },
+      "five_words": [
+        "00100",
+        "00101",
+        "00110",
+        "00111",
+        "01010",
+        "01011",
+        "01100",
+        "01110",
+        "10001",
+        "10011",
+        "10100",
+        "10101",
+        "11000",
+        "11001",
+        "11010",
+        "11011"
+      ]
+    },
+    "read": "BEH",
+    "further_use": "BGH",
+    "further_payment_options": [
+      "BG",
+      "BH"
+    ],
+    "word_counts": [
+      40,
+      66,
+      56
+    ],
+    "controls": {
+      "ABF,BFG": {
+        "roster": [
+          "ABC",
+          "ACD",
+          "BCE"
+        ],
+        "menu": {
+          "AD": "fresh",
+          "BE": "fresh"
+        },
+        "five_words": [
+          "00100",
+          "00101",
+          "00110",
+          "00111",
+          "01010",
+          "01011",
+          "01100",
+          "01110",
+          "10001",
+          "10011",
+          "10100",
+          "10101",
+          "11000",
+          "11001",
+          "11010",
+          "11011"
+        ]
+      },
+      "BFG": {
+        "roster": [
+          "ABC",
+          "ABF",
+          "ACD",
+          "BCE"
+        ],
+        "menu": {},
+        "five_words": [
+          "00100",
+          "00101",
+          "00110",
+          "00111",
+          "01010",
+          "01011",
+          "01100",
+          "01110",
+          "10001",
+          "10011",
+          "10100",
+          "10101",
+          "11000",
+          "11001",
+          "11010",
+          "11011"
+        ]
+      }
+    },
+    "all_permutations_of_the_exact_extra_and_core_rows": 24,
+    "lawful_orderings_of_those_rows": [
+      [
+        "ACD",
+        "ABF",
+        "BFG",
+        "BCE"
+      ],
+      [
+        "ABF",
+        "ACD",
+        "BFG",
+        "BCE"
+      ],
+      [
+        "ABF",
+        "BFG",
+        "ACD",
+        "BCE"
+      ]
+    ],
+    "blocked_permutations": [
+      {
+        "attempt": [
+          "ACD",
+          "ABF",
+          "BCE",
+          "BFG"
+        ],
+        "first_blocked": "BCE"
+      },
+      {
+        "attempt": [
+          "ACD",
+          "BFG",
+          "ABF",
+          "BCE"
+        ],
+        "first_blocked": "BFG"
+      },
+      {
+        "attempt": [
+          "ACD",
+          "BFG",
+          "BCE",
+          "ABF"
+        ],
+        "first_blocked": "BFG"
+      },
+      {
+        "attempt": [
+          "ACD",
+          "BCE",
+          "ABF",
+          "BFG"
+        ],
+        "first_blocked": "ABF"
+      },
+      {
+        "attempt": [
+          "ACD",
+          "BCE",
+          "BFG",
+          "ABF"
+        ],
+        "first_blocked": "BFG"
+      },
+      {
+        "attempt": [
+          "ABF",
+          "ACD",
+          "BCE",
+          "BFG"
+        ],
+        "first_blocked": "BCE"
+      },
+      {
+        "attempt": [
+          "ABF",
+          "BFG",
+          "BCE",
+          "ACD"
+        ],
+        "first_blocked": "BCE"
+      },
+      {
+        "attempt": [
+          "ABF",
+          "BCE",
+          "ACD",
+          "BFG"
+        ],
+        "first_blocked": "ACD"
+      },
+      {
+        "attempt": [
+          "ABF",
+          "BCE",
+          "BFG",
+          "ACD"
+        ],
+        "first_blocked": "BFG"
+      },
+      {
+        "attempt": [
+          "BFG",
+          "ACD",
+          "ABF",
+          "BCE"
+        ],
+        "first_blocked": "BFG"
+      },
+      {
+        "attempt": [
+          "BFG",
+          "ACD",
+          "BCE",
+          "ABF"
+        ],
+        "first_blocked": "BFG"
+      },
+      {
+        "attempt": [
+          "BFG",
+          "ABF",
+          "ACD",
+          "BCE"
+        ],
+        "first_blocked": "BFG"
+      },
+      {
+        "attempt": [
+          "BFG",
+          "ABF",
+          "BCE",
+          "ACD"
+        ],
+        "first_blocked": "BFG"
+      },
+      {
+        "attempt": [
+          "BFG",
+          "BCE",
+          "ACD",
+          "ABF"
+        ],
+        "first_blocked": "BFG"
+      },
+      {
+        "attempt": [
+          "BFG",
+          "BCE",
+          "ABF",
+          "ACD"
+        ],
+        "first_blocked": "BFG"
+      },
+      {
+        "attempt": [
+          "BCE",
+          "ACD",
+          "ABF",
+          "BFG"
+        ],
+        "first_blocked": "ABF"
+      },
+      {
+        "attempt": [
+          "BCE",
+          "ACD",
+          "BFG",
+          "ABF"
+        ],
+        "first_blocked": "BFG"
+      },
+      {
+        "attempt": [
+          "BCE",
+          "ABF",
+          "ACD",
+          "BFG"
+        ],
+        "first_blocked": "ACD"
+      },
+      {
+        "attempt": [
+          "BCE",
+          "ABF",
+          "BFG",
+          "ACD"
+        ],
+        "first_blocked": "BFG"
+      },
+      {
+        "attempt": [
+          "BCE",
+          "BFG",
+          "ACD",
+          "ABF"
+        ],
+        "first_blocked": "BFG"
+      },
+      {
+        "attempt": [
+          "BCE",
+          "BFG",
+          "ABF",
+          "ACD"
+        ],
+        "first_blocked": "BFG"
+      }
+    ]
+  },
+  "early_E": {
+    "protected_history": [
+      {
+        "roster": [
+          "ABC"
+        ],
+        "menu": {
+          "AB": "fresh",
+          "AC": "fresh",
+          "BC": "fresh"
+        },
+        "new_row": "BCE",
+        "possible_payments": [
+          "BC"
+        ],
+        "binary_states": 6
+      },
+      {
+        "roster": [
+          "ABC",
+          "BCE"
+        ],
+        "menu": {
+          "AB": "fresh",
+          "AC": "fresh",
+          "BE": "fresh",
+          "CE": "fresh"
+        },
+        "new_row": "ABF",
+        "possible_payments": [
+          "AB"
+        ],
+        "binary_states": 10
+      },
+      {
+        "roster": [
+          "ABC",
+          "ABF",
+          "BCE"
+        ],
+        "menu": {
+          "AF": "fresh",
+          "CE": "fresh"
+        },
+        "new_row": "AFG",
+        "possible_payments": [
+          "AF"
+        ],
+        "binary_states": 16
+      },
+      {
+        "roster": [
+          "ABC",
+          "ABF",
+          "AFG",
+          "BCE"
+        ],
+        "menu": {
+          "AC": "fresh",
+          "BF": "fresh"
+        },
+        "new_row": "ACD",
+        "possible_payments": [
+          "AC"
+        ],
+        "binary_states": 26
+      }
+    ],
+    "marked": {
+      "roster": [
+        "ABC",
+        "ABF",
+        "ACD",
+        "AFG",
+        "BCE"
+      ],
+      "menu": {
+        "AD": "fresh"
+      },
+      "five_words": [
+        "00100",
+        "00101",
+        "00110",
+        "00111",
+        "01010",
+        "01011",
+        "01100",
+        "01110",
+        "10001",
+        "10011",
+        "10100",
+        "10101",
+        "11000",
+        "11001",
+        "11010",
+        "11011"
+      ]
+    },
+    "read": "ADH",
+    "further_use": "AGH",
+    "further_payment_options": [
+      "AG",
+      "AH"
+    ],
+    "word_counts": [
+      40,
+      66,
+      56
+    ],
+    "controls": {
+      "ABF,AFG": {
+        "roster": [
+          "ABC",
+          "ACD",
+          "BCE"
+        ],
+        "menu": {
+          "AD": "fresh",
+          "BE": "fresh"
+        },
+        "five_words": [
+          "00100",
+          "00101",
+          "00110",
+          "00111",
+          "01010",
+          "01011",
+          "01100",
+          "01110",
+          "10001",
+          "10011",
+          "10100",
+          "10101",
+          "11000",
+          "11001",
+          "11010",
+          "11011"
+        ]
+      },
+      "AFG": {
+        "roster": [
+          "ABC",
+          "ABF",
+          "ACD",
+          "BCE"
+        ],
+        "menu": {},
+        "five_words": [
+          "00100",
+          "00101",
+          "00110",
+          "00111",
+          "01010",
+          "01011",
+          "01100",
+          "01110",
+          "10001",
+          "10011",
+          "10100",
+          "10101",
+          "11000",
+          "11001",
+          "11010",
+          "11011"
+        ]
+      }
+    },
+    "all_permutations_of_the_exact_extra_and_core_rows": 24,
+    "lawful_orderings_of_those_rows": [
+      [
+        "BCE",
+        "ABF",
+        "AFG",
+        "ACD"
+      ],
+      [
+        "ABF",
+        "BCE",
+        "AFG",
+        "ACD"
+      ],
+      [
+        "ABF",
+        "AFG",
+        "BCE",
+        "ACD"
+      ]
+    ],
+    "blocked_permutations": [
+      {
+        "attempt": [
+          "BCE",
+          "ABF",
+          "ACD",
+          "AFG"
+        ],
+        "first_blocked": "ACD"
+      },
+      {
+        "attempt": [
+          "BCE",
+          "AFG",
+          "ABF",
+          "ACD"
+        ],
+        "first_blocked": "AFG"
+      },
+      {
+        "attempt": [
+          "BCE",
+          "AFG",
+          "ACD",
+          "ABF"
+        ],
+        "first_blocked": "AFG"
+      },
+      {
+        "attempt": [
+          "BCE",
+          "ACD",
+          "ABF",
+          "AFG"
+        ],
+        "first_blocked": "ABF"
+      },
+      {
+        "attempt": [
+          "BCE",
+          "ACD",
+          "AFG",
+          "ABF"
+        ],
+        "first_blocked": "AFG"
+      },
+      {
+        "attempt": [
+          "ABF",
+          "BCE",
+          "ACD",
+          "AFG"
+        ],
+        "first_blocked": "ACD"
+      },
+      {
+        "attempt": [
+          "ABF",
+          "AFG",
+          "ACD",
+          "BCE"
+        ],
+        "first_blocked": "ACD"
+      },
+      {
+        "attempt": [
+          "ABF",
+          "ACD",
+          "BCE",
+          "AFG"
+        ],
+        "first_blocked": "BCE"
+      },
+      {
+        "attempt": [
+          "ABF",
+          "ACD",
+          "AFG",
+          "BCE"
+        ],
+        "first_blocked": "AFG"
+      },
+      {
+        "attempt": [
+          "AFG",
+          "BCE",
+          "ABF",
+          "ACD"
+        ],
+        "first_blocked": "AFG"
+      },
+      {
+        "attempt": [
+          "AFG",
+          "BCE",
+          "ACD",
+          "ABF"
+        ],
+        "first_blocked": "AFG"
+      },
+      {
+        "attempt": [
+          "AFG",
+          "ABF",
+          "BCE",
+          "ACD"
+        ],
+        "first_blocked": "AFG"
+      },
+      {
+        "attempt": [
+          "AFG",
+          "ABF",
+          "ACD",
+          "BCE"
+        ],
+        "first_blocked": "AFG"
+      },
+      {
+        "attempt": [
+          "AFG",
+          "ACD",
+          "BCE",
+          "ABF"
+        ],
+        "first_blocked": "AFG"
+      },
+      {
+        "attempt": [
+          "AFG",
+          "ACD",
+          "ABF",
+          "BCE"
+        ],
+        "first_blocked": "AFG"
+      },
+      {
+        "attempt": [
+          "ACD",
+          "BCE",
+          "ABF",
+          "AFG"
+        ],
+        "first_blocked": "ABF"
+      },
+      {
+        "attempt": [
+          "ACD",
+          "BCE",
+          "AFG",
+          "ABF"
+        ],
+        "first_blocked": "AFG"
+      },
+      {
+        "attempt": [
+          "ACD",
+          "ABF",
+          "BCE",
+          "AFG"
+        ],
+        "first_blocked": "BCE"
+      },
+      {
+        "attempt": [
+          "ACD",
+          "ABF",
+          "AFG",
+          "BCE"
+        ],
+        "first_blocked": "AFG"
+      },
+      {
+        "attempt": [
+          "ACD",
+          "AFG",
+          "BCE",
+          "ABF"
+        ],
+        "first_blocked": "AFG"
+      },
+      {
+        "attempt": [
+          "ACD",
+          "AFG",
+          "ABF",
+          "BCE"
+        ],
+        "first_blocked": "AFG"
+      }
+    ]
+  }
+}

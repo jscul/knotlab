@@ -1,0 +1,1262 @@
+{
+ "forward": {
+  "steps": [
+   {
+    "before": [
+     "ABC"
+    ],
+    "all_offers": [
+     [
+      "AB",
+      "+"
+     ],
+     [
+      "AC",
+      "+"
+     ],
+     [
+      "BC",
+      "+"
+     ]
+    ],
+    "reference_bijections": 6,
+    "write": "ACD",
+    "payer": "AC",
+    "third": "+",
+    "new_state_full_binary_models": 10,
+    "new_state_projected_ABCDE": null
+   },
+   {
+    "before": [
+     "ABC",
+     "ACD"
+    ],
+    "all_offers": [
+     [
+      "AB",
+      "+"
+     ],
+     [
+      "AD",
+      "+"
+     ],
+     [
+      "BC",
+      "+"
+     ],
+     [
+      "CD",
+      "+"
+     ]
+    ],
+    "reference_bijections": 4,
+    "write": "ABF",
+    "payer": "AB",
+    "third": "+",
+    "new_state_full_binary_models": 16,
+    "new_state_projected_ABCDE": null
+   },
+   {
+    "before": [
+     "ABC",
+     "ABF",
+     "ACD"
+    ],
+    "all_offers": [
+     [
+      "BF",
+      "+"
+     ],
+     [
+      "CD",
+      "+"
+     ]
+    ],
+    "reference_bijections": 2,
+    "write": "BFG",
+    "payer": "BF",
+    "third": "+",
+    "new_state_full_binary_models": 26,
+    "new_state_projected_ABCDE": null
+   },
+   {
+    "before": [
+     "ABC",
+     "ABF",
+     "ACD",
+     "BFG"
+    ],
+    "all_offers": [
+     [
+      "AF",
+      "+"
+     ],
+     [
+      "BC",
+      "+"
+     ]
+    ],
+    "reference_bijections": 2,
+    "write": "BCE",
+    "payer": "BC",
+    "third": "+",
+    "new_state_full_binary_models": 40,
+    "new_state_projected_ABCDE": [
+     "00100",
+     "00101",
+     "00110",
+     "00111",
+     "01010",
+     "01011",
+     "01100",
+     "01110",
+     "10001",
+     "10011",
+     "10100",
+     "10101",
+     "11000",
+     "11001",
+     "11010",
+     "11011"
+    ]
+   },
+   {
+    "before": [
+     "ABC",
+     "ABF",
+     "ACD",
+     "BCE",
+     "BFG"
+    ],
+    "all_offers": [
+     [
+      "BE",
+      "+"
+     ]
+    ],
+    "reference_bijections": 1,
+    "write": "BEH",
+    "payer": "BE",
+    "third": "+",
+    "new_state_full_binary_models": 66,
+    "new_state_projected_ABCDE": [
+     "00100",
+     "00101",
+     "00110",
+     "00111",
+     "01010",
+     "01011",
+     "01100",
+     "01110",
+     "10001",
+     "10011",
+     "10100",
+     "10101",
+     "11000",
+     "11001",
+     "11010",
+     "11011"
+    ]
+   },
+   {
+    "before": [
+     "ABC",
+     "ABF",
+     "ACD",
+     "BCE",
+     "BEH",
+     "BFG"
+    ],
+    "all_offers": [
+     [
+      "BG",
+      "H"
+     ],
+     [
+      "BH",
+      "G"
+     ]
+    ],
+    "reference_bijections": 2,
+    "write": "BGH",
+    "payer": "BG",
+    "third": "H",
+    "new_state_full_binary_models": 56,
+    "new_state_projected_ABCDE": [
+     "00100",
+     "00101",
+     "00110",
+     "00111",
+     "01010",
+     "01011",
+     "01100",
+     "01110",
+     "10001",
+     "10011",
+     "10100",
+     "10101",
+     "11000",
+     "11001",
+     "11010",
+     "11011"
+    ]
+   }
+  ],
+  "chronology_controls": {
+   "marked_five": {
+    "knots": [
+     "ABC",
+     "ABF",
+     "ACD",
+     "BCE",
+     "BFG"
+    ],
+    "order_counts_and_receipts": [
+     {
+      "relative_order": "ACD_before_BCE",
+      "first_write": "ABF",
+      "histories": 2,
+      "example": [
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "BF",
+        "BFG"
+       ],
+       [
+        "BC",
+        "BCE"
+       ]
+      ]
+     },
+     {
+      "relative_order": "ACD_before_BCE",
+      "first_write": "ACD",
+      "histories": 1,
+      "example": [
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "BF",
+        "BFG"
+       ],
+       [
+        "BC",
+        "BCE"
+       ]
+      ]
+     }
+    ],
+    "complete_five_name_allowed_words": [
+     "00100",
+     "00101",
+     "00110",
+     "00111",
+     "01010",
+     "01011",
+     "01100",
+     "01110",
+     "10001",
+     "10011",
+     "10100",
+     "10101",
+     "11000",
+     "11001",
+     "11010",
+     "11011"
+    ],
+    "every_paid_chronology": [
+     [
+      [
+       "AB",
+       "ABF"
+      ],
+      [
+       "AC",
+       "ACD"
+      ],
+      [
+       "BF",
+       "BFG"
+      ],
+      [
+       "BC",
+       "BCE"
+      ]
+     ],
+     [
+      [
+       "AB",
+       "ABF"
+      ],
+      [
+       "BF",
+       "BFG"
+      ],
+      [
+       "AC",
+       "ACD"
+      ],
+      [
+       "BC",
+       "BCE"
+      ]
+     ],
+     [
+      [
+       "AC",
+       "ACD"
+      ],
+      [
+       "AB",
+       "ABF"
+      ],
+      [
+       "BF",
+       "BFG"
+      ],
+      [
+       "BC",
+       "BCE"
+      ]
+     ]
+    ]
+   },
+   "after_read_six": {
+    "knots": [
+     "ABC",
+     "ABF",
+     "ACD",
+     "BCE",
+     "BEH",
+     "BFG"
+    ],
+    "order_counts_and_receipts": [
+     {
+      "relative_order": "ACD_before_BCE",
+      "first_write": "ABF",
+      "histories": 2,
+      "example": [
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "BF",
+        "BFG"
+       ],
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "BE",
+        "BEH"
+       ]
+      ]
+     },
+     {
+      "relative_order": "ACD_before_BCE",
+      "first_write": "ACD",
+      "histories": 2,
+      "example": [
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "BF",
+        "BFG"
+       ],
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "BE",
+        "BEH"
+       ]
+      ]
+     },
+     {
+      "relative_order": "BCE_before_ACD",
+      "first_write": "BCE",
+      "histories": 2,
+      "example": [
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "BE",
+        "BEH"
+       ],
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "BF",
+        "BFG"
+       ]
+      ]
+     }
+    ],
+    "complete_five_name_allowed_words": [
+     "00100",
+     "00101",
+     "00110",
+     "00111",
+     "01010",
+     "01011",
+     "01100",
+     "01110",
+     "10001",
+     "10011",
+     "10100",
+     "10101",
+     "11000",
+     "11001",
+     "11010",
+     "11011"
+    ]
+   },
+   "after_reuse_seven": {
+    "knots": [
+     "ABC",
+     "ABF",
+     "ACD",
+     "BCE",
+     "BEH",
+     "BFG",
+     "BGH"
+    ],
+    "order_counts_and_receipts": [
+     {
+      "relative_order": "ACD_before_BCE",
+      "first_write": "ABF",
+      "histories": 4,
+      "example": [
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "BF",
+        "BFG"
+       ],
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "BE",
+        "BEH"
+       ],
+       [
+        "BG",
+        "BGH"
+       ]
+      ]
+     },
+     {
+      "relative_order": "ACD_before_BCE",
+      "first_write": "ACD",
+      "histories": 4,
+      "example": [
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "BF",
+        "BFG"
+       ],
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "BE",
+        "BEH"
+       ],
+       [
+        "BG",
+        "BGH"
+       ]
+      ]
+     },
+     {
+      "relative_order": "BCE_before_ACD",
+      "first_write": "BCE",
+      "histories": 4,
+      "example": [
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "BE",
+        "BEH"
+       ],
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "BF",
+        "BFG"
+       ],
+       [
+        "BG",
+        "BGH"
+       ]
+      ]
+     }
+    ],
+    "complete_five_name_allowed_words": [
+     "00100",
+     "00101",
+     "00110",
+     "00111",
+     "01010",
+     "01011",
+     "01100",
+     "01110",
+     "10001",
+     "10011",
+     "10100",
+     "10101",
+     "11000",
+     "11001",
+     "11010",
+     "11011"
+    ]
+   }
+  },
+  "unique_payer_by_two_step_counts": [
+   "BE"
+  ],
+  "one_step_indistinguishable_payer": "BG",
+  "one_step_rooted_bijection": {
+   "A": "A",
+   "B": "B",
+   "C": "F",
+   "E": "G",
+   "F": "C",
+   "G": "E"
+  },
+  "last_writer_only_removed": {
+   "knots": [
+    "ABC",
+    "ABF",
+    "ACD",
+    "BCE"
+   ],
+   "menu": []
+  },
+  "both_writer_knots_removed": {
+   "knots": [
+    "ABC",
+    "ACD",
+    "BCE"
+   ],
+   "menu": [
+    [
+     "AD",
+     "+"
+    ],
+    [
+     "BE",
+     "+"
+    ]
+   ],
+   "allowed_ABCDE": [
+    "00100",
+    "00101",
+    "00110",
+    "00111",
+    "01010",
+    "01011",
+    "01100",
+    "01110",
+    "10001",
+    "10011",
+    "10100",
+    "10101",
+    "11000",
+    "11001",
+    "11010",
+    "11011"
+   ]
+  }
+ },
+ "reverse": {
+  "steps": [
+   {
+    "before": [
+     "ABC"
+    ],
+    "all_offers": [
+     [
+      "AB",
+      "+"
+     ],
+     [
+      "AC",
+      "+"
+     ],
+     [
+      "BC",
+      "+"
+     ]
+    ],
+    "reference_bijections": 6,
+    "write": "BCE",
+    "payer": "BC",
+    "third": "+",
+    "new_state_full_binary_models": 10,
+    "new_state_projected_ABCDE": null
+   },
+   {
+    "before": [
+     "ABC",
+     "BCE"
+    ],
+    "all_offers": [
+     [
+      "AB",
+      "+"
+     ],
+     [
+      "AC",
+      "+"
+     ],
+     [
+      "BE",
+      "+"
+     ],
+     [
+      "CE",
+      "+"
+     ]
+    ],
+    "reference_bijections": 4,
+    "write": "ABF",
+    "payer": "AB",
+    "third": "+",
+    "new_state_full_binary_models": 16,
+    "new_state_projected_ABCDE": null
+   },
+   {
+    "before": [
+     "ABC",
+     "ABF",
+     "BCE"
+    ],
+    "all_offers": [
+     [
+      "AF",
+      "+"
+     ],
+     [
+      "CE",
+      "+"
+     ]
+    ],
+    "reference_bijections": 2,
+    "write": "AFG",
+    "payer": "AF",
+    "third": "+",
+    "new_state_full_binary_models": 26,
+    "new_state_projected_ABCDE": null
+   },
+   {
+    "before": [
+     "ABC",
+     "ABF",
+     "AFG",
+     "BCE"
+    ],
+    "all_offers": [
+     [
+      "AC",
+      "+"
+     ],
+     [
+      "BF",
+      "+"
+     ]
+    ],
+    "reference_bijections": 2,
+    "write": "ACD",
+    "payer": "AC",
+    "third": "+",
+    "new_state_full_binary_models": 40,
+    "new_state_projected_ABCDE": [
+     "00100",
+     "00101",
+     "00110",
+     "00111",
+     "01010",
+     "01011",
+     "01100",
+     "01110",
+     "10001",
+     "10011",
+     "10100",
+     "10101",
+     "11000",
+     "11001",
+     "11010",
+     "11011"
+    ]
+   },
+   {
+    "before": [
+     "ABC",
+     "ABF",
+     "ACD",
+     "AFG",
+     "BCE"
+    ],
+    "all_offers": [
+     [
+      "AD",
+      "+"
+     ]
+    ],
+    "reference_bijections": 1,
+    "write": "ADH",
+    "payer": "AD",
+    "third": "+",
+    "new_state_full_binary_models": 66,
+    "new_state_projected_ABCDE": [
+     "00100",
+     "00101",
+     "00110",
+     "00111",
+     "01010",
+     "01011",
+     "01100",
+     "01110",
+     "10001",
+     "10011",
+     "10100",
+     "10101",
+     "11000",
+     "11001",
+     "11010",
+     "11011"
+    ]
+   },
+   {
+    "before": [
+     "ABC",
+     "ABF",
+     "ACD",
+     "ADH",
+     "AFG",
+     "BCE"
+    ],
+    "all_offers": [
+     [
+      "AG",
+      "H"
+     ],
+     [
+      "AH",
+      "G"
+     ]
+    ],
+    "reference_bijections": 2,
+    "write": "AGH",
+    "payer": "AG",
+    "third": "H",
+    "new_state_full_binary_models": 56,
+    "new_state_projected_ABCDE": [
+     "00100",
+     "00101",
+     "00110",
+     "00111",
+     "01010",
+     "01011",
+     "01100",
+     "01110",
+     "10001",
+     "10011",
+     "10100",
+     "10101",
+     "11000",
+     "11001",
+     "11010",
+     "11011"
+    ]
+   }
+  ],
+  "chronology_controls": {
+   "marked_five": {
+    "knots": [
+     "ABC",
+     "ABF",
+     "ACD",
+     "AFG",
+     "BCE"
+    ],
+    "order_counts_and_receipts": [
+     {
+      "relative_order": "BCE_before_ACD",
+      "first_write": "ABF",
+      "histories": 2,
+      "example": [
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "AF",
+        "AFG"
+       ],
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "AC",
+        "ACD"
+       ]
+      ]
+     },
+     {
+      "relative_order": "BCE_before_ACD",
+      "first_write": "BCE",
+      "histories": 1,
+      "example": [
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "AF",
+        "AFG"
+       ],
+       [
+        "AC",
+        "ACD"
+       ]
+      ]
+     }
+    ],
+    "complete_five_name_allowed_words": [
+     "00100",
+     "00101",
+     "00110",
+     "00111",
+     "01010",
+     "01011",
+     "01100",
+     "01110",
+     "10001",
+     "10011",
+     "10100",
+     "10101",
+     "11000",
+     "11001",
+     "11010",
+     "11011"
+    ],
+    "every_paid_chronology": [
+     [
+      [
+       "AB",
+       "ABF"
+      ],
+      [
+       "AF",
+       "AFG"
+      ],
+      [
+       "BC",
+       "BCE"
+      ],
+      [
+       "AC",
+       "ACD"
+      ]
+     ],
+     [
+      [
+       "AB",
+       "ABF"
+      ],
+      [
+       "BC",
+       "BCE"
+      ],
+      [
+       "AF",
+       "AFG"
+      ],
+      [
+       "AC",
+       "ACD"
+      ]
+     ],
+     [
+      [
+       "BC",
+       "BCE"
+      ],
+      [
+       "AB",
+       "ABF"
+      ],
+      [
+       "AF",
+       "AFG"
+      ],
+      [
+       "AC",
+       "ACD"
+      ]
+     ]
+    ]
+   },
+   "after_read_six": {
+    "knots": [
+     "ABC",
+     "ABF",
+     "ACD",
+     "ADH",
+     "AFG",
+     "BCE"
+    ],
+    "order_counts_and_receipts": [
+     {
+      "relative_order": "ACD_before_BCE",
+      "first_write": "ACD",
+      "histories": 2,
+      "example": [
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "AD",
+        "ADH"
+       ],
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "AF",
+        "AFG"
+       ]
+      ]
+     },
+     {
+      "relative_order": "BCE_before_ACD",
+      "first_write": "ABF",
+      "histories": 2,
+      "example": [
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "AF",
+        "AFG"
+       ],
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "AD",
+        "ADH"
+       ]
+      ]
+     },
+     {
+      "relative_order": "BCE_before_ACD",
+      "first_write": "BCE",
+      "histories": 2,
+      "example": [
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "AF",
+        "AFG"
+       ],
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "AD",
+        "ADH"
+       ]
+      ]
+     }
+    ],
+    "complete_five_name_allowed_words": [
+     "00100",
+     "00101",
+     "00110",
+     "00111",
+     "01010",
+     "01011",
+     "01100",
+     "01110",
+     "10001",
+     "10011",
+     "10100",
+     "10101",
+     "11000",
+     "11001",
+     "11010",
+     "11011"
+    ]
+   },
+   "after_reuse_seven": {
+    "knots": [
+     "ABC",
+     "ABF",
+     "ACD",
+     "ADH",
+     "AFG",
+     "AGH",
+     "BCE"
+    ],
+    "order_counts_and_receipts": [
+     {
+      "relative_order": "ACD_before_BCE",
+      "first_write": "ACD",
+      "histories": 4,
+      "example": [
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "AD",
+        "ADH"
+       ],
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "AF",
+        "AFG"
+       ],
+       [
+        "AG",
+        "AGH"
+       ]
+      ]
+     },
+     {
+      "relative_order": "BCE_before_ACD",
+      "first_write": "ABF",
+      "histories": 4,
+      "example": [
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "AF",
+        "AFG"
+       ],
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "AD",
+        "ADH"
+       ],
+       [
+        "AG",
+        "AGH"
+       ]
+      ]
+     },
+     {
+      "relative_order": "BCE_before_ACD",
+      "first_write": "BCE",
+      "histories": 4,
+      "example": [
+       [
+        "BC",
+        "BCE"
+       ],
+       [
+        "AB",
+        "ABF"
+       ],
+       [
+        "AF",
+        "AFG"
+       ],
+       [
+        "AC",
+        "ACD"
+       ],
+       [
+        "AD",
+        "ADH"
+       ],
+       [
+        "AG",
+        "AGH"
+       ]
+      ]
+     }
+    ],
+    "complete_five_name_allowed_words": [
+     "00100",
+     "00101",
+     "00110",
+     "00111",
+     "01010",
+     "01011",
+     "01100",
+     "01110",
+     "10001",
+     "10011",
+     "10100",
+     "10101",
+     "11000",
+     "11001",
+     "11010",
+     "11011"
+    ]
+   }
+  },
+  "unique_payer_by_two_step_counts": [
+   "AD"
+  ],
+  "one_step_indistinguishable_payer": "AG",
+  "one_step_rooted_bijection": {
+   "A": "A",
+   "B": "B",
+   "C": "F",
+   "D": "G",
+   "F": "C",
+   "G": "D"
+  },
+  "last_writer_only_removed": {
+   "knots": [
+    "ABC",
+    "ABF",
+    "ACD",
+    "BCE"
+   ],
+   "menu": []
+  },
+  "both_writer_knots_removed": {
+   "knots": [
+    "ABC",
+    "ACD",
+    "BCE"
+   ],
+   "menu": [
+    [
+     "AD",
+     "+"
+    ],
+    [
+     "BE",
+     "+"
+    ]
+   ],
+   "allowed_ABCDE": [
+    "00100",
+    "00101",
+    "00110",
+    "00111",
+    "01010",
+    "01011",
+    "01100",
+    "01110",
+    "10001",
+    "10011",
+    "10100",
+    "10101",
+    "11000",
+    "11001",
+    "11010",
+    "11011"
+   ]
+  }
+ },
+ "seed_permutation_control": {
+  "six_seed_permutations": 6,
+  "complete_positive_menus_checked": 72
+ }
+}

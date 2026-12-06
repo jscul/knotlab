@@ -8723,4 +8723,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The search for a permanent obstruction, the conditional bit comparison, the labelled construction and the six-name count in this record.
 - **Challenge.** Compare pre- and post-veto priority, the strict cap that rejects open sixes, alternative adjacency of open fives, and two finite radii for the birth bit. An alternative local rule, alphabet or observer range can change the conclusion. No weighting enters finite existence.
 - **History.**
+  - 2026-12-06 · The uniform seed gives a ten-step upper bound with nine immutable values. Every physical fresh birth meets two old names. The weak and strict cap, primitive priority, second-step guard and stronger global comparison all admit a common sixteen-knot obstruction with at most four knots per name. On the separate square-site operation one stored bit suffices at three steps. [Outcomes, choices and scope](../research/WEAVE-MEMORY-20261206-001/decision.md).
   - 2026-12-06 · Entered for the [six-regular growth comparison](../research/WEAVE-MEMORY-20261206-001/instrument.md).

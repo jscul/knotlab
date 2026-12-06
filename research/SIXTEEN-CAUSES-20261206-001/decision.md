@@ -26,14 +26,14 @@ For the freezing test, 715 growth prefixes and two thinned rosters yielded seven
 **STOP** on the fixed list. In 48,586 of the first 50,000 eligible pairs, the required sixteen knots themselves already forbid a word. The other **1,414** give a reason to try targeted thinning. The current 165-knot endpoint permits zero further single removals. Replaying its 292-knot predecessor and original removal order took **2.10 seconds**. A different order is the cheaper next test. [Thinning check](https://github.com/jscul/knotlab/blob/main/research/SIXTEEN-CAUSES-20261206-001/next_lower/finding.md)
 
 **Corrections:** The earlier four-knot example settles historical priority. The earlier 214-history report holds for its nominated measurements.  
-**Goals:** This goal is complete. G18 remains open at native depth four. B397 records the next test.  
+**Goals:** This goal closed in 39 minutes. G18 remains open at native depth four. B397 records the next test.  
 **Assumptions:** A347 and A433 grade the readings. A440–A442 record the search and comparison choices.  
 **Scaffolds:** The role lists, measurements and upper offers were chosen. Their counts describe these histories.  
 **Basket:** B396’s fixed sixteen-cause search is complete. Further-reaching first meetings and tracing a broken link remain open.
 
 ## Final report as sent
 
-2026-12-06 14:35 UTC
+2026-12-06 14:36 UTC
 
 **No depth-four witness among the new pairs tested on the 80-name lower.** Two eight-million-draw lists gave 2,564,790 proposed pairs. Of those, 53,529 shared one measured original and had sixteen different lower causes. Every one already lacked an original word. That settled the list before a paid depth-four test was needed. [Search and independent replay](https://github.com/jscul/knotlab/blob/main/research/SIXTEEN-CAUSES-20261206-001A/finding.md)
 
@@ -61,7 +61,7 @@ For the freezing test, 715 growth prefixes and two thinned rosters yielded seven
 **STOP** on the fixed list. In 48,586 of the first 50,000 eligible pairs, the required sixteen knots themselves already forbid a word. The other **1,414** give a reason to try targeted thinning. The current 165-knot endpoint permits zero further single removals. Replaying its 292-knot predecessor and original removal order took **2.10 seconds**. A different order is the cheaper next test. [Thinning check](https://github.com/jscul/knotlab/blob/main/research/SIXTEEN-CAUSES-20261206-001/next_lower/finding.md)
 
 **Corrections:** The earlier four-knot example settles historical priority. The earlier 214-history report holds for its nominated measurements.  
-**Goals:** This goal is complete. G18 remains open at native depth four. B397 records the next test.  
+**Goals:** This goal closed in 39 minutes. G18 remains open at native depth four. B397 records the next test.  
 **Assumptions:** A347 and A433 grade the readings. A440–A442 record the search and comparison choices.  
 **Scaffolds:** The role lists, measurements and upper offers were chosen. Their counts describe these histories.  
 **Basket:** B396’s fixed sixteen-cause search is complete. Further-reaching first meetings and tracing a broken link remain open.

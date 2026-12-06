@@ -466,6 +466,7 @@ evidence: results and their status come from the records each entry links.
 | [A408](#a408--prospectively-mark-the-first-actual-transfer-from-the-observed-58) | Prospectively mark the first actual transfer from the observed 58 | scaffold | Assumed |
 | [A409](#a409--count-every-next-offer-at-the-prebirth-stages-reached-from-99) | Count every next offer at the prebirth stages reached from 99 | scaffold | Assumed |
 | [A410](#a410--restrict-the-first-transfer-tests-to-the-shortest-accepted-histories) | Restrict the first transfer tests to the shortest accepted histories | scaffold | Assumed |
+| [A411](#a411--change-the-first-unpaid-fresh-payer-at-birth-130) | Change the first unpaid fresh payer at birth 130 | scaffold | Assumed |
 
 ## Entries
 
@@ -8218,3 +8219,13 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare with the complete prospective eight-window study, prove the minimum, test a family with intervening accepted writes, and independently check the enumeration and masses.
 - **History.**
   - 2026-12-05 · Declared before the enumeration. [Shortest histories](../research/GROWN-RECURSION-20261205-001D/preregistration.md)
+
+### A411 · Change the first unpaid fresh payer at birth 130
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Fix the true first stream through 129 from the licensed 99, enumerate any held pair introducing the next fresh distinction, and then score every eligible holder and next write. The earlier 65 and 99 remain supplied choices.
+- **Why.** Every fully signed and physically legal option on the unmodified stream followed an unpaid use of the pair (44,46). This isolates the first failure while allowing all alternative donors to compete.
+- **Rests on it.** The chosen prefix, fresh first birth, two-write window and the existing all-grown reading. The donor prediction comes only from relationships on the frozen prebirth stage. Its surviving rigorous controls have to be checked by the law.
+- **Challenge.** Independently check every allowed receiving shape, the old-only elimination and exact paid original-input controls. Compare with complete shortest legal histories from the earlier observed 58, which supplies neither 65 nor 99.
+- **History.**
+  - 2026-12-05 · Registered ahead of the altered-donor examination. [Two-write test](../research/GROWN-RECURSION-20261205-001E/preregistration.md)

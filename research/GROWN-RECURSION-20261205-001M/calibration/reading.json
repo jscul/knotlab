@@ -1,0 +1,64 @@
+{
+  "reader_sha256": "3f8a294bb58aec305e73b9d4c35989ee52e722d0b06b4a7f1f179927a5547708",
+  "new_draws": 0,
+  "source_and_actual_mark_calibration": {
+    "draws_replayed_from_archive": 49,
+    "mark": {
+      "phase": "use",
+      "birth": 80,
+      "knot": [33, 40, 48],
+      "payer": [33, 48],
+      "holder": 48,
+      "holder_birth": 69,
+      "slot": 1,
+      "axes": [39, 48, 9, 19],
+      "words": ["0011", "1100"]
+    },
+    "enrolled_roles_b80": 11,
+    "archived_menu_seconds": {
+      "max": 4.487582931993529,
+      "mean": 2.870013617677614
+    }
+  },
+  "older_positive_and_negative_controls": {
+    "positive_archived_paths": [
+      {
+        "tier": "three_grown",
+        "phase_start": 60,
+        "roles": 14,
+        "introduction": [26, 45, 46],
+        "closing": [[25, 45, 46], [45, 46], 25],
+        "reading": [61, 46, 3, [45, 4, 44, 46], ["0000", "1111"]],
+        "menu_seconds": 0.1498802419519052
+      },
+      {
+        "tier": "four_grown",
+        "phase_start": 62,
+        "roles": 17,
+        "introduction": [1, 19, 47],
+        "closing": [[4, 26, 47], [4, 26], 47],
+        "reading": [63, 47, 1, [45, 47, 44, 46], ["0100", "1011"]],
+        "menu_seconds": 0.1580155179835856
+      },
+      {
+        "tier": "replace_youngest",
+        "phase_start": 64,
+        "roles": 20,
+        "introduction": [1, 47, 48],
+        "closing": [[44, 47, 48], [47, 48], 44],
+        "reading": [65, 48, 1, [45, 48, 44, 46], ["0000", "1111"]],
+        "menu_seconds": 0.5423218249343336
+      }
+    ],
+    "signed_stop_replay": {
+      "every_slot_has_an_irrevocable_source_sign_loss": true,
+      "slot_failures": {
+        "1": [
+          {"role": "omit_D", "source_word": "0100", "ancestor_word": "1001"},
+          {"role": "omit_D", "source_word": "1011", "ancestor_word": "0110"}
+        ]
+      }
+    }
+  },
+  "seconds": 51.90452076098882
+}

@@ -32,7 +32,7 @@ All seven research parts, 150 bound file digests, and the discovery register pas
 
 **STOP.** The first direction addresses the owner's random-growth interpretation. A short support check rules out all the current full-support cases before a simulation would help. A bad infinite order alone could still have zero probability. Randomized symmetry breaking on anonymous rings gives a reason to distinguish the quantifiers. Those algorithms also supply random choices inside each participant, separate from randomness in birth order. The second direction needs a physical rule writing both values. [Itai and Rodeh](https://research.ibm.com/publications/symmetry-breaking-in-distributed-networks)
 
-**Corrections:** Narrowing. Eight births make the two closures incompatible, the ninth strands one open six, and growth elsewhere remains possible. [Corrections](../../docs/CORRECTIONS.md#2026-12-06--the-two-fans-fail-at-eight-births-while-growth-elsewhere-continues)
+**Corrections:** Narrowing. Eight births make the two closures incompatible, the ninth strands one open six, and growth elsewhere remains possible. [Published correction and replay](../WEAVE-MEMORY-20261206-001A/finding.md)
 
 **Goals:** G1 gained a labelled all-orders construction on written ternary knots. The intrinsic minimum memory remains open. [G1](../../docs/RESEARCH_GOALS.md#g1--space-from-a-law-question-9--idle)
 

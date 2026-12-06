@@ -1,0 +1,291 @@
+{
+  "scope": "only the sealed choices, as filters of complete states on already reached prefixes",
+  "receipts": [
+    {
+      "seal": "bc9202fe010821761868a39f0f74131bf4e39b5d",
+      "path": "research/FREE-READING-AFTER-65-20261205-001/reader/fork.json",
+      "sha256": "38635a40669e06b129e9b811b153bd2d8ce6628062413631e83ec06cbc03b59b"
+    },
+    {
+      "seal": "bc9202fe010821761868a39f0f74131bf4e39b5d",
+      "path": "research/FREE-READING-AFTER-65-20261205-001/one_birth/options.json",
+      "sha256": "11c3bc414b46baf09e1661ecd8ba63a858a085dad1e17de73ecbdc94a7a71e6f"
+    },
+    {
+      "1": [
+        {
+          "seal": "87dabfb2345147d5e59880035831f36cfa614038",
+          "path": "artifacts/FREE-READING-AFTER-65-20261205-001/FREE-READING-AFTER-65-20261205-001-E001_free/streams/stream-1/physical.json",
+          "sha256": "654998866d01f43a5dc3620b9431b28e20eb3d54c20f57f5bf21a40e19c2785b"
+        },
+        {
+          "seal": "87dabfb2345147d5e59880035831f36cfa614038",
+          "path": "artifacts/FREE-READING-AFTER-65-20261205-001/FREE-READING-AFTER-65-20261205-001-E001_free/streams/stream-1/readings.json.gz",
+          "sha256": "5edb6324ce7e74f1273b5dd8fb7c0842bb2f4f0adae809bfbcebcb7238ef3601"
+        }
+      ],
+      "2": [
+        {
+          "seal": "87dabfb2345147d5e59880035831f36cfa614038",
+          "path": "artifacts/FREE-READING-AFTER-65-20261205-001/FREE-READING-AFTER-65-20261205-001-E001_free/streams/stream-2/physical.json",
+          "sha256": "5d31e7466dff69173a97685426f7520f30bf4cb284f874c64b7fa58e97edd68d"
+        },
+        {
+          "seal": "87dabfb2345147d5e59880035831f36cfa614038",
+          "path": "artifacts/FREE-READING-AFTER-65-20261205-001/FREE-READING-AFTER-65-20261205-001-E001_free/streams/stream-2/readings.json.gz",
+          "sha256": "71a741f61451c8a73b0989997f4f5db42593578d02c251de2fd6b065ecbabcd5"
+        }
+      ],
+      "4": [
+        {
+          "seal": "87dabfb2345147d5e59880035831f36cfa614038",
+          "path": "artifacts/FREE-READING-AFTER-65-20261205-001/FREE-READING-AFTER-65-20261205-001-E001_free/streams/stream-4/physical.json",
+          "sha256": "5967bd7db0f94e35b80d2c65068707fe1120dc5e80e42bace171ba3baac3b528"
+        },
+        {
+          "seal": "87dabfb2345147d5e59880035831f36cfa614038",
+          "path": "artifacts/FREE-READING-AFTER-65-20261205-001/FREE-READING-AFTER-65-20261205-001-E001_free/streams/stream-4/readings.json.gz",
+          "sha256": "9c7ebd58c8274f6e39c5be43defc8c75e0e58b87ca5d5012edcab564309bd01f"
+        }
+      ]
+    }
+  ],
+  "pilot": 8,
+  "new_draws": 0,
+  "new_histories": 0,
+  "whole_stage_and_payment_gate": "independent payment audit",
+  "options": 8,
+  "seconds": 0.3801,
+  "previous_level_calibration_seconds": 0.0268,
+  "counts": {
+    "prefix_and_knot_candidates": 8,
+    "candidates_with_primary": 0,
+    "actual_changed_panels": 0,
+    "exact_incident_panels": 2,
+    "exact_promised_panels": 2
+  },
+  "shapes": {
+    "16->12": 12,
+    "promised 16->12": 12,
+    "incident 16->12": 12,
+    "16->14": 2,
+    "promised 16->14": 2,
+    "incident 16->14": 2,
+    "16->16": 2,
+    "incident 16->16": 2
+  },
+  "independent_gates_for_incident_exact_signs": {
+    "pass aligned": 4,
+    "fail aligned": 0,
+    "pass all_siblings": 2,
+    "fail all_siblings": 2,
+    "pass newest_returns": 4,
+    "fail newest_returns": 0,
+    "pass newest_only_S": 0,
+    "fail newest_only_S": 4,
+    "pass newest_fixed_h_44_reverse_46": 4,
+    "fail newest_fixed_h_44_reverse_46": 0,
+    "pass older_returns": 2,
+    "fail older_returns": 2,
+    "pass older_only_R": 2,
+    "fail older_only_R": 2,
+    "pass D_returns": 0,
+    "fail D_returns": 4,
+    "pass D_only_Q": 0,
+    "fail D_only_Q": 4,
+    "pass J_returns": 0,
+    "fail J_returns": 4,
+    "pass J_only_Q": 0,
+    "fail J_only_Q": 4
+  },
+  "joint_failures_for_promised_exact_signs": {
+    "newest_only_S + older_returns + older_only_R + D_returns + D_only_Q + J_returns + J_only_Q": 2,
+    "all_siblings + newest_only_S + D_returns + D_only_Q + J_returns + J_only_Q": 2
+  },
+  "raw_primary_cases": [],
+  "closest_incident_exact": {
+    "sign_gates_passed": 5,
+    "cases": [
+      {
+        "stream": 2,
+        "before_birth": 74,
+        "prefix_sha256": "92c5b8495301541d24d8f2129bc9f82aabfa2a9578e83b7b4e3c7fde50b831cc",
+        "candidate": [
+          4,
+          23,
+          48
+        ],
+        "actual_knot": [
+          1,
+          37,
+          48
+        ],
+        "actual_payer": [
+          1,
+          48
+        ],
+        "actual_raw_draw": 26,
+        "panel": {
+          "holder": 48,
+          "holder_birth": 66,
+          "slot": 3,
+          "axes": [
+            46,
+            4,
+            44,
+            48
+          ],
+          "promised_words": [
+            "0000",
+            "1111"
+          ],
+          "candidate_contains_holder": true,
+          "before": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "after_actual": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "after_filter": [
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110"
+          ],
+          "lost": [
+            "0000",
+            "1111"
+          ],
+          "canonical": true,
+          "exact": true,
+          "signed": {
+            "0000": {
+              "gates": {
+                "aligned": true,
+                "all_siblings": false,
+                "newest_returns": true,
+                "newest_only_S": false,
+                "newest_fixed_h_44_reverse_46": true,
+                "older_returns": true,
+                "older_only_R": true,
+                "D_returns": false,
+                "D_only_Q": false,
+                "J_returns": false,
+                "J_only_Q": false
+              },
+              "strong_older_same_h": true,
+              "older_h_released": true,
+              "sibling_count": 28,
+              "original_support": 62,
+              "cut_counts": {
+                "omit_65": 132,
+                "omit_58": 4,
+                "omit_D": 0,
+                "omit_J": 0
+              },
+              "reimposition_bypasses": {
+                "omit_65": "0x91df7bc00",
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "newest_reversal": {
+                "same_h_reversal": 132,
+                "released_h_reversal": 132,
+                "forced_even_if_h_released": 132
+              },
+              "older_reversal": {
+                "same_h_reversal": 4,
+                "released_h_reversal": 4,
+                "forced_even_if_h_released": 4
+              }
+            },
+            "1111": {
+              "gates": {
+                "aligned": true,
+                "all_siblings": false,
+                "newest_returns": true,
+                "newest_only_S": false,
+                "newest_fixed_h_44_reverse_46": true,
+                "older_returns": true,
+                "older_only_R": true,
+                "D_returns": false,
+                "D_only_Q": false,
+                "J_returns": false,
+                "J_only_Q": false
+              },
+              "strong_older_same_h": true,
+              "older_h_released": true,
+              "sibling_count": 28,
+              "original_support": 62,
+              "cut_counts": {
+                "omit_65": 132,
+                "omit_58": 4,
+                "omit_D": 0,
+                "omit_J": 0
+              },
+              "reimposition_bypasses": {
+                "omit_65": "0x15025930c01ff",
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "newest_reversal": {
+                "same_h_reversal": 132,
+                "released_h_reversal": 132,
+                "forced_even_if_h_released": 132
+              },
+              "older_reversal": {
+                "same_h_reversal": 4,
+                "released_h_reversal": 4,
+                "forced_even_if_h_released": 4
+              }
+            }
+          },
+          "raw_signed_exact": false,
+          "direct_raw_primary": false
+        }
+      }
+    ]
+  }
+}

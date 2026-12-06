@@ -68,7 +68,7 @@ def negative_stops(release):
     return rows, references
 
 
-def options(path, revision=None):
+def options(path, release, revision=None):
     if revision is None:
         raw = path.read_bytes()
         reference = {"path": path.relative_to(ROOT).as_posix(), "sha256": sha256(raw).hexdigest()}
@@ -76,14 +76,17 @@ def options(path, revision=None):
         raw, reference = archive(revision, path.relative_to(ROOT))
     groups = defaultdict(list)
     seen = set()
-    for row in json.loads(raw)["options"]:
+    data = json.loads(raw)
+    need(data.get("release", release) == release and data.get("new_random_draws", 0) == 0,
+         "The option list belongs to a different set of proposal tapes")
+    for row in data["options"]:
         stream, birth, knot = row["stream"], row["birth"], tuple(row["knot"])
         need(type(stream) is int and stream in GROUPS and type(birth) is int and MARK < birth <= END
              and len(knot) == 3 and all(type(v) is int and v >= 0 for v in knot)
              and knot == tuple(sorted(set(knot))), "A listed closing option is outside the registered stage domain")
         key = (stream, birth, knot)
         need(key not in seen, "The listed options are not deduplicated by stream, birth and knot")
-        groups[stream, birth].append(knot)
+        groups[stream, birth].append((knot, row.get("panels", [])))
         seen.add(key)
     return groups, reference
 
@@ -193,7 +196,7 @@ def counts(knots, options):
 def run(release, candidate_path, candidate_release=None, *, pilot=False):
     began = perf_counter()
     stops, stop_refs = negative_stops(release)
-    groups, option_ref = options(candidate_path, candidate_release)
+    groups, option_ref = options(candidate_path, release, candidate_release)
     code = stops[0]["code_seal"]
     physical = module("physical", code, Path("experiments") / FAMILY / "physical.py")
     reader = module("reading", code, Path("experiments") / FAMILY / "reading.py")
@@ -222,10 +225,13 @@ def run(release, candidate_path, candidate_release=None, *, pilot=False):
     book = old.GateBook()
     prefix_knots, rows, details = [], [], []
     for stream, age in wanted:
-        for knot in sorted(groups[stream, age]):
+        for knot, panels in sorted(groups[stream, age]):
             summary, payers, evidence = evaluate_prefix_knot(stream, age, knot, snapshots[stream, age], actual[stream, age],
                                                              holders[stream, age], raw_before[stream, age], old, book,
                                                              engine, maps, order, ten, previous)
+            need(all(panel["holder"] in summary["actual_holders_in_candidate"] and panel["slot"] in reader.SLOTS for panel in panels),
+                 "A listed closing panel was not read at the corresponding actual birth")
+            summary["listed_panels"] = panels
             prefix_knots.append(summary)
             rows.extend(payers)
             details.extend(evidence)

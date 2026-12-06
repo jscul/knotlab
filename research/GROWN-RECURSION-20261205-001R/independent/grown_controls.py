@@ -177,7 +177,7 @@ def payment_row(stage, law, pair, birth, only=()):
             "after_sha256": digest(attempted) if gate and gate["passes"] else None}
 
 
-def literal_payment(base, events, *, lower_index=None, birth_cut=None):
+def literal_payment(base, events, *, lower_index=None, birth_cut=None, allow_alternates_before=None):
     """Separate a literal logical branch from its first physically unpaid birth."""
     require((lower_index is None) != (birth_cut is None), "Track one named literal omission at a time")
     origin = tuple(map(tuple, base))
@@ -192,7 +192,8 @@ def literal_payment(base, events, *, lower_index=None, birth_cut=None):
                 if set(omitted) <= set(active_names(current)) else True)
 
     first_gate_failure = 0 if start == 0 and not removed_equal(stage) else None
-    first_missing = None
+    first_missing, first_unpaid = None, None
+    substitutions = []
     rows = []
     for event in events:
         age = event["birth"]
@@ -206,15 +207,24 @@ def literal_payment(base, events, *, lower_index=None, birth_cut=None):
                "other_held_payers": [p for p in combinations(law, 2) if p != drawn and p in found]}
         if not row["payer_indices"] and first_missing is None:
             first_missing = row
+        if not row["payer_indices"]:
+            if allow_alternates_before is not None and age < allow_alternates_before and row["other_held_payers"]:
+                alternate = row["other_held_payers"][0]
+                substitutions.append(row | {"registered_historical_alternate": alternate, "alternate_donors": found[alternate]})
+            elif first_unpaid is None:
+                first_unpaid = row
         stage += (law,)
         if age >= start and first_gate_failure is None and not removed_equal(stage):
             first_gate_failure = age
         rows.append(row)
-    return {"omitted": omitted, "lower_index": lower_index, "birth_cut": birth_cut,
-            "passes": first_missing is None and first_gate_failure is None,
+    result = {"omitted": omitted, "lower_index": lower_index, "birth_cut": birth_cut,
+            "passes": first_unpaid is None and first_gate_failure is None,
             "first_missing_actual_payer": first_missing, "first_whole_stage_failure": first_gate_failure,
             "failing_required_word": None if first_gate_failure is None else "000", "payments": rows,
             "real_literal_stage_sha256": digest(stage)}
+    if allow_alternates_before is not None:
+        result.update(first_unpaid_with_historical_aliases=first_unpaid, historical_substitutions=substitutions)
+    return result
 
 
 def read_map(values, pivot, count):

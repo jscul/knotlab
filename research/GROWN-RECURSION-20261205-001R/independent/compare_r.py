@@ -7,7 +7,7 @@ import json
 from subprocess import check_output
 from time import perf_counter
 
-from grown_controls import literal, remove
+from grown_controls import active_names, literal, remove
 from grown_inputs import HERE, ROOT, ancestry, at, q_tape, remember, require
 
 
@@ -58,17 +58,69 @@ def reconcile(own, published, release, q_seal):
             "Q_source_files_rechecked": len(published["verified_source_files"]), "no_extra_draws": True}
 
 
+def detail_compare(own, published, detailed, folder, q_seal):
+    ancestry(own["producer_science"], detailed)
+    labels = {"initial_14": "present_at_R", "same_birth_14": "fresh_at_write", "older_16_to_14": "existing_16_to_14"}
+    out = []
+    for terminal, arm in zip(published["groups"], own["ledger"], strict=True):
+        if not terminal["higher_mark"]:
+            continue
+        group, weighting = arm["group"], arm["arm"]
+        detail, ref = at(detailed, f"{folder}/{terminal['receipt']}")
+        require(ref["sha256"] == terminal["receipt_sha256"] and detail["past_payment"] == arm["Q_historical_payments"],
+                "An archived detailed receipt changes its commitment or actual prior payments")
+        base, events, origin, _, _ = q_tape(q_seal, group, weighting)
+        real = tuple(map(tuple, base)) + tuple(tuple(e["knot"]) for e in events)
+        combined = origin["cuts"]["omit_D"] + origin["cuts"]["bare_R"]
+        qrows = {}
+        for kind, rows in arm["losses"].items():
+            for row in rows:
+                b, axes, lost = row["birth"], row["axes"], row["words"]
+                actual = row["actual"] if kind != "initial_14" else None
+                read = row["necessary_returns"]
+                key = (labels[kind], b, tuple(axes), tuple(lost))
+                jointly = literal(remove(real[:len(base) + b], combined), axes, lost)
+                qrows[key] = {"writer": actual["knot"] if actual else None, "payer": actual["held_pair"] if actual else None,
+                              "contains_source_holder": read["earlier_R_holder_retained"],
+                              "all_writers_grown": row["writing_participants_all_grown"] if actual else False,
+                              "D": read["both_return_D"], "R": read["both_return_R"],
+                              "joint_literal": all(x is not None for x in jointly.values()),
+                              "post_R_older_written_holders": read["direct_post_R_holders"] if actual else []}
+        for row in detail["rows"]:
+            key = (row["kind"], row["birth"], tuple(row["axes"]), tuple(row["words"]))
+            got = qrows.pop(key)
+            their = row | {k: row[k]["both_return"] for k in ("D", "R")}
+            require(all(their[k] == v for k, v in got.items()), "A detailed chronological loss, payer or literal comparison differs")
+        require(not qrows and not detail["transient"], "The independent census is missing archived counterpart rows")
+        permanent_counts = [row["birth"] for rows in arm["losses"].values() for row in rows]
+        for checked, source in zip(arm["scanning"]["stage_digests"], detail["stages"], strict=True):
+            b = checked["birth"]
+            stage = real[:len(base) + b]
+            require(b == source["birth"] and checked["eligible_axes"] == source["quartets"]
+                    and source["grown"] == len(active_names(stage)) - 27 and source["stage_sha256"] == events[b - 1]["stage_sha256"]
+                    and source["fourteen"] == sum(age <= b for age in permanent_counts)
+                    and source["first_fourteen"] == permanent_counts.count(b), "A detailed census changes an eligible or reached pre/post stage")
+        out.append({"case": (group, weighting), "receipt": ref, "all_rows": len(detail["rows"]), "stages": len(detail["stages"])})
+    return out
+
+
 if __name__ == "__main__":
     p = ArgumentParser(description=__doc__)
     p.add_argument("--science-seal", required=True)
     p.add_argument("--q-science-seal", required=True)
+    p.add_argument("--detailed-seal")
     opts = p.parse_args()
     start = perf_counter()
     independent = HERE / "result.json.gz"
     own = json.loads(gzip.decompress(independent.read_bytes()))["evidence"]
     identity = HERE.parent.name
-    production, reference = at(opts.science_seal, f"artifacts/{identity}/{identity}-E001_all_grown/census.json")
+    folder = f"artifacts/{identity}/{identity}-E001_all_grown"
+    production, reference = at(opts.science_seal, f"{folder}/census.json")
     result = reconcile(own, production, opts.science_seal, opts.q_science_seal)
     result.update(independent_receipt_sha256=sha256(independent.read_bytes()).hexdigest(), producer_reference=reference)
-    print(json.dumps({"receipt": remember(HERE, "reconciliation.json.gz", result, {"elapsed_s": perf_counter() - start}),
+    name = "reconciliation.json.gz"
+    if opts.detailed_seal:
+        result["detailed_receipts"] = detail_compare(own, production, opts.detailed_seal, folder, opts.q_science_seal)
+        name = "reconciliation_details.json.gz"
+    print(json.dumps({"receipt": remember(HERE, name, result, {"elapsed_s": perf_counter() - start}),
                       "counts": result["all_counts"]}, separators=(",", ":")))

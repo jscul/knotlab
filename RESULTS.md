@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 805 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**411 current results** and 5 superseded ones, from 805 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,7 +24,7 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 123 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 126 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
@@ -972,6 +972,15 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-11-25 · Every witnessed step at a fixed round** (`WIDENING-ROSTERS-20261125-001-UNIT-TRANSFERS`).
   At each round of the mutually sharing start with at least three knots, the single-round roster consists of ordered sums with one extra member for each starting knot. A witnessed step transfers one unit between terms or reaches one of the extra members.
   [proof P001](proofs/WIDENING-ROSTERS-20261125-001A/WIDENING-ROSTERS-20261125-001A-P001_unit_transfers/proof.md), [epic closure](proofs/WIDENING-ROSTERS-20261125-001Z/WIDENING-ROSTERS-20261125-001Z-P001_synthesis/proof.md)
+- **2026-12-05 · A four-grown reading can transfer to any finite depth using only grown participants** (`GROWN-RECURSION-20261205-001-D001`).
+  On two fixed legal ancestries a prescribed alternation transfers a reading on four grown distinctions through any finite number of levels, and on one ancestry every later physical participant grew above the lower layer. At each level, individually erasing an earlier prescribed closing or the designated lower knot restores the same missing word under the registered signed and paid comparisons.
+  [proof P001](proofs/GROWN-RECURSION-20261205-001O/GROWN-RECURSION-20261205-001O-P001_alternating/proof.md), [proof P001](proofs/GROWN-RECURSION-20261205-001V/GROWN-RECURSION-20261205-001V-P001_upper_alternation/proof.md), [epic closure](proofs/GROWN-RECURSION-20261205-001Z/GROWN-RECURSION-20261205-001Z-P001_synthesis/proof.md)
+- **2026-12-05 · The next immediate transfer needs an original participant on six known sources** (`GROWN-RECURSION-20261205-001-D002`).
+  On six certified four-grown readings, a fresh introduction and immediate use confined to grown participants cannot transfer the reading while keeping its signed dependence on the preceding birth. This holds for each of the four choices of which measured distinction to replace.
+  [proof P001](proofs/GROWN-RECURSION-20261205-001P/GROWN-RECURSION-20261205-001P-P001_original_helpers/proof.md), [epic closure](proofs/GROWN-RECURSION-20261205-001Z/GROWN-RECURSION-20261205-001Z-P001_synthesis/proof.md)
+- **2026-12-05 · Two writes on grown distinctions suffice to transfer a lower-dependent reading** (`GROWN-RECURSION-20261205-001-D003`).
+  An independently grown lower layer and its recorded free continuation produced two four-grown readings whose exact missing words depend on the earlier binding and the same lower knot. Removing the two intervening writes involving originals leaves two legal writes on grown distinctions that preserve the signed, fixed-original and paid comparisons.
+  [proof P001](proofs/GROWN-RECURSION-20261205-001U/GROWN-RECURSION-20261205-001U-P001_grown_pair/proof.md), [epic closure](proofs/GROWN-RECURSION-20261205-001Z/GROWN-RECURSION-20261205-001Z-P001_synthesis/proof.md)
 
 ## Space from a law: moves, signs, gaskets, rulers and circles
 
@@ -2158,7 +2167,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-05 | Can a free birth need both the grown distinction at 58 and the designated starting knot? (`FREE-READING-FROM-58-20261205-001`) | — | [folder](research/FREE-READING-FROM-58-20261205-001/) |
 | 2026-12-05 | Can a freely drawn knot on another lower layer inherit both generations of a marked reading? (`FREE-TWO-GENERATION-20261205-001`) | — | [folder](research/FREE-TWO-GENERATION-20261205-001/) |
 | 2026-12-05 | Can one free history on a prospectively enrolled lower layer make and reuse both generations? (`FROM-UNSELECTED-LAYERS-20261205-001`) | — | [folder](research/FROM-UNSELECTED-LAYERS-20261205-001/) |
-| 2026-12-05 | Can growth make a reusable higher-level reading that still needs the grown layer below? (`GROWN-RECURSION-20261205-001`) | — | [folder](research/GROWN-RECURSION-20261205-001/) |
+| 2026-12-05 | Can growth make a reusable higher-level reading that still needs the grown layer below? (`GROWN-RECURSION-20261205-001`) | [closure](proofs/GROWN-RECURSION-20261205-001Z/GROWN-RECURSION-20261205-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-RECURSION-20261205-001/) |
 | 2026-12-05 | Can an offer using 30 settle holder 27 on a surviving input without containing it? (`INDIRECT-27-20261205-001`) | — | [folder](research/INDIRECT-27-20261205-001/) |
 | 2026-12-05 | Can one free reading after birth 46 require both the grown value and the starting knot? (`ONE-READING-AFTER-46-20261205-001`) | — | [folder](research/ONE-READING-AFTER-46-20261205-001/) |
 | 2026-12-05 | Do prospective paid controls verify complete reuse, and can a reused source itself need an earlier upper birth? (`PAID-AND-DEEP-REUSE-20261205-001`) | — | [folder](research/PAID-AND-DEEP-REUSE-20261205-001/) |

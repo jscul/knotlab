@@ -467,6 +467,8 @@ evidence: results and their status come from the records each entry links.
 | [A409](#a409--count-every-next-offer-at-the-prebirth-stages-reached-from-99) | Count every next offer at the prebirth stages reached from 99 | scaffold | Assumed |
 | [A410](#a410--restrict-the-first-transfer-tests-to-the-shortest-accepted-histories) | Restrict the first transfer tests to the shortest accepted histories | scaffold | Assumed |
 | [A411](#a411--change-the-first-unpaid-fresh-payer-at-birth-130) | Change the first unpaid fresh payer at birth 130 | scaffold | Assumed |
+| [A412](#a412--count-grown-participants-in-the-last-knot-on-a-minimum-six-birth-history) | Count grown participants in the last knot on a minimum six-birth history | scaffold | Assumed |
+| [A413](#a413--one-free-continuation-from-the-first-verified-wholly-grown-reading) | One free continuation from the first verified wholly grown reading | scaffold | Assumed |
 
 ## Entries
 
@@ -8229,3 +8231,23 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Independently check every allowed receiving shape, the old-only elimination and exact paid original-input controls. Compare with complete shortest legal histories from the earlier observed 58, which supplies neither 65 nor 99.
 - **History.**
   - 2026-12-05 · Registered ahead of the altered-donor examination. [Two-write test](../research/GROWN-RECURSION-20261205-001E/preregistration.md)
+
+### A412 · Count grown participants in the last knot on a minimum six-birth history
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Fix the observed mark 58, the 27 original names of the lower layer and the registered offer law. Classify a last knot by which of its three names first appeared during later upper growth. Exhaust every six-birth route that meets the same word and payment controls.
+- **Why.** The shortest successful route has an all-grown four-name reading and a final knot containing two original names.
+- **Rests on it.** The resulting classification concerns this fixed starting history and minimum number of births. Exact consecutive raw masses exclude intermediate refused and repeated offers.
+- **Challenge.** Compare wholly drawn continuations on another independently grown lower start, and histories containing extra accepted births before a transfer.
+- **History.**
+  - 2026-12-05 · Registered before opening the last 168 introductions. [Participants of the final knot](../research/GROWN-RECURSION-20261205-001G/preregistration.md)
+
+### A413 · One free continuation from the first verified wholly grown reading
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Keep the lawfully enumerated minimum path to 64, replace the most recent grown holder 47, retain the other three read names and follow one independent, preassigned free stream. Count each qualified spelling before the next free offer.
+- **Why.** This directly tests actual reuse after growth has reached a wholly grown reading. Every required comparison can start, and an irrevocable payment or signed-return failure can be identified in the sampled history.
+- **Rests on it.** One conditionally supplied source, the weighting for current or fresh distinctions, the declared fixed-original mates, 20 chronological histories and a window of 47 accepted births. The required newest post-birth mate reverses both the former and current holder at fixed originals and retained values.
+- **Challenge.** Mark a comparably funded source in full chronological order on a separately grown lower layer, and measure the opportunity weight throughout a fully sampled chain. Compare other replacement slots only under a distinct design.
+- **History.**
+  - 2026-12-05 · Enrolled before proposals. [Registered free history](../research/GROWN-RECURSION-20261205-001H/preregistration.md) · [Pre-draw control correction](../research/GROWN-RECURSION-20261205-001H/control_amendment.md)

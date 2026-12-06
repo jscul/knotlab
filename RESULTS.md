@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**432 current results** and 5 superseded ones, from 818 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**434 current results** and 5 superseded ones, from 818 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,7 +24,7 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 147 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 149 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
@@ -999,6 +999,12 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-06 · Two legal births repeatedly widen a prime word above compatible independently supplied lower parts** (`DEEPER-GROWN-JOINS-20261206-001-D001`).
   A 22-birth history on two original layers sharing one original distinction excludes a twelve-letter word and its complement, with eight individually necessary lower knots and a same-original surviving alternative. On k compatible copies of this lower, for k a power of two, a finite-depth construction renews its grown output with width 5k+2, 4k independent lower causes and 12k−2 legal upper births.
   [proof P001](proofs/DEEPER-GROWN-JOINS-20261206-001P/DEEPER-GROWN-JOINS-20261206-001P-P001_surviving_output/proof.md), [epic closure](proofs/DEEPER-GROWN-JOINS-20261206-001Z/DEEPER-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · Serving alternate pairs leaves a different infinite fair failure of the six-knot weave** (`G1-MARK-AND-PAYER-20261206-001-D001`).
+  Starting at one knot, the enlarged law can continue fairly from the same 312-knot roster to the six-regular weave or to a band with permanent one-knot distinctions. Paying alternate side pairs makes every fixed side payer eventually ineligible, restoring fairness on a different history.
+  [proof P001](proofs/G1-MARK-AND-PAYER-20261206-001P/G1-MARK-AND-PAYER-20261206-001P-P001_fairness_and_erasure/proof.md), [epic closure](proofs/G1-MARK-AND-PAYER-20261206-001Z/G1-MARK-AND-PAYER-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · A physical order mark survives two actual payments and is erased by exchanging which knot introduced a name** (`G1-MARK-AND-PAYER-20261206-001-D002`).
+  Two forced writes preserve the same core order, with the second payer predicted by the first and its old knot in all 22 matched controls. At the next old-third write two knots can exchange which introduced F, and the forward twelve-knot roster first admits both relative orders.
+  [proof P001](proofs/G1-MARK-AND-PAYER-20261206-001P/G1-MARK-AND-PAYER-20261206-001P-P001_fairness_and_erasure/proof.md), [epic closure](proofs/G1-MARK-AND-PAYER-20261206-001Z/G1-MARK-AND-PAYER-20261206-001Z-P001_synthesis/proof.md)
 - **2026-12-06 · A second held pair can fund another birth while preserving four original causes** (`GROWN-LOWER-SUPPLY-20261206-001-D001`).
   Two fresh extensions followed by a paid fresh use can extend every older state. On the registered J upper the first sponsor supplies a usable new payer and preserves all four lower causes and both parent removals.
   [proof P001](proofs/GROWN-LOWER-SUPPLY-20261206-001P/GROWN-LOWER-SUPPLY-20261206-001P-P001_new_payer/proof.md), [epic closure](proofs/GROWN-LOWER-SUPPLY-20261206-001Z/GROWN-LOWER-SUPPLY-20261206-001Z-P001_synthesis/proof.md)
@@ -2249,7 +2255,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-06 | Can a reading change kind, or two independently grown readings become jointly necessary? (`CHANGING-READINGS-20261206-001`) | [closure](proofs/CHANGING-READINGS-20261206-001Z/CHANGING-READINGS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/CHANGING-READINGS-20261206-001/) |
 | 2026-12-06 | Can two separately grown joins bind a longer word? (`COMPOSE-GROWN-JOINS-20261206-001`) | [closure](proofs/COMPOSE-GROWN-JOINS-20261206-001Z/COMPOSE-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/COMPOSE-GROWN-JOINS-20261206-001/) |
 | 2026-12-06 | Does newness compound beyond two levels? (`DEEPER-GROWN-JOINS-20261206-001`) | [closure](proofs/DEEPER-GROWN-JOINS-20261206-001Z/DEEPER-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/DEEPER-GROWN-JOINS-20261206-001/) |
-| 2026-12-06 | Can one new local payment or a lasting grown mark guide growth to the weave? (`G1-MARK-AND-PAYER-20261206-001`) | — | [folder](research/G1-MARK-AND-PAYER-20261206-001/) |
+| 2026-12-06 | Can one new local payment or a lasting grown mark guide growth to the weave? (`G1-MARK-AND-PAYER-20261206-001`) | [closure](proofs/G1-MARK-AND-PAYER-20261206-001Z/G1-MARK-AND-PAYER-20261206-001Z-P001_synthesis/proof.md) | [folder](research/G1-MARK-AND-PAYER-20261206-001/) |
 | 2026-12-06 | Can one grown start supply two independent four-cause readings? (`GROWN-LOWER-SUPPLY-20261206-001`) | [closure](proofs/GROWN-LOWER-SUPPLY-20261206-001Z/GROWN-LOWER-SUPPLY-20261206-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-LOWER-SUPPLY-20261206-001/) |
 | 2026-12-06 | Can orders rejoin, and can growth leave a readable record of its first choice? (`GROWN-ORDER-20261206-001`) | [closure](proofs/GROWN-ORDER-20261206-001Z/GROWN-ORDER-20261206-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-ORDER-20261206-001/) |
 | 2026-12-06 | Can any remaining spelling survive every necessary lower test on this history? (`LAST-TWENTY-TWO-20261206-001`) | [closure](proofs/LAST-TWENTY-TWO-20261206-001Z/LAST-TWENTY-TWO-20261206-001Z-P001_synthesis/proof.md) | [folder](research/LAST-TWENTY-TWO-20261206-001/) |

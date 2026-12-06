@@ -53,8 +53,6 @@ def audit_terminals(language):
                     inherited.append(pair)
                 exc = fresh_exception(patch, pair)
                 if exc:
-                    if not exc['collision']:
-                        reading(patch.add(exc))
                     new.append({'payer': sorted(patch.labels[v] for v in pair),
                                 'developed_third': exc['third_position'],
                                 'developed_position_previously_occupied': exc['collision']})

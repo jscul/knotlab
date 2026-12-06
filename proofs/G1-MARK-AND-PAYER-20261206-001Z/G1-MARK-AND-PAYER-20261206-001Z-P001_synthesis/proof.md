@@ -1,0 +1,7 @@
+# What the two local rules establish
+
+The added payment and the order tests use different laws. Under the 461-view rule with a singly held three-and-three payment, all six archived examples clear individually. A reachable band still admits an infinite weakly fair order with permanent one-knot names. The proof identifies the eventually idle payer types and the complete language excluding them. The same 312-knot roster has a fair continuation to the six-regular weave. [Growth and erasure proof](../../G1-MARK-AND-PAYER-20261206-001P/G1-MARK-AND-PAYER-20261206-001P-P001_fairness_and_erasure/proof.md)
+
+On the original law the marked nine forces two payments using a previously shared distinction. Both payments leave a physical record of the original order. The third, writing CFL with old F, makes the forward twelve compatible with the two orders. On two 264-knot routes an analogous anchored meeting already occurs at 310. A linked pulse finishes on both measured meetings. The actual pulse causes a difference in where growth can act, but cannot renew which order produced an identical physical pattern. The bounded alternative timings and their controls are reported separately. [Mark and controls](../../../research/G1-MARK-AND-PAYER-20261206-001B/finding.md) · [Renewal test](../../../research/G1-MARK-AND-PAYER-20261206-001C/finding.md)
+
+This is a source-zero synthesis of the three exploratory experiments and the direct proof. [Two-table report and scope](../../../research/G1-MARK-AND-PAYER-20261206-001/decision.md)

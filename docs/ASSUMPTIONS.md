@@ -490,6 +490,8 @@ evidence: results and their status come from the records each entry links.
 | [A432](#a432--frequency-of-a-joint-birth-on-the-fixed-lower-collection) | Frequency of a joint birth on the fixed lower collection | scaffold | Assumed |
 | [A433](#a433--attribute-a-longer-missing-word-to-the-joins-below-it) | Attribute a longer missing word to the joins below it | reading | Assumed |
 | [A434](#a434--test-two-separately-derived-joins-on-the-same-original-setting) | Test two separately derived joins on the same original setting | scaffold | Assumed |
+| [A435](#a435--what-counts-as-passing-a-grown-output-onward) | What counts as passing a grown output onward | reading | Assumed |
+| [A436](#a436--which-lower-supplies-count-at-greater-depth) | Which lower supplies count at greater depth | scaffold | Assumed |
 
 ## Entries
 
@@ -8493,3 +8495,25 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-06 · On the same two public names, no registered nine- or ten-birth history on J restores the same lost word under each of four separate lower omissions. Sharing one public name permits a top birth that needs four distinct lower knots. At fixed original inputs the pair of outputs can lose one possibility. The disappeared all-original word has no intact same-original sibling. [Composed joins](../research/COMPOSE-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · Recorded the measured widths, chronological search forms, common lower and matched controls. [Instrument](../research/COMPOSE-GROWN-JOINS-20261206-001/instrument.md).
+
+### A435 · What counts as passing a grown output onward
+
+**Assumed** · 2026-12-06 · reading
+
+- **Statement.** The word must lose one value of an already grown letter and retain the other at the same complete original input. Each earlier physical source and each designated lower knot must have a separate signed return of that same measured word. Whether restoring the earlier measured reading alone stops every return is an additional attribution grade. Different lower omissions may require different original inputs.
+- **Why.** A complete original satisfying a previously measured original-only clause cannot change the truth of that clause by changing a grown letter. The physical knot can constrain more than that projected clause.
+- **Rests on it.** The comparison of the three actual nine- and ten-birth histories, the later use of their outputs, and the eight-part continuation.
+- **Challenge.** Require every return to follow entirely from the old measured reading, or allow a newly introduced letter to count at its first exposure. Grade the same physical histories again.
+- **History.**
+  - 2026-12-06 · Adopted before the searches with the Codex advisor. [Instrument](../research/DEEPER-GROWN-JOINS-20261206-001/instrument.md).
+
+### A436 · Which lower supplies count at greater depth
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** The enrolled comparison starts on the single independently grown J roster and, if it lacks the registered eight-part supply, tries one of the 256 previously grown lowers with the most distinct held original pairs. A separate finite-depth calculation supplies copies whose original names meet only at one measured original. Both comparisons require distinct physical lower causes.
+- **Why.** The single-lower test asks whether the law has already supplied compatible parts in two named rosters. The copy construction asks what the same two births can repeat given that supply.
+- **Rests on it.** The finite search’s coverage, the width and cause counts in the conditional finite-depth construction, and how the two are interpreted in G18.
+- **Challenge.** Grow the missing part inside a single history, allow legal cross-part knots that retain the signed returns, or change the held-pair ranking. Check the full payment and original-input controls again.
+- **History.**
+  - 2026-12-06 · Registered the one-name overlap, paid upper forms, and distinct supplied-copy comparison. [Enrolled comparison](../research/DEEPER-GROWN-JOINS-20261206-001B/preregistration.md) · [Supplied copies](../research/DEEPER-GROWN-JOINS-20261206-001/independent_supply.md).

@@ -8160,4 +8160,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Any witness is conditional on the same stage, the nine-in-ten existing-third preference, the marked Q and R, and exact signed restoration with chronological fresh-pair controls.
 - **Challenge.** Compare the earlier governing-seven payment criterion on the same histories. Test whether the three sparse returning cohorts remain open until an eligible holder is actually reused. The earlier source at 46 and the older positive at 114 exercise different starting choices.
 - **History.**
+  - 2026-12-05 · Zero sampled witnesses under both the eleven- and seven-history tests. In a later static comparison of 217 potential closing knots on eligible recorded holders, 40 passed the signed test and 38 had a fully legal payer. Three passed both, with four payer choices. The owned conditional prefix and the unoffered final choice delimit the existential result. [Results](../research/FREE-READING-FROM-58-20261205-001/decision.md)
   - 2026-12-05 · Declared before fresh draws. [Study and controls](../research/FREE-READING-FROM-58-20261205-001/preregistration.md)

@@ -8443,6 +8443,7 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Allow a second earlier source or a prior restriction, replace more measured names, or find the first qualifying change on a longer enrolled history.
 - **History.**
   - 2026-12-06 · Registered for [the study of changed readings](../research/CHANGING-READINGS-20261206-001/decision.md).
+  - 2026-12-06 · Proved the single-replacement bound with three shared names. Two replacements allow four exclusive losses on a supplied six-name relation. The minimum native searches on two enrolled sources did not find a change of kind. [Evidence](../research/CHANGING-READINGS-20261206-001/decision.md).
 
 ### A431 · Recognize when one birth needs two separately grown parts
 **Assumed** · 2026-12-06 · scaffold
@@ -8453,6 +8454,7 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Require separately grown lower layers, exclusively private grown observations, or measure a different number of names and compare.
 - **History.**
   - 2026-12-06 · Registered for [the study of changed readings](../research/CHANGING-READINGS-20261206-001/decision.md).
+  - 2026-12-06 · Two earlier actual draws met the separate-part criterion. The minimum is four births on a common grown lower. The stronger test requiring each private measurement to grow has an attained minimum of five. It can remove a combination even with all original inputs fixed. [Evidence](../research/CHANGING-READINGS-20261206-001/decision.md).
 
 ### A432 · Frequency of a joint birth on the fixed lower collection
 **Assumed** · 2026-12-06 · scaffold
@@ -8463,3 +8465,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Change the lower population, observe a longer physical clock or add other first-four families and measure the additional weight.
 - **History.**
   - 2026-12-06 · Registered for [the study of changed readings](../research/CHANGING-READINGS-20261206-001/decision.md).
+  - 2026-12-06 · Recorded complete ordinary histories, old censored weights and one four-offer family separately. A sensitivity selected after the ordinary outcomes prices qualifying next offers at every at-risk raw visit. A separate fixed sample chose 64 unresolved observations in proportion to their original weight. Offer-sampling and upper-history uncertainty are reported separately. [Evidence](../research/CHANGING-READINGS-20261206-001/decision.md).

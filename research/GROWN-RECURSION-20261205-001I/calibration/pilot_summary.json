@@ -1,0 +1,109 @@
+{
+  "new_draws": 0,
+  "source_stage_sha256": "54bb36cff30a9fb4c5f6ffcf0a19c48ecb4b93377705a046c4c9db413fb5a56e",
+  "sealed_h_tape": {
+    "commit": "f0071418c3e33f82a9d45f0a1c82bacf726de8a1",
+    "path": "artifacts/GROWN-RECURSION-20261205-001H/GROWN-RECURSION-20261205-001H-E001_free_after_all_grown/history.json.gz",
+    "sha256": "57fd160ad01cd642c41a545da980136bdeb2b87827ff2b586c27bce0f4e62080"
+  },
+  "pilot_payer": [
+    12,
+    26
+  ],
+  "qualified": 0,
+  "named": {
+    "status": "signed_miss",
+    "payers": [
+      [
+        12,
+        48
+      ]
+    ],
+    "before_mask": 65535,
+    "after_mask": 32766,
+    "lost": [
+      "0000",
+      "1111"
+    ],
+    "gates": {
+      "aligned_sign": true,
+      "all_siblings": true,
+      "omit_64_only_aligned": true,
+      "omit_second_only_aligned": true,
+      "omit_mark_only_aligned": false,
+      "bare_K_only_aligned": true,
+      "omit_D_only_aligned": true,
+      "omit_J_only_aligned": true,
+      "omit_64_fixed_mate": true,
+      "omit_second_fixed_mate": true,
+      "omit_mark_fixed_mate": true,
+      "bare_K_fixed_mate": true,
+      "omit_64_prewrite_same_h": true
+    },
+    "signed": {
+      "0000": {
+        "original_sibling_count": 43,
+        "all_siblings": true,
+        "origins_by_omission": {
+          "omit_64": 26,
+          "omit_second": 24,
+          "omit_mark": 131,
+          "bare_K": 8,
+          "omit_D": 1,
+          "omit_J": 2
+        },
+        "bypass_by_omission": {
+          "omit_64": null,
+          "omit_second": null,
+          "omit_mark": {
+            "state": "0x874e63cd096",
+            "source_word": "0101"
+          },
+          "bare_K": null,
+          "omit_D": null,
+          "omit_J": null
+        },
+        "newest": {
+          "post_dual_reversal_count": 26,
+          "pre_same_h_count": 26
+        }
+      },
+      "1111": {
+        "original_sibling_count": 43,
+        "all_siblings": true,
+        "origins_by_omission": {
+          "omit_64": 26,
+          "omit_second": 24,
+          "omit_mark": 131,
+          "bare_K": 8,
+          "omit_D": 1,
+          "omit_J": 2
+        },
+        "bypass_by_omission": {
+          "omit_64": null,
+          "omit_second": null,
+          "omit_mark": {
+            "state": "0x1ffefe9832f69",
+            "source_word": "1010"
+          },
+          "bare_K": null,
+          "omit_D": null,
+          "omit_J": null
+        },
+        "newest": {
+          "post_dual_reversal_count": 26,
+          "pre_same_h_count": 26
+        }
+      }
+    },
+    "qualified_payers": []
+  },
+  "native_intro_gates": 20,
+  "physical_reuse_universe": 279,
+  "seconds": {
+    "source": 10.6562,
+    "one_donor": 0.2809
+  },
+  "pilot_sha256": "a680f5e3703c871a7b509b6ca71345bc598a4d0ad54947f966b842779ac19598",
+  "code_sha256": "5dd5e16685cfeaab3f998eb368c93c378f96000aa7131e67e494dbf6a69acfb9"
+}

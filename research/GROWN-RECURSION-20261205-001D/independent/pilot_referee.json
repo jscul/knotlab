@@ -1,0 +1,298 @@
+{
+  "source_seal": "e0e9af3e20433c6290795083fc3a2ed225125fa2",
+  "immutable_inputs": {
+    "artifacts/GROWN-RECURSION-20261205-001B/GROWN-RECURSION-20261205-001B-E001_free/streams/stream-4/physical.json": "a40387a7d437171ddc5367c98f7f4abe735d911a54bc9a98542546d0a42f0a5a",
+    "artifacts/GROWN-RECURSION-20261205-001B/GROWN-RECURSION-20261205-001B-E001_free/streams/stream-4/pre_offer_menus.json.gz": "299c3befe273f7dfc0ddec268fe722a1c7949c486483800f6e8553a5f74f54c3"
+  },
+  "baseline_stage_sha256": "712d99bc2925968fca1e04cba39224b4024c3158a4975f31645f1df57c70f00f",
+  "minimum_added_births_for_one_two_three_strict_transfers": [
+    2,
+    4,
+    6
+  ],
+  "bounded_pilot": {
+    "earliest_two_births": {
+      "observed_b59": {
+        "raw_draw": 3,
+        "birth": 59,
+        "held_pair": [
+          3,
+          12
+        ],
+        "third": 45,
+        "knot": [
+          3,
+          12,
+          45
+        ],
+        "verdict": "accepted",
+        "gate_reason": "fresh",
+        "payer_roster_indices": [
+          14
+        ],
+        "stage_sha256": "2dc23f995cde1c3725dd2f47bc4bb3e9f6f12d345569baa201b918e383835868",
+        "absolute_birth": 59,
+        "local_birth": 1,
+        "birth_offset": 58
+      },
+      "unoffered_b60": [
+        3,
+        44,
+        45
+      ],
+      "observed_exact_pilot_clock": {
+        "seed": 202612053392004,
+        "declared_old_probability": 0.9,
+        "raw_draws": 3,
+        "absolute_births": 1,
+        "dispositions": {
+          "rejected": 2,
+          "accepted": 1
+        },
+        "all_refusals_verified": 2,
+        "terminal_gate": {
+          "passes": true,
+          "all_triple_projections": 15180,
+          "uncovered_word_queries": 29,
+          "retained_models": 161
+        },
+        "exact_predecessor_witnesses": [],
+        "every_initial_and_accepted_prefix_gate_follows": true,
+        "recorded_native_births_sha256": "3192116c80e47ecfdd9c62290cfc81fb922e72e812789881647194414d504c3a",
+        "terminal_roster_sha256": "2dc23f995cde1c3725dd2f47bc4bb3e9f6f12d345569baa201b918e383835868",
+        "rng_state_sha256": "c5a9af9f3144ff573114ecb85eb57c73b4b42b484e612768cd6da03e969adc14"
+      },
+      "first_offer": {
+        "width": 45,
+        "held_pairs": 176,
+        "pair": [
+          3,
+          12
+        ],
+        "third": 45,
+        "sponsors": [
+          14
+        ],
+        "raw_mass": [
+          1,
+          1760
+        ]
+      },
+      "second_offer": {
+        "width": 46,
+        "held_pairs": 178,
+        "pair": [
+          3,
+          45
+        ],
+        "third": 44,
+        "sponsors": [
+          92
+        ],
+        "raw_mass": [
+          9,
+          81880
+        ]
+      },
+      "conditional_monitored_first": {
+        "birth": 60,
+        "knot": [
+          3,
+          44,
+          45
+        ],
+        "payer": [
+          3,
+          45
+        ],
+        "holder": 45,
+        "holder_birth": 59,
+        "slot": 0,
+        "axes": [
+          45,
+          4,
+          44,
+          25
+        ],
+        "lost": [
+          "0001",
+          "1110"
+        ]
+      },
+      "all_eleven_at_b60": {
+        "intact_ancestor": true,
+        "omit_M": true,
+        "older_omit_K": true,
+        "omit_M_K": true,
+        "requested_intact": true,
+        "omit_D": true,
+        "omit_J": true,
+        "physical": true,
+        "bare_K": true,
+        "framed_true": true,
+        "framed_neutral": true
+      },
+      "exact_siblings": {
+        "0001": 166,
+        "1110": 166
+      },
+      "literal_omission_original_counts": {
+        "immediate": {
+          "0001": 12,
+          "1110": 12
+        },
+        "omit_D": {
+          "0001": 1,
+          "1110": 1
+        },
+        "omit_J": {
+          "0001": 2,
+          "1110": 2
+        }
+      },
+      "model_accepted_raw_sequence_mass": [
+        9,
+        144108800
+      ],
+      "consecutive_raw_offers": 2,
+      "mass_of_exact_archived_two_refusals_then_b59_then_alternate": [
+        9,
+        11159785472000000
+      ],
+      "acceptance_clock_formula": "raw consecutive mass / (physical_acceptance_mass(stage58) * physical_acceptance_mass(stage59))",
+      "physical_acceptance_normalizers_computed": false
+    },
+    "negative_controls": [
+      {
+        "historically_drawn_at_59": true,
+        "native_physical": true,
+        "all_eleven": true,
+        "introducing_pair": [
+          15,
+          38
+        ],
+        "first_use_paid": [],
+        "failed_comparisons": {}
+      },
+      {
+        "historically_drawn_at_59": false,
+        "native_physical": true,
+        "all_eleven": false,
+        "introducing_pair": [
+          15,
+          44
+        ],
+        "first_use_paid": null,
+        "failed_comparisons": {
+          "bare_K": {
+            "law": [
+              15,
+              44,
+              45
+            ],
+            "payer": [
+              15,
+              44
+            ],
+            "donors": [],
+            "before_sha256": "47debe096ebdceb9464f505a6cec6685c8e7bfc7157125514385b187bf007afa",
+            "passes": false,
+            "reason": "drawn_pair_unavailable",
+            "birth": 59,
+            "uses_recorded_payer": false
+          },
+          "fresh_null": {
+            "law": [
+              15,
+              44,
+              47
+            ],
+            "payer": [
+              15,
+              44
+            ],
+            "donors": [],
+            "before_sha256": "50854405c32d7f67620ec27a394da44eaf489146e6fc9695acc76baba51c378a",
+            "passes": false,
+            "reason": "drawn_pair_unavailable",
+            "birth": 59,
+            "uses_recorded_payer": false
+          }
+        }
+      }
+    ],
+    "recorded_exact_b60_other_draw": {
+      "raw_draw": 4,
+      "birth": 60,
+      "held_pair": [
+        17,
+        19
+      ],
+      "third": 32,
+      "knot": [
+        17,
+        19,
+        32
+      ],
+      "verdict": "accepted",
+      "gate_reason": "word_scan",
+      "payer_roster_indices": [
+        26
+      ],
+      "stage_sha256": "ac7be4d5bff9ce937af92a0918f4e82cffc2e24ccddc96a6dbb0fb390e7552f8",
+      "absolute_birth": 60,
+      "local_birth": 2,
+      "birth_offset": 58
+    },
+    "discrete_lemma_countermodel_without_a_gate": {
+      "stage": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "offered": [
+        2,
+        3,
+        4
+      ],
+      "actual_held_pair": [
+        2,
+        3
+      ],
+      "all_old_states_project_back": true,
+      "missing_new_words": [
+        "001",
+        "110"
+      ],
+      "new_triple": [
+        0,
+        1,
+        4
+      ],
+      "exact_gate": {
+        "passes": false,
+        "missing_triple": [
+          0,
+          1,
+          4
+        ],
+        "missing_word": "001",
+        "exact_queries": 5
+      }
+    }
+  },
+  "new_random_draws": 0,
+  "fresh_intro_census_executed": false
+}

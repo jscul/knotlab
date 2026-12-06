@@ -1,3 +1,5 @@
 # Calibration and finite screen order
 
 The original height-three offer replay took 2.81 seconds for 2,903 draws. The independent historical height-four donor replay took 64.40 seconds for 25,418 draws, recovering all seven unit logs and the last failed unit. The terminal public-input screen uses all ranks if eight times the sum of the squared per-component held-pair counts is at most 5,000,000. Otherwise it uses 64 deterministic midpoint ranks. Earlier stages use at most 64 ranks. For oversized catalogues cap the exact constructed four-cause parent list at its first 360,000 rows and disclose the suffix. One million drawn ranks price each distinct native stage, with an eight-million terminal target as registered. Charge signed-cut and original-full banks to their own stages. Word checks exceeding their priced limit remain unresolved.
+
+The original 63-name timing donor yielded 30,737 eligible first sources in 59 seconds. At each checkpoint stop the source-pair visit order at the earlier of four million visits or 360,000 compatible four-cause parents, applying both cutoffs during enumeration. Preserve the lexicographic order; report the unbuilt tail distinctly.

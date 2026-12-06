@@ -1,0 +1,962 @@
+{
+  "mode": "strict_both",
+  "rule": {
+    "strict": true,
+    "priority": "local",
+    "no_fifths": true,
+    "readiness": "guarded",
+    "adjacency": "boundary"
+  },
+  "minimum_verified_knots_by_certificate": {
+    "stranded_fifth": 11,
+    "coincident_development": 11
+  },
+  "complete_layers": [
+    {
+      "knots": 1,
+      "classes": 1,
+      "class_sha256": "ae4b3280e56e2faf83f414a6e3dabe9d5fbe18976544c05fed121accb85b53fc",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 1,
+        "fresh": 3
+      },
+      "children_before_next_class_reduction": 3
+    },
+    {
+      "knots": 2,
+      "classes": 1,
+      "class_sha256": "01308b55efdb576512be92f59f0950fa4b141d84cc5988898579be8c44e2ec0a",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 2,
+        "closure_other_than_six": 2,
+        "fresh": 4
+      },
+      "children_before_next_class_reduction": 4
+    },
+    {
+      "knots": 3,
+      "classes": 1,
+      "class_sha256": "9aa21f51cc3d03d0756820fac1beb95c503964c213c5a148083c86ff09dcb89e",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 2,
+        "closure_other_than_six": 3,
+        "fresh": 5
+      },
+      "children_before_next_class_reduction": 5
+    },
+    {
+      "knots": 4,
+      "classes": 3,
+      "class_sha256": "9da320f33533535720e740a9e14affa988507b575f8bb2b447253a2af27dbe57",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 7,
+        "closure_other_than_six": 11,
+        "fresh": 18
+      },
+      "children_before_next_class_reduction": 18
+    },
+    {
+      "knots": 5,
+      "classes": 4,
+      "class_sha256": "2be83360ef920aef6e3df770d6b0de02f597b51b29c777e9aae3887df32025cd",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 9,
+        "closure_other_than_six": 18,
+        "fresh": 26,
+        "held_third": 1,
+        "new_open_six": 2
+      },
+      "children_before_next_class_reduction": 27
+    },
+    {
+      "knots": 6,
+      "classes": 12,
+      "class_sha256": "934df1fd835a54474bcfee5a0dcc42453ae1ca465fadd74f49057e1a22a1cbab",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "closure_other_than_six": 62,
+        "fresh": 88,
+        "disc": 29,
+        "held_third": 3,
+        "new_open_six": 6
+      },
+      "children_before_next_class_reduction": 91
+    },
+    {
+      "knots": 7,
+      "classes": 24,
+      "class_sha256": "42f89357032e20a34fff79dc02f151051900130c4e24d64ae280b244d9a7c4cf",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 65,
+        "closure_other_than_six": 138,
+        "fresh": 192,
+        "held_third": 11,
+        "new_open_six": 22
+      },
+      "children_before_next_class_reduction": 203
+    },
+    {
+      "knots": 8,
+      "classes": 66,
+      "class_sha256": "41ddad78c6eaeb35e7c82c5926537d2bb07cb7809f6d153be2cc08b898a3858c",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 195,
+        "closure_other_than_six": 414,
+        "fresh": 565,
+        "held_third": 43,
+        "new_open_six": 86,
+        "adjacent_open_fifths": 1
+      },
+      "children_before_next_class_reduction": 608
+    },
+    {
+      "knots": 9,
+      "classes": 159,
+      "class_sha256": "b2a74c2443da66bc0a3864d0e77e6d0620385dcfbeb8f3f9624ba07c52ce03a6",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 500,
+        "closure_other_than_six": 1096,
+        "fresh": 1458,
+        "held_third": 131,
+        "new_open_six": 262,
+        "adjacent_open_fifths": 7
+      },
+      "children_before_next_class_reduction": 1589
+    },
+    {
+      "knots": 10,
+      "classes": 444,
+      "class_sha256": "4ee3b685d8ce839f915671691fc6733488d8fbbe0bc1807075dfdc493c01fe96",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "closure_other_than_six": 3314,
+        "fresh": 4317,
+        "disc": 1486,
+        "held_third": 448,
+        "new_open_six": 896,
+        "adjacent_open_fifths": 35
+      },
+      "children_before_next_class_reduction": 4765
+    },
+    {
+      "knots": 11,
+      "classes": 1162,
+      "class_sha256": "c13053669c1deed8b725d9e9edced4da297a36410841f971dd3f0b24592cc385",
+      "observations": {
+        "stranded_fifth": 1,
+        "coincident_development": 1
+      }
+    }
+  ],
+  "certificates": {
+    "stranded_fifth": {
+      "knots": 11,
+      "births_from_seed": 10,
+      "writes": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          10
+        ],
+        [
+          3,
+          10,
+          11
+        ],
+        [
+          3,
+          11,
+          12
+        ]
+      ],
+      "end": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          3,
+          10
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          3,
+          10,
+          11
+        ],
+        [
+          3,
+          11,
+          12
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          8,
+          9
+        ]
+      ],
+      "degree": [
+        3,
+        5,
+        2,
+        4,
+        2,
+        3,
+        4,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "boundary": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        6,
+        1,
+        3,
+        12,
+        11,
+        10
+      ],
+      "canonical_hex": "00010201020302030402040504050605060705070805080908090a090a0b090b0c",
+      "observable": {
+        "name": 1,
+        "required_closing": [
+          1,
+          3,
+          6
+        ],
+        "blocking_pair": [
+          3,
+          6
+        ],
+        "new_pair_at_close": true,
+        "blocking_counts_before": [
+          4,
+          4
+        ],
+        "blocking_counts_after": [
+          5,
+          5
+        ]
+      },
+      "other_at_this_same_state": [
+        "coincident_development"
+      ],
+      "full_next_menu": [
+        {
+          "offer": [
+            0,
+            2,
+            4
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            0,
+            2,
+            10
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            0,
+            2,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            0,
+            10,
+            11
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            0,
+            10,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            1,
+            3,
+            6
+          ],
+          "verdict": "adjacent_open_fifths"
+        },
+        {
+          "offer": [
+            1,
+            3,
+            12
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            1,
+            3,
+            13
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            1,
+            6,
+            9
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            1,
+            6,
+            13
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            2,
+            4,
+            5
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            2,
+            4,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            3,
+            11,
+            12
+          ],
+          "verdict": "disc"
+        },
+        {
+          "offer": [
+            3,
+            12,
+            13
+          ],
+          "verdict": "adjacent_open_fifths"
+        },
+        {
+          "offer": [
+            4,
+            5,
+            7
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            4,
+            5,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            5,
+            7,
+            8
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            5,
+            7,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            6,
+            8,
+            9
+          ],
+          "verdict": "disc"
+        },
+        {
+          "offer": [
+            6,
+            9,
+            13
+          ],
+          "verdict": "adjacent_open_fifths"
+        },
+        {
+          "offer": [
+            7,
+            8,
+            9
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            7,
+            8,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            8,
+            9,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            10,
+            11,
+            12
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            10,
+            11,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            11,
+            12,
+            13
+          ],
+          "verdict": []
+        }
+      ]
+    },
+    "coincident_development": {
+      "knots": 11,
+      "births_from_seed": 10,
+      "writes": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          10
+        ],
+        [
+          3,
+          10,
+          11
+        ],
+        [
+          3,
+          11,
+          12
+        ]
+      ],
+      "end": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          3,
+          10
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          3,
+          10,
+          11
+        ],
+        [
+          3,
+          11,
+          12
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          8,
+          9
+        ]
+      ],
+      "degree": [
+        3,
+        5,
+        2,
+        4,
+        2,
+        3,
+        4,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "boundary": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        6,
+        1,
+        3,
+        12,
+        11,
+        10
+      ],
+      "canonical_hex": "00010201020302030402040504050605060705070805080908090a090a0b090b0c",
+      "observable": {
+        "same_position": [
+          [
+            9,
+            12
+          ]
+        ],
+        "developed_positions": {
+          "0": [
+            0,
+            0
+          ],
+          "1": [
+            1,
+            0
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            1,
+            -1
+          ],
+          "4": [
+            1,
+            1
+          ],
+          "10": [
+            0,
+            -1
+          ],
+          "5": [
+            2,
+            0
+          ],
+          "11": [
+            1,
+            -2
+          ],
+          "6": [
+            2,
+            -1
+          ],
+          "12": [
+            2,
+            -2
+          ],
+          "7": [
+            3,
+            -1
+          ],
+          "8": [
+            3,
+            -2
+          ],
+          "9": [
+            2,
+            -2
+          ]
+        }
+      },
+      "other_at_this_same_state": [
+        "stranded_fifth"
+      ],
+      "full_next_menu": [
+        {
+          "offer": [
+            0,
+            2,
+            4
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            0,
+            2,
+            10
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            0,
+            2,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            0,
+            10,
+            11
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            0,
+            10,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            1,
+            3,
+            6
+          ],
+          "verdict": "adjacent_open_fifths"
+        },
+        {
+          "offer": [
+            1,
+            3,
+            12
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            1,
+            3,
+            13
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            1,
+            6,
+            9
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            1,
+            6,
+            13
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            2,
+            4,
+            5
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            2,
+            4,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            3,
+            11,
+            12
+          ],
+          "verdict": "disc"
+        },
+        {
+          "offer": [
+            3,
+            12,
+            13
+          ],
+          "verdict": "adjacent_open_fifths"
+        },
+        {
+          "offer": [
+            4,
+            5,
+            7
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            4,
+            5,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            5,
+            7,
+            8
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            5,
+            7,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            6,
+            8,
+            9
+          ],
+          "verdict": "disc"
+        },
+        {
+          "offer": [
+            6,
+            9,
+            13
+          ],
+          "verdict": "adjacent_open_fifths"
+        },
+        {
+          "offer": [
+            7,
+            8,
+            9
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            7,
+            8,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            8,
+            9,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            10,
+            11,
+            12
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            10,
+            11,
+            13
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            11,
+            12,
+            13
+          ],
+          "verdict": []
+        }
+      ]
+    }
+  },
+  "stopped": "targets_met",
+  "unsearched": null,
+  "wall_seconds": 0.48072075797244906,
+  "cpu_seconds": 0.48056137200000004
+}

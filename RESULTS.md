@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**426 current results** and 5 superseded ones, from 815 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**429 current results** and 5 superseded ones, from 815 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,7 +24,7 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 141 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 144 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
@@ -1026,6 +1026,15 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-06 · A cubic-law radial splitting needs 464 names where an entire intermediate sphere needs 754** (`SPLITTING-COUNTS-20261206-001-D001`).
   At this fixed reading, 464 eligible names separate the protected sets, and 464 routes disjoint in the eligible names require at least that many. The smallest intermediate whole sphere contains 754, separating the least radial splitting count from the whole-sphere bound on this growth law.
   [proof P001](proofs/SPLITTING-COUNTS-20261206-001P/SPLITTING-COUNTS-20261206-001P-P001_referee/proof.md), [epic closure](proofs/SPLITTING-COUNTS-20261206-001Z/SPLITTING-COUNTS-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · Nine stored values grow the six-regular weave from one uniform knot** (`WEAVE-MEMORY-20261206-001-D001`).
+  Every maximal fair order from a uniformly labelled knot grows the endless six-regular weave one legal knot at a time. Up to renaming the six initial choices give one continuation, and ten steps of local visibility suffice.
+  [proof P001](proofs/WEAVE-MEMORY-20261206-001P/WEAVE-MEMORY-20261206-001P-P001_nine_values/proof.md), [epic closure](proofs/WEAVE-MEMORY-20261206-001Z/WEAVE-MEMORY-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · Sixteen legal knots defeat all the tested six-closing rules** (`WEAVE-MEMORY-20261206-001-D002`).
+  A legal history with at most four knots on each distinction forces two different names to the same place in every attempted embedding into the six-regular weave. It admits a fair infinite continuation under the boundary guards and defeats probability-one success under every sequential weighting positive on those finite choices.
+  [proof P001](proofs/WEAVE-MEMORY-20261206-001Q/WEAVE-MEMORY-20261206-001Q-P001_four_knot_obstruction/proof.md), [epic closure](proofs/WEAVE-MEMORY-20261206-001Z/WEAVE-MEMORY-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · A stored birth bit suffices for the square-site spiral** (`WEAVE-MEMORY-20261206-001-D003`).
+  A rule reading three steps grows the infinite square meeting pattern in every maximal order up to renaming. Two legal choices at four sites are exchanged by a symmetry of the entire marked state.
+  [proof P001](proofs/WEAVE-MEMORY-20261206-001T/WEAVE-MEMORY-20261206-001T-P001_stored_square_bit/proof.md), [epic closure](proofs/WEAVE-MEMORY-20261206-001Z/WEAVE-MEMORY-20261206-001Z-P001_synthesis/proof.md)
 
 ## Space from a law: moves, signs, gaskets, rulers and circles
 
@@ -2235,5 +2244,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-06 | Can any remaining spelling survive every necessary lower test on this history? (`LAST-TWENTY-TWO-20261206-001`) | [closure](proofs/LAST-TWENTY-TWO-20261206-001Z/LAST-TWENTY-TWO-20261206-001Z-P001_synthesis/proof.md) | [folder](research/LAST-TWENTY-TWO-20261206-001/) |
 | 2026-12-06 | Can growth from one start supply sixteen compatible lower causes? (`SIXTEEN-CAUSES-20261206-001`) | [closure](proofs/SIXTEEN-CAUSES-20261206-001Z/SIXTEEN-CAUSES-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SIXTEEN-CAUSES-20261206-001/) |
 | 2026-12-06 | Can a splitting count distinguish space or predict a further level? (`SPLITTING-COUNTS-20261206-001`) | [closure](proofs/SPLITTING-COUNTS-20261206-001Z/SPLITTING-COUNTS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SPLITTING-COUNTS-20261206-001/) |
-| 2026-12-06 | How much does growth have to remember to give the endless six-regular weave? (`WEAVE-MEMORY-20261206-001`) | — | [folder](research/WEAVE-MEMORY-20261206-001/) |
+| 2026-12-06 | How much does growth have to remember to give the endless six-regular weave? (`WEAVE-MEMORY-20261206-001`) | [closure](proofs/WEAVE-MEMORY-20261206-001Z/WEAVE-MEMORY-20261206-001Z-P001_synthesis/proof.md) | [folder](research/WEAVE-MEMORY-20261206-001/) |
 

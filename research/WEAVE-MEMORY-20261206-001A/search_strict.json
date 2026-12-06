@@ -1,0 +1,808 @@
+{
+  "mode": "strict",
+  "rule": {
+    "strict": true,
+    "priority": "none",
+    "no_fifths": false,
+    "readiness": "guarded",
+    "adjacency": "boundary"
+  },
+  "minimum_verified_knots_by_certificate": {
+    "incompatible_fifths": 9,
+    "coincident_development": 9
+  },
+  "complete_layers": [
+    {
+      "knots": 1,
+      "classes": 1,
+      "class_sha256": "ae4b3280e56e2faf83f414a6e3dabe9d5fbe18976544c05fed121accb85b53fc",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 1,
+        "fresh": 3
+      },
+      "children_before_next_class_reduction": 3
+    },
+    {
+      "knots": 2,
+      "classes": 1,
+      "class_sha256": "01308b55efdb576512be92f59f0950fa4b141d84cc5988898579be8c44e2ec0a",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 2,
+        "closure_other_than_six": 2,
+        "fresh": 4
+      },
+      "children_before_next_class_reduction": 4
+    },
+    {
+      "knots": 3,
+      "classes": 1,
+      "class_sha256": "9aa21f51cc3d03d0756820fac1beb95c503964c213c5a148083c86ff09dcb89e",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 2,
+        "closure_other_than_six": 3,
+        "fresh": 5
+      },
+      "children_before_next_class_reduction": 5
+    },
+    {
+      "knots": 4,
+      "classes": 3,
+      "class_sha256": "9da320f33533535720e740a9e14affa988507b575f8bb2b447253a2af27dbe57",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 7,
+        "closure_other_than_six": 11,
+        "fresh": 18
+      },
+      "children_before_next_class_reduction": 18
+    },
+    {
+      "knots": 5,
+      "classes": 4,
+      "class_sha256": "2be83360ef920aef6e3df770d6b0de02f597b51b29c777e9aae3887df32025cd",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 9,
+        "closure_other_than_six": 18,
+        "fresh": 26,
+        "held_third": 1,
+        "new_open_six": 2
+      },
+      "children_before_next_class_reduction": 27
+    },
+    {
+      "knots": 6,
+      "classes": 12,
+      "class_sha256": "934df1fd835a54474bcfee5a0dcc42453ae1ca465fadd74f49057e1a22a1cbab",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "closure_other_than_six": 62,
+        "fresh": 88,
+        "disc": 29,
+        "held_third": 3,
+        "new_open_six": 6
+      },
+      "children_before_next_class_reduction": 91
+    },
+    {
+      "knots": 7,
+      "classes": 24,
+      "class_sha256": "42f89357032e20a34fff79dc02f151051900130c4e24d64ae280b244d9a7c4cf",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 65,
+        "closure_other_than_six": 138,
+        "fresh": 192,
+        "held_third": 11,
+        "new_open_six": 22
+      },
+      "children_before_next_class_reduction": 203
+    },
+    {
+      "knots": 8,
+      "classes": 66,
+      "class_sha256": "41ddad78c6eaeb35e7c82c5926537d2bb07cb7809f6d153be2cc08b898a3858c",
+      "observations": {},
+      "all_candidate_decisions_from_layer": {
+        "disc": 195,
+        "closure_other_than_six": 414,
+        "fresh": 566,
+        "held_third": 43,
+        "new_open_six": 86
+      },
+      "children_before_next_class_reduction": 609
+    },
+    {
+      "knots": 9,
+      "classes": 160,
+      "class_sha256": "4048f57a9c5c1a2d06998bc4b0c11abd83852379d52078a3b4a4ca15fc43b69d",
+      "observations": {
+        "incompatible_fifths": 1,
+        "coincident_development": 1
+      }
+    }
+  ],
+  "certificates": {
+    "incompatible_fifths": {
+      "knots": 9,
+      "births_from_seed": 8,
+      "writes": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          8,
+          9
+        ],
+        [
+          6,
+          9,
+          10
+        ]
+      ],
+      "end": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          8,
+          9
+        ],
+        [
+          6,
+          9,
+          10
+        ]
+      ],
+      "degree": [
+        2,
+        5,
+        2,
+        1,
+        2,
+        3,
+        5,
+        2,
+        2,
+        2,
+        1
+      ],
+      "boundary": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        6,
+        1,
+        3
+      ],
+      "canonical_hex": "00010201020302030402040502050605060706070806080906090a",
+      "observable": {
+        "shared_pair": [
+          1,
+          6
+        ],
+        "required_closings": [
+          [
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            6,
+            10
+          ]
+        ]
+      },
+      "other_at_this_same_state": [
+        "coincident_development"
+      ],
+      "full_next_menu": [
+        {
+          "offer": [
+            0,
+            1,
+            3
+          ],
+          "verdict": "disc"
+        },
+        {
+          "offer": [
+            0,
+            2,
+            3
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            0,
+            2,
+            4
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            0,
+            2,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            0,
+            3,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            1,
+            3,
+            6
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            1,
+            3,
+            11
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            1,
+            6,
+            10
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            1,
+            6,
+            11
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            2,
+            4,
+            5
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            2,
+            4,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            4,
+            5,
+            7
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            4,
+            5,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            5,
+            7,
+            8
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            5,
+            7,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            6,
+            9,
+            10
+          ],
+          "verdict": "disc"
+        },
+        {
+          "offer": [
+            6,
+            10,
+            11
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            7,
+            8,
+            9
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            7,
+            8,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            8,
+            9,
+            10
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            8,
+            9,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            9,
+            10,
+            11
+          ],
+          "verdict": []
+        }
+      ]
+    },
+    "coincident_development": {
+      "knots": 9,
+      "births_from_seed": 8,
+      "writes": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          8,
+          9
+        ],
+        [
+          6,
+          9,
+          10
+        ]
+      ],
+      "end": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          8,
+          9
+        ],
+        [
+          6,
+          9,
+          10
+        ]
+      ],
+      "degree": [
+        2,
+        5,
+        2,
+        1,
+        2,
+        3,
+        5,
+        2,
+        2,
+        2,
+        1
+      ],
+      "boundary": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        6,
+        1,
+        3
+      ],
+      "canonical_hex": "00010201020302030402040502050605060706070806080906090a",
+      "observable": {
+        "same_position": [
+          [
+            3,
+            10
+          ]
+        ],
+        "developed_positions": {
+          "0": [
+            0,
+            0
+          ],
+          "1": [
+            1,
+            0
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            1,
+            -1
+          ],
+          "4": [
+            1,
+            1
+          ],
+          "5": [
+            2,
+            0
+          ],
+          "6": [
+            2,
+            -1
+          ],
+          "7": [
+            3,
+            -1
+          ],
+          "8": [
+            3,
+            -2
+          ],
+          "9": [
+            2,
+            -2
+          ],
+          "10": [
+            1,
+            -1
+          ]
+        }
+      },
+      "other_at_this_same_state": [
+        "incompatible_fifths"
+      ],
+      "full_next_menu": [
+        {
+          "offer": [
+            0,
+            1,
+            3
+          ],
+          "verdict": "disc"
+        },
+        {
+          "offer": [
+            0,
+            2,
+            3
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            0,
+            2,
+            4
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            0,
+            2,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            0,
+            3,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            1,
+            3,
+            6
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            1,
+            3,
+            11
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            1,
+            6,
+            10
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            1,
+            6,
+            11
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            2,
+            4,
+            5
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            2,
+            4,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            4,
+            5,
+            7
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            4,
+            5,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            5,
+            7,
+            8
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            5,
+            7,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            6,
+            9,
+            10
+          ],
+          "verdict": "disc"
+        },
+        {
+          "offer": [
+            6,
+            10,
+            11
+          ],
+          "verdict": "new_open_six"
+        },
+        {
+          "offer": [
+            7,
+            8,
+            9
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            7,
+            8,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            8,
+            9,
+            10
+          ],
+          "verdict": "closure_other_than_six"
+        },
+        {
+          "offer": [
+            8,
+            9,
+            11
+          ],
+          "verdict": []
+        },
+        {
+          "offer": [
+            9,
+            10,
+            11
+          ],
+          "verdict": []
+        }
+      ]
+    }
+  },
+  "stopped": "targets_met",
+  "unsearched": null,
+  "wall_seconds": 0.05325046193320304,
+  "cpu_seconds": 0.05324311599999999
+}

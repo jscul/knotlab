@@ -1,0 +1,206 @@
+{
+  "actuation_checks": {
+    "finish_fresh": 34,
+    "finish_old": 15,
+    "launch_fresh": 27,
+    "launch_old": 21,
+    "physical_name_permutations": 98,
+    "prefixes": 98,
+    "suppressed_launches": 48
+  },
+  "archived_head_table": {
+    "entries": 77,
+    "path": "proofs/GROW-FACE-20261110-001A/GROW-FACE-20261110-001A-P001_accretion_needs_a_named_face/result.json"
+  },
+  "complete_rings_after_seed_pair": 3,
+  "configuration": {
+    "permutation_seed": 20261206,
+    "truth_table_max_distinctions": 12
+  },
+  "exact_truth_tables": [
+    {
+      "allowed_assignments": 6,
+      "distinctions": 3,
+      "unwritten_triples": 0,
+      "written_triples": 1
+    },
+    {
+      "allowed_assignments": 10,
+      "distinctions": 4,
+      "unwritten_triples": 2,
+      "written_triples": 2
+    },
+    {
+      "allowed_assignments": 16,
+      "distinctions": 5,
+      "unwritten_triples": 7,
+      "written_triples": 3
+    },
+    {
+      "allowed_assignments": 26,
+      "distinctions": 6,
+      "unwritten_triples": 16,
+      "written_triples": 4
+    },
+    {
+      "allowed_assignments": 40,
+      "distinctions": 7,
+      "unwritten_triples": 30,
+      "written_triples": 5
+    },
+    {
+      "allowed_assignments": 66,
+      "distinctions": 8,
+      "unwritten_triples": 50,
+      "written_triples": 6
+    },
+    {
+      "allowed_assignments": 56,
+      "distinctions": 8,
+      "unwritten_triples": 49,
+      "written_triples": 7
+    },
+    {
+      "allowed_assignments": 88,
+      "distinctions": 9,
+      "unwritten_triples": 76,
+      "written_triples": 8
+    },
+    {
+      "allowed_assignments": 144,
+      "distinctions": 10,
+      "unwritten_triples": 111,
+      "written_triples": 9
+    },
+    {
+      "allowed_assignments": 232,
+      "distinctions": 11,
+      "unwritten_triples": 155,
+      "written_triples": 10
+    },
+    {
+      "allowed_assignments": 352,
+      "distinctions": 12,
+      "unwritten_triples": 209,
+      "written_triples": 11
+    },
+    {
+      "allowed_assignments": 306,
+      "distinctions": 12,
+      "unwritten_triples": 208,
+      "written_triples": 12
+    }
+  ],
+  "first_reference_witness_by_case": {
+    "horizontal_only": {
+      "direction": "north",
+      "paying_pair": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "to": [
+        1,
+        1
+      ]
+    },
+    "two_sides_same_half": {
+      "direction": "west",
+      "paying_pair": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "to": [
+        0,
+        1
+      ]
+    },
+    "two_sides_split_halves": {
+      "direction": "south",
+      "paying_pair": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "to": [
+        -1,
+        0
+      ]
+    },
+    "vertical_only": {
+      "direction": "east",
+      "paying_pair": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "to": [
+        1,
+        0
+      ]
+    }
+  },
+  "last_prefix": {
+    "closed_at_six": 36,
+    "distinctions": 64,
+    "written_knots": 98
+  },
+  "orientation_and_old_side_coverage": {
+    "east/two_sides_same_half": 12,
+    "east/vertical_only": 3,
+    "north/horizontal_only": 3,
+    "north/two_sides_split_halves": 6,
+    "south/horizontal_only": 3,
+    "south/two_sides_split_halves": 9,
+    "west/two_sides_same_half": 9,
+    "west/vertical_only": 3
+  },
+  "ring_checks": [
+    {
+      "completed_pairs_of_knots": 1,
+      "distinctions": 4,
+      "ring": 0
+    },
+    {
+      "completed_pairs_of_knots": 9,
+      "distinctions": 16,
+      "ring": 1
+    },
+    {
+      "completed_pairs_of_knots": 25,
+      "distinctions": 36,
+      "ring": 2
+    },
+    {
+      "completed_pairs_of_knots": 49,
+      "distinctions": 64,
+      "ring": 3
+    }
+  ],
+  "scope": [
+    "Offers use physical incidences and the fixed archived table. The reference alone supplies integer positions, expected old names, paying pairs and birth order.",
+    "The replay enumerates all offers on each reached roster and scores one independent physical-name permutation per prefix. The radius-eight rooted implementation and the all-prefix extension are proof claims.",
+    "Incidence, cap and closure checks cover every reached prefix. Faithfulness is enumerated only through twelve distinctions. The finite run uses the specified seed and residue orientation."
+  ]
+}

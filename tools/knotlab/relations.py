@@ -154,25 +154,29 @@ class Relation:
             for x, y in combinations(self.rows, 2)
         )
 
-    def _width_with_one_or_two_exclusions(self) -> int | None:
+    def _width_for_sparse_exclusions(self) -> int | None:
         """Minimum clause width when the small complement can be read directly."""
         width = len(self.variables)
         missing = (1 << width) - len(self.rows)
-        if width < 3 or missing not in (1, 2):
+        if width < 3 or missing == 0 or missing > 4:
             return None
+        if missing == 1:
+            return width
+        excluded = self.excluded()
+        for word in excluded:
+            if all(sum(x != y for x, y in zip(word, other)) != 1 for other in excluded):
+                # Any clause excluding this word must allow each of its single flips.
+                return width
         if missing == 2:
-            left, right = self.excluded()
-            if sum(x != y for x, y in zip(left, right)) == 1:
-                # One clause can exclude both by omitting their differing place.
-                return width - 1
-        # Each excluded word is isolated. Any shorter clause also excludes a neighbor.
-        return width
+            # The two excluded words differ at one position, so one clause omits it.
+            return width - 1
+        return None
 
     def is_majority_closed(self) -> bool:
         """True exactly when some 2-CNF with witnesses defines the relation."""
         if self.is_full():
             return True
-        width = self._width_with_one_or_two_exclusions()
+        width = self._width_for_sparse_exclusions()
         if width is not None:
             # At width > 2, three allowed single flips of an excluded word
             # have that excluded word as their majority.
@@ -220,7 +224,7 @@ class Relation:
         """The narrowest clause width that defines the relation without witnesses."""
         if self.is_full():
             return 0
-        sparse_width = self._width_with_one_or_two_exclusions()
+        sparse_width = self._width_for_sparse_exclusions()
         if sparse_width is not None:
             return sparse_width
         for width in range(1, len(self.variables) + 1):

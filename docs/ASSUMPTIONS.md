@@ -7350,6 +7350,7 @@ evidence: results and their status come from the records each entry links.
   Either would regrade the four studies.
   Keep the same names and states, allow only a single global sign reversal, or give a legal two-part construction surviving the original funding and independence checks. Either can distinguish levels that the present test treats alike. The grade concerns structure. The probability assigned to a sample is a separate question.
 - **History.**
+  - 2026-12-06 · One native growth history supplies all eight separately needed original knots by 47 names. On a second history two eight-letter parents compose into a fourteen-letter reading. The lower counts as a sample. Targeted upper histories prove existence, while their frequency and supply at still greater native depth remain open. [One grown lower supplies eight causes](../research/GROWN-LOWER-SUPPLY-20261206-001/decision.md).
   - 2026-12-06 · On explicitly supplied compatible lower copies, the twelve-letter reading binds both seven-letter parents and exceeds each parent in the number of necessary letters. The same relative increase repeats at every finite depth. The enrolled single-lower families cannot supply the eight independent causes. [Finite-depth result](../research/DEEPER-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · On the J lower a seven-name top exceeds both five-name sources and binds their separately derived outputs. An eight-name prime word already appeared during formation of the lower, so the comparison against all earlier words fails here. [Composed joins](../research/COMPOSE-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · Added the owner’s cross-width proposal and the declared comparison scope. [Instrument](../research/COMPOSE-GROWN-JOINS-20261206-001/instrument.md).
@@ -8533,6 +8534,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Which lower is a native sample, which sizes and seeds enter the curve, and what an empty row can establish.
 - **Challenge.** Use other fixed seeds or measure a fully thinned lower throughout. Compare the same eight separate returns when every knot must also be essential to the older top.
 - **History.**
+  - 2026-12-06 · Three fixed growth histories gave the full first-attained 28–34-name comparison and two longer fixed histories. On the same 47-name size, birth 139 and birth 140 differ for the frozen 24-birth upper. A traced spelling and the thinned 80- and 81-name rosters have separate records and denominators. [One grown lower supplies eight causes](../research/GROWN-LOWER-SUPPLY-20261206-001/decision.md).
   - 2026-12-06 · Frozen before any new seed was run. [Size study](../research/GROWN-LOWER-SUPPLY-20261206-001B/preregistration.md).
 
 ### A438 · Which new payer and which eight parts qualify as supply
@@ -8544,6 +8546,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The difference between a new payer, eight compatible original causes and a fully realized single-lower join. The one-shared-original parent menu, the additional 32-rank thinned endpoint and the physical search order delimit a negative.
 - **Challenge.** Require both new values to vary on one old signed input, change the parent overlap, or enumerate the remaining public-pair ranks and physical spellings. Keep the signed deletion and matched comparisons.
 - **History.**
+  - 2026-12-06 · On J the first original sponsor gives a paid pair and preserves the four earlier causes. At 34 names eight signed roles exist although the original reading is already restricted. At 47 all eight original removals and the two parental removals restore the same word in an actual paid history. [One grown lower supplies eight causes](../research/GROWN-LOWER-SUPPLY-20261206-001/decision.md).
   - 2026-12-06 · Adopted with the advisor for the one-start test. [Connecting pair](../research/GROWN-LOWER-SUPPLY-20261206-001A/preregistration.md) · [Paid top](../research/GROWN-LOWER-SUPPLY-20261206-001C/preregistration.md).
 
 ### A439 · Which steps apart and which matches measure an older impossibility
@@ -8555,4 +8558,6 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The size and separation comparison. Two native prefixes with isomorphic supplies share their measurement. The representative draws estimate fractions among signed physical roles within a lower.
 - **Challenge.** Weight different measured name sets equally, compare a different summary of all sixteen steps, or test the actual forced values on both sides with the shared original fixed. These choices can distinguish reuse of the same obstacle from a change in causal supply.
 - **History.**
+  - 2026-12-06 · The fixed samples weigh physical signed spellings within each lower. All sixteen steps were recorded. A single hidden step suffices for a paid reading, and the measured fractions fluctuate across minimum steps. With both parents retaining each measured original, a shared hidden identity cannot pay the attribution. The zero-step replacement cases in this sample also fail, on separate exact grounds. A supplementary retrospective replay fixes one whole earlier successful history and every archived payer and private sponsor before comparing the first thirteen eligible lower prefixes. The later sixteen-cause diagnostic keeps the measured originals of both registered parents and one common original, as in the conditional composition rule. [One grown lower supplies eight causes](../research/GROWN-LOWER-SUPPLY-20261206-001/decision.md).
   - 2026-12-06 · Fixed after advisor review and before the separation counts. [Design](../research/GROWN-LOWER-SUPPLY-20261206-001D/preregistration.md).
+

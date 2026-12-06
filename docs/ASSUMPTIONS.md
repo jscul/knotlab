@@ -488,6 +488,8 @@ evidence: results and their status come from the records each entry links.
 | [A430](#a430--tell-which-newly-excluded-words-depend-on-a-single-earlier-reading) | Tell which newly excluded words depend on a single earlier reading | scaffold | Assumed |
 | [A431](#a431--recognize-when-one-birth-needs-two-separately-grown-parts) | Recognize when one birth needs two separately grown parts | scaffold | Assumed |
 | [A432](#a432--frequency-of-a-joint-birth-on-the-fixed-lower-collection) | Frequency of a joint birth on the fixed lower collection | scaffold | Assumed |
+| [A433](#a433--attribute-a-longer-missing-word-to-the-joins-below-it) | Attribute a longer missing word to the joins below it | reading | Assumed |
+| [A434](#a434--test-two-separately-derived-joins-on-the-same-original-setting) | Test two separately derived joins on the same original setting | scaffold | Assumed |
 
 ## Entries
 
@@ -7325,6 +7327,7 @@ evidence: results and their status come from the records each entry links.
   counts as a **scaffold** standing in for the model. Open and untested: a supplied start sits alone, and whether it
   survives when folded into surroundings that can bind into it has not been tested.
   A level counts if its complete allowed reading differs from that of the preceding level after every renaming and sign choice, or if its binding joins at least two separately grown parts. A sign choice exchanges the two value labels of a named distinction consistently throughout the reading. Record the global-sign-only convention as a sensitivity when it changes the answer. For a claim about separate growth, identify the two earlier histories and their common starting assumptions, verify each can grow separately, and verify that the joint binding needs each under the declared interventions. Where their histories have not been certified, record that arm of the grade as unresolved.
+  For readings on different numbers of distinctions, the owner proposes a further test: a newly missing word stays minimal under removal of any letter and binds more names than any lost word below it. The registered comparison names the earlier source readings and separately records whether comparison with all lower readings has been established.
 - **Why.** The coordinator's decision of 3 December 2026, after the owner questioned why supplying something was
   treated as bad: "Everything will come from logic, right? In the theory, it's random the shapes/structures the logic
   forms, so when we supply things, we're basically mimicking that random selection and applying it." The studies from
@@ -7342,6 +7345,7 @@ evidence: results and their status come from the records each entry links.
   Either would regrade the four studies.
   Keep the same names and states, allow only a single global sign reversal, or give a legal two-part construction surviving the original funding and independence checks. Either can distinguish levels that the present test treats alike. The grade concerns structure. The probability assigned to a sample is a separate question.
 - **History.**
+  - 2026-12-06 · Added the owner’s cross-width proposal and the declared comparison scope. [Instrument](../research/COMPOSE-GROWN-JOINS-20261206-001/instrument.md).
   - 2026-12-05 · The owner specified the two ways a level can be new. The independently checked alternating schedule and joined towers give contrasting tests of the criterion. [Growth frontier](../research/GROWN-RECURSION-20261205-001/decision.md) · [Joined towers](../research/TOWERS-JOINED-20261203-001/decision.md)
   - 2026-12-03 · `TOWER-AMONG-20261203-001` (exploratory, referee pending): the open clause tested for the strict tower
     (P6^h, and S6^h). Beside outside knots sampled under W_one(b) and W_pair(b) the next layer still grows in most
@@ -7356,6 +7360,7 @@ evidence: results and their status come from the records each entry links.
     is that it is possible under the law, not how rare it is; rarity is a note, never a grade; the untested point that
     a supplied start sits alone added.
   - 2026-12-03 · Entered on the coordinator's decision after the owner's question.
+
 
 ### A348 · What stands apart in a tower: a part the rest never restricts, closed under growth
 
@@ -8466,3 +8471,23 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-06 · Registered for [the study of changed readings](../research/CHANGING-READINGS-20261206-001/decision.md).
   - 2026-12-06 · Recorded complete ordinary histories, old censored weights and one four-offer family separately. A sensitivity selected after the ordinary outcomes prices qualifying next offers at every at-risk raw visit. A separate fixed sample chose 64 unresolved observations in proportion to their original weight. Offer-sampling and upper-history uncertainty are reported separately. [Evidence](../research/CHANGING-READINGS-20261206-001/decision.md).
+
+### A433 · Attribute a longer missing word to the joins below it
+**Assumed** · 2026-12-06 · reading
+
+- **Statement.** Under A347, a newly lost word gains a width grade when omitting any one of its letters removes the implication and it binds more names than every missing word on the earlier nominated source readings. Test the full proper projections as a separate requirement for the measured knot. Report any comparison against unrelated lower readings separately.
+- **Why.** A higher count of necessary names can distinguish joins whose shared information is at most one bit.
+- **Rests on it.** The comparison of five-, six- and seven-name readings under the owner's proposed criterion. The full-state truth table and lower deletions are independent checks.
+- **Challenge.** Demand a global bound over every lower reading, admit other ancestral word comparisons or find that the longer word has a forbidden proper projection.
+- **History.**
+  - 2026-12-06 · Chosen before searching with the Codex advisor. [Instrument](../research/COMPOSE-GROWN-JOINS-20261206-001/instrument.md).
+
+### A434 · Test two separately derived joins on the same original setting
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** For the primary comparison both independently replayed joins use the same two named public distinctions and their signs. A top birth must need the two previous joins and a different starting knot from each of the four parts. Report whether variation survives at a fixed complete original input, including the stricter comparison on an input supporting the actual missing word.
+- **Why.** A shared lower roster may already force a consequence or supply a paying pair, and simply copying one join can keep two older lower dependencies.
+- **Rests on it.** The first holdable-output and two-join tests on the enrolled J lower, with three fresh names per separately constructed four-write upper and the designated actual pairs.
+- **Challenge.** Share a different number of original measurements, require separately grown lower rosters, allow a longer native preparation or compare an explicitly overlapping public setting. All of the designated lower withdrawals must remain independently payable.
+- **History.**
+  - 2026-12-06 · Recorded the measured widths, chronological search forms, common lower and matched controls. [Instrument](../research/COMPOSE-GROWN-JOINS-20261206-001/instrument.md).

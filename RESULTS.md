@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**434 current results** and 5 superseded ones, from 819 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**436 current results** and 5 superseded ones, from 819 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,7 +24,7 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 149 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 151 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
@@ -1026,6 +1026,12 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-06 · All legal removal orders exclude the first 50,000 fixed parent spellings on one grown history** (`LAST-TWENTY-TWO-20261206-001-D001`).
   For each of the last 22 spellings, preserving the nominated original knots, older bindings and signed sources prevents a full joint original reading. Joined to the prior exclusions, this rules out a paid fourth level from any of these fixed spellings under every lawful thinning of this predecessor.
   [proof P001](proofs/LAST-TWENTY-TWO-20261206-001Q/LAST-TWENTY-TWO-20261206-001Q-P001_roster_constraints/proof.md), [proof P001](proofs/LAST-TWENTY-TWO-20261206-001P/LAST-TWENTY-TWO-20261206-001P-P001_referee/proof.md), [epic closure](proofs/LAST-TWENTY-TWO-20261206-001Z/LAST-TWENTY-TWO-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · Uniform legal growth has a first finite stop at eleven knots and has lost 23/24 of its mass by fifteen** (`RANDOM-ORDER-WEAVE-20261206-001-D001`).
+  The smallest reachable unfinished dead end has eleven knots and collects one half of the uniform legal-payment mass. By fifteen knots 23/24 has stopped, and the four earlier reopened starts first stop after 6, 6, 14 and 14 further births.
+  [proof P001](proofs/RANDOM-ORDER-WEAVE-20261206-001P/RANDOM-ORDER-WEAVE-20261206-001P-P001_finite_absorption/proof.md), [epic closure](proofs/RANDOM-ORDER-WEAVE-20261206-001Z/RANDOM-ORDER-WEAVE-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · An early order mark can remain recoverable in a dead end, while actual later readers admit both histories** (`RANDOM-ORDER-WEAVE-20261206-001-D002`).
+  Every continuing branch reaches the first merger before a separate new name can select an order-sensitive paid read. The two allowed diversions that retain the earlier order end with an empty menu, giving an exact obstruction on both marked starts.
+  [proof P001](proofs/RANDOM-ORDER-WEAVE-20261206-001P/RANDOM-ORDER-WEAVE-20261206-001P-P001_finite_absorption/proof.md), [epic closure](proofs/RANDOM-ORDER-WEAVE-20261206-001Z/RANDOM-ORDER-WEAVE-20261206-001Z-P001_synthesis/proof.md)
 - **2026-12-06 · Even the whole unlabelled roster can forget which pair should act** (`READ-PAIRS-20261206-001-D001`).
   Two legal histories give exactly the same five-name roster, original names and specified paying pair but different act-or-wait decisions. Once a pair is known to act, a one-step view always determines whether to add a fresh name or which old name to reuse.
   [proof P001](proofs/READ-PAIRS-20261206-001P/READ-PAIRS-20261206-001P-P001_forgotten_choices/proof.md), [epic closure](proofs/READ-PAIRS-20261206-001Z/READ-PAIRS-20261206-001Z-P001_synthesis/proof.md)
@@ -2259,7 +2265,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-06 | Can one grown start supply two independent four-cause readings? (`GROWN-LOWER-SUPPLY-20261206-001`) | [closure](proofs/GROWN-LOWER-SUPPLY-20261206-001Z/GROWN-LOWER-SUPPLY-20261206-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-LOWER-SUPPLY-20261206-001/) |
 | 2026-12-06 | Can orders rejoin, and can growth leave a readable record of its first choice? (`GROWN-ORDER-20261206-001`) | [closure](proofs/GROWN-ORDER-20261206-001Z/GROWN-ORDER-20261206-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-ORDER-20261206-001/) |
 | 2026-12-06 | Can any remaining spelling survive every necessary lower test on this history? (`LAST-TWENTY-TWO-20261206-001`) | [closure](proofs/LAST-TWENTY-TWO-20261206-001Z/LAST-TWENTY-TWO-20261206-001Z-P001_synthesis/proof.md) | [folder](research/LAST-TWENTY-TWO-20261206-001/) |
-| 2026-12-06 | Can growth under random legal births stop unfinished, and can a separate part keep a choice? (`RANDOM-ORDER-WEAVE-20261206-001`) | — | [folder](research/RANDOM-ORDER-WEAVE-20261206-001/) |
+| 2026-12-06 | Can growth under random legal births stop unfinished, and can a separate part keep a choice? (`RANDOM-ORDER-WEAVE-20261206-001`) | [closure](proofs/RANDOM-ORDER-WEAVE-20261206-001Z/RANDOM-ORDER-WEAVE-20261206-001Z-P001_synthesis/proof.md) | [folder](research/RANDOM-ORDER-WEAVE-20261206-001/) |
 | 2026-12-06 | Can a larger view of the present knots replace the nine stored values? (`READ-PAIRS-20261206-001`) | [closure](proofs/READ-PAIRS-20261206-001Z/READ-PAIRS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/READ-PAIRS-20261206-001/) |
 | 2026-12-06 | Can growth from one start supply sixteen compatible lower causes? (`SIXTEEN-CAUSES-20261206-001`) | [closure](proofs/SIXTEEN-CAUSES-20261206-001Z/SIXTEEN-CAUSES-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SIXTEEN-CAUSES-20261206-001/) |
 | 2026-12-06 | Can a splitting count distinguish space or predict a further level? (`SPLITTING-COUNTS-20261206-001`) | [closure](proofs/SPLITTING-COUNTS-20261206-001Z/SPLITTING-COUNTS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SPLITTING-COUNTS-20261206-001/) |

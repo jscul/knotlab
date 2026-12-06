@@ -1,0 +1,7 @@
+# What the finite stopping and receiver tests decide
+
+The complete finite front from ABC and the four first-touch arguments establish the smallest reachable stopping sizes for the registered law. A single finite paid path with a complete empty menu has positive probability under equal legal payments. In this case the complete earliest front gives probability 1/2, and the joint six-birth calculation from the unique nine gives 23/24 stopped by fifteen. These claims exclude an almost-sure six-regular weave from the seed. No result about the probability of staying in an infinite band is needed or asserted. [Finite proof](../../RANDOM-ORDER-WEAVE-20261206-001P/RANDOM-ORDER-WEAVE-20261206-001P-P001_finite_absorption/proof.md) · [Paid and seeded reachability](../../../research/RANDOM-ORDER-WEAVE-20261206-001A/finding.md)
+
+A spent source pair and an order-sensitive action on a separately grown name are different conditions. Both small laws allow an original-name read after the two first readers are spent. Under the alternative permission, a protected state that diverted still lacks a next payment, while a later genuine receiver on the continuing branch already has an opposite-order history to its identical roster. [Receiver comparison](../../../research/RANDOM-ORDER-WEAVE-20261206-001C/finding.md)
+
+This source-zero synthesis resolves the registered questions and the conditional disposition of B. [Two-table report](../../../research/RANDOM-ORDER-WEAVE-20261206-001/decision.md)

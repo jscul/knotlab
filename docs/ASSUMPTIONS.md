@@ -501,6 +501,8 @@ evidence: results and their status come from the records each entry links.
 | [A443](#a443--how-lawful-removal-orders-are-compared-on-one-grown-history) | How lawful removal orders are compared on one grown history | scaffold | Assumed |
 | [A444](#a444--how-a-hidden-name-hitting-a-measured-name-is-weighted) | How a hidden name hitting a measured name is weighted | scaffold | Assumed |
 | [A445](#a445--how-one-next-height-lower-and-its-sixteen-role-screen-are-bounded) | How one next-height lower and its sixteen-role screen are bounded | scaffold | Assumed |
+| [A446](#a446--how-a-spelling-is-followed-through-all-removals) | How a spelling is followed through all removals | scaffold | Assumed |
+| [A447](#a447--how-separation-at-a-shared-original-is-tested) | How separation at a shared original is tested | scaffold | Assumed |
 
 ## Entries
 
@@ -8642,3 +8644,25 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-06 · The single next-height seed ended at the retry cap after four complete units. It took 2.304 s to retain 99 knots on 36 names. In 58.027 s the complete public-pair index and eight million nominal ranks returned zero signed eight-cause parents. The 80- and 120-name checkpoints were unreached. [Legal removals and measured causes](../research/ALTERNATE-THINNINGS-20261206-001/decision.md).
   - 2026-12-06 · Frozen after consultation with the advisor. [Registered test](../research/ALTERNATE-THINNINGS-20261206-001C/preregistration.md).
+
+### A446 · How a spelling is followed through all removals
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Retain the sixteen named original knots and the fixed signed sources from a physical spelling, and start each of the 22 from all subsets of the same 292-knot predecessor.
+- **Why.** Changing the source of a parent changes which precise spelling is being tested.
+- **Rests on it.** The bounds on this fixed list, with coarse-only and fixed-source grades recorded separately.
+- **Challenge.** Release particular signed source choices or change the precursor. Compare to the proof using the sixteen causes and coarse bindings alone.
+- **History.**
+  - 2026-12-06 · Chosen with the advisor before scoring. [Registered test](../research/LAST-TWENTY-TWO-20261206-001A/preregistration.md).
+
+### A447 · How separation at a shared original is tested
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Condition on the original shared by the two parents and retain every lower knot. Compare separation of the required knot vertices with separation of each complete private measured set. Keep the signed, paid, and failure-selected denominators separate.
+- **Why.** The two structural questions can give different answers about which words occur together.
+- **Rests on it.** The archive comparison of separation, hidden-name overlap and lower size as predictors of every original word.
+- **Challenge.** Use a different native history or compare conditional word extension on connected and separated lowers. Compare paired supplied controls and equal-history weights.
+- **History.**
+  - 2026-12-06 · Chosen with the advisor before scoring. [Registered test](../research/LAST-TWENTY-TWO-20261206-001B/preregistration.md).

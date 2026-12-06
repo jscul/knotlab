@@ -1,0 +1,1211 @@
+{
+  "authorized_prefix_seal": "70351455420c28a06ea1e0289e7e5de5a7c7c54c",
+  "producer_result_sha256": "8dbfbde7642a20bf5564746cf343f130c5feea441eb93001c64d23aea836011b",
+  "no_physical_draws": true,
+  "paid_inheritance_not_tested": true,
+  "fresh_third_preserves_every_old_state_by_an_opposite_held_value": true,
+  "independent_method": "Direct mixed-word assumptions in Glucose4 plus exact whole-stage gate for every repeater",
+  "cases": [
+    {
+      "case": "registered group 0",
+      "fixed_roles": {
+        "M": 10,
+        "K": 30,
+        "J": 6,
+        "D_index": 1,
+        "D": [
+          1,
+          10,
+          23
+        ],
+        "Q": [
+          1,
+          2,
+          10,
+          20
+        ],
+        "Q_words": [
+          "0100",
+          "1011"
+        ],
+        "K_knot": [
+          3,
+          15,
+          19
+        ],
+        "K_drawn_payer": [
+          3,
+          15
+        ]
+      },
+      "same_exhaustive_counts": {
+        "existing_names": 39,
+        "pre_repeat_laws": 65,
+        "held_pairs": 136,
+        "old_offer_triples": 4013,
+        "old_payer_labels": 4837,
+        "old_triples_by_payer_multiplicity": {
+          "1": 3219,
+          "2": 764,
+          "3": 30
+        },
+        "fresh_offer_triples": 136,
+        "fresh_payer_labels": 136,
+        "fresh_repeat_triples": 0,
+        "repeat_M_excluded": 525,
+        "repeat_and_D_survives": 499,
+        "repeat_and_J_survives": 46,
+        "repeat_and_both_survive": 46,
+        "physical_gates_tested": 525,
+        "physical_legal_repeats": 166,
+        "physical_legal_and_D_survives": 158,
+        "physical_legal_and_J_survives": 24,
+        "physical_legal_and_both_survive": 24
+      },
+      "all_gate_legal_offers_preserving_D_and_J": [
+        [
+          1,
+          9,
+          30
+        ],
+        [
+          1,
+          10,
+          30
+        ],
+        [
+          1,
+          11,
+          30
+        ],
+        [
+          9,
+          16,
+          30
+        ],
+        [
+          9,
+          20,
+          30
+        ],
+        [
+          10,
+          11,
+          30
+        ],
+        [
+          10,
+          16,
+          30
+        ],
+        [
+          11,
+          13,
+          30
+        ],
+        [
+          11,
+          14,
+          30
+        ],
+        [
+          11,
+          18,
+          30
+        ],
+        [
+          11,
+          29,
+          30
+        ],
+        [
+          11,
+          30,
+          31
+        ],
+        [
+          11,
+          30,
+          32
+        ],
+        [
+          11,
+          30,
+          34
+        ],
+        [
+          11,
+          30,
+          37
+        ],
+        [
+          12,
+          16,
+          30
+        ],
+        [
+          16,
+          17,
+          30
+        ],
+        [
+          16,
+          20,
+          30
+        ],
+        [
+          16,
+          25,
+          30
+        ],
+        [
+          16,
+          28,
+          30
+        ],
+        [
+          16,
+          30,
+          31
+        ],
+        [
+          16,
+          30,
+          32
+        ],
+        [
+          16,
+          30,
+          34
+        ],
+        [
+          16,
+          30,
+          37
+        ]
+      ],
+      "signed_certificates": {
+        "actual": {
+          "offer": [
+            3,
+            15,
+            19
+          ],
+          "all_actual_stage_payers": {
+            "3,15": [
+              36,
+              41
+            ]
+          },
+          "native_6_8_gate": {
+            "passes": true,
+            "all_triple_projections": 9139,
+            "uncovered_word_queries": 6,
+            "retained_models": 138
+          },
+          "signed_literal_deletions": {
+            "omit_M": {
+              "signed": {
+                "0100": {
+                  "before_model": "0x400ce881fd",
+                  "after_model": null
+                },
+                "1011": {
+                  "before_model": "0x25f7177e02",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            },
+            "omit_D": {
+              "signed": {
+                "0100": {
+                  "before_model": "0x18006f803d",
+                  "after_model": "0x604c68f1c5"
+                },
+                "1011": {
+                  "before_model": "0x1541d47fc2",
+                  "after_model": "0x7a7970e3a"
+                }
+              },
+              "both_remain": true
+            },
+            "omit_J": {
+              "signed": {
+                "0100": {
+                  "before_model": "0x404ce881fd",
+                  "after_model": null
+                },
+                "1011": {
+                  "before_model": "0x25b7177e02",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            }
+          },
+          "bare_double_M_K_omission_preserves_Q_as_pre_M_cut": true
+        },
+        "first_legal_surviving_alternative": {
+          "offer": [
+            1,
+            9,
+            30
+          ],
+          "all_actual_stage_payers": {
+            "1,9": [
+              10
+            ]
+          },
+          "native_6_8_gate": {
+            "passes": true,
+            "all_triple_projections": 9139,
+            "uncovered_word_queries": 10,
+            "retained_models": 142
+          },
+          "signed_literal_deletions": {
+            "omit_M": {
+              "signed": {
+                "0100": {
+                  "before_model": "0x400ce881fd",
+                  "after_model": null
+                },
+                "1011": {
+                  "before_model": "0x25f7177e02",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            },
+            "omit_D": {
+              "signed": {
+                "0100": {
+                  "before_model": "0x18006f803d",
+                  "after_model": "0x604c68f1c5"
+                },
+                "1011": {
+                  "before_model": "0x1541d47fc2",
+                  "after_model": "0x7a7970e3a"
+                }
+              },
+              "both_remain": true
+            },
+            "omit_J": {
+              "signed": {
+                "0100": {
+                  "before_model": "0x404ce881fd",
+                  "after_model": "0x404ce881fd"
+                },
+                "1011": {
+                  "before_model": "0x25b7177e02",
+                  "after_model": "0x25b7177e02"
+                }
+              },
+              "both_remain": true
+            }
+          },
+          "bare_double_M_K_omission_preserves_Q_as_pre_M_cut": true
+        }
+      },
+      "old_triple_menu_and_paying_pairs_sha256": "c0a1f198528a7bddec20ded073f085d67a8c3ab37c1405bf6c92431e291a7785",
+      "pre_repeat_stage_sha256": "4c40aa82840213f738a31e244f7dba20bfb5c97ea0145c20495111b21fb91041"
+    },
+    {
+      "case": "registered group 1",
+      "fixed_roles": {
+        "M": 30,
+        "K": 59,
+        "J": 19,
+        "D_index": 16,
+        "D": [
+          3,
+          12,
+          22
+        ],
+        "Q": [
+          1,
+          3,
+          10,
+          16
+        ],
+        "Q_words": [
+          "0101",
+          "1010"
+        ],
+        "K_knot": [
+          3,
+          16,
+          22
+        ],
+        "K_drawn_payer": [
+          3,
+          22
+        ]
+      },
+      "same_exhaustive_counts": {
+        "existing_names": 43,
+        "pre_repeat_laws": 89,
+        "held_pairs": 175,
+        "old_offer_triples": 5601,
+        "old_payer_labels": 6908,
+        "old_triples_by_payer_multiplicity": {
+          "1": 4350,
+          "2": 1195,
+          "3": 56
+        },
+        "fresh_offer_triples": 175,
+        "fresh_payer_labels": 175,
+        "fresh_repeat_triples": 0,
+        "repeat_M_excluded": 56,
+        "repeat_and_D_survives": 49,
+        "repeat_and_J_survives": 15,
+        "repeat_and_both_survive": 12,
+        "physical_gates_tested": 56,
+        "physical_legal_repeats": 6,
+        "physical_legal_and_D_survives": 5,
+        "physical_legal_and_J_survives": 3,
+        "physical_legal_and_both_survive": 3
+      },
+      "all_gate_legal_offers_preserving_D_and_J": [
+        [
+          14,
+          16,
+          31
+        ],
+        [
+          16,
+          26,
+          31
+        ],
+        [
+          16,
+          31,
+          41
+        ]
+      ],
+      "signed_certificates": {
+        "actual": {
+          "offer": [
+            3,
+            16,
+            22
+          ],
+          "all_actual_stage_payers": {
+            "3,22": [
+              13,
+              16
+            ]
+          },
+          "native_6_8_gate": {
+            "passes": true,
+            "all_triple_projections": 12341,
+            "uncovered_word_queries": 18,
+            "retained_models": 150
+          },
+          "signed_literal_deletions": {
+            "omit_M": {
+              "signed": {
+                "0101": {
+                  "before_model": "0x2109cd3ca7c",
+                  "after_model": null
+                },
+                "1010": {
+                  "before_model": "0xa4820b5f7",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            },
+            "omit_D": {
+              "signed": {
+                "0101": {
+                  "before_model": "0x99bcddb08",
+                  "after_model": null
+                },
+                "1010": {
+                  "before_model": "0x311432e6e3",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            },
+            "omit_J": {
+              "signed": {
+                "0101": {
+                  "before_model": "0x31117dfca08",
+                  "after_model": null
+                },
+                "1010": {
+                  "before_model": "0x4ac10035f7",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            }
+          },
+          "bare_double_M_K_omission_preserves_Q_as_pre_M_cut": true
+        },
+        "first_legal_surviving_alternative": {
+          "offer": [
+            14,
+            16,
+            31
+          ],
+          "all_actual_stage_payers": {
+            "16,31": [
+              60
+            ]
+          },
+          "native_6_8_gate": {
+            "passes": true,
+            "all_triple_projections": 12341,
+            "uncovered_word_queries": 29,
+            "retained_models": 161
+          },
+          "signed_literal_deletions": {
+            "omit_M": {
+              "signed": {
+                "0101": {
+                  "before_model": "0x2109cd3ca7c",
+                  "after_model": null
+                },
+                "1010": {
+                  "before_model": "0xa4820b5f7",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            },
+            "omit_D": {
+              "signed": {
+                "0101": {
+                  "before_model": "0x99bcddb08",
+                  "after_model": "0x29bb4d1b28"
+                },
+                "1010": {
+                  "before_model": "0x311432e6e3",
+                  "after_model": "0x31443266f3"
+                }
+              },
+              "both_remain": true
+            },
+            "omit_J": {
+              "signed": {
+                "0101": {
+                  "before_model": "0x31117dfca08",
+                  "after_model": "0x31117dfca08"
+                },
+                "1010": {
+                  "before_model": "0x4ac10035f7",
+                  "after_model": "0x4ac10035f7"
+                }
+              },
+              "both_remain": true
+            }
+          },
+          "bare_double_M_K_omission_preserves_Q_as_pre_M_cut": true
+        }
+      },
+      "old_triple_menu_and_paying_pairs_sha256": "444ee92e4d7f340842271f6dfd5f67ba3ffa2347211a279425ab5e06aad7db6e",
+      "pre_repeat_stage_sha256": "bc14f9ec1da55947eb448fffd61c5ecba22505fc6d3e77964d4b4947ba36acbf"
+    },
+    {
+      "case": "registered group 2",
+      "fixed_roles": {
+        "M": 24,
+        "K": 25,
+        "J": 20,
+        "D_index": 13,
+        "D": [
+          4,
+          13,
+          21
+        ],
+        "Q": [
+          3,
+          4,
+          18,
+          25
+        ],
+        "Q_words": [
+          "0110",
+          "1001"
+        ],
+        "K_knot": [
+          0,
+          21,
+          22
+        ],
+        "K_drawn_payer": [
+          0,
+          21
+        ]
+      },
+      "same_exhaustive_counts": {
+        "existing_names": 30,
+        "pre_repeat_laws": 58,
+        "held_pairs": 113,
+        "old_offer_triples": 2381,
+        "old_payer_labels": 2990,
+        "old_triples_by_payer_multiplicity": {
+          "1": 1800,
+          "2": 553,
+          "3": 28
+        },
+        "fresh_offer_triples": 113,
+        "fresh_payer_labels": 113,
+        "fresh_repeat_triples": 0,
+        "repeat_M_excluded": 370,
+        "repeat_and_D_survives": 363,
+        "repeat_and_J_survives": 36,
+        "repeat_and_both_survive": 36,
+        "physical_gates_tested": 370,
+        "physical_legal_repeats": 50,
+        "physical_legal_and_D_survives": 49,
+        "physical_legal_and_J_survives": 13,
+        "physical_legal_and_both_survive": 13
+      },
+      "all_gate_legal_offers_preserving_D_and_J": [
+        [
+          0,
+          21,
+          28
+        ],
+        [
+          1,
+          21,
+          28
+        ],
+        [
+          2,
+          8,
+          28
+        ],
+        [
+          6,
+          21,
+          28
+        ],
+        [
+          6,
+          25,
+          28
+        ],
+        [
+          6,
+          26,
+          28
+        ],
+        [
+          7,
+          8,
+          28
+        ],
+        [
+          7,
+          21,
+          28
+        ],
+        [
+          7,
+          24,
+          28
+        ],
+        [
+          7,
+          25,
+          28
+        ],
+        [
+          8,
+          26,
+          28
+        ],
+        [
+          12,
+          25,
+          28
+        ],
+        [
+          21,
+          25,
+          28
+        ]
+      ],
+      "signed_certificates": {
+        "actual": {
+          "offer": [
+            0,
+            21,
+            22
+          ],
+          "all_actual_stage_payers": {
+            "0,21": [
+              8
+            ]
+          },
+          "native_6_8_gate": {
+            "passes": true,
+            "all_triple_projections": 4060,
+            "uncovered_word_queries": 10,
+            "retained_models": 142
+          },
+          "signed_literal_deletions": {
+            "omit_M": {
+              "signed": {
+                "0110": {
+                  "before_model": "0x897ee30",
+                  "after_model": null
+                },
+                "1001": {
+                  "before_model": "0x176011cf",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            },
+            "omit_D": {
+              "signed": {
+                "0110": {
+                  "before_model": "0x2471f7",
+                  "after_model": "0x2471f7"
+                },
+                "1001": {
+                  "before_model": "0xfc30f29",
+                  "after_model": "0xfc30f29"
+                }
+              },
+              "both_remain": true
+            },
+            "omit_J": {
+              "signed": {
+                "0110": {
+                  "before_model": "0x1897ee30",
+                  "after_model": null
+                },
+                "1001": {
+                  "before_model": "0x76011cf",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            }
+          },
+          "bare_double_M_K_omission_preserves_Q_as_pre_M_cut": true
+        },
+        "first_legal_surviving_alternative": {
+          "offer": [
+            0,
+            21,
+            28
+          ],
+          "all_actual_stage_payers": {
+            "0,21": [
+              8
+            ],
+            "21,28": [
+              57
+            ]
+          },
+          "native_6_8_gate": {
+            "passes": true,
+            "all_triple_projections": 4060,
+            "uncovered_word_queries": 10,
+            "retained_models": 142
+          },
+          "signed_literal_deletions": {
+            "omit_M": {
+              "signed": {
+                "0110": {
+                  "before_model": "0x897ee30",
+                  "after_model": null
+                },
+                "1001": {
+                  "before_model": "0x176011cf",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            },
+            "omit_D": {
+              "signed": {
+                "0110": {
+                  "before_model": "0x2471f7",
+                  "after_model": "0x2471f7"
+                },
+                "1001": {
+                  "before_model": "0xfc30f29",
+                  "after_model": "0xfc30f29"
+                }
+              },
+              "both_remain": true
+            },
+            "omit_J": {
+              "signed": {
+                "0110": {
+                  "before_model": "0x1897ee30",
+                  "after_model": "0x1897ee30"
+                },
+                "1001": {
+                  "before_model": "0x76011cf",
+                  "after_model": "0x76011cf"
+                }
+              },
+              "both_remain": true
+            }
+          },
+          "bare_double_M_K_omission_preserves_Q_as_pre_M_cut": true
+        }
+      },
+      "old_triple_menu_and_paying_pairs_sha256": "ac7a05e694302f1673090fe822436a6387c0fc0a6498651ecede1d6cc98e6fd9",
+      "pre_repeat_stage_sha256": "2af4116ba2ec3620ecade5a51f5220cd6382bbf50639635b6bd273a99402cdf2"
+    },
+    {
+      "case": "archived B374 group 1",
+      "fixed_roles": {
+        "M": 22,
+        "K": 30,
+        "J": 16,
+        "D_index": 5,
+        "D": [
+          2,
+          9,
+          22
+        ],
+        "Q": [
+          0,
+          3,
+          8,
+          15
+        ],
+        "Q_words": [
+          "0000",
+          "1111"
+        ],
+        "K_knot": [
+          12,
+          23,
+          30
+        ],
+        "K_drawn_payer": [
+          23,
+          30
+        ]
+      },
+      "same_exhaustive_counts": {
+        "existing_names": 33,
+        "pre_repeat_laws": 61,
+        "held_pairs": 122,
+        "old_offer_triples": 2866,
+        "old_payer_labels": 3599,
+        "old_triples_by_payer_multiplicity": {
+          "1": 2163,
+          "2": 673,
+          "3": 30
+        },
+        "fresh_offer_triples": 122,
+        "fresh_payer_labels": 122,
+        "fresh_repeat_triples": 0,
+        "repeat_M_excluded": 244,
+        "repeat_and_D_survives": 151,
+        "repeat_and_J_survives": 29,
+        "repeat_and_both_survive": 16,
+        "physical_gates_tested": 244,
+        "physical_legal_repeats": 29,
+        "physical_legal_and_D_survives": 20,
+        "physical_legal_and_J_survives": 15,
+        "physical_legal_and_both_survive": 8
+      },
+      "all_gate_legal_offers_preserving_D_and_J": [
+        [
+          9,
+          21,
+          30
+        ],
+        [
+          10,
+          13,
+          30
+        ],
+        [
+          10,
+          21,
+          30
+        ],
+        [
+          12,
+          23,
+          30
+        ],
+        [
+          13,
+          16,
+          30
+        ],
+        [
+          13,
+          21,
+          30
+        ],
+        [
+          13,
+          30,
+          32
+        ],
+        [
+          21,
+          23,
+          30
+        ]
+      ],
+      "signed_certificates": {
+        "actual": {
+          "offer": [
+            12,
+            23,
+            30
+          ],
+          "all_actual_stage_payers": {
+            "12,23": [
+              18,
+              20
+            ],
+            "23,30": [
+              53
+            ]
+          },
+          "native_6_8_gate": {
+            "passes": true,
+            "all_triple_projections": 5456,
+            "uncovered_word_queries": 5,
+            "retained_models": 137
+          },
+          "signed_literal_deletions": {
+            "omit_M": {
+              "signed": {
+                "0000": {
+                  "before_model": "0x176a33e04",
+                  "after_model": null
+                },
+                "1111": {
+                  "before_model": "0xb85089fb",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            },
+            "omit_D": {
+              "signed": {
+                "0000": {
+                  "before_model": "0x177e31e04",
+                  "after_model": "0x177c30e34"
+                },
+                "1111": {
+                  "before_model": "0x3830f9cb",
+                  "after_model": "0x3810f9eb"
+                }
+              },
+              "both_remain": true
+            },
+            "omit_J": {
+              "signed": {
+                "0000": {
+                  "before_model": "0x136a33e04",
+                  "after_model": "0x136a33e04"
+                },
+                "1111": {
+                  "before_model": "0xf85089fb",
+                  "after_model": "0xf85089fb"
+                }
+              },
+              "both_remain": true
+            }
+          },
+          "bare_double_M_K_omission_preserves_Q_as_pre_M_cut": true
+        },
+        "first_legal_surviving_alternative": {
+          "offer": [
+            9,
+            21,
+            30
+          ],
+          "all_actual_stage_payers": {
+            "9,21": [
+              8
+            ]
+          },
+          "native_6_8_gate": {
+            "passes": true,
+            "all_triple_projections": 5456,
+            "uncovered_word_queries": 16,
+            "retained_models": 148
+          },
+          "signed_literal_deletions": {
+            "omit_M": {
+              "signed": {
+                "0000": {
+                  "before_model": "0x176a33e04",
+                  "after_model": null
+                },
+                "1111": {
+                  "before_model": "0xb85089fb",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            },
+            "omit_D": {
+              "signed": {
+                "0000": {
+                  "before_model": "0x177e31e04",
+                  "after_model": "0x177c30e34"
+                },
+                "1111": {
+                  "before_model": "0x3830f9cb",
+                  "after_model": "0x3830f9eb"
+                }
+              },
+              "both_remain": true
+            },
+            "omit_J": {
+              "signed": {
+                "0000": {
+                  "before_model": "0x136a33e04",
+                  "after_model": "0x136a33e04"
+                },
+                "1111": {
+                  "before_model": "0xf85089fb",
+                  "after_model": "0xf85089fb"
+                }
+              },
+              "both_remain": true
+            }
+          },
+          "bare_double_M_K_omission_preserves_Q_as_pre_M_cut": true
+        }
+      },
+      "old_triple_menu_and_paying_pairs_sha256": "c8bfe26dc867c701d55c649e6b836100d039f230d23d7ff0cc887cca462813a0",
+      "pre_repeat_stage_sha256": "34d638219285b15b85bfd727ad6798c2926336944fa5ea955602f076cee6ae53"
+    },
+    {
+      "case": "archived B373 group 6",
+      "fixed_roles": {
+        "M": 18,
+        "K": 22,
+        "J": 13,
+        "D_index": 4,
+        "D": [
+          1,
+          11,
+          21
+        ],
+        "Q": [
+          0,
+          1,
+          6,
+          10
+        ],
+        "Q_words": [
+          "0101",
+          "1010"
+        ],
+        "K_knot": [
+          6,
+          13,
+          21
+        ],
+        "K_drawn_payer": [
+          13,
+          21
+        ]
+      },
+      "same_exhaustive_counts": {
+        "existing_names": 31,
+        "pre_repeat_laws": 51,
+        "held_pairs": 111,
+        "old_offer_triples": 2486,
+        "old_payer_labels": 3066,
+        "old_triples_by_payer_multiplicity": {
+          "1": 1930,
+          "2": 532,
+          "3": 24
+        },
+        "fresh_offer_triples": 111,
+        "fresh_payer_labels": 111,
+        "fresh_repeat_triples": 0,
+        "repeat_M_excluded": 135,
+        "repeat_and_D_survives": 112,
+        "repeat_and_J_survives": 44,
+        "repeat_and_both_survive": 40,
+        "physical_gates_tested": 135,
+        "physical_legal_repeats": 16,
+        "physical_legal_and_D_survives": 12,
+        "physical_legal_and_J_survives": 8,
+        "physical_legal_and_both_survive": 6
+      },
+      "all_gate_legal_offers_preserving_D_and_J": [
+        [
+          0,
+          13,
+          21
+        ],
+        [
+          3,
+          10,
+          28
+        ],
+        [
+          4,
+          7,
+          9
+        ],
+        [
+          4,
+          7,
+          28
+        ],
+        [
+          6,
+          13,
+          21
+        ],
+        [
+          7,
+          9,
+          28
+        ]
+      ],
+      "signed_certificates": {
+        "actual": {
+          "offer": [
+            6,
+            13,
+            21
+          ],
+          "all_actual_stage_payers": {
+            "13,21": [
+              13,
+              44
+            ]
+          },
+          "native_6_8_gate": {
+            "passes": true,
+            "all_triple_projections": 4495,
+            "uncovered_word_queries": 17,
+            "retained_models": 149
+          },
+          "signed_literal_deletions": {
+            "omit_M": {
+              "signed": {
+                "0101": {
+                  "before_model": "0x15039eba",
+                  "after_model": null
+                },
+                "1010": {
+                  "before_model": "0x4ffca041",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            },
+            "omit_D": {
+              "signed": {
+                "0101": {
+                  "before_model": "0xb228e3a",
+                  "after_model": "0xb228e3a"
+                },
+                "1010": {
+                  "before_model": "0xbdc20f1",
+                  "after_model": "0xbdc20f1"
+                }
+              },
+              "both_remain": true
+            },
+            "omit_J": {
+              "signed": {
+                "0101": {
+                  "before_model": "0x34fba",
+                  "after_model": "0x36fba"
+                },
+                "1010": {
+                  "before_model": "0x1ffc4041",
+                  "after_model": "0x1ffc4041"
+                }
+              },
+              "both_remain": true
+            }
+          },
+          "bare_double_M_K_omission_preserves_Q_as_pre_M_cut": true
+        },
+        "first_legal_surviving_alternative": {
+          "offer": [
+            0,
+            13,
+            21
+          ],
+          "all_actual_stage_payers": {
+            "0,21": [
+              9,
+              30,
+              45
+            ],
+            "13,21": [
+              13,
+              44
+            ]
+          },
+          "native_6_8_gate": {
+            "passes": true,
+            "all_triple_projections": 4495,
+            "uncovered_word_queries": 6,
+            "retained_models": 138
+          },
+          "signed_literal_deletions": {
+            "omit_M": {
+              "signed": {
+                "0101": {
+                  "before_model": "0x15039eba",
+                  "after_model": null
+                },
+                "1010": {
+                  "before_model": "0x4ffca041",
+                  "after_model": null
+                }
+              },
+              "both_remain": false
+            },
+            "omit_D": {
+              "signed": {
+                "0101": {
+                  "before_model": "0xb228e3a",
+                  "after_model": "0xb228e3a"
+                },
+                "1010": {
+                  "before_model": "0xbdc20f1",
+                  "after_model": "0xbdc20f1"
+                }
+              },
+              "both_remain": true
+            },
+            "omit_J": {
+              "signed": {
+                "0101": {
+                  "before_model": "0x34fba",
+                  "after_model": "0x36fba"
+                },
+                "1010": {
+                  "before_model": "0x1ffc4041",
+                  "after_model": "0x1ffc4041"
+                }
+              },
+              "both_remain": true
+            }
+          },
+          "bare_double_M_K_omission_preserves_Q_as_pre_M_cut": true
+        }
+      },
+      "old_triple_menu_and_paying_pairs_sha256": "593a6b20e79bf5a093987b995456a55651a106423cfc471fa7f5f502e461854e",
+      "pre_repeat_stage_sha256": "9c73b5679d5e86cd8eec90fbac8f9eeb6974ef477bbc913c4fbbe6caff369e53"
+    }
+  ]
+}

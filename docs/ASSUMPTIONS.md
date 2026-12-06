@@ -8124,4 +8124,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The finite test on eight ordered starts under the inherited held-pair weighting, stage windows, source order and paid comparisons.
 - **Challenge.** Separate the signed condition from payer failures and the absence of a repeat; a study retaining overlapping sources could challenge the first-source rule.
 - **History.**
+  - 2026-12-05 · The eight-start search reached three repeats. All three closed the introducing deletion. The law admitted alternative immediate repeats at each saved stage. A different third on the same pair passed the paid controls at the third stage. [Result and scope](../research/FROM-UNSELECTED-LAYERS-20261205-001/decision.md)
   - 2026-12-05 · Registered before drawing any fresh donor or upper offer. [Source-first study](../research/FROM-UNSELECTED-LAYERS-20261205-001/preregistration.md)

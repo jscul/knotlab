@@ -1,0 +1,571 @@
+{
+  "source_seals": {
+    "donor": "c41d374838141258e507ef39c3ae124f412830d3",
+    "science": "70351455420c28a06ea1e0289e7e5de5a7c7c54c"
+  },
+  "group": 2,
+  "sealed_start_birth": 24,
+  "hypothetical_birth": 25,
+  "physical_before_sha256": "2af4116ba2ec3620ecade5a51f5220cd6382bbf50639635b6bd273a99402cdf2",
+  "observed_birth_25_sha256": "a90c4d6de899dfa6516a3d668dcfb44b43466e0cacb890d824e64a2c8f3978f8",
+  "observed_offer": [
+    0,
+    21,
+    22
+  ],
+  "hypothetical_offer": [
+    0,
+    21,
+    28
+  ],
+  "same_physical_payer": [
+    0,
+    21
+  ],
+  "Q": [
+    3,
+    4,
+    18,
+    25
+  ],
+  "forbidden_words": [
+    "0110",
+    "1001"
+  ],
+  "source_missing_D_pairs": [
+    [
+      4,
+      21
+    ],
+    [
+      13,
+      21
+    ]
+  ],
+  "retained_literal_D_payer_donor_indices": [
+    8
+  ],
+  "retained_literal_D_paying_knots": [
+    [
+      0,
+      10,
+      21
+    ]
+  ],
+  "new_D_trigger": false,
+  "exact_paid_gate_and_signs": {
+    "physical": {
+      "law": [
+        0,
+        21,
+        28
+      ],
+      "payer": [
+        0,
+        21
+      ],
+      "donors": [
+        8
+      ],
+      "before_sha256": "2af4116ba2ec3620ecade5a51f5220cd6382bbf50639635b6bd273a99402cdf2",
+      "passes": true,
+      "gate": {
+        "passes": true,
+        "all_triple_projections": 4060,
+        "uncovered_word_queries": 13,
+        "retained_models": 145
+      },
+      "reason": null,
+      "signed_original_Q_states_before_after": {
+        "0110": {
+          "before": null,
+          "after": null
+        },
+        "1001": {
+          "before": null,
+          "after": null
+        }
+      }
+    },
+    "intact": {
+      "law": [
+        0,
+        21,
+        28
+      ],
+      "payer": [
+        0,
+        21
+      ],
+      "donors": [
+        8
+      ],
+      "before_sha256": "9308094e9ea5a00cd53c6942ea9c6ca9837050147c2e250a821e1235ab2c97f4",
+      "passes": true,
+      "gate": {
+        "passes": true,
+        "all_triple_projections": 5456,
+        "uncovered_word_queries": 3,
+        "retained_models": 135
+      },
+      "reason": null,
+      "pre_roster_sha256": "9308094e9ea5a00cd53c6942ea9c6ca9837050147c2e250a821e1235ab2c97f4",
+      "hypothetical_roster_sha256": "85abd2d7ec01812774f3e5a5a60f395e7bce3c6494b8acba4e865288ea11bb6e",
+      "all_paying_pairs_with_mapped_names": [
+        [
+          0,
+          21
+        ],
+        [
+          21,
+          28
+        ]
+      ],
+      "signed_paid_projection_before_after": {
+        "intact": {
+          "proved_layout": {
+            "complete_lift_rows": 8,
+            "extra_private_laws": [
+              [
+                8,
+                11,
+                30
+              ],
+              [
+                11,
+                30,
+                31
+              ],
+              [
+                30,
+                31,
+                32
+              ],
+              [
+                28,
+                31,
+                32
+              ]
+            ],
+            "roster_sha256": "9308094e9ea5a00cd53c6942ea9c6ca9837050147c2e250a821e1235ab2c97f4"
+          },
+          "results": {
+            "literal": {
+              "possible": [],
+              "full_witnesses": {}
+            }
+          }
+        },
+        "intact_hypothetical": {
+          "proved_layout": {
+            "complete_lift_rows": 8,
+            "extra_private_laws": [
+              [
+                8,
+                11,
+                30
+              ],
+              [
+                11,
+                30,
+                31
+              ],
+              [
+                30,
+                31,
+                32
+              ],
+              [
+                28,
+                31,
+                32
+              ]
+            ],
+            "roster_sha256": "85abd2d7ec01812774f3e5a5a60f395e7bce3c6494b8acba4e865288ea11bb6e"
+          },
+          "results": {
+            "literal": {
+              "possible": [],
+              "full_witnesses": {}
+            }
+          }
+        }
+      }
+    },
+    "omit_M": {
+      "law": [
+        0,
+        21,
+        28
+      ],
+      "payer": [
+        0,
+        21
+      ],
+      "donors": [
+        8
+      ],
+      "before_sha256": "5cae47992a0cf4a29dfc14afd66ded8bfabeddd18e3ecc8828b7fb352c11cf46",
+      "passes": true,
+      "gate": {
+        "passes": true,
+        "all_triple_projections": 5456,
+        "uncovered_word_queries": 11,
+        "retained_models": 143
+      },
+      "reason": null,
+      "pre_roster_sha256": "5cae47992a0cf4a29dfc14afd66ded8bfabeddd18e3ecc8828b7fb352c11cf46",
+      "hypothetical_roster_sha256": "d7553785cb6ba6e5384c4c9eee11ef67df38c5ba5d1c5e6e6111097e9e687769",
+      "all_paying_pairs_with_mapped_names": [
+        [
+          0,
+          21
+        ]
+      ],
+      "signed_paid_projection_before_after": {
+        "omit_M": {
+          "proved_layout": {
+            "complete_lift_rows": 8,
+            "extra_private_laws": [
+              [
+                8,
+                11,
+                30
+              ],
+              [
+                11,
+                30,
+                31
+              ],
+              [
+                30,
+                31,
+                32
+              ],
+              [
+                28,
+                31,
+                32
+              ],
+              [
+                8,
+                28,
+                32
+              ]
+            ],
+            "roster_sha256": "5cae47992a0cf4a29dfc14afd66ded8bfabeddd18e3ecc8828b7fb352c11cf46"
+          },
+          "results": {
+            "literal": {
+              "possible": [
+                "0110",
+                "1001"
+              ],
+              "full_witnesses": {
+                "0110": {
+                  "raw": "0x897ee30",
+                  "fixed_lift": "0x10897ee30",
+                  "any_paid": "0x10897ee30"
+                },
+                "1001": {
+                  "raw": "0x176011cf",
+                  "fixed_lift": "0xd76011cf",
+                  "any_paid": "0x576011cf"
+                }
+              }
+            }
+          }
+        },
+        "omit_M_hypothetical": {
+          "proved_layout": {
+            "complete_lift_rows": 8,
+            "extra_private_laws": [
+              [
+                8,
+                11,
+                30
+              ],
+              [
+                11,
+                30,
+                31
+              ],
+              [
+                30,
+                31,
+                32
+              ],
+              [
+                28,
+                31,
+                32
+              ],
+              [
+                8,
+                28,
+                32
+              ]
+            ],
+            "roster_sha256": "d7553785cb6ba6e5384c4c9eee11ef67df38c5ba5d1c5e6e6111097e9e687769"
+          },
+          "results": {
+            "literal": {
+              "possible": [],
+              "full_witnesses": {}
+            }
+          }
+        }
+      }
+    },
+    "omit_D": {
+      "law": [
+        0,
+        21,
+        28
+      ],
+      "payer": [
+        0,
+        21
+      ],
+      "donors": [
+        8
+      ],
+      "before_sha256": "7161bf78e210678a22303fa9e3815d57ad2726134d39a3f1faccfe85c42608a3",
+      "passes": true,
+      "gate": {
+        "passes": true,
+        "all_triple_projections": 5456,
+        "uncovered_word_queries": 9,
+        "retained_models": 141
+      },
+      "reason": null,
+      "pre_roster_sha256": "7161bf78e210678a22303fa9e3815d57ad2726134d39a3f1faccfe85c42608a3",
+      "hypothetical_roster_sha256": "bb2a0e2252d356cb7e2047998f77d2205f66294d086dfba279cf41a097045bbd",
+      "all_paying_pairs_with_mapped_names": [
+        [
+          0,
+          21
+        ],
+        [
+          21,
+          28
+        ]
+      ],
+      "signed_paid_projection_before_after": {
+        "omit_D": {
+          "proved_layout": {
+            "complete_lift_rows": 8,
+            "extra_private_laws": [
+              [
+                8,
+                11,
+                30
+              ],
+              [
+                11,
+                30,
+                31
+              ],
+              [
+                30,
+                31,
+                32
+              ],
+              [
+                28,
+                31,
+                32
+              ]
+            ],
+            "roster_sha256": "7161bf78e210678a22303fa9e3815d57ad2726134d39a3f1faccfe85c42608a3"
+          },
+          "results": {
+            "literal": {
+              "possible": [
+                "0110",
+                "1001"
+              ],
+              "full_witnesses": {
+                "0110": {
+                  "raw": "0x2471f7",
+                  "fixed_lift": "0x1402471f7",
+                  "any_paid": "0x5034f4d6"
+                },
+                "1001": {
+                  "raw": "0xfc30f29",
+                  "fixed_lift": "0x10fc30f29",
+                  "any_paid": "0x574015cf"
+                }
+              }
+            }
+          }
+        },
+        "omit_D_hypothetical": {
+          "proved_layout": {
+            "complete_lift_rows": 8,
+            "extra_private_laws": [
+              [
+                8,
+                11,
+                30
+              ],
+              [
+                11,
+                30,
+                31
+              ],
+              [
+                30,
+                31,
+                32
+              ],
+              [
+                28,
+                31,
+                32
+              ]
+            ],
+            "roster_sha256": "bb2a0e2252d356cb7e2047998f77d2205f66294d086dfba279cf41a097045bbd"
+          },
+          "results": {
+            "literal": {
+              "possible": [
+                "0110",
+                "1001"
+              ],
+              "full_witnesses": {
+                "0110": {
+                  "raw": "0x2471f7",
+                  "fixed_lift": "0x1402471f7",
+                  "any_paid": "0x5034f4d6"
+                },
+                "1001": {
+                  "raw": "0xfc30f29",
+                  "fixed_lift": "0x10fc30f29",
+                  "any_paid": "0x574015cf"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "omit_J": {
+      "law": [
+        0,
+        21,
+        29
+      ],
+      "payer": [
+        0,
+        21
+      ],
+      "donors": [
+        8
+      ],
+      "before_sha256": "067e7746a7f34d0e033f289131d8d1ae44e093acfd97eeb595d8ed6a737907f5",
+      "passes": true,
+      "gate": {
+        "passes": true,
+        "all_triple_projections": 4495,
+        "uncovered_word_queries": 8,
+        "retained_models": 140
+      },
+      "reason": null,
+      "pre_roster_sha256": "067e7746a7f34d0e033f289131d8d1ae44e093acfd97eeb595d8ed6a737907f5",
+      "hypothetical_roster_sha256": "ad5c4792f0e041af83fcd5a0f9b3a5f55722c12b5544c3d75141bb525ab84185",
+      "all_paying_pairs_with_mapped_names": [
+        [
+          0,
+          21
+        ],
+        [
+          21,
+          29
+        ]
+      ],
+      "signed_paid_projection_before_after": {
+        "omit_J": {
+          "proved_layout": {
+            "complete_lift_rows": 8,
+            "extra_private_laws": [
+              [
+                14,
+                23,
+                28
+              ],
+              [
+                14,
+                28,
+                29
+              ]
+            ],
+            "roster_sha256": "067e7746a7f34d0e033f289131d8d1ae44e093acfd97eeb595d8ed6a737907f5"
+          },
+          "results": {
+            "literal": {
+              "possible": [
+                "0110",
+                "1001"
+              ],
+              "full_witnesses": {
+                "0110": {
+                  "raw": "0x1897ee30",
+                  "fixed_lift": "0x2897ee30",
+                  "any_paid": "0x2897ee30"
+                },
+                "1001": {
+                  "raw": "0x76011cf",
+                  "fixed_lift": "0x176011cf",
+                  "any_paid": "0x176011cf"
+                }
+              }
+            }
+          }
+        },
+        "omit_J_hypothetical": {
+          "proved_layout": {
+            "complete_lift_rows": 8,
+            "extra_private_laws": [
+              [
+                14,
+                23,
+                28
+              ],
+              [
+                14,
+                28,
+                29
+              ]
+            ],
+            "roster_sha256": "ad5c4792f0e041af83fcd5a0f9b3a5f55722c12b5544c3d75141bb525ab84185"
+          },
+          "results": {
+            "literal": {
+              "possible": [
+                "0110",
+                "1001"
+              ],
+              "full_witnesses": {
+                "0110": {
+                  "raw": "0x1897ee30",
+                  "fixed_lift": "0x2897ee30",
+                  "any_paid": "0x2897ee30"
+                },
+                "1001": {
+                  "raw": "0x76011cf",
+                  "fixed_lift": "0x176011cf",
+                  "any_paid": "0x176011cf"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "all_five_gate_legal": true,
+  "only_one_fixed_alternative": true,
+  "physical_draws": 0,
+  "last_fixed_birth_inspected": 25
+}

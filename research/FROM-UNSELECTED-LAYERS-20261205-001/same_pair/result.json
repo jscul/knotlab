@@ -1,0 +1,6881 @@
+{
+  "references": [
+    {
+      "path": "artifacts/FROM-UNSELECTED-LAYERS-20261205-001/FROM-UNSELECTED-LAYERS-20261205-001-E001_free/donors/group-2.json",
+      "seal": "fe058ff1ac40a9519157e2934a707feae5da5c99",
+      "sha256": "4e7e3bdb8f0819e79c777d274c5cd4553689e836fc8710252f0f1c55224aa952"
+    },
+    {
+      "path": "artifacts/FROM-UNSELECTED-LAYERS-20261205-001/FROM-UNSELECTED-LAYERS-20261205-001-E001_free/formation/group-2.json",
+      "seal": "fe058ff1ac40a9519157e2934a707feae5da5c99",
+      "sha256": "51d7427db2db7ce72c37a938fd84c514822f5be804414081c64f4ced9e92b5e4"
+    },
+    {
+      "path": "artifacts/FROM-UNSELECTED-LAYERS-20261205-001/FROM-UNSELECTED-LAYERS-20261205-001-E001_free/repeat/group-2.json",
+      "seal": "fe058ff1ac40a9519157e2934a707feae5da5c99",
+      "sha256": "fd4dc33e541e2ec31824b618f86081f8b18a7adba3125ca4221283522099345e"
+    }
+  ],
+  "group": 2,
+  "actual_prefix_birth": 24,
+  "actual_prefix_sha256": "2af4116ba2ec3620ecade5a51f5220cd6382bbf50639635b6bd273a99402cdf2",
+  "Q": [
+    3,
+    4,
+    18,
+    25
+  ],
+  "signs": [
+    "0110",
+    "1001"
+  ],
+  "M": {
+    "phase": "M",
+    "birth": 24,
+    "knot": [
+      8,
+      21,
+      28
+    ],
+    "stage_sha256": "2af4116ba2ec3620ecade5a51f5220cd6382bbf50639635b6bd273a99402cdf2",
+    "Q": [
+      3,
+      4,
+      18,
+      25
+    ],
+    "Q_words": [
+      "0110",
+      "1001"
+    ],
+    "D_index": 13,
+    "J": 20,
+    "g": 28
+  },
+  "J": 20,
+  "D_index": 13,
+  "D": [
+    4,
+    13,
+    21
+  ],
+  "actual_observed_offer": {
+    "raw_draw": 85,
+    "birth": 25,
+    "held_pair": [
+      0,
+      21
+    ],
+    "third": 22,
+    "knot": [
+      0,
+      21,
+      22
+    ],
+    "verdict": "accepted",
+    "gate_reason": "word_scan",
+    "payer_roster_indices": [
+      8
+    ],
+    "stage_sha256": "a90c4d6de899dfa6516a3d668dcfb44b43466e0cacb890d824e64a2c8f3978f8"
+  },
+  "lower_payment": {
+    "route": "baseline_lower",
+    "missing_pairs_at_M": [
+      [
+        4,
+        21
+      ],
+      [
+        13,
+        21
+      ]
+    ],
+    "pair_held_in_literal_D_at_25": true,
+    "triggered": false,
+    "inherited_D_payer_changes_before_M": [
+      {
+        "birth": 7,
+        "knot": [
+          4,
+          13,
+          26
+        ],
+        "drawn": [
+          4,
+          13
+        ],
+        "chosen": [
+          13,
+          26
+        ],
+        "fresh": false,
+        "chosen_donors": [
+          {
+            "index": 19,
+            "knot": [
+              5,
+              13,
+              26
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tested_cases": {
+    "observed": {
+      "knot": [
+        0,
+        21,
+        22
+      ],
+      "actual_payer": [
+        0,
+        21
+      ],
+      "controls": {
+        "physical": {
+          "skipped": false,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "cae08645766e65c872fc34552c1a5512c395247eb8a69a415d5d9f7fd4bf076d",
+            "ordered_stage_sha256": "2af4116ba2ec3620ecade5a51f5220cd6382bbf50639635b6bd273a99402cdf2"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": {
+            "birth": 25,
+            "physical_knot": [
+              0,
+              21,
+              22
+            ],
+            "mapped_knot": [
+              0,
+              21,
+              22
+            ],
+            "drawn": [
+              0,
+              21
+            ],
+            "mapped_drawn": [
+              0,
+              21
+            ],
+            "required_payer": [
+              0,
+              21
+            ],
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 22,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              }
+            ],
+            "drawn_held": true,
+            "drawn_used": true,
+            "fresh": false,
+            "before_sha256": "2af4116ba2ec3620ecade5a51f5220cd6382bbf50639635b6bd273a99402cdf2",
+            "passes": true,
+            "gate": {
+              "passes": true,
+              "gate_key": "4d71c8902f8d5e025834a67791ce6c5c066b52b9e5cbab55ef4bea1a998ba9f7",
+              "ordered_stage_sha256": "a90c4d6de899dfa6516a3d668dcfb44b43466e0cacb890d824e64a2c8f3978f8"
+            },
+            "reason": null
+          },
+          "inherited_choice": {
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 22,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              }
+            ],
+            "chosen": [
+              0,
+              21
+            ],
+            "original_pair_retained": true,
+            "fresh": false,
+            "width_before": 30,
+            "passes": true
+          },
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [],
+            "private_law_lifts": [],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [],
+            "private_law_lifts": [],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {},
+              "supporting_originals_lost": 0
+            },
+            "1001": {
+              "before": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {},
+              "supporting_originals_lost": 0
+            }
+          }
+        },
+        "intact": {
+          "skipped": false,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "9d85f296d1893205306ff01717880394fb3db888a8f56846ce6061a528b3ec58",
+            "ordered_stage_sha256": "9308094e9ea5a00cd53c6942ea9c6ca9837050147c2e250a821e1235ab2c97f4"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": {
+            "birth": 25,
+            "physical_knot": [
+              0,
+              21,
+              22
+            ],
+            "mapped_knot": [
+              0,
+              21,
+              22
+            ],
+            "drawn": [
+              0,
+              21
+            ],
+            "mapped_drawn": [
+              0,
+              21
+            ],
+            "required_payer": [
+              0,
+              21
+            ],
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 22,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              }
+            ],
+            "drawn_held": true,
+            "drawn_used": true,
+            "fresh": false,
+            "before_sha256": "9308094e9ea5a00cd53c6942ea9c6ca9837050147c2e250a821e1235ab2c97f4",
+            "passes": true,
+            "gate": {
+              "passes": true,
+              "gate_key": "7e02d233680264b9d36439342b10e2d3bc197693901cec244d715efeb142955e",
+              "ordered_stage_sha256": "a9385d91392029a7b9e859fac1c481711af569195e752e04ee2f0dcdaf095e38"
+            },
+            "reason": null
+          },
+          "inherited_choice": {
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 22,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              }
+            ],
+            "chosen": [
+              0,
+              21
+            ],
+            "original_pair_retained": true,
+            "fresh": false,
+            "width_before": 33,
+            "passes": true
+          },
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {},
+              "supporting_originals_lost": 0
+            },
+            "1001": {
+              "before": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {},
+              "supporting_originals_lost": 0
+            }
+          }
+        },
+        "omit_M": {
+          "skipped": false,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "f9026b0b57ce0eeffcddcdeb71d8cf29e6db6b3cd84e548be8aab1f1dc91ecfe",
+            "ordered_stage_sha256": "5cae47992a0cf4a29dfc14afd66ded8bfabeddd18e3ecc8828b7fb352c11cf46"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": {
+            "birth": 25,
+            "physical_knot": [
+              0,
+              21,
+              22
+            ],
+            "mapped_knot": [
+              0,
+              21,
+              22
+            ],
+            "drawn": [
+              0,
+              21
+            ],
+            "mapped_drawn": [
+              0,
+              21
+            ],
+            "required_payer": [
+              0,
+              21
+            ],
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 22,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              }
+            ],
+            "drawn_held": true,
+            "drawn_used": true,
+            "fresh": false,
+            "before_sha256": "5cae47992a0cf4a29dfc14afd66ded8bfabeddd18e3ecc8828b7fb352c11cf46",
+            "passes": true,
+            "gate": {
+              "passes": true,
+              "gate_key": "8539b8045132674256ced787043db986dcf44b0498cc36efb74797c8d7757bad",
+              "ordered_stage_sha256": "607a1cb8ec92c48d0903106743e8599444fbd6de1a58484668429d2f45317c52"
+            },
+            "reason": null
+          },
+          "inherited_choice": {
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 22,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              }
+            ],
+            "chosen": [
+              0,
+              21
+            ],
+            "original_pair_retained": true,
+            "fresh": false,
+            "width_before": 33,
+            "passes": true
+          },
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  8,
+                  28,
+                  32
+                ],
+                "real_dependencies": [
+                  8,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  8,
+                  28,
+                  32
+                ],
+                "real_dependencies": [
+                  8,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 2,
+                "inputs": [
+                  "0x97ee30",
+                  "0x9fee30"
+                ],
+                "full_state": "0x897ee30",
+                "literal_to_paid": "0x10897ee30",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x97ee30",
+                    "0x9fee30"
+                  ],
+                  "full_state": "0x10897ee30"
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {
+                "000": {
+                  "originals": 2,
+                  "full_state": "0x897ee30"
+                }
+              },
+              "supporting_originals_lost": 2
+            },
+            "1001": {
+              "before": {
+                "count": 2,
+                "inputs": [
+                  "0x76011cf",
+                  "0x76811cf"
+                ],
+                "full_state": "0x176011cf",
+                "literal_to_paid": "0xd76011cf",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x76011cf",
+                    "0x76811cf"
+                  ],
+                  "full_state": "0x576011cf"
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {
+                "111": {
+                  "originals": 2,
+                  "full_state": "0x176011cf"
+                }
+              },
+              "supporting_originals_lost": 2
+            }
+          }
+        },
+        "omit_D": {
+          "skipped": false,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "62b42b8658644b2e248781bc269f47ef105a66d8c0f1ccf21d56a88f5c6ecd2c",
+            "ordered_stage_sha256": "7161bf78e210678a22303fa9e3815d57ad2726134d39a3f1faccfe85c42608a3"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": {
+            "birth": 25,
+            "physical_knot": [
+              0,
+              21,
+              22
+            ],
+            "mapped_knot": [
+              0,
+              21,
+              22
+            ],
+            "drawn": [
+              0,
+              21
+            ],
+            "mapped_drawn": [
+              0,
+              21
+            ],
+            "required_payer": [
+              0,
+              21
+            ],
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 22,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              }
+            ],
+            "drawn_held": true,
+            "drawn_used": true,
+            "fresh": false,
+            "before_sha256": "7161bf78e210678a22303fa9e3815d57ad2726134d39a3f1faccfe85c42608a3",
+            "passes": true,
+            "gate": {
+              "passes": true,
+              "gate_key": "584631d20774098acdb53ba2fb62428442a6b90877a2c95f7919be98df12b450",
+              "ordered_stage_sha256": "95591f4e2fcf47055c68d46074611490bfe3ef95e876cbfdc92fe5b02f7bbed6"
+            },
+            "reason": null
+          },
+          "inherited_choice": {
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 22,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              }
+            ],
+            "chosen": [
+              0,
+              21
+            ],
+            "original_pair_retained": true,
+            "fresh": false,
+            "width_before": 33,
+            "passes": true
+          },
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 29,
+                "inputs": [
+                  "0x2471f7",
+                  "0x24fcd4",
+                  "0x24fcf4",
+                  "0x2c71f7",
+                  "0x3475f6",
+                  "0x34f4d6",
+                  "0x34f4f6",
+                  "0x3c71f6",
+                  "0x3cf0d6",
+                  "0x3cf0f6",
+                  "0xa7ec34",
+                  "0xa7ecb4",
+                  "0xafe834",
+                  "0xafec34",
+                  "0xb7ec30",
+                  "0xb7ecb0",
+                  "0xb7ee30",
+                  "0xbfe030",
+                  "0xbfe032",
+                  "0xbfe034",
+                  "0xbfe036",
+                  "0xbfe230",
+                  "0xbfe430",
+                  "0xbfe434",
+                  "0xbfe630",
+                  "0xbfe830",
+                  "0xbfea30",
+                  "0xbfec30",
+                  "0xbfee30"
+                ],
+                "full_state": "0x2471f7",
+                "literal_to_paid": "0x1402471f7",
+                "paid": {
+                  "count": 29,
+                  "inputs": [
+                    "0x2471f7",
+                    "0x24fcd4",
+                    "0x24fcf4",
+                    "0x2c71f7",
+                    "0x3475f6",
+                    "0x34f4d6",
+                    "0x34f4f6",
+                    "0x3c71f6",
+                    "0x3cf0d6",
+                    "0x3cf0f6",
+                    "0xa7ec34",
+                    "0xa7ecb4",
+                    "0xafe834",
+                    "0xafec34",
+                    "0xb7ec30",
+                    "0xb7ecb0",
+                    "0xb7ee30",
+                    "0xbfe030",
+                    "0xbfe032",
+                    "0xbfe034",
+                    "0xbfe036",
+                    "0xbfe230",
+                    "0xbfe430",
+                    "0xbfe434",
+                    "0xbfe630",
+                    "0xbfe830",
+                    "0xbfea30",
+                    "0xbfec30",
+                    "0xbfee30"
+                  ],
+                  "full_state": "0x5034f4d6"
+                }
+              },
+              "after": {
+                "count": 29,
+                "inputs": [
+                  "0x2471f7",
+                  "0x24fcd4",
+                  "0x24fcf4",
+                  "0x2c71f7",
+                  "0x3475f6",
+                  "0x34f4d6",
+                  "0x34f4f6",
+                  "0x3c71f6",
+                  "0x3cf0d6",
+                  "0x3cf0f6",
+                  "0xa7ec34",
+                  "0xa7ecb4",
+                  "0xafe834",
+                  "0xafec34",
+                  "0xb7ec30",
+                  "0xb7ecb0",
+                  "0xb7ee30",
+                  "0xbfe030",
+                  "0xbfe032",
+                  "0xbfe034",
+                  "0xbfe036",
+                  "0xbfe230",
+                  "0xbfe430",
+                  "0xbfe434",
+                  "0xbfe630",
+                  "0xbfe830",
+                  "0xbfea30",
+                  "0xbfec30",
+                  "0xbfee30"
+                ],
+                "full_state": "0x2471f7",
+                "literal_to_paid": "0x1402471f7",
+                "paid": {
+                  "count": 29,
+                  "inputs": [
+                    "0x2471f7",
+                    "0x24fcd4",
+                    "0x24fcf4",
+                    "0x2c71f7",
+                    "0x3475f6",
+                    "0x34f4d6",
+                    "0x34f4f6",
+                    "0x3c71f6",
+                    "0x3cf0d6",
+                    "0x3cf0f6",
+                    "0xa7ec34",
+                    "0xa7ecb4",
+                    "0xafe834",
+                    "0xafec34",
+                    "0xb7ec30",
+                    "0xb7ecb0",
+                    "0xb7ee30",
+                    "0xbfe030",
+                    "0xbfe032",
+                    "0xbfe034",
+                    "0xbfe036",
+                    "0xbfe230",
+                    "0xbfe430",
+                    "0xbfe434",
+                    "0xbfe630",
+                    "0xbfe830",
+                    "0xbfea30",
+                    "0xbfec30",
+                    "0xbfee30"
+                  ],
+                  "full_state": "0x5034f4d6"
+                }
+              },
+              "triple_before": {
+                "010": {
+                  "originals": 27,
+                  "full_state": "0x3475f6"
+                },
+                "110": {
+                  "originals": 2,
+                  "full_state": "0x2471f7"
+                }
+              },
+              "supporting_originals_lost": 0
+            },
+            "1001": {
+              "before": {
+                "count": 29,
+                "inputs": [
+                  "0x74011cf",
+                  "0x74013cf",
+                  "0x74015cf",
+                  "0x74017cf",
+                  "0x74019cf",
+                  "0x7401bcb",
+                  "0x7401bcf",
+                  "0x7401dcf",
+                  "0x7401fc9",
+                  "0x7401fcb",
+                  "0x7401fcd",
+                  "0x7401fcf",
+                  "0x74811cf",
+                  "0x748134f",
+                  "0x74813cf",
+                  "0x75013cb",
+                  "0x75017cb",
+                  "0x758134b",
+                  "0x75813cb",
+                  "0x7c30f09",
+                  "0x7c30f29",
+                  "0x7c38e09",
+                  "0x7cb0b09",
+                  "0x7cb0b29",
+                  "0x7cb8a09",
+                  "0x7d38e08",
+                  "0x7db030b",
+                  "0x7db032b",
+                  "0x7db8e08"
+                ],
+                "full_state": "0x7db030b",
+                "literal_to_paid": "0x147db030b",
+                "paid": {
+                  "count": 29,
+                  "inputs": [
+                    "0x74011cf",
+                    "0x74013cf",
+                    "0x74015cf",
+                    "0x74017cf",
+                    "0x74019cf",
+                    "0x7401bcb",
+                    "0x7401bcf",
+                    "0x7401dcf",
+                    "0x7401fc9",
+                    "0x7401fcb",
+                    "0x7401fcd",
+                    "0x7401fcf",
+                    "0x74811cf",
+                    "0x748134f",
+                    "0x74813cf",
+                    "0x75013cb",
+                    "0x75017cb",
+                    "0x758134b",
+                    "0x75813cb",
+                    "0x7c30f09",
+                    "0x7c30f29",
+                    "0x7c38e09",
+                    "0x7cb0b09",
+                    "0x7cb0b29",
+                    "0x7cb8a09",
+                    "0x7d38e08",
+                    "0x7db030b",
+                    "0x7db032b",
+                    "0x7db8e08"
+                  ],
+                  "full_state": "0x57db032b"
+                }
+              },
+              "after": {
+                "count": 29,
+                "inputs": [
+                  "0x74011cf",
+                  "0x74013cf",
+                  "0x74015cf",
+                  "0x74017cf",
+                  "0x74019cf",
+                  "0x7401bcb",
+                  "0x7401bcf",
+                  "0x7401dcf",
+                  "0x7401fc9",
+                  "0x7401fcb",
+                  "0x7401fcd",
+                  "0x7401fcf",
+                  "0x74811cf",
+                  "0x748134f",
+                  "0x74813cf",
+                  "0x75013cb",
+                  "0x75017cb",
+                  "0x758134b",
+                  "0x75813cb",
+                  "0x7c30f09",
+                  "0x7c30f29",
+                  "0x7c38e09",
+                  "0x7cb0b09",
+                  "0x7cb0b29",
+                  "0x7cb8a09",
+                  "0x7d38e08",
+                  "0x7db030b",
+                  "0x7db032b",
+                  "0x7db8e08"
+                ],
+                "full_state": "0x7db030b",
+                "literal_to_paid": "0x147db030b",
+                "paid": {
+                  "count": 29,
+                  "inputs": [
+                    "0x74011cf",
+                    "0x74013cf",
+                    "0x74015cf",
+                    "0x74017cf",
+                    "0x74019cf",
+                    "0x7401bcb",
+                    "0x7401bcf",
+                    "0x7401dcf",
+                    "0x7401fc9",
+                    "0x7401fcb",
+                    "0x7401fcd",
+                    "0x7401fcf",
+                    "0x74811cf",
+                    "0x748134f",
+                    "0x74813cf",
+                    "0x75013cb",
+                    "0x75017cb",
+                    "0x758134b",
+                    "0x75813cb",
+                    "0x7c30f09",
+                    "0x7c30f29",
+                    "0x7c38e09",
+                    "0x7cb0b09",
+                    "0x7cb0b29",
+                    "0x7cb8a09",
+                    "0x7d38e08",
+                    "0x7db030b",
+                    "0x7db032b",
+                    "0x7db8e08"
+                  ],
+                  "full_state": "0x57db032b"
+                }
+              },
+              "triple_before": {
+                "001": {
+                  "originals": 2,
+                  "full_state": "0x1fd38e08"
+                },
+                "101": {
+                  "originals": 27,
+                  "full_state": "0x7db030b"
+                }
+              },
+              "supporting_originals_lost": 0
+            }
+          }
+        },
+        "omit_J": {
+          "skipped": false,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "a81e5561c3f1bb26b0b08cfe4ca43749d422af34ffcf0fe1fc520b0b31318711",
+            "ordered_stage_sha256": "067e7746a7f34d0e033f289131d8d1ae44e093acfd97eeb595d8ed6a737907f5"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": {
+            "birth": 25,
+            "physical_knot": [
+              0,
+              21,
+              22
+            ],
+            "mapped_knot": [
+              0,
+              21,
+              22
+            ],
+            "drawn": [
+              0,
+              21
+            ],
+            "mapped_drawn": [
+              0,
+              21
+            ],
+            "required_payer": [
+              0,
+              21
+            ],
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 22,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              }
+            ],
+            "drawn_held": true,
+            "drawn_used": true,
+            "fresh": false,
+            "before_sha256": "067e7746a7f34d0e033f289131d8d1ae44e093acfd97eeb595d8ed6a737907f5",
+            "passes": true,
+            "gate": {
+              "passes": true,
+              "gate_key": "c830c9deae618df64023cebcfbc6cb5e34eabc47b804a6aff98a687c6e57ef4f",
+              "ordered_stage_sha256": "7c6763a8d1ce4a84cb045c2ad48e5e786edda42bcd5afa788a7a35695d2bfdd4"
+            },
+            "reason": null
+          },
+          "inherited_choice": {
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 22,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              }
+            ],
+            "chosen": [
+              0,
+              21
+            ],
+            "original_pair_retained": true,
+            "fresh": false,
+            "width_before": 31,
+            "passes": true
+          },
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              29,
+              30
+            ],
+            "private_bits": [
+              [
+                28,
+                14,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  14,
+                  23,
+                  28
+                ],
+                "real_dependencies": [
+                  14,
+                  23
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  14,
+                  28,
+                  29
+                ],
+                "real_dependencies": [
+                  14,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              29,
+              30
+            ],
+            "private_bits": [
+              [
+                28,
+                14,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  14,
+                  23,
+                  28
+                ],
+                "real_dependencies": [
+                  14,
+                  23
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  14,
+                  28,
+                  29
+                ],
+                "real_dependencies": [
+                  14,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 2,
+                "inputs": [
+                  "0x97ee30",
+                  "0x9fee30"
+                ],
+                "full_state": "0x1897ee30",
+                "literal_to_paid": "0x2897ee30",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x97ee30",
+                    "0x9fee30"
+                  ],
+                  "full_state": "0x2897ee30"
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {
+                "000": {
+                  "originals": 2,
+                  "full_state": "0x1897ee30"
+                }
+              },
+              "supporting_originals_lost": 2
+            },
+            "1001": {
+              "before": {
+                "count": 2,
+                "inputs": [
+                  "0x76011cf",
+                  "0x76811cf"
+                ],
+                "full_state": "0x76011cf",
+                "literal_to_paid": "0x176011cf",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x76011cf",
+                    "0x76811cf"
+                  ],
+                  "full_state": "0x176011cf"
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {
+                "111": {
+                  "originals": 2,
+                  "full_state": "0x76011cf"
+                }
+              },
+              "supporting_originals_lost": 2
+            }
+          }
+        },
+        "omit_K": {
+          "skipped": true,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "9d85f296d1893205306ff01717880394fb3db888a8f56846ce6061a528b3ec58",
+            "ordered_stage_sha256": "9308094e9ea5a00cd53c6942ea9c6ca9837050147c2e250a821e1235ab2c97f4"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": null,
+          "inherited_choice": null,
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {},
+              "supporting_originals_lost": 0
+            },
+            "1001": {
+              "before": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {},
+              "supporting_originals_lost": 0
+            }
+          }
+        },
+        "omit_M_K": {
+          "skipped": true,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "f9026b0b57ce0eeffcddcdeb71d8cf29e6db6b3cd84e548be8aab1f1dc91ecfe",
+            "ordered_stage_sha256": "5cae47992a0cf4a29dfc14afd66ded8bfabeddd18e3ecc8828b7fb352c11cf46"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": null,
+          "inherited_choice": null,
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  8,
+                  28,
+                  32
+                ],
+                "real_dependencies": [
+                  8,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  8,
+                  28,
+                  32
+                ],
+                "real_dependencies": [
+                  8,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 2,
+                "inputs": [
+                  "0x97ee30",
+                  "0x9fee30"
+                ],
+                "full_state": "0x897ee30",
+                "literal_to_paid": "0x10897ee30",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x97ee30",
+                    "0x9fee30"
+                  ],
+                  "full_state": "0x10897ee30"
+                }
+              },
+              "after": {
+                "count": 2,
+                "inputs": [
+                  "0x97ee30",
+                  "0x9fee30"
+                ],
+                "full_state": "0x897ee30",
+                "literal_to_paid": "0x10897ee30",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x97ee30",
+                    "0x9fee30"
+                  ],
+                  "full_state": "0x10897ee30"
+                }
+              },
+              "triple_before": {
+                "000": {
+                  "originals": 2,
+                  "full_state": "0x897ee30"
+                }
+              },
+              "supporting_originals_lost": 0
+            },
+            "1001": {
+              "before": {
+                "count": 2,
+                "inputs": [
+                  "0x76011cf",
+                  "0x76811cf"
+                ],
+                "full_state": "0x176011cf",
+                "literal_to_paid": "0xd76011cf",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x76011cf",
+                    "0x76811cf"
+                  ],
+                  "full_state": "0x576011cf"
+                }
+              },
+              "after": {
+                "count": 2,
+                "inputs": [
+                  "0x76011cf",
+                  "0x76811cf"
+                ],
+                "full_state": "0x176011cf",
+                "literal_to_paid": "0xd76011cf",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x76011cf",
+                    "0x76811cf"
+                  ],
+                  "full_state": "0x576011cf"
+                }
+              },
+              "triple_before": {
+                "111": {
+                  "originals": 2,
+                  "full_state": "0x176011cf"
+                }
+              },
+              "supporting_originals_lost": 0
+            }
+          }
+        }
+      },
+      "both_signs_after_under_J": false,
+      "all_required_same_payer_gates_pass": true
+    },
+    "static": {
+      "knot": [
+        0,
+        21,
+        28
+      ],
+      "actual_payer": [
+        0,
+        21
+      ],
+      "controls": {
+        "physical": {
+          "skipped": false,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "cae08645766e65c872fc34552c1a5512c395247eb8a69a415d5d9f7fd4bf076d",
+            "ordered_stage_sha256": "2af4116ba2ec3620ecade5a51f5220cd6382bbf50639635b6bd273a99402cdf2"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": {
+            "birth": 25,
+            "physical_knot": [
+              0,
+              21,
+              28
+            ],
+            "mapped_knot": [
+              0,
+              21,
+              28
+            ],
+            "drawn": [
+              0,
+              21
+            ],
+            "mapped_drawn": [
+              0,
+              21
+            ],
+            "required_payer": [
+              0,
+              21
+            ],
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 28,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              },
+              {
+                "held_pair": [
+                  21,
+                  28
+                ],
+                "third": 0,
+                "donors": [
+                  {
+                    "index": 57,
+                    "knot": [
+                      8,
+                      21,
+                      28
+                    ]
+                  }
+                ]
+              }
+            ],
+            "drawn_held": true,
+            "drawn_used": true,
+            "fresh": false,
+            "before_sha256": "2af4116ba2ec3620ecade5a51f5220cd6382bbf50639635b6bd273a99402cdf2",
+            "passes": true,
+            "gate": {
+              "passes": true,
+              "gate_key": "03c0180b5bb4002c8c1af6eeeff4998d0937cbc367ccbecc7ed73046b328a3d6",
+              "ordered_stage_sha256": "443aea6d0bf441fbeb652d61a120a6837cfa2e1857c125457a5b31a80748f9c3"
+            },
+            "reason": null
+          },
+          "inherited_choice": {
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 28,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              },
+              {
+                "held_pair": [
+                  21,
+                  28
+                ],
+                "third": 0,
+                "donors": [
+                  {
+                    "index": 57,
+                    "knot": [
+                      8,
+                      21,
+                      28
+                    ]
+                  }
+                ]
+              }
+            ],
+            "chosen": [
+              0,
+              21
+            ],
+            "original_pair_retained": true,
+            "fresh": false,
+            "width_before": 30,
+            "passes": true
+          },
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [],
+            "private_law_lifts": [],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [],
+            "private_law_lifts": [],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {},
+              "supporting_originals_lost": 0
+            },
+            "1001": {
+              "before": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {},
+              "supporting_originals_lost": 0
+            }
+          }
+        },
+        "intact": {
+          "skipped": false,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "9d85f296d1893205306ff01717880394fb3db888a8f56846ce6061a528b3ec58",
+            "ordered_stage_sha256": "9308094e9ea5a00cd53c6942ea9c6ca9837050147c2e250a821e1235ab2c97f4"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": {
+            "birth": 25,
+            "physical_knot": [
+              0,
+              21,
+              28
+            ],
+            "mapped_knot": [
+              0,
+              21,
+              28
+            ],
+            "drawn": [
+              0,
+              21
+            ],
+            "mapped_drawn": [
+              0,
+              21
+            ],
+            "required_payer": [
+              0,
+              21
+            ],
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 28,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              },
+              {
+                "held_pair": [
+                  21,
+                  28
+                ],
+                "third": 0,
+                "donors": [
+                  {
+                    "index": 61,
+                    "knot": [
+                      8,
+                      21,
+                      28
+                    ]
+                  }
+                ]
+              }
+            ],
+            "drawn_held": true,
+            "drawn_used": true,
+            "fresh": false,
+            "before_sha256": "9308094e9ea5a00cd53c6942ea9c6ca9837050147c2e250a821e1235ab2c97f4",
+            "passes": true,
+            "gate": {
+              "passes": true,
+              "gate_key": "6725aaf817f15be1016915164033cb772d797a7845d380842d04c438d6c8f5f9",
+              "ordered_stage_sha256": "85abd2d7ec01812774f3e5a5a60f395e7bce3c6494b8acba4e865288ea11bb6e"
+            },
+            "reason": null
+          },
+          "inherited_choice": {
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 28,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              },
+              {
+                "held_pair": [
+                  21,
+                  28
+                ],
+                "third": 0,
+                "donors": [
+                  {
+                    "index": 61,
+                    "knot": [
+                      8,
+                      21,
+                      28
+                    ]
+                  }
+                ]
+              }
+            ],
+            "chosen": [
+              0,
+              21
+            ],
+            "original_pair_retained": true,
+            "fresh": false,
+            "width_before": 33,
+            "passes": true
+          },
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {},
+              "supporting_originals_lost": 0
+            },
+            "1001": {
+              "before": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {},
+              "supporting_originals_lost": 0
+            }
+          }
+        },
+        "omit_M": {
+          "skipped": false,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "f9026b0b57ce0eeffcddcdeb71d8cf29e6db6b3cd84e548be8aab1f1dc91ecfe",
+            "ordered_stage_sha256": "5cae47992a0cf4a29dfc14afd66ded8bfabeddd18e3ecc8828b7fb352c11cf46"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": {
+            "birth": 25,
+            "physical_knot": [
+              0,
+              21,
+              28
+            ],
+            "mapped_knot": [
+              0,
+              21,
+              28
+            ],
+            "drawn": [
+              0,
+              21
+            ],
+            "mapped_drawn": [
+              0,
+              21
+            ],
+            "required_payer": [
+              0,
+              21
+            ],
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 28,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              }
+            ],
+            "drawn_held": true,
+            "drawn_used": true,
+            "fresh": false,
+            "before_sha256": "5cae47992a0cf4a29dfc14afd66ded8bfabeddd18e3ecc8828b7fb352c11cf46",
+            "passes": true,
+            "gate": {
+              "passes": true,
+              "gate_key": "979be1a3d8b50538c9aac2ecb80ad0564258c329a5272b076528de42663854bb",
+              "ordered_stage_sha256": "d7553785cb6ba6e5384c4c9eee11ef67df38c5ba5d1c5e6e6111097e9e687769"
+            },
+            "reason": null
+          },
+          "inherited_choice": {
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 28,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              }
+            ],
+            "chosen": [
+              0,
+              21
+            ],
+            "original_pair_retained": true,
+            "fresh": false,
+            "width_before": 33,
+            "passes": true
+          },
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  8,
+                  28,
+                  32
+                ],
+                "real_dependencies": [
+                  8,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  8,
+                  28,
+                  32
+                ],
+                "real_dependencies": [
+                  8,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 2,
+                "inputs": [
+                  "0x97ee30",
+                  "0x9fee30"
+                ],
+                "full_state": "0x897ee30",
+                "literal_to_paid": "0x10897ee30",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x97ee30",
+                    "0x9fee30"
+                  ],
+                  "full_state": "0x10897ee30"
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {
+                "000": {
+                  "originals": 2,
+                  "full_state": "0x897ee30"
+                }
+              },
+              "supporting_originals_lost": 2
+            },
+            "1001": {
+              "before": {
+                "count": 2,
+                "inputs": [
+                  "0x76011cf",
+                  "0x76811cf"
+                ],
+                "full_state": "0x176011cf",
+                "literal_to_paid": "0xd76011cf",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x76011cf",
+                    "0x76811cf"
+                  ],
+                  "full_state": "0x576011cf"
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {
+                "111": {
+                  "originals": 2,
+                  "full_state": "0x176011cf"
+                }
+              },
+              "supporting_originals_lost": 2
+            }
+          }
+        },
+        "omit_D": {
+          "skipped": false,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "62b42b8658644b2e248781bc269f47ef105a66d8c0f1ccf21d56a88f5c6ecd2c",
+            "ordered_stage_sha256": "7161bf78e210678a22303fa9e3815d57ad2726134d39a3f1faccfe85c42608a3"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": {
+            "birth": 25,
+            "physical_knot": [
+              0,
+              21,
+              28
+            ],
+            "mapped_knot": [
+              0,
+              21,
+              28
+            ],
+            "drawn": [
+              0,
+              21
+            ],
+            "mapped_drawn": [
+              0,
+              21
+            ],
+            "required_payer": [
+              0,
+              21
+            ],
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 28,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              },
+              {
+                "held_pair": [
+                  21,
+                  28
+                ],
+                "third": 0,
+                "donors": [
+                  {
+                    "index": 60,
+                    "knot": [
+                      8,
+                      21,
+                      28
+                    ]
+                  }
+                ]
+              }
+            ],
+            "drawn_held": true,
+            "drawn_used": true,
+            "fresh": false,
+            "before_sha256": "7161bf78e210678a22303fa9e3815d57ad2726134d39a3f1faccfe85c42608a3",
+            "passes": true,
+            "gate": {
+              "passes": true,
+              "gate_key": "2ca857ba114b504302389b78f7ba3f777a2fbcf67ba8b4f081214a754b3efb95",
+              "ordered_stage_sha256": "bb2a0e2252d356cb7e2047998f77d2205f66294d086dfba279cf41a097045bbd"
+            },
+            "reason": null
+          },
+          "inherited_choice": {
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 28,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              },
+              {
+                "held_pair": [
+                  21,
+                  28
+                ],
+                "third": 0,
+                "donors": [
+                  {
+                    "index": 60,
+                    "knot": [
+                      8,
+                      21,
+                      28
+                    ]
+                  }
+                ]
+              }
+            ],
+            "chosen": [
+              0,
+              21
+            ],
+            "original_pair_retained": true,
+            "fresh": false,
+            "width_before": 33,
+            "passes": true
+          },
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 29,
+                "inputs": [
+                  "0x2471f7",
+                  "0x24fcd4",
+                  "0x24fcf4",
+                  "0x2c71f7",
+                  "0x3475f6",
+                  "0x34f4d6",
+                  "0x34f4f6",
+                  "0x3c71f6",
+                  "0x3cf0d6",
+                  "0x3cf0f6",
+                  "0xa7ec34",
+                  "0xa7ecb4",
+                  "0xafe834",
+                  "0xafec34",
+                  "0xb7ec30",
+                  "0xb7ecb0",
+                  "0xb7ee30",
+                  "0xbfe030",
+                  "0xbfe032",
+                  "0xbfe034",
+                  "0xbfe036",
+                  "0xbfe230",
+                  "0xbfe430",
+                  "0xbfe434",
+                  "0xbfe630",
+                  "0xbfe830",
+                  "0xbfea30",
+                  "0xbfec30",
+                  "0xbfee30"
+                ],
+                "full_state": "0x2471f7",
+                "literal_to_paid": "0x1402471f7",
+                "paid": {
+                  "count": 29,
+                  "inputs": [
+                    "0x2471f7",
+                    "0x24fcd4",
+                    "0x24fcf4",
+                    "0x2c71f7",
+                    "0x3475f6",
+                    "0x34f4d6",
+                    "0x34f4f6",
+                    "0x3c71f6",
+                    "0x3cf0d6",
+                    "0x3cf0f6",
+                    "0xa7ec34",
+                    "0xa7ecb4",
+                    "0xafe834",
+                    "0xafec34",
+                    "0xb7ec30",
+                    "0xb7ecb0",
+                    "0xb7ee30",
+                    "0xbfe030",
+                    "0xbfe032",
+                    "0xbfe034",
+                    "0xbfe036",
+                    "0xbfe230",
+                    "0xbfe430",
+                    "0xbfe434",
+                    "0xbfe630",
+                    "0xbfe830",
+                    "0xbfea30",
+                    "0xbfec30",
+                    "0xbfee30"
+                  ],
+                  "full_state": "0x5034f4d6"
+                }
+              },
+              "after": {
+                "count": 29,
+                "inputs": [
+                  "0x2471f7",
+                  "0x24fcd4",
+                  "0x24fcf4",
+                  "0x2c71f7",
+                  "0x3475f6",
+                  "0x34f4d6",
+                  "0x34f4f6",
+                  "0x3c71f6",
+                  "0x3cf0d6",
+                  "0x3cf0f6",
+                  "0xa7ec34",
+                  "0xa7ecb4",
+                  "0xafe834",
+                  "0xafec34",
+                  "0xb7ec30",
+                  "0xb7ecb0",
+                  "0xb7ee30",
+                  "0xbfe030",
+                  "0xbfe032",
+                  "0xbfe034",
+                  "0xbfe036",
+                  "0xbfe230",
+                  "0xbfe430",
+                  "0xbfe434",
+                  "0xbfe630",
+                  "0xbfe830",
+                  "0xbfea30",
+                  "0xbfec30",
+                  "0xbfee30"
+                ],
+                "full_state": "0x2471f7",
+                "literal_to_paid": "0x1402471f7",
+                "paid": {
+                  "count": 29,
+                  "inputs": [
+                    "0x2471f7",
+                    "0x24fcd4",
+                    "0x24fcf4",
+                    "0x2c71f7",
+                    "0x3475f6",
+                    "0x34f4d6",
+                    "0x34f4f6",
+                    "0x3c71f6",
+                    "0x3cf0d6",
+                    "0x3cf0f6",
+                    "0xa7ec34",
+                    "0xa7ecb4",
+                    "0xafe834",
+                    "0xafec34",
+                    "0xb7ec30",
+                    "0xb7ecb0",
+                    "0xb7ee30",
+                    "0xbfe030",
+                    "0xbfe032",
+                    "0xbfe034",
+                    "0xbfe036",
+                    "0xbfe230",
+                    "0xbfe430",
+                    "0xbfe434",
+                    "0xbfe630",
+                    "0xbfe830",
+                    "0xbfea30",
+                    "0xbfec30",
+                    "0xbfee30"
+                  ],
+                  "full_state": "0x5034f4d6"
+                }
+              },
+              "triple_before": {
+                "010": {
+                  "originals": 27,
+                  "full_state": "0x3475f6"
+                },
+                "011": {
+                  "originals": 6,
+                  "full_state": "0x1034f4d6"
+                },
+                "110": {
+                  "originals": 2,
+                  "full_state": "0x2471f7"
+                }
+              },
+              "supporting_originals_lost": 0
+            },
+            "1001": {
+              "before": {
+                "count": 29,
+                "inputs": [
+                  "0x74011cf",
+                  "0x74013cf",
+                  "0x74015cf",
+                  "0x74017cf",
+                  "0x74019cf",
+                  "0x7401bcb",
+                  "0x7401bcf",
+                  "0x7401dcf",
+                  "0x7401fc9",
+                  "0x7401fcb",
+                  "0x7401fcd",
+                  "0x7401fcf",
+                  "0x74811cf",
+                  "0x748134f",
+                  "0x74813cf",
+                  "0x75013cb",
+                  "0x75017cb",
+                  "0x758134b",
+                  "0x75813cb",
+                  "0x7c30f09",
+                  "0x7c30f29",
+                  "0x7c38e09",
+                  "0x7cb0b09",
+                  "0x7cb0b29",
+                  "0x7cb8a09",
+                  "0x7d38e08",
+                  "0x7db030b",
+                  "0x7db032b",
+                  "0x7db8e08"
+                ],
+                "full_state": "0x7db030b",
+                "literal_to_paid": "0x147db030b",
+                "paid": {
+                  "count": 29,
+                  "inputs": [
+                    "0x74011cf",
+                    "0x74013cf",
+                    "0x74015cf",
+                    "0x74017cf",
+                    "0x74019cf",
+                    "0x7401bcb",
+                    "0x7401bcf",
+                    "0x7401dcf",
+                    "0x7401fc9",
+                    "0x7401fcb",
+                    "0x7401fcd",
+                    "0x7401fcf",
+                    "0x74811cf",
+                    "0x748134f",
+                    "0x74813cf",
+                    "0x75013cb",
+                    "0x75017cb",
+                    "0x758134b",
+                    "0x75813cb",
+                    "0x7c30f09",
+                    "0x7c30f29",
+                    "0x7c38e09",
+                    "0x7cb0b09",
+                    "0x7cb0b29",
+                    "0x7cb8a09",
+                    "0x7d38e08",
+                    "0x7db030b",
+                    "0x7db032b",
+                    "0x7db8e08"
+                  ],
+                  "full_state": "0x57db032b"
+                }
+              },
+              "after": {
+                "count": 29,
+                "inputs": [
+                  "0x74011cf",
+                  "0x74013cf",
+                  "0x74015cf",
+                  "0x74017cf",
+                  "0x74019cf",
+                  "0x7401bcb",
+                  "0x7401bcf",
+                  "0x7401dcf",
+                  "0x7401fc9",
+                  "0x7401fcb",
+                  "0x7401fcd",
+                  "0x7401fcf",
+                  "0x74811cf",
+                  "0x748134f",
+                  "0x74813cf",
+                  "0x75013cb",
+                  "0x75017cb",
+                  "0x758134b",
+                  "0x75813cb",
+                  "0x7c30f09",
+                  "0x7c30f29",
+                  "0x7c38e09",
+                  "0x7cb0b09",
+                  "0x7cb0b29",
+                  "0x7cb8a09",
+                  "0x7d38e08",
+                  "0x7db030b",
+                  "0x7db032b",
+                  "0x7db8e08"
+                ],
+                "full_state": "0x7db030b",
+                "literal_to_paid": "0x147db030b",
+                "paid": {
+                  "count": 29,
+                  "inputs": [
+                    "0x74011cf",
+                    "0x74013cf",
+                    "0x74015cf",
+                    "0x74017cf",
+                    "0x74019cf",
+                    "0x7401bcb",
+                    "0x7401bcf",
+                    "0x7401dcf",
+                    "0x7401fc9",
+                    "0x7401fcb",
+                    "0x7401fcd",
+                    "0x7401fcf",
+                    "0x74811cf",
+                    "0x748134f",
+                    "0x74813cf",
+                    "0x75013cb",
+                    "0x75017cb",
+                    "0x758134b",
+                    "0x75813cb",
+                    "0x7c30f09",
+                    "0x7c30f29",
+                    "0x7c38e09",
+                    "0x7cb0b09",
+                    "0x7cb0b29",
+                    "0x7cb8a09",
+                    "0x7d38e08",
+                    "0x7db030b",
+                    "0x7db032b",
+                    "0x7db8e08"
+                  ],
+                  "full_state": "0x57db032b"
+                }
+              },
+              "triple_before": {
+                "001": {
+                  "originals": 2,
+                  "full_state": "0x1fd38e08"
+                },
+                "100": {
+                  "originals": 6,
+                  "full_state": "0x7db030b"
+                },
+                "101": {
+                  "originals": 27,
+                  "full_state": "0x1fcb0b29"
+                }
+              },
+              "supporting_originals_lost": 0
+            }
+          }
+        },
+        "omit_J": {
+          "skipped": false,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "a81e5561c3f1bb26b0b08cfe4ca43749d422af34ffcf0fe1fc520b0b31318711",
+            "ordered_stage_sha256": "067e7746a7f34d0e033f289131d8d1ae44e093acfd97eeb595d8ed6a737907f5"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": {
+            "birth": 25,
+            "physical_knot": [
+              0,
+              21,
+              28
+            ],
+            "mapped_knot": [
+              0,
+              21,
+              29
+            ],
+            "drawn": [
+              0,
+              21
+            ],
+            "mapped_drawn": [
+              0,
+              21
+            ],
+            "required_payer": [
+              0,
+              21
+            ],
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 29,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              },
+              {
+                "held_pair": [
+                  21,
+                  29
+                ],
+                "third": 0,
+                "donors": [
+                  {
+                    "index": 58,
+                    "knot": [
+                      8,
+                      21,
+                      29
+                    ]
+                  }
+                ]
+              }
+            ],
+            "drawn_held": true,
+            "drawn_used": true,
+            "fresh": false,
+            "before_sha256": "067e7746a7f34d0e033f289131d8d1ae44e093acfd97eeb595d8ed6a737907f5",
+            "passes": true,
+            "gate": {
+              "passes": true,
+              "gate_key": "9d8dad9996387bed343379429ac37df21bbe19cd8206a2bd3a9b7a005fab4b5c",
+              "ordered_stage_sha256": "ad5c4792f0e041af83fcd5a0f9b3a5f55722c12b5544c3d75141bb525ab84185"
+            },
+            "reason": null
+          },
+          "inherited_choice": {
+            "aliases": [
+              {
+                "held_pair": [
+                  0,
+                  21
+                ],
+                "third": 29,
+                "donors": [
+                  {
+                    "index": 8,
+                    "knot": [
+                      0,
+                      10,
+                      21
+                    ]
+                  }
+                ]
+              },
+              {
+                "held_pair": [
+                  21,
+                  29
+                ],
+                "third": 0,
+                "donors": [
+                  {
+                    "index": 58,
+                    "knot": [
+                      8,
+                      21,
+                      29
+                    ]
+                  }
+                ]
+              }
+            ],
+            "chosen": [
+              0,
+              21
+            ],
+            "original_pair_retained": true,
+            "fresh": false,
+            "width_before": 31,
+            "passes": true
+          },
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              29,
+              30
+            ],
+            "private_bits": [
+              [
+                28,
+                14,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  14,
+                  23,
+                  28
+                ],
+                "real_dependencies": [
+                  14,
+                  23
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  14,
+                  28,
+                  29
+                ],
+                "real_dependencies": [
+                  14,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              29,
+              30
+            ],
+            "private_bits": [
+              [
+                28,
+                14,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  14,
+                  23,
+                  28
+                ],
+                "real_dependencies": [
+                  14,
+                  23
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  14,
+                  28,
+                  29
+                ],
+                "real_dependencies": [
+                  14,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 2,
+                "inputs": [
+                  "0x97ee30",
+                  "0x9fee30"
+                ],
+                "full_state": "0x1897ee30",
+                "literal_to_paid": "0x2897ee30",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x97ee30",
+                    "0x9fee30"
+                  ],
+                  "full_state": "0x2897ee30"
+                }
+              },
+              "after": {
+                "count": 2,
+                "inputs": [
+                  "0x97ee30",
+                  "0x9fee30"
+                ],
+                "full_state": "0x1897ee30",
+                "literal_to_paid": "0x2897ee30",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x97ee30",
+                    "0x9fee30"
+                  ],
+                  "full_state": "0x2897ee30"
+                }
+              },
+              "triple_before": {
+                "001": {
+                  "originals": 2,
+                  "full_state": "0x1897ee30"
+                }
+              },
+              "supporting_originals_lost": 0
+            },
+            "1001": {
+              "before": {
+                "count": 2,
+                "inputs": [
+                  "0x76011cf",
+                  "0x76811cf"
+                ],
+                "full_state": "0x76011cf",
+                "literal_to_paid": "0x176011cf",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x76011cf",
+                    "0x76811cf"
+                  ],
+                  "full_state": "0x176011cf"
+                }
+              },
+              "after": {
+                "count": 2,
+                "inputs": [
+                  "0x76011cf",
+                  "0x76811cf"
+                ],
+                "full_state": "0x76011cf",
+                "literal_to_paid": "0x176011cf",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x76011cf",
+                    "0x76811cf"
+                  ],
+                  "full_state": "0x176011cf"
+                }
+              },
+              "triple_before": {
+                "110": {
+                  "originals": 2,
+                  "full_state": "0x76011cf"
+                }
+              },
+              "supporting_originals_lost": 0
+            }
+          }
+        },
+        "omit_K": {
+          "skipped": true,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "9d85f296d1893205306ff01717880394fb3db888a8f56846ce6061a528b3ec58",
+            "ordered_stage_sha256": "9308094e9ea5a00cd53c6942ea9c6ca9837050147c2e250a821e1235ab2c97f4"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": null,
+          "inherited_choice": null,
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {},
+              "supporting_originals_lost": 0
+            },
+            "1001": {
+              "before": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "after": {
+                "count": 0,
+                "inputs": [],
+                "full_state": null,
+                "literal_to_paid": null,
+                "paid": {
+                  "count": 0,
+                  "inputs": [],
+                  "full_state": null
+                }
+              },
+              "triple_before": {},
+              "supporting_originals_lost": 0
+            }
+          }
+        },
+        "omit_M_K": {
+          "skipped": true,
+          "gate_before": {
+            "passes": true,
+            "gate_key": "f9026b0b57ce0eeffcddcdeb71d8cf29e6db6b3cd84e548be8aab1f1dc91ecfe",
+            "ordered_stage_sha256": "5cae47992a0cf4a29dfc14afd66ded8bfabeddd18e3ecc8828b7fb352c11cf46"
+          },
+          "payer_donors": [
+            {
+              "index": 8,
+              "knot": [
+                0,
+                10,
+                21
+              ]
+            }
+          ],
+          "same_payer_write": null,
+          "inherited_choice": null,
+          "before_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  8,
+                  28,
+                  32
+                ],
+                "real_dependencies": [
+                  8,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "after_projection": {
+            "real_name_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "private_bits": [
+              [
+                30,
+                11,
+                1
+              ],
+              [
+                31,
+                28,
+                0
+              ],
+              [
+                32,
+                28,
+                1
+              ]
+            ],
+            "private_law_lifts": [
+              {
+                "private_law": [
+                  8,
+                  11,
+                  30
+                ],
+                "real_dependencies": [
+                  8,
+                  11
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  11,
+                  30,
+                  31
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "010"
+                  ],
+                  [
+                    "01",
+                    "011"
+                  ],
+                  [
+                    "10",
+                    "100"
+                  ],
+                  [
+                    "11",
+                    "101"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  30,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  11,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "101"
+                  ],
+                  [
+                    "01",
+                    "110"
+                  ],
+                  [
+                    "10",
+                    "001"
+                  ],
+                  [
+                    "11",
+                    "010"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  28,
+                  31,
+                  32
+                ],
+                "real_dependencies": [
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "0",
+                    "001"
+                  ],
+                  [
+                    "1",
+                    "110"
+                  ]
+                ]
+              },
+              {
+                "private_law": [
+                  8,
+                  28,
+                  32
+                ],
+                "real_dependencies": [
+                  8,
+                  28
+                ],
+                "lift_rows": [
+                  [
+                    "00",
+                    "001"
+                  ],
+                  [
+                    "01",
+                    "010"
+                  ],
+                  [
+                    "10",
+                    "101"
+                  ],
+                  [
+                    "11",
+                    "110"
+                  ]
+                ]
+              }
+            ],
+            "unwritten_real_names": [],
+            "full_projection_exact": true
+          },
+          "signs": {
+            "0110": {
+              "before": {
+                "count": 2,
+                "inputs": [
+                  "0x97ee30",
+                  "0x9fee30"
+                ],
+                "full_state": "0x897ee30",
+                "literal_to_paid": "0x10897ee30",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x97ee30",
+                    "0x9fee30"
+                  ],
+                  "full_state": "0x10897ee30"
+                }
+              },
+              "after": {
+                "count": 2,
+                "inputs": [
+                  "0x97ee30",
+                  "0x9fee30"
+                ],
+                "full_state": "0x897ee30",
+                "literal_to_paid": "0x10897ee30",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x97ee30",
+                    "0x9fee30"
+                  ],
+                  "full_state": "0x10897ee30"
+                }
+              },
+              "triple_before": {
+                "000": {
+                  "originals": 2,
+                  "full_state": "0x897ee30"
+                }
+              },
+              "supporting_originals_lost": 0
+            },
+            "1001": {
+              "before": {
+                "count": 2,
+                "inputs": [
+                  "0x76011cf",
+                  "0x76811cf"
+                ],
+                "full_state": "0x176011cf",
+                "literal_to_paid": "0xd76011cf",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x76011cf",
+                    "0x76811cf"
+                  ],
+                  "full_state": "0x576011cf"
+                }
+              },
+              "after": {
+                "count": 2,
+                "inputs": [
+                  "0x76011cf",
+                  "0x76811cf"
+                ],
+                "full_state": "0x176011cf",
+                "literal_to_paid": "0xd76011cf",
+                "paid": {
+                  "count": 2,
+                  "inputs": [
+                    "0x76011cf",
+                    "0x76811cf"
+                  ],
+                  "full_state": "0x576011cf"
+                }
+              },
+              "triple_before": {
+                "111": {
+                  "originals": 2,
+                  "full_state": "0x176011cf"
+                }
+              },
+              "supporting_originals_lost": 0
+            }
+          }
+        }
+      },
+      "both_signs_after_under_J": true,
+      "all_required_same_payer_gates_pass": true
+    }
+  },
+  "physical_draws_made": 0,
+  "largest_birth_examined": 25,
+  "later_N_preparation_checked": false
+}

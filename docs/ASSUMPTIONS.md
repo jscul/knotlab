@@ -464,6 +464,7 @@ evidence: results and their status come from the records each entry links.
 | [A406](#a406--keep-both-grown-distinctions-at-the-selected-legal-birth-65) | Keep both grown distinctions at the selected legal birth 65 | scaffold | Assumed |
 | [A407](#a407--read-four-grown-distinctions-from-the-selected-legal-birth-99) | Read four grown distinctions from the selected legal birth 99 | scaffold | Assumed |
 | [A408](#a408--prospectively-mark-the-first-actual-transfer-from-the-observed-58) | Prospectively mark the first actual transfer from the observed 58 | scaffold | Assumed |
+| [A409](#a409--count-every-next-offer-at-the-prebirth-stages-reached-from-99) | Count every next offer at the prebirth stages reached from 99 | scaffold | Assumed |
 
 ## Entries
 
@@ -8196,3 +8197,13 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare the exact pre-offer census with an independent physical replay and the two archived positives. An independently grown new starting history and another offer weighting would test generality.
 - **History.**
   - 2026-12-05 · Declared before new draws. [Registered study](../research/GROWN-RECURSION-20261205-001B/preregistration.md)
+
+### A409 · Count every next offer at the prebirth stages reached from 99
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Fix the same eight realized histories from the supplied 99. At each stage immediately before a recorded write, examine every existing post99 holder on every possible next offer, even if that holder was absent from the actual write.
+- **Why.** The actual-use sample missed all 116 readings, but two exact signed alternatives failed the physical gate. An enumerated prefix can settle availability across every holder in it.
+- **Rests on it.** The finite set of reached prefixes, one starting layer, the retained grown names and the registered five omissions. Counting a legal alternative establishes availability on its previously reached prefix.
+- **Challenge.** Compare with the actual-use-only census, verify completeness through a second enumeration, and test the fixed partner obstructions on every extension by checking their minimal logical reason.
+- **History.**
+  - 2026-12-05 · Declared before the full enumeration. [All-holder study](../research/GROWN-RECURSION-20261205-001C/preregistration.md)

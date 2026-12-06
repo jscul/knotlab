@@ -1,0 +1,223 @@
+{
+  "archive_seal": "47e9b9bc00743268ea4eabe4e521611ef6acf05d",
+  "archive_sha256": {
+    "research/GROWN-RECURSION-20261205-001A/reader/fork.json": "7b1a2dc6c8c9dd7e00c9c5826c9338a695b0237c4ecdb194db8ca739331ab966",
+    "artifacts/GROWN-RECURSION-20261205-001A/GROWN-RECURSION-20261205-001A-E001_free/streams/stream-6/physical.json": "0e334c2a334bf18e7be4456efbcc7f468edc37ea51d2d99ccd4028fe3293f1b6",
+    "artifacts/GROWN-RECURSION-20261205-001A/GROWN-RECURSION-20261205-001A-E001_free/streams/stream-7/physical.json": "b4248766332a48ce38ef00c6d47fbc39cb053dd04ca3b92e3a206d107f030153"
+  },
+  "outside_25_old_incidence_only": [
+    {
+      "through_birth": 99,
+      "ordered_sha256": "a047cf9794b4808c2de135cb2bacb1910541d0a4a23beb90ac55f9fc40830f90",
+      "common_old_pairs": [
+        [
+          13,
+          29
+        ]
+      ],
+      "pay_pair_4_25_already_held": false,
+      "witness_knots": [
+        {
+          "knot": [
+            4,
+            13,
+            29
+          ],
+          "roster_index": 79,
+          "upper_birth": 46
+        },
+        {
+          "knot": [
+            13,
+            25,
+            29
+          ],
+          "roster_index": 65,
+          "upper_birth": 32
+        }
+      ]
+    },
+    {
+      "stream_index": 6,
+      "through_birth": 111,
+      "ordered_sha256": "55360259a76b572535c4ad1b4a985ef2b66988c12a6b3b66012c306b89342dcd",
+      "holder": 63,
+      "only_holder_knot": [
+        4,
+        19,
+        63
+      ],
+      "outside_and_intro_partner_already_held": false,
+      "unwritten_triple_forced_missing_by_identity": [
+        13,
+        29,
+        63
+      ],
+      "words_forced_missing_by_identity": [
+        "001",
+        "110"
+      ],
+      "common_old_pairs": [
+        [
+          13,
+          29
+        ]
+      ],
+      "pay_pair_4_25_already_held": false,
+      "witness_knots": [
+        {
+          "knot": [
+            4,
+            13,
+            29
+          ],
+          "roster_index": 79,
+          "upper_birth": 46
+        },
+        {
+          "knot": [
+            13,
+            25,
+            29
+          ],
+          "roster_index": 65,
+          "upper_birth": 32
+        }
+      ]
+    },
+    {
+      "stream_index": 7,
+      "through_birth": 103,
+      "ordered_sha256": "a33f30424e1998d4a0bf2bab5191508e330643ea857d466b14a310c6e661cee3",
+      "holder": 60,
+      "only_holder_knot": [
+        4,
+        26,
+        60
+      ],
+      "outside_and_intro_partner_already_held": false,
+      "unwritten_triple_forced_missing_by_identity": [
+        13,
+        29,
+        60
+      ],
+      "words_forced_missing_by_identity": [
+        "001",
+        "110"
+      ],
+      "common_old_pairs": [
+        [
+          13,
+          29
+        ]
+      ],
+      "pay_pair_4_25_already_held": false,
+      "witness_knots": [
+        {
+          "knot": [
+            4,
+            13,
+            29
+          ],
+          "roster_index": 79,
+          "upper_birth": 46
+        },
+        {
+          "knot": [
+            13,
+            25,
+            29
+          ],
+          "roster_index": 65,
+          "upper_birth": 32
+        }
+      ]
+    }
+  ],
+  "abstract_three_knot_obstruction": {
+    "knots": [
+      "puv",
+      "xuv",
+      "pxh"
+    ],
+    "target_order": "uvh",
+    "full_state_order": "uvhpx",
+    "signed_checks": [
+      {
+        "forbidden_word": "001",
+        "surviving_at_same_u_v": "000",
+        "one_withdrawal_full_states": {
+          "puv": "00101",
+          "xuv": "00110",
+          "pxh": "00111"
+        }
+      },
+      {
+        "forbidden_word": "110",
+        "surviving_at_same_u_v": "111",
+        "one_withdrawal_full_states": {
+          "puv": "11010",
+          "xuv": "11001",
+          "pxh": "11000"
+        }
+      }
+    ]
+  },
+  "faithful_synthetic_word_loss": {
+    "synthetic": true,
+    "prefixes": [
+      {
+        "knots": [
+          "abp",
+          "bcx",
+          "prx"
+        ],
+        "states": 26,
+        "written_with_all_six": 3,
+        "unwritten_with_all_eight": 17
+      },
+      {
+        "knots": [
+          "abp",
+          "bcx",
+          "prx",
+          "prh"
+        ],
+        "states": 44,
+        "written_with_all_six": 4,
+        "unwritten_with_all_eight": 31
+      },
+      {
+        "knots": [
+          "abp",
+          "bcx",
+          "prx",
+          "prh",
+          "pxh"
+        ],
+        "states": 34,
+        "written_with_all_six": 5,
+        "unwritten_with_all_eight": 30
+      }
+    ],
+    "introduced_on": "pr",
+    "appended_on": "ph",
+    "full_state_order": "abchprx",
+    "reading": "abch",
+    "support_and_mates": {
+      "0001": [
+        {
+          "before": "0001101",
+          "intact_h_flipped": "0000101"
+        }
+      ],
+      "1110": [
+        {
+          "before": "1110010",
+          "intact_h_flipped": "1111010"
+        }
+      ]
+    },
+    "checked_sole_incident_completion_identity": true
+  }
+}

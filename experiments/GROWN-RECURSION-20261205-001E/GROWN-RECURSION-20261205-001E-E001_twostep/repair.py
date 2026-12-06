@@ -133,6 +133,38 @@ def coalesce(rows):
     return unique
 
 
+def checked_pay(law, held, arms, order, thirteen, book):
+    """Refuse an already written mapped law before invoking the whole-stage gate."""
+    repeated={}
+    for role in order:
+        arm=arms[role]
+        mapped=arm.names(law)
+        if arm.first_failure is None and mapped in arm.stage:
+            repeated[role]=tuple(i for i,k in enumerate(arm.stage) if k==mapped)
+    if not repeated:
+        return census.pay(law,held,arms,order,thirteen,book)
+
+    pairs=[p for p in combinations(law,2) if p in held]
+    by_pair={p:{} for p in pairs}
+    for role in order:
+        arm=arms[role]
+        if role not in repeated:
+            # The inherited implementation pays each independent roster on its real map.
+            single=census.pay(law,held,{'physical':arm},('physical',),('physical',),book)
+            for row in single:
+                by_pair[row['payer']][role]=row['arms']['physical']
+            continue
+        for pair in pairs:
+            mapped_pair=arm.names(pair)
+            donors=tuple(i for i,k in enumerate(arm.stage) if set(mapped_pair)<set(k))
+            by_pair[pair][role]={'mapped_pair':mapped_pair,'mapped_knot':arm.names(law),'donors':donors,
+                                 'passes':False,'reason':'repeat_written_law','prior_roster_indices':repeated[role]}
+    return [{'payer':pair,'third':next(v for v in law if v not in pair),'physical':rows['physical']['passes'],
+             'all_seventeen':all(rows[r]['passes'] for r in order),
+             'governing_thirteen':all(rows[r]['passes'] for r in thirteen),'arms':rows,'unreached_arms':()}
+            for pair,rows in by_pair.items()]
+
+
 def options(stage, arms, scope, book, *, named_only=False):
     order, thirteen, cuts = (scope[k] for k in ('order','thirteen','cuts'))
     need(len(stage)==34+CLOCK+1 and max(map(max,stage))==FRESH,'Wrong candidate menu clock')
@@ -160,20 +192,21 @@ def options(stage, arms, scope, book, *, named_only=False):
         needy[N].add((HOLDER,'0000'))
     exact, issued, tagged = [],[],None
     for law, watchers in sorted(needy.items()):
-        panels=census.read_option(stage,raw,law,watchers,counts,misses,support)
+        physical_repeat=law in stage
+        panels=[] if physical_repeat else census.read_option(stage,raw,law,watchers,counts,misses,support)
         original=[p for p in panels if p['raw_core']]
         if law==N or original:
             payers = held & {(4,68)} if named_only else held
-            spells=census.pay(law,payers,arms,order,thirteen,book)
+            spells=checked_pay(law,payers,arms,order,thirteen,book)
         else:
             spells=[]
         if law==N:
             with ExitStack() as stack:
-                post=sat.solver(stack,stage+(law,))
+                post=sat.solver(stack,stage if physical_repeat else stage+(law,))
                 after_mask=sat.whole_mask(post,(46,HOLDER,44,58))
                 retained={w:hex(census.witness(post,sat.pins((46,HOLDER,44,58),w)))
                           for w in ('0100','1011') if after_mask & (1<<int(w,2))}
-            tagged={'post_mask':after_mask,'surviving_named_word_states':retained,
+            tagged={'physical_repeat':physical_repeat,'post_mask':after_mask,'surviving_named_word_states':retained,
                     'scored_panels':panels,'spellings':spells,
                     'qualifying_named_payers':[s['payer'] for s in spells if s['all_seventeen'] and
                        any(p['holder']==HOLDER and p['raw_primary'] and set(p['words'])=={'0100','1011'} for p in panels)]}
@@ -238,6 +271,60 @@ def pilot():
             'timing':seconds,'new_proposal_draws':0}
 
 
+def repeat_pilot():
+    from types import SimpleNamespace
+    scope,arms,stage,_,prior=material()
+    order=scope['order']
+    book=census.sat.gate_book()
+    index={r:incidence(a.stage) for r,a in arms.items()}
+    pair=(4,68)
+    rank=1+sorted(index['physical'][0]).index(pair)
+    root=intro(pair,arms,index,order,native=book)
+    need(rank==57 and root['all_seventeen'] and root['first_law']==N,'Incorrect repeat fixture')
+    grown=extended(arms,N,root)
+    sat.verify_maps(stage+(N,),scope['cuts'],grown,71)
+    class CountingBook:
+        calls=0
+        def check(self, roster):
+            self.calls+=1
+            return book.check(roster)
+    repeat_gate=CountingBook()
+    blocked=checked_pay(N,set(combinations(N,2)),grown,order,scope['thirteen'],repeat_gate)
+    repeated_gate_count=repeat_gate.calls
+    need(len(blocked)==3 and repeated_gate_count==0 and all(
+        p['arms'][r]['reason']=='repeat_written_law' and p['arms'][r]['prior_roster_indices']==(len(grown[r].stage)-1,)
+        and p['arms'][r]['mapped_knot']==grown[r].names(N) and p['arms'][r]['donors'] for p in blocked for r in order),
+        'The physical repeat was not rejected on every mapped spelling')
+    archived=intro(KNOWN,arms,index,order)
+    original=extended(arms,archived['first_law'],archived,permit_historical_failure=True)
+    charged=checked_pay(N,{(4,68)},original,order,scope['thirteen'],book)[0]
+    sealed=next(z for z in prior[131]['exact_comparisons'] if tuple(z['knot'])==N)['spellings'][0]
+    for r in order:
+        left,right=charged['arms'][r],sealed['arms'][r]
+        need(left['passes']==right['passes'] and left['reason']==right['reason'] and
+             tuple(left['donors'])==tuple(right['donors']) and left.get('gate')==right.get('gate'),
+             'Historical ordinary funding/gate certificate changed')
+    # A deliberately divergent toy exercises refusal on one shifted roster while a different roster accepts.
+    ordinary=((0,1,2),(3,4,5))
+    law=(0,1,3)
+    identity=tuple
+    shift=lambda values:tuple(x+(x>=2) for x in values)
+    toy={'physical':SimpleNamespace(stage=ordinary,names=identity,first_failure=None),
+         'shifted_repeat':SimpleNamespace(stage=tuple(shift(k) for k in ordinary+(law,)),names=shift,first_failure=None),
+         'missing_payer':SimpleNamespace(stage=((0,2,4),(1,3,5)),names=identity,first_failure=None)}
+    row,=checked_pay(law,{(0,1)},toy,tuple(toy),tuple(toy),book)
+    statuses={r:('accepted' if d['passes'] else d['reason']) for r,d in row['arms'].items()}
+    need(statuses=={'physical':'accepted','shifted_repeat':'repeat_written_law','missing_payer':'actual_payer_unavailable'}
+         and row['arms']['shifted_repeat']['mapped_knot']==(0,1,4) and not row['all_seventeen'],
+         'Divergent repeat, lawful alias and absent payer were not distinguished')
+    return {'scope':'only actual reached error, known prior control and independent toy; no other altered closing or run',
+            'former_code_seal':'8f5608ee70a6d3b3086a05e03ca484b86ab01c61','source_stage_sha256':sat.stamp(stage),
+            'rank':rank,'introduction':root,'aliases':[r['payer'] for r in blocked],'refused':blocked,
+            'native_calls_on_repeated_law':repeated_gate_count,'historical_positive_physical_receipt':charged,
+            'synthetic_statuses':statuses,'divergent_toy_input':{'ordinary':ordinary,'law':law},'divergent_toy':row,
+            'native_gate_certificates':book.proofs,'new_random_draws':0}
+
+
 def authorized(seal):
     need(len(seal)==40 and set(seal)<=set('0123456789abcdef'),'Use the full approved code hash')
     for path in (HERE/'repair.py',HERE/'contract.json',ROOT/'research'/TICKET/'preregistration.md'):
@@ -292,7 +379,7 @@ def examples(stage, arms, scope, qualified):
                     for u in sat.projected(cuts[role],y):
                         state=census.witness(board,y+sat.original_pins(u))
                         companion=next((n for n,t in census.NEUTRALS.items() if t==role),None)
-                        record={'literal':lifted(state,role,True)}
+                        record={'literal':hex(state),'paid_omission':lifted(state,role,True)}
                         if companion:
                             record['matched_neutral']=lifted(state,companion,True)
                         if role in census.MATES:
@@ -378,11 +465,16 @@ def main():
     p=ArgumentParser(description=__doc__)
     group=p.add_mutually_exclusive_group(required=True)
     group.add_argument('--pilot',action='store_true')
+    group.add_argument('--repeat-pilot',action='store_true')
     group.add_argument('--full',action='store_true')
     p.add_argument('--code-seal')
     p.add_argument('--output',type=Path)
     args=p.parse_args()
-    if args.pilot:
+    if args.repeat_pilot:
+        destination=args.output or CALIBRATION/'repeat_control.json.gz'
+        value=repeat_pilot()
+        print(json.dumps({'corrected_rank':value['rank'],'three_aliases':value['aliases'],'synthetic':value['synthetic_statuses']}))
+    elif args.pilot:
         destination=args.output or CALIBRATION/'pilot.json.gz'
         value=pilot()
         print(json.dumps({'timing':value['timing'],'calibration_donor':value['calibration_intro']['donor']}))

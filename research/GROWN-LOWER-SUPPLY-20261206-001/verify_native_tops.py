@@ -53,7 +53,7 @@ def actual_tape(base, n, proposals):
     return stage
 
 
-def verify(roster, a, b, subdir="paid_native"):
+def verify(roster, a, b, subdir="paid_native", require_full_before=True):
     source = DATA / f"sample_distance_{roster}-full-{a}-{b}.json.gz"
     record = DATA / subdir / f"{roster}-{a}-{b}.json.gz"
     origin, paid = read(source), read(record)
@@ -65,8 +65,10 @@ def verify(roster, a, b, subdir="paid_native"):
     n, base = origin["n"], origin["base"]
     stage = actual_tape(base, n, tape)
     before, after = missing(stage[:-1], axes), missing(stage, axes)
-    assert before == [] and after == sorted(witness["proposal"]["losses"])
-    assert len(after) == 2 and all(i != j for i, j in zip(*after, strict=True))
+    newly_missing = sorted(set(after) - set(before))
+    assert set(before) <= set(after) and (not require_full_before or not before)
+    assert newly_missing == sorted(witness["proposal"]["losses"])
+    assert len(newly_missing) == 2 and all(i != j for i, j in zip(*newly_missing, strict=True))
     birth_controls = witness["raw"]["interventions"]
     old_cuts = sorted(x for x,y in birth_controls.values() if x is not None and y is None)
     parent_cuts = sorted(y for x,y in birth_controls.values() if y is not None and x is None)
@@ -95,7 +97,7 @@ def verify(roster, a, b, subdir="paid_native"):
     command = [sys.executable,"-B","-m","knotlab","check","--cnf",";".join(clauses),"--loops",*variables[:-1],"--contact",variables[-1],"--json"]
     canonical = json.loads(subprocess.check_output(command,env=env,cwd=ROOT))
     allowed = canonical.pop("allowed")
-    assert len(allowed) == (1 << len(axes))-2 and not set(after).intersection(allowed)
+    assert len(allowed) == (1 << len(axes))-len(after) and not set(after).intersection(allowed)
     assert canonical["is_knot"] and canonical["minimum_width"] == len(axes)
     paid_groups = {k:len(witness["paid"][k]) for k in ("literal","final_forks","earlier_forks","nested_forks")}
     return {"lower_size":n,"history":roster,"growth_seed":origin["base_source"]["seed"],"lower_retained_knots":len(base),
@@ -106,7 +108,7 @@ def verify(roster, a, b, subdir="paid_native"):
             "minimum_steps":selected["steps"],"minimum_without_shared_original":selected["steps_avoiding_shared_name"],
             "parent_widths":[len(p["axes"]) for p in witness["proposal"]["parents"]],"parent_closings":parent_cuts,
             "births":[{"held":[physical(v) for v in pair],"third":physical(v),"fresh":fresh} for pair,v,fresh in tape],
-            "measured":physical_axes,"before":1<<len(axes),"after":len(allowed),"lost":after,"paid_controls":paid_groups,
+            "measured":physical_axes,"before":(1<<len(axes))-len(before),"after":len(allowed),"lost":newly_missing,"paid_controls":paid_groups,
             "decoded_comparisons":witness["paid"]["decoded_table_comparisons"],"canonical":canonical,
             "source_sha256":{str(p.relative_to(ROOT)):sha(p) for p in (orig,source,record)}}
 

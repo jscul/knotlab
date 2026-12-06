@@ -29,7 +29,7 @@ The next-height run took **2.30 seconds**. Four of 58 units finished before the 
 **Goals:** This study is complete. G18 remains open at native depth four.  
 **Assumptions:** A347 supplies the newness criterion. A443–A445 record the comparison choices.  
 **Scaffolds:** The fixed role lists, removal priorities and label weightings delimit the counts.  
-**Basket:** B397 is settled. The 22 remaining spellings have a concrete next test.
+**Basket:** B397 is settled. B398 tracks the 22 remaining spellings.
 
 ## Final report as sent
 
@@ -64,4 +64,4 @@ The next-height run took **2.30 seconds**. Four of 58 units finished before the 
 **Goals:** This study is complete. G18 remains open at native depth four.  
 **Assumptions:** A347 supplies the newness criterion. A443–A445 record the comparison choices.  
 **Scaffolds:** The fixed role lists, removal priorities and label weightings delimit the counts.  
-**Basket:** B397 is settled. The 22 remaining spellings have a concrete next test.
+**Basket:** B397 is settled. B398 tracks the 22 remaining spellings.

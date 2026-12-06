@@ -7356,6 +7356,7 @@ evidence: results and their status come from the records each entry links.
   Either would regrade the four studies.
   Keep the same names and states, allow only a single global sign reversal, or give a legal two-part construction surviving the original funding and independence checks. Either can distinguish levels that the present test treats alike. The grade concerns structure. The probability assigned to a sample is a separate question.
 - **History.**
+  - 2026-12-06 · All alternate legal native removal paths remained samples conditional on the fixed predecessor and the registered offer priorities. The direct physical case bounds concern a specific sixteen-cause spelling. No paid new depth-four reading was observed. [Legal removals and measured causes](../research/ALTERNATE-THINNINGS-20261206-001/decision.md).
   - 2026-12-06 · Birth 24 on the nominated 81-name upper meets the two clauses separately. Its eleven-letter reading has two missing complementary pairs, and only its newly lost pair requires both parent closings and all eight assigned lowers. Changing one measured letter reveals eight native third-level histories in which a fully open reading loses two pairs in a single actual birth. The experiment does not isolate transfer from a sole earlier reading. [Sixteen causes and reading class](../research/SIXTEEN-CAUSES-20261206-001/decision.md).
   - 2026-12-06 · One native growth history supplies all eight separately needed original knots by 47 names. On a second history two eight-letter parents compose into a fourteen-letter reading. The lower counts as a sample. Targeted upper histories prove existence, while their frequency and supply at still greater native depth remain open. [One grown lower supplies eight causes](../research/GROWN-LOWER-SUPPLY-20261206-001/decision.md).
   - 2026-12-06 · On explicitly supplied compatible lower copies, the twelve-letter reading binds both seven-letter parents and exceeds each parent in the number of necessary letters. The same relative increase repeats at every finite depth. The enrolled single-lower families cannot supply the eight independent causes. [Finite-depth result](../research/DEEPER-GROWN-JOINS-20261206-001/decision.md).
@@ -8578,6 +8579,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The bounds of a refusal and the conditional claim about thinning while retaining all sixteen knots.
 - **Challenge.** Change how original roles are grown or enrolled, the overlap or the lower. Keep all sixteen returns and the actual payments.
 - **History.**
+  - 2026-12-06 · All 1,414 residuals allow every joint word when only their own sixteen lower knots are kept. Across all legal thinnings of the original 292, the proof excludes 1,367 from a full panel and 1,392 when their sources are kept. This leaves 22 eligible spellings from the original 50,000 open under other orders. [Legal removals and measured causes](../research/ALTERNATE-THINNINGS-20261206-001/decision.md).
   - 2026-12-06 · The prespecified new list contained 2,564,790 physical pairs, with 53,529 satisfying the one-common-original and sixteen-different-causes conditions. One or two old knots certify every refusal. In 48,586 of the first 50,000 those knots belong to the very sixteen the spelling needs. [Sixteen causes and reading class](../research/SIXTEEN-CAUSES-20261206-001/decision.md).
   - 2026-12-06 · Frozen after advisor review. [Registered comparison](../research/SIXTEEN-CAUSES-20261206-001A/preregistration.md).
 
@@ -8614,6 +8616,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Coverage of the removal comparison and interpretation of a first full joint original reading.
 - **Challenge.** Change the early registered pair bank or use other lower histories. Preserve physical knot identities and distinguish an open original reading from a paid fourth level.
 - **History.**
+  - 2026-12-06 · All 1,428 lawful orders, including every enrolled target-specific order, closed without an original-full reading at any eligible prefix. Independent replay checked every decision. A separate reasoning step over all physical subrosters excludes 49,978 of the first 50,000 from the paid target under every lawful order. [Legal removals and measured causes](../research/ALTERNATE-THINNINGS-20261206-001/decision.md).
   - 2026-12-06 · Frozen after consultation with the advisor. [Registered test](../research/ALTERNATE-THINNINGS-20261206-001A/preregistration.md).
 
 ### A444 · How a hidden name hitting a measured name is weighted
@@ -8625,6 +8628,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The numerical size predictions for the named relabellings and their comparison with actual obstructions.
 - **Challenge.** Change the relabelling weighting or acquire matched independent native histories. Test attributed lower knots and signed forcing separately.
 - **History.**
+  - 2026-12-06 · On the 80-name new-pair list 47,288 spellings complete the designated old knot via its own hidden name. All 5,046 spellings without any opposite hit lack a word. The simple 16-versus-20 hypothetical model first reaches 10% clear at 157 names; preserving the observed two parent shapes gives 84. No native depth-four opening size was identified. [Legal removals and measured causes](../research/ALTERNATE-THINNINGS-20261206-001/decision.md).
   - 2026-12-06 · Frozen after consultation with the advisor. [Registered test](../research/ALTERNATE-THINNINGS-20261206-001B/preregistration.md).
 
 ### A445 · How one next-height lower and its sixteen-role screen are bounded
@@ -8636,4 +8640,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The scope of a single native higher-lower growth history and its role census.
 - **Challenge.** Grow a different seed or donor and repeat under a different public-pair or draw order, reporting retained names and actual role coverage.
 - **History.**
+  - 2026-12-06 · The single next-height seed ended at the retry cap after four complete units. It took 2.304 s to retain 99 knots on 36 names. In 58.027 s the complete public-pair index and eight million nominal ranks returned zero signed eight-cause parents. The 80- and 120-name checkpoints were unreached. [Legal removals and measured causes](../research/ALTERNATE-THINNINGS-20261206-001/decision.md).
   - 2026-12-06 · Frozen after consultation with the advisor. [Registered test](../research/ALTERNATE-THINNINGS-20261206-001C/preregistration.md).

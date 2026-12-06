@@ -1,0 +1,37 @@
+# Hidden feeders and the first signed 34-name lower
+
+On the first 34-name prefix of the second registered seed, every one of the **12** signed physical matches has a previously excluded word on its measured originals. Both nominated signed targets still have complete original inputs. All twelve matches have minimum hidden-feeder separation one, including after the shared measured original is removed from the adjacency calculation. These are physical spellings in one fixed original roster under the registered role weighting. [Complete catalogue](complete_34.json.gz) · [Original trajectory](../../GROWN-LOWER-SUPPLY-20261206-001/referee/interpolation/finding.md)
+
+| Parent forms | One shared measured original and eight distinct lower cuts | Intact signed input | All eight signed returns | Original panel already missing a word |
+| --- | ---: | ---: | ---: | ---: |
+| Both keep every old measurement (C/C) | 5,792,991 | 113,749 | 0 | Undefined |
+| One replaces an old measurement (A/C) | 46,701,544 | 1,736,892 | 0 | Undefined |
+| Both replace one old measurement (A/A) | 96,364,500 | 6,386,458 | 12 | 12/12 |
+| All registered forms | 148,859,035 | 8,237,099 | 12 | 12/12 |
+
+The enumeration retains 14,569 physical four-cause parents, 67,801 keep-or-replace spellings and all 6,888 groups of signed settings. Grouping permits an exact multiplication of disjoint physical four-cut records. The 12 positive rows expand to four left spellings times three right spellings. Every participating parent is decoded in the catalogue with its original feeder pairs, public bits, erased original indices and replaced measurement. The two global complements represent one physical match. If just one parent's sign is flipped, the two proposed held outputs disagree and their direct not-all-equal closing admits either third. [Enumerator](separation.py) · [Favorable and opposite orientation](../../GROWN-LOWER-SUPPLY-20261206-001/referee/signed_group.md)
+
+The single eleven-name measured set is `(1,3,6,7,30,32,33,57,59,63,67)` in physical original labels. A second solver enumerated all 2,048 words and found **388** admitted. Six written original knots occur in that set. For example, retained rows 2 and 41 are `(1,33,63)` and `(3,32,67)`, respectively, using zero-based row numbers. All six remain when any of the eight credited lower knots is erased. Both signs of each individual hidden reversal are attainable while the other seven hidden signs stay fixed in each of the twelve spellings. Holding the old replaced measurements also leaves six or seven of the eight possible reversals. [Physical verification](direct_checks.json.gz) · [Independent clause solver and all-pairs steps](verify_physical.py)
+
+The first left hidden ordering is `(64,65,0,2)`, with the other ordering exchanging 64 and 65. The right is `(62,61,4,5)`. Both orders give the same row-by-column step matrix below. Removing just the shared measured original 3 leaves it unchanged. A nearest pair is 64 and 4 in retained row 30, `(4,35,64)`. For the alternative left ordering the first nearest pair is 65 and 4 in row 12, `(4,35,65)`. The physical separations inside the matrix reach three even though its minimum is one. Every other minimum has signed denominator zero. Shared identities count zero, disconnected pairs count infinity, and deleting the common original retains each pair of surviving names from its old knots. [Complete physical matrices](complete_34.json.gz)
+
+```text
+2 2 1 1
+2 2 1 1
+3 3 2 2
+3 3 2 2
+```
+
+All 15 attained smaller first-of-size cells have zero signed matches. That comprises one cell at 28, three each at 29 and 30, two at 31, and three each at 32 and 33. The two other 34-name first prefixes also have zero signed matches. Their conditional fractions are undefined. The 36- and 39-name first prefixes on seed 0 share the earlier measured lower plus one isolated fresh knot at 39. As a selected control, the saved A/A, A/C and C/C cases at 39 and the additional grouped A/C receipt all give minimum two before and after removing the joined public original. The two represented unsigned panels admit 410 of 1,024 or 714 of 2,048 words. These selected rows contribute no independent draws to the representative sample. [Native size series](../../GROWN-LOWER-SUPPLY-20261206-001/referee/interpolation/series.json) · [Selected 39 controls](direct_checks.json.gz)
+
+## Why the signed 34-name target itself cannot reach its proposed top
+
+The intact original word `F` forces all relinquished A measurements to their forbidden older values on this roster. Every left spelling replaces 4 or 5. Its joint target sets 30 and 67 to zero, so `(4,30,67)` and `(5,30,67)` force both replaced possibilities to one. Each right spelling replaces 63, 64 or 65. The target already assigns 63 one. It assigns 3 and 33 zero, so `(3,33,64)` and `(3,33,65)` force 64 and 65 one. Each A parent must first add an older closing that excludes its old all-original word. The signed original input therefore has no extension beyond either such older closing in all twelve cases. Complement every bit for the other sign. This proves a second obstruction even if one asks only for the particular new lost word. [Physical spellings and original knots](complete_34.json.gz) · [Older A closing test](../../../experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py)
+
+## A test on all older A words
+
+A physical A parent must retain a closing which, at its old all-original measured scope, rules out two specified complementary words. For each candidate put those two exclusions of each A parent directly onto the original roster. Any admitted history ending in the proposed enclosing top must obey all of them. Consequently, if a single word on its retained measured original set has no extension under this conjunction, that word witnesses failure of K2 upon forgetting the proposed grown letter. If the candidate has only C parents, this particular test adds no clauses. [Proof for the signed target alone](proof_a_viability.md) · [All-word check](survivors.py)
+
+Of the 881 distinct native original-panel survivors from the four registered eight-million-draw frames at sizes 51, 80 and 81, this test rules out **406**. In 209 the proposed target itself already fails. The other 197 lose a different measured original word. On the 51-name prefix of seed 0, 13 of 15 fail. On its 81-name thinned endpoint, 26 of 70 fail. On the 80-name thinned endpoint of seed 2, 367 of 796 fail. The 51-name prefix of seed 2 contributed no survivors. The remaining 475 comprise 378 A/A, 92 A/C and five C/C physical spellings. These counts condition on a distinct published survivor in the fixed frames. [Per-receipt outcomes](survivor_projection.json.gz)
+
+The first survivor by draw on seed 0 at size 51 has all 1,024 original words before the A exclusions, which eliminate 60. On the 81-name endpoint its first survivor has all 4,096 words and the A exclusion eliminates 64. On the 80-name endpoint its first survivor also has all 4,096 words, and they all remain under its A exclusion. Their nearest hidden separations are one, two and one, respectively. A direct second solver verified their two complete originals, sixteen single-cut witnesses and full four-by-four steps both before and after deleting their shared public original. [Literal checks for first survivors](survivor_projection.json.gz)

@@ -7358,6 +7358,7 @@ evidence: results and their status come from the records each entry links.
   Either would regrade the four studies.
   Keep the same names and states, allow only a single global sign reversal, or give a legal two-part construction surviving the original funding and independence checks. Either can distinguish levels that the present test treats alike. The grade concerns structure. The probability assigned to a sample is a separate question.
 - **History.**
+  - 2026-12-06 · This finite exclusion covers every legal thinning preserving the registered sources of the first 50,000 spellings. In the native signed frames every paid success still had the two sides connected after fixing the shared original. [All-orders and separation record](../research/LAST-TWENTY-TWO-20261206-001/decision.md).
   - 2026-12-06 · All alternate legal native removal paths remained samples conditional on the fixed predecessor and the registered offer priorities. The direct physical case bounds concern a specific sixteen-cause spelling. No paid new depth-four reading was observed. [Legal removals and measured causes](../research/ALTERNATE-THINNINGS-20261206-001/decision.md).
   - 2026-12-06 · Birth 24 on the nominated 81-name upper meets the two clauses separately. Its eleven-letter reading has two missing complementary pairs, and only its newly lost pair requires both parent closings and all eight assigned lowers. Changing one measured letter reveals eight native third-level histories in which a fully open reading loses two pairs in a single actual birth. The experiment does not isolate transfer from a sole earlier reading. [Sixteen causes and reading class](../research/SIXTEEN-CAUSES-20261206-001/decision.md).
   - 2026-12-06 · One native growth history supplies all eight separately needed original knots by 47 names. On a second history two eight-letter parents compose into a fourteen-letter reading. The lower counts as a sample. Targeted upper histories prove existence, while their frequency and supply at still greater native depth remain open. [One grown lower supplies eight causes](../research/GROWN-LOWER-SUPPLY-20261206-001/decision.md).
@@ -8618,6 +8619,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Coverage of the removal comparison and interpretation of a first full joint original reading.
 - **Challenge.** Change the early registered pair bank or use other lower histories. Preserve physical knot identities and distinguish an open original reading from a paid fourth level.
 - **History.**
+  - 2026-12-06 · The full 50,000 same-source spellings are now excluded for any thinning order on this physical predecessor. [All-orders and separation record](../research/LAST-TWENTY-TWO-20261206-001/decision.md).
   - 2026-12-06 · All 1,428 lawful orders, including every enrolled target-specific order, closed without an original-full reading at any eligible prefix. Independent replay checked every decision. A separate reasoning step over all physical subrosters excludes 49,978 of the first 50,000 from the paid target under every lawful order. [Legal removals and measured causes](../research/ALTERNATE-THINNINGS-20261206-001/decision.md).
   - 2026-12-06 · Frozen after consultation with the advisor. [Registered test](../research/ALTERNATE-THINNINGS-20261206-001A/preregistration.md).
 
@@ -8630,6 +8632,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The numerical size predictions for the named relabellings and their comparison with actual obstructions.
 - **Challenge.** Change the relabelling weighting or acquire matched independent native histories. Test attributed lower knots and signed forcing separately.
 - **History.**
+  - 2026-12-06 · In the seven mixed original-word frames the required-knot separation predicted the held-out original-open fractions exactly as the training-history mean did. A hidden name measured by the opposite parent and the closest observed size gave slightly larger errors. [All-orders and separation record](../research/LAST-TWENTY-TWO-20261206-001/decision.md).
   - 2026-12-06 · On the 80-name new-pair list 47,288 spellings complete the designated old knot via its own hidden name. All 5,046 spellings without any opposite hit lack a word. The simple 16-versus-20 hypothetical model first reaches 10% clear at 157 names; preserving the observed two parent shapes gives 84. No native depth-four opening size was identified. [Legal removals and measured causes](../research/ALTERNATE-THINNINGS-20261206-001/decision.md).
   - 2026-12-06 · Frozen after consultation with the advisor. [Registered test](../research/ALTERNATE-THINNINGS-20261206-001B/preregistration.md).
 
@@ -8654,6 +8657,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The bounds on this fixed list, with coarse-only and fixed-source grades recorded separately.
 - **Challenge.** Release particular signed source choices or change the precursor. Compare to the proof using the sixteen causes and coarse bindings alone.
 - **History.**
+  - 2026-12-06 · All 22 remaining fixed-source spellings failed independently verified retention tests covering every subset of the 292 original knots. The previous 49,978 exclusions bring the total to 50,000. A weaker grade omits the registered source and payer requirements. [All-orders and separation record](../research/LAST-TWENTY-TWO-20261206-001/decision.md).
   - 2026-12-06 · Chosen with the advisor before scoring. [Registered test](../research/LAST-TWENTY-TWO-20261206-001A/preregistration.md).
 
 ### A447 · How separation at a shared original is tested
@@ -8665,4 +8669,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The archive comparison of separation, hidden-name overlap and lower size as predictors of every original word.
 - **Challenge.** Use a different native history or compare conditional word extension on connected and separated lowers. Compare paired supplied controls and equal-history weights.
 - **History.**
+  - 2026-12-06 · Every one of 214 paid native successes and 785 sampled fourth-level failures retained a common component after fixing the shared original. With individually full private readings separation of their complete measured names suffices. The paid extra knot on two copies preserves all 2,048 words even after it connects them. The native comparison shows no separation signal. [All-orders and separation record](../research/LAST-TWENTY-TWO-20261206-001/decision.md).
   - 2026-12-06 · Chosen with the advisor before scoring. [Registered test](../research/LAST-TWENTY-TWO-20261206-001B/preregistration.md).

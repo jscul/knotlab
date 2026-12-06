@@ -57,8 +57,12 @@ def authorize(design, code, group, arm=None):
     require(type(group) is int and group in GROUPS and (arm is None or arm in ARMS), "Unregistered Q group or arm")
     engine = registered()
     engine.check_seal(design, (ROOT / DECLARATION, ROOT / SEEDS, HERE / "contract.json"))
-    engine.check_seal(code, (HERE / "physical.py", HERE / "job.py"))
+    paths = (HERE / "physical.py",) if arm is None else (HERE / "physical.py", HERE / "job.py")
+    engine.check_seal(code, paths)
     check_output(["git", "merge-base", "--is-ancestor", design, code], cwd=ROOT)
+    # A later upper integration seal need not change the earlier donor authority.
+    donor_code = check_output(["git", "log", "-1", "--format=%H", code, "--", paths[0].relative_to(ROOT)], cwd=ROOT).decode().strip()
+    engine.check_seal(donor_code, paths[:1])
     schedule = json.loads(sealed(design, SEEDS))
     groups = schedule["groups"]
     require(schedule["schema_version"] == 1 and [g["group"] for g in groups] == list(GROUPS)
@@ -67,10 +71,10 @@ def authorize(design, code, group, arm=None):
     numbers = [seed for g in groups for seed in (*g["lower_seeds"], *g["upper_seeds"].values())]
     require(all(type(seed) is int and seed >= 0 for seed in numbers) and len(set(numbers)) == len(numbers) == 80,
             "Each Q lower attempt and upper arm needs its own integer seed")
-    result = {"design": design, "physical_code": code, "group": group, "seeds": groups[group], "caps": CAPS,
+    result = {"design": design, "physical_code": donor_code, "group": group, "seeds": groups[group], "caps": CAPS,
               "inherited_physical_code": J_CODE, "last_closed_donor_seal": J_DONORS,
               "seed_reference": engine.reference(ROOT / SEEDS)}
-    return result if arm is None else {**result, "arm": arm, "upper_seed": groups[group]["upper_seeds"][arm]}
+    return result if arm is None else {**result, "arm": arm, "upper_code": code, "upper_seed": groups[group]["upper_seeds"][arm]}
 
 
 @cache
@@ -110,7 +114,7 @@ def compare_archive(base, earlier=()):
 
 
 def checked_donor(donor, authority):
-    canonical = {key: value for key, value in authority.items() if key not in ("arm", "upper_seed")}
+    canonical = {key: value for key, value in authority.items() if key not in ("arm", "upper_code", "upper_seed")}
     group, attempts = canonical["group"], donor["attempts"]
     seeds = [row["record"]["seed"] for row in attempts]
     selected = donor["outcome"] == "selected"

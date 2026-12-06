@@ -4,16 +4,17 @@ from collections import Counter, defaultdict
 from itertools import combinations
 from fractions import Fraction
 
-from sweep394 import check_match, native_static_introduction, inspect_window, offered, panel, sequence_id
+from sweep394 import check_match, native_static_introduction, offered, panel, sequence_id
 from pilot394 import exact_fraction, raw_mass
 from chronology370 import names, native_pairs
 from count import enumerate_menu, first_layout, independent_arms, remap, second_layout, two_histories
 from origin387 import Q, R, WORDS, MARK, origin
 from original_domain import originals
-from relations370 import FLIP, Project, blocked, digest, held, literal_state, require, word
+from relations370 import FLIP, Project, blocked, held, require, word
 from replay385 import equal
 from replay379 import native
-from transfer381 import ORIGINALS, ORIGINAL_MASK, reverse_at
+from retained_originals import gate
+from transfer381 import ORIGINALS, reverse_at
 
 
 ROUTES = {"omit_use_two": "T", "omit_mark": "S", "bare_K": "R", "omit_D": "Q", "omit_J": "Q"}
@@ -178,7 +179,7 @@ def signed_calculation(before, after, cuts, axes, words, settings):
             "raw_primary": primary, "raw_strongest": strongest}
 
 
-def examine_menu(before, arms, spec, fresh_name):
+def examine_menu(before, arms, spec, fresh_name, *, tip_birth=64):
     """Only use authorized genuinely reached stages, with every physical payer."""
     cuts = {k: arms[k].arm.bare for k in ROUTES}
     axes, possibilities, rejected = source_options(before, cuts, spec, fresh_name)
@@ -201,7 +202,7 @@ def examine_menu(before, arms, spec, fresh_name):
         raw_rows[law] = exact
         nominees = [a for a in exact if a["raw_primary"]]
         for payer in sorted(set(combinations(law, 2)) & native_pairs(before)):
-            votes = {k: a.clone().write(64, law, payer, exact=True)["passes"] for k, a in arms.items()}
+            votes = {k: a.clone().write(tip_birth, law, payer, exact=True)["passes"] for k, a in arms.items()}
             third = next(x for x in law if x not in payer)
             shape = law, payer, third
             if nominees and all(votes.values()):

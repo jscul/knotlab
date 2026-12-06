@@ -1,0 +1,163 @@
+{
+  "enrollment_passes": true,
+  "stage_sha256": "b27bf55fa09f6e32eebf6fc5837587d116ae46707ece543c9d3db1be6a4a9070",
+  "roles": [
+    "physical",
+    "intact",
+    "omit_M",
+    "omit_D",
+    "omit_J",
+    "bare_R",
+    "fresh_true",
+    "fresh_null",
+    "bare_80",
+    "fresh_true_80",
+    "fresh_null_80"
+  ],
+  "source": {
+    "phase": "use",
+    "birth": 80,
+    "knot": [
+      33,
+      40,
+      48
+    ],
+    "payer": [
+      33,
+      48
+    ],
+    "holder": 48,
+    "holder_birth": 69,
+    "slot": 1,
+    "axes": [
+      39,
+      48,
+      9,
+      19
+    ],
+    "words": [
+      "0011",
+      "1100"
+    ]
+  },
+  "local_template": {
+    "rank": 1,
+    "anchors": [
+      0,
+      10
+    ],
+    "private_names": [
+      53,
+      54
+    ],
+    "true_knot": [
+      33,
+      40,
+      48
+    ],
+    "null_knot": [
+      40,
+      53,
+      54
+    ],
+    "drawn_third": 40
+  },
+  "source_counts": {
+    "0011": {
+      "bare_80": 3,
+      "bare_R": 3,
+      "omit_D": 12,
+      "omit_J": 4,
+      "omit_M": 6
+    },
+    "1100": {
+      "bare_80": 3,
+      "bare_R": 3,
+      "omit_D": 12,
+      "omit_J": 4,
+      "omit_M": 6
+    }
+  },
+  "mates": {
+    "0011": {
+      "bare_80": {
+        "39": 0,
+        "48": 3
+      },
+      "bare_R": {
+        "39": 3,
+        "48": 0
+      },
+      "omit_D": {
+        "39": 0,
+        "48": 0
+      },
+      "omit_J": {
+        "39": 0,
+        "48": 0
+      },
+      "omit_M": {
+        "39": 0,
+        "48": 0
+      }
+    },
+    "1100": {
+      "bare_80": {
+        "39": 0,
+        "48": 3
+      },
+      "bare_R": {
+        "39": 3,
+        "48": 0
+      },
+      "omit_D": {
+        "39": 0,
+        "48": 0
+      },
+      "omit_J": {
+        "39": 0,
+        "48": 0
+      },
+      "omit_M": {
+        "39": 0,
+        "48": 0
+      }
+    }
+  },
+  "past_payer_exception": [
+    {
+      "birth": 12,
+      "physical_drawn_pair": [
+        22,
+        28
+      ],
+      "mapped_alternates": {
+        "omit_M": [
+          3,
+          28
+        ]
+      }
+    }
+  ],
+  "intro": {
+    "held_pairs": 218,
+    "native_legal_fresh": 215,
+    "same_payer_all_eleven_fresh": 208,
+    "decision": "source-only necessities; no candidate closing knot assessed"
+  },
+  "slot_counts": {
+    "9": {
+      "full_before": 208,
+      "distinct_compatible_pairs": 185,
+      "signed_orientations": 287
+    },
+    "19": {
+      "full_before": 207,
+      "distinct_compatible_pairs": 185,
+      "signed_orientations": 287
+    }
+  },
+  "source_receipt_sha256": "2d3ec4963beb199f6155d9306bea94b9686727fe66b4f5250729b415778dab6b",
+  "seconds": 1.1268405510345474,
+  "new_draws": 0
+}

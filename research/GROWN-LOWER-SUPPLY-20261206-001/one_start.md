@@ -8,6 +8,8 @@ Three independently checked paid histories use lower rosters grown from the same
 | Second completed history after thinning to 80 | 22 | 7 and 8 → 13 | 8,192 → 8,190 | 1 step |
 | First completed history after thinning to 81 | 23 | 8 and 7 → 13 | 8,192 → 8,190 | 2 steps |
 
+The complete survivor comparison supplied a wider case on the 80-name lower. Two eight-letter parents bind a fourteen-letter reading in 22 births. The new knot removes 00011110101110 and its complement from the 16,384 prior possibilities. Its 41 matched top comparisons and all eight individual lower returns pass, with one step between the closest hidden originals. [Physical births, omissions and canonical check](native_fourteen.json)
+
 The same 24-birth upper passes on the 47-name predecessor, immediately after its last required lower knot appears. All thirteen eligible prefixes through 51 retain the very same paid comparisons. [Physical trace](../GROWN-LOWER-SUPPLY-20261206-001D/trace_51.md)
 
 On the 51-name lower, the new reading excludes 01100101100 and its complement. Two original knots on (7,34,67) and (6,27,67) had already ruled out a different proposed reading on this very lower. Yet physical hidden names 34 and 67 in the successful upper share that same first knot. Their one-step connection survives removing this upper's shared original from the possible routes. In one top the four measured values force an old contradiction. In the other top those values can still be chosen consistently. [Earlier blocked reading](referee/blocked_51.md) · [51-name paid witness](../../artifacts/GROWN-LOWER-SUPPLY-20261206-001D/GROWN-LOWER-SUPPLY-20261206-001D-E001_older_words/paid_native/stream-0-51-48006-113019.json.gz)

@@ -1,0 +1,223 @@
+{
+ "independent_reached_mirror_states": [
+  {
+   "written": 9,
+   "mirror": false,
+   "diameter": 4,
+   "reference_isomorphisms": 1,
+   "donor_positive_offers": [
+    [
+     "BE",
+     "+"
+    ]
+   ],
+   "reverse_deletion_count": {
+    "ACD": 4
+   }
+  },
+  {
+   "written": 9,
+   "mirror": true,
+   "diameter": 4,
+   "reference_isomorphisms": 1,
+   "donor_positive_offers": [
+    [
+     "AD",
+     "+"
+    ]
+   ],
+   "reverse_deletion_count": {
+    "BCE": 4
+   }
+  },
+  {
+   "written": 10,
+   "mirror": false,
+   "diameter": 5,
+   "reference_isomorphisms": 1,
+   "donor_positive_offers": [
+    [
+     "CE",
+     "+"
+    ]
+   ],
+   "reverse_deletion_count": {
+    "ACD": 4
+   }
+  },
+  {
+   "written": 10,
+   "mirror": true,
+   "diameter": 5,
+   "reference_isomorphisms": 1,
+   "donor_positive_offers": [
+    [
+     "CD",
+     "+"
+    ]
+   ],
+   "reverse_deletion_count": {
+    "BCE": 4
+   }
+  },
+  {
+   "written": 11,
+   "mirror": false,
+   "diameter": 5,
+   "reference_isomorphisms": 1,
+   "donor_positive_offers": [
+    [
+     "CL",
+     "F"
+    ]
+   ],
+   "reverse_deletion_count": {
+    "ACD": 4
+   }
+  },
+  {
+   "written": 11,
+   "mirror": true,
+   "diameter": 5,
+   "reference_isomorphisms": 1,
+   "donor_positive_offers": [
+    [
+     "CL",
+     "F"
+    ]
+   ],
+   "reverse_deletion_count": {
+    "BCE": 4
+   }
+  },
+  {
+   "written": 12,
+   "mirror": false,
+   "diameter": 5,
+   "reference_isomorphisms": 2,
+   "donor_positive_offers": [
+    [
+     "AG",
+     "+"
+    ],
+    [
+     "FL",
+     "+"
+    ]
+   ],
+   "reverse_deletion_count": {
+    "BCE": 4,
+    "ACD": 6
+   }
+  },
+  {
+   "written": 12,
+   "mirror": true,
+   "diameter": 5,
+   "reference_isomorphisms": 2,
+   "donor_positive_offers": [
+    [
+     "BG",
+     "+"
+    ],
+    [
+     "FL",
+     "+"
+    ]
+   ],
+   "reverse_deletion_count": {
+    "BCE": 6,
+    "ACD": 4
+   }
+  }
+ ],
+ "mark_erased_first_read_only": {
+  "BE": {
+   "rows": [
+    "ABC",
+    "ACD",
+    "BCE",
+    "BEK"
+   ],
+   "menu": [
+    [
+     "AB",
+     "+"
+    ],
+    [
+     "CE",
+     "+"
+    ]
+   ],
+   "CE_CD_both_singly_held": true
+  },
+  "AD": {
+   "rows": [
+    "ABC",
+    "ACD",
+    "ADK",
+    "BCE"
+   ],
+   "menu": [
+    [
+     "AB",
+     "+"
+    ],
+    [
+     "CD",
+     "+"
+    ]
+   ],
+   "CE_CD_both_singly_held": true
+  }
+ },
+ "previous_five_knot_first_read_erasure": {
+  "five_source_menu": [
+   [
+    "BE",
+    "+"
+   ]
+  ],
+  "five_counts": {
+   "ACD": 3
+  },
+  "six_after_read_counts": {
+   "ACD": 4,
+   "BCE": 2
+  }
+ },
+ "previous_nine_class_control": {
+  "checks": {
+   "rosters": 22,
+   "next_payer_identified_from_first_payer_and_its_old_knot": 22,
+   "no_protected_core_order": 20
+  },
+  "nine_knot_sources_offering_target_payers": {
+   "BE": 1,
+   "AD": 1
+  },
+  "equal_size_unprotected_example": {
+   "nine_knots": [
+    "ABC",
+    "ABF",
+    "ACD",
+    "ADI",
+    "BCE",
+    "BEH",
+    "BFG",
+    "BGH",
+    "GHJ"
+   ],
+   "both_source_orders": [
+    "ACD",
+    "BCE"
+   ],
+   "first_payer": "DI",
+   "its_old_knot": "ADI",
+   "second_payer": "AI",
+   "second_payer_uses_initial_fresh_name": false
+  }
+ },
+ "archive_check": "full donor role-preserving row maps with physical menus",
+ "subset_states_examined_by_last_row_recursion": 303
+}

@@ -205,8 +205,7 @@ def scan(case, suffix, payers, *, include_older=False, cap=47, enforce_stop=True
             counts[group]["direct_births"] += any(g == group for _, g in relevant)
         prefixes.append({"birth": age, "knot": k, "payer": draw, "eligible_direct_holders": relevant, "source_words": source_open,
                          "all_required_paid": all(moves[label].get("uses_recorded_payer", False) for label in REQUIRED),
-                         "paid": {k: {field: v[field] for field in ("passes", "uses_recorded_payer", "donors", "stopped_at") if field in v}
-                                  for k, v in moves.items()}, "panels": []})
+                         "paid": moves, "panels": []})
         axes_source = case["R"]
         slots = [i for i, v in enumerate(axes_source) if v < 27]
         with Project(before) as left, Project(before + (k,)) as right:

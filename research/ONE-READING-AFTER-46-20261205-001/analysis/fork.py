@@ -175,6 +175,16 @@ def proof(base, births):
     first, second = base[21], births[45]
     need(first == (3, 13, 25) and second == (4, 13, 29) and base[13] == (4, 13, 21)
          and births[19] == (14, 23, 28), "The two retained laws or nominated omissions changed")
+    # The two signed 45-stage examples in the note establish that this is the first enforcing birth.
+    for cut_index, with_29 in ((13, 0xc60bfe032), (len(base) + 19, 0xc3897ee30)):
+        at45 = omitted(base + births[:-1], cut_index)
+        for sign, mask in zip(Q_WORDS, (0, (1 << 39) - 1), strict=True):
+            failed = with_29 ^ mask
+            allowed = failed ^ (1 << 29)
+            need(all(values(state, Q) == sign and all(values(state, k) not in ("000", "111") for k in at45)
+                     for state in (failed, allowed))
+                 and values(failed, second) in ("000", "111") and values(allowed, second) not in ("000", "111"),
+                 "The old complete-state pair does not distinguish birth 46")
     R = (3, 4, 29, 25)
     projected = {}
     for name, rows in (("first_only", (first,)), ("second_only", (second,)), ("both", (first, second))):

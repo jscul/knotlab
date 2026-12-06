@@ -1,0 +1,651 @@
+{
+  "new_draws": 0,
+  "supplementary_fixture_only": true,
+  "receiving_sha256": "001bda295a76f5ce7b75f94e3b59e0dc95a34e56caef9a713ace43de2c975342",
+  "menu_sha256": "9d76872dcd70f0dfc0cc3ffe0d18c6b8a26224493dff073c750e5d93f973bd7f",
+  "first": {
+    "observed_archival_knot": [
+      3,
+      16,
+      46
+    ],
+    "actual_reference": {
+      "seal": "3a2e1cbab25a078bbb4dba20ecf5b9d5881c5b4e",
+      "path": "artifacts/FREE-READING-FROM-58-20261205-001/FREE-READING-FROM-58-20261205-001-E001_free/streams/stream-3/physical.json",
+      "sha256": "cecb3b353a187da1cfb119718e74cbcfa2642ecea65d5eead47df7acee2af5f0"
+    },
+    "supplied_decision": {
+      "birth": 65,
+      "knot": [
+        3,
+        44,
+        46
+      ],
+      "payer": [
+        3,
+        46
+      ],
+      "axes": [
+        46,
+        4,
+        44,
+        25
+      ],
+      "holder": 46,
+      "holder_birth": 61,
+      "slot": 0,
+      "words": [
+        "0001",
+        "1110"
+      ],
+      "governing_seven_paid": true,
+      "all_eleven_paid": true
+    },
+    "normalized_menu_identity": [
+      [
+        65,
+        [
+          3,
+          44,
+          46
+        ],
+        [
+          3,
+          46
+        ],
+        46,
+        0,
+        [
+          "0001",
+          "1110"
+        ]
+      ]
+    ],
+    "raw_mass": [
+      1,
+      9920
+    ],
+    "menu_seconds": 0.1074,
+    "synthetic_local_refusal_locked_same_mark": true
+  },
+  "enrollment": {
+    "mark": {
+      "birth": 65,
+      "knot": [
+        3,
+        44,
+        46
+      ],
+      "payer": [
+        3,
+        46
+      ],
+      "holder": 46,
+      "holder_birth": 61,
+      "slot": 0,
+      "axes": [
+        46,
+        4,
+        44,
+        25
+      ],
+      "words": [
+        "0001",
+        "1110"
+      ]
+    },
+    "configuration": {
+      "S": [
+        46,
+        4,
+        44,
+        25
+      ],
+      "S_words": [
+        "0001",
+        "1110"
+      ],
+      "R": [
+        3,
+        4,
+        44,
+        25
+      ],
+      "R_words": [
+        "0110",
+        "1001"
+      ],
+      "Q": [
+        3,
+        4,
+        18,
+        25
+      ],
+      "Q_words": [
+        "0110",
+        "1001"
+      ],
+      "alignment": {
+        "0001": {
+          "S": "0001",
+          "R": "1001",
+          "Q": "1001"
+        },
+        "1110": {
+          "S": "1110",
+          "R": "0110",
+          "Q": "0110"
+        }
+      },
+      "h1": 46,
+      "slots": [
+        1,
+        3
+      ]
+    },
+    "mark_offer": {
+      "scope": "unoffered static input",
+      "birth": 65,
+      "absolute_birth": 65,
+      "knot": [
+        3,
+        44,
+        46
+      ],
+      "held_pair": [
+        3,
+        46
+      ],
+      "third": 44,
+      "verdict": "accepted",
+      "payer_roster_indices": [
+        94
+      ],
+      "stage_sha256": "8a1fc17b1cfc84d9096aaf02fc892845bffa9680f0ca6b4fa32572b659c75988",
+      "origin": "licensed_alternate",
+      "drawn": false,
+      "raw_draw": null,
+      "local_birth": null,
+      "birth_offset": null,
+      "gate_reason": "licensed_whole_stage"
+    },
+    "observed_mark": false,
+    "archived_fixture": true,
+    "stage_sha256": "8a1fc17b1cfc84d9096aaf02fc892845bffa9680f0ca6b4fa32572b659c75988",
+    "local_preparation": {
+      "rank": 2,
+      "anchors": [
+        0,
+        10
+      ],
+      "private_names": [
+        48,
+        49
+      ],
+      "drawn_third": 44,
+      "true_knot": [
+        3,
+        44,
+        46
+      ],
+      "null_knot": [
+        44,
+        48,
+        49
+      ]
+    },
+    "preparation_status": "funded_local_source",
+    "local_anchor_attempts": [
+      {
+        "rank": 1,
+        "anchors": [
+          0,
+          2
+        ],
+        "writes": [
+          {
+            "role": "introduce_private_name",
+            "knot": [
+              0,
+              2,
+              48
+            ],
+            "intended_payer": [
+              0,
+              2
+            ],
+            "funding": {
+              "aliases": [
+                {
+                  "held_pair": [
+                    0,
+                    2
+                  ],
+                  "third": 48,
+                  "donors": [
+                    {
+                      "index": 39,
+                      "knot": [
+                        0,
+                        2,
+                        20
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "chosen": [
+                0,
+                2
+              ],
+              "original_pair_retained": true,
+              "fresh": true,
+              "width_before": 48,
+              "passes": true
+            },
+            "before_sha256": "f13fbfe394e91c04e2ca2c7aa8f3415e0c8833306db15ec33de1336679f00b13",
+            "passes": false,
+            "status": "whole_stage_gate_failed",
+            "gate": {
+              "passes": false,
+              "gate_key": "35feb0aef38574a96e5826a3b0bd49e75dbc1e4211a43832a85b3099a5f3188a",
+              "ordered_stage_sha256": "1e3d0f7888da3a46b07c1e59367a836d53cd32fa9c87cea7c27d6c2fc9089f16",
+              "missing_triple": [
+                11,
+                20,
+                48
+              ],
+              "missing_word": "001"
+            }
+          }
+        ],
+        "forks": {}
+      },
+      {
+        "rank": 2,
+        "anchors": [
+          0,
+          10
+        ],
+        "writes": [
+          {
+            "role": "introduce_private_name",
+            "knot": [
+              0,
+              10,
+              48
+            ],
+            "intended_payer": [
+              0,
+              10
+            ],
+            "funding": {
+              "aliases": [
+                {
+                  "held_pair": [
+                    0,
+                    10
+                  ],
+                  "third": 48,
+                  "donors": [
+                    {
+                      "index": 1,
+                      "knot": [
+                        0,
+                        10,
+                        19
+                      ]
+                    },
+                    {
+                      "index": 8,
+                      "knot": [
+                        0,
+                        10,
+                        21
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "chosen": [
+                0,
+                10
+              ],
+              "original_pair_retained": true,
+              "fresh": true,
+              "width_before": 48,
+              "passes": true
+            },
+            "before_sha256": "f13fbfe394e91c04e2ca2c7aa8f3415e0c8833306db15ec33de1336679f00b13",
+            "passes": true,
+            "status": "paid",
+            "gate": {
+              "passes": true,
+              "gate_key": "e439bc75769c2c01dafae240ca2627ab3469712b575e02353fc9ba4d142d0d0e",
+              "ordered_stage_sha256": "951fcfabc4d24b6d527389fd6c55ddf9232f8bc0d7a3d31d32f43bb1eebd47b2"
+            }
+          },
+          {
+            "role": "introduce_private_name",
+            "knot": [
+              0,
+              48,
+              49
+            ],
+            "intended_payer": [
+              0,
+              48
+            ],
+            "funding": {
+              "aliases": [
+                {
+                  "held_pair": [
+                    0,
+                    48
+                  ],
+                  "third": 49,
+                  "donors": [
+                    {
+                      "index": 98,
+                      "knot": [
+                        0,
+                        10,
+                        48
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "chosen": [
+                0,
+                48
+              ],
+              "original_pair_retained": true,
+              "fresh": true,
+              "width_before": 49,
+              "passes": true
+            },
+            "before_sha256": "951fcfabc4d24b6d527389fd6c55ddf9232f8bc0d7a3d31d32f43bb1eebd47b2",
+            "passes": true,
+            "status": "paid",
+            "gate": {
+              "passes": true,
+              "gate_key": "edf213af97e12caca606c18139497ebc2399bba5bb97b22fa6f25d7a91152b5c",
+              "ordered_stage_sha256": "e633d3854b258274f92f48a9b39191656269b85c18ebe6ef7395e9cc0bd7de4b"
+            }
+          }
+        ],
+        "forks": {
+          "fresh_true": {
+            "role": "fresh_true",
+            "knot": [
+              3,
+              44,
+              46
+            ],
+            "intended_payer": [
+              3,
+              46
+            ],
+            "funding": {
+              "aliases": [
+                {
+                  "held_pair": [
+                    3,
+                    46
+                  ],
+                  "third": 44,
+                  "donors": [
+                    {
+                      "index": 94,
+                      "knot": [
+                        3,
+                        26,
+                        46
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "chosen": [
+                3,
+                46
+              ],
+              "original_pair_retained": true,
+              "fresh": false,
+              "width_before": 50,
+              "passes": true
+            },
+            "before_sha256": "e633d3854b258274f92f48a9b39191656269b85c18ebe6ef7395e9cc0bd7de4b",
+            "passes": true,
+            "status": "paid",
+            "gate": {
+              "passes": true,
+              "gate_key": "6c2b7d5cd0df6d1f845707d4b3c9b85ab3518ba2173d056b71285c6bc69b2925",
+              "ordered_stage_sha256": "10c7e80c2ebf291cd7e795cd471d1b4456d29b7919240301d1a17e26b1caa0a7"
+            }
+          },
+          "fresh_null": {
+            "role": "fresh_null",
+            "knot": [
+              44,
+              48,
+              49
+            ],
+            "intended_payer": [
+              48,
+              49
+            ],
+            "funding": {
+              "aliases": [
+                {
+                  "held_pair": [
+                    48,
+                    49
+                  ],
+                  "third": 44,
+                  "donors": [
+                    {
+                      "index": 99,
+                      "knot": [
+                        0,
+                        48,
+                        49
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "chosen": [
+                48,
+                49
+              ],
+              "original_pair_retained": true,
+              "fresh": false,
+              "width_before": 50,
+              "passes": true
+            },
+            "before_sha256": "e633d3854b258274f92f48a9b39191656269b85c18ebe6ef7395e9cc0bd7de4b",
+            "passes": true,
+            "status": "paid",
+            "gate": {
+              "passes": true,
+              "gate_key": "d04a8a38105640a239d14b056c1e3a593c4db36b0f53496a08e72fceba42fa6e",
+              "ordered_stage_sha256": "486c6919fefb3e416c52cbfef4949f3661e8a3781ed64f8556651fcece2f6bc9"
+            }
+          }
+        }
+      }
+    ],
+    "eligible_anchor_count": 54
+  },
+  "second": {
+    "recorded_references": [
+      {
+        "seal": "3a2e1cbab25a078bbb4dba20ecf5b9d5881c5b4e",
+        "path": "research/FREE-READING-AFTER-65-20261205-001/reader/fork.json",
+        "sha256": "38635a40669e06b129e9b811b153bd2d8ce6628062413631e83ec06cbc03b59b"
+      },
+      {
+        "seal": "3a2e1cbab25a078bbb4dba20ecf5b9d5881c5b4e",
+        "path": "artifacts/FREE-READING-AFTER-65-20261205-001/FREE-READING-AFTER-65-20261205-001-E001_free/streams/stream-7/physical.json",
+        "sha256": "3c6139e487e3ac1e8252d80074fa5ec10c9c4e73988d26162e5e7faea577951b"
+      },
+      {
+        "seal": "3a2e1cbab25a078bbb4dba20ecf5b9d5881c5b4e",
+        "path": "research/FREE-READING-AFTER-65-20261205-001/next_payment/result.json",
+        "sha256": "80b46e57c1a2d839aef7255630f911500a3440084f3b527b53edb435ba9b367b"
+      }
+    ],
+    "observed_archival_knot": [
+      25,
+      34,
+      58
+    ],
+    "supplied_decision": {
+      "birth": 99,
+      "knot": [
+        25,
+        46,
+        58
+      ],
+      "payer": [
+        25,
+        58
+      ],
+      "holder": 58,
+      "holder_birth": 94,
+      "slot": 3,
+      "axes": [
+        46,
+        4,
+        44,
+        58
+      ],
+      "words": [
+        "0000",
+        "1111"
+      ],
+      "all_fourteen_paid": true,
+      "governing_ten_paid": true,
+      "stronger_older": true
+    },
+    "normalized_menu_identity": [
+      [
+        99,
+        [
+          25,
+          46,
+          58
+        ],
+        [
+          25,
+          58
+        ],
+        58,
+        3,
+        [
+          "0000",
+          "1111"
+        ]
+      ]
+    ],
+    "raw_mass": [
+      1,
+      16600
+    ],
+    "menu_seconds": 0.2187
+  },
+  "signed_second": {
+    "0000": {
+      "siblings": {
+        "sibling": 91
+      },
+      "gates": {
+        "aligned_sign": true,
+        "all_intact_siblings": true,
+        "immediate_only_S": true,
+        "fixed_h_and_44_switch_h1": true,
+        "older_58_only_R": true,
+        "lower_only_Q": true,
+        "introducing_only_Q": true,
+        "older_fixed_h_and_h1_switch_44": true,
+        "older_released_h_and_fixed_h1_switch_44": true,
+        "raw_primary": true,
+        "raw_strongest": true,
+        "all_fourteen_paid": true,
+        "governing_ten_paid": true,
+        "primary": true,
+        "ten_only_complete": false,
+        "stronger_primary": true
+      },
+      "return_counts": {
+        "omit_mark": 104,
+        "fresh_null_mark": 104,
+        "bare_K": 12,
+        "fresh_null": 12,
+        "omit_D": 1,
+        "omit_J": 1
+      },
+      "newest_fixed_originals": {
+        "fixed_h_admits_reversal": 104,
+        "released_h_admits_reversal": 104,
+        "released_h_requires_reversal": 104
+      },
+      "older_fixed_originals": {
+        "fixed_h_admits_reversal": 12,
+        "released_h_admits_reversal": 12,
+        "released_h_requires_reversal": 12
+      }
+    },
+    "1111": {
+      "siblings": {
+        "sibling": 91
+      },
+      "gates": {
+        "aligned_sign": true,
+        "all_intact_siblings": true,
+        "immediate_only_S": true,
+        "fixed_h_and_44_switch_h1": true,
+        "older_58_only_R": true,
+        "lower_only_Q": true,
+        "introducing_only_Q": true,
+        "older_fixed_h_and_h1_switch_44": true,
+        "older_released_h_and_fixed_h1_switch_44": true,
+        "raw_primary": true,
+        "raw_strongest": true,
+        "all_fourteen_paid": true,
+        "governing_ten_paid": true,
+        "primary": true,
+        "ten_only_complete": false,
+        "stronger_primary": true
+      },
+      "return_counts": {
+        "omit_mark": 104,
+        "fresh_null_mark": 104,
+        "bare_K": 12,
+        "fresh_null": 12,
+        "omit_D": 1,
+        "omit_J": 1
+      },
+      "newest_fixed_originals": {
+        "fixed_h_admits_reversal": 104,
+        "released_h_admits_reversal": 104,
+        "released_h_requires_reversal": 104
+      },
+      "older_fixed_originals": {
+        "fixed_h_admits_reversal": 12,
+        "released_h_admits_reversal": 12,
+        "released_h_requires_reversal": 12
+      }
+    }
+  },
+  "complete_evidence": {
+    "path": "calibration_evidence.json.gz",
+    "sha256": "31cee0ed5ea8021650334d22cb533dc10cd6af0b03897a17d96412031595dc30"
+  },
+  "seconds": {
+    "first": 5.2236,
+    "total": 10.5017
+  }
+}

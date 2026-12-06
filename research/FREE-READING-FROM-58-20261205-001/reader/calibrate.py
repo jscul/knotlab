@@ -1,6 +1,7 @@
 """Rebuild the paid fork and validate the reader on two already-closed tapes."""
 
 from contextlib import ExitStack
+from hashlib import sha256
 from importlib.util import module_from_spec, spec_from_file_location
 import json
 from pathlib import Path
@@ -85,6 +86,9 @@ def closed_after58(prefix):
             reader.decision = None
     result = reader.receipts()
     through93 = [row for row in result["prefixes"] if row["birth"] <= 93]
+    require(all(row["source_signs_open_before"] == earlier["source_signs_open"]
+                for earlier, row in zip(result["prefixes"][:-1], result["prefixes"][1:], strict=True)),
+            "The source signs were read on different sides of the actual birth")
     require(len(through93) == 35 and all(row["governing_seven_paid"] and row["all_eleven_paid"] for row in through93)
             and sum(len(row["panels"]) for row in through93) == 39 and not any(loss["birth"] <= 93 for loss in result["losses"]),
             "The new reader did not reproduce the previously examined birth-58 window")
@@ -162,7 +166,8 @@ def main():
     archive = closed_after58(prefix)
     positive = closed_before114()
     fixture = synthetic_refusal()
-    result = {"archived_fixed_prefixes_only": True, "new_draws": 0, "archived_after58": archive,
+    result = {"archived_fixed_prefixes_only": True, "new_draws": 0, "reader_sha256": sha256(CODE.read_bytes()).hexdigest(),
+              "archived_after58": archive,
               "positive_through114": positive, "synthetic_classification_check": fixture,
               "elapsed_seconds": round(perf_counter() - started, 3)}
     (HERE / "calibration.json").write_text(json.dumps(result, indent=2) + "\n")

@@ -1,0 +1,1639 @@
+{
+  "scientific_release": "da45a66aab45f7ddc8043217a3207efe41bd1021",
+  "structural_census_sha256": "b3060856680cb5facf0ed47729ccccf932f065b9f23f4398e43b24ea0c67e69e",
+  "new_draws": 0,
+  "counterfactual_filters_only": true,
+  "elapsed_seconds": 0.2412,
+  "summary": {
+    "counts": {
+      "evaluated_prefix_triples": 10,
+      "generating_signed_orientations": 20,
+      "considered_panels": 30,
+      "before_complete_panels": 30,
+      "exact_panels": 6,
+      "pure_logical_pairs": 3,
+      "compatible_signed_targets_checked": 96,
+      "compatible_signed_targets_lost": 20,
+      "lost_words_without_pre_source_compatibility": 40
+    },
+    "individual_passes_for_compatible_lost_words": {
+      "exact_16_to_14": 10,
+      "all_siblings": 12,
+      "immediate_returns": 10,
+      "immediate_only_R": 8,
+      "fixed_h_forces_44": 10,
+      "D_returns": 10,
+      "D_only_Q": 8,
+      "J_returns": 10,
+      "J_only_Q": 8
+    },
+    "cumulative_passes_for_compatible_lost_words": {
+      "exact_16_to_14": 10,
+      "all_siblings": 10,
+      "immediate_returns": 10,
+      "immediate_only_R": 8,
+      "fixed_h_forces_44": 8,
+      "D_returns": 8,
+      "D_only_Q": 6,
+      "J_returns": 6,
+      "J_only_Q": 6
+    },
+    "raw_complete_cases": [
+      {
+        "stream": 3,
+        "before_birth": 65,
+        "law": [
+          3,
+          4,
+          46
+        ],
+        "panel": {
+          "holder": 46,
+          "slot": 0,
+          "axes": [
+            46,
+            4,
+            44,
+            25
+          ],
+          "before_words": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "after_words": [
+            "0000",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1111"
+          ],
+          "lost_words": [
+            "0001",
+            "1110"
+          ],
+          "complete_before": true,
+          "exact_16_to_14": true,
+          "pre_source_orientations": {
+            "1110": {
+              "source_sign": "0110",
+              "h_value": "1",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            },
+            "0001": {
+              "source_sign": "1001",
+              "h_value": "0",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            }
+          },
+          "canonical": {
+            "K1_constrained": true,
+            "K2_all_triples_open": true,
+            "K3_nonempty": true
+          },
+          "signed": {
+            "0001": {
+              "matched_source_sign": "1001",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": true,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 137,
+                "preserved_sibling": 137,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            },
+            "1110": {
+              "matched_source_sign": "0110",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": true,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 137,
+                "preserved_sibling": 137,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            }
+          },
+          "pure_logical_pair": true
+        }
+      },
+      {
+        "stream": 3,
+        "before_birth": 65,
+        "law": [
+          3,
+          44,
+          46
+        ],
+        "panel": {
+          "holder": 46,
+          "slot": 0,
+          "axes": [
+            46,
+            4,
+            44,
+            25
+          ],
+          "before_words": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "after_words": [
+            "0000",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1111"
+          ],
+          "lost_words": [
+            "0001",
+            "1110"
+          ],
+          "complete_before": true,
+          "exact_16_to_14": true,
+          "pre_source_orientations": {
+            "1110": {
+              "source_sign": "0110",
+              "h_value": "1",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            },
+            "0001": {
+              "source_sign": "1001",
+              "h_value": "0",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            }
+          },
+          "canonical": {
+            "K1_constrained": true,
+            "K2_all_triples_open": true,
+            "K3_nonempty": true
+          },
+          "signed": {
+            "0001": {
+              "matched_source_sign": "1001",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": true,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 137,
+                "preserved_sibling": 137,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            },
+            "1110": {
+              "matched_source_sign": "0110",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": true,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 137,
+                "preserved_sibling": 137,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            }
+          },
+          "pure_logical_pair": true
+        }
+      },
+      {
+        "stream": 3,
+        "before_birth": 80,
+        "law": [
+          25,
+          44,
+          54
+        ],
+        "panel": {
+          "holder": 54,
+          "slot": 3,
+          "axes": [
+            3,
+            4,
+            44,
+            54
+          ],
+          "before_words": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "after_words": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "lost_words": [
+            "0111",
+            "1000"
+          ],
+          "complete_before": true,
+          "exact_16_to_14": true,
+          "pre_source_orientations": {
+            "0110": {
+              "source_sign": "0110",
+              "h_value": "0",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": false
+            },
+            "0111": {
+              "source_sign": "0110",
+              "h_value": "1",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            },
+            "1000": {
+              "source_sign": "1001",
+              "h_value": "0",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            },
+            "1001": {
+              "source_sign": "1001",
+              "h_value": "1",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": false
+            }
+          },
+          "canonical": {
+            "K1_constrained": true,
+            "K2_all_triples_open": true,
+            "K3_nonempty": true
+          },
+          "signed": {
+            "0111": {
+              "matched_source_sign": "0110",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": true,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 97,
+                "preserved_sibling": 97,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            },
+            "1000": {
+              "matched_source_sign": "1001",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": true,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 97,
+                "preserved_sibling": 97,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            }
+          },
+          "pure_logical_pair": true
+        }
+      }
+    ],
+    "exact_cases": [
+      {
+        "stream": 3,
+        "before_birth": 65,
+        "law": [
+          3,
+          4,
+          46
+        ],
+        "panel": {
+          "holder": 46,
+          "slot": 0,
+          "axes": [
+            46,
+            4,
+            44,
+            25
+          ],
+          "before_words": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "after_words": [
+            "0000",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1111"
+          ],
+          "lost_words": [
+            "0001",
+            "1110"
+          ],
+          "complete_before": true,
+          "exact_16_to_14": true,
+          "pre_source_orientations": {
+            "1110": {
+              "source_sign": "0110",
+              "h_value": "1",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            },
+            "0001": {
+              "source_sign": "1001",
+              "h_value": "0",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            }
+          },
+          "canonical": {
+            "K1_constrained": true,
+            "K2_all_triples_open": true,
+            "K3_nonempty": true
+          },
+          "signed": {
+            "0001": {
+              "matched_source_sign": "1001",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": true,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 137,
+                "preserved_sibling": 137,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            },
+            "1110": {
+              "matched_source_sign": "0110",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": true,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 137,
+                "preserved_sibling": 137,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            }
+          },
+          "pure_logical_pair": true
+        }
+      },
+      {
+        "stream": 3,
+        "before_birth": 65,
+        "law": [
+          3,
+          5,
+          46
+        ],
+        "panel": {
+          "holder": 46,
+          "slot": 0,
+          "axes": [
+            46,
+            4,
+            44,
+            25
+          ],
+          "before_words": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "after_words": [
+            "0000",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1111"
+          ],
+          "lost_words": [
+            "0001",
+            "1110"
+          ],
+          "complete_before": true,
+          "exact_16_to_14": true,
+          "pre_source_orientations": {
+            "1110": {
+              "source_sign": "0110",
+              "h_value": "1",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            },
+            "0001": {
+              "source_sign": "1001",
+              "h_value": "0",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            }
+          },
+          "canonical": {
+            "K1_constrained": true,
+            "K2_all_triples_open": true,
+            "K3_nonempty": true
+          },
+          "signed": {
+            "0001": {
+              "matched_source_sign": "1001",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": false,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": false,
+              "bypass_complete_witnesses": {
+                "omit_58": "0x403fff0424",
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 137,
+                "preserved_sibling": 137,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 18,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 18,
+                "immediate_same_h_switches_44": 18,
+                "44_forced_even_when_h_released": 18
+              }
+            },
+            "1110": {
+              "matched_source_sign": "0110",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": false,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": false,
+              "bypass_complete_witnesses": {
+                "omit_58": "0x51119800fed9",
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 137,
+                "preserved_sibling": 137,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 18,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 18,
+                "immediate_same_h_switches_44": 18,
+                "44_forced_even_when_h_released": 18
+              }
+            }
+          },
+          "pure_logical_pair": false
+        }
+      },
+      {
+        "stream": 3,
+        "before_birth": 65,
+        "law": [
+          3,
+          5,
+          46
+        ],
+        "panel": {
+          "holder": 46,
+          "slot": 3,
+          "axes": [
+            3,
+            4,
+            44,
+            46
+          ],
+          "before_words": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "after_words": [
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110"
+          ],
+          "lost_words": [
+            "0000",
+            "1111"
+          ],
+          "complete_before": true,
+          "exact_16_to_14": true,
+          "pre_source_orientations": {
+            "0111": {
+              "source_sign": "0110",
+              "h_value": "1",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": false
+            },
+            "1000": {
+              "source_sign": "1001",
+              "h_value": "0",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": false
+            }
+          },
+          "canonical": {
+            "K1_constrained": true,
+            "K2_all_triples_open": true,
+            "K3_nonempty": true
+          },
+          "signed": {
+            "0000": {
+              "matched_source_sign": null,
+              "pre_source_counts": null,
+              "source_compatible_before": false,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": false,
+                "fixed_h_forces_44": true,
+                "D_returns": false,
+                "D_only_Q": false,
+                "J_returns": false,
+                "J_only_Q": false
+              },
+              "complete_signed": false,
+              "bypass_complete_witnesses": {
+                "omit_58": "0x403fff0424",
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 345,
+                "preserved_sibling": 345,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 6,
+                  "omit_D": 0,
+                  "omit_J": 0
+                },
+                "immediate_shared": 6,
+                "immediate_same_h_switches_44": 6,
+                "44_forced_even_when_h_released": 6
+              }
+            },
+            "1111": {
+              "matched_source_sign": null,
+              "pre_source_counts": null,
+              "source_compatible_before": false,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": false,
+                "fixed_h_forces_44": true,
+                "D_returns": false,
+                "D_only_Q": false,
+                "J_returns": false,
+                "J_only_Q": false
+              },
+              "complete_signed": false,
+              "bypass_complete_witnesses": {
+                "omit_58": "0x51119800fed9",
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 345,
+                "preserved_sibling": 345,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 6,
+                  "omit_D": 0,
+                  "omit_J": 0
+                },
+                "immediate_shared": 6,
+                "immediate_same_h_switches_44": 6,
+                "44_forced_even_when_h_released": 6
+              }
+            }
+          },
+          "pure_logical_pair": false
+        }
+      },
+      {
+        "stream": 3,
+        "before_birth": 65,
+        "law": [
+          3,
+          44,
+          46
+        ],
+        "panel": {
+          "holder": 46,
+          "slot": 0,
+          "axes": [
+            46,
+            4,
+            44,
+            25
+          ],
+          "before_words": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "after_words": [
+            "0000",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1111"
+          ],
+          "lost_words": [
+            "0001",
+            "1110"
+          ],
+          "complete_before": true,
+          "exact_16_to_14": true,
+          "pre_source_orientations": {
+            "1110": {
+              "source_sign": "0110",
+              "h_value": "1",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            },
+            "0001": {
+              "source_sign": "1001",
+              "h_value": "0",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            }
+          },
+          "canonical": {
+            "K1_constrained": true,
+            "K2_all_triples_open": true,
+            "K3_nonempty": true
+          },
+          "signed": {
+            "0001": {
+              "matched_source_sign": "1001",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": true,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 137,
+                "preserved_sibling": 137,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            },
+            "1110": {
+              "matched_source_sign": "0110",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": true,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 137,
+                "preserved_sibling": 137,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            }
+          },
+          "pure_logical_pair": true
+        }
+      },
+      {
+        "stream": 3,
+        "before_birth": 80,
+        "law": [
+          3,
+          13,
+          54
+        ],
+        "panel": {
+          "holder": 54,
+          "slot": 3,
+          "axes": [
+            3,
+            4,
+            44,
+            54
+          ],
+          "before_words": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "after_words": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0111",
+            "1000",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "lost_words": [
+            "0110",
+            "1001"
+          ],
+          "complete_before": true,
+          "exact_16_to_14": true,
+          "pre_source_orientations": {
+            "0110": {
+              "source_sign": "0110",
+              "h_value": "0",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            },
+            "0111": {
+              "source_sign": "0110",
+              "h_value": "1",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": false
+            },
+            "1000": {
+              "source_sign": "1001",
+              "h_value": "0",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": false
+            },
+            "1001": {
+              "source_sign": "1001",
+              "h_value": "1",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            }
+          },
+          "canonical": {
+            "K1_constrained": true,
+            "K2_all_triples_open": true,
+            "K3_nonempty": true
+          },
+          "signed": {
+            "0110": {
+              "matched_source_sign": "0110",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": false,
+                "J_returns": true,
+                "J_only_Q": false
+              },
+              "complete_signed": false,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": "0x701442bee0b6",
+                "omit_J": "0x58141a97ee30"
+              },
+              "counts": {
+                "intact_support": 97,
+                "preserved_sibling": 97,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 3,
+                  "omit_J": 4
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            },
+            "1001": {
+              "matched_source_sign": "1001",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": false,
+                "J_returns": true,
+                "J_only_Q": false
+              },
+              "complete_signed": false,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": "0x400b7abd411f49",
+                "omit_J": "0x408303656011cf"
+              },
+              "counts": {
+                "intact_support": 97,
+                "preserved_sibling": 97,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 3,
+                  "omit_J": 4
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            }
+          },
+          "pure_logical_pair": false
+        }
+      },
+      {
+        "stream": 3,
+        "before_birth": 80,
+        "law": [
+          25,
+          44,
+          54
+        ],
+        "panel": {
+          "holder": 54,
+          "slot": 3,
+          "axes": [
+            3,
+            4,
+            44,
+            54
+          ],
+          "before_words": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "0111",
+            "1000",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "after_words": [
+            "0000",
+            "0001",
+            "0010",
+            "0011",
+            "0100",
+            "0101",
+            "0110",
+            "1001",
+            "1010",
+            "1011",
+            "1100",
+            "1101",
+            "1110",
+            "1111"
+          ],
+          "lost_words": [
+            "0111",
+            "1000"
+          ],
+          "complete_before": true,
+          "exact_16_to_14": true,
+          "pre_source_orientations": {
+            "0110": {
+              "source_sign": "0110",
+              "h_value": "0",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": false
+            },
+            "0111": {
+              "source_sign": "0110",
+              "h_value": "1",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            },
+            "1000": {
+              "source_sign": "1001",
+              "h_value": "0",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": true
+            },
+            "1001": {
+              "source_sign": "1001",
+              "h_value": "1",
+              "original_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "newly_lost": false
+            }
+          },
+          "canonical": {
+            "K1_constrained": true,
+            "K2_all_triples_open": true,
+            "K3_nonempty": true
+          },
+          "signed": {
+            "0111": {
+              "matched_source_sign": "0110",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": true,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 97,
+                "preserved_sibling": 97,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            },
+            "1000": {
+              "matched_source_sign": "1001",
+              "pre_source_counts": {
+                "immediate_shared": 12,
+                "D": 1,
+                "J": 2
+              },
+              "source_compatible_before": true,
+              "gates": {
+                "exact_16_to_14": true,
+                "all_siblings": true,
+                "immediate_returns": true,
+                "immediate_only_R": true,
+                "fixed_h_forces_44": true,
+                "D_returns": true,
+                "D_only_Q": true,
+                "J_returns": true,
+                "J_only_Q": true
+              },
+              "complete_signed": true,
+              "bypass_complete_witnesses": {
+                "omit_58": null,
+                "omit_D": null,
+                "omit_J": null
+              },
+              "counts": {
+                "intact_support": 97,
+                "preserved_sibling": 97,
+                "intact_but_changes_44_without_h_fixed": 0,
+                "erased_originals": 0,
+                "restorations": {
+                  "omit_58": 12,
+                  "omit_D": 1,
+                  "omit_J": 2
+                },
+                "immediate_shared": 12,
+                "immediate_same_h_switches_44": 12,
+                "44_forced_even_when_h_released": 12
+              }
+            }
+          },
+          "pure_logical_pair": true
+        }
+      }
+    ]
+  },
+  "calibrated_actual_losses": [
+    {
+      "stream": 2,
+      "birth": 93,
+      "recorded_reading": {
+        "revision": "da45a66aab45f7ddc8043217a3207efe41bd1021",
+        "path": "artifacts/FREE-READING-FROM-58-20261205-001/FREE-READING-FROM-58-20261205-001-E001_free/streams/stream-2/readings.json.gz",
+        "sha256": "c472ba2b8b66b49ac48ea1df071418c15ee209f2043e28cb84ffbf6159cde4b4"
+      }
+    },
+    {
+      "stream": 3,
+      "birth": 86,
+      "recorded_reading": {
+        "revision": "da45a66aab45f7ddc8043217a3207efe41bd1021",
+        "path": "artifacts/FREE-READING-FROM-58-20261205-001/FREE-READING-FROM-58-20261205-001-E001_free/streams/stream-3/readings.json.gz",
+        "sha256": "547928d641e70eb3c38a07740b35b0a8d2ffcb5a1231e8387cee508a4f2652f7"
+      }
+    }
+  ]
+}

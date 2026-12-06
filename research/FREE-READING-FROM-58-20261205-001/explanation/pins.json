@@ -1,0 +1,794 @@
+{
+  "evidence": "Signed literal deletion comparisons on already recorded events. Private and payment checks are in the prospective receipt.",
+  "pin_encoding": "signed one-based literals; an empty obstruction list means the full word occurs, a list containing an empty pin set means that the source sign was already impossible.",
+  "tape_seal": "da45a66aab45f7ddc8043217a3207efe41bd1021",
+  "fresh_draws": 0,
+  "cases": [
+    {
+      "stream": 2,
+      "birth": 93,
+      "axes": [
+        54,
+        4,
+        44,
+        25
+      ],
+      "words": [
+        "0001",
+        "1110"
+      ],
+      "slot": 0,
+      "holder": 54,
+      "holder_birth": 89,
+      "knot": [
+        3,
+        44,
+        54
+      ],
+      "payer": [
+        3,
+        44
+      ],
+      "before": {
+        "omit_58": {
+          "0001": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -5
+                  ],
+                  [
+                    -45
+                  ],
+                  [
+                    26
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -55
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": true,
+            "bypass_source_word": "0001"
+          },
+          "1110": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    55
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    5
+                  ],
+                  [
+                    45
+                  ],
+                  [
+                    -26
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": true,
+            "bypass_source_word": "1110"
+          }
+        },
+        "omit_D": {
+          "0001": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  []
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  []
+                ]
+              }
+            },
+            "target_with_source_reimposed": true,
+            "bypass_source_word": "0001"
+          },
+          "1110": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  []
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  []
+                ]
+              }
+            },
+            "target_with_source_reimposed": true,
+            "bypass_source_word": "1100"
+          }
+        },
+        "omit_J": {
+          "0001": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -5
+                  ],
+                  [
+                    -45
+                  ],
+                  [
+                    26
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": true,
+                "smallest_inconsistent_pin_sets": []
+              }
+            },
+            "target_with_source_reimposed": true,
+            "bypass_source_word": "0001"
+          },
+          "1110": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": true,
+                "smallest_inconsistent_pin_sets": []
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    5
+                  ],
+                  [
+                    45
+                  ],
+                  [
+                    -26
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": true,
+            "bypass_source_word": "1100"
+          }
+        }
+      },
+      "after": {
+        "omit_58": {
+          "0001": {
+            "literal_target": false,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -5
+                  ],
+                  [
+                    -45
+                  ],
+                  [
+                    26
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -55
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": false,
+            "bypass_source_word": null
+          },
+          "1110": {
+            "literal_target": false,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    55
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    5
+                  ],
+                  [
+                    45
+                  ],
+                  [
+                    -26
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": false,
+            "bypass_source_word": null
+          }
+        },
+        "omit_D": {
+          "0001": {
+            "literal_target": false,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  []
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  []
+                ]
+              }
+            },
+            "target_with_source_reimposed": false,
+            "bypass_source_word": null
+          },
+          "1110": {
+            "literal_target": false,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  []
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  []
+                ]
+              }
+            },
+            "target_with_source_reimposed": false,
+            "bypass_source_word": null
+          }
+        },
+        "omit_J": {
+          "0001": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -5
+                  ],
+                  [
+                    -45
+                  ],
+                  [
+                    26
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": true,
+                "smallest_inconsistent_pin_sets": []
+              }
+            },
+            "target_with_source_reimposed": false,
+            "bypass_source_word": null
+          },
+          "1110": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": true,
+                "smallest_inconsistent_pin_sets": []
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    5
+                  ],
+                  [
+                    45
+                  ],
+                  [
+                    -26
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": false,
+            "bypass_source_word": null
+          }
+        }
+      },
+      "signed_target_changes_since_holder_birth": [
+        {
+          "birth": 89,
+          "knot": [
+            0,
+            34,
+            54
+          ],
+          "possible_source_signs_on_each_target": {
+            "omit_58": {
+              "0001": [],
+              "1110": []
+            },
+            "omit_D": {
+              "0001": [],
+              "1110": []
+            },
+            "omit_J": {
+              "0001": [
+                "1001"
+              ],
+              "1110": [
+                "0110"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "stream": 3,
+      "birth": 86,
+      "axes": [
+        3,
+        4,
+        44,
+        45
+      ],
+      "words": [
+        "0110",
+        "1001"
+      ],
+      "slot": 3,
+      "holder": 45,
+      "holder_birth": 59,
+      "knot": [
+        3,
+        12,
+        45
+      ],
+      "payer": [
+        3,
+        12
+      ],
+      "before": {
+        "omit_58": {
+          "0110": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": true,
+                "smallest_inconsistent_pin_sets": []
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -4
+                  ],
+                  [
+                    5
+                  ],
+                  [
+                    45
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": true,
+            "bypass_source_word": "0111"
+          },
+          "1001": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    4
+                  ],
+                  [
+                    -5
+                  ],
+                  [
+                    -45
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": true,
+                "smallest_inconsistent_pin_sets": []
+              }
+            },
+            "target_with_source_reimposed": true,
+            "bypass_source_word": "1000"
+          }
+        },
+        "omit_D": {
+          "0110": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -46
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -4
+                  ],
+                  [
+                    5
+                  ],
+                  [
+                    45
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": true,
+            "bypass_source_word": "0111"
+          },
+          "1001": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    4
+                  ],
+                  [
+                    -5
+                  ],
+                  [
+                    -45
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    46
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": true,
+            "bypass_source_word": "1000"
+          }
+        },
+        "omit_J": {
+          "0110": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": true,
+                "smallest_inconsistent_pin_sets": []
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -4
+                  ],
+                  [
+                    5
+                  ],
+                  [
+                    45
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": true,
+            "bypass_source_word": "0111"
+          },
+          "1001": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    4
+                  ],
+                  [
+                    -5
+                  ],
+                  [
+                    -45
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": true,
+                "smallest_inconsistent_pin_sets": []
+              }
+            },
+            "target_with_source_reimposed": true,
+            "bypass_source_word": "1000"
+          }
+        }
+      },
+      "after": {
+        "omit_58": {
+          "0110": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": true,
+                "smallest_inconsistent_pin_sets": []
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -4
+                  ],
+                  [
+                    5
+                  ],
+                  [
+                    45
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": false,
+            "bypass_source_word": null
+          },
+          "1001": {
+            "literal_target": true,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    4
+                  ],
+                  [
+                    -5
+                  ],
+                  [
+                    -45
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": true,
+                "smallest_inconsistent_pin_sets": []
+              }
+            },
+            "target_with_source_reimposed": false,
+            "bypass_source_word": null
+          }
+        },
+        "omit_D": {
+          "0110": {
+            "literal_target": false,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -46
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -4
+                  ],
+                  [
+                    5
+                  ],
+                  [
+                    45
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": false,
+            "bypass_source_word": null
+          },
+          "1001": {
+            "literal_target": false,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    4
+                  ],
+                  [
+                    -5
+                  ],
+                  [
+                    -45
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    46
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": false,
+            "bypass_source_word": null
+          }
+        },
+        "omit_J": {
+          "0110": {
+            "literal_target": false,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -46
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    -4
+                  ],
+                  [
+                    5
+                  ],
+                  [
+                    45
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": false,
+            "bypass_source_word": null
+          },
+          "1001": {
+            "literal_target": false,
+            "through": {
+              "0110": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    4
+                  ],
+                  [
+                    -5
+                  ],
+                  [
+                    -45
+                  ]
+                ]
+              },
+              "1001": {
+                "has_return": false,
+                "smallest_inconsistent_pin_sets": [
+                  [
+                    46
+                  ]
+                ]
+              }
+            },
+            "target_with_source_reimposed": false,
+            "bypass_source_word": null
+          }
+        }
+      },
+      "signed_target_changes_since_holder_birth": [
+        {
+          "birth": 59,
+          "knot": [
+            6,
+            10,
+            45
+          ],
+          "possible_source_signs_on_each_target": {
+            "omit_58": {
+              "0110": [
+                "0110"
+              ],
+              "1001": [
+                "1001"
+              ]
+            },
+            "omit_D": {
+              "0110": [],
+              "1001": []
+            },
+            "omit_J": {
+              "0110": [
+                "0110"
+              ],
+              "1001": [
+                "1001"
+              ]
+            }
+          }
+        },
+        {
+          "birth": 86,
+          "knot": [
+            3,
+            12,
+            45
+          ],
+          "possible_source_signs_on_each_target": {
+            "omit_58": {
+              "0110": [
+                "0110"
+              ],
+              "1001": [
+                "1001"
+              ]
+            },
+            "omit_D": {
+              "0110": [],
+              "1001": []
+            },
+            "omit_J": {
+              "0110": [],
+              "1001": []
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

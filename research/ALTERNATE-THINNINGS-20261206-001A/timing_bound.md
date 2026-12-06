@@ -1,0 +1,3 @@
+# Price and extent of the removal orders
+
+The received physical thinning from 292 knots to the archived 165 takes 0.08764 seconds on one core. The full received reconstruction including growth takes 2.09205 seconds. The fixed blocks are 16 ordinary paths, up to eight common targeted paths, and a dedicated path for each different eligible pair of a panel and its sixteen causes, up to all 1,414. Allowing 1.5 seconds for each such path gives a maximum predicted 35.35 minutes for this block. A 50-minute operational cap applies per run. Report any unrun tail separately. Check each relevant legal prefix until the registered first joint-full stop.

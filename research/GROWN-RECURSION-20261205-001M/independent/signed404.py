@@ -158,7 +158,7 @@ def score(before, closing, axes, slot, ancestry, cuts, required_mates, sensitivi
                 row.update(isolated_holder_flip=shortcut, sibling_cohort=siblings_report,
                            literal_ok=exact_routes and siblings and all(mates[b]["passes"] for b in required_mates))
                 if complete:
-                    row["distinct_original_returns"] = {k: len(models(erase(after, all_cuts[k]), axes, sign)) for k in all_cuts}
+                    row["distinct_original_returns"] = {k: len(cohort(erase(after, all_cuts[k]), axes, sign, inputs)) for k in all_cuts}
         return {"axes": axes, "words": lost, "slot": slot, "holder": axes[slot], "signs": out,
                 "literal_ok": all(x["literal_ok"] for x in out.values())}
 

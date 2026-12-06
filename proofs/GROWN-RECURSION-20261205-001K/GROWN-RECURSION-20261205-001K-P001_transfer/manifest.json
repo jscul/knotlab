@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "kind": "proof",
+  "artifact_id": "GROWN-RECURSION-20261205-001K-P001",
+  "canonical_id": "GROWN-RECURSION-20261205-001K-P001",
+  "proof": "GROWN-RECURSION-20261205-001K-P001",
+  "ticket": "GROWN-RECURSION-20261205-001K",
+  "title": "Transfer at fixed inputs and the obstruction to repeating the same closing rule",
+  "status": "Partial",
+  "claim": "For any Boolean relation on the old variables, adjoining NAE(a,u,v) and NAE(x,u,v) with fresh v gives a statewise bijection from x=t,u=1-t to x=t,v=t, preserving every old coordinate. When the three retained coordinates all have value t and the transferred relation forces v=1-t, a later NAE(x,v,w) with the same retained x is identically true there. The pointwise transfer does not assert admissible payment or whole-stage legality.",
+  "dependencies": ["GROWN-RECURSION-20261205-001I"],
+  "epistemic_classification": {
+    "primary": "uniform-family-theorem",
+    "secondary": "exact-obstruction-or-countermodel"
+  },
+  "source_contribution": 0,
+  "novelty": "known-overlap-found",
+  "external_novelty": "unassessed",
+  "standard_statement": "Condition a Boolean relation on x=t and extend it by two ternary not-all-equal constraints sharing an old variable u and a fresh variable v. Determine the exact projection when v=t, then characterize whether the same closing constraint can change a subsequent relation on the same retained coordinates.",
+  "nearest_known_result": "Boolean existential variable elimination. The local comparison is the exact two-constraint calculation in GROWN-RECURSION-20261205-001E; here the two pairs share u and the new variable is pinned before projection.",
+  "remaining_obligations": [
+    "Prove the full-state correspondence, the two-word transfer, and the same-input sibling and reversal consequences.",
+    "Prove the limited same-form repetition obstruction and give content-changing controls.",
+    "Check the sealed I witnesses and the E comparison. Keep funding and the whole-stage gate separate.",
+    "Record executable finite checks and independent scrutiny before promotion."
+  ],
+  "safe_to_conclude": {
+    "conditional_two_law_correspondence": false,
+    "conditional_same_form_obstruction": false,
+    "whole_stage_legality_implied": false,
+    "recursion_to_unbounded_depth": false
+  },
+  "paths": {
+    "manifest": "proofs/GROWN-RECURSION-20261205-001K/GROWN-RECURSION-20261205-001K-P001_transfer/manifest.json"
+  }
+}

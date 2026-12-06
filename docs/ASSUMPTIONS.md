@@ -458,6 +458,7 @@ evidence: results and their status come from the records each entry links.
 | [A400](#a400--offer-a-single-next-knot-when-a-known-holder-first-exists) | Offer a single next knot when a known holder first exists | scaffold | Assumed |
 | [A401](#a401--start-free-continuations-from-a-marked-reading-on-a-second-lower-layer) | Start free continuations from a marked reading on a second lower layer | scaffold | Assumed |
 | [A402](#a402--mark-the-first-eligible-two-generation-source-on-a-freely-drawn-history) | Mark the first eligible two-generation source on a freely drawn history | scaffold | Assumed |
+| [A403](#a403--fork-freely-from-the-actual-birth-immediately-before-the-third-layers-repeat) | Fork freely from the actual birth immediately before the third layer’s repeat | scaffold | Assumed |
 
 ## Entries
 
@@ -8126,3 +8127,13 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-05 · The eight-start search reached three repeats. All three closed the introducing deletion. The law admitted alternative immediate repeats at each saved stage. A different third on the same pair passed the paid controls at the third stage. [Result and scope](../research/FROM-UNSELECTED-LAYERS-20261205-001/decision.md)
   - 2026-12-05 · Registered before drawing any fresh donor or upper offer. [Source-first study](../research/FROM-UNSELECTED-LAYERS-20261205-001/preregistration.md)
+
+### A403 · Fork freely from the actual birth immediately before the third layer’s repeat
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Hold fixed the 34-knot lower layer and all 24 upper births from the third pre-enrolled layer. Draw each continuation with a separate fixed seed from that stage. Keep the first literal repeat and the existing paid and signed controls.
+- **Why.** The previous study isolated a lawful alternative next birth that preserved the original missing words under both the starting and introducing deletions. Free continuations can show whether growth supplies such an opportunity and uses it.
+- **Rests on it.** All eight continuations share one known source. The registered result is conditional on that prefix and the nine-in-ten weighting for an existing third distinction.
+- **Challenge.** Compare the actual first repeats with those in the earlier eight independently grown starts and with the already checked different-third alternative. A separate pre-enrolled layer or a second source mark tests the choice of prefix.
+- **History.**
+  - 2026-12-05 · Frozen before opening a fresh proposal stream. [Free futures from birth 24](../research/FREE-FROM-BIRTH-24-20261205-001/preregistration.md)

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**408 current results** and 5 superseded ones, from 800 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**408 current results** and 5 superseded ones, from 801 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 800 epics with their closures
+- [Epics](#epics): all 801 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2153,6 +2153,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-04 | Did the first later use of 30 bind the conditional reading made at birth 198? (`USE-CONDITIONAL-30-20261204-001`) | — | [folder](research/USE-CONDITIONAL-30-20261204-001/) |
 | 2026-12-05 | Can one legal birth on the new holder 46 need both generations at stage 71? (`BOTH-GENERATIONS-AT-71-20261205-001`) | — | [folder](research/BOTH-GENERATIONS-AT-71-20261205-001/) |
 | 2026-12-05 | Can a later free knot directly settle a holder using a source that needs an earlier grown distinction? (`DIRECT-DEEP-REUSE-20261205-001`) | — | [folder](research/DIRECT-DEEP-REUSE-20261205-001/) |
+| 2026-12-05 | Can freely drawn continuations from birth 24 repeat and carry its original exclusion across two generations? (`FREE-FROM-BIRTH-24-20261205-001`) | — | [folder](research/FREE-FROM-BIRTH-24-20261205-001/) |
 | 2026-12-05 | Can a freely drawn knot on another lower layer inherit both generations of a marked reading? (`FREE-TWO-GENERATION-20261205-001`) | — | [folder](research/FREE-TWO-GENERATION-20261205-001/) |
 | 2026-12-05 | Can one free history on a prospectively enrolled lower layer make and reuse both generations? (`FROM-UNSELECTED-LAYERS-20261205-001`) | — | [folder](research/FROM-UNSELECTED-LAYERS-20261205-001/) |
 | 2026-12-05 | Can an offer using 30 settle holder 27 on a surviving input without containing it? (`INDIRECT-27-20261205-001`) | — | [folder](research/INDIRECT-27-20261205-001/) |

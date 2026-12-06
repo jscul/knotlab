@@ -26,7 +26,7 @@ The next-height run took **2.30 seconds**. Four of 58 units finished before the 
 **STOP** on the fixed removal orders. On the first remaining spelling, four knots together forbid five measured zeros. Removing any one of those four from that small system restores all 32 words. The open question is whether a legal thinning can make such a removal and preserve both parent readings. [All-orders proof and four-knot example](https://github.com/jscul/knotlab/blob/main/research/ALTERNATE-THINNINGS-20261206-001/next/finding.md)
 
 **Corrections:** The final audit script was recorded separately and verified every removal decision.  
-**Goals:** This study is complete. G18 remains open at native depth four.  
+**Goals:** The study closed in 33 minutes. G18 remains open at native depth four.  
 **Assumptions:** A347 supplies the newness criterion. A443–A445 record the comparison choices.  
 **Scaffolds:** The fixed role lists, removal priorities and label weightings delimit the counts.  
 **Basket:** B397 is settled. B398 tracks the 22 remaining spellings.
@@ -61,7 +61,7 @@ The next-height run took **2.30 seconds**. Four of 58 units finished before the 
 **STOP** on the fixed removal orders. On the first remaining spelling, four knots together forbid five measured zeros. Removing any one of those four from that small system restores all 32 words. The open question is whether a legal thinning can make such a removal and preserve both parent readings. [All-orders proof and four-knot example](https://github.com/jscul/knotlab/blob/main/research/ALTERNATE-THINNINGS-20261206-001/next/finding.md)
 
 **Corrections:** The final audit script was recorded separately and verified every removal decision.  
-**Goals:** This study is complete. G18 remains open at native depth four.  
+**Goals:** The study closed in 33 minutes. G18 remains open at native depth four.  
 **Assumptions:** A347 supplies the newness criterion. A443–A445 record the comparison choices.  
 **Scaffolds:** The fixed role lists, removal priorities and label weightings delimit the counts.  
 **Basket:** B397 is settled. B398 tracks the 22 remaining spellings.

@@ -979,7 +979,7 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
   On six certified four-grown readings, a fresh introduction and immediate use confined to grown participants cannot transfer the reading while keeping its signed dependence on the preceding birth. This holds for each of the four choices of which measured distinction to replace.
   [proof P001](proofs/GROWN-RECURSION-20261205-001P/GROWN-RECURSION-20261205-001P-P001_original_helpers/proof.md), [epic closure](proofs/GROWN-RECURSION-20261205-001Z/GROWN-RECURSION-20261205-001Z-P001_synthesis/proof.md)
 - **2026-12-05 · Two writes on grown distinctions suffice to transfer a lower-dependent reading** (`GROWN-RECURSION-20261205-001-D003`).
-  An independently grown lower layer and its recorded free continuation produced two four-grown readings whose exact missing words depend on the earlier binding and the same lower knot. Removing the two intervening writes involving originals leaves two legal writes on grown distinctions that preserve the signed, fixed-original and paid comparisons.
+  On a lawfully reached source, two successive writes using only grown distinctions transfer a reading that still needs the earlier binding and the same lower knot. Both intermediate writes involving originals can be removed together while preserving the signed restorations, original-input comparisons and matched payments.
   [proof P001](proofs/GROWN-RECURSION-20261205-001U/GROWN-RECURSION-20261205-001U-P001_grown_pair/proof.md), [epic closure](proofs/GROWN-RECURSION-20261205-001Z/GROWN-RECURSION-20261205-001Z-P001_synthesis/proof.md)
 
 ## Space from a law: moves, signs, gaskets, rulers and circles

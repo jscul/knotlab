@@ -66,7 +66,7 @@ I’d test the joint original words first. All **7,567** archived pairs with six
 
 **Corrections:** Two narrowings. One 39-name reading admitted 572 of 2,048 original words. Of three early zero-step refusals, two lost the nominated word and one lost a different word. [39-name check](https://github.com/jscul/knotlab/blob/main/research/GROWN-LOWER-SUPPLY-20261206-001/corrected_original_39.json) · [Three refusals](https://github.com/jscul/knotlab/blob/main/research/GROWN-LOWER-SUPPLY-20261206-001D/three_older_words.md)
 
-**Goals:** G18 gains native supply through depth three. B396 records the sixteen-cause question. For G1, the closest pair alone does not explain which words survive. Growth gaining causes while losing combinations is the proposed freezing analogy. It remains an intuition. The refutation-width lead is closed. [Freezing comparison](https://arxiv.org/abs/0705.2147) · [Checked width examples](https://github.com/jscul/knotlab/blob/main/research/GROWN-LOWER-SUPPLY-20261206-001/width_note.md)
+**Goals:** The goal closed in 2 hours 20 minutes across bounded runs. G18 gains native supply through depth three. B396 records the sixteen-cause question. For G1, the closest pair alone does not explain which words survive. Growth gaining causes while losing combinations is the proposed freezing analogy. It remains an intuition. The refutation-width lead is closed. [Freezing comparison](https://arxiv.org/abs/0705.2147) · [Checked width examples](https://github.com/jscul/knotlab/blob/main/research/GROWN-LOWER-SUPPLY-20261206-001/width_note.md)
 
 **Assumptions:** A347 grades the grown lower as a sample. A437–A439 specify the histories, roles and within-history weighting.
 

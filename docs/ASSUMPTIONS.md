@@ -492,6 +492,8 @@ evidence: results and their status come from the records each entry links.
 | [A434](#a434--test-two-separately-derived-joins-on-the-same-original-setting) | Test two separately derived joins on the same original setting | scaffold | Assumed |
 | [A435](#a435--what-counts-as-passing-a-grown-output-onward) | What counts as passing a grown output onward | reading | Assumed |
 | [A436](#a436--which-lower-supplies-count-at-greater-depth) | Which lower supplies count at greater depth | scaffold | Assumed |
+| [A437](#a437--when-a-growing-lower-counts-in-the-size-comparison) | When a growing lower counts in the size comparison | scaffold | Assumed |
+| [A438](#a438--which-new-payer-and-which-eight-parts-qualify-as-supply) | Which new payer and which eight parts qualify as supply | reading | Assumed |
 
 ## Entries
 
@@ -8520,3 +8522,25 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-06 · J has 76 held original pairs and the unique highest-ranked alternate has 83. Both lack eight compatible independent causes for the registered parent forms. Two separately supplied copies meeting at original 11 pass all 41 paid controls, and the two new births iterate at every finite depth on the stated supply. [Finite-depth result](../research/DEEPER-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · Registered the one-name overlap, paid upper forms, and distinct supplied-copy comparison. [Enrolled comparison](../research/DEEPER-GROWN-JOINS-20261206-001B/preregistration.md) · [Supplied copies](../research/DEEPER-GROWN-JOINS-20261206-001/independent_supply.md).
+
+### A437 · When a growing lower counts in the size comparison
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Below one independently grown 27-name J roster, use the registered next-height lower proposer. Measure a first retained prefix for each target number of names that actually occur. Measure a finished, thinned roster separately. Count eight distinct original knots only when each has its own signed return on the measured reading.
+- **Why.** The earlier height-two generator has a fixed universe of 27. The existing next-height law has 81 possible finer names. A failed unit is discarded. The full layer can have spare knots relative to its older top while particular knots are essential to another reading.
+- **Rests on it.** Which lower is a native sample, which sizes and seeds enter the curve, and what an empty row can establish.
+- **Challenge.** Use other fixed seeds or measure a fully thinned lower throughout. Compare the same eight separate returns when every knot must also be essential to the older top.
+- **History.**
+  - 2026-12-06 · Frozen before any new seed was run. [Size study](../research/GROWN-LOWER-SUPPLY-20261206-001B/preregistration.md).
+
+### A438 · Which new payer and which eight parts qualify as supply
+
+**Assumed** · 2026-12-06 · reading
+
+- **Statement.** A new held pair qualifies locally if it pays a further genuine birth and preserves the old four signed returns. The eight-part grade requires a common signed original setting for separately derived four-cause parents and eight different original deletions. A positive original match is sent to a physical paid test.
+- **Why.** A new knot can be the sole donor for an offer while every older allowed state still has an extension. Distinct cause labels alone do not show that the two readings can hold at one original input.
+- **Rests on it.** The difference between a new payer, eight compatible original causes and a fully realized single-lower join. The one-shared-original parent menu, the additional 32-rank thinned endpoint and the physical search order delimit a negative.
+- **Challenge.** Require both new values to vary on one old signed input, change the parent overlap, or enumerate the remaining public-pair ranks and physical spellings. Keep the signed deletion and matched comparisons.
+- **History.**
+  - 2026-12-06 · Adopted with the advisor for the one-start test. [Connecting pair](../research/GROWN-LOWER-SUPPLY-20261206-001A/preregistration.md) · [Paid top](../research/GROWN-LOWER-SUPPLY-20261206-001C/preregistration.md).

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**431 current results** and 5 superseded ones, from 817 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**432 current results** and 5 superseded ones, from 817 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,7 +24,7 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 146 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 147 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
@@ -1014,6 +1014,9 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-06 · One registered growth history supplies an eleven-letter reading with eight native lower causes** (`GROWN-LOWER-SUPPLY-20261206-001-D005`).
   The same legal 24-birth upper on a 47-name history first loses its prime eleven-letter complementary pair when the eighth credited knot is born, and a second native history admits a fourteen-letter reading. One step between hidden names suffices with the seven others fixed and is necessary even for ordinary reinstatement when both registered parents retain all original measurements.
   [proof P001](proofs/GROWN-LOWER-SUPPLY-20261206-001W/GROWN-LOWER-SUPPLY-20261206-001W-P001_native_eight/proof.md), [epic closure](proofs/GROWN-LOWER-SUPPLY-20261206-001Z/GROWN-LOWER-SUPPLY-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · One grown pattern has two different infinite fair limits under the same local payer rule** (`GROWN-ORDER-20261206-001-D001`).
+  Both orders reach the same 312-knot pattern while fixing 156 originals. The complete ten-step rule then admits an infinite fair continuation to the six-regular weave and another with permanent three-knot names
+  [proof P001](proofs/GROWN-ORDER-20261206-001P/GROWN-ORDER-20261206-001P-P001_local_language/proof.md), [epic closure](proofs/GROWN-ORDER-20261206-001Z/GROWN-ORDER-20261206-001Z-P001_synthesis/proof.md)
 - **2026-12-06 · All legal removal orders exclude the first 50,000 fixed parent spellings on one grown history** (`LAST-TWENTY-TWO-20261206-001-D001`).
   For each of the last 22 spellings, preserving the nominated original knots, older bindings and signed sources prevents a full joint original reading. Joined to the prior exclusions, this rules out a paid fourth level from any of these fixed spellings under every lawful thinning of this predecessor.
   [proof P001](proofs/LAST-TWENTY-TWO-20261206-001Q/LAST-TWENTY-TWO-20261206-001Q-P001_roster_constraints/proof.md), [proof P001](proofs/LAST-TWENTY-TWO-20261206-001P/LAST-TWENTY-TWO-20261206-001P-P001_referee/proof.md), [epic closure](proofs/LAST-TWENTY-TWO-20261206-001Z/LAST-TWENTY-TWO-20261206-001Z-P001_synthesis/proof.md)
@@ -2247,7 +2250,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-06 | Can two separately grown joins bind a longer word? (`COMPOSE-GROWN-JOINS-20261206-001`) | [closure](proofs/COMPOSE-GROWN-JOINS-20261206-001Z/COMPOSE-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/COMPOSE-GROWN-JOINS-20261206-001/) |
 | 2026-12-06 | Does newness compound beyond two levels? (`DEEPER-GROWN-JOINS-20261206-001`) | [closure](proofs/DEEPER-GROWN-JOINS-20261206-001Z/DEEPER-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/DEEPER-GROWN-JOINS-20261206-001/) |
 | 2026-12-06 | Can one grown start supply two independent four-cause readings? (`GROWN-LOWER-SUPPLY-20261206-001`) | [closure](proofs/GROWN-LOWER-SUPPLY-20261206-001Z/GROWN-LOWER-SUPPLY-20261206-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-LOWER-SUPPLY-20261206-001/) |
-| 2026-12-06 | Can orders rejoin, and can growth leave a readable record of its first choice? (`GROWN-ORDER-20261206-001`) | — | [folder](research/GROWN-ORDER-20261206-001/) |
+| 2026-12-06 | Can orders rejoin, and can growth leave a readable record of its first choice? (`GROWN-ORDER-20261206-001`) | [closure](proofs/GROWN-ORDER-20261206-001Z/GROWN-ORDER-20261206-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-ORDER-20261206-001/) |
 | 2026-12-06 | Can any remaining spelling survive every necessary lower test on this history? (`LAST-TWENTY-TWO-20261206-001`) | [closure](proofs/LAST-TWENTY-TWO-20261206-001Z/LAST-TWENTY-TWO-20261206-001Z-P001_synthesis/proof.md) | [folder](research/LAST-TWENTY-TWO-20261206-001/) |
 | 2026-12-06 | Can a larger view of the present knots replace the nine stored values? (`READ-PAIRS-20261206-001`) | [closure](proofs/READ-PAIRS-20261206-001Z/READ-PAIRS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/READ-PAIRS-20261206-001/) |
 | 2026-12-06 | Can growth from one start supply sixteen compatible lower causes? (`SIXTEEN-CAUSES-20261206-001`) | [closure](proofs/SIXTEEN-CAUSES-20261206-001Z/SIXTEEN-CAUSES-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SIXTEEN-CAUSES-20261206-001/) |

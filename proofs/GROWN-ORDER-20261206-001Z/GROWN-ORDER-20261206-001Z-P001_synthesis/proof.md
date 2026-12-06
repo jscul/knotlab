@@ -1,0 +1,7 @@
+# Order, its mark, and its fair continuations
+
+This source-zero synthesis combines the [two paid forks](../../../research/GROWN-ORDER-20261206-001A/finding.md), [small order mark](../../../research/GROWN-ORDER-20261206-001B/finding.md), [all-depth payer language and fair-order counterexample](../../GROWN-ORDER-20261206-001P/GROWN-ORDER-20261206-001P-P001_local_language/proof.md), and [same-law clock comparison](../../../research/GROWN-ORDER-20261206-001C/finding.md). The [decision](../../../research/GROWN-ORDER-20261206-001/decision.md) gives both tables, the clock gate, and the scope of the claims.
+
+One 312-knot roster reached by both large orders with every shared original fixed has two infinite fair futures with different limits. The four terminal finite schedules give separate permanently blocked futures. The small comparison proves existence of a physical opportunity to record the relative order of two births. The five-knot record selects the next payer and its offspring is reused. Paying on the record immediately merges opposite-order histories.
+
+A linked physical event can recur on a larger reached history and change where another birth is possible. The matched test at 310 knots has a second equally eligible payer with precisely the same local view. In the small test the required choice precedes any completed pulse. The registered pulse therefore cannot schedule the choice on both tested cases. This finite mechanism test leaves other grown clocks and modified growth laws open. No new contribution is made by this synthesis.

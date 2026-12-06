@@ -506,6 +506,7 @@ evidence: results and their status come from the records each entry links.
 | [A448](#a448--which-routes-count-after-measurements-are-set-aside) | Which routes count after measurements are set aside | scaffold | Assumed |
 | [A449](#a449--comparing-radial-splits-to-step-spheres) | Comparing radial splits to step spheres | scaffold | Assumed |
 | [A450](#a450--what-size-counts-as-a-balanced-split) | What size counts as a balanced split | scaffold | Assumed |
+| [A451](#a451--the-local-choices-and-memory-counted-in-six-regular-growth) | The local choices and memory counted in six regular growth | scaffold | Assumed |
 
 ## Entries
 
@@ -2038,6 +2039,7 @@ evidence: results and their status come from the records each entry links.
   of worlds made of knots alone, which asks what every allowed world shares. The entry is overturned if question 9 is restated
   under the co-real reading, and confirmed if a question about meeting patterns is found that only the forcing reading can pose.
 - **History.**
+  - 2026-12-06 · Owner’s proposed alternative: “with probability one under a random order of births,” in keeping with the view that nothing chooses and growth is random. Specify the weighting on enabled births, the event of endless growth, and whether the claim conditions on survival. The present six-regular study keeps every fair order. A single infinite failing order may have probability zero, while a permanently failed finite prefix has positive probability whenever every choice along it has positive probability. Randomized symmetry breaking on anonymous rings gives a classical reason the quantifiers can differ; here the randomness would be in the order of births. [Itai and Rodeh](https://research.ibm.com/publications/symmetry-breaking-in-distributed-networks) · [Six-regular growth](../research/WEAVE-MEMORY-20261206-001/instrument.md).
   - 2026-11-11 · Reworded under the owner's language rule, status unchanged: the title was "A law gives a shape only by forcing it", and its statement and challenge said shape for what is now a meeting pattern ([glossary](../INTUITIONS.md#glossary)).
   - 2026-11-11 · Challenged by `KNOTS-ALONE-20261111-001`, status unchanged: at positive curvature forcing works, since a world
     with no cover can be fixed outright (the surface condition and d leave the classical list, and the not-all-equal law removes the
@@ -8711,3 +8713,14 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-06 · Among 34 registered connected components, 32 have exact balanced minima, including the reached bands, both chains, the knot tree and six weaves. Both cubic samples have certified intervals. Thirteen eligible components of the unconditional comparison remain bracketed. [Splitting-count study](../research/SPLITTING-COUNTS-20261206-001/decision.md).
   - 2026-12-06 · Registered for the bounded comparison. [Splitting study](../research/SPLITTING-COUNTS-20261206-001D/preregistration.md).
+
+### A451 · The local choices and memory counted in six regular growth
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** From one ternary knot, names on the selvage can acquire another knot. A closing must complete a single link at exactly six knots. The registered options give locally available closings priority, bar neighboring open fives, or do both. Compare the bit recording one or two older neighbors on the historical board and the nine residue values supplied on the seed. The companion measures a finite bond between two old nonpaying names over six declared original names.
+- **Why.** These are distinct permitted readings of local memory and local permission with finite, inspectable tests. The stated number six and the incidence rules are supplied to the instrument.
+- **Rests on it.** The search for a permanent obstruction, the conditional bit comparison, the labelled construction and the six-name count in this record.
+- **Challenge.** Compare pre- and post-veto priority, the strict cap that rejects open sixes, alternative adjacency of open fives, and two finite radii for the birth bit. An alternative local rule, alphabet or observer range can change the conclusion. No weighting enters finite existence.
+- **History.**
+  - 2026-12-06 · Entered for the [six-regular growth comparison](../research/WEAVE-MEMORY-20261206-001/instrument.md).

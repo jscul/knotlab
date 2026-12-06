@@ -1,0 +1,160 @@
+{
+  "calibration": {
+    "axes": [
+      1,
+      10,
+      2,
+      5
+    ],
+    "loss": [
+      "0011",
+      "1100"
+    ],
+    "published_fixture_sha256": "a2e6e7e0b2c083759b1f30e0c1e421870bf89a674f65332b3719e0f4380c8428",
+    "result": {
+      "birth": 4,
+      "class": "qualified",
+      "distinct_quartets": 616,
+      "graded_root": null,
+      "offered": [
+        [
+          1,
+          27
+        ],
+        28
+      ],
+      "seconds": 0.04447514994535595
+    },
+    "same_law_spellings": [
+      [
+        [
+          1,
+          21
+        ],
+        27
+      ],
+      [
+        [
+          2,
+          20
+        ],
+        27
+      ],
+      [
+        [
+          5,
+          22
+        ],
+        28
+      ],
+      [
+        [
+          1,
+          27
+        ],
+        28
+      ]
+    ]
+  },
+  "evaluation_frame_outcomes_read": 0,
+  "excluded_historical_observer_clock": [
+    {
+      "activity_at_32": {
+        "fewer_than_two_earlier_upper_operands": 36,
+        "observed_accepted_birth_occurrences": 36
+      },
+      "legacy_file": "artifacts/WEIGHTED-PASSING-20261205-001A/WEIGHTED-PASSING-20261205-001A-E001_sampling/pilot/families/defensive/root-0.json.gz",
+      "legacy_sha256": "7c4b029709da1dfbb2e0ee6f211b756bb9d7b8f35bc73f30fa900efa64767c7c",
+      "per_distinct_eligible_accepted_prefix": []
+    },
+    {
+      "activity_at_32": {
+        "absent": 3,
+        "eligible_closing_occurrences": 3,
+        "fewer_than_two_earlier_upper_operands": 51,
+        "observed_accepted_birth_occurrences": 54
+      },
+      "legacy_file": "artifacts/WEIGHTED-PASSING-20261205-001A/WEIGHTED-PASSING-20261205-001A-E001_sampling/pilot/families/stratified/root-0.json.gz",
+      "legacy_sha256": "f19c1669366c9261e896596822231d53b326e3ff9ad41f5a712a9105ef408937",
+      "per_distinct_eligible_accepted_prefix": [
+        {
+          "birth": 29,
+          "class": "absent",
+          "distinct_quartets": 1682,
+          "graded_root": [],
+          "offered": [
+            [
+              17,
+              29
+            ],
+            28
+          ],
+          "seconds": 0.0882900629658252
+        },
+        {
+          "birth": 32,
+          "class": "absent",
+          "distinct_quartets": 2024,
+          "graded_root": [],
+          "offered": [
+            [
+              0,
+              27
+            ],
+            28
+          ],
+          "seconds": 0.0898727469611913
+        },
+        {
+          "birth": 30,
+          "class": "absent",
+          "distinct_quartets": 2039,
+          "graded_root": [],
+          "offered": [
+            [
+              23,
+              27
+            ],
+            30
+          ],
+          "seconds": 0.11779457097873092
+        }
+      ]
+    }
+  ],
+  "observer_bytes_sha256": "fc4507f22164b694b56c7b3e480879a2bff81c442211c9926afe1ff78715b3e2",
+  "observer_limits": {
+    "backgrounds_per_comparison": 128,
+    "colorings_per_pair": 384,
+    "conflicts_per_query": 60000,
+    "distinct_quartets": 8192,
+    "original_private_measurement": true
+  },
+  "peak_memory_kib": 102316,
+  "proposal_draws": 0,
+  "summaries": {
+    "16": {
+      "90th_percentile_seconds": null,
+      "cpu_proxy_seconds": 0,
+      "distinct_eligible_prefixes": 0,
+      "largest_seconds": 0,
+      "statuses": {}
+    },
+    "24": {
+      "90th_percentile_seconds": null,
+      "cpu_proxy_seconds": 0,
+      "distinct_eligible_prefixes": 0,
+      "largest_seconds": 0,
+      "statuses": {}
+    },
+    "32": {
+      "90th_percentile_seconds": 0.11779457097873092,
+      "cpu_proxy_seconds": 0.2959573809057474,
+      "distinct_eligible_prefixes": 3,
+      "largest_seconds": 0.11779457097873092,
+      "statuses": {
+        "absent": 3
+      }
+    }
+  }
+}

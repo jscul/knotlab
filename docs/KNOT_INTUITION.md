@@ -4908,6 +4908,8 @@ So holes come in two kinds:
    set by its layout's cut width ("How deep a hole is"): an invariant of a
    whole network's extent, though a width rather than a distance.
 
+   **A grown record of order, and a possible connection to time.** Allow a pair to pay wherever its ten-step view matches a paid view of the nine-value weave construction. The same 312-knot pattern then permits two infinite fair orders. One completes the weave. The other keeps growing while some distinctions always hold only three knots. On a smaller start, two intervening births can leave a physical mark that selects the next payer. Its first use can erase which order produced it. The intuition is that a recurring event might leave fresh marks that a payer can still read when it acts. This would link where a knot grows to a return in another part. In the test, one paid pulse enables a later payer and a second payer with the identical ten-step view. That is evidence that a return can change where a birth is possible. Unique scheduling remains open. [Common futures, mark and clock test](../research/GROWN-ORDER-20261206-001/decision.md) · [Time intuition and its controls](../research/GROWN-ORDER-20261206-001/intuition.md)
+
    **Words in the early space entries.** The entries from here to the three-regular entries place laws on declared substrates: lattice
    tori and other drawn surfaces, triangulations of three-manifolds, Sierpinski gaskets and simplices, and the triangular lattice, all
    drawn or given (A36, A51). Their tori, cylinders, walls, stripes, staircases, corners, genus, surfaces, gaskets and dimensions are

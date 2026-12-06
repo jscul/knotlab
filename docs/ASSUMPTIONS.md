@@ -475,6 +475,16 @@ evidence: results and their status come from the records each entry links.
 | [A417](#a417--follow-the-identical-stream-through-successive-original-replacements) | Follow the identical stream through successive original replacements | scaffold | Assumed |
 | [A418](#a418--require-the-identical-payer-on-every-retained-historical-write) | Require the identical payer on every retained historical write | scaffold | Assumed |
 | [A419](#a419--alternate-two-fixed-closing-partners-after-the-first-wholly-grown-transfer) | Alternate two fixed closing partners after the first wholly grown transfer | scaffold | Assumed |
+| [A420](#a420--require-both-immediate-writes-to-use-only-grown-distinctions) | Require both immediate writes to use only grown distinctions | scaffold | Assumed |
+| [A421](#a421--pair-the-same-lower-layers-under-uniform-and-newest-pair-offers) | Pair the same lower layers under uniform and newest-pair offers | scaffold | Assumed |
+| [A422](#a422--read-every-four-grown-combination-after-an-independently-marked-source) | Read every four-grown combination after an independently marked source | scaffold | Assumed |
+| [A423](#a423--enroll-every-lower-row-and-reading-in-a-prospective-two-mark-search) | Enroll every lower row and reading in a prospective two-mark search | scaffold | Assumed |
+| [A424](#a424--continue-the-single-actual-four-grown-source-on-its-own-saved-cursor) | Continue the single actual four-grown source on its own saved cursor | scaffold | Assumed |
+| [A425](#a425--test-the-two-actual-grown-writes-with-their-observed-intermediate-births-removed) | Test the two actual grown writes with their observed intermediate births removed | scaffold | Assumed |
+| [A426](#a426--fix-the-six-schedules-whose-physical-partners-all-grew) | Fix the six schedules whose physical partners all grew | scaffold | Assumed |
+| [A427](#a427--continue-the-one-prospectively-identified-four-grown-source-on-its-original-future) | Continue the one prospectively identified four-grown source on its original future | scaffold | Assumed |
+| [A428](#a428--two-guided-draws-for-estimating-how-often-growth-passes-a-reading-up) | Two guided draws for estimating how often growth passes a reading up | scaffold | Assumed |
+| [A429](#a429--count-the-first-eligible-reading-on-each-sampled-lower-history-within-a-fixed-number-of-offers) | Count the first eligible reading on each sampled lower history within a fixed number of offers | scaffold | Assumed |
 
 ## Entries
 
@@ -7311,6 +7321,7 @@ evidence: results and their status come from the records each entry links.
   behaviour written into the law (a cover pattern, a copying step, a repair test, a stop that reads the majorities)
   counts as a **scaffold** standing in for the model. Open and untested: a supplied start sits alone, and whether it
   survives when folded into surroundings that can bind into it has not been tested.
+  A level counts if its complete allowed reading differs from that of the preceding level after every renaming and sign choice, or if its binding joins at least two separately grown parts. A sign choice exchanges the two value labels of a named distinction consistently throughout the reading. Record the global-sign-only convention as a sensitivity when it changes the answer. For a claim about separate growth, identify the two earlier histories and their common starting assumptions, verify each can grow separately, and verify that the joint binding needs each under the declared interventions. Where their histories have not been certified, record that arm of the grade as unresolved.
 - **Why.** The coordinator's decision of 3 December 2026, after the owner questioned why supplying something was
   treated as bad: "Everything will come from logic, right? In the theory, it's random the shapes/structures the logic
   forms, so when we supply things, we're basically mimicking that random selection and applying it." The studies from
@@ -7326,7 +7337,9 @@ evidence: results and their status come from the records each entry links.
   recursion); argue that a sample's weighting is itself a choice the model must make, so a rare sample is a cost; or
   fold a supplied start into surroundings that can bind into it and see whether it survives.
   Either would regrade the four studies.
+  Keep the same names and states, allow only a single global sign reversal, or give a legal two-part construction surviving the original funding and independence checks. Either can distinguish levels that the present test treats alike. The grade concerns structure. The probability assigned to a sample is a separate question.
 - **History.**
+  - 2026-12-05 · The owner specified the two ways a level can be new. The independently checked alternating schedule and joined towers give contrasting tests of the criterion. [Growth frontier](../research/GROWN-RECURSION-20261205-001/decision.md) · [Joined towers](../research/TOWERS-JOINED-20261203-001/decision.md)
   - 2026-12-03 · `TOWER-AMONG-20261203-001` (exploratory, referee pending): the open clause tested for the strict tower
     (P6^h, and S6^h). Beside outside knots sampled under W_one(b) and W_pair(b) the next layer still grows in most
     samples (3,651 of 4,000 at height 1, 959 of 1,000 at height 2, with the knots before the layer); a knot that forces
@@ -8317,3 +8330,103 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Change the fixed partner across the nine cases. Compare the resulting family with an unaltered free stream that chooses its own partners, or test a different permitted introduction with an independently predicted signed outcome.
 - **History.**
   - 2026-12-05 · Specified before measuring new transfer rungs. [Fixed partners and stopping rule](../proofs/GROWN-RECURSION-20261205-001O/GROWN-RECURSION-20261205-001O-P001_alternating/plan.md)
+
+### A420 · Require both immediate writes to use only grown distinctions
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** On the six archived four-grown readings at 66, require an introduction and a closing as consecutive writes with only grown participants. Allow all held grown pairs for the first, all payable spellings for the second, and compare retiring each of the four names.
+- **Why.** An original helper is present at every introduction of the alternating construction. Removing that aid isolates a stronger question about what the upper distinctions can already support by themselves.
+- **Rests on it.** Any obstruction concerns six fixed prefixes, this two-write length and the stipulated old-word return. Freely chosen growth can use original participants and can make further preparations.
+- **Challenge.** Compare the matched original-assisted paths, and seek a source-independent reason why an intervening preparation would preserve a particular omitted word and open a new eligible partner before trying a longer census.
+- **History.**
+  - 2026-12-05 · The canonical youngest-position case was a known source-only pilot. The whole six-source census and three other positions were fixed before acquisition. [Original-helper criterion](../proofs/GROWN-RECURSION-20261205-001P/GROWN-RECURSION-20261205-001P-P001_original_helpers/plan.md)
+
+### A421 · Pair the same lower layers under uniform and newest-pair offers
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Enroll eight typed-new lower layers before drawing upper offers. Run separate seeded histories on each under uniform paying pairs and a half-uniform, half-newest weighting. Use the same whole-roster law, prospective marks, controls and finite birth caps.
+- **Why.** Repricing closed menus raised the mass of qualifying receiving offers but halved the weight of the eleven previously drawn mark-forming offers. Both effects can matter on new trajectories.
+- **Rests on it.** Observed mark counts concern these registered samples. Each eligible stage is priced under both laws, whereas the paired lower layers also show which stages were reached. Upper seeds are independent across the two arms.
+- **Challenge.** Compare both laws from the first upper draw, count every enrolled layer including upstream stops, and distinguish the prices on a fixed menu from the actual paid uses each weighting found.
+- **History.**
+  - 2026-12-05 · The initial clock, eight donor groups, upper seeds and two paying-pair laws were fixed before drawing upper offers. [Paired weighting study](../research/GROWN-RECURSION-20261205-001Q/preregistration.md)
+
+### A422 · Read every four-grown combination after an independently marked source
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Read all four-name combinations at each actual postmark write under both weightings. Use the previously assigned source and lower cuts in every case.
+- **Why.** Changing the eligible names tests whether the earlier fixed reading missed an actual lower-dependent binding. The two missing words alone give many lookalikes.
+- **Rests on it.** All measurements end at the already registered Q stops. A finding on an additional lower row cannot satisfy the primary lower nomination.
+- **Challenge.** A second independent scan checks each before and after stage and records transients. The second test enrolls all lower rows before looking at later words.
+- **History.**
+  - 2026-12-05 · The new observation was fixed before releasing the corresponding futures. [Registered test](../research/GROWN-RECURSION-20261205-001R/preregistration.md)
+
+### A423 · Enroll every lower row and reading in a prospective two-mark search
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** In the six originally unopened pairs, enroll each fully grown four-name loss as soon as it appears, along with every individual lower deletion and each possible holder role. Score a later loss on three of its names and a genuinely new holder.
+- **Why.** An archived two-mark history restored exactly the same signed words after removing a different lower. Registering all rows while the future is unopened separates discovery by growth from selecting a successful past after the fact.
+- **Rests on it.** The twelve upper tapes have a common lower partner within each pair and use the inherited stopping rule. A role must pass the same complete-original and paid comparisons as the primary reading.
+- **Challenge.** Compare the different lower nominations and all paid introducing histories. Repeat only if a distinct causal prediction or a new verified prospective source arises.
+- **History.**
+  - 2026-12-05 · The new observation was fixed before releasing the corresponding futures. [Registered test](../research/GROWN-RECURSION-20261205-001S/preregistration.md)
+
+### A424 · Continue the single actual four-grown source on its own saved cursor
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Start with the retrospectively identified four-grown marks at 54 and 58 and the complete earlier original, paid and neutral comparisons. Keep their true future through 60 and continue the identical offer and gate cursors through the first qualified later use, irreversible loss, or at most 47 accepted births after 58.
+- **Why.** Each ancestral return was still possible through the archived end. The same future can test an additional actual use without supplying its participants or restarting its seed.
+- **Rests on it.** A later actual use is prospective conditional on this identified source. The separate twelve previously unopened upper streams test detection of the earlier two-mark pattern itself.
+- **Challenge.** Compare all four eligible holder positions and the exact pre-offer signed opportunity, then independently replay every received offer and each required paid control. A miss on this finite stream leaves other sources open.
+- **History.**
+  - 2026-12-05 · Two of the 47 births were present before this registration, leaving at most 45 new acceptances. [Unchanged-cursor test](../research/GROWN-RECURSION-20261205-001T/preregistration.md)
+
+### A425 · Test the two actual grown writes with their observed intermediate births removed
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** On the actual four-grown source at 54, retain the exact introduction and closing, their order, their payers and both observed readings. Test all four choices of keeping the other two recorded births. Removing the first unused fresh name transports each real and private name through its own chronological map.
+- **Why.** The two intervening births used originals, although every participant in the introduction and closing grew earlier. The fixed counterfactuals decide whether the original-using births were necessary here.
+- **Rests on it.** A qualified two-birth subhistory gives existence on this source. Only the four-birth history was observed in the sampler.
+- **Challenge.** Check each separate omission and the joint omission, preserving paid and signed histories, then compare the result to the earlier six-source original-participant obstruction.
+- **History.**
+  - 2026-12-05 · The subset and two observable readings were registered before classifying the edits. [Four fixed histories](../proofs/GROWN-RECURSION-20261205-001U/GROWN-RECURSION-20261205-001U-P001_grown_pair/plan.md)
+
+### A426 · Fix the six schedules whose physical partners all grew
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** On the certified two-write source, keep grown 28,32,35 and introduce each new holder using 36. Alternate closing partners between 40 or 42 and one of those three retained names. Keep every matched, original and paid ancestry comparison.
+- **Why.** A source-only scan found actual held-pair funding, aligned intact possibilities and exclusive ancestral returns for these grown candidates. The unknown whole-stage and private comparison gates can still reject an attractive signed rule.
+- **Rests on it.** Every counted physical participant after the source is grown. A supported finite-depth theorem would prescribe the partners and schedule. The auxiliary paid true/neutral forks still use their registered sponsor-selection rule.
+- **Challenge.** Compare all six finite schedules and their first failed gate or a finite reduction. Distinguish the specified conditional rule from the prospective two-mark sample across new lower layers.
+- **History.**
+  - 2026-12-05 · Candidate roles were selected using only the already certified beginning relation. [Wholly grown schedules](../proofs/GROWN-RECURSION-20261205-001V/GROWN-RECURSION-20261205-001V-P001_upper_alternation/plan.md)
+
+### A427 · Continue the one prospectively identified four-grown source on its original future
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Use the complete source-only eligibility test on all twelve previously enrolled upper tapes. Follow the sole fully qualified first source under its own unchanged newest-pair weighting with every upper offer clock preserved, for at most 47 accepted births after the first mark.
+- **Why.** The original assignment found a fully paid first source before consulting its future. Its already-drawn ten later births left all six payments and both signed paths open, although two later structural matches failed.
+- **Rests on it.** The window is one continuation of the fourth paired lower. The decision to extend is conditional on having a fully funded mark and seeing that an unrelated earlier stop left it live.
+- **Challenge.** Test all four retirement positions, require exact original and matched returns, and compare to the entire original twelve-stream denominator. There is no seed restart in this test.
+- **History.**
+  - 2026-12-05 · Frozen before opening the next raw offer at 109. [Unchanged prospective source](../research/GROWN-RECURSION-20261205-001W/preregistration.md)
+
+### A428 · Two guided draws for estimating how often growth passes a reading up
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Baseline growth draws a held pair uniformly, then chooses an existing distinction with chance nine tenths and a fresh one with chance one tenth. At most once per stage, one sampling method mixes this draw equally with a draw from qualifying choices. The other explicitly propagates a qualifying branch of baseline mass p and its complementary branch of mass 1−p. Both methods charge the native chance for each spelling and allow preparatory, repeated and refused offers. A paying pair is counted once even if several knots hold it.
+- **Why.** A qualified use can receive little baseline weight. The two supplied methods put more computation on those histories while measuring the same defined frequency.
+- **Rests on it.** The conditional guide and its nomination panel, the number of descendants, and their weighted selection are supplied by the sampler. Siblings with a common starting layer stay together when error bars are computed.
+- **Challenge.** Compare estimates from independently drawn lower families under both biases and check them against full enumeration of a finite example containing a preparatory move. Differences beyond uncertainty require investigation.
+- **History.**
+  - 2026-12-05 · Added at the owner's request before opening the two production samples. [Weighted study](../research/WEIGHTED-PASSING-20261205-001/decision.md)
+
+### A429 · Count the first eligible reading on each sampled lower history within a fixed number of offers
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** The population uses independently proposed 27-distinction lower layers that pass the registered lower-deletion checks, with a fixed historical exclusion list. A family gets eight chances to enroll a lower layer. The four stages allow 64, 64, 47 and 47 accepted upper births, each with a ceiling of 512 raw offers. Every family, including one that exhausts its lower attempts, contributes to the unconditional frequency. The study also names the enrolled denominator.
+- **Why.** An explicit population, stop and convention for simultaneous readings are necessary for reporting probabilities.
+- **Rests on it.** One and two passing-ups mean the first qualified later use of a higher reading, then a further qualified use that replaces one of the two remaining starting distinctions. Both have the registered earlier and lower deletion tests. Each passing-up keeps the matched fresh-pair and fixed-original comparisons.
+- **Challenge.** Change the lower population, eligible replacements or horizon, and compare the resulting probability and the fraction meeting A347. An unexamined separate history is unresolved.
+- **History.**
+  - 2026-12-05 · Added for this bounded sampling registration. [Study and definitions](../research/WEIGHTED-PASSING-20261205-001/decision.md)

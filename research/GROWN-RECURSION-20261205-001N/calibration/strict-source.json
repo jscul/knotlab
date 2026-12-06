@@ -1,0 +1,822 @@
+{
+  "schema": 1,
+  "evidence_scope": "immutable source through R49; R68 only the known omit_M b12 check",
+  "inputs": {
+    "artifacts/GROWN-RECURSION-20261205-001L/GROWN-RECURSION-20261205-001L-E001_free_marks/sources/group-5.json.gz": {
+      "seal": "be77c53e887ec501e3e1d933c138d3fc07120c51",
+      "path": "artifacts/GROWN-RECURSION-20261205-001L/GROWN-RECURSION-20261205-001L-E001_free_marks/sources/group-5.json.gz",
+      "sha256": "36f55bb6f0b01d681125b8449301f7373fa0d2724801b90b2e8bb6c52a33821b"
+    },
+    "artifacts/GROWN-RECURSION-20261205-001J/GROWN-RECURSION-20261205-001J-E001_unselected/donors/group-5.json": {
+      "seal": "da460c2d9ee8286ef9a3f38826939674cb9eb4f8",
+      "path": "artifacts/GROWN-RECURSION-20261205-001J/GROWN-RECURSION-20261205-001J-E001_unselected/donors/group-5.json",
+      "sha256": "031f7f8873eb08ccd579b31f8a460f142993b4f312274c650d74b2ce711fb9e0"
+    },
+    "artifacts/GROWN-RECURSION-20261205-001J/GROWN-RECURSION-20261205-001J-E001_unselected/streams/group-5/M.json": {
+      "seal": "a60f12fef512fb645a2182d53ef657e3d030c4ff",
+      "path": "artifacts/GROWN-RECURSION-20261205-001J/GROWN-RECURSION-20261205-001J-E001_unselected/streams/group-5/M.json",
+      "sha256": "9139fe024208d42decfd5a0ccf086a912e98c87a76044fb9731669e4bdefe156"
+    },
+    "artifacts/GROWN-RECURSION-20261205-001J/GROWN-RECURSION-20261205-001J-E001_unselected/streams/group-5/R.json": {
+      "seal": "a60f12fef512fb645a2182d53ef657e3d030c4ff",
+      "path": "artifacts/GROWN-RECURSION-20261205-001J/GROWN-RECURSION-20261205-001J-E001_unselected/streams/group-5/R.json",
+      "sha256": "914bf0e24de02c827817a926df7e034e347652cda67e0d9e3b5de3e9f3d6fcba"
+    },
+    "artifacts/GROWN-RECURSION-20261205-001J/GROWN-RECURSION-20261205-001J-E001_unselected/streams/group-5/receiving-source.json.gz": {
+      "seal": "a60f12fef512fb645a2182d53ef657e3d030c4ff",
+      "path": "artifacts/GROWN-RECURSION-20261205-001J/GROWN-RECURSION-20261205-001J-E001_unselected/streams/group-5/receiving-source.json.gz",
+      "sha256": "ce3ef81b56e7f7de841fc6fa89b1c5a292b2cfabf3f9298a57cf93edca246911"
+    },
+    "artifacts/GROWN-RECURSION-20261205-001J/GROWN-RECURSION-20261205-001J-E001_unselected/streams/group-5/R-menus.json.gz": {
+      "seal": "a60f12fef512fb645a2182d53ef657e3d030c4ff",
+      "path": "artifacts/GROWN-RECURSION-20261205-001J/GROWN-RECURSION-20261205-001J-E001_unselected/streams/group-5/R-menus.json.gz",
+      "sha256": "42bbdca93766c11009ff6112d475e51aeb27162829667c63205673b65ba7ed21"
+    },
+    "artifacts/GROWN-RECURSION-20261205-001L/GROWN-RECURSION-20261205-001L-E001_free_marks/sources/group-4.json.gz": {
+      "seal": "be77c53e887ec501e3e1d933c138d3fc07120c51",
+      "path": "artifacts/GROWN-RECURSION-20261205-001L/GROWN-RECURSION-20261205-001L-E001_free_marks/sources/group-4.json.gz",
+      "sha256": "a2fed45e990ce163e56d883f6cae2ba0ea08eee41d3358c0b1319335cbe60b26"
+    }
+  },
+  "selection": {
+    "M": {
+      "phase": "M",
+      "birth": 23,
+      "knot": [
+        7,
+        25,
+        29
+      ],
+      "stage_sha256": "095e205caa8625d12218f726b2686e3a1b74d22e7e2c46221808a290b514e198",
+      "Q": [
+        1,
+        11,
+        19,
+        22
+      ],
+      "Q_words": [
+        "0000",
+        "1111"
+      ],
+      "D_index": 1,
+      "J": 10,
+      "g": 29
+    },
+    "R": {
+      "phase": "R",
+      "birth": 49,
+      "knot": [
+        7,
+        22,
+        38
+      ],
+      "payer": [
+        7,
+        38
+      ],
+      "third": 22,
+      "holder": 38,
+      "holder_birth": 40,
+      "slot": 3,
+      "axes": [
+        1,
+        11,
+        19,
+        38
+      ],
+      "words": [
+        "0001",
+        "1110"
+      ],
+      "stage_sha256": "ea1c5b5c001ddb167c6d85761bd318410986d13d90ea0e61e26caea7635bf5fb"
+    },
+    "raw_draws_through_R": 144,
+    "post_M_raw_draws": 92,
+    "post_M_offered_stages": 26,
+    "first_qualified_draw": 144,
+    "selected_physical_projections": {
+      "M": {
+        "before": 16,
+        "after": 14,
+        "lost": [
+          "0000",
+          "1111"
+        ]
+      },
+      "R": {
+        "before": 16,
+        "after": 14,
+        "lost": [
+          "0001",
+          "1110"
+        ]
+      }
+    }
+  },
+  "all_exact": true,
+  "historical_reference_alternates": [],
+  "roles": {
+    "physical": {
+      "retained_actual_writes": 49,
+      "all_exact": true,
+      "missing": [],
+      "initial_laws": 32,
+      "starting_width": 27,
+      "paid_laws": 81,
+      "paid_stage_sha256": "ea1c5b5c001ddb167c6d85761bd318410986d13d90ea0e61e26caea7635bf5fb",
+      "retained_write_trace_sha256": "918c7603f5406467196a38daafa978615d76bbccb947556b33ba841b9a712f6b",
+      "real_name_map_sha256": "da89aebfd9ab529bdbdc753c32b0c5d51cccd6c6c33bf0ee84be59414cb40d4f",
+      "private_assignment_rules": [],
+      "last_retained_write": {
+        "birth": 49,
+        "paid_index": 80,
+        "mapped_pair": [
+          7,
+          38
+        ],
+        "donor_indices": [
+          71
+        ],
+        "before_sha256": "bc36dd204137fab951ac5a5d8aed1ccd2885aadf323a2aab1c6843da67311fce",
+        "after_sha256": "ea1c5b5c001ddb167c6d85761bd318410986d13d90ea0e61e26caea7635bf5fb"
+      },
+      "setup_writes": [],
+      "whole_gate": {
+        "prefixes_certified": 50,
+        "terminal_cover_models": 121,
+        "terminal_cover_sha256": "6d74c23104357cb2edae8e42993f0d92782772f9be3e1f9d3c5712822421064c",
+        "prewrite_equal_models": 33,
+        "prewrite_equal_sha256": "01128403e733156bf93605e5c6d95789a80d7e15326d2039b9192141b6ddfce0"
+      }
+    },
+    "intact": {
+      "retained_actual_writes": 49,
+      "all_exact": true,
+      "missing": [],
+      "initial_laws": 31,
+      "starting_width": 27,
+      "paid_laws": 85,
+      "paid_stage_sha256": "07a1f11170671b0fbd8ae5b4dd927fbdd6c58b41df5886a1ac7df00a4c8d61ce",
+      "retained_write_trace_sha256": "0db4c894ca90b97b582d4b00ba12a83dcbbc72f30a1ecba9d0d988c9c5ac9e6a",
+      "real_name_map_sha256": "d7b15cac1d7fb22b1f2f553425339eebe444f9a4323a9fa88e7d38bb77911573",
+      "private_assignment_rules": [
+        [
+          35,
+          4,
+          1
+        ],
+        [
+          36,
+          29,
+          0
+        ],
+        [
+          37,
+          29,
+          1
+        ]
+      ],
+      "last_retained_write": {
+        "birth": 49,
+        "paid_index": 84,
+        "mapped_pair": [
+          7,
+          41
+        ],
+        "donor_indices": [
+          75
+        ],
+        "before_sha256": "ff6d32be01941f8f01a1780e3c9acd76f48a73e2fd2b11de83eb24da8eadb76e",
+        "after_sha256": "07a1f11170671b0fbd8ae5b4dd927fbdd6c58b41df5886a1ac7df00a4c8d61ce"
+      },
+      "setup_writes": [
+        {
+          "kind": "reinstated_D",
+          "paid_index": 53,
+          "after_real_birth": 22,
+          "knot": [
+            1,
+            11,
+            23
+          ],
+          "payer": [
+            1,
+            11
+          ],
+          "first_donor_index": 2
+        },
+        {
+          "kind": "private",
+          "paid_index": 54,
+          "after_real_birth": 22,
+          "knot": [
+            4,
+            7,
+            35
+          ],
+          "payer": [
+            4,
+            7
+          ],
+          "first_donor_index": 33
+        },
+        {
+          "kind": "private",
+          "paid_index": 55,
+          "after_real_birth": 22,
+          "knot": [
+            4,
+            35,
+            36
+          ],
+          "payer": [
+            4,
+            35
+          ],
+          "first_donor_index": 54
+        },
+        {
+          "kind": "private",
+          "paid_index": 56,
+          "after_real_birth": 22,
+          "knot": [
+            35,
+            36,
+            37
+          ],
+          "payer": [
+            35,
+            36
+          ],
+          "first_donor_index": 55
+        },
+        {
+          "kind": "private",
+          "paid_index": 57,
+          "after_real_birth": 22,
+          "knot": [
+            29,
+            36,
+            37
+          ],
+          "payer": [
+            36,
+            37
+          ],
+          "first_donor_index": 56
+        }
+      ],
+      "whole_gate": {
+        "prefixes_certified": 55,
+        "terminal_cover_models": 111,
+        "terminal_cover_sha256": "49f1ef930a94b4a80beb7489bbd0119aca056f5e0c19ef9972c0ae2ed8757ef4",
+        "prewrite_equal_models": 35,
+        "prewrite_equal_sha256": "1d160bbbe2b7bcf5f6bfc9d9e0bbd3b36addcca9cedaa87db157715881c39e3f"
+      }
+    },
+    "omit_M": {
+      "retained_actual_writes": 48,
+      "all_exact": true,
+      "missing": [],
+      "initial_laws": 31,
+      "starting_width": 27,
+      "paid_laws": 85,
+      "paid_stage_sha256": "01009a7d7987af889145cfc4a6f0b8ef5b183578a2d2d341a91a7166dc3c5241",
+      "retained_write_trace_sha256": "779b7b5fb8121ad40f590cc551211492dbb1d3b31b91dedc606d7c34ef2a1254",
+      "real_name_map_sha256": "d7b15cac1d7fb22b1f2f553425339eebe444f9a4323a9fa88e7d38bb77911573",
+      "private_assignment_rules": [
+        [
+          35,
+          4,
+          1
+        ],
+        [
+          36,
+          29,
+          0
+        ],
+        [
+          37,
+          29,
+          1
+        ]
+      ],
+      "last_retained_write": {
+        "birth": 49,
+        "paid_index": 84,
+        "mapped_pair": [
+          7,
+          41
+        ],
+        "donor_indices": [
+          75
+        ],
+        "before_sha256": "8fad38fa574db337be93a7325751f56a3f8182a2b06f7fe78a5a56470402ea35",
+        "after_sha256": "01009a7d7987af889145cfc4a6f0b8ef5b183578a2d2d341a91a7166dc3c5241"
+      },
+      "setup_writes": [
+        {
+          "kind": "reinstated_D",
+          "paid_index": 53,
+          "after_real_birth": 22,
+          "knot": [
+            1,
+            11,
+            23
+          ],
+          "payer": [
+            1,
+            11
+          ],
+          "first_donor_index": 2
+        },
+        {
+          "kind": "private",
+          "paid_index": 54,
+          "after_real_birth": 22,
+          "knot": [
+            4,
+            7,
+            35
+          ],
+          "payer": [
+            4,
+            7
+          ],
+          "first_donor_index": 33
+        },
+        {
+          "kind": "private",
+          "paid_index": 55,
+          "after_real_birth": 22,
+          "knot": [
+            4,
+            35,
+            36
+          ],
+          "payer": [
+            4,
+            35
+          ],
+          "first_donor_index": 54
+        },
+        {
+          "kind": "private",
+          "paid_index": 56,
+          "after_real_birth": 22,
+          "knot": [
+            35,
+            36,
+            37
+          ],
+          "payer": [
+            35,
+            36
+          ],
+          "first_donor_index": 55
+        },
+        {
+          "kind": "private",
+          "paid_index": 57,
+          "after_real_birth": 22,
+          "knot": [
+            29,
+            36,
+            37
+          ],
+          "payer": [
+            36,
+            37
+          ],
+          "first_donor_index": 56
+        },
+        {
+          "kind": "private",
+          "paid_index": 58,
+          "after_real_birth": 22,
+          "knot": [
+            7,
+            29,
+            37
+          ],
+          "payer": [
+            29,
+            37
+          ],
+          "first_donor_index": 57
+        }
+      ],
+      "whole_gate": {
+        "prefixes_certified": 55,
+        "terminal_cover_models": 111,
+        "terminal_cover_sha256": "4adae7ee941ce182ea7444ba5e279d31ee5450deff9e5136ca6d974b05caae1e",
+        "prewrite_equal_models": 35,
+        "prewrite_equal_sha256": "58c6a1ab74ef1be41eacf4e8958fec3e5f0b31fca110ee2da279fd463250548e"
+      }
+    },
+    "omit_D": {
+      "retained_actual_writes": 49,
+      "all_exact": true,
+      "missing": [],
+      "initial_laws": 31,
+      "starting_width": 27,
+      "paid_laws": 84,
+      "paid_stage_sha256": "cd634555c8747c064a1f6414cc99ea0171334d197b6d71370a5eb5be83bd1a48",
+      "retained_write_trace_sha256": "e99777f178567e8fe2222e557095e6153ddf0b0270c8a7567d546e6e02e42261",
+      "real_name_map_sha256": "d7b15cac1d7fb22b1f2f553425339eebe444f9a4323a9fa88e7d38bb77911573",
+      "private_assignment_rules": [
+        [
+          35,
+          4,
+          1
+        ],
+        [
+          36,
+          29,
+          0
+        ],
+        [
+          37,
+          29,
+          1
+        ]
+      ],
+      "last_retained_write": {
+        "birth": 49,
+        "paid_index": 83,
+        "mapped_pair": [
+          7,
+          41
+        ],
+        "donor_indices": [
+          74
+        ],
+        "before_sha256": "15d6d701be45bbd9889778e9734fcefc513b3a39a877fdd4ee7f8f70452b181b",
+        "after_sha256": "cd634555c8747c064a1f6414cc99ea0171334d197b6d71370a5eb5be83bd1a48"
+      },
+      "setup_writes": [
+        {
+          "kind": "private",
+          "paid_index": 53,
+          "after_real_birth": 22,
+          "knot": [
+            4,
+            7,
+            35
+          ],
+          "payer": [
+            4,
+            7
+          ],
+          "first_donor_index": 33
+        },
+        {
+          "kind": "private",
+          "paid_index": 54,
+          "after_real_birth": 22,
+          "knot": [
+            4,
+            35,
+            36
+          ],
+          "payer": [
+            4,
+            35
+          ],
+          "first_donor_index": 53
+        },
+        {
+          "kind": "private",
+          "paid_index": 55,
+          "after_real_birth": 22,
+          "knot": [
+            35,
+            36,
+            37
+          ],
+          "payer": [
+            35,
+            36
+          ],
+          "first_donor_index": 54
+        },
+        {
+          "kind": "private",
+          "paid_index": 56,
+          "after_real_birth": 22,
+          "knot": [
+            29,
+            36,
+            37
+          ],
+          "payer": [
+            36,
+            37
+          ],
+          "first_donor_index": 55
+        }
+      ],
+      "whole_gate": {
+        "prefixes_certified": 54,
+        "terminal_cover_models": 106,
+        "terminal_cover_sha256": "5e8ff050c6612642550e3518778a0ac49f58a21f56ba56cdee08ad26a86d14aa",
+        "prewrite_equal_models": 34,
+        "prewrite_equal_sha256": "0edc090d0da6ffcfb2f22fcc05b5732fa21f6e36769cfd495e06d689eb177e0c"
+      }
+    },
+    "omit_J": {
+      "retained_actual_writes": 48,
+      "all_exact": true,
+      "missing": [],
+      "initial_laws": 32,
+      "starting_width": 27,
+      "paid_laws": 82,
+      "paid_stage_sha256": "e816e1e91ff8358b03edf59a2dd505e82aa35f5a1e030a36ee624d8e2d75861c",
+      "retained_write_trace_sha256": "38bae3f3504f4c55f364b3af76b16ef862afa16c0fce21d62ef1bd164afc1d86",
+      "real_name_map_sha256": "d3f1fc302715d22469eae065ad64ed67988d28632871ead80955c46a42e719d5",
+      "private_assignment_rules": [
+        [
+          29,
+          11,
+          1
+        ]
+      ],
+      "last_retained_write": {
+        "birth": 49,
+        "paid_index": 81,
+        "mapped_pair": [
+          7,
+          39
+        ],
+        "donor_indices": [
+          72
+        ],
+        "before_sha256": "a587b837eade890dae086581d323fe79a8f094630b5c597d2c4d71764d73f9c5",
+        "after_sha256": "e816e1e91ff8358b03edf59a2dd505e82aa35f5a1e030a36ee624d8e2d75861c"
+      },
+      "setup_writes": [
+        {
+          "kind": "private",
+          "paid_index": 41,
+          "after_real_birth": 9,
+          "knot": [
+            11,
+            22,
+            29
+          ],
+          "payer": [
+            11,
+            22
+          ],
+          "first_donor_index": 2
+        },
+        {
+          "kind": "private",
+          "paid_index": 42,
+          "after_real_birth": 9,
+          "knot": [
+            11,
+            29,
+            30
+          ],
+          "payer": [
+            11,
+            29
+          ],
+          "first_donor_index": 41
+        }
+      ],
+      "whole_gate": {
+        "prefixes_certified": 51,
+        "terminal_cover_models": 116,
+        "terminal_cover_sha256": "2af102b2b0e120ea3862a0e585d0d48fb424dd5f01d44b67954a7c7c78627d33",
+        "prewrite_equal_models": 33,
+        "prewrite_equal_sha256": "125e331881121b6f97e2be581bec71bcb2697504fa325bf17a91e485273c2547"
+      }
+    },
+    "bare_R": {
+      "retained_actual_writes": 48,
+      "all_exact": true,
+      "missing": [],
+      "initial_laws": 32,
+      "starting_width": 27,
+      "paid_laws": 80,
+      "paid_stage_sha256": "bc36dd204137fab951ac5a5d8aed1ccd2885aadf323a2aab1c6843da67311fce",
+      "retained_write_trace_sha256": "71e7afc6decd56507ad22e1dc4757fa36f05d3b5676c857a591bc548c6909304",
+      "real_name_map_sha256": "da89aebfd9ab529bdbdc753c32b0c5d51cccd6c6c33bf0ee84be59414cb40d4f",
+      "private_assignment_rules": [],
+      "last_retained_write": {
+        "birth": 48,
+        "paid_index": 79,
+        "mapped_pair": [
+          12,
+          28
+        ],
+        "donor_indices": [
+          39
+        ],
+        "before_sha256": "98dc19ccba34c81847851d4d4c8acedc2e0107b88f3b00d23b72eacb0738844e",
+        "after_sha256": "bc36dd204137fab951ac5a5d8aed1ccd2885aadf323a2aab1c6843da67311fce"
+      },
+      "setup_writes": [],
+      "whole_gate": {
+        "prefixes_certified": 49,
+        "terminal_cover_models": 118,
+        "terminal_cover_sha256": "f0c7955cf49834ce243ae2114a9e75194045ccb9e071f684bfb60a5adbc13beb",
+        "prewrite_equal_models": 32,
+        "prewrite_equal_sha256": "9458d6bfb83e2d106fd30c39fe9c7d3b1d5ee1da27b3bb72b664a8ef0018134c"
+      }
+    },
+    "fresh_true": {
+      "retained_actual_writes": 49,
+      "all_exact": true,
+      "missing": [],
+      "initial_laws": 32,
+      "starting_width": 27,
+      "paid_laws": 83,
+      "paid_stage_sha256": "7e85caf98f09cfc6d2c7e4d1e247975b0642dae9933ccf83ddf4ed4d6be7d9b2",
+      "retained_write_trace_sha256": "9891355c99bc4a5f26f8ccc562a92c74b3c2eba72d7f72dba08262eb6238b30c",
+      "real_name_map_sha256": "da89aebfd9ab529bdbdc753c32b0c5d51cccd6c6c33bf0ee84be59414cb40d4f",
+      "private_assignment_rules": [
+        [
+          43,
+          0,
+          1
+        ],
+        [
+          44,
+          22,
+          1
+        ]
+      ],
+      "last_retained_write": {
+        "birth": 49,
+        "paid_index": 82,
+        "mapped_pair": [
+          7,
+          38
+        ],
+        "donor_indices": [
+          71
+        ],
+        "before_sha256": "36021f9adfbb14bacc9cf1dd4ec408bf69be1ac441b0979250b8d4920e0fa2d5",
+        "after_sha256": "7e85caf98f09cfc6d2c7e4d1e247975b0642dae9933ccf83ddf4ed4d6be7d9b2"
+      },
+      "setup_writes": [
+        {
+          "kind": "private",
+          "paid_index": 80,
+          "after_real_birth": 48,
+          "knot": [
+            0,
+            4,
+            43
+          ],
+          "payer": [
+            0,
+            4
+          ],
+          "first_donor_index": 69
+        },
+        {
+          "kind": "private",
+          "paid_index": 81,
+          "after_real_birth": 48,
+          "knot": [
+            0,
+            43,
+            44
+          ],
+          "payer": [
+            0,
+            43
+          ],
+          "first_donor_index": 80
+        }
+      ],
+      "whole_gate": {
+        "prefixes_certified": 52,
+        "terminal_cover_models": 114,
+        "terminal_cover_sha256": "0108277b0d2131ea871bc10b6fc8f7e9b63ce5259b1d03c3e6102caa177e6e9d",
+        "prewrite_equal_models": 33,
+        "prewrite_equal_sha256": "9bcc1a0bf75280c988a6d08c273dfdabd8044db6d88989d18cdf3d0722f61dab"
+      }
+    },
+    "fresh_null": {
+      "retained_actual_writes": 48,
+      "all_exact": true,
+      "missing": [],
+      "initial_laws": 32,
+      "starting_width": 27,
+      "paid_laws": 83,
+      "paid_stage_sha256": "394f386cfdcbf177291787954a8519a19d197f4782e8378c4bd86215c2c96bc9",
+      "retained_write_trace_sha256": "71e7afc6decd56507ad22e1dc4757fa36f05d3b5676c857a591bc548c6909304",
+      "real_name_map_sha256": "da89aebfd9ab529bdbdc753c32b0c5d51cccd6c6c33bf0ee84be59414cb40d4f",
+      "private_assignment_rules": [
+        [
+          43,
+          0,
+          1
+        ],
+        [
+          44,
+          22,
+          1
+        ]
+      ],
+      "last_retained_write": {
+        "birth": 48,
+        "paid_index": 79,
+        "mapped_pair": [
+          12,
+          28
+        ],
+        "donor_indices": [
+          39
+        ],
+        "before_sha256": "98dc19ccba34c81847851d4d4c8acedc2e0107b88f3b00d23b72eacb0738844e",
+        "after_sha256": "bc36dd204137fab951ac5a5d8aed1ccd2885aadf323a2aab1c6843da67311fce"
+      },
+      "setup_writes": [
+        {
+          "kind": "private",
+          "paid_index": 80,
+          "after_real_birth": 48,
+          "knot": [
+            0,
+            4,
+            43
+          ],
+          "payer": [
+            0,
+            4
+          ],
+          "first_donor_index": 69
+        },
+        {
+          "kind": "private",
+          "paid_index": 81,
+          "after_real_birth": 48,
+          "knot": [
+            0,
+            43,
+            44
+          ],
+          "payer": [
+            0,
+            43
+          ],
+          "first_donor_index": 80
+        },
+        {
+          "kind": "private",
+          "paid_index": 82,
+          "after_real_birth": 48,
+          "knot": [
+            22,
+            43,
+            44
+          ],
+          "payer": [
+            43,
+            44
+          ],
+          "first_donor_index": 81
+        }
+      ],
+      "whole_gate": {
+        "prefixes_certified": 52,
+        "terminal_cover_models": 114,
+        "terminal_cover_sha256": "5cfb74b0c7ad835bda0855f2ad12f5979a6b52af1e4318d2278aefdada12b92e",
+        "prewrite_equal_models": 33,
+        "prewrite_equal_sha256": "18c4f9c78b1549e38f202c527b1d4e34b0d86fc9598d10228180597d6c310bc4"
+      }
+    }
+  },
+  "matched_complete_states": {
+    "states_checked": 10,
+    "state_rows_sha256": "f9bd7f53630d91c7ac005543b348aa7cd852339c8f57fe5091974e0bbdf5b46e"
+  },
+  "R68_omit_M_negative_control": {
+    "birth": 12,
+    "knot": [
+      3,
+      22,
+      28
+    ],
+    "actual_payer": [
+      22,
+      28
+    ],
+    "mapped_payer": [
+      22,
+      28
+    ],
+    "held_paid_aliases": [
+      [
+        3,
+        28
+      ]
+    ]
+  }
+}

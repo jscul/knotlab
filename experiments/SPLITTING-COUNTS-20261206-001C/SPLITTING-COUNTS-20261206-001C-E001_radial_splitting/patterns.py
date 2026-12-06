@@ -16,6 +16,7 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[2]
 ART=ROOT/'artifacts'/HERE.parent.name/HERE.name
 BANK=HERE/'patterns.json'
+STUDY=HERE.parent.name
 SHAPE=ROOT/'experiments/GROWTH-STATISTICS-20261121-001A/GROWTH-STATISTICS-20261121-001A-E001_blind/sources.py'
 WEAVE=ROOT/'experiments/DOUBLE-MEET-20261118-001B/DOUBLE-MEET-20261118-001B-E001_patches/weavelib.py'
 CLOSED=ROOT/'experiments/LONG-LOOP-20261111-001A/LONG-LOOP-20261111-001A-E001_long_loops/flat_worlds.py'
@@ -358,3 +359,20 @@ def load_patterns(keys=None, path=BANK):
     for item in rows:
         if item['key'] in chosen:
             yield BUILDERS[item['kind']](item)
+
+
+def domain_seed(*labels):
+    return int.from_bytes(sha256(canonical_bytes([STUDY,*labels])).digest(),'big')
+
+
+def planned_roots(pattern):
+    ranked=sorted(range(pattern.n),key=lambda v:(domain_seed('root',pattern.key,pattern.names[v]),v))[:8]
+    return tuple(dict.fromkeys([*ranked,*pattern.landmarks]))
+
+
+def null_seed(pattern,mode,rep,root=None):
+    if mode=='unconditional' and root is None:
+        return domain_seed('exchange',mode,pattern.key,rep)
+    if mode=='root_spheres' and root is not None:
+        return domain_seed('exchange',mode,pattern.key,pattern.names[root],rep)
+    raise ValueError('Specify a physical root only for a root-conditioned exchange')

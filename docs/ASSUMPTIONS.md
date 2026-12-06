@@ -503,6 +503,9 @@ evidence: results and their status come from the records each entry links.
 | [A445](#a445--how-one-next-height-lower-and-its-sixteen-role-screen-are-bounded) | How one next-height lower and its sixteen-role screen are bounded | scaffold | Assumed |
 | [A446](#a446--how-a-spelling-is-followed-through-all-removals) | How a spelling is followed through all removals | scaffold | Assumed |
 | [A447](#a447--how-separation-at-a-shared-original-is-tested) | How separation at a shared original is tested | scaffold | Assumed |
+| [A448](#a448--which-routes-count-after-measurements-are-set-aside) | Which routes count after measurements are set aside | scaffold | Assumed |
+| [A449](#a449--comparing-radial-splits-to-step-spheres) | Comparing radial splits to step spheres | scaffold | Assumed |
+| [A450](#a450--what-size-counts-as-a-balanced-split) | What size counts as a balanced split | scaffold | Assumed |
 
 ## Entries
 
@@ -8671,3 +8674,36 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-06 · Every one of 214 paid native successes and 785 sampled fourth-level failures retained a common component after fixing the shared original. With individually full private readings separation of their complete measured names suffices. The paid extra knot on two copies preserves all 2,048 words even after it connects them. The native comparison shows no separation signal. [All-orders and separation record](../research/LAST-TWENTY-TWO-20261206-001/decision.md).
   - 2026-12-06 · Chosen with the advisor before scoring. [Registered test](../research/LAST-TWENTY-TWO-20261206-001B/preregistration.md).
+
+### A448 · Which routes count after measurements are set aside
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** After setting all measured names aside, connect each private side to the hidden names that met it. Count the fewest hidden names whose removal blocks every such route. Also keep the literal test with the private measurements protected. Group positive finite counts as one, two and at least three.
+- **Why.** A direct shared knot between private measurements yields different answers under the two readings.
+- **Rests on it.** The comparison against the training-history mean under the earlier whole-history folds.
+- **Challenge.** Use the protected-terminal comparison or register exact integers or other bins before an independent archive is scored.
+- **History.**
+  - 2026-12-06 · Registered for the bounded comparison. [Splitting study](../research/SPLITTING-COUNTS-20261206-001B/preregistration.md).
+
+### A449 · Comparing radial splits to step spheres
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Protect the ball of radius r and the sphere at 2r. Remove only names strictly between them, on the registered centers of eligible patterns. Compare the least required count to the smallest intermediate sphere under finite knot exchanges preserving per-name incidence and knot arity.
+- **Why.** A whole intermediate sphere always works. Exchanging knots can shorten all routes so that the original radius no longer exists.
+- **Rests on it.** The finite test of agreement between splitting counts and step-ball growth, with exchange conditioning and missing support reported.
+- **Challenge.** Change terminal conventions, increase independent histories, or use a different fixed degree-preserving exchange weighting with representative reach.
+- **History.**
+  - 2026-12-06 · Registered for the bounded comparison. [Splitting study](../research/SPLITTING-COUNTS-20261206-001C/preregistration.md).
+
+### A450 · What size counts as a balanced split
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** For a connected component of n original names, remove enough that every remaining component has at most floor(2n/3) names. Count only physical distinctions and keep the cap fixed throughout.
+- **Why.** The original size supplies the reference for comparing different choices of removed names.
+- **Rests on it.** All whole-pattern splitting counts in this finite test.
+- **Challenge.** Register a different balance fraction or compare every subpattern as the classical width theorem requires.
+- **History.**
+  - 2026-12-06 · Registered for the bounded comparison. [Splitting study](../research/SPLITTING-COUNTS-20261206-001D/preregistration.md).

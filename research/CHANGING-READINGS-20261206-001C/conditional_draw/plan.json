@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "tape_revision": "11d170c524f9c1723b7248294961388daa81f352",
+  "actual_overlay_revision": "11d170c524f9c1723b7248294961388daa81f352",
+  "horizon": [
+    32,
+    512
+  ],
+  "families_per_arm": 128,
+  "K": 32,
+  "namespace": "Prespatial Labs/CHANGING-READINGS-20261206-001C/conditional-next-offer/v1/11d170c524f9c1723b7248294961388daa81f352",
+  "selection": "census if at most K distinct prefix-and-spelling rows; otherwise K probability-proportional draws with replacement",
+  "risk": "lower stops inclusively at first possible actual hit, upper at first verified actual hit, both at the native clock if neither exists",
+  "small_optional_adjudication": {
+    "maximum_distinct_unresolved_across_all_completed_tapes": 32,
+    "limits": {
+      "colorings_per_pair": 16384,
+      "distinct_quartets": 400000,
+      "conflicts_per_query": 1000000,
+      "backgrounds_per_comparison": 4096,
+      "original_private_measurement": true
+    },
+    "reporting": "separate fixed-order sensitivity only; preserve primary statuses and weights"
+  }
+}

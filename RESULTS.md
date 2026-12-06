@@ -2181,5 +2181,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-05 | Can a reading that hides two grown distinctions need a starting knot? (`TWO-HIDDEN-LOWER-20261205-001`) | — | [folder](research/TWO-HIDDEN-LOWER-20261205-001/) |
 | 2026-12-05 | Does the chronological paid control reproduce the whole unpinned four-name knot? (`UNPINNED-PAID-24-20261205-001`) | — | [folder](research/UNPINNED-PAID-24-20261205-001/) |
 | 2026-12-05 | Can two unselected births form and use the same four-name knot? (`UNSELECTED-TWO-BIRTHS-20261205-001`) | — | [folder](research/UNSELECTED-TWO-BIRTHS-20261205-001/) |
-| 2026-12-05 | How often does growth pass a lower-dependent reading up, and when is the next level new? (`WEIGHTED-PASSING-20261205-001`) | — | [folder](research/WEIGHTED-PASSING-20261205-001/) |
+| 2026-12-05 | How often does growth pass a lower-dependent reading up, and when is the next level new? (`WEIGHTED-PASSING-20261205-001`) | [closure](proofs/WEIGHTED-PASSING-20261205-001Z/WEIGHTED-PASSING-20261205-001Z-P001_synthesis/proof.md) | [folder](research/WEIGHTED-PASSING-20261205-001/) |
 

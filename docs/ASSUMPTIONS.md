@@ -469,6 +469,8 @@ evidence: results and their status come from the records each entry links.
 | [A411](#a411--change-the-first-unpaid-fresh-payer-at-birth-130) | Change the first unpaid fresh payer at birth 130 | scaffold | Assumed |
 | [A412](#a412--count-grown-participants-in-the-last-knot-on-a-minimum-six-birth-history) | Count grown participants in the last knot on a minimum six-birth history | scaffold | Assumed |
 | [A413](#a413--one-free-continuation-from-the-first-verified-wholly-grown-reading) | One free continuation from the first verified wholly grown reading | scaffold | Assumed |
+| [A414](#a414--test-the-first-possible-reuse-of-the-first-wholly-grown-reading) | Test the first possible reuse of the first wholly grown reading | scaffold | Assumed |
+| [A415](#a415--enroll-two-actual-growth-choices-on-independently-chosen-new-lower-layers) | Enroll two actual growth choices on independently chosen new lower layers | scaffold | Assumed |
 
 ## Entries
 
@@ -8251,3 +8253,23 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Mark a comparably funded source in full chronological order on a separately grown lower layer, and measure the opportunity weight throughout a fully sampled chain. Compare other replacement slots only under a distinct design.
 - **History.**
   - 2026-12-05 · Enrolled before proposals. [Registered free history](../research/GROWN-RECURSION-20261205-001H/preregistration.md) · [Pre-draw control correction](../research/GROWN-RECURSION-20261205-001H/control_amendment.md)
+
+### A414 · Test the first possible reuse of the first wholly grown reading
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Keep the first fully verified six-write source, introduce a new holder on any existing pair at the next accepted birth and test every direct reuse on the birth after that. Replace the most recently introduced reading name, holding the other three.
+- **Why.** One genuinely drawn first introduction nearly admitted a controlled next use, but a different earlier word could restore the same final sign. Every other donor can be evaluated without selecting it for its outcome.
+- **Rests on it.** This is a minimum two-birth question at one known source, with six older omissions and exact payment in all twenty histories.
+- **Challenge.** Test a different source with scientifically distinct surviving original cohorts, or a later actual growth point with nonzero prospective opportunity.
+- **History.**
+  - 2026-12-05 · Fixed before the previously untested introductions. [Whole-grown to whole-grown reading](../research/GROWN-RECURSION-20261205-001I/preregistration.md)
+
+### A415 · Enroll two actual growth choices on independently chosen new lower layers
+**Assumed** · 2026-12-05 · scaffold
+
+- **Statement.** Choose up to eight fresh, pairwise typed-inequivalent lower layers, mark the first funded all-original exclusion, then the first controlled higher reading and its first controlled use in one uninterrupted stream per layer. Omit the former demand for a redundant repeat. Read both post-mark offer menus prospectively.
+- **Why.** On an independent archived layer 16 qualifying spellings, weight 3/700, already existed before a drawn offer that took none. The fifth and eighth archival layers each made four literal signed candidates after the necessary payment had already failed. These distinct outcomes motivate recording both opportunities and actual choices.
+- **Rests on it.** The fixed lower sampling frame, random seeds, finite windows 64+64+47, the chosen original and signed comparisons, and the nine-in-ten weighting of present names. The pre-source payment convention and later exact-payer rule have different chronological roles.
+- **Challenge.** Compare the registered observations with their exact pre-offer weights and the existing eight independent layers requiring a repeat. Assign any genuinely different weighting its own sampling claim.
+- **History.**
+  - 2026-12-05 · Recorded before opening any new layer or stream. [Two prospective choices](../research/GROWN-RECURSION-20261205-001J/preregistration.md) · [Payment at each phase](../research/GROWN-RECURSION-20261205-001J/source_payment.md)

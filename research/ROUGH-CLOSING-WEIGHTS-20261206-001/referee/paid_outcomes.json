@@ -1,0 +1,273 @@
+{
+  "ordered_nine_source_coverage": {
+    "complete": [
+      "w100-n160",
+      "w100-n320",
+      "w374-n160",
+      "w374-n320"
+    ],
+    "unavailable": [
+      {
+        "cell": "w100-n640",
+        "run_disposition": "timeout",
+        "reason": "case exceeded 2100 seconds"
+      },
+      {
+        "cell": "w374-n640",
+        "run_disposition": "timeout",
+        "reason": "case exceeded 2100 seconds"
+      },
+      {
+        "cell": "w800-n160",
+        "run_disposition": "memory",
+        "reason": "process group exceeded 4G"
+      },
+      {
+        "cell": "w800-n320",
+        "run_disposition": "unrun",
+        "reason": "source_service_terminated_before_cell"
+      },
+      {
+        "cell": "w800-n640",
+        "run_disposition": "unrun",
+        "reason": "source_service_terminated_before_cell"
+      }
+    ]
+  },
+  "paid_docket": [
+    {
+      "cell": "w100-n160",
+      "position": 1,
+      "sha256": "29b383999de1799e5e2480ea91170ed63f16ba28d185f4e06a306d5dbd30201f",
+      "result": "earlier_depth_three_tape_unavailable_in_bound",
+      "parent_cases_in_order": [
+        "paid_top",
+        "no_paid_parent_in_bound"
+      ],
+      "new_distinct_eight_histories_checked": 1,
+      "final_refusals_rechecked": {},
+      "fixed_final_spelling_total": null
+    },
+    {
+      "cell": "w100-n320",
+      "position": 8,
+      "sha256": "defc42c93e2c70a7226027075120a76e0e6019f1c169b2ed28f42d773708349e",
+      "result": "earlier_depth_three_tape_unavailable_in_bound",
+      "parent_cases_in_order": [
+        "no_paid_top_in_bound"
+      ],
+      "new_distinct_eight_histories_checked": 0,
+      "final_refusals_rechecked": {},
+      "fixed_final_spelling_total": null
+    },
+    {
+      "cell": "w100-n320",
+      "position": 9,
+      "sha256": "248815bbb54d5f2358e72615e1f500adcb6077302b81588806113b188890309c",
+      "result": "full_paid_fourth_level",
+      "parent_cases_in_order": [
+        "paid_top",
+        "paid_top"
+      ],
+      "new_distinct_eight_histories_checked": 2,
+      "final_refusals_rechecked": {
+        "top_signed_pair_absence_or_premature_loss": 2
+      },
+      "fixed_final_spelling_total": 12
+    },
+    {
+      "cell": "w100-n320",
+      "position": 11,
+      "not_opened_in_aligned_plan": "after_first_fully_verified_witness"
+    },
+    {
+      "cell": "w100-n320",
+      "position": 16,
+      "not_opened_in_aligned_plan": "after_first_fully_verified_witness"
+    },
+    {
+      "cell": "w100-n320",
+      "position": 29,
+      "not_opened_in_aligned_plan": "after_first_fully_verified_witness"
+    },
+    {
+      "cell": "w100-n320",
+      "position": 37,
+      "not_opened_in_aligned_plan": "after_first_fully_verified_witness"
+    },
+    {
+      "cell": "w100-n320",
+      "position": 41,
+      "not_opened_in_aligned_plan": "after_first_fully_verified_witness"
+    },
+    {
+      "cell": "w100-n320",
+      "position": 45,
+      "not_opened_in_aligned_plan": "after_first_fully_verified_witness"
+    }
+  ],
+  "completed_status_counts": {
+    "earlier_depth_three_tape_unavailable_in_bound": 2,
+    "full_paid_fourth_level": 1
+  },
+  "distinct_eight_role_outcomes": {
+    "paid_top": 3,
+    "no_paid_parent_in_bound": 1,
+    "no_paid_top_in_bound": 1
+  },
+  "actual_eight_cause_winners_by_full_tape_axes_and_omissions": [
+    {
+      "cell": "w100-n160",
+      "position": 1,
+      "parent_index": 0,
+      "source_sha256": "afa660305654413caf3bb0f915337426deebf2c38c8753c0c8d0cfa293e5c915",
+      "original_names": 160,
+      "original_knots": 201,
+      "upper_writes": 24,
+      "signed": {
+        "width": 12,
+        "allowed_before_and_after": [
+          4096,
+          4094
+        ],
+        "two_ancestral_widths": [
+          7,
+          7
+        ],
+        "signed_original_and_parent_interventions": 20,
+        "after_missing": [
+          "001011001110",
+          "110100110001"
+        ],
+        "new_losses": [
+          "001011001110",
+          "110100110001"
+        ],
+        "two_separate_fixed_original_products_4_to_3": true,
+        "both_parent_outputs_held_jointly_and_in_their_isolated_histories_on_both_signed_original_contexts": true
+      },
+      "intact_all_prefix_ternary_proof": {
+        "terminal_names": 175,
+        "allowed_complement_representatives": 3511675,
+        "physical_models": 614,
+        "new_CaDiCaL_solutions": 606,
+        "old_thirds_prewrite_both_constants_SAT": 9,
+        "intact_prefixes_covered": 25,
+        "literal_omission_histories": 10
+      },
+      "physical_and_matched": {
+        "payer_checked_offers_including_repeated_prefixes": 840,
+        "signed_lifts": 164,
+        "matched_arms": 82
+      }
+    },
+    {
+      "cell": "w100-n320",
+      "position": 9,
+      "parent_index": 0,
+      "source_sha256": "11a6514b2c00688c6c1b910009d03fd116b0d851a6c4381bbb0e110224879202",
+      "original_names": 320,
+      "original_knots": 397,
+      "upper_writes": 24,
+      "signed": {
+        "width": 12,
+        "allowed_before_and_after": [
+          4096,
+          4094
+        ],
+        "two_ancestral_widths": [
+          7,
+          7
+        ],
+        "signed_original_and_parent_interventions": 20,
+        "after_missing": [
+          "001100011110",
+          "110011100001"
+        ],
+        "new_losses": [
+          "001100011110",
+          "110011100001"
+        ],
+        "two_separate_fixed_original_products_4_to_3": true,
+        "both_parent_outputs_held_jointly_and_in_their_isolated_histories_on_both_signed_original_contexts": true
+      },
+      "intact_all_prefix_ternary_proof": {
+        "terminal_names": 335,
+        "allowed_complement_representatives": 24839159,
+        "physical_models": 1295,
+        "new_CaDiCaL_solutions": 1287,
+        "old_thirds_prewrite_both_constants_SAT": 9,
+        "intact_prefixes_covered": 25,
+        "literal_omission_histories": 10
+      },
+      "physical_and_matched": {
+        "payer_checked_offers_including_repeated_prefixes": 840,
+        "signed_lifts": 164,
+        "matched_arms": 82
+      }
+    },
+    {
+      "cell": "w100-n320",
+      "position": 9,
+      "parent_index": 1,
+      "source_sha256": "11a6514b2c00688c6c1b910009d03fd116b0d851a6c4381bbb0e110224879202",
+      "original_names": 320,
+      "original_knots": 397,
+      "upper_writes": 24,
+      "signed": {
+        "width": 11,
+        "allowed_before_and_after": [
+          2048,
+          2046
+        ],
+        "two_ancestral_widths": [
+          6,
+          7
+        ],
+        "signed_original_and_parent_interventions": 20,
+        "after_missing": [
+          "01111100001",
+          "10000011110"
+        ],
+        "new_losses": [
+          "01111100001",
+          "10000011110"
+        ],
+        "two_separate_fixed_original_products_4_to_3": true,
+        "both_parent_outputs_held_jointly_and_in_their_isolated_histories_on_both_signed_original_contexts": true
+      },
+      "intact_all_prefix_ternary_proof": {
+        "terminal_names": 335,
+        "allowed_complement_representatives": 24839159,
+        "physical_models": 1404,
+        "new_CaDiCaL_solutions": 1396,
+        "old_thirds_prewrite_both_constants_SAT": 9,
+        "intact_prefixes_covered": 25,
+        "literal_omission_histories": 10
+      },
+      "physical_and_matched": {
+        "payer_checked_offers_including_repeated_prefixes": 840,
+        "signed_lifts": 164,
+        "matched_arms": 82
+      }
+    }
+  ],
+  "literal_refusals_checked_among_retained_nearest_examples": {
+    "old_before_A_suffix_lower_cut": 9,
+    "parent_output_sign": 6,
+    "top_ancestry_or_source_only_reimposition": 3,
+    "parent_projection": 1,
+    "old_before_A_suffix": 1,
+    "top_signed_pair_absence_or_premature_loss": 2
+  },
+  "observed_ancestor_search_caps": {
+    "raw_subparent_sides_at_4096": 4,
+    "paid_subparent_sides_at_16": 3
+  },
+  "final_literal_refusals_independently_checked": {
+    "top_signed_pair_absence_or_premature_loss": 2
+  },
+  "which_final_signed_conditions_failed": {
+    "both_words_already_blocked_before_write": 2
+  }
+}

@@ -1,0 +1,5 @@
+# What the registered comparison resolves
+
+This synthesis introduces no independent proof source. For the sixteen matched tapes and the registered size windows the older-closing weights 3.74 and 3.76 bracket a finite jump in the seed-radius slope. No tested weight establishes either proposed limiting dimension. The small bond balls were read from the exact constraint criterion. The general original-word gluing result comes from its separate proof. The fixed native lower search and its paid stopping condition are documented with their own denominators.
+
+One 320-name starting layer grown from one knot at weight 1 supports a paid fourth-level join. The 50th upper birth widens two readings of widths 12 and 11 to a prime reading on 21 names. All sixteen lower returns, both parent omissions, fixed-original and matched fresh-pair controls passed. [Registered report and limits](../../../research/ROUGH-CLOSING-WEIGHTS-20261206-001/decision.md) · [Paid controls on the larger starts](../../../research/ROUGH-CLOSING-WEIGHTS-20261206-001E/finding.md)

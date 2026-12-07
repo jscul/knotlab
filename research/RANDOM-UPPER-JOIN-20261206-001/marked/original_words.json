@@ -1,0 +1,738 @@
+{
+  "source": "research/ROUGH-JOINS-AND-CLOSINGS-20261206-001A/screens/rough-01-47.json.gz",
+  "source_sha256": "e007c76ca8b1af4adee3b0c80f46562fe708278724f893540340041995245372",
+  "source_marks": "proofs/FIFTH-JOIN-TAIL-20261206-001P/FIFTH-JOIN-TAIL-20261206-001P-P001_one_grown_lower/base_interface.json",
+  "source_marks_sha256": "51e035153b578b46d5640195372c9ba0175a8b0c8acf92e0c90ec1423a2ad806",
+  "names": 47,
+  "held_pairs": 100,
+  "measured_originals": [
+    3,
+    4,
+    7,
+    13,
+    19,
+    21
+  ],
+  "two_old_inputs_for_observed_signed_loss": [
+    "001011",
+    "110100"
+  ],
+  "before_word_count": 64,
+  "tested": 20,
+  "rows": [
+    {
+      "knot": [
+        3,
+        4,
+        7
+      ],
+      "payers": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "passes": false,
+      "refusal": {
+        "birth": 1,
+        "role": "actual",
+        "payer": [
+          3,
+          4
+        ],
+        "third": 7,
+        "fresh": false,
+        "knot": [
+          3,
+          4,
+          7
+        ],
+        "payer_indices": [
+          2,
+          5
+        ],
+        "stage_sha256": "176afd66ffd53bff4e8bee454939919b2d89910e414521b633ecc22d575cb14e",
+        "whole_stage": {
+          "passes": false,
+          "failure": "whole_stage_missing_word",
+          "triple": [
+            3,
+            4,
+            11
+          ],
+          "word": "000",
+          "literal_sat_queries": 123
+        }
+      }
+    },
+    {
+      "knot": [
+        3,
+        4,
+        13
+      ],
+      "payers": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          13
+        ]
+      ],
+      "passes": true,
+      "raw_mass": "9/23500",
+      "after_word_count": 48,
+      "lost_original_words": [
+        "000000",
+        "000001",
+        "000010",
+        "000011",
+        "001000",
+        "001001",
+        "001010",
+        "001011",
+        "110100",
+        "110101",
+        "110110",
+        "110111",
+        "111100",
+        "111101",
+        "111110",
+        "111111"
+      ],
+      "forbidden_original_inputs_including_target": [
+        "001011",
+        "110100"
+      ],
+      "actual_certificate": {
+        "birth": 1,
+        "role": "actual",
+        "payer": [
+          3,
+          4
+        ],
+        "third": 13,
+        "fresh": false,
+        "knot": [
+          3,
+          4,
+          13
+        ],
+        "payer_indices": [
+          2,
+          5
+        ],
+        "stage_sha256": "d6ff937a94e0419cf15a7c32c880375b81e1e149be73642ea2bc944ec5712ab4",
+        "whole_stage": {
+          "passes": true,
+          "method": "literal_whole_ternary_witness_cover",
+          "literal_sat_queries": 31,
+          "full_states_in_cover": 143
+        }
+      }
+    },
+    {
+      "knot": [
+        3,
+        4,
+        19
+      ],
+      "payers": [
+        [
+          3,
+          4
+        ]
+      ],
+      "passes": false,
+      "refusal": {
+        "birth": 1,
+        "role": "actual",
+        "payer": [
+          3,
+          4
+        ],
+        "third": 19,
+        "fresh": false,
+        "knot": [
+          3,
+          4,
+          19
+        ],
+        "payer_indices": [
+          2,
+          5
+        ],
+        "stage_sha256": "1df18b44390f152aecd9b219d5ce7e58dd9356f7db50d71aa8e02b34a97bd6ae",
+        "whole_stage": {
+          "passes": false,
+          "failure": "whole_stage_missing_word",
+          "triple": [
+            3,
+            4,
+            12
+          ],
+          "word": "001",
+          "literal_sat_queries": 4
+        }
+      }
+    },
+    {
+      "knot": [
+        3,
+        4,
+        21
+      ],
+      "payers": [
+        [
+          3,
+          4
+        ]
+      ],
+      "passes": false,
+      "refusal": {
+        "birth": 1,
+        "role": "actual",
+        "payer": [
+          3,
+          4
+        ],
+        "third": 21,
+        "fresh": false,
+        "knot": [
+          3,
+          4,
+          21
+        ],
+        "payer_indices": [
+          2,
+          5
+        ],
+        "stage_sha256": "4420c696dc511e0c8aae534a5fdc958b5658074fd0ba1139e26083d7c217517e",
+        "whole_stage": {
+          "passes": false,
+          "failure": "whole_stage_missing_word",
+          "triple": [
+            4,
+            5,
+            13
+          ],
+          "word": "011",
+          "literal_sat_queries": 12
+        }
+      }
+    },
+    {
+      "knot": [
+        3,
+        7,
+        13
+      ],
+      "payers": [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          13
+        ]
+      ],
+      "passes": false,
+      "refusal": {
+        "birth": 1,
+        "role": "actual",
+        "payer": [
+          3,
+          7
+        ],
+        "third": 13,
+        "fresh": false,
+        "knot": [
+          3,
+          7,
+          13
+        ],
+        "payer_indices": [
+          6,
+          9
+        ],
+        "stage_sha256": "100b15147be5680b31c929bd4efe0c063a6e98c246baa17ac2565d69f813a9ce",
+        "whole_stage": {
+          "passes": false,
+          "failure": "whole_stage_missing_word",
+          "triple": [
+            3,
+            7,
+            38
+          ],
+          "word": "001",
+          "literal_sat_queries": 8
+        }
+      }
+    },
+    {
+      "knot": [
+        3,
+        7,
+        19
+      ],
+      "payers": [
+        [
+          3,
+          7
+        ]
+      ],
+      "passes": true,
+      "raw_mass": "9/47000",
+      "after_word_count": 48,
+      "lost_original_words": [
+        "000000",
+        "000001",
+        "000100",
+        "000101",
+        "010000",
+        "010001",
+        "010100",
+        "010101",
+        "101010",
+        "101011",
+        "101110",
+        "101111",
+        "111010",
+        "111011",
+        "111110",
+        "111111"
+      ],
+      "forbidden_original_inputs_including_target": [],
+      "actual_certificate": {
+        "birth": 1,
+        "role": "actual",
+        "payer": [
+          3,
+          7
+        ],
+        "third": 19,
+        "fresh": false,
+        "knot": [
+          3,
+          7,
+          19
+        ],
+        "payer_indices": [
+          6,
+          9
+        ],
+        "stage_sha256": "ad9c937c16520a88020069f15799126b1630e7c40a08307f822a3784ac0fcfb8",
+        "whole_stage": {
+          "passes": true,
+          "method": "literal_whole_ternary_witness_cover",
+          "literal_sat_queries": 27,
+          "full_states_in_cover": 144
+        }
+      }
+    },
+    {
+      "knot": [
+        3,
+        7,
+        21
+      ],
+      "payers": [
+        [
+          3,
+          7
+        ]
+      ],
+      "passes": false,
+      "refusal": {
+        "birth": 1,
+        "role": "actual",
+        "payer": [
+          3,
+          7
+        ],
+        "third": 21,
+        "fresh": false,
+        "knot": [
+          3,
+          7,
+          21
+        ],
+        "payer_indices": [
+          6,
+          9
+        ],
+        "stage_sha256": "3318c565e675aeec03532cc9a4dc5d30d9a862c6719b01f8c168c633afcab07b",
+        "whole_stage": {
+          "passes": false,
+          "failure": "whole_stage_missing_word",
+          "triple": [
+            5,
+            7,
+            13
+          ],
+          "word": "010",
+          "literal_sat_queries": 11
+        }
+      }
+    },
+    {
+      "knot": [
+        3,
+        13,
+        19
+      ],
+      "payers": [
+        [
+          3,
+          13
+        ]
+      ],
+      "passes": true,
+      "raw_mass": "9/47000",
+      "after_word_count": 48,
+      "lost_original_words": [
+        "000000",
+        "000001",
+        "001000",
+        "001001",
+        "010000",
+        "010001",
+        "011000",
+        "011001",
+        "100110",
+        "100111",
+        "101110",
+        "101111",
+        "110110",
+        "110111",
+        "111110",
+        "111111"
+      ],
+      "forbidden_original_inputs_including_target": [],
+      "actual_certificate": {
+        "birth": 1,
+        "role": "actual",
+        "payer": [
+          3,
+          13
+        ],
+        "third": 19,
+        "fresh": false,
+        "knot": [
+          3,
+          13,
+          19
+        ],
+        "payer_indices": [
+          14,
+          15
+        ],
+        "stage_sha256": "3621d6efe08cb533cd53c16408681c83cbbd07f80fbb12860d109d06d982270f",
+        "whole_stage": {
+          "passes": true,
+          "method": "literal_whole_ternary_witness_cover",
+          "literal_sat_queries": 18,
+          "full_states_in_cover": 123
+        }
+      }
+    },
+    {
+      "knot": [
+        3,
+        13,
+        21
+      ],
+      "payers": [
+        [
+          3,
+          13
+        ],
+        [
+          13,
+          21
+        ]
+      ],
+      "passes": false,
+      "refusal": {
+        "birth": 1,
+        "role": "actual",
+        "payer": [
+          3,
+          13
+        ],
+        "third": 21,
+        "fresh": false,
+        "knot": [
+          3,
+          13,
+          21
+        ],
+        "payer_indices": [
+          14,
+          15
+        ],
+        "stage_sha256": "ae5d09a61ae32b1b5a4dd9a4cb814a2ee40669a2a8e2ff612c34c56e24acb8fe",
+        "whole_stage": {
+          "passes": false,
+          "failure": "whole_stage_missing_word",
+          "triple": [
+            1,
+            13,
+            21
+          ],
+          "word": "011",
+          "literal_sat_queries": 1
+        }
+      }
+    },
+    {
+      "knot": [
+        3,
+        19,
+        21
+      ],
+      "payers": [],
+      "reason": "unpaid or already present"
+    },
+    {
+      "knot": [
+        4,
+        7,
+        13
+      ],
+      "payers": [],
+      "reason": "unpaid or already present"
+    },
+    {
+      "knot": [
+        4,
+        7,
+        19
+      ],
+      "payers": [],
+      "reason": "unpaid or already present"
+    },
+    {
+      "knot": [
+        4,
+        7,
+        21
+      ],
+      "payers": [],
+      "reason": "unpaid or already present"
+    },
+    {
+      "knot": [
+        4,
+        13,
+        19
+      ],
+      "payers": [],
+      "reason": "unpaid or already present"
+    },
+    {
+      "knot": [
+        4,
+        13,
+        21
+      ],
+      "payers": [
+        [
+          13,
+          21
+        ]
+      ],
+      "passes": true,
+      "raw_mass": "9/47000",
+      "after_word_count": 48,
+      "lost_original_words": [
+        "000000",
+        "000010",
+        "001000",
+        "001010",
+        "010101",
+        "010111",
+        "011101",
+        "011111",
+        "100000",
+        "100010",
+        "101000",
+        "101010",
+        "110101",
+        "110111",
+        "111101",
+        "111111"
+      ],
+      "forbidden_original_inputs_including_target": [],
+      "actual_certificate": {
+        "birth": 1,
+        "role": "actual",
+        "payer": [
+          13,
+          21
+        ],
+        "third": 4,
+        "fresh": false,
+        "knot": [
+          4,
+          13,
+          21
+        ],
+        "payer_indices": [
+          23,
+          24
+        ],
+        "stage_sha256": "4b5d6cde131eb2bdaffd45a7e2cdfd0490ce45e947c255c3efc952e109cf6fa2",
+        "whole_stage": {
+          "passes": true,
+          "method": "literal_whole_ternary_witness_cover",
+          "literal_sat_queries": 13,
+          "full_states_in_cover": 117
+        }
+      }
+    },
+    {
+      "knot": [
+        4,
+        19,
+        21
+      ],
+      "payers": [],
+      "reason": "unpaid or already present"
+    },
+    {
+      "knot": [
+        7,
+        13,
+        19
+      ],
+      "payers": [],
+      "reason": "unpaid or already present"
+    },
+    {
+      "knot": [
+        7,
+        13,
+        21
+      ],
+      "payers": [
+        [
+          13,
+          21
+        ]
+      ],
+      "passes": false,
+      "refusal": {
+        "birth": 1,
+        "role": "actual",
+        "payer": [
+          13,
+          21
+        ],
+        "third": 7,
+        "fresh": false,
+        "knot": [
+          7,
+          13,
+          21
+        ],
+        "payer_indices": [
+          23,
+          24
+        ],
+        "stage_sha256": "1f5f1c69d9fb07a99519b7e90dbcff8bf9de9e1a26ff5ead71382ba91246f318",
+        "whole_stage": {
+          "passes": false,
+          "failure": "whole_stage_missing_word",
+          "triple": [
+            3,
+            9,
+            21
+          ],
+          "word": "001",
+          "literal_sat_queries": 4
+        }
+      }
+    },
+    {
+      "knot": [
+        7,
+        19,
+        21
+      ],
+      "payers": [],
+      "reason": "unpaid or already present"
+    },
+    {
+      "knot": [
+        13,
+        19,
+        21
+      ],
+      "payers": [
+        [
+          13,
+          21
+        ]
+      ],
+      "passes": true,
+      "raw_mass": "9/47000",
+      "after_word_count": 48,
+      "lost_original_words": [
+        "000000",
+        "000111",
+        "001000",
+        "001111",
+        "010000",
+        "010111",
+        "011000",
+        "011111",
+        "100000",
+        "100111",
+        "101000",
+        "101111",
+        "110000",
+        "110111",
+        "111000",
+        "111111"
+      ],
+      "forbidden_original_inputs_including_target": [],
+      "actual_certificate": {
+        "birth": 1,
+        "role": "actual",
+        "payer": [
+          13,
+          21
+        ],
+        "third": 19,
+        "fresh": false,
+        "knot": [
+          13,
+          19,
+          21
+        ],
+        "payer_indices": [
+          23,
+          24
+        ],
+        "stage_sha256": "69a972351138b19b243e9a4c1aef38002fdfe174e0f8adcc9db34483ea805263",
+        "whole_stage": {
+          "passes": true,
+          "method": "literal_whole_ternary_witness_cover",
+          "literal_sat_queries": 8,
+          "full_states_in_cover": 115
+        }
+      }
+    }
+  ],
+  "all_three_measured_first_draw_blocking_mass": "27/23500",
+  "first_draw_mass_removing_both_actual_original_inputs": "9/23500",
+  "elapsed_seconds": 0.1259
+}

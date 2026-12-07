@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**448 current results** and 5 superseded ones, from 825 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**450 current results** and 5 superseded ones, from 826 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,14 +24,14 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 163 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 165 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 825 epics with their closures
+- [Epics](#epics): all 826 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1050,6 +1050,12 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-06 · An early order mark can remain recoverable in a dead end, while actual later readers admit both histories** (`RANDOM-ORDER-WEAVE-20261206-001-D002`).
   Every continuing branch reaches the first merger before a separate new name can select an order-sensitive paid read. The two allowed diversions that retain the earlier order end with an empty menu, giving an exact obstruction on both marked starts.
   [proof P001](proofs/RANDOM-ORDER-WEAVE-20261206-001P/RANDOM-ORDER-WEAVE-20261206-001P-P001_finite_absorption/proof.md), [epic closure](proofs/RANDOM-ORDER-WEAVE-20261206-001Z/RANDOM-ORDER-WEAVE-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · Step radius of fresh and old upper births** (`RANDOM-UPPER-JOIN-20261206-001-D001`).
+  One step is necessary and sufficient for fresh permission. For every finite radius one legal write beyond that radius changes admission of a marked adjacent old third while preserving the entire marked view.
+  [proof P001](proofs/RANDOM-UPPER-JOIN-20261206-001L/RANDOM-UPPER-JOIN-20261206-001L-P001_local_offer_view/proof.md), [epic closure](proofs/RANDOM-UPPER-JOIN-20261206-001Z/RANDOM-UPPER-JOIN-20261206-001Z-P001_random_upper_outcome/proof.md)
+- **2026-12-06 · The cost of naming old thirds over the entire remaining upper history** (`RANDOM-UPPER-JOIN-20261206-001-D002`).
+  For the known depth-k order with m=2^(k−2) parts the paid probability has order n raised to minus (4m−1) at fixed depth, and one history can miss every ordering in a fixed finite family forever. A bounded number of enrollments per newly appearing name that each need at least two specified old thirds succeeds only finitely often almost surely.
+  [proof P001](proofs/RANDOM-UPPER-JOIN-20261206-001P/RANDOM-UPPER-JOIN-20261206-001P-P001_random_upper_births/proof.md), [epic closure](proofs/RANDOM-UPPER-JOIN-20261206-001Z/RANDOM-UPPER-JOIN-20261206-001Z-P001_random_upper_outcome/proof.md)
 - **2026-12-06 · Even the whole unlabelled roster can forget which pair should act** (`READ-PAIRS-20261206-001-D001`).
   Two legal histories give exactly the same five-name roster, original names and specified paying pair but different act-or-wait decisions. Once a pair is known to act, a one-step view always determines whether to add a fresh name or which old name to reuse.
   [proof P001](proofs/READ-PAIRS-20261206-001P/READ-PAIRS-20261206-001P-P001_forgotten_choices/proof.md), [epic closure](proofs/READ-PAIRS-20261206-001Z/READ-PAIRS-20261206-001Z-P001_synthesis/proof.md)
@@ -2305,6 +2311,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-06 | Can orders rejoin, and can growth leave a readable record of its first choice? (`GROWN-ORDER-20261206-001`) | [closure](proofs/GROWN-ORDER-20261206-001Z/GROWN-ORDER-20261206-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-ORDER-20261206-001/) |
 | 2026-12-06 | Can any remaining spelling survive every necessary lower test on this history? (`LAST-TWENTY-TWO-20261206-001`) | [closure](proofs/LAST-TWENTY-TWO-20261206-001Z/LAST-TWENTY-TWO-20261206-001Z-P001_synthesis/proof.md) | [folder](research/LAST-TWENTY-TWO-20261206-001/) |
 | 2026-12-06 | Can growth under random legal births stop unfinished, and can a separate part keep a choice? (`RANDOM-ORDER-WEAVE-20261206-001`) | [closure](proofs/RANDOM-ORDER-WEAVE-20261206-001Z/RANDOM-ORDER-WEAVE-20261206-001Z-P001_synthesis/proof.md) | [folder](research/RANDOM-ORDER-WEAVE-20261206-001/) |
+| 2026-12-06 | Can random upper births pay a join on a ready lower? (`RANDOM-UPPER-JOIN-20261206-001`) | [closure](proofs/RANDOM-UPPER-JOIN-20261206-001Z/RANDOM-UPPER-JOIN-20261206-001Z-P001_random_upper_outcome/proof.md) | [folder](research/RANDOM-UPPER-JOIN-20261206-001/) |
 | 2026-12-06 | Can a larger view of the present knots replace the nine stored values? (`READ-PAIRS-20261206-001`) | [closure](proofs/READ-PAIRS-20261206-001Z/READ-PAIRS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/READ-PAIRS-20261206-001/) |
 | 2026-12-06 | How does tuning the chance of an old close change a grown weave and its joins? (`ROUGH-CLOSING-WEIGHTS-20261206-001`) | [closure](proofs/ROUGH-CLOSING-WEIGHTS-20261206-001Z/ROUGH-CLOSING-WEIGHTS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/ROUGH-CLOSING-WEIGHTS-20261206-001/) |
 | 2026-12-06 | Do rough lowers support deeper joins, and does double payment slow growth? (`ROUGH-JOINS-AND-CLOSINGS-20261206-001`) | [closure](proofs/ROUGH-JOINS-AND-CLOSINGS-20261206-001Z/ROUGH-JOINS-AND-CLOSINGS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/) |

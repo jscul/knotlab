@@ -1,0 +1,137 @@
+{
+  "ledger_sha256": "dfc8a9a8d5914da3f0e2d7441e903051441cc64367f48ca5ab011fbf2fa6e785",
+  "two_grades": {
+    "archived": {
+      "old_preserve": 917,
+      "old_spoil": 193,
+      "preserving_old_with_necessary_reuse": 538,
+      "fresh_pass_both": 10
+    },
+    "additional_isolated_first_join": {
+      "old_preserve": 914,
+      "old_spoil": 196,
+      "preserving_old_with_necessary_reuse": 535,
+      "fresh_pass_both": 10
+    }
+  },
+  "source_counts_strict_isolation": {
+    "47/4": {
+      "spoils": 8,
+      "harmless": 35,
+      "reusable_test_pass": 35
+    },
+    "47/8": {
+      "spoils": 9,
+      "harmless": 32,
+      "reusable_test_pass": 32
+    },
+    "47/10": {
+      "harmless": 36,
+      "reusable_test_fail": 34,
+      "spoils": 13,
+      "reusable_test_pass": 2
+    },
+    "139/4": {
+      "harmless": 120,
+      "reusable_test_pass": 120,
+      "spoils": 15
+    },
+    "139/8": {
+      "harmless": 115,
+      "reusable_test_pass": 115,
+      "spoils": 18
+    },
+    "139/10": {
+      "harmless": 120,
+      "reusable_test_fail": 118,
+      "spoils": 21,
+      "reusable_test_pass": 2
+    },
+    "139/14": {
+      "harmless": 120,
+      "reusable_test_pass": 120,
+      "spoils": 22
+    },
+    "139/18": {
+      "harmless": 115,
+      "reusable_test_pass": 115,
+      "spoils": 25
+    },
+    "139/20": {
+      "harmless": 118,
+      "reusable_test_fail": 116,
+      "spoils": 30,
+      "reusable_test_pass": 2
+    },
+    "139/22": {
+      "harmless": 113,
+      "reusable_test_fail": 111,
+      "spoils": 35,
+      "reusable_test_pass": 2
+    }
+  },
+  "stricter_physical_witnesses": {
+    "measured_physical_models": 21352,
+    "signed_final_nonoccurrences": 1848,
+    "exhaustive_panel_words_before_and_after": 8320,
+    "same_original_pair_models": 11494
+  },
+  "registered_changed_cases": [
+    [
+      47,
+      8,
+      48,
+      false,
+      "still_loses_four_leaf_words"
+    ],
+    [
+      47,
+      8,
+      49,
+      false,
+      "also_passes_registered_target_and_reuse"
+    ],
+    [
+      139,
+      8,
+      140,
+      false,
+      "still_loses_four_leaf_words"
+    ],
+    [
+      139,
+      8,
+      141,
+      false,
+      "also_passes_registered_target_and_reuse"
+    ],
+    [
+      139,
+      18,
+      147,
+      false,
+      "still_loses_four_leaf_words"
+    ],
+    [
+      139,
+      18,
+      148,
+      false,
+      "also_passes_registered_target_and_reuse"
+    ]
+  ],
+  "registered_additional_witnesses": {
+    "measured_physical_models": 64,
+    "exhaustive_panel_words_before_and_after": 8320,
+    "signed_final_nonoccurrences": 6,
+    "same_original_pair_models": 28
+  },
+  "alternate_grade_source_sha256": "21c92e60e89184cec1543f1508dc487abd079e3577776dfe25b859913b19e9f2",
+  "full_pilot_sha256": "4d8d1df06d8479a407d9e580f36313c03a41ffde2327173883e6cb6b396d84c1",
+  "one_complete_paid_order": {
+    "literal_paid_histories": 11,
+    "binary_paid_forks": 41,
+    "physically_decoded_arms": 82
+  },
+  "seventy_orders_consecutive_raw": "586907/4025874196693242077184000000000000000"
+}

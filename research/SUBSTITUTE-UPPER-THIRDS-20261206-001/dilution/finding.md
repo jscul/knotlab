@@ -16,15 +16,15 @@ The powers fall over the window and do not yet show an asymptote; on 139 origina
 
 **Pinning.** At each checkpoint, 24 complete original inputs were drawn from allowed states of the whole stage with random-phase Glucose solutions. This sampler is not uniform over the complete originals, and the shares below are under it, and for each one every upper-born name was tested by SAT for a second value. A name is *held by original pins* at an input when every allowed state with that input gives it one value. This is what a paid parent's output and an earning original substitute need.
 
-| Lower | Seed | Accepted births | Upper-born names | Held at one sampled input, mean (min–max) | Held at some sampled input | Distinct inputs |
+| Lower | Seed | Accepted births | Upper-born names | Held at one sampled input, mean (min–max) | Held at some input among 24 | Distinct inputs |
 |---:|---:|---:|---:|---|---:|---:|
-| 47 | 1 | 3,000 | 1,134 | 53% (364–722) | 97% | 24 |
-| 47 | 2 | 3,000 | 1,122 | 50% (388–702) | 97% | 23 |
-| 47 | 3 | 3,000 | 1,140 | 49% (386–694) | 98% | 23 |
-| 47 | 4 | 3,000 | 1,156 | 47% (346–755) | 96% | 24 |
-| 139 | 1 | 2,500 | 912 | 59% (453–596) | 98% | 24 |
+| 47 | 1 | 3,000 | 1,134 | 52% (31–69%) | 97.3% | 24 |
+| 47 | 2 | 3,000 | 1,122 | 53% (40–66%) | 97.5% | 24 |
+| 47 | 3 | 3,000 | 1,140 | 50% (37–63%) | 97.7% | 24 |
+| 47 | 4 | 3,000 | 1,156 | 48% (23–63%) | 96.2% | 24 |
+| 139 | 1 | 2,500 | 912 | 59% (50–65%) | 97.8% | 24 |
 
-At 250, 500, 1,000 and 2,000 births the shares are the same within a few points: one input holds 50% to 63%, and some input holds 96% to 100%. One checkpoint, 1,000 births of seed 1 on 47 originals, drew the same input 24 times, so its union equals its single count, 172 of 358 names. Held pairs touching an original or a held name make up at least 99.9% of all held pairs at every other checkpoint. [Per-checkpoint pinning](run_47_s1_b3000_pins.json) · [Runs and offers](run_47_s1_b3000.json)
+At 250, 500, 1,000 and 2,000 births the shares are the same within a few points: one input holds 52% to 63% on average and at most 75%, and some input among the 24 holds 96% to 100%. A first pass let Glucose repeat inputs, and at 1,000 births of seed 1 it drew one input 24 times; the independent referee caught this, and the sampler now blocks repeats and redraws. Held pairs touching an original or a held name make up at least 99.9% of all held pairs at every checkpoint. The referee recomputed these shares with two other samplers and found the same ranges. [Per-checkpoint pinning](run_47_s1_b3000_pins.json) · [Runs and offers](run_47_s1_b3000.json)
 
 **What this decides.** If the names the lower pins stayed near the lower, the number of spellings that could close a credited join would grow more slowly than the width, and the first Borel–Cantelli lemma would make credited joins finite on one random upper. That route is closed. A credited join needs much more than pinned names: a prime missing word, individually necessary lower knots, and parent returns. Whether those finer conditions recur at a rate keeping pace with the width is not measured here. The first upper-born substitutes in the archived histories failed because they belonged to the paid parts. On a large running upper most pinned names lie outside any given pair of parts, so the archived 0 of 45 says nothing about them.
 

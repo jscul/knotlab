@@ -1099,7 +1099,7 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
   A rule reading three steps grows the infinite square meeting pattern in every maximal order up to renaming. Two legal choices at four sites are exchanged by a symmetry of the entire marked state.
   [proof P001](proofs/WEAVE-MEMORY-20261206-001T/WEAVE-MEMORY-20261206-001T-P001_stored_square_bit/proof.md), [epic closure](proofs/WEAVE-MEMORY-20261206-001Z/WEAVE-MEMORY-20261206-001Z-P001_synthesis/proof.md)
 - **2026-12-07 · Substitution routes complete only finitely often on one random upper** (`SUBSTITUTE-UPPER-THIRDS-20261206-001-D001`).
-  A route enrolled at a fresh preparation that writes any old third on the enrolled pair and then at least two later old writes from a bounded menu completes only finitely often almost surely. Every credited route found for the 1,110 substitute old thirds is of this kind, while joins of unrestricted ancestry remain open.
+  A route enrolled at a fresh preparation that writes any old third on the enrolled pair and then at least two later old writes from a bounded menu completes only finitely often almost surely, and so does one with a single later write whose first third comes from a fixed finite set. Every credited route found for the 1,110 substitute old thirds is of one of these kinds, while joins of unrestricted ancestry remain open.
   [proof P001](proofs/SUBSTITUTE-UPPER-THIRDS-20261206-001P/SUBSTITUTE-UPPER-THIRDS-20261206-001P-P001_unrestricted_upper_opportunities/proof.md), [epic closure](proofs/SUBSTITUTE-UPPER-THIRDS-20261206-001Z/SUBSTITUTE-UPPER-THIRDS-20261206-001Z-P001_substitution_outcome/proof.md)
 
 ## Space from a law: moves, signs, gaskets, rulers and circles

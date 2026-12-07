@@ -1,0 +1,424 @@
+{
+ "tape": [
+  [
+   [
+    6,
+    7
+   ],
+   47,
+   true
+  ],
+  [
+   [
+    2,
+    19
+   ],
+   48,
+   true
+  ],
+  [
+   [
+    6,
+    47
+   ],
+   49,
+   true
+  ],
+  [
+   [
+    47,
+    49
+   ],
+   48,
+   false
+  ],
+  [
+   [
+    7,
+    9
+   ],
+   50,
+   true
+  ],
+  [
+   [
+    5,
+    21
+   ],
+   51,
+   true
+  ],
+  [
+   [
+    7,
+    50
+   ],
+   52,
+   true
+  ],
+  [
+   [
+    50,
+    52
+   ],
+   51,
+   false
+  ],
+  [
+   [
+    47,
+    49
+   ],
+   53,
+   true
+  ],
+  [
+   [
+    49,
+    53
+   ],
+   52,
+   false
+  ],
+  [
+   [
+    49,
+    53
+   ],
+   54,
+   true
+  ],
+  [
+   [
+    49,
+    52
+   ],
+   54,
+   false
+  ]
+ ],
+ "axes": [
+  3,
+  4,
+  7,
+  13,
+  19,
+  21,
+  54
+ ],
+ "words": [
+  "0010111",
+  "1101000"
+ ],
+ "allowed_before": [
+  true,
+  true
+ ],
+ "allowed_after": [
+  false,
+  false
+ ],
+ "missing_before": [],
+ "missing_after": [
+  "0010111",
+  "1101000"
+ ],
+ "every_proper_projection_full_after": true,
+ "cuts": {
+  "lower_5": {
+   "returns": [
+    true,
+    true
+   ],
+   "returns_at_common_original": [
+    false,
+    false
+   ]
+  },
+  "lower_2": {
+   "returns": [
+    true,
+    true
+   ],
+   "returns_at_common_original": [
+    false,
+    false
+   ]
+  },
+  "lower_15": {
+   "returns": [
+    true,
+    true
+   ],
+   "returns_at_common_original": [
+    false,
+    false
+   ]
+  },
+  "lower_14": {
+   "returns": [
+    true,
+    true
+   ],
+   "returns_at_common_original": [
+    false,
+    false
+   ]
+  },
+  "birth_4": {
+   "returns": [
+    true,
+    true
+   ],
+   "returns_at_common_original": [
+    true,
+    true
+   ]
+  },
+  "birth_8": {
+   "returns": [
+    true,
+    true
+   ],
+   "returns_at_common_original": [
+    true,
+    true
+   ]
+  },
+  "birth_9": {
+   "returns": [
+    false,
+    false
+   ],
+   "returns_at_common_original": [
+    false,
+    false
+   ]
+  },
+  "birth_10": {
+   "returns": [
+    false,
+    false
+   ],
+   "returns_at_common_original": [
+    false,
+    false
+   ]
+  },
+  "birth_11": {
+   "returns": [
+    false,
+    false
+   ],
+   "returns_at_common_original": [
+    false,
+    false
+   ]
+  },
+  "birth_3": {
+   "returns": [
+    false,
+    false
+   ],
+   "returns_at_common_original": [
+    false,
+    false
+   ]
+  },
+  "birth_7": {
+   "returns": [
+    false,
+    false
+   ],
+   "returns_at_common_original": [
+    false,
+    false
+   ]
+  }
+ },
+ "all_single_lower_omissions_returning_both": [
+  2,
+  5,
+  14,
+  15
+ ],
+ "all_single_birth_omissions_returning_both": [
+  1,
+  2,
+  4,
+  5,
+  6,
+  8,
+  12
+ ],
+ "sibling_after_at_common_original": [
+  true,
+  true
+ ],
+ "four_to_three": [
+  {
+   "pre": {
+    "00": true,
+    "01": true,
+    "10": true,
+    "11": true
+   },
+   "post": {
+    "00": true,
+    "01": true,
+    "10": true,
+    "11": false
+   },
+   "three_of_four_after": true
+  },
+  {
+   "pre": {
+    "00": true,
+    "01": true,
+    "10": true,
+    "11": true
+   },
+   "post": {
+    "00": false,
+    "01": true,
+    "10": true,
+    "11": true
+   },
+   "three_of_four_after": true
+  }
+ ],
+ "each_birth_legal_offer": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "faithful_prefixes": [
+  {
+   "prefix": 0,
+   "names": 47,
+   "faithful": true,
+   "info": {
+    "triples": 16215,
+    "sat_calls": 82
+   }
+  },
+  {
+   "prefix": 1,
+   "names": 48,
+   "faithful": true,
+   "info": {
+    "triples": 17296,
+    "sat_calls": 88
+   }
+  },
+  {
+   "prefix": 2,
+   "names": 49,
+   "faithful": true,
+   "info": {
+    "triples": 18424,
+    "sat_calls": 84
+   }
+  },
+  {
+   "prefix": 3,
+   "names": 50,
+   "faithful": true,
+   "info": {
+    "triples": 19600,
+    "sat_calls": 88
+   }
+  },
+  {
+   "prefix": 4,
+   "names": 50,
+   "faithful": true,
+   "info": {
+    "triples": 19600,
+    "sat_calls": 87
+   }
+  },
+  {
+   "prefix": 5,
+   "names": 51,
+   "faithful": true,
+   "info": {
+    "triples": 20825,
+    "sat_calls": 96
+   }
+  },
+  {
+   "prefix": 6,
+   "names": 52,
+   "faithful": true,
+   "info": {
+    "triples": 22100,
+    "sat_calls": 106
+   }
+  },
+  {
+   "prefix": 7,
+   "names": 53,
+   "faithful": true,
+   "info": {
+    "triples": 23426,
+    "sat_calls": 102
+   }
+  },
+  {
+   "prefix": 8,
+   "names": 53,
+   "faithful": true,
+   "info": {
+    "triples": 23426,
+    "sat_calls": 93
+   }
+  },
+  {
+   "prefix": 9,
+   "names": 54,
+   "faithful": true,
+   "info": {
+    "triples": 24804,
+    "sat_calls": 100
+   }
+  },
+  {
+   "prefix": 10,
+   "names": 54,
+   "faithful": true,
+   "info": {
+    "triples": 24804,
+    "sat_calls": 108
+   }
+  },
+  {
+   "prefix": 11,
+   "names": 55,
+   "faithful": true,
+   "info": {
+    "triples": 26235,
+    "sat_calls": 91
+   }
+  },
+  {
+   "prefix": 12,
+   "names": 55,
+   "faithful": true,
+   "info": {
+    "triples": 26235,
+    "sat_calls": 102
+   }
+  }
+ ],
+ "seconds": 0.44
+}

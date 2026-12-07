@@ -1,7 +1,7 @@
 """Names held by original pins on a simulated A461 upper.
 
 At a checkpoint rebuild the stage (lower plus the first k accepted upper knots). Draw complete
-original inputs U from allowed states of the whole stage (random-phase Glucose solutions), and for
+original inputs U from allowed states of the whole stage (random-phase Glucose solutions, repeats blocked), and for
 each U find every grown name whose value is the same in all allowed states extending U (the
 backbone at U). A name counts as pinned if it is pinned at some sampled U, so the count is a lower
 bound on the names pinned at some complete original. Also count held pairs touching pinned names.
@@ -32,10 +32,16 @@ def checkpoint(base, accepted, k, V, samples, rng):
     inputs = []
     with Solver(name='g4', bootstrap_with=clauses(knots)) as g:
         # Glucose honours random phases; CaDiCaL ignores them and repeats one input.
-        for _ in range(samples):
+        # A repeated input is blocked and redrawn, so the 24 inputs are distinct (the referee found
+        # one checkpoint where Glucose returned the same input 24 times).
+        while len(inputs) < samples:
             g.set_phases([(v + 1) if rng.random() < 0.5 else -(v + 1) for v in range(n)])
             assert g.solve()
-            inputs.append([x for x in g.get_model()[:V]])
+            U = [x for x in g.get_model()[:V]]
+            if U in inputs:
+                g.add_clause([-x for x in U])
+                continue
+            inputs.append(U)
     distinct = len({tuple(U) for U in inputs})
     with Solver(name='cd19', bootstrap_with=clauses(knots)) as s:
         for U in inputs:

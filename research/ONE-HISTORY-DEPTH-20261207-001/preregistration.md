@@ -136,3 +136,9 @@ With the snapshot and `reader/growing.py` the ten archived closings are reproduc
 2, 1, 1, 2, 3 on 139, with 2, 2, 4 and 2, 2, 4, 2, 2, 4, 8 causes). The per-write records now also keep the reader's
 failure counts. The predictions are unchanged; the cause bound min(d, ⌊log₂ |causes|⌋) now equals d by construction.
 
+2026-12-07, 22:00 UTC, scheduling. Timing of the first W = 200 and 400 cases put the whole census near three hours on 12
+workers, over the two-hour limit, with the scaffold cases last in the order. The growing-lower cases on law A seed 2 and
+B47 seed 1 and the four cap cases were moved to a second unit of 4 workers (`job_scaffold.py`, same `run`), started at
+once. The main unit is stopped when it reaches its own growing cases; the growing cases on law A seed 6 and B139 are run
+only if time allows and are otherwise reported as not run. No result of a moved case had been read.
+

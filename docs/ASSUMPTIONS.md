@@ -515,6 +515,7 @@ evidence: results and their status come from the records each entry links.
 | [A457](#a457--tune-the-relative-weight-of-an-old-closing-in-the-rough-weave) | Tune the relative weight of an old closing in the rough weave | scaffold | Assumed |
 | [A458](#a458--compare-physical-opportunities-for-higher-joins-on-matched-grown-lowers) | Compare physical opportunities for higher joins on matched grown lowers | scaffold | Assumed |
 | [A459](#a459--choose-repeatable-rough-parts-to-test-which-finite-depths-the-law-permits) | Choose repeatable rough parts to test which finite depths the law permits | scaffold | Assumed |
+| [A460](#a460--recognize-a-paid-lower-by-waiting-for-its-next-local-birth) | Recognize a paid lower by waiting for its next local birth | scaffold | Assumed |
 
 ## Entries
 
@@ -7377,6 +7378,7 @@ evidence: results and their status come from the records each entry links.
   Either would regrade the four studies.
   Keep the same names and states, allow only a single global sign reversal, or give a legal two-part construction surviving the original funding and independence checks. Either can distinguish levels that the present test treats alike. The grade concerns structure. The probability assigned to a sample is a separate question.
 - **History.**
+  - 2026-12-06 · Almost surely, one weight-one A454 lower history repeatedly supports a join of every finite depth on its whole observed prefix. The upper order stays prescribed, and its free occurrence remains open. [Record](../research/ALMOST-SURE-JOIN-SUPPLY-20261206-001/decision.md).
   - 2026-12-06 · A single finite A454 history from one knot supplies a paid upper at every requested finite depth. Individual finite lowers have positive probability under the named weighting. The prescribed upper order gives an existence grade; free-upper frequency and almost-sure occurrence remain open. [Record](../research/FIFTH-JOIN-TAIL-20261206-001/decision.md).
   - 2026-12-06 · This finite exclusion covers every legal thinning preserving the registered sources of the first 50,000 spellings. In the native signed frames every paid success still had the two sides connected after fixing the shared original. [All-orders and separation record](../research/LAST-TWENTY-TWO-20261206-001/decision.md).
   - 2026-12-06 · All alternate legal native removal paths remained samples conditional on the fixed predecessor and the registered offer priorities. The direct physical case bounds concern a specific sixteen-cause spelling. No paid new depth-four reading was observed. [Legal removals and measured causes](../research/ALTERNATE-THINNINGS-20261206-001/decision.md).
@@ -8781,6 +8783,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Survival, numbers of knots at a closed name, and growth and metric claims for this particular adaptation. Fixed seeds, sizes, and choices of names for reading belong to the measurement.
 - **Challenge.** Release the common-neighbour guard while keeping every other choice fixed. One can also change which local close is legal, weight distinct payers instead, or require the condition on pairs to arise from the allowed states alone. A result under one weighting does not transfer to another without a check.
 - **History.**
+  - 2026-12-06 · The equally weighted lower supplies every finite joining depth almost surely on the same history. Every name eventually closes, but different fresh names supply the required finite incident counts. The price of a fixed local trial gives no frequency per global birth. [Record](../research/ALMOST-SURE-JOIN-SUPPLY-20261206-001/decision.md).
   - 2026-12-06 · Giving each physical paying pair one slot is a second local weighting. It keeps the same legal writes and the one-ended topology. Ball growth remains at least exponential under both choices. [Frozen design](../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/instrument.md).
   - 2026-12-06 · The sixteen seeds reached 65,536 knots. Under this weighting exponential step-ball growth is almost sure. Releasing the common-neighbour test alone gives probability 11/1,512 of an eight-knot closure; giving an old close two payer slots changes the sign of a short drift calculation. [Study record](../research/ROUGH-WEAVE-20261206-001/decision.md).
   - 2026-12-06 · Frozen before production. The paired flat-law test preserves its separate physical-payment weighting A452. [Complete menu and control](../research/ROUGH-WEAVE-20261206-001/instrument.md).
@@ -8846,5 +8849,17 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The finite-depth construction and the matched upper comparisons. Every chosen lower step must appear among A454's actual offers and every upper step must earn its payment. [Construction instrument](../research/FIFTH-JOIN-TAIL-20261206-001/construction_instrument.md).
 - **Challenge.** Bound the number of knots any one original may hold, change the order and the local joining names, or require occurrence under free growth. These are stronger conditions than a legal finite witness.
 - **History.**
+  - 2026-12-06 · The random lower repeatedly realizes compatible copies in the chosen local order despite intervening exterior growth. The argument requires an intact two-name interface, while every signed upper omission and matched fresh comparison extends at full original inputs. [Record](../research/ALMOST-SURE-JOIN-SUPPLY-20261206-001/decision.md).
   - 2026-12-06 · Two different legal lower birth orders give the same constructed roster at two and eight parts. The width-42 example and uniform proof retain the two interposed lower knots, a growing incidence count at one original and an explicitly chosen upper schedule. [Record](../research/FIFTH-JOIN-TAIL-20261206-001/decision.md).
   - 2026-12-06 · Chosen with the owner before the construction. The two lower connector knots stay in all physical upper tests. [Construction instrument](../research/FIFTH-JOIN-TAIL-20261206-001/construction_instrument.md).
+
+### A460 · Recognize a paid lower by waiting for its next local birth
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Choose a singly held pair at the birth of a fresh name. Recognize the 47-name part in its registered order there. For the full paid controls, keep track of every name of every part already begun. End the attempt at the first other write touching one of those names. Elsewhere the weight-one law draws as usual.
+- **Why.** This observation gives a finite event one can price conditionally after any history and certifies exactly which names the rest of the lower can share with the paid construction.
+- **Rests on it.** The per-attempt price applies to this serial way of observing supply. The upper joins retain the prescribed schedule of A459. [Observation and controls](../research/ALMOST-SURE-JOIN-SUPPLY-20261206-001/instrument.md).
+- **Challenge.** Allow writes on completed parts that preserve their payments, or accept several local birth orders. Compare the price for the same eventual paid reading. Counting only the original rows has a weaker control.
+- **History.**
+  - 2026-12-06 · The allowed lower draws keep equal weight. The end of a trial changes only what the observer counts. The full-prefix price and the row-presence bound refer to different events. [Protected trials](../research/ALMOST-SURE-JOIN-SUPPLY-20261206-001/repetition/proof.md).

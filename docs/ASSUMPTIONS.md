@@ -516,6 +516,7 @@ evidence: results and their status come from the records each entry links.
 | [A458](#a458--compare-physical-opportunities-for-higher-joins-on-matched-grown-lowers) | Compare physical opportunities for higher joins on matched grown lowers | scaffold | Assumed |
 | [A459](#a459--choose-repeatable-rough-parts-to-test-which-finite-depths-the-law-permits) | Choose repeatable rough parts to test which finite depths the law permits | scaffold | Assumed |
 | [A460](#a460--recognize-a-paid-lower-by-waiting-for-its-next-local-birth) | Recognize a paid lower by waiting for its next local birth | scaffold | Assumed |
+| [A461](#a461--draw-the-upper-on-a-stopped-ready-lower) | Draw the upper on a stopped ready lower | scaffold | Assumed |
 
 ## Entries
 
@@ -7378,6 +7379,7 @@ evidence: results and their status come from the records each entry links.
   Either would regrade the four studies.
   Keep the same names and states, allow only a single global sign reversal, or give a legal two-part construction surviving the original funding and independence checks. Either can distinguish levels that the present test treats alike. The grade concerns structure. The probability assigned to a sample is a separate question.
 - **History.**
+  - 2026-12-06 · Each known paid upper join has positive probability on a ready lower. The lower supply theorem and the finite-depth possibility stand. A free upper can permanently lose the exact original inputs of a selected join. [Record](../research/RANDOM-UPPER-JOIN-20261206-001/decision.md).
   - 2026-12-06 · Almost surely, one weight-one A454 lower history repeatedly supports a join of every finite depth on its whole observed prefix. The upper order stays prescribed, and its free occurrence remains open. [Record](../research/ALMOST-SURE-JOIN-SUPPLY-20261206-001/decision.md).
   - 2026-12-06 · A single finite A454 history from one knot supplies a paid upper at every requested finite depth. Individual finite lowers have positive probability under the named weighting. The prescribed upper order gives an existence grade; free-upper frequency and almost-sure occurrence remain open. [Record](../research/FIFTH-JOIN-TAIL-20261206-001/decision.md).
   - 2026-12-06 · This finite exclusion covers every legal thinning preserving the registered sources of the first 50,000 spellings. In the native signed frames every paid success still had the two sides connected after fixing the shared original. [All-orders and separation record](../research/LAST-TWENTY-TWO-20261206-001/decision.md).
@@ -8509,6 +8511,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The uncertainty intervals cover this fixed population. Candidate roles for an identical physical paid history are combined, with capped cases kept as possible.
 - **Challenge.** Change the lower population, observe a longer physical clock or add other first-four families and measure the additional weight.
 - **History.**
+  - 2026-12-06 · Under the ordinary weights on larger finite lowers, naming old thirds costs a factor of order 1/n each in an eventual marked order. All ten old-third menus were checked on the 47- and 139-original replays. [Record](../research/RANDOM-UPPER-JOIN-20261206-001/decision.md).
   - 2026-12-06 · Registered for [the study of changed readings](../research/CHANGING-READINGS-20261206-001/decision.md).
   - 2026-12-06 · Recorded complete ordinary histories, old censored weights and one four-offer family separately. A sensitivity selected after the ordinary outcomes prices qualifying next offers at every at-risk raw visit. A separate fixed sample chose 64 unresolved observations in proportion to their original weight. Offer-sampling and upper-history uncertainty are reported separately. [Evidence](../research/CHANGING-READINGS-20261206-001/decision.md).
 
@@ -8863,3 +8866,15 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Allow writes on completed parts that preserve their payments, or accept several local birth orders. Compare the price for the same eventual paid reading. Counting only the original rows has a weaker control.
 - **History.**
   - 2026-12-06 · The allowed lower draws keep equal weight. The end of a trial changes only what the observer counts. The full-prefix price and the row-presence bound refer to different events. [Protected trials](../research/ALMOST-SURE-JOIN-SUPPLY-20261206-001/repetition/proof.md).
+
+### A461 · Draw the upper on a stopped ready lower
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Stop the weight-one A454 lower at a finite prefix that can pay the intended join. On that whole roster start the ordinary upper weighting of the earlier 27-name study. Draw a distinct held pair uniformly. Give a uniform present third weight 9/10 and the next fresh name weight 1/10. Spend one raw draw even on a repeated or refused proposal. Keep the lower fixed as the upper grows indefinitely.
+- **Why.** This tests whether the upper birth order still needs a supplied choice after lower supply is known almost surely. The lower and upper have different rules for holding a pair.
+- **Rests on it.** The event priced, the cost of selecting particular old names, the convergent sums for declared enrollments and the comparison of alternatives on the same payer. The actual lower is kept in all controls. [Instrument](../research/RANDOM-UPPER-JOIN-20261206-001/instrument.md).
+- **Challenge.** Change how the third name is chosen, enroll more candidates per fresh name, or declare a joint law permitting further lower writes after upper payment. Each change needs its own clock and probability argument.
+- **History.**
+  - 2026-12-06 · One continuously drawn upper need not pay the designated history. With a bounded number of prospective enrollments per new name and at least two old writes still needed, almost surely only finitely many succeed. Reading all paid joins of any ancestry remains open. [Record](../research/RANDOM-UPPER-JOIN-20261206-001/decision.md).
+  - 2026-12-06 · Adopted the same relative proposal weights as A432 with larger ready lowers and an unlimited upper clock. Kept one running upper distinct from independent restarts, from observing one particular causal order, and from counting every possible join. [Clock and same-payer test](../research/RANDOM-UPPER-JOIN-20261206-001/alternatives/instrument.md).

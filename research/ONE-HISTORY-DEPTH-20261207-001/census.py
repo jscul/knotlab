@@ -23,7 +23,7 @@ from growing import Growing  # noqa: E402
 from prefix import reading, tape  # noqa: E402
 
 READER = sha256((HERE / 'reader/closings_snapshot.py').read_bytes()).hexdigest()
-KEEP = ('depth', 'free', 'operands', 'held_before', 'width', 'causes', 'word', 'axes')
+KEEP = ('depth', 'nominal_depth', 'free', 'operands', 'held_before', 'width', 'causes', 'word', 'axes')
 
 
 def census(law, seed, W, mode, limit=None, kmax=13, ratio_stop=None, cap=12, kmax_original=4):
@@ -50,12 +50,15 @@ def census(law, seed, W, mode, limit=None, kmax=13, ratio_stop=None, cap=12, kma
         out = C.write(knot, fresh)
         if out is None:
             continue
-        # every old write: births after the prefix, width, names on the prefix, candidates, tried, credited, depth
+        # every old write: births after the prefix, width, names on the prefix, candidates, tried, credited, depth,
+        # and the reader's count of candidates failing each condition (not lost, not prime, table, causes)
+        f = out.get('fails', {})
         writes.append([i - first + 1, C.n, sum(v < W for v in knot), out.get('candidates', 0), out.get('tried', 0),
-                       int(out['credited']), out.get('depth', 0)])
+                       int(out['credited']), out.get('depth', 0),
+                       [f.get('not_lost', 0), f.get('not_prime', 0), f.get('table', 0), f.get('causes', 0)]])
         if out['credited']:
             row = {'tape_birth': i - base_len + 1, 'after_prefix': i - first + 1, 'names': C.n}
-            row.update({k: (sorted(out[k]) if isinstance(out[k], (set, frozenset)) else out[k]) for k in KEEP})
+            row.update({k: (sorted(out[k]) if isinstance(out[k], (set, frozenset)) else out[k]) for k in KEEP if k in out})
             row['operands'] = list(out['operands'])
             row['late_causes'] = out.get('late_causes', [])
             row['cause_bound'] = len(out['causes']).bit_length() - 1

@@ -124,3 +124,15 @@ study stops when the table is filled; results are provisional on the reader's ca
 pending. The advisor (Fable 5.2) was consulted twice before freezing (hivemind, 2026-12-07): it found the cap of 2^d lower
 knots is not in the registered standard, that depth one tracks a null count, and asked for equal n/W, W = 24, the cap
 test and per-write records, all adopted.
+
+## Deviation before the run
+
+2026-12-07, 21:40 UTC. Direction 1 tightened its reader after this contract was committed: a depth-d credit now needs both
+parts at depth d − 1, a full panel, and 2^d separately necessary lower knots, 2^(d−1) on each side (a candidate with fewer
+is credited at the largest depth its causes support), and it reports the count of candidates failing each condition. The
+first launch (snapshot 69fa19af…) was stopped after three cases, none of them read, and the census was relaunched on the
+new version, snapshot `reader/closings_snapshot.py` at sha256 bfc05db0096aae8a80878de62a2011683b01213e9d7e8251df476db8f15aea67.
+With the snapshot and `reader/growing.py` the ten archived closings are reproduced (depths 1, 1, 2 on 47 originals; 1, 1,
+2, 1, 1, 2, 3 on 139, with 2, 2, 4 and 2, 2, 4, 2, 2, 4, 8 causes). The per-write records now also keep the reader's
+failure counts. The predictions are unchanged; the cause bound min(d, ⌊log₂ |causes|⌋) now equals d by construction.
+

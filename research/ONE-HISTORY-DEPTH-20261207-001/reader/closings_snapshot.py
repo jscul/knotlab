@@ -1,4 +1,4 @@
-"""Snapshot of research/RUNNING-CLOSINGS-20261207-001/reader/closings.py (sha256 69fa19afb928afb4dbafc88dafb7be971ed1daaa7b878c379105a6d2fc2f5fab,
+"""Snapshot of research/RUNNING-CLOSINGS-20261207-001/reader/closings.py (sha256 bfc05db0096aae8a80878de62a2011683b01213e9d7e8251df476db8f15aea67,
 taken 2026-12-07 before that reader was frozen; copied unchanged below this paragraph so these results stay reproducible).
 
 Read credited closings off any upper tape on any base stage.
@@ -13,7 +13,8 @@ have supports that agree on one bit s, use disjoint upper knots, and together me
 originals such that, with f the third name:
   1. the word (S, f = s) is allowed before W and absent after it (lost);
   2. every proper projection of the word is allowed after W (prime);
-  3. each side has a lower knot whose omission alone returns the word, and there are two such knots;
+  3. for depth d, each side has 2^(d-1) lower knots whose omission alone returns the word, 2^d in all
+     (a candidate with too few is credited at the largest depth its causes support);
   4. the free name f is upper-born (it becomes the closing's output).
 d = 1 + the smaller depth of the two supports (both parts must have depth d-1). The panel S + f must
 also be full before the write and lose exactly the word and its complement after it. The closing is a *re-closing* when p and q already
@@ -25,7 +26,7 @@ probe(knot) to classify a proposed old write without keeping it. Each write retu
 record for an old third ('credited', 'depth', 'free', 'operands', 'held_before', 'axes', 'word',
 'causes', 'width'), or None for a fresh birth.
 """
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pysat.solvers import Solver
 
 SEL = 20_000           # selector variables sit above every name
@@ -210,25 +211,40 @@ class Census:
                 cache[key] = self.sat(list(word), drop=drop, new=new)
             return cache[key]
         tried = 0
+        fails = Counter()
+        best = None
         for negd, _, f, s, sp, sq, S in cands:
+            if best is not None and -negd <= best['depth']:
+                break
             tried += 1
             fname = knot[f]
             p, q = [knot[i] for i in range(3) if i != f]
             word = tuple([lit(o, bb) for o, bb in sorted(S)] + [lit(fname, s)])
             if not sat(word, new=False) or sat(word):
+                fails['not_lost'] += 1
                 continue
             if not all(sat(word[:i] + word[i + 1:]) for i in range(len(word))):
+                fails['not_prime'] += 1
                 continue
             if not self.exact_table(word, sat):
-                continue          # the panel was not full before, or lost more than the pair
-            cp = [k for k in sorted(sp.low) if sat(word, drop=k)]
-            cq = [k for k in sorted(sq.low) if sat(word, drop=k)]
-            if not cp or not cq or len(set(cp) | set(cq)) < 2:
+                fails['table'] += 1
                 continue
-            return {'credited': True, 'depth': -negd, 'knot': knot, 'free': fname, 'operands': (p, q),
-                    'held_before': frozenset((p, q)) in self.held,
-                    'axes': [o for o, _ in sorted(S)] + [fname],
-                    'word': ''.join(str(bb) for _, bb in sorted(S)) + str(s),
-                    'causes': sorted(set(cp) | set(cq)), 'width': len(word), 'tried': tried,
-                    'candidates': len(cands)}
-        return {'credited': False, 'knot': knot, 'tried': tried, 'candidates': len(cands)}
+            cp = {k for k in sp.low if sat(word, drop=k)}
+            cq = {k for k in sq.low if sat(word, drop=k)}
+            # A depth-d join needs 2^d individually necessary lower knots, half on each side.
+            d = -negd
+            while d >= 1 and not (len(cp) >= 2 ** (d - 1) and len(cq) >= 2 ** (d - 1) and len(cp | cq) >= 2 ** d):
+                d -= 1
+            if d < 1:
+                fails['causes'] += 1
+                continue
+            if best is None or d > best['depth']:
+                best = {'credited': True, 'depth': d, 'nominal_depth': -negd, 'knot': knot, 'free': fname,
+                        'operands': (p, q), 'held_before': frozenset((p, q)) in self.held,
+                        'axes': [o for o, _ in sorted(S)] + [fname],
+                        'word': ''.join(str(bb) for _, bb in sorted(S)) + str(s),
+                        'causes': sorted(cp | cq), 'width': len(word)}
+        if best is not None:
+            best.update(tried=tried, candidates=len(cands), fails=dict(fails))
+            return best
+        return {'credited': False, 'knot': knot, 'tried': tried, 'candidates': len(cands), 'fails': dict(fails)}

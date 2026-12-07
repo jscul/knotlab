@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**447 current results** and 5 superseded ones, from 824 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**448 current results** and 5 superseded ones, from 825 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,14 +24,14 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 162 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 163 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 824 epics with their closures
+- [Epics](#epics): all 825 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -981,6 +981,9 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-05 · Two writes on grown distinctions suffice to transfer a lower-dependent reading** (`GROWN-RECURSION-20261205-001-D003`).
   On a lawfully reached source, two successive writes using only grown distinctions transfer a reading that still needs the earlier binding and the same lower knot. Both intermediate writes involving originals can be removed together while preserving the signed restorations, original-input comparisons and matched payments.
   [proof P001](proofs/GROWN-RECURSION-20261205-001U/GROWN-RECURSION-20261205-001U-P001_grown_pair/proof.md), [epic closure](proofs/GROWN-RECURSION-20261205-001Z/GROWN-RECURSION-20261205-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · One random lower supplies paid joining opportunities at every finite depth almost surely** (`ALMOST-SURE-JOIN-SUPPLY-20261206-001-D001`).
+  With probability one a single such history repeatedly supplies paid joins for every finite k≥2 on fresh common originals. With m=2^(k−2) parts, the joining word binds 5m+2 names and each of 4m lower knots is necessary.
+  [proof P001](proofs/ALMOST-SURE-JOIN-SUPPLY-20261206-001P/ALMOST-SURE-JOIN-SUPPLY-20261206-001P-P001_protected_opportunities/proof.md), [epic closure](proofs/ALMOST-SURE-JOIN-SUPPLY-20261206-001Z/ALMOST-SURE-JOIN-SUPPLY-20261206-001Z-P001_random_supply/proof.md)
 - **2026-12-06 · Most of the sixteen-cause spellings on one grown lower are obstructed under every legal thinning order** (`ALTERNATE-THINNINGS-20261206-001-D001`).
   An admissible roster with a full measured reading must exclude every wholly measured knot and at least one of each opposing pair. Case certificates and preserved coarse or source requirements exclude 1,392 of the 1,414 previously unresolved spellings, so at most 22 of the first 50,000 remain possible under any removal order of this predecessor with the same roles.
   [proof P001](proofs/ALTERNATE-THINNINGS-20261206-001P/ALTERNATE-THINNINGS-20261206-001P-P001_physical_collisions/proof.md), [epic closure](proofs/ALTERNATE-THINNINGS-20261206-001Z/ALTERNATE-THINNINGS-20261206-001Z-P001_synthesis/proof.md)
@@ -2290,6 +2293,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-05 | Does the chronological paid control reproduce the whole unpinned four-name knot? (`UNPINNED-PAID-24-20261205-001`) | — | [folder](research/UNPINNED-PAID-24-20261205-001/) |
 | 2026-12-05 | Can two unselected births form and use the same four-name knot? (`UNSELECTED-TWO-BIRTHS-20261205-001`) | — | [folder](research/UNSELECTED-TWO-BIRTHS-20261205-001/) |
 | 2026-12-05 | How often does growth pass a lower-dependent reading up, and when is the next level new? (`WEIGHTED-PASSING-20261205-001`) | [closure](proofs/WEIGHTED-PASSING-20261205-001Z/WEIGHTED-PASSING-20261205-001Z-P001_synthesis/proof.md) | [folder](research/WEIGHTED-PASSING-20261205-001/) |
+| 2026-12-06 | Does random weight-one growth supply paid joins at every finite depth? (`ALMOST-SURE-JOIN-SUPPLY-20261206-001`) | [closure](proofs/ALMOST-SURE-JOIN-SUPPLY-20261206-001Z/ALMOST-SURE-JOIN-SUPPLY-20261206-001Z-P001_random_supply/proof.md) | [folder](research/ALMOST-SURE-JOIN-SUPPLY-20261206-001/) |
 | 2026-12-06 | Can different legal thinnings or a greater native height supply a fourth level? (`ALTERNATE-THINNINGS-20261206-001`) | [closure](proofs/ALTERNATE-THINNINGS-20261206-001Z/ALTERNATE-THINNINGS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/ALTERNATE-THINNINGS-20261206-001/) |
 | 2026-12-06 | Can a reading change kind, or two independently grown readings become jointly necessary? (`CHANGING-READINGS-20261206-001`) | [closure](proofs/CHANGING-READINGS-20261206-001Z/CHANGING-READINGS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/CHANGING-READINGS-20261206-001/) |
 | 2026-12-06 | Can two separately grown joins bind a longer word? (`COMPOSE-GROWN-JOINS-20261206-001`) | [closure](proofs/COMPOSE-GROWN-JOINS-20261206-001Z/COMPOSE-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/COMPOSE-GROWN-JOINS-20261206-001/) |

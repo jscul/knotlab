@@ -4554,6 +4554,24 @@ and a rule for a start knot that makes its births while one it meets waits,
 are open. That the brood guard is exact at every round rests on an argument
 not yet refereed.
 
+**Regularity costs a record of order.** *Intuition.* In the rules tried, growing
+the endless six-regular weave in every fair order took a record of where to act.
+Growth can erase that very information.
+
+*Evidence.* Start with the knot ABC. Add ACD then BCE, or add them in reverse.
+Exactly the same three knots remain. With its record, the rule next pays on BE
+in the first order and AD in the second. Storing one of nine values at each
+distinction suffices to guide the entire weave. [The two orders](research/READ-PAIRS-20261206-001/decision.md) · [The nine-value rule](research/WEAVE-MEMORY-20261206-001/decision.md)
+
+Another local rule grows from the present knots alone. With equal
+chances for legal births, it almost surely grows a one-ended two-fold weave.
+The number of distinctions within a given step radius grows at least
+exponentially. [Rough growth](research/ROUGH-WEAVE-20261206-001/decision.md)
+
+*Limit.* That growth suggests negative curvature, as in the literature’s
+random hyperbolic planes. Whether another rule can guarantee six without a
+record remains open. [How the probability laws differ](research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/intuition.md)
+
 ### 9.4 Clocks made by the growth
 
 **Made and supplied clocks.** In the glossary a clock is anything in which one
@@ -6600,6 +6618,21 @@ with nothing nested by hand.
 | The same under not-all-equal | a fact held by the whole: a grown three-knot ring binds three agreements in one clause that needs all four laws, with no knot reading any of them; growth picks none of its three versions, and a three-valued relation needs no choice; such clauses are common before growth; eight of them bind again one layer up on 49 of the 85 kinds of closed twelve-knot system, and ordinary growth builds, in one round from a built ten-knot start, a stage carrying such a step with every law needed, and builds chains of eight that carry the four-clause form on most growing census starts; the tests used cannot tell this from a fixed arrangement of clauses; which readings growth selects is open ([the not-all-equal layer](research/NAE-LAYER-20261127-001/decision.md) and [the grown ring's clauses](research/RING-BOND-20261127-001/decision.md), both refuted by their referees); under the equal weighting the whole carries a frequency no table of one, two or three distinctions shows ([the weights](research/NAE-WEIGHTS-20261127-001/decision.md), refereed) |
 | The tower with one reading rule (block majorities bound by not-all-equal) | stands at every height on built stages, every law needed (proved); never on a stage with a distinction held once, with at most two holders per distinction (proved), so ordinary growth makes none; uniform addition of missing knots makes one layer, 35 of 268,837 six-knot sets, and two layers only from a prepared stage; births that take a shared distinction outside their parents make one layer on 3% to 27% of funded census starts within six rounds, a share set by the rule's choices, and no second layer there ([outside takes](research/OUTSIDE-TAKE-20261201-001/decision.md), refuted in part by its referee); a law reusing pairs grows two layers from one knot, with spare laws (49 laws, 12 needed at the top) or with every law needed at the top (35 laws, bound by the actual states); in the built tower's form, a 44-law stage grown from one knot under the pair rule on the supplied blocks ([strict form](research/STRICT-FORM-20261202-001/decision.md), computed, refereed); the held-pair rule reading after each birth cannot grow the third copy from one knot, but three layers built on a 40-law two-layer stage the rule grows, with pairs of laws removed, do grow from one knot, middle triples alone binding each layer above, with spare laws (190 laws, 64 needed at the top, 4 needed for no middle triple; [third layer](research/LEAN-THIRD-20261202-001/decision.md), computed, refereed) |
 | A pattern that grows back into itself (recursion) | not shown: growing a start and then exchanging it gives the start back only when we pin its loose values, which ordinary growth never does, and the exchange is ours; no free return or cycle on the iterations tested ([recursion's lead](research/RECURSION-LEAD-20261126-001/decision.md), refereed); parts that copy themselves (lesson 8.7) copy under laws added by hand. Two leads, not results: a part released by ordinary growth that itself keeps releasing parts, proved under both laws, where the second level depends on which released pattern an observer's test recognizes ([generators](research/GENERATORS-20261120-001/nested.md)); and two knots sharing one distinction compose into one knot exactly when they can force it to opposite values ([composition](research/BASE-THREE-20261021-001)) |
+
+**Newness compounds by joining, not copying.** *Intuition.* A bit can pass
+through many layers and still say the same thing. At a join, two separately
+grown parts each allow a choice that they can no longer make together.
+Joining such parts again can bind more names in one missing word.
+
+*Evidence.* On one rough starting layer, a third-level join ruled out a word
+on thirteen distinctions. Every way of filling any twelve still worked.
+Deleting any one of eight different lower knots brought the word back.
+With enough supplied copies meeting at one original name, the number of needed
+knots doubles at every level. [The thirteen-letter word](proofs/ROUGH-JOINS-AND-CLOSINGS-20261206-001W/ROUGH-JOINS-AND-CLOSINGS-20261206-001W-P001_paid_rough_reading/proof.md) · [Why the joining can repeat](research/DEEPER-GROWN-JOINS-20261206-001/decision.md)
+
+*Limit.* Joining is the only way shown here for newness to compound. No grown
+starting layer tested supplied compatible parts for a fourth level. Whether a
+single earlier reading can change kind as it passes up is still open. [Dense and rough starting layers](research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/decision.md) · [What the single-reading census covered](research/COMPOSE-GROWN-JOINS-20261206-001P/two_names/decision.md)
 
 ### 12.4 Two kinds of contradiction
 

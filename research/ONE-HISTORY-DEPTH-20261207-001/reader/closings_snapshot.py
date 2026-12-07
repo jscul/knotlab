@@ -1,5 +1,5 @@
-"""Snapshot of research/RUNNING-CLOSINGS-20261207-001/reader/closings.py (sha256 bfc05db0096aae8a80878de62a2011683b01213e9d7e8251df476db8f15aea67,
-taken 2026-12-07 before that reader was frozen; copied unchanged below this paragraph so these results stay reproducible).
+"""Snapshot of research/RUNNING-CLOSINGS-20261207-001/reader/closings.py as frozen by direction 1 (sha256 2d8e3bb848009654d9eee9559a08d157643f20f263c5ca16873d6590ddbaf024,
+frozen 2026-12-07 22:05 UTC); copied unchanged below this paragraph so these results stay reproducible.
 
 Read credited closings off any upper tape on any base stage.
 
@@ -71,6 +71,7 @@ class Census:
             self._hold((a, b, c))
         self.on = [SEL + i for i in range(len(self.base))]
         self.newsel = None
+        self.upper = []
         self._original_supports(kmax_original)
         self.events = []
 
@@ -159,7 +160,14 @@ class Census:
             out['birth'] = self.birth
             self.events.append(out)
         self._hold(knot)
+        self.upper.append(knot)
         return out
+
+    def coverage(self):
+        """Share of upper-born names with a support for some bit."""
+        grown = range(self.V, self.n)
+        have = sum(1 for v in grown if self.sup[(v, 0)] or self.sup[(v, 1)])
+        return have, len(grown)
 
     def probe(self, knot):
         """Classify a proposed old write without keeping it: the stage is unchanged afterwards."""
@@ -196,8 +204,8 @@ class Census:
             for s in (0, 1):
                 for sp in self.sup[(p, s)].values():
                     for sq in self.sup[(q, s)].values():
-                        if sp.up & sq.up:
-                            continue
+                        if sp.up & sq.up or sp.low & sq.low or sp.S <= sq.S or sq.S <= sp.S:
+                            continue   # two separate parts: no shared upper or lower knot, neither reading inside the other
                         S = merge(sp, sq, self.kmax)
                         if S is None or fname < self.V:
                             continue   # the free name must be upper-born: it is the new output

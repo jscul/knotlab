@@ -142,3 +142,12 @@ B47 seed 1 and the four cap cases were moved to a second unit of 4 workers (`job
 once. The main unit is stopped when it reaches its own growing cases; the growing cases on law A seed 6 and B139 are run
 only if time allows and are otherwise reported as not run. No result of a moved case had been read.
 
+2026-12-07, 22:10 UTC, reader frozen. Direction 1 froze its reader (sha256 2d8e3bb848009654d9eee9559a08d157643f20f263c5ca16873d6590ddbaf024,
+`research/RUNNING-CLOSINGS-20261207-001/frozen.sha256`). It adds one filter to candidate pairs of parts (no shared lower
+knot, neither part's measured originals inside the other's) and a coverage count; no other decision changed. Both units
+were stopped 30 minutes in and relaunched on the frozen snapshot, so every number reported comes from it; the 14 cases
+finished under bfc05db0 are kept in `superseded_bfc05/` as a comparison only. With the frozen snapshot the ten archived
+closings are reproduced. To keep the census near two hours on 13 workers (direction 1's census shares the machine), the
+window for W = 200 and 400 is cut from 3W to 2W, and P1, P2, P3 and P5 are evaluated at n/W ≤ 2 for every W (the smaller
+prefixes are also reported to 3W). No case result of the frozen reader had been read.
+

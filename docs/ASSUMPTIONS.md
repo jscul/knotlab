@@ -513,6 +513,7 @@ evidence: results and their status come from the records each entry links.
 | [A455](#a455--give-every-current-paying-pair-an-equal-slot-in-rough-growth) | Give every current paying pair an equal slot in rough growth | scaffold | Assumed |
 | [A456](#a456--compare-paid-joins-at-equal-numbers-of-names-under-both-lower-laws) | Compare paid joins at equal numbers of names under both lower laws | scaffold | Assumed |
 | [A457](#a457--tune-the-relative-weight-of-an-old-closing-in-the-rough-weave) | Tune the relative weight of an old closing in the rough weave | scaffold | Assumed |
+| [A458](#a458--compare-physical-opportunities-for-higher-joins-on-matched-grown-lowers) | Compare physical opportunities for higher joins on matched grown lowers | scaffold | Assumed |
 
 ## Entries
 
@@ -8815,5 +8816,19 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The finite-size comparison and the three lower populations in the [registered study](../research/ROUGH-CLOSING-WEIGHTS-20261206-001/instrument.md). A critical value, if present, is tuned by the investigator. No selector for it is derived from the growth law.
 - **Challenge.** Keep the same legal moves while changing the weights. Enlarge the sizes and sharpen the weight grid to test whether an apparent scaling interval moves. An independently derived local weighting would replace the present tuning.
 - **History.**
+  - 2026-12-06 · On 21 fine rational weights, a distinct 16-tape cohort plus a larger size rejected the nominated intermediate height power. The crossing moved from 3.745–3.746 to 3.747–3.748. At 3.754 the median current selvage and peak at sixteen million names were 389 and 3,836. [Record](../research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/decision.md).
+  - 2026-12-06 · The fresh comparison inside 3.74–3.76 uses exact rational weights, independent discovery and validation tapes, three primary windows and a timed larger holdout. The sampled finite weights and the size window are choices open to challenge. [Bounded comparison](../research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/instrument.md).
   - 2026-12-06 · Sixteen matched tapes per weight at ten sizes favored a finite change between 3.74 and 3.76. Neither an infinite jump nor a stable exponent at an intervening weight is settled. The tuning is supplied. [Record](../research/ROUGH-CLOSING-WEIGHTS-20261206-001/decision.md).
   - 2026-12-06 · The owner's requested sweep compares weight 3.60 through 3.90 by 0.02 and uses 1, 2 and 8 as controls. The two outside proposals and their short replication motivated the design. [Scope and controls](../research/ROUGH-CLOSING-WEIGHTS-20261206-001/instrument.md)
+
+### A458 · Compare physical opportunities for higher joins on matched grown lowers
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** At each lower size, use the same rule and budgets for finding original source roles, testing both directions through a shared original, and paying shortlisted upper histories across closing weights. At depth five search saved physical banks before expanding the weight-one start. Keep all genuinely different lower omissions and separate a proposed parent from a fully paid one.
+- **Why.** On the earlier rough comparisons a full role bank on one weight and a much sparser fallback bank on another gave different opportunities, even at the same size. All finite positive closing weights permit the same finite lower histories.
+- **Rests on it.** Counts of supplies under the chosen searches and their comparison in the [matched-lower and fifth-level study](../research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/instrument.md). A fully paid positive proves existence on its actual lower. The imposed upper continuation does not measure occurrence under free upper growth.
+- **Challenge.** Vary source selection, the order of eligible physical pairs and paid attempts, the seed histories or the size, keeping the new choices matched. More complete banks or a growth-native selection could change the observed ordering.
+- **History.**
+  - 2026-12-06 · The matched two-tape source frames reached 142,009, 20 and zero fourth-level route matches at weights 1, 3.74 and 8. All 270 signed fifth-level successes in the 640-name roster’s first 4,096 route matches reuse one unfinished parent. Its actual enrolled physical payments all fail. Repeated sources distinguish a physical bottleneck from a count of independent opportunities. [Record](../research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/decision.md).
+  - 2026-12-06 · Declared before the matched-weight comparison and expanded fifth-level search. [Instrument and predecessor](../research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/instrument.md).

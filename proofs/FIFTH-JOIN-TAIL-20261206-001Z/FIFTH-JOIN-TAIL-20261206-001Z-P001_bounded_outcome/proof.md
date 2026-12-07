@@ -1,0 +1,12 @@
+# What one grown lower can supply
+
+**Standard statement.** This record brings together the admitted finite measurements and uniform proof on single-start supply.
+
+**Nearest known result.** Compatible copies supplied as a starting lower already supported joins at every finite depth. A naturally sampled 160-name lower had paid a fourth level. [Supplied-copy theorem](../../DEEPER-GROWN-JOINS-20261206-001P/DEEPER-GROWN-JOINS-20261206-001P-P001_surviving_output/proof.md) · [Sampled fourth](../../FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001H/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001H-P001_fourth_level_at_160/proof.md)
+
+1. **Constructive proof.** For every finite depth \(k\ge2\), one legal A454 lower history from (0,1,2) supports a genuinely paid upper with \(4m\) separate original causes and a prime \((5m+2)\)-name missing word and its complement, where \(m=2^{k-2}\). The common original holds \(14m-2\) lower knots. The lower and upper histories are chosen. The probability for free upper growth remains unmeasured. [Uniform construction](../../FIFTH-JOIN-TAIL-20261206-001P/FIFTH-JOIN-TAIL-20261206-001P-P001_one_grown_lower/proof.md)
+2. **Exact growth and paid examples.** The older J fails the two-holder limit. The 47-name rough part grows twice and eight times with the separating births from a single seed. The fifth-level roster gives 446 lower knots on 376 names and 94 upper births. All 32 lower cuts, both parent cuts and 137 final true/fresh pairs pass. [Lower](../../../research/FIFTH-JOIN-TAIL-20261206-001C/finding.md) · [Upper](../../../research/FIFTH-JOIN-TAIL-20261206-001D/finding.md) · [Referee](../../../research/FIFTH-JOIN-TAIL-20261206-001/referee/finding.md)
+3. **Finite 640-name result.** Six distinct second-parent candidates occur in the remaining 652 rows. All 68 signed survivors depend on the same repeated pair in one earlier parent. All 494 unflagged cases fail a signed prerequisite. This completes the 4,748-entry enrolled route list, with 338 signed cases and one common physical refusal. [Finite ledger and distinct-parent outcomes](../../../research/FIFTH-JOIN-TAIL-20261206-001A/finding.md)
+4. **Separate 1,280-name result.** The five completed lists supply 8,436 distinct eight-cause readings. All 2,498 qualifying sixteen-cause pairings fail the sufficient route condition and the previously paid fourth gains no partner in this search. [Five-list result](../../../research/FIFTH-JOIN-TAIL-20261206-001B/finding.md)
+
+[Report and selected direction](../../../research/FIFTH-JOIN-TAIL-20261206-001/decision.md)

@@ -1,0 +1,586 @@
+{
+  "archive": "research/ROUGH-JOINS-AND-CLOSINGS-20261206-001A/paid/rough-01-47/01.json.gz",
+  "archive_sha256": "a4230ae747650631ce64f4b485a81fd0b0356be1d8beb788f5b518933df5eff4",
+  "lower_sha256": "0b28464b0bff4f86c26cbc9c1b29154ebfd6d453b2928e92147de83e38ce0c6e",
+  "lower_names": 47,
+  "lower_knots": 54,
+  "physical_boundary_steps": {
+    "x": 4,
+    "entry": 33,
+    "exit": 45
+  },
+  "actual_ten": [
+    [
+      [
+        6,
+        7
+      ],
+      47,
+      true
+    ],
+    [
+      [
+        2,
+        19
+      ],
+      48,
+      true
+    ],
+    [
+      [
+        6,
+        47
+      ],
+      49,
+      true
+    ],
+    [
+      [
+        47,
+        49
+      ],
+      48,
+      false
+    ],
+    [
+      [
+        7,
+        9
+      ],
+      50,
+      true
+    ],
+    [
+      [
+        5,
+        21
+      ],
+      51,
+      true
+    ],
+    [
+      [
+        7,
+        50
+      ],
+      52,
+      true
+    ],
+    [
+      [
+        50,
+        52
+      ],
+      51,
+      false
+    ],
+    [
+      [
+        47,
+        49
+      ],
+      53,
+      true
+    ],
+    [
+      [
+        49,
+        53
+      ],
+      52,
+      false
+    ]
+  ],
+  "axes": [
+    3,
+    4,
+    7,
+    13,
+    19,
+    21,
+    53
+  ],
+  "companion": 49,
+  "signed_and_fresh": {
+    "complete_before": 128,
+    "complete_after": 126,
+    "lost": [
+      "0010111",
+      "1101000"
+    ],
+    "actual_signed_cuts": 12,
+    "separate_4_to_3_complete_inputs": [],
+    "payer_checked_offers_including_repeated_prefixes": 264,
+    "explicit_signed_lifts": 100,
+    "full_decoded_arms": 50,
+    "literal_histories": 7,
+    "paid_true_fresh_comparisons": 25
+  },
+  "crossed_source_relations": [
+    {
+      "signed_word": "0010111",
+      "omission": "lower_5",
+      "unchanged_output": 52,
+      "only_compatible_output_pair": [
+        0,
+        1
+      ]
+    },
+    {
+      "signed_word": "0010111",
+      "omission": "lower_2",
+      "unchanged_output": 52,
+      "only_compatible_output_pair": [
+        0,
+        1
+      ]
+    },
+    {
+      "signed_word": "0010111",
+      "omission": "lower_15",
+      "unchanged_output": 49,
+      "only_compatible_output_pair": [
+        1,
+        0
+      ]
+    },
+    {
+      "signed_word": "0010111",
+      "omission": "lower_14",
+      "unchanged_output": 49,
+      "only_compatible_output_pair": [
+        1,
+        0
+      ]
+    },
+    {
+      "signed_word": "0010111",
+      "omission": "birth_4",
+      "unchanged_output": 52,
+      "only_compatible_output_pair": [
+        0,
+        1
+      ]
+    },
+    {
+      "signed_word": "0010111",
+      "omission": "birth_8",
+      "unchanged_output": 49,
+      "only_compatible_output_pair": [
+        1,
+        0
+      ]
+    },
+    {
+      "signed_word": "1101000",
+      "omission": "lower_5",
+      "unchanged_output": 52,
+      "only_compatible_output_pair": [
+        1,
+        0
+      ]
+    },
+    {
+      "signed_word": "1101000",
+      "omission": "lower_2",
+      "unchanged_output": 52,
+      "only_compatible_output_pair": [
+        1,
+        0
+      ]
+    },
+    {
+      "signed_word": "1101000",
+      "omission": "lower_15",
+      "unchanged_output": 49,
+      "only_compatible_output_pair": [
+        0,
+        1
+      ]
+    },
+    {
+      "signed_word": "1101000",
+      "omission": "lower_14",
+      "unchanged_output": 49,
+      "only_compatible_output_pair": [
+        0,
+        1
+      ]
+    },
+    {
+      "signed_word": "1101000",
+      "omission": "birth_4",
+      "unchanged_output": 52,
+      "only_compatible_output_pair": [
+        1,
+        0
+      ]
+    },
+    {
+      "signed_word": "1101000",
+      "omission": "birth_8",
+      "unchanged_output": 49,
+      "only_compatible_output_pair": [
+        0,
+        1
+      ]
+    }
+  ],
+  "common_complete_original_port_freedom": {
+    "order": [
+      53,
+      49
+    ],
+    "original": "0x7ffebfa0f48d",
+    "states": [
+      "0x19fffebfa0f48d",
+      "0x1b7ffebfa0f48d",
+      "0x39fffebfa0f48d",
+      "0x2f7ffebfa0f48d"
+    ],
+    "complement_input": "0x1405f0b72"
+  },
+  "number_of_distinct_stages": 214,
+  "prefix_visits": {
+    "local_earlier_arms": 108,
+    "local_earlier_sponsors": 12,
+    "local_final_arms": 14,
+    "local_final_sponsors": 14,
+    "local_intact_original": 1,
+    "local_intact_upper": 10,
+    "local_literal_birth_4": 11,
+    "local_literal_birth_8": 11,
+    "local_literal_intact": 11,
+    "local_literal_lower_14": 11,
+    "local_literal_lower_15": 11,
+    "local_literal_lower_2": 11,
+    "local_literal_lower_5": 11,
+    "local_nested_arms": 24,
+    "local_nested_sponsors": 24
+  },
+  "distinct_stages_by_class": {
+    "local_earlier_arms": 75,
+    "local_earlier_sponsors": 12,
+    "local_final_arms": 14,
+    "local_final_sponsors": 14,
+    "local_intact_original": 1,
+    "local_intact_upper": 10,
+    "local_literal_birth_4": 10,
+    "local_literal_birth_8": 10,
+    "local_literal_intact": 11,
+    "local_literal_lower_14": 11,
+    "local_literal_lower_15": 11,
+    "local_literal_lower_2": 11,
+    "local_literal_lower_5": 11,
+    "local_nested_arms": 18,
+    "local_nested_sponsors": 18
+  },
+  "shared_outside_pairs": {
+    "(4, 33)": [],
+    "(4, 45)": []
+  },
+  "possible_outside_anchors_across_every_local_arm": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      11,
+      18
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      14,
+      29
+    ],
+    [
+      14,
+      32
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      15,
+      18
+    ],
+    [
+      15,
+      25
+    ],
+    [
+      15,
+      39
+    ],
+    [
+      16,
+      29
+    ],
+    [
+      16,
+      39
+    ],
+    [
+      17,
+      23
+    ],
+    [
+      17,
+      31
+    ],
+    [
+      17,
+      40
+    ],
+    [
+      18,
+      25
+    ],
+    [
+      18,
+      27
+    ],
+    [
+      18,
+      30
+    ],
+    [
+      20,
+      28
+    ],
+    [
+      20,
+      31
+    ],
+    [
+      20,
+      46
+    ],
+    [
+      22,
+      26
+    ],
+    [
+      22,
+      36
+    ],
+    [
+      22,
+      37
+    ],
+    [
+      23,
+      24
+    ],
+    [
+      23,
+      40
+    ],
+    [
+      24,
+      41
+    ],
+    [
+      25,
+      27
+    ],
+    [
+      26,
+      36
+    ],
+    [
+      27,
+      30
+    ],
+    [
+      27,
+      43
+    ],
+    [
+      28,
+      46
+    ],
+    [
+      30,
+      34
+    ],
+    [
+      30,
+      35
+    ],
+    [
+      30,
+      43
+    ],
+    [
+      30,
+      44
+    ],
+    [
+      32,
+      42
+    ],
+    [
+      34,
+      35
+    ],
+    [
+      35,
+      44
+    ],
+    [
+      36,
+      37
+    ]
+  ],
+  "literal_physical_replay": {
+    "local_intact_original": {
+      "prefixes": 1,
+      "new_SAT_prefix_keys": 1,
+      "new_SAT_triples": 16215,
+      "new_SAT_calls": 64806,
+      "direct_triple_checks_including_repeats": 16215,
+      "inherited_triples": 0
+    },
+    "local_intact_upper": {
+      "prefixes": 10,
+      "new_SAT_prefix_keys": 10,
+      "new_SAT_triples": 76419,
+      "new_SAT_calls": 305485,
+      "direct_triple_checks_including_repeats": 76419,
+      "inherited_triples": 137886
+    },
+    "local_cut": {
+      "prefixes": 64,
+      "inherited_triples": 1340094,
+      "omitted_triple_words_proved_by_real_states": 108
+    },
+    "local_final_sponsors": {
+      "prefixes": 14,
+      "new_SAT_prefix_keys": 14,
+      "new_SAT_triples": 30429,
+      "new_SAT_calls": 121695,
+      "direct_triple_checks_including_repeats": 30429,
+      "inherited_triples": 347256
+    },
+    "local_final_arms": {
+      "prefixes": 14,
+      "new_SAT_prefix_keys": 14,
+      "new_SAT_triples": 40824,
+      "new_SAT_calls": 163261,
+      "direct_triple_checks_including_repeats": 40824,
+      "inherited_triples": 347256
+    },
+    "local_earlier_sponsors": {
+      "prefixes": 12,
+      "new_SAT_prefix_keys": 12,
+      "new_SAT_triples": 21072,
+      "new_SAT_calls": 84270,
+      "direct_triple_checks_including_repeats": 21072,
+      "inherited_triples": 215772
+    },
+    "local_earlier_arms": {
+      "prefixes": 108,
+      "new_SAT_prefix_keys": 75,
+      "new_SAT_triples": 199137,
+      "new_SAT_calls": 796344,
+      "direct_triple_checks_including_repeats": 285144,
+      "inherited_triples": 2308198
+    },
+    "local_nested_sponsors": {
+      "prefixes": 24,
+      "new_SAT_prefix_keys": 18,
+      "new_SAT_triples": 42084,
+      "new_SAT_calls": 168309,
+      "direct_triple_checks_including_repeats": 56112,
+      "inherited_triples": 665280
+    },
+    "local_nested_arms": {
+      "prefixes": 24,
+      "new_SAT_prefix_keys": 18,
+      "new_SAT_triples": 56448,
+      "new_SAT_calls": 225747,
+      "direct_triple_checks_including_repeats": 75264,
+      "inherited_triples": 665280
+    }
+  },
+  "boundary_thirds_at_intact_lower": {
+    "33": [
+      [
+        32,
+        42
+      ]
+    ],
+    "45": []
+  },
+  "x_pairs_other_than_both_ports_at_intact_lower": [
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      17
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      14,
+      32
+    ],
+    [
+      17,
+      23
+    ],
+    [
+      23,
+      24
+    ],
+    [
+      24,
+      41
+    ]
+  ]
+}

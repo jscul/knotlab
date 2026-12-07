@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**446 current results** and 5 superseded ones, from 823 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**447 current results** and 5 superseded ones, from 824 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,14 +24,14 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 161 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 162 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 823 epics with their closures
+- [Epics](#epics): all 824 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1011,6 +1011,9 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-06 · One shared physical parent excludes 270 signed fifth-level pairings from this paid menu** (`FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001-D004`).
   All 270 require one eight-cause parent whose eight charged spellings fail at birth 24 when an unwritten triple loses 001 and 110. This excludes these pairings under the fixed paid menu and leaves the 652 ungraded route-compatible rows open.
   [proof P001](proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001K/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001K-P001_shared_parent_refusal/proof.md), [epic closure](proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · A single lower grown from one knot can supply new joins at every finite depth** (`FIFTH-JOIN-TAIL-20261206-001-D001`).
+  For each finite depth k≥2, a legal history grows a single lower supporting a paid depth-k join. With m=2^(k−2) constituents, a prime missing word binds 5m+2 names, each of 4m distinct lower knots is necessary, and the common original holds 14m−2 lower knots.
+  [proof P001](proofs/FIFTH-JOIN-TAIL-20261206-001P/FIFTH-JOIN-TAIL-20261206-001P-P001_one_grown_lower/proof.md), [epic closure](proofs/FIFTH-JOIN-TAIL-20261206-001Z/FIFTH-JOIN-TAIL-20261206-001Z-P001_bounded_outcome/proof.md)
 - **2026-12-06 · Serving alternate pairs leaves a different infinite fair failure of the six-knot weave** (`G1-MARK-AND-PAYER-20261206-001-D001`).
   Starting at one knot, the enlarged law can continue fairly from the same 312-knot roster to the six-regular weave or to a band with permanent one-knot distinctions. Paying alternate side pairs makes every fixed side payer eventually ineligible, restoring fairness on a different history.
   [proof P001](proofs/G1-MARK-AND-PAYER-20261206-001P/G1-MARK-AND-PAYER-20261206-001P-P001_fairness_and_erasure/proof.md), [epic closure](proofs/G1-MARK-AND-PAYER-20261206-001Z/G1-MARK-AND-PAYER-20261206-001Z-P001_synthesis/proof.md)
@@ -2292,6 +2295,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-06 | Can two separately grown joins bind a longer word? (`COMPOSE-GROWN-JOINS-20261206-001`) | [closure](proofs/COMPOSE-GROWN-JOINS-20261206-001Z/COMPOSE-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/COMPOSE-GROWN-JOINS-20261206-001/) |
 | 2026-12-06 | Does newness compound beyond two levels? (`DEEPER-GROWN-JOINS-20261206-001`) | [closure](proofs/DEEPER-GROWN-JOINS-20261206-001Z/DEEPER-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/DEEPER-GROWN-JOINS-20261206-001/) |
 | 2026-12-06 | Can joins reach a fifth level on one grown start, and is there a stable power between the closing weights? (`FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001`) | [closure](proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z-P001_synthesis/proof.md) | [folder](research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/) |
+| 2026-12-06 | Can one lower grown from one knot legally support passing up a new joint reading at every finite depth? (`FIFTH-JOIN-TAIL-20261206-001`) | [closure](proofs/FIFTH-JOIN-TAIL-20261206-001Z/FIFTH-JOIN-TAIL-20261206-001Z-P001_bounded_outcome/proof.md) | [folder](research/FIFTH-JOIN-TAIL-20261206-001/) |
 | 2026-12-06 | Can one new local payment or a lasting grown mark guide growth to the weave? (`G1-MARK-AND-PAYER-20261206-001`) | [closure](proofs/G1-MARK-AND-PAYER-20261206-001Z/G1-MARK-AND-PAYER-20261206-001Z-P001_synthesis/proof.md) | [folder](research/G1-MARK-AND-PAYER-20261206-001/) |
 | 2026-12-06 | Can one grown start supply two independent four-cause readings? (`GROWN-LOWER-SUPPLY-20261206-001`) | [closure](proofs/GROWN-LOWER-SUPPLY-20261206-001Z/GROWN-LOWER-SUPPLY-20261206-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-LOWER-SUPPLY-20261206-001/) |
 | 2026-12-06 | Can orders rejoin, and can growth leave a readable record of its first choice? (`GROWN-ORDER-20261206-001`) | [closure](proofs/GROWN-ORDER-20261206-001Z/GROWN-ORDER-20261206-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-ORDER-20261206-001/) |

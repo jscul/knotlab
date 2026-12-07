@@ -510,6 +510,8 @@ evidence: results and their status come from the records each entry links.
 | [A452](#a452--equal-chances-for-the-legal-payments-of-random-weave-growth) | Equal chances for the legal payments of random weave growth | scaffold | Assumed |
 | [A453](#a453--a-rough-endless-random-two-fold-weave-as-an-additional-g1-target) | A rough endless random two-fold weave as an additional G1 target | reading | Assumed |
 | [A454](#a454--the-equally-weighted-local-births-used-to-grow-the-rough-weave) | The equally weighted local births used to grow the rough weave | scaffold | Assumed |
+| [A455](#a455--give-every-current-paying-pair-an-equal-slot-in-rough-growth) | Give every current paying pair an equal slot in rough growth | scaffold | Assumed |
+| [A456](#a456--compare-paid-joins-at-equal-numbers-of-names-under-both-lower-laws) | Compare paid joins at equal numbers of names under both lower laws | scaffold | Assumed |
 
 ## Entries
 
@@ -8596,6 +8598,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The bounds of a refusal and the conditional claim about thinning while retaining all sixteen knots.
 - **Challenge.** Change how original roles are grown or enrolled, the overlap or the lower. Keep all sixteen returns and the actual payments.
 - **History.**
+  - 2026-12-06 · The signed cause and joint-original requirements are compared across the saved rough lowers and the dense lowers, with both the literal old spellings and locally recomputed source roles. [Frozen design](../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/instrument.md).
   - 2026-12-06 · All 1,414 residuals allow every joint word when only their own sixteen lower knots are kept. Across all legal thinnings of the original 292, the proof excludes 1,367 from a full panel and 1,392 when their sources are kept. This leaves 22 eligible spellings from the original 50,000 open under other orders. [Legal removals and measured causes](../research/ALTERNATE-THINNINGS-20261206-001/decision.md).
   - 2026-12-06 · The prespecified new list contained 2,564,790 physical pairs, with 53,529 satisfying the one-common-original and sixteen-different-causes conditions. One or two old knots certify every refusal. In 48,586 of the first 50,000 those knots belong to the very sixteen the spelling needs. [Sixteen causes and reading class](../research/SIXTEEN-CAUSES-20261206-001/decision.md).
   - 2026-12-06 · Frozen after advisor review. [Registered comparison](../research/SIXTEEN-CAUSES-20261206-001A/preregistration.md).
@@ -8760,6 +8763,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Calling a legal, faithful growth process a candidate for this additional G1 target. The old result for the flat rule has independent standing.
 - **Challenge.** Reject rough growth as a meaning of space, change the required ruler, or require identification of the complete rooted law with the reference distribution. Compare equal local births with other independently specified weightings.
 - **History.**
+  - 2026-12-06 · The owner also reads one-ended rough weaves with at least exponential step balls as candidates for a hyperbolic comparison. Both local weights forbid a closed name of count three. A four-name rooted patch with such a name has positive probability in the literature’s model. The fourth-power test and the flat obstruction keep their historical scope. [Intuition and distinguishing event](../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/intuition.md).
   - 2026-12-06 · The first registered candidate supplied an endless one-ended two-fold weave but failed the fourth-power step-ball test by a proof of at least exponential growth. The target itself remains provisional. [Study record](../research/ROUGH-WEAVE-20261206-001/decision.md).
   - 2026-12-06 · Provisional owner choice before the outcomes of this test. The benchmark is a uniform limit of completed rooted maps; a birth order has to establish its own law. [Study instrument](../research/ROUGH-WEAVE-20261206-001/instrument.md) · [Angel and Schramm](https://arxiv.org/abs/math/0207153).
 
@@ -8772,5 +8776,30 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Survival, numbers of knots at a closed name, and growth and metric claims for this particular adaptation. Fixed seeds, sizes, and choices of names for reading belong to the measurement.
 - **Challenge.** Release the common-neighbour guard while keeping every other choice fixed. One can also change which local close is legal, weight distinct payers instead, or require the condition on pairs to arise from the allowed states alone. A result under one weighting does not transfer to another without a check.
 - **History.**
+  - 2026-12-06 · Giving each physical paying pair one slot is a second local weighting. It keeps the same legal writes and the one-ended topology. Ball growth remains at least exponential under both choices. [Frozen design](../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/instrument.md).
   - 2026-12-06 · The sixteen seeds reached 65,536 knots. Under this weighting exponential step-ball growth is almost sure. Releasing the common-neighbour test alone gives probability 11/1,512 of an eight-knot closure; giving an old close two payer slots changes the sign of a short drift calculation. [Study record](../research/ROUGH-WEAVE-20261206-001/decision.md).
   - 2026-12-06 · Frozen before production. The paired flat-law test preserves its separate physical-payment weighting A452. [Complete menu and control](../research/ROUGH-WEAVE-20261206-001/instrument.md).
+
+### A455 · Give every current paying pair an equal slot in rough growth
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Keep the singly held fresh pairs and the permitted old closes of A454. Give one slot to every distinct choice of a paying pair and its third name. A fresh write has one slot, an old close has two. Compare the sixteen original seeds at fixed sizes, with one vote per tape on the mean absolute difference between six and the number of knots at a closed distinction.
+- **Why.** The owner proposed this change to test whether two physically available ways to pay a closing can bring step-ball growth or closed counts closer to the flat reference.
+- **Rests on it.** The infinite-volume bound and the finite distribution of counts under this particular random order. The support of finite histories is the same under A454.
+- **Challenge.** Swap to equal written knots, tabulate other measures of the spread and compare by age at the observation size. A further local change in eligibility could alter what is reachable. Resolving a choice of weighting from the law would replace this scaffold.
+- **History.**
+  - 2026-12-06 · Both weighting choices give one end and an exponential lower bound. The mean absolute deviation of closed knot counts from six at 65,536 births rose from 1.76651 to 1.78119. The rise was seen on 14 of 16 matched tapes. [Results](../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/decision.md).
+  - 2026-12-06 · Compared in the instrument after review and before production. [Frozen design](../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/instrument.md).
+
+### A456 · Compare paid joins at equal numbers of names under both lower laws
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Match the earliest rough prefixes at 47, 80 and 81 names with the released dense lowers at those sizes, recording the thinnings on the dense side. Transport the issued dense spellings by name rank and by exact supplying triples on all sixteen tapes. Separately rerun the original role, rank and paid-birth algorithms on four native tapes and meet the older screens with the same signed controls. Keep the paid limits and ordered sixteen-cause prefix fixed.
+- **Why.** Matching sizes controls how many distinctions can enter the reading. Recomputing the roles tests a limitation of assigning names by rank. Different amounts of growth and different lower laws still affect the result.
+- **Rests on it.** Every finite lower comparison and statement about a gain or exclusion in the registered lists, including the eight paid depth-three case slots per native cell. The relevant units are matches, signed spellings and paid histories.
+- **Challenge.** Vary the lower law, amount of growth at fixed size, tapes, names or licensed parent lists. A common causal comparison that preserves the lower roles would be needed to attribute differences specifically to extra room. A census arising within the law could replace the chosen enrollment.
+- **History.**
+  - 2026-12-06 · Rough and dense grown lowers both support paid depth three at 47 names. An older word blocked all 20,039 eligible native rough sixteen-cause pairings on the registered 80-name lists. [Results](../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/decision.md).
+  - 2026-12-06 · Compared in the instrument after review and before production. [Frozen design](../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/instrument.md).

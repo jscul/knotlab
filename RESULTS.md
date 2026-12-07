@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**450 current results** and 5 superseded ones, from 826 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**451 current results** and 5 superseded ones, from 827 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,14 +24,14 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 165 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 166 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 826 epics with their closures
+- [Epics](#epics): all 827 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1098,6 +1098,9 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-06 · A stored birth bit suffices for the square-site spiral** (`WEAVE-MEMORY-20261206-001-D003`).
   A rule reading three steps grows the infinite square meeting pattern in every maximal order up to renaming. Two legal choices at four sites are exchanged by a symmetry of the entire marked state.
   [proof P001](proofs/WEAVE-MEMORY-20261206-001T/WEAVE-MEMORY-20261206-001T-P001_stored_square_bit/proof.md), [epic closure](proofs/WEAVE-MEMORY-20261206-001Z/WEAVE-MEMORY-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-07 · Substitution routes complete only finitely often on one random upper** (`SUBSTITUTE-UPPER-THIRDS-20261206-001-D001`).
+  A route enrolled at a fresh preparation that writes any old third on the enrolled pair and then at least two later old writes from a bounded menu completes only finitely often almost surely. Every credited route found for the 1,110 substitute old thirds is of this kind, while joins of unrestricted ancestry remain open.
+  [proof P001](proofs/SUBSTITUTE-UPPER-THIRDS-20261206-001P/SUBSTITUTE-UPPER-THIRDS-20261206-001P-P001_unrestricted_upper_opportunities/proof.md), [epic closure](proofs/SUBSTITUTE-UPPER-THIRDS-20261206-001Z/SUBSTITUTE-UPPER-THIRDS-20261206-001Z-P001_substitution_outcome/proof.md)
 
 ## Space from a law: moves, signs, gaskets, rulers and circles
 
@@ -2318,5 +2321,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-06 | Can a memory-free local law grow an endless rough two-fold weave? (`ROUGH-WEAVE-20261206-001`) | [closure](proofs/ROUGH-WEAVE-20261206-001Z/ROUGH-WEAVE-20261206-001Z-P001_synthesis/proof.md) | [folder](research/ROUGH-WEAVE-20261206-001/) |
 | 2026-12-06 | Can growth from one start supply sixteen compatible lower causes? (`SIXTEEN-CAUSES-20261206-001`) | [closure](proofs/SIXTEEN-CAUSES-20261206-001Z/SIXTEEN-CAUSES-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SIXTEEN-CAUSES-20261206-001/) |
 | 2026-12-06 | Can a splitting count distinguish space or predict a further level? (`SPLITTING-COUNTS-20261206-001`) | [closure](proofs/SPLITTING-COUNTS-20261206-001Z/SPLITTING-COUNTS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SPLITTING-COUNTS-20261206-001/) |
+| 2026-12-06 | Can different old thirds complete a paid join? (`SUBSTITUTE-UPPER-THIRDS-20261206-001`) | [closure](proofs/SUBSTITUTE-UPPER-THIRDS-20261206-001Z/SUBSTITUTE-UPPER-THIRDS-20261206-001Z-P001_substitution_outcome/proof.md) | [folder](research/SUBSTITUTE-UPPER-THIRDS-20261206-001/) |
 | 2026-12-06 | How much does growth have to remember to give the endless six-regular weave? (`WEAVE-MEMORY-20261206-001`) | [closure](proofs/WEAVE-MEMORY-20261206-001Z/WEAVE-MEMORY-20261206-001Z-P001_synthesis/proof.md) | [folder](research/WEAVE-MEMORY-20261206-001/) |
 

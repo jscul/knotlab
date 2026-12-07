@@ -1,0 +1,90 @@
+# Which upper opportunities accumulate on a single random history?
+
+Keep all names of the stopped ready lower as originals for every paid comparison. At a finite stage let \(n\) count all present names, \(P\) count distinct held pairs, and \(G\) count pairs accepting a fresh name. Let \(S_t\) count distinct **physical spellings** \((\{u,v\},z)\) for which the next draw writes a currently qualifying paid closing. Test all enrolled roles and deduplicate the spelling across panels, original causes, nominations and witnesses. If measurement recognises all possible pedigrees, that unrestricted union defines \(S_t\). The stage and its entire past are known before draw \(t+1\). A substitute which makes a later closing possible has its own continuation probability. It contributes to \(S_t\) only when it closes at this draw. [Funded comparisons and weighting](../instrument.md)
+
+## Exact accumulated probabilities
+
+The conditional probability of an immediate paid closing is \(p_t=qS_t/(n_tP_t)\), \(q=9/10\). The probability of accepted fresh growth is \(v_t=fG_t/P_t\), \(f=1/10\). Their ratio is \(9S_t/(n_tG_t)\). Thus even a high fraction of alternatives at one payer needs both the chance of choosing that payer and the whole pool of \(n_t\) names. On the uninterrupted upper,
+
+\[
+\{\text{infinitely many credited births}\}
+=\left\{\sum_{t\ge0}p_t=\infty\right\}
+\quad\text{almost surely}.
+\]
+
+Here the credit must be decided by the realized write and its past. One may change the roles using that past. To verify the assertion, let \(I_{t+1}\) indicate credit and \(A_t=\sum_{s<t}p_s\). The martingale with increments \((I_{t+1}-p_t)/(1+A_{t+1})\) has bounded expected total quadratic variation because \(\sum p_t/(1+A_{t+1})^2\le1\). Convergence and summation by parts give \(\sum I_{t+1}/A_T\to1\) on \(A_T\to\infty\), with the numerator summed through \(T\). On \(\sup A_t<\infty\), localizing before \(A_t\) crosses each fixed integer gives finite expected stopped count, hence finite actual count. This proof allows arbitrary dependence.
+
+There is an exact first-hit statement too. From the specified starting history define an auxiliary probability \(Q\) by conditioning **each next raw transition** on absence of immediate credit, retaining all ordinary refusals. Since \(p_t\le q<1\), each normalized transition exists. For every \(T\), successive conditioning gives
+
+\[
+\Pr\{\text{no hit in the first }T\text{ offers}\}
+=E_Q\left[\prod_{t<T}(1-p_t)\right].
+\]
+
+The finite products decrease to the infinite product. As \(p_t\le q\), that product is positive exactly when \(\sum_t p_t<\infty\). Thus a positive chance of everlasting avoidance is equivalent to \(Q(\sum p_t<\infty)>0\). This auxiliary measure describes survival paths and introduces no different physical ordering into the conclusion.
+
+Stopping the comparison at fresh width yields another exact expression. From any entry to width \(n\), let \(\tau\) be the first ensuing credited write or accepted fresh birth, which is finite almost surely. The distribution of the pre-event history weights each still-live history by \(p_t+v_t\). The conditional chance of credit before width \(n+1\) therefore equals
+
+\[
+E\left[\left.\frac{9 S_{\tau-}}{nG_{\tau-}+9S_{\tau-}}\ \right|\ \text{entry history}\right].
+\]
+
+This average can be positive even when \(S_t/G_t\) is zero at width entry. A convenient sufficient condition for a first hit is that an almost-sure prospective lower bound \(\sum_{t\in D}1/(P_0+2t)=\infty\) holds along the live histories at times with \(S_t\ge \varepsilon n_t\) for some \(\varepsilon>0\). Indeed \(p_t\ge q\varepsilon/(P_0+2t)\) there and a never-hit path cannot have divergent accumulated hazard. For this sufficient condition the ordinary law on never-hit paths is adequate. A bound \(S_t/G_t\ge d_n\) at every live offer of width \(n\) also suffices when \(\sum_n d_n/n=\infty\), by the stopped race. [Earlier width bounds](../../RANDOM-UPPER-JOIN-20261206-001/repetition/proof.md#enough-pairs-always-admit-a-fresh-name)
+
+## One free old choice followed by two specified old thirds
+
+Enroll one potential first payer at a time before its next draw. It may be chosen afresh from the past. Accept any then-present old third \(z\) at that payer as a possible start, including names born after enrollment. At width \(d\) the whole raw menu has probability at most \(q/P\) per offer. Compared with \(fG/P\), its expected number of starts before the next fresh acceptance is at most \(9/(d-1)\). This uses the summed hazards through the width and counts even repetitions as possible starts for an upper bound.
+
+For each realized \(z\), suppose the remaining fixed causal sequence has \(r\ge1\) genuinely later specified old writes. Each requested fresh role must be born on its prescribed payer of bound roles. Earlier named roles and the actual choice of \(z\) can determine later payers. The later designated old thirds must already be bound or be assigned by the prescribed earlier fresh births. The bound \(C/(d-1)^r\) on the expected number of all delayed suffix embeddings holds conditionally at every candidate start, uniformly in the actual choice of \(z\). It allows arbitrary intervening accepted and refused offers. [Marked suffix proof](../../RANDOM-UPPER-JOIN-20261206-001/repetition/proof.md#all-fresh-assignments-including-assignments-recognized-afterward)
+
+The tower property at each candidate start now gives, from width \(n\), the upper bound
+
+\[
+9C\sum_{d=n}^{\infty}(d-1)^{-(r+1)}
+\le 9C\left[(n-1)^{-(r+1)}+\frac{(n-1)^{-r}}r\right].
+\]
+
+For the continuation consisting of any \(z\) on the observed payer, a new \(k\), the designated old \(w\), a new \(c\) and the designated old \(y\), this is \(O(n^{-2})\), even when every first \(z\) works. Each required fresh name may be credited through any of its later realizing introductions. A uniformly bounded number of possible payers, suffix orders or specified roles multiplies the bound by a constant. For at most \(b_n\) prospective new enrollments at each fresh width the expected number of full successes is finite if \(\sum b_n/(n-1)^2<\infty\). This allows delays beyond the enrollment width and requires no independence. An unrestricted search over all current payers or retrospective choices of unbound \(w,y\) must price those additional choices. The estimate concerns achieving the later completion on the random tape, even if a funded continuation can already be exhibited at the intervened state.
+
+## Arbitrarily late stages with no two-parent closing
+
+Choose any original held pair \((a,b)\) on the ready lower and successively introduce distinct fresh \(z_i\) on that same pair. On the A454 lower its three-colouring gives \(a,b\) different classes. A private pair written with \(a\) would use the two classes other than \(a\)'s and therefore cannot also be written with \(b\). The exact fresh test passes. Each new row contains **both** \(a,b\) and creates no common private blocking pair for them. Consequently every finite prefix of this history is reachable with positive probability. Its only held pairs involving grown names are \((a,z_i),(b,z_i)\). [Lower class invariant](../../ROUGH-WEAVE-20261206-001M/bond_certificate.md#a-checkable-certificate-for-every-ternary-projection) · [Fresh test](../../RANDOM-UPPER-JOIN-20261206-001/repetition/proof.md#enough-pairs-always-admit-a-fresh-name)
+
+Consider the registered comparison requiring two distinct earlier upper parts, each able to restore the lost word under its own omission on a complete original input where the intact preclosing word exists. Fix such an input \(U\). If \(a\ne b\), every earlier upper row is tautological at \(U\). Omitting even an entire earlier part cannot change any states there. If \(a=b=s\), the unique intact assignment to all daughters has \(z_i=1-s\). Examine the candidate old row.
+
+- With three grown names it has no payer. With two grown names its sole original must be \(a\) or \(b\) for a pair to be held. The proposed row then already holds on the intact state at \(U\), so no supported word is lost there.
+- With one grown name \(z_i\), a violating intact triple can become allowed at \(U\) only by changing \(z_i\). Every earlier upper row except \(N(a,b,z_i)\) can be omitted together while that row still fixes \(z_i\). Two distinct separately earned upper repairs cannot each do the job. Across different \(U\)'s this same single row is always the only possible cause.
+- A row on three originals has its truth fixed at \(U\) after every upper omission.
+
+This gives \(S_t=0\) for the two-upper-parent test across **all** payers, old thirds and new choices of measured names, at every length of this repeated-pair history. At an elementary grading mark requiring only lower-knot omissions this particular two-parent argument does not apply. A five-original, three-daughter check has 20 distinct legal old writes on 34 actual payer/third spellings. One of them, \(N(0,5,6)\), cuts the four possibilities of grown pair \(5,6\) to three on original input 01100 while every earlier upper row is tautological there. A fixed-input four-to-three count alone leaves the two parent returns to check. Every finite delay is priced by its own positive cylinder; these delays establish no positive probability for the infinite sequence. [Full finite checks](checks.json) · [Reproducer](checks.py)
+
+## The marked parents can stay genuinely ready while their share vanishes
+
+In the actual 47-original tape the first eight upper births produce two distinct paid parents, with private names \(47,48,49\) and \(50,51,52\). The ninth prepares \(53\) in the first part and the tenth really pays \((49,53)+52\). At the ninth prefix insert any finite number of fresh names on original pair \((35,44)\). Original knot 51, on \(30,35,44\) using zero-based indices, holds the pair throughout every individual omission of original knots \(5,2,15,14\). Neither endpoint appears in any of the 41 distinct upper rows of the archived union of 95 true and control rows. No private pair is written with both endpoints in the full union. [Physical parent and comparison union](../../../artifacts/FIFTH-JOIN-TAIL-20261206-001C/FIFTH-JOIN-TAIL-20261206-001C-E001_native_modules/module.json) · [Checked incidences](checks.json)
+
+Every old, true, omitted or fresh-control stage involved here remains faithful with these added rows. One can add the new names successively after any given old stage since the payer is held, its fresh test passes, and adding a new row on that pair preserves the test. Every old complete state extends by assigning all new names opposite 35. The old true and control projections, same-original states, signed reversals and funding pairs all persist. Distinct fresh names in control arms are relabelled to avoid the inserted names. Thus the postponed tenth birth is still genuinely paid for every finite delay.
+
+At fixed complete originals the two earned parts and the new daughters factor. To need the omission of a part at the same original, the proposed closing must contain a grown name of that part. Otherwise combine the intact before realization of the word on that part with the repaired after realization on the other parts to recover the word without the omission. This argument allows measured letters in all three parts. No pair between the two old parts is held and a new daughter is paired only with 35 or 44. Hence a triple reading both old parts and a new daughter has no payer. Every eligible immediate closing for **these two prepared parents** must therefore use only the original 54 pre-delay names. Counting up to three spellings per triple gives
+
+\[
+1\le S_{\rm these\ two}\le3{54\choose3},\qquad
+S_{\rm these\ two}/G\longrightarrow0 .
+\]
+
+This prepared example retains a working paid choice. It allows all choices of new measured words for its two parents. A different pair of reidentified parent histories on this same example would require its own analysis.
+
+## The growing physical supply and the remaining probability question
+
+On the actual uninterrupted random upper the number of **accepted all-grown old births** by width \(n\) is almost surely at least \(c_V n/(\log n)^{C_V}\) eventually, and exceeds a fixed positive fraction of \(n\) along an unbounded sequence of widths. Infinitely many such knots can have disjoint names, even after any finite starting history. The proof pays a true physical old write against linearly many old substitutes and controls the dependence among all its potential starting names on a single tape. [Progress theorem and proof](physical_supply.md)
+
+Raw offers have a separate, simpler bound. Let \(J=\binom V2\). The probability that the next accepted fresh write at width \(n\) uses a pair of originals is at most \(\min(1,J/(n-1))\), by comparing the instantaneous hazards \(fJ/P\) and \(fG/P\) until that fresh write. The conditional exponential moment, with parameter one, of the number of such choices up to width \(N\) is at most \(\prod_{n=V}^{N-1}[1+(e-1)J/(n-1)]=O_V(N^{(e-1)J})\). Markov's inequality and summability give \(O_V(\log N)\) such fresh births eventually almost surely. Every other fresh birth adds a distinct held pair with two grown ends. Thus at width \(n\), \(P_{\rm gg}\ge n-V-O_V(\log n)\), including between fresh births. There are at most \(Vn\) further pairs, so \(\liminf P_{\rm gg}/P\ge1/(V+1)\). The conditional probability of an old offer with three distinct grown names is exactly \(q(P_{\rm gg}/P)(n-V-2)/n\) once there are at least two grown names. The empirical fraction of these **raw** offers has lower limit at least \(q/(V+1)\) almost surely, since bounded martingale differences have average tending to zero. Such offers include repeats and refusals.
+
+Fresh payers among late names grow as well. Once a first all-grown knot exists, at least two of its three pairs remain fresh-admitting on every extension: blocking persists and at most one pair in any written knot can ever be blocked. Each subsequent accepted fresh birth on an all-grown pair creates two new all-grown pairs, at least one of which remains fresh-admitting by the same argument. Distinct such births contribute distinct new pairs, recognized by their later-born endpoint. [At-most-one-blocked proof](../../RANDOM-UPPER-JOIN-20261206-001/redundancy/finding.md#original-pairs-keep-receiving-fresh-births)
+
+In fact, write \(H_t=2+\) the number of these later fresh births through raw time \(t\), starting immediately after that first all-grown knot. Then \(G_{\rm gg}(t)\ge H_t\) and the conditional chance \(u_t\) that \(H_t\) grows by one is at least \(f H_t/(P_0+2t)\), where \(P_0\) here is the number of held pairs at the new start. The martingale part of \(\log H_t\) converges: its expected total quadratic variation is at most the expected sum of the squared **realized** positive log increments, which is at most \(\sum_{j\ge2}j^{-2}\). The drift is at least \(fH_t\log(1+1/H_t)/(P_0+2t)\), at first at least \(2f\log(3/2)/(P_0+2t)\). This already makes \(H_t\) grow at least as a fixed positive power of \(t\), up to a path-dependent positive multiplier. Since \(H\log(1+1/H)\ge1-1/(2H)\), the drift shortfall relative to \(\sum f/(P_0+2t)\) is now summable. Consequently \(G_{\rm gg}(t)\ge H_t\ge C(\omega)t^{1/20}\) eventually almost surely. The result applies to names born after each fixed finite past. These payers admit fresh names; they still require a separate old-third and ancestry test to count towards \(S_t\).
+
+On any history, fix \(m\) names once all are present. Every later write leaves their complete projection fixed or shrinks it. A newly lost word on any subset removes at least one full \(m\)-name word and its global complement. Thus at most \(2^{m-1}\) later births can genuinely close a previously available reading contained entirely in that fixed panel. This holds for all possible ancestries and payers. In particular if genuine paid joins recur infinitely often above the fixed lower, their measured names must escape every finite set, even though their original causes always come from the same finite lower.
+
+There is a complementary finite-count argument for late names. On any infinite faithful history of unbounded width, let \(\Omega\) be the set of complete original inputs that survive every finite stage. These form a decreasing sequence of nonempty subsets of a finite set, so the sequence stabilizes at \(\Omega\ne\varnothing\). For a given present name \(z\) and \(U\in\Omega\), its permitted bits at \(U\) also decrease and stabilize. If no \(U\) permits both signs of \(z\) forever, \(z\) is eventually a function of \(U\). Two such names cannot have identical or complementary functions, since every pair has all four words at arbitrarily late common stages. There are at most \(2^{|\Omega|-1}\) names of this kind in the whole history. Every other name consequently has both signs at one fixed complete original input at every finite stage from its birth onward. Some one input does this for a positive upper fraction of the names by finite pigeonhole. This is individual freedom on a common original, with separate witnesses for different measured names.
+
+The ordinary upper has strictly positive probability of the known genuine finite paid chronology on any starting lower certified for it. The earlier finite-ancestry theorem also gives positive probability of missing any prescribed finite family on one such stream. The all-role question is the survival integral above. This work proves neither positive probability of missing **every** genuine join on the ready lower nor almost-sure occurrence of such a join. The physical supply bound rules out permanent absence of opportunities if opportunity means any whole-stage-admitted old write avoiding a finite set. It supplies no lower bound on the signed, original-cut-qualified fraction of those writes. [Finite-ancestry obstruction and positive cylinders](../../RANDOM-UPPER-JOIN-20261206-001/repetition/proof.md#one-stream-can-miss-every-anchored-copy-on-a-finite-lower)

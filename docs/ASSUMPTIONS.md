@@ -517,6 +517,8 @@ evidence: results and their status come from the records each entry links.
 | [A459](#a459--choose-repeatable-rough-parts-to-test-which-finite-depths-the-law-permits) | Choose repeatable rough parts to test which finite depths the law permits | scaffold | Assumed |
 | [A460](#a460--recognize-a-paid-lower-by-waiting-for-its-next-local-birth) | Recognize a paid lower by waiting for its next local birth | scaffold | Assumed |
 | [A461](#a461--draw-the-upper-on-a-stopped-ready-lower) | Draw the upper on a stopped ready lower | scaffold | Assumed |
+| [A462](#a462--credit-an-old-substitute-only-for-a-paid-reading-that-needs-it) | Credit an old substitute only for a paid reading that needs it | scaffold | Assumed |
+| [A463](#a463--count-a-second-closing-of-the-same-two-paid-parts-as-a-closing-not-as-a-new-join) | Count a second closing of the same two paid parts as a closing, not as a new join | scaffold | Assumed |
 
 ## Entries
 
@@ -8469,6 +8471,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The conditional guide and its nomination panel, the number of descendants, and their weighted selection are supplied by the sampler. Siblings with a common starting layer stay together when error bars are computed.
 - **Challenge.** Compare estimates from independently drawn lower families under both biases and check them against full enumeration of a finite example containing a preparatory move. Differences beyond uncertainty require investigation.
 - **History.**
+  - 2026-12-07 · Its baseline upper draw (uniform held pair, old third nine tenths, fresh one tenth) ran five A461 uppers to about 1,200 names under the archived gate; old offers touching originals were accepted less often than all-grown ones. [Record](../research/SUBSTITUTE-UPPER-THIRDS-20261206-001/decision.md).
   - 2026-12-05 · Added at the owner's request before opening the two production samples. [Weighted study](../research/WEIGHTED-PASSING-20261205-001/decision.md)
 
 ### A429 · Count the first eligible reading on each sampled lower history within a fixed number of offers
@@ -8876,5 +8879,29 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The event priced, the cost of selecting particular old names, the convergent sums for declared enrollments and the comparison of alternatives on the same payer. The actual lower is kept in all controls. [Instrument](../research/RANDOM-UPPER-JOIN-20261206-001/instrument.md).
 - **Challenge.** Change how the third name is chosen, enroll more candidates per fresh name, or declare a joint law permitting further lower writes after upper payment. Each change needs its own clock and probability argument.
 - **History.**
+  - 2026-12-07 · Every substitution route found, with any first old third, completes only finitely often on one running upper when it needs at least two later named old writes. On simulated running uppers about half of the upper-born names are held by original pins at one complete original, so the names the lower pins do not thin out and joins of unrestricted ancestry stay open. [Record](../research/SUBSTITUTE-UPPER-THIRDS-20261206-001/decision.md).
   - 2026-12-06 · One continuously drawn upper need not pay the designated history. With a bounded number of prospective enrollments per new name and at least two old writes still needed, almost surely only finitely many succeed. Reading all paid joins of any ancestry remains open. [Record](../research/RANDOM-UPPER-JOIN-20261206-001/decision.md).
   - 2026-12-06 · Adopted the same relative proposal weights as A432 with larger ready lowers and an unlimited upper clock. Kept one running upper distinct from independent restarts, from observing one particular causal order, and from counting every possible join. [Clock and same-payer test](../research/RANDOM-UPPER-JOIN-20261206-001/alternatives/instrument.md).
+
+### A462 · Credit an old substitute only for a paid reading that needs it
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Under the stopped-lower clock of A461, replace an intended old third on its actual payer. Count a substitute as an immediate closing at its own birth. Credit it for a later join if omitting the substitute restores the same two lost words under the complete-original, paid-omission and matched fresh comparisons. Also record existence of a paid continuation with the displaced knot absent and the result of allowing a later retry.
+- **Why.** A positive chance of a later join supported by a different part does not tell how much chance the substitute contributes to the next closing.
+- **Rests on it.** The per-payer fractions, causal continuation census and any inference from the price of distinct old spellings. The global criterion also depends on counting qualifying payers and their future evolution under A461.
+- **Challenge.** Broaden which paid source organizations qualify, let other sets of letters be measured, or prove the full conditional chance of later success after each intervention. Compare with the distinct one-draw closing question.
+- **History.**
+  - 2026-12-07 · Census complete. No substitute pays the requested depth at once; 782 of 1,110 earn it after further births, all original names; 471 pay their own local depth at once; all 1,110 leave a later join possible without credit. [Record](../research/SUBSTITUTE-UPPER-THIRDS-20261206-001/decision.md).
+  - 2026-12-06 · Fixed the ten funded, actual prebirth rosters and retained all 1,110 legal replacements, including every earlier insertion-positive. Immediate use, later causation and passive future availability are reported separately. [Substitution instrument](../research/SUBSTITUTE-UPPER-THIRDS-20261206-001/instrument.md).
+
+### A463 · Count a second closing of the same two paid parts as a closing, not as a new join
+
+**Assumed** · 2026-12-07 · scaffold
+
+- **Statement.** Once a paid join has made the outputs of its two parts a held pair, a later old write on that pair (or on a pair holding one output and a new name) can pass every control of A462 again. Count each such credited closing as an event for the conditional hazard Σp_t of one running upper, but count joins by their pair of parts: a second closing of the same two parts is the same join read again, not a new one.
+- **Why.** The registered paid standard checks one closing at a time and cannot tell a first join from a re-closing. On the 47-original history a fresh name beside one output, closed on the two outputs, passes every control. Newness in G18 is about joining parts that were separate.
+- **Rests on it.** The split between recurring closings and new joins in the study's probability statement, and any count of joins on a running upper.
+- **Challenge.** Count every credited closing as a join and redo the probability statement, or require a re-closing to add a lower cause or a measured name that the first closing did not use.
+- **History.**
+  - 2026-12-07 · Adopted after the second closing N(49,52,54) on 47 originals passed every control with 50 matched comparisons. [Second closing](../research/SUBSTITUTE-UPPER-THIRDS-20261206-001/repeat/finding.md).

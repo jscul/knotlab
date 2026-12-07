@@ -512,6 +512,7 @@ evidence: results and their status come from the records each entry links.
 | [A454](#a454--the-equally-weighted-local-births-used-to-grow-the-rough-weave) | The equally weighted local births used to grow the rough weave | scaffold | Assumed |
 | [A455](#a455--give-every-current-paying-pair-an-equal-slot-in-rough-growth) | Give every current paying pair an equal slot in rough growth | scaffold | Assumed |
 | [A456](#a456--compare-paid-joins-at-equal-numbers-of-names-under-both-lower-laws) | Compare paid joins at equal numbers of names under both lower laws | scaffold | Assumed |
+| [A457](#a457--tune-the-relative-weight-of-an-old-closing-in-the-rough-weave) | Tune the relative weight of an old closing in the rough weave | scaffold | Assumed |
 
 ## Entries
 
@@ -8801,5 +8802,18 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Every finite lower comparison and statement about a gain or exclusion in the registered lists, including the eight paid depth-three case slots per native cell. The relevant units are matches, signed spellings and paid histories.
 - **Challenge.** Vary the lower law, amount of growth at fixed size, tapes, names or licensed parent lists. A common causal comparison that preserves the lower roles would be needed to attribute differences specifically to extra room. A census arising within the law could replace the chosen enrollment.
 - **History.**
+  - 2026-12-06 · The larger comparison enrolled nine rough prefixes and found a fully paid fourth-level witness on a single 320-name lower at weight one. Four full lists and five bounded fallback lists give the measured denominators. [Record](../research/ROUGH-CLOSING-WEIGHTS-20261206-001/decision.md).
   - 2026-12-06 · Rough and dense grown lowers both support paid depth three at 47 names. An older word blocked all 20,039 eligible native rough sixteen-cause pairings on the registered 80-name lists. [Results](../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/decision.md).
   - 2026-12-06 · Compared in the instrument after review and before production. [Frozen design](../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/instrument.md).
+
+### A457 · Tune the relative weight of an old closing in the rough weave
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Give each distinct eligible old closing knot weight λ and each fresh birth weight one. Count each written old knot once. A454 and A455 are the cases λ=1 and λ=2. G17 owns this choice of weighting and G1 reads the resulting patterns. For the larger-lower comparison the intermediate weight is fixed at 3.74 before the new results.
+- **Why.** The owner asked whether changing only the relative frequency of the same local choices changes the growth of step and bond balls or the supply of compatible lower knots.
+- **Rests on it.** The finite-size comparison and the three lower populations in the [registered study](../research/ROUGH-CLOSING-WEIGHTS-20261206-001/instrument.md). A critical value, if present, is tuned by the investigator. No selector for it is derived from the growth law.
+- **Challenge.** Keep the same legal moves while changing the weights. Enlarge the sizes and sharpen the weight grid to test whether an apparent scaling interval moves. An independently derived local weighting would replace the present tuning.
+- **History.**
+  - 2026-12-06 · Sixteen matched tapes per weight at ten sizes favored a finite change between 3.74 and 3.76. Neither an infinite jump nor a stable exponent at an intervening weight is settled. The tuning is supplied. [Record](../research/ROUGH-CLOSING-WEIGHTS-20261206-001/decision.md).
+  - 2026-12-06 · The owner's requested sweep compares weight 3.60 through 3.90 by 0.02 and uses 1, 2 and 8 as controls. The two outside proposals and their short replication motivated the design. [Scope and controls](../research/ROUGH-CLOSING-WEIGHTS-20261206-001/instrument.md)

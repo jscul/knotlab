@@ -6630,9 +6630,13 @@ Deleting any one of eight different lower knots brought the word back.
 With enough supplied copies meeting at one original name, the number of needed
 knots doubles at every level. [The thirteen-letter word](proofs/ROUGH-JOINS-AND-CLOSINGS-20261206-001W/ROUGH-JOINS-AND-CLOSINGS-20261206-001W-P001_paid_rough_reading/proof.md) · [Why the joining can repeat](research/DEEPER-GROWN-JOINS-20261206-001/decision.md)
 
-*Limit.* Joining is the only way shown here for newness to compound. No grown
-starting layer tested supplied compatible parts for a fourth level. Whether a
-single earlier reading can change kind as it passes up is still open. [Dense and rough starting layers](research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/decision.md) · [What the single-reading census covered](research/COMPOSE-GROWN-JOINS-20261206-001P/two_names/decision.md)
+On one rough starting layer grown from a single knot, a fourth-level join bound
+twenty-one names. Every choice on any twenty still worked. Removing any one of
+sixteen lower knots brought both missing words back. [The twenty-one-letter reading](proofs/ROUGH-CLOSING-WEIGHTS-20261206-001W/ROUGH-CLOSING-WEIGHTS-20261206-001W-P001_fourth_level_on_one_grown_lower/proof.md)
+
+*Limit.* Joining is the only way shown here for newness to compound. How far
+one grown starting layer can keep supplying separate parts remains open. So
+does whether a single earlier reading can change kind as it passes up. [Dense and rough starting layers](research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/decision.md) · [What the single-reading census covered](research/COMPOSE-GROWN-JOINS-20261206-001P/two_names/decision.md)
 
 ### 12.4 Two kinds of contradiction
 

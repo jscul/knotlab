@@ -2,14 +2,14 @@
 
 ## Final report as sent
 
-2026-12-07 05:20 UTC
+2026-12-07 05:23 UTC
 
-**Four levels are verified on one grown lower with 160 names. No fifth level was verified through 1,280 names.** At 640, the search found the 32 separate lower causes it needed. What failed was a payment required by every signed candidate examined. [Paid fourth level](https://github.com/jscul/knotlab/blob/main/proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001H/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001H-P001_fourth_level_at_160/proof.md) · [Fifth-level search](https://github.com/jscul/knotlab/blob/main/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001D/finding.md)
+**Four levels are verified on one grown lower with 160 names. No fifth level was verified through 1,280 names.** At 640, the signed checks identified pairings with 32 distinct candidate lower knots. Every pairing that passed required the same parent, and that parent failed payment. [Paid fourth level](https://github.com/jscul/knotlab/blob/main/proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001H/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001H-P001_fourth_level_at_160/proof.md) · [Fifth-level search](https://github.com/jscul/knotlab/blob/main/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001D/finding.md)
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
 | G18 · Native depth five | Bounded obstruction | All 270 signed candidates depend on the same refused parent. |
-| G18 · Which lower supplies joins | Weight 1 led on these tapes | It supplied both paid fourth levels. |
+| G18 · Which lower supplies joins | Weight 1 led on these tapes | It supplied both successes in the matched comparison. |
 | G1 · Closing-weight transition | Sharp finite change | Neither a stable intermediate power nor a fixed jump location passed validation. |
 | G17 · Role of the weighting | Finite support proved | Every positive finite weight permits the same finite lower histories. |
 
@@ -31,6 +31,6 @@ At sixteen million names, the median current selvage and median peak were **389 
 | 2 | Separate age and root choice near 3.748 | 3/3 · tests the quadratic lead | 2/3 · needs new independent ages | Match seed and grown-root readings → agreement or persistent separation | Alternative · deferred |
 
 **Corrections:** The earlier 160-name miss and coarse jump grade retain their original search bounds.  
-**Goals:** G1, G17 and G18 updated. This study is closed.  
+**Goals:** G1, G17 and G18 updated. The study closed in about 80 minutes. The weight sweep took 34 minutes 36 seconds.  
 **Assumptions:** The room explanation requires separate causes to stay within a number of ordinary steps proportional to depth.  
 **Scaffolds:** A457 records the tuned weights. A458 records the finite source lists, proposed upper histories and payment limits.

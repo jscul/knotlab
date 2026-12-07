@@ -508,6 +508,8 @@ evidence: results and their status come from the records each entry links.
 | [A450](#a450--what-size-counts-as-a-balanced-split) | What size counts as a balanced split | scaffold | Assumed |
 | [A451](#a451--the-local-choices-and-memory-counted-in-six-regular-growth) | The local choices and memory counted in six regular growth | scaffold | Assumed |
 | [A452](#a452--equal-chances-for-the-legal-payments-of-random-weave-growth) | Equal chances for the legal payments of random weave growth | scaffold | Assumed |
+| [A453](#a453--a-rough-endless-random-two-fold-weave-as-an-additional-g1-target) | A rough endless random two-fold weave as an additional G1 target | reading | Assumed |
+| [A454](#a454--the-equally-weighted-local-births-used-to-grow-the-rough-weave) | The equally weighted local births used to grow the rough weave | scaffold | Assumed |
 
 ## Entries
 
@@ -8746,4 +8748,29 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The reported exact masses and fixed-seed samples. Positive probability of any *finite* certified dead end requires only that all payments on its history have positive chance.
 - **Challenge.** Give each distinct written knot one slot, change the weight per payer, or derive a weighting from the growth itself. The first alternative was checked for the minimum stop. The chosen weighting is supplied; no current result derives it from the knots.
 - **History.**
+  - 2026-12-06 · The eight additional exact sizes carry the three live classes at fifteen through twenty-three, where the surviving mass from the seed is 1/51,840. [Study record](../research/ROUGH-WEAVE-20261206-001/decision.md).
   - 2026-12-06 · Registered before the physical search. A particular paid history has chance 1/768. All first terminal histories together have chance 1/2 at eleven knots under either checked weighting. Uniform physical payments put 23/24 of the original probability in dead ends by fifteen. [Frozen choices and thresholds](../research/RANDOM-ORDER-WEAVE-20261206-001/instrument.md) · [Complete finite probabilities](../research/RANDOM-ORDER-WEAVE-20261206-001/early_stops.json).
+
+### A453 · A rough endless random two-fold weave as an additional G1 target
+
+**Assumed** · 2026-12-06 · reading
+
+- **Statement.** The owner provisionally includes an endless, locally finite one-ended random two-fold weave grown from one knot without a stored order or a supplied space among the patterns G1 tests. The present comparison expects approximately fourth-power step-ball growth. Read bond balls from the allowed states separately. The original endless chains, endless six-regular weaves and closed two-fold weaves remain G1 targets.
+- **Why.** The owner asked to test whether an irregular meeting pattern might supply another meaning of space.
+- **Rests on it.** Calling a legal, faithful growth process a candidate for this additional G1 target. The old result for the flat rule has independent standing.
+- **Challenge.** Reject rough growth as a meaning of space, change the required ruler, or require identification of the complete rooted law with the reference distribution. Compare equal local births with other independently specified weightings.
+- **History.**
+  - 2026-12-06 · The first registered candidate supplied an endless one-ended two-fold weave but failed the fourth-power step-ball test by a proof of at least exponential growth. The target itself remains provisional. [Study record](../research/ROUGH-WEAVE-20261206-001/decision.md).
+  - 2026-12-06 · Provisional owner choice before the outcomes of this test. The benchmark is a uniform limit of completed rooted maps; a birth order has to establish its own law. [Study instrument](../research/ROUGH-WEAVE-20261206-001/instrument.md) · [Angel and Schramm](https://arxiv.org/abs/math/0207153).
+
+### A454 · The equally weighted local births used to grow the rough weave
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** Begin at a single ternary knot. Give each distinct legal written knot one slot. A singly held pair can take one fresh name. Two singly held pairs at x can write an old knot if x has an odd count of at least three, the two other names have never been held together and x is their only common co-knotted neighbour. Test the old final write separately if all three pairs are singly held and their three names meet the closing count.
+- **Why.** The two elementary accretion moves can be read from the existing meetings without retaining a ring, a turn, a colour or a birth record. The incidence restrictions supply the local two-fold requirement and protect the not-all-equal reading. The equal slots specify the owner's random order for this law.
+- **Rests on it.** Survival, numbers of knots at a closed name, and growth and metric claims for this particular adaptation. Fixed seeds, sizes, and choices of names for reading belong to the measurement.
+- **Challenge.** Release the common-neighbour guard while keeping every other choice fixed. One can also change which local close is legal, weight distinct payers instead, or require the condition on pairs to arise from the allowed states alone. A result under one weighting does not transfer to another without a check.
+- **History.**
+  - 2026-12-06 · The sixteen seeds reached 65,536 knots. Under this weighting exponential step-ball growth is almost sure. Releasing the common-neighbour test alone gives probability 11/1,512 of an eight-knot closure; giving an old close two payer slots changes the sign of a short drift calculation. [Study record](../research/ROUGH-WEAVE-20261206-001/decision.md).
+  - 2026-12-06 · Frozen before production. The paired flat-law test preserves its separate physical-payment weighting A452. [Complete menu and control](../research/ROUGH-WEAVE-20261206-001/instrument.md).

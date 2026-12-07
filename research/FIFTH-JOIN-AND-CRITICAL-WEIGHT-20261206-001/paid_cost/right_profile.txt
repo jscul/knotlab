@@ -1,0 +1,75 @@
+FIXED [(136, '1fb5889e5a6c9cf2638d87edf06a8495c2e395f0d63fa948ecb524ec72743192'), (142, '1fb5889e5a6c9cf2638d87edf06a8495c2e395f0d63fa948ecb524ec72743192'), (148, '1fb5889e5a6c9cf2638d87edf06a8495c2e395f0d63fa948ecb524ec72743192'), (154, '1fb5889e5a6c9cf2638d87edf06a8495c2e395f0d63fa948ecb524ec72743192')] 2445023c90c8b7fbd5c1bd429b535d4088eed712f2d641f4722de6b6c24e5943
+START step 1 0.164
+START parent_raw 1 0.191
+START exact_table 1 0.193
+END exact_table 1 0.01 None
+START exact_table 2 0.202
+END exact_table 2 0.0 None
+START exact_table 3 0.208
+END exact_table 3 0.0 None
+END parent_raw 1 0.03 old_before_A_suffix_lower_cut
+END step 1 0.06 None
+START step 2 0.223
+START parent_raw 2 0.229
+END parent_raw 2 0.02 old_before_A_suffix_lower_cut
+END step 2 0.02 None
+START step 3 0.244
+START parent_raw 3 0.25
+END parent_raw 3 0.02 old_before_A_suffix_lower_cut
+END step 3 0.02 None
+START paid_controls 1 0.897
+START compare_fork 1 1.551
+END compare_fork 1 0.01 True
+START compare_fork 2 1.563
+END compare_fork 2 0.12 True
+START compare_fork 3 1.689
+END compare_fork 3 0.01 True
+END paid_controls 1 1.35 True
+START step 100 3.495
+START parent_raw 100 3.577
+START paid_controls 2 4.618
+END paid_controls 2 0.95 True
+START top_trials 1 5.568
+START top_raw 1 5.568
+END top_raw 1 0.33 True
+START paid_controls 3 5.901
+END paid_controls 3 0.56 literal
+START top_raw 2 6.458
+END top_raw 2 0.01 top_ancestry_or_source_only_reimposition
+START top_raw 3 6.469
+END top_raw 3 0.03 top_ancestry_or_source_only_reimposition
+Timeout (0:00:12)!
+Thread 0x00007476bf5c0100 (most recent call first):
+  File "/home/jscul/p-vs-np-contact-first/.venv/lib/python3.13/site-packages/pysat/solvers.py", line 2506 in solve
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 37 in model
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 42 in <genexpr>
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 42 in missing
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 86 in exact_table
+  File "/home/jscul/p-vs-np-contact-first/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/paid_cost/shared_right.py", line 40 in call
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 276 in top_raw
+  File "/home/jscul/p-vs-np-contact-first/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/paid_cost/shared_right.py", line 40 in call
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/search.py", line 174 in top_trials
+  File "/home/jscul/p-vs-np-contact-first/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/paid_cost/shared_right.py", line 40 in call
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/search.py", line 243 in replay_document
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001D/GROWN-LOWER-SUPPLY-20261206-001D-E001_older_words/paid_order.py", line 133 in replay_ordered
+  File "/home/jscul/p-vs-np-contact-first/research/ROUGH-JOINS-AND-CLOSINGS-20261206-001A/paid_join.py", line 37 in paid_one
+  File "/home/jscul/p-vs-np-contact-first/experiments/ROUGH-CLOSING-WEIGHTS-20261206-001E/ROUGH-CLOSING-WEIGHTS-20261206-001E-E001_larger_joins/paid_search.py", line 36 in older_parent
+  File "/home/jscul/p-vs-np-contact-first/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/paid_cost/shared_right.py", line 55 in <module>
+Timeout (0:00:12)!
+Thread 0x00007476bf5c0100 (most recent call first):
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 23 in <genexpr>
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 23 in complete
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 37 in model
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 42 in <genexpr>
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 42 in missing
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 86 in exact_table
+  File "/home/jscul/p-vs-np-contact-first/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/paid_cost/shared_right.py", line 40 in call
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 276 in top_raw
+  File "/home/jscul/p-vs-np-contact-first/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/paid_cost/shared_right.py", line 40 in call
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/search.py", line 174 in top_trials
+  File "/home/jscul/p-vs-np-contact-first/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/paid_cost/shared_right.py", line 40 in call
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/search.py", line 243 in replay_document
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001D/GROWN-LOWER-SUPPLY-20261206-001D-E001_older_words/paid_order.py", line 133 in replay_ordered
+  File "/home/jscul/p-vs-np-contact-first/research/ROUGH-JOINS-AND-CLOSINGS-20261206-001A/paid_join.py", line 37 in paid_one
+  File "/home/jscul/p-vs-np-contact-first/experiments/ROUGH-CLOSING-WEIGHTS-20261206-001E/ROUGH-CLOSING-WEIGHTS-20261206-001E-E001_larger_joins/paid_search.py", line 36 in older_parent
+  File "/home/jscul/p-vs-np-contact-first/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/paid_cost/shared_right.py", line 55 in <module>

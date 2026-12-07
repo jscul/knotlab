@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**442 current results** and 5 superseded ones, from 822 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**446 current results** and 5 superseded ones, from 823 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,14 +24,14 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 157 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 161 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 822 epics with their closures
+- [Epics](#epics): all 823 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -999,6 +999,18 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-06 · Two legal births repeatedly widen a prime word above compatible independently supplied lower parts** (`DEEPER-GROWN-JOINS-20261206-001-D001`).
   A 22-birth history on two original layers sharing one original distinction excludes a twelve-letter word and its complement, with eight individually necessary lower knots and a same-original surviving alternative. On k compatible copies of this lower, for k a power of two, a finite-depth construction renews its grown output with width 5k+2, 4k independent lower causes and 12k−2 legal upper births.
   [proof P001](proofs/DEEPER-GROWN-JOINS-20261206-001P/DEEPER-GROWN-JOINS-20261206-001P-P001_surviving_output/proof.md), [epic closure](proofs/DEEPER-GROWN-JOINS-20261206-001Z/DEEPER-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · All positive closing weights allow the same finite lower histories** (`FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001-D001`).
+  Every legal finite history has positive probability at every fixed finite λ>0. The probability of a fixed finite event through first attainment of N names is analytic in λ.
+  [proof P001](proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001P/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001P-P001_finite_weight_support/proof.md), [epic closure](proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · A six-bond reading and a six-step reading can each permanently contain names absent from the other** (`FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001-D002`).
+  In every continuation the six-bond ball and six-step ball have respectively 100 and 105 names, with 99 in common. This event has positive probability under every finite positive closing weight.
+  [proof P001](proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001M/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001M-P001_permanent_bond_and_step_balls/proof.md), [epic closure](proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · A single grown lower can supply a fourth-level 23-name reading by 160 names** (`FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001-D003`).
+  The 48th paid upper birth binds two separately derived readings and loses one complementary pair on 23 names. Each of sixteen distinct lower omissions and both parent omissions restores both words with the complete-original and matched-fresh controls.
+  [proof P001](proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001H/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001H-P001_fourth_level_at_160/proof.md), [epic closure](proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · One shared physical parent excludes 270 signed fifth-level pairings from this paid menu** (`FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001-D004`).
+  All 270 require one eight-cause parent whose eight charged spellings fail at birth 24 when an unwritten triple loses 001 and 110. This excludes these pairings under the fixed paid menu and leaves the 652 ungraded route-compatible rows open.
+  [proof P001](proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001K/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001K-P001_shared_parent_refusal/proof.md), [epic closure](proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z-P001_synthesis/proof.md)
 - **2026-12-06 · Serving alternate pairs leaves a different infinite fair failure of the six-knot weave** (`G1-MARK-AND-PAYER-20261206-001-D001`).
   Starting at one knot, the enlarged law can continue fairly from the same 312-knot roster to the six-regular weave or to a band with permanent one-knot distinctions. Paying alternate side pairs makes every fixed side payer eventually ineligible, restoring fairness on a different history.
   [proof P001](proofs/G1-MARK-AND-PAYER-20261206-001P/G1-MARK-AND-PAYER-20261206-001P-P001_fairness_and_erasure/proof.md), [epic closure](proofs/G1-MARK-AND-PAYER-20261206-001Z/G1-MARK-AND-PAYER-20261206-001Z-P001_synthesis/proof.md)
@@ -2279,6 +2291,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-06 | Can a reading change kind, or two independently grown readings become jointly necessary? (`CHANGING-READINGS-20261206-001`) | [closure](proofs/CHANGING-READINGS-20261206-001Z/CHANGING-READINGS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/CHANGING-READINGS-20261206-001/) |
 | 2026-12-06 | Can two separately grown joins bind a longer word? (`COMPOSE-GROWN-JOINS-20261206-001`) | [closure](proofs/COMPOSE-GROWN-JOINS-20261206-001Z/COMPOSE-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/COMPOSE-GROWN-JOINS-20261206-001/) |
 | 2026-12-06 | Does newness compound beyond two levels? (`DEEPER-GROWN-JOINS-20261206-001`) | [closure](proofs/DEEPER-GROWN-JOINS-20261206-001Z/DEEPER-GROWN-JOINS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/DEEPER-GROWN-JOINS-20261206-001/) |
+| 2026-12-06 | Can joins reach a fifth level on one grown start, and is there a stable power between the closing weights? (`FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001`) | [closure](proofs/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001Z-P001_synthesis/proof.md) | [folder](research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/) |
 | 2026-12-06 | Can one new local payment or a lasting grown mark guide growth to the weave? (`G1-MARK-AND-PAYER-20261206-001`) | [closure](proofs/G1-MARK-AND-PAYER-20261206-001Z/G1-MARK-AND-PAYER-20261206-001Z-P001_synthesis/proof.md) | [folder](research/G1-MARK-AND-PAYER-20261206-001/) |
 | 2026-12-06 | Can one grown start supply two independent four-cause readings? (`GROWN-LOWER-SUPPLY-20261206-001`) | [closure](proofs/GROWN-LOWER-SUPPLY-20261206-001Z/GROWN-LOWER-SUPPLY-20261206-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-LOWER-SUPPLY-20261206-001/) |
 | 2026-12-06 | Can orders rejoin, and can growth leave a readable record of its first choice? (`GROWN-ORDER-20261206-001`) | [closure](proofs/GROWN-ORDER-20261206-001Z/GROWN-ORDER-20261206-001Z-P001_synthesis/proof.md) | [folder](research/GROWN-ORDER-20261206-001/) |

@@ -1,0 +1,103 @@
+{
+  "exact_small_cases": 98,
+  "grades": {
+    "True": 39,
+    "False": 59
+  },
+  "fixtures": {
+    "all_eight": {
+      "passes": true,
+      "method": "complete_bit_parallel_ternary_witness_cover",
+      "active_names": 6,
+      "sampled_models": 56,
+      "additional_models": 0,
+      "distinct_models": 18,
+      "rounds": 1,
+      "total_ternary_projections": 20
+    },
+    "omit_one": {
+      "passes": false,
+      "method": "complete_bit_parallel_ternary_witness_cover",
+      "active_names": 6,
+      "sampled_models": 56,
+      "additional_models": 0,
+      "distinct_models": 18,
+      "rounds": 1,
+      "failure": "whole_stage_missing_word",
+      "triple": [
+        1,
+        3,
+        5
+      ],
+      "word": "000"
+    },
+    "one_fano_line_omitted": {
+      "passes": false,
+      "method": "complete_bit_parallel_ternary_witness_cover",
+      "active_names": 7,
+      "sampled_models": 11,
+      "additional_models": 0,
+      "distinct_models": 8,
+      "rounds": 1,
+      "failure": "whole_stage_missing_word",
+      "triple": [
+        0,
+        1,
+        4
+      ],
+      "word": "000"
+    },
+    "full_fano": {
+      "passes": false,
+      "method": "complete_bit_parallel_ternary_witness_cover",
+      "active_names": 7,
+      "sampled_models": 0,
+      "additional_models": 0,
+      "distinct_models": 0,
+      "rounds": 0,
+      "failure": "whole_stage_unsatisfiable"
+    }
+  },
+  "omitted_eighth_row": [
+    1,
+    3,
+    5
+  ],
+  "actual_omitted_row_words": [
+    "001",
+    "010",
+    "011",
+    "100",
+    "101",
+    "110"
+  ],
+  "earlier_physical_controls": [
+    {
+      "roster": "rough-01-47",
+      "case": "rough-01-47-eight-07256356",
+      "verdict": "paid_top",
+      "source": "research/ROUGH-JOINS-AND-CLOSINGS-20261206-001A/screens/rough-01-47.json.gz",
+      "prior_receipt": "research/ROUGH-JOINS-AND-CLOSINGS-20261206-001A/paid/rough-01-47/01.json.gz",
+      "input_hashes": {
+        "screen_sha256": "e007c76ca8b1af4adee3b0c80f46562fe708278724f893540340041995245372",
+        "prior_paid_sha256": "a4230ae747650631ce64f4b485a81fd0b0356be1d8beb788f5b518933df5eff4"
+      },
+      "document_without_counts_passed": true,
+      "seconds": 0.5559602889697999
+    },
+    {
+      "roster": "rough-00-80",
+      "case": "rough-00-80-eight-00270442",
+      "verdict": "no_paid_top_in_bound",
+      "source": "research/ROUGH-JOINS-AND-CLOSINGS-20261206-001A/screens/rough-00-80.json.gz",
+      "prior_receipt": "research/ROUGH-JOINS-AND-CLOSINGS-20261206-001A/paid/rough-00-80/01.json.gz",
+      "input_hashes": {
+        "screen_sha256": "aa41b471eaa2b3b8673d49e8daadf035e16ba6366a03c2c969ad5b75a5214447",
+        "prior_paid_sha256": "b6f14c843be421f68c2826d578664907b0945d9533053fc5a3b90a2128691d56"
+      },
+      "document_without_counts_passed": true,
+      "seconds": 37.54572813003324
+    }
+  ],
+  "seconds": 38.40087
+}

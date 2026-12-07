@@ -1,0 +1,918 @@
+{
+  "distinct_seed_streams": 32,
+  "weighted_histories": 768,
+  "n_checkpoints": 6144,
+  "prevalidation_discovery_384_receipts_sha256": "a151d134404d3da83f3429313f7f91d6c8dfe306a15da596b5f49a66c7936e71",
+  "grids": {
+    "primary": {
+      "fitted_powers": {
+        "two": {
+          "discovery": [],
+          "height": [],
+          "height_and_grown": [],
+          "height_and_seed": [],
+          "nominee": {
+            "weight": 3748,
+            "target_alpha": 0.5,
+            "medians_five": [
+              0.403963,
+              0.601825,
+              0.398584,
+              0.457438,
+              0.555218
+            ],
+            "discovery": false,
+            "height": false,
+            "all_height_intervals": false,
+            "height_and_grown": false,
+            "height_and_seed": false
+          }
+        },
+        "four": {
+          "discovery": [],
+          "height": [],
+          "height_and_grown": [],
+          "height_and_seed": [],
+          "nominee": {
+            "weight": 3744,
+            "target_alpha": 0.25,
+            "medians_five": [
+              0.442821,
+              0.288551,
+              0.172115,
+              0.198982,
+              0.158768
+            ],
+            "discovery": false,
+            "height": false,
+            "all_height_intervals": false,
+            "height_and_grown": false,
+            "height_and_seed": false
+          }
+        },
+        "free": {
+          "discovery": [
+            3754
+          ],
+          "height": [],
+          "height_and_grown": [],
+          "height_and_seed": [],
+          "nominee": {
+            "weight": 3754,
+            "target_alpha": 0.7367396599731117,
+            "medians_five": [
+              0.644127,
+              0.759047,
+              0.766842,
+              0.858269,
+              1.000472
+            ],
+            "discovery": true,
+            "height": false,
+            "all_height_intervals": false,
+            "height_and_grown": false,
+            "height_and_seed": false
+          }
+        },
+        "free_distinct": {
+          "discovery": [
+            3754
+          ],
+          "height": [],
+          "height_and_grown": [],
+          "height_and_seed": [],
+          "nominee": {
+            "weight": 3754,
+            "target_alpha": 0.7367396599731117,
+            "medians_five": [
+              0.644127,
+              0.759047,
+              0.766842,
+              0.858269,
+              1.000472
+            ],
+            "discovery": true,
+            "height": false,
+            "all_height_intervals": false,
+            "height_and_grown": false,
+            "height_and_seed": false
+          }
+        }
+      },
+      "threshold": {
+        "finite_jump": false,
+        "crossing_and_absolute_rise": [
+          {
+            "cohort": "discovery",
+            "end": 250000,
+            "crossings": [],
+            "largest_rise": [
+              3750,
+              3752,
+              0.201346
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "discovery",
+            "end": 500000,
+            "crossings": [
+              [
+                3742,
+                3744,
+                "down"
+              ],
+              [
+                3744,
+                3746,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3744,
+              3746,
+              0.322031
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "discovery",
+            "end": 1000000,
+            "crossings": [
+              [
+                3744,
+                3746,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3752,
+              3754,
+              0.220354
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "discovery",
+            "end": 2000000,
+            "crossings": [
+              [
+                3746,
+                3748,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3756,
+              3758,
+              0.305615
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "discovery",
+            "end": 4000000,
+            "crossings": [
+              [
+                3744,
+                3746,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3748,
+              3750,
+              0.367743
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "validation",
+            "end": 250000,
+            "crossings": [
+              [
+                3740,
+                3742,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3754,
+              3756,
+              0.178973
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "validation",
+            "end": 500000,
+            "crossings": [
+              [
+                3742,
+                3744,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3750,
+              3752,
+              0.319959
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "validation",
+            "end": 1000000,
+            "crossings": [
+              [
+                3740,
+                3742,
+                "down"
+              ],
+              [
+                3746,
+                3748,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3746,
+              3748,
+              0.347756
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "validation",
+            "end": 2000000,
+            "crossings": [
+              [
+                3746,
+                3748,
+                "up"
+              ],
+              [
+                3748,
+                3750,
+                "down"
+              ],
+              [
+                3750,
+                3752,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3750,
+              3752,
+              0.205619
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "validation",
+            "end": 4000000,
+            "crossings": [
+              [
+                3746,
+                3748,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3752,
+              3754,
+              0.343956
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "validation",
+            "end": 8000000,
+            "crossings": [
+              [
+                3746,
+                3748,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3746,
+              3748,
+              0.289464
+            ],
+            "candidate": [
+              3746,
+              3748
+            ]
+          },
+          {
+            "cohort": "validation",
+            "end": 16000000,
+            "crossings": [
+              [
+                3746,
+                3748,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3746,
+              3748,
+              0.363245
+            ],
+            "candidate": [
+              3746,
+              3748
+            ]
+          }
+        ]
+      }
+    },
+    "fine": {
+      "fitted_powers": {
+        "two": {
+          "discovery": [],
+          "height": [],
+          "height_and_grown": [],
+          "height_and_seed": [],
+          "nominee": {
+            "weight": 3748,
+            "target_alpha": 0.5,
+            "medians_five": [
+              0.403963,
+              0.601825,
+              0.398584,
+              0.457438,
+              0.555218
+            ],
+            "discovery": false,
+            "height": false,
+            "all_height_intervals": false,
+            "height_and_grown": false,
+            "height_and_seed": false
+          }
+        },
+        "four": {
+          "discovery": [],
+          "height": [],
+          "height_and_grown": [],
+          "height_and_seed": [],
+          "nominee": {
+            "weight": 3743,
+            "target_alpha": 0.25,
+            "medians_five": [
+              0.258835,
+              0.359125,
+              0.222792,
+              0.296143,
+              0.135668
+            ],
+            "discovery": false,
+            "height": false,
+            "all_height_intervals": false,
+            "height_and_grown": false,
+            "height_and_seed": false
+          }
+        },
+        "free": {
+          "discovery": [
+            3754
+          ],
+          "height": [],
+          "height_and_grown": [],
+          "height_and_seed": [],
+          "nominee": {
+            "weight": 3754,
+            "target_alpha": 0.7367396599731117,
+            "medians_five": [
+              0.644127,
+              0.759047,
+              0.766842,
+              0.858269,
+              1.000472
+            ],
+            "discovery": true,
+            "height": false,
+            "all_height_intervals": false,
+            "height_and_grown": false,
+            "height_and_seed": false
+          }
+        },
+        "free_distinct": {
+          "discovery": [
+            3754
+          ],
+          "height": [],
+          "height_and_grown": [],
+          "height_and_seed": [],
+          "nominee": {
+            "weight": 3754,
+            "target_alpha": 0.7367396599731117,
+            "medians_five": [
+              0.644127,
+              0.759047,
+              0.766842,
+              0.858269,
+              1.000472
+            ],
+            "discovery": true,
+            "height": false,
+            "all_height_intervals": false,
+            "height_and_grown": false,
+            "height_and_seed": false
+          }
+        }
+      },
+      "threshold": {
+        "finite_jump": false,
+        "crossing_and_absolute_rise": [
+          {
+            "cohort": "discovery",
+            "end": 250000,
+            "crossings": [
+              [
+                3742,
+                3743,
+                "down"
+              ],
+              [
+                3743,
+                3744,
+                "up"
+              ],
+              [
+                3746,
+                3747,
+                "down"
+              ],
+              [
+                3747,
+                3748,
+                "up"
+              ],
+              [
+                3748,
+                3749,
+                "down"
+              ],
+              [
+                3749,
+                3750,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3756,
+              3757,
+              0.315094
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "discovery",
+            "end": 500000,
+            "crossings": [
+              [
+                3740,
+                3741,
+                "down"
+              ],
+              [
+                3741,
+                3742,
+                "up"
+              ],
+              [
+                3743,
+                3744,
+                "down"
+              ],
+              [
+                3745,
+                3746,
+                "up"
+              ],
+              [
+                3746,
+                3747,
+                "down"
+              ],
+              [
+                3747,
+                3748,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3756,
+              3757,
+              0.316752
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "discovery",
+            "end": 1000000,
+            "crossings": [
+              [
+                3745,
+                3746,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3747,
+              3748,
+              0.214378
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "discovery",
+            "end": 2000000,
+            "crossings": [
+              [
+                3746,
+                3747,
+                "up"
+              ],
+              [
+                3750,
+                3751,
+                "down"
+              ],
+              [
+                3751,
+                3752,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3751,
+              3752,
+              0.410707
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "discovery",
+            "end": 4000000,
+            "crossings": [
+              [
+                3745,
+                3746,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3755,
+              3756,
+              0.212309
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "validation",
+            "end": 250000,
+            "crossings": [
+              [
+                3741,
+                3742,
+                "up"
+              ],
+              [
+                3742,
+                3743,
+                "down"
+              ],
+              [
+                3743,
+                3744,
+                "up"
+              ],
+              [
+                3750,
+                3751,
+                "down"
+              ],
+              [
+                3751,
+                3752,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3751,
+              3752,
+              0.346012
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "validation",
+            "end": 500000,
+            "crossings": [
+              [
+                3743,
+                3744,
+                "up"
+              ],
+              [
+                3744,
+                3745,
+                "down"
+              ],
+              [
+                3745,
+                3746,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3751,
+              3752,
+              0.331784
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "validation",
+            "end": 1000000,
+            "crossings": [
+              [
+                3741,
+                3742,
+                "down"
+              ],
+              [
+                3742,
+                3743,
+                "up"
+              ],
+              [
+                3743,
+                3744,
+                "down"
+              ],
+              [
+                3747,
+                3748,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3747,
+              3748,
+              0.353865
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "validation",
+            "end": 2000000,
+            "crossings": [
+              [
+                3742,
+                3743,
+                "up"
+              ],
+              [
+                3743,
+                3744,
+                "down"
+              ],
+              [
+                3746,
+                3747,
+                "up"
+              ],
+              [
+                3749,
+                3750,
+                "down"
+              ],
+              [
+                3750,
+                3751,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3750,
+              3751,
+              0.502083
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "validation",
+            "end": 4000000,
+            "crossings": [
+              [
+                3747,
+                3748,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3750,
+              3751,
+              0.529778
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "validation",
+            "end": 8000000,
+            "crossings": [
+              [
+                3747,
+                3748,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3752,
+              3753,
+              0.213747
+            ],
+            "candidate": null
+          },
+          {
+            "cohort": "validation",
+            "end": 16000000,
+            "crossings": [
+              [
+                3747,
+                3748,
+                "up"
+              ]
+            ],
+            "largest_rise": [
+              3747,
+              3748,
+              0.365207
+            ],
+            "candidate": [
+              3747,
+              3748
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "control_grades": {
+    "1000": {
+      "1": {
+        "weight": 1000,
+        "target_alpha": 1.0,
+        "medians_five": [
+          0.120598,
+          0.105752,
+          0.094267,
+          0.064194,
+          0.08026
+        ],
+        "discovery": false,
+        "height": false,
+        "all_height_intervals": false,
+        "height_and_grown": false,
+        "height_and_seed": false
+      },
+      "2": {
+        "weight": 1000,
+        "target_alpha": 0.5,
+        "medians_five": [
+          0.120598,
+          0.105752,
+          0.094267,
+          0.064194,
+          0.08026
+        ],
+        "discovery": false,
+        "height": false,
+        "all_height_intervals": false,
+        "height_and_grown": false,
+        "height_and_seed": false
+      },
+      "4": {
+        "weight": 1000,
+        "target_alpha": 0.25,
+        "medians_five": [
+          0.120598,
+          0.105752,
+          0.094267,
+          0.064194,
+          0.08026
+        ],
+        "discovery": false,
+        "height": false,
+        "all_height_intervals": false,
+        "height_and_grown": false,
+        "height_and_seed": false
+      }
+    },
+    "2000": {
+      "1": {
+        "weight": 2000,
+        "target_alpha": 1.0,
+        "medians_five": [
+          0.09857,
+          0.094094,
+          0.093207,
+          0.097988,
+          0.065637
+        ],
+        "discovery": false,
+        "height": false,
+        "all_height_intervals": false,
+        "height_and_grown": false,
+        "height_and_seed": false
+      },
+      "2": {
+        "weight": 2000,
+        "target_alpha": 0.5,
+        "medians_five": [
+          0.09857,
+          0.094094,
+          0.093207,
+          0.097988,
+          0.065637
+        ],
+        "discovery": false,
+        "height": false,
+        "all_height_intervals": false,
+        "height_and_grown": false,
+        "height_and_seed": false
+      },
+      "4": {
+        "weight": 2000,
+        "target_alpha": 0.25,
+        "medians_five": [
+          0.09857,
+          0.094094,
+          0.093207,
+          0.097988,
+          0.065637
+        ],
+        "discovery": false,
+        "height": false,
+        "all_height_intervals": false,
+        "height_and_grown": false,
+        "height_and_seed": false
+      }
+    },
+    "8000": {
+      "1": {
+        "weight": 8000,
+        "target_alpha": 1.0,
+        "medians_five": [
+          0.999879,
+          1.000478,
+          0.999998,
+          0.999998,
+          1.00016
+        ],
+        "discovery": true,
+        "height": true,
+        "all_height_intervals": true,
+        "height_and_grown": true,
+        "height_and_seed": true
+      },
+      "2": {
+        "weight": 8000,
+        "target_alpha": 0.5,
+        "medians_five": [
+          0.999879,
+          1.000478,
+          0.999998,
+          0.999998,
+          1.00016
+        ],
+        "discovery": false,
+        "height": false,
+        "all_height_intervals": false,
+        "height_and_grown": false,
+        "height_and_seed": false
+      },
+      "4": {
+        "weight": 8000,
+        "target_alpha": 0.25,
+        "medians_five": [
+          0.999879,
+          1.000478,
+          0.999998,
+          0.999998,
+          1.00016
+        ],
+        "discovery": false,
+        "height": false,
+        "all_height_intervals": false,
+        "height_and_grown": false,
+        "height_and_seed": false
+      }
+    }
+  }
+}

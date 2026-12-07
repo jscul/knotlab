@@ -1,0 +1,78 @@
+FIXED [(136, '1fb5889e5a6c9cf2638d87edf06a8495c2e395f0d63fa948ecb524ec72743192'), (142, '1fb5889e5a6c9cf2638d87edf06a8495c2e395f0d63fa948ecb524ec72743192'), (148, '1fb5889e5a6c9cf2638d87edf06a8495c2e395f0d63fa948ecb524ec72743192'), (154, '1fb5889e5a6c9cf2638d87edf06a8495c2e395f0d63fa948ecb524ec72743192')] 2445023c90c8b7fbd5c1bd429b535d4088eed712f2d641f4722de6b6c24e5943
+START step 1 0.162
+START parent_raw 1 0.189
+START exact_table 1 0.191
+END exact_table 1 0.01 None
+START exact_table 2 0.2
+END exact_table 2 0.0 None
+START exact_table 3 0.205
+END exact_table 3 0.0 None
+END parent_raw 1 0.03 old_before_A_suffix_lower_cut
+END step 1 0.06 None
+START step 2 0.221
+START parent_raw 2 0.227
+END parent_raw 2 0.02 old_before_A_suffix_lower_cut
+END step 2 0.02 None
+START step 3 0.242
+START parent_raw 3 0.249
+END parent_raw 3 0.02 old_before_A_suffix_lower_cut
+END step 3 0.02 None
+START paid_controls 1 0.896
+START compare_fork 1 1.55
+END compare_fork 1 0.01 True
+START compare_fork 2 1.562
+END compare_fork 2 0.12 True
+START compare_fork 3 1.69
+END compare_fork 3 0.01 True
+END paid_controls 1 1.35 True
+START step 100 3.495
+START parent_raw 100 3.576
+START paid_controls 2 4.607
+END paid_controls 2 0.95 True
+START top_trials 1 5.556
+START top_raw 1 5.556
+TOP 1 (0, 1) (((77, 646), 654, True), ((646, 654), 653, False)) None None
+END top_raw 1 0.33 True
+START paid_controls 3 5.885
+DENIED 3 intact {'birth': 24, 'role': 'actual', 'payer': (646, 654), 'third': 653, 'fresh': False, 'knot': (646, 653, 654), 'payer_indices': [833], 'stage_sha256': '49581a3b2945f847cc329ed895e0311c77d78d82d30f02b8d044a0cfa627c179', 'whole_stage': {'passes': False, 'method': 'complete_bit_parallel_ternary_witness_cover', 'active_names': 655, 'sampled_models': 106, 'additional_models': 0, 'distinct_models': 192, 'rounds': 1, 'seconds': 0.133397, 'failure': 'whole_stage_missing_word', 'triple': (77, 92, 654), 'word': '001'}}
+END paid_controls 3 0.55 literal
+START top_raw 2 6.439
+TOP 2 (0, 1) (((77, 653), 654, True), ((653, 654), 646, False)) top_ancestry_or_source_only_reimposition lower_126
+END top_raw 2 0.01 top_ancestry_or_source_only_reimposition
+START top_raw 3 6.45
+TOP 3 (0, 1) (((92, 646), 654, True), ((646, 654), 653, False)) top_ancestry_or_source_only_reimposition birth_11
+END top_raw 3 0.03 top_ancestry_or_source_only_reimposition
+TOP 4 (0, 1) (((92, 653), 654, True), ((653, 654), 646, False)) top_ancestry_or_source_only_reimposition lower_133
+TOP 5 (0, 1) (((119, 653), 654, True), ((653, 654), 646, False)) None None
+DENIED 4 intact {'birth': 24, 'role': 'actual', 'payer': (653, 654), 'third': 646, 'fresh': False, 'knot': (646, 653, 654), 'payer_indices': [833], 'stage_sha256': 'b4ff74014aedb0e4530d47f46f5462d6d0c825f01ebc12b668928415cdf2c4a9', 'whole_stage': {'passes': False, 'method': 'complete_bit_parallel_ternary_witness_cover', 'active_names': 655, 'sampled_models': 34, 'additional_models': 0, 'distinct_models': 191, 'rounds': 1, 'seconds': 0.124259, 'failure': 'whole_stage_missing_word', 'triple': (77, 92, 654), 'word': '001'}}
+TOP 6 (0, 1) (((640, 646), 654, True), ((646, 654), 653, False)) None None
+DENIED 5 intact {'birth': 24, 'role': 'actual', 'payer': (646, 654), 'third': 653, 'fresh': False, 'knot': (646, 653, 654), 'payer_indices': [833], 'stage_sha256': 'ba528fa40de07f6c545393ea15147aba99df1368d06611bd645a517c4cadf644', 'whole_stage': {'passes': False, 'method': 'complete_bit_parallel_ternary_witness_cover', 'active_names': 655, 'sampled_models': 32, 'additional_models': 0, 'distinct_models': 210, 'rounds': 1, 'seconds': 0.124672, 'failure': 'whole_stage_missing_word', 'triple': (77, 92, 654), 'word': '001'}}
+TOP 7 (0, 1) (((647, 653), 654, True), ((653, 654), 646, False)) None None
+DENIED 6 intact {'birth': 24, 'role': 'actual', 'payer': (653, 654), 'third': 646, 'fresh': False, 'knot': (646, 653, 654), 'payer_indices': [833], 'stage_sha256': 'f3fa28859218dcd82f14b375b3fcd0900c1268019a5fbe3f9a90d99e0312f7cf', 'whole_stage': {'passes': False, 'method': 'complete_bit_parallel_ternary_witness_cover', 'active_names': 655, 'sampled_models': 42, 'additional_models': 0, 'distinct_models': 192, 'rounds': 1, 'seconds': 0.125967, 'failure': 'whole_stage_missing_word', 'triple': (77, 92, 654), 'word': '001'}}
+TOP 8 (1, 0) (((77, 646), 654, True), ((646, 654), 653, False)) top_ancestry_or_source_only_reimposition lower_126
+TOP 9 (1, 0) (((77, 653), 654, True), ((653, 654), 646, False)) None None
+DENIED 7 intact {'birth': 24, 'role': 'actual', 'payer': (653, 654), 'third': 646, 'fresh': False, 'knot': (646, 653, 654), 'payer_indices': [833], 'stage_sha256': 'ed3ae691097c4a820037637e2ba023b6ff5a00dcb0fdeaaa3673033beafcbca6', 'whole_stage': {'passes': False, 'method': 'complete_bit_parallel_ternary_witness_cover', 'active_names': 655, 'sampled_models': 126, 'additional_models': 0, 'distinct_models': 192, 'rounds': 1, 'seconds': 0.13645, 'failure': 'whole_stage_missing_word', 'triple': (77, 92, 654), 'word': '001'}}
+TOP 10 (1, 0) (((92, 646), 654, True), ((646, 654), 653, False)) top_ancestry_or_source_only_reimposition lower_133
+TOP 11 (1, 0) (((92, 653), 654, True), ((653, 654), 646, False)) top_ancestry_or_source_only_reimposition birth_22
+TOP 12 (1, 0) (((119, 646), 654, True), ((646, 654), 653, False)) None None
+DENIED 8 intact {'birth': 24, 'role': 'actual', 'payer': (646, 654), 'third': 653, 'fresh': False, 'knot': (646, 653, 654), 'payer_indices': [833], 'stage_sha256': '072eda2d30a000c681a0d76be18c3742b3303a3d1cd4159bc68d2993334bad41', 'whole_stage': {'passes': False, 'method': 'complete_bit_parallel_ternary_witness_cover', 'active_names': 655, 'sampled_models': 32, 'additional_models': 0, 'distinct_models': 198, 'rounds': 1, 'seconds': 0.124497, 'failure': 'whole_stage_missing_word', 'triple': (77, 92, 654), 'word': '001'}}
+DENIED 9 intact {'birth': 24, 'role': 'actual', 'payer': (646, 654), 'third': 653, 'fresh': False, 'knot': (646, 653, 654), 'payer_indices': [833], 'stage_sha256': 'adfe933b6b52bbbb379824fc0467910be758bf4fb8145062051369414939bd59', 'whole_stage': {'passes': False, 'method': 'complete_bit_parallel_ternary_witness_cover', 'active_names': 655, 'sampled_models': 32, 'additional_models': 0, 'distinct_models': 219, 'rounds': 1, 'seconds': 0.125623, 'failure': 'whole_stage_missing_word', 'triple': (77, 92, 654), 'word': '001'}}
+DENIED 10 intact {'birth': 24, 'role': 'actual', 'payer': (653, 654), 'third': 646, 'fresh': False, 'knot': (646, 653, 654), 'payer_indices': [833], 'stage_sha256': '3d3a6de6d82497ed735648c51cb91a5a22a74fdb26be64a9c514eafeef1857cb', 'whole_stage': {'passes': False, 'method': 'complete_bit_parallel_ternary_witness_cover', 'active_names': 655, 'sampled_models': 32, 'additional_models': 0, 'distinct_models': 195, 'rounds': 1, 'seconds': 0.125334, 'failure': 'whole_stage_missing_word', 'triple': (77, 92, 654), 'word': '001'}}
+Timeout (0:00:12)!
+Thread 0x000078b2bae3b100 (most recent call first):
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 23 in <genexpr>
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 23 in complete
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 37 in model
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 42 in <genexpr>
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 42 in missing
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 86 in exact_table
+  File "/home/jscul/p-vs-np-contact-first/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/paid_cost/shared_right.py", line 40 in call
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/readout.py", line 276 in top_raw
+  File "/home/jscul/p-vs-np-contact-first/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/paid_cost/shared_right.py", line 40 in call
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/search.py", line 174 in top_trials
+  File "/home/jscul/p-vs-np-contact-first/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/paid_cost/shared_right.py", line 40 in call
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001C/GROWN-LOWER-SUPPLY-20261206-001C-E001_paid_top/search.py", line 243 in replay_document
+  File "/home/jscul/p-vs-np-contact-first/experiments/GROWN-LOWER-SUPPLY-20261206-001D/GROWN-LOWER-SUPPLY-20261206-001D-E001_older_words/paid_order.py", line 133 in replay_ordered
+  File "/home/jscul/p-vs-np-contact-first/research/ROUGH-JOINS-AND-CLOSINGS-20261206-001A/paid_join.py", line 37 in paid_one
+  File "/home/jscul/p-vs-np-contact-first/experiments/ROUGH-CLOSING-WEIGHTS-20261206-001E/ROUGH-CLOSING-WEIGHTS-20261206-001E-E001_larger_joins/paid_search.py", line 36 in older_parent
+  File "/home/jscul/p-vs-np-contact-first/research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/paid_cost/shared_right.py", line 61 in <module>

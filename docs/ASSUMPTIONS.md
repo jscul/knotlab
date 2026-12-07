@@ -514,6 +514,7 @@ evidence: results and their status come from the records each entry links.
 | [A456](#a456--compare-paid-joins-at-equal-numbers-of-names-under-both-lower-laws) | Compare paid joins at equal numbers of names under both lower laws | scaffold | Assumed |
 | [A457](#a457--tune-the-relative-weight-of-an-old-closing-in-the-rough-weave) | Tune the relative weight of an old closing in the rough weave | scaffold | Assumed |
 | [A458](#a458--compare-physical-opportunities-for-higher-joins-on-matched-grown-lowers) | Compare physical opportunities for higher joins on matched grown lowers | scaffold | Assumed |
+| [A459](#a459--choose-repeatable-rough-parts-to-test-which-finite-depths-the-law-permits) | Choose repeatable rough parts to test which finite depths the law permits | scaffold | Assumed |
 
 ## Entries
 
@@ -7376,6 +7377,7 @@ evidence: results and their status come from the records each entry links.
   Either would regrade the four studies.
   Keep the same names and states, allow only a single global sign reversal, or give a legal two-part construction surviving the original funding and independence checks. Either can distinguish levels that the present test treats alike. The grade concerns structure. The probability assigned to a sample is a separate question.
 - **History.**
+  - 2026-12-06 · A single finite A454 history from one knot supplies a paid upper at every requested finite depth. Individual finite lowers have positive probability under the named weighting. The prescribed upper order gives an existence grade; free-upper frequency and almost-sure occurrence remain open. [Record](../research/FIFTH-JOIN-TAIL-20261206-001/decision.md).
   - 2026-12-06 · This finite exclusion covers every legal thinning preserving the registered sources of the first 50,000 spellings. In the native signed frames every paid success still had the two sides connected after fixing the shared original. [All-orders and separation record](../research/LAST-TWENTY-TWO-20261206-001/decision.md).
   - 2026-12-06 · All alternate legal native removal paths remained samples conditional on the fixed predecessor and the registered offer priorities. The direct physical case bounds concern a specific sixteen-cause spelling. No paid new depth-four reading was observed. [Legal removals and measured causes](../research/ALTERNATE-THINNINGS-20261206-001/decision.md).
   - 2026-12-06 · Birth 24 on the nominated 81-name upper meets the two clauses separately. Its eleven-letter reading has two missing complementary pairs, and only its newly lost pair requires both parent closings and all eight assigned lowers. Changing one measured letter reveals eight native third-level histories in which a fully open reading loses two pairs in a single actual birth. The experiment does not isolate transfer from a sole earlier reading. [Sixteen causes and reading class](../research/SIXTEEN-CAUSES-20261206-001/decision.md).
@@ -8516,6 +8518,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The comparison of five-, six- and seven-name readings under the owner's proposed criterion. The full-state truth table and lower deletions are independent checks.
 - **Challenge.** Demand a global bound over every lower reading, admit other ancestral word comparisons or find that the longer word has a forbidden proper projection.
 - **History.**
+  - 2026-12-06 · A legal single-start lower supports width 5m+2 and 4m individually necessary lower knots with m=2^(k−2). At depth five width 42 exceeds both width-22 parent readings. The comparison is against the contributing readings. [Record](../research/FIFTH-JOIN-TAIL-20261206-001/decision.md).
   - 2026-12-06 · The eleven-letter table lost its older and newer complementary pairs at different births. All four missing words are prime. The new pair needs both direct parents while the old pair has a different pattern of signed lower returns. Count a word’s causes on its own measured names and with its own physical interventions. [Sixteen causes and reading class](../research/SIXTEEN-CAUSES-20261206-001/decision.md).
   - 2026-12-06 · Checked both scopes. The two parents have proper five-name readings. The nine-birth top reading is proper on seven. A prime eight-name word already exists on the enrolled lower and a separate one arose at its original birth 55. [Composed joins](../research/COMPOSE-GROWN-JOINS-20261206-001/decision.md).
   - 2026-12-06 · Chosen before searching with the Codex advisor. [Instrument](../research/COMPOSE-GROWN-JOINS-20261206-001/instrument.md).
@@ -8830,5 +8833,18 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Counts of supplies under the chosen searches and their comparison in the [matched-lower and fifth-level study](../research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/instrument.md). A fully paid positive proves existence on its actual lower. The imposed upper continuation does not measure occurrence under free upper growth.
 - **Challenge.** Vary source selection, the order of eligible physical pairs and paid attempts, the seed histories or the size, keeping the new choices matched. More complete banks or a growth-native selection could change the observed ordering.
 - **History.**
+  - 2026-12-06 · The prescored remaining 652 have 158 predictor flags and 68 signed survivors, all depending on the same nested refusal. All 494 unflagged rows fail a signed prerequisite. The complete 4,748-entry route frame and the distinct 1,280-name five-list bank are now exhausted within their original menus. [Record](../research/FIFTH-JOIN-TAIL-20261206-001/decision.md).
   - 2026-12-06 · The matched two-tape source frames reached 142,009, 20 and zero fourth-level route matches at weights 1, 3.74 and 8. All 270 signed fifth-level successes in the 640-name roster’s first 4,096 route matches reuse one unfinished parent. Its actual enrolled physical payments all fail. Repeated sources distinguish a physical bottleneck from a count of independent opportunities. [Record](../research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/decision.md).
   - 2026-12-06 · Declared before the matched-weight comparison and expanded fifth-level search. [Instrument and predecessor](../research/FIFTH-JOIN-AND-CRITICAL-WEIGHT-20261206-001/instrument.md).
+
+### A459 · Choose repeatable rough parts to test which finite depths the law permits
+
+**Assumed** · 2026-12-06 · scaffold
+
+- **Statement.** To test possibility, choose one paid four-cause part, successive original payers for its repeated growth, their common original, the two births between consecutive parts and the legal upper schedule. Grade the resulting history under A347. Measure how many knots the common original holds. Free growth under a named weighting has its own occurrence question.
+- **Why.** The paid menu on sampled lowers can fail at a shared physical payer even when every required original reading is open. Choosing a legal history can distinguish a law obstruction from that finite supply.
+- **Rests on it.** The finite-depth construction and the matched upper comparisons. Every chosen lower step must appear among A454's actual offers and every upper step must earn its payment. [Construction instrument](../research/FIFTH-JOIN-TAIL-20261206-001/construction_instrument.md).
+- **Challenge.** Bound the number of knots any one original may hold, change the order and the local joining names, or require occurrence under free growth. These are stronger conditions than a legal finite witness.
+- **History.**
+  - 2026-12-06 · Two different legal lower birth orders give the same constructed roster at two and eight parts. The width-42 example and uniform proof retain the two interposed lower knots, a growing incidence count at one original and an explicitly chosen upper schedule. [Record](../research/FIFTH-JOIN-TAIL-20261206-001/decision.md).
+  - 2026-12-06 · Chosen with the owner before the construction. The two lower connector knots stay in all physical upper tests. [Construction instrument](../research/FIFTH-JOIN-TAIL-20261206-001/construction_instrument.md).

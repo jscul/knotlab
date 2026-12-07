@@ -1,0 +1,10 @@
+# Matched lower causes and two local payment choices
+
+This synthesis adds no independent source. Its [decision and two tables](../../../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/decision.md) combine a finite witness, a probability theorem and three bounded comparisons.
+
+1. One 54-knot lower grown from a single knot under rough accretion admits a separately verified third level under the registered upper growth law. Its final thirteen-name reading depends on eight original knots and on both intermediate parents. [Finite witness](../../ROUGH-JOINS-AND-CLOSINGS-20261206-001W/ROUGH-JOINS-AND-CLOSINGS-20261206-001W-P001_paid_rough_reading/proof.md)
+2. On the frozen 80-name new lists all 20,039 eligible rough pairings have an older missing original word. The same held for all 53,529 eligible dense pairings. Measuring names across a new lower without transferring its supplying knots answers a different question. Counts on the rough and dense native lists are conditional on their source and enrollment. [Eight causes](../../../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001A/finding.md) · [Sixteen causes](../../../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001D/finding.md)
+3. Both local payment choices give endlessly many births. A doubled chance of an old close preserves one end and still gives a strictly positive logarithmic lower growth rate for step balls almost surely. On the sixteen fixed tapes the additional paying choice increases both the fraction closed at six and the mean absolute difference from six. [Growth proof](../../ROUGH-JOINS-AND-CLOSINGS-20261206-001P/ROUGH-JOINS-AND-CLOSINGS-20261206-001P-P001_metric_growth_bound/proof.md) · [Paired counts](../../../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001B/finding.md)
+4. The one-ended topology and exponential lower bound motivate the owner’s hyperbolic reading. An explicit four-name event distinguishes the rough law from the cited full-plane probability laws. [Interpretation and sources](../../../research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/intuition.md)
+
+The registered stops were reached on both branches. No successor was started.

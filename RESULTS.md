@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**438 current results** and 5 superseded ones, from 821 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**440 current results** and 5 superseded ones, from 821 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,7 +24,7 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 153 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 155 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
@@ -1038,6 +1038,12 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-06 · No fixed unlabelled radius forces the same succession of weave patches** (`READ-PAIRS-20261206-001-D002`).
   For every finite radius a reached unequal-sided patch has two locally identical paying pairs whose lawful fresh extensions are nonisomorphic. Every payer that can give the desired next patch has such a twin, ruling out even a rule that permits several choices while guaranteeing this exact pattern sequence.
   [proof P001](proofs/READ-PAIRS-20261206-001P/READ-PAIRS-20261206-001P-P001_forgotten_choices/proof.md), [epic closure](proofs/READ-PAIRS-20261206-001Z/READ-PAIRS-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · Two physical chances to close keep the random one-ended weave above every polynomial in step radius** (`ROUGH-JOINS-AND-CLOSINGS-20261206-001-D001`).
+  Every order admits a further write. Almost surely every distinction closes, the two-fold weave has one end and the lower limit of log step-ball size divided by radius is at least 1/(13e) at every center, excluding polynomial growth under this weighting.
+  [proof P001](proofs/ROUGH-JOINS-AND-CLOSINGS-20261206-001P/ROUGH-JOINS-AND-CLOSINGS-20261206-001P-P001_metric_growth_bound/proof.md), [epic closure](proofs/ROUGH-JOINS-AND-CLOSINGS-20261206-001Z/ROUGH-JOINS-AND-CLOSINGS-20261206-001Z-P001_synthesis/proof.md)
+- **2026-12-06 · A singly grown rough lower admits a paid third-level reading with eight separately necessary knots** (`ROUGH-JOINS-AND-CLOSINGS-20261206-001-D002`).
+  A 22-birth sequence on a 54-knot rough prefix binds two parents into a prime reading on thirteen names. Both missing words return under each of eight individual lower deletions and each parent removal, with the fixed-original and matched fresh-pair controls.
+  [proof P001](proofs/ROUGH-JOINS-AND-CLOSINGS-20261206-001W/ROUGH-JOINS-AND-CLOSINGS-20261206-001W-P001_paid_rough_reading/proof.md), [epic closure](proofs/ROUGH-JOINS-AND-CLOSINGS-20261206-001Z/ROUGH-JOINS-AND-CLOSINGS-20261206-001Z-P001_synthesis/proof.md)
 - **2026-12-06 · Memory-free local accretion from one knot gives a faithful infinite one-ended two-fold weave** (`ROUGH-WEAVE-20261206-001-D001`).
   Every order continues indefinitely under the given local menu. Under equal weights for distinct legal written knots each name eventually holds a finite cycle, every co-knotted pair is eventually held twice, one end survives finite deletion, and all ternary projections are faithful.
   [proof P001](proofs/ROUGH-WEAVE-20261206-001P/ROUGH-WEAVE-20261206-001P-P001_growth_of_balls/proof.md), [epic closure](proofs/ROUGH-WEAVE-20261206-001Z/ROUGH-WEAVE-20261206-001Z-P001_synthesis/proof.md)
@@ -2273,7 +2279,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-06 | Can any remaining spelling survive every necessary lower test on this history? (`LAST-TWENTY-TWO-20261206-001`) | [closure](proofs/LAST-TWENTY-TWO-20261206-001Z/LAST-TWENTY-TWO-20261206-001Z-P001_synthesis/proof.md) | [folder](research/LAST-TWENTY-TWO-20261206-001/) |
 | 2026-12-06 | Can growth under random legal births stop unfinished, and can a separate part keep a choice? (`RANDOM-ORDER-WEAVE-20261206-001`) | [closure](proofs/RANDOM-ORDER-WEAVE-20261206-001Z/RANDOM-ORDER-WEAVE-20261206-001Z-P001_synthesis/proof.md) | [folder](research/RANDOM-ORDER-WEAVE-20261206-001/) |
 | 2026-12-06 | Can a larger view of the present knots replace the nine stored values? (`READ-PAIRS-20261206-001`) | [closure](proofs/READ-PAIRS-20261206-001Z/READ-PAIRS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/READ-PAIRS-20261206-001/) |
-| 2026-12-06 | Do rough lowers support deeper joins, and does double payment slow growth? (`ROUGH-JOINS-AND-CLOSINGS-20261206-001`) | — | [folder](research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/) |
+| 2026-12-06 | Do rough lowers support deeper joins, and does double payment slow growth? (`ROUGH-JOINS-AND-CLOSINGS-20261206-001`) | [closure](proofs/ROUGH-JOINS-AND-CLOSINGS-20261206-001Z/ROUGH-JOINS-AND-CLOSINGS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/) |
 | 2026-12-06 | Can a memory-free local law grow an endless rough two-fold weave? (`ROUGH-WEAVE-20261206-001`) | [closure](proofs/ROUGH-WEAVE-20261206-001Z/ROUGH-WEAVE-20261206-001Z-P001_synthesis/proof.md) | [folder](research/ROUGH-WEAVE-20261206-001/) |
 | 2026-12-06 | Can growth from one start supply sixteen compatible lower causes? (`SIXTEEN-CAUSES-20261206-001`) | [closure](proofs/SIXTEEN-CAUSES-20261206-001Z/SIXTEEN-CAUSES-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SIXTEEN-CAUSES-20261206-001/) |
 | 2026-12-06 | Can a splitting count distinguish space or predict a further level? (`SPLITTING-COUNTS-20261206-001`) | [closure](proofs/SPLITTING-COUNTS-20261206-001Z/SPLITTING-COUNTS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SPLITTING-COUNTS-20261206-001/) |

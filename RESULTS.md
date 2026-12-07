@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**438 current results** and 5 superseded ones, from 820 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**438 current results** and 5 superseded ones, from 821 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 820 epics with their closures
+- [Epics](#epics): all 821 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2273,6 +2273,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-06 | Can any remaining spelling survive every necessary lower test on this history? (`LAST-TWENTY-TWO-20261206-001`) | [closure](proofs/LAST-TWENTY-TWO-20261206-001Z/LAST-TWENTY-TWO-20261206-001Z-P001_synthesis/proof.md) | [folder](research/LAST-TWENTY-TWO-20261206-001/) |
 | 2026-12-06 | Can growth under random legal births stop unfinished, and can a separate part keep a choice? (`RANDOM-ORDER-WEAVE-20261206-001`) | [closure](proofs/RANDOM-ORDER-WEAVE-20261206-001Z/RANDOM-ORDER-WEAVE-20261206-001Z-P001_synthesis/proof.md) | [folder](research/RANDOM-ORDER-WEAVE-20261206-001/) |
 | 2026-12-06 | Can a larger view of the present knots replace the nine stored values? (`READ-PAIRS-20261206-001`) | [closure](proofs/READ-PAIRS-20261206-001Z/READ-PAIRS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/READ-PAIRS-20261206-001/) |
+| 2026-12-06 | Do rough lowers support deeper joins, and does double payment slow growth? (`ROUGH-JOINS-AND-CLOSINGS-20261206-001`) | — | [folder](research/ROUGH-JOINS-AND-CLOSINGS-20261206-001/) |
 | 2026-12-06 | Can a memory-free local law grow an endless rough two-fold weave? (`ROUGH-WEAVE-20261206-001`) | [closure](proofs/ROUGH-WEAVE-20261206-001Z/ROUGH-WEAVE-20261206-001Z-P001_synthesis/proof.md) | [folder](research/ROUGH-WEAVE-20261206-001/) |
 | 2026-12-06 | Can growth from one start supply sixteen compatible lower causes? (`SIXTEEN-CAUSES-20261206-001`) | [closure](proofs/SIXTEEN-CAUSES-20261206-001Z/SIXTEEN-CAUSES-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SIXTEEN-CAUSES-20261206-001/) |
 | 2026-12-06 | Can a splitting count distinguish space or predict a further level? (`SPLITTING-COUNTS-20261206-001`) | [closure](proofs/SPLITTING-COUNTS-20261206-001Z/SPLITTING-COUNTS-20261206-001Z-P001_synthesis/proof.md) | [folder](research/SPLITTING-COUNTS-20261206-001/) |

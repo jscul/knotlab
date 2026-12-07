@@ -29,13 +29,17 @@ def stored_lower(n):
 
 
 def tape(law, seed, births=3000):
-    """Return (start knots, accepted births) as lists of sorted triples."""
+    """Return (start knots, accepted births) as lists of sorted triples.
+
+    Law B is read from its replay in this folder (asserted identical to the stored tape), not through the stored lower's
+    loader, whose imports clash with the runner's `job` module."""
     if law == 'A':
         data = json.loads(gzip.decompress((HERE / f'A_s{seed}_b{births}.json.gz').read_bytes()))
         assert data['stalled_after_births'] is None
         return [tuple(k) for k in data['start']], [tuple(k) for k in data['accepted']]
-    data = json.loads((DILUTION / STORED[law, seed]).read_text())
-    return stored_lower(data['lower']), [tuple(t) for t, _ in data['accepted']]
+    (path,) = HERE.glob(f'{law}_s{seed}_b*.json.gz')
+    data = json.loads(gzip.decompress(path.read_bytes()))
+    return [tuple(sorted(k)) for k in data['start']], [tuple(k) for k in data['accepted']]
 
 
 def reading(start, births, W):

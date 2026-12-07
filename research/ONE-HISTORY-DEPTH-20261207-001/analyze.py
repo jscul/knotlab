@@ -1,4 +1,4 @@
-"""Tabulate the census runs and check the frozen predictions.
+"""Tabulate the census runs and check the frozen predictions (at n/W <= 2 for every W, per the deviation).
 
 Run from the repository root: .venv/bin/python -B research/ONE-HISTORY-DEPTH-20261207-001/analyze.py
 Writes analysis.json beside this file and prints the tables.
@@ -12,6 +12,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from job import cases  # noqa: E402
+from job_scaffold import cases as scaffold_cases  # noqa: E402
 
 CONFIRM_A = (2, 6, 8, 9, 10, 15, 16)
 BINS = (1.25, 1.5, 2, 2.5, 3, 4, 6, 10, 1e9)
@@ -32,7 +33,7 @@ def within(rows, W, top=3.0):
     return [r for r in rows if (r[1] if isinstance(r, list) else r['names']) <= top * W]
 
 
-def cell(out, top=3.0):
+def cell(out, top=2.0):
     W = out['W']
     writes = within(out['old_writes'], W, top)
     closings = within(out['closings'], W, top)
@@ -70,13 +71,19 @@ def rate_by_bin(out):
 
 def main():
     cells, rates, missing = [], {}, []
-    for name, payload in cases():
+    for name, payload in [*cases(), *scaffold_cases()]:
         out = load(name)
         if out is None:
             missing.append(name)
             continue
         c = cell(out)
         c['case'] = name
+        c3 = cell(out, 3.0)
+        c['to_3W'] = {k: c3[k] for k in ('old_writes', 'class2_writes', 'credited', 'by_depth', 'greatest_depth')}
+        c['whole_read'] = {k: v for k, v in cell(out, 1e9).items() if k in ('old_writes', 'class2_writes', 'credited',
+                                                                             'by_depth', 'greatest_depth', 'new_joins')}
+        c['nominal_depth2'] = sum(1 for e in out['closings'] if e.get('nominal_depth', e['depth']) >= 2)
+        c['coverage_note'] = None
         cells.append(c)
         rates[name] = rate_by_bin(out)
     index = {c['case']: c for c in cells}
@@ -86,7 +93,7 @@ def main():
         return index.get(f'{law}_s{seed}_W{W}_frozen')
 
     # P1: greatest depth on law-A cells (confirmatory seeds, W = 47..400), and W=400 against W=47
-    a_cells = [main_cell('A', s, W) for s in CONFIRM_A for W in (47, 100, 200, 400)]
+    a_cells = [main_cell('A', s, W) for s in CONFIRM_A for W in WS_A]
     a_cells = [c for c in a_cells if c]
     g = Counter(c['greatest_depth'] for c in a_cells)
     up = sum(1 for s in CONFIRM_A if main_cell('A', s, 400) and main_cell('A', s, 47) and

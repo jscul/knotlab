@@ -151,3 +151,9 @@ closings are reproduced. To keep the census near two hours on 13 workers (direct
 window for W = 200 and 400 is cut from 3W to 2W, and P1, P2, P3 and P5 are evaluated at n/W ≤ 2 for every W (the smaller
 prefixes are also reported to 3W). No case result of the frozen reader had been read.
 
+2026-12-07, 23:26 UTC, law-B loader. Every law-B case failed at import in both units: the stored lower's loader imports a
+module that imports a module named `job`, which resolved to this study's `job.py` inside the runner. `histories/prefix.py`
+now reads law B from the replays in `histories/` (checked identical to the stored tapes, start and births), and all 26
+law-B cases (19 main, growing on B47 seed 1 and B139) run in a third unit, `job_lawB.py`. With the two restarts and this
+rerun the census takes about three and a half hours in all instead of two; nothing else is changed.
+

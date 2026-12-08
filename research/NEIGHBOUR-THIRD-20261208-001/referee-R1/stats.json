@@ -1,0 +1,202 @@
+{
+ "bare": {
+  "table": [
+   [
+    144,
+    86
+   ],
+   [
+    66,
+    26
+   ]
+  ],
+  "ratios": [
+   0.597,
+   0.394
+  ],
+  "chi2": 2.415,
+  "p": 0.1202,
+  "chi2_yates": 2.029,
+  "p_yates": 0.1543,
+  "fisher_p": 0.154,
+  "tape_heterogeneity": {
+   "neighbour": {
+    "chi2": 2.62,
+    "dof": 3,
+    "p": 0.455
+   },
+   "uniform": {
+    "chi2": 0.48,
+    "dof": 3,
+    "p": 0.923
+   }
+  },
+  "perm": {
+   "relabelings": 70,
+   "two_sided_p": 0.0286,
+   "one_sided_p": 0.0143
+  },
+  "mann_whitney_tape_ratios": {
+   "U": 16.0,
+   "p_two_sided": 0.0286,
+   "neighbour": [
+    0.5,
+    0.578,
+    0.481,
+    0.844
+   ],
+   "uniform": [
+    0.393,
+    0.474,
+    0.333,
+    0.25
+   ]
+  },
+  "bootstrap_diff_95_referee_seed": [
+   0.082,
+   0.373
+  ],
+  "observed_diff": 0.203
+ },
+ "after_ten": {
+  "table": [
+   [
+    286,
+    217
+   ],
+   [
+    144,
+    89
+   ]
+  ],
+  "ratios": [
+   0.759,
+   0.618
+  ],
+  "chi2": 1.602,
+  "p": 0.2056,
+  "chi2_yates": 1.405,
+  "p_yates": 0.2359,
+  "fisher_p": 0.2279,
+  "tape_heterogeneity": {
+   "neighbour": {
+    "chi2": 6.76,
+    "dof": 7,
+    "p": 0.455
+   },
+   "uniform": {
+    "chi2": 6.97,
+    "dof": 7,
+    "p": 0.432
+   }
+  },
+  "perm": {
+   "relabelings": 12870,
+   "two_sided_p": 0.2017,
+   "one_sided_p": 0.1009
+  },
+  "mann_whitney_tape_ratios": {
+   "U": 42.0,
+   "p_two_sided": 0.3282,
+   "neighbour": [
+    0.935,
+    0.571,
+    0.58,
+    0.692,
+    0.926,
+    1.174,
+    0.607,
+    0.75
+   ],
+   "uniform": [
+    0.526,
+    0.75,
+    0.72,
+    1.333,
+    0.333,
+    0.6,
+    0.692,
+    0.467
+   ]
+  },
+  "bootstrap_diff_95_referee_seed": [
+   -0.067,
+   0.338
+  ],
+  "observed_diff": 0.141
+ },
+ "pooled": {
+  "table": [
+   [
+    430,
+    303
+   ],
+   [
+    210,
+    115
+   ]
+  ],
+  "ratios": [
+   0.705,
+   0.548
+  ],
+  "chi2": 3.338,
+  "p": 0.0677,
+  "chi2_yates": 3.094,
+  "p_yates": 0.0786,
+  "fisher_p": 0.0763,
+  "tape_heterogeneity": {
+   "neighbour": {
+    "chi2": 11.51,
+    "dof": 11,
+    "p": 0.402
+   },
+   "uniform": {
+    "chi2": 10.48,
+    "dof": 11,
+    "p": 0.488
+   }
+  },
+  "perm_stratified": {
+   "relabelings": 900900,
+   "two_sided_p": 0.0504,
+   "one_sided_p": 0.0252
+  },
+  "stratified_bootstrap_diff_95": [
+   0.021,
+   0.293
+  ],
+  "stratified_bootstrap_share_above_0": 0.989,
+  "bootstrap_diff_95_referee_seed": [
+   0.004,
+   0.307
+  ],
+  "observed_diff": 0.157
+ },
+ "group_bootstrap_95_referee_seed": {
+  "neighbour bare": [
+   0.493,
+   0.759
+  ],
+  "neighbour after-ten": [
+   0.647,
+   0.898
+  ],
+  "uniform bare": [
+   0.316,
+   0.447
+  ],
+  "uniform after-ten": [
+   0.484,
+   0.785
+  ],
+  "neighbour all": [
+   0.613,
+   0.815
+  ],
+  "uniform all": [
+   0.446,
+   0.672
+  ]
+ }
+}

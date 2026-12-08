@@ -2,14 +2,14 @@
 
 ## Final report as sent
 
-**None of the 15 writes the frozen reader read at nominal depth two reaches depth two when re-read with four times the support book: 14 stay at depth one and one loses its depth-one credit, while the archived depth-two join, re-read the same way, is credited and independently confirmed.** So on these writes the census's depth-two zero does not come from the cap. The study does not answer its title in general: its only control is the archived join at 54 names, a different kind of join from the tapes' own, and no control past 55 names exists. The advisor had predicted the opposite (at least one of the 15 at depth two, credence about three in four). Computed, single histories, referee pending. [Finding](regrade/finding.md) · [Frozen instrument](instrument.md)
+**None of the 15 writes the frozen reader read at nominal depth two reaches depth two when re-read with four times the support book: 14 stay at depth one and one loses its depth-one credit, while the archived depth-two join, re-read the same way, is credited and independently confirmed.** So on these writes the census's depth-two zero is not lifted by a cap of 48; the referee also found that only the two listed lower knots return each of the 14 words, so those panels cannot carry depth two at any cap. The study does not answer its title in general: its only control is the archived join at 54 names, a different kind of join from the tapes' own, and no control past 55 names exists. The advisor had predicted the opposite (at least one of the 15 at depth two, credence about three in four). Computed, single histories, referee pending. [Finding](regrade/finding.md) · [Frozen instrument](instrument.md)
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
 | This attempt · the census's 15 depth-two near-misses | **Status:** Successful · computed, referee pending | 14 stay depth one, 1 uncredited; control passes |
 | Local direction · guarding the depth-two zero | Narrowed | Hand-built late joins and other derivation kinds untested |
 | Broader exploration · depth on running uppers | The zero stands as read, within the reader's kinds | A neighbour-drawn third is being read now |
-| G18 · how newness compounds | Obstruction confirmed on these writes (computed) | The near-misses at depth two are depth one at both caps |
+| G18 · how newness compounds | The zero holds for these 15 writes at a cap of 48 (computed) | The near-misses at depth two are depth one at both caps |
 
 **What was tested.**
 - **The writes.** The 15 census writes that the frozen reader read at nominal depth two but credited at depth one, because their kept supports had too few separately necessary lower knots.
@@ -22,7 +22,7 @@
 
 **What was dropped.** The first design joined two of a tape's own outputs by hand. Its pilot failed by construction: it took the operands' one-letter supports, which carry no lower knot. Those hand-built late joins were not run, so whether a valid depth-two join of a tape's own outputs can be built at late cuts stays untested.
 
-**Where the candidates fail.** Over the 14 credited rows, 76,456 candidates of nominal depth two failed. In 94% of them the word had no state before the write. The rest were not prime (4,238), failed the table (234) or lacked a cause on a side (244). These are the advisor's sums from the stored rows.
+**Where the candidates fail.** Over the 14 credited rows, 76,456 candidates of nominal depth two failed. In 94% of them the word was not lost by the write: already forbidden before it, or still allowed after it. The rest were not prime (4,238), failed the table (234) or lacked a cause on a side (244). These are the advisor's sums from the stored rows.
 
 **Not shown.**
 - Joins needing an uncredited old write as a forcing step.
@@ -42,7 +42,7 @@
 
 These are the advisor's directions and ratings, checked against the records. **#1** reads "keep the lower fixed" in A461 as "no upper knot wholly on the originals", which is a written rule to register; the 94-original lower is in the fifth-join tail records, and timing one window first is needed because the 139-original census was cut by its limit. **#2** challenges A461's joint-law clause; its by-hand count (joinable pairs growing like the width squared) is unverified. **#3** rests on one-step forcing and is an intuition until run. **#4** belongs partly with the neighbour study, whose logs hold offers by class. **#5** counts as one. I agree with the order; the advisor also expects its neighbour-study clause on three-original writes to fail, which that study's result will show.
 
-**Corrections:** None.
+**Corrections:** One Not-a-block wording fix after the referee: a failure class was mislabelled as "no state before the write", and two sentences claimed more than the one larger cap tested. [Corrections log](../../docs/CORRECTIONS.md) · [Referee report](../NEIGHBOUR-THIRD-20261208-001/referee-R1/report.md)
 **Goals:** G18 checkpoint (obstruction confirmed, computed).
 **Assumptions:** A464 is tested on its own challenge clause (a larger cap); it holds on these writes.
 **Scaffolds:**

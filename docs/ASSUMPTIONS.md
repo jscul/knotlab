@@ -523,6 +523,7 @@ evidence: results and their status come from the records each entry links.
 | [A465](#a465--draw-the-old-third-among-the-payers-neighbours) | Draw the old third among the payer's neighbours | scaffold | Assumed |
 | [A466](#a466--read-the-first-w-names-of-one-history-as-its-originals) | Read the first W names of one history as its originals | scaffold | Assumed |
 | [A467](#a467--grow-the-upper-law-alone-from-one-knot-and-keep-the-histories-that-do-not-stall) | Grow the upper law alone from one knot and keep the histories that do not stall | scaffold | Assumed |
+| [A468](#a468--refuse-upper-knots-wholly-on-the-originals) | Refuse upper knots wholly on the originals | scaffold | Assumed |
 
 ## Entries
 
@@ -8956,3 +8957,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** The five stored law-B tapes (A454 lower stopped at 47 or 139 names, then the same upper) are the second choice; another start, or the A432 weighting on its 27-name roster, would be a third.
 - **History.**
   - 2026-12-07 · Adopted for [the one-history census](../research/ONE-HISTORY-DEPTH-20261207-001/decision.md). Swapped for the five stored law-B tapes: depth one on both starts.
+
+### A468 · Refuse upper knots wholly on the originals
+
+**Assumed** · 2026-12-08 · scaffold
+
+- **Statement.** A written rule for one arm of the two-constituents study: under the A461 draw, an upper offer whose three names are all originals is refused and spends the draw. Every other offer goes to the archived whole-stage gate as before. The other arm leaves A461 unchanged.
+- **Why.** Under A461 the upper writes knots among the originals early, which can tie the two constituents of a built lower together before any part is paid. This reads A461's "keep the lower fixed" literally, as no upper knot inside the lower.
+- **Rests on it.** The closed-arm counts of the two-constituents study, and any statement that a free upper joins separate constituents only when it leaves the lower alone.
+- **Challenge.** Compare with the open arm (done in the same study), refuse only knots spanning both constituents, or let the lower keep growing instead.
+- **History.**
+  - 2026-12-08 · Registered before the first production tape. [Instrument](../research/TWO-CONSTITUENTS-20261208-001/instrument.md).

@@ -533,6 +533,7 @@ evidence: results and their status come from the records each entry links.
 | [A475](#a475--a-facts-layer-by-its-names) | A fact's layer by its names | scaffold | Assumed |
 | [A476](#a476--a-facts-layer-by-what-made-it) | A fact's layer by what made it | scaffold | Assumed |
 | [A477](#a477--the-walk-law-one-law-from-one-knot-its-old-third-found-by-a-walk-from-the-paying-pair) | The walk law: one law from one knot, its old third found by a walk from the paying pair | scaffold | Assumed |
+| [A478](#a478--match-facts-on-knots-per-name-in-cohorts-of-100-names) | Match facts on knots per name, in cohorts of 100 names | scaffold | Assumed |
 
 ## Entries
 
@@ -9088,3 +9089,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Another chance b, another stopping chance s or a fixed walk length, a walk weighted by knots rather than partners, the uniform near third of the first design (grow_local.py), or law A itself; the theorem is stated for every b and s in (0, 1) and is about the class, the run is about the registered choice.
 - **History.**
   - 2026-12-08 · Adopted for [the self-layering law study](../research/SELF-LAYER-LAW-20261208-001/steps.md), on the advisor's repair of the near-third design.
+
+### A478 · Match facts on knots per name, in cohorts of 100 names
+
+**Assumed** · 2026-12-08 · scaffold
+
+- **Statement.** To separate age from layer, the age-versus-layer study compares implied knots of a lower class (the first 100 names of a one-law history, or a tape's originals) with an upper class (later cohorts of 100 names, or upper-born names) within strata of one stage and read point, one size, and one band of mean knots per name (under 6, 6 to 9, 9 to 13, 13 to 18, 18 or more).
+- **Why.** On one law the first names are originals only by convention, and names born is not an even clock; knots per name is the age the kinds study's referee and advisor suspected.
+- **Rests on it.** The age-versus-layer study's verdicts.
+- **Challenge.** Match on the least or greatest knots per name, or on the knots meeting a set in two or more names; use cohorts of other widths; compare across read points.
+- **History.**
+  - 2026-12-08 · Registered with the study's frozen instrument, before its results. [Instrument](../research/AGE-LAYER-20261208-001/instrument.md).

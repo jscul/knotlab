@@ -1,0 +1,270 @@
+[
+ {
+  "seed": 10,
+  "N": 200,
+  "stretch": [
+   197,
+   85,
+   45,
+   83,
+   91,
+   125
+  ],
+  "axes": [
+   1,
+   45,
+   91,
+   99,
+   121,
+   180,
+   201
+  ],
+  "word": "1111000",
+  "free": 201,
+  "operands": [
+   200,
+   202
+  ],
+  "causes": [
+   61,
+   121,
+   143,
+   220
+  ],
+  "word_before_after": {
+   "1111000": [
+    true,
+    false
+   ],
+   "0000111": [
+    true,
+    false
+   ]
+  },
+  "four_to_three": {
+   "1111000": {
+    "passes": false,
+    "stage": "no complete original with all four pairs before",
+    "z3_agrees": true
+   },
+   "0000111": {
+    "passes": false,
+    "stage": "no complete original with all four pairs before",
+    "z3_agrees": true
+   }
+  },
+  "knots_holding_both_operands": [
+   [
+    91,
+    200,
+    202
+   ]
+  ],
+  "sibling": {
+   "1111000": {
+    "sibling_word": "1111001",
+    "glucose": true,
+    "z3": true
+   },
+   "0000111": {
+    "sibling_word": "0000110",
+    "glucose": true,
+    "z3": true
+   }
+  },
+  "part_cuts_shared_original": {
+   "2": {
+    "1111000": true,
+    "0000111": true
+   },
+   "3": {
+    "1111000": false,
+    "0000111": false
+   },
+   "6": {
+    "1111000": false,
+    "0000111": false
+   },
+   "7": {
+    "1111000": true,
+    "0000111": true
+   }
+  },
+  "panel_full_before": true,
+  "panel_loses_exactly_word_and_complement": true,
+  "causes_return": {
+   "61": [
+    true,
+    true
+   ],
+   "121": [
+    true,
+    true
+   ],
+   "143": [
+    true,
+    true
+   ],
+   "220": [
+    true,
+    true
+   ]
+  },
+  "cause_knots": {
+   "61": [
+    1,
+    45,
+    53
+   ],
+   "121": [
+    91,
+    99,
+    102
+   ],
+   "143": [
+    53,
+    85,
+    121
+   ],
+   "220": [
+    102,
+    125,
+    180
+   ]
+  }
+ },
+ {
+  "seed": 15,
+  "N": 100,
+  "stretch": [
+   83,
+   52,
+   34,
+   51,
+   41,
+   56
+  ],
+  "axes": [
+   26,
+   29,
+   34,
+   41,
+   72,
+   77,
+   101
+  ],
+  "word": "1111000",
+  "free": 101,
+  "operands": [
+   100,
+   102
+  ],
+  "causes": [
+   60,
+   72,
+   92,
+   98
+  ],
+  "word_before_after": {
+   "1111000": [
+    true,
+    false
+   ],
+   "0000111": [
+    true,
+    false
+   ]
+  },
+  "four_to_three": {
+   "1111000": {
+    "passes": false,
+    "stage": "no complete original with all four pairs before",
+    "z3_agrees": true
+   },
+   "0000111": {
+    "passes": false,
+    "stage": "no complete original with all four pairs before",
+    "z3_agrees": true
+   }
+  },
+  "knots_holding_both_operands": [
+   [
+    41,
+    100,
+    102
+   ]
+  ],
+  "sibling": {
+   "1111000": {
+    "sibling_word": "1111001",
+    "glucose": true,
+    "z3": true
+   },
+   "0000111": {
+    "sibling_word": "0000110",
+    "glucose": true,
+    "z3": true
+   }
+  },
+  "part_cuts_shared_original": {
+   "2": {
+    "1111000": true,
+    "0000111": true
+   },
+   "3": {
+    "1111000": false,
+    "0000111": false
+   },
+   "6": {
+    "1111000": false,
+    "0000111": false
+   },
+   "7": {
+    "1111000": true,
+    "0000111": true
+   }
+  },
+  "panel_full_before": true,
+  "panel_loses_exactly_word_and_complement": true,
+  "causes_return": {
+   "60": [
+    true,
+    true
+   ],
+   "72": [
+    true,
+    true
+   ],
+   "92": [
+    true,
+    true
+   ],
+   "98": [
+    true,
+    true
+   ]
+  },
+  "cause_knots": {
+   "60": [
+    26,
+    34,
+    46
+   ],
+   "72": [
+    29,
+    41,
+    55
+   ],
+   "92": [
+    46,
+    52,
+    72
+   ],
+   "98": [
+    55,
+    56,
+    77
+   ]
+  }
+ }
+]

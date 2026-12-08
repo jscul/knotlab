@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**451 current results** and 5 superseded ones, from 841 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**451 current results** and 5 superseded ones, from 842 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 841 epics with their closures
+- [Epics](#epics): all 842 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2332,6 +2332,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-08 | Can the A454 law alone make a ready depth-two join? (`PLANT-WEAVE-JOIN-20261208-001`) | — | [folder](research/PLANT-WEAVE-JOIN-20261208-001/) |
 | 2026-12-08 | Are the reported depth-two credits and joins built from valid parts? (`READER-GUARD-20261208-001`) | [closure](proofs/READER-GUARD-20261208-001Z/READER-GUARD-20261208-001Z-P001_guard_outcome/proof.md) | [folder](research/READER-GUARD-20261208-001/) |
 | 2026-12-08 | Is a depth-two join ever ready at one write? (`READY-DEPTH-TWO-20261208-001`) | — | [folder](research/READY-DEPTH-TWO-20261208-001/) |
+| 2026-12-08 | Does one law form joins of every depth by itself? (`SELF-LAYER-LAW-20261208-001`) | — | [folder](research/SELF-LAYER-LAW-20261208-001/) |
 | 2026-12-08 | Do spare bits decide where depth-two joins form? (`SPARE-BITS-20261208-001`) | [closure](proofs/SPARE-BITS-20261208-001Z/SPARE-BITS-20261208-001Z-P001_spare_bits_outcome/proof.md) | [folder](research/SPARE-BITS-20261208-001/) |
 | 2026-12-08 | Does a free upper join two separate constituents at depth two? (`TWO-CONSTITUENTS-20261208-001`) | [closure](proofs/TWO-CONSTITUENTS-20261208-001Z/TWO-CONSTITUENTS-20261208-001Z-P001_two_constituent_outcome/proof.md) | [folder](research/TWO-CONSTITUENTS-20261208-001/) |
 | 2026-12-08 | What stops a depth-two reading being paid? (`UNPAID-READINGS-20261208-001`) | [closure](proofs/UNPAID-READINGS-20261208-001Z/UNPAID-READINGS-20261208-001Z-P001_pairing_outcome/proof.md) | [folder](research/UNPAID-READINGS-20261208-001/) |

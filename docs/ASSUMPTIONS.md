@@ -525,6 +525,7 @@ evidence: results and their status come from the records each entry links.
 | [A467](#a467--grow-the-upper-law-alone-from-one-knot-and-keep-the-histories-that-do-not-stall) | Grow the upper law alone from one knot and keep the histories that do not stall | scaffold | Assumed |
 | [A468](#a468--refuse-upper-knots-wholly-on-the-originals) | Refuse upper knots wholly on the originals | scaffold | Assumed |
 | [A469](#a469--refuse-upper-knots-that-hold-originals-of-both-constituents) | Refuse upper knots that hold originals of both constituents | scaffold | Assumed |
+| [A470](#a470--lower-the-old-third-chance-from-910) | Lower the old-third chance from 9/10 | scaffold | Assumed |
 
 ## Entries
 
@@ -8970,6 +8971,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The closed-arm counts of the two-constituents study, and any statement that a free upper joins separate constituents only when it leaves the lower alone.
 - **Challenge.** Compare with the open arm (done in the same study), refuse only knots spanning both constituents, or let the lower keep growing instead.
 - **History.**
+  - 2026-12-08 · Not needed for a depth-two join: open uppers with the old-third chance lowered (A470) make joins with no refusal rule. At equal spare bits the closed arm still pays six to ten times as often per write on upper-born names, so the rule raises the rate; why is not separated. [Spare bits](../research/SPARE-BITS-20261208-001/finding.md).
   - 2026-12-08 · Tested on other lowers. Under this rule, joins passing six archived tests appear on the grown 139-original lower (5 of 8 tapes) as well as the built one (13 of 35), and none on the 47-original lower alone (8 tapes, undecided). On the open arms none appear among pairings of stored readings (0 of 35; 0 of 8, post hoc), but the span rule (A469), whose tapes do write knots wholly on the originals, pays once, so the join is not shown to need this rule. [Missing cells](../research/MISSING-CELLS-20261208-001/finding.md).
   - 2026-12-08 · Corrected: pairing the stored readings found one depth-two join on the closed arm (seed 1, birth 96) that passes all six tests, four-to-three included, and none on the open arm. Candidate depth-two readings separate the arms completely (95 against 20), so the supply is about this rule; as events, depth-two joins (1 or 2 tapes of 8 against none) are not significant, and the open arm's zero is a capped reader's (the reader at cap 48 also credits birth 96; referee R1). The missing-cells study tests it on other lowers and a different rule (A469). [Pairing study](../research/UNPAID-READINGS-20261208-001/finding.md).
   - 2026-12-08 · Tested against the open arm. At the reader's standard the result is about this rule: two depth-two credits joining the constituents under it, none without it, and rows read at nominal depth two 95 against 20. (As first written: at the archived paid standard neither arm has a depth-two join. Corrected below.) [Decision](../research/TWO-CONSTITUENTS-20261208-001/decision.md).
@@ -8986,3 +8988,15 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-08 · Tested: one of eight tapes carries a join passing six archived tests (seed 3, two writes closing the same pair of outputs), although its tapes write knots wholly on the originals inside one constituent. It separates from neither the closed nor the open arm at eight tapes. [Missing cells](../research/MISSING-CELLS-20261208-001/finding.md).
   - 2026-12-08 · Registered before the cell's production tapes. [Instrument](../research/MISSING-CELLS-20261208-001/instrument.md).
+
+### A470 · Lower the old-third chance from 9/10
+
+**Assumed** · 2026-12-08 · scaffold
+
+- **Statement.** A written change to A428's weighting for the knob arms of the spare-bits study: under the A461 draw the third of an offer is a uniform present name with chance 7/10 or 1/2 instead of 9/10, else the next fresh name. Nothing else changes, and no offer is refused for any rule.
+- **Why.** More fresh births keep more names per knot, the spare bits that the advisor's reading says depth-two joins need. It changes a weighting the law already has instead of adding a refusal rule such as A468.
+- **Rests on it.** The knob arms' counts in the spare-bits study, and any statement that the open law makes depth-two joins without a written rule.
+- **Challenge.** Run A428's own 9/10 on more seeds and longer tapes, or find a law that keeps spare bits without choosing a chance.
+- **History.**
+  - 2026-12-08 · Tested: at 7/10 and 1/2, open uppers with no refusal rule make depth-two joins passing six archived tests on 3 to 6 of 32 tapes on both lowers (referee R1 confirmed with fixes); the registered 9/10 still shows none on 43 + 8 tapes, consistent with a low rate. It replaces A468 as the scaffold under which open uppers join. [Spare bits](../research/SPARE-BITS-20261208-001/finding.md).
+  - 2026-12-08 · Declared in the spare-bits study's instrument before its knob tapes; entered here after they ran. [Instrument](../research/SPARE-BITS-20261208-001/instrument.md).

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**451 current results** and 5 superseded ones, from 831 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**451 current results** and 5 superseded ones, from 832 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 831 epics with their closures
+- [Epics](#epics): all 832 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2327,4 +2327,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-07 | Do credited closings keep coming on one running upper? (`RUNNING-CLOSINGS-20261207-001`) | [closure](proofs/RUNNING-CLOSINGS-20261207-001Z/RUNNING-CLOSINGS-20261207-001Z-P001_census_outcome/proof.md) | [folder](research/RUNNING-CLOSINGS-20261207-001/) |
 | 2026-12-08 | Does drawing the old third among the payer's neighbours keep closings coming? (`NEIGHBOUR-THIRD-20261208-001`) | [closure](proofs/NEIGHBOUR-THIRD-20261208-001Z/NEIGHBOUR-THIRD-20261208-001Z-P001_neighbour_outcome/proof.md) | [folder](research/NEIGHBOUR-THIRD-20261208-001/) |
 | 2026-12-08 | Can the closing reader see a depth-two join that a tape did not build? (`OWN-OUTPUT-JOINS-20261208-001`) | [closure](proofs/OWN-OUTPUT-JOINS-20261208-001Z/OWN-OUTPUT-JOINS-20261208-001Z-P001_regrade_outcome/proof.md) | [folder](research/OWN-OUTPUT-JOINS-20261208-001/) |
+| 2026-12-08 | Does a free upper join two separate constituents at depth two? (`TWO-CONSTITUENTS-20261208-001`) | — | [folder](research/TWO-CONSTITUENTS-20261208-001/) |
 

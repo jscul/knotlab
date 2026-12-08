@@ -1,0 +1,253 @@
+{
+ "census": "/home/jscul/p-vs-np-contact-first/research/MISSING-CELLS-20261208-001/census/l94_closed_s42.json",
+ "tape": "research/MISSING-CELLS-20261208-001/tapes/l94_closed_s42.json",
+ "lower": 94,
+ "rows": [
+  {
+   "birth": 40,
+   "n": 110,
+   "write": [
+    94,
+    96,
+    98
+   ],
+   "reader_depth": 2,
+   "reader_operands": [
+    94,
+    96
+   ],
+   "reader_free": 98,
+   "reader_causes": [
+    35,
+    53,
+    76,
+    80
+   ],
+   "held_before": false,
+   "pair_held_with": [],
+   "earlier_thirds_original": [],
+   "pairings": 17,
+   "furthest_by_pairing": {
+    "compatible": 8,
+    "full": 0,
+    "table": 1,
+    "causes": 0,
+    "parents": 0,
+    "four_three": 4,
+    "none": 4
+   },
+   "furthest": "four_three",
+   "first_failing": null,
+   "best": {
+    "operands": [
+     94,
+     96
+    ],
+    "free": 98,
+    "parents": [
+     33,
+     6
+    ],
+    "axes": [
+     1,
+     2,
+     20,
+     28,
+     68,
+     69,
+     73,
+     98
+    ],
+    "word": "11111111",
+    "causes": [
+     0,
+     53,
+     76,
+     80
+    ],
+    "failed": null,
+    "sibling": true
+   }
+  },
+  {
+   "birth": 125,
+   "n": 132,
+   "write": [
+    101,
+    107,
+    112
+   ],
+   "reader_depth": 1,
+   "reader_operands": [
+    107,
+    112
+   ],
+   "reader_free": 101,
+   "reader_causes": [
+    29,
+    88
+   ],
+   "held_before": false,
+   "pair_held_with": [],
+   "earlier_thirds_original": [],
+   "pairings": 23,
+   "furthest_by_pairing": {
+    "compatible": 17,
+    "full": 0,
+    "table": 2,
+    "causes": 2,
+    "parents": 0,
+    "four_three": 0,
+    "none": 2
+   },
+   "furthest": "causes",
+   "first_failing": "parents",
+   "best": {
+    "operands": [
+     101,
+     107
+    ],
+    "free": 112,
+    "parents": [
+     100,
+     60
+    ],
+    "axes": [
+     2,
+     4,
+     62,
+     66,
+     67,
+     81,
+     112
+    ],
+    "word": "1111111",
+    "causes": [
+     19,
+     70,
+     74,
+     88
+    ],
+    "failed": "parents",
+    "parent_returns": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "birth": 144,
+   "n": 133,
+   "write": [
+    95,
+    127,
+    128
+   ],
+   "reader_depth": 1,
+   "reader_operands": [
+    95,
+    127
+   ],
+   "reader_free": 128,
+   "reader_causes": [
+    26,
+    41
+   ],
+   "held_before": false,
+   "pair_held_with": [],
+   "earlier_thirds_original": [],
+   "pairings": 0,
+   "furthest_by_pairing": {
+    "compatible": 0,
+    "full": 0,
+    "table": 0,
+    "causes": 0,
+    "parents": 0,
+    "four_three": 0,
+    "none": 0
+   },
+   "furthest": null,
+   "first_failing": "no_pairing",
+   "best": null
+  },
+  {
+   "birth": 239,
+   "n": 154,
+   "write": [
+    100,
+    111,
+    128
+   ],
+   "reader_depth": 1,
+   "reader_operands": [
+    100,
+    111
+   ],
+   "reader_free": 128,
+   "reader_causes": [
+    17,
+    105
+   ],
+   "held_before": true,
+   "pair_held_with": [
+    [
+     11,
+     100,
+     111
+    ],
+    [
+     93,
+     100,
+     111
+    ]
+   ],
+   "earlier_thirds_original": [
+    true,
+    true
+   ],
+   "pairings": 11,
+   "furthest_by_pairing": {
+    "compatible": 8,
+    "full": 0,
+    "table": 0,
+    "causes": 0,
+    "parents": 0,
+    "four_three": 0,
+    "none": 3
+   },
+   "furthest": "compatible",
+   "first_failing": "full",
+   "best": {
+    "operands": [
+     100,
+     111
+    ],
+    "free": 128,
+    "parents": [
+     81,
+     234
+    ],
+    "axes": [
+     4,
+     10,
+     55,
+     59,
+     67,
+     80,
+     92,
+     128
+    ],
+    "word": "11111111",
+    "causes": [
+     12,
+     88,
+     102,
+     107
+    ],
+    "failed": "full",
+    "returning": null
+   }
+  }
+ ],
+ "seconds": 0.1
+}

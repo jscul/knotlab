@@ -1,0 +1,716 @@
+{
+ "census": "research/MISSING-CELLS-20261208-001/census/l94_closed_s21.json",
+ "tape": "research/MISSING-CELLS-20261208-001/tapes/l94_closed_s21.json",
+ "lower": 94,
+ "rows": [
+  {
+   "birth": 54,
+   "write": [
+    99,
+    102,
+    113
+   ],
+   "reader_depth": 1,
+   "reader_operands": [
+    102,
+    113
+   ],
+   "pairings": 2,
+   "by_pairing": {
+    "compatible": 1,
+    "full": 1,
+    "table": 0,
+    "causes": 0,
+    "parents": 0,
+    "four_three": 0,
+    "none": 0
+   },
+   "first_failing": "table",
+   "best": {
+    "operands": [
+     99,
+     102
+    ],
+    "free": 113,
+    "parents": [
+     49,
+     45
+    ],
+    "axes": [
+     11,
+     14,
+     30,
+     35,
+     54,
+     66,
+     68,
+     70,
+     82,
+     113
+    ],
+    "word": "1111110011",
+    "causes": [
+     17,
+     51,
+     77,
+     105
+    ],
+    "z_in_panel": false,
+    "operand_in_panel": [
+     false,
+     false
+    ],
+    "lost": [
+     "0000001100",
+     "0001001100",
+     "1110110011",
+     "1111110011"
+    ],
+    "last": "full"
+   },
+   "paid": [],
+   "near": [],
+   "pairings_with_write_name_in_panel": 0
+  },
+  {
+   "birth": 66,
+   "write": [
+    96,
+    97,
+    108
+   ],
+   "reader_depth": 1,
+   "reader_operands": [
+    96,
+    97
+   ],
+   "pairings": 4,
+   "by_pairing": {
+    "compatible": 3,
+    "full": 0,
+    "table": 1,
+    "causes": 0,
+    "parents": 0,
+    "four_three": 0,
+    "none": 0
+   },
+   "first_failing": "causes",
+   "best": {
+    "operands": [
+     96,
+     97
+    ],
+    "free": 108,
+    "parents": [
+     53,
+     7
+    ],
+    "axes": [
+     2,
+     10,
+     11,
+     12,
+     15,
+     16,
+     108
+    ],
+    "word": "1111111",
+    "causes": [
+     12,
+     17,
+     21,
+     45
+    ],
+    "z_in_panel": false,
+    "operand_in_panel": [
+     false,
+     false
+    ],
+    "lost": [
+     "0000000",
+     "1111111"
+    ],
+    "cause_returns": {
+     "12": false,
+     "17": false,
+     "21": true,
+     "45": true
+    },
+    "causes_lower": true,
+    "last": "table"
+   },
+   "paid": [],
+   "near": [],
+   "pairings_with_write_name_in_panel": 0
+  },
+  {
+   "birth": 87,
+   "write": [
+    98,
+    99,
+    102
+   ],
+   "reader_depth": 1,
+   "reader_operands": [
+    98,
+    102
+   ],
+   "pairings": 26,
+   "by_pairing": {
+    "compatible": 21,
+    "full": 0,
+    "table": 0,
+    "causes": 0,
+    "parents": 0,
+    "four_three": 0,
+    "none": 5
+   },
+   "first_failing": "full",
+   "best": {
+    "operands": [
+     98,
+     99
+    ],
+    "free": 102,
+    "parents": [
+     39,
+     49
+    ],
+    "axes": [
+     2,
+     4,
+     11,
+     14,
+     54,
+     66,
+     68,
+     70,
+     102
+    ],
+    "word": "111111001",
+    "causes": [
+     2,
+     17,
+     62,
+     77
+    ],
+    "z_in_panel": false,
+    "operand_in_panel": [
+     false,
+     false
+    ],
+    "last": "compatible"
+   },
+   "paid": [],
+   "near": [],
+   "pairings_with_write_name_in_panel": 0
+  },
+  {
+   "birth": 171,
+   "write": [
+    99,
+    102,
+    109
+   ],
+   "reader_depth": 1,
+   "reader_operands": [
+    99,
+    109
+   ],
+   "pairings": 79,
+   "by_pairing": {
+    "compatible": 61,
+    "full": 0,
+    "table": 0,
+    "causes": 0,
+    "parents": 3,
+    "four_three": 1,
+    "none": 14
+   },
+   "first_failing": null,
+   "best": {
+    "operands": [
+     99,
+     109
+    ],
+    "free": 102,
+    "parents": [
+     73,
+     148
+    ],
+    "axes": [
+     3,
+     4,
+     10,
+     13,
+     21,
+     47,
+     102
+    ],
+    "word": "1111111",
+    "causes": [
+     2,
+     12,
+     24,
+     55
+    ],
+    "z_in_panel": false,
+    "operand_in_panel": [
+     false,
+     false
+    ],
+    "lost": [
+     "0000000",
+     "1111111"
+    ],
+    "cause_returns": {
+     "2": true,
+     "12": true,
+     "24": true,
+     "55": true
+    },
+    "causes_lower": true,
+    "parent_returns": {
+     "73": true,
+     "148": true
+    },
+    "ftt": [
+     true,
+     true
+    ],
+    "last": "four_three"
+   },
+   "paid": [
+    {
+     "operands": [
+      99,
+      109
+     ],
+     "free": 102,
+     "parents": [
+      73,
+      148
+     ],
+     "axes": [
+      3,
+      4,
+      10,
+      13,
+      21,
+      47,
+      102
+     ],
+     "word": "1111111",
+     "causes": [
+      2,
+      12,
+      24,
+      55
+     ],
+     "z_in_panel": false,
+     "operand_in_panel": [
+      false,
+      false
+     ],
+     "lost": [
+      "0000000",
+      "1111111"
+     ],
+     "cause_returns": {
+      "2": true,
+      "12": true,
+      "24": true,
+      "55": true
+     },
+     "causes_lower": true,
+     "parent_returns": {
+      "73": true,
+      "148": true
+     },
+     "ftt": [
+      true,
+      true
+     ]
+    }
+   ],
+   "near": [
+    {
+     "operands": [
+      102,
+      109
+     ],
+     "free": 99,
+     "parents": [
+      60,
+      148
+     ],
+     "axes": [
+      3,
+      4,
+      13,
+      21,
+      47,
+      51,
+      99
+     ],
+     "word": "1111111",
+     "causes": [
+      2,
+      24,
+      55,
+      59
+     ],
+     "z_in_panel": false,
+     "operand_in_panel": [
+      false,
+      false
+     ],
+     "lost": [
+      "0000000",
+      "1111111"
+     ],
+     "cause_returns": {
+      "2": true,
+      "24": true,
+      "55": true,
+      "59": true
+     },
+     "causes_lower": true,
+     "parent_returns": {
+      "60": true,
+      "148": true
+     },
+     "ftt": [
+      false,
+      false
+     ]
+    },
+    {
+     "operands": [
+      102,
+      109
+     ],
+     "free": 99,
+     "parents": [
+      141,
+      48
+     ],
+     "axes": [
+      22,
+      26,
+      55,
+      57,
+      83,
+      84,
+      86,
+      99
+     ],
+     "word": "11111111",
+     "causes": [
+      41,
+      65,
+      91,
+      93
+     ],
+     "z_in_panel": false,
+     "operand_in_panel": [
+      false,
+      false
+     ],
+     "lost": [
+      "00000000",
+      "11111111"
+     ],
+     "cause_returns": {
+      "41": true,
+      "65": true,
+      "91": true,
+      "93": true
+     },
+     "causes_lower": true,
+     "parent_returns": {
+      "141": true,
+      "48": true
+     },
+     "ftt": [
+      false,
+      false
+     ]
+    },
+    {
+     "operands": [
+      102,
+      109
+     ],
+     "free": 99,
+     "parents": [
+      141,
+      148
+     ],
+     "axes": [
+      4,
+      13,
+      21,
+      47,
+      83,
+      84,
+      86,
+      99
+     ],
+     "word": "11111111",
+     "causes": [
+      24,
+      55,
+      91,
+      93
+     ],
+     "z_in_panel": false,
+     "operand_in_panel": [
+      false,
+      false
+     ],
+     "lost": [
+      "00000000",
+      "11111111"
+     ],
+     "cause_returns": {
+      "24": true,
+      "55": true,
+      "91": true,
+      "93": true
+     },
+     "causes_lower": true,
+     "parent_returns": {
+      "141": true,
+      "148": true
+     },
+     "ftt": [
+      false,
+      false
+     ]
+    }
+   ],
+   "pairings_with_write_name_in_panel": 0
+  },
+  {
+   "birth": 184,
+   "write": [
+    104,
+    115,
+    128
+   ],
+   "reader_depth": 1,
+   "reader_operands": [
+    104,
+    115
+   ],
+   "pairings": 0,
+   "by_pairing": {
+    "compatible": 0,
+    "full": 0,
+    "table": 0,
+    "causes": 0,
+    "parents": 0,
+    "four_three": 0,
+    "none": 0
+   },
+   "first_failing": "no_pairing",
+   "best": null,
+   "paid": [],
+   "near": [],
+   "pairings_with_write_name_in_panel": 0
+  },
+  {
+   "birth": 229,
+   "write": [
+    97,
+    108,
+    125
+   ],
+   "reader_depth": 1,
+   "reader_operands": [
+    97,
+    108
+   ],
+   "pairings": 44,
+   "by_pairing": {
+    "compatible": 40,
+    "full": 0,
+    "table": 0,
+    "causes": 0,
+    "parents": 0,
+    "four_three": 0,
+    "none": 4
+   },
+   "first_failing": "full",
+   "best": {
+    "operands": [
+     97,
+     108
+    ],
+    "free": 125,
+    "parents": [
+     7,
+     70
+    ],
+    "axes": [
+     2,
+     3,
+     4,
+     12,
+     15,
+     16,
+     20,
+     28,
+     125
+    ],
+    "word": "111111111",
+    "causes": [
+     5,
+     21,
+     32,
+     45
+    ],
+    "z_in_panel": false,
+    "operand_in_panel": [
+     false,
+     false
+    ],
+    "last": "compatible"
+   },
+   "paid": [],
+   "near": [],
+   "pairings_with_write_name_in_panel": 0
+  },
+  {
+   "birth": 260,
+   "write": [
+    108,
+    121,
+    130
+   ],
+   "reader_depth": 1,
+   "reader_operands": [
+    108,
+    121
+   ],
+   "pairings": 38,
+   "by_pairing": {
+    "compatible": 35,
+    "full": 0,
+    "table": 1,
+    "causes": 0,
+    "parents": 1,
+    "four_three": 0,
+    "none": 1
+   },
+   "first_failing": "four_three",
+   "best": {
+    "operands": [
+     108,
+     121
+    ],
+    "free": 130,
+    "parents": [
+     77,
+     115
+    ],
+    "axes": [
+     4,
+     47,
+     50,
+     54,
+     62,
+     130
+    ],
+    "word": "111111",
+    "causes": [
+     55,
+     57,
+     62,
+     69
+    ],
+    "z_in_panel": false,
+    "operand_in_panel": [
+     false,
+     false
+    ],
+    "lost": [
+     "000000",
+     "111111"
+    ],
+    "cause_returns": {
+     "55": true,
+     "57": true,
+     "62": true,
+     "69": true
+    },
+    "causes_lower": true,
+    "parent_returns": {
+     "77": true,
+     "115": true
+    },
+    "ftt": [
+     false,
+     false
+    ],
+    "last": "parents"
+   },
+   "paid": [],
+   "near": [
+    {
+     "operands": [
+      108,
+      121
+     ],
+     "free": 130,
+     "parents": [
+      77,
+      115
+     ],
+     "axes": [
+      4,
+      47,
+      50,
+      54,
+      62,
+      130
+     ],
+     "word": "111111",
+     "causes": [
+      55,
+      57,
+      62,
+      69
+     ],
+     "z_in_panel": false,
+     "operand_in_panel": [
+      false,
+      false
+     ],
+     "lost": [
+      "000000",
+      "111111"
+     ],
+     "cause_returns": {
+      "55": true,
+      "57": true,
+      "62": true,
+      "69": true
+     },
+     "causes_lower": true,
+     "parent_returns": {
+      "77": true,
+      "115": true
+     },
+     "ftt": [
+      false,
+      false
+     ]
+    }
+   ],
+   "pairings_with_write_name_in_panel": 0
+  }
+ ],
+ "seconds": 0.1
+}

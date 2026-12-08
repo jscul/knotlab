@@ -1,0 +1,29 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "The generator reproduces the stored closed seed-1 tape exactly.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "MISSING-CELLS-20261208-001A-E001",
+  "first_signal": "A join passing all six tests on a cell other than the closed 94-original one.",
+  "forbidden_inputs": "No change to the frozen reader, ladder or recheck.",
+  "input_revision": "f699324b1fb4714ffa970acc776501c29d790f57",
+  "input_sha256": {
+    "research/MISSING-CELLS-20261208-001/frozen.sha256": "bbb717e9a2a5cc3badcd7e9c7aebb78e34226941d77bc3f1810436dc1078fcb7",
+    "research/MISSING-CELLS-20261208-001/gen_cells.py": "c64206ebdb74e8286602669012dc5f2be2eee41279e16dc00e1597fa82f444eb",
+    "research/MISSING-CELLS-20261208-001/instrument.md": "682e3abe508eb982f769c6ee0cab1736dd3d49b2d4695d355e2b9134932d0f40",
+    "research/RUNNING-CLOSINGS-20261207-001/reader/closings.py": "2d8e3bb848009654d9eee9559a08d157643f20f263c5ca16873d6590ddbaf024",
+    "research/TWO-CONSTITUENTS-20261208-001/window_census.py": "043fd4bf346cc0023ae096d5001eb66564be42ba49b109ccd82390d27ab7abcd",
+    "research/UNPAID-READINGS-20261208-001/ladder_v2.py": "109414f78645dd58859ae2b28643bb3044fe47e3ca048733b458d594998f364e",
+    "research/UNPAID-READINGS-20261208-001/pairings.py": "a45dd7c8da299b527aa11a324bf7b6eae25e8f5ffa2af603aa51af324dacda34",
+    "research/UNPAID-READINGS-20261208-001/recheck.py": "cb3f9894f97478f96a51415b696781ed1b609725ae7ec00133fc9f597fb449d4"
+  },
+  "inputs": "A461 tapes under A428: the closed rule on the 47- and 139-original stopped lowers, the span rule on the built 94-original lower, closed and open on the 94-original lower over seeds 9-43, and an added open arm on the 139-original lower.",
+  "nonclaims": "Stored readings of a capped reader only; the matched true/fresh comparisons not run; no rate beyond the samples; stopped lowers.",
+  "preregistration": "research/MISSING-CELLS-20261208-001/instrument.md",
+  "primary_observable": "Tapes with a depth-two join passing the six-test ladder and the separate recheck, per cell; rows at nominal depth two.",
+  "question": "Does the depth-two join survive a different lower and a different rule?",
+  "resource_ceiling": "One core and 4 GiB per run, sixteen at a time; censuses cut at 75 minutes; the batch cut at two hours.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "The three cells and the more-seeds arms read, cut at the two-hour limit (seeds 44-64 not run); then the two-table report.",
+  "ticket": "MISSING-CELLS-20261208-001A"
+}

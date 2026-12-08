@@ -1,0 +1,27 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "The reader must reproduce every archived closing at its depth on the archived measured names.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "RUNNING-CLOSINGS-20261207-001A-E001",
+  "first_signal": "Pooled band ratio N(600,1200]/N(300,600] against the frozen thresholds 1.5, 0.8-1.25 and 0.7.",
+  "forbidden_inputs": "No tape read before the freeze counts; pilots are reported as pilots.",
+  "input_revision": "62c21131625c8dc766d7830cd8939a9168f89f7a",
+  "input_sha256": {
+    "research/RUNNING-CLOSINGS-20261207-001/frozen.sha256": "b960efc9a3ded7c8446e38f6a2f9a9b9f2672bcb6b8a9a541cb44fb3bc3e93ed",
+    "research/RUNNING-CLOSINGS-20261207-001/instrument.md": "821ca258b9f5df16973031dfc62b9daafe88da65a63f15c4c06551a3e1a41041",
+    "research/RUNNING-CLOSINGS-20261207-001/prior_work.md": "c880ac4ca1f82b696dfe7e4ecea834b2d7cc024b9c1224426d6ea1331ddf3c3b",
+    "research/RUNNING-CLOSINGS-20261207-001/reader/closings.py": "2d8e3bb848009654d9eee9559a08d157643f20f263c5ca16873d6590ddbaf024",
+    "research/RUNNING-CLOSINGS-20261207-001/reader/tape_census.py": "87abdf7e563137a19fbdc56d178995439ea5fabcd28ec1b3ecfc37cf33842920",
+    "research/SUBSTITUTE-UPPER-THIRDS-20261206-001/dilution/run_47_s1_b3000.json": "1834efc094cd3bec42895daccc6657a19a5da5a4cc95b524196d565c564b483c"
+  },
+  "inputs": "Thirteen A461 tapes: four stored and eight new 3,000-birth tapes on the 47-original lower, one stored 2,500-birth tape on the 139-original lower.",
+  "nonclaims": "A finite tape proves neither recurrence nor finiteness; counts are single-history readings, not frequencies.",
+  "preregistration": "research/RUNNING-CLOSINGS-20261207-001/instrument.md",
+  "primary_observable": "Credited closings per width band (300-600, 600-1,200 names) by depth and re-closing or new, pooled over the 47-original tapes.",
+  "question": "Do credited closings keep coming at a rate that keeps pace with the width on one running A461 upper?",
+  "resource_ceiling": "One hour per run, one core and 4 GiB each.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "All thirteen tapes read, or their cut reported; then the two-table report.",
+  "ticket": "RUNNING-CLOSINGS-20261207-001A"
+}

@@ -1,0 +1,31 @@
+{
+  "acceptance_gate": "Advisor before freezing the instrument; the reader must reproduce every archived closing and the substitution controls before any tape is read.",
+  "completion_gate": "Report closings per width by depth and kind on 13 tapes, the controls, and what the counts do and do not decide.",
+  "dependencies": [
+    "SUBSTITUTE-UPPER-THIRDS-20261206-001Z"
+  ],
+  "dependency_text": "",
+  "fields": {
+    "groups": [
+      "spacing"
+    ],
+    "program": "topology",
+    "takes": [
+      "SUBSTITUTE-UPPER-THIRDS-20261206-001#1"
+    ]
+  },
+  "id": "RUNNING-CLOSINGS-20261207-001",
+  "kind": "epic",
+  "legacy": {},
+  "objective": "Read every credited closing off running A461 upper tapes on the 47- and 139-original lowers, by depth and by re-closing or new join, and decide from their rate along each history whether closings keep pace with the width.",
+  "ownership": {
+    "root": true,
+    "scope_id": "RUNNING-CLOSINGS-20261207-001"
+  },
+  "parent": null,
+  "schema_version": 1,
+  "status": "Closed, referee pending. Credited closings thin out on running uppers over the 47-original lower (ratio 0.55); depth two stops by 300 names.",
+  "status_class": "complete",
+  "stop_rule": "Finish with two tables, one selected direction, and stop.",
+  "title": "Do credited closings keep coming on one running upper?"
+}

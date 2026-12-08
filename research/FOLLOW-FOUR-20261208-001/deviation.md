@@ -1,4 +1,4 @@
-# Deviation from the frozen instrument, recorded before the walk-law arm ran (2026-12-08 22:40 UTC)
+# Deviation from the frozen instrument, recorded before the walk-law arm ran (2026-12-08 22:37:19 UTC; first written as 22:40, corrected on the referee's timing)
 
 **What changed.** The walk-law arm (96 windows) runs without `--wide`: it ties pairs only inside the window. Law A ran `--wide` as frozen (95 windows done or running at the cut, the last one queued as frozen).
 

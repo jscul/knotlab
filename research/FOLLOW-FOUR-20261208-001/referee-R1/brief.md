@@ -1,0 +1,10 @@
+# Referee brief: FOLLOW-FOUR-20261208-001 (stock census of four-name facts, law A and the walk law)
+
+Independent referee for a study in /home/jscul/p-vs-np-contact-first. Write ONLY inside research/FOLLOW-FOUR-20261208-001/referee-R1/ (your code, results, logs, report.md; return the full report in your reply if the harness refuses report.md). Do not edit other files, commit, or stop other processes. .venv/bin/python from the repository root; prlimit --as=8589934592; at most 20 minutes and one or two cores per run. Your own checks must not import the authors' modules (you may run stock.py or brute.py as black boxes, saying so).
+
+Read instrument.md (frozen; frozen.sha256), deviation.md (recorded before the walk-law arm ran), stock.py, brute.py, jobs.txt, jobs_rest.txt, analyze_ff.py, analysis.json, out/*.json, brute/*.json, finding.md. A stage is a list of not-all-equal knots; a four-name implied knot is a set the stage constrains as a whole with every part free; with four missed pairs it is a full parity class.
+1. The exactness argument (every two- or three-pair implied knot is caught by pinning a pair equal or unequal and finding a forced exclusive-or; a full class is tied both ways): check it by hand and by your own brute force on at least two more stages (e.g. names 0-39 of another law-A and walk-law history at name 400 or 600, or a 60-name window), compared with the census rows restricted to those names.
+2. Recheck with your own SAT code at least 40 stored rows across laws, reads and classes (missed words, parts free), including some three-pair rows and some wide rows outside their window.
+3. Recompute the frozen decision (both cells, exact permutation over 12,870 splits) and the lives and known-answer checks.
+4. The headline "no full class" and "the facts sit on the first hundred names": what exactly they cover (the windows, wide only under law A), and whether a full class could hide in what was not read. Overclaims in finding.md; the predictions' scoring.
+Verdict first: confirmed / confirmed with fixes / refuted. Report what you could not check.

@@ -1,0 +1,30 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "Brute force on names 0 to 39 at name 200 for one history per law; the step-to-four stage; known answers from the 16-to-12 census.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "FOLLOW-FOUR-20261208-001A-E001",
+  "first_signal": "A four-name set missing four pairs.",
+  "forbidden_inputs": "No reader.",
+  "input_revision": "ce29d5b94272d6d9acf428f397ff1e219d42c101",
+  "input_sha256": {
+    "research/FOLLOW-FOUR-20261208-001/analyze_ff.py": "0cac570728d969fd44407ed4c25a083319ec54e41fa1e755c373d1fe586067bd",
+    "research/FOLLOW-FOUR-20261208-001/brute.py": "9b9307b08b5f750a79211c9f23e8e2d11f193acf924ab96d9e421cc542ddb2b8",
+    "research/FOLLOW-FOUR-20261208-001/deviation.md": "14d842dfb2a26ee5a6b2ead1f6cea97db9dbaf7d8712faf8e3add1a999512930",
+    "research/FOLLOW-FOUR-20261208-001/frozen.sha256": "13f67fd4b973e39cda6a9e03069e3bf0921d46e1684aa855e4d8b86d7728a7f2",
+    "research/FOLLOW-FOUR-20261208-001/instrument.md": "ec8294c969b79fd87e00c36551f752a473f3acb33cde7a0ad70015b119aea528",
+    "research/FOLLOW-FOUR-20261208-001/jobs.py": "b07efdc896f829eec97e7b78609b6787587bfdd3394577e72fe5758d4db03667",
+    "research/FOLLOW-FOUR-20261208-001/jobs.txt": "a0e665be7d8977d596576df3bb51f054df1dabccde9f4d75f6eed37bada6755d",
+    "research/FOLLOW-FOUR-20261208-001/jobs_rest.txt": "75b3c5230a27b54d4a53589237c8f8997fb6e5dd694b1b01b8c7dca8467917d5",
+    "research/FOLLOW-FOUR-20261208-001/stock.py": "3783dbbb634ec55f7c67bb0ef279561724b87329318298eb4f0e7be54ba6afaf"
+  },
+  "inputs": "Eight law-A and eight walk-law histories at 9/10, read at names 200, 400 and 600, in cohort windows of 100 names.",
+  "nonclaims": "Windows by birth order (A480); the walk law read inside windows only (deviation); reads 300 and 500 not run.",
+  "preregistration": "research/FOLLOW-FOUR-20261208-001/instrument.md",
+  "primary_observable": "The exact stock of four-name implied knots with two or more missed pairs per window, by pairs and signed class; any full class.",
+  "question": "Is there a full parity class on four names at a stage, under law A and the walk law, and where do four-name facts form by birth order?",
+  "resource_ceiling": "192 windows at 95 to 1,600 seconds each on 10 to 14 cores, about an hour and a quarter; the brute-force control 3 minutes.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "The 192 windows read and the frozen decision applied; then the two-table report.",
+  "ticket": "FOLLOW-FOUR-20261208-001A"
+}

@@ -1,0 +1,246 @@
+{
+ "jobs": 192,
+ "jobs_match_plan": true,
+ "wide_by_law": "{('W', False, 64, 1): 96, ('A', True, 64, 1): 96}",
+ "rows": 60652,
+ "four_pair_rows": 0,
+ "tied_both_ways_rows": 0,
+ "tied_both_ways_not_kept": 0,
+ "faithfulness_mismatches": 0,
+ "pin_unsat": 0,
+ "row_structure": {
+  "one_parity": 60652,
+  "flip_closed": 60652,
+  "2 pairs: 1 lots": 57487,
+  "how_equals_lot_pins": 46110,
+  "how_subset_lot_pins": 60652,
+  "in_window_flag_right": 60652,
+  "pin_in_window_all": 60652,
+  "parts_free": 60652,
+  "3 pairs: 3 lots": 3165
+ },
+ "stock_in_window": {
+  "A read 200 window 0": {
+   "3:[2, 2, 2]": 651,
+   "2:[2, 2]": 3022,
+   "2:[1, 1]": 1469,
+   "2:[0, 2]": 1087
+  },
+  "A read 400 window 0": {
+   "2:[1, 1]": 2463,
+   "2:[0, 2]": 1851,
+   "2:[2, 2]": 3504,
+   "3:[2, 2, 2]": 651,
+   "3:[0, 2, 2]": 1
+  },
+  "A read 400 window 100": {
+   "2:[1, 1]": 2
+  },
+  "A read 600 window 0": {
+   "2:[1, 1]": 2859,
+   "2:[0, 2]": 2153,
+   "2:[2, 2]": 3635,
+   "3:[2, 2, 2]": 651,
+   "3:[0, 2, 2]": 1
+  },
+  "A read 600 window 100": {
+   "2:[1, 1]": 4,
+   "2:[0, 2]": 1
+  },
+  "W read 200 window 0": {
+   "2:[0, 2]": 411,
+   "3:[2, 2, 2]": 380,
+   "2:[2, 2]": 3788,
+   "2:[1, 1]": 1389
+  },
+  "W read 400 window 0": {
+   "2:[2, 2]": 4386,
+   "2:[0, 2]": 799,
+   "2:[1, 1]": 2074,
+   "3:[2, 2, 2]": 406
+  },
+  "W read 400 window 100": {
+   "2:[2, 2]": 3,
+   "2:[1, 1]": 1
+  },
+  "W read 600 window 0": {
+   "2:[1, 1]": 2409,
+   "2:[0, 2]": 998,
+   "2:[2, 2]": 4626,
+   "3:[2, 2, 2]": 424
+  },
+  "W read 600 window 100": {
+   "2:[0, 2]": 4,
+   "2:[2, 2]": 6,
+   "2:[1, 1]": 1
+  }
+ },
+ "decision": {
+  "cohort 0 at read 200": {
+   "law A": [
+    212,
+    339,
+    619,
+    556,
+    1678,
+    946,
+    825,
+    403
+   ],
+   "walk": [
+    636,
+    647,
+    722,
+    341,
+    602,
+    784,
+    252,
+    1604
+   ],
+   "d": 0.0489,
+   "p": 0.8738,
+   "splits": 12870,
+   "verdict": "not separated"
+  },
+  "later cohorts at read 600": {
+   "law A": [
+    1,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    1
+   ],
+   "walk": [
+    0,
+    4,
+    1,
+    0,
+    0,
+    4,
+    0,
+    2
+   ],
+   "d": 0.2291,
+   "p": 0.504,
+   "splits": 12870,
+   "verdict": "not separated"
+  }
+ },
+ "finding_numbers": {
+  "cohort0_r600_two_pair_A": [
+   445,
+   637,
+   1046,
+   962,
+   2300,
+   1274,
+   1254,
+   729
+  ],
+  "cohort0_r600_two_pair_W": [
+   1010,
+   824,
+   999,
+   688,
+   1001,
+   1054,
+   467,
+   1990
+  ],
+  "cohort0_r600_median_A": 1004.0,
+  "cohort0_r200_median_A": 587.5,
+  "cohort0_r200_median_W": 641.5,
+  "three_pair_cohort0_r600_A_histories": 6,
+  "later_window_in_window_max": 4,
+  "later_window_nonzero": {
+   "W_s10 r600 w100": 2,
+   "A_s16 r600 w100": 1,
+   "A_s9 r400 w100": 1,
+   "A_s16 r400 w100": 1,
+   "W_s10 r400 w100": 1,
+   "W_s8 r600 w100": 4,
+   "A_s10 r600 w100": 1,
+   "W_s4 r600 w100": 1,
+   "A_s0 r600 w100": 1,
+   "W_s8 r400 w100": 3,
+   "A_s9 r600 w100": 2,
+   "W_s3 r600 w100": 4
+  },
+  "later_by_history_reads_400_600_summed": {
+   "A_s0": 1,
+   "A_s2": 0,
+   "A_s6": 0,
+   "A_s8": 0,
+   "A_s9": 3,
+   "A_s10": 1,
+   "A_s15": 0,
+   "A_s16": 2,
+   "W_s1": 0,
+   "W_s3": 4,
+   "W_s4": 1,
+   "W_s6": 0,
+   "W_s7": 0,
+   "W_s8": 7,
+   "W_s9": 0,
+   "W_s10": 3
+  },
+  "walk_histories_with_later_two_pair_r600": 4,
+  "walk_histories_with_later_two_pair_any_read": 4,
+  "A_three_pair_in_later_window_any_read": 0,
+  "three_pair_rows_with_a_name_100_plus": 0,
+  "share_22_A_r200": 0.5418,
+  "share_22_A_r400": 0.4482,
+  "share_22_A_r600": 0.4204,
+  "share_22_W_r200": 0.6779,
+  "share_22_W_r400": 0.6042,
+  "share_22_W_r600": 0.5759
+ },
+ "wide_distinct_sets": 13516,
+ "wide_row_entries": 14542,
+ "wide_by_cohort_pattern": {
+  "(200, (2, 2), 'all names < 100 except', 2)": 27,
+  "(200, (3, 1), 'all names < 100 except', 1)": 508,
+  "(400, (2, 1, 1), 'all names < 100 except', 2)": 282,
+  "(400, (2, 1, 1), 'all names < 100 except', 3)": 21,
+  "(400, (2, 2), 'all names < 100 except', 2)": 315,
+  "(400, (2, 2), 'no name in cohort 0', 4)": 2,
+  "(400, (3, 1), 'all names < 100 except', 1)": 3704,
+  "(400, (3, 1), 'all names < 100 except', 3)": 52,
+  "(400, (3, 1), 'no name in cohort 0', 4)": 13,
+  "(600, (2, 1, 1), 'all names < 100 except', 2)": 1005,
+  "(600, (2, 1, 1), 'all names < 100 except', 3)": 112,
+  "(600, (2, 1, 1), 'no name in cohort 0', 4)": 9,
+  "(600, (2, 2), 'all names < 100 except', 2)": 673,
+  "(600, (2, 2), 'no name in cohort 0', 4)": 9,
+  "(600, (3, 1), 'all names < 100 except', 1)": 6596,
+  "(600, (3, 1), 'all names < 100 except', 3)": 143,
+  "(600, (3, 1), 'no name in cohort 0', 4)": 45
+ },
+ "wide_names_outside_cohort0": {
+  "2": 2302,
+  "4": 78,
+  "3": 328,
+  "1": 10808
+ },
+ "wide_with_no_name_in_cohort0": 78,
+ "known_answers": {
+  "rows_0_to_2": 729,
+  "checked": 285,
+  "present": 285,
+  "not_in_one_cohort": 628,
+  "skipped_read_before_write": 18
+ },
+ "known_answers_missing": [],
+ "lives": {
+  "followed": 28338,
+  "new_at_later_read": 5575,
+  "gained": 45
+ },
+ "lives_reached": {
+  "3": 45
+ },
+ "law_A_read200_full_class_coverage": "complete for the whole stage (2 cohorts, 4 names: two share a cohort; wide pool is every name)"
+}

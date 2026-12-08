@@ -1,0 +1,126 @@
+{
+ "census": "/home/jscul/p-vs-np-contact-first/research/SPARE-BITS-20261208-001/census/l94_openc05_s15.json",
+ "tape": "research/SPARE-BITS-20261208-001/tapes/l94_openc05_s15.json",
+ "lower": 94,
+ "rows": [
+  {
+   "birth": 272,
+   "n": 247,
+   "write": [
+    126,
+    162,
+    231
+   ],
+   "reader_depth": 1,
+   "reader_operands": [
+    126,
+    162
+   ],
+   "reader_free": 231,
+   "reader_causes": [
+    45,
+    65
+   ],
+   "held_before": false,
+   "pair_held_with": [],
+   "earlier_thirds_original": [],
+   "pairings": 0,
+   "furthest_by_pairing": {
+    "compatible": 0,
+    "full": 0,
+    "table": 0,
+    "causes": 0,
+    "parents": 0,
+    "four_three": 0,
+    "none": 0
+   },
+   "furthest": null,
+   "first_failing": "no_pairing",
+   "best": null
+  },
+  {
+   "birth": 312,
+   "n": 269,
+   "write": [
+    156,
+    177,
+    261
+   ],
+   "reader_depth": 1,
+   "reader_operands": [
+    156,
+    177
+   ],
+   "reader_free": 261,
+   "reader_causes": [
+    25,
+    55
+   ],
+   "held_before": true,
+   "pair_held_with": [
+    [
+     48,
+     156,
+     177
+    ],
+    [
+     156,
+     177,
+     260
+    ]
+   ],
+   "earlier_thirds_original": [
+    true,
+    false
+   ],
+   "pairings": 3,
+   "furthest_by_pairing": {
+    "compatible": 1,
+    "full": 0,
+    "table": 1,
+    "causes": 0,
+    "parents": 0,
+    "four_three": 0,
+    "none": 1
+   },
+   "furthest": "table",
+   "first_failing": "causes",
+   "best": {
+    "operands": [
+     156,
+     177
+    ],
+    "free": 261,
+    "parents": [
+     176,
+     258
+    ],
+    "axes": [
+     4,
+     17,
+     26,
+     30,
+     35,
+     47,
+     72,
+     73,
+     261
+    ],
+    "word": "111001111",
+    "causes": [
+     25,
+     51,
+     55,
+     96
+    ],
+    "failed": "causes",
+    "returning": [
+     25,
+     51,
+     55
+    ]
+   }
+  }
+ ],
+ "seconds": 0.0
+}

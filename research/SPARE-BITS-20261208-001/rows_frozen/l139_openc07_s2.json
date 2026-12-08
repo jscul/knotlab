@@ -1,0 +1,147 @@
+{
+ "census": "/home/jscul/p-vs-np-contact-first/research/SPARE-BITS-20261208-001/census/l139_openc07_s2.json",
+ "tape": "research/SPARE-BITS-20261208-001/tapes/l139_openc07_s2.json",
+ "lower": 139,
+ "rows": [
+  {
+   "birth": 310,
+   "n": 238,
+   "write": [
+    159,
+    176,
+    181
+   ],
+   "reader_depth": 2,
+   "reader_operands": [
+    176,
+    181
+   ],
+   "reader_free": 159,
+   "reader_causes": [
+    87,
+    90,
+    146,
+    148
+   ],
+   "held_before": false,
+   "pair_held_with": [],
+   "earlier_thirds_original": [],
+   "pairings": 2,
+   "furthest_by_pairing": {
+    "compatible": 1,
+    "full": 0,
+    "table": 0,
+    "causes": 0,
+    "parents": 0,
+    "four_three": 1,
+    "none": 0
+   },
+   "furthest": "four_three",
+   "first_failing": null,
+   "best": {
+    "operands": [
+     176,
+     181
+    ],
+    "free": 159,
+    "parents": [
+     171,
+     187
+    ],
+    "axes": [
+     53,
+     55,
+     78,
+     82,
+     125,
+     129,
+     132,
+     159
+    ],
+    "word": "11111111",
+    "causes": [
+     63,
+     90,
+     146,
+     148
+    ],
+    "failed": null,
+    "sibling": true
+   }
+  },
+  {
+   "birth": 378,
+   "n": 265,
+   "write": [
+    143,
+    150,
+    218
+   ],
+   "reader_depth": 1,
+   "reader_operands": [
+    150,
+    218
+   ],
+   "reader_free": 143,
+   "reader_causes": [
+    20,
+    72
+   ],
+   "held_before": true,
+   "pair_held_with": [
+    [
+     15,
+     150,
+     218
+    ]
+   ],
+   "earlier_thirds_original": [
+    true
+   ],
+   "pairings": 4,
+   "furthest_by_pairing": {
+    "compatible": 2,
+    "full": 1,
+    "table": 1,
+    "causes": 0,
+    "parents": 0,
+    "four_three": 0,
+    "none": 0
+   },
+   "furthest": "table",
+   "first_failing": "causes",
+   "best": {
+    "operands": [
+     150,
+     218
+    ],
+    "free": 143,
+    "parents": [
+     79,
+     321
+    ],
+    "axes": [
+     4,
+     50,
+     53,
+     56,
+     143
+    ],
+    "word": "11111",
+    "causes": [
+     58,
+     60,
+     61,
+     63
+    ],
+    "failed": "causes",
+    "returning": [
+     60,
+     61,
+     63
+    ]
+   }
+  }
+ ],
+ "seconds": 0.0
+}

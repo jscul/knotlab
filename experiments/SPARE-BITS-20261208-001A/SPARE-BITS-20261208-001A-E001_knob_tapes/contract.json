@@ -1,0 +1,30 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "The generator at 9/10 reproduces the stored open seed-9 tape.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "SPARE-BITS-20261208-001A-E001",
+  "first_signal": "A join on an open tape with no refusal rule.",
+  "forbidden_inputs": "No refusal rule; no change to the frozen reader, ladder or recheck.",
+  "input_revision": "6108b3e2510a6621f12960e7432eea74db64753b",
+  "input_sha256": {
+    "research/MISSING-CELLS-20261208-001/read_cells.py": "441bac2e5f12eff8ce9a6a5244df18b622b17cb689dc4eed0065d3d864c34c2d",
+    "research/SPARE-BITS-20261208-001/bands.py": "5c931c36d6cf8d2827dd81c1361c13fc2f1aca67de7151b4d60e50d23a59140b",
+    "research/SPARE-BITS-20261208-001/frozen.sha256": "09821c6df3fe20f0b92cfd95ddeb98ce43e6796e309dd6b4b4729bad59e025b6",
+    "research/SPARE-BITS-20261208-001/gen_knob.py": "46f756d577ee11230371c6d869c417ecd357ad2370546a0fde6eafdad5f5d71b",
+    "research/SPARE-BITS-20261208-001/instrument.md": "cac06a12604afab8ddbf92b0fb0cdd6cc55f48231571c7943f7461d955a0ddd6",
+    "research/SPARE-BITS-20261208-001/read_knob.py": "e2d50ec8327e958b4f2c488d95d0877ae241353fea0cad9eac4d90b1a4960ea2",
+    "research/TWO-CONSTITUENTS-20261208-001/window_census.py": "043fd4bf346cc0023ae096d5001eb66564be42ba49b109ccd82390d27ab7abcd",
+    "research/UNPAID-READINGS-20261208-001/ladder_v2.py": "109414f78645dd58859ae2b28643bb3044fe47e3ca048733b458d594998f364e",
+    "research/UNPAID-READINGS-20261208-001/recheck.py": "cb3f9894f97478f96a51415b696781ed1b609725ae7ec00133fc9f597fb449d4"
+  },
+  "inputs": "The stored censuses by spare bits; open A461 tapes at old-third chance 7/10 and 1/2 on the 94- and 139-original lowers, 32 seeds of 400 births each.",
+  "nonclaims": "Stored readings of a capped reader; stopped lowers; the registered 9/10 not tested at its rate; matched true/fresh not run.",
+  "preregistration": "research/SPARE-BITS-20261208-001/instrument.md",
+  "primary_observable": "The open arm's expected joins at the closed arm's band rates; tapes with a depth-two join passing the six-test ladder and the recheck per knob arm.",
+  "question": "Do spare bits decide where depth-two joins form, and does the open law join when the old-third chance is lowered?",
+  "resource_ceiling": "128 runs, one core and 4 GiB each, sixteen at a time; censuses cut at 30 minutes.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "Step 1 tabulated and the 128 knob tapes read; then the two-table report.",
+  "ticket": "SPARE-BITS-20261208-001A"
+}

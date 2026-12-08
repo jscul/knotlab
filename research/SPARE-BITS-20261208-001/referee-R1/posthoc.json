@@ -1,0 +1,327 @@
+{
+ "originals_in_join_writes": {
+  "94 closed 0.9": {
+   "0": 19
+  },
+  "139 closed 0.9": {
+   "0": 10
+  },
+  "94 span 0.9": {
+   "0": 2
+  },
+  "139 openc05 0.5": {
+   "0": 6
+  },
+  "139 openc07 0.7": {
+   "0": 3
+  },
+  "94 openc05 0.5": {
+   "0": 7
+  },
+  "94 openc07 0.7": {
+   "0": 4
+  }
+ },
+ "open_old_writes_at_25_plus_by_originals_in_knot": {
+  "47 open 0.9 (neighbour third)": {
+   "0": 27,
+   "1": 7,
+   "2": 25,
+   "3": 63
+  },
+  "47 open 0.9 (uniform third)": {
+   "0": 25,
+   "1": 5,
+   "2": 22,
+   "3": 45
+  },
+  "94 open 0.9": {
+   "1": 17,
+   "2": 280,
+   "3": 2752
+  },
+  "139 open 0.9": {
+   "1": 5,
+   "2": 121,
+   "3": 987
+  },
+  "139 openc05 0.5": {
+   "0": 168,
+   "1": 1051,
+   "2": 2476,
+   "3": 2367
+  },
+  "139 openc07 0.7": {
+   "0": 82,
+   "1": 930,
+   "2": 3081,
+   "3": 4354
+  },
+  "94 openc05 0.5": {
+   "0": 320,
+   "1": 1454,
+   "2": 2406,
+   "3": 1820
+  },
+  "94 openc07 0.7": {
+   "0": 256,
+   "1": 1524,
+   "2": 2909,
+   "3": 2898
+  }
+ },
+ "knots_on_originals_before_each_knob_join": [
+  [
+   "l139_openc05_s1",
+   266,
+   61
+  ],
+  [
+   "l139_openc05_s10",
+   381,
+   61
+  ],
+  [
+   "l139_openc05_s11",
+   361,
+   74
+  ],
+  [
+   "l139_openc05_s20",
+   367,
+   60
+  ],
+  [
+   "l139_openc05_s23",
+   350,
+   60
+  ],
+  [
+   "l139_openc05_s5",
+   246,
+   56
+  ],
+  [
+   "l139_openc07_s2",
+   310,
+   118
+  ],
+  [
+   "l139_openc07_s24",
+   396,
+   125
+  ],
+  [
+   "l139_openc07_s28",
+   236,
+   114
+  ],
+  [
+   "l94_openc05_s23",
+   309,
+   39
+  ],
+  [
+   "l94_openc05_s26",
+   210,
+   40
+  ],
+  [
+   "l94_openc05_s26",
+   348,
+   52
+  ],
+  [
+   "l94_openc05_s30",
+   252,
+   47
+  ],
+  [
+   "l94_openc05_s32",
+   341,
+   46
+  ],
+  [
+   "l94_openc05_s8",
+   378,
+   52
+  ],
+  [
+   "l94_openc05_s9",
+   182,
+   46
+  ],
+  [
+   "l94_openc07_s18",
+   206,
+   74
+  ],
+  [
+   "l94_openc07_s22",
+   156,
+   57
+  ],
+  [
+   "l94_openc07_s3",
+   198,
+   71
+  ],
+  [
+   "l94_openc07_s30",
+   142,
+   68
+  ]
+ ],
+ "expected_open_joins": {
+  "94, exposure: old writes with at most 0 original(s)": {
+   "expected": 1.026,
+   "p_zero": 0.3584,
+   "closed_exposure_by_band": [
+    1220,
+    117,
+    40,
+    64
+   ],
+   "open_exposure_by_band": [
+    1008,
+    3,
+    2,
+    0
+   ],
+   "closed_joins_by_band": [
+    1,
+    0,
+    4,
+    14
+   ]
+  },
+  "94, exposure: old writes with at most 1 original(s)": {
+   "expected": 1.518,
+   "p_zero": 0.2191,
+   "closed_exposure_by_band": [
+    3420,
+    651,
+    427,
+    953
+   ],
+   "open_exposure_by_band": [
+    3665,
+    70,
+    21,
+    17
+   ],
+   "closed_joins_by_band": [
+    1,
+    0,
+    4,
+    14
+   ]
+  },
+  "139, exposure: old writes with at most 0 original(s)": {
+   "expected": 0.1,
+   "p_zero": 0.9048,
+   "closed_exposure_by_band": [
+    35,
+    22,
+    10,
+    31
+   ],
+   "open_exposure_by_band": [
+    226,
+    0,
+    1,
+    0
+   ],
+   "closed_joins_by_band": [
+    0,
+    0,
+    1,
+    9
+   ]
+  },
+  "139, exposure: old writes with at most 1 original(s)": {
+   "expected": 0.151,
+   "p_zero": 0.8597,
+   "closed_exposure_by_band": [
+    226,
+    129,
+    82,
+    355
+   ],
+   "open_exposure_by_band": [
+    1233,
+    5,
+    2,
+    5
+   ],
+   "closed_joins_by_band": [
+    0,
+    0,
+    1,
+    9
+   ]
+  }
+ },
+ "knob_arms_at_closed_band_rates": {
+  "94 openc05 0.5": {
+   "observed": 7,
+   "all old writes": {
+    "expected": 17.21,
+    "p_observed_or_fewer": 0.00476
+   },
+   "at most one original": {
+    "expected": 26.06,
+    "p_observed_or_fewer": 1.05e-05
+   },
+   "no original": {
+    "expected": 70.0,
+    "p_observed_or_fewer": 7.21e-22
+   }
+  },
+  "94 openc07 0.7": {
+   "observed": 4,
+   "all old writes": {
+    "expected": 22.26,
+    "p_observed_or_fewer": 2.65e-06
+   },
+   "at most one original": {
+    "expected": 26.57,
+    "p_observed_or_fewer": 7.01e-08
+   },
+   "no original": {
+    "expected": 56.5,
+    "p_observed_or_fewer": 1.32e-19
+   }
+  },
+  "139 openc05 0.5": {
+   "observed": 6,
+   "all old writes": {
+    "expected": 33.84,
+    "p_observed_or_fewer": 5.04e-09
+   },
+   "at most one original": {
+    "expected": 30.9,
+    "p_observed_or_fewer": 5.64e-08
+   },
+   "no original": {
+    "expected": 48.77,
+    "p_observed_or_fewer": 1.4e-14
+   }
+  },
+  "139 openc07 0.7": {
+   "observed": 3,
+   "all old writes": {
+    "expected": 47.16,
+    "p_observed_or_fewer": 6.15e-17
+   },
+   "at most one original": {
+    "expected": 25.66,
+    "p_observed_or_fewer": 2.28e-08
+   },
+   "no original": {
+    "expected": 23.81,
+    "p_observed_or_fewer": 1.17e-07
+   }
+  }
+ }
+}

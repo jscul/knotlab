@@ -21,7 +21,11 @@ from search import Growth, sample, prefix_at, grade_candidate  # noqa: E402
 
 
 def legal_orders(base, seq, base_n):
-    """Every order of seq whose births are A454 moves in turn; each as (renamed births, renaming of new names)."""
+    """Orders of seq whose births are A454 moves in turn; each as (renamed births, renaming of new names).
+
+    Not every legal order: each new name is born only by its birth knot in seq, and which knot births a name is not a
+    function of the stage (referee R1: the 2 final stages have 3,105 legal orders each, of which this lists 441;
+    referee-R1/orders.py lists all)."""
     birth = {}
     for k in seq:
         z = max(k)

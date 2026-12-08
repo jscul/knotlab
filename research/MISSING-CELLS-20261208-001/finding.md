@@ -29,7 +29,7 @@ A *join* here is a write with at least one pairing passing all six tests; the 30
 **Not run, or not reported before.**
 - **The complete-original sibling** was computed by the ladder. 27 of 30 joins pass it; the three that fail are closed 139-original seed 2 birth 219, and closed 94-original seed 21 birth 171 and seed 22 birth 183.
 - **Further archived tests were not run on these joins:** four-to-three with the shared original pinned, the parents' outputs jointly held, an anchored pre-closing state, the cut, reimposition and bypass tests, and the matched true/fresh comparisons.
-- **The ladder misses some of the reader's own readings.** It pairs only credited readings. The reader's own depth-two readings of three closed-arm writes pass the full panel, the table, the causes, four-to-three and every parent omission that could be traced among the stored closings (referee): seed 15 births 162 and 189, and seed 32 birth 122. The ladder classes those rows lower. Those tapes already have joins. Whether each of their parts is itself a credited depth-one reading was not checked. A later study found that the reader can credit depth two where one part is not, so these are not counted as joins.
+- **The ladder misses some of the reader's own readings.** It pairs only credited readings. The reader's own depth-two readings of three closed-arm writes pass the full panel, the table, the causes, four-to-three and every parent omission that could be traced among the stored closings (referee): seed 15 births 162 and 189, and seed 32 birth 122. The ladder classes those rows lower. Those tapes already have joins. *Corrected 2026-12-08:* all three fail the part-by-part guard, and so do the reader's other depth-two credits in this study (seven in all), because a parent's operand is read directly on the panel. They are not joins, and none was counted as one. [Reader guard](../READER-GUARD-20261208-001/finding.md)
 - **The reader's base excludes upper knots.** On the open arms, the upper's knots among the originals are not counted as lower knots or causes. Whether they would complete readings there is not tested.
 
 **The advisor's predictions, frozen before any result.**
@@ -50,7 +50,7 @@ A *join* here is a write with at least one pairing passing all six tests; the 30
 | In the 1,000-birth cells, joins lie by birth 300 | 0.75 | span 2 of 2; closed 139 has one at 308 |
 | No reader depth-two credit on closed 47 | 0.6 | held |
 | Span nearer closed than open | 0.55 | failed |
-| 5 to 40 reader depth-two credits on 64 closed tapes | 0.7 | 5 on 35 read |
+| 5 to 40 reader depth-two credits on 64 closed tapes | 0.7 | 5 on 35 read, none valid part by part (corrected 2026-12-08) |
 
 **Deviations.**
 - **Seeds 44 to 64 not run.** The more-seeds arms were cut to seeds 9 to 43 when the batch reached its two-hour limit.

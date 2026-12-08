@@ -2,7 +2,7 @@
 
 ## Final report as sent
 
-**Mostly the merged word has no state before the write; once, on the closed arm of the two-constituent lower, nothing stops it.** Pairing every stored reading of each operand across the 177 rows read at nominal depth two in 40 stored censuses, one depth-two join on a tape's own births passes all six tests, four-to-three included. It is on closed seed 1 at birth 96, write (101, 108, 110), and joins the two constituents. A recheck with separate code passes it, and so does the referee of the two-constituents study. The reader had credited it only at depth one, because its book of 12 readings per name no longer held either part's reading; at a cap of 48 the reader credits it at depth two. Of the other 160 rows outside the controls:
+**Mostly the merged word has no state before the write; once, on the closed arm of the two-constituent lower, nothing stops it.** Pairing every stored reading of each operand across the 177 rows read at nominal depth two in 40 stored censuses, one depth-two join on a tape's own births passes all six tests, four-to-three included. It is on closed seed 1 at birth 96, write (101, 108, 110), and joins the two constituents. A recheck with separate code passes it, and so does the referee of the two-constituents study. The reader had credited it only at depth one, because its book of 12 readings per name no longer held either part's reading; at a cap of 48 the reader credits it at depth two, but by a reading that fails the part-by-part guard (corrected 2026-12-08; [reader guard](../READER-GUARD-20261208-001/finding.md)). Of the other 160 rows outside the controls:
 - 131 stop because the merged word has no state before the write;
 - 12 because the write loses more than the word and its complement;
 - 6 because some lower cause does not return the word;
@@ -59,7 +59,7 @@ These directions and ratings are the advisor's (Fable 5.2, extra-high effort, re
 **Goals:** G18 and G17 checkpoint: capability gained (computed).
 **Assumptions:** No new entry. A464's history records that its cap hid a reading that passes every test. A468's history records the correction.
 **Scaffolds:**
-- **The reader (A464).** It supplied the stored readings and was not varied here. At a cap of 48 it credits the same write at depth two by another reading (referee), so the join does not depend on the cap of 12; the zeros elsewhere may.
+- **The reader (A464).** It supplied the stored readings and was not varied here. At a cap of 48 it credits the same write at depth two by another reading (referee), but that reading fails the part-by-part guard (corrected 2026-12-08), so the cap-48 credit is not a second witness. The join stands on its stored readings; the zeros elsewhere may depend on the cap.
 - **The built lower and A468.** The join depends on both so far. The missing-cells study tests the closed rule on two grown lowers and a different rule on the built lower. A law with a growing base should replace both.
 - **The order of the ladder's rungs.** It is a reading choice that only names where a row stops. Changing the order of full panel and table moved 34 rows between those two rungs and nothing past them.
 

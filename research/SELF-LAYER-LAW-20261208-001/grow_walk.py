@@ -1,6 +1,6 @@
 """Grow one history of the walk law from the single knot: law A with the old third found by a walk from the paying pair.
 
-The walk law (A475) is the archived A461 draw and whole-stage gate (`growth.generate`, as in ONE-LAW-CHANCE's grower)
+The walk law (A477) is the archived A461 draw and whole-stage gate (`growth.generate`, as in ONE-LAW-CHANCE's grower)
 with one change: an old third is the end of a walk, not a uniform present name. A uniform distinct held pair is drawn;
 with chance b the walk starts at a uniform name of the pair and steps to a uniform partner (a name sharing a knot with
 it), stopping after each step with chance `stop`, and the third is where it ends; otherwise the third is the next fresh

@@ -530,6 +530,9 @@ evidence: results and their status come from the records each entry links.
 | [A472](#a472--a-depth-one-part-is-a-closing-whose-operands-each-have-a-lower-cause) | A depth-one part is a closing whose operands each have a lower cause | reading | Assumed |
 | [A473](#a473--plant-eight-legal-a454-births-on-a-stored-a454-prefix-to-test-a-depth-two-close) | Plant eight legal A454 births on a stored A454 prefix to test a depth-two close | scaffold | Assumed |
 | [A474](#a474--search-a454-continuations-within-one-six-name-stretch-of-a-60-name-base-up-to-ten-births) | Search A454 continuations within one six-name stretch of a 60-name base, up to ten births | scaffold | Assumed |
+| [A475](#a475--a-facts-layer-by-its-names) | A fact's layer by its names | scaffold | Assumed |
+| [A476](#a476--a-facts-layer-by-what-made-it) | A fact's layer by what made it | scaffold | Assumed |
+| [A477](#a477--the-walk-law-one-law-from-one-knot-its-old-third-found-by-a-walk-from-the-paying-pair) | The walk law: one law from one knot, its old third found by a walk from the paying pair | scaffold | Assumed |
 
 ## Entries
 
@@ -9050,3 +9053,36 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** More births (the first closes meeting all five conditions appear at ten), a wider stretch, births anywhere in the base, a larger base, other samples (samples 1 and 2 at ten births), all 64 patterns allowed (a statement for every base), or the last step graded by a reader-free paid test. A larger reach could contain a paid close this one does not. A proof about A454's closes would replace the reach; it is not expected to be replaced by the model itself.
 - **History.**
   - 2026-12-08 · Adopted for [the A454 paid-join search](../research/WEAVE-PAID-SEARCH-20261208-001/decision.md); the base swapped for samples 1 and 2 at nine births (no close meets all five on any base at nine).
+
+### A475 · A fact's layer by its names
+
+**Assumed** · 2026-12-08 · scaffold
+
+- **Statement.** For the kinds study, an implied knot (a set the stage constrains as a whole with every part free) is in the lower class when all its names are originals, and in the upper class when all its names are upper-born; mixed sets are left out.
+- **Why.** It needs neither the reader nor birth order, only which names the stopped lower or the history's first names hold.
+- **Rests on it.** The kinds study's comparison of kinds by layer under this definition.
+- **Challenge.** Compare with the second scaffold (by what made the fact); use mixed sets graded by their share of upper-born names; or a layer by nesting of implied knots.
+- **History.**
+  - 2026-12-08 · Registered with the kinds study's instrument. [Instrument](../research/KINDS-UP-20261208-001/instrument.md).
+
+### A476 · A fact's layer by what made it
+
+**Assumed** · 2026-12-08 · scaffold
+
+- **Statement.** For the kinds study, an implied knot is in the lower class when all its names are originals and the bare lower already misses the same words on them; every other implied knot is in the upper class, made by the upper's knots.
+- **Why.** The second definition the result must survive: it reads which knots made a fact, not which names it holds, and uses neither the reader nor birth order within the upper.
+- **Rests on it.** The kinds study's comparison of kinds by layer under this definition.
+- **Challenge.** Compare with the first scaffold (by names); date each missed pair by the first prefix that misses it and split by fresh or old births.
+- **History.**
+  - 2026-12-08 · Registered with the kinds study's instrument. [Instrument](../research/KINDS-UP-20261208-001/instrument.md).
+
+### A477 · The walk law: one law from one knot, its old third found by a walk from the paying pair
+
+**Assumed** · 2026-12-08 · scaffold
+
+- **Statement.** From the single knot, every birth is drawn by one law: a uniform distinct held pair; with chance b an old third, found by a walk that starts at a uniform name of the pair, steps to a uniform partner (a name sharing a knot) and stops after each step with chance s, ending at the third; otherwise the next fresh name; the archived whole-stage gate (faithfulness, as in A461) refuses offers, and refused or repeated offers are drawn again. The registered choice is b = 9/10 (A428's chance) and s = 1/2. A name ends the walk with chance exactly deg/(2P), its partners over twice the held pairs, whatever the walk's length and whatever surrounds it.
+- **Why.** The self-layering question needs one law that writes both the weave's births (a fresh name on a held pair; an A454 close, a one-step walk) and the upper's old writes, with nothing prescribed. A third drawn uniformly among the names within r steps cannot give the protected-attempt argument a chance bounded after every past when r ≥ 2 (the advisor's counterexample) and caps the depth at r − 2 for the known every-depth construction; law A's uniform third over all names makes each needed third cost about 1/n. The walk makes the chance of a third depend only on that name's own partners, and its random length reaches any distance.
+- **Rests on it.** The self-layering study's theorem (paid joins of every finite depth infinitely often on one history) and its run.
+- **Challenge.** Another chance b, another stopping chance s or a fixed walk length, a walk weighted by knots rather than partners, the uniform near third of the first design (grow_local.py), or law A itself; the theorem is stated for every b and s in (0, 1) and is about the class, the run is about the registered choice.
+- **History.**
+  - 2026-12-08 · Adopted for [the self-layering law study](../research/SELF-LAYER-LAW-20261208-001/steps.md), on the advisor's repair of the near-third design.

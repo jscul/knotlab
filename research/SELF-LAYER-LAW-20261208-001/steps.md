@@ -34,4 +34,4 @@ family only to depth r − 2.
 **What follows for the law.** A third drawn uniformly among the names within r steps cannot give the protected-attempt
 argument a chance bounded after every past when r ≥ 2 (the advisor's counterexample: a fan of K² pairs two steps from a
 fresh name), and a fixed r caps the depth. The study therefore draws the old third as the end of a walk from the paying
-pair, of random length (A475), which removes both limits.
+pair, of random length (A477), which removes both limits.

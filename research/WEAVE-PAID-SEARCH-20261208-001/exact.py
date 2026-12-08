@@ -98,3 +98,50 @@ def conditions(stage, upper_before, t, closes_before):
             C &= ok
         out[f] = (bool(A.any()), bool(B), bool(C))
     return out
+
+
+def conditions2(stage, upper_before, t):
+    """Second version, after the advisor's close review: {f: (A, B, C', E')} for closes meeting A and B with f.
+
+    C' (replaces C): as C, but the cut may be at any earlier upper knot holding the operand. C tried only the closes of the
+       one kept order, and which knot births a name is not a function of the stage (a name born on (a,b) and closed by
+       (a,c,x) is also born on (a,c) and closed by (a,b,x)), so C could refuse a close that another order pays; C' holds
+       in every order.
+    E' (prime and separate readings): an allowed pattern at which every state has q = s and some state has p = not s and
+       f = s, and one with p and q exchanged [the reader credits only operand readings neither inside the other
+       (closings_snapshot.py line 207) and only prime words (condition 2); dropping a letter of p's reading that q's lacks
+       must leave the word allowed after the close, at a complete original where q's reading still forces q = s, so after
+       the close p = not s there].
+    C' and E' are computed only where A and B hold for the same free name; otherwise the entry is None."""
+    V = stage.table(upper_before)
+    out = {}
+    for f in t:
+        p, q = [v for v in t if v != f]
+        P, Q, F = stage.bit(p), stage.bit(q), stage.bit(f)
+        f0 = V & ~F
+        A = stage.allowed.copy()
+        for a in (False, True):
+            for b in (False, True):
+                A &= (f0 & (P == a) & (Q == b)).any(axis=0)
+        same = ~(V & (P | Q)).any(axis=0)
+        B = bool((stage.allowed & same & f0.any(axis=0) & (V & F).any(axis=0)).any())
+        A = bool(A.any())
+        if not (A and B):
+            out[f] = (A, B, None, None)
+            continue
+        base_c = stage.allowed & same & f0.any(axis=0)
+        C = True
+        for op in (p, q):
+            ok = False
+            for k in upper_before:
+                if op in k:
+                    Vk = stage.table([x for x in upper_before if x != k] + [t])
+                    if (base_c & (Vk & ~F).any(axis=0)).any():
+                        ok = True
+                        break
+            C &= ok
+        qfix, pfix = ~(V & Q).any(axis=0), ~(V & P).any(axis=0)
+        E = bool((stage.allowed & qfix & (V & P & ~F).any(axis=0)).any()) and \
+            bool((stage.allowed & pfix & (V & Q & ~F).any(axis=0)).any())
+        out[f] = (A, B, C, E)
+    return out

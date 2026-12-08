@@ -1,0 +1,105 @@
+{
+ "passes": true,
+ "cases": [
+  {
+   "case": "archive 47 birth 10",
+   "expect": "some free name meets A, B and C",
+   "conditions": {
+    "49": [
+     true,
+     false,
+     false
+    ],
+    "52": [
+     true,
+     false,
+     false
+    ],
+    "53": [
+     true,
+     true,
+     true
+    ]
+   },
+   "touched": 7,
+   "new": 7,
+   "closes_before": 2,
+   "ok": true
+  },
+  {
+   "case": "archive 139 birth 10",
+   "expect": "some free name meets A, B and C",
+   "conditions": {
+    "141": [
+     true,
+     false,
+     false
+    ],
+    "144": [
+     true,
+     false,
+     false
+    ],
+    "145": [
+     true,
+     true,
+     true
+    ]
+   },
+   "touched": 7,
+   "new": 7,
+   "closes_before": 2,
+   "ok": true
+  },
+  {
+   "case": "planted credit sample 15 at 100, stretch [83, 52, 34, 51, 41, 56]",
+   "expect": "no free name meets all three; the credit (free 101) meets B and C",
+   "conditions": {
+    "100": [
+     true,
+     false,
+     true
+    ],
+    "101": [
+     false,
+     true,
+     true
+    ],
+    "102": [
+     false,
+     true,
+     true
+    ]
+   },
+   "touched": 6,
+   "new": 3,
+   "closes_before": 4,
+   "ok": true
+  },
+  {
+   "case": "planted credit sample 10 at 200, stretch [197, 85, 45, 83, 91, 125]",
+   "expect": "no free name meets all three; the credit (free 201) meets B and C",
+   "conditions": {
+    "200": [
+     true,
+     false,
+     true
+    ],
+    "201": [
+     false,
+     true,
+     true
+    ],
+    "202": [
+     false,
+     true,
+     true
+    ]
+   },
+   "touched": 6,
+   "new": 3,
+   "closes_before": 4,
+   "ok": true
+  }
+ ]
+}

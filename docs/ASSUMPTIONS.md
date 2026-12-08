@@ -519,6 +519,7 @@ evidence: results and their status come from the records each entry links.
 | [A461](#a461--draw-the-upper-on-a-stopped-ready-lower) | Draw the upper on a stopped ready lower | scaffold | Assumed |
 | [A462](#a462--credit-an-old-substitute-only-for-a-paid-reading-that-needs-it) | Credit an old substitute only for a paid reading that needs it | scaffold | Assumed |
 | [A463](#a463--count-a-second-closing-of-the-same-two-paid-parts-as-a-closing-not-as-a-new-join) | Count a second closing of the same two paid parts as a closing, not as a new join | scaffold | Assumed |
+| [A464](#a464--read-closings-by-one-step-forcing-along-recorded-derivations) | Read closings by one-step forcing along recorded derivations | scaffold | Assumed |
 
 ## Entries
 
@@ -8905,3 +8906,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Count every credited closing as a join and redo the probability statement, or require a re-closing to add a lower cause or a measured name that the first closing did not use.
 - **History.**
   - 2026-12-07 · Adopted after the second closing N(49,52,54) on 47 originals passed every control with 50 matched comparisons. [Second closing](../research/SUBSTITUTE-UPPER-THIRDS-20261206-001/repeat/finding.md).
+
+### A464 · Read closings by one-step forcing along recorded derivations
+
+**Assumed** · 2026-12-07 · scaffold
+
+- **Statement.** To count credited closings along a running upper, credit an old write when two of its names are forced equal by one-step forcing from small sets of measured originals, through only three kinds of derivation: an original from originals through lower knots, a fresh name through its birth knot, and a credited closing's output through that closing. The two parts must share no knot and neither may measure a subset of the other's originals. The panel must be full before the write and lose exactly the word and its complement after it, and a depth-d credit needs 2^d separately returning lower knots. Caps: 13 measured originals and 12 supports per literal. The complete-original sibling and four-to-three tests run on a seeded sample only; the matched true/fresh comparisons, parent omissions at a common original and source-only reimposition are not run. Eight of the thirteen tapes start after the ten archived births, a built start.
+- **Why.** The archived paid standard grades one prescribed reading at a time and cannot read every write of a 3,000-birth tape; this reading reproduces every archived closing at its depth and on its measured names.
+- **Rests on it.** The band counts and ratios of the running-closings census and any conclusion about recurrence drawn from them.
+- **Challenge.** Double the caps, let uncredited old writes force, run the full paid standard on a sample, key re-closings by parts rather than names, or measure the next-draw spellings directly by probing sampled offers.
+- **History.**
+  - 2026-12-07 · Adopted for the running-closings census; frozen after the advisor's review. Pooled ratio 0.55 on twelve 47-original tapes; 247 of 250 sampled original-operand credits pass the sibling. [Record](../research/RUNNING-CLOSINGS-20261207-001/decision.md).

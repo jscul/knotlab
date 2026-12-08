@@ -14,8 +14,8 @@ parts through the reader (A464). [Planting](plant.py) · [Scan](scan_summary.jso
 
 - **Starts.** The 16 stored weight-one A454 samples, each cut where its roster first holds 100 or 200 names (the base,
   read as the originals). In each, the stretches of six consecutive selvage names x0..x5 (pairs held once) with x1, x4 at
-  odd counts of three or more and x2, x3 at even counts, in a fixed enumeration order, at most six per cut (A-new
-  registered: the planted start).
+  odd counts of three or more and x2, x3 at even counts, in a fixed enumeration order, at most six per cut (A473,
+  the planted start).
 - **Births.** m fresh on (x2, x3); closes at x2 and x3 bringing x1 and x4 beside m; a fresh on (x1, m) and b fresh on
   (m, x4); closes at x1 (part P, output a) and x4 (part Q, output b); the close at m joining them. Each must be in the A454
   menu at its stage.

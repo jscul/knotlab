@@ -36,6 +36,6 @@ These directions and ratings are the advisor's (Fable 5.2, extra-high effort, re
 
 **Corrections:** None. (My messages during the study stand; the first version's part cuts were the wrong births, fixed before the close and noted in the finding.)
 **Goals:** G18 gets this checkpoint (obstruction learned, computed).
-**Assumptions:** New entry: plant eight legal A454 births on a stored A454 prefix (scaffold). A454, A464 and A471 used as registered.
-**Scaffolds:** The planted start (new entry) was varied over 16 samples, two cut sizes and both orders of each stretch: no ready or paid close under any. The construction itself (one order of births) and the reader's parts (A464) were not swapped; #1 and #2 would swap them.
+**Assumptions:** New A473: plant eight legal A454 births on a stored A454 prefix (scaffold). A454, A464 and A471 used as registered.
+**Scaffolds:** The planted start (A473) was varied over 16 samples, two cut sizes and both orders of each stretch: no ready or paid close under any. The construction itself (one order of births) and the reader's parts (A464) were not swapped; #1 and #2 would swap them.
 **Advisor:** Fable 5.2 at the close (extra-high). It explained the failure (the centre is fixed by the joined reading; the sibling cannot pass at a close), predicted both checks, which then held on 4 of 4, and corrected the counting and the part cuts. Its earlier prediction that the last close would be ready on at least one stretch (credence 0.5) failed. [Hivemind](../../docs/ADVISOR_HIVEMIND.md)

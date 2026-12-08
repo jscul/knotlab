@@ -1,10 +1,10 @@
-# Read from the states, facts on upper-born names are poorer than facts on originals, and one real parity check forms above
+# Read from the states, facts on upper-born names are poorer than facts on originals, and real parity checks form
 
 **Read straight from the allowed states of 40 stored stages, with no reader and no birth order, the kind of fact does not get richer going up; it gets poorer.** A fact here is an *implied knot*: a set of names the stage constrains as a whole, with every part free.
 - **The frozen rule could hardly decide.** It is per tape, size-matched, under two registered layer scaffolds. It saw no change on four arms and "about the layer definition" on the one-law histories at 9/10. But its classes were nearly empty: under the names scaffold, three arms could move at most 1, 1 and 6 tapes, so "no change seen" there is not evidence of no change.
 - **With the classes filled, the result is clear.** The referee drew probes only from originals, or only from upper-born names; that is a different weighting from the registered one. Sets wholly of upper-born names miss two or more pairs less often than sets wholly of originals at matched size, on 8 of 8 tapes on closed 94, open 94 and one law at 9/10 (permutation null about 0.003 each). Our own count after the fact, by the number of upper-born names in a set, falls the same way.
 - **Age may be the variable, not layer.** Originals carry 9 to 16 knots each on these stages, upper-born names 2 to 5. A fact's richness may follow how many knots its names have gathered rather than its layer; that is not yet tested.
-- **One real parity check forms above the lower.** On closed 94 seed 15 at birth 300, the six names 5, 9, 64, 91, 126 and 164 (two of them upper-born) miss eight words that form an affine set with a four-name parity relation, x5 ⊕ x64 ⊕ x91 ⊕ x164 constant, beyond the two group equalities. It is not local: four upper knots, none holding a name of the set, are needed by every missed pair. It was assembled over three births.
+- **One real parity check forms above the lower.** On closed 94 seed 15 at birth 300, the six names 5, 9, 64, 91, 126 and 164 (two of them upper-born) miss eight words that form an affine set with a four-name parity relation, x5 ⊕ x64 ⊕ x91 ⊕ x164 constant, beyond the two group equalities. It is not local: four upper knots, none holding a name of the set, are needed by every missed pair. It was assembled over three births. *Corrected 2026-12-08:* it is not the only one. The referee's originals-only probes held three more, recomputed by the next study: on open 94 seed 10 (six names), open 94 seed 11 (five names: the conditional full parity on four names) and one law at 9/10 seed 9 (six names), all wholly on originals and all made by the upper's knots, each over four births. The parity check is legal on several tapes and arms, and is rare under the probe weighting. [Recount](recount_checks.json)
 
 All of this is computed, on a sample with a named weighting. [Instrument](instrument.md) · [Implied knots](implied_knots.json) · [Analysis](analysis.json) · [Referee](referee-R1/report.md)
 
@@ -52,7 +52,7 @@ Closed 94 falls more at seven names, from 0.45 to about 0.20. Facts that share n
 | Prediction | Credence | Outcome |
 |---|---:|---|
 | Some implied knot holding a non-original misses four or more pairs | 0.85 | holds (up to seven, counting the referee's probes) |
-| Every affine set of four or more pairs is a choice, not a check | 0.8 | fails: one check |
+| Every affine set of four or more pairs is a choice, not a check | 0.8 | fails: one check in the frozen sample, four in the record |
 | No class of the full parity | 0.93 | holds in this sample |
 | {0, 2, 3, 5} misses two pairs on the bare 94 lower | 0.93 | holds |
 | "The kind changes going up" on some arm | 0.25 | not by the frozen rule; with filled classes it changes going down |

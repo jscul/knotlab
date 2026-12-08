@@ -2,10 +2,10 @@
 
 ## Final report as sent
 
-**Read from the states, the kind of fact gets poorer going up, not richer; and one real parity check forms above the lower.** A fact is an implied knot: a set of names the stage constrains as a whole with every part free.
+**Read from the states, the kind of fact gets poorer going up, not richer; and real parity checks form, made by the upper's knots.** A fact is an implied knot: a set of names the stage constrains as a whole with every part free.
 - **The frozen rule** (per tape, size-matched, two layer scaffolds) saw no change on four arms and "about the layer definition" on one-law 9/10, but its classes were nearly empty and it had little power.
 - **With the classes filled** (the referee's restricted probes, a different weighting), sets wholly of upper-born names miss two or more pairs less often than sets of originals, on 8 of 8 tapes on three arms (null about 0.003). That may follow how many knots a name has gathered, which is 9 to 16 for originals against 2 to 5 for upper-born names.
-- **The parity check.** One affine fact with a four-name parity relation forms on a mixed set on closed 94: it needs four distant upper knots, and was assembled over three births.
+- **The parity check.** One affine fact with a four-name parity relation forms on a mixed set on closed 94: it needs four distant upper knots, and was assembled over three births. *Corrected 2026-12-08:* three more are in the referee's originals-only probes (open 94 seeds 10 and 11, one law at 9/10 seed 9), wholly on originals and made by the upper, so the kind recurs. [Recount](recount_checks.json)
 
 Computed, refereed (confirmed with fixes). [Finding](finding.md) · [Frozen instrument](instrument.md) · [Referee](referee-R1/report.md)
 

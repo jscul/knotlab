@@ -1,0 +1,31 @@
+{
+  "acceptance_gate": "Frozen instrument and decision rules; generator reproduces a stored open tape at 9/10; advisor's predictions on record.",
+  "completion_gate": "Joins and rows by band of spare bits on every stored arm, the open arm's expected joins at the closed arm's band rates, and the knob arms' joins with their spare bits.",
+  "dependencies": [
+    "MISSING-CELLS-20261208-001Z"
+  ],
+  "dependency_text": "",
+  "fields": {
+    "groups": [
+      "spacing"
+    ],
+    "program": "topology",
+    "takes": [
+      "MISSING-CELLS-20261208-001#1"
+    ]
+  },
+  "id": "SPARE-BITS-20261208-001",
+  "kind": "epic",
+  "legacy": {},
+  "objective": "Take spare bits (names minus log2(4/3) per knot) as the variable: tabulate the stored rows and joins by spare bits on every arm, and grow open A461 uppers with the old-third chance lowered from 9/10 to 7/10 and 1/2, read with the frozen reader and the pairing ladder.",
+  "ownership": {
+    "root": true,
+    "scope_id": "SPARE-BITS-20261208-001"
+  },
+  "parent": null,
+  "schema_version": 1,
+  "status": "Planned",
+  "status_class": "planned",
+  "stop_rule": "Finish with two tables, one selected direction, and stop.",
+  "title": "Do spare bits decide where depth-two joins form?"
+}

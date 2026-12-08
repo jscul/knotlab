@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | This attempt · a frequency per name | **Status:** Successful (proof) · referee pending | Positive lower share for every attachable pattern; first races within bounds |
 | Local direction · rates under the walk law | Narrowed | A share of the stage, a limit or a waiting time needs P = O(n), open for b ≥ 1/3 |
-| Broader exploration · the walk-law line | Hand over | The theorem prefers no pattern; what it owns is a proved contrast for old writes inside sealed parts |
+| Broader exploration · the walk-law line | Hand over | The theorem prefers no pattern; what it owns is a proved contrast for old writes inside sealed parts, for every local third rule against law A |
 | G17 · frequency; G18 | Capability gained | The goals doc's missing frequency per name, for every attachable pattern |
 
 An *attempt* at a name is the protected observation of the self-layering proof launched at that name; *attachable* as there. [Glossary](../../publication/knotlab/INTUITIONS.md#glossary)
@@ -37,5 +37,5 @@ These directions and ratings are the advisor's (Fable 5.2, extra-high effort, re
 **Corrections:** One Narrowing, logged: I told the owner every attachable pattern is completed at a positive share of names and that every first-race share stays level over time; the theorem gives a positive lower limit of the share, for thinned attempts and overlapping copies, and the shares fall by about 0.04 by the end of each history. [Corrections log](../../docs/CORRECTIONS.md)
 **Goals:** G17 and G18 get this checkpoint (capability gained: a proof).
 **Assumptions:** A477 used; no new entry.
-**Scaffolds:** The walk law (A477) as before; the theorem holds for every b and s in (0,1). The census swapped the chance (1/2 and 9/10) and the law (law A at 1/2).
+**Scaffolds:** The walk law (A477) was swapped for a class (the coordinator's scaffold test, proof section 4): the positive lower share holds for every rule weighting the third by local partners (R1, R2), so it is about that class, not the registered walk; it is lost under law A's uniform third for patterns with an old write, and a third uniform within two or more steps is not covered by the proof. The census swapped the chance (1/2 and 9/10) and the rule (law A, and a third uniform within one or two steps, which behave like the walk). The walk stays a scaffold: any rule in the class serves.
 **Advisor:** Fable 5.2 twice: before writing (it found the covariance step was not a proof as planned and gave the martingale bound, found the census could not read S_n directly, and showed lemma 3 is not needed for a count by names) and at the close (extra-high: four proof mends, ten overclaims in the finding, the directions above). [Hivemind](../../docs/ADVISOR_HIVEMIND.md)

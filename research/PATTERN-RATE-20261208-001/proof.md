@@ -71,6 +71,40 @@ By Chebyshev, P(|T_n − α_H(n − 4)| > εn) ≤ 3Kα_H/(ε²n). Along n_j = j
 T_{n_j}/n_j → α_H almost surely; T_n is nondecreasing in n and n_{j+1}/n_j → 1, so T_n/n → α_H almost surely on E.
 Since S_n ≥ T_n, liminf S_n/n ≥ α_H. ∎
 
+## 4. Which rules for the old third (the scaffold test of A477)
+
+Nothing above uses the walk except through Lemma 2's two inputs, so the theorem holds for a class of rules. Let an old
+draw, given its pair, name its third by any rule R (with the fresh branch, the gate and the uniform pair unchanged), and
+suppose
+
+- **(R1) local intrusion:** on every stage, an old draw (given the old branch) names a given name x as its third with
+  chance at most C·deg(x)/P,
+  for a constant C; and
+- **(R2) local reach for H:** for each old write of H, given its pair, R names its third with chance at least a constant
+  c_t > 0 that depends only on the degrees of the pattern's names (frozen during the race).
+
+Then Lemma 2 holds with w(t) = b·c_t for old writes and the touch bound (1 + bC)·Σ_D deg/P, every race has a chance
+bounded after any past, and the recurrence theorem and the theorem above hold for every attachable H meeting (R2); the
+launch, the gate and sections 1–3 do not depend on R.
+
+- **The walk with any length law giving every length positive chance** meets (R1) with C = 1/2 (its resting law) and (R2)
+  for every route inside D: every attachable pattern.
+- **A third uniform within one step of the pair** meets (R1) with C = 2 (charge each asking pair to its end c next to x;
+  the deg(c) pairs at c each have at least deg(c) − 1 ≥ deg(c)/2 names in reach, so the chance is at most
+  Σ_{c next to x} deg(c)·2b/(deg(c)·P) = 2b·deg(x)/P) and (R2) for old writes whose third is one step from its pair: every
+  attachable pattern of such writes, not the paid joins, whose thirds lie three or four steps away.
+- **A third uniform within r ≥ 2 steps** fails (R1) in a fan of K² pairs two steps from a name (the advisor's
+  counterexample): the proof does not apply, and the result is open there.
+- **Law A, a third uniform over all names,** fails (R2): an old write's chance is b/n, and the remark below gives share
+  zero for patterns with an old write.
+
+So the positive lower share is about the class of rules whose third is weighted by local partners (R1 and R2), not about
+A477's particular walk; it is lost when the third is drawn uniformly over the whole stage. A census under the two uniform
+local rules (`census_rules.json`, 15 histories each at b = 1/2) gives race shares of the walk law's order, the launch
+shares level by thirds of the birth index (0.52, 0.50, 0.53 and 0.45, 0.45, 0.47): launch 0.51 and 0.45 (walk 0.64, law A 0.31), u on (y,z) 0.13 and 0.12 (walk 0.18, law A 0.08);
+they also completed the three-write pattern with an old write (2 of 26 and 1 of 22 resolved fourth races), which neither the
+walk nor law A did on their histories.
+
 ## What the theorem does not say
 
 - **A share of the stage.** S_n counts names whose attempt succeeds at any later time; an attempt can stay open long (on

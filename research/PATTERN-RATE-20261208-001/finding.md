@@ -9,7 +9,16 @@ martingale over draws (a draw touches at most 3K attempts); Chebyshev along squa
 shown, copies overlap, and none is shown present together at one stage. No bound on old writes is needed for this count
 by names. The paid joins of every depth are such patterns, but their α is below 10^(−85.7) (the self-layering referee's
 upper bound for depth two), so the share says nothing a finite run can see. On the stored histories the first races land
-inside their bounds. [Proof](proof.md) · [Census](census.json)
+inside their bounds.
+
+**The scaffold test (the coordinator's).** The result does not need A477's particular walk: it holds for every rule for the
+old third whose chance of naming a name is at most a constant times its partners over the held pairs (R1) and whose chance
+of naming a pattern's third along its own names is bounded below (R2) (proof, section 4). The walk with any length law
+meets both for every pattern; a third uniform within one step meets both for patterns whose old thirds are one step away;
+a third uniform within two or more steps fails R1 in a fan, so the proof does not cover it; law A's third, uniform over
+all names, fails R2 and loses the share for patterns with an old write. So the positive lower share is about the class of
+rules weighting the third by local partners, not about the registered walk; under the two uniform local rules the races
+behave like the walk's (`census_rules.json`). [Proof](proof.md) · [Census](census.json)
 
 ## The census (computed)
 

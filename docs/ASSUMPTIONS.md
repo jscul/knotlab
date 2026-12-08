@@ -526,6 +526,7 @@ evidence: results and their status come from the records each entry links.
 | [A468](#a468--refuse-upper-knots-wholly-on-the-originals) | Refuse upper knots wholly on the originals | scaffold | Assumed |
 | [A469](#a469--refuse-upper-knots-that-hold-originals-of-both-constituents) | Refuse upper knots that hold originals of both constituents | scaffold | Assumed |
 | [A470](#a470--lower-the-old-third-chance-from-910) | Lower the old-third chance from 9/10 | scaffold | Assumed |
+| [A471](#a471--call-a-write-ready-when-it-joins-two-live-credited-readings-into-a-prime-lost-word) | Call a write ready when it joins two live credited readings into a prime lost word | scaffold | Assumed |
 
 ## Entries
 
@@ -9000,3 +9001,14 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-08 · Tested: at 7/10 and 1/2, open uppers with no refusal rule make depth-two joins passing six archived tests on 3 to 6 of 32 tapes on both lowers (referee R1 confirmed with fixes); the registered 9/10 still shows none on 43 + 8 tapes, consistent with a low rate. It replaces A468 as the scaffold under which open uppers join. [Spare bits](../research/SPARE-BITS-20261208-001/finding.md).
   - 2026-12-08 · Declared in the spare-bits study's instrument before its knob tapes; entered here after they ran. [Instrument](../research/SPARE-BITS-20261208-001/instrument.md).
+
+### A471 · Call a write ready when it joins two live credited readings into a prime lost word
+
+**Assumed** · 2026-12-08 · scaffold
+
+- **Statement.** At a stage of one history read against its first W names, a write the law could make (a legal offer: an unheld triple holding a held pair) is ready at depth two when it joins the outputs of two of the reader's credited depth-one closings whose readings still have a state; the parts are separate (different outputs, disjoint causes, neither output an operand of the other closing or born on it); the two readings, oriented to force both outputs equal, merge without a clash into a joined reading with a full panel; that reading with the third is itself the prime lost word after the write, on a panel that loses exactly the word and its complement; two of each part's own causes are separately necessary, each freeing its own output while the other holds; and the whole-stage gate admits the write. Its chance per raw draw is its held pairs over all held pairs, times 9/10, over the width; ready writes are counted at ten equally spaced checkpoints.
+- **Why.** The reader's own zero at depth two carried little information (its listable parts were dead readings); joining the actual readings of credited closings, as the one-history referee did, gives a reader-free test that the archived depth-two joins pass.
+- **Rests on it.** The ready counts, chances and expected draws of [the ready-write probe](../research/READY-DEPTH-TWO-20261208-001/decision.md).
+- **Challenge.** Admit names forced from an output through later fresh births as parts, run the paid standard's sibling, four-to-three, parent-cut and matched comparisons on each ready write, count readiness at every birth instead of at checkpoints, or replace the reader's credits by a reader-free census of parts.
+- **History.**
+  - 2026-12-08 · Adopted for [the ready-write probe](../research/READY-DEPTH-TWO-20261208-001/decision.md); tightened before the freeze after the advisor found the pilot counted every ready write twice (one per sign) and admitted prime sub-words.

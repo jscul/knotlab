@@ -535,6 +535,8 @@ evidence: results and their status come from the records each entry links.
 | [A477](#a477--the-walk-law-one-law-from-one-knot-its-old-third-found-by-a-walk-from-the-paying-pair) | The walk law: one law from one knot, its old third found by a walk from the paying pair | scaffold | Assumed |
 | [A478](#a478--match-facts-on-knots-per-name-in-cohorts-of-100-names) | Match facts on knots per name, in cohorts of 100 names | scaffold | Assumed |
 | [A479](#a479--read-one-write-changes-only-on-sets-holding-two-names-of-the-write) | Read one-write changes only on sets holding two names of the write | scaffold | Assumed |
+| [A480](#a480--count-four-name-facts-in-windows-of-100-names-by-birth-order) | Count four-name facts in windows of 100 names by birth order | scaffold | Assumed |
+| [A481](#a481--plant-b394s-copy-as-three-written-births-on-native-rows) | Plant B394's copy as three written births on native rows | scaffold | Assumed |
 
 ## Entries
 
@@ -9115,3 +9117,25 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Read sets holding one or no name of the write (sampled 4-sets near the write, or an exact census on small stages); the 16-to-12 study's Part 1 already has one such change of class (1, 1) and one at a knot holding one name of class (2, 2).
 - **History.**
   - 2026-12-08 · Registered with the 16-to-12 study's close. [Finding](../research/SIXTEEN-TWELVE-20261208-001/finding.md).
+
+### A480 · Count four-name facts in windows of 100 names by birth order
+
+**Assumed** · 2026-12-08 · scaffold
+
+- **Statement.** The stock census of four-name facts (FOLLOW-FOUR) pins each pair of names inside one cohort window of 100 names by birth order (names 0 to 99, 100 to 199, ...) at reads 200, 400 and 600. It counts a set when some pairing whose lot it misses has a pair inside the window; the stock *in a window* is the sets wholly inside it.
+- **Why.** Pinning every pair of a stage is quadratic in its names; cohorts by birth order match the age-versus-layer study's reading and make "where facts form by birth order" a direct count.
+- **Rests on it.** The census's "no full class in these windows" and "facts sit on the first hundred names"; the law comparison by cohort.
+- **Challenge.** Pin pairs across windows (pairs of names from two cohorts), or every pair of a stage on a smaller history; use windows of other widths or sampled pairs under a stated seed.
+- **History.**
+  - 2026-12-08 · Registered with the census's close. [Finding](../research/FOLLOW-FOUR-20261208-001/finding.md).
+
+### A481 · Plant B394's copy as three written births on native rows
+
+**Assumed** · 2026-12-08 · scaffold
+
+- **Statement.** The B394 end-to-end study writes, on the stage just after a native (0, 2) row's write (a, b, t), three births by hand: (c, u, h) and (c, h, k) with fresh names, then the old write (d, h, k), for every role and every u held with the copied name, each judged by the archived gate one write at a time. It does not draw them from the law.
+- **Why.** The question is whether the law allows the copy and what the copy reads, not how often it is drawn; each write has a positive chance under law A.
+- **Rests on it.** The study's legal copies (3,996 plants; the copy is forced by the row's reading) and its 16 rows at 10 writes passing B394's example test.
+- **Challenge.** Grow continuations from the rows under law A and the walk law with stated seeds and count copies that arise by draw; or estimate the chance of the three draws in sequence.
+- **History.**
+  - 2026-12-08 · Registered with the study's close. [Finding](../research/COPY-UP-20261208-001/finding.md).

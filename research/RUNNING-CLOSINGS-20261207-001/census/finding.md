@@ -29,10 +29,10 @@ The columns count credited closings by the number of names present when each was
 
 **What the ratio means.** By Lévy's criterion, closings recur forever exactly when their summed next-draw chance diverges. A fixed number of credited spellings at the next draw gives closings per fresh birth falling like one over the square of the width, so the band ratio is about one half and the sum converges. A number of spellings growing like the width gives a ratio of one and a sum that diverges slowly. The pooled 0.55 sits on the first reading. The frozen prediction placed the pooled ratio in [0.35, 0.7] for all closings and for both depth-one classes, with no class bounded below. Both parts hold, although the depth-one new class falls under the 100-event threshold for reading it. [Prediction](../instrument.md)
 
-**The 139-original tape.** It reached 1,750 births and 750 names before its one-hour limit stopped it without writing its file. Its log gives 30, 71, 64, 57, 44, 39 and 26 credited closings per 250 births at 173 to 750 names. From 268 to 750 names the count falls by about the same factor as the width grows, which is the harmonic shape. With 139 originals, 750 names is still close to the lower, so this window does not reach the regime the 47-original bands measure. It is reported apart, as the instrument says. [Log](run_139_s1_b2500.log)
+**The 139-original tape.** It reached 1,750 births and 750 names before its one-hour limit stopped it without writing its file. Its log gives 30, 71, 64, 57, 44, 39 and 26 credited closings per 250 births at 173 to 750 names. From 268 to 750 names the count falls by about the same factor as the width grows, which is the harmonic shape. With 139 originals, 750 names is only 5.4 names per original. It is reported apart, as the instrument says. At equal names per original the two lowers also differ: at 2.7 to 5.4 names per original, credits times names already fall on the 47-original tapes (about 7,900 to 5,300 to 3,400), while the 139-original tape stays near 19,000 to 26,600 across its window (referee). So the difference is not only one of reach. [Log](run_139_s1_b2500.log)
 
 **How strict the credits are.**
-- **Sample.** A seeded 15% of credits (seed 20261207, 256 closings) also ran two tests of the archived paid standard.
+- **Sample.** A seeded share of credits also ran two tests of the archived paid standard. The seed restarts on each tape, so the same positions were drawn on all twelve: 256 of 1,475 credits (17.4%), of which only 47 fall in the two bands that decide the ratio.
 - **Original operand.** 250 of them have an original as one operand. There the four-to-three test cannot apply, as in the archived depth-one census, and 247 of the 250 pass the complete-original sibling.
 - **Both operands upper-born.** Of the 6 such closings, 5 pass both tests.
 - **Not run.** The matched true/fresh comparisons, the parent omissions at a common complete original and source-only reimposition were not run. The credits are therefore a reading of the paid standard, not the standard itself.
@@ -41,9 +41,9 @@ The columns count credited closings by the number of names present when each was
 [Strict sample](summary.json) · [Census records](.)
 
 **Coverage and limits.**
-- **Supports.** At the end of each tape, 84% to 96% of upper-born names carry a support.
+- **Supports.** At the end of each tape, 84% to 96% of upper-born names carry a support; supports are not tested for a state, so this is an upper count.
 - **What can be missed.** Closings forced only through uncredited old writes, or by more than 13 measured originals, are not seen.
 - **Range.** The widths reach about 1,200 names.
 - **Lowers.** Twelve of the tapes share one built lower, and eight of them also share one built ten-birth start.
 
-**Cost.** The tapes took 6 to 9 minutes each to grow. Each census took 10 to 20 minutes on a machine running other studies, five at a time, at one core and 4 GiB each.
+**Cost.** The eight new tapes took 6 to 9 minutes each to grow, the four stored ones about 5. Each census took 10 to 20 minutes on a machine running other studies, five at a time, at one core and 4 GiB each.

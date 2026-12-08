@@ -1,0 +1,29 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "The grower at 9/10 reproduces the stored one-history seed 2.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "ONE-LAW-CHANCE-20261208-001A-E001",
+  "first_signal": "A join on a one-law history.",
+  "forbidden_inputs": "No refusal rule; no change to the frozen reader, ladder or recheck.",
+  "input_revision": "6deb8817f87d60a6290c4a69d9e20c09546c64bd",
+  "input_sha256": {
+    "research/MISSING-CELLS-20261208-001/read_cells.py": "441bac2e5f12eff8ce9a6a5244df18b622b17cb689dc4eed0065d3d864c34c2d",
+    "research/ONE-LAW-CHANCE-20261208-001/frozen.sha256": "ad6bbf98bd2d2bd4b74148cff2c7fa0bfbdac1a8493c40898adee4846904036b",
+    "research/ONE-LAW-CHANCE-20261208-001/grow_chance.py": "960f492fad31f973b357ad21dddee9b3406bb53529bce0406e31dcc212f190d9",
+    "research/ONE-LAW-CHANCE-20261208-001/instrument.md": "840ae52fdc38479e1e57a643833b2be41496f63ea31e897a842495d27bac92e0",
+    "research/ONE-LAW-CHANCE-20261208-001/mk_tape.py": "66d7ee30abf2de3941a9ab446189f98ad6082086706da2815fc123b8de35df12",
+    "research/TWO-CONSTITUENTS-20261208-001/window_census.py": "043fd4bf346cc0023ae096d5001eb66564be42ba49b109ccd82390d27ab7abcd",
+    "research/UNPAID-READINGS-20261208-001/ladder_v2.py": "109414f78645dd58859ae2b28643bb3044fe47e3ca048733b458d594998f364e",
+    "research/UNPAID-READINGS-20261208-001/recheck.py": "cb3f9894f97478f96a51415b696781ed1b609725ae7ec00133fc9f597fb449d4"
+  },
+  "inputs": "Law-A histories from (0,1,2), 16 per chance, read to name 500 with the frozen lower of their first 100 names.",
+  "nonclaims": "One prefix and reach; stored readings of a capped reader; no rate.",
+  "preregistration": "research/ONE-LAW-CHANCE-20261208-001/instrument.md",
+  "primary_observable": "Histories with a join passing the six-test ladder and the recheck per chance.",
+  "question": "Does one law alone, grown from one knot and read against its first 100 names, make depth-two joins at old-third chance 1/2 or 3/10, against the registered 9/10?",
+  "resource_ceiling": "48 censuses, one core and 4 GiB each, sixteen at a time, cut at 45 minutes.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "All 48 histories read (three cut), the ladder and recheck run; then the two-table report.",
+  "ticket": "ONE-LAW-CHANCE-20261208-001A"
+}

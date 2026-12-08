@@ -1,0 +1,499 @@
+{
+ "tape": "A_c0.5_s5.json",
+ "birth": 545,
+ "write": [
+  130,
+  135,
+  255
+ ],
+ "kind": "old",
+ "row": {
+  "birth": 545,
+  "n": 396,
+  "depth": 2,
+  "nominal_depth": 2,
+  "free": 255,
+  "operands": [
+   130,
+   135
+  ],
+  "held_before": false,
+  "axes": [
+   17,
+   21,
+   36,
+   39,
+   41,
+   49,
+   86,
+   255
+  ],
+  "word": "10011000",
+  "causes": [
+   55,
+   61,
+   114,
+   122
+  ],
+  "width": 8,
+  "sibling": null,
+  "four_to_three": null
+ },
+ "full_before": true,
+ "missing_after": [
+  "01100111",
+  "10011000"
+ ],
+ "exactly_word_and_complement": true,
+ "prime_after": true,
+ "cause_returns": {
+  "55": true,
+  "61": true,
+  "114": true,
+  "122": true
+ },
+ "cause_returns_complement": {
+  "55": true,
+  "61": true,
+  "114": true,
+  "122": true
+ },
+ "causes_are_lower": true,
+ "parent_index": {
+  "172": 317,
+  "205": 350
+ },
+ "parent_knots": {
+  "172": [
+   28,
+   42,
+   135
+  ],
+  "205": [
+   39,
+   45,
+   130
+  ]
+ },
+ "parent_kinds": {
+  "172": "old",
+  "205": "old"
+ },
+ "parent_returns": {
+  "172": true,
+  "205": true
+ },
+ "upper_whose_omission_returns": [
+  172,
+  205
+ ],
+ "lower_whose_omission_returns": [
+  55,
+  61,
+  114,
+  122
+ ],
+ "four_to_three": {
+  "10011000": {
+   "passes": true,
+   "before": {
+    "00": true,
+    "01": true,
+    "10": true,
+    "11": true
+   },
+   "after": {
+    "00": false,
+    "01": true,
+    "10": true,
+    "11": true
+   },
+   "original_ones": 59
+  },
+  "01100111": {
+   "passes": true,
+   "before": {
+    "00": true,
+    "01": true,
+    "10": true,
+    "11": true
+   },
+   "after": {
+    "00": true,
+    "01": true,
+    "10": true,
+    "11": false
+   },
+   "original_ones": 41
+  }
+ },
+ "pair_held_before": [],
+ "operands_upper_born": [
+  true,
+  true,
+  true
+ ],
+ "passes_six": true,
+ "operand_value": 0,
+ "sides": {
+  "130": {
+   "min_sets_before_join": [
+    {
+     "17": 1,
+     "36": 0,
+     "39": 1,
+     "41": 1
+    }
+   ],
+   "min_sets_after_parent": [
+    {
+     "17": 1,
+     "36": 0,
+     "39": 1,
+     "41": 1
+    }
+   ]
+  },
+  "135": {
+   "min_sets_before_join": [
+    {
+     "21": 0,
+     "49": 0,
+     "86": 0
+    }
+   ],
+   "min_sets_after_parent": [
+    {
+     "21": 0,
+     "49": 0,
+     "86": 0
+    }
+   ]
+  }
+ },
+ "cause_breaks": {
+  "55": {
+   "130": [
+    true
+   ],
+   "135": [
+    false
+   ]
+  },
+  "61": {
+   "130": [
+    true
+   ],
+   "135": [
+    false
+   ]
+  },
+  "114": {
+   "130": [
+    false
+   ],
+   "135": [
+    true
+   ]
+  },
+  "122": {
+   "130": [
+    false
+   ],
+   "135": [
+    true
+   ]
+  }
+ },
+ "parent_breaks": {
+  "172": {
+   "130": [
+    false
+   ],
+   "135": [
+    true
+   ]
+  },
+  "205": {
+   "130": [
+    true
+   ],
+   "135": [
+    false
+   ]
+  }
+ },
+ "parent_of": {
+  "130": 205,
+  "135": 172
+ },
+ "depth_one": {
+  "130": [
+   {
+    "parent_birth": 205,
+    "parent_knot": [
+     39,
+     45,
+     130
+    ],
+    "operands": [
+     39,
+     45
+    ],
+    "axes": [
+     17,
+     36,
+     39,
+     41,
+     130
+    ],
+    "word": "10111",
+    "operands_measured_on_panel": {
+     "39": 1
+    },
+    "operands_forced_before": {
+     "39": "measured",
+     "45": true
+    },
+    "operand_min_sets_before": {
+     "39": [],
+     "45": [
+      {
+       "17": 1,
+       "36": 0,
+       "41": 1
+      }
+     ]
+    },
+    "out_forced_before_parent": false,
+    "allowed_before": true,
+    "lost_after": true,
+    "prime": true,
+    "full_before": true,
+    "missing_after": [
+     "01000",
+     "10111"
+    ],
+    "exact_table": true,
+    "returning_lower": [
+     55,
+     61
+    ],
+    "returning_breaks_operand": {
+     "55": [
+      45
+     ],
+     "61": [
+      45
+     ]
+    },
+    "causes_per_operand": {
+     "39": [],
+     "45": [
+      55,
+      61
+     ]
+    },
+    "causes_rule": false,
+    "free_upper_born": true,
+    "valid_depth_one": false
+   }
+  ],
+  "135": [
+   {
+    "parent_birth": 172,
+    "parent_knot": [
+     28,
+     42,
+     135
+    ],
+    "operands": [
+     28,
+     42
+    ],
+    "axes": [
+     21,
+     49,
+     86,
+     135
+    ],
+    "word": "0001",
+    "operands_measured_on_panel": {},
+    "operands_forced_before": {
+     "28": true,
+     "42": true
+    },
+    "operand_min_sets_before": {
+     "28": [
+      {
+       "21": 0,
+       "49": 0
+      }
+     ],
+     "42": [
+      {
+       "49": 0,
+       "86": 0
+      }
+     ]
+    },
+    "out_forced_before_parent": false,
+    "allowed_before": true,
+    "lost_after": true,
+    "prime": true,
+    "full_before": true,
+    "missing_after": [
+     "0001",
+     "1110"
+    ],
+    "exact_table": true,
+    "returning_lower": [
+     114,
+     122
+    ],
+    "returning_breaks_operand": {
+     "114": [
+      28
+     ],
+     "122": [
+      42
+     ]
+    },
+    "causes_per_operand": {
+     "28": [
+      114
+     ],
+     "42": [
+      122
+     ]
+    },
+    "causes_rule": true,
+    "free_upper_born": true,
+    "valid_depth_one": true
+   }
+  ]
+ },
+ "stored_readings": {
+  "130": [
+   {
+    "birth": 205,
+    "operands": [
+     39,
+     45
+    ],
+    "axes": [
+     8,
+     13,
+     30,
+     32,
+     130
+    ],
+    "word": "11110",
+    "causes": [
+     51,
+     66
+    ]
+   }
+  ],
+  "135": [
+   {
+    "birth": 157,
+    "operands": [
+     28,
+     106
+    ],
+    "axes": [
+     7,
+     21,
+     24,
+     60,
+     99,
+     135
+    ],
+    "word": "111000",
+    "causes": [
+     35,
+     145
+    ]
+   },
+   {
+    "birth": 172,
+    "operands": [
+     28,
+     42
+    ],
+    "axes": [
+     3,
+     21,
+     49,
+     135
+    ],
+    "word": "1110",
+    "causes": [
+     71,
+     114
+    ]
+   },
+   {
+    "birth": 234,
+    "operands": [
+     42,
+     118
+    ],
+    "axes": [
+     3,
+     14,
+     60,
+     83,
+     93,
+     135
+    ],
+    "word": "110010",
+    "causes": [
+     56,
+     145
+    ]
+   },
+   {
+    "birth": 397,
+    "operands": [
+     83,
+     255
+    ],
+    "axes": [
+     14,
+     42,
+     60,
+     67,
+     99,
+     135
+    ],
+    "word": "001110",
+    "causes": [
+     72,
+     145
+    ]
+   },
+   {
+    "birth": 417,
+    "operands": [
+     0,
+     255
+    ],
+    "axes": [
+     5,
+     7,
+     9,
+     51,
+     60,
+     135
+    ],
+    "word": "101100",
+    "causes": [
+     9,
+     93
+    ]
+   }
+  ]
+ }
+}

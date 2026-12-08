@@ -1,0 +1,9 @@
+# What stops depth two being paid
+
+This synthesis draws its claims from the pairing ticket. Every row that the frozen reader (A464) read at nominal depth two in the 40 stored censuses of three studies was taken: two credited parts, 177 rows in all. For each row, every pair of the write's names was taken, and every earlier credited reading of one name was paired with every one of the other. Each pairing climbed six tests: compatible parts, a full panel before the write, the exact table after it, each lower cause returning the word, each parent closing returning it, and four-to-three.
+
+The [finding](../../../research/UNPAID-READINGS-20261208-001/finding.md) has one pairing outside the controls that passes all six. It is on the closed arm of the built two-constituent lower (A468), seed 1, birth 96. Its two depth-one parts were paid from the two constituents' originals and had never shared a knot, and one write joins them. Separate code passes it, and so do the two-constituents referee and every further archived check that was run. Those are pinned four-to-three, parent cuts at a shared complete original, the panel widened by the separator, parent B's sibling, and the six births alone. The reader read it at depth one only because its capped book had dropped both parts' readings.
+
+Every other row stops. Most stop before the write: the merged word has no state there. Five stop only at four-to-three, and each of them closes a pair already tied through an original. The open arm and the 47-original lower have no pairing passing all six tests.
+
+None of this is proved, and the matched true/fresh comparisons were not run. The join is one event, on a built lower, under a written rule. The [two-table report](../../../research/UNPAID-READINGS-20261208-001/decision.md) gives the counts and the next directions.

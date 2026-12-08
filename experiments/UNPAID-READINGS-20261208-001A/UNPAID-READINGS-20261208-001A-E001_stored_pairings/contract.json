@@ -1,0 +1,29 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "The 16 built joins at birth 10 must pass all six tests; the two-constituent depth-two credits must reproduce their four-to-three failure.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "UNPAID-READINGS-20261208-001A-E001",
+  "first_signal": "A pairing passing all six tests outside the controls.",
+  "forbidden_inputs": "No new tape; no change to the stored readings.",
+  "input_revision": "53d710a66f1270be1d1127d2106cd5e4a41af5d5",
+  "input_sha256": {
+    "research/NEIGHBOUR-THIRD-20261208-001/census/either_bare_s1.json": "28340ae3d08d1bb85227f49e7a63901d57499dc4f2ddfc76f15c896a14faa24e",
+    "research/OWN-OUTPUT-JOINS-20261208-001/regrade.py": "7a48de7f3c5705008ef052245a26abffb16a9b018713eb8eb7f8298db0acd9e7",
+    "research/RUNNING-CLOSINGS-20261207-001/census/after10_s1.json": "aab03d1839cbe7eab121e87f53fdc0065d62bbce356125d26d711ef064e8c036",
+    "research/TWO-CONSTITUENTS-20261208-001/census/closed_s1.json": "4ce9f7b318af31fc49e8f3635a8243ea7e526ce9c8e8e9cd44b1ba312cfd9c5c",
+    "research/TWO-CONSTITUENTS-20261208-001/deep_checks.py": "e9690ec34a94d61c9269c7c7d9590409247d3f81a0e40e2f1995bf8826684cbe",
+    "research/UNPAID-READINGS-20261208-001/frozen.sha256": "47c7c5d478fc1d185ef1ab5a6eec536939af150427b060f1f99360ab5cf8720f",
+    "research/UNPAID-READINGS-20261208-001/instrument.md": "805f47956db1372f32e159ac5073cc8e9db39f3b57d9a181f7484b8c82bf2367",
+    "research/UNPAID-READINGS-20261208-001/pairings.py": "a45dd7c8da299b527aa11a324bf7b6eae25e8f5ffa2af603aa51af324dacda34"
+  },
+  "inputs": "The 177 credited rows of nominal depth two in the 40 stored censuses of the two-constituents, running-closings and neighbour-third studies, and the readings those censuses stored.",
+  "nonclaims": "Only stored readings; no matched true/fresh comparisons; no rate.",
+  "preregistration": "research/UNPAID-READINGS-20261208-001/instrument.md",
+  "primary_observable": "For each row, the furthest rung of the six-test ladder reached by any pairing of stored readings, and every pairing passing all six, rechecked by separate code.",
+  "question": "What stops a reading at nominal depth two being paid at depth two?",
+  "resource_ceiling": "One process per census, one core and 4 GiB; the whole run took seconds.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "Every row of nominal depth two in the 40 stored censuses through the ladder, every passing pairing rechecked; then the two-table report.",
+  "ticket": "UNPAID-READINGS-20261208-001A"
+}

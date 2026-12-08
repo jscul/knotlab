@@ -9089,6 +9089,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The self-layering study's theorem (paid joins of every finite depth infinitely often on one history, almost surely once the fifth name is born), its run, and the protected-set count (the walk's stopping chance swapped there).
 - **Challenge.** Another chance b, another stopping chance s or a fixed walk length, a walk weighted by knots rather than partners, a third uniform within r steps (the first design, grow_local.py), or law A itself; the theorem is stated for every b and s in (0, 1) and is about the class, the run is about the registered choice.
 - **History.**
+  - 2026-12-08 · Scaffold test (the pattern-rate study, proof section 4): the positive lower share holds for every rule whose third's chance is bounded by local partners (R1, R2), so it is about that class, not this walk; law A's uniform third loses it for patterns with an old write.
   - 2026-12-08 · Reworded after the referee of the self-layering study: "almost surely, once the fifth name is born"; "a third uniform within r steps" for "the uniform near third".
   - 2026-12-08 · Adopted for [the self-layering law study](../research/SELF-LAYER-LAW-20261208-001/steps.md), on the advisor's repair of a third drawn uniformly within r steps.
 

@@ -1,8 +1,9 @@
 # Does the A454 law alone make depth-two joins ready? Pre-registration
 
 Epic `WEAVE-ALONE-DEPTH-20261208-001` (`ONE-HISTORY-DEPTH-20261207-001#2`; `READY-DEPTH-TWO-20261208-001#1`; goals G18,
-G17), 2026-12-08. Written after the legality check and the reader's census were read, and before any probe result was
-read. The canonical K1–K3 test is unchanged.
+G17), 2026-12-08. Written after the legality check and the reader's census were read, while the probe ran and before any probe result was
+read (the referee notes the file was last saved 14 seconds after the last probe file, so the order cannot be checked from
+the files). The canonical K1–K3 test is unchanged.
 
 ## The question
 
@@ -17,7 +18,7 @@ law, ever offer one? Its only old writes are its closes, local by construction, 
   writes that are not A454 closes. On the 139-original archive 6 of 22. The advisor predicted 7 of 10 illegal by hand.
 - **Census** (`parts/`, direction 1's frozen reader, frozen lower, stored weight-one A454 samples read to width 1,150):
   seeds 0, 1, 2 at a base of 100 names credit 3, 7 and 13 closings among 289, 307 and 293 closes; seed 0 at 200 credits 18
-  among 259. All at depth one. Closes on three upper-born names: 0 or 1 credited of 145 to 228.
+  among 259. All at depth one. Closes on three upper-born names: 0 or 1 credited of 146 to 228 (145 in the first version, a typo the referee caught).
 
 ## The probe (weave.py)
 

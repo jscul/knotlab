@@ -1,0 +1,368 @@
+[
+ {
+  "case": "s15_W100",
+  "stretch": [
+   83,
+   52,
+   34,
+   51,
+   41,
+   56
+  ],
+  "births": [
+   [
+    34,
+    51,
+    100
+   ],
+   [
+    34,
+    52,
+    100
+   ],
+   [
+    41,
+    51,
+    100
+   ],
+   [
+    52,
+    100,
+    101
+   ],
+   [
+    41,
+    100,
+    102
+   ],
+   [
+    52,
+    83,
+    101
+   ],
+   [
+    41,
+    56,
+    102
+   ],
+   [
+    100,
+    101,
+    102
+   ]
+  ],
+  "legal": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "depth_two_credit": {
+   "free": 101,
+   "operands": [
+    100,
+    102
+   ],
+   "axes": [
+    26,
+    29,
+    34,
+    41,
+    72,
+    77,
+    101
+   ],
+   "word": "1111000",
+   "causes": [
+    60,
+    72,
+    92,
+    98
+   ],
+   "allowed_before": true,
+   "lost_after": true,
+   "prime_after": true,
+   "panel_exact": true,
+   "each_cause_returns_word": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "word_without_free_name_lost_after": false
+  },
+  "readiness_tests": [
+   {
+    "parts_from": "reader",
+    "g": 101,
+    "outputs": [
+     100,
+     102
+    ],
+    "part_births": [
+     2,
+     7
+    ],
+    "name_refusals": [
+     "output_born_on_other_output"
+    ],
+    "status": "READY",
+    "cp": [
+     60,
+     92
+    ],
+    "cq": [
+     72,
+     98
+    ]
+   },
+   {
+    "parts_from": "reader",
+    "g": 101,
+    "outputs": [
+     100,
+     102
+    ],
+    "part_births": [
+     3,
+     7
+    ],
+    "name_refusals": [
+     "output_born_on_other_output"
+    ],
+    "status": "joined_panel_not_full_before",
+    "cp": null,
+    "cq": null
+   },
+   {
+    "parts_from": "referee",
+    "g": 101,
+    "outputs": [
+     100,
+     102
+    ],
+    "part_births": [
+     2,
+     7
+    ],
+    "name_refusals": [
+     "output_born_on_other_output"
+    ],
+    "status": "READY",
+    "cp": [
+     60,
+     92
+    ],
+    "cq": [
+     72,
+     98
+    ]
+   },
+   {
+    "parts_from": "referee",
+    "g": 101,
+    "outputs": [
+     100,
+     102
+    ],
+    "part_births": [
+     3,
+     7
+    ],
+    "name_refusals": [
+     "output_born_on_other_output"
+    ],
+    "status": "joined_panel_not_full_before",
+    "cp": null,
+    "cq": null
+   }
+  ]
+ },
+ {
+  "case": "s10_W200",
+  "stretch": [
+   197,
+   85,
+   45,
+   83,
+   91,
+   125
+  ],
+  "births": [
+   [
+    45,
+    83,
+    200
+   ],
+   [
+    45,
+    85,
+    200
+   ],
+   [
+    83,
+    91,
+    200
+   ],
+   [
+    85,
+    200,
+    201
+   ],
+   [
+    91,
+    200,
+    202
+   ],
+   [
+    85,
+    197,
+    201
+   ],
+   [
+    91,
+    125,
+    202
+   ],
+   [
+    200,
+    201,
+    202
+   ]
+  ],
+  "legal": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "depth_two_credit": {
+   "free": 201,
+   "operands": [
+    200,
+    202
+   ],
+   "axes": [
+    1,
+    45,
+    91,
+    99,
+    121,
+    180,
+    201
+   ],
+   "word": "1111000",
+   "causes": [
+    61,
+    121,
+    143,
+    220
+   ],
+   "allowed_before": true,
+   "lost_after": true,
+   "prime_after": true,
+   "panel_exact": true,
+   "each_cause_returns_word": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "word_without_free_name_lost_after": false
+  },
+  "readiness_tests": [
+   {
+    "parts_from": "reader",
+    "g": 201,
+    "outputs": [
+     200,
+     202
+    ],
+    "part_births": [
+     2,
+     7
+    ],
+    "name_refusals": [
+     "output_born_on_other_output"
+    ],
+    "status": "READY",
+    "cp": [
+     61,
+     143
+    ],
+    "cq": [
+     121,
+     220
+    ]
+   },
+   {
+    "parts_from": "reader",
+    "g": 201,
+    "outputs": [
+     200,
+     202
+    ],
+    "part_births": [
+     3,
+     7
+    ],
+    "name_refusals": [
+     "output_born_on_other_output"
+    ],
+    "status": "joined_panel_not_full_before",
+    "cp": null,
+    "cq": null
+   },
+   {
+    "parts_from": "referee",
+    "g": 201,
+    "outputs": [
+     200,
+     202
+    ],
+    "part_births": [
+     2,
+     7
+    ],
+    "name_refusals": [
+     "output_born_on_other_output"
+    ],
+    "status": "READY",
+    "cp": [
+     61,
+     143
+    ],
+    "cq": [
+     121,
+     220
+    ]
+   },
+   {
+    "parts_from": "referee",
+    "g": 201,
+    "outputs": [
+     200,
+     202
+    ],
+    "part_births": [
+     3,
+     7
+    ],
+    "name_refusals": [
+     "output_born_on_other_output"
+    ],
+    "status": "joined_panel_not_full_before",
+    "cp": null,
+    "cq": null
+   }
+  ]
+ }
+]

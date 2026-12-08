@@ -2325,6 +2325,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-06 | How much does growth have to remember to give the endless six-regular weave? (`WEAVE-MEMORY-20261206-001`) | [closure](proofs/WEAVE-MEMORY-20261206-001Z/WEAVE-MEMORY-20261206-001Z-P001_synthesis/proof.md) | [folder](research/WEAVE-MEMORY-20261206-001/) |
 | 2026-12-07 | Does depth keep rising on one history? (`ONE-HISTORY-DEPTH-20261207-001`) | — | [folder](research/ONE-HISTORY-DEPTH-20261207-001/) |
 | 2026-12-07 | Do credited closings keep coming on one running upper? (`RUNNING-CLOSINGS-20261207-001`) | [closure](proofs/RUNNING-CLOSINGS-20261207-001Z/RUNNING-CLOSINGS-20261207-001Z-P001_census_outcome/proof.md) | [folder](research/RUNNING-CLOSINGS-20261207-001/) |
-| 2026-12-08 | Does drawing the old third among the payer's neighbours keep closings coming? (`NEIGHBOUR-THIRD-20261208-001`) | — | [folder](research/NEIGHBOUR-THIRD-20261208-001/) |
+| 2026-12-08 | Does drawing the old third among the payer's neighbours keep closings coming? (`NEIGHBOUR-THIRD-20261208-001`) | [closure](proofs/NEIGHBOUR-THIRD-20261208-001Z/NEIGHBOUR-THIRD-20261208-001Z-P001_neighbour_outcome/proof.md) | [folder](research/NEIGHBOUR-THIRD-20261208-001/) |
 | 2026-12-08 | Can the closing reader see a depth-two join that a tape did not build? (`OWN-OUTPUT-JOINS-20261208-001`) | [closure](proofs/OWN-OUTPUT-JOINS-20261208-001Z/OWN-OUTPUT-JOINS-20261208-001Z-P001_regrade_outcome/proof.md) | [folder](research/OWN-OUTPUT-JOINS-20261208-001/) |
 

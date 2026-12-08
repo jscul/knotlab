@@ -9099,4 +9099,5 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The age-versus-layer study's verdicts.
 - **Challenge.** Match on the least or greatest knots per name, or on the knots meeting a set in two or more names; use cohorts of other widths; compare across read points.
 - **History.**
+  - 2026-12-08 · Challenged by its own study and its referee. Under twelve other matchings (least, greatest, knots meeting in two names, the surrounding names' knots) the one-law 9/10 verdict stands, and it holds inside cohort 0 (names under 50 against 50 to 99), so the cohort boundary carries no weight: the gap follows birth order beyond knots per name. On closed 94 the matched null had power 0.23 to 0.43 against the kinds study's effect. Status stays Assumed, as a reading choice. [Decision](../research/AGE-LAYER-20261208-001/decision.md).
   - 2026-12-08 · Registered with the study's frozen instrument, before its results. [Instrument](../research/AGE-LAYER-20261208-001/instrument.md).

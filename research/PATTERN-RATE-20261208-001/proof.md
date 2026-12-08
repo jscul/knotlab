@@ -1,7 +1,7 @@
 # Under the walk law every attachable pattern is completed at a positive share of names
 
 *Written on the advisor's corrected plan (thinning, a martingale variance bound, no bound on old writes needed), with the
-four mends of its close review; for the referee.*
+four mends of its close review and the referee's fixes (R1, confirmed with fixes; [report](referee-R1/report.md)).*
 
 ## Setting
 
@@ -23,8 +23,8 @@ For every attachable H there is α_H > 0, depending only on H, b and s, such tha
   liminf S_n / n ≥ α_H.
 
 So every attachable pattern, those with old writes included, roots a completed protected copy at a positive lower share
-of names. No limit of S_n/n is shown; copies overlap (a name lies in up to 2^N − 1 attempts), and each is protected only up
-to its completion. The joins of every
+of names. No limit of S_n/n is shown (only for the thinned count); copies overlap (a name lies in at most 2^N − 1 attempts), and
+each is protected only up to its completion. The joins of every
 finite depth are such patterns (SELF-LAYER-LAW, Theorem 3).
 
 ## 1. Exact races by thinning
@@ -36,10 +36,13 @@ is deterministic), and T is admitted on every continuation (SELF-LAYER-LAW secti
 m_T/m_end ≥ q, where q is the race's bound computed from the degrees of the names of D; these degrees are frozen until the
 race ends (y keeps exactly its exterior partners a and c, z keeps exactly a), so q is a constant of the race.
 
-Add to the filtration independent uniform coins. If the draw is T, declare the race a *thinned success* when the coin is
+Add to the filtration independent uniform coins, one per attempt and per draw (a draw can be the target of two
+attempts at once). If the draw is T, declare the race a *thinned success* when the coin is
 below q·m_end/m_T (at most 1), otherwise a thinned failure; any other accepted touching draw is a failure. Then, given
 the whole past and that the draw ends the race, the thinned success has chance exactly q. Refused draws change nothing,
-since the statement is conditional on the draw ending the race. Each race ends almost surely on E (Lemma 2 there), which
+since the statement is conditional on the draw ending the race. The exactness holds from any time k inside the race,
+not only from its start: P(thinned success | F_k) = q·P(the race ends | F_k) = q, which section 2 uses. Each race ends
+almost surely on E (Lemma 2 there), which
 the exactness needs: otherwise the chance would only be at most q. A thinned success is a real success, so the real
 attempt succeeds with chance at least that of the thinned one.
 
@@ -81,7 +84,7 @@ suppose
   chance at most C·deg(x)/P,
   for a constant C; and
 - **(R2) local reach for H:** for each old write of H, given its pair, R names its third with chance at least a constant
-  c_t > 0 that depends only on the degrees of the pattern's names (frozen during the race).
+  c_t > 0 that depends only on H (frozen during the race).
 
 Then Lemma 2 holds with w(t) = b·c_t for old writes and the touch bound (1 + bC)·Σ_D deg/P, every race has a chance
 bounded after any past, and the recurrence theorem and the theorem above hold for every attachable H meeting (R2); the
@@ -92,35 +95,36 @@ launch, the gate and sections 1–3 do not depend on R.
 - **A third uniform within one step of the pair** meets (R1) with C = 2 (charge each asking pair to its end c next to x;
   the deg(c) pairs at c each have at least deg(c) − 1 ≥ deg(c)/2 names in reach, so the chance is at most
   Σ_{c next to x} deg(c)·2b/(deg(c)·P) = 2b·deg(x)/P) and (R2) for old writes whose third is one step from its pair: every
-  attachable pattern of such writes, not the paid joins, whose thirds lie three or four steps away.
+  attachable pattern of such writes, not the paid joins, whose thirds lie three or more steps away.
 - **A third uniform within r ≥ 2 steps** fails (R1) in a fan of K² pairs two steps from a name (the advisor's
-  counterexample): the proof does not apply, and the result is open there.
+  counterexample; the referee reproduced it on a reachable family, intrusion (m + 1)/4), and (R2) fails for writes on a
+  pair holding y or z: the proof does not apply, and the result is open there.
 - **Law A, a third uniform over all names,** fails (R2): an old write's chance is b/n, and the remark below gives share
   zero for patterns with an old write.
 
-So the positive lower share is about the class of rules whose third is weighted by local partners (R1 and R2), not about
+So the positive lower share is about the class of rules meeting R1 and R2, not about
 A477's particular walk; it is lost when the third is drawn uniformly over the whole stage. A census under the two uniform
 local rules (`census_rules.json`, 15 histories each at b = 1/2) gives race shares of the walk law's order, the launch
 shares level by thirds of the birth index (0.52, 0.50, 0.53 and 0.45, 0.45, 0.47): launch 0.51 and 0.45 (walk 0.64, law A 0.31), u on (y,z) 0.13 and 0.12 (walk 0.18, law A 0.08);
-they also completed the three-write pattern with an old write (2 of 26 and 1 of 22 resolved fourth races), which neither the
-walk nor law A did on their histories.
+three resolved fourth races ended in an old write inside (the one-step rule: (y,u,v) and (z,u,v); the two-step rule:
+(z,u,v), a different pattern), against the walk's 0 of 47, not a significant contrast (Fisher 0.12).
 
 ## What the theorem does not say
 
 - **A share of the stage.** S_n counts names whose attempt succeeds at any later time; an attempt can stay open long (on
-  the stored histories 4,604 of 10,998 launches at b = 1/2 were still open when the history ended). A share of copies
+  the stored histories 4,604 of 10,982 launches from name 4 at b = 1/2 were still open when the history ended). A share of copies
   present at a given stage, a share per knot or a waiting time needs the number of held pairs to stay of the order of the
   names (P = O(n)); the advisor sketched a drift bound for b < 1/3 (by hand, in no proof), and for b ≥ 1/3 it cannot
   follow from faithfulness alone (a stage whose knots all hold one name is faithful and reachable). The stored histories
   have old writes a name 1.50 and 1.49 at names 250 and 500 at 9/10, 0.28 and 0.30 at 1/2.
 - **Which patterns are frequent.** α_H is tiny for patterns with old writes (about 4·10^(−6) at b = 1/2 and 4·10^(−8) at
   9/10 for the three-write pattern (y,z,u), (y,z,v), (y,u,v), by the advisor's table), and nothing here ranks patterns.
-- **Law A (a remark, by hand, the advisor's, for the referee to check).** During a protected attempt the fresh offer on
+- **Law A (a remark, the advisor's, refereed: a correct proof).** During a protected attempt the fresh offer on
   (a, y) is always admitted and ends the race; under law A a named old third is drawn with chance at most 3b/(Pn)
   (`growth.py` 254, a uniform present name), so a race for an old write is won with chance at most 3b/((1 − b)n), the
   expected number of the first n names completing a pattern with an old write is at most (3b/(1 − b))(1 + ln n), and
-  Markov's inequality along n = 2^j with monotonicity gives share zero almost surely, with no bound on P. That fresh
-  patterns keep a positive share under law A needs P = O(n) (the launch chance is at least 2(1 − b)/(2 + bP/n)), so
-  whether the contrast between the laws is exactly the old writes is not shown.
+  Markov's inequality along n = 2^j with monotonicity gives share zero almost surely, with no bound on P. For fresh
+  patterns under law A the launch bound 2(1 − b)/(2 + bP/n) needs P = O(n), so whether the contrast between the laws is
+  exactly the old writes is not shown.
 - **Known mathematics.** Thinning, martingale differences and Chebyshev along squares are standard; what is new is the
   exact race chance that the walk's resting law gives (SELF-LAYER-LAW, Lemmas 1–2).

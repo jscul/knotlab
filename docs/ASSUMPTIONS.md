@@ -534,6 +534,7 @@ evidence: results and their status come from the records each entry links.
 | [A476](#a476--a-facts-layer-by-what-made-it) | A fact's layer by what made it | scaffold | Assumed |
 | [A477](#a477--the-walk-law-one-law-from-one-knot-its-old-third-found-by-a-walk-from-the-paying-pair) | The walk law: one law from one knot, its old third found by a walk from the paying pair | scaffold | Assumed |
 | [A478](#a478--match-facts-on-knots-per-name-in-cohorts-of-100-names) | Match facts on knots per name, in cohorts of 100 names | scaffold | Assumed |
+| [A479](#a479--read-one-write-changes-only-on-sets-holding-two-names-of-the-write) | Read one-write changes only on sets holding two names of the write | scaffold | Assumed |
 
 ## Entries
 
@@ -9102,3 +9103,14 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-08 · Challenged by its own study and its referee. Under twelve other matchings (least, greatest, knots meeting in two names, the surrounding names' knots) the one-law 9/10 verdict stands, and it holds inside cohort 0 (names under 50 against 50 to 99), so the cohort boundary carries no weight: the gap follows birth order beyond knots per name. On closed 94 the matched null had power 0.23 to 0.43 against the kinds study's effect. Status stays Assumed, as a reading choice. [Decision](../research/AGE-LAYER-20261208-001/decision.md).
   - 2026-12-08 · Registered with the study's frozen instrument, before its results. [Instrument](../research/AGE-LAYER-20261208-001/instrument.md).
+
+### A479 · Read one-write changes only on sets holding two names of the write
+
+**Assumed** · 2026-12-08 · scaffold
+
+- **Statement.** The 16-to-12 study's per-write census, and the four-name follow-on's at-write census, read only four-name sets (a, b, c, d) holding two names of an old write (a, b, t). There a write removes only words with a = b, and the change is read from the stage with a = b = 0 and t = 1. Sets holding one name of the write or none are not read by these censuses.
+- **Why.** The form is exact and cheap: it reduces to the exclusive-ors that one pinned stage forces. The advisor named it the cheapest form of a two-pair change at one write.
+- **Rests on it.** The census counts of the 16-to-12 study (771 sets, 389 of class (0, 2)), which are lower bounds on all one-write changes; any statement that a (0, 2) change at a knot holding none of the set's names is not found.
+- **Challenge.** Read sets holding one or no name of the write (sampled 4-sets near the write, or an exact census on small stages); the 16-to-12 study's Part 1 already has one such change of class (1, 1) and one at a knot holding one name of class (2, 2).
+- **History.**
+  - 2026-12-08 · Registered with the 16-to-12 study's close. [Finding](../research/SIXTEEN-TWELVE-20261208-001/finding.md).

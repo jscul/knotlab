@@ -148,15 +148,17 @@ def main():
                            abs(c['greatest_depth'] - f['greatest_depth']) <= 1}
     checks['P6'] = {'cells': grow, 'holds': bool(grow) and all(v['ok'] for v in grow.values())}
     # P7: caps
-    capc = {}
+    capc = {}   # P7 keeps its registered window, width up to 3W (the deviation moved only P1, P2, P3 and P5)
     for c in cells:
         if c['cap'] == 12 and c['kmax_original'] == 4:
             continue
         f = main_cell(c['law'], c['seed'], c['W'])
-        capc[c['case']] = {'depth': c['greatest_depth'], 'credited': c['credited'],
-                           'frozen_depth': f['greatest_depth'] if f else None, 'frozen_credited': f['credited'] if f else None,
-                           'ok': f is not None and c['greatest_depth'] == f['greatest_depth'] and
-                           abs(c['credited'] - f['credited']) < 0.1 * max(1, f['credited'])}
+        mine, theirs = c['to_3W'], f['to_3W'] if f else None
+        capc[c['case']] = {'depth': mine['greatest_depth'], 'credited': mine['credited'],
+                           'frozen_depth': theirs['greatest_depth'] if f else None,
+                           'frozen_credited': theirs['credited'] if f else None,
+                           'ok': f is not None and mine['greatest_depth'] == theirs['greatest_depth'] and
+                           abs(mine['credited'] - theirs['credited']) < 0.1 * max(1, theirs['credited'])}
     checks['P7'] = {'cells': capc, 'holds': bool(capc) and all(v['ok'] for v in capc.values())}
     # P8: law B
     b_cells = [c for c in cells if c['law'].startswith('B') and c['reading'] == 'frozen' and c['cap'] == 12

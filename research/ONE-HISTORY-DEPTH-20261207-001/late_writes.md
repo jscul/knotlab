@@ -6,15 +6,16 @@ wholly on the prefix after it, K_W being the knots it already has. The advisor p
 proved the same finiteness with Lévy's conditional Borel–Cantelli lemma, which is not needed for it.
 
 **What the conditional bound adds is a rate.** Before raw draw t the stage has n_t names and P_t held pairs. A late write
-needs the drawn pair on the prefix (at most 3K'_t of the P_t held pairs, K'_t the knots on the prefix by then) and an old
-third on the prefix (chance 9/10 · W/n_t). Every name beyond the n_0 names of the start was born fresh on a held pair
+needs the drawn pair on the prefix (Q_t of the P_t held pairs, Q_t the held pairs with both names on the prefix; Q_t ≤
+3K'_t with K'_t the knots holding at least two prefix names, since an upper knot with two prefix names also makes a prefix
+pair; the referee found 20 to 291 such pairs per tape and W) and an old third on the prefix (chance 9/10 · W/n_t). Every name beyond the n_0 names of the start was born fresh on a held pair
 (x, y), and its knot made (x, z) and (y, z) held for the first time, so P_t ≥ 2(n_t − n_0). Hence
 
-  P(late write at draw t | the history so far) ≤ 27 K'_t W / (20 n_t (n_t − n_0)),
+  P(late write at draw t | the history so far) ≤ 9 Q_t W / (20 n_t (n_t − n_0)) ≤ 27 K'_t W / (20 n_t (n_t − n_0)),
 
-about W·K/n² per draw. With the width growing linearly in draws, the expected late writes after the width reaches m are of
-order W·K/m. The bound is proved; the linear width is computed, not proved: fresh offers were accepted about 97% of the
-time on the stored tapes, and no stage-by-stage bound holds (the advisor's family: one name held with every pair of k
+about W·Q/n² per draw. With the width growing linearly in draws, the expected late writes after the width reaches m are of
+order W·Q/m. The bound is proved; the linear width is computed, not proved: fresh offers were accepted about 97% of the
+time on the stored law-B tapes and 86% to 99% (pooled 93%) on the law-A tapes, and no stage-by-stage bound holds (the advisor's family: one name held with every pair of k
 others passes the gate and lets only 2/(k+1) of its held pairs take a fresh name).
 
 **What it means here.** At a fixed prefix the growing reading of the lower differs from the frozen one by finitely many

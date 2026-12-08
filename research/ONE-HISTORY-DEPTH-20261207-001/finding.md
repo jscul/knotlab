@@ -6,9 +6,12 @@ prefix gives more depth-one closings, about one per prefix name by the time the 
 names or more. A depth-two credit needs a write on three upper-born names; such writes are few in the windows read (1 to
 24 per history at width up to twice the prefix), so a zero there has little power. The long read on 47 originals has
 thousands of them, with 0 to 1% credited at any depth. Where the reader lists a pair of depth-one parts that a write could
-join, nearly every pair whose parts each carry two lower knots fails because one part's own reading has no allowed state
-left. These are computed counts under the frozen reader of direction 1, which reads one-step forcing only. Nothing here
-bounds what longer reasoning or another reader would credit. [Contract and deviations](preregistration.md) ·
+join, nearly every pair whose parts each carry two lower knots fails because one part's own reading has no allowed state;
+the referee found every such part dead from the moment the reader made it, so the reader's own zero at depth two carries
+little information. A reader-free bounded search on one history (the referee's) also found no depth-two join: the readings
+of two separate closings clash, mostly already on the prefix's own knots. These are computed counts under the frozen reader
+of direction 1, which reads one-step forcing only, refereed (confirmed with fixes). Nothing here bounds what longer
+reasoning or another reader would credit. [Contract and deviations](preregistration.md) ·
 [Per-case table](analysis.json) · [Depth-two diagnostic](diag_depth2.py)
 
 ## What was run
@@ -25,7 +28,9 @@ bounds what longer reasoning or another reader would credit. [Contract and devia
   the word and its complement lost after, a prime word, and 2^d separately necessary lower knots, 2^(d−1) on each side. It
   reproduces the ten archived closings (depths 1, 1, 2 and 1, 1, 2, 1, 1, 2, 3). It has no positive control at depth two
   on a prefix reading.
-- **Cases.** 80 in three systemd units (`job.py`, `job_scaffold.py`, `job_lawB.py`), about 30 CPU-hours.
+- **Cases.** 80 in three systemd units (`job.py`, `job_scaffold.py`, `job_lawB.py`), 37 CPU-hours by the runs' own
+  timings. The runs record the snapshot file's hash (ff479d93…), which is direction 1's frozen file (2d8e3bb8…) with one
+  added header paragraph.
 
 ## Depth-one closings by prefix (computed)
 
@@ -40,8 +45,8 @@ Law A, the seven confirmatory tapes pooled, at width up to 2W:
 | 400 | 1,028–1,195 | 425.3 | 1.06 | 0.65 | 7–24 | 1 | 67% |
 
 *New joins* are credited closings whose two operands were not held together before (A463). Law B gives the same picture:
-0.89 to 1.05 credited closings per prefix name on the four 47-original tapes at W = 47 to 400, 0.75 to 1.06 on the
-139-original tape, depth one in all 19 cells. Every case, including pilot seed 0, the 17 growing-lower cases and the 4
+0.75 to 1.17 credited closings per prefix name per cell (means over the four 47-original tapes 0.89 to 1.05 at W = 47 to
+400), depth one in all 19 cells. Every case, including pilot seed 0, the 17 growing-lower cases and the 4
 cap cases (support cap 36, original supports of up to 6 originals; the cap of 13 measured originals was not widened), has
 greatest depth one.
 
@@ -70,11 +75,27 @@ depth one, the reader's filters) and tests them in the reader's order with the r
 
 *One part's own reading has no state*: the measured originals of one part's support, with their values, are already
 impossible before the write. The reader derives supports for a closing's output by merging its operands' supports without
-checking that the merged reading can occur, so many listed parts are not live. *Knot on equal names*: a knot of the stage
+checking that the merged reading can occur. The referee found every such dead part (154 of 154 on A seed 2 at W = 47, 338
+of 338 on B47 seed 1) already dead on the stage where the reader made it, and a reader keeping only live supports finds no
+well-formed depth-two pair at all on A seed 2, W = 47: an artifact of the reader, not readings spent by later births. *Knot on equal names*: a knot of the stage
 lies wholly on measured originals the joint reading sets equal. *Union on the lower*, *at the later part*, *tied later*:
 each part's reading can occur but not both together, already on the prefix's own knots, on the stage where the later part
 was completed, or only after later births. Thin pairs fail the same ways, and those that pass the panel tests lack two
 separately necessary lower knots on some side. No pair reached depth two. Only 13 to 23 writes per case offered any pair.
+
+## Referee (R1, confirmed with fixes)
+
+The referee rechecked all 16,245 credited closings with its own SAT code on the literal stages: every one passes, and all
+247 ranked at nominal depth two have exactly two separately necessary lower knots in the whole lower, so none could carry
+depth two. Its own re-implementation of the reader reproduced every old-write row of two cases and two diagnostic rows. On
+law A seed 2 at W = 100 to 3W it searched without the reader: of 57 pairs of earlier credited closings that a later write
+names, 5 clash on a name and 46 joined readings have no state although each is alive alone (42 already on the prefix lower,
+1 at the later closing, 3 through later births); 26 prime words remain, and a strict recheck of every candidate whose parts
+both pass through credited closings (11) finds none that qualifies at depth two. The nearest miss, write 419, is prime on a
+full panel with separately necessary lower knots on disjoint parts and fails only because one part's reading lies inside
+the other's; its second part needs longer than one-step forcing. Bound: one tape, 60 random states per orientation. Its
+fixes are folded in above: P7's window, the law-B range, the dead-at-creation reading of the diagnostic, the late-write
+proof step, the CPU time. [Report](referee-R1/report.md)
 
 ## What this does not show
 
@@ -97,7 +118,7 @@ separately necessary lower knots on some side. No pair reached depth two. Only 1
 | P4 | Holds on all seven tapes: 0.26–0.46 per old write at n/W ≤ 3 against 0.015–0.032 beyond 6, mostly by composition |
 | P5 | Holds on all seven tapes: totals rise with W |
 | P6 | Fails in 9 of 17 cells: late writes are causes of 14–50% of credited closings at W ≤ 139 (10% allowed at W ≤ 100, 30% above), 10–19% at W ≥ 200; greatest depth unchanged everywhere |
-| P7 | Holds: support cap 36 and original supports of 6 leave depth one and change counts by 0–10% |
+| P7 | Fails in 2 of 4 at its registered window (width ≤ 3W): the support cap 36 raises credited counts by 23.6% (55 to 68) and 14.2% (176 to 201); original supports of 6 change nothing; depth one in all four. First scored at ≤ 2W by mistake; the referee caught it |
 | P8 | Holds: law B depth one in all 19 cells, P3's band in every cell |
 
 ## Reproduce

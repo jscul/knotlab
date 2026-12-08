@@ -8969,3 +8969,4 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare with the open arm (done in the same study), refuse only knots spanning both constituents, or let the lower keep growing instead.
 - **History.**
   - 2026-12-08 · Registered before the first production tape. [Instrument](../research/TWO-CONSTITUENTS-20261208-001/instrument.md).
+  - 2026-12-08 · Tested against the open arm. At the reader's standard the result is about this rule: two depth-two credits joining the constituents under it, none without it, and rows read at nominal depth two 95 against 20. At the archived paid standard neither arm has a depth-two join, so that zero survives the change. [Decision](../research/TWO-CONSTITUENTS-20261208-001/decision.md).

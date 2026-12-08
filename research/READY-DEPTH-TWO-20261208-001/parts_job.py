@@ -1,7 +1,8 @@
 """Shared-runner job: the closing reader read to the tape's end, to list the depth-one parts a later write could join.
 
 Uses the one-history census unchanged (research/ONE-HISTORY-DEPTH-20261207-001/census.py, frozen reader 2d8e3bb8) on
-law-A histories at prefixes W = 100 (seeds 2, 6, 8) and W = 200 (seed 2, the second choice of prefix), frozen lower,
+law-A histories at prefixes W = 100 (seeds 2, 6, 8) and W = 200 (seed 2, the second choice of prefix), and the law-B
+tape B47 seed 1 at W = 100 (the second choice of start), frozen lower,
 every birth after the prefix. Writes parts/<case>.json.gz.
 """
 from pathlib import Path
@@ -11,7 +12,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 OLD = HERE.parent / 'ONE-HISTORY-DEPTH-20261207-001'
-CASES = (('A', 2, 100), ('A', 6, 100), ('A', 8, 100), ('A', 2, 200))
+CASES = (('A', 2, 100), ('A', 6, 100), ('A', 8, 100), ('A', 2, 200), ('B47', 1, 100))
 
 
 def cases():

@@ -59,7 +59,7 @@ These directions and ratings are the advisor's (Fable 5.2, extra-high effort, re
 **Goals:** G18 and G17 checkpoint: capability gained (computed).
 **Assumptions:** No new entry. A464's history records that its cap hid a reading that passes every test. A468's history records the correction.
 **Scaffolds:**
-- **The reader (A464).** It supplied the stored readings and was not varied here. At a cap of 48 it finds the birth-96 join itself (referee), so the join does not depend on the cap of 12; the zeros elsewhere may.
+- **The reader (A464).** It supplied the stored readings and was not varied here. At a cap of 48 it credits the same write at depth two by another reading (referee), so the join does not depend on the cap of 12; the zeros elsewhere may.
 - **The built lower and A468.** The join depends on both so far. The missing-cells study tests the closed rule on two grown lowers and a different rule on the built lower. A law with a growing base should replace both.
 - **The order of the ladder's rungs.** It is a reading choice that only names where a row stops. Changing the order of full panel and table moved 34 rows between those two rungs and nothing past them.
 

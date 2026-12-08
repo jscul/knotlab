@@ -1,4 +1,4 @@
-"""Positive control: the probe must find the archived depth-two (and depth-three) joins ready.
+"""Positive control: the probe must find the archived depth-two joins ready (the depth-three join at 139/22 was not run).
 
 On the archived paid histories (47 originals, ten births; 139 originals, 22 births), read with their own lowers as the
 base, the probe runs `actual` before every old write and a full checkpoint just before each archived join of depth two or
@@ -18,7 +18,9 @@ sys.path.insert(0, str(ROOT / 'research/RANDOM-UPPER-JOIN-20261206-001/alternati
 import same_payer_replay as old  # noqa: E402
 from probe import Probe  # noqa: E402
 
-DEEP = {47: (10,), 139: (10, 20, 22)}
+# The depth-three join at 139/22 (parts of depth two, an eleven-letter joined reading) ran over three hours without
+# finishing its checkpoint and was stopped; it is reported as not run.
+DEEP = {47: (10,), 139: (10, 20)}
 
 
 def main():

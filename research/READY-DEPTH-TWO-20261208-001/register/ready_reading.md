@@ -1,0 +1,10 @@
+### A? · Call a write ready when it joins two live credited readings into a prime lost word
+
+**Assumed** · 2026-12-08 · scaffold
+
+- **Statement.** At a stage of one history read against its first W names, a write the law could make (a legal offer: an unheld triple holding a held pair) is ready at depth two when it joins the outputs of two of the reader's credited depth-one closings whose readings still have a state; the parts are separate (different outputs, disjoint causes, neither output an operand of the other closing or born on it); the two readings, oriented to force both outputs equal, merge without a clash into a joined reading with a full panel; that reading with the third is itself the prime lost word after the write, on a panel that loses exactly the word and its complement; two of each part's own causes are separately necessary, each freeing its own output while the other holds; and the whole-stage gate admits the write. Its chance per raw draw is its held pairs over all held pairs, times 9/10, over the width; ready writes are counted at ten equally spaced checkpoints.
+- **Why.** The reader's own zero at depth two carried little information (its listable parts were dead readings); joining the actual readings of credited closings, as the one-history referee did, gives a reader-free test that the archived depth-two joins pass.
+- **Rests on it.** The ready counts, chances and expected draws of [the ready-write probe](../research/READY-DEPTH-TWO-20261208-001/decision.md).
+- **Challenge.** Admit names forced from an output through later fresh births as parts, run the paid standard's sibling, four-to-three, parent-cut and matched comparisons on each ready write, count readiness at every birth instead of at checkpoints, or replace the reader's credits by a reader-free census of parts.
+- **History.**
+  - 2026-12-08 · Adopted for [the ready-write probe](../research/READY-DEPTH-TWO-20261208-001/decision.md); tightened before the freeze after the advisor found the pilot counted every ready write twice (one per sign) and admitted prime sub-words.

@@ -1,4 +1,4 @@
-"""Replay a law-A history and record the raw draw index of every accepted birth (the tapes store only totals).
+"""Replay a law-A or law-B history and record the raw draw index of every accepted birth (the tapes store only totals).
 
 Every call of the draw is one raw draw, a repeat included; the replay asserts the same accepted triples as the stored tape.
 Run from the repository root: .venv/bin/python -B research/READY-DEPTH-TWO-20261208-001/rawdraws.py --seed 2
@@ -29,8 +29,11 @@ grow.growth.Held.draw = counting_draw
 def main():
     p = ArgumentParser()
     p.add_argument('--seed', type=int, required=True)
+    p.add_argument('--law', default='A', choices=('A', 'B47'))
     a = p.parse_args()
-    stored = json.loads(gzip.decompress((ROOT / f'research/ONE-HISTORY-DEPTH-20261207-001/histories/A_s{a.seed}_b3000.json.gz').read_bytes()))
+    name = f'A_s{a.seed}_b3000.json.gz' if a.law == 'A' else f'B47_s{a.seed}_b3000.json.gz'
+    stored = json.loads(gzip.decompress((ROOT / 'research/ONE-HISTORY-DEPTH-20261207-001/histories' / name).read_bytes()))
+    start = [tuple(k) for k in stored['start']]
     accepted, index = [], []
 
     def trace(batch, ok, reason):
@@ -38,9 +41,9 @@ def main():
             accepted.append(list(batch[0]))
             index.append(COUNT[0])
 
-    grow.growth.generate(grow.START, 'pair', 1, 0.9, a.seed, 3000, trace=trace)
+    grow.growth.generate(start, 'pair', 1, 0.9, a.seed, 3000, trace=trace)
     assert accepted == stored['accepted']
-    path = HERE / 'rawdraws' / f'A_s{a.seed}.json'
+    path = HERE / 'rawdraws' / f'{a.law}_s{a.seed}.json'
     path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps({'seed': a.seed, 'raw_draw_at_birth': index}) + '\n')
     print(a.seed, len(index), index[-1])

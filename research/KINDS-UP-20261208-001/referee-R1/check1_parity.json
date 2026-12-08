@@ -1,0 +1,6838 @@
+{
+ "tape": "research/MISSING-CELLS-20261208-001/tapes/l94_closed_s15.json",
+ "birth": 300,
+ "lower_names": 94,
+ "base_knots": 110,
+ "stage_knots": 410,
+ "set": [
+  5,
+  9,
+  64,
+  91,
+  126,
+  164
+ ],
+ "missed_glucose_allsat": [
+  "010000",
+  "010101",
+  "011011",
+  "011110",
+  "100001",
+  "100100",
+  "101010",
+  "101111"
+ ],
+ "missed_z3": [
+  "010000",
+  "010101",
+  "011011",
+  "011110",
+  "100001",
+  "100100",
+  "101010",
+  "101111"
+ ],
+ "missed_equals_stated": true,
+ "five_name_projections_full": {
+  "[5, 9, 64, 91, 126]": true,
+  "[5, 9, 64, 91, 164]": true,
+  "[5, 9, 64, 126, 164]": true,
+  "[5, 9, 91, 126, 164]": true,
+  "[5, 64, 91, 126, 164]": true,
+  "[9, 64, 91, 126, 164]": true
+ },
+ "implied_knot": true,
+ "classify": {
+  "kind": "check",
+  "groups": [
+   1,
+   1,
+   2,
+   2
+  ],
+  "check_weight": 4,
+  "affine": true
+ },
+ "difference_space_dim": 3,
+ "checks_holding": [
+  {
+   "names": [
+    64,
+    126
+   ],
+   "value": 0
+  },
+  {
+   "names": [
+    9,
+    91,
+    126,
+    164
+   ],
+   "value": 1
+  },
+  {
+   "names": [
+    9,
+    64,
+    91,
+    164
+   ],
+   "value": 1
+  },
+  {
+   "names": [
+    5,
+    91,
+    126,
+    164
+   ],
+   "value": 0
+  },
+  {
+   "names": [
+    5,
+    64,
+    91,
+    164
+   ],
+   "value": 0
+  },
+  {
+   "names": [
+    5,
+    9
+   ],
+   "value": 1
+  },
+  {
+   "names": [
+    5,
+    9,
+    64,
+    126
+   ],
+   "value": 1
+  }
+ ],
+ "two_name_equalities": [
+  [
+   64,
+   126
+  ],
+  [
+   5,
+   9
+  ]
+ ],
+ "weight4_checks_outside_equality_span": [
+  [
+   9,
+   91,
+   126,
+   164
+  ],
+  [
+   9,
+   64,
+   91,
+   164
+  ],
+  [
+   5,
+   91,
+   126,
+   164
+  ],
+  [
+   5,
+   64,
+   91,
+   164
+  ]
+ ],
+ "upper_born": {
+  "5": false,
+  "9": false,
+  "64": false,
+  "91": false,
+  "126": true,
+  "164": true
+ },
+ "per_missed_pair": {
+  "010000": {
+   "least_knots_whose_removal_restores_it": 1,
+   "one_such_set": [
+    {
+     "index": 373,
+     "knot": [
+      54,
+      99,
+      164
+     ],
+     "layer": "birth 264"
+    }
+   ],
+   "every_single_knot_whose_removal_restores_it": [
+    "lower:[3, 4, 6]",
+    "lower:[3, 7, 9]",
+    "lower:[6, 7, 10]",
+    "lower:[4, 10, 11]",
+    "lower:[3, 5, 13]",
+    "lower:[3, 9, 13]",
+    "lower:[7, 11, 18]",
+    "lower:[4, 51, 52]",
+    "lower:[80, 84, 85]",
+    "lower:[52, 53, 66]",
+    "lower:[51, 66, 72]",
+    "lower:[55, 91, 92]",
+    "lower:[54, 55, 93]",
+    "lower:[82, 92, 93]",
+    "birth 3:[50, 78, 96]",
+    "birth 16:[85, 86, 100]",
+    "birth 41:[80, 97, 98]",
+    "birth 47:[17, 42, 107]",
+    "birth 49:[3, 9, 115]",
+    "birth 54:[18, 55, 112]",
+    "birth 59:[15, 90, 95]",
+    "birth 68:[89, 97, 112]",
+    "birth 80:[22, 53, 105]",
+    "birth 98:[44, 105, 130]",
+    "birth 99:[55, 81, 100]",
+    "birth 100:[17, 105, 106]",
+    "birth 104:[64, 84, 126]",
+    "birth 108:[97, 107, 130]",
+    "birth 109:[17, 80, 97]",
+    "birth 123:[55, 122, 134]",
+    "birth 140:[17, 91, 122]",
+    "birth 151:[41, 101, 126]",
+    "birth 165:[55, 86, 112]",
+    "birth 166:[89, 96, 99]",
+    "birth 199:[69, 72, 113]",
+    "birth 223:[13, 72, 119]",
+    "birth 231:[97, 106, 107]",
+    "birth 239:[15, 78, 130]",
+    "birth 242:[41, 113, 146]",
+    "birth 243:[69, 73, 158]",
+    "birth 246:[115, 126, 158]",
+    "birth 264:[54, 99, 164]",
+    "birth 268:[50, 130, 146]",
+    "birth 269:[72, 81, 126]"
+   ],
+   "a_minimal_unsat_core": [
+    {
+     "index": 5,
+     "knot": [
+      3,
+      4,
+      6
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 9,
+     "knot": [
+      3,
+      7,
+      9
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 11,
+     "knot": [
+      6,
+      7,
+      10
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 12,
+     "knot": [
+      4,
+      10,
+      11
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 14,
+     "knot": [
+      3,
+      5,
+      13
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 15,
+     "knot": [
+      3,
+      9,
+      13
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 28,
+     "knot": [
+      15,
+      18,
+      25
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 29,
+     "knot": [
+      13,
+      22,
+      26
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 30,
+     "knot": [
+      7,
+      11,
+      18
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 35,
+     "knot": [
+      2,
+      20,
+      31
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 36,
+     "knot": [
+      4,
+      14,
+      32
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 43,
+     "knot": [
+      9,
+      13,
+      38
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 58,
+     "knot": [
+      4,
+      50,
+      51
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 59,
+     "knot": [
+      4,
+      51,
+      52
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 61,
+     "knot": [
+      4,
+      53,
+      54
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 71,
+     "knot": [
+      4,
+      63,
+      64
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 76,
+     "knot": [
+      66,
+      68,
+      69
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 89,
+     "knot": [
+      54,
+      80,
+      82
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 91,
+     "knot": [
+      80,
+      83,
+      84
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 92,
+     "knot": [
+      80,
+      84,
+      85
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 97,
+     "knot": [
+      52,
+      53,
+      66
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 99,
+     "knot": [
+      51,
+      66,
+      72
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 103,
+     "knot": [
+      55,
+      90,
+      91
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 104,
+     "knot": [
+      55,
+      91,
+      92
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 106,
+     "knot": [
+      54,
+      55,
+      93
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 108,
+     "knot": [
+      82,
+      92,
+      93
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 110,
+     "knot": [
+      4,
+      55,
+      94
+     ],
+     "layer": "birth 1"
+    },
+    {
+     "index": 112,
+     "knot": [
+      50,
+      78,
+      96
+     ],
+     "layer": "birth 3"
+    },
+    {
+     "index": 117,
+     "knot": [
+      72,
+      89,
+      99
+     ],
+     "layer": "birth 8"
+    },
+    {
+     "index": 119,
+     "knot": [
+      55,
+      56,
+      100
+     ],
+     "layer": "birth 10"
+    },
+    {
+     "index": 121,
+     "knot": [
+      62,
+      63,
+      102
+     ],
+     "layer": "birth 12"
+    },
+    {
+     "index": 122,
+     "knot": [
+      72,
+      73,
+      101
+     ],
+     "layer": "birth 13"
+    },
+    {
+     "index": 125,
+     "knot": [
+      85,
+      86,
+      100
+     ],
+     "layer": "birth 16"
+    },
+    {
+     "index": 126,
+     "knot": [
+      13,
+      21,
+      103
+     ],
+     "layer": "birth 17"
+    },
+    {
+     "index": 130,
+     "knot": [
+      51,
+      68,
+      99
+     ],
+     "layer": "birth 21"
+    },
+    {
+     "index": 132,
+     "knot": [
+      28,
+      80,
+      95
+     ],
+     "layer": "birth 23"
+    },
+    {
+     "index": 133,
+     "knot": [
+      32,
+      42,
+      107
+     ],
+     "layer": "birth 24"
+    },
+    {
+     "index": 135,
+     "knot": [
+      7,
+      18,
+      104
+     ],
+     "layer": "birth 26"
+    },
+    {
+     "index": 140,
+     "knot": [
+      18,
+      97,
+      107
+     ],
+     "layer": "birth 31"
+    },
+    {
+     "index": 143,
+     "knot": [
+      54,
+      66,
+      103
+     ],
+     "layer": "birth 34"
+    },
+    {
+     "index": 146,
+     "knot": [
+      4,
+      94,
+      111
+     ],
+     "layer": "birth 37"
+    },
+    {
+     "index": 147,
+     "knot": [
+      88,
+      101,
+      112
+     ],
+     "layer": "birth 38"
+    },
+    {
+     "index": 148,
+     "knot": [
+      13,
+      56,
+      103
+     ],
+     "layer": "birth 39"
+    },
+    {
+     "index": 149,
+     "knot": [
+      27,
+      28,
+      108
+     ],
+     "layer": "birth 40"
+    },
+    {
+     "index": 150,
+     "knot": [
+      80,
+      97,
+      98
+     ],
+     "layer": "birth 41"
+    },
+    {
+     "index": 152,
+     "knot": [
+      50,
+      96,
+      103
+     ],
+     "layer": "birth 43"
+    },
+    {
+     "index": 153,
+     "knot": [
+      84,
+      85,
+      114
+     ],
+     "layer": "birth 44"
+    },
+    {
+     "index": 155,
+     "knot": [
+      18,
+      27,
+      112
+     ],
+     "layer": "birth 46"
+    },
+    {
+     "index": 156,
+     "knot": [
+      17,
+      42,
+      107
+     ],
+     "layer": "birth 47"
+    },
+    {
+     "index": 157,
+     "knot": [
+      89,
+      97,
+      107
+     ],
+     "layer": "birth 48"
+    },
+    {
+     "index": 158,
+     "knot": [
+      3,
+      9,
+      115
+     ],
+     "layer": "birth 49"
+    },
+    {
+     "index": 159,
+     "knot": [
+      21,
+      50,
+      98
+     ],
+     "layer": "birth 50"
+    },
+    {
+     "index": 163,
+     "knot": [
+      18,
+      55,
+      112
+     ],
+     "layer": "birth 54"
+    },
+    {
+     "index": 166,
+     "knot": [
+      4,
+      62,
+      117
+     ],
+     "layer": "birth 57"
+    },
+    {
+     "index": 168,
+     "knot": [
+      15,
+      90,
+      95
+     ],
+     "layer": "birth 59"
+    },
+    {
+     "index": 170,
+     "knot": [
+      52,
+      105,
+      111
+     ],
+     "layer": "birth 61"
+    },
+    {
+     "index": 171,
+     "knot": [
+      8,
+      94,
+      111
+     ],
+     "layer": "birth 62"
+    },
+    {
+     "index": 172,
+     "knot": [
+      78,
+      80,
+      101
+     ],
+     "layer": "birth 63"
+    },
+    {
+     "index": 175,
+     "knot": [
+      3,
+      5,
+      106
+     ],
+     "layer": "birth 66"
+    },
+    {
+     "index": 176,
+     "knot": [
+      11,
+      14,
+      119
+     ],
+     "layer": "birth 67"
+    },
+    {
+     "index": 177,
+     "knot": [
+      89,
+      97,
+      112
+     ],
+     "layer": "birth 68"
+    },
+    {
+     "index": 182,
+     "knot": [
+      15,
+      80,
+      117
+     ],
+     "layer": "birth 73"
+    },
+    {
+     "index": 184,
+     "knot": [
+      32,
+      42,
+      122
+     ],
+     "layer": "birth 75"
+    },
+    {
+     "index": 185,
+     "knot": [
+      6,
+      66,
+      102
+     ],
+     "layer": "birth 76"
+    },
+    {
+     "index": 187,
+     "knot": [
+      69,
+      72,
+      121
+     ],
+     "layer": "birth 78"
+    },
+    {
+     "index": 188,
+     "knot": [
+      8,
+      50,
+      98
+     ],
+     "layer": "birth 79"
+    },
+    {
+     "index": 189,
+     "knot": [
+      22,
+      53,
+      105
+     ],
+     "layer": "birth 80"
+    },
+    {
+     "index": 194,
+     "knot": [
+      60,
+      61,
+      125
+     ],
+     "layer": "birth 85"
+    },
+    {
+     "index": 201,
+     "knot": [
+      8,
+      94,
+      95
+     ],
+     "layer": "birth 92"
+    },
+    {
+     "index": 202,
+     "knot": [
+      97,
+      98,
+      112
+     ],
+     "layer": "birth 93"
+    },
+    {
+     "index": 207,
+     "knot": [
+      44,
+      105,
+      130
+     ],
+     "layer": "birth 98"
+    },
+    {
+     "index": 208,
+     "knot": [
+      55,
+      81,
+      100
+     ],
+     "layer": "birth 99"
+    },
+    {
+     "index": 209,
+     "knot": [
+      17,
+      105,
+      106
+     ],
+     "layer": "birth 100"
+    },
+    {
+     "index": 213,
+     "knot": [
+      64,
+      84,
+      126
+     ],
+     "layer": "birth 104"
+    },
+    {
+     "index": 216,
+     "knot": [
+      25,
+      42,
+      122
+     ],
+     "layer": "birth 107"
+    },
+    {
+     "index": 217,
+     "knot": [
+      97,
+      107,
+      130
+     ],
+     "layer": "birth 108"
+    },
+    {
+     "index": 218,
+     "knot": [
+      17,
+      80,
+      97
+     ],
+     "layer": "birth 109"
+    },
+    {
+     "index": 226,
+     "knot": [
+      2,
+      17,
+      122
+     ],
+     "layer": "birth 117"
+    },
+    {
+     "index": 232,
+     "knot": [
+      55,
+      122,
+      134
+     ],
+     "layer": "birth 123"
+    },
+    {
+     "index": 237,
+     "knot": [
+      85,
+      100,
+      125
+     ],
+     "layer": "birth 128"
+    },
+    {
+     "index": 238,
+     "knot": [
+      82,
+      114,
+      117
+     ],
+     "layer": "birth 129"
+    },
+    {
+     "index": 239,
+     "knot": [
+      55,
+      96,
+      132
+     ],
+     "layer": "birth 130"
+    },
+    {
+     "index": 244,
+     "knot": [
+      61,
+      103,
+      114
+     ],
+     "layer": "birth 135"
+    },
+    {
+     "index": 247,
+     "knot": [
+      17,
+      61,
+      112
+     ],
+     "layer": "birth 138"
+    },
+    {
+     "index": 249,
+     "knot": [
+      17,
+      91,
+      122
+     ],
+     "layer": "birth 140"
+    },
+    {
+     "index": 252,
+     "knot": [
+      85,
+      121,
+      133
+     ],
+     "layer": "birth 143"
+    },
+    {
+     "index": 254,
+     "knot": [
+      17,
+      21,
+      105
+     ],
+     "layer": "birth 145"
+    },
+    {
+     "index": 255,
+     "knot": [
+      21,
+      38,
+      105
+     ],
+     "layer": "birth 146"
+    },
+    {
+     "index": 256,
+     "knot": [
+      4,
+      54,
+      107
+     ],
+     "layer": "birth 147"
+    },
+    {
+     "index": 259,
+     "knot": [
+      53,
+      105,
+      115
+     ],
+     "layer": "birth 150"
+    },
+    {
+     "index": 260,
+     "knot": [
+      41,
+      101,
+      126
+     ],
+     "layer": "birth 151"
+    },
+    {
+     "index": 264,
+     "knot": [
+      5,
+      8,
+      138
+     ],
+     "layer": "birth 155"
+    },
+    {
+     "index": 266,
+     "knot": [
+      13,
+      50,
+      129
+     ],
+     "layer": "birth 157"
+    },
+    {
+     "index": 267,
+     "knot": [
+      32,
+      82,
+      97
+     ],
+     "layer": "birth 158"
+    },
+    {
+     "index": 269,
+     "knot": [
+      3,
+      51,
+      129
+     ],
+     "layer": "birth 160"
+    },
+    {
+     "index": 270,
+     "knot": [
+      51,
+      54,
+      99
+     ],
+     "layer": "birth 161"
+    },
+    {
+     "index": 274,
+     "knot": [
+      55,
+      86,
+      112
+     ],
+     "layer": "birth 165"
+    },
+    {
+     "index": 275,
+     "knot": [
+      89,
+      96,
+      99
+     ],
+     "layer": "birth 166"
+    },
+    {
+     "index": 278,
+     "knot": [
+      26,
+      68,
+      122
+     ],
+     "layer": "birth 169"
+    },
+    {
+     "index": 279,
+     "knot": [
+      2,
+      100,
+      125
+     ],
+     "layer": "birth 170"
+    },
+    {
+     "index": 286,
+     "knot": [
+      64,
+      124,
+      126
+     ],
+     "layer": "birth 177"
+    },
+    {
+     "index": 287,
+     "knot": [
+      90,
+      104,
+      107
+     ],
+     "layer": "birth 178"
+    },
+    {
+     "index": 290,
+     "knot": [
+      13,
+      50,
+      146
+     ],
+     "layer": "birth 181"
+    },
+    {
+     "index": 292,
+     "knot": [
+      42,
+      102,
+      122
+     ],
+     "layer": "birth 183"
+    },
+    {
+     "index": 295,
+     "knot": [
+      105,
+      118,
+      136
+     ],
+     "layer": "birth 186"
+    },
+    {
+     "index": 297,
+     "knot": [
+      50,
+      96,
+      136
+     ],
+     "layer": "birth 188"
+    },
+    {
+     "index": 298,
+     "knot": [
+      121,
+      132,
+      133
+     ],
+     "layer": "birth 189"
+    },
+    {
+     "index": 299,
+     "knot": [
+      22,
+      119,
+      134
+     ],
+     "layer": "birth 190"
+    },
+    {
+     "index": 303,
+     "knot": [
+      99,
+      107,
+      108
+     ],
+     "layer": "birth 194"
+    },
+    {
+     "index": 308,
+     "knot": [
+      69,
+      72,
+      113
+     ],
+     "layer": "birth 199"
+    },
+    {
+     "index": 310,
+     "knot": [
+      55,
+      96,
+      100
+     ],
+     "layer": "birth 201"
+    },
+    {
+     "index": 311,
+     "knot": [
+      88,
+      90,
+      107
+     ],
+     "layer": "birth 202"
+    },
+    {
+     "index": 313,
+     "knot": [
+      3,
+      28,
+      117
+     ],
+     "layer": "birth 204"
+    },
+    {
+     "index": 314,
+     "knot": [
+      54,
+      106,
+      107
+     ],
+     "layer": "birth 205"
+    },
+    {
+     "index": 318,
+     "knot": [
+      26,
+      64,
+      126
+     ],
+     "layer": "birth 209"
+    },
+    {
+     "index": 323,
+     "knot": [
+      20,
+      53,
+      115
+     ],
+     "layer": "birth 214"
+    },
+    {
+     "index": 327,
+     "knot": [
+      20,
+      61,
+      125
+     ],
+     "layer": "birth 218"
+    },
+    {
+     "index": 329,
+     "knot": [
+      98,
+      112,
+      152
+     ],
+     "layer": "birth 220"
+    },
+    {
+     "index": 330,
+     "knot": [
+      9,
+      117,
+      136
+     ],
+     "layer": "birth 221"
+    },
+    {
+     "index": 331,
+     "knot": [
+      25,
+      60,
+      115
+     ],
+     "layer": "birth 222"
+    },
+    {
+     "index": 332,
+     "knot": [
+      13,
+      72,
+      119
+     ],
+     "layer": "birth 223"
+    },
+    {
+     "index": 333,
+     "knot": [
+      26,
+      68,
+      118
+     ],
+     "layer": "birth 224"
+    },
+    {
+     "index": 340,
+     "knot": [
+      97,
+      106,
+      107
+     ],
+     "layer": "birth 231"
+    },
+    {
+     "index": 345,
+     "knot": [
+      17,
+      68,
+      140
+     ],
+     "layer": "birth 236"
+    },
+    {
+     "index": 348,
+     "knot": [
+      15,
+      78,
+      130
+     ],
+     "layer": "birth 239"
+    },
+    {
+     "index": 351,
+     "knot": [
+      41,
+      113,
+      146
+     ],
+     "layer": "birth 242"
+    },
+    {
+     "index": 352,
+     "knot": [
+      69,
+      73,
+      158
+     ],
+     "layer": "birth 243"
+    },
+    {
+     "index": 355,
+     "knot": [
+      115,
+      126,
+      158
+     ],
+     "layer": "birth 246"
+    },
+    {
+     "index": 357,
+     "knot": [
+      97,
+      119,
+      134
+     ],
+     "layer": "birth 248"
+    },
+    {
+     "index": 358,
+     "knot": [
+      61,
+      112,
+      134
+     ],
+     "layer": "birth 249"
+    },
+    {
+     "index": 361,
+     "knot": [
+      42,
+      124,
+      133
+     ],
+     "layer": "birth 252"
+    },
+    {
+     "index": 363,
+     "knot": [
+      8,
+      95,
+      152
+     ],
+     "layer": "birth 254"
+    },
+    {
+     "index": 367,
+     "knot": [
+      95,
+      124,
+      133
+     ],
+     "layer": "birth 258"
+    },
+    {
+     "index": 370,
+     "knot": [
+      31,
+      103,
+      114
+     ],
+     "layer": "birth 261"
+    },
+    {
+     "index": 372,
+     "knot": [
+      44,
+      50,
+      103
+     ],
+     "layer": "birth 263"
+    },
+    {
+     "index": 373,
+     "knot": [
+      54,
+      99,
+      164
+     ],
+     "layer": "birth 264"
+    },
+    {
+     "index": 374,
+     "knot": [
+      82,
+      83,
+      126
+     ],
+     "layer": "birth 265"
+    },
+    {
+     "index": 376,
+     "knot": [
+      107,
+      133,
+      164
+     ],
+     "layer": "birth 267"
+    },
+    {
+     "index": 377,
+     "knot": [
+      50,
+      130,
+      146
+     ],
+     "layer": "birth 268"
+    },
+    {
+     "index": 378,
+     "knot": [
+      72,
+      81,
+      126
+     ],
+     "layer": "birth 269"
+    },
+    {
+     "index": 384,
+     "knot": [
+      9,
+      50,
+      138
+     ],
+     "layer": "birth 275"
+    },
+    {
+     "index": 388,
+     "knot": [
+      113,
+      117,
+      138
+     ],
+     "layer": "birth 279"
+    },
+    {
+     "index": 394,
+     "knot": [
+      6,
+      108,
+      124
+     ],
+     "layer": "birth 285"
+    },
+    {
+     "index": 396,
+     "knot": [
+      115,
+      119,
+      140
+     ],
+     "layer": "birth 287"
+    }
+   ]
+  },
+  "010101": {
+   "least_knots_whose_removal_restores_it": 1,
+   "one_such_set": [
+    {
+     "index": 156,
+     "knot": [
+      17,
+      42,
+      107
+     ],
+     "layer": "birth 47"
+    }
+   ],
+   "every_single_knot_whose_removal_restores_it": [
+    "lower:[3, 4, 6]",
+    "lower:[3, 6, 7]",
+    "lower:[3, 7, 9]",
+    "lower:[4, 6, 10]",
+    "lower:[6, 7, 10]",
+    "lower:[4, 10, 11]",
+    "lower:[2, 8, 12]",
+    "lower:[3, 5, 13]",
+    "lower:[2, 12, 19]",
+    "lower:[7, 10, 11]",
+    "lower:[15, 18, 25]",
+    "lower:[7, 11, 18]",
+    "lower:[19, 20, 28]",
+    "lower:[2, 20, 31]",
+    "lower:[4, 14, 32]",
+    "lower:[18, 27, 30]",
+    "lower:[4, 50, 51]",
+    "lower:[55, 58, 59]",
+    "lower:[58, 60, 61]",
+    "lower:[4, 62, 63]",
+    "lower:[67, 80, 81]",
+    "lower:[54, 80, 82]",
+    "lower:[80, 84, 85]",
+    "lower:[55, 59, 90]",
+    "birth 3:[50, 78, 96]",
+    "birth 6:[18, 82, 97]",
+    "birth 8:[72, 89, 99]",
+    "birth 17:[13, 21, 103]",
+    "birth 19:[30, 44, 105]",
+    "birth 30:[63, 88, 101]",
+    "birth 40:[27, 28, 108]",
+    "birth 45:[9, 59, 109]",
+    "birth 46:[18, 27, 112]",
+    "birth 47:[17, 42, 107]",
+    "birth 49:[3, 9, 115]",
+    "birth 54:[18, 55, 112]",
+    "birth 66:[3, 5, 106]",
+    "birth 68:[89, 97, 112]",
+    "birth 80:[22, 53, 105]",
+    "birth 91:[62, 117, 128]",
+    "birth 100:[17, 105, 106]",
+    "birth 104:[64, 84, 126]",
+    "birth 109:[17, 80, 97]",
+    "birth 110:[31, 111, 131]",
+    "birth 112:[55, 81, 132]",
+    "birth 117:[2, 17, 122]",
+    "birth 134:[14, 92, 119]",
+    "birth 136:[58, 80, 101]",
+    "birth 139:[78, 100, 125]",
+    "birth 140:[17, 91, 122]",
+    "birth 146:[21, 38, 105]",
+    "birth 156:[12, 32, 110]",
+    "birth 157:[13, 50, 129]",
+    "birth 158:[32, 82, 97]",
+    "birth 160:[3, 51, 129]",
+    "birth 162:[96, 121, 132]",
+    "birth 180:[100, 110, 131]",
+    "birth 194:[99, 107, 108]",
+    "birth 202:[88, 90, 107]",
+    "birth 204:[3, 28, 117]",
+    "birth 217:[12, 93, 128]",
+    "birth 218:[20, 61, 125]",
+    "birth 223:[13, 72, 119]",
+    "birth 231:[97, 106, 107]",
+    "birth 232:[15, 89, 117]",
+    "birth 240:[25, 97, 109]",
+    "birth 249:[61, 112, 134]",
+    "birth 259:[67, 85, 133]",
+    "birth 267:[107, 133, 164]",
+    "birth 269:[72, 81, 126]"
+   ],
+   "a_minimal_unsat_core": [
+    {
+     "index": 5,
+     "knot": [
+      3,
+      4,
+      6
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 6,
+     "knot": [
+      3,
+      6,
+      7
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 7,
+     "knot": [
+      0,
+      2,
+      8
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 9,
+     "knot": [
+      3,
+      7,
+      9
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 10,
+     "knot": [
+      4,
+      6,
+      10
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 11,
+     "knot": [
+      6,
+      7,
+      10
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 12,
+     "knot": [
+      4,
+      10,
+      11
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 13,
+     "knot": [
+      2,
+      8,
+      12
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 14,
+     "knot": [
+      3,
+      5,
+      13
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 15,
+     "knot": [
+      3,
+      9,
+      13
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 17,
+     "knot": [
+      11,
+      14,
+      15
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 21,
+     "knot": [
+      2,
+      12,
+      19
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 24,
+     "knot": [
+      13,
+      21,
+      22
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 27,
+     "knot": [
+      7,
+      10,
+      11
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 28,
+     "knot": [
+      15,
+      18,
+      25
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 30,
+     "knot": [
+      7,
+      11,
+      18
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 32,
+     "knot": [
+      19,
+      20,
+      28
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 35,
+     "knot": [
+      2,
+      20,
+      31
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 36,
+     "knot": [
+      4,
+      14,
+      32
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 43,
+     "knot": [
+      9,
+      13,
+      38
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 44,
+     "knot": [
+      18,
+      27,
+      30
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 48,
+     "knot": [
+      7,
+      9,
+      34
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 58,
+     "knot": [
+      4,
+      50,
+      51
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 59,
+     "knot": [
+      4,
+      51,
+      52
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 61,
+     "knot": [
+      4,
+      53,
+      54
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 66,
+     "knot": [
+      55,
+      58,
+      59
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 68,
+     "knot": [
+      58,
+      60,
+      61
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 70,
+     "knot": [
+      4,
+      62,
+      63
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 71,
+     "knot": [
+      4,
+      63,
+      64
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 74,
+     "knot": [
+      54,
+      66,
+      67
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 75,
+     "knot": [
+      66,
+      67,
+      68
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 83,
+     "knot": [
+      56,
+      62,
+      76
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 87,
+     "knot": [
+      54,
+      67,
+      80
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 88,
+     "knot": [
+      67,
+      80,
+      81
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 89,
+     "knot": [
+      54,
+      80,
+      82
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 91,
+     "knot": [
+      80,
+      83,
+      84
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 92,
+     "knot": [
+      80,
+      84,
+      85
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 97,
+     "knot": [
+      52,
+      53,
+      66
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 99,
+     "knot": [
+      51,
+      66,
+      72
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 102,
+     "knot": [
+      55,
+      59,
+      90
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 107,
+     "knot": [
+      55,
+      92,
+      93
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 109,
+     "knot": [
+      82,
+      91,
+      92
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 112,
+     "knot": [
+      50,
+      78,
+      96
+     ],
+     "layer": "birth 3"
+    },
+    {
+     "index": 115,
+     "knot": [
+      18,
+      82,
+      97
+     ],
+     "layer": "birth 6"
+    },
+    {
+     "index": 117,
+     "knot": [
+      72,
+      89,
+      99
+     ],
+     "layer": "birth 8"
+    },
+    {
+     "index": 121,
+     "knot": [
+      62,
+      63,
+      102
+     ],
+     "layer": "birth 12"
+    },
+    {
+     "index": 125,
+     "knot": [
+      85,
+      86,
+      100
+     ],
+     "layer": "birth 16"
+    },
+    {
+     "index": 126,
+     "knot": [
+      13,
+      21,
+      103
+     ],
+     "layer": "birth 17"
+    },
+    {
+     "index": 128,
+     "knot": [
+      30,
+      44,
+      105
+     ],
+     "layer": "birth 19"
+    },
+    {
+     "index": 132,
+     "knot": [
+      28,
+      80,
+      95
+     ],
+     "layer": "birth 23"
+    },
+    {
+     "index": 136,
+     "knot": [
+      66,
+      69,
+      102
+     ],
+     "layer": "birth 27"
+    },
+    {
+     "index": 139,
+     "knot": [
+      63,
+      88,
+      101
+     ],
+     "layer": "birth 30"
+    },
+    {
+     "index": 143,
+     "knot": [
+      54,
+      66,
+      103
+     ],
+     "layer": "birth 34"
+    },
+    {
+     "index": 146,
+     "knot": [
+      4,
+      94,
+      111
+     ],
+     "layer": "birth 37"
+    },
+    {
+     "index": 149,
+     "knot": [
+      27,
+      28,
+      108
+     ],
+     "layer": "birth 40"
+    },
+    {
+     "index": 150,
+     "knot": [
+      80,
+      97,
+      98
+     ],
+     "layer": "birth 41"
+    },
+    {
+     "index": 152,
+     "knot": [
+      50,
+      96,
+      103
+     ],
+     "layer": "birth 43"
+    },
+    {
+     "index": 153,
+     "knot": [
+      84,
+      85,
+      114
+     ],
+     "layer": "birth 44"
+    },
+    {
+     "index": 154,
+     "knot": [
+      9,
+      59,
+      109
+     ],
+     "layer": "birth 45"
+    },
+    {
+     "index": 155,
+     "knot": [
+      18,
+      27,
+      112
+     ],
+     "layer": "birth 46"
+    },
+    {
+     "index": 156,
+     "knot": [
+      17,
+      42,
+      107
+     ],
+     "layer": "birth 47"
+    },
+    {
+     "index": 157,
+     "knot": [
+      89,
+      97,
+      107
+     ],
+     "layer": "birth 48"
+    },
+    {
+     "index": 158,
+     "knot": [
+      3,
+      9,
+      115
+     ],
+     "layer": "birth 49"
+    },
+    {
+     "index": 159,
+     "knot": [
+      21,
+      50,
+      98
+     ],
+     "layer": "birth 50"
+    },
+    {
+     "index": 161,
+     "knot": [
+      56,
+      76,
+      107
+     ],
+     "layer": "birth 52"
+    },
+    {
+     "index": 162,
+     "knot": [
+      12,
+      23,
+      110
+     ],
+     "layer": "birth 53"
+    },
+    {
+     "index": 163,
+     "knot": [
+      18,
+      55,
+      112
+     ],
+     "layer": "birth 54"
+    },
+    {
+     "index": 166,
+     "knot": [
+      4,
+      62,
+      117
+     ],
+     "layer": "birth 57"
+    },
+    {
+     "index": 170,
+     "knot": [
+      52,
+      105,
+      111
+     ],
+     "layer": "birth 61"
+    },
+    {
+     "index": 174,
+     "knot": [
+      23,
+      25,
+      100
+     ],
+     "layer": "birth 65"
+    },
+    {
+     "index": 175,
+     "knot": [
+      3,
+      5,
+      106
+     ],
+     "layer": "birth 66"
+    },
+    {
+     "index": 176,
+     "knot": [
+      11,
+      14,
+      119
+     ],
+     "layer": "birth 67"
+    },
+    {
+     "index": 177,
+     "knot": [
+      89,
+      97,
+      112
+     ],
+     "layer": "birth 68"
+    },
+    {
+     "index": 178,
+     "knot": [
+      32,
+      107,
+      108
+     ],
+     "layer": "birth 69"
+    },
+    {
+     "index": 179,
+     "knot": [
+      32,
+      34,
+      107
+     ],
+     "layer": "birth 70"
+    },
+    {
+     "index": 182,
+     "knot": [
+      15,
+      80,
+      117
+     ],
+     "layer": "birth 73"
+    },
+    {
+     "index": 185,
+     "knot": [
+      6,
+      66,
+      102
+     ],
+     "layer": "birth 76"
+    },
+    {
+     "index": 186,
+     "knot": [
+      8,
+      12,
+      123
+     ],
+     "layer": "birth 77"
+    },
+    {
+     "index": 187,
+     "knot": [
+      69,
+      72,
+      121
+     ],
+     "layer": "birth 78"
+    },
+    {
+     "index": 188,
+     "knot": [
+      8,
+      50,
+      98
+     ],
+     "layer": "birth 79"
+    },
+    {
+     "index": 189,
+     "knot": [
+      22,
+      53,
+      105
+     ],
+     "layer": "birth 80"
+    },
+    {
+     "index": 200,
+     "knot": [
+      62,
+      117,
+      128
+     ],
+     "layer": "birth 91"
+    },
+    {
+     "index": 201,
+     "knot": [
+      8,
+      94,
+      95
+     ],
+     "layer": "birth 92"
+    },
+    {
+     "index": 202,
+     "knot": [
+      97,
+      98,
+      112
+     ],
+     "layer": "birth 93"
+    },
+    {
+     "index": 203,
+     "knot": [
+      17,
+      42,
+      123
+     ],
+     "layer": "birth 94"
+    },
+    {
+     "index": 204,
+     "knot": [
+      82,
+      114,
+      129
+     ],
+     "layer": "birth 95"
+    },
+    {
+     "index": 209,
+     "knot": [
+      17,
+      105,
+      106
+     ],
+     "layer": "birth 100"
+    },
+    {
+     "index": 210,
+     "knot": [
+      7,
+      8,
+      111
+     ],
+     "layer": "birth 101"
+    },
+    {
+     "index": 213,
+     "knot": [
+      64,
+      84,
+      126
+     ],
+     "layer": "birth 104"
+    },
+    {
+     "index": 214,
+     "knot": [
+      31,
+      98,
+      131
+     ],
+     "layer": "birth 105"
+    },
+    {
+     "index": 216,
+     "knot": [
+      25,
+      42,
+      122
+     ],
+     "layer": "birth 107"
+    },
+    {
+     "index": 217,
+     "knot": [
+      97,
+      107,
+      130
+     ],
+     "layer": "birth 108"
+    },
+    {
+     "index": 218,
+     "knot": [
+      17,
+      80,
+      97
+     ],
+     "layer": "birth 109"
+    },
+    {
+     "index": 219,
+     "knot": [
+      31,
+      111,
+      131
+     ],
+     "layer": "birth 110"
+    },
+    {
+     "index": 221,
+     "knot": [
+      55,
+      81,
+      132
+     ],
+     "layer": "birth 112"
+    },
+    {
+     "index": 222,
+     "knot": [
+      58,
+      97,
+      107
+     ],
+     "layer": "birth 113"
+    },
+    {
+     "index": 226,
+     "knot": [
+      2,
+      17,
+      122
+     ],
+     "layer": "birth 117"
+    },
+    {
+     "index": 228,
+     "knot": [
+      42,
+      55,
+      122
+     ],
+     "layer": "birth 119"
+    },
+    {
+     "index": 229,
+     "knot": [
+      50,
+      76,
+      107
+     ],
+     "layer": "birth 120"
+    },
+    {
+     "index": 232,
+     "knot": [
+      55,
+      122,
+      134
+     ],
+     "layer": "birth 123"
+    },
+    {
+     "index": 238,
+     "knot": [
+      82,
+      114,
+      117
+     ],
+     "layer": "birth 129"
+    },
+    {
+     "index": 240,
+     "knot": [
+      68,
+      99,
+      122
+     ],
+     "layer": "birth 131"
+    },
+    {
+     "index": 241,
+     "knot": [
+      59,
+      60,
+      135
+     ],
+     "layer": "birth 132"
+    },
+    {
+     "index": 243,
+     "knot": [
+      14,
+      92,
+      119
+     ],
+     "layer": "birth 134"
+    },
+    {
+     "index": 244,
+     "knot": [
+      61,
+      103,
+      114
+     ],
+     "layer": "birth 135"
+    },
+    {
+     "index": 245,
+     "knot": [
+      58,
+      80,
+      101
+     ],
+     "layer": "birth 136"
+    },
+    {
+     "index": 246,
+     "knot": [
+      23,
+      50,
+      106
+     ],
+     "layer": "birth 137"
+    },
+    {
+     "index": 247,
+     "knot": [
+      17,
+      61,
+      112
+     ],
+     "layer": "birth 138"
+    },
+    {
+     "index": 248,
+     "knot": [
+      78,
+      100,
+      125
+     ],
+     "layer": "birth 139"
+    },
+    {
+     "index": 249,
+     "knot": [
+      17,
+      91,
+      122
+     ],
+     "layer": "birth 140"
+    },
+    {
+     "index": 251,
+     "knot": [
+      9,
+      19,
+      117
+     ],
+     "layer": "birth 142"
+    },
+    {
+     "index": 252,
+     "knot": [
+      85,
+      121,
+      133
+     ],
+     "layer": "birth 143"
+    },
+    {
+     "index": 254,
+     "knot": [
+      17,
+      21,
+      105
+     ],
+     "layer": "birth 145"
+    },
+    {
+     "index": 255,
+     "knot": [
+      21,
+      38,
+      105
+     ],
+     "layer": "birth 146"
+    },
+    {
+     "index": 256,
+     "knot": [
+      4,
+      54,
+      107
+     ],
+     "layer": "birth 147"
+    },
+    {
+     "index": 258,
+     "knot": [
+      15,
+      42,
+      130
+     ],
+     "layer": "birth 149"
+    },
+    {
+     "index": 259,
+     "knot": [
+      53,
+      105,
+      115
+     ],
+     "layer": "birth 150"
+    },
+    {
+     "index": 260,
+     "knot": [
+      41,
+      101,
+      126
+     ],
+     "layer": "birth 151"
+    },
+    {
+     "index": 261,
+     "knot": [
+      55,
+      132,
+      135
+     ],
+     "layer": "birth 152"
+    },
+    {
+     "index": 262,
+     "knot": [
+      22,
+      105,
+      136
+     ],
+     "layer": "birth 153"
+    },
+    {
+     "index": 264,
+     "knot": [
+      5,
+      8,
+      138
+     ],
+     "layer": "birth 155"
+    },
+    {
+     "index": 265,
+     "knot": [
+      12,
+      32,
+      110
+     ],
+     "layer": "birth 156"
+    },
+    {
+     "index": 266,
+     "knot": [
+      13,
+      50,
+      129
+     ],
+     "layer": "birth 157"
+    },
+    {
+     "index": 267,
+     "knot": [
+      32,
+      82,
+      97
+     ],
+     "layer": "birth 158"
+    },
+    {
+     "index": 269,
+     "knot": [
+      3,
+      51,
+      129
+     ],
+     "layer": "birth 160"
+    },
+    {
+     "index": 270,
+     "knot": [
+      51,
+      54,
+      99
+     ],
+     "layer": "birth 161"
+    },
+    {
+     "index": 271,
+     "knot": [
+      96,
+      121,
+      132
+     ],
+     "layer": "birth 162"
+    },
+    {
+     "index": 272,
+     "knot": [
+      17,
+      80,
+      140
+     ],
+     "layer": "birth 163"
+    },
+    {
+     "index": 274,
+     "knot": [
+      55,
+      86,
+      112
+     ],
+     "layer": "birth 165"
+    },
+    {
+     "index": 275,
+     "knot": [
+      89,
+      96,
+      99
+     ],
+     "layer": "birth 166"
+    },
+    {
+     "index": 277,
+     "knot": [
+      113,
+      122,
+      134
+     ],
+     "layer": "birth 168"
+    },
+    {
+     "index": 279,
+     "knot": [
+      2,
+      100,
+      125
+     ],
+     "layer": "birth 170"
+    },
+    {
+     "index": 286,
+     "knot": [
+      64,
+      124,
+      126
+     ],
+     "layer": "birth 177"
+    },
+    {
+     "index": 289,
+     "knot": [
+      100,
+      110,
+      131
+     ],
+     "layer": "birth 180"
+    },
+    {
+     "index": 290,
+     "knot": [
+      13,
+      50,
+      146
+     ],
+     "layer": "birth 181"
+    },
+    {
+     "index": 292,
+     "knot": [
+      42,
+      102,
+      122
+     ],
+     "layer": "birth 183"
+    },
+    {
+     "index": 295,
+     "knot": [
+      105,
+      118,
+      136
+     ],
+     "layer": "birth 186"
+    },
+    {
+     "index": 297,
+     "knot": [
+      50,
+      96,
+      136
+     ],
+     "layer": "birth 188"
+    },
+    {
+     "index": 300,
+     "knot": [
+      8,
+      46,
+      95
+     ],
+     "layer": "birth 191"
+    },
+    {
+     "index": 301,
+     "knot": [
+      46,
+      107,
+      133
+     ],
+     "layer": "birth 192"
+    },
+    {
+     "index": 303,
+     "knot": [
+      99,
+      107,
+      108
+     ],
+     "layer": "birth 194"
+    },
+    {
+     "index": 306,
+     "knot": [
+      31,
+      51,
+      99
+     ],
+     "layer": "birth 197"
+    },
+    {
+     "index": 308,
+     "knot": [
+      69,
+      72,
+      113
+     ],
+     "layer": "birth 199"
+    },
+    {
+     "index": 309,
+     "knot": [
+      56,
+      99,
+      119
+     ],
+     "layer": "birth 200"
+    },
+    {
+     "index": 310,
+     "knot": [
+      55,
+      96,
+      100
+     ],
+     "layer": "birth 201"
+    },
+    {
+     "index": 311,
+     "knot": [
+      88,
+      90,
+      107
+     ],
+     "layer": "birth 202"
+    },
+    {
+     "index": 313,
+     "knot": [
+      3,
+      28,
+      117
+     ],
+     "layer": "birth 204"
+    },
+    {
+     "index": 318,
+     "knot": [
+      26,
+      64,
+      126
+     ],
+     "layer": "birth 209"
+    },
+    {
+     "index": 323,
+     "knot": [
+      20,
+      53,
+      115
+     ],
+     "layer": "birth 214"
+    },
+    {
+     "index": 326,
+     "knot": [
+      12,
+      93,
+      128
+     ],
+     "layer": "birth 217"
+    },
+    {
+     "index": 327,
+     "knot": [
+      20,
+      61,
+      125
+     ],
+     "layer": "birth 218"
+    },
+    {
+     "index": 329,
+     "knot": [
+      98,
+      112,
+      152
+     ],
+     "layer": "birth 220"
+    },
+    {
+     "index": 330,
+     "knot": [
+      9,
+      117,
+      136
+     ],
+     "layer": "birth 221"
+    },
+    {
+     "index": 331,
+     "knot": [
+      25,
+      60,
+      115
+     ],
+     "layer": "birth 222"
+    },
+    {
+     "index": 332,
+     "knot": [
+      13,
+      72,
+      119
+     ],
+     "layer": "birth 223"
+    },
+    {
+     "index": 333,
+     "knot": [
+      26,
+      68,
+      118
+     ],
+     "layer": "birth 224"
+    },
+    {
+     "index": 340,
+     "knot": [
+      97,
+      106,
+      107
+     ],
+     "layer": "birth 231"
+    },
+    {
+     "index": 341,
+     "knot": [
+      15,
+      89,
+      117
+     ],
+     "layer": "birth 232"
+    },
+    {
+     "index": 349,
+     "knot": [
+      25,
+      97,
+      109
+     ],
+     "layer": "birth 240"
+    },
+    {
+     "index": 351,
+     "knot": [
+      41,
+      113,
+      146
+     ],
+     "layer": "birth 242"
+    },
+    {
+     "index": 357,
+     "knot": [
+      97,
+      119,
+      134
+     ],
+     "layer": "birth 248"
+    },
+    {
+     "index": 358,
+     "knot": [
+      61,
+      112,
+      134
+     ],
+     "layer": "birth 249"
+    },
+    {
+     "index": 361,
+     "knot": [
+      42,
+      124,
+      133
+     ],
+     "layer": "birth 252"
+    },
+    {
+     "index": 363,
+     "knot": [
+      8,
+      95,
+      152
+     ],
+     "layer": "birth 254"
+    },
+    {
+     "index": 368,
+     "knot": [
+      67,
+      85,
+      133
+     ],
+     "layer": "birth 259"
+    },
+    {
+     "index": 370,
+     "knot": [
+      31,
+      103,
+      114
+     ],
+     "layer": "birth 261"
+    },
+    {
+     "index": 372,
+     "knot": [
+      44,
+      50,
+      103
+     ],
+     "layer": "birth 263"
+    },
+    {
+     "index": 373,
+     "knot": [
+      54,
+      99,
+      164
+     ],
+     "layer": "birth 264"
+    },
+    {
+     "index": 374,
+     "knot": [
+      82,
+      83,
+      126
+     ],
+     "layer": "birth 265"
+    },
+    {
+     "index": 376,
+     "knot": [
+      107,
+      133,
+      164
+     ],
+     "layer": "birth 267"
+    },
+    {
+     "index": 378,
+     "knot": [
+      72,
+      81,
+      126
+     ],
+     "layer": "birth 269"
+    },
+    {
+     "index": 383,
+     "knot": [
+      21,
+      103,
+      165
+     ],
+     "layer": "birth 274"
+    },
+    {
+     "index": 384,
+     "knot": [
+      9,
+      50,
+      138
+     ],
+     "layer": "birth 275"
+    },
+    {
+     "index": 388,
+     "knot": [
+      113,
+      117,
+      138
+     ],
+     "layer": "birth 279"
+    },
+    {
+     "index": 394,
+     "knot": [
+      6,
+      108,
+      124
+     ],
+     "layer": "birth 285"
+    },
+    {
+     "index": 396,
+     "knot": [
+      115,
+      119,
+      140
+     ],
+     "layer": "birth 287"
+    },
+    {
+     "index": 399,
+     "knot": [
+      50,
+      76,
+      118
+     ],
+     "layer": "birth 290"
+    },
+    {
+     "index": 406,
+     "knot": [
+      0,
+      5,
+      165
+     ],
+     "layer": "birth 297"
+    }
+   ]
+  },
+  "011011": {
+   "least_knots_whose_removal_restores_it": 1,
+   "one_such_set": [
+    {
+     "index": 376,
+     "knot": [
+      107,
+      133,
+      164
+     ],
+     "layer": "birth 267"
+    }
+   ],
+   "every_single_knot_whose_removal_restores_it": [
+    "lower:[3, 6, 7]",
+    "lower:[4, 23, 24]",
+    "lower:[9, 13, 38]",
+    "lower:[7, 9, 34]",
+    "birth 23:[28, 80, 95]",
+    "birth 35:[24, 100, 108]",
+    "birth 40:[27, 28, 108]",
+    "birth 46:[18, 27, 112]",
+    "birth 47:[17, 42, 107]",
+    "birth 65:[23, 25, 100]",
+    "birth 66:[3, 5, 106]",
+    "birth 109:[17, 80, 97]",
+    "birth 126:[7, 60, 111]",
+    "birth 127:[25, 60, 125]",
+    "birth 140:[17, 91, 122]",
+    "birth 155:[5, 8, 138]",
+    "birth 177:[64, 124, 126]",
+    "birth 231:[97, 106, 107]",
+    "birth 252:[42, 124, 133]",
+    "birth 267:[107, 133, 164]",
+    "birth 275:[9, 50, 138]"
+   ],
+   "a_minimal_unsat_core": [
+    {
+     "index": 6,
+     "knot": [
+      3,
+      6,
+      7
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 14,
+     "knot": [
+      3,
+      5,
+      13
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 15,
+     "knot": [
+      3,
+      9,
+      13
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 26,
+     "knot": [
+      4,
+      23,
+      24
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 28,
+     "knot": [
+      15,
+      18,
+      25
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 31,
+     "knot": [
+      18,
+      25,
+      27
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 34,
+     "knot": [
+      7,
+      18,
+      30
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 36,
+     "knot": [
+      4,
+      14,
+      32
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 38,
+     "knot": [
+      2,
+      17,
+      31
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 42,
+     "knot": [
+      22,
+      36,
+      37
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 43,
+     "knot": [
+      9,
+      13,
+      38
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 48,
+     "knot": [
+      7,
+      9,
+      34
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 50,
+     "knot": [
+      27,
+      30,
+      43
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 51,
+     "knot": [
+      30,
+      35,
+      44
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 58,
+     "knot": [
+      4,
+      50,
+      51
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 61,
+     "knot": [
+      4,
+      53,
+      54
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 69,
+     "knot": [
+      4,
+      56,
+      62
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 71,
+     "knot": [
+      4,
+      63,
+      64
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 75,
+     "knot": [
+      66,
+      67,
+      68
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 83,
+     "knot": [
+      56,
+      62,
+      76
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 88,
+     "knot": [
+      67,
+      80,
+      81
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 89,
+     "knot": [
+      54,
+      80,
+      82
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 92,
+     "knot": [
+      80,
+      84,
+      85
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 100,
+     "knot": [
+      51,
+      72,
+      77
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 104,
+     "knot": [
+      55,
+      91,
+      92
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 106,
+     "knot": [
+      54,
+      55,
+      93
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 108,
+     "knot": [
+      82,
+      92,
+      93
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 110,
+     "knot": [
+      4,
+      55,
+      94
+     ],
+     "layer": "birth 1"
+    },
+    {
+     "index": 112,
+     "knot": [
+      50,
+      78,
+      96
+     ],
+     "layer": "birth 3"
+    },
+    {
+     "index": 113,
+     "knot": [
+      15,
+      80,
+      95
+     ],
+     "layer": "birth 4"
+    },
+    {
+     "index": 116,
+     "knot": [
+      50,
+      77,
+      98
+     ],
+     "layer": "birth 7"
+    },
+    {
+     "index": 117,
+     "knot": [
+      72,
+      89,
+      99
+     ],
+     "layer": "birth 8"
+    },
+    {
+     "index": 121,
+     "knot": [
+      62,
+      63,
+      102
+     ],
+     "layer": "birth 12"
+    },
+    {
+     "index": 123,
+     "knot": [
+      68,
+      89,
+      99
+     ],
+     "layer": "birth 14"
+    },
+    {
+     "index": 124,
+     "knot": [
+      30,
+      44,
+      103
+     ],
+     "layer": "birth 15"
+    },
+    {
+     "index": 125,
+     "knot": [
+      85,
+      86,
+      100
+     ],
+     "layer": "birth 16"
+    },
+    {
+     "index": 126,
+     "knot": [
+      13,
+      21,
+      103
+     ],
+     "layer": "birth 17"
+    },
+    {
+     "index": 129,
+     "knot": [
+      17,
+      23,
+      106
+     ],
+     "layer": "birth 20"
+    },
+    {
+     "index": 131,
+     "knot": [
+      38,
+      82,
+      97
+     ],
+     "layer": "birth 22"
+    },
+    {
+     "index": 132,
+     "knot": [
+      28,
+      80,
+      95
+     ],
+     "layer": "birth 23"
+    },
+    {
+     "index": 134,
+     "knot": [
+      4,
+      41,
+      101
+     ],
+     "layer": "birth 25"
+    },
+    {
+     "index": 136,
+     "knot": [
+      66,
+      69,
+      102
+     ],
+     "layer": "birth 27"
+    },
+    {
+     "index": 140,
+     "knot": [
+      18,
+      97,
+      107
+     ],
+     "layer": "birth 31"
+    },
+    {
+     "index": 144,
+     "knot": [
+      24,
+      100,
+      108
+     ],
+     "layer": "birth 35"
+    },
+    {
+     "index": 146,
+     "knot": [
+      4,
+      94,
+      111
+     ],
+     "layer": "birth 37"
+    },
+    {
+     "index": 148,
+     "knot": [
+      13,
+      56,
+      103
+     ],
+     "layer": "birth 39"
+    },
+    {
+     "index": 149,
+     "knot": [
+      27,
+      28,
+      108
+     ],
+     "layer": "birth 40"
+    },
+    {
+     "index": 152,
+     "knot": [
+      50,
+      96,
+      103
+     ],
+     "layer": "birth 43"
+    },
+    {
+     "index": 153,
+     "knot": [
+      84,
+      85,
+      114
+     ],
+     "layer": "birth 44"
+    },
+    {
+     "index": 155,
+     "knot": [
+      18,
+      27,
+      112
+     ],
+     "layer": "birth 46"
+    },
+    {
+     "index": 156,
+     "knot": [
+      17,
+      42,
+      107
+     ],
+     "layer": "birth 47"
+    },
+    {
+     "index": 157,
+     "knot": [
+      89,
+      97,
+      107
+     ],
+     "layer": "birth 48"
+    },
+    {
+     "index": 158,
+     "knot": [
+      3,
+      9,
+      115
+     ],
+     "layer": "birth 49"
+    },
+    {
+     "index": 160,
+     "knot": [
+      66,
+      69,
+      116
+     ],
+     "layer": "birth 51"
+    },
+    {
+     "index": 163,
+     "knot": [
+      18,
+      55,
+      112
+     ],
+     "layer": "birth 54"
+    },
+    {
+     "index": 167,
+     "knot": [
+      68,
+      99,
+      118
+     ],
+     "layer": "birth 58"
+    },
+    {
+     "index": 169,
+     "knot": [
+      13,
+      22,
+      119
+     ],
+     "layer": "birth 60"
+    },
+    {
+     "index": 171,
+     "knot": [
+      8,
+      94,
+      111
+     ],
+     "layer": "birth 62"
+    },
+    {
+     "index": 172,
+     "knot": [
+      78,
+      80,
+      101
+     ],
+     "layer": "birth 63"
+    },
+    {
+     "index": 174,
+     "knot": [
+      23,
+      25,
+      100
+     ],
+     "layer": "birth 65"
+    },
+    {
+     "index": 175,
+     "knot": [
+      3,
+      5,
+      106
+     ],
+     "layer": "birth 66"
+    },
+    {
+     "index": 177,
+     "knot": [
+      89,
+      97,
+      112
+     ],
+     "layer": "birth 68"
+    },
+    {
+     "index": 178,
+     "knot": [
+      32,
+      107,
+      108
+     ],
+     "layer": "birth 69"
+    },
+    {
+     "index": 179,
+     "knot": [
+      32,
+      34,
+      107
+     ],
+     "layer": "birth 70"
+    },
+    {
+     "index": 182,
+     "knot": [
+      15,
+      80,
+      117
+     ],
+     "layer": "birth 73"
+    },
+    {
+     "index": 184,
+     "knot": [
+      32,
+      42,
+      122
+     ],
+     "layer": "birth 75"
+    },
+    {
+     "index": 187,
+     "knot": [
+      69,
+      72,
+      121
+     ],
+     "layer": "birth 78"
+    },
+    {
+     "index": 188,
+     "knot": [
+      8,
+      50,
+      98
+     ],
+     "layer": "birth 79"
+    },
+    {
+     "index": 190,
+     "knot": [
+      86,
+      120,
+      124
+     ],
+     "layer": "birth 81"
+    },
+    {
+     "index": 193,
+     "knot": [
+      35,
+      72,
+      99
+     ],
+     "layer": "birth 84"
+    },
+    {
+     "index": 194,
+     "knot": [
+      60,
+      61,
+      125
+     ],
+     "layer": "birth 85"
+    },
+    {
+     "index": 200,
+     "knot": [
+      62,
+      117,
+      128
+     ],
+     "layer": "birth 91"
+    },
+    {
+     "index": 201,
+     "knot": [
+      8,
+      94,
+      95
+     ],
+     "layer": "birth 92"
+    },
+    {
+     "index": 202,
+     "knot": [
+      97,
+      98,
+      112
+     ],
+     "layer": "birth 93"
+    },
+    {
+     "index": 206,
+     "knot": [
+      54,
+      61,
+      103
+     ],
+     "layer": "birth 97"
+    },
+    {
+     "index": 207,
+     "knot": [
+      44,
+      105,
+      130
+     ],
+     "layer": "birth 98"
+    },
+    {
+     "index": 209,
+     "knot": [
+      17,
+      105,
+      106
+     ],
+     "layer": "birth 100"
+    },
+    {
+     "index": 210,
+     "knot": [
+      7,
+      8,
+      111
+     ],
+     "layer": "birth 101"
+    },
+    {
+     "index": 213,
+     "knot": [
+      64,
+      84,
+      126
+     ],
+     "layer": "birth 104"
+    },
+    {
+     "index": 214,
+     "knot": [
+      31,
+      98,
+      131
+     ],
+     "layer": "birth 105"
+    },
+    {
+     "index": 216,
+     "knot": [
+      25,
+      42,
+      122
+     ],
+     "layer": "birth 107"
+    },
+    {
+     "index": 218,
+     "knot": [
+      17,
+      80,
+      97
+     ],
+     "layer": "birth 109"
+    },
+    {
+     "index": 221,
+     "knot": [
+      55,
+      81,
+      132
+     ],
+     "layer": "birth 112"
+    },
+    {
+     "index": 224,
+     "knot": [
+      2,
+      3,
+      106
+     ],
+     "layer": "birth 115"
+    },
+    {
+     "index": 227,
+     "knot": [
+      4,
+      6,
+      108
+     ],
+     "layer": "birth 118"
+    },
+    {
+     "index": 228,
+     "knot": [
+      42,
+      55,
+      122
+     ],
+     "layer": "birth 119"
+    },
+    {
+     "index": 229,
+     "knot": [
+      50,
+      76,
+      107
+     ],
+     "layer": "birth 120"
+    },
+    {
+     "index": 230,
+     "knot": [
+      24,
+      55,
+      100
+     ],
+     "layer": "birth 121"
+    },
+    {
+     "index": 232,
+     "knot": [
+      55,
+      122,
+      134
+     ],
+     "layer": "birth 123"
+    },
+    {
+     "index": 233,
+     "knot": [
+      51,
+      56,
+      99
+     ],
+     "layer": "birth 124"
+    },
+    {
+     "index": 234,
+     "knot": [
+      12,
+      23,
+      128
+     ],
+     "layer": "birth 125"
+    },
+    {
+     "index": 235,
+     "knot": [
+      7,
+      60,
+      111
+     ],
+     "layer": "birth 126"
+    },
+    {
+     "index": 236,
+     "knot": [
+      25,
+      60,
+      125
+     ],
+     "layer": "birth 127"
+    },
+    {
+     "index": 239,
+     "knot": [
+      55,
+      96,
+      132
+     ],
+     "layer": "birth 130"
+    },
+    {
+     "index": 240,
+     "knot": [
+      68,
+      99,
+      122
+     ],
+     "layer": "birth 131"
+    },
+    {
+     "index": 243,
+     "knot": [
+      14,
+      92,
+      119
+     ],
+     "layer": "birth 134"
+    },
+    {
+     "index": 244,
+     "knot": [
+      61,
+      103,
+      114
+     ],
+     "layer": "birth 135"
+    },
+    {
+     "index": 246,
+     "knot": [
+      23,
+      50,
+      106
+     ],
+     "layer": "birth 137"
+    },
+    {
+     "index": 247,
+     "knot": [
+      17,
+      61,
+      112
+     ],
+     "layer": "birth 138"
+    },
+    {
+     "index": 248,
+     "knot": [
+      78,
+      100,
+      125
+     ],
+     "layer": "birth 139"
+    },
+    {
+     "index": 249,
+     "knot": [
+      17,
+      91,
+      122
+     ],
+     "layer": "birth 140"
+    },
+    {
+     "index": 252,
+     "knot": [
+      85,
+      121,
+      133
+     ],
+     "layer": "birth 143"
+    },
+    {
+     "index": 255,
+     "knot": [
+      21,
+      38,
+      105
+     ],
+     "layer": "birth 146"
+    },
+    {
+     "index": 256,
+     "knot": [
+      4,
+      54,
+      107
+     ],
+     "layer": "birth 147"
+    },
+    {
+     "index": 258,
+     "knot": [
+      15,
+      42,
+      130
+     ],
+     "layer": "birth 149"
+    },
+    {
+     "index": 259,
+     "knot": [
+      53,
+      105,
+      115
+     ],
+     "layer": "birth 150"
+    },
+    {
+     "index": 262,
+     "knot": [
+      22,
+      105,
+      136
+     ],
+     "layer": "birth 153"
+    },
+    {
+     "index": 264,
+     "knot": [
+      5,
+      8,
+      138
+     ],
+     "layer": "birth 155"
+    },
+    {
+     "index": 265,
+     "knot": [
+      12,
+      32,
+      110
+     ],
+     "layer": "birth 156"
+    },
+    {
+     "index": 266,
+     "knot": [
+      13,
+      50,
+      129
+     ],
+     "layer": "birth 157"
+    },
+    {
+     "index": 267,
+     "knot": [
+      32,
+      82,
+      97
+     ],
+     "layer": "birth 158"
+    },
+    {
+     "index": 269,
+     "knot": [
+      3,
+      51,
+      129
+     ],
+     "layer": "birth 160"
+    },
+    {
+     "index": 270,
+     "knot": [
+      51,
+      54,
+      99
+     ],
+     "layer": "birth 161"
+    },
+    {
+     "index": 271,
+     "knot": [
+      96,
+      121,
+      132
+     ],
+     "layer": "birth 162"
+    },
+    {
+     "index": 272,
+     "knot": [
+      17,
+      80,
+      140
+     ],
+     "layer": "birth 163"
+    },
+    {
+     "index": 274,
+     "knot": [
+      55,
+      86,
+      112
+     ],
+     "layer": "birth 165"
+    },
+    {
+     "index": 275,
+     "knot": [
+      89,
+      96,
+      99
+     ],
+     "layer": "birth 166"
+    },
+    {
+     "index": 278,
+     "knot": [
+      26,
+      68,
+      122
+     ],
+     "layer": "birth 169"
+    },
+    {
+     "index": 279,
+     "knot": [
+      2,
+      100,
+      125
+     ],
+     "layer": "birth 170"
+    },
+    {
+     "index": 284,
+     "knot": [
+      4,
+      62,
+      144
+     ],
+     "layer": "birth 175"
+    },
+    {
+     "index": 285,
+     "knot": [
+      44,
+      103,
+      120
+     ],
+     "layer": "birth 176"
+    },
+    {
+     "index": 286,
+     "knot": [
+      64,
+      124,
+      126
+     ],
+     "layer": "birth 177"
+    },
+    {
+     "index": 289,
+     "knot": [
+      100,
+      110,
+      131
+     ],
+     "layer": "birth 180"
+    },
+    {
+     "index": 292,
+     "knot": [
+      42,
+      102,
+      122
+     ],
+     "layer": "birth 183"
+    },
+    {
+     "index": 294,
+     "knot": [
+      30,
+      34,
+      140
+     ],
+     "layer": "birth 185"
+    },
+    {
+     "index": 295,
+     "knot": [
+      105,
+      118,
+      136
+     ],
+     "layer": "birth 186"
+    },
+    {
+     "index": 297,
+     "knot": [
+      50,
+      96,
+      136
+     ],
+     "layer": "birth 188"
+    },
+    {
+     "index": 298,
+     "knot": [
+      121,
+      132,
+      133
+     ],
+     "layer": "birth 189"
+    },
+    {
+     "index": 300,
+     "knot": [
+      8,
+      46,
+      95
+     ],
+     "layer": "birth 191"
+    },
+    {
+     "index": 301,
+     "knot": [
+      46,
+      107,
+      133
+     ],
+     "layer": "birth 192"
+    },
+    {
+     "index": 302,
+     "knot": [
+      51,
+      54,
+      116
+     ],
+     "layer": "birth 193"
+    },
+    {
+     "index": 303,
+     "knot": [
+      99,
+      107,
+      108
+     ],
+     "layer": "birth 194"
+    },
+    {
+     "index": 306,
+     "knot": [
+      31,
+      51,
+      99
+     ],
+     "layer": "birth 197"
+    },
+    {
+     "index": 307,
+     "knot": [
+      41,
+      86,
+      120
+     ],
+     "layer": "birth 198"
+    },
+    {
+     "index": 309,
+     "knot": [
+      56,
+      99,
+      119
+     ],
+     "layer": "birth 200"
+    },
+    {
+     "index": 310,
+     "knot": [
+      55,
+      96,
+      100
+     ],
+     "layer": "birth 201"
+    },
+    {
+     "index": 313,
+     "knot": [
+      3,
+      28,
+      117
+     ],
+     "layer": "birth 204"
+    },
+    {
+     "index": 314,
+     "knot": [
+      54,
+      106,
+      107
+     ],
+     "layer": "birth 205"
+    },
+    {
+     "index": 318,
+     "knot": [
+      26,
+      64,
+      126
+     ],
+     "layer": "birth 209"
+    },
+    {
+     "index": 322,
+     "knot": [
+      37,
+      38,
+      105
+     ],
+     "layer": "birth 213"
+    },
+    {
+     "index": 323,
+     "knot": [
+      20,
+      53,
+      115
+     ],
+     "layer": "birth 214"
+    },
+    {
+     "index": 327,
+     "knot": [
+      20,
+      61,
+      125
+     ],
+     "layer": "birth 218"
+    },
+    {
+     "index": 329,
+     "knot": [
+      98,
+      112,
+      152
+     ],
+     "layer": "birth 220"
+    },
+    {
+     "index": 330,
+     "knot": [
+      9,
+      117,
+      136
+     ],
+     "layer": "birth 221"
+    },
+    {
+     "index": 331,
+     "knot": [
+      25,
+      60,
+      115
+     ],
+     "layer": "birth 222"
+    },
+    {
+     "index": 332,
+     "knot": [
+      13,
+      72,
+      119
+     ],
+     "layer": "birth 223"
+    },
+    {
+     "index": 336,
+     "knot": [
+      16,
+      29,
+      152
+     ],
+     "layer": "birth 227"
+    },
+    {
+     "index": 340,
+     "knot": [
+      97,
+      106,
+      107
+     ],
+     "layer": "birth 231"
+    },
+    {
+     "index": 341,
+     "knot": [
+      15,
+      89,
+      117
+     ],
+     "layer": "birth 232"
+    },
+    {
+     "index": 342,
+     "knot": [
+      9,
+      117,
+      138
+     ],
+     "layer": "birth 233"
+    },
+    {
+     "index": 344,
+     "knot": [
+      9,
+      136,
+      157
+     ],
+     "layer": "birth 235"
+    },
+    {
+     "index": 345,
+     "knot": [
+      17,
+      68,
+      140
+     ],
+     "layer": "birth 236"
+    },
+    {
+     "index": 348,
+     "knot": [
+      15,
+      78,
+      130
+     ],
+     "layer": "birth 239"
+    },
+    {
+     "index": 353,
+     "knot": [
+      8,
+      16,
+      111
+     ],
+     "layer": "birth 244"
+    },
+    {
+     "index": 357,
+     "knot": [
+      97,
+      119,
+      134
+     ],
+     "layer": "birth 248"
+    },
+    {
+     "index": 358,
+     "knot": [
+      61,
+      112,
+      134
+     ],
+     "layer": "birth 249"
+    },
+    {
+     "index": 360,
+     "knot": [
+      3,
+      7,
+      120
+     ],
+     "layer": "birth 251"
+    },
+    {
+     "index": 361,
+     "knot": [
+      42,
+      124,
+      133
+     ],
+     "layer": "birth 252"
+    },
+    {
+     "index": 362,
+     "knot": [
+      37,
+      38,
+      121
+     ],
+     "layer": "birth 253"
+    },
+    {
+     "index": 363,
+     "knot": [
+      8,
+      95,
+      152
+     ],
+     "layer": "birth 254"
+    },
+    {
+     "index": 367,
+     "knot": [
+      95,
+      124,
+      133
+     ],
+     "layer": "birth 258"
+    },
+    {
+     "index": 368,
+     "knot": [
+      67,
+      85,
+      133
+     ],
+     "layer": "birth 259"
+    },
+    {
+     "index": 370,
+     "knot": [
+      31,
+      103,
+      114
+     ],
+     "layer": "birth 261"
+    },
+    {
+     "index": 372,
+     "knot": [
+      44,
+      50,
+      103
+     ],
+     "layer": "birth 263"
+    },
+    {
+     "index": 373,
+     "knot": [
+      54,
+      99,
+      164
+     ],
+     "layer": "birth 264"
+    },
+    {
+     "index": 375,
+     "knot": [
+      17,
+      36,
+      107
+     ],
+     "layer": "birth 266"
+    },
+    {
+     "index": 376,
+     "knot": [
+      107,
+      133,
+      164
+     ],
+     "layer": "birth 267"
+    },
+    {
+     "index": 378,
+     "knot": [
+      72,
+      81,
+      126
+     ],
+     "layer": "birth 269"
+    },
+    {
+     "index": 380,
+     "knot": [
+      29,
+      43,
+      108
+     ],
+     "layer": "birth 271"
+    },
+    {
+     "index": 384,
+     "knot": [
+      9,
+      50,
+      138
+     ],
+     "layer": "birth 275"
+    },
+    {
+     "index": 385,
+     "knot": [
+      85,
+      121,
+      157
+     ],
+     "layer": "birth 276"
+    },
+    {
+     "index": 390,
+     "knot": [
+      23,
+      110,
+      144
+     ],
+     "layer": "birth 281"
+    },
+    {
+     "index": 396,
+     "knot": [
+      115,
+      119,
+      140
+     ],
+     "layer": "birth 287"
+    },
+    {
+     "index": 399,
+     "knot": [
+      50,
+      76,
+      118
+     ],
+     "layer": "birth 290"
+    }
+   ]
+  },
+  "011110": {
+   "least_knots_whose_removal_restores_it": 1,
+   "one_such_set": [
+    {
+     "index": 249,
+     "knot": [
+      17,
+      91,
+      122
+     ],
+     "layer": "birth 140"
+    }
+   ],
+   "every_single_knot_whose_removal_restores_it": [
+    "lower:[1, 2, 3]",
+    "lower:[0, 1, 5]",
+    "lower:[3, 4, 6]",
+    "lower:[3, 6, 7]",
+    "lower:[0, 2, 8]",
+    "lower:[3, 5, 13]",
+    "lower:[14, 15, 16]",
+    "lower:[2, 4, 17]",
+    "lower:[11, 15, 18]",
+    "lower:[4, 17, 23]",
+    "lower:[4, 14, 32]",
+    "lower:[18, 27, 30]",
+    "lower:[7, 9, 34]",
+    "lower:[20, 28, 46]",
+    "lower:[4, 50, 51]",
+    "lower:[55, 57, 58]",
+    "lower:[58, 59, 60]",
+    "lower:[4, 63, 64]",
+    "lower:[4, 64, 65]",
+    "lower:[69, 73, 74]",
+    "lower:[51, 66, 72]",
+    "lower:[55, 59, 90]",
+    "birth 8:[72, 89, 99]",
+    "birth 10:[55, 56, 100]",
+    "birth 12:[62, 63, 102]",
+    "birth 19:[30, 44, 105]",
+    "birth 21:[51, 68, 99]",
+    "birth 30:[63, 88, 101]",
+    "birth 37:[4, 94, 111]",
+    "birth 43:[50, 96, 103]",
+    "birth 47:[17, 42, 107]",
+    "birth 59:[15, 90, 95]",
+    "birth 61:[52, 105, 111]",
+    "birth 66:[3, 5, 106]",
+    "birth 67:[11, 14, 119]",
+    "birth 68:[89, 97, 112]",
+    "birth 70:[32, 34, 107]",
+    "birth 73:[15, 80, 117]",
+    "birth 76:[6, 66, 102]",
+    "birth 78:[69, 72, 121]",
+    "birth 80:[22, 53, 105]",
+    "birth 92:[8, 94, 95]",
+    "birth 98:[44, 105, 130]",
+    "birth 101:[7, 8, 111]",
+    "birth 106:[74, 89, 117]",
+    "birth 109:[17, 80, 97]",
+    "birth 117:[2, 17, 122]",
+    "birth 122:[42, 107, 133]",
+    "birth 123:[55, 122, 134]",
+    "birth 137:[23, 50, 106]",
+    "birth 140:[17, 91, 122]",
+    "birth 141:[17, 57, 123]",
+    "birth 143:[85, 121, 133]",
+    "birth 148:[11, 42, 123]",
+    "birth 157:[13, 50, 129]",
+    "birth 160:[3, 51, 129]",
+    "birth 164:[55, 59, 141]",
+    "birth 165:[55, 86, 112]",
+    "birth 166:[89, 96, 99]",
+    "birth 169:[26, 68, 122]",
+    "birth 170:[2, 100, 125]",
+    "birth 172:[11, 65, 115]",
+    "birth 177:[64, 124, 126]",
+    "birth 182:[17, 123, 141]",
+    "birth 184:[46, 98, 107]",
+    "birth 185:[30, 34, 140]",
+    "birth 186:[105, 118, 136]",
+    "birth 188:[50, 96, 136]",
+    "birth 201:[55, 96, 100]",
+    "birth 202:[88, 90, 107]",
+    "birth 209:[26, 64, 126]",
+    "birth 218:[20, 61, 125]",
+    "birth 223:[13, 72, 119]",
+    "birth 224:[26, 68, 118]",
+    "birth 231:[97, 106, 107]",
+    "birth 244:[8, 16, 111]",
+    "birth 248:[97, 119, 134]",
+    "birth 249:[61, 112, 134]",
+    "birth 252:[42, 124, 133]",
+    "birth 258:[95, 124, 133]",
+    "birth 259:[67, 85, 133]",
+    "birth 263:[44, 50, 103]",
+    "birth 264:[54, 99, 164]",
+    "birth 285:[6, 108, 124]",
+    "birth 287:[115, 119, 140]"
+   ],
+   "a_minimal_unsat_core": [
+    {
+     "index": 1,
+     "knot": [
+      1,
+      2,
+      3
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 3,
+     "knot": [
+      0,
+      1,
+      5
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 5,
+     "knot": [
+      3,
+      4,
+      6
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 6,
+     "knot": [
+      3,
+      6,
+      7
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 7,
+     "knot": [
+      0,
+      2,
+      8
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 14,
+     "knot": [
+      3,
+      5,
+      13
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 18,
+     "knot": [
+      14,
+      15,
+      16
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 19,
+     "knot": [
+      2,
+      4,
+      17
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 20,
+     "knot": [
+      11,
+      15,
+      18
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 25,
+     "knot": [
+      4,
+      17,
+      23
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 26,
+     "knot": [
+      4,
+      23,
+      24
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 28,
+     "knot": [
+      15,
+      18,
+      25
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 30,
+     "knot": [
+      7,
+      11,
+      18
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 36,
+     "knot": [
+      4,
+      14,
+      32
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 38,
+     "knot": [
+      2,
+      17,
+      31
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 42,
+     "knot": [
+      22,
+      36,
+      37
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 43,
+     "knot": [
+      9,
+      13,
+      38
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 44,
+     "knot": [
+      18,
+      27,
+      30
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 48,
+     "knot": [
+      7,
+      9,
+      34
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 53,
+     "knot": [
+      20,
+      28,
+      46
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 58,
+     "knot": [
+      4,
+      50,
+      51
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 65,
+     "knot": [
+      55,
+      57,
+      58
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 66,
+     "knot": [
+      55,
+      58,
+      59
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 67,
+     "knot": [
+      58,
+      59,
+      60
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 68,
+     "knot": [
+      58,
+      60,
+      61
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 69,
+     "knot": [
+      4,
+      56,
+      62
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 71,
+     "knot": [
+      4,
+      63,
+      64
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 72,
+     "knot": [
+      4,
+      64,
+      65
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 73,
+     "knot": [
+      53,
+      54,
+      66
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 75,
+     "knot": [
+      66,
+      67,
+      68
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 81,
+     "knot": [
+      69,
+      73,
+      74
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 83,
+     "knot": [
+      56,
+      62,
+      76
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 89,
+     "knot": [
+      54,
+      80,
+      82
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 91,
+     "knot": [
+      80,
+      83,
+      84
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 95,
+     "knot": [
+      50,
+      78,
+      88
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 97,
+     "knot": [
+      52,
+      53,
+      66
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 98,
+     "knot": [
+      51,
+      52,
+      66
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 99,
+     "knot": [
+      51,
+      66,
+      72
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 100,
+     "knot": [
+      51,
+      72,
+      77
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 102,
+     "knot": [
+      55,
+      59,
+      90
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 104,
+     "knot": [
+      55,
+      91,
+      92
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 106,
+     "knot": [
+      54,
+      55,
+      93
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 108,
+     "knot": [
+      82,
+      92,
+      93
+     ],
+     "layer": "lower"
+    },
+    {
+     "index": 113,
+     "knot": [
+      15,
+      80,
+      95
+     ],
+     "layer": "birth 4"
+    },
+    {
+     "index": 116,
+     "knot": [
+      50,
+      77,
+      98
+     ],
+     "layer": "birth 7"
+    },
+    {
+     "index": 117,
+     "knot": [
+      72,
+      89,
+      99
+     ],
+     "layer": "birth 8"
+    },
+    {
+     "index": 119,
+     "knot": [
+      55,
+      56,
+      100
+     ],
+     "layer": "birth 10"
+    },
+    {
+     "index": 121,
+     "knot": [
+      62,
+      63,
+      102
+     ],
+     "layer": "birth 12"
+    },
+    {
+     "index": 123,
+     "knot": [
+      68,
+      89,
+      99
+     ],
+     "layer": "birth 14"
+    },
+    {
+     "index": 125,
+     "knot": [
+      85,
+      86,
+      100
+     ],
+     "layer": "birth 16"
+    },
+    {
+     "index": 127,
+     "knot": [
+      59,
+      90,
+      104
+     ],
+     "layer": "birth 18"
+    },
+    {
+     "index": 128,
+     "knot": [
+      30,
+      44,
+      105
+     ],
+     "layer": "birth 19"
+    },
+    {
+     "index": 130,
+     "knot": [
+      51,
+      68,
+      99
+     ],
+     "layer": "birth 21"
+    },
+    {
+     "index": 131,
+     "knot": [
+      38,
+      82,
+      97
+     ],
+     "layer": "birth 22"
+    },
+    {
+     "index": 132,
+     "knot": [
+      28,
+      80,
+      95
+     ],
+     "layer": "birth 23"
+    },
+    {
+     "index": 134,
+     "knot": [
+      4,
+      41,
+      101
+     ],
+     "layer": "birth 25"
+    },
+    {
+     "index": 135,
+     "knot": [
+      7,
+      18,
+      104
+     ],
+     "layer": "birth 26"
+    },
+    {
+     "index": 136,
+     "knot": [
+      66,
+      69,
+      102
+     ],
+     "layer": "birth 27"
+    },
+    {
+     "index": 138,
+     "knot": [
+      27,
+      105,
+      108
+     ],
+     "layer": "birth 29"
+    },
+    {
+     "index": 139,
+     "knot": [
+      63,
+      88,
+      101
+     ],
+     "layer": "birth 30"
+    },
+    {
+     "index": 144,
+     "knot": [
+      24,
+      100,
+      108
+     ],
+     "layer": "birth 35"
+    },
+    {
+     "index": 146,
+     "knot": [
+      4,
+      94,
+      111
+     ],
+     "layer": "birth 37"
+    },
+    {
+     "index": 147,
+     "knot": [
+      88,
+      101,
+      112
+     ],
+     "layer": "birth 38"
+    },
+    {
+     "index": 148,
+     "knot": [
+      13,
+      56,
+      103
+     ],
+     "layer": "birth 39"
+    },
+    {
+     "index": 152,
+     "knot": [
+      50,
+      96,
+      103
+     ],
+     "layer": "birth 43"
+    },
+    {
+     "index": 153,
+     "knot": [
+      84,
+      85,
+      114
+     ],
+     "layer": "birth 44"
+    },
+    {
+     "index": 154,
+     "knot": [
+      9,
+      59,
+      109
+     ],
+     "layer": "birth 45"
+    },
+    {
+     "index": 156,
+     "knot": [
+      17,
+      42,
+      107
+     ],
+     "layer": "birth 47"
+    },
+    {
+     "index": 157,
+     "knot": [
+      89,
+      97,
+      107
+     ],
+     "layer": "birth 48"
+    },
+    {
+     "index": 158,
+     "knot": [
+      3,
+      9,
+      115
+     ],
+     "layer": "birth 49"
+    },
+    {
+     "index": 159,
+     "knot": [
+      21,
+      50,
+      98
+     ],
+     "layer": "birth 50"
+    },
+    {
+     "index": 160,
+     "knot": [
+      66,
+      69,
+      116
+     ],
+     "layer": "birth 51"
+    },
+    {
+     "index": 161,
+     "knot": [
+      56,
+      76,
+      107
+     ],
+     "layer": "birth 52"
+    },
+    {
+     "index": 163,
+     "knot": [
+      18,
+      55,
+      112
+     ],
+     "layer": "birth 54"
+    },
+    {
+     "index": 164,
+     "knot": [
+      52,
+      53,
+      105
+     ],
+     "layer": "birth 55"
+    },
+    {
+     "index": 166,
+     "knot": [
+      4,
+      62,
+      117
+     ],
+     "layer": "birth 57"
+    },
+    {
+     "index": 167,
+     "knot": [
+      68,
+      99,
+      118
+     ],
+     "layer": "birth 58"
+    },
+    {
+     "index": 168,
+     "knot": [
+      15,
+      90,
+      95
+     ],
+     "layer": "birth 59"
+    },
+    {
+     "index": 170,
+     "knot": [
+      52,
+      105,
+      111
+     ],
+     "layer": "birth 61"
+    },
+    {
+     "index": 172,
+     "knot": [
+      78,
+      80,
+      101
+     ],
+     "layer": "birth 63"
+    },
+    {
+     "index": 174,
+     "knot": [
+      23,
+      25,
+      100
+     ],
+     "layer": "birth 65"
+    },
+    {
+     "index": 175,
+     "knot": [
+      3,
+      5,
+      106
+     ],
+     "layer": "birth 66"
+    },
+    {
+     "index": 176,
+     "knot": [
+      11,
+      14,
+      119
+     ],
+     "layer": "birth 67"
+    },
+    {
+     "index": 177,
+     "knot": [
+      89,
+      97,
+      112
+     ],
+     "layer": "birth 68"
+    },
+    {
+     "index": 178,
+     "knot": [
+      32,
+      107,
+      108
+     ],
+     "layer": "birth 69"
+    },
+    {
+     "index": 179,
+     "knot": [
+      32,
+      34,
+      107
+     ],
+     "layer": "birth 70"
+    },
+    {
+     "index": 181,
+     "knot": [
+      66,
+      90,
+      95
+     ],
+     "layer": "birth 72"
+    },
+    {
+     "index": 182,
+     "knot": [
+      15,
+      80,
+      117
+     ],
+     "layer": "birth 73"
+    },
+    {
+     "index": 184,
+     "knot": [
+      32,
+      42,
+      122
+     ],
+     "layer": "birth 75"
+    },
+    {
+     "index": 185,
+     "knot": [
+      6,
+      66,
+      102
+     ],
+     "layer": "birth 76"
+    },
+    {
+     "index": 186,
+     "knot": [
+      8,
+      12,
+      123
+     ],
+     "layer": "birth 77"
+    },
+    {
+     "index": 187,
+     "knot": [
+      69,
+      72,
+      121
+     ],
+     "layer": "birth 78"
+    },
+    {
+     "index": 188,
+     "knot": [
+      8,
+      50,
+      98
+     ],
+     "layer": "birth 79"
+    },
+    {
+     "index": 189,
+     "knot": [
+      22,
+      53,
+      105
+     ],
+     "layer": "birth 80"
+    },
+    {
+     "index": 190,
+     "knot": [
+      86,
+      120,
+      124
+     ],
+     "layer": "birth 81"
+    },
+    {
+     "index": 192,
+     "knot": [
+      55,
+      90,
+      112
+     ],
+     "layer": "birth 83"
+    },
+    {
+     "index": 199,
+     "knot": [
+      4,
+      50,
+      104
+     ],
+     "layer": "birth 90"
+    },
+    {
+     "index": 200,
+     "knot": [
+      62,
+      117,
+      128
+     ],
+     "layer": "birth 91"
+    },
+    {
+     "index": 201,
+     "knot": [
+      8,
+      94,
+      95
+     ],
+     "layer": "birth 92"
+    },
+    {
+     "index": 202,
+     "knot": [
+      97,
+      98,
+      112
+     ],
+     "layer": "birth 93"
+    },
+    {
+     "index": 205,
+     "knot": [
+      14,
+      15,
+      130
+     ],
+     "layer": "birth 96"
+    },
+    {
+     "index": 206,
+     "knot": [
+      54,
+      61,
+      103
+     ],
+     "layer": "birth 97"
+    },
+    {
+     "index": 207,
+     "knot": [
+      44,
+      105,
+      130
+     ],
+     "layer": "birth 98"
+    },
+    {
+     "index": 208,
+     "knot": [
+      55,
+      81,
+      100
+     ],
+     "layer": "birth 99"
+    },
+    {
+     "index": 209,
+     "knot": [
+      17,
+      105,
+      106
+     ],
+     "layer": "birth 100"
+    },
+    {
+     "index": 210,
+     "knot": [
+      7,
+      8,
+      111
+     ],
+     "layer": "birth 101"
+    },
+    {
+     "index": 213,
+     "knot": [
+      64,
+      84,
+      126
+     ],
+     "layer": "birth 104"
+    },
+    {
+     "index": 215,
+     "knot": [
+      74,
+      89,
+      117
+     ],
+     "layer": "birth 106"
+    },
+    {
+     "index": 216,
+     "knot": [
+      25,
+      42,
+      122
+     ],
+     "layer": "birth 107"
+    },
+    {
+     "index": 218,
+     "knot": [
+      17,
+      80,
+      97
+     ],
+     "layer": "birth 109"
+    },
+    {
+     "index": 221,
+     "knot": [
+      55,
+      81,
+      132
+     ],
+     "layer": "birth 112"
+    },
+    {
+     "index": 224,
+     "knot": [
+      2,
+      3,
+      106
+     ],
+     "layer": "birth 115"
+    },
+    {
+     "index": 226,
+     "knot": [
+      2,
+      17,
+      122
+     ],
+     "layer": "birth 117"
+    },
+    {
+     "index": 227,
+     "knot": [
+      4,
+      6,
+      108
+     ],
+     "layer": "birth 118"
+    },
+    {
+     "index": 228,
+     "knot": [
+      42,
+      55,
+      122
+     ],
+     "layer": "birth 119"
+    },
+    {
+     "index": 229,
+     "knot": [
+      50,
+      76,
+      107
+     ],
+     "layer": "birth 120"
+    },
+    {
+     "index": 231,
+     "knot": [
+      42,
+      107,
+      133
+     ],
+     "layer": "birth 122"
+    },
+    {
+     "index": 232,
+     "knot": [
+      55,
+      122,
+      134
+     ],
+     "layer": "birth 123"
+    },
+    {
+     "index": 233,
+     "knot": [
+      51,
+      56,
+      99
+     ],
+     "layer": "birth 124"
+    },
+    {
+     "index": 234,
+     "knot": [
+      12,
+      23,
+      128
+     ],
+     "layer": "birth 125"
+    },
+    {
+     "index": 236,
+     "knot": [
+      25,
+      60,
+      125
+     ],
+     "layer": "birth 127"
+    },
+    {
+     "index": 237,
+     "knot": [
+      85,
+      100,
+      125
+     ],
+     "layer": "birth 128"
+    },
+    {
+     "index": 240,
+     "knot": [
+      68,
+      99,
+      122
+     ],
+     "layer": "birth 131"
+    },
+    {
+     "index": 241,
+     "knot": [
+      59,
+      60,
+      135
+     ],
+     "layer": "birth 132"
+    },
+    {
+     "index": 242,
+     "knot": [
+      26,
+      97,
+      109
+     ],
+     "layer": "birth 133"
+    },
+    {
+     "index": 243,
+     "knot": [
+      14,
+      92,
+      119
+     ],
+     "layer": "birth 134"
+    },
+    {
+     "index": 244,
+     "knot": [
+      61,
+      103,
+      114
+     ],
+     "layer": "birth 135"
+    },
+    {
+     "index": 246,
+     "knot": [
+      23,
+      50,
+      106
+     ],
+     "layer": "birth 137"
+    },
+    {
+     "index": 247,
+     "knot": [
+      17,
+      61,
+      112
+     ],
+     "layer": "birth 138"
+    },
+    {
+     "index": 248,
+     "knot": [
+      78,
+      100,
+      125
+     ],
+     "layer": "birth 139"
+    },
+    {
+     "index": 249,
+     "knot": [
+      17,
+      91,
+      122
+     ],
+     "layer": "birth 140"
+    },
+    {
+     "index": 250,
+     "knot": [
+      17,
+      57,
+      123
+     ],
+     "layer": "birth 141"
+    },
+    {
+     "index": 252,
+     "knot": [
+      85,
+      121,
+      133
+     ],
+     "layer": "birth 143"
+    },
+    {
+     "index": 253,
+     "knot": [
+      0,
+      73,
+      101
+     ],
+     "layer": "birth 144"
+    },
+    {
+     "index": 255,
+     "knot": [
+      21,
+      38,
+      105
+     ],
+     "layer": "birth 146"
+    },
+    {
+     "index": 256,
+     "knot": [
+      4,
+      54,
+      107
+     ],
+     "layer": "birth 147"
+    },
+    {
+     "index": 257,
+     "knot": [
+      11,
+      42,
+      123
+     ],
+     "layer": "birth 148"
+    },
+    {
+     "index": 259,
+     "knot": [
+      53,
+      105,
+      115
+     ],
+     "layer": "birth 150"
+    },
+    {
+     "index": 261,
+     "knot": [
+      55,
+      132,
+      135
+     ],
+     "layer": "birth 152"
+    },
+    {
+     "index": 262,
+     "knot": [
+      22,
+      105,
+      136
+     ],
+     "layer": "birth 153"
+    },
+    {
+     "index": 264,
+     "knot": [
+      5,
+      8,
+      138
+     ],
+     "layer": "birth 155"
+    },
+    {
+     "index": 266,
+     "knot": [
+      13,
+      50,
+      129
+     ],
+     "layer": "birth 157"
+    },
+    {
+     "index": 269,
+     "knot": [
+      3,
+      51,
+      129
+     ],
+     "layer": "birth 160"
+    },
+    {
+     "index": 270,
+     "knot": [
+      51,
+      54,
+      99
+     ],
+     "layer": "birth 161"
+    },
+    {
+     "index": 273,
+     "knot": [
+      55,
+      59,
+      141
+     ],
+     "layer": "birth 164"
+    },
+    {
+     "index": 274,
+     "knot": [
+      55,
+      86,
+      112
+     ],
+     "layer": "birth 165"
+    },
+    {
+     "index": 275,
+     "knot": [
+      89,
+      96,
+      99
+     ],
+     "layer": "birth 166"
+    },
+    {
+     "index": 278,
+     "knot": [
+      26,
+      68,
+      122
+     ],
+     "layer": "birth 169"
+    },
+    {
+     "index": 279,
+     "knot": [
+      2,
+      100,
+      125
+     ],
+     "layer": "birth 170"
+    },
+    {
+     "index": 281,
+     "knot": [
+      11,
+      65,
+      115
+     ],
+     "layer": "birth 172"
+    },
+    {
+     "index": 283,
+     "knot": [
+      115,
+      119,
+      139
+     ],
+     "layer": "birth 174"
+    },
+    {
+     "index": 285,
+     "knot": [
+      44,
+      103,
+      120
+     ],
+     "layer": "birth 176"
+    },
+    {
+     "index": 286,
+     "knot": [
+      64,
+      124,
+      126
+     ],
+     "layer": "birth 177"
+    },
+    {
+     "index": 287,
+     "knot": [
+      90,
+      104,
+      107
+     ],
+     "layer": "birth 178"
+    },
+    {
+     "index": 291,
+     "knot": [
+      17,
+      123,
+      141
+     ],
+     "layer": "birth 182"
+    },
+    {
+     "index": 292,
+     "knot": [
+      42,
+      102,
+      122
+     ],
+     "layer": "birth 183"
+    },
+    {
+     "index": 293,
+     "knot": [
+      46,
+      98,
+      107
+     ],
+     "layer": "birth 184"
+    },
+    {
+     "index": 294,
+     "knot": [
+      30,
+      34,
+      140
+     ],
+     "layer": "birth 185"
+    },
+    {
+     "index": 295,
+     "knot": [
+      105,
+      118,
+      136
+     ],
+     "layer": "birth 186"
+    },
+    {
+     "index": 297,
+     "knot": [
+      50,
+      96,
+      136
+     ],
+     "layer": "birth 188"
+    },
+    {
+     "index": 298,
+     "knot": [
+      121,
+      132,
+      133
+     ],
+     "layer": "birth 189"
+    },
+    {
+     "index": 299,
+     "knot": [
+      22,
+      119,
+      134
+     ],
+     "layer": "birth 190"
+    },
+    {
+     "index": 300,
+     "knot": [
+      8,
+      46,
+      95
+     ],
+     "layer": "birth 191"
+    },
+    {
+     "index": 302,
+     "knot": [
+      51,
+      54,
+      116
+     ],
+     "layer": "birth 193"
+    },
+    {
+     "index": 303,
+     "knot": [
+      99,
+      107,
+      108
+     ],
+     "layer": "birth 194"
+    },
+    {
+     "index": 306,
+     "knot": [
+      31,
+      51,
+      99
+     ],
+     "layer": "birth 197"
+    },
+    {
+     "index": 307,
+     "knot": [
+      41,
+      86,
+      120
+     ],
+     "layer": "birth 198"
+    },
+    {
+     "index": 309,
+     "knot": [
+      56,
+      99,
+      119
+     ],
+     "layer": "birth 200"
+    },
+    {
+     "index": 310,
+     "knot": [
+      55,
+      96,
+      100
+     ],
+     "layer": "birth 201"
+    },
+    {
+     "index": 311,
+     "knot": [
+      88,
+      90,
+      107
+     ],
+     "layer": "birth 202"
+    },
+    {
+     "index": 313,
+     "knot": [
+      3,
+      28,
+      117
+     ],
+     "layer": "birth 204"
+    },
+    {
+     "index": 314,
+     "knot": [
+      54,
+      106,
+      107
+     ],
+     "layer": "birth 205"
+    },
+    {
+     "index": 318,
+     "knot": [
+      26,
+      64,
+      126
+     ],
+     "layer": "birth 209"
+    },
+    {
+     "index": 322,
+     "knot": [
+      37,
+      38,
+      105
+     ],
+     "layer": "birth 213"
+    },
+    {
+     "index": 327,
+     "knot": [
+      20,
+      61,
+      125
+     ],
+     "layer": "birth 218"
+    },
+    {
+     "index": 330,
+     "knot": [
+      9,
+      117,
+      136
+     ],
+     "layer": "birth 221"
+    },
+    {
+     "index": 331,
+     "knot": [
+      25,
+      60,
+      115
+     ],
+     "layer": "birth 222"
+    },
+    {
+     "index": 332,
+     "knot": [
+      13,
+      72,
+      119
+     ],
+     "layer": "birth 223"
+    },
+    {
+     "index": 333,
+     "knot": [
+      26,
+      68,
+      118
+     ],
+     "layer": "birth 224"
+    },
+    {
+     "index": 340,
+     "knot": [
+      97,
+      106,
+      107
+     ],
+     "layer": "birth 231"
+    },
+    {
+     "index": 341,
+     "knot": [
+      15,
+      89,
+      117
+     ],
+     "layer": "birth 232"
+    },
+    {
+     "index": 342,
+     "knot": [
+      9,
+      117,
+      138
+     ],
+     "layer": "birth 233"
+    },
+    {
+     "index": 344,
+     "knot": [
+      9,
+      136,
+      157
+     ],
+     "layer": "birth 235"
+    },
+    {
+     "index": 345,
+     "knot": [
+      17,
+      68,
+      140
+     ],
+     "layer": "birth 236"
+    },
+    {
+     "index": 348,
+     "knot": [
+      15,
+      78,
+      130
+     ],
+     "layer": "birth 239"
+    },
+    {
+     "index": 353,
+     "knot": [
+      8,
+      16,
+      111
+     ],
+     "layer": "birth 244"
+    },
+    {
+     "index": 357,
+     "knot": [
+      97,
+      119,
+      134
+     ],
+     "layer": "birth 248"
+    },
+    {
+     "index": 358,
+     "knot": [
+      61,
+      112,
+      134
+     ],
+     "layer": "birth 249"
+    },
+    {
+     "index": 360,
+     "knot": [
+      3,
+      7,
+      120
+     ],
+     "layer": "birth 251"
+    },
+    {
+     "index": 361,
+     "knot": [
+      42,
+      124,
+      133
+     ],
+     "layer": "birth 252"
+    },
+    {
+     "index": 367,
+     "knot": [
+      95,
+      124,
+      133
+     ],
+     "layer": "birth 258"
+    },
+    {
+     "index": 368,
+     "knot": [
+      67,
+      85,
+      133
+     ],
+     "layer": "birth 259"
+    },
+    {
+     "index": 370,
+     "knot": [
+      31,
+      103,
+      114
+     ],
+     "layer": "birth 261"
+    },
+    {
+     "index": 372,
+     "knot": [
+      44,
+      50,
+      103
+     ],
+     "layer": "birth 263"
+    },
+    {
+     "index": 373,
+     "knot": [
+      54,
+      99,
+      164
+     ],
+     "layer": "birth 264"
+    },
+    {
+     "index": 374,
+     "knot": [
+      82,
+      83,
+      126
+     ],
+     "layer": "birth 265"
+    },
+    {
+     "index": 375,
+     "knot": [
+      17,
+      36,
+      107
+     ],
+     "layer": "birth 266"
+    },
+    {
+     "index": 376,
+     "knot": [
+      107,
+      133,
+      164
+     ],
+     "layer": "birth 267"
+    },
+    {
+     "index": 378,
+     "knot": [
+      72,
+      81,
+      126
+     ],
+     "layer": "birth 269"
+    },
+    {
+     "index": 383,
+     "knot": [
+      21,
+      103,
+      165
+     ],
+     "layer": "birth 274"
+    },
+    {
+     "index": 384,
+     "knot": [
+      9,
+      50,
+      138
+     ],
+     "layer": "birth 275"
+    },
+    {
+     "index": 385,
+     "knot": [
+      85,
+      121,
+      157
+     ],
+     "layer": "birth 276"
+    },
+    {
+     "index": 387,
+     "knot": [
+      83,
+      126,
+      166
+     ],
+     "layer": "birth 278"
+    },
+    {
+     "index": 393,
+     "knot": [
+      17,
+      120,
+      141
+     ],
+     "layer": "birth 284"
+    },
+    {
+     "index": 394,
+     "knot": [
+      6,
+      108,
+      124
+     ],
+     "layer": "birth 285"
+    },
+    {
+     "index": 396,
+     "knot": [
+      115,
+      119,
+      140
+     ],
+     "layer": "birth 287"
+    },
+    {
+     "index": 398,
+     "knot": [
+      58,
+      133,
+      139
+     ],
+     "layer": "birth 289"
+    },
+    {
+     "index": 399,
+     "knot": [
+      50,
+      76,
+      118
+     ],
+     "layer": "birth 290"
+    },
+    {
+     "index": 400,
+     "knot": [
+      85,
+      157,
+      166
+     ],
+     "layer": "birth 291"
+    },
+    {
+     "index": 406,
+     "knot": [
+      0,
+      5,
+      165
+     ],
+     "layer": "birth 297"
+    }
+   ]
+  }
+ },
+ "missed_on_bare_lower": [],
+ "first_birth_missing_each_word": {
+  "010000": 269,
+  "010101": 275,
+  "011011": 275,
+  "011110": 287,
+  "100001": 287,
+  "100100": 275,
+  "101010": 275,
+  "101111": 269
+ },
+ "knots_born_at_those_births": {
+  "269": [
+   72,
+   81,
+   126
+  ],
+  "275": [
+   9,
+   50,
+   138
+  ],
+  "287": [
+   115,
+   119,
+   140
+  ]
+ }
+}

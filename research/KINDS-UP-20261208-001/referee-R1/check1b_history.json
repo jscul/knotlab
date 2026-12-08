@@ -1,0 +1,138 @@
+{
+ "knots_needed_by_every_pair": [
+  "birth 109:[17, 80, 97]",
+  "birth 140:[17, 91, 122]",
+  "birth 231:[97, 106, 107]",
+  "birth 47:[17, 42, 107]"
+ ],
+ "knots_needed_by_some_pair": 156,
+ "per_pair_counts": {
+  "010000": 44,
+  "010101": 70,
+  "011011": 21,
+  "011110": 85
+ },
+ "kind_by_prefix": [
+  {
+   "prefix": 260,
+   "missed": [],
+   "implied_knot": false
+  },
+  {
+   "prefix": 269,
+   "missed": [
+    "010000",
+    "101111"
+   ],
+   "implied_knot": true,
+   "kind": "choice",
+   "groups": [
+    6
+   ],
+   "check_weight": null,
+   "affine": true
+  },
+  {
+   "prefix": 275,
+   "missed": [
+    "010000",
+    "010101",
+    "011011",
+    "100100",
+    "101010",
+    "101111"
+   ],
+   "implied_knot": true,
+   "kind": "other",
+   "groups": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "check_weight": null,
+   "affine": false
+  },
+  {
+   "prefix": 287,
+   "missed": [
+    "010000",
+    "010101",
+    "011011",
+    "011110",
+    "100001",
+    "100100",
+    "101010",
+    "101111"
+   ],
+   "implied_knot": true,
+   "kind": "check",
+   "groups": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "check_weight": 4,
+   "affine": true
+  }
+ ],
+ "without_birth": {
+  "269": {
+   "missed": [
+    "011011",
+    "011110",
+    "100001",
+    "100100"
+   ],
+   "implied_knot": true,
+   "kind": "choice",
+   "groups": [
+    2,
+    4
+   ],
+   "check_weight": null,
+   "affine": true
+  },
+  "275": {
+   "missed": [
+    "010000",
+    "010101",
+    "011110",
+    "100001",
+    "101010",
+    "101111"
+   ],
+   "implied_knot": true,
+   "kind": "other",
+   "groups": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "check_weight": null,
+   "affine": false
+  },
+  "287": {
+   "missed": [
+    "010000",
+    "010101",
+    "011011",
+    "100100",
+    "101010",
+    "101111"
+   ],
+   "implied_knot": true,
+   "kind": "other",
+   "groups": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "check_weight": null,
+   "affine": false
+  }
+ }
+}

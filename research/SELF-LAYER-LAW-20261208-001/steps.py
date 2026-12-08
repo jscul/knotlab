@@ -6,8 +6,12 @@ ladder joins that READER-GUARD-20261208-001 checked part by part, all valid, and
 stage before it, the paying pair is a pair of the knot held before the write (when more than one is held, every choice is
 listed), and the steps are the least number of shared knots leading from the third to either name of the pair (1 when the
 third already shares a knot with one of them). Two stages are read: the tape's own (as written) and the stage just
-before the joining write with this knot left out (no order of the same knots that keeps the join can do better, since
-steps only shrink as knots are added). For comparison, every old write on each join's tape up to the join.
+before the joining write with this knot left out (a lower bound: no order of the same knots can do better, since steps
+only shrink as knots are added; the bound need not be met by any order). Joins whose lower and births up to the join are
+the same history are counted once (the advisor found 18 rows of one supplied ten-birth history). The ancestry adds, for
+each of the three writes, the earlier upper old writes holding a pair of its knot, read as written (the advisor's
+example: a join whose two pairs were first held by old writes that are not part closings). For comparison, every old
+write on each join's tape up to the join.
 Run from the repository root: .venv/bin/python -B research/SELF-LAYER-LAW-20261208-001/steps.py
 """
 from collections import Counter, deque
@@ -85,12 +89,25 @@ def one_join(name, base, upper, b, births):
         least = write_steps([k for k in at_join if k != knot], knot)
         rows.append({'birth': i, 'knot': knot, 'role': 'join' if i == b else 'part', 'as_written': as_written,
                      'least_over_orders': least})
+    ancestry = set()
+    for i in births:
+        knot = upper[i - 1][0]
+        pairs = set(combinations(knot, 2))
+        for j, (k2, kind) in enumerate(upper[:i - 1], 1):
+            if kind == 'old' and j not in births and pairs & set(combinations(k2, 2)):
+                ancestry.add(j)
+    anc = []
+    for j in sorted(ancestry):
+        knot = upper[j - 1][0]
+        anc.append({'birth': j, 'knot': knot, 'as_written': write_steps(base + [k for k, _ in upper[:j - 1]], knot)})
     others = []
     for i, (knot, kind) in enumerate(upper[:b], 1):
         if kind == 'old' and i not in births:
             ws = write_steps(base + [k for k, _ in upper[:i - 1]], knot)
             others.append(min((w['steps'] or 99) for w in ws) if ws else None)
-    return {'join': name, 'birth': b, 'writes': rows, 'other_old_writes_min_steps': dict(Counter(others))}
+    return {'join': name, 'birth': b, 'writes': rows, 'ancestry': anc,
+            'other_old_writes_min_steps': dict(Counter(others)),
+            'history_key': hash((tuple(base), tuple(k for k, _ in upper[:b])))}
 
 
 def best(ws):
@@ -116,24 +133,32 @@ def main():
         for r, (p, z, fresh) in zip(j['writes'], [src.tape[3], src.tape[7], src.tape[9]]):
             r['archived_pair'], r['archived_third'] = tuple(sorted(p)), z
         joins.append(j)
-    summary = Counter()
+    seen, distinct = set(), []
     for j in joins:
+        if j['history_key'] not in seen:
+            seen.add(j['history_key'])
+            distinct.append(j)
+        del j['history_key']
+    summary = Counter()
+    for j in distinct:
         worst_written = max(best(r['as_written']) or 99 for r in j['writes'])
         worst_least = max(best(r['least_over_orders']) or 99 for r in j['writes'])
-        j['most_steps_as_written'], j['most_steps_least'] = worst_written, worst_least
+        worst_anc = max([worst_written] + [best(r['as_written']) or 99 for r in j['ancestry']])
+        j['most_steps_as_written'], j['most_steps_least'], j['most_steps_with_ancestry'] = worst_written, worst_least, worst_anc
         summary[('as_written', worst_written)] += 1
         summary[('least', worst_least)] += 1
-    per_write = Counter((r['role'], best(r['as_written'])) for j in joins for r in j['writes'])
+        summary[('with_ancestry_as_written', worst_anc)] += 1
+    per_write = Counter((r['role'], best(r['as_written'])) for j in distinct for r in j['writes'])
     others = Counter()
-    for j in joins:
+    for j in distinct:
         for k, v in j['other_old_writes_min_steps'].items():
             others[k] += v
-    out = {'joins': len(joins), 'most_steps_per_join': {f'{a} {b}': c for (a, b), c in sorted(summary.items())},
+    out = {'joins': len(joins), 'distinct_joins': len(distinct), 'most_steps_per_join': {f'{a} {b}': c for (a, b), c in sorted(summary.items())},
            'per_write_as_written': {f'{a} {b}': c for (a, b), c in sorted(per_write.items(), key=str)},
            'other_old_writes_min_steps': dict(sorted(others.items(), key=lambda x: (x[0] is None, x[0] or 0))),
-           'rows': joins}
+           'rows': distinct}
     (HERE / 'steps.json').write_text(json.dumps(out, indent=1, default=list) + '\n')
-    print(json.dumps({k: out[k] for k in ('joins', 'most_steps_per_join', 'per_write_as_written',
+    print(json.dumps({k: out[k] for k in ('joins', 'distinct_joins', 'most_steps_per_join', 'per_write_as_written',
                                            'other_old_writes_min_steps')}, indent=1))
 
 

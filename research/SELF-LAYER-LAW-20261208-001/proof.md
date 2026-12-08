@@ -13,6 +13,11 @@ unsatisfiable call (the advisor's reading; `gate_checks.py` 47–72 asserts the 
 4,155 offers). A *held pair* lies in some knot; P counts the held pairs; the *partners* of a name are the names sharing a
 knot with it, deg(x) their number, so the held pairs are the links of the partner graph and the degrees sum to 2P.
 
+The law's gate is defined as faithfulness of the stage with the offer; the archived code decides the same (above). For a
+fresh third this is short: a new name z in one knot (p,q,z) on a faithful stage can lose a word on a triple (u,v,z) only if
+fixing u and v forces p = q, and by faithfulness that needs two written knots (u,v,p) and (u,v,q), the fan `bad_fan`
+tests.
+
 The **walk law** W(b, s), with b and s in (0, 1) (A477; registered b = 9/10, s = 1/2), starts from the single knot
 (0,1,2) and repeats raw draws until one is admitted: draw a held pair π uniformly; with chance b let v₀ be a uniform name
 of π, step to a uniform partner, and after each step stop with chance s, the third being the last name reached; otherwise
@@ -145,11 +150,14 @@ attachment on the registered entry pair"). (iii) Lower fresh births and upper fr
 one-step walks; upper old writes reach their thirds inside the pattern, which is connected through pairs at every prefix.
 
 *Paid on the whole stage.* At success the stage is the exterior and the pattern sharing y and z, with an exterior that has
-grown between the pattern's writes. The paid obligations transfer by the two-name lemma at every true, cut, restored and
-matched prefix, with outside births replayed in the comparison arms, as in RANDOM-UPPER-JOIN marked/protected_price.md
-(15–17), which applies the lemma through an exterior that grows between upper births and is no longer an A454 lower. The
-originals are the names present when the pattern's last lower knot is written; every later knot, the exterior's included,
-is an upper birth.
+grown between the pattern's writes. The two-name lemma gives admission; the paid obligations need its second statement,
+that every state of either side extends across the shared pair, applied at every true, cut, restored and matched prefix
+as in ALMOST-SURE-JOIN-SUPPLY ambient/extension.md ("The actual paid obligations"), with outside births replayed in the
+comparison arms as in RANDOM-UPPER-JOIN marked/protected_price.md (15–17), which uses the lemma through an exterior that
+grows between upper births and is no longer an A454 lower. That argument uses the exterior's faithfulness and the incidence
+condition only; it was computed there for an A454 exterior and is not computed here on a walk-law exterior (the planted
+control checks admission, not the obligations). The originals are the names present when the pattern's last lower knot is
+written; every later knot, the exterior's included, is an upper birth.
 
 *Planted control* (computed, `planted_control.json`). On a walk-law stage (b = 9/10, seed 1, 300 births, 127 names),
 launched at fresh y = 127 on (11,104) and z = 128 on (11,127): no exterior pair breaks the incidence condition; all 132
@@ -160,8 +168,12 @@ gate on the whole stage; the 25 old writes reach their thirds by routes through 
 
 - **No preference for joins.** Every attachable pattern recurs; the joins are one corollary. Nothing is said about joins
   of other ancestry, or about how often any pattern occurs.
-- **How soon.** a_H is astronomically small; no rate per birth and no waiting time follows, and a finite run is not
-  expected to show a join (`contract.md`).
+- **How soon.** a_H is astronomically small (about 10^(−725) for depth two at the registered weighting, by the advisor's
+  hand count); no almost-sure rate per birth and no waiting time follows, and a finite run is not expected to show a join
+  (`contract.md`). In expectation a rate does follow (the advisor, by hand): launching at every fresh name, the expected
+  number of the first n names launching a completed copy is at least a_H(n − 4).
+- **Depths computed.** Attachability is computed for depth three (the planted control) and cited for every depth from
+  FIFTH-JOIN-TAIL; the stall lemma for five names or more is cited from RANDOM-UPPER-JOIN, with no check logged here.
 - **Permanence.** A join paid at its observation time may stop being paid after later exterior writes on its names.
 - **The weighting.** The proof holds for every b and s in (0,1) (and any walk-length law giving every length positive
   chance); it is about the class, not the registered choice. It does not hold as written for law A (each needed old third

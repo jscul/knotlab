@@ -1,6 +1,6 @@
 # Under the walk law, every attachable finite pattern recurs, and with it paid joins of every finite depth
 
-*Revised after the advisor's check (five changes); for the referee.*
+*Revised after the advisor's check (five changes) and the referee's (R1, confirmed with fixes; [report](referee-R1/report.md)).*
 
 ## The law
 
@@ -40,7 +40,8 @@ Let b, s ∈ (0,1) and let E be the event that the fifth name is born.
    against 827 expected, `stalls_c0.9_s0.5_o1000000.json`). On E the history never stalls.
 2. **Recurrence of attachable patterns.** Call a finite sequence H of writes on an entrance pair (y,z) *attachable* when
    (i) every prefix of H is faithful as a stage by itself; (ii) no pair (i,j) of names other than y and z has
-   both N(i,j,y) and N(i,j,z) written in H; (iii) each write pays a pair held at its turn and has a fresh third or an old
+   both N(i,j,y) and N(i,j,z) written in H; (iii) each write pays a pair held at its turn in H, or the entrance pair (y,z),
+   and has a fresh third or an old
    third reached from a name of its pair by a route of partners through names of H (y and z included). Then, on E, with
    probability one, every attachable pattern is written, in its order and with nothing else touching its names, at
    infinitely many finite times, launched at two fresh names y and z.
@@ -123,7 +124,8 @@ z ends the attempt (it also follows from faithfulness of the whole stage once th
 RANDOM-UPPER-JOIN marked/protected_price.md). The pattern's incidence condition is (ii). The two-name lemma
 (ALMOST-SURE-JOIN-SUPPLY ambient/extension.md, "Combining two faithful rosters along a pair"), which uses two faithful
 sides sharing exactly two names and the incidence on each and nothing of A454, makes the union with the next pattern write
-faithful, so the gate admits it on every continuation.
+faithful, so the gate admits it on every continuation. A prefix whose knots hold only one of y and z is covered the same
+way by gluing along one name.
 
 *Each race has a chance bounded below.* For each pattern write Lemma 2 applies with the current D by (iii). With L the
 longest route and N the number of pattern names, every degree on a route is at most N + 2 (y and z have the exterior
@@ -168,12 +170,17 @@ gate on the whole stage; the 25 old writes reach their thirds by routes through 
 
 - **No preference for joins.** Every attachable pattern recurs; the joins are one corollary. Nothing is said about joins
   of other ancestry, or about how often any pattern occurs.
-- **How soon.** a_H is astronomically small (about 10^(−725) for depth two at the registered weighting, by the advisor's
-  hand count); no almost-sure rate per birth and no waiting time follows, and a finite run is not expected to show a join
-  (`contract.md`). In expectation a rate does follow (the advisor, by hand): launching at every fresh name, the expected
-  number of the first n names launching a completed copy is at least a_H(n − 4).
-- **Depths computed.** Attachability is computed for depth three (the planted control) and cited for every depth from
-  FIFTH-JOIN-TAIL; the stall lemma for five names or more is cited from RANDOM-UPPER-JOIN, with no check logged here.
+- **How soon.** a_H is a lower bound (about 10^(−725) for depth two at the registered weighting); it cannot show that the
+  chance is small. The referee's upper bound does: each fresh pattern write competes with the other admitted fresh offers
+  on held pairs touching D, so a protected depth-two attempt succeeds with chance at most 10^(−85.7) on any exterior
+  (10^(−208.5) at depth three), and with about 400 launches a history a finite run is not expected to show this pattern.
+  No almost-sure rate per birth and no waiting time follows. In expectation, launching at every fresh name, the expected
+  number of the first n names launching a completed copy is at least P(E)·a_H(n − 4), or a_H(n − 4) given E.
+- **Depths computed.** Attachability is computed for depth three (the planted control) and depth five (the referee) and
+  cited for every depth from FIFTH-JOIN-TAIL; the stall lemma for five names or more is cited from RANDOM-UPPER-JOIN and
+  checked by the referee on 43,559 stored prefixes. Four paid obligations (the lost word and its complement on a full
+  panel, the eight causes, the two parent closings) were computed by the referee on a walk-law exterior growing between
+  the pattern's writes; the sibling, four-to-three, fixed-original and matched controls were not.
 - **Permanence.** A join paid at its observation time may stop being paid after later exterior writes on its names.
 - **The weighting.** The proof holds for every b and s in (0,1) (and any walk-length law giving every length positive
   chance); it is about the class, not the registered choice. It does not hold as written for law A (each needed old third

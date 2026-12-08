@@ -21,7 +21,7 @@ one of those three knots.
 The bound over orders reads each write on the stage just before the joining write with that write left out; no order can
 do better, and the bound need not be met. So a law whose old thirds lie within four steps of the paying pair holds 45 of
 the 53 joins with their ancestry as written, and five steps hold all. The other old writes on the same tapes sit at the
-same distances (mode 3, up to 8), so on bases of 47 to 139 originals a bound of four or five steps restricts little; it
+same numbers of steps (mode 3, up to 8), so on bases of 47 to 139 originals a bound of four or five steps restricts little; it
 matters only on a history that keeps growing.
 
 **Depth three needs more.** The archived depth-three join (139 originals, birth 22) closes with its third 6 steps from the

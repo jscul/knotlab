@@ -1,0 +1,42 @@
+{
+ "A_exhaustive": {
+  "nmax": 6,
+  "stages": 1244,
+  "tally": {
+   "('fresh', True, True, 'fresh')": 8865,
+   "('old', True, True, 'word_scan')": 4215,
+   "('fresh', False, False, 'bad_fan')": 4623,
+   "('old', False, False, 'bad_fan')": 11994,
+   "('old', False, False, 'word_scan')": 180
+  },
+  "disagreements": []
+ },
+ "B_my_sampler": {
+  "seeds": 60,
+  "names": 11,
+  "stalled": 27,
+  "stages": 1101,
+  "tally": {
+   "('fresh', True, True, 'fresh')": 10792,
+   "('old', True, True, 'word_scan')": 11843,
+   "('old', False, False, 'bad_fan')": 29163,
+   "('fresh', False, False, 'bad_fan')": 3369,
+   "('old', False, False, 'word_scan')": 571
+  },
+  "disagreements": []
+ },
+ "C_study_histories": {
+  "files": 56,
+  "names": 11,
+  "stages": 557,
+  "tally": {
+   "('fresh', True, True, 'fresh')": 4965,
+   "('old', True, True, 'word_scan')": 5208,
+   "('old', False, False, 'bad_fan')": 13840,
+   "('old', False, False, 'word_scan')": 464,
+   "('fresh', False, False, 'bad_fan')": 2125
+  },
+  "disagreements": []
+ },
+ "seconds": 18.7
+}

@@ -1,0 +1,45 @@
+# Under the walk law every attachable pattern roots completed copies at a positive lower share of names
+
+**Under the walk law (A477), for every attachable pattern H, the lower limit of the share of names whose attempt completes
+H is at least α_H > 0, almost surely once the fifth name is born; so every attachable pattern, those with old writes
+included, roots completed protected copies at a positive lower share of names, not only infinitely often (proof; referee
+pending).** The proof thins each race to an exact chance, so each thinned attempt succeeds with chance exactly α_H after
+any past (the real attempt at least as often), and bounds the variance of the thinned count by 3K·α_H·n through a
+martingale over draws (a draw touches at most 3K attempts); Chebyshev along squares gives the lower share. No limit is
+shown, copies overlap, and none is shown present together at one stage. No bound on old writes is needed for this count
+by names. The paid joins of every depth are such patterns, but their α is below 10^(−85.7) (the self-layering referee's
+upper bound for depth two), so the share says nothing a finite run can see. On the stored histories the first races land
+inside their bounds. [Proof](proof.md) · [Census](census.json)
+
+## The census (computed)
+
+For every name from 4 on in 16 stored histories per arm, the races of its attempt read off the history (`census.py`);
+shares of resolved races, with the walk law's bounds from Lemma 2 (lower) and the self-layering referee's fresh-competitor
+bound (upper):
+
+| Race | Walk, b = 1/2 | Bounds | Walk, b = 9/10 | Bounds | Law A, b = 1/2 |
+|---|---|---|---|---|---|
+| Launch: a fresh name on a pair of y | 0.636 (4,058 of 6,378) | 0.4 – 1 | 0.155 (1,243 of 8,031) | 0.069 – 1 | 0.306 (2,298 of 7,504) |
+| u on (y, z) | 0.183 (542 of 2,968) | 0.08 – 0.25 | 0.035 (39 of 1,105) | 0.014 – 0.25 | 0.082 (153 of 1,859) |
+| v on (y, z) after u | 0.136 (59 of 434) | 0.044 – 0.167 | 0.054 (2 of 37) | 0.008 – 0.167 | 0.041 (6 of 145) |
+| An old write inside after u and v | 0 of 47 | from 0.003 | 0 of 2 | from 0.005 | 0 of 6 |
+
+Every walk-law share lies within its bounds. These rows test the refereed Lemma 2 of the self-layering study, not the new
+steps of this proof (its launch row repeats that referee's figures). By thirds of the birth index the launch shares fall by
+about 0.04 in every arm (0.65 to 0.61 at 1/2, 0.17 to 0.13 at 9/10, 0.32 to 0.28 under law A), which the end of the
+histories alone can make (most late launches are still open, and quick resolutions lean to failure); a fixed window after
+birth would test it. No attempt reached an old write inside its enrolled names; with 47 resolved fourth races at 1/2 that
+zero was likely whatever the chance and tests nothing. Launches still open when the histories end: 4,604 of 10,982 at 1/2.
+The census counts from name 4, as the theorem does; its `size_1` control is named but not run.
+
+## What this does not show
+
+- **A limit, a share of the stage, per knot, or a waiting time.** The latter need P = O(n): sketched by hand for b < 1/3,
+  and not available from faithfulness alone for b ≥ 1/3; the stored histories have old writes a name 1.50 and 1.49 at
+  names 250 and 500 at 9/10, 0.28 and 0.30 at 1/2.
+- **Law A's zero for old-write patterns.** The proof's remark gives the advisor's three-line argument (share zero almost
+  surely, no bound on P needed); it is not checked here, and whether fresh patterns keep a positive share under law A
+  needs P = O(n).
+- **Any ranking of patterns**: α_H is a lower bound, tiny for patterns with old writes.
+- **The exact inequality on stored stages** (m_T/m_end ≥ q computed exactly), and the dispersion of completions by
+  history, were not run.

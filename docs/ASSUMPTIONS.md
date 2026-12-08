@@ -8932,6 +8932,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The neighbour-third census and any comparison of it with the uniform-third census.
 - **Challenge.** Draw among names sharing a knot with both payer names, weight neighbours by shared knots, or mix the two draws.
 - **History.**
+  - 2026-12-08 · Twelve tapes read: credited closings thin more slowly than under A428 (pooled ratio 0.70 against 0.55), neither reaching the harmonic band; new credits nearly vanish by construction, and the after-ten start is not a sample of this weighting. [Record](../research/NEIGHBOUR-THIRD-20261208-001/decision.md).
   - 2026-12-08 · Registered before the first tape, with the advisor's prediction frozen in the study's instrument. [Instrument](../research/NEIGHBOUR-THIRD-20261208-001/instrument.md).
 
 ### A466 · Read the first W names of one history as its originals

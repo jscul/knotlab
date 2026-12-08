@@ -1,0 +1,256 @@
+{
+ "part1": {
+  "sets": 121,
+  "by_class": {
+   "(2, 2)": 59,
+   "(1, 1)": 34,
+   "(0, 2)": 28
+  },
+  "one_knot": 3,
+  "one_knot_native": 3,
+  "one_knot_native_by_class": {
+   "(1, 1)": 2,
+   "(2, 2)": 1
+  },
+  "one_knot_youngest_born_there": 0,
+  "one_knot_in_lower": 1,
+  "falls": 242,
+  "falls_by_shares": {
+   "2": 105,
+   "0": 88,
+   "1": 49
+  },
+  "falls_in_lower": 125,
+  "native_sets": [
+   {
+    "stage": "A_c0.5_s1",
+    "read": 300,
+    "set": [
+     0,
+     15,
+     20,
+     35
+    ],
+    "signed_class": [
+     1,
+     1
+    ],
+    "falls": {
+     "0010": {
+      "index": 136,
+      "knot": [
+       15,
+       35,
+       48
+      ],
+      "in_lower": true,
+      "shares": 2,
+      "others": {
+       "48": "old"
+      }
+     },
+     "0111": {
+      "index": 136,
+      "knot": [
+       15,
+       35,
+       48
+      ],
+      "in_lower": true,
+      "shares": 2,
+      "others": {
+       "48": "old"
+      }
+     }
+    }
+   },
+   {
+    "stage": "A_s6_b3000.json.gz",
+    "read": 500,
+    "set": [
+     1,
+     4,
+     7,
+     89
+    ],
+    "signed_class": [
+     2,
+     2
+    ],
+    "falls": {
+     "0011": {
+      "index": 319,
+      "knot": [
+       2,
+       3,
+       89
+      ],
+      "in_lower": false,
+      "shares": 1,
+      "others": {
+       "2": "old",
+       "3": "old"
+      }
+     },
+     "0110": {
+      "index": 319,
+      "knot": [
+       2,
+       3,
+       89
+      ],
+      "in_lower": false,
+      "shares": 1,
+      "others": {
+       "2": "old",
+       "3": "old"
+      }
+     }
+    }
+   },
+   {
+    "stage": "A_s9_b3000.json.gz",
+    "read": 600,
+    "set": [
+     6,
+     14,
+     36,
+     47
+    ],
+    "signed_class": [
+     1,
+     1
+    ],
+    "falls": {
+     "0010": {
+      "index": 436,
+      "knot": [
+       25,
+       46,
+       117
+      ],
+      "in_lower": false,
+      "shares": 0,
+      "others": {
+       "25": "old",
+       "46": "old",
+       "117": "old"
+      }
+     },
+     "0100": {
+      "index": 436,
+      "knot": [
+       25,
+       46,
+       117
+      ],
+      "in_lower": false,
+      "shares": 0,
+      "others": {
+       "25": "old",
+       "46": "old",
+       "117": "old"
+      }
+     }
+    }
+   }
+  ],
+  "controls": {
+   "founder": [
+    false,
+    true
+   ],
+   "seven {0,1,3,6}": [
+    true,
+    true
+   ],
+   "seven {1,3,4,6}": [
+    true,
+    true
+   ]
+  }
+ },
+ "part2": {
+  "closed 94": {
+   "stages": 8,
+   "old_writes": 1753,
+   "falls": 1,
+   "distinct_sets": 1,
+   "by_class": {
+    "(1, 1)": 1
+   },
+   "stages_with_one": 1,
+   "first_old_write_index": [
+    208
+   ],
+   "holding_later_names": 1,
+   "seconds": 56.5
+  },
+  "open 94": {
+   "stages": 8,
+   "old_writes": 1798,
+   "falls": 30,
+   "distinct_sets": 30,
+   "by_class": {
+    "(1, 1)": 9,
+    "(0, 2)": 21
+   },
+   "stages_with_one": 7,
+   "first_old_write_index": [
+    141,
+    152,
+    159,
+    149,
+    142,
+    219,
+    179
+   ],
+   "holding_later_names": 20,
+   "seconds": 53.2
+  },
+  "one law 9/10": {
+   "stages": 8,
+   "old_writes": 8095,
+   "falls": 728,
+   "distinct_sets": 728,
+   "by_class": {
+    "(1, 1)": 366,
+    "(0, 2)": 362
+   },
+   "stages_with_one": 8,
+   "first_old_write_index": [
+    38,
+    37,
+    15,
+    72,
+    88,
+    98,
+    86,
+    30
+   ],
+   "holding_later_names": 628,
+   "seconds": 689.3
+  },
+  "one law 1/2": {
+   "stages": 8,
+   "old_writes": 3911,
+   "falls": 11,
+   "distinct_sets": 11,
+   "by_class": {
+    "(0, 2)": 5,
+    "(1, 1)": 6
+   },
+   "stages_with_one": 5,
+   "first_old_write_index": [
+    212,
+    38,
+    504,
+    393,
+    428
+   ],
+   "holding_later_names": 6,
+   "seconds": 240.5
+  }
+ },
+ "prediction_part2_first_100_old_writes_open94": false
+}

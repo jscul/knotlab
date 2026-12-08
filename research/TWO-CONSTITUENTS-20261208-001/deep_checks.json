@@ -1,0 +1,203 @@
+[
+ {
+  "arm": "closed",
+  "seed": 1,
+  "birth": 263,
+  "write": [
+   115,
+   126,
+   130
+  ],
+  "axes": [
+   4,
+   11,
+   33,
+   55,
+   59,
+   115
+  ],
+  "word": "000000",
+  "causes": [
+   16,
+   37,
+   62,
+   102
+  ],
+  "cause_knots": [
+   [
+    4,
+    11,
+    14
+   ],
+   [
+    4,
+    32,
+    33
+   ],
+   [
+    4,
+    54,
+    55
+   ],
+   [
+    55,
+    59,
+    90
+   ]
+  ],
+  "independent": {
+   "passes": true,
+   "returning": [
+    16,
+    37,
+    62,
+    102
+   ]
+  },
+  "parents": [
+   {
+    "operand": 126,
+    "parent_birth": 238,
+    "parent_operands": [
+     54,
+     90
+    ],
+    "parent_axes": [
+     4,
+     55,
+     59,
+     126
+    ],
+    "parent_causes": [
+     62,
+     102
+    ],
+    "word_returns": true,
+    "complement_returns": true
+   },
+   {
+    "operand": 130,
+    "parent_birth": 178,
+    "parent_operands": [
+     14,
+     32
+    ],
+    "parent_axes": [
+     4,
+     11,
+     33,
+     130
+    ],
+    "parent_causes": [
+     16,
+     37
+    ],
+    "word_returns": true,
+    "complement_returns": true
+   }
+  ],
+  "sibling": true,
+  "four_to_three": false
+ },
+ {
+  "arm": "closed",
+  "seed": 2,
+  "birth": 106,
+  "write": [
+   105,
+   116,
+   123
+  ],
+  "axes": [
+   4,
+   7,
+   30,
+   43,
+   47,
+   50,
+   116
+  ],
+  "word": "0000000",
+  "causes": [
+   34,
+   50,
+   55,
+   57
+  ],
+  "cause_knots": [
+   [
+    7,
+    18,
+    30
+   ],
+   [
+    27,
+    30,
+    43
+   ],
+   [
+    4,
+    47,
+    48
+   ],
+   [
+    4,
+    49,
+    50
+   ]
+  ],
+  "independent": {
+   "passes": true,
+   "returning": [
+    34,
+    50,
+    55,
+    57
+   ]
+  },
+  "parents": [
+   {
+    "operand": 105,
+    "parent_birth": 48,
+    "parent_operands": [
+     48,
+     49
+    ],
+    "parent_axes": [
+     4,
+     47,
+     50,
+     105
+    ],
+    "parent_causes": [
+     55,
+     57
+    ],
+    "word_returns": true,
+    "complement_returns": true
+   },
+   {
+    "operand": 123,
+    "parent_birth": 89,
+    "parent_operands": [
+     18,
+     27
+    ],
+    "parent_axes": [
+     7,
+     30,
+     43,
+     123
+    ],
+    "parent_causes": [
+     34,
+     50
+    ],
+    "word_returns": true,
+    "complement_returns": true
+   }
+  ],
+  "sibling": true,
+  "four_to_three": false
+ }
+]

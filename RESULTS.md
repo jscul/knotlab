@@ -2328,5 +2328,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-08 | Does drawing the old third among the payer's neighbours keep closings coming? (`NEIGHBOUR-THIRD-20261208-001`) | [closure](proofs/NEIGHBOUR-THIRD-20261208-001Z/NEIGHBOUR-THIRD-20261208-001Z-P001_neighbour_outcome/proof.md) | [folder](research/NEIGHBOUR-THIRD-20261208-001/) |
 | 2026-12-08 | Can the closing reader see a depth-two join that a tape did not build? (`OWN-OUTPUT-JOINS-20261208-001`) | [closure](proofs/OWN-OUTPUT-JOINS-20261208-001Z/OWN-OUTPUT-JOINS-20261208-001Z-P001_regrade_outcome/proof.md) | [folder](research/OWN-OUTPUT-JOINS-20261208-001/) |
 | 2026-12-08 | Is a depth-two join ever ready at one write? (`READY-DEPTH-TWO-20261208-001`) | — | [folder](research/READY-DEPTH-TWO-20261208-001/) |
-| 2026-12-08 | Does a free upper join two separate constituents at depth two? (`TWO-CONSTITUENTS-20261208-001`) | — | [folder](research/TWO-CONSTITUENTS-20261208-001/) |
+| 2026-12-08 | Does a free upper join two separate constituents at depth two? (`TWO-CONSTITUENTS-20261208-001`) | [closure](proofs/TWO-CONSTITUENTS-20261208-001Z/TWO-CONSTITUENTS-20261208-001Z-P001_two_constituent_outcome/proof.md) | [folder](research/TWO-CONSTITUENTS-20261208-001/) |
 

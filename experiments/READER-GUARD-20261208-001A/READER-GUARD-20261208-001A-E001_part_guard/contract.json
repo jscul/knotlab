@@ -1,0 +1,24 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "The guard refuses the one-law credit at birth 545 (refuted by its referee) and accepts the archived join and birth 96.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "READER-GUARD-20261208-001A-E001",
+  "first_signal": "A counted join failing the guard.",
+  "forbidden_inputs": "No stored reading is trusted for the parts; each is derived from the item.",
+  "input_revision": "cae493ecf65902366bc4994c47e76b0184909a73",
+  "input_sha256": {
+    "research/READER-GUARD-20261208-001/guard.py": "7c96e112ebac825a1411971b5cb1551276c766c4680844cca05e1a687c4d35e7",
+    "research/RUNNING-CLOSINGS-20261207-001/reader/closings.py": "2d8e3bb848009654d9eee9559a08d157643f20f263c5ca16873d6590ddbaf024",
+    "research/UNPAID-READINGS-20261208-001/rows_v2/TWO_closed_s1.json": "4eb732149922d35d5c072c21edea6564eb3037863e87843098acc3dcd8bb91ca"
+  },
+  "inputs": "Every reader credit at depth two in the stored censuses (40, 25 distinct) and every ladder-paid join (67, 52 distinct), with their tapes.",
+  "nonclaims": "Other valid readings of refused writes not searched; parents one fresh birth back not followed (A472).",
+  "preregistration": "research/READER-GUARD-20261208-001/instrument.md",
+  "primary_observable": "Each item valid or invalid part by part, with its reason.",
+  "question": "Are the reported depth-two credits and joins built from valid parts?",
+  "resource_ceiling": "One process, seconds.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "Every stored depth-two reader credit and ladder-paid join guarded; corrections published; then the two-table report.",
+  "ticket": "READER-GUARD-20261208-001A"
+}

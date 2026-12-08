@@ -1,0 +1,24 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "The pairing ladder reproduces the joins it is applied to.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "READER-GUARD-20261208-001B-E001",
+  "first_signal": "A depth-three write possible on merged stored readings, or a later write passing with a join reading as a part.",
+  "forbidden_inputs": "No new tape; no change to the frozen ladder.",
+  "input_revision": "cae493ecf65902366bc4994c47e76b0184909a73",
+  "input_sha256": {
+    "research/READER-GUARD-20261208-001/layer_up.py": "14a11b4e0bae4e5d8c5c2d023217b08cf262bb53bbf6b5c53acd01e936cf342a",
+    "research/UNPAID-READINGS-20261208-001/ladder_v2.py": "109414f78645dd58859ae2b28643bb3044fe47e3ca048733b458d594998f364e",
+    "research/UNPAID-READINGS-20261208-001/pairings.py": "a45dd7c8da299b527aa11a324bf7b6eae25e8f5ffa2af603aa51af324dacda34"
+  },
+  "inputs": "Every ladder-paid join on the stopped-lower tapes, starting from those at old-third chance 1/2, with the stored readings of their censuses.",
+  "nonclaims": "Stored readings only; sub-panels and other readings not searched; no writes the law did not make except depth-three writes on merged readings.",
+  "preregistration": "research/READER-GUARD-20261208-001/finding.md",
+  "primary_observable": "Pairs of joins on one tape whose merged stored readings give a full panel and a depth-three write; later writes on a join output passing the six tests with the join reading as a part.",
+  "question": "Does a join's output go one layer up on the stopped-lower tapes?",
+  "resource_ceiling": "One process, seconds.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "All pairs and later writes tested; then the two-table report.",
+  "ticket": "READER-GUARD-20261208-001B"
+}

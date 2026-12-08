@@ -1,0 +1,27 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "The archived depth-two join re-read the same way must be credited at depth two.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "OWN-OUTPUT-JOINS-20261208-001A-E001",
+  "first_signal": "Any of the 15 credited at depth two with the independent check.",
+  "forbidden_inputs": "No change to the frozen reader other than its cap.",
+  "input_revision": "8aeee57dcddaed542f51af7fa2469c8b871f8e20",
+  "input_sha256": {
+    "research/OWN-OUTPUT-JOINS-20261208-001/frozen.sha256": "76fe30d727cd8b7058b602a89682898d7ba8f51c427a9e4094116f9caa30d4f9",
+    "research/OWN-OUTPUT-JOINS-20261208-001/instrument.md": "5022f5065e4bb52b7f5baffcad32634da444df5c36173b7f6b62f943eff7d4e3",
+    "research/OWN-OUTPUT-JOINS-20261208-001/prior_work.md": "e99910462ac9c62f5fa820aa40f33be69933d6be2020178ede2d9622a74f7fae",
+    "research/OWN-OUTPUT-JOINS-20261208-001/regrade.py": "7a48de7f3c5705008ef052245a26abffb16a9b018713eb8eb7f8298db0acd9e7",
+    "research/RUNNING-CLOSINGS-20261207-001/census/summary.json": "c018abbc90373ca9c96853bfc1aff4b2cce6304b3c7114557ddcd89d7aafb826",
+    "research/RUNNING-CLOSINGS-20261207-001/reader/closings.py": "2d8e3bb848009654d9eee9559a08d157643f20f263c5ca16873d6590ddbaf024"
+  },
+  "inputs": "The 15 census writes read at nominal depth two and credited at depth one, on six stored A461 tapes.",
+  "nonclaims": "Covers the 15 writes only; no proof and no frequency.",
+  "preregistration": "research/OWN-OUTPUT-JOINS-20261208-001/instrument.md",
+  "primary_observable": "Depth credited at 48 supports per literal, with an independent exact check of each reading.",
+  "question": "Do the census's depth-two near-misses reach depth two under a larger support book?",
+  "resource_ceiling": "One hour per run, one core and 4 GiB each.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "All thirteen tapes read, or their cut reported; then the two-table report.",
+  "ticket": "OWN-OUTPUT-JOINS-20261208-001A"
+}

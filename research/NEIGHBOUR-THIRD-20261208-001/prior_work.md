@@ -1,0 +1,3 @@
+# What the records already decide
+
+Under the uniform third, credited closings over the 47-original lower fell from 210 between 300 and 600 names to 115 between 600 and 1,200 (ratio 0.55), most from writes with two original operands, whose offers fall as the held pairs multiply. A461's own register entry names a changed rule for the third as its first challenge. Old thirds have no finite locality radius for admission, so a local draw changes which offers are made, not how the gate judges them. [Census](../RUNNING-CLOSINGS-20261207-001/decision.md) · [Locality](../../proofs/RANDOM-UPPER-JOIN-20261206-001L/RANDOM-UPPER-JOIN-20261206-001L-P001_local_offer_view/proof.md)

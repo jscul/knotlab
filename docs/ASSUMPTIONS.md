@@ -520,6 +520,9 @@ evidence: results and their status come from the records each entry links.
 | [A462](#a462--credit-an-old-substitute-only-for-a-paid-reading-that-needs-it) | Credit an old substitute only for a paid reading that needs it | scaffold | Assumed |
 | [A463](#a463--count-a-second-closing-of-the-same-two-paid-parts-as-a-closing-not-as-a-new-join) | Count a second closing of the same two paid parts as a closing, not as a new join | scaffold | Assumed |
 | [A464](#a464--read-closings-by-one-step-forcing-along-recorded-derivations) | Read closings by one-step forcing along recorded derivations | scaffold | Assumed |
+| [A465](#a465--draw-the-old-third-among-the-payers-neighbours) | Draw the old third among the payer's neighbours | scaffold | Assumed |
+| [A466](#a466--read-the-first-w-names-of-one-history-as-its-originals) | Read the first W names of one history as its originals | scaffold | Assumed |
+| [A467](#a467--grow-the-upper-law-alone-from-one-knot-and-keep-the-histories-that-do-not-stall) | Grow the upper law alone from one knot and keep the histories that do not stall | scaffold | Assumed |
 
 ## Entries
 
@@ -8880,6 +8883,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The event priced, the cost of selecting particular old names, the convergent sums for declared enrollments and the comparison of alternatives on the same payer. The actual lower is kept in all controls. [Instrument](../research/RANDOM-UPPER-JOIN-20261206-001/instrument.md).
 - **Challenge.** Change how the third name is chosen, enroll more candidates per fresh name, or declare a joint law permitting further lower writes after upper payment. Each change needs its own clock and probability argument.
 - **History.**
+  - 2026-12-07 · Dropping the stopped lower did not lift the depth: one history grown under one law and read against its own first W names (W = 24 to 400, A466, A467) credits depth one only in all 80 cases under direction 1's frozen reader, while depth-one credits reach about one per prefix name at width 2W; depth-two opportunities (writes on three upper-born names) were few in the windows read. Computed, referee pending. [Record](../research/ONE-HISTORY-DEPTH-20261207-001/decision.md).
   - 2026-12-07 · Every substitution route found, with any first old third, completes only finitely often on one running upper when it needs at least two later named old writes. On simulated running uppers about half of the upper-born names are held by original pins at one complete original, so the names the lower pins do not thin out and joins of unrestricted ancestry stay open. [Record](../research/SUBSTITUTE-UPPER-THIRDS-20261206-001/decision.md).
   - 2026-12-06 · One continuously drawn upper need not pay the designated history. With a bounded number of prospective enrollments per new name and at least two old writes still needed, almost surely only finitely many succeed. Reading all paid joins of any ancestry remains open. [Record](../research/RANDOM-UPPER-JOIN-20261206-001/decision.md).
   - 2026-12-06 · Adopted the same relative proposal weights as A432 with larger ready lowers and an unlimited upper clock. Kept one running upper distinct from independent restarts, from observing one particular causal order, and from counting every possible join. [Clock and same-payer test](../research/RANDOM-UPPER-JOIN-20261206-001/alternatives/instrument.md).
@@ -8916,4 +8920,38 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The band counts and ratios of the running-closings census and any conclusion about recurrence drawn from them.
 - **Challenge.** Double the caps, let uncredited old writes force, run the full paid standard on a sample, key re-closings by parts rather than names, or measure the next-draw spellings directly by probing sampled offers.
 - **History.**
+  - 2026-12-08 · Challenged on its cap: at 48 supports per literal instead of 12, none of the census's 15 depth-two near-misses reaches depth two (14 stay depth one, one depth-one credit is lost), and the archived join is still credited. [Record](../research/OWN-OUTPUT-JOINS-20261208-001/decision.md).
   - 2026-12-07 · Adopted for the running-closings census; frozen after the advisor's review. Pooled ratio 0.55 on twelve 47-original tapes; 247 of 250 sampled original-operand credits pass the sibling. [Record](../research/RUNNING-CLOSINGS-20261207-001/decision.md).
+
+### A465 · Draw the old third among the payer's neighbours
+
+**Assumed** · 2026-12-08 · scaffold
+
+- **Statement.** A named upper weighting beside A428, not replacing it: draw a uniform distinct held pair (a, b); with chance 1/10 offer the next fresh name; otherwise offer an old third drawn uniformly among the names that share a knot with a or with b, the payer's own names excluded. An empty menu, a repeat or a refusal spends the draw, and the archived whole-stage gate decides every offer.
+- **Why.** A461's first registered challenge asks whether the cost of naming one old third among all present names, and the thinning of credited closings seen under the uniform third, belong to the law or to the draw.
+- **Rests on it.** The neighbour-third census and any comparison of it with the uniform-third census.
+- **Challenge.** Draw among names sharing a knot with both payer names, weight neighbours by shared knots, or mix the two draws.
+- **History.**
+  - 2026-12-08 · Registered before the first tape, with the advisor's prediction frozen in the study's instrument. [Instrument](../research/NEIGHBOUR-THIRD-20261208-001/instrument.md).
+
+### A466 · Read the first W names of one history as its originals
+
+**Assumed** · 2026-12-07 · scaffold
+
+- **Statement.** On one history the first W names are the originals and the stage just before name W is born is the lower. Two readings of later knots wholly on those names: frozen (they are upper old writes) or growing (they join the lower at their birth). Prefixes W = 24, 47, 100, 200, 400 (B139: 139, 200, 400) are compared at equal width over prefix, reading each until the width would exceed 3W, and W = 47 is also read to the tape's end.
+- **Why.** Dropping A461's stopped lower needs some base for "original"; an earlier prefix of the same history is the one the law itself supplies, and under A347 it is a sample of what the law grows. The advisor (2026-12-07) argued by hand that depth-one credits track the writes with two prefix names, which thin as the width over prefix n/W grows, so prefixes are compared at equal n/W rather than over equal numbers of births; the census found that count a rough guide (ratio 0.29 to 1.43).
+- **Rests on it.** Every depth and rate of [the one-history census](../research/ONE-HISTORY-DEPTH-20261207-001/decision.md).
+- **Challenge.** Read each closing against the least W at which it is credited (no W grid), use the eventual lower (every knot ever written on the prefix), or another window; a depth that appears only under one reading is about the reading.
+- **History.**
+  - 2026-12-07 · Adopted for [the one-history census](../research/ONE-HISTORY-DEPTH-20261207-001/decision.md). Under it every one of 80 cases (W = 24 to 400, frozen and growing lowers) credits depth one only; depth-one credits rise to about one per prefix name at width 2W once W is 100 or more.
+
+### A467 · Grow the upper law alone from one knot and keep the histories that do not stall
+
+**Assumed** · 2026-12-07 · scaffold
+
+- **Statement.** Run the A461 upper weighting (uniform held pair; present third 9/10, next fresh name 1/10; refused offers spend a raw draw; the archived whole-stage gate) from the single knot (0,1,2), with no lower law at all. Seeds are taken in order; a seed whose stage refuses every offer (checked exactly) is recorded as stalled; the first eight that do not stall are grown to 3,000 births: 0, 2, 6, 8, 9, 10, 15, 16.
+- **Why.** A single law throughout is the simplest history without a stopped lower. From one knot the law stalls with probability 81/182 by hand (98 of 200 fresh seeds computed), always when three births close all four triples on four names; conditioning on not stalling selects between two five-name stages and leaves the law unchanged afterwards.
+- **Rests on it.** The law-A half of [the one-history census](../research/ONE-HISTORY-DEPTH-20261207-001/decision.md).
+- **Challenge.** The five stored law-B tapes (A454 lower stopped at 47 or 139 names, then the same upper) are the second choice; another start, or the A432 weighting on its 27-name roster, would be a third.
+- **History.**
+  - 2026-12-07 · Adopted for [the one-history census](../research/ONE-HISTORY-DEPTH-20261207-001/decision.md). Swapped for the five stored law-B tapes: depth one on both starts.

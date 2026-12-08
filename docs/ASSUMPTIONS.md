@@ -9063,6 +9063,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The kinds study's comparison of kinds by layer under this definition.
 - **Challenge.** Compare with the second scaffold (by what made the fact); use mixed sets graded by their share of upper-born names; or a layer by nesting of implied knots.
 - **History.**
+  - 2026-12-08 · Tested: its upper class held 1 to 26 facts per arm, so the frozen rule could hardly move; with the classes filled by restricted probes (the referee's), upper-born sets miss two or more pairs less often than sets of originals on 8 of 8 tapes on three arms, which may follow knots per name (age) rather than layer. [Kinds](../research/KINDS-UP-20261208-001/finding.md).
   - 2026-12-08 · Registered with the kinds study's instrument. [Instrument](../research/KINDS-UP-20261208-001/instrument.md).
 
 ### A476 · A fact's layer by what made it
@@ -9074,6 +9075,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The kinds study's comparison of kinds by layer under this definition.
 - **Challenge.** Compare with the first scaffold (by names); date each missed pair by the first prefix that misses it and split by fresh or old births.
 - **History.**
+  - 2026-12-08 · Tested: its lower class (facts already on the bare lower) held 18 to 145 facts per arm, mostly four-name, so the frozen rule could hardly move; within originals with filled classes it is mixed. Undecided. [Kinds](../research/KINDS-UP-20261208-001/finding.md).
   - 2026-12-08 · Registered with the kinds study's instrument. [Instrument](../research/KINDS-UP-20261208-001/instrument.md).
 
 ### A477 · The walk law: one law from one knot, its old third found by a walk from the paying pair

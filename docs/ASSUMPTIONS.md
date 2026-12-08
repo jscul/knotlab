@@ -527,6 +527,7 @@ evidence: results and their status come from the records each entry links.
 | [A469](#a469--refuse-upper-knots-that-hold-originals-of-both-constituents) | Refuse upper knots that hold originals of both constituents | scaffold | Assumed |
 | [A470](#a470--lower-the-old-third-chance-from-910) | Lower the old-third chance from 9/10 | scaffold | Assumed |
 | [A471](#a471--call-a-write-ready-when-it-joins-two-live-credited-readings-into-a-prime-lost-word) | Call a write ready when it joins two live credited readings into a prime lost word | scaffold | Assumed |
+| [A472](#a472--a-depth-one-part-is-a-closing-whose-operands-each-have-a-lower-cause) | A depth-one part is a closing whose operands each have a lower cause | reading | Assumed |
 
 ## Entries
 
@@ -8924,7 +8925,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The band counts and ratios of the running-closings census and any conclusion about recurrence drawn from them.
 - **Challenge.** Double the caps, let uncredited old writes force, run the full paid standard on a sample, key re-closings by parts rather than names, or measure the next-draw spellings directly by probing sampled offers.
 - **History.**
-  - 2026-12-08 · A second defect, found by the referee of the one-law chance study: the reader hands a credited closing's depth to every reading built through that closing, even when the reading's own panel is not one the closing was credited on. At one-law chance 1/2, seed 5, birth 545, it credited depth two where one part reads an operand directly, with no lower cause on its side. A reader-found depth-two credit must therefore be checked part by part; ladder-paid joins, whose parts are stored credited readings, are not affected. [One-law chance](../research/ONE-LAW-CHANCE-20261208-001/finding.md).
+  - 2026-12-08 · A second defect, found by the referee of the one-law chance study: the reader hands a credited closing's depth to every reading built through that closing, even when the reading's own panel is not one the closing was credited on. At one-law chance 1/2, seed 5, birth 545, it credited depth two where one part reads an operand directly, with no lower cause on its side. A reader-found depth-two credit must therefore be checked part by part; ladder-paid joins, whose parts are stored credited readings, are not affected. The reader guard then found 21 of 25 distinct stored depth-two credits invalid, by three routes: the closing's depth is stamped on every support built through it, even from operands on other panels; a fresh birth on a closing's output inherits that depth; and the 2^(d-1) causes per side need not include one for each operand of the side's closing. [Reader guard](../research/READER-GUARD-20261208-001/finding.md). [One-law chance](../research/ONE-LAW-CHANCE-20261208-001/finding.md).
   - 2026-12-08 · Its cap hid a paid reading. On the two-constituent closed arm, at seed 1 birth 96, the reader credited depth one where pairing its own stored readings gives a depth-two join passing all six tests: at birth 95 its 12 kept readings per name held neither part's reading. Every depth-two zero read with this reader is a statement about the reader until its stored readings, at least, are combined. [Pairing study](../research/UNPAID-READINGS-20261208-001/finding.md).
   - 2026-12-08 · Challenged on its cap: at 48 supports per literal instead of 12, none of the census's 15 depth-two near-misses reaches depth two (14 stay depth one, one depth-one credit is lost), and the archived join is still credited. [Record](../research/OWN-OUTPUT-JOINS-20261208-001/decision.md).
   - 2026-12-07 · Adopted for the running-closings census; frozen after the advisor's review. Pooled ratio 0.55 on twelve 47-original tapes; 247 of 250 sampled original-operand credits pass the sibling. [Record](../research/RUNNING-CLOSINGS-20261207-001/decision.md).
@@ -9014,3 +9015,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Admit names forced from an output through later fresh births as parts, run the paid standard's sibling, four-to-three, parent-cut and matched comparisons on each ready write, count readiness at every birth instead of at checkpoints, or replace the reader's credits by a reader-free census of parts.
 - **History.**
   - 2026-12-08 · Adopted for [the ready-write probe](../research/READY-DEPTH-TWO-20261208-001/decision.md); tightened before the freeze after the advisor found the pilot counted every ready write twice (one per sign) and admitted prime sub-words.
+
+### A472 · A depth-one part is a closing whose operands each have a lower cause
+
+**Assumed** · 2026-12-08 · reading
+
+- **Statement.** When a depth-two write is checked part by part, each part is an earlier closing (an old write) whose output is an operand of the write, neither of whose two operands is read directly on the write's panel, and each of whose operands is unforced by omitting one of the write's lower causes. A fresh name born on a closing's output and an original read on the panel is not taken as a part.
+- **Why.** It is the archived form of a paid part, and it excludes the reader's inherited depth (A464), which credited 21 of 25 distinct depth-two credits on parts that fail it.
+- **Rests on it.** The reader guard's verdicts and the corrections drawn from them; any count of depth-two joins made with the guard or the pairing ladder.
+- **Challenge.** Admit a fresh name born beside a closing's output as a carrier (as A463 does for re-closings): then spare bits 94 at 1/2 seed 19 birth 316 passes as a join. Decide by asking what the fresh birth adds to the lost word, and rerun the guard and the ladder with fresh carriers followed.
+- **History.**
+  - 2026-12-08 · Registered at the reader guard's close, after the advisor found the two credits a looser reading would admit. [Reader guard](../research/READER-GUARD-20261208-001/finding.md).

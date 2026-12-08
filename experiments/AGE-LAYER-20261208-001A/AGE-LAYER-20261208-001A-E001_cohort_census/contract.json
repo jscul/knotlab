@@ -1,0 +1,26 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "Matched age in names born, the cross-read comparison and the check counts, reported not decided.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "AGE-LAYER-20261208-001A-E001",
+  "first_signal": "A two-sided permutation p below 0.05 on an arm with both classes filled.",
+  "forbidden_inputs": "No reader; no birth order in reading a fact.",
+  "input_revision": "f975759ebaece3d894b01e5d78dfb818371e0195",
+  "input_sha256": {
+    "research/AGE-LAYER-20261208-001/analyze_age.py": "e4242ce768af96460e99ca4f2c1cf46ef297e4f54f178ec4f997c58b36eae9c7",
+    "research/AGE-LAYER-20261208-001/cohorts.py": "0feef9f33af9269cd4144c3895f561915c5cca181c7a695180651e169a73e8de",
+    "research/AGE-LAYER-20261208-001/frozen.sha256": "0da0d1b0a58d1f7b015c913bc030328d319f02974d54420953e85cfd15f70320",
+    "research/AGE-LAYER-20261208-001/instrument.md": "656e306c03e250cc4c24b3d8bda75a3f75cc9b00c851d22753e80798a269fd90",
+    "research/KINDS-UP-20261208-001/kinds.py": "bd4b0ce285c74c92027c222db05fad397d39e80902e82dfa721649a08e089e90"
+  },
+  "inputs": "Eight one-law histories at 9/10 and eight at 1/2 read at names 200 to 600; closed and open 94 at birth 300, seeds 9 to 16.",
+  "nonclaims": "Restricted-probe samples with a named weighting; cohorts of 100, the bands and the classes are reading choices (A478); a null verdict is a minimum count, not a test of power.",
+  "preregistration": "research/AGE-LAYER-20261208-001/instrument.md",
+  "primary_observable": "The share of implied knots missing two or more pairs, lower class against upper class, within strata of stage and read, size and band of mean knots per name, weighted by hits over pairs; permutation null within strata.",
+  "question": "Read from the allowed states, is the poorer kind of fact on upper-born names the layer or the age (knots per name)?",
+  "resource_ceiling": "32 jobs at one core and 8 GiB, sixteen at a time, about four minutes; the decision and its null about a minute.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "The 32 jobs sampled and the frozen decision applied per arm; then the two-table report.",
+  "ticket": "AGE-LAYER-20261208-001A"
+}

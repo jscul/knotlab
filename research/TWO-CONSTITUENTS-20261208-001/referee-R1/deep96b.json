@@ -1,0 +1,181 @@
+{
+ "label": "closed s1 birth 96, reader at cap 48",
+ "arm": "closed",
+ "seed": 1,
+ "birth": 96,
+ "operands": [
+  101,
+  108
+ ],
+ "free": 110,
+ "axes": [
+  2,
+  4,
+  7,
+  50,
+  72,
+  110
+ ],
+ "word": "110100",
+ "causes": [
+  2,
+  6,
+  58,
+  100
+ ],
+ "write": [
+  101,
+  108,
+  110
+ ],
+ "names_before": 126,
+ "full_before": true,
+ "lost_after": [
+  "110100",
+  "001011"
+ ],
+ "exact_after": true,
+ "causes_return": {
+  "2": true,
+  "6": true,
+  "58": true,
+  "100": true
+ },
+ "cause_knots": {
+  "2": [
+   2,
+   3,
+   4
+  ],
+  "6": [
+   3,
+   6,
+   7
+  ],
+  "58": [
+   4,
+   50,
+   51
+  ],
+  "100": [
+   51,
+   72,
+   77
+  ]
+ },
+ "causes_are_lower": true,
+ "parents_return": {
+  "17": {
+   "knot": [
+    4,
+    6,
+    101
+   ],
+   "word": true,
+   "complement": true
+  },
+  "24": {
+   "knot": [
+    77,
+    84,
+    101
+   ],
+   "word": false,
+   "complement": false
+  },
+  "31": {
+   "knot": [
+    1,
+    2,
+    101
+   ],
+   "word": false,
+   "complement": false
+  },
+  "39": {
+   "knot": [
+    25,
+    27,
+    108
+   ],
+   "word": false,
+   "complement": false
+  },
+  "47": {
+   "knot": [
+    67,
+    108,
+    109
+   ],
+   "word": false,
+   "complement": false
+  },
+  "49": {
+   "knot": [
+    50,
+    77,
+    108
+   ],
+   "word": true,
+   "complement": true
+  },
+  "70": {
+   "knot": [
+    25,
+    52,
+    108
+   ],
+   "word": false,
+   "complement": false
+  }
+ },
+ "held_before": [],
+ "four_to_three": {
+  "0": {
+   "passes": true,
+   "before": {
+    "00": true,
+    "01": true,
+    "10": true,
+    "11": true
+   },
+   "after": {
+    "00": false,
+    "01": true,
+    "10": true,
+    "11": true
+   }
+  },
+  "1": {
+   "passes": true,
+   "before": {
+    "00": true,
+    "01": true,
+    "10": true,
+    "11": true
+   },
+   "after": {
+    "00": true,
+    "01": true,
+    "10": true,
+    "11": false
+   }
+  }
+ },
+ "four_to_three_joint": {
+  "0": true,
+  "1": true
+ },
+ "four_to_three_passes": true,
+ "pair_four_values_any_f": true,
+ "sibling": {
+  "110100": true,
+  "001011": true
+ },
+ "operand_alone_open": {
+  "101": true,
+  "108": true
+ },
+ "tie_diagnosis": [],
+ "independent_passes": true
+}

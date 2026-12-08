@@ -1,9 +1,13 @@
 {
   "closed": true,
-  "evidence_class": "Exploratory computed census, referee pending",
+  "evidence_class": "Exploratory computed census, refereed (confirmed with fixes)",
   "experiment_id": "TWO-CONSTITUENTS-20261208-001A-E001",
   "preregistration_sha256": "0d71d145ff257e88fc9c240ccfb0b65a03510592d7212f4efd3a2e16d3e886db",
   "result": {
+    "after_close": {
+      "closed_s1_birth_96": "a depth-two reading joining the constituents, found by pairing stored readings (UNPAID-READINGS-20261208-001), passes the independent check, parent omissions, sibling and four-to-three; the frozen reader at cap 48 credits the write at depth two (referee R1)",
+      "nominal_depth_two_separation_p": "1/12870 one-sided exact (referee R1)"
+    },
     "calibration_built_join_four_to_three": "7 of 7",
     "closed": {
       "cross_writes_by_reading": 426,
@@ -29,8 +33,8 @@
   },
   "schema_version": 1,
   "source_sha256": {
-    "research/TWO-CONSTITUENTS-20261208-001/analyse.py": "d0c5988e2446ea9e7414decc6754b6ce0e878f3948d9fcacbb60a3c630c14e6f",
-    "research/TWO-CONSTITUENTS-20261208-001/analysis.json": "77d6ec91efea239dbaefd9709f4c816c224b23f8368cafbcb400d9942e4496c1",
+    "research/TWO-CONSTITUENTS-20261208-001/analyse.py": "e047aad119406ee13cefd6368f1fb1440a676dcd8f6db5bb22d91b057a685e5a",
+    "research/TWO-CONSTITUENTS-20261208-001/analysis.json": "c4936a668ef83beb3f9022334bd9db400501f041dfd04ef803b4dd98212601b9",
     "research/TWO-CONSTITUENTS-20261208-001/calibrate_built.py": "93057d243929bdd4d46d4adeeff55675791598a2fa01103d392d47049134137e",
     "research/TWO-CONSTITUENTS-20261208-001/calibration.json": "8998937757a8d71a0fd642ed162704a8a18d3068208fa7928486f6f0c3b207ff",
     "research/TWO-CONSTITUENTS-20261208-001/census/closed_s1.json": "4ce9f7b318af31fc49e8f3635a8243ea7e526ce9c8e8e9cd44b1ba312cfd9c5c",
@@ -75,9 +79,10 @@
     "research/TWO-CONSTITUENTS-20261208-001/census/open_s8.log": "5953236636e043c3d1d4b2568061c83de0bf10b7861732034ea67c75e437e9d7",
     "research/TWO-CONSTITUENTS-20261208-001/deep_checks.json": "a88347774fa4485ebf295d895fe880a98bac51cb26518476e1e597ea870e6b69",
     "research/TWO-CONSTITUENTS-20261208-001/deep_checks.py": "e9690ec34a94d61c9269c7c7d9590409247d3f81a0e40e2f1995bf8826684cbe",
-    "research/TWO-CONSTITUENTS-20261208-001/finding.md": "e4b43014cf111588b71efabee2e439232a98f47a17bdddb69cb11bf3cd8c9027",
+    "research/TWO-CONSTITUENTS-20261208-001/finding.md": "c09822e395302931c3b71a1f753231bf03b1e9aa0eefbba2af73547da051eaa9",
     "research/TWO-CONSTITUENTS-20261208-001/other_readings.json": "7d49c66352b3f64b75524e5ee1555e6f851e559a6e8c1c67b2f13a198c735c70",
     "research/TWO-CONSTITUENTS-20261208-001/other_readings.py": "7c4b90c28497c1b543ca1af2a6a50f72d5bf7970241ff06c999662d58ff3eec8",
+    "research/TWO-CONSTITUENTS-20261208-001/referee-R1/report.md": "b1cfc500e98f8483558045d468f9baa75449575cfba05c746727add8d63df9ca",
     "research/TWO-CONSTITUENTS-20261208-001/tapes/closed_s1.json": "3120be1e55c6892a326c27f91553e2380debcfaebfc23f8e2873bda5a1bfe1f1",
     "research/TWO-CONSTITUENTS-20261208-001/tapes/closed_s1.log": "330d69d7721de5bf972519a3415683fa62b311a181b6f1a44df34ba96216e69f",
     "research/TWO-CONSTITUENTS-20261208-001/tapes/closed_s2.json": "57f9f143d5f35735ad858f9e9f14ccc87da3af94663a8e8d14823d6b507f779c",

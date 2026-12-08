@@ -2,21 +2,21 @@
 
 ## Final report as sent
 
-**Only at the reader's standard, and only when the upper leaves the originals alone: on the built 94-original lower of two constituents, the reader credits two depth-two closings that join the constituents on eight tapes refused upper knots wholly on the originals (the closed arm, A468), and none on eight tapes without that rule.** Both pass the frozen independent check and both parent omissions, so by the frozen rule they are a first depth two on this lower. Neither is paid at the archived standard: each closes a pair that already shared a knot with an original, so the pair is never open in all four values at one complete original, and four-to-three fails. The built join passes the same test at every level. The lower is built, not grown by the law (A347). Computed, single histories, referee pending. [Finding](finding.md) · [Frozen instrument](instrument.md)
+**On the built 94-original lower of two constituents, the reader credits two depth-two closings that join the constituents on eight tapes refused upper knots wholly on the originals (the closed arm, A468), and none on eight tapes without that rule; rows read at nominal depth two separate the arms completely (95 against 20).** Both pass the frozen independent check and both parent omissions, so by the frozen rule they are a first depth two on this lower. Neither is paid at the archived standard: each closes a pair that already shared a knot with an original, so the pair is never open in all four values at one complete original, and four-to-three fails. The built join passes the same test at every level. *Corrected after the close:* the pairing study then found a third depth-two join on the closed arm, at seed 1 birth 96. The reader had credited it only at depth one. It passes every archived test run, four-to-three included; the matched true/fresh comparisons were not run. The frozen reader at a cap of 48 also credits it at depth two. Depth-two events, at 1 or 2 tapes of 8 against none, are not significant, and the open arm's zero is a capped reader's. [Pairing study](../UNPAID-READINGS-20261208-001/finding.md) The lower is built, not grown by the law (A347). Computed, single histories, refereed (confirmed with fixes). [Referee](referee-R1/report.md) [Finding](finding.md) · [Frozen instrument](instrument.md)
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt · free uppers over two built constituents | **Status:** Partially successful · computed, referee pending | Two depth-two credits at the reader's standard (closed arm); none paid at the archived standard |
+| This attempt · free uppers over two built constituents | **Status:** Partially successful · computed, refereed (confirmed with fixes) | Two depth-two credits at the reader's standard (closed arm), neither paid; a third, found later by pairing, passes four-to-three |
 | Local direction · depth two read off running uppers | Continue | Rows read at nominal depth two: 95 closed against 20 open, every closed tape above every open one |
-| Broader exploration · native joins at depth two | Narrowed | The depth-two credits found close a pair already held through an original |
-| G18 · how newness compounds; G17 · typical and rare meeting patterns | Obstruction narrowed (computed) | First depth-two credits on a tape's own births; not yet a paid one |
+| Broader exploration · native joins at depth two | Narrowed | The reader's two credits close a pair already held through an original; the third, at birth 96, closes a pair never held |
+| G18 · how newness compounds; G17 · typical and rare meeting patterns | Capability gained (computed), after the correction | First depth-two joins on a tape's own births; one passes four-to-three (closed arm, under A468) |
 
 On the 47-original lower no running upper made a depth-two join of its own. Here, with two constituents and the upper kept off the originals, it does at the reader's standard, twice in eight tapes and early (births 106 and 263, at 129 and 156 names). Both credits have the shape of the built join one level down: one depth-one part pays an output from each constituent, and one old write closes the two outputs. But both outputs were already tied through an original before that write. The tie plays no part in the lost word, and each write still cuts the held pair at a fixed original (a three-to-two version of the test passes). Even so, the archived standard asks for two parts that vary separately at one complete original, and these do not.
 
 **What was run.**
 - **Tapes.** Sixteen A461 tapes under A428 from the bare lower, eight per arm, 1,000 births each, reaching 423 to 455 names.
 - **Reading.** Each tape was read with the frozen closing reader (A464). The closed-arm censuses were restarted after nine minutes with a driver that reads identically but writes at every window, and all sixteen finished.
-- **Checks.** The independent exact check, parent omissions, the sibling, four-to-three and three-to-two tests ran on both credits. Every other reading of both writes was tried, and the built join was calibrated.
+- **Checks.** The independent exact check, parent omissions, the sibling, four-to-three and three-to-two tests ran on both credits. Every pairing of earlier credited readings on the other pairs of both writes was tried, and the built join was calibrated.
 
 [Generator](gen94.py) · [Analysis](analyse.py) · [Checks](deep_checks.py) · [Other readings](other_readings.py) · [Calibration](calibrate_built.py)
 
@@ -52,13 +52,13 @@ These directions and ratings are the advisor's (Fable 5.2, extra-high effort, re
 - **#6.** The advisor's other leftovers, the cut closed censuses and a calibration script, are done: no census was cut, and `calibrate_built.py` is in the study.
 - **Where I differ.** On payoff and concreteness together, I would rank #2 first. I take #1 because the coordinator named it as the follow-on and it needs no new tapes.
 
-**Corrections:** None.
-**Goals:** G17 and G18 checkpoint: the first depth-two credits on a tape's own births, at the reader's standard and under a written rule. None is paid at the archived standard (computed).
+**Corrections:** One after the close, Not a block. "At the archived paid standard, neither arm shows a depth-two join" was wrong for the closed arm: the pairing study found one at birth 96 that the reader had credited only at depth one. The referee (R1, confirmed with fixes) then narrowed the arm contrast and the other-readings sentence. [Corrections log](../../docs/CORRECTIONS.md) · [Referee report](referee-R1/report.md)
+**Goals:** G17 and G18 checkpoint: the first depth-two credits on a tape's own births, at the reader's standard and under a written rule. Neither of the reader's two passes four-to-three. After the close, the pairing study found a third, at birth 96, that passes every archived test run (computed).
 **Assumptions:** A468, refusing upper knots wholly on the originals, is new. It is a scaffold, registered before the first production tape. A461, A428 and A464 are unchanged.
 **Scaffolds:**
-- **A468 (the closed rule).** Both arms are reported. At the reader's standard depth two appears only under the rule, so that part of the result is about the rule. At the archived standard neither arm shows depth two, so that zero survives the change of rule.
+- **A468 (the closed rule).** Both arms are reported. Candidate depth-two readings separate the arms completely (95 against 20), so the supply of candidates is about the rule. Depth-two joins appear only under it on these tapes, at the reader's standard and at the archived tests run, but as events (1 or 2 tapes of 8 against none) that is not significant. (As first sent this line said that neither arm shows depth two at the archived standard; see the correction.)
 - **The built lower.** It is a chosen construction, graded as possible under the law (A347), and was not varied here. Direction #2 varies it. A lower grown by A454 should replace it.
-- **The reader (A464).** It was not varied, except that every other reading of the two writes was tried. The archived tests ran on both credits, and the strict sample ran at 15%.
+- **The reader (A464).** It was not varied, except that the pairings of earlier credited readings on the two writes were tried. The referee's rerun at a cap of 48 credits birth 96 at depth two, so the depth-two counts are partly about the cap. The archived tests ran on both credits, and the strict sample ran at 15%.
 - **What should replace them.** A law in which the upper never writes inside the base (#5) would replace A468.
 **Advisor:** Fable 5.2 designed the study and wrote the frozen prediction at the closes of the regrade and neighbour-third studies. At this close it:
 - found that four-to-three reads only whether the operand pair is open at one complete original;

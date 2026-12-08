@@ -103,7 +103,7 @@ def main():
         cross = sm('cross_writes')
         deep = [d for t in ts for d in t['deep_joining_credits']]
         passed = [d for d in deep if d['check']['passes']]
-        verdict = ('first native depth two on this lower' if passed else
+        verdict = ('a first depth two on this lower at the reader\'s standard (frozen rule; see deep_checks for four-to-three)' if passed else
                    'no such join within the reach read' if cross >= 100 else 'undecided (fewer than 100 cross writes)')
         arms[arm] = {'tapes_read': len(ts), 'complete': sum(t['complete'] for t in ts),
                      'births_read': [t['births_read'] for t in ts], 'names': [t['names'] for t in ts],

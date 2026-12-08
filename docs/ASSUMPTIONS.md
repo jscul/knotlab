@@ -524,6 +524,7 @@ evidence: results and their status come from the records each entry links.
 | [A466](#a466--read-the-first-w-names-of-one-history-as-its-originals) | Read the first W names of one history as its originals | scaffold | Assumed |
 | [A467](#a467--grow-the-upper-law-alone-from-one-knot-and-keep-the-histories-that-do-not-stall) | Grow the upper law alone from one knot and keep the histories that do not stall | scaffold | Assumed |
 | [A468](#a468--refuse-upper-knots-wholly-on-the-originals) | Refuse upper knots wholly on the originals | scaffold | Assumed |
+| [A469](#a469--refuse-upper-knots-that-hold-originals-of-both-constituents) | Refuse upper knots that hold originals of both constituents | scaffold | Assumed |
 
 ## Entries
 
@@ -8921,6 +8922,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The band counts and ratios of the running-closings census and any conclusion about recurrence drawn from them.
 - **Challenge.** Double the caps, let uncredited old writes force, run the full paid standard on a sample, key re-closings by parts rather than names, or measure the next-draw spellings directly by probing sampled offers.
 - **History.**
+  - 2026-12-08 · Its cap hid a paid reading. On the two-constituent closed arm, at seed 1 birth 96, the reader credited depth one where pairing its own stored readings gives a depth-two join passing all six tests: at birth 95 its 12 kept readings per name held neither part's reading. Every depth-two zero read with this reader is a statement about the reader until its stored readings, at least, are combined. [Pairing study](../research/UNPAID-READINGS-20261208-001/finding.md).
   - 2026-12-08 · Challenged on its cap: at 48 supports per literal instead of 12, none of the census's 15 depth-two near-misses reaches depth two (14 stay depth one, one depth-one credit is lost), and the archived join is still credited. [Record](../research/OWN-OUTPUT-JOINS-20261208-001/decision.md).
   - 2026-12-07 · Adopted for the running-closings census; frozen after the advisor's review. Pooled ratio 0.55 on twelve 47-original tapes; 247 of 250 sampled original-operand credits pass the sibling. [Record](../research/RUNNING-CLOSINGS-20261207-001/decision.md).
 
@@ -8968,5 +8970,17 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The closed-arm counts of the two-constituents study, and any statement that a free upper joins separate constituents only when it leaves the lower alone.
 - **Challenge.** Compare with the open arm (done in the same study), refuse only knots spanning both constituents, or let the lower keep growing instead.
 - **History.**
+  - 2026-12-08 · Corrected: pairing the stored readings found one depth-two join on the closed arm (seed 1, birth 96) that passes all six tests, four-to-three included, and none on the open arm. Candidate depth-two readings separate the arms completely (95 against 20), so the supply is about this rule; as events, depth-two joins (1 or 2 tapes of 8 against none) are not significant, and the open arm's zero is a capped reader's (the reader at cap 48 also credits birth 96; referee R1). The missing-cells study tests it on other lowers and a narrower rule (A469). [Pairing study](../research/UNPAID-READINGS-20261208-001/finding.md).
+  - 2026-12-08 · Tested against the open arm. At the reader's standard the result is about this rule: two depth-two credits joining the constituents under it, none without it, and rows read at nominal depth two 95 against 20. (As first written: at the archived paid standard neither arm has a depth-two join. Corrected below.) [Decision](../research/TWO-CONSTITUENTS-20261208-001/decision.md).
   - 2026-12-08 · Registered before the first production tape. [Instrument](../research/TWO-CONSTITUENTS-20261208-001/instrument.md).
-  - 2026-12-08 · Tested against the open arm. At the reader's standard the result is about this rule: two depth-two credits joining the constituents under it, none without it, and rows read at nominal depth two 95 against 20. At the archived paid standard neither arm has a depth-two join, so that zero survives the change. [Decision](../research/TWO-CONSTITUENTS-20261208-001/decision.md).
+
+### A469 · Refuse upper knots that hold originals of both constituents
+
+**Assumed** · 2026-12-08 · scaffold
+
+- **Statement.** A written rule for one cell of the missing-cells study, on the built two-constituent lower: under the A461 draw, an upper offer holding an original of constituent A other than 4 (0 to 46) and an original of constituent B other than 4 (48 to 93) is refused and spends the draw. Offers wholly inside one constituent, or touching only the shared original 4 and the separator, go to the archived whole-stage gate as before.
+- **Why.** A468 refuses every upper knot wholly on the originals. This rule refuses only the knots that tie the two constituents directly, to see whether a paid depth-two join needs the whole of A468 or only the absence of such ties. It is not a weaker A468: it also refuses knots holding one original of each constituent and an upper-born name, which A468 admits, and it admits knots wholly on one constituent's originals (the advisor's note at the pairing study's close).
+- **Rests on it.** The span cell's counts in the missing-cells study.
+- **Challenge.** Compare with the closed and open arms (done in the same study), or replace both written rules by a law in which the upper never writes inside a base that keeps growing.
+- **History.**
+  - 2026-12-08 · Registered before the cell's production tapes. [Instrument](../research/MISSING-CELLS-20261208-001/instrument.md).

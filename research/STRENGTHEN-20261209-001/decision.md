@@ -43,6 +43,8 @@ These directions and ratings are from a stand-in advisor, Opus 5.5 at maximum ef
 
 **An intuition, not evidence** (the stand-in advisor's; the literature's terms, from memory). A fresh birth is a blocked-clause addition. The knot's two clauses are blocked on the new name, so adding them removes no old state. Adding blocked clauses on a new name is Kullmann's generalization of Tseitin's extension rule, which gives a name to a relation of old names. Naming is what separates extended resolution from plain resolution (short pigeonhole refutations against none). The program's reading: old writes only strengthen, at or below equal chances, and newborns name. Cheapest test: on each naming write, read the set's old names with the parents just before the birth; almost none should already be an implied knot.
 
+**Correction (2026-12-09, Narrowing).** "Old writes only strengthen, and newborns name" and "the one route not reducible to strengthening" overstate the newborns' part. The [newborn study](../NEWBORN-FACTS-20261209-001/finding.md) found that old writes are the first change of about three quarters of the kind's beginnings, and that a one-write kind made by any write holding one of its names copies a kind already there. A newborn names its parents' common fact on a new name. Logged in [CORRECTIONS](../../docs/CORRECTIONS.md).
+
 **Corrections:** None to published records. Before publication, the referee's fixes replaced the headline's "never reaches it because the gate refuses", the independence baseline, "a non-fact did better", five prediction scores, and two prose counts.
 **Goals:** G18 (obstruction for strengthening as "going up") and G17 checkpoint.
 **Assumptions:** None new.

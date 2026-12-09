@@ -543,6 +543,7 @@ evidence: results and their status come from the records each entry links.
 | [A485](#a485--read-late-facts-by-held-pins-and-ratio-thresholds-of-the-read) | Read late facts by held pins and ratio thresholds of the read | scaffold | Assumed |
 | [A486](#a486--start-law-a-from-a-sampled-tree-of-200-fresh-births) | Start law A from a sampled tree of 200 fresh births | scaffold | Assumed |
 | [A487](#a487--draw-the-old-third-as-a-name-of-an-independent-held-pair) | Draw the old third as a name of an independent held pair | scaffold | Assumed |
+| [A488](#a488--read-a-kinds-route-by-its-first-change-to-650-births-with-offers-anchored-at-a-follower) | Read a kind's route by its first change, to 650 births, with offers anchored at a follower | scaffold | Assumed |
 
 ## Entries
 
@@ -9211,3 +9212,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** The walk law at other stop chances (the walk's length as a dial between arm D and the one-step walk); whether the locality acts through the gate's refusals or through which pairs get knotted.
 - **History.**
   - 2026-12-09 · Registered with the study's close. [Finding](../research/LATE-KINDS-20261209-001/finding.md).
+
+### A488 · Read a kind's route by its first change, to 650 births, with offers anchored at a follower
+
+**Assumed** · 2026-12-09 · scaffold
+
+- **Statement.** The newborn study classes each five-name kind by its first change, the first write that removes a word of the set: a newborn's birth or an old write. Both are read on the rate sample's holding histories from the 150-name read to 650 births. A standing offer is anchored at a follower x of a held pair (p, q) of a current kind S, with S's words equal to f(S − x, p, q). The trend is read from first-change events of kinds finished within a common horizon of 130 (and 100) births, in the windows 100 to 150 names and 150 names to 650 births less the horizon.
+- **Why.** The first change is where a set stops being free, and for a newborn's kinds it is the birth by derivation. 650 births is what the stored histories reach, and the horizon makes the two windows' beginnings comparable.
+- **Rests on it.** "Newborns begin a fifth to a quarter of the kind's beginnings, with no change resolved"; the route classes (follower twins, parent copies, first namings, weak twins); "twins add little".
+- **Challenge.** Read routes by deletion-minimal causes instead of the first change: a quarter of the kinds begun by an old write do not need that write. Anchor offers on (O, p, q) whatever S is, since f can outlive S. Grow past 650 births, so the windows span more than half an e-fold.
+- **History.**
+  - 2026-12-09 · Registered with the study's close. Tested by deleting the first change (the newborn route's "needed" share is partly forced) and by two horizons (no change resolved under either). [Finding](../research/NEWBORN-FACTS-20261209-001/finding.md).

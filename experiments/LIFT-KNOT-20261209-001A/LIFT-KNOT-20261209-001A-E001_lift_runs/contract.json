@@ -1,0 +1,27 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "Three names that are not a knot, each tied to r: the far names should miss nothing.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "LIFT-KNOT-20261209-001A-E001",
+  "first_signal": "16 missed words with all-equal distinctions, every part free, on a grown base.",
+  "forbidden_inputs": "No reader.",
+  "input_revision": "dd74b90fcdca421dc86dd404e4a07883c6370f99",
+  "input_sha256": {
+    "research/LIFT-KNOT-20261209-001/analyze_lk.py": "ac5e19a5d46bc44d5504847299dca643d219d7eb5fccf710049397e9be350f88",
+    "research/LIFT-KNOT-20261209-001/bases.py": "14fecf795badba57481ff518c0173a9061cf96acec98850427b776afd140d760",
+    "research/LIFT-KNOT-20261209-001/frozen.sha256": "d1c84e446f97b3957e1b0eb6ca5bce0a087090e52ccfec5759aa3a47b7db3646",
+    "research/LIFT-KNOT-20261209-001/instrument.md": "7adfee1c5afc63e5c1ae7fe7e014c204699e4817ee69745d62bd0c4992d40235",
+    "research/LIFT-KNOT-20261209-001/lift.py": "23c4f49af0b460ac6d4f9006493d6425e14381ef0d964e94ff627d5b4f25e1ed",
+    "research/LIFT-KNOT-20261209-001/run.sh": "4053008b66d82cc911a6e6af46073ea4527e1202a289cd271b98d5747958292e"
+  },
+  "inputs": "Prefixes of four stored histories (law A seeds 0 and 2, walk law seeds 1 and 3) holding a knot K and a name r; the 16 parity stages with their attachable orders.",
+  "nonclaims": "The copies are laid by hand (A482); whether the laws grow the lift is not read.",
+  "preregistration": "research/LIFT-KNOT-20261209-001/instrument.md",
+  "primary_observable": "Grown write by write; the far names' missing words; five-name parts; forced parities; K deleted.",
+  "question": "Do three copies of a four-name parity stage, laid on the pairs a knot makes with a fourth name, make the knot law reappear on six fresh names, every part free and every write through the gate?",
+  "resource_ceiling": "About a minute on 12 cores for all 736 runs, 8 GB per process.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "Every (base, stage, entrance) in both modes and the control; then the two-table report.",
+  "ticket": "LIFT-KNOT-20261209-001A"
+}

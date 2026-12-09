@@ -1,0 +1,8 @@
+# Referee brief: LIFT-KNOT-20261209-001 (the knot law carried onto pair-choices)
+Independent referee in /home/jscul/p-vs-np-contact-first. Write ONLY inside research/LIFT-KNOT-20261209-001/referee-R1/ (report.md; return it in full in your reply if refused). Do not edit other files, commit, or stop other processes. .venv/bin/python from the repository root; prlimit --as=8589934592; at most 20 minutes and one or two cores per run; do not import the authors' modules except growth.faithful/growth.Held (the archived gate).
+Read instrument.md (frozen), lift.py, bases.py, run.sh, analyze_lk.py, analysis.json, out/*, control2.py, control2.json, finding.md.
+1. Recompute with your own code at least 8 runs (both modes, several bases and stages, both entrances, including a refused one): lay the copies write by write through the gate (growth.faithful on the whole stage), check payment of held pairs, the six far names' missing words (16 with all-equal distinctions; 24 allowed in own mode), five-name parts free, forced parities (your own affine hull).
+2. Check the refusals: are all 64 at a copy's first write, and does each failing pair fail the incidence condition (some pair of other names knotted with both)? Is the incidence test the right predictor (derive or check)?
+3. Check the "dictionary" reading: that the six far names allow exactly the words whose three distinctions equal (ui xor r) for some state of the base; the K-deleted results (full on 5 bases, 8 missing on 4 because K+r miss 0000/1111 without K); and the post-run control.
+4. Overclaims (e.g. "the knot law one level up", "about the model"); the predictions' scoring.
+Verdict first: confirmed / confirmed with fixes / refuted. Report what you could not check.

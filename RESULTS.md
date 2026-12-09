@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**451 current results** and 5 superseded ones, from 861 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**451 current results** and 5 superseded ones, from 862 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 861 epics with their closures
+- [Epics](#epics): all 862 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2351,6 +2351,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-09 | Why does the five-name kind sit on the first names, and do later names form it? (`LATE-KINDS-20261209-001`) | — | [folder](research/LATE-KINDS-20261209-001/) |
 | 2026-12-09 | Does the layer above the kind hold at scale, without composition? (`LAYER-SCALE-20261209-001`) | [closure](proofs/LAYER-SCALE-20261209-001Z/LAYER-SCALE-20261209-001Z-P001_layer_scale_outcome/proof.md) | [folder](research/LAYER-SCALE-20261209-001/) |
 | 2026-12-09 | Does the knot law reappear one level up, on pair-choices? (`LIFT-KNOT-20261209-001`) | [closure](proofs/LIFT-KNOT-20261209-001Z/LIFT-KNOT-20261209-001Z-P001_lift_knot_outcome/proof.md) | [folder](research/LIFT-KNOT-20261209-001/) |
+| 2026-12-09 | Do newborns keep producing the kind? (`NEWBORN-FACTS-20261209-001`) | — | [folder](research/NEWBORN-FACTS-20261209-001/) |
 | 2026-12-09 | Can the 12-name parity stage attach to a growing history, and how often do the laws grow a fixed parity? (`PARITY-ATTACH-20261209-001`) | [closure](proofs/PARITY-ATTACH-20261209-001Z/PARITY-ATTACH-20261209-001Z-P001_parity_attach_outcome/proof.md) | [folder](research/PARITY-ATTACH-20261209-001/) |
 | 2026-12-09 | Which parities does a stage force once one pair is pinned? (`PINNED-PARITY-20261209-001`) | [closure](proofs/PINNED-PARITY-20261209-001Z/PINNED-PARITY-20261209-001Z-P001_pinned_parity_outcome/proof.md) | [folder](research/PINNED-PARITY-20261209-001/) |
 | 2026-12-09 | What makes a native reading pass up, read with no plant, and how deep do its sources go? (`ROW-SOURCES-20261209-001`) | [closure](proofs/ROW-SOURCES-20261209-001Z/ROW-SOURCES-20261209-001Z-P001_row_sources_outcome/proof.md) | [folder](research/ROW-SOURCES-20261209-001/) |

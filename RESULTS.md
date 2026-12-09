@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**451 current results** and 5 superseded ones, from 852 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**451 current results** and 5 superseded ones, from 853 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 852 epics with their closures
+- [Epics](#epics): all 853 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2346,6 +2346,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-08 | What stops a depth-two reading being paid? (`UNPAID-READINGS-20261208-001`) | [closure](proofs/UNPAID-READINGS-20261208-001Z/UNPAID-READINGS-20261208-001Z-P001_pairing_outcome/proof.md) | [folder](research/UNPAID-READINGS-20261208-001/) |
 | 2026-12-08 | Does the A454 law alone make depth-two joins ready? (`WEAVE-ALONE-DEPTH-20261208-001`) | — | [folder](research/WEAVE-ALONE-DEPTH-20261208-001/) |
 | 2026-12-08 | Can any A454 close within ten births be a paid depth-two join? (`WEAVE-PAID-SEARCH-20261208-001`) | — | [folder](research/WEAVE-PAID-SEARCH-20261208-001/) |
+| 2026-12-09 | Can the 12-name parity stage attach to a growing history, and how often do the laws grow a fixed parity? (`PARITY-ATTACH-20261209-001`) | — | [folder](research/PARITY-ATTACH-20261209-001/) |
 | 2026-12-09 | Which parities does a stage force once one pair is pinned? (`PINNED-PARITY-20261209-001`) | [closure](proofs/PINNED-PARITY-20261209-001Z/PINNED-PARITY-20261209-001Z-P001_pinned_parity_outcome/proof.md) | [folder](research/PINNED-PARITY-20261209-001/) |
 | 2026-12-09 | What makes a native reading pass up, read with no plant, and how deep do its sources go? (`ROW-SOURCES-20261209-001`) | [closure](proofs/ROW-SOURCES-20261209-001Z/ROW-SOURCES-20261209-001Z-P001_row_sources_outcome/proof.md) | [folder](research/ROW-SOURCES-20261209-001/) |
 

@@ -1,0 +1,196 @@
+{
+ "classes": {
+  "eq_same": {
+   "allowed": 24,
+   "every_allowed_word_next_to_a_missed_one": true,
+   "flip_closed": true
+  },
+  "eq_opp": {
+   "allowed": 24,
+   "every_allowed_word_next_to_a_missed_one": true,
+   "flip_closed": true
+  },
+  "neq": {
+   "allowed": 24,
+   "every_allowed_word_next_to_a_missed_one": true,
+   "flip_closed": true
+  }
+ },
+ "fixed": [
+  {
+   "case": "closure 14-name stage",
+   "n": 14,
+   "knots": 17,
+   "faithful": true,
+   "fits": {
+    "eq_same": true,
+    "eq_opp": false,
+    "neq": false
+   }
+  },
+  {
+   "case": "built 14-name stage",
+   "n": 14,
+   "knots": 23,
+   "faithful": true,
+   "fits": {
+    "eq_same": false,
+    "eq_opp": true,
+    "neq": false
+   }
+  },
+  {
+   "case": "eq_same n=10 stage 0",
+   "n": 10,
+   "knots": 14,
+   "faithful": true,
+   "fits": {
+    "eq_same": true,
+    "eq_opp": false,
+    "neq": false
+   }
+  },
+  {
+   "case": "eq_opp n=11 stage 0",
+   "n": 11,
+   "knots": 14,
+   "faithful": true,
+   "fits": {
+    "eq_same": false,
+    "eq_opp": true,
+    "neq": false
+   }
+  },
+  {
+   "case": "neq n=11 stage 0",
+   "n": 11,
+   "knots": 21,
+   "faithful": true,
+   "fits": {
+    "eq_same": false,
+    "eq_opp": false,
+    "neq": true
+   }
+  }
+ ],
+ "reader": [
+  {
+   "case": "eq_same n=10 stage 0",
+   "found": [
+    {
+     "set": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "class": "eq_same",
+     "pair": [
+      0,
+      1
+     ]
+    }
+   ],
+   "ok": true
+  },
+  {
+   "case": "eq_opp n=11 stage 0",
+   "found": [
+    {
+     "set": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "class": "eq_opp",
+     "pair": [
+      0,
+      1
+     ]
+    }
+   ],
+   "ok": true
+  },
+  {
+   "case": "neq n=11 stage 0",
+   "found": [
+    {
+     "set": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "class": "neq",
+     "pair": [
+      0,
+      1
+     ]
+    },
+    {
+     "set": [
+      0,
+      1,
+      3,
+      4,
+      10
+     ],
+     "class": "neq",
+     "pair": [
+      1,
+      0
+     ]
+    }
+   ],
+   "ok": true
+  },
+  {
+   "case": "neq with 0 and 1 swapped",
+   "found": [
+    {
+     "set": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "class": "neq",
+     "pair": [
+      1,
+      0
+     ]
+    },
+    {
+     "set": [
+      0,
+      1,
+      3,
+      4,
+      10
+     ],
+     "class": "neq",
+     "pair": [
+      0,
+      1
+     ]
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "symcheck": {
+  "class": "eq_same",
+  "n": 10,
+  "with_clauses": 32,
+  "images": 23040,
+  "without_clauses": 23040,
+  "enumeration_complete": true,
+  "equal": true,
+  "s_renamings_kept": 12
+ }
+}

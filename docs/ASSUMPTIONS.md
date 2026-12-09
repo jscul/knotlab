@@ -538,6 +538,7 @@ evidence: results and their status come from the records each entry links.
 | [A480](#a480--count-four-name-facts-in-windows-of-100-names-by-birth-order) | Count four-name facts in windows of 100 names by birth order | scaffold | Assumed |
 | [A481](#a481--plant-b394s-copy-as-three-written-births-on-native-rows) | Plant B394's copy as three written births on native rows | scaffold | Assumed |
 | [A482](#a482--lay-the-knot-lifts-copies-by-hand-on-chosen-pairs) | Lay the knot lift's copies by hand on chosen pairs | scaffold | Assumed |
+| [A483](#a483--read-the-five-name-kind-on-short-histories-at-three-births-with-a-state-cap) | Read the five-name kind on short histories at three births with a state cap | scaffold | Assumed |
 
 ## Entries
 
@@ -9151,3 +9152,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Count lifts the laws grow unprompted on stored or sampled histories under a stated weighting; or extend the walk-law recurrence theorem to a pattern attached at three pairs sharing one name.
 - **History.**
   - 2026-12-09 · Registered with the study's close. [Finding](../research/LIFT-KNOT-20261209-001/finding.md).
+
+### A483 · Read the five-name kind on short histories at three births with a state cap
+
+**Assumed** · 2026-12-09 · scaffold
+
+- **Statement.** The five-name kind study reads short histories grown from the single knot (law A and the walk law at 9/10) for sets of the kind only at births 20, 40 and 60, from the full list of allowed states, and records a read as unread once that list has passed 10⁶ states. Law A ran 10,000 seeds and the walk law the first 2,000 of 10,000.
+- **Why.** The state list is exact and cheap at these sizes; it passes 4 × 10⁶ states between births 65 and 116 on stored histories, so later reads need another reader.
+- **Rests on it.** "Law A holds the kind at the birth-60 read in 14 of 5,529 growing histories, none through a least stage"; the walk law's zero.
+- **Challenge.** Read at every birth, or past birth 60 with the pinned-parity reader; run the walk law's remaining seeds; read the same histories at 80, 100 and 150 births (the study's direction 2).
+- **History.**
+  - 2026-12-09 · Registered with the study's close. [Finding](../research/FIVE-LEAST-20261209-001/finding.md).

@@ -540,6 +540,9 @@ evidence: results and their status come from the records each entry links.
 | [A482](#a482--lay-the-knot-lifts-copies-by-hand-on-chosen-pairs) | Lay the knot lift's copies by hand on chosen pairs | scaffold | Assumed |
 | [A483](#a483--read-the-five-name-kind-on-short-histories-at-three-births-with-a-state-cap) | Read the five-name kind on short histories at three births with a state cap | scaffold | Assumed |
 | [A484](#a484--lay-two-least-stages-of-the-five-name-kind-in-a-row-by-hand) | Lay two least stages of the five-name kind in a row by hand | scaffold | Assumed |
+| [A485](#a485--read-late-facts-by-held-pins-and-ratio-thresholds-of-the-read) | Read late facts by held pins and ratio thresholds of the read | scaffold | Assumed |
+| [A486](#a486--start-law-a-from-a-sampled-tree-of-200-fresh-births) | Start law A from a sampled tree of 200 fresh births | scaffold | Assumed |
+| [A487](#a487--draw-the-old-third-as-a-name-of-an-independent-held-pair) | Draw the old third as a name of an independent held pair | scaffold | Assumed |
 
 ## Entries
 
@@ -9175,3 +9178,36 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Find the layer formed natively (the study found its three-condition form only in six-name sets under shared pins, none two kinds in a row); grow the built stage inside histories and read how long it lasts.
 - **History.**
   - 2026-12-09 · Registered with the study's close. [Finding](../research/TWO-PINS-20261209-001/finding.md).
+
+### A485 · Read late facts by held pins and ratio thresholds of the read
+
+**Assumed** · 2026-12-09 · scaffold
+
+- **Statement.** The late-kinds study reads the five-name kind at 150, 300, 600 and 1,200 names under every held pair as the pin (pairs at two steps as a check) and calls a pinned parity late at ratio r when one of its sets has all five names at least N/r (r = 16, 8, 4, 2); rates are per held pair above the threshold, and age bands are floor(log2(N/(s + 1))).
+- **Why.** Held pins carry most native pinned parities (51 of 64 on the stored census) and keep an exact read affordable at 1,200 names; ratio thresholds make reads at different sizes comparable under a self-similar growth.
+- **Rests on it.** The late-kinds decision (bound to the start excluded; self-similar against held by the first names not separated), the generator table and the rate by age band. [Finding](../research/LATE-KINDS-20261209-001/finding.md).
+- **Challenge.** Read every pair (or pins at three steps) at 600 and 1,200 on a sample; replace the ratio thresholds with a clock read from the states (when a set first holds the kind) and see whether the rate by age band changes.
+- **History.**
+  - 2026-12-09 · Registered with the study's close; tested against pins at two steps, which hold late kinds about 60 times less often per pin and add none in the samples at 300 and up. [Finding](../research/LATE-KINDS-20261209-001/finding.md).
+
+### A486 · Start law A from a sampled tree of 200 fresh births
+
+**Assumed** · 2026-12-09 · scaffold
+
+- **Statement.** As the start scaffold's other choice, the late-kinds study grows law A at 9/10 from a tree of 200 fresh births on the single knot, each on a uniform held pair (seeded per history), so that law A's first old thirds fall among 203 names instead of 3. Law A can grow such a start (each birth a fresh one, chance 1/10 each); the rarity is a note, not a test.
+- **Why.** It removes the small-stage regime in which the single knot's first names are knotted densely among themselves while keeping an order of birth.
+- **Rests on it.** "Not the start": the kind still recurs at every size, still first on the oldest names, and leans on name 0 even more; its rate's level and onset change (2.5 times law A's per held pair at 1,200, none at 150). [Finding](../research/LATE-KINDS-20261209-001/finding.md).
+- **Challenge.** Other starts with no order of birth among their names (a start with every name in the same number of knots); a sampled start under a named weighting of law A's own early histories.
+- **History.**
+  - 2026-12-09 · Registered with the study's close. [Finding](../research/LATE-KINDS-20261209-001/finding.md).
+
+### A487 · Draw the old third as a name of an independent held pair
+
+**Assumed** · 2026-12-09 · scaffold
+
+- **Statement.** As the law's other choice beside the walk law (A477), the late-kinds study's arm D draws law A's old third as a uniform name of a second uniform held pair, drawn independently of the paying pair: its law is deg(x)/2P, the walk law's resting law, with no tie to the paying pair.
+- **Why.** Law A against arm D isolates the weighting of the old third by knots; arm D against the walk law isolates the walk's locality.
+- **Rests on it.** "Reach matters for how often, not where": arm D keeps the kind's rate near law A's (0.6 to 1.9 times by size), while the walk law's is about a seventh, so the walk's locality is what suppresses the kind. [Finding](../research/LATE-KINDS-20261209-001/finding.md).
+- **Challenge.** The walk law at other stop chances (the walk's length as a dial between arm D and the one-step walk); whether the locality acts through the gate's refusals or through which pairs get knotted.
+- **History.**
+  - 2026-12-09 · Registered with the study's close. [Finding](../research/LATE-KINDS-20261209-001/finding.md).

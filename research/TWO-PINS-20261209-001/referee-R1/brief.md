@@ -1,0 +1,12 @@
+# Referee brief: TWO-PINS-20261209-001 (two pins force a parity: built, planted and native)
+
+Independent referee in /home/jscul/p-vs-np-contact-first. Write ONLY inside research/TWO-PINS-20261209-001/referee-R1/ (report.md; return it in full in your reply if refused). Do not edit other files, commit, or stop other processes. .venv/bin/python from the repository root; prlimit --as=8589934592; at most 20 minutes and one or two cores per run; do not import the authors' study modules (build, plant, two_native, analyze_tp, and the FIVE-LEAST scripts) — write your own laying, reader and forced-space code. You may import the archived gate growth.faithful (experiments/REUSE-GROWN-20261203-001/REUSE-GROWN-20261203-001-E001_free_births/growth.py), read stored histories and the least stages in research/FIVE-LEAST-20261209-001/out/ as data, and use the PARITY-ATTACH attach.py definition of attachability (read its docstring; reimplement or import it).
+
+Read instrument.md (frozen), the scripts, run.sh, out/*, analysis.json, finding.md, and the advisor's two consultations for this study in docs/ADVISOR_HIVEMIND.md.
+
+1. **The built layer.** Recompute at least 20 builds of your choice (all class pairs, both layings, both orientations, the refusal control) with your own code: admission write by write, the seven names' words (112, every six-name part free), full with either stage deleted, the join. Is the derivation (pure join of two relations sharing two names; the gate matters only for admission through the incidence test) right?
+2. **The plants.** Recompute at least 10 of the 80.
+3. **The native census.** On at least 4 histories (both laws, including A_s0 and A_s6), recompute the kinds-in-a-row rows and their readings, and for at least 30 seeded and 30 control pin pairs the two-pin facts: is the rank count right, is the labelling right, and is it true that no two-pin parity is an implied knot there? Check the B394-type tally on at least 5 pin pairs. Is the "none" credible within its stated scope, and what would a two-pin parity outside the seeded pins look like?
+4. **The reading.** Is "neither the same fact moved nor a new rule; one resolution step, three conditions like two knots in a row" fair? Is "by A347's letter it counts as a level" right? Overclaims, wording (say "knot", no 2D/3D words), the predictions' scoring.
+
+Verdict first: confirmed / confirmed with fixes / refuted. Report what you could not check.

@@ -2353,5 +2353,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-09 | Which parities does a stage force once one pair is pinned? (`PINNED-PARITY-20261209-001`) | [closure](proofs/PINNED-PARITY-20261209-001Z/PINNED-PARITY-20261209-001Z-P001_pinned_parity_outcome/proof.md) | [folder](research/PINNED-PARITY-20261209-001/) |
 | 2026-12-09 | What makes a native reading pass up, read with no plant, and how deep do its sources go? (`ROW-SOURCES-20261209-001`) | [closure](proofs/ROW-SOURCES-20261209-001Z/ROW-SOURCES-20261209-001Z-P001_row_sources_outcome/proof.md) | [folder](research/ROW-SOURCES-20261209-001/) |
 | 2026-12-09 | How far is the native five-name parity stock from a full parity class? (`STOCK-CLOSURE-20261209-001`) | [closure](proofs/STOCK-CLOSURE-20261209-001Z/STOCK-CLOSURE-20261209-001Z-P001_stock_closure_outcome/proof.md) | [folder](research/STOCK-CLOSURE-20261209-001/) |
-| 2026-12-09 | Do two pins force a parity, built and natively? (`TWO-PINS-20261209-001`) | — | [folder](research/TWO-PINS-20261209-001/) |
+| 2026-12-09 | Do two pins force a parity, built and natively? (`TWO-PINS-20261209-001`) | [closure](proofs/TWO-PINS-20261209-001Z/TWO-PINS-20261209-001Z-P001_two_pins_outcome/proof.md) | [folder](research/TWO-PINS-20261209-001/) |
 

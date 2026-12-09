@@ -36,13 +36,19 @@ def parities(rd, s, family='held'):
     return {(tuple(sorted(x['pair'])), x['class']) for x in rd['kinds'] if x['family'] == family and min(x['set']) >= s}
 
 
+CACHE = {}
+
+
 def parts(rows, N, r_, den='held'):
     """Per history read at N: (late pinned parities at ratio r_, the denominator above ceil(N/r_))."""
     out = []
     for r in rows:
-        rd = r['reads'].get(str(N))
-        if rd is not None:
-            out.append((len(parities(rd, math.ceil(N / r_))), rd['density'][str(r_)][den]))
+        key = (id(r), N, r_, den)
+        if key not in CACHE:
+            rd = r['reads'].get(str(N))
+            CACHE[key] = None if rd is None else (len(parities(rd, math.ceil(N / r_))), rd['density'][str(r_)][den])
+        if CACHE[key] is not None:
+            out.append(CACHE[key])
     return out
 
 

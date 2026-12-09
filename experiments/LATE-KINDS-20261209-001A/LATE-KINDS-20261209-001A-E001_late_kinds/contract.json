@@ -1,0 +1,31 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "Known answers: the regrown stored histories; every rate-study set with a held pin at 150 names.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "LATE-KINDS-20261209-001A-E001",
+  "first_signal": "A kind wholly on names past N/16 at 1,200 names.",
+  "forbidden_inputs": "No reader supplies an input; histories come only from the frozen growers.",
+  "input_revision": "ce3839ecc5a84cbe9707510d2bd67e1b926bafdb",
+  "input_sha256": {
+    "research/LATE-KINDS-20261209-001/analyze_lk.py": "edd3ee3da1a6bd6a45175303c946fa3dd0cbd2af7b5508520c3a2efc1a590aea",
+    "research/LATE-KINDS-20261209-001/frozen.sha256": "39273bf09c71ef3305139c61a8c3344c71c2639a7108ce6bbd62869e9b716ebb",
+    "research/LATE-KINDS-20261209-001/grow.py": "f602314782e5a767c6feac0fcdae880c93496f8f5003bd513cb93b21b67d2331",
+    "research/LATE-KINDS-20261209-001/grow_all.sh": "7e4e5976ba655913bcadeb9397802cb4194994c72ce50aa61d2a6b9db3ac5a2a",
+    "research/LATE-KINDS-20261209-001/instrument.md": "574498ed23bc5cce443a8bc52fe3e449fc5534051349ac478df8eab3b8e963e3",
+    "research/LATE-KINDS-20261209-001/known_answers.py": "590993157f26e6e38594f16a081c8e01963b674988452769954fa35459731a5f",
+    "research/LATE-KINDS-20261209-001/late_read.py": "bd2afef3315f3ac4252b05d68d2ff712429b68b1f7c62a7ff0b734d52bf9231d",
+    "research/LATE-KINDS-20261209-001/pin_reader.py": "ed1fd1a7625b91577180d8ec6ce1a982b0e95ea9bbf8fee509c4ecbe9a25860a",
+    "research/LATE-KINDS-20261209-001/run.sh": "2c1fb00ae3ab8701127543c6aa35b601a59a5f2fdb58a0d955f37d762f9f7efd",
+    "research/LATE-KINDS-20261209-001/seeds.json": "f31a4efb4eb08362e4e024c117043ae534796109fa1f28ca864a3e9505cb9c90"
+  },
+  "inputs": "Law-A histories (32 big, 178 small), a 200-birth tree start (12), the walk law (16) and arm D (12), grown from frozen seeds.",
+  "nonclaims": "Rates are under these growers' weighting and held pins; causes are deletion-minimal, not least; the tree arm does not free late kinds from the start.",
+  "preregistration": "research/LATE-KINDS-20261209-001/instrument.md",
+  "primary_observable": "The slope of log rho(N, r) against log N over 300 to 1,200 names at r = 16 and 8 under law A with held pins, against 0, gamma - 1 and -1.",
+  "question": "Why does the five-name parity kind sit on a history's first names, and does the growing structure keep forming it on later names (a generator) or only once near the start?",
+  "resource_ceiling": "Frozen at about 85 minutes on 18 processes at 6 GB each; ran about 2.5 hours (deviation 1).",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "Every arm read at its sizes, the decision and readings computed, the referee's report; then the two-table report.",
+  "ticket": "LATE-KINDS-20261209-001A"
+}

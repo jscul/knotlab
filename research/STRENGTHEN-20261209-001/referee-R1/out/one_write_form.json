@@ -1,0 +1,114 @@
+{
+ "birth_of_K": 249,
+ "K_already_written_before": false,
+ "state_before": {
+  "allowed": 56,
+  "implied_knot": true,
+  "conditions": 3
+ },
+ "missed_words": [
+  "000010",
+  "001101",
+  "010101",
+  "011010",
+  "100101",
+  "101010",
+  "110010",
+  "111101"
+ ],
+ "conditions_holding_on_all_missed_words": [
+  {
+   "names": [
+    47,
+    80
+   ],
+   "value": 1
+  },
+  {
+   "names": [
+    28,
+    80
+   ],
+   "value": 0
+  },
+  {
+   "names": [
+    28,
+    47
+   ],
+   "value": 1
+  },
+  {
+   "names": [
+    6,
+    8,
+    12,
+    80
+   ],
+   "value": 0
+  },
+  {
+   "names": [
+    6,
+    8,
+    12,
+    47
+   ],
+   "value": 1
+  },
+  {
+   "names": [
+    6,
+    8,
+    12,
+    28
+   ],
+   "value": 0
+  },
+  {
+   "names": [
+    6,
+    8,
+    12,
+    28,
+    47,
+    80
+   ],
+   "value": 1
+  }
+ ],
+ "gate_admits_prefix": true,
+ "gate_admits_prefix_plus_K": true,
+ "five_parts_after_K": {
+  "6 8 12 28 47": {
+   "allowed": 32,
+   "implied_knot": false,
+   "conditions": 0
+  },
+  "6 8 12 28 80": {
+   "allowed": 24,
+   "implied_knot": true,
+   "conditions": 2
+  },
+  "6 8 12 47 80": {
+   "allowed": 32,
+   "implied_knot": false,
+   "conditions": 0
+  },
+  "6 8 28 47 80": {
+   "allowed": 24,
+   "implied_knot": false,
+   "conditions": 2
+  },
+  "6 12 28 47 80": {
+   "allowed": 24,
+   "implied_knot": false,
+   "conditions": 2
+  },
+  "8 12 28 47 80": {
+   "allowed": 24,
+   "implied_knot": false,
+   "conditions": 2
+  }
+ }
+}

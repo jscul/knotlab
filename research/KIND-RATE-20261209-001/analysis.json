@@ -1,0 +1,286 @@
+{
+ "rate": {
+  "A": {
+   "histories": 360,
+   "stalled": 158,
+   "growing": 202,
+   "by_size": {
+    "40": {
+     "read": 202,
+     "with_kind": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.0181
+     ],
+     "sets": 0,
+     "short": 158,
+     "classes": {
+      "eq_same": 0,
+      "eq_opp": 0,
+      "neq": 0
+     }
+    },
+    "70": {
+     "read": 202,
+     "with_kind": 33,
+     "share": 0.16336633663366337,
+     "ci95": [
+      0.1152,
+      0.22171
+     ],
+     "sets": 80,
+     "short": 158,
+     "classes": {
+      "eq_same": 45,
+      "eq_opp": 29,
+      "neq": 6
+     }
+    },
+    "100": {
+     "read": 202,
+     "with_kind": 87,
+     "share": 0.4306930693069307,
+     "ci95": [
+      0.3614,
+      0.50205
+     ],
+     "sets": 327,
+     "short": 158,
+     "classes": {
+      "eq_same": 149,
+      "eq_opp": 130,
+      "neq": 48
+     }
+    },
+    "150": {
+     "read": 202,
+     "with_kind": 146,
+     "share": 0.7227722772277227,
+     "ci95": [
+      0.65559,
+      0.78329
+     ],
+     "sets": 1259,
+     "short": 158,
+     "classes": {
+      "eq_same": 595,
+      "eq_opp": 544,
+      "neq": 120
+     }
+    }
+   },
+   "first_size_with_kind": {
+    "150": 58,
+    "100": 56,
+    "70": 33
+   },
+   "seconds": 12736.200000000003,
+   "sets_ending_between_reads": {
+    "40->70": {
+     "ended": 0,
+     "kept": 0,
+     "new": 80
+    },
+    "70->100": {
+     "ended": 10,
+     "kept": 70,
+     "new": 257
+    },
+    "100->150": {
+     "ended": 24,
+     "kept": 303,
+     "new": 956
+    }
+   },
+   "ended_sets_direct_read_still_24": {
+    "70->100 False": 10,
+    "100->150 False": 24
+   },
+   "direct_24_not_listed": 0,
+   "classes_by_history": {
+    "70 eq_opp": 19,
+    "70 eq_same": 25,
+    "70 neq": 5,
+    "100 eq_opp": 59,
+    "100 eq_same": 62,
+    "100 neq": 20,
+    "150 eq_opp": 121,
+    "150 eq_same": 123,
+    "150 neq": 44
+   },
+   "classes_by_pin": {
+    "70 eq_opp": 19,
+    "70 eq_same": 31,
+    "70 neq": 5,
+    "100 eq_opp": 78,
+    "100 eq_same": 85,
+    "100 neq": 24,
+    "150 eq_opp": 208,
+    "150 eq_same": 230,
+    "150 neq": 57
+   },
+   "sets_per_holding_history_median": {
+    "70": 2,
+    "100": 2,
+    "150": 5
+   },
+   "growing_but_short": {},
+   "least_rows_min": 16
+  },
+  "walk": {
+   "histories": 360,
+   "stalled": 141,
+   "growing": 219,
+   "by_size": {
+    "40": {
+     "read": 219,
+     "with_kind": 0,
+     "share": 0.0,
+     "ci95": [
+      0.0,
+      0.0167
+     ],
+     "sets": 0,
+     "short": 141,
+     "classes": {
+      "eq_same": 0,
+      "eq_opp": 0,
+      "neq": 0
+     }
+    },
+    "70": {
+     "read": 219,
+     "with_kind": 2,
+     "share": 0.0091324200913242,
+     "ci95": [
+      0.00111,
+      0.0326
+     ],
+     "sets": 3,
+     "short": 141,
+     "classes": {
+      "eq_same": 0,
+      "eq_opp": 2,
+      "neq": 1
+     }
+    },
+    "100": {
+     "read": 219,
+     "with_kind": 9,
+     "share": 0.0410958904109589,
+     "ci95": [
+      0.01896,
+      0.07658
+     ],
+     "sets": 11,
+     "short": 141,
+     "classes": {
+      "eq_same": 4,
+      "eq_opp": 5,
+      "neq": 2
+     }
+    },
+    "150": {
+     "read": 219,
+     "with_kind": 41,
+     "share": 0.1872146118721461,
+     "ci95": [
+      0.13783,
+      0.24528
+     ],
+     "sets": 140,
+     "short": 141,
+     "classes": {
+      "eq_same": 52,
+      "eq_opp": 56,
+      "neq": 32
+     }
+    }
+   },
+   "first_size_with_kind": {
+    "150": 32,
+    "100": 7,
+    "70": 2
+   },
+   "seconds": 10616.800000000003,
+   "sets_ending_between_reads": {
+    "40->70": {
+     "ended": 0,
+     "kept": 0,
+     "new": 3
+    },
+    "70->100": {
+     "ended": 0,
+     "kept": 3,
+     "new": 8
+    },
+    "100->150": {
+     "ended": 0,
+     "kept": 11,
+     "new": 129
+    }
+   },
+   "ended_sets_direct_read_still_24": {},
+   "direct_24_not_listed": 0,
+   "classes_by_history": {
+    "70 eq_opp": 1,
+    "70 neq": 1,
+    "100 eq_opp": 4,
+    "100 eq_same": 4,
+    "100 neq": 2,
+    "150 eq_opp": 20,
+    "150 eq_same": 27,
+    "150 neq": 11
+   },
+   "classes_by_pin": {
+    "70 eq_opp": 1,
+    "70 neq": 1,
+    "100 eq_opp": 4,
+    "100 eq_same": 4,
+    "100 neq": 2,
+    "150 eq_opp": 25,
+    "150 eq_same": 31,
+    "150 neq": 13
+   },
+   "sets_per_holding_history_median": {
+    "70": 2,
+    "100": 1,
+    "150": 2
+   },
+   "growing_but_short": {},
+   "least_rows_min": 19
+  }
+ },
+ "native_last": {
+  "400": {
+   "A 24": 205,
+   "A 22": 7,
+   "walk 24": 7
+  },
+  "600": {
+   "A 24": 205,
+   "A 22": 7,
+   "walk 22": 2,
+   "walk 24": 5
+  }
+ },
+ "fisher_150": {
+  "law A": [
+   146,
+   202
+  ],
+  "walk": [
+   41,
+   219
+  ],
+  "p": 1.6177288049012398e-29
+ },
+ "control_native": {
+  "histories": 16,
+  "native": 219,
+  "native_found": 219,
+  "listed_beyond_native": 12,
+  "missed": []
+ }
+}

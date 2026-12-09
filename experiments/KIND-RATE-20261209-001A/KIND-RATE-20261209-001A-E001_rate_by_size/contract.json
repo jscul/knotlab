@@ -1,0 +1,28 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "All 219 native sets found by the reader at read 200.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "KIND-RATE-20261209-001A-E001",
+  "first_signal": "A nonzero share at some size.",
+  "forbidden_inputs": "No reader.",
+  "input_revision": "8fea7bdfb77b6ca47966ee354e9f799776595ea7",
+  "input_sha256": {
+    "research/KIND-RATE-20261209-001/analyze_kr.py": "53c2132fe2c8bfea0d0ca5c428992f93f666c89af1d47a551229a8b0b43c9135",
+    "research/KIND-RATE-20261209-001/control_native.py": "7bdfe7b149158fdf48f90500a539cfee23e883fc0318db70673cc98bc41c0bd3",
+    "research/KIND-RATE-20261209-001/frozen.sha256": "542cdfd69c98f614874bd51d0265ba64d94cde02b6bca3872edb99cd9303fac6",
+    "research/KIND-RATE-20261209-001/instrument.md": "73c6c32a19ee43d2bd27d4c11f1fe97db3fa5a8863970a84e436a6dc83e20af5",
+    "research/KIND-RATE-20261209-001/native_last.py": "1d9e22dbebdec804d6b44c3ea6c200cfbffc809f291f8eb84de8b7d4ca862840",
+    "research/KIND-RATE-20261209-001/rate_by_size.py": "70493a24b97a96b960d701f6ece4d0b9db414997ba33207a1f472133609496b0",
+    "research/KIND-RATE-20261209-001/run.sh": "c602f311c105c2ae908574989ee8db2c311f4d7185e3d873316819b1c023e21e"
+  },
+  "inputs": "360 seeds per law grown from the single knot at 9/10; the 16 stored histories and their 219 native sets.",
+  "nonclaims": "A sample under the growers' weighting; the reader has one skip rule (checked, no loss found).",
+  "preregistration": "research/KIND-RATE-20261209-001/instrument.md",
+  "primary_observable": "Share of growing histories holding the kind per size and law, with intervals; sets, classes, endings; the native re-read at 400 and 600.",
+  "question": "How often does a growing history hold the five-name parity kind at 40, 70, 100 and 150 names under law A and the walk law, and does the native kind last?",
+  "resource_ceiling": "About 6.5 core-hours, 39 minutes on 12 processes, 8 GB each.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "Every frozen seed read at four sizes, the control, the re-read; then the two-table report.",
+  "ticket": "KIND-RATE-20261209-001A"
+}

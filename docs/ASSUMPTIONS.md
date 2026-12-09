@@ -539,6 +539,7 @@ evidence: results and their status come from the records each entry links.
 | [A481](#a481--plant-b394s-copy-as-three-written-births-on-native-rows) | Plant B394's copy as three written births on native rows | scaffold | Assumed |
 | [A482](#a482--lay-the-knot-lifts-copies-by-hand-on-chosen-pairs) | Lay the knot lift's copies by hand on chosen pairs | scaffold | Assumed |
 | [A483](#a483--read-the-five-name-kind-on-short-histories-at-three-births-with-a-state-cap) | Read the five-name kind on short histories at three births with a state cap | scaffold | Assumed |
+| [A484](#a484--lay-two-least-stages-of-the-five-name-kind-in-a-row-by-hand) | Lay two least stages of the five-name kind in a row by hand | scaffold | Assumed |
 
 ## Entries
 
@@ -9163,3 +9164,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Read at every birth, or past birth 60 with the pinned-parity reader; run the walk law's remaining seeds; read the same histories at 80, 100 and 150 births (the study's direction 2).
 - **History.**
   - 2026-12-09 · Registered with the study's close. [Finding](../research/FIVE-LEAST-20261209-001/finding.md).
+
+### A484 · Lay two least stages of the five-name kind in a row by hand
+
+**Assumed** · 2026-12-09 · scaffold
+
+- **Statement.** The two-pin study lays a second least stage of the five-name kind through its own pinned pair onto a held pair of a first (one pinned name and one triple name, or two triple names), in the second's stored attachable order, every write through the archived gate. The stages, the pair and its orientation are chosen by hand; the writes are not drawn from a law. Under A347 the built stage is read as a sample with a legal growth.
+- **Why.** The question is whether the gate admits two kinds in a row and what the seven names then read; by derivation the reading is their join.
+- **Rests on it.** The built layer "a = b and x = y force x' xor y' xor z'" on 512 builds and 80 plants.
+- **Challenge.** Find the layer formed natively (the study found its three-condition form only in six-name sets under shared pins, none two kinds in a row); grow the built stage inside histories and read how long it lasts.
+- **History.**
+  - 2026-12-09 · Registered with the study's close. [Finding](../research/TWO-PINS-20261209-001/finding.md).

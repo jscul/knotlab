@@ -2346,6 +2346,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-08 | What stops a depth-two reading being paid? (`UNPAID-READINGS-20261208-001`) | [closure](proofs/UNPAID-READINGS-20261208-001Z/UNPAID-READINGS-20261208-001Z-P001_pairing_outcome/proof.md) | [folder](research/UNPAID-READINGS-20261208-001/) |
 | 2026-12-08 | Does the A454 law alone make depth-two joins ready? (`WEAVE-ALONE-DEPTH-20261208-001`) | — | [folder](research/WEAVE-ALONE-DEPTH-20261208-001/) |
 | 2026-12-08 | Can any A454 close within ten births be a paid depth-two join? (`WEAVE-PAID-SEARCH-20261208-001`) | — | [folder](research/WEAVE-PAID-SEARCH-20261208-001/) |
-| 2026-12-09 | Which parities does a stage force once one pair is pinned? (`PINNED-PARITY-20261209-001`) | — | [folder](research/PINNED-PARITY-20261209-001/) |
+| 2026-12-09 | Which parities does a stage force once one pair is pinned? (`PINNED-PARITY-20261209-001`) | [closure](proofs/PINNED-PARITY-20261209-001Z/PINNED-PARITY-20261209-001Z-P001_pinned_parity_outcome/proof.md) | [folder](research/PINNED-PARITY-20261209-001/) |
 | 2026-12-09 | What makes a native reading pass up, read with no plant, and how deep do its sources go? (`ROW-SOURCES-20261209-001`) | — | [folder](research/ROW-SOURCES-20261209-001/) |
 

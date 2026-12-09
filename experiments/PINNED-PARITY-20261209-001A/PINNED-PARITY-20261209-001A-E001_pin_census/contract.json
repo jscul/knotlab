@@ -1,0 +1,27 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "Brute force on small stages; the negative control; the advisor's control stage.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "PINNED-PARITY-20261209-001A-E001",
+  "first_signal": "A wider parity held by the whole set only.",
+  "forbidden_inputs": "No reader.",
+  "input_revision": "8803965e16ede36434f33d3b1f57ac763c8b1e36",
+  "input_sha256": {
+    "research/PINNED-PARITY-20261209-001/analyze_pp.py": "3993260b30a633633e3501c062626465763b871f2fb402fbe7d7103ad76e9f70",
+    "research/PINNED-PARITY-20261209-001/deviation.md": "23e3e6de958e2c15d480879fa4b1d7258bb250cf554d5f32ff00ddb67600f532",
+    "research/PINNED-PARITY-20261209-001/frozen.sha256": "5faaf842d5846685a1d7c133f07d333f2a2f79b694eb15b717d6dfc23ad5041d",
+    "research/PINNED-PARITY-20261209-001/instrument.md": "2ee42474d10502c578dce3337d299f41de501b56791a0360d550a3baa4256b6d",
+    "research/PINNED-PARITY-20261209-001/pinned.py": "8eae340a7706f1165cb4715f011295b4cf1c5308ad0651df4e6aa4bd999b14f5",
+    "research/PINNED-PARITY-20261209-001/run.sh": "6e8816c45deba64e785b50ef142c4d9bed783a3eca0b9a2d0688d34fbd8bbd22"
+  },
+  "inputs": "8 law-A and 8 walk-law histories at 9/10, name 200, names 0 to 99.",
+  "nonclaims": "One window and one read; graded set counts depend on the grading's choices.",
+  "preregistration": "research/PINNED-PARITY-20261209-001/instrument.md",
+  "primary_observable": "The exact forced space under each pin; parities wider than single names and ties, with least width; graded sets.",
+  "question": "Which parities does a stage force once one pair is pinned?",
+  "resource_ceiling": "16 jobs at name 200, 3,200 to 7,800 s each in parallel; about 24 core-hours; name 600 cut.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "Every pin of names 0 to 99 at name 200 read and the census tallied; then the two-table report.",
+  "ticket": "PINNED-PARITY-20261209-001A"
+}

@@ -544,6 +544,7 @@ evidence: results and their status come from the records each entry links.
 | [A486](#a486--start-law-a-from-a-sampled-tree-of-200-fresh-births) | Start law A from a sampled tree of 200 fresh births | scaffold | Assumed |
 | [A487](#a487--draw-the-old-third-as-a-name-of-an-independent-held-pair) | Draw the old third as a name of an independent held pair | scaffold | Assumed |
 | [A488](#a488--read-a-kinds-route-by-its-first-change-to-650-births-with-offers-anchored-at-a-follower) | Read a kind's route by its first change, to 650 births, with offers anchored at a follower | scaffold | Assumed |
+| [A489](#a489--count-the-kind-by-relation-a-parity-witnessed-by-a-kind-under-one-pin-founded-by-its-earliest-member) | Count the kind by relation: a parity witnessed by a kind under one pin, founded by its earliest member | scaffold | Assumed |
 
 ## Entries
 
@@ -9223,3 +9224,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Read routes by deletion-minimal causes instead of the first change: a quarter of the kinds begun by an old write do not need that write. Anchor offers on (O, p, q) whatever S is, since f can outlive S. Grow past 650 births, so the windows span more than half an e-fold.
 - **History.**
   - 2026-12-09 · Registered with the study's close. Tested by deleting the first change (the newborn route's "needed" share is partly forced) and by two horizons (no change resolved under either). [Finding](../research/NEWBORN-FACTS-20261209-001/finding.md).
+
+### A489 · Count the kind by relation: a parity witnessed by a kind under one pin, founded by its earliest member
+
+**Assumed** · 2026-12-09 · scaffold
+
+- **Statement.** The relation study groups the five-name kind's sets into relations: a pinned pair, its relation (= or ≠) and a triple of classes of names tied under the pin whose parity is forced, holding at least one kind. A relation at 650 births is new when no kind at the 150-name read has its pin and a name in each class. Its founder is the member made first, among those the one whose first change is earliest. Read at 150 names and 650 births on the rate sample's holding histories.
+- **Why.** Counting sets counts class sizes as well as facts; the relation is the fact a set of kinds witnesses, read exactly by the late-kinds study's pin reader.
+- **Rests on it.** "Most new kinds lie in new relations" (57% founders, 16% joins of new, 27% joins of old); the newborn-begun share of new relations (20%).
+- **Challenge.** Count forced parities under all pins whatever their kinds (3,024 sit under the same pins without a kind); found relations by any member (the newborn-begun share is then 24%); read the same fact across pins on old names.
+- **History.**
+  - 2026-12-09 · Registered with the study's close. Tested by the first forced birth (it equals the making birth on 686 of 703 new relations) and by the founder rule's alternative. [Finding](../research/RELATION-ROUTES-20261209-001/finding.md).

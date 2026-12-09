@@ -1,27 +1,41 @@
-# Is there a faithful stage with a full parity class on four names? (DRAFT, parked)
+# Is there a faithful stage with a full parity class on four names?
 
-**Question.** A four-name implied knot missing four pairs must be a full parity class: every three-name part free and 8 words allowed force the allowed words to be all the odd words or all the even words. Four real parity checks are on record on five or six names, but no four-name full parity class. Can a stage the gate accepts hold one? The gate is faithfulness: every unwritten three-name set free, every written knot exactly not-all-equal (`growth.faithful`). [Age or layer](../AGE-LAYER-20261208-001/decision.md)
+**Question.** A four-name implied knot (a set the stage constrains as a whole with every part free) that misses four pairs is a full parity class: its allowed words are all the odd words, or all the even words. On 24 stored histories no stage forces any parity, so no such class forms there. Can any stage the gate accepts hold one, and can the pair law grow it?
 
-**Exact search by size.** [Encoding](parity_sat.py)
-- One variable per three-name set (written or not). No knot inside S = {0, 1, 2, 3}.
-- For every three-name set and every word on it with first letter 0 (the complement follows by the global flip), a witness state that satisfies every written knot; for the all-equal word the witness is required only when the set is unwritten.
-- For every word on S that must be missing, every state with that word on S violates some written knot (one clause per completion on the other names).
-- For every allowed word on S, a witness.
-- Names in no knot are free names; n counts all names.
-- Solved with CaDiCaL for n = 6, 7, 8, ... for the odd class and the even class, until a run passes an hour.
+The gate is faithfulness: every unwritten three-name set free, every written knot exactly not-all-equal (`growth.faithful`). The advisor's 22-name construction holds the odd class but fails the gate: three unwritten triples each lose a pair. [Four-name stock](../FOLLOW-FOUR-20261208-001/decision.md)
 
-**Controls.** The encoding must find classes known to be faithful: B394's (0, 2) table (found at n = 8 in the timing check, verified by `growth.faithful`), and the three-pair class missing the three matchings (14 native sets on record).
+**Exact search by size.** [Encoding](parity_sat.py) · [Cell](search.py) · [Series](run.sh)
+- **Variables.** One per three-name set (written or not). No knot inside S = {0, 1, 2, 3}.
+- **Faithfulness.** For every three-name set and every word on it with first letter 0 (the complement follows by the global flip), a witness state satisfying every written knot. For the all-equal word the witness is required only when the set is unwritten.
+- **The class.** For every word on S that must be missing, every state with that word violates some written knot (one clause per completion on the other names). For every allowed word on S, a witness.
+- **Symmetry.** The names outside S are interchangeable, so a used outside name comes before an unused one. This keeps a solution whenever one exists.
+- **The series.** One series per class (odd, even), for n = 5, 6, ... up to 14. Each cell is capped at an hour, and a series stops at its first cell over the cap. "None on at most N names" is exact for the encoding (no certificate is kept); it says nothing beyond N.
 
-**If a stage is found.** Verify with `growth.faithful` and the kinds tool; then search for an order of its knots grown under the pair law: start from one knot; each next knot holds a pair already held (two names in one earlier knot) and at most one new name... (to be fixed with the advisor); each prefix faithful.
+**If a stage is found.**
+- **Checks.** It is checked by the archived reader and the kinds tool, and against the advisor's three pair rules: no class may break them, and this is a check, not a clause.
+- **Orders.** It is searched for an order the pair law can grow one write at a time: each knot after the first holds a pair already held, and every prefix passes the gate ([orders](orders.py)). If it has none, up to 20 further stages at that n are found by blocking each and checked the same way.
 
-**If none on at most N names.** "None on at most N names" is exact for the encoding; a DRAT certificate if the checker is available. It is not a proof for larger stages.
+**Controls** (run before the freeze).
+- **Three-matchings class** (the odd words and all-equal): found at 5 names, faithful, with a grown order.
+- **B394's (0, 2) table:** found at 8 names, faithful, with no grown order (its knots do not chain by held pairs).
 
-**Scaffolds.** The size bound N; S fixed as the first four names (no loss by symmetry).
+**Scaffolds.**
+- **The size bound** and the cap per cell.
+- **S as the first four names** (no loss, by symmetry).
+- **Cadence one for orders.**
 
-**Parked.** On 2026-12-08 the coordinator put the stock census (FOLLOW-FOUR) and B394 end to end first. The encoding is built and matches the archived reader on B394's table at 8 names (found, `growth.faithful` true). The order search is built but has no control yet. Nothing was run on the parity classes themselves.
+**Frozen predictions (the advisor's, from its reviews).**
 
-**The advisor's review before parking (unverified).**
-- **The encoding.** It matches `growth.faithful`.
-- **Orders.** An order is grown, one write at a time, when each knot holds a held pair and is not implied by the knots before it.
-- **Three necessary pair rules, by hand:** no odd class on 7 names or fewer, and no even class on 6 or fewer. They are to be used as checks, not as clauses.
-- **Its credences:** a full class on at most 12 names 0.17; a faithful full class at some size 0.80.
+| Prediction | Credence |
+|---|---:|
+| Three-matchings control found at 5 names | 0.97 |
+| No odd stage on 7 names or fewer, no even stage on 6 or fewer | 0.97 |
+| This search finds an odd stage / an even stage | 0.05 / 0.06 |
+| Either class exists on 12 names or fewer | 0.17 |
+| The search decides 9 names for both within the hour / 10 names | 0.55 / 0.25 |
+| A found stage breaks none of the three rules | 0.95 |
+| A found stage has an order, one write at a time | 0.50 |
+| A faithful full class exists at some size | 0.80 |
+| A reachable full class within 30 names | 0.25 |
+
+**Compute.** Two series in parallel, each at most ten cells of an hour; in practice a series stops at its first cell over the cap. Registered as a long run.

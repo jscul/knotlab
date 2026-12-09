@@ -1,0 +1,30 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "The stalled histories' trivial parity; the planted control's forced space.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "PARITY-ATTACH-20261209-001A-E001",
+  "first_signal": "An attachable order; a plant passing with exactly the class fixed.",
+  "forbidden_inputs": "No reader.",
+  "input_revision": "61bfa82f21bc7ea79ec297584a45f7aee603f651",
+  "input_sha256": {
+    "research/PARITY-ATTACH-20261209-001/analyze_pa.py": "2f72236d64e26501e3226a820ebcff583d36be0a2d0414e2215d09dcd9f92525",
+    "research/PARITY-ATTACH-20261209-001/attach.py": "1ff8dcdeff49207575c86be7f0a39aeb936cd31b26e38b5d8b7b33ad2f94b4d5",
+    "research/PARITY-ATTACH-20261209-001/frozen.sha256": "50a93a28e3c00ce432f1dc44a74052f10320654682e4ca53502dd2747f6d48a6",
+    "research/PARITY-ATTACH-20261209-001/instrument.md": "077426386ac3a0e6dbd29c92dd51eb56ee4b58180852ca50d20097d158b586b2",
+    "research/PARITY-ATTACH-20261209-001/plant.py": "0bfa23f7f0d5cf85089bd8d8d2d0f9debfca63855121bd41562e73e44e310060",
+    "research/PARITY-ATTACH-20261209-001/plants.py": "28ab530d4cc0895e2ac3b56de20896cb8166a1ad7742d5c480b46b760d669b2f",
+    "research/PARITY-ATTACH-20261209-001/run.sh": "5e7bb88276b627d718aca5af933fa6db5b8a7f5cb32d8e9b56bfe1fe555fc979",
+    "research/PARITY-ATTACH-20261209-001/sample.py": "50d9318a146aaf51e99b037520392e727db53c4f8c59b3978ba8f2091f347ee2",
+    "research/PARITY-ATTACH-20261209-001/stages.py": "949410893097d3b820ea3713d457dcf0db969ce6f04a71e20eacd76e545bc1fc"
+  },
+  "inputs": "16 gate-passing full-parity stages; 16 stored exteriors; 800,000 sampled histories.",
+  "nonclaims": "The rate is unread; law A recurrence not shown.",
+  "preregistration": "research/PARITY-ATTACH-20261209-001/instrument.md",
+  "primary_observable": "Attachable entrance pairs; plant gate verdicts and forced space after; fixed parities in sampled histories.",
+  "question": "Is the 12-name parity stage attachable, does it plant inside growing histories, and how often do the laws grow a fixed parity?",
+  "resource_ceiling": "The sample about 40 minutes on 14 cores; enumerations under 45 minutes; plants and search seconds.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "Attachability on every stage and pair, 152 plants, 400,000 histories per law; then the two-table report.",
+  "ticket": "PARITY-ATTACH-20261209-001A"
+}

@@ -1,0 +1,370 @@
+{
+ "law": "walk",
+ "seed": 3,
+ "exterior_births": 300,
+ "launch": {
+  "a": 12,
+  "c": 37,
+  "y": 124,
+  "z": 125,
+  "y_ok": [
+   true,
+   "fresh"
+  ],
+  "z_ok": [
+   true,
+   "fresh"
+  ]
+ },
+ "pattern_writes": 20,
+ "all_admitted": true,
+ "routes_ok": true,
+ "forced_parities": [
+  [
+   124,
+   125,
+   130,
+   131
+  ]
+ ],
+ "image_of_S": [
+  124,
+  125,
+  130,
+  131
+ ],
+ "exactly_the_class": true,
+ "log10_chance_lower_bound": -73.04789915379247,
+ "log": [
+  {
+   "local": [
+    0,
+    3,
+    10
+   ],
+   "knot": [
+    124,
+    125,
+    126
+   ],
+   "fresh": true,
+   "draw_prob": 0.00021978021978021973,
+   "admitted": true,
+   "gate": "fresh"
+  },
+  {
+   "local": [
+    0,
+    3,
+    11
+   ],
+   "knot": [
+    124,
+    125,
+    127
+   ],
+   "fresh": true,
+   "draw_prob": 0.00021881838074398245,
+   "admitted": true,
+   "gate": "fresh"
+  },
+  {
+   "local": [
+    0,
+    8,
+    11
+   ],
+   "knot": [
+    124,
+    127,
+    128
+   ],
+   "fresh": true,
+   "draw_prob": 0.00021786492374727663,
+   "admitted": true,
+   "gate": "fresh"
+  },
+  {
+   "local": [
+    0,
+    8,
+    9
+   ],
+   "knot": [
+    124,
+    128,
+    129
+   ],
+   "fresh": true,
+   "draw_prob": 0.00021691973969631233,
+   "admitted": true,
+   "gate": "fresh"
+  },
+  {
+   "local": [
+    0,
+    9,
+    10
+   ],
+   "knot": [
+    124,
+    126,
+    129
+   ],
+   "fresh": false,
+   "draw_prob": 0.0002491024613129087,
+   "route": true,
+   "admitted": true,
+   "gate": "word_scan"
+  },
+  {
+   "local": [
+    2,
+    9,
+    10
+   ],
+   "knot": [
+    126,
+    129,
+    130
+   ],
+   "fresh": true,
+   "draw_prob": 0.0002155172413793103,
+   "admitted": true,
+   "gate": "fresh"
+  },
+  {
+   "local": [
+    1,
+    2,
+    9
+   ],
+   "knot": [
+    129,
+    130,
+    131
+   ],
+   "fresh": true,
+   "draw_prob": 0.00021459227467811155,
+   "admitted": true,
+   "gate": "fresh"
+  },
+  {
+   "local": [
+    1,
+    2,
+    7
+   ],
+   "knot": [
+    130,
+    131,
+    132
+   ],
+   "fresh": true,
+   "draw_prob": 0.00021367521367521362,
+   "admitted": true,
+   "gate": "fresh"
+  },
+  {
+   "local": [
+    1,
+    6,
+    9
+   ],
+   "knot": [
+    129,
+    131,
+    133
+   ],
+   "fresh": true,
+   "draw_prob": 0.00021276595744680845,
+   "admitted": true,
+   "gate": "fresh"
+  },
+  {
+   "local": [
+    1,
+    6,
+    11
+   ],
+   "knot": [
+    127,
+    131,
+    133
+   ],
+   "fresh": false,
+   "draw_prob": 1.565972850952191e-05,
+   "route": true,
+   "admitted": true,
+   "gate": "word_scan"
+  },
+  {
+   "local": [
+    1,
+    7,
+    11
+   ],
+   "knot": [
+    127,
+    131,
+    132
+   ],
+   "fresh": false,
+   "draw_prob": 0.00032188661961514035,
+   "route": true,
+   "admitted": true,
+   "gate": "word_scan"
+  },
+  {
+   "local": [
+    2,
+    5,
+    7
+   ],
+   "knot": [
+    130,
+    132,
+    134
+   ],
+   "fresh": true,
+   "draw_prob": 0.00021052631578947364,
+   "admitted": true,
+   "gate": "fresh"
+  },
+  {
+   "local": [
+    2,
+    5,
+    10
+   ],
+   "knot": [
+    126,
+    130,
+    134
+   ],
+   "fresh": false,
+   "draw_prob": 0.00029887129949368493,
+   "route": true,
+   "admitted": true,
+   "gate": "word_scan"
+  },
+  {
+   "local": [
+    3,
+    4,
+    10
+   ],
+   "knot": [
+    125,
+    126,
+    135
+   ],
+   "fresh": true,
+   "draw_prob": 0.00020920502092050205,
+   "admitted": true,
+   "gate": "fresh"
+  },
+  {
+   "local": [
+    3,
+    4,
+    7
+   ],
+   "knot": [
+    125,
+    132,
+    135
+   ],
+   "fresh": false,
+   "draw_prob": 2.9593868640430197e-05,
+   "route": true,
+   "admitted": true,
+   "gate": "word_scan"
+  },
+  {
+   "local": [
+    3,
+    7,
+    11
+   ],
+   "knot": [
+    125,
+    127,
+    132
+   ],
+   "fresh": false,
+   "draw_prob": 0.0006792018376962354,
+   "route": true,
+   "admitted": true,
+   "gate": "word_scan"
+  },
+  {
+   "local": [
+    4,
+    5,
+    7
+   ],
+   "knot": [
+    132,
+    134,
+    135
+   ],
+   "fresh": false,
+   "draw_prob": 0.00027488479039836805,
+   "route": true,
+   "admitted": true,
+   "gate": "word_scan"
+  },
+  {
+   "local": [
+    4,
+    5,
+    10
+   ],
+   "knot": [
+    126,
+    134,
+    135
+   ],
+   "fresh": false,
+   "draw_prob": 0.0008743336224723789,
+   "route": true,
+   "admitted": true,
+   "gate": "word_scan"
+  },
+  {
+   "local": [
+    6,
+    8,
+    9
+   ],
+   "knot": [
+    128,
+    129,
+    133
+   ],
+   "fresh": false,
+   "draw_prob": 0.00027092079161178113,
+   "route": true,
+   "admitted": true,
+   "gate": "word_scan"
+  },
+  {
+   "local": [
+    6,
+    8,
+    11
+   ],
+   "knot": [
+    127,
+    128,
+    133
+   ],
+   "fresh": false,
+   "draw_prob": 0.000866345183288806,
+   "route": true,
+   "admitted": true,
+   "gate": "word_scan"
+  }
+ ]
+}

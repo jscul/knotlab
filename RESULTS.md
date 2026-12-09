@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**451 current results** and 5 superseded ones, from 857 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**451 current results** and 5 superseded ones, from 858 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 857 epics with their closures
+- [Epics](#epics): all 858 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2347,6 +2347,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-08 | Does the A454 law alone make depth-two joins ready? (`WEAVE-ALONE-DEPTH-20261208-001`) | — | [folder](research/WEAVE-ALONE-DEPTH-20261208-001/) |
 | 2026-12-08 | Can any A454 close within ten births be a paid depth-two join? (`WEAVE-PAID-SEARCH-20261208-001`) | — | [folder](research/WEAVE-PAID-SEARCH-20261208-001/) |
 | 2026-12-09 | What is the least grown stage holding the five-name parity kind, and how often do the laws form it? (`FIVE-LEAST-20261209-001`) | [closure](proofs/FIVE-LEAST-20261209-001Z/FIVE-LEAST-20261209-001Z-P001_five_least_outcome/proof.md) | [folder](research/FIVE-LEAST-20261209-001/) |
+| 2026-12-09 | How often does a growing history hold the five-name parity kind, by size and law? (`KIND-RATE-20261209-001`) | — | [folder](research/KIND-RATE-20261209-001/) |
 | 2026-12-09 | Does the knot law reappear one level up, on pair-choices? (`LIFT-KNOT-20261209-001`) | [closure](proofs/LIFT-KNOT-20261209-001Z/LIFT-KNOT-20261209-001Z-P001_lift_knot_outcome/proof.md) | [folder](research/LIFT-KNOT-20261209-001/) |
 | 2026-12-09 | Can the 12-name parity stage attach to a growing history, and how often do the laws grow a fixed parity? (`PARITY-ATTACH-20261209-001`) | [closure](proofs/PARITY-ATTACH-20261209-001Z/PARITY-ATTACH-20261209-001Z-P001_parity_attach_outcome/proof.md) | [folder](research/PARITY-ATTACH-20261209-001/) |
 | 2026-12-09 | Which parities does a stage force once one pair is pinned? (`PINNED-PARITY-20261209-001`) | [closure](proofs/PINNED-PARITY-20261209-001Z/PINNED-PARITY-20261209-001Z-P001_pinned_parity_outcome/proof.md) | [folder](research/PINNED-PARITY-20261209-001/) |

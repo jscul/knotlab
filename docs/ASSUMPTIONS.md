@@ -537,6 +537,7 @@ evidence: results and their status come from the records each entry links.
 | [A479](#a479--read-one-write-changes-only-on-sets-holding-two-names-of-the-write) | Read one-write changes only on sets holding two names of the write | scaffold | Assumed |
 | [A480](#a480--count-four-name-facts-in-windows-of-100-names-by-birth-order) | Count four-name facts in windows of 100 names by birth order | scaffold | Assumed |
 | [A481](#a481--plant-b394s-copy-as-three-written-births-on-native-rows) | Plant B394's copy as three written births on native rows | scaffold | Assumed |
+| [A482](#a482--lay-the-knot-lifts-copies-by-hand-on-chosen-pairs) | Lay the knot lift's copies by hand on chosen pairs | scaffold | Assumed |
 
 ## Entries
 
@@ -9139,3 +9140,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Grow continuations from the rows under law A and the walk law with stated seeds and count copies that arise by draw; or estimate the chance of the three draws in sequence.
 - **History.**
   - 2026-12-08 · Registered with the study's close. [Finding](../research/COPY-UP-20261208-001/finding.md).
+
+### A482 · Lay the knot lift's copies by hand on chosen pairs
+
+**Assumed** · 2026-12-09 · scaffold
+
+- **Statement.** The knot-lift study lays three copies of a four-name parity stage, each in its stored attachable order, on the pairs (u1, r), (u2, r), (u3, r) of a written knot K = (u1, u2, u3) seen from a name r (and, separately, on K's own three pairs). The writes are chosen by hand, one copy after another, and each is judged by the archived gate on the whole stage with at most one fresh name and a held pair paid. They are not drawn from law A or the walk law. Under A347 the lifted stage is read as a sample with a legal growth, not as a law's behaviour.
+- **Why.** The question is whether the gate admits the lift and what the six far names then read, not how often a law grows it. Each copy alone is an attachable pattern on its pair (the parity-attachment study).
+- **Rests on it.** The study's 288 grown seen runs (16 missed words, every part free) and 352 own runs; the statement that legal writes carry a knot's fact onto six fresh names.
+- **Challenge.** Count lifts the laws grow unprompted on stored or sampled histories under a stated weighting; or extend the walk-law recurrence theorem to a pattern attached at three pairs sharing one name.
+- **History.**
+  - 2026-12-09 · Registered with the study's close. [Finding](../research/LIFT-KNOT-20261209-001/finding.md).

@@ -1,0 +1,24 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "Maximal sets; the referee's five more histories for the candidate statistic.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "FIX-PATTERNS-20261210-001A-E001",
+  "first_signal": "A statistic of the patterns within 0.3 bit of the set's bits.",
+  "forbidden_inputs": "No reader.",
+  "input_revision": "8a29191813866de98b33def5792df4fa621bea58",
+  "input_sha256": {
+    "research/FIX-PATTERNS-20261210-001/instrument.md": "c711fdfc8f70e10e06dec61688a84898a911740eb26f8fb839e62a50542f13d2",
+    "research/FIX-PATTERNS-20261210-001/maximal.py": "2677a95d97564555b4e0a07c77bbe42aab27f5d7bf8aed7c784ca25645b859a1",
+    "research/FIX-PATTERNS-20261210-001/patterns.py": "0d599ce6ff3332a0364b3e6a22ff3c57651c76c887873dcede8c6704568d6609"
+  },
+  "inputs": "One stored law-A history (A_7000008) at 300, 600 and 1,200 names in the law's order.",
+  "nonclaims": "Not preregistered: a pilot stop, recorded at its close; one history and one order; the re-readings and stages counted once were not run.",
+  "preregistration": "research/FIX-PATTERNS-20261210-001/instrument.md",
+  "primary_observable": "Distinct fixing patterns of names 100 to 115, their sets, and union bounds against the set's bits.",
+  "question": "Is a set's hidden information a statistic of its fixing patterns, the same in every order?",
+  "resource_ceiling": "A pilot: about two minutes a read on one process, 8 GB.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "The coordinator's: if the odds of a statistic tracking the set's bits within 0.3 bit look worse than 0.3 after the pilot, stop and take stock rather than extend.",
+  "ticket": "FIX-PATTERNS-20261210-001A"
+}

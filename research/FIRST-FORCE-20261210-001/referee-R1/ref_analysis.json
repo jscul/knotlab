@@ -1,0 +1,926 @@
+{
+ "A": {
+  "checks": {
+   "sets": 1670,
+   "w0 == 32": 1670,
+   "24 words at the making birth": 1670,
+   "same words at 650 births": 1670,
+   "missing words are the 8 losing words (pin x parity with the first pin name)": 1670,
+   "pin code relation[2] equals (a xor b) on the missing words (1 = unequal pin)": 1670,
+   "removed words are exactly the missing words": 1670,
+   "every removal closed under complement": 1670,
+   "last removal at the making birth": 1670,
+   "first forced == making birth": 1645,
+   "sets also read by the authors": 1157,
+   "authors: same removers and words lost": 1157,
+   "authors: same remover features": 1157,
+   "authors: same matched non-removers and features": 1157,
+   "first forced < making birth; first forced birth is a removal of this set": 11,
+   "first forced < making birth": 25,
+   "fresh-birth removers": 276,
+   "fresh-birth remover whose newborn is in the set": 276,
+   "fresh-birth remover that is the set's first change": 276
+  },
+  "founding_members": 1670,
+  "relations": 703,
+  "histories": 133,
+  "all founding members (uncapped)": {
+   "removers per set": {
+    "1": 25,
+    "2": 135,
+    "3": 471,
+    "4": 1039
+   },
+   "words taken by the last remover": {
+    "2": 1430,
+    "4": 154,
+    "6": 61,
+    "8": 25
+   },
+   "last removers": {
+    "n": 1670,
+    "distance 0": 0.2784,
+    "distance 1": 0.5832,
+    "distance 2+": 0.1383,
+    "pin name": 0.1635,
+    "both pin names": 0.091,
+    "triple name": 0.1246,
+    "resolvent": 0.2162,
+    "fresh": 0.0006,
+    "two names of the set": 0.1066
+   },
+   "all removers": {
+    "n": 5864,
+    "distance 0": 0.4795,
+    "distance 1": 0.4521,
+    "distance 2+": 0.0684,
+    "pin name": 0.2416,
+    "both pin names": 0.1467,
+    "triple name": 0.2563,
+    "resolvent": 0.1898,
+    "fresh": 0.0471,
+    "two names of the set": 0.1857
+   },
+   "all removers, old writes only": {
+    "n": 5588,
+    "distance 0": 0.4538,
+    "distance 1": 0.4744,
+    "distance 2+": 0.0718,
+    "pin name": 0.2321,
+    "both pin names": 0.1403,
+    "triple name": 0.2378,
+    "resolvent": 0.1992,
+    "fresh": 0.0,
+    "two names of the set": 0.1734
+   },
+   "C1 authors control (around the last remover)": {
+    "n": 6657,
+    "distance 0": 0.0801,
+    "distance 1": 0.6524,
+    "distance 2+": 0.2675,
+    "pin name": 0.0374,
+    "both pin names": 0.0,
+    "triple name": 0.043,
+    "resolvent": 0.2527,
+    "fresh": 0.0,
+    "two names of the set": 0.0008
+   },
+   "C2 control around each remover": {
+    "n": 23433,
+    "distance 0": 0.1258,
+    "distance 1": 0.6698,
+    "distance 2+": 0.2045,
+    "pin name": 0.0528,
+    "both pin names": 0.0047,
+    "triple name": 0.0746,
+    "resolvent": 0.2537,
+    "fresh": 0.0,
+    "two names of the set": 0.0081
+   },
+   "C3 all old writes within 10 births of each remover": {
+    "n": 72620,
+    "distance 0": 0.1264,
+    "distance 1": 0.6741,
+    "distance 2+": 0.1995,
+    "pin name": 0.0551,
+    "both pin names": 0.0048,
+    "triple name": 0.0732,
+    "resolvent": 0.2528,
+    "fresh": 0.0,
+    "two names of the set": 0.008
+   },
+   "distance 0 by remover rank (old writes; C2 control)": {
+    "1": {
+     "removers d0": 0.7001,
+     "n": 1394,
+     "C2 d0": 0.1822,
+     "median birth": 276
+    },
+    "2": {
+     "removers d0": 0.5033,
+     "n": 1645,
+     "C2 d0": 0.1185,
+     "median birth": 366
+    },
+    "3": {
+     "removers d0": 0.3265,
+     "n": 1510,
+     "C2 d0": 0.0991,
+     "median birth": 474
+    },
+    "4": {
+     "removers d0": 0.23,
+     "n": 1039,
+     "C2 d0": 0.0785,
+     "median birth": 546
+    }
+   },
+   "distance 0 by birth of the remover (old writes; C2)": {
+    "0-149": {
+     "n removers": 284,
+     "removers d0": 0.7782,
+     "C2 d0": 0.338
+    },
+    "150-299": {
+     "n removers": 1243,
+     "removers d0": 0.6018,
+     "C2 d0": 0.1625
+    },
+    "300-449": {
+     "n removers": 1592,
+     "removers d0": 0.4667,
+     "C2 d0": 0.1101
+    },
+    "450-650": {
+     "n removers": 2469,
+     "removers d0": 0.3337,
+     "C2 d0": 0.0837
+    }
+   },
+   "boot: last remover vs C1": {
+    "histories": 133,
+    "a": 0.2784,
+    "b": 0.0801,
+    "diff": 0.1984,
+    "diff_95": [
+     0.136,
+     0.266
+    ],
+    "ratio": 3.48,
+    "ratio_95": [
+     2.54,
+     4.73
+    ]
+   },
+   "boot: all removers vs C1 (the finding headline)": {
+    "histories": 133,
+    "a": 0.4795,
+    "b": 0.0801,
+    "diff": 0.3995,
+    "diff_95": [
+     0.364,
+     0.438
+    ],
+    "ratio": 5.99,
+    "ratio_95": [
+     4.86,
+     7.56
+    ]
+   },
+   "boot: all removers (old writes) vs C2 (matched to each remover)": {
+    "histories": 133,
+    "a": 0.4538,
+    "b": 0.1217,
+    "diff": 0.3321,
+    "diff_95": [
+     0.3,
+     0.367
+    ],
+    "ratio": 3.73,
+    "ratio_95": [
+     3.38,
+     4.13
+    ]
+   },
+   "boot: all removers (old writes) vs C3 (window of 10)": {
+    "histories": 133,
+    "a": 0.4538,
+    "b": 0.123,
+    "diff": 0.3308,
+    "diff_95": [
+     0.298,
+     0.366
+    ],
+    "ratio": 3.69,
+    "ratio_95": [
+     3.37,
+     4.08
+    ]
+   },
+   "by relation": {
+    "relations": 703,
+    "distance 0 (mean over members)": 0.2997,
+    "distance 0 (any member)": 0.3201,
+    "distance 2+ (mean over members)": 0.1155,
+    "founder last remover took 2 words": 0.9061,
+    "founder last remover took 8 words": 0.0043
+   },
+   "last removers by distinct write": {
+    "n": 539,
+    "distance 0": 0.2913,
+    "distance 1": 0.5974,
+    "distance 2+": 0.1113,
+    "pin name": 0.1651,
+    "both pin names": 0.0705,
+    "triple name": 0.141,
+    "resolvent": 0.2078,
+    "fresh": 0.0019,
+    "two names of the set": 0.0946
+   },
+   "removers holding both pin names: under equal pins / all": [
+    860,
+    860
+   ]
+  },
+  "the authors' capped sample": {
+   "removers per set": {
+    "1": 14,
+    "2": 79,
+    "3": 283,
+    "4": 781
+   },
+   "words taken by the last remover": {
+    "2": 1018,
+    "4": 95,
+    "6": 30,
+    "8": 14
+   },
+   "last removers": {
+    "n": 1157,
+    "distance 0": 0.3016,
+    "distance 1": 0.5799,
+    "distance 2+": 0.1184,
+    "pin name": 0.1729,
+    "both pin names": 0.0882,
+    "triple name": 0.1374,
+    "resolvent": 0.2213,
+    "fresh": 0.0009,
+    "two names of the set": 0.1054
+   },
+   "all removers": {
+    "n": 4145,
+    "distance 0": 0.4849,
+    "distance 1": 0.4487,
+    "distance 2+": 0.0663,
+    "pin name": 0.2579,
+    "both pin names": 0.144,
+    "triple name": 0.248,
+    "resolvent": 0.1959,
+    "fresh": 0.0485,
+    "two names of the set": 0.1901
+   },
+   "all removers, old writes only": {
+    "n": 3944,
+    "distance 0": 0.4587,
+    "distance 1": 0.4716,
+    "distance 2+": 0.0697,
+    "pin name": 0.2454,
+    "both pin names": 0.1351,
+    "triple name": 0.2315,
+    "resolvent": 0.2059,
+    "fresh": 0.0,
+    "two names of the set": 0.1742
+   },
+   "C1 authors control (around the last remover)": {
+    "n": 4610,
+    "distance 0": 0.0792,
+    "distance 1": 0.6586,
+    "distance 2+": 0.2623,
+    "pin name": 0.0354,
+    "both pin names": 0.0,
+    "triple name": 0.0443,
+    "resolvent": 0.2508,
+    "fresh": 0.0,
+    "two names of the set": 0.0011
+   },
+   "C2 control around each remover": {
+    "n": 16562,
+    "distance 0": 0.1282,
+    "distance 1": 0.6729,
+    "distance 2+": 0.1989,
+    "pin name": 0.0538,
+    "both pin names": 0.0043,
+    "triple name": 0.0765,
+    "resolvent": 0.2506,
+    "fresh": 0.0,
+    "two names of the set": 0.0085
+   },
+   "C3 all old writes within 10 births of each remover": {
+    "n": 51242,
+    "distance 0": 0.1289,
+    "distance 1": 0.6753,
+    "distance 2+": 0.1958,
+    "pin name": 0.0558,
+    "both pin names": 0.0041,
+    "triple name": 0.0754,
+    "resolvent": 0.251,
+    "fresh": 0.0,
+    "two names of the set": 0.0078
+   },
+   "distance 0 by remover rank (old writes; C2 control)": {
+    "1": {
+     "removers d0": 0.6841,
+     "n": 956,
+     "C2 d0": 0.1828,
+     "median birth": 264
+    },
+    "2": {
+     "removers d0": 0.5048,
+     "n": 1143,
+     "C2 d0": 0.1256,
+     "median birth": 357
+    },
+    "3": {
+     "removers d0": 0.3581,
+     "n": 1064,
+     "C2 d0": 0.1004,
+     "median birth": 465
+    },
+    "4": {
+     "removers d0": 0.2522,
+     "n": 781,
+     "C2 d0": 0.0771,
+     "median birth": 545
+    }
+   },
+   "distance 0 by birth of the remover (old writes; C2)": {
+    "0-149": {
+     "n removers": 221,
+     "removers d0": 0.7466,
+     "C2 d0": 0.3235
+    },
+    "150-299": {
+     "n removers": 912,
+     "removers d0": 0.6075,
+     "C2 d0": 0.1691
+    },
+    "300-449": {
+     "n removers": 1131,
+     "removers d0": 0.4615,
+     "C2 d0": 0.1083
+    },
+    "450-650": {
+     "n removers": 1680,
+     "removers d0": 0.3381,
+     "C2 d0": 0.0816
+    }
+   },
+   "boot: last remover vs C1": {
+    "histories": 133,
+    "a": 0.3016,
+    "b": 0.0792,
+    "diff": 0.2225,
+    "diff_95": [
+     0.177,
+     0.27
+    ],
+    "ratio": 3.81,
+    "ratio_95": [
+     3.07,
+     4.73
+    ]
+   },
+   "boot: all removers vs C1 (the finding headline)": {
+    "histories": 133,
+    "a": 0.4849,
+    "b": 0.0792,
+    "diff": 0.4057,
+    "diff_95": [
+     0.377,
+     0.433
+    ],
+    "ratio": 6.12,
+    "ratio_95": [
+     5.3,
+     7.18
+    ]
+   },
+   "boot: all removers (old writes) vs C2 (matched to each remover)": {
+    "histories": 133,
+    "a": 0.4587,
+    "b": 0.1231,
+    "diff": 0.3356,
+    "diff_95": [
+     0.312,
+     0.36
+    ],
+    "ratio": 3.73,
+    "ratio_95": [
+     3.44,
+     4.02
+    ]
+   },
+   "boot: all removers (old writes) vs C3 (window of 10)": {
+    "histories": 133,
+    "a": 0.4587,
+    "b": 0.1257,
+    "diff": 0.333,
+    "diff_95": [
+     0.311,
+     0.357
+    ],
+    "ratio": 3.65,
+    "ratio_95": [
+     3.41,
+     3.9
+    ]
+   },
+   "by relation": {
+    "relations": 703,
+    "distance 0 (mean over members)": 0.2994,
+    "distance 0 (any member)": 0.3158,
+    "distance 2+ (mean over members)": 0.115,
+    "founder last remover took 2 words": 0.9018,
+    "founder last remover took 8 words": 0.0071
+   },
+   "last removers by distinct write": {
+    "n": 539,
+    "distance 0": 0.2913,
+    "distance 1": 0.5937,
+    "distance 2+": 0.115,
+    "pin name": 0.1651,
+    "both pin names": 0.0705,
+    "triple name": 0.1391,
+    "resolvent": 0.2078,
+    "fresh": 0.0019,
+    "two names of the set": 0.0928
+   },
+   "removers holding both pin names: under equal pins / all": [
+    597,
+    597
+   ]
+  }
+ },
+ "walk": {
+  "checks": {
+   "sets": 106,
+   "w0 == 32": 106,
+   "24 words at the making birth": 106,
+   "same words at 650 births": 106,
+   "missing words are the 8 losing words (pin x parity with the first pin name)": 106,
+   "pin code relation[2] equals (a xor b) on the missing words (1 = unequal pin)": 106,
+   "removed words are exactly the missing words": 106,
+   "every removal closed under complement": 106,
+   "last removal at the making birth": 106,
+   "first forced == making birth": 105,
+   "sets also read by the authors": 68,
+   "authors: same removers and words lost": 68,
+   "authors: same remover features": 68,
+   "authors: same matched non-removers and features": 68,
+   "fresh-birth removers": 20,
+   "fresh-birth remover whose newborn is in the set": 20,
+   "fresh-birth remover that is the set's first change": 20,
+   "first forced < making birth; first forced birth is a removal of this set": 1,
+   "first forced < making birth": 1
+  },
+  "founding_members": 106,
+  "relations": 46,
+  "histories": 25,
+  "all founding members (uncapped)": {
+   "removers per set": {
+    "1": 2,
+    "2": 14,
+    "3": 41,
+    "4": 49
+   },
+   "words taken by the last remover": {
+    "2": 87,
+    "4": 12,
+    "6": 5,
+    "8": 2
+   },
+   "last removers": {
+    "n": 106,
+    "distance 0": 0.5189,
+    "distance 1": 0.4717,
+    "distance 2+": 0.0094,
+    "pin name": 0.4528,
+    "both pin names": 0.0849,
+    "triple name": 0.066,
+    "resolvent": 0.0472,
+    "fresh": 0.0,
+    "two names of the set": 0.0943
+   },
+   "all removers": {
+    "n": 349,
+    "distance 0": 0.6991,
+    "distance 1": 0.2951,
+    "distance 2+": 0.0057,
+    "pin name": 0.4212,
+    "both pin names": 0.2149,
+    "triple name": 0.3123,
+    "resolvent": 0.0287,
+    "fresh": 0.0573,
+    "two names of the set": 0.2607
+   },
+   "all removers, old writes only": {
+    "n": 329,
+    "distance 0": 0.6809,
+    "distance 1": 0.3131,
+    "distance 2+": 0.0061,
+    "pin name": 0.4073,
+    "both pin names": 0.1945,
+    "triple name": 0.307,
+    "resolvent": 0.0304,
+    "fresh": 0.0,
+    "two names of the set": 0.2371
+   },
+   "C1 authors control (around the last remover)": {
+    "n": 424,
+    "distance 0": 0.0401,
+    "distance 1": 0.7146,
+    "distance 2+": 0.2453,
+    "pin name": 0.0118,
+    "both pin names": 0.0,
+    "triple name": 0.0283,
+    "resolvent": 0.0943,
+    "fresh": 0.0,
+    "two names of the set": 0.0
+   },
+   "C2 control around each remover": {
+    "n": 1396,
+    "distance 0": 0.1827,
+    "distance 1": 0.6719,
+    "distance 2+": 0.1454,
+    "pin name": 0.0938,
+    "both pin names": 0.0244,
+    "triple name": 0.0917,
+    "resolvent": 0.0688,
+    "fresh": 0.0,
+    "two names of the set": 0.0301
+   },
+   "C3 all old writes within 10 births of each remover": {
+    "n": 4382,
+    "distance 0": 0.1858,
+    "distance 1": 0.6616,
+    "distance 2+": 0.1527,
+    "pin name": 0.0899,
+    "both pin names": 0.018,
+    "triple name": 0.0986,
+    "resolvent": 0.0424,
+    "fresh": 0.0,
+    "two names of the set": 0.0221
+   },
+   "distance 0 by remover rank (old writes; C2 control)": {
+    "1": {
+     "removers d0": 0.7674,
+     "n": 86,
+     "C2 d0": 0.3023,
+     "median birth": 348
+    },
+    "2": {
+     "removers d0": 0.7596,
+     "n": 104,
+     "C2 d0": 0.1995,
+     "median birth": 358
+    },
+    "3": {
+     "removers d0": 0.6444,
+     "n": 90,
+     "C2 d0": 0.1222,
+     "median birth": 454
+    },
+    "4": {
+     "removers d0": 0.4286,
+     "n": 49,
+     "C2 d0": 0.0357,
+     "median birth": 541
+    }
+   },
+   "distance 0 by birth of the remover (old writes; C2)": {
+    "0-149": {
+     "n removers": 19,
+     "removers d0": 0.9474,
+     "C2 d0": 0.3816
+    },
+    "150-299": {
+     "n removers": 57,
+     "removers d0": 0.6667,
+     "C2 d0": 0.2807
+    },
+    "300-449": {
+     "n removers": 116,
+     "removers d0": 0.681,
+     "C2 d0": 0.2435
+    },
+    "450-650": {
+     "n removers": 137,
+     "removers d0": 0.6496,
+     "C2 d0": 0.0584
+    }
+   },
+   "boot: last remover vs C1": {
+    "histories": 25,
+    "a": 0.5189,
+    "b": 0.0401,
+    "diff": 0.4788,
+    "diff_95": [
+     0.142,
+     0.737
+    ],
+    "ratio": 12.94,
+    "ratio_95": [
+     3.16,
+     47.43
+    ]
+   },
+   "boot: all removers vs C1 (the finding headline)": {
+    "histories": 25,
+    "a": 0.6991,
+    "b": 0.0401,
+    "diff": 0.659,
+    "diff_95": [
+     0.483,
+     0.78
+    ],
+    "ratio": 17.44,
+    "ratio_95": [
+     6.82,
+     54.98
+    ]
+   },
+   "boot: all removers (old writes) vs C2 (matched to each remover)": {
+    "histories": 25,
+    "a": 0.6809,
+    "b": 0.1809,
+    "diff": 0.5,
+    "diff_95": [
+     0.307,
+     0.619
+    ],
+    "ratio": 3.76,
+    "ratio_95": [
+     2.56,
+     4.57
+    ]
+   },
+   "boot: all removers (old writes) vs C3 (window of 10)": {
+    "histories": 25,
+    "a": 0.6809,
+    "b": 0.1812,
+    "diff": 0.4997,
+    "diff_95": [
+     0.304,
+     0.621
+    ],
+    "ratio": 3.76,
+    "ratio_95": [
+     2.54,
+     4.57
+    ]
+   },
+   "by relation": {
+    "relations": 46,
+    "distance 0 (mean over members)": 0.3913,
+    "distance 0 (any member)": 0.3913,
+    "distance 2+ (mean over members)": 0.0217,
+    "founder last remover took 2 words": 0.7826,
+    "founder last remover took 8 words": 0.0217
+   },
+   "last removers by distinct write": {
+    "n": 40,
+    "distance 0": 0.425,
+    "distance 1": 0.575,
+    "distance 2+": 0.0,
+    "pin name": 0.325,
+    "both pin names": 0.175,
+    "triple name": 0.1,
+    "resolvent": 0.05,
+    "fresh": 0.0,
+    "two names of the set": 0.2
+   },
+   "removers holding both pin names: under equal pins / all": [
+    75,
+    75
+   ]
+  },
+  "the authors' capped sample": {
+   "removers per set": {
+    "1": 2,
+    "2": 12,
+    "3": 21,
+    "4": 33
+   },
+   "words taken by the last remover": {
+    "2": 51,
+    "4": 10,
+    "6": 5,
+    "8": 2
+   },
+   "last removers": {
+    "n": 68,
+    "distance 0": 0.3529,
+    "distance 1": 0.6324,
+    "distance 2+": 0.0147,
+    "pin name": 0.25,
+    "both pin names": 0.1324,
+    "triple name": 0.1029,
+    "resolvent": 0.0588,
+    "fresh": 0.0,
+    "two names of the set": 0.1471
+   },
+   "all removers": {
+    "n": 221,
+    "distance 0": 0.629,
+    "distance 1": 0.3665,
+    "distance 2+": 0.0045,
+    "pin name": 0.4208,
+    "both pin names": 0.2353,
+    "triple name": 0.2624,
+    "resolvent": 0.0407,
+    "fresh": 0.0724,
+    "two names of the set": 0.3077
+   },
+   "all removers, old writes only": {
+    "n": 205,
+    "distance 0": 0.6,
+    "distance 1": 0.3951,
+    "distance 2+": 0.0049,
+    "pin name": 0.4049,
+    "both pin names": 0.2146,
+    "triple name": 0.2488,
+    "resolvent": 0.0439,
+    "fresh": 0.0,
+    "two names of the set": 0.2829
+   },
+   "C1 authors control (around the last remover)": {
+    "n": 272,
+    "distance 0": 0.0625,
+    "distance 1": 0.7132,
+    "distance 2+": 0.2243,
+    "pin name": 0.0184,
+    "both pin names": 0.0,
+    "triple name": 0.0441,
+    "resolvent": 0.1287,
+    "fresh": 0.0,
+    "two names of the set": 0.0
+   },
+   "C2 control around each remover": {
+    "n": 884,
+    "distance 0": 0.1912,
+    "distance 1": 0.6618,
+    "distance 2+": 0.1471,
+    "pin name": 0.0837,
+    "both pin names": 0.0102,
+    "triple name": 0.112,
+    "resolvent": 0.0792,
+    "fresh": 0.0,
+    "two names of the set": 0.0181
+   },
+   "C3 all old writes within 10 births of each remover": {
+    "n": 2650,
+    "distance 0": 0.1928,
+    "distance 1": 0.6619,
+    "distance 2+": 0.1453,
+    "pin name": 0.0808,
+    "both pin names": 0.0117,
+    "triple name": 0.1166,
+    "resolvent": 0.0551,
+    "fresh": 0.0,
+    "two names of the set": 0.0177
+   },
+   "distance 0 by remover rank (old writes; C2 control)": {
+    "1": {
+     "removers d0": 0.8654,
+     "n": 52,
+     "C2 d0": 0.2692,
+     "median birth": 228
+    },
+    "2": {
+     "removers d0": 0.6818,
+     "n": 66,
+     "C2 d0": 0.2083,
+     "median birth": 325
+    },
+    "3": {
+     "removers d0": 0.5,
+     "n": 54,
+     "C2 d0": 0.162,
+     "median birth": 431
+    },
+    "4": {
+     "removers d0": 0.1818,
+     "n": 33,
+     "C2 d0": 0.053,
+     "median birth": 539
+    }
+   },
+   "distance 0 by birth of the remover (old writes; C2)": {
+    "0-149": {
+     "n removers": 19,
+     "removers d0": 0.9474,
+     "C2 d0": 0.3816
+    },
+    "150-299": {
+     "n removers": 53,
+     "removers d0": 0.6792,
+     "C2 d0": 0.2783
+    },
+    "300-449": {
+     "n removers": 53,
+     "removers d0": 0.5849,
+     "C2 d0": 0.1698
+    },
+    "450-650": {
+     "n removers": 80,
+     "removers d0": 0.475,
+     "C2 d0": 0.0906
+    }
+   },
+   "boot: last remover vs C1": {
+    "histories": 25,
+    "a": 0.3529,
+    "b": 0.0625,
+    "diff": 0.2904,
+    "diff_95": [
+     0.162,
+     0.435
+    ],
+    "ratio": 5.65,
+    "ratio_95": [
+     3.09,
+     14.0
+    ]
+   },
+   "boot: all removers vs C1 (the finding headline)": {
+    "histories": 25,
+    "a": 0.629,
+    "b": 0.0625,
+    "diff": 0.5665,
+    "diff_95": [
+     0.483,
+     0.657
+    ],
+    "ratio": 10.06,
+    "ratio_95": [
+     6.19,
+     24.5
+    ]
+   },
+   "boot: all removers (old writes) vs C2 (matched to each remover)": {
+    "histories": 25,
+    "a": 0.6,
+    "b": 0.1866,
+    "diff": 0.4134,
+    "diff_95": [
+     0.312,
+     0.525
+    ],
+    "ratio": 3.22,
+    "ratio_95": [
+     2.52,
+     4.24
+    ]
+   },
+   "boot: all removers (old writes) vs C3 (window of 10)": {
+    "histories": 25,
+    "a": 0.6,
+    "b": 0.1873,
+    "diff": 0.4127,
+    "diff_95": [
+     0.313,
+     0.526
+    ],
+    "ratio": 3.2,
+    "ratio_95": [
+     2.57,
+     4.07
+    ]
+   },
+   "by relation": {
+    "relations": 46,
+    "distance 0 (mean over members)": 0.3913,
+    "distance 0 (any member)": 0.3913,
+    "distance 2+ (mean over members)": 0.0217,
+    "founder last remover took 2 words": 0.7609,
+    "founder last remover took 8 words": 0.0217
+   },
+   "last removers by distinct write": {
+    "n": 40,
+    "distance 0": 0.425,
+    "distance 1": 0.575,
+    "distance 2+": 0.0,
+    "pin name": 0.325,
+    "both pin names": 0.175,
+    "triple name": 0.1,
+    "resolvent": 0.05,
+    "fresh": 0.0,
+    "two names of the set": 0.2
+   },
+   "removers holding both pin names: under equal pins / all": [
+    52,
+    52
+   ]
+  }
+ }
+}

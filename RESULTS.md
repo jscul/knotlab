@@ -2360,6 +2360,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-09 | What does a fact turn into as the structure grows? (`STRENGTHEN-20261209-001`) | [closure](proofs/STRENGTHEN-20261209-001Z/STRENGTHEN-20261209-001Z-P001_strengthen_outcome/proof.md) | [folder](research/STRENGTHEN-20261209-001/) |
 | 2026-12-09 | Do two pins force a parity, built and natively? (`TWO-PINS-20261209-001`) | [closure](proofs/TWO-PINS-20261209-001Z/TWO-PINS-20261209-001Z-P001_two_pins_outcome/proof.md) | [folder](research/TWO-PINS-20261209-001/) |
 | 2026-12-10 | How fast does emergent information grow under a uniform growth rule? (`EMERGENT-RATE-20261210-001`) | [closure](proofs/EMERGENT-RATE-20261210-001Z/EMERGENT-RATE-20261210-001Z-P001_emergent_outcome/proof.md) | [folder](research/EMERGENT-RATE-20261210-001/) |
-| 2026-12-10 | What does the write that first forces a new relation do? (`FIRST-FORCE-20261210-001`) | — | [folder](research/FIRST-FORCE-20261210-001/) |
+| 2026-12-10 | What does the write that first forces a new relation do? (`FIRST-FORCE-20261210-001`) | [closure](proofs/FIRST-FORCE-20261210-001Z/FIRST-FORCE-20261210-001Z-P001_first_force_outcome/proof.md) | [folder](research/FIRST-FORCE-20261210-001/) |
 | 2026-12-10 | Where does a fixed set's hidden information level off, and is it local? (`LEVEL-LOCAL-20261210-001`) | — | [folder](research/LEVEL-LOCAL-20261210-001/) |
 

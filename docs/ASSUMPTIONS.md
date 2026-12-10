@@ -554,6 +554,7 @@ evidence: results and their status come from the records each entry links.
 | [A496](#a496--weigh-stages-of-one-size-evenly-a-swap-chain-from-the-laws-stage-with-names-knots-and-pair-joinedness-kept) | Weigh stages of one size evenly: a swap chain from the law's stage, with names, knots and pair-joinedness kept | scaffold | Assumed |
 | [A497](#a497--read-one-fixed-stage-in-other-orders-random-peeling-and-the-pair-rule-on-its-own-knots) | Read one fixed stage in other orders: random peeling and the pair rule on its own knots | scaffold | Assumed |
 | [A498](#a498--read-where-a-sets-hidden-bits-pass-by-deleting-the-knots-of-its-ten-closest-partners-against-whole-late-names-matched-on-knots-deleted) | Read where a set's hidden bits pass by deleting the knots of its ten closest partners, against whole late names matched on knots deleted | scaffold | Assumed |
+| [A499](#a499--read-a-sets-fixing-of-outside-names-at-matched-bits-of-the-set-against-re-readings-of-the-same-stage) | Read a set's fixing of outside names at matched bits of the set, against re-readings of the same stage | scaffold | Assumed |
 
 ## Entries
 
@@ -9371,3 +9372,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Other sets, sizes and partner counts; matched controls among early names that are not partners; a reading with no deletion.
 - **History.**
   - 2026-12-10 · Registered with the order-free study's close. [Finding](../research/ORDER-FREE-20261210-001/finding.md).
+
+### A499 · Read a set's fixing of outside names at matched bits of the set, against re-readings of the same stage
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** The fixed-names rate study takes F4, the four names a set's word (names 100 to 115) fixes most on the final 1,200-name stage (exact single-name i among the sampled top 12 and their ties), with F4′ (ranks 5 to 8) as control; it compares the law's order with two random peelings and one pair-rule re-reading of the same stage at the shortest prefix where the set holds ½ and ¾ of its final bits; its rule uses the thresholds i(F4) ≥ 3.0 bits and γ ≥ 0.8 on 8 of 12.
+- **Why.** Matched bits of the set compare orders at the same amount of the set's own information, which a name size cannot do when the bits arrive at different times.
+- **Rests on it.** "How fully the set's word fixes the old names it fixes most is close to a function of its bits in every order"; "how much of its facts they explain belongs to the order".
+- **Challenge.** The rule could return only "the stage's" or "mixed" and its γ clause is met by the final stage alone on half the histories; read F4-first orders; read every name's i exactly; match on knots held instead of bits.
+- **History.**
+  - 2026-12-10 · Registered with the study's close; the matched point was tested at ⅛ and ¼ and the selection by F4′ and drawn old names (the referee). [Finding](../research/FIX-RATE-20261210-001/finding.md).

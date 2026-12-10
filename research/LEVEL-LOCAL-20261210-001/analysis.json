@@ -1,0 +1,1112 @@
+{
+ "law A": {
+  "a1_within_doubling_spearman": {
+   "150->300": {
+    "histories": 0,
+    "median": null,
+    "negative": 0
+   },
+   "300->600": {
+    "histories": 32,
+    "median": -1.0,
+    "negative": 29
+   },
+   "600->1200": {
+    "histories": 32,
+    "median": -0.8,
+    "negative": 29
+   }
+  },
+  "a1_stage_ratio_last_doubling": {
+   "histories": 13,
+   "median": 0.9025,
+   "interval_95": [
+    0.791,
+    1.075
+   ]
+  },
+  "a1_matched_age_median_gain": {
+   "born 75, ratio 2 to 4": 1.5141,
+   "born 150, ratio 2 to 4": 1.31,
+   "born 300, ratio 2 to 4": 1.0207,
+   "born 75, ratio 4 to 8": 0.8491,
+   "born 150, ratio 4 to 8": 0.8229,
+   "born 75, ratio 8 to 16": 0.4601
+  },
+  "a1_grid_median_totals": {
+   "from 75 @ 150": 2.0303,
+   "from 75 @ 300": 3.5605,
+   "from 75 @ 600": 4.4059,
+   "from 75 @ 1200": 4.902,
+   "from 100 @ 150": 0.4863,
+   "from 100 @ 300": 2.7752,
+   "from 100 @ 600": 3.932,
+   "from 100 @ 1200": 4.6029,
+   "from 150 @ 150": null,
+   "from 150 @ 300": 1.4192,
+   "from 150 @ 600": 2.7546,
+   "from 150 @ 1200": 3.5624,
+   "from 300 @ 150": null,
+   "from 300 @ 300": null,
+   "from 300 @ 600": 0.4263,
+   "from 300 @ 1200": 1.3438
+  },
+  "a2": {
+   "set": "names 100 to 115",
+   "histories": 32,
+   "halves": {
+    "half 1": {
+     "old_writes_per_history": 488.5,
+     "share_of_old_writes_stopping_a_word": 0.1661,
+     "stopping_writes_per_history": 81.12,
+     "bits_per_stopping_write_mean": 0.01367,
+     "bits_per_stopping_write_median": 0.0049,
+     "gain_per_history_mean": 1.1087,
+     "top_5_share_median": 0.3905,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.0908,
+      "oldest name below 10": 0.0893
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.1757,
+      "oldest name below 10": 0.0859,
+      "both": 0.0119
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.362,
+      "oldest name below 10": 0.0863
+     },
+     "distance_all_old_writes": {
+      "0": 1419,
+      "1": 10006,
+      "2": 4203,
+      "3": 3
+     },
+     "distance_stopping_writes": {
+      "0": 456,
+      "1": 1672,
+      "2": 468
+     }
+    },
+    "half 2": {
+     "old_writes_per_history": 970.2,
+     "share_of_old_writes_stopping_a_word": 0.0884,
+     "stopping_writes_per_history": 85.78,
+     "bits_per_stopping_write_mean": 0.00793,
+     "bits_per_stopping_write_median": 0.0034,
+     "gain_per_history_mean": 0.6799,
+     "top_5_share_median": 0.353,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.0555,
+      "oldest name below 10": 0.055
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.1053,
+      "oldest name below 10": 0.0506,
+      "both": 0.0033
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.2015,
+      "oldest name below 10": 0.0562
+     },
+     "distance_all_old_writes": {
+      "0": 1724,
+      "1": 17606,
+      "2": 11701,
+      "3": 16
+     },
+     "distance_stopping_writes": {
+      "0": 289,
+      "1": 1631,
+      "2": 824,
+      "3": 1
+     }
+    }
+   },
+   "defects": {
+    "odd number of words stopped": 0
+   }
+  },
+  "a2b": {
+   "set": "names 150 to 165",
+   "histories": 32,
+   "halves": {
+    "half 1": {
+     "old_writes_per_history": 400.8,
+     "share_of_old_writes_stopping_a_word": 0.1353,
+     "stopping_writes_per_history": 54.22,
+     "bits_per_stopping_write_mean": 0.00823,
+     "bits_per_stopping_write_median": 0.0031,
+     "gain_per_history_mean": 0.4461,
+     "top_5_share_median": 0.4506,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.0552,
+      "oldest name below 10": 0.0623
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.1112,
+      "oldest name below 10": 0.0582,
+      "both": 0.0035
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.2286,
+      "oldest name below 10": 0.0788
+     },
+     "distance_all_old_writes": {
+      "0": 708,
+      "1": 6975,
+      "2": 5124,
+      "3": 18
+     },
+     "distance_stopping_writes": {
+      "0": 193,
+      "1": 988,
+      "2": 551,
+      "3": 3
+     }
+    },
+    "half 2": {
+     "old_writes_per_history": 569.4,
+     "share_of_old_writes_stopping_a_word": 0.101,
+     "stopping_writes_per_history": 57.53,
+     "bits_per_stopping_write_mean": 0.00652,
+     "bits_per_stopping_write_median": 0.0027,
+     "gain_per_history_mean": 0.3753,
+     "top_5_share_median": 0.4405,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.0456,
+      "oldest name below 10": 0.0499
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.0831,
+      "oldest name below 10": 0.0331,
+      "both": 0.0033
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.1317,
+      "oldest name below 10": 0.0355
+     },
+     "distance_all_old_writes": {
+      "0": 831,
+      "1": 9305,
+      "2": 8064,
+      "3": 22
+     },
+     "distance_stopping_writes": {
+      "0": 153,
+      "1": 1016,
+      "2": 671,
+      "3": 1
+     }
+    }
+   },
+   "defects": {
+    "odd number of words stopped": 0
+   }
+  },
+  "b_600": {
+   "histories": 32,
+   "share_of_band_matched_sets_farther_median_over_histories": 0.6024,
+   "share_of_degree_matched_sets_farther_median_over_histories": 0.5514,
+   "relation_max_distance_mean": 2.662,
+   "band_matched_max_distance_mean": 2.741,
+   "fixed_sets": {
+    "first 16": {
+     "eccentricity": {
+      "3": 32
+     },
+     "least_r_vs_radius_keeping_every_knot": {
+      "1 of 2": 20,
+      "2 of 2": 12
+     },
+     "least_r_below_radius_keeping_every_knot": 20,
+     "share_of_knots_at_r1_median": 0.9599,
+     "share_of_bits_at_r1_median": 1.0,
+     "share_of_bits_random_matching_r1_median": 0.9762,
+     "share_of_bits_without_names_below_10_median": 0.0173,
+     "share_of_bits_random_matching_names_below_10_median": 0.8713,
+     "share_of_knots_without_names_below_10_median": 0.8075
+    },
+    "from 100": {
+     "eccentricity": {
+      "3": 32
+     },
+     "least_r_vs_radius_keeping_every_knot": {
+      "2 of 2": 30,
+      "2 of 3": 2
+     },
+     "least_r_below_radius_keeping_every_knot": 2,
+     "share_of_knots_at_r1_median": 0.8487,
+     "share_of_bits_at_r1_median": 0.8487,
+     "share_of_bits_random_matching_r1_median": 0.3118,
+     "share_of_bits_without_names_below_10_median": 0.0754,
+     "share_of_bits_random_matching_names_below_10_median": 0.1989,
+     "share_of_knots_without_names_below_10_median": 0.8075
+    }
+   }
+  },
+  "b_1200": {
+   "histories": 32,
+   "share_of_band_matched_sets_farther_median_over_histories": 0.5987,
+   "share_of_degree_matched_sets_farther_median_over_histories": 0.5556,
+   "relation_max_distance_mean": 2.767,
+   "band_matched_max_distance_mean": 2.832,
+   "fixed_sets": {
+    "first 16": {
+     "eccentricity": {
+      "3": 32
+     },
+     "least_r_vs_radius_keeping_every_knot": {
+      "2 of 2": 26,
+      "1 of 2": 5,
+      "2 of 3": 1
+     },
+     "least_r_below_radius_keeping_every_knot": 6,
+     "share_of_knots_at_r1_median": 0.904,
+     "share_of_bits_at_r1_median": 0.9967,
+     "share_of_bits_random_matching_r1_median": 0.9398,
+     "share_of_bits_without_names_below_10_median": 0.0173,
+     "share_of_bits_random_matching_names_below_10_median": 0.9143,
+     "share_of_knots_without_names_below_10_median": 0.8738
+    },
+    "from 100": {
+     "eccentricity": {
+      "3": 27,
+      "4": 5
+     },
+     "least_r_vs_radius_keeping_every_knot": {
+      "2 of 2": 20,
+      "2 of 3": 12
+     },
+     "least_r_below_radius_keeping_every_knot": 12,
+     "share_of_knots_at_r1_median": 0.7651,
+     "share_of_bits_at_r1_median": 0.7911,
+     "share_of_bits_random_matching_r1_median": 0.1201,
+     "share_of_bits_without_names_below_10_median": 0.0994,
+     "share_of_bits_random_matching_names_below_10_median": 0.4271,
+     "share_of_knots_without_names_below_10_median": 0.8738
+    }
+   }
+  }
+ },
+ "walk law": {
+  "a1_within_doubling_spearman": {
+   "150->300": {
+    "histories": 0,
+    "median": null,
+    "negative": 0
+   },
+   "300->600": {
+    "histories": 16,
+    "median": -0.5,
+    "negative": 9
+   },
+   "600->1200": {
+    "histories": 16,
+    "median": -0.1,
+    "negative": 8
+   }
+  },
+  "a1_stage_ratio_last_doubling": {
+   "histories": 7,
+   "median": 0.8301,
+   "interval_95": [
+    0.534,
+    1.371
+   ]
+  },
+  "a1_matched_age_median_gain": {
+   "born 75, ratio 2 to 4": 1.4065,
+   "born 150, ratio 2 to 4": 1.1807,
+   "born 300, ratio 2 to 4": 0.817,
+   "born 75, ratio 4 to 8": 0.9332,
+   "born 150, ratio 4 to 8": 0.8684,
+   "born 75, ratio 8 to 16": 0.7223
+  },
+  "a1_grid_median_totals": {
+   "from 75 @ 150": 0.4526,
+   "from 75 @ 300": 2.0518,
+   "from 75 @ 600": 3.1738,
+   "from 75 @ 1200": 3.8325,
+   "from 100 @ 150": 0.1523,
+   "from 100 @ 300": 1.345,
+   "from 100 @ 600": 2.5806,
+   "from 100 @ 1200": 3.326,
+   "from 150 @ 150": null,
+   "from 150 @ 300": 0.2536,
+   "from 150 @ 600": 1.4096,
+   "from 150 @ 1200": 2.354,
+   "from 300 @ 150": null,
+   "from 300 @ 300": null,
+   "from 300 @ 600": 0.0976,
+   "from 300 @ 1200": 0.8595
+  },
+  "a2": {
+   "set": "names 100 to 115",
+   "histories": 16,
+   "halves": {
+    "half 1": {
+     "old_writes_per_history": 438.6,
+     "share_of_old_writes_stopping_a_word": 0.0824,
+     "stopping_writes_per_history": 36.12,
+     "bits_per_stopping_write_mean": 0.02858,
+     "bits_per_stopping_write_median": 0.0076,
+     "gain_per_history_mean": 1.0326,
+     "top_5_share_median": 0.6196,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.1137,
+      "oldest name below 10": 0.1832
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.3201,
+      "oldest name below 10": 0.1436,
+      "both": 0.0571
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.601,
+      "oldest name below 10": 0.2214
+     },
+     "distance_all_old_writes": {
+      "0": 798,
+      "1": 4539,
+      "2": 1668,
+      "3": 13
+     },
+     "distance_stopping_writes": {
+      "0": 185,
+      "1": 321,
+      "2": 72
+     }
+    },
+    "half 2": {
+     "old_writes_per_history": 917.6,
+     "share_of_old_writes_stopping_a_word": 0.045,
+     "stopping_writes_per_history": 41.31,
+     "bits_per_stopping_write_mean": 0.01755,
+     "bits_per_stopping_write_median": 0.0068,
+     "gain_per_history_mean": 0.7249,
+     "top_5_share_median": 0.5651,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.0785,
+      "oldest name below 10": 0.1296
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.1558,
+      "oldest name below 10": 0.1225,
+      "both": 0.0182
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.3529,
+      "oldest name below 10": 0.1227
+     },
+     "distance_all_old_writes": {
+      "0": 1153,
+      "1": 8938,
+      "2": 4555,
+      "3": 36
+     },
+     "distance_stopping_writes": {
+      "0": 103,
+      "1": 440,
+      "2": 117,
+      "3": 1
+     }
+    }
+   },
+   "defects": {
+    "odd number of words stopped": 0
+   }
+  },
+  "a2b": {
+   "set": "names 150 to 165",
+   "histories": 16,
+   "halves": {
+    "half 1": {
+     "old_writes_per_history": 389.9,
+     "share_of_old_writes_stopping_a_word": 0.0608,
+     "stopping_writes_per_history": 23.69,
+     "bits_per_stopping_write_mean": 0.02065,
+     "bits_per_stopping_write_median": 0.0062,
+     "gain_per_history_mean": 0.4892,
+     "top_5_share_median": 0.7509,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.0627,
+      "oldest name below 10": 0.1409
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.248,
+      "oldest name below 10": 0.1266,
+      "both": 0.0422
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.5397,
+      "oldest name below 10": 0.1387
+     },
+     "distance_all_old_writes": {
+      "0": 391,
+      "1": 3547,
+      "2": 2284,
+      "3": 16
+     },
+     "distance_stopping_writes": {
+      "0": 94,
+      "1": 220,
+      "2": 65
+     }
+    },
+    "half 2": {
+     "old_writes_per_history": 527.8,
+     "share_of_old_writes_stopping_a_word": 0.0405,
+     "stopping_writes_per_history": 21.38,
+     "bits_per_stopping_write_mean": 0.01559,
+     "bits_per_stopping_write_median": 0.005,
+     "gain_per_history_mean": 0.3332,
+     "top_5_share_median": 0.7083,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.0493,
+      "oldest name below 10": 0.1213
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.1608,
+      "oldest name below 10": 0.114,
+      "both": 0.0058
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.3644,
+      "oldest name below 10": 0.217
+     },
+     "distance_all_old_writes": {
+      "0": 416,
+      "1": 4486,
+      "2": 3477,
+      "3": 65
+     },
+     "distance_stopping_writes": {
+      "0": 55,
+      "1": 199,
+      "2": 86,
+      "3": 2
+     }
+    }
+   },
+   "defects": {
+    "odd number of words stopped": 0
+   }
+  },
+  "b_600": {
+   "histories": 11,
+   "share_of_band_matched_sets_farther_median_over_histories": 0.6625,
+   "share_of_degree_matched_sets_farther_median_over_histories": 0.6375,
+   "relation_max_distance_mean": 2.821,
+   "band_matched_max_distance_mean": 2.896,
+   "fixed_sets": {
+    "first 16": {
+     "eccentricity": {
+      "3": 16
+     },
+     "least_r_vs_radius_keeping_every_knot": {
+      "1 of 2": 14,
+      "2 of 2": 2
+     },
+     "least_r_below_radius_keeping_every_knot": 14,
+     "share_of_knots_at_r1_median": 0.9756,
+     "share_of_bits_at_r1_median": 1.0,
+     "share_of_bits_random_matching_r1_median": 0.9861,
+     "share_of_bits_without_names_below_10_median": 0.0,
+     "share_of_bits_random_matching_names_below_10_median": 0.8134,
+     "share_of_knots_without_names_below_10_median": 0.72
+    },
+    "from 100": {
+     "eccentricity": {
+      "3": 8,
+      "4": 8
+     },
+     "least_r_vs_radius_keeping_every_knot": {
+      "2 of 2": 7,
+      "2 of 3": 9
+     },
+     "least_r_below_radius_keeping_every_knot": 9,
+     "share_of_knots_at_r1_median": 0.8425,
+     "share_of_bits_at_r1_median": 0.9023,
+     "share_of_bits_random_matching_r1_median": 0.3176,
+     "share_of_bits_without_names_below_10_median": 0.0,
+     "share_of_bits_random_matching_names_below_10_median": 0.119,
+     "share_of_knots_without_names_below_10_median": 0.72
+    }
+   }
+  },
+  "b_1200": {
+   "histories": 16,
+   "share_of_band_matched_sets_farther_median_over_histories": 0.7716,
+   "share_of_degree_matched_sets_farther_median_over_histories": 0.6937,
+   "relation_max_distance_mean": 2.79,
+   "band_matched_max_distance_mean": 2.968,
+   "fixed_sets": {
+    "first 16": {
+     "eccentricity": {
+      "3": 12,
+      "4": 4
+     },
+     "least_r_vs_radius_keeping_every_knot": {
+      "1 of 2": 9,
+      "1 of 3": 2,
+      "2 of 2": 3,
+      "2 of 3": 2
+     },
+     "least_r_below_radius_keeping_every_knot": 13,
+     "share_of_knots_at_r1_median": 0.9383,
+     "share_of_bits_at_r1_median": 1.0,
+     "share_of_bits_random_matching_r1_median": 0.9684,
+     "share_of_bits_without_names_below_10_median": 0.0,
+     "share_of_bits_random_matching_names_below_10_median": 0.8741,
+     "share_of_knots_without_names_below_10_median": 0.8005
+    },
+    "from 100": {
+     "eccentricity": {
+      "4": 15,
+      "3": 1
+     },
+     "least_r_vs_radius_keeping_every_knot": {
+      "2 of 3": 15,
+      "3 of 3": 1
+     },
+     "least_r_below_radius_keeping_every_knot": 15,
+     "share_of_knots_at_r1_median": 0.7703,
+     "share_of_bits_at_r1_median": 0.8626,
+     "share_of_bits_random_matching_r1_median": 0.1934,
+     "share_of_bits_without_names_below_10_median": 0.0011,
+     "share_of_bits_random_matching_names_below_10_median": 0.2392,
+     "share_of_knots_without_names_below_10_median": 0.8005
+    }
+   }
+  }
+ },
+ "arm D": {
+  "a1_within_doubling_spearman": {
+   "150->300": {
+    "histories": 0,
+    "median": null,
+    "negative": 0
+   },
+   "300->600": {
+    "histories": 12,
+    "median": 0.5,
+    "negative": 5
+   },
+   "600->1200": {
+    "histories": 12,
+    "median": -0.4,
+    "negative": 11
+   }
+  },
+  "a1_stage_ratio_last_doubling": {
+   "histories": 4,
+   "median": 0.8101,
+   "interval_95": [
+    0.555,
+    0.903
+   ]
+  },
+  "a1_matched_age_median_gain": {
+   "born 75, ratio 2 to 4": 2.0439,
+   "born 150, ratio 2 to 4": 1.1157,
+   "born 300, ratio 2 to 4": 0.7052,
+   "born 75, ratio 4 to 8": 0.8874,
+   "born 150, ratio 4 to 8": 0.6397,
+   "born 75, ratio 8 to 16": 0.4664
+  },
+  "a1_grid_median_totals": {
+   "from 75 @ 150": 1.2801,
+   "from 75 @ 300": 3.2835,
+   "from 75 @ 600": 4.273,
+   "from 75 @ 1200": 4.6488,
+   "from 100 @ 150": 0.2484,
+   "from 100 @ 300": 2.3256,
+   "from 100 @ 600": 3.3535,
+   "from 100 @ 1200": 3.9393,
+   "from 150 @ 150": null,
+   "from 150 @ 300": 0.7206,
+   "from 150 @ 600": 1.7376,
+   "from 150 @ 1200": 2.5004,
+   "from 300 @ 150": null,
+   "from 300 @ 300": null,
+   "from 300 @ 600": 0.2291,
+   "from 300 @ 1200": 1.0969
+  },
+  "a2": {
+   "set": "names 100 to 115",
+   "histories": 12,
+   "halves": {
+    "half 1": {
+     "old_writes_per_history": 438.4,
+     "share_of_old_writes_stopping_a_word": 0.1116,
+     "stopping_writes_per_history": 48.92,
+     "bits_per_stopping_write_mean": 0.02206,
+     "bits_per_stopping_write_median": 0.007,
+     "gain_per_history_mean": 1.0789,
+     "top_5_share_median": 0.5208,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.1021,
+      "oldest name below 10": 0.1384
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.2112,
+      "oldest name below 10": 0.1158,
+      "both": 0.0204
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.4069,
+      "oldest name below 10": 0.1176
+     },
+     "distance_all_old_writes": {
+      "0": 537,
+      "1": 3531,
+      "2": 1192,
+      "3": 1
+     },
+     "distance_stopping_writes": {
+      "0": 124,
+      "1": 381,
+      "2": 82
+     }
+    },
+    "half 2": {
+     "old_writes_per_history": 889.7,
+     "share_of_old_writes_stopping_a_word": 0.0634,
+     "stopping_writes_per_history": 56.42,
+     "bits_per_stopping_write_mean": 0.0119,
+     "bits_per_stopping_write_median": 0.0044,
+     "gain_per_history_mean": 0.6712,
+     "top_5_share_median": 0.5241,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.0696,
+      "oldest name below 10": 0.0964
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.161,
+      "oldest name below 10": 0.0724,
+      "both": 0.0089
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.3957,
+      "oldest name below 10": 0.0994
+     },
+     "distance_all_old_writes": {
+      "0": 743,
+      "1": 7039,
+      "2": 2894
+     },
+     "distance_stopping_writes": {
+      "0": 109,
+      "1": 436,
+      "2": 132
+     }
+    }
+   },
+   "defects": {
+    "odd number of words stopped": 0
+   }
+  },
+  "a2b": {
+   "set": "names 150 to 165",
+   "histories": 12,
+   "halves": {
+    "half 1": {
+     "old_writes_per_history": 370.3,
+     "share_of_old_writes_stopping_a_word": 0.0893,
+     "stopping_writes_per_history": 33.08,
+     "bits_per_stopping_write_mean": 0.01287,
+     "bits_per_stopping_write_median": 0.0045,
+     "gain_per_history_mean": 0.4256,
+     "top_5_share_median": 0.6432,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.0585,
+      "oldest name below 10": 0.1116
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.1436,
+      "oldest name below 10": 0.0831,
+      "both": 0.0076
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.3563,
+      "oldest name below 10": 0.0796
+     },
+     "distance_all_old_writes": {
+      "0": 260,
+      "1": 2639,
+      "2": 1543,
+      "3": 2
+     },
+     "distance_stopping_writes": {
+      "0": 57,
+      "1": 234,
+      "2": 106
+     }
+    },
+    "half 2": {
+     "old_writes_per_history": 519.3,
+     "share_of_old_writes_stopping_a_word": 0.06,
+     "stopping_writes_per_history": 31.17,
+     "bits_per_stopping_write_mean": 0.00696,
+     "bits_per_stopping_write_median": 0.003,
+     "gain_per_history_mean": 0.2171,
+     "top_5_share_median": 0.5966,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.053,
+      "oldest name below 10": 0.0855
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.0989,
+      "oldest name below 10": 0.0775,
+      "both": 0.008
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.131,
+      "oldest name below 10": 0.0607
+     },
+     "distance_all_old_writes": {
+      "0": 330,
+      "1": 3599,
+      "2": 2298,
+      "3": 5
+     },
+     "distance_stopping_writes": {
+      "0": 37,
+      "1": 230,
+      "2": 106,
+      "3": 1
+     }
+    }
+   },
+   "defects": {
+    "odd number of words stopped": 0
+   }
+  },
+  "b_600": {
+   "histories": 0,
+   "share_of_band_matched_sets_farther_median_over_histories": null,
+   "share_of_degree_matched_sets_farther_median_over_histories": null,
+   "relation_max_distance_mean": null,
+   "band_matched_max_distance_mean": null,
+   "fixed_sets": {
+    "first 16": {
+     "eccentricity": {},
+     "least_r_vs_radius_keeping_every_knot": {},
+     "least_r_below_radius_keeping_every_knot": 0,
+     "share_of_knots_at_r1_median": null,
+     "share_of_bits_at_r1_median": null,
+     "share_of_bits_random_matching_r1_median": null,
+     "share_of_bits_without_names_below_10_median": null,
+     "share_of_bits_random_matching_names_below_10_median": null,
+     "share_of_knots_without_names_below_10_median": null
+    },
+    "from 100": {
+     "eccentricity": {},
+     "least_r_vs_radius_keeping_every_knot": {},
+     "least_r_below_radius_keeping_every_knot": 0,
+     "share_of_knots_at_r1_median": null,
+     "share_of_bits_at_r1_median": null,
+     "share_of_bits_random_matching_r1_median": null,
+     "share_of_bits_without_names_below_10_median": null,
+     "share_of_bits_random_matching_names_below_10_median": null,
+     "share_of_knots_without_names_below_10_median": null
+    }
+   }
+  },
+  "b_1200": {
+   "histories": 0,
+   "share_of_band_matched_sets_farther_median_over_histories": null,
+   "share_of_degree_matched_sets_farther_median_over_histories": null,
+   "relation_max_distance_mean": null,
+   "band_matched_max_distance_mean": null,
+   "fixed_sets": {
+    "first 16": {
+     "eccentricity": {},
+     "least_r_vs_radius_keeping_every_knot": {},
+     "least_r_below_radius_keeping_every_knot": 0,
+     "share_of_knots_at_r1_median": null,
+     "share_of_bits_at_r1_median": null,
+     "share_of_bits_random_matching_r1_median": null,
+     "share_of_bits_without_names_below_10_median": null,
+     "share_of_bits_random_matching_names_below_10_median": null,
+     "share_of_knots_without_names_below_10_median": null
+    },
+    "from 100": {
+     "eccentricity": {},
+     "least_r_vs_radius_keeping_every_knot": {},
+     "least_r_below_radius_keeping_every_knot": 0,
+     "share_of_knots_at_r1_median": null,
+     "share_of_bits_at_r1_median": null,
+     "share_of_bits_random_matching_r1_median": null,
+     "share_of_bits_without_names_below_10_median": null,
+     "share_of_bits_random_matching_names_below_10_median": null,
+     "share_of_knots_without_names_below_10_median": null
+    }
+   }
+  }
+ },
+ "tree start": {
+  "a1_within_doubling_spearman": {
+   "150->300": {
+    "histories": 0,
+    "median": null,
+    "negative": 0
+   },
+   "300->600": {
+    "histories": 0,
+    "median": null,
+    "negative": 0
+   },
+   "600->1200": {
+    "histories": 0,
+    "median": null,
+    "negative": 0
+   }
+  },
+  "a1_stage_ratio_last_doubling": {
+   "histories": 0,
+   "median": null,
+   "interval_95": null
+  },
+  "a1_matched_age_median_gain": {
+   "born 75, ratio 2 to 4": null,
+   "born 150, ratio 2 to 4": null,
+   "born 300, ratio 2 to 4": 1.0738,
+   "born 75, ratio 4 to 8": null,
+   "born 150, ratio 4 to 8": null,
+   "born 75, ratio 8 to 16": null
+  },
+  "a1_grid_median_totals": {
+   "from 75 @ 150": null,
+   "from 75 @ 300": null,
+   "from 75 @ 600": null,
+   "from 75 @ 1200": null,
+   "from 100 @ 150": 0.0,
+   "from 100 @ 300": 2.6677,
+   "from 100 @ 600": 4.0521,
+   "from 100 @ 1200": 4.6334,
+   "from 150 @ 150": null,
+   "from 150 @ 300": null,
+   "from 150 @ 600": null,
+   "from 150 @ 1200": null,
+   "from 300 @ 150": null,
+   "from 300 @ 300": null,
+   "from 300 @ 600": 0.5422,
+   "from 300 @ 1200": 1.6194
+  },
+  "a2": {
+   "set": "names 100 to 115",
+   "histories": 12,
+   "halves": {
+    "half 1": {
+     "old_writes_per_history": 460.8,
+     "share_of_old_writes_stopping_a_word": 0.2073,
+     "stopping_writes_per_history": 95.5,
+     "bits_per_stopping_write_mean": 0.01399,
+     "bits_per_stopping_write_median": 0.0056,
+     "gain_per_history_mean": 1.3364,
+     "top_5_share_median": 0.3605,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.0997,
+      "oldest name below 10": 0.1219
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.1579,
+      "oldest name below 10": 0.123,
+      "both": 0.0122
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.2884,
+      "oldest name below 10": 0.1577
+     },
+     "distance_all_old_writes": {
+      "0": 551,
+      "1": 3514,
+      "2": 1462,
+      "3": 2
+     },
+     "distance_stopping_writes": {
+      "0": 181,
+      "1": 739,
+      "2": 226
+     }
+    },
+    "half 2": {
+     "old_writes_per_history": 963.2,
+     "share_of_old_writes_stopping_a_word": 0.0825,
+     "stopping_writes_per_history": 79.5,
+     "bits_per_stopping_write_mean": 0.00758,
+     "bits_per_stopping_write_median": 0.0036,
+     "gain_per_history_mean": 0.6028,
+     "top_5_share_median": 0.3736,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.0557,
+      "oldest name below 10": 0.0814
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.0985,
+      "oldest name below 10": 0.0744,
+      "both": 0.0126
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.1455,
+      "oldest name below 10": 0.1155
+     },
+     "distance_all_old_writes": {
+      "0": 644,
+      "1": 6677,
+      "2": 4226,
+      "3": 12
+     },
+     "distance_stopping_writes": {
+      "0": 94,
+      "1": 560,
+      "2": 299,
+      "3": 1
+     }
+    }
+   },
+   "defects": {
+    "odd number of words stopped": 0
+   }
+  },
+  "a2b": {
+   "set": "names 150 to 165",
+   "histories": 12,
+   "halves": {
+    "half 1": {
+     "old_writes_per_history": 386.8,
+     "share_of_old_writes_stopping_a_word": 0.1163,
+     "stopping_writes_per_history": 45.0,
+     "bits_per_stopping_write_mean": 0.00905,
+     "bits_per_stopping_write_median": 0.0039,
+     "gain_per_history_mean": 0.4072,
+     "top_5_share_median": 0.4924,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.0614,
+      "oldest name below 10": 0.0851
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.1185,
+      "oldest name below 10": 0.0852,
+      "both": 0.0074
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.284,
+      "oldest name below 10": 0.1052
+     },
+     "distance_all_old_writes": {
+      "0": 285,
+      "1": 2648,
+      "2": 1708,
+      "3": 1
+     },
+     "distance_stopping_writes": {
+      "0": 64,
+      "1": 331,
+      "2": 145
+     }
+    },
+    "half 2": {
+     "old_writes_per_history": 576.4,
+     "share_of_old_writes_stopping_a_word": 0.0734,
+     "stopping_writes_per_history": 42.33,
+     "bits_per_stopping_write_mean": 0.00655,
+     "bits_per_stopping_write_median": 0.0031,
+     "gain_per_history_mean": 0.2772,
+     "top_5_share_median": 0.497,
+     "base_rate_among_old_writes": {
+      "holds a set name": 0.0451,
+      "oldest name below 10": 0.0789
+     },
+     "among_stopping_writes_by_count": {
+      "holds a set name": 0.063,
+      "oldest name below 10": 0.0531,
+      "both": 0.002
+     },
+     "among_stopping_writes_by_bits": {
+      "holds a set name": 0.0879,
+      "oldest name below 10": 0.0835
+     },
+     "distance_all_old_writes": {
+      "0": 312,
+      "1": 3850,
+      "2": 2746,
+      "3": 9
+     },
+     "distance_stopping_writes": {
+      "0": 32,
+      "1": 301,
+      "2": 175
+     }
+    }
+   },
+   "defects": {
+    "odd number of words stopped": 0
+   }
+  },
+  "b_600": {
+   "histories": 0,
+   "share_of_band_matched_sets_farther_median_over_histories": null,
+   "share_of_degree_matched_sets_farther_median_over_histories": null,
+   "relation_max_distance_mean": null,
+   "band_matched_max_distance_mean": null,
+   "fixed_sets": {
+    "first 16": {
+     "eccentricity": {},
+     "least_r_vs_radius_keeping_every_knot": {},
+     "least_r_below_radius_keeping_every_knot": 0,
+     "share_of_knots_at_r1_median": null,
+     "share_of_bits_at_r1_median": null,
+     "share_of_bits_random_matching_r1_median": null,
+     "share_of_bits_without_names_below_10_median": null,
+     "share_of_bits_random_matching_names_below_10_median": null,
+     "share_of_knots_without_names_below_10_median": null
+    },
+    "from 100": {
+     "eccentricity": {},
+     "least_r_vs_radius_keeping_every_knot": {},
+     "least_r_below_radius_keeping_every_knot": 0,
+     "share_of_knots_at_r1_median": null,
+     "share_of_bits_at_r1_median": null,
+     "share_of_bits_random_matching_r1_median": null,
+     "share_of_bits_without_names_below_10_median": null,
+     "share_of_bits_random_matching_names_below_10_median": null,
+     "share_of_knots_without_names_below_10_median": null
+    }
+   }
+  },
+  "b_1200": {
+   "histories": 0,
+   "share_of_band_matched_sets_farther_median_over_histories": null,
+   "share_of_degree_matched_sets_farther_median_over_histories": null,
+   "relation_max_distance_mean": null,
+   "band_matched_max_distance_mean": null,
+   "fixed_sets": {
+    "first 16": {
+     "eccentricity": {},
+     "least_r_vs_radius_keeping_every_knot": {},
+     "least_r_below_radius_keeping_every_knot": 0,
+     "share_of_knots_at_r1_median": null,
+     "share_of_bits_at_r1_median": null,
+     "share_of_bits_random_matching_r1_median": null,
+     "share_of_bits_without_names_below_10_median": null,
+     "share_of_bits_random_matching_names_below_10_median": null,
+     "share_of_knots_without_names_below_10_median": null
+    },
+    "from 100": {
+     "eccentricity": {},
+     "least_r_vs_radius_keeping_every_knot": {},
+     "least_r_below_radius_keeping_every_knot": 0,
+     "share_of_knots_at_r1_median": null,
+     "share_of_bits_at_r1_median": null,
+     "share_of_bits_random_matching_r1_median": null,
+     "share_of_bits_without_names_below_10_median": null,
+     "share_of_bits_random_matching_names_below_10_median": null,
+     "share_of_knots_without_names_below_10_median": null
+    }
+   }
+  }
+ }
+}

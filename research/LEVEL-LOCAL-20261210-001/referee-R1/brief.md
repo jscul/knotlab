@@ -1,0 +1,12 @@
+# Referee brief: LEVEL-LOCAL-20261210-001 (where a fixed set's hidden information levels off, and whether it is local)
+
+Independent referee in /home/jscul/p-vs-np-contact-first. Write ONLY inside research/LEVEL-LOCAL-20261210-001/referee-R1/ (report.md; return it in full in your reply if the write is refused). Do not edit other files, commit, or stop other processes. Use .venv/bin/python from the repository root under prlimit --as=8589934592; at most 20 minutes and one or two cores per run. Do not import the authors' modules (levels.py, locality.py, analyze_ll.py, or the emergent-rate study's windows.py): write your own readers. Inputs you may read: the late-kinds study's stored histories and reads (research/LATE-KINDS-20261209-001/histories/*.json.gz, out/read_big_*.json) and the emergent-rate study's outputs (research/EMERGENT-RATE-20261210-001/out/win_*.json).
+
+Read instrument.md (frozen; frozen.sha256), deviation.md, levels.py, locality.py, analyze_ll.py, run.sh, run2.sh, out/*, analysis.json, finding.md, and the advisor's consultation for this study in docs/ADVISOR_HIVEMIND.md.
+
+1. **A1.** Recompute, on at least 4 law-A histories, the fixed sets' bits on the grid (sets from 75 and 150 with your own exact reader), the within-doubling correlations, and the stage ratio at matched starting bits. Is the verdict ("mainly the set filling up; the stage's share not resolved") supported?
+2. **A2.** Recompute on at least 3 law-A histories the writes at which names 100 to 115's words stop (your own method), the per-write bits, and the base rates. Check that the bits add to the gain.
+3. **B.** Recompute on at least 3 law-A and 2 walk-law histories the steps apart, the radius-1 and random deletions, and the first-names deletion with its random control, and B1's matched shares. Is "the hidden information sits in the knots within one step and on the first names" supported, and is "steps apart are too short to be a distance here" a fair reading? Is the random deletion the right control (does deleting a random 23% of knots differ from deleting knots far away in some trivial way, e.g. by deleting knots on the set's own names)?
+4. **The reading and the scoring.** Overclaims; the deviation; the prediction scoring; wording (no words from a two- or three-dimensional space for the program's objects; "steps apart" for the co-knotted count, the glossary's word).
+
+Verdict first: confirmed / confirmed with fixes / refuted. Report what you could not check.

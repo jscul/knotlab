@@ -1,0 +1,28 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "The matched set (names 150 to 165 from 600 names against names 100 to 115 from 300) at equal starting bits.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "LEVEL-LOCAL-20261210-001A-E001",
+  "first_signal": "Matched gains falling with the stage at equal starting bits.",
+  "forbidden_inputs": "No reader.",
+  "input_revision": "500273b1b872ab36e4f61cf71e37792204f49529",
+  "input_sha256": {
+    "research/LEVEL-LOCAL-20261210-001/analyze_ll.py": "4ef7bed89bad921f2f2e6154fd3c5884c5928bbb317c512c9c0ec2b48993274c",
+    "research/LEVEL-LOCAL-20261210-001/deviation.md": "2da0c389babe4ddc96188b798d237c0f2c66ab97a4da6de65b6062ac3f960714",
+    "research/LEVEL-LOCAL-20261210-001/frozen.sha256": "325a4640cf370e396539ae4716d35b9794dd41ac365766dbc792fe6dfcd54711",
+    "research/LEVEL-LOCAL-20261210-001/instrument.md": "1f74c74b9df02bd23370eaad41bac39e2207eee2d2f142220760708e56ef180f",
+    "research/LEVEL-LOCAL-20261210-001/levels.py": "0bb1526b30fa2e8dcbf7850f9175b99d6d3e526171eafa6f1ce2adfadc3fd560",
+    "research/LEVEL-LOCAL-20261210-001/run.sh": "23a97506b5c5330af22978a55f103a3aa66d4e0b093584b99847fba3a750c13c",
+    "research/LEVEL-LOCAL-20261210-001/run2.sh": "113c7c039f96ab9855fe9cedde07ae1e94ef64811ec3e354d4d07554da7ffb06"
+  },
+  "inputs": "The late-kinds study 72 stored histories and reads.",
+  "nonclaims": "Local readings at 150 to 1,200 names for blocks of 16 consecutive names.",
+  "preregistration": "research/LEVEL-LOCAL-20261210-001/instrument.md",
+  "primary_observable": "Exact support bits of fixed 16-name sets at 150, 300, 600 and 1,200 names; the old writes at which names 100 to 115's words stop.",
+  "question": "Where does a fixed set's hidden information level off, and why does each doubling add less?",
+  "resource_ceiling": "About an hour on 8 processes, 8 GB each.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "The frozen stop rule of instrument.md, as cut by deviation.md; then the two-table report.",
+  "ticket": "LEVEL-LOCAL-20261210-001A"
+}

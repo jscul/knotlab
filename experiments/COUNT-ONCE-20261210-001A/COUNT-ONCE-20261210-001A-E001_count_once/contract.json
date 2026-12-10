@@ -1,0 +1,29 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "The exact census at 6 to 8 names (the ladder level by level); the exact one-name count N1(m) at every level.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "COUNT-ONCE-20261210-001A-E001",
+  "first_signal": "A family other than one-name stages holding more stages than they do beyond small sizes, or the reverse.",
+  "forbidden_inputs": "None beyond the archived gate.",
+  "input_revision": "8f26b45faeef03c95ef6536619b37e0f3767d812",
+  "input_sha256": {
+    "research/COUNT-ONCE-20261210-001/census_shape.py": "9ac17625c6d524ff1731d32f838e4dd1341a4bf7d9284e80f30eb82b7b0c03e9",
+    "research/COUNT-ONCE-20261210-001/frozen.sha256": "c5beb9411abd13151a72f50c5373d80b836297d55754a8cdf3731e4bdd9f61d9",
+    "research/COUNT-ONCE-20261210-001/global_run.py": "0ae95b2f3e5f47adcdd51441d6e296b95ab4f6ffa36dceec92d3b0576906db7c",
+    "research/COUNT-ONCE-20261210-001/instrument.md": "07318014dfb09390fb4225b89c5d1fad1223e5aa1b69a0730c0b297bc883feef",
+    "research/COUNT-ONCE-20261210-001/job.py": "634995a106ac7b1d5fc744b4ac3435270964c10b8cac760227d245b7bed25d74",
+    "research/COUNT-ONCE-20261210-001/ladder.py": "2993fc731c23ff5f38eef5a3c699881a5c6d6cc915432625932545e9096636df",
+    "research/COUNT-ONCE-20261210-001/moves_connected.py": "16029a0e886a0ab676cfae0e7eeec2c5e8d7104acb9af22cd544c9311059a8ae",
+    "research/COUNT-ONCE-20261210-001/sampler.py": "b1d9aba16b9c3feb0f8030ac1f949fd15c5774bf1d9701baf99f0ac81e7c0afe"
+  },
+  "inputs": "None stored: stages are enumerated or sampled from scratch.",
+  "nonclaims": "Labelled stages; single-write stages for the ladder; the ladder sizes the family its chain follows; up to 30 names; no claim about time or space.",
+  "preregistration": "research/COUNT-ONCE-20261210-001/instrument.md",
+  "primary_observable": "log2 of the size of the family with no common name against the exact one-name count, at 12 to 30 names.",
+  "question": "Counting each faithful stage once, which shape wins beyond small sizes?",
+  "resource_ceiling": "About 30 minutes on 8 processes.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "Every ladder and the global run read; then the two-table report.",
+  "ticket": "COUNT-ONCE-20261210-001A"
+}

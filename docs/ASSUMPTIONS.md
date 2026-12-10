@@ -547,6 +547,7 @@ evidence: results and their status come from the records each entry links.
 | [A489](#a489--count-the-kind-by-relation-a-parity-witnessed-by-a-kind-under-one-pin-founded-by-its-earliest-member) | Count the kind by relation: a parity witnessed by a kind under one pin, founded by its earliest member | scaffold | Assumed |
 | [A490](#a490--read-emergent-information-by-fixed-sets-of-16-names-in-support-and-by-counts-on-held-pins-at-five-names) | Read emergent information by fixed sets of 16 names in support, and by counts on held pins at five names | scaffold | Assumed |
 | [A491](#a491--read-the-removers-of-a-relations-founding-members-capped-at-3-a-relation-against-birth-order-neighbours) | Read the removers of a relation's founding members, capped at 3 a relation, against birth-order neighbours | scaffold | Assumed |
+| [A492](#a492--read-a-fixed-sets-gains-on-one-grid-and-locality-by-deleting-knots-against-matched-random-deletions) | Read a fixed set's gains on one grid, and locality by deleting knots against matched random deletions | scaffold | Assumed |
 
 ## Entries
 
@@ -9259,3 +9260,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Read every founding member (the referee did: shares move by under 3 points under law A); match on knots per name; condition on what each losing word fixes and ties (the study's direction #2).
 - **History.**
   - 2026-12-10 · Registered with the study's close. [Finding](../research/FIRST-FORCE-20261210-001/finding.md).
+
+### A492 · Read a fixed set's gains on one grid, and locality by deleting knots against matched random deletions
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** The level-and-locality study reads fixed sets of 16 consecutive names (starting at 75, 100, 150, 300) on one grid of reads (150, 300, 600, 1,200 names), splits each doubling's shrink by a matched set (names 150 to 165 from 600 names against names 100 to 115 from 300), and reads locality by deleting the knots more than one step from a set against random deletions of as many knots.
+- **Why.** At equal starting bits, a matched set separates the stage from a set's own filling; deleting by steps against a random control asks whether the knots near a set carry its hidden bits.
+- **Rests on it.** "Two effects of comparable size"; "steps apart take too few values to read locality by"; "the bits rest on the oldest busy names as a group".
+- **Challenge.** The uniform random control was not fair (it removes the set's own and the first names' knots and is not matched in age); the referee's birth-matched control sparing those knots leaves a residual of 0.02 to 0.12. Other set sizes and starting names; a model over all cells; matched deletions from one-step against two-step knots.
+- **History.**
+  - 2026-12-10 · Registered with the study's close; the deletion control was tested under other choices by the referee and the first draft's locality reading changed. [Finding](../research/LEVEL-LOCAL-20261210-001/finding.md).

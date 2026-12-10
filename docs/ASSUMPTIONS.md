@@ -556,6 +556,8 @@ evidence: results and their status come from the records each entry links.
 | [A498](#a498--read-where-a-sets-hidden-bits-pass-by-deleting-the-knots-of-its-ten-closest-partners-against-whole-late-names-matched-on-knots-deleted) | Read where a set's hidden bits pass by deleting the knots of its ten closest partners, against whole late names matched on knots deleted | scaffold | Assumed |
 | [A499](#a499--read-a-sets-fixing-of-outside-names-at-matched-bits-of-the-set-against-re-readings-of-the-same-stage) | Read a set's fixing of outside names at matched bits of the set, against re-readings of the same stage | scaffold | Assumed |
 | [A500](#a500--read-a-sets-words-as-a-union-of-fixing-patterns-over-the-names-sharing-a-knot-with-it-each-distinct-pattern-counted-once) | Read a set's words as a union of fixing patterns over the names sharing a knot with it, each distinct pattern counted once | scaffold | Assumed |
+| [A501](#a501--counting-each-faithful-stage-once-is-the-structures-own-weighting) | Counting each faithful stage once is the structure's own weighting | reading | Assumed |
+| [A502](#a502--size-a-family-of-faithful-stages-by-a-ladder-in-the-knot-count) | Size a family of faithful stages by a ladder in the knot count | scaffold | Assumed |
 
 ## Entries
 
@@ -9395,3 +9397,34 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Hold fewer outside names (the names S nearly fixes: the referee finds misses of 0.01 to 0.25 bit for one to four of them, though those are not patterns); weight patterns by the outside words that give them (needs a model counter); whiten the patterns (free names no knot forces); remove names in one knot first.
 - **History.**
   - 2026-12-10 · Registered with the pilot's stop; the advisor's candidate statistic was tested on five more histories by the referee and failed. [Finding](../research/FIX-PATTERNS-20261210-001/finding.md).
+
+### A501 · Counting each faithful stage once is the structure's own weighting
+
+**Assumed** · 2026-12-10 · reading
+
+- **Statement.** With no law, the one weighting the structure (every faithful stage, A494) supplies by itself counts each faithful stage on n names that uses every name once, labelled, with any number of knots. Results about what is typical under no law are stated under this weighting.
+- **Why.** The owner's picture is that nothing chooses. Any law adds a weighting, while counting each coherent stage once adds none beyond the class itself.
+- **Rests on it.** The counting-once study's reading that one-name stages are typical only at 4 to 6 names, and that from 12 to 30 names the largest family has no common name.
+- **Challenge.** Count up to renaming instead of labelled (the study argues it changes nothing at these sizes); weight by states; drop "every name used"; include pair-joined only; ask whether another weighting comes from the structure, for example by its own symmetries. The law-based weightings (law A, the walk law) are the alternatives the line has used so far.
+- **History.**
+  - 2026-12-10 · Adopted by the counting-once study. [Finding](../research/COUNT-ONCE-20261210-001/finding.md).
+
+### A502 · Size a family of faithful stages by a ladder in the knot count
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** The counting-once study sizes the family of single-write faithful stages that a chain follows at 12 to 30 names by the acceptance-ratio identity N(m+1)/N(m) = (N − m) a(m) / ((m+1) r(m+1)).
+  - The base is exact at n/3 knots.
+  - Each level is sampled by a swap chain at fixed knot count, started from the stage one level below.
+  - a(m) comes from 40 random triples per sample, and r(m) is exact per sample.
+  - Each size is run with three seeds.
+- **Why.** The level counts reach 2^450, beyond any census. The identity turns them into ratios a chain can sample.
+- **Rests on it.** "The family with no common name outnumbers one-name stages at every size from 12 to 30 names, by a growing lead."
+- **Challenge.**
+  - The referee's second estimator, a chain weighted to visit every knot count equally and crossing between families, agrees within half a bit at 12 names.
+  - The direct two-name count agrees.
+  - The first rung is sampled high, by up to 2.1 bits; it can be replaced by an exact formula.
+  - At 24 to 30 names the seeds part by 6 to 16 bits, and the estimates are lower bounds good to about 10 bits.
+  - Other tests: a reverse ladder, population annealing, more samples.
+- **History.**
+  - 2026-12-10 · Registered with the counting-once study's close. Tested under another estimator by the referee: the result held. [Finding](../research/COUNT-ONCE-20261210-001/finding.md).

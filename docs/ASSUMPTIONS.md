@@ -558,6 +558,7 @@ evidence: results and their status come from the records each entry links.
 | [A500](#a500--read-a-sets-words-as-a-union-of-fixing-patterns-over-the-names-sharing-a-knot-with-it-each-distinct-pattern-counted-once) | Read a set's words as a union of fixing patterns over the names sharing a knot with it, each distinct pattern counted once | scaffold | Assumed |
 | [A501](#a501--counting-each-faithful-stage-once-is-the-structures-own-weighting) | Counting each faithful stage once is the structure's own weighting | reading | Assumed |
 | [A502](#a502--size-a-family-of-faithful-stages-by-a-ladder-in-the-knot-count) | Size a family of faithful stages by a ladder in the knot count | scaffold | Assumed |
+| [A503](#a503--read-the-count-once-familys-shape-from-chains-started-sparse-and-on-other-splits-and-count-three-part-stages-by-a-ladder-confined-to-one-split) | Read the count-once family's shape from chains started sparse and on other splits, and count three-part stages by a ladder confined to one split | scaffold | Assumed |
 
 ## Entries
 
@@ -9428,3 +9429,22 @@ evidence: results and their status come from the records each entry links.
   - Other tests: a reverse ladder, population annealing, more samples.
 - **History.**
   - 2026-12-10 · Registered with the counting-once study's close. Tested under another estimator by the referee: the result held. [Finding](../research/COUNT-ONCE-20261210-001/finding.md).
+
+### A503 · Read the count-once family's shape from chains started sparse and on other splits, and count three-part stages by a ladder confined to one split
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** The family-shape study reads what the count-once family is from members drawn by the counting-once Metropolis chain.
+  - The chains run 400,000 steps, and 25 members are drawn from the second half.
+  - Starts are sparse, on a three-part split of another type, or one-name.
+  - It counts the three-part stages by a ladder confined to the crossing triples of one split, multiplied by the splits of each size type within two of equal parts and summed.
+- **Why.** Members show the shape; the count says whether that shape holds the family's weight.
+- **Rests on it.** "From 24 names on most of the family is three-part (two thirds at 24, nine in ten at 27, 73 of 75 at 30)."
+- **Challenge.**
+  - More chains and longer ones.
+  - Starts the chain does not leave (one-name starts stayed one-name at 21 and 27 names).
+  - A global estimator above 12 names.
+  - The confined count at 24 to 30 names known better than the family's 5 to 10 bits.
+  - Types further than two from equal parts (several bits smaller each step at 21 names).
+- **History.**
+  - 2026-12-10 · Registered with the family-shape study's close. The referee recomputed every read, the base, the identity (exact at 6 and 9 names) and two 21-name types with its own code. [Finding](../research/FAMILY-SHAPE-20261210-001/finding.md).

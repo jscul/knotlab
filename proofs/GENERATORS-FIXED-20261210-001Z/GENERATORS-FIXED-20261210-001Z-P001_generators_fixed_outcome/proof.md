@@ -1,0 +1,3 @@
+# Synthesis: generators and layers in the fixed structure
+
+Source-zero synthesis of [the finding](../../../research/GENERATORS-FIXED-20261210-001/finding.md) and [the decision](../../../research/GENERATORS-FIXED-20261210-001/decision.md). With no order, a pattern produces another only by implying it. One written knot can bring endless separate copies through a supplied repeating chain that already holds every link; a chain carries only copies; under the single-write count nothing is far. Counted once, the whole reads as one knot of its three parts by majority, and nothing new stacks above it. Refereed, confirmed with fixes.

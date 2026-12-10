@@ -98,3 +98,32 @@ window's implied triples are exactly (y_k, w_{k+1}, x_{k+2}) (and t at k = 0), a
 blocks agree. So adding one knot implies exactly one knot at every distance (up to triples spanning more than four
 blocks), the copies share no name, and none is implied by the previous copy (`nest.py`: each copy's one-colour states
 are not within the previous one's on 6 blocks); each is implied by the seed directly.
+
+## After the referee (R1, confirmed with fixes; the text above is as frozen)
+
+- **L1.** "S + t implies exactly the u with Mono(u) ⊆ Mono(t)" needs no hypothesis; only the faithfulness of S + t with
+  its implied knots needs the order-only case.
+- **L4.4, three names in one part** (the referee's proof). For x, x′, x″ in X (|X| ≥ 3) and y ≠ y′ in Y: any state with Y
+  mixed has X and Z uniform, so (x, x′, x″) is one-colour there; writing it removes every state with Y mixed, and with it
+  the words of (x, y, y′) that have y ≠ y′. Checked by the referee at eight sizes.
+- **L7, the word "consistent".** It means: every triple shows all six mixed words on the set's states (equivalently,
+  the set lies in some faithful stage). A set that is closed and only satisfiable need not be faithful: {(0,1,2),
+  (0,3,4), (1,2,4), (1,3,4), (2,3,4)} on 5 names has 10 states, ties names 3 and 4, and three of its knots show four
+  words (the referee).
+- **L5 and L6, every span.** Windows of width W read only triples spanning at most W blocks, and the census read only
+  forwards. Every span is decided by the eventual periodicity of the boolean powers of the transfer relation: triples
+  fall into finitely many classes by their gaps. L6 is exact for triples of bounded span; for unbounded spans the
+  statement is the eventual periodicity of the gap classes. The referee decided every span this way for the stream, the
+  fuse, the nine carriers and all 3,799 faithful templates (faithfulness).
+- **The fuse's states.** 3^(L+1) − 1 on L blocks (26, 80, 242, 728 at L = 2 to 5), not 3^L − 1 as the frozen instrument
+  says (logged in docs/CORRECTIONS.md).
+- **W(H) (the referee's theorem, replacing the census reading "W(H) faithful iff H three-part").** For parts of s ≥ 2
+  names, W(H) is faithful exactly when H is faithful and every name x can be left free: some assignment of the other
+  names satisfies every knot avoiding x and gives the other two names of every knot through x different values. (⇐) The
+  states lifted from H, with the states in which P_x is mixed and the other parts uniform, give every triple its words.
+  (⇒) Restricted to one name per part, W(H)'s states are H's; a state with P_x mixed forces each pair of x's partners in
+  a knot to differ. Three-part implies every name can be left free; the converse fails from 7 names (the ring of seven
+  consecutive triples; {(0,2,5), (0,3,4), (1,4,5), (3,5,6)}).
+- **Pasch completion** is the literature's Pasch trade (design theory). It is not K(2,2,2)-bootstrap percolation, which
+  adds a triple when the other seven of a box are present; the instrument's "the literature's K(2,2,2)-bootstrap
+  percolation and weak saturation" is an analogy at most (logged in docs/CORRECTIONS.md).

@@ -555,6 +555,7 @@ evidence: results and their status come from the records each entry links.
 | [A497](#a497--read-one-fixed-stage-in-other-orders-random-peeling-and-the-pair-rule-on-its-own-knots) | Read one fixed stage in other orders: random peeling and the pair rule on its own knots | scaffold | Assumed |
 | [A498](#a498--read-where-a-sets-hidden-bits-pass-by-deleting-the-knots-of-its-ten-closest-partners-against-whole-late-names-matched-on-knots-deleted) | Read where a set's hidden bits pass by deleting the knots of its ten closest partners, against whole late names matched on knots deleted | scaffold | Assumed |
 | [A499](#a499--read-a-sets-fixing-of-outside-names-at-matched-bits-of-the-set-against-re-readings-of-the-same-stage) | Read a set's fixing of outside names at matched bits of the set, against re-readings of the same stage | scaffold | Assumed |
+| [A500](#a500--read-a-sets-words-as-a-union-of-fixing-patterns-over-the-names-sharing-a-knot-with-it-each-distinct-pattern-counted-once) | Read a set's words as a union of fixing patterns over the names sharing a knot with it, each distinct pattern counted once | scaffold | Assumed |
 
 ## Entries
 
@@ -9383,3 +9384,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** The rule could return only "the stage's" or "mixed" and its γ clause is met by the final stage alone on half the histories; read F4-first orders; read every name's i exactly; match on knots held instead of bits.
 - **History.**
   - 2026-12-10 · Registered with the study's close; the matched point was tested at ⅛ and ¼ and the selection by F4′ and drawn old names (the referee). [Finding](../research/FIX-RATE-20261210-001/finding.md).
+
+### A500 · Read a set's words as a union of fixing patterns over the names sharing a knot with it, each distinct pattern counted once
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** The fixing-patterns pilot holds the word of every name outside names 100 to 115 (S) and records, as S's pattern, each name of S forced to 0, forced to 1 or free, with the third name's value for each knot holding two names of S; it counts each distinct pattern once and asks whether a statistic of the patterns tracks S's bits within 0.3 bit.
+- **Why.** Under a held outside word S's words are given by single-name and two-name conditions, so S's words are exactly the union of the patterns' sets.
+- **Rests on it.** "No simple statistic of the fixing patterns tracks S's bits across histories" (the pilot stop).
+- **Challenge.** Hold fewer outside names (the names S nearly fixes: the referee finds misses of 0.01 to 0.25 bit for one to four of them, though those are not patterns); weight patterns by the outside words that give them (needs a model counter); whiten the patterns (free names no knot forces); remove names in one knot first.
+- **History.**
+  - 2026-12-10 · Registered with the pilot's stop; the advisor's candidate statistic was tested on five more histories by the referee and failed. [Finding](../research/FIX-PATTERNS-20261210-001/finding.md).

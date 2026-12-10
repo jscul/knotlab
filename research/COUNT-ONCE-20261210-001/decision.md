@@ -50,3 +50,40 @@ These directions and ratings are the stand-in advisor's (Opus 5.5 at maximum eff
 **Basket:** LEVEL-LOCAL-20261210-001#2 (where a fixed set levels off; 3/3, 2/3) and EMERGENT-RATE-20261210-001#2 (what a fixed set's five-name facts are; 2/3, 3/3) are not taken. This study took ORDER-FREE-20261210-001#1.
 
 **Advisor:** The stand-in advisor (Opus 5.5) checked the design before the freeze. Its population point was adopted (the ladder counts single-write stages; the census flags them). Its conjecture that one-name stages win at large sizes failed to 30 names, and it withdrew the argument behind it. At the close it found the first rung's upward error and wrote the directions. [Hivemind](../../docs/ADVISOR_HIVEMIND.md)
+
+## Final report as sent
+
+Sent to the owner in the study's thread on 2026-12-10 at about 11:00 UTC, with a link to the finding.
+
+**Counting every coherent structure once, structures whose knots all share one name win only at very small sizes. From 12 to 30 names the largest family has no shared name, and its lead grows with the names.**
+
+- **Exact to 8 names.** One shared name makes up 100% of the coherent structures at 5 names, 62% at 6, 34% at 7 and 17% at 8. At 7 and 8 names, two shared names is the most common shape (72% at 8).
+- **12 to 30 names**, sampled and checked exactly where possible. The largest family has no small set of names that every knot holds. Its busiest name's share of the knots falls from 41% to 18%.
+  - It outnumbers one-shared-name structures by about 2⁸ at 12 names, and by 2³² to 2⁴⁵ at 30.
+  - It gains roughly 1.5 to 2 bits for each added name.
+  - Two shared names fall behind too: at 18 names they are at most 2⁻²⁵ of the family.
+- **For your picture.** The one weighting the structure supplies by itself favours no centre. It favours structures whose knots spread evenly over the names. This holds as far as 30 names; what exactly that family is, I haven't described yet.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt · which shape wins when each coherent structure counts once | **Status:** Successful · exact to 8 names, computed to 30, refereed (confirmed with fixes) | One shared name leads only at 4 to 6 names; the family with no shared name leads from 12 to 30 |
+| Local direction · the structure's own weighting | Continue | The winning family is measured but not yet described |
+| Broader exploration · how much freedom a coherent structure can carry | Searching | Both families grow at the same leading rate; the contest is about one extra bit per name |
+| Long-term goal · G17 typical and rare patterns | Capability gained | A weighting with no law in it, and its typical shape up to 30 names |
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | What the family with no shared name is | 3/3 — Barrier | 2/3 — Testable | Read the stored structures at 24 names: shared names, knots per name and pair, states → a description whose own count matches within 5 bits | Selected · awaiting go-ahead |
+| 2 | The count with tight error bars | 2/3 — Substantial | 3/3 — Ready | More samples at the low levels and a reverse run → the lead known to ±3 bits at 24–36 names | Alternative · deferred |
+| 3 | Can any coherent structure carry more freedom than one free set of pairs? | 3/3 — Barrier | 1/3 — Stated | A proof that the count is at most 2^(C(n,2)(1+o(1))) → proof, or a family that beats it | Alternative · deferred |
+| 4 | Are the line's objects (the five-name kind and others) common when nothing chooses? | 2/3 — Substantial | 3/3 — Ready | Their shares in the exact census and at 18 names → each share with an interval, beside the law's 25 of 32 | Alternative · deferred |
+| 5 | Leftovers, as one | 1/3 — Incremental | 3/3 — Ready | Score the rest of the frozen predictions | Alternative · deferred |
+
+The advisor (Opus 5.5, standing in for Fable) wrote these. Earlier it had predicted that one-shared-name structures would win again at larger sizes. They didn't, up to 30 names, and it withdrew the argument behind that prediction. I'd rate #4 nearly level with #1: it asks directly whether the structure itself, with no law, makes the line's objects common.
+
+**Corrections:** one, Not a block: three labels in this study's frozen plan.
+**Goals:** G17 moved.
+**Assumptions:** A501 ("counting each structure once is the structure's own weighting"), A502 (the ladder method, a scaffold).
+**Scaffolds:** the ladder method was checked against a second, independent method at 12 names and against a direct count of the two-shared-name family. Both agree, so the result is about the structures, not the method.

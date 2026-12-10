@@ -1,0 +1,175 @@
+{
+ "gate": {
+  "cases": {
+   "ok": 353,
+   "timeout": 5
+  },
+  "locality_A": {
+   "full_median": 4.616295707525948,
+   "histories": 23,
+   "no_first10": {
+    "below_random": 22,
+    "kept_knots_median": 2705,
+    "kept_share_median": 0.047053449757847546,
+    "random_share_median": 0.3920347718377382
+   },
+   "no_top10": {
+    "below_random": 23,
+    "kept_knots_median": 2483,
+    "kept_share_median": 0.0,
+    "random_share_median": 0.16346836412690954
+   },
+   "no_top10_le_no_first10": 22,
+   "no_top10_outside_first10": {
+    "below_random": 23,
+    "kept_knots_median": 2559,
+    "kept_share_median": 0.0007467211840099334,
+    "random_share_median": 0.2563752359570444
+   },
+   "top10_overlap_first10_median": 4
+  },
+  "redundant": {
+   "A 1200": {
+    "max": 0.01831031159653068,
+    "mean_share": 0.013051418375002543,
+    "min": 0.008746355685131196,
+    "stages": 32,
+    "start_knot_redundant": 10
+   },
+   "A 150": {
+    "max": 0.0725,
+    "mean_share": 0.02470000793344957,
+    "min": 0.0022727272727272726,
+    "stages": 210,
+    "start_knot_redundant": 22
+   },
+   "A 300": {
+    "max": 0.04791929382093316,
+    "mean_share": 0.021943214994475164,
+    "min": 0.008565310492505354,
+    "stages": 210,
+    "start_knot_redundant": 30
+   },
+   "A 600": {
+    "max": 0.02616464582003829,
+    "mean_share": 0.01893820335087762,
+    "min": 0.010416666666666666,
+    "stages": 32,
+    "start_knot_redundant": 9
+   },
+   "D 1200": {
+    "max": 0.018506278916060808,
+    "mean_share": 0.011420537685044058,
+    "min": 0.006491398896462187,
+    "stages": 12,
+    "start_knot_redundant": 3
+   },
+   "D 150": {
+    "max": 0.036211699164345405,
+    "mean_share": 0.0232946094186005,
+    "min": 0.00904977375565611,
+    "stages": 12,
+    "start_knot_redundant": 1
+   },
+   "D 300": {
+    "max": 0.036,
+    "mean_share": 0.021745608333132445,
+    "min": 0.012484394506866416,
+    "stages": 12,
+    "start_knot_redundant": 2
+   },
+   "D 600": {
+    "max": 0.02620967741935484,
+    "mean_share": 0.016408029178178667,
+    "min": 0.00973393900064893,
+    "stages": 12,
+    "start_knot_redundant": 2
+   },
+   "T 1200": {
+    "max": 0.005,
+    "mean_share": 0.003722605646325934,
+    "min": 0.0029182879377431907,
+    "stages": 12,
+    "start_knot_redundant": 7
+   },
+   "T 150": {
+    "max": 0.0,
+    "mean_share": 0.0,
+    "min": 0.0,
+    "stages": 12,
+    "start_knot_redundant": 0
+   },
+   "T 300": {
+    "max": 0.002861230329041488,
+    "mean_share": 0.0013891660682194284,
+    "min": 0.0,
+    "stages": 12,
+    "start_knot_redundant": 1
+   },
+   "T 600": {
+    "max": 0.005390835579514825,
+    "mean_share": 0.003027178726355796,
+    "min": 0.0,
+    "stages": 12,
+    "start_knot_redundant": 4
+   },
+   "W 1200": {
+    "max": 0.019101876675603216,
+    "mean_share": 0.015847879047671633,
+    "min": 0.009485094850948509,
+    "stages": 16,
+    "start_knot_redundant": 3
+   },
+   "W 150": {
+    "max": 0.04411764705882353,
+    "mean_share": 0.015263764328733716,
+    "min": 0.002680965147453083,
+    "stages": 16,
+    "start_knot_redundant": 2
+   },
+   "W 300": {
+    "max": 0.03207810320781032,
+    "mean_share": 0.021560033421764,
+    "min": 0.0129366106080207,
+    "stages": 16,
+    "start_knot_redundant": 3
+   },
+   "W 600": {
+    "max": 0.026542800265428004,
+    "mean_share": 0.01874081388275899,
+    "min": 0.01115485564304462,
+    "stages": 16,
+    "start_knot_redundant": 3
+   }
+  },
+  "refusals_A": {
+   "by_class": {
+    "mixed": 75630,
+    "order_only": 1613,
+    "tie": 12609
+   },
+   "histories": 64,
+   "histories_under_10pct": 64,
+   "max_share": 0.0607661822985469,
+   "order_only_share_median": 0.017382421326457793,
+   "order_only_share_pooled": 0.017951742866046387,
+   "refused": 89852,
+   "same_as_stored": 64
+  },
+  "refusals_W": {
+   "by_class": {
+    "mixed": 13944,
+    "order_only": 205,
+    "tie": 3179
+   },
+   "histories": 16,
+   "histories_under_10pct": 16,
+   "max_share": 0.026442307692307692,
+   "order_only_share_median": 0.009870229532230722,
+   "order_only_share_pooled": 0.01183056325023084,
+   "refused": 17328,
+   "same_as_stored": 16
+  }
+ },
+ "note": "Gate part only (analyze_of.gate_tables). Part 4 was run with W2 read at 2,000 and 4,000 and W3 added after the advisor check (deviation.md), so its tables are in analysis_reread.json (analyze_reread.weightings)."
+}

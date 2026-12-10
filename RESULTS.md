@@ -2364,5 +2364,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-10 | Does a set's hidden information grow as it fixes the same few old names? (`FIX-RATE-20261210-001`) | — | [folder](research/FIX-RATE-20261210-001/) |
 | 2026-12-10 | How much does a far set still hide once the oldest busy names' word is known? (`GIVEN-BUSY-20261210-001`) | [closure](proofs/GIVEN-BUSY-20261210-001Z/GIVEN-BUSY-20261210-001Z-P001_given_busy_outcome/proof.md) | [folder](research/GIVEN-BUSY-20261210-001/) |
 | 2026-12-10 | Where does a fixed set's hidden information level off, and is it local? (`LEVEL-LOCAL-20261210-001`) | [closure](proofs/LEVEL-LOCAL-20261210-001Z/LEVEL-LOCAL-20261210-001Z-P001_level_local_outcome/proof.md) | [folder](research/LEVEL-LOCAL-20261210-001/) |
-| 2026-12-10 | What survives without the order of births? (`ORDER-FREE-20261210-001`) | — | [folder](research/ORDER-FREE-20261210-001/) |
+| 2026-12-10 | What survives without the order of births? (`ORDER-FREE-20261210-001`) | [closure](proofs/ORDER-FREE-20261210-001Z/ORDER-FREE-20261210-001Z-P001_order_free_outcome/proof.md) | [folder](research/ORDER-FREE-20261210-001/) |
 

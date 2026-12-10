@@ -35,7 +35,7 @@ N = 150
 W1_READS = (5000, 10000)
 W2_READS = (2000, 4000)
 W3_KEPT = 10000
-WT_LAW_A = J.WEIGH_A[:48]
+WT_LAW_A = J.WEIGH_A[:32]
 CFG = {}
 
 
@@ -47,7 +47,7 @@ def cases():
     part = CFG.get('part')
     W = J.stored('W')
     if part in (None, 'weigh'):
-        for s in WT_LAW_A + W:
+        for s in WT_LAW_A + W[:8]:
             yield f'wt:{s}', {'name': s}
     if part in (None, 'reread'):
         for s in J.WEIGH_A + W:
@@ -106,6 +106,62 @@ class EarlyFixed(SW.Chain):
         return True
 
 
+def prune(knots, W):
+    """Lemma 4, repeated: a knot holding a name outside W that no other knot holds says nothing about W."""
+    K = [tuple(k) for k in knots]
+    Ws = set(W)
+    while True:
+        cnt = Counter(v for k in K for v in k)
+        keep = [k for k in K if not any(cnt[v] == 1 and v not in Ws for v in k)]
+        if len(keep) == len(K):
+            return K
+        K = keep
+
+
+def words_fast(knots, W):
+    """Every word W takes, by a depth-first walk over W's names under SAT assumptions (no blocking clauses), after
+    pruning; a name of W in no remaining knot is free. Returns the words as ints with W[j] at bit j."""
+    import numpy as np
+    K = prune(knots, W)
+    present = {v for k in K for v in k}
+    if not K:
+        return np.arange(1 << len(W), dtype=np.int64)
+    s = WH.solver_for(K)
+    out = []
+    order = [j for j, v in enumerate(W) if v in present]
+    free = [j for j, v in enumerate(W) if v not in present]
+
+    def rec(i, ass, val):
+        if not s.solve(assumptions=ass):
+            return
+        if i == len(order):
+            out.append(val)
+            return
+        j = order[i]
+        rec(i + 1, ass + [WH.lit(W[j], 0)], val)
+        rec(i + 1, ass + [WH.lit(W[j], 1)], val | (1 << j))
+    rec(0, [], 0)
+    s.delete()
+    R = np.array(out, dtype=np.int64)
+    for j in free:
+        R = np.concatenate([R, R | (1 << j)])
+    return np.sort(R)
+
+
+def bits_fast(knots, W, split=False):
+    from math import log2
+    import windows as WN
+    R = words_fast(knots, W)
+    m = len(W)
+    rec = {'total': m - log2(len(R))}
+    if split:
+        c = WN.closures(R, m)
+        lr = log2(len(R))
+        rec.update({'seen_by_pairs': m - log2(c[2]), 'three': log2(c[2]) - log2(c[3]), 'four': log2(c[3]) - log2(c[4]),
+                    'five': log2(c[4]) - log2(c[5]), 'wider': log2(c[5]) - lr})
+    return rec
+
+
 def read_stage(knots, n, seed, first10, bits=True):
     rng = random.Random(seed)
     t0 = time.time()
@@ -119,10 +175,11 @@ def read_stage(knots, n, seed, first10, bits=True):
     if bits:
         out = []
         for W in J.no_knot_sets(knots, n, rng, J.SETS):
-            b = J.bits_of(knots, W)
+            b = bits_fast(knots, W, split=True)
             if b['total'] >= 0.05:
-                b['no_top10'] = J.bits_of(J.without(knots, ds['top10_names']), W)['total']
-                b['no_random10'] = [J.bits_of(J.without(knots, rng.sample([v for v in range(n) if v not in W], 10)),
+                top = [v for v in J.top_names(knots, 10 + len(W)) if v not in W][:10]
+                b['no_top10'] = bits_fast(J.without(knots, top), W)['total']
+                b['no_random10'] = [bits_fast(J.without(knots, rng.sample([v for v in range(n) if v not in W], 10)),
                                               W)['total'] for _ in range(J.RANDOM)]
             out.append({'W': W, **b})
         rec['sets'] = out
@@ -210,7 +267,7 @@ def run(case_id, payload):
             sets = {'order_100_115': sorted(v for v, r in rank.items() if 100 <= r < 116), 'law_100_115': law_set}
             rec = {'spearman_rank_degree': spearman_rank_degree(order), 'sets': {}}
             for sname, W in sets.items():
-                rec['sets'][sname] = {'W': W, 'bits': {str(size): J.bits_of(RO.prefix_names(order, size), W)['total']
+                rec['sets'][sname] = {'W': W, 'bits': {str(size): bits_fast(RO.prefix_names(order, size), W)['total']
                                                        for size in (150, 300, 600, 1200)}}
             out[oname] = rec
         return out

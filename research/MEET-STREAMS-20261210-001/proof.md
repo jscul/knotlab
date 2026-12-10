@@ -69,3 +69,18 @@ Faithfulness. On a split every set of crossing triples is consistent (the states
 uniform and opposite show every mixed word), so the closure of the medium, with or without seeds, is a faithful stage
 with the same states (GENERATORS-FIXED's L7, which carries over to endless stages). The made sets above are the closure's.
 
+
+## After the referee (R1, confirmed with fixes; the text above is as frozen)
+
+- **Hypotheses of the exactness theorem.** (1) A sign σ as above; (2) odd places 1 and 2 that can differ across every
+  link (every stream is a path); (3) a meeting's inner names occur only in its two knots and three links, and a block's
+  names only in its own links; (4) seeds are knots on stream or middle block triples. The sign is sufficient, not
+  necessary (D advancing (1, 2) with H through a middle block has none, yet SAT equals the closure).
+- **Windows and compactness.** The construction applies to every window directly, so the window runs test the theorem on
+  windows; compactness adds only that the endless medium forbids what its windows forbid together. The referee tested
+  the endless level with certificates that provably extend (12 × 12 core, 62 seed sets: exact).
+- **Faithfulness of the bare medium** (the referee's proof): non-crossing triples by the split states; an extension
+  lemma (box certificates extend to endless states; by hand, checked on 30 samples); every translation class of crossing
+  triples within four sites certified one-colour (computed); a combination lemma for sites three or more apart (by hand).
+- **Words.** "V column", "the diagonal", "row 0" above read: V's stream at i = a; D's blocks with i = j; the blocks with
+  j = 0. "Bounce medium" is the code's name only.

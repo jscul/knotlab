@@ -1,0 +1,3 @@
+# Synthesis: two streams meeting in a medium repeated two ways
+
+Source-zero synthesis of [the finding](../../../research/MEET-STREAMS-20261210-001/finding.md) and [the decision](../../../research/MEET-STREAMS-20261210-001/decision.md). Two streams meeting through half of K(2,2,2) start a third that neither starts alone. In a medium repeated two ways with four streams, two meetings and a consistent sign, implying equals the forward closure of the seeds along links and through meetings, so three seed knots imply streams starting at steps that double, exactly, on the endless medium: a finite seed whose made set never repeats. New only in positions. Refereed, confirmed with fixes.

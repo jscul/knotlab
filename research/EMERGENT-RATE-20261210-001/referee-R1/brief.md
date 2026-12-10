@@ -1,0 +1,13 @@
+# Referee brief: EMERGENT-RATE-20261210-001 (how fast does emergent information grow under a uniform growth rule?)
+
+Independent referee in /home/jscul/p-vs-np-contact-first. Write ONLY inside research/EMERGENT-RATE-20261210-001/referee-R1/ (report.md; return it in full in your reply if the write is refused). Do not edit other files, commit, or stop other processes. Use .venv/bin/python from the repository root under prlimit --as=8589934592; at most 20 minutes and one or two cores per run. Do not import the authors' modules (windows.py, analyze_er.py): write your own readers. Inputs you may read: the late-kinds study's stored histories and reads (research/LATE-KINDS-20261209-001/histories/*.json.gz, out/read_big_*.json) and the study's outputs.
+
+Read instrument.md (frozen; frozen.sha256), windows.py, analyze_er.py, run.sh, out/*, analysis.json, finding.md, the G6 section of docs/RESEARCH_GOALS.md, research/EMERGENCE-BITS-20261021-001/emergence_bits.md, and the advisor's consultation for this study in docs/ADVISOR_HIVEMIND.md.
+
+1. **What "the whole" is.** Check the claim that a faithful stage hides nothing from its three-name parts (so a whole hiding more than its knots is a set of names with the rest hidden), and that a kind hides log₂(32/24) from its four-name parts in support and 0 statistically. Counterexamples?
+2. **Part 1 counts.** Recompute from the stored reads, on at least 8 law-A and 4 walk-law histories, the relations, their rank per pin, kind sets, forced pinned parities, least-name witnesses and old writes at each size; then the pooled ratios per doubling, the bootstrap and the leave-k-out. Is the bound (relations ≤ forced pinned parities, pin by pin) right in the code?
+3. **Part 2, the fixed sets.** With your own exact reader (a different enumeration, and your own closures), recompute R_W and C_2…C_5 for every window and size on at least 3 law-A and 2 walk-law histories. Are the four terms right, is the split exact, and does a fixed set's hidden information only grow (the lemma that a fresh birth leaves old names' words unchanged and an old write only removes words)?
+4. **The rate.** Is "a measured rate at which emergent information grows" (G6's open item) supported, and in what sense (local exponents over 150 to 1,200 names; the bound on the superlinear phase)? What does held-pins-only miss?
+5. **The reading.** Is the headline fair? Overclaims, the prediction scoring, and the wording (no words from a two- or three-dimensional space for the program's objects).
+
+Verdict first: confirmed / confirmed with fixes / refuted. Report what you could not check.

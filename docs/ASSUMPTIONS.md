@@ -545,6 +545,7 @@ evidence: results and their status come from the records each entry links.
 | [A487](#a487--draw-the-old-third-as-a-name-of-an-independent-held-pair) | Draw the old third as a name of an independent held pair | scaffold | Assumed |
 | [A488](#a488--read-a-kinds-route-by-its-first-change-to-650-births-with-offers-anchored-at-a-follower) | Read a kind's route by its first change, to 650 births, with offers anchored at a follower | scaffold | Assumed |
 | [A489](#a489--count-the-kind-by-relation-a-parity-witnessed-by-a-kind-under-one-pin-founded-by-its-earliest-member) | Count the kind by relation: a parity witnessed by a kind under one pin, founded by its earliest member | scaffold | Assumed |
+| [A490](#a490--read-emergent-information-by-fixed-sets-of-16-names-in-support-and-by-counts-on-held-pins-at-five-names) | Read emergent information by fixed sets of 16 names in support, and by counts on held pins at five names | scaffold | Assumed |
 
 ## Entries
 
@@ -9235,3 +9236,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Count forced parities under all pins whatever their kinds (3,024 sit under the same pins without a kind); found relations by any member (the newborn-begun share is then 24%); read the same fact across pins on old names.
 - **History.**
   - 2026-12-09 · Registered with the study's close. Tested by the first forced birth (it equals the making birth on 686 of 703 new relations) and by the founder rule's alternative. [Finding](../research/RELATION-ROUTES-20261209-001/finding.md).
+
+### A490 · Read emergent information by fixed sets of 16 names in support, and by counts on held pins at five names
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** The emergent-rate study reads G6 two ways on the late-kinds study's stored histories at 150, 300, 600 and 1,200 names. The bits a fixed set of 16 names (the first names, from name 100, from name 300) hides from its parts are taken in support with equal weight on its words, split exactly by the size of the part that first shows a fact. The count of five-name emergent facts is the relations (A489) under held pins only.
+- **Why.** The whole stage hides nothing from its three-name parts, so a whole hiding more than its knots is a set of names with the rest hidden; the support split is exact and cheap at 16 names, and held pins carry most kinds.
+- **Rests on it.** "The count of five-name emergent facts grows faster than the stage"; "a fixed set with no knot among it hides more at every doubling, by less each time"; where the bits sit by part size.
+- **Challenge.** The statistical form of the split (iterative proportional fitting); other set sizes and starting names; pins at two or more steps; the whole stage's bits from its pairs by model counting.
+- **History.**
+  - 2026-12-10 · Registered with the study's close. [Finding](../research/EMERGENT-RATE-20261210-001/finding.md).

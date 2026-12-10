@@ -546,6 +546,7 @@ evidence: results and their status come from the records each entry links.
 | [A488](#a488--read-a-kinds-route-by-its-first-change-to-650-births-with-offers-anchored-at-a-follower) | Read a kind's route by its first change, to 650 births, with offers anchored at a follower | scaffold | Assumed |
 | [A489](#a489--count-the-kind-by-relation-a-parity-witnessed-by-a-kind-under-one-pin-founded-by-its-earliest-member) | Count the kind by relation: a parity witnessed by a kind under one pin, founded by its earliest member | scaffold | Assumed |
 | [A490](#a490--read-emergent-information-by-fixed-sets-of-16-names-in-support-and-by-counts-on-held-pins-at-five-names) | Read emergent information by fixed sets of 16 names in support, and by counts on held pins at five names | scaffold | Assumed |
+| [A491](#a491--read-the-removers-of-a-relations-founding-members-capped-at-3-a-relation-against-birth-order-neighbours) | Read the removers of a relation's founding members, capped at 3 a relation, against birth-order neighbours | scaffold | Assumed |
 
 ## Entries
 
@@ -9247,3 +9248,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** The statistical form of the split (iterative proportional fitting); other set sizes and starting names; pins at two or more steps; the whole stage's bits from its pairs by model counting.
 - **History.**
   - 2026-12-10 · Registered with the study's close. [Finding](../research/EMERGENT-RATE-20261210-001/finding.md).
+
+### A491 · Read the removers of a relation's founding members, capped at 3 a relation, against birth-order neighbours
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** The first-forcing-write study reads every write that removed losing words of a new relation's founding members (at most 3 a relation, seeded) up to the making birth, and compares each with old writes next to it in birth order that removed no word of the set. Nearness is counted in steps apart (co-knotted pairs).
+- **Why.** A founding member loses exactly its 8 losing words, one complementary pair at a time, so its removers are the writes that make the relation; birth-order neighbours measure how often the law draws the set's names at that stage.
+- **Rests on it.** "Removers hold the set's names about four times as often as the writes beside them"; "no name-level pattern covers most of them".
+- **Challenge.** Read every founding member (the referee did: shares move by under 3 points under law A); match on knots per name; condition on what each losing word fixes and ties (the study's direction #2).
+- **History.**
+  - 2026-12-10 · Registered with the study's close. [Finding](../research/FIRST-FORCE-20261210-001/finding.md).

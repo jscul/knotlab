@@ -562,6 +562,7 @@ evidence: results and their status come from the records each entry links.
 | [A504](#a504--with-no-order-read-a-pattern-produces-a-pattern-as-a-set-of-knots-implies-knots-over-a-medium) | With no order, read "a pattern produces a pattern" as "a set of knots implies knots", over a medium | reading | Assumed |
 | [A505](#a505--supply-repeating-chains-as-media-drawn-uniformly-from-small-templates) | Supply repeating chains as media, drawn uniformly from small templates | scaffold | Assumed |
 | [A506](#a506--read-a-three-part-stage-one-layer-up-by-its-parts-majorities) | Read a three-part stage one layer up by its parts' majorities | scaffold | Assumed |
+| [A507](#a507--build-media-of-links-and-meetings-by-hand-to-read-what-a-finite-seed-implies) | Build media of links and meetings by hand to read what a finite seed implies | scaffold | Assumed |
 
 ## Entries
 
@@ -9484,3 +9485,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Other threshold readings, weighted votes, a reading by the part's states rather than its names; parts of even size.
 - **History.**
   - 2026-12-10 · Registered with the generators-and-layers study's close. [Finding](../research/GENERATORS-FIXED-20261210-001/finding.md).
+
+### A507 · Build media of links and meetings by hand to read what a finite seed implies
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** The meeting study supplies its media: three chains of blocks joined by one meeting, and a medium repeated two ways with four streams (H advancing i, V advancing j, D advancing both, R advancing i and lowering j) and two meetings (V and D into R, R and H into V), H linked through a middle block so that a consistent sign exists; seeds on H(0,0), D(0,0), V(i₀,0).
+- **Why.** No native process is known to make links; a supplied medium is a sample, possible under the structure (the referee proved this medium a faithful stage), and the exactness theorem says what any such medium implies.
+- **Rests on it.** "Two streams meeting start a third"; "three seed knots imply V streams at i₀·2^k, never repeating".
+- **Challenge.** Other directions and meetings (a census under a named weighting); media whose meetings span several indices; whether any growth law or the count makes links (the study's direction #4).
+- **History.**
+  - 2026-12-10 · Registered with the meeting study's close; the middle block moved to D and R gave the same pattern, and removing the sign changed it. [Finding](../research/MEET-STREAMS-20261210-001/finding.md).

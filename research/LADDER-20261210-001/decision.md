@@ -38,7 +38,7 @@ These directions and ratings are the stand-in advisor's (Opus 5.5 at maximum eff
 
 **Intuition, not evidence.** The control's four sources are an exact covering system (four residue classes modulo 4 covering every index once; the literature's covering systems, Erdős, Mirsky and Newman): no fifth gun of the same period fits, which is why a level-3 stream needs children that thin out, like the counter's.
 
-**Corrections:** two, both Not a block, logged in docs/CORRECTIONS.md: the frozen instrument's words (start, source, rung, breeder-like, heights, a source ": a gun"); and my progress note to the owner that "the third rung needs a part that never repeats", shown only for this construction and true in general in the narrower form of the referee's L4.
+**Corrections:** two, logged in docs/CORRECTIONS.md: my progress note to the owner that "the third rung needs a part that never repeats", shown only for this construction and true in general in the narrower form of the referee's L4 (Narrowing); and the frozen instrument's words (start, source, rung, breeder-like, heights, a source ": a gun"; Not a block).
 
 **Goals:** G5 and G17 moved (a configuration that makes makers, and what it takes); checkpoint row added.
 

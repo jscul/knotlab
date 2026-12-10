@@ -563,6 +563,7 @@ evidence: results and their status come from the records each entry links.
 | [A505](#a505--supply-repeating-chains-as-media-drawn-uniformly-from-small-templates) | Supply repeating chains as media, drawn uniformly from small templates | scaffold | Assumed |
 | [A506](#a506--read-a-three-part-stage-one-layer-up-by-its-parts-majorities) | Read a three-part stage one layer up by its parts' majorities | scaffold | Assumed |
 | [A507](#a507--build-media-of-links-and-meetings-by-hand-to-read-what-a-finite-seed-implies) | Build media of links and meetings by hand to read what a finite seed implies | scaffold | Assumed |
+| [A508](#a508--build-the-ladders-media-by-hand-a-gun-the-doubling-counter-and-a-product-meeting) | Build the ladder's media by hand: a gun, the doubling counter and a product meeting | scaffold | Assumed |
 
 ## Entries
 
@@ -9496,3 +9497,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Other directions and meetings (a census under a named weighting); media whose meetings span several indices; whether any growth law or the count makes links (the study's direction #4).
 - **History.**
   - 2026-12-10 · Registered with the meeting study's close; the middle block moved to D and R gave the same pattern, and removing the sign changed it. [Finding](../research/MEET-STREAMS-20261210-001/finding.md).
+
+### A508 · Build the ladder's media by hand: a gun, the doubling counter and a product meeting
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** The ladder study supplies its media: a gun (two streams advancing one count, a carrier and its return) for level 2; for level 3 the doubling counter, a gun whose fired streams advance i every three steps, and one meeting of the counter's streams with the fired ones, whose product no meeting reads; the levels are read by first blocks and "rests on" from the closure.
+- **Why.** No native process is known to make such media; a supplied medium is a sample, possible under the structure, and the closure theorem makes its levels exact.
+- **Rests on it.** "Three exact levels"; "with a gun in place of the counter only four fired streams keep starting streams".
+- **Challenge.** Other constructions of level 3 (without a counter); one medium in which levels stack without end; whether a growth law or the count makes links and meetings.
+- **History.**
+  - 2026-12-10 · Registered with the ladder study's close. [Finding](../research/LADDER-20261210-001/finding.md).

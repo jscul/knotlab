@@ -49,3 +49,35 @@ These directions are the stand-in advisor's (Opus 5.5 at maximum effort; Fable 5
 **Basket:** none taken from the line's basket; this took COUNT-ONCE-20261210-001#1.
 
 **Advisor:** The stand-in advisor (Opus 5.5) checked the design before the freeze. Its points were adopted: count all split types, read the share from the draws, use more starts. At the close it wrote the directions. [Hivemind](../../docs/ADVISOR_HIVEMIND.md)
+
+## Final report as sent
+
+**Counted once, most coherent structures from about 24 names on are three-part.** The names split into three near-equal groups, and every knot holds exactly one name from each group. The literature calls these 3-partite (tripartite) 3-uniform hypergraphs.
+
+- **How many.** Of the members I drew, about half are exactly three-part at 21 names, two thirds at 24, nine in ten at 27, and 73 of 75 at 30. The rest are only one to a few knots off, and each three-part member has exactly one split.
+- **A direct count agrees.** At 21 names, where the whole family's size is known to about a bit, three-part structures are a third to two thirds of it. At 24 to 30 names they match the family within its precision.
+- **Why this shape.** A three-part structure stays coherent whatever its knots: set one group to 0, another to 1, and leave the third free. That leaves room for many knots. And one way of splitting the names already holds about as many structures as all one-shared-name ones together, so the lead comes from the number of ways to split.
+- **A resemblance.** The gate's refusal pattern {abc, abd, cde} is what the literature calls F5. A known theorem says almost all F5-free triple systems are three-part (Balogh and Mubayi, Combinatorica 2012). It covers much denser systems than these, so the referee rightly calls it a resemblance, not the explanation.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt · what the count-once family is | **Status:** Successful · computed, refereed (confirmed with fixes) | Mostly three-part from 24 names, confirmed at fresh sizes and seeds |
+| Local direction · the structure's own weighting | Continue | The shape has a name; whether it wins at every size is open |
+| Broader exploration · what the shape means for the line's objects | Searching | By hand, a three-part structure fixes no parity; not yet read |
+| Long-term goal · G17 typical and rare patterns | Capability gained | The typical shape under the structure's own count |
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Is one split worth one bit per pair of names? | 3/3 — Barrier | 2/3 — Testable | Counts at 36, 42 and 48 names, plus a search for a proof → a proof, or where one-shared-name structures would lead again | Selected · awaiting go-ahead |
+| 2 | What the three-part shape allows among the line's objects (kinds, parities, hidden bits) | 2/3 — Substantial | 3/3 — Ready | Reads on the 425 stored members → each with intervals, beside the law's 25 of 32 | Alternative · deferred |
+| 3 | Account for the whole family to ±2 bits | 2/3 — Substantial | 2/3 — Testable | An identity on the draws and finer counts at 21 and 24 → a gap over 3 bits, or none | Alternative · deferred |
+| 4 | Shape against knots per name | 2/3 — Substantial | 2/3 — Testable | Fixed-size chains at 2 to 9 knots per name → where three-part begins | Alternative · deferred |
+| 5 | Leftovers, as one | 1/3 — Incremental | 3/3 — Ready | Score the rest of the frozen predictions | Alternative · deferred |
+
+The advisor (Opus 5.5, standing in for Fable) wrote these. I'd run #2 beside #1. Its first lemma, that a three-part structure fixes no parity, would mean the structure's own count never makes the full parity class typical. That is the sharpest contrast with the step-by-step line, and it takes minutes to check.
+
+**Corrections:** one, Not a block: a size label in the frozen plan. Before publication, the referee also fixed my citation, one density figure and a run-count bug.
+**Goals:** G17 moved.
+**Assumptions:** A503, a scaffold: the draws' starts and the count confined to one split. A start on a different split moved to near-equal groups, so the result isn't that start's.

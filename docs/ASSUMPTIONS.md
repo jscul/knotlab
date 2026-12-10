@@ -548,6 +548,7 @@ evidence: results and their status come from the records each entry links.
 | [A490](#a490--read-emergent-information-by-fixed-sets-of-16-names-in-support-and-by-counts-on-held-pins-at-five-names) | Read emergent information by fixed sets of 16 names in support, and by counts on held pins at five names | scaffold | Assumed |
 | [A491](#a491--read-the-removers-of-a-relations-founding-members-capped-at-3-a-relation-against-birth-order-neighbours) | Read the removers of a relation's founding members, capped at 3 a relation, against birth-order neighbours | scaffold | Assumed |
 | [A492](#a492--read-a-fixed-sets-gains-on-one-grid-and-locality-by-deleting-knots-against-matched-random-deletions) | Read a fixed set's gains on one grid, and locality by deleting knots against matched random deletions | scaffold | Assumed |
+| [A493](#a493--read-what-an-outside-names-word-explains-of-a-sets-wide-facts-by-holding-it-in-the-union-form-at-four-names) | Read what an outside name's word explains of a set's wide facts by holding it, in the union form at four names | scaffold | Assumed |
 
 ## Entries
 
@@ -9271,3 +9272,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** The uniform random control was not fair (it removes the set's own and the first names' knots and is not matched in age); the referee's birth-matched control sparing those knots leaves a residual of 0.02 to 0.12. Other set sizes and starting names; a model over all cells; matched deletions from one-step against two-step knots.
 - **History.**
   - 2026-12-10 · Registered with the study's close; the deletion control was tested under other choices by the referee and the first draft's locality reading changed. [Finding](../research/LEVEL-LOCAL-20261210-001/finding.md).
+
+### A493 · Read what an outside name's word explains of a set's wide facts by holding it, in the union form at four names
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** The given-busy-names study holds the word of a set B of outside names and reads, for names 100 to 115 (S), E_m(B) = log₂|C_m(R)| − log₂|∪_b C_m(R(b))|, the bits of S's own refused words that m-name parts see once B's word is known, with four names as the main width; it matches orders on i (the bits B's word fixes in S); it scans about 100 names per history (40 sharing a knot with S with most knots, 40 such names and 20 others with equal weight) and adds names while B has at most 128 words.
+- **Why.** The pilot's mean of hidden bits given b mixed facts made up by holding with facts turned visible; the union form counts only S's own refused words and never falls as names are added.
+- **Rests on it.** "One name that the set's word nearly fixes explains about half of the set's facts beyond four-name parts"; "how much a name explains follows how fully the set's word fixes it"; the matched-order comparisons.
+- **Challenge.** Read the whole split by width (H₂ to H₁₆) and each name against its bound H₄ − H₈; read at five names (the referee: the excess for knots and age grows, its sign stays); match orders on the least informative word of B rather than on i; scan names under equal weight over all names; lift the cap.
+- **History.**
+  - 2026-12-10 · Registered with the study's close; the width and the order choice were tested under other choices by the referee (five names; an order by i alone). [Finding](../research/GIVEN-BUSY-20261210-001/finding.md).

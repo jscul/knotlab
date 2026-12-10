@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**451 current results** and 5 superseded ones, from 868 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**451 current results** and 5 superseded ones, from 869 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 868 epics with their closures
+- [Epics](#epics): all 869 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2361,6 +2361,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-09 | Do two pins force a parity, built and natively? (`TWO-PINS-20261209-001`) | [closure](proofs/TWO-PINS-20261209-001Z/TWO-PINS-20261209-001Z-P001_two_pins_outcome/proof.md) | [folder](research/TWO-PINS-20261209-001/) |
 | 2026-12-10 | How fast does emergent information grow under a uniform growth rule? (`EMERGENT-RATE-20261210-001`) | [closure](proofs/EMERGENT-RATE-20261210-001Z/EMERGENT-RATE-20261210-001Z-P001_emergent_outcome/proof.md) | [folder](research/EMERGENT-RATE-20261210-001/) |
 | 2026-12-10 | What does the write that first forces a new relation do? (`FIRST-FORCE-20261210-001`) | [closure](proofs/FIRST-FORCE-20261210-001Z/FIRST-FORCE-20261210-001Z-P001_first_force_outcome/proof.md) | [folder](research/FIRST-FORCE-20261210-001/) |
+| 2026-12-10 | Does a set's hidden information grow as it fixes the same few old names? (`FIX-RATE-20261210-001`) | — | [folder](research/FIX-RATE-20261210-001/) |
 | 2026-12-10 | How much does a far set still hide once the oldest busy names' word is known? (`GIVEN-BUSY-20261210-001`) | [closure](proofs/GIVEN-BUSY-20261210-001Z/GIVEN-BUSY-20261210-001Z-P001_given_busy_outcome/proof.md) | [folder](research/GIVEN-BUSY-20261210-001/) |
 | 2026-12-10 | Where does a fixed set's hidden information level off, and is it local? (`LEVEL-LOCAL-20261210-001`) | [closure](proofs/LEVEL-LOCAL-20261210-001Z/LEVEL-LOCAL-20261210-001Z-P001_level_local_outcome/proof.md) | [folder](research/LEVEL-LOCAL-20261210-001/) |
 | 2026-12-10 | What survives without the order of births? (`ORDER-FREE-20261210-001`) | — | [folder](research/ORDER-FREE-20261210-001/) |

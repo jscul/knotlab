@@ -1,0 +1,1 @@
+reorder.py, swap.py and wholes.py are copies of the order-free study's frozen re-order code (commit ef4e676cce, research/ORDER-FREE-20261210-001/), unchanged, so this study's re-readings use the frozen re-order law.

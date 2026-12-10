@@ -549,6 +549,11 @@ evidence: results and their status come from the records each entry links.
 | [A491](#a491--read-the-removers-of-a-relations-founding-members-capped-at-3-a-relation-against-birth-order-neighbours) | Read the removers of a relation's founding members, capped at 3 a relation, against birth-order neighbours | scaffold | Assumed |
 | [A492](#a492--read-a-fixed-sets-gains-on-one-grid-and-locality-by-deleting-knots-against-matched-random-deletions) | Read a fixed set's gains on one grid, and locality by deleting knots against matched random deletions | scaffold | Assumed |
 | [A493](#a493--read-what-an-outside-names-word-explains-of-a-sets-wide-facts-by-holding-it-in-the-union-form-at-four-names) | Read what an outside name's word explains of a set's wide facts by holding it, in the union form at four names | scaffold | Assumed |
+| [A494](#a494--the-structure-with-no-order-is-every-faithful-stage-ordered-by-inclusion-only) | The structure with no order is every faithful stage, ordered by inclusion only | reading | Assumed |
+| [A495](#a495--read-the-structure-through-histories-of-single-writes-each-checked-by-the-gate) | Read the structure through histories of single writes, each checked by the gate | scaffold | Under challenge |
+| [A496](#a496--weigh-stages-of-one-size-evenly-a-swap-chain-from-the-laws-stage-with-names-knots-and-pair-joinedness-kept) | Weigh stages of one size evenly: a swap chain from the law's stage, with names, knots and pair-joinedness kept | scaffold | Assumed |
+| [A497](#a497--read-one-fixed-stage-in-other-orders-random-peeling-and-the-pair-rule-on-its-own-knots) | Read one fixed stage in other orders: random peeling and the pair rule on its own knots | scaffold | Assumed |
+| [A498](#a498--read-where-a-sets-hidden-bits-pass-by-deleting-the-knots-of-its-ten-closest-partners-against-whole-late-names-matched-on-knots-deleted) | Read where a set's hidden bits pass by deleting the knots of its ten closest partners, against whole late names matched on knots deleted | scaffold | Assumed |
 
 ## Entries
 
@@ -9283,3 +9288,86 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Read the whole split by width (H₂ to H₁₆) and each name against its bound H₄ − H₈; read at five names (the referee: the excess for knots and age grows, its sign stays); match orders on the least informative word of B rather than on i; scan names under equal weight over all names; lift the cap.
 - **History.**
   - 2026-12-10 · Registered with the study's close; the width and the order choice were tested under other choices by the referee (five names; an order by i alone). [Finding](../research/GIVEN-BUSY-20261210-001/finding.md).
+
+### A494 · The structure with no order is every faithful stage, ordered by inclusion only
+
+**Assumed** · 2026-12-10 · reading
+
+- **Statement.** With no order, the structure the growth studies read is the class of all finite faithful stages. A faithful stage is a set of not-all-equal knots whose allowed states show each knot's six words and every other three names all eight, with no pair tied. Each is fixed by its allowed states, since its knots are exactly what those states forbid on three names. Inclusion orders the stages, and it is not time: a history is one chain, a growth law is a weighting on chains. No stage is privileged. The class is a mathematical object used to state results. It is not the modal totality, a native carrier or an ensemble.
+- **Why.** It is the owner's picture of one fixed structure with no ticks, put in the terms the gate already uses.
+- **Rests on it.** The order-free study's four classes (theorem, the stage, the law's weighting, the order) and its lemmas.
+- **Challenge.**
+  - Allow three-name facts that are not knots.
+  - Drop or keep the pair-joined condition. The single-write laws need it; the class does not.
+  - Take infinite stages, or a single limiting stage. Strong amalgamation fails, as the fan example shows; ordinary amalgamation is open.
+  - Find a weighting the structure itself supplies.
+- **History.**
+  - 2026-12-10 · Adopted by the order-free study. [Finding](../research/ORDER-FREE-20261210-001/finding.md).
+
+### A495 · Read the structure through histories of single writes, each checked by the gate
+
+**Under challenge** · 2026-12-10 · scaffold
+
+- **Statement.** The growth studies read the structure through histories in which knots are written one at a time, each write checked by the archived whole-stage gate on the stage so far: law A, the walk law and their arms. Their results are stated along a history: which write first forces a fact, which names were born first, how much a set hides as the history doubles, how often a history holds a fact at a given size.
+- **Why.** A law gives histories one can sample and compute with. The owner's picture is one fixed structure with no ticks, which births only read: the history stands in for that structure.
+- **Rests on it.** The kind's rates and its place on the first names, the first-forcing and newborn results, the gains per doubling, and the growth arms' comparisons.
+- **Challenge.** Read the same stage in other orders; weigh stages of the same size evenly; state results as theorems on every faithful stage. The order-free study did all three. The model is expected to replace this scaffold: the structure is every faithful stage, single writes stay a way of sampling it, and each result is to be stated in the class it belongs to.
+- **History.**
+  - 2026-12-10 · Tested by the order-free study. The gate refuses 98.2% of offers on structure. Five results change:
+    - The kind's frequency is the law's weighting: 0 of 32 stages counted evenly, against 25 of 32 as grown.
+    - Its place on the first names is the stage's: per stage, 0.745 in random readings against 0.743.
+    - The first-forcing write is the order's: other orders pick the law's write 7.1% of the time.
+    - The shrinking of a set's gains per doubling follows the law's order; the final level is the stage's.
+    - A set's hidden bits rest on the stage's busiest names, with no birth label needed.
+
+    [Finding](../research/ORDER-FREE-20261210-001/finding.md).
+
+### A496 · Weigh stages of one size evenly: a swap chain from the law's stage, with names, knots and pair-joinedness kept
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** The order-free study compares each law-A stage at 150 names (W0) with three even weightings:
+  - **W1**, even on faithful, pair-joined stages on the same names with the same number of knots, every name in a knot;
+  - **W2**, W1 with every name's count of knots kept;
+  - **W3**, W1 with the knots of the 50-name prefix held fixed.
+
+  Each is sampled by a swap chain with a symmetric proposal, started from the W0 stage and read at two lengths. The chains never enter a stage holding a self-implying set, so each is even only on the stages it reaches.
+- **Why.** The structure fixes no "often". Counting each stage of a size once is the weighting with no law in it, and the size and density are matched to the law's.
+- **Rests on it.** "The kind's frequency is the law's weighting" (W1 0, W2 1, W3 4 of 32 stages, against 25 as grown); "hidden bits hold under every weighting here" (2.0 to 3.0 bits for a 16-name set with no knot among it).
+- **Challenge.** Other sizes and densities; chains from other starts; W1 without the pair-joined condition (its 16-stage run passed the case limit and was not run); exact sampling of small sizes; a weighting the structure supplies.
+- **History.**
+  - 2026-12-10 · Registered with the order-free study's close. [Finding](../research/ORDER-FREE-20261210-001/finding.md).
+
+### A497 · Read one fixed stage in other orders: random peeling and the pair rule on its own knots
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** To test what belongs to the order, the order-free study reads each fixed stage in two other kinds of order:
+  - **random peeling:** repeatedly remove a uniform knot that the rest does not imply and whose removal keeps the rest pair-joined, then reverse. Knots marked implied are retested every 25 removals.
+  - **the pair rule:** start from a uniform knot, then repeatedly draw a uniform held pair and a uniform unwritten knot of the stage on it. Write the knot when the stage so far implies no unwritten knot of the stage.
+
+  Every prefix of both passes the gate. At 150 names each stage gets four orders of each kind; at 1,200 names, one of each.
+- **Why.** The owner's picture, taken literally: one structure, many readings. What changes between readings belongs to the order.
+- **Rests on it.**
+  - "The first-forcing write is the order's" (7.1% recurrence per stage).
+  - "Kinds on the first names is the stage's" (0.745 against 0.743 per stage).
+  - "The shrinking gains follow the law's order" (on prefix clocks and on the referee's clock by the order's first names).
+- **Challenge.** Uniform legal orders; other re-order laws; a clock by knots instead of names (tested on 12 histories, with the same result); 3 of 256 pair-rule orders ended in a dead end.
+- **History.**
+  - 2026-12-10 · Registered with the order-free study's close. [Finding](../research/ORDER-FREE-20261210-001/finding.md).
+
+### A498 · Read where a set's hidden bits pass by deleting the knots of its ten closest partners, against whole late names matched on knots deleted
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** After referee R1 (post hoc), the order-free study read names 100 to 115 at 1,200 names (32 law-A and 16 walk-law histories) with these deletions:
+  - the knots of the ten names outside the set sharing the most knots with it (its partners, chosen with no birth label);
+  - only the knots joining the set to them;
+  - only their knots that avoid the set.
+
+  Each is set against whole names from 200 to 1,199, as many as it takes to match the knots deleted, or against as many of the set's other knots.
+- **Why.** The referee's control: hold the count of knots deleted fixed and vary which names are deleted.
+- **Rests on it.** "A set's hidden bits rest on the stage's busiest names and the knots among them, the names sharing most knots with the set the strongest part" (referee R2 widened the first reading, which named the partners alone).
+- **Challenge.** Other sets, sizes and partner counts; matched controls among early names that are not partners; a reading with no deletion.
+- **History.**
+  - 2026-12-10 · Registered with the order-free study's close. [Finding](../research/ORDER-FREE-20261210-001/finding.md).

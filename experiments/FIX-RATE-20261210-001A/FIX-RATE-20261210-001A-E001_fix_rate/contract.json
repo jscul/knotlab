@@ -1,0 +1,29 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "F4' (ranks 5 to 8); random peelings and the pair rule against the law's order.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "FIX-RATE-20261210-001A-E001",
+  "first_signal": "i(F4) at matched bits equal across orders.",
+  "forbidden_inputs": "No reader.",
+  "input_revision": "73ffd865512ddde1def72bea056082c5a6213e0e",
+  "input_sha256": {
+    "research/FIX-RATE-20261210-001/analyze_fr.py": "ce06e6cfedb16cf81c00890e7d332f3916edb57b72361679b4869c34fadf459c",
+    "research/FIX-RATE-20261210-001/fixrate.py": "996b27a3a46c789c3a6d80aa0ac73965f0dc37b0e4d22ffb9d3c89436eac2184",
+    "research/FIX-RATE-20261210-001/frozen.sha256": "c721fd57a186b484ad93bdef57efb49fcdeae01d4c41967dd550b89509b68375",
+    "research/FIX-RATE-20261210-001/instrument.md": "37758f3aee8783ae7533faf9af4ff44d13e48464e4d1cab4cebdc12bca770ee1",
+    "research/FIX-RATE-20261210-001/reorder.py": "d03d90334619b421b3bb9a6c465a26aa2a5b5f032ad95edb4956fabb6f8f00b0",
+    "research/FIX-RATE-20261210-001/run.sh": "fddb5b69ed9dac02e6cc6b7a918bfea4ff02e9c1d8f887a86de72f9d2a2bac59",
+    "research/FIX-RATE-20261210-001/swap.py": "ce17417061f4dc150a4459a43decca6eae52541d5b5ba66bd8708191f70149fe",
+    "research/FIX-RATE-20261210-001/wholes.py": "b19b151e56526f409b9077b91234cc1903d034851d6a131d2d179b0ac5f4f2d3"
+  },
+  "inputs": "The late-kinds study's stored histories, 18 fresh ones at 1,200 names; the order-free study's frozen re-order code.",
+  "nonclaims": "One set per history; matched bits compare different parts of one stage.",
+  "preregistration": "research/FIX-RATE-20261210-001/instrument.md",
+  "primary_observable": "i(F4) and E4(F4) at matched bits of the set, by order.",
+  "question": "Does a set's hidden information grow as it fixes the same few old names, in the law's order and in re-readings of the same stage?",
+  "resource_ceiling": "About an hour on 8 processes, 8 GB each.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "The stage's if both orders say yes (i(F4) at half the set's bits >= 3.0 and gamma >= 0.8) on 8 of 12 law-A histories; the order's if the law's order says yes on 8 and the re-readings on at most 4; no if the law's order says yes on at most 4; else mixed; then the two-table report.",
+  "ticket": "FIX-RATE-20261210-001A"
+}

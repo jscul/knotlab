@@ -1,0 +1,32 @@
+{
+  "branch": "code_analysis",
+  "cheapest_control": "Pure closure against SAT on random seed sets; the unbalanced medium; direction variants.",
+  "evidence_stage": "exploratory",
+  "experiment_id": "MEET-STREAMS-20261210-001A-E001",
+  "first_signal": "Two streams together implying a third neither implies alone; a made set whose steps double.",
+  "forbidden_inputs": "None.",
+  "input_revision": "cfd45b37f3d54e5720d8e378a990cf40f1417063",
+  "input_sha256": {
+    "research/MEET-STREAMS-20261210-001/bounce.py": "3d92dfcf888fe6bbe0e50e619ff71ba9cfb5d80e5c0574ef4e1cdaa6ac952a53",
+    "research/MEET-STREAMS-20261210-001/closure_check.py": "8625a2a9876025bd6b5d7cfec46d18dd74f3484baa94f0a6a2e02dd3008627da",
+    "research/MEET-STREAMS-20261210-001/directions.py": "b7159e0338bf53f13cc0cb8a976eed10e34de3e46e24427a73a38f883024bf7d",
+    "research/MEET-STREAMS-20261210-001/frozen.sha256": "3d3a6d5178c06408b718a4c9dd792d494edbcd291364e274c2879a48b76e316b",
+    "research/MEET-STREAMS-20261210-001/gadget.py": "af2a1102ab6c9b179991476eebef6b28d62126d309a0bf69fec7f3c7f3e469b9",
+    "research/MEET-STREAMS-20261210-001/instrument.md": "b26b1e71d397777b68b8afd24ea65055c06cd7acaded4eee19d6eeff2a426bdb",
+    "research/MEET-STREAMS-20261210-001/local_check.py": "8ce8ab64f4f84c03eb37477012a3d6c0afbffa8724f54a276b360b44cf5c3f4b",
+    "research/MEET-STREAMS-20261210-001/medium.py": "489ce09305dccd3363b817bd4fc07e0d3682a11a412de33b3d13c0c34570b044",
+    "research/MEET-STREAMS-20261210-001/proof.md": "da2804d135d2a6c34d07d1ef3468a64f231b72fd3bc26482f6096acabe918c0f",
+    "research/MEET-STREAMS-20261210-001/run_m2.py": "4aa882ba08a5484abffc1ebb321720da7caf51399f061a625ed666aec0926772",
+    "research/MEET-STREAMS-20261210-001/runall.sh": "3d8c4984b44fd637a92c26cb6d044faa7050fd5261c38fc96c185368d5336e23"
+  },
+  "inputs": "Media built from scratch (meeting gadget, bounce medium and variants).",
+  "nonclaims": "Supplied media are samples; block triples only for exactness; the bare medium's faithfulness for non-block crossing triples is open; no claim about time or space.",
+  "preregistration": "research/MEET-STREAMS-20261210-001/instrument.md",
+  "primary_observable": "Forbidden one-colour blocks against the forward closure; the doubling pattern; controls.",
+  "question": "With no order, can two streams meet and start a third, and can a finite seed in a medium repeated two ways imply a set that never repeats?",
+  "resource_ceiling": "About twenty minutes in one capped unit.",
+  "schema_version": 1,
+  "status": "Frozen",
+  "stop_rule": "Every frozen run read; then the two-table report.",
+  "ticket": "MEET-STREAMS-20261210-001A"
+}

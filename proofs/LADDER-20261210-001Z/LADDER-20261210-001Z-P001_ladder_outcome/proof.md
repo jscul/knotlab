@@ -1,0 +1,3 @@
+# Synthesis: the ladder of levels
+
+Source-zero synthesis of [the finding](../../../research/LADDER-20261210-001/finding.md) and [the decision](../../../research/LADDER-20261210-001/decision.md). In supplied media of streams and meetings read with no order, a gun keeps starting streams (level 2) and a gun whose fired streams cross the doubling counter keeps starting streams that each keep starting streams (level 3), both exact; with a gun in place of the counter only four fired streams keep starting streams; in every medium of the class a made set holding a level-3 stream cannot repeat (the referee's L4). Refereed, confirmed with fixes.

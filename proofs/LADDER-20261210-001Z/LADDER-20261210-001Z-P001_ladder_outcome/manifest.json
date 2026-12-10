@@ -1,7 +1,15 @@
 {
   "artifact_id": "LADDER-20261210-001Z-P001",
+  "bound_sources": {
+    "artifacts/LADDER-20261210-001A/LADDER-20261210-001A-E001_ladder/terminal.json": "c4a3b72d3a1962d262795299e3b94801b2f78577558df2659c2096d95976db7c",
+    "experiments/LADDER-20261210-001A/LADDER-20261210-001A-E001_ladder/contract.json": "114c9f96807d0b5b28e25828c0017f0125885cc05fa6b1eaaab65443fb1cc79a",
+    "proofs/LADDER-20261210-001Z/LADDER-20261210-001Z-P001_ladder_outcome/proof.md": "97e93b9f84cba92df8679e87a901b5cc5ac059a11d4b2e9d80b548ee411033ca",
+    "proofs/LADDER-20261210-001Z/LADDER-20261210-001Z-P001_ladder_outcome/result.json": "63480e3defafd87a03049815836880f33f2390eac05df773b8a3f3cd55790a06",
+    "research/LADDER-20261210-001/decision.md": "18bfd39114bed04312eeac9966b81f80dbec760a7dfc3c8c607e7e2b9cf93565",
+    "research/LADDER-20261210-001/instrument.md": "8d3931a3b873b4912d0f6d85758822be02c676e1313c467be4c1f7af59b02595"
+  },
   "canonical_id": "LADDER-20261210-001Z-P001",
-  "claim": "Synthesis.",
+  "claim": "Three exact levels with no order: a stream, a stream that keeps starting streams, and one that keeps starting those; a made set holding the third cannot repeat.",
   "dependencies": [
     "LADDER-20261210-001A"
   ],
@@ -12,12 +20,10 @@
     "result": "proofs/LADDER-20261210-001Z/LADDER-20261210-001Z-P001_ladder_outcome/result.json"
   },
   "proof": "LADDER-20261210-001Z-P001",
-  "remaining_obligations": [
-    "Write the synthesis."
-  ],
+  "remaining_obligations": [],
   "schema_version": 3,
   "source_contribution": 0,
-  "status": "Partial",
+  "status": "Proved",
   "ticket": "LADDER-20261210-001Z",
   "title": "The ladder answered"
 }

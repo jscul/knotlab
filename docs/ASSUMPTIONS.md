@@ -559,6 +559,9 @@ evidence: results and their status come from the records each entry links.
 | [A501](#a501--counting-each-faithful-stage-once-is-the-structures-own-weighting) | Counting each faithful stage once is the structure's own weighting | reading | Assumed |
 | [A502](#a502--size-a-family-of-faithful-stages-by-a-ladder-in-the-knot-count) | Size a family of faithful stages by a ladder in the knot count | scaffold | Assumed |
 | [A503](#a503--read-the-count-once-familys-shape-from-chains-started-sparse-and-on-other-splits-and-count-three-part-stages-by-a-ladder-confined-to-one-split) | Read the count-once family's shape from chains started sparse and on other splits, and count three-part stages by a ladder confined to one split | scaffold | Assumed |
+| [A504](#a504--with-no-order-read-a-pattern-produces-a-pattern-as-a-set-of-knots-implies-knots-over-a-medium) | With no order, read "a pattern produces a pattern" as "a set of knots implies knots", over a medium | reading | Assumed |
+| [A505](#a505--supply-repeating-chains-as-media-drawn-uniformly-from-small-templates) | Supply repeating chains as media, drawn uniformly from small templates | scaffold | Assumed |
+| [A506](#a506--read-a-three-part-stage-one-layer-up-by-its-parts-majorities) | Read a three-part stage one layer up by its parts' majorities | scaffold | Assumed |
 
 ## Entries
 
@@ -9448,3 +9451,36 @@ evidence: results and their status come from the records each entry links.
   - Types further than two from equal parts (several bits smaller each step at 21 names).
 - **History.**
   - 2026-12-10 · Registered with the family-shape study's close. The referee recomputed every read, the base, the identity (exact at 6 and 9 names) and two 21-name types with its own code. [Finding](../research/FAMILY-SHAPE-20261210-001/finding.md).
+
+### A504 · With no order, read "a pattern produces a pattern" as "a set of knots implies knots", over a medium
+
+**Assumed** · 2026-12-10 · reading
+
+- **Statement.** In the fixed structure (every faithful stage, A494) nothing happens, so the one way a part brings another about is implication: t produces u over a stage S when S + t implies u and S does not (the unwritten u whose one-colour states all have t one-colour). Producing is a relation between two stages, not a fact inside one; whether a product needs its seed is read by removal (the medium with the other products and without the seed).
+- **Why.** No other relation between parts of one fixed structure is native; parentage, rounds and births are readings of an order. Implication is what every faithful stage must respect, and it is exactly what the step-by-step gate never shows (the order-free study's Lemma 2).
+- **Rests on it.** The generators-and-layers study's reading of the owner's two questions: the stream and the fuse as order-free producers, "a chain carries only copies", "made by made is made".
+- **Challenge.** Weighted implication (a triple's one-colour states made rare rather than absent); implication over the count's weighting rather than over one medium; a reading by the inclusion order of faithful stages (which faithful stages a stage extends to) instead of by what is implied.
+- **History.**
+  - 2026-12-10 · Adopted by the generators-and-layers study, after the stand-in advisor's design check. [Finding](../research/GENERATORS-FIXED-20261210-001/finding.md).
+
+### A505 · Supply repeating chains as media, drawn uniformly from small templates
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** The generators-and-layers study supplies its media: a block of 3 or 4 names repeated without end in both directions, 0 to 2 knots inside a block and 1 to 6 between a block and the next, each count and each knot drawn uniformly (seed 101, 20,000 draws; pilot seeds 3). A template is kept when every block state extends both ways and the endless chain is faithful.
+- **Why.** Distance and a direction need a medium that is not the count's dense stage; a repeating chain is the smallest such medium, and the endless chain is read exactly from finite windows. The chains are samples (A347): they are faithful stages, so possible under the structure; how often they carry anything is a note under this weighting.
+- **Rests on it.** "9 of 3,799 faithful templates carry a written knot's consequences to every distance; one stream in 11,161 over both draws."
+- **Challenge.** Blocks of five or more names; knots spanning more than two blocks; media repeated two ways; a weighting of templates by their own count of faithful extensions.
+- **History.**
+  - 2026-12-10 · Registered with the generators-and-layers study's close. The referee reproduced the census and read every span. [Finding](../research/GENERATORS-FIXED-20261210-001/finding.md).
+
+### A506 · Read a three-part stage one layer up by its parts' majorities
+
+**Assumed** · 2026-12-10 · scaffold
+
+- **Statement.** A part of a three-part stage is read as one distinction by the majority of its names (odd parts; ties set apart), and the three readings' words are tested by K1–K3. Unanimity (a part read only when all its names agree) and parity are read beside it.
+- **Why.** The tower line already reads blocks by majority; a three-part stage has three natural blocks.
+- **Rests on it.** "Counted once, the whole reads as one knot of its three parts by majority" (127 of 145 draws; random crossing sets at the same density agree). By unanimity it holds by definition; by parity it fails on every draw.
+- **Challenge.** Other threshold readings, weighted votes, a reading by the part's states rather than its names; parts of even size.
+- **History.**
+  - 2026-12-10 · Registered with the generators-and-layers study's close. [Finding](../research/GENERATORS-FIXED-20261210-001/finding.md).

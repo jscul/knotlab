@@ -46,3 +46,42 @@ The advisor challenged the test with a meeting that has a two-use dependence, th
 **Scaffolds:** The growth law, the test and access to the whole present pattern remain supplied.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 test deletion and order. Neither asks what makes the next product.
+
+## Final report as sent
+
+2026-12-11 15:25 PST
+
+**Yes. Growth has already written the record it needs.** In both versions of the rule, the present knots reveal every earlier choice needed for the next doubling. We could even withhold the [two starting readings](https://github.com/jscul/knotlab/blob/main/research/WRITTEN-CHOICES-20261211-001/recovery.md). The knots recover those too.
+
+The clue is **who helped make whom**. For each product, ask whether one of its inputs directly helped make the other. Once the inputs are known, checking that fact back **three generations** distinguishes the intended uses. We can check all the written pairs at once. [Proof](https://github.com/jscul/knotlab/blob/main/research/WRITTEN-CHOICES-20261211-001/uses.md)
+
+At 8, product 279 had already done other work. It joined the recovered list exactly when 149 used it, before their new product was finished. [All 16 primary cases](https://github.com/jscul/knotlab/blob/main/research/WRITTEN-CHOICES-20261211-001/referee/review.md) passed. Ignoring unfinished uses missed the newest choice in all eight pending cases.
+
+The [independent review](https://github.com/jscul/knotlab/blob/main/research/WRITTEN-CHOICES-20261211-001/audit/review.md) confirmed the proof for every legal order from the finish at 4 onward. The reader may inspect the whole pattern, but it needs no separate memory between births.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Recovering earlier choices | **Status:** Successful · proved | No stored list, birth order or count rules needed |
+| Recognizing the next use | Continue | [All 1,888 checks](https://github.com/jscul/knotlab/blob/main/research/WRITTEN-CHOICES-20261211-001/replay/replay.md) agreed, including at 32 |
+| Growth directing its own production | Searching | The existing law still supplies the meeting that makes the product |
+| G5 Dynamics and G9 Witnesses | Capability gained | The present pattern supplies the evidence for the next choice |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can the binding choose which inputs meet to make the next product? | 3/3 — Barrier | 3/3 — Ready | At 4 and 8, hide the meeting and compare possible pairs → unique choices or a rival | Selected · awaiting go-ahead |
+| 2 | Read each use before decoding all the knots | 2/3 — Substantial | 2/3 — Testable | Compare small surroundings of written pairs → a direct test or a clash | Alternative · deferred |
+| 3 | Recover the order of two births | 1/3 — Incremental | 3/3 — Ready | Exchange two recorded births → forced order or a valid reversal | Alternative · deferred |
+
+**STOP on recovering the record.** I’d take #1. We can now recognize which product to use once it exists. The four saved cases let us test whether the earlier bindings can also choose the pair **before the product exists**. The three-generation result gives #2 a starting point. The two orders already agree on the choices, so #3 matters less.
+
+**Corrections:** None. The study checks passed. A broader check flagged a pre-existing omission in unrelated project instructions.
+
+**Goals:** G5 and G9 advanced. Closed B406 and recorded #1 as B407.
+
+**Assumptions:** Updated A516 and added A517.
+
+**Scaffolds:** The growth law, the test and access to the whole present pattern remain supplied.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 test deletion and order. Neither asks what makes the next product.

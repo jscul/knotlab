@@ -572,6 +572,7 @@ evidence: results and their status come from the records each entry links.
 | [A514](#a514--compare-two-supplied-candidates-and-allow-an-earlier-name-to-be-read-with-them) | Compare two supplied candidates and allow an earlier name to be read with them | scaffold | Assumed |
 | [A515](#a515--treat-every-completed-output-used-only-in-its-finish-as-a-candidate) | Treat every completed output used only in its finish as a candidate | scaffold | Assumed |
 | [A516](#a516--compare-whole-bindings-and-remember-the-product-when-its-pair-is-used) | Compare whole bindings and remember the product when its pair is used | scaffold | Assumed |
+| [A517](#a517--read-the-earlier-choices-from-the-current-knots) | Read the earlier choices from the current knots | scaffold | Assumed |
 
 ## Entries
 
@@ -9611,4 +9612,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** This identifies the doubling H advance under A512. It assumes two starting readings, access to the whole present, the stated comparison and retention of one extra name per return. The other births, fair progress and roles used to score the result belong to the earlier law. The chosen orders are examples without a weighting.
 - **Challenge.** Erase the remembered choices and try to recover them from the current knots alone, without replaying births or using the law’s counts. Separately try to locate the two initial readings. Check whether the H claim can be detected from the completed bindings alone.
 - **History.**
+  - 2026-12-11 · [Earlier choices from the current knots](../research/WRITTEN-CHOICES-20261211-001/recovery.md). In both versions of A512 the present record supplies both earlier readings and all choices from the finish of H₄ onward. This removes the need to keep the set between births. Counting an unfinished use is essential. The original comparison and its proof stand.
   - 2026-12-11 · [First design](../research/WHOLE-CHOICE-20261211-001/instrument.md) · [Repeat design](../research/WHOLE-CHOICE-20261211-001/repeat_design.md) · [Proof](../research/WHOLE-CHOICE-20261211-001/recurrence.md) · [Replay](../research/WHOLE-CHOICE-20261211-001/repeat/replay.md). A single matching binding admits a refused successor. The comparison gives the eligible product in every order in both starts. The H claim leaves all compared bindings intact and is visible as a written knot. Four histories reproduce the repeated choice through 16, including when other uses finish first.
+
+### A517 · Read the earlier choices from the current knots
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Give just the complete unordered knots of a finite reachable stage of either version of A512 from the finish of H₄ onward. Read which two inputs made each finished product and all the pairs in claims, including pending claims. Test these pairs for indirect dependence or for the pattern of direct uses over three generations. Read each stage afresh, with no count arithmetic, role labels, order replay or saved list. Compare with supplying the two earlier readings in A516.
+- **Why.** The pending use changes what the comparison must remember while every assignment on the earlier names still extends. A list stored separately could conceal what the pattern has written for itself.
+- **Rests on it.** The recognition proof relies on intact records and on the kinds of operations the law permits. The decision can inspect all current knots. The three-generation bound covers a single pair after its making inputs have been identified. The proof leaves other operations to the existing law. The two orders in the replays are examples with no weighting.
+- **Challenge.** Give a reader only the knots near the pair, before identifying inputs. Try to find two identical observations requiring opposite decisions. Separately, withhold the next meeting itself and ask which pairs could make a product that passes the comparison.
+- **History.**
+  - 2026-12-11 · [Design](../research/WRITTEN-CHOICES-20261211-001/instrument.md) · [Direct comparison](../research/WRITTEN-CHOICES-20261211-001/uses.md) · [Reconstruction](../research/WRITTEN-CHOICES-20261211-001/recovery.md) · [Checks](../research/WRITTEN-CHOICES-20261211-001/controls.md). Both tests recover exactly the earlier choices in every legal order, including with both initial readings hidden. Omitting pending uses missed the newest choice in all eight primary pending cases.

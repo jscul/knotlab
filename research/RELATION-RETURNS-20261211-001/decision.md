@@ -50,3 +50,42 @@ Both starts confirmed that failure after all 72 tested omissions. In [19,926 com
 **Scaffolds:** The starting roles, arithmetic of meetings, common finishing name, fair order, selected observations and experimental omissions remain explicit choices.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 are about deletion and order. Neither resolves the two candidates.
+
+## Final report as sent
+
+2026-12-11 14:20 PST
+
+**Yes. An emergent binding can pass a restriction to the next binding, and that can repeat indefinitely.** We also found exactly where the tested bindings fall short of choosing the next birth.
+
+From one knot, the same rule produces bindings on **4 → 6 → 9 → 12 → 15 → …** distinctions in every fair order. In one replay, we removed **all 313 earlier knots** and put back only the combinations allowed by the 12-name binding. With the later births unchanged, we recovered the exact 15-name binding. Leaving out any one of the 12 names defeated the repair. [Proof and replay](https://github.com/jscul/knotlab/blob/main/research/RELATION-RETURNS-20261211-001/whole.md)
+
+The shared finishing distinction had to remain visible in this test. We never fixed its value. With it hidden, **7 → 8 → 9** also worked, provided an earlier restriction stayed in place. [Independent review](https://github.com/jscul/knotlab/blob/main/research/RELATION-RETURNS-20261211-001/referee/review.md)
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| One binding supplies the next | **Status:** Successful · proved | One binding can replace the earlier history for this reading |
+| Successive levels | Proved at every finite depth | The same middle binding receives and passes on the restriction |
+| Choosing the next birth | Obstruction learned | Two candidates can be indistinguishable to both bindings |
+| G5 Dynamics and G9 Witnesses | Capability gained | The binding widens while its logical form repeats |
+
+**What matters next is how growth recognizes its partner.** Two consecutive bindings identify the earlier output. But all 7,904 allowed combinations in the largest comparison admitted all four ways of setting two fresh candidates. Growth allowed only one to pair with the output. [The two candidates](https://github.com/jscul/knotlab/blob/main/research/RELATION-RETURNS-20261211-001/choice.md)
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Let the candidates’ own bindings decide the next pair | 3/3 — Barrier | 2/3 — Testable | Include how each was made → two correct choices or a conflict | Selected · awaiting go-ahead |
+| 2 | Replace the shared finishing name | 2/3 — Substantial | 2/3 — Testable | Try two finishers → two exact repairs or a failure | Alternative · deferred |
+| 3 | Recover birth order from the pattern | 1/3 — Incremental | 3/3 — Ready | Replay known orders → ambiguity or unique order | Alternative · deferred |
+
+**STOP on the fixed-law question.** I’d choose #1 because it tests the missing choice directly on two saved examples. Changing finishers tests a shared dependence. Recovering order adds less now that we can identify the output.
+
+**Corrections:** None. All four research records passed. A broader check flagged a pre-existing omission in unrelated project instructions.
+
+**Goals:** G5 and G9 advanced. Recorded #1 as B403.
+
+**Assumptions:** Updated A512 and added A513 for the restoration test.
+
+**Scaffolds:** We supplied the meeting rules, the common finishing role and which bindings to read.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 address deletion and order.

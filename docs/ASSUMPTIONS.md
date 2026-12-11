@@ -568,6 +568,7 @@ evidence: results and their status come from the records each entry links.
 | [A510](#a510--share-two-names-and-keep-the-first-producer-of-each-signal) | Share two names and keep the first producer of each signal | scaffold | Assumed |
 | [A511](#a511--let-every-input-use-the-same-helper-and-try-all-roles-compatible-with-the-present) | Let every input use the same helper and try all roles compatible with the present | scaffold | Assumed |
 | [A512](#a512--let-each-selected-product-advance-the-other-input-to-a-return) | Let each selected product advance the other input to a return | scaffold | Assumed |
+| [A513](#a513--test-a-binding-by-restoring-all-and-only-its-allowed-words) | Test a binding by restoring all and only its allowed words | scaffold | Assumed |
 
 ## Entries
 
@@ -9559,4 +9560,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The fair-order and probability-one conclusions concern these rules. The six-knot comparison uses a separate helper for the seed advances. Measuring the products and hiding them are two chosen readings. The latter observes the initial guide inputs and up to two interior return signals per earlier interval. With equal weight on possible words before the constraint, the hidden amount is the negative base-two logarithm of the surviving fraction. The omissions and old-name repairs are interventions on a fixed history.
 - **Challenge.** Replace the common name used in every finish, or ask growth to supply the test for meeting without the given counts. Test another weighting before transferring the probability claim.
 - **History.**
+  - 2026-12-11 · [A binding passes on its restriction](../research/RELATION-RETURNS-20261211-001/decision.md). With the finishing name included and open, a single reading replaces all earlier knots for the next reading. Its own allowed words can leave two potential partners indistinguishable.
   - 2026-12-11 · [Rule](../research/PRODUCT-HELPER-20261211-001/instrument.md), [weighting](../research/PRODUCT-HELPER-20261211-001/offers.md), [products given](../research/PRODUCT-HELPER-20261211-001/width/proof.md), [products hidden](../research/PRODUCT-HELPER-20261211-001/hidden/proof.md). In both starts, m+1 products have to be made and used for the hidden reading on 2m+5 names. Its two missing words have the same form up to sign at every width.
+
+### A513 · Test a binding by restoring all and only its allowed words
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** On an intact history of A512 choose earlier and later sets of names. Omit actual written knots, retain every other name and knot, and impose exactly the earlier allowed relation on its names. Require the whole later reading to return, including both missing words being ruled out again, with the same middle reading used twice. A stronger comparison omits the entire prefix through a specified H completion. The finishing distinction may be read but is never assigned a fixed value.
+- **Why.** The same loss can affect two readings without either reading sufficing to recover the other. Restoring only an allowed relation distinguishes the two cases.
+- **Rests on it.** The earlier reading replaces the prefix only for the specified later observation. Keeping the later writes is part of the test. This comparison of assignments does not admit deletions or restoration as legal growth. The names to read are chosen. The two starts differ in how their first advances are supplied.
+- **Challenge.** Hide the finishing name or omit the shared early condition. Ask for both the choice of names and the next offer to be recovered without roles, given only observed bindings.
+- **History.**
+  - 2026-12-11 · [Entire prefix](../research/RELATION-RETURNS-20261211-001/whole.md), [product creation](../research/RELATION-RETURNS-20261211-001/supply/proof.md), [choice of partner](../research/RELATION-RETURNS-20261211-001/choice.md). The earlier binding can replace all previous knots at widths 4, 6, 9, 12 and onward. The hidden seven-name comparison needs a retained earlier condition. Two fresh candidates can have the same joint possibilities with both earlier bindings while their offers differ.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**480 current results** and 5 superseded ones, from 886 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**482 current results** and 5 superseded ones, from 887 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 82 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 84 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 19 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 886 epics with their closures
+- [Epics](#epics): all 887 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -267,6 +267,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · A binding can repair a selected product birth** (`RELATION-RETURNS-20261211-001-D004`).
   An earlier reading alone suffices after either physical omission in a product birth, through arbitrarily many subsequent levels. Losing the earlier arriving input as well defeats the repair.
   [proof P001](proofs/RELATION-RETURNS-20261211-001W/RELATION-RETURNS-20261211-001W-P001_product/proof.md), [epic closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md)
+- **2026-12-11 · A different production with the same subsequent hidden bindings** (`RIVAL-RETURNS-20261211-001-D001`).
+  Substitution preserves the words and individual product creation and H-use necessities across subsequent returns when the carrying advances stay hidden and intact. The law refuses the alternate meeting.
+  [proof P001](proofs/RIVAL-RETURNS-20261211-001P/RIVAL-RETURNS-20261211-001P-P001_substitution/proof.md), [epic closure](proofs/RIVAL-RETURNS-20261211-001Z/RIVAL-RETURNS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · A single omission revealing the role of the advance helper** (`RIVAL-RETURNS-20261211-001-D002`).
+  The altered meeting can dispense with the arrival at 4. The later hidden readings still need it unless the first advance also uses the replacement.
+  [proof P001](proofs/RIVAL-RETURNS-20261211-001P/RIVAL-RETURNS-20261211-001P-P001_substitution/proof.md), [epic closure](proofs/RIVAL-RETURNS-20261211-001Z/RIVAL-RETURNS-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · A new advance inherits the earlier dependence** (`UNUSED-PRODUCTS-20261211-001-D001`).
   The all-name test ties at 4 and picks a refused product at 8. A different claim can remove the eligible product from the unused list without removing its offer.
   [proof P001](proofs/UNUSED-PRODUCTS-20261211-001P/UNUSED-PRODUCTS-20261211-001P-P001_unused/proof.md), [epic closure](proofs/UNUSED-PRODUCTS-20261211-001Z/UNUSED-PRODUCTS-20261211-001Z-P001_decision/proof.md)
@@ -2466,6 +2472,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Necessary feedback with one fresh distinction at a time (`FRESH-RETURNS-20261211-001`) | [closure](proofs/FRESH-RETURNS-20261211-001Z/FRESH-RETURNS-20261211-001Z-P001_single_birth_obligation/proof.md) | [folder](research/FRESH-RETURNS-20261211-001/) |
 | 2026-12-11 | Can the products take over the helper’s work? (`PRODUCT-HELPER-20261211-001`) | [closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md) | [folder](research/PRODUCT-HELPER-20261211-001/) |
 | 2026-12-11 | Can an emergent binding produce the next one, repeatedly? (`RELATION-RETURNS-20261211-001`) | [closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md) | [folder](research/RELATION-RETURNS-20261211-001/) |
+| 2026-12-11 | Can a rival product do the same work? (`RIVAL-RETURNS-20261211-001`) | [closure](proofs/RIVAL-RETURNS-20261211-001Z/RIVAL-RETURNS-20261211-001Z-P001_decision/proof.md) | [folder](research/RIVAL-RETURNS-20261211-001/) |
 | 2026-12-11 | Choosing the next partner among all unused products (`UNUSED-PRODUCTS-20261211-001`) | [closure](proofs/UNUSED-PRODUCTS-20261211-001Z/UNUSED-PRODUCTS-20261211-001Z-P001_decision/proof.md) | [folder](research/UNUSED-PRODUCTS-20261211-001/) |
 | 2026-12-11 | Can the whole binding identify a partner already used? (`WHOLE-CHOICE-20261211-001`) | [closure](proofs/WHOLE-CHOICE-20261211-001Z/WHOLE-CHOICE-20261211-001Z-P001_decision/proof.md) | [folder](research/WHOLE-CHOICE-20261211-001/) |
 | 2026-12-11 | Can growth recover earlier choices from its present knots? (`WRITTEN-CHOICES-20261211-001`) | [closure](proofs/WRITTEN-CHOICES-20261211-001Z/WRITTEN-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/WRITTEN-CHOICES-20261211-001/) |

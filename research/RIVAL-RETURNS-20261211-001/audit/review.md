@@ -1,0 +1,29 @@
+# Independent review of substituting the earlier arrival
+
+**Finding.** When 85 replaces 87 in the production at 4, that product's birth and its one H use stay indispensable to both subsequent hidden readings. The substitutions differ when the making of 87 is omitted or when the reading starts at the changed production. Keeping the original V observation and changing the V input has a different result. All comparisons are on finite edited records with the later writes already specified. [Design](../instrument.md) · [Original hidden readings](../../PRODUCT-HELPER-20261211-001/hidden/proof.md)
+
+## Why the original lists cannot tell the carrier inputs apart
+
+At a fixed finishing letter, take its opposite as true. Let \(P\) be the previous selected product, \(b\) its arriving input, \(C\) its first advance and \(Y\) its second. In the five-knot example \(C=85\) and \(Y=87\). Their makers require \(P,b\) for \(C\), and \(C,P\) for \(Y\). Neither advance is given in a hidden reading. In the least completion, forcing \(C\) already required \(P\), so \(Y\) is forced precisely when \(C\) is forced. Their physical names and possible values in arbitrary assignments remain distinct. [Projection onto signals](../../PRODUCT-HELPER-20261211-001/logic/proof.md#old-assignments-and-the-exact-relation)
+
+Consequently replacing \(Y\) by \(C\) in the new meeting, its first advance, or both leaves the same implications active in every least completion from observed positives. The statement holds for every subset of the displayed names at each sign. It also holds after omitting either knot of a selected product's birth, its H use or its Q use. Those omissions leave the two carrier advances intact. If an edited production itself is omitted, the matching occurrence in each copy loses its implication because its private distinction appears nowhere else. The previous hidden theorem now supplies the exact two missing words, freedom of every proper part, release on each selected birth or H omission, and persistence on each Q omission. The observed interior R names already supply that portion of the return. Testing Q's necessity for the full unassisted return requires the separate [two-supply calculation](../../PRODUCT-HELPER-20261211-001/supply/proof.md#cuts-and-repairs).
+
+The same check works across finitely many substitutions. On an earlier product's stream, each positive advance after the first needs the preceding two signals. The first already needs the product itself. Induction gives the same forced status for every positive advance if their chain of actual makers is intact and none of its positive advances is supplied separately. If the first advance itself is cut, all the positive advances remain absent in least completion. A cut between the two proposed names can separate them. At consecutive substitutions the first helper may already have changed, but the first advance still requires its own product. The original least closure therefore satisfies the modified implications and the modified least closure satisfies the originals, which proves equality by minimality. Both proposed inputs must already be available and the two inputs of each occurrence must stay distinct. This proof applies to the stated primary observations with private names hidden. Agreement of projected words alone supplies no equality theorem for arbitrary later observations or cuts. [Reviewed substitution argument](../proof/proof.md#positive-advances-in-a-least-completion)
+
+## Controls that distinguish the copies
+
+Copy A is the original. Copy B changes the meeting input, and copy C also changes the first advance helper. In the table, **retained** means the two complementary exclusions hold on the named list. **Free** means all words extend.
+
+| Omission or observation | A | B | C |
+| --- | --- | --- | --- |
+| Omit either knot making 87 and read the original list at 4 | Free | Retained | Retained |
+| Same omission, read at 8 or 16 | Free | Free | Retained |
+| Omit either knot making 85 at any of these targets | Free | Free | Free |
+| Restart at H₄, the guide V and 87, then read at 8 or 16 | Retained | Free | Free |
+| Restart there with 85 instead of 87 | Free | Free | Retained |
+
+After losing 87, copy B can still make the product at 4 and advance H. Its first A/B advance still needs 87, so it cannot supply the next selected meeting. Removing 85 also disables 87 whenever 87 itself is hidden. Conversely, observing 87 directly cannot supply its maker input 85, and giving 85 alone cannot force 87 without \(P\). Thus the four-name test on the finishing name, guide V, one of the two carriers and the new product's first advance gives the two exclusions only for A with 87 and C with 85. The restarted readings have the same distinction at 8 and 16. At 4 copy B with 85 still suffices for the first H advance because this earlier endpoint does not need the new A/B advance.
+
+For the other input, hold the original guide V at 4 in the observed list and replace its use by its preceding V. Even with all earlier premises true, the hidden G can be false. The single observed interior on the return from 2 cannot force its terminal R, so the V sequence at 4 has no forced beginning. Supplying its original guide V alone cannot force its predecessor. The altered product cannot be derived and the formerly forbidden word with the later H input false extends, as does its complement. Changing the V observation as well is a different comparison, in which the new measured name can supply the edited meeting. [Physical controls](../controls.md)
+
+These tests establish which restrictions persist in the supplied future record. The unchanged law refuses the substituted pair at its own claim. A growth result would also require an offer rule for that pair and an argument that the needed subsequent writes arise under it. [Earlier eligibility result](../../BEFORE-MEETING-20261211-001/proof/proof.md)

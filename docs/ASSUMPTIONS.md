@@ -569,6 +569,7 @@ evidence: results and their status come from the records each entry links.
 | [A511](#a511--let-every-input-use-the-same-helper-and-try-all-roles-compatible-with-the-present) | Let every input use the same helper and try all roles compatible with the present | scaffold | Assumed |
 | [A512](#a512--let-each-selected-product-advance-the-other-input-to-a-return) | Let each selected product advance the other input to a return | scaffold | Assumed |
 | [A513](#a513--test-a-binding-by-restoring-all-and-only-its-allowed-words) | Test a binding by restoring all and only its allowed words | scaffold | Assumed |
+| [A514](#a514--compare-two-supplied-candidates-and-allow-an-earlier-name-to-be-read-with-them) | Compare two supplied candidates and allow an earlier name to be read with them | scaffold | Assumed |
 
 ## Entries
 
@@ -9572,4 +9573,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The earlier reading replaces the prefix only for the specified later observation. Keeping the later writes is part of the test. This comparison of assignments does not admit deletions or restoration as legal growth. The names to read are chosen. The two starts differ in how their first advances are supplied.
 - **Challenge.** Hide the finishing name or omit the shared early condition. Ask for both the choice of names and the next offer to be recovered without roles, given only observed bindings.
 - **History.**
+  - 2026-12-11 · [Which candidate?](../research/CANDIDATE-BINDINGS-20261211-001/decision.md) The previous choice obstruction concerns just the two earlier lists and candidate names. Their immediate making bindings resolve that comparison jointly. Two other actual candidates remain interchangeable at any fixed number of generations on sufficiently late returns.
   - 2026-12-11 · [Entire prefix](../research/RELATION-RETURNS-20261211-001/whole.md), [product creation](../research/RELATION-RETURNS-20261211-001/supply/proof.md), [choice of partner](../research/RELATION-RETURNS-20261211-001/choice.md). The earlier binding can replace all previous knots at widths 4, 6, 9, 12 and onward. The hidden seven-name comparison needs a retained earlier condition. Two fresh candidates can have the same joint possibilities with both earlier bindings while their offers differ.
+
+### A514 · Compare two supplied candidates and allow an earlier name to be read with them
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Retain the two consecutive readings with the finishing distinction of A513 and a proposed pair of candidates for the next H use. Give the names and memberships of each candidate's immediate production. Compare separate readings, the actual joint reading and longer production histories. One generation exposes both knots making a completed signal and their input names, without labelling inputs at the end of the observation. In a further control ask about one additional name at a time in the joint states.
+- **Why.** Identical individual bindings can have different consequences when earlier names are read with them. Comparing all the joint words also gives a way to disprove a choice by exhibiting a renaming that exchanges the candidates.
+- **Rests on it.** The bounds count generations of production, not steps from the common name. The further control compares both values of that name on a specified earlier combination. It may scan the original thirds in any order, or scan every name individually. The choice is scored against the unchanged law in A512. Identifying a partner among two candidates does not select the comparison from the whole history.
+- **Challenge.** Remove the supplied candidate pair or the two earlier lists. Look for a different unused output satisfying the same test.
+- **History.**
+  - 2026-12-11 · [Saved comparisons](../research/CANDIDATE-BINDINGS-20261211-001/saved/proof.md), [first distinguishing generation](../research/CANDIDATE-BINDINGS-20261211-001/boundary.md) and [one more name](../research/CANDIDATE-BINDINGS-20261211-001/extra.md). The two effects separate. One more name at a time suffices in both families. Reading a fixed number of generations does not.

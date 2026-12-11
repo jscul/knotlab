@@ -565,6 +565,7 @@ evidence: results and their status come from the records each entry links.
 | [A507](#a507--build-media-of-links-and-meetings-by-hand-to-read-what-a-finite-seed-implies) | Build media of links and meetings by hand to read what a finite seed implies | scaffold | Assumed |
 | [A508](#a508--build-the-ladders-media-by-hand-a-gun-the-doubling-counter-and-a-product-meeting) | Build the ladder's media by hand: a gun, the doubling counter and a product meeting | scaffold | Assumed |
 | [A509](#a509--supply-the-counts-and-kinds-that-let-a-product-start-the-next-return) | Supply the counts and kinds that let a product start the next return | scaffold | Assumed |
+| [A510](#a510--share-two-names-and-keep-the-first-producer-of-each-signal) | Share two names and keep the first producer of each signal | scaffold | Assumed |
 
 ## Entries
 
@@ -9520,4 +9521,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The finite-start version of the returns study. With growth by whole additions the revised links preserve every assignment on the earlier distinctions. The same guarantee per knot fails on the first advance.
 - **Challenge.** Use only single births, then erase the supplied kinds and counts. Recover the same necessary products from the knots alone or find the first conflicting uses. The tags and supply of additions remain to be replaced.
 - **History.**
+  - 2026-12-11 · [One fresh name per knot](../research/FRESH-RETURNS-20261211-001/decision.md) replaces complete additions using two shared names and a record of unfinished work. The five possible first advances have identical first knots but different next pairs. See A510.
   - 2026-12-11 · A separate counter was replaced by a return that needs a product. Changing the guide steps preserved that result. Equal gaps admitted a rival. [Proof and controls](../research/ESSENTIAL-RETURNS-20261211-001/decision.md).
+
+### A510 · Share two names and keep the first producer of each signal
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** In the single-birth returns study the five seed knots share two names. Each signal uses this pair. Supply the kinds, two counts, fixed templates and a record of which producer claimed an absent target. Let every persistent offer receive a turn or lose its target to another producer, and finish each claimed operation. Test necessity by holding the other written knots fixed. Also compare against all competing producers.
+- **Why.** The previous meeting required a whole family to preserve old assignments. One new distinction per knot preserves every such assignment, at the price of naming the common pair and remembering unfinished work.
+- **Rests on it.** The all-depth necessity proof and the exact limit of eight on the primary signals of intact histories. Neither result is a frequency under unprompted growth. A competing producer can change an auxiliary reading.
+- **Challenge.** Remove the pending choice by deferring it, or make the reference recoverable from the knots. Test what survives when each name may be used only a bounded number of times. A different rule would need its own necessity and finite-change tests.
+- **History.**
+  - 2026-12-11 · Both next-pulse and product repairs were compared on the same roster. Forgetting both shared names preserves some wider bindings while hiding every advance omission. [Rule and controls](../research/FRESH-RETURNS-20261211-001/decision.md).

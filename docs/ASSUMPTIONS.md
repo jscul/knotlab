@@ -564,6 +564,7 @@ evidence: results and their status come from the records each entry links.
 | [A506](#a506--read-a-three-part-stage-one-layer-up-by-its-parts-majorities) | Read a three-part stage one layer up by its parts' majorities | scaffold | Assumed |
 | [A507](#a507--build-media-of-links-and-meetings-by-hand-to-read-what-a-finite-seed-implies) | Build media of links and meetings by hand to read what a finite seed implies | scaffold | Assumed |
 | [A508](#a508--build-the-ladders-media-by-hand-a-gun-the-doubling-counter-and-a-product-meeting) | Build the ladder's media by hand: a gun, the doubling counter and a product meeting | scaffold | Assumed |
+| [A509](#a509--supply-the-counts-and-kinds-that-let-a-product-start-the-next-return) | Supply the counts and kinds that let a product start the next return | scaffold | Assumed |
 
 ## Entries
 
@@ -9507,4 +9508,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** "Three exact levels"; "with a gun in place of the counter only four fired streams keep starting streams".
 - **Challenge.** Other constructions of level 3 (without a counter); one medium in which levels stack without end; whether a growth law or the count makes links and meetings.
 - **History.**
+  - 2026-12-11 · [Necessary returns](../research/ESSENTIAL-RETURNS-20261211-001/decision.md) use the output for the next return in one fixed family. An individual omission stops the sequence. A509 records the remaining supplied choices.
   - 2026-12-10 · Registered with the ladder study's close. [Finding](../research/LADDER-20261210-001/finding.md).
+
+### A509 · Supply the counts and kinds that let a product start the next return
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Supply five seed knots, kinds and two counts for blocks, guides, the fixed list of advances and meetings, and fair addition of every enabled occurrence even if its target exists. Test dependence by removing one knot with all other copies in place. Read levels by what keeps starting streams.
+- **Why.** The owner asks whether a finite start can sustain productive feedback under one unchanged rule. These choices let that question be asked separately from whether the rule and the meeting places arise on their own.
+- **Rests on it.** The finite-start version of the returns study. With growth by whole additions the revised links preserve every assignment on the earlier distinctions. The same guarantee per knot fails on the first advance.
+- **Challenge.** Use only single births, then erase the supplied kinds and counts. Recover the same necessary products from the knots alone or find the first conflicting uses. The tags and supply of additions remain to be replaced.
+- **History.**
+  - 2026-12-11 · A separate counter was replaced by a return that needs a product. Changing the guide steps preserved that result. Equal gaps admitted a rival. [Proof and controls](../research/ESSENTIAL-RETURNS-20261211-001/decision.md).

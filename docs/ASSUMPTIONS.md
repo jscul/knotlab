@@ -571,6 +571,7 @@ evidence: results and their status come from the records each entry links.
 | [A513](#a513--test-a-binding-by-restoring-all-and-only-its-allowed-words) | Test a binding by restoring all and only its allowed words | scaffold | Assumed |
 | [A514](#a514--compare-two-supplied-candidates-and-allow-an-earlier-name-to-be-read-with-them) | Compare two supplied candidates and allow an earlier name to be read with them | scaffold | Assumed |
 | [A515](#a515--treat-every-completed-output-used-only-in-its-finish-as-a-candidate) | Treat every completed output used only in its finish as a candidate | scaffold | Assumed |
+| [A516](#a516--compare-whole-bindings-and-remember-the-product-when-its-pair-is-used) | Compare whole bindings and remember the product when its pair is used | scaffold | Assumed |
 
 ## Entries
 
@@ -9598,4 +9599,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** These tests concern a proposed reading of actual eligibility under A512. The two saved orders and the extra advance are chosen examples. The candidate restriction governs the test and has no force in the law. In particular, a claim can use a name without ruling out its other uses.
 - **Challenge.** Admit products that have already taken part in another birth. Ask whether a binding involving the product itself can identify just the partner that the unchanged law offers, independently of the stated order.
 - **History.**
+  - 2026-12-11 · [Whole bindings after reuse](../research/WHOLE-CHOICE-20261211-001/decision.md). Admitting used products restores the eligible choice to the list. Comparing the whole bindings with each other separates this product from its advances even when a different pair has already used it. The counterexample to a list of unused products stands.
   - 2026-12-11 · [Design](../research/UNUSED-PRODUCTS-20261211-001/instrument.md) · [Physical comparison](../research/UNUSED-PRODUCTS-20261211-001/decision.md) · [Persistence of the earlier queries](../research/UNUSED-PRODUCTS-20261211-001/persistence.md). The extra advance gives a tie at 4 and the wrong answer at 8 with all names available as probes. Counting each input separately with the original thirds identifies X in these examples, while another claim can remove X from the list without removing its offer.
+
+### A516 · Compare whole bindings and remember the product when its pair is used
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** In the two versions of A512 take the earlier readings at H₂ and H₄ once, at the finish of H₄. Recover the common finishing distinction and an unordered set of the initial A and the selected products. On that evidence, an extra name and a proposed product, require exactly the two missing words in which the finishing distinction and product agree against the rest. Compare all distinct ordered pairs of completed products outside the set. Exclude a match if another match can supply its extra name. Read the present knots after every birth, find H through the making inputs and add the surviving product to the set at the first written claim on that pair.
+- **Why.** A separate claim can use the eligible product while leaving the intended offer in place. A further advance can inherit the full binding. The comparison keeps both products and asks how the bindings depend on each other.
+- **Rests on it.** This identifies the doubling H advance under A512. It assumes two starting readings, access to the whole present, the stated comparison and retention of one extra name per return. The other births, fair progress and roles used to score the result belong to the earlier law. The chosen orders are examples without a weighting.
+- **Challenge.** Erase the remembered choices and try to recover them from the current knots alone, without replaying births or using the law’s counts. Separately try to locate the two initial readings. Check whether the H claim can be detected from the completed bindings alone.
+- **History.**
+  - 2026-12-11 · [First design](../research/WHOLE-CHOICE-20261211-001/instrument.md) · [Repeat design](../research/WHOLE-CHOICE-20261211-001/repeat_design.md) · [Proof](../research/WHOLE-CHOICE-20261211-001/recurrence.md) · [Replay](../research/WHOLE-CHOICE-20261211-001/repeat/replay.md). A single matching binding admits a refused successor. The comparison gives the eligible product in every order in both starts. The H claim leaves all compared bindings intact and is visible as a written knot. Four histories reproduce the repeated choice through 16, including when other uses finish first.

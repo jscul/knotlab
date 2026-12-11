@@ -60,3 +60,39 @@ The coordinating advisor proposed the shared-pair rule and the width test. Separ
 **Assumptions:** A510 records the shared names and first claim. A509 retains the earlier complete-addition design.  
 **Scaffolds:** Five seed roles, two shared distinctions, count matching, pending work and fair completion.  
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2. The latter concerns visible order. The clash here persists even with the entire written order supplied.
+
+## Final report as sent
+
+2026-12-11 12:54 PST
+
+**Yes, with a record of unfinished work.** Five knots on seven distinctions and one unchanged rule suffice. In every fair order, each stream in the family starts infinitely many new streams. At each return, one of those products is necessary for the next return. The same two kinds recur, and the number of necessary earlier steps grows without bound. [Proof](https://github.com/jscul/knotlab/blob/main/research/FRESH-RETURNS-20261211-001/supply/proof.md)
+
+**The decisive test was what brought the returns back.** Remove one knot that makes a required product. Earlier streams keep going, but later returns stop. Supply the next pulse alone and it happens once. Restore the missing product alone and every later return comes back. The [independent replay within the study](https://github.com/jscul/knotlab/blob/main/research/FRESH-RETURNS-20261211-001/referee/report.md) checked competing ways to make the same product.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Productive feedback | **Status:** Successful · proved | Each birth adds one knot and preserves every earlier allowed assignment |
+| Erasing this rule’s record | Retire | The same six knots permit different next pairs |
+| Growth from the knots alone | Searching | The rule still supplies roles and remembers choices |
+| G5 Dynamics and G17 Typical and rare meeting patterns | Capability gained | One finite start supports every finite level |
+
+**Depth and width come apart.** On the signals alone, eight is the [sharp limit](https://github.com/jscul/knotlab/blob/main/research/FRESH-RETURNS-20261211-001/supply/width.md) for a minimal missing word in this intact construction. Removing the step that carries a product forward can stop the returns while leaving exactly the same 254 of 256 words possible.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Locate the first choice missing from the knots | 3/3 — Barrier | 3/3 — Ready | Compare all five initial advances → conflicting next pairs or recovery | Selected · started |
+| 2 | Defer the choice of input | 2/3 — Substantial | 2/3 — Testable | Offer the same helper to all five inputs → loss of a necessary return or a consistent new rule | Alternative · deferred |
+
+**STOP on #1.** [All five choices](https://github.com/jscul/knotlab/blob/main/research/FRESH-RETURNS-20261211-001/first_step.md) write the identical sixth knot, yet each allows a different pair to continue. Even the full written history misses that choice. I’d try #2 next because the seventh knot could reveal the input as it is chosen. Whether that preserves the necessary returns is open.
+
+**Corrections:** None.
+
+**Goals:** G5 and G17 advanced. Frequency remains unmeasured.
+
+**Assumptions:** Updated A508 and added A509–A510 for the two constructions.
+
+**Scaffolds:** Five seed roles, two shared distinctions, two counts, pending choices and fair completion.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 were deferred. Neither tests what carries a return.

@@ -52,3 +52,40 @@ This suggests testing what the tie costs. Would the earlier input work just as w
 **Scaffolds:** The growth law, trial pairs and choice of readings were supplied. No frequency was measured.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 test deletion and order. Neither tests whether a rival product can sustain later bindings.
+
+## Final report as sent
+
+2026-12-11 15:39 PST
+
+**The earlier bindings pick the right pair from the legal offers.** Once the intended meeting is available, that works in every order. Take away the law’s rule for matching counts and [this test leaves many pairs tied](https://github.com/jscul/knotlab/blob/main/research/BEFORE-MEETING-20261211-001/proof/proof.md).
+
+In the five-knot start, growth brings **125 and 87** together. Try **85** in place of 87. Growth made 87 from 85 and an input that 85 already needed. So both carry the same dependence on earlier choices. Both proposed products give the same partner, 77, and [every word the test reads agrees](https://github.com/jscul/knotlab/blob/main/research/BEFORE-MEETING-20261211-001/referee/review.md). Growth permits only 125 with 87.
+
+Across both starts we [checked 21,284 proposed pairs](https://github.com/jscul/knotlab/blob/main/research/BEFORE-MEETING-20261211-001/replay/replay.md). Of those, 528 returned the intended partner. That’s **40 pairs at doubling 4** and **224 at doubling 8** in each start. At 16 we [checked the 640 predicted pairs](https://github.com/jscul/knotlab/blob/main/research/BEFORE-MEETING-20261211-001/controls.md). Just one pair was legal in each group. Delaying the meeting can make the tie arbitrarily large. Choosing unused inputs can even select the wrong pair.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Choosing the meeting | **Status:** Successful · obstruction proved | A rival survives even with one true input supplied |
+| Choosing among legal offers | Proved | Only the intended meeting passes |
+| Growth directing its own production | Open | The matching rule still supplies information |
+| G5 Dynamics and G9 Witnesses | Obstruction learned | The same dependence can reach growth through different inputs |
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Would the rival product do the same work? | 3/3 — Barrier | 3/3 — Ready | Substitute 85 for 87 and hide the product → first lost dependence or two returns that still need it | Selected · awaiting go-ahead |
+| 2 | Can the previous return tell growth how far to advance? | 2/3 — Substantial | 2/3 — Testable | Match advances to earlier uses at 4 and 8 → unique inputs or a tie after delay | Alternative · deferred |
+| 3 | Tell the two inputs apart before a trial | 1/3 — Incremental | 3/3 — Ready | Read one more earlier name with each input → first differing word or exhaustion at 4 | Alternative · deferred |
+
+**STOP on choosing the exact pair by this test.** I’d take #1 because growth might only need a product that works. The [existing deletion test](https://github.com/jscul/knotlab/blob/main/research/PRODUCT-HELPER-20261211-001/hidden/proof.md) can check two returns. Substituting 85 would be an intervention outside the law. #2 could recover the schedule but risks putting the counts back in. #3 is easy to check, though distinguishing two inputs still leaves the choice open.
+
+**Corrections:** None. The study checks passed. A broader check flagged a pre-existing omission in unrelated project instructions.
+
+**Goals:** G5 and G9 advanced. Closed B407 and recorded #1 as B408.
+
+**Assumptions:** Updated A517 and added A518.
+
+**Scaffolds:** We supplied the growth law, the form of a trial and which words to compare. No frequency was measured.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 test deletion and order. Neither tests whether a rival product can sustain later bindings.

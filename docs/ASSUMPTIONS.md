@@ -573,6 +573,7 @@ evidence: results and their status come from the records each entry links.
 | [A515](#a515--treat-every-completed-output-used-only-in-its-finish-as-a-candidate) | Treat every completed output used only in its finish as a candidate | scaffold | Assumed |
 | [A516](#a516--compare-whole-bindings-and-remember-the-product-when-its-pair-is-used) | Compare whole bindings and remember the product when its pair is used | scaffold | Assumed |
 | [A517](#a517--read-the-earlier-choices-from-the-current-knots) | Read the earlier choices from the current knots | scaffold | Assumed |
+| [A518](#a518--test-which-proposed-meeting-would-give-the-next-binding) | Test which proposed meeting would give the next binding | scaffold | Assumed |
 
 ## Entries
 
@@ -9624,4 +9625,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The recognition proof relies on intact records and on the kinds of operations the law permits. The decision can inspect all current knots. The three-generation bound covers a single pair after its making inputs have been identified. The proof leaves other operations to the existing law. The two orders in the replays are examples with no weighting.
 - **Challenge.** Give a reader only the knots near the pair, before identifying inputs. Try to find two identical observations requiring opposite decisions. Separately, withhold the next meeting itself and ask which pairs could make a product that passes the comparison.
 - **History.**
+  - 2026-12-11 · [Choosing inputs before the meeting](../research/BEFORE-MEETING-20261211-001/decision.md). Recovering past choices also lets the binding pick the right meeting among offers the law already permits. Removing the count condition for candidate pairs leaves arbitrarily many successful trials. A517 still recovers the record. A518 tests what one can predict from it.
   - 2026-12-11 · [Design](../research/WRITTEN-CHOICES-20261211-001/instrument.md) · [Direct comparison](../research/WRITTEN-CHOICES-20261211-001/uses.md) · [Reconstruction](../research/WRITTEN-CHOICES-20261211-001/recovery.md) · [Checks](../research/WRITTEN-CHOICES-20261211-001/controls.md). Both tests recover exactly the earlier choices in every legal order, including with both initial readings hidden. Omitting pending uses missed the newest choice in all eight primary pending cases.
+
+### A518 · Test which proposed meeting would give the next binding
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Before the selected meeting in either version of A512, recover the earlier requirements once as in A517. On separate copies try each pair of distinct completed products without a written claim together, including previously used products. Add the proposed claim and finish with fresh names. Compare the earlier requirements with every pair of completed outputs outside them, including the proposed output, as in A516. Ask for a sole surviving result with one extra input leading to it and a recoverable completed partner. Score against the actual partner and the legal offers separately.
+- **Why.** A trial can test what a proposed meeting would make possible without receiving the very condition the test aims to replace. Offering only legal meetings is a distinct control.
+- **Rests on it.** The law supplies the growth up to the observation, the two-knot form and the scoring standard. A trial may inspect the whole present record. A refused proposal has no standing as a legal history. The exact counts use the ordinary writer, with delays as controls. There is no weighting.
+- **Challenge.** Change the observations, especially which earlier names can be read together, or test whether different inputs are interchangeable in subsequent bindings. Identifying which pair the observer put into a trial leaves the intended choice unresolved.
+- **History.**
+  - 2026-12-11 · [Design](../research/BEFORE-MEETING-20261211-001/instrument.md) · [Proof](../research/BEFORE-MEETING-20261211-001/proof/proof.md) · [Census](../research/BEFORE-MEETING-20261211-001/replay/replay.md) · [Controls](../research/BEFORE-MEETING-20261211-001/controls.md). Holding the guide fixed, different proposed inputs preserve every named comparison. In the ordinary records 40, 224 and 640 pairs return the intended partner at 4, 8 and 16. Exactly one genuinely offered pair passes in every order with the intended meeting open. Choosing unused inputs fails under a legal delay.

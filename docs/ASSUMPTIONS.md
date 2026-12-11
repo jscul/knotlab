@@ -566,6 +566,7 @@ evidence: results and their status come from the records each entry links.
 | [A508](#a508--build-the-ladders-media-by-hand-a-gun-the-doubling-counter-and-a-product-meeting) | Build the ladder's media by hand: a gun, the doubling counter and a product meeting | scaffold | Assumed |
 | [A509](#a509--supply-the-counts-and-kinds-that-let-a-product-start-the-next-return) | Supply the counts and kinds that let a product start the next return | scaffold | Assumed |
 | [A510](#a510--share-two-names-and-keep-the-first-producer-of-each-signal) | Share two names and keep the first producer of each signal | scaffold | Assumed |
+| [A511](#a511--let-every-input-use-the-same-helper-and-try-all-roles-compatible-with-the-present) | Let every input use the same helper and try all roles compatible with the present | scaffold | Assumed |
 
 ## Entries
 
@@ -9533,4 +9534,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The all-depth necessity proof and the exact limit of eight on the primary signals of intact histories. Neither result is a frequency under unprompted growth. A competing producer can change an auxiliary reading.
 - **Challenge.** Remove the pending choice by deferring it, or make the reference recoverable from the knots. Test what survives when each name may be used only a bounded number of times. A different rule would need its own necessity and finite-change tests.
 - **History.**
+  - 2026-12-11 · [Choosing the input when it is used](../research/DEFERRED-INPUT-20261211-001/decision.md) removes the record of which advance was intended. With a different rule the roles themselves can wait. The old conflict still holds for reservations made before the first visible choice.
   - 2026-12-11 · Both next-pulse and product repairs were compared on the same roster. Forgetting both shared names preserves some wider bindings while hiding every advance omission. [Rule and controls](../research/FRESH-RETURNS-20261211-001/decision.md).
+
+### A511 · Let every input use the same helper and try all roles compatible with the present
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Start with one knot. Choose a pair and grow six knots on it. Let all advances use one distinction among the six thirds. Try every assignment of the six roles and the order of the common pair that fits the current knots. Offer the union of the permitted pairs under the specified two counts, displacements and meetings. Each birth uses one offered pair and one fresh name. A pair that remains offered gets a turn. For the random-order version choose uniformly among distinct offered pairs at each write, conditional on the past.
+- **Why.** A private helper can disappear before a given input uses it. A shared helper keeps the same actual pair available. Trying all consistent roles lets growth wait until its choices can be read from the knots.
+- **Rests on it.** The unmarked rule and its probability-one conclusion under this weighting. The early six-knot arrangement and the test of the whole current pattern are chosen. The complete allowed states of an intact prefix determine the next offers given this rule. They do not select the rule.
+- **Challenge.** Try letting a product take over the helper's work and repeat the private omissions and both repairs. Test whether a rule with bounded uses of each distinction can keep the necessary returns. Other weightings need their own proof of fairness.
+- **History.**
+  - 2026-12-11 · [First return](../research/DEFERRED-INPUT-20261211-001/roles.md), [full-state recovery](../research/DEFERRED-INPUT-20261211-001/recovery.md), [uniform draws](../research/DEFERRED-INPUT-20261211-001/random.md). Every fair history settles the roles at its first return claim. Removing the one helper knot releases every advance together.

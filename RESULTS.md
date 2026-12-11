@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**478 current results** and 5 superseded ones, from 885 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**480 current results** and 5 superseded ones, from 886 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 80 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 82 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 19 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 885 epics with their closures
+- [Epics](#epics): all 886 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -201,6 +201,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-11-10 · Which contact laws make rings native** (`RING-LAW-20261109-001-D001`).
   Of the 256 self-blind contact laws, exactly the 32 affine ones that read both arriving cells alike are blind to how rings are routed through a contact, so the 224 others make rings native; an affine law sees the routing only by cutting a ring, so a law under which both rings pass and are seen is nonlinear.
   [proof P001](proofs/RING-LAW-20261109-001A/RING-LAW-20261109-001A-P001_which_laws_see_rings/proof.md), [epic closure](proofs/RING-LAW-20261109-001Z/RING-LAW-20261109-001Z-P001_epic_closure/proof.md)
+- **2026-12-11 · Different proposed meetings with identical named readings** (`BEFORE-MEETING-20261211-001-D001`).
+  Holding the guide fixed, all positive advances of the last selected product give the same named tables and intended partner. The full count returning the intended partner is 40, 224 and 640 in the ordinary records at 4, 8 and 16 and has no upper bound over orders even at a fixed return.
+  [proof P001](proofs/BEFORE-MEETING-20261211-001P/BEFORE-MEETING-20261211-001P-P001_trials/proof.md), [epic closure](proofs/BEFORE-MEETING-20261211-001Z/BEFORE-MEETING-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Selecting the intended meeting among genuine offers** (`BEFORE-MEETING-20261211-001-D002`).
+  Exactly one offered pair can give the required binding in a trial, in every legal order. This selection still requires the eligibility test of the growth law.
+  [proof P001](proofs/BEFORE-MEETING-20261211-001P/BEFORE-MEETING-20261211-001P-P001_trials/proof.md), [epic closure](proofs/BEFORE-MEETING-20261211-001Z/BEFORE-MEETING-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · An input of the rival can identify the eligible partner** (`CANDIDATE-BINDINGS-20261211-001-D001`).
   The two individual making tables remain interchangeable. Their joint possibilities with the two earlier readings identify the offered product at all three counts.
   [proof P001](proofs/CANDIDATE-BINDINGS-20261211-001P/CANDIDATE-BINDINGS-20261211-001P-P001_two_origins/proof.md), [epic closure](proofs/CANDIDATE-BINDINGS-20261211-001Z/CANDIDATE-BINDINGS-20261211-001Z-P001_choice/proof.md)
@@ -2453,6 +2459,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-10 | Where does a fixed set's hidden information level off, and is it local? (`LEVEL-LOCAL-20261210-001`) | [closure](proofs/LEVEL-LOCAL-20261210-001Z/LEVEL-LOCAL-20261210-001Z-P001_level_local_outcome/proof.md) | [folder](research/LEVEL-LOCAL-20261210-001/) |
 | 2026-12-10 | Two streams meeting in a medium repeated two ways (`MEET-STREAMS-20261210-001`) | [closure](proofs/MEET-STREAMS-20261210-001Z/MEET-STREAMS-20261210-001Z-P001_meet_streams_outcome/proof.md) | [folder](research/MEET-STREAMS-20261210-001/) |
 | 2026-12-10 | What survives without the order of births? (`ORDER-FREE-20261210-001`) | [closure](proofs/ORDER-FREE-20261210-001Z/ORDER-FREE-20261210-001Z-P001_order_free_outcome/proof.md) | [folder](research/ORDER-FREE-20261210-001/) |
+| 2026-12-11 | Which two inputs should meet to make the next product? (`BEFORE-MEETING-20261211-001`) | [closure](proofs/BEFORE-MEETING-20261211-001Z/BEFORE-MEETING-20261211-001Z-P001_decision/proof.md) | [folder](research/BEFORE-MEETING-20261211-001/) |
 | 2026-12-11 | Can the candidates’ own bindings tell growth which one to use? (`CANDIDATE-BINDINGS-20261211-001`) | [closure](proofs/CANDIDATE-BINDINGS-20261211-001Z/CANDIDATE-BINDINGS-20261211-001Z-P001_choice/proof.md) | [folder](research/CANDIDATE-BINDINGS-20261211-001/) |
 | 2026-12-11 | Choosing an input only when growth writes it (`DEFERRED-INPUT-20261211-001`) | [closure](proofs/DEFERRED-INPUT-20261211-001Z/DEFERRED-INPUT-20261211-001Z-P001_delayed_choice/proof.md) | [folder](research/DEFERRED-INPUT-20261211-001/) |
 | 2026-12-11 | Does each round need what the last round made? (`ESSENTIAL-RETURNS-20261211-001`) | [closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md) | [folder](research/ESSENTIAL-RETURNS-20261211-001/) |

@@ -1,0 +1,5 @@
+# Which candidate may pair with the earlier output?
+
+The [previous comparison](../RELATION-RETURNS-20261211-001/choice.md) supplied the exact joint allowed states of two successive bindings together with two candidates, and showed that exchanging those candidates preserves the entire reading while changing the offer. The earlier [unordered reader](../PRODUCT-HELPER-20261211-001/reading/proof.md) recovers offers if given the full intact stage.
+
+Here the information in between is each candidate's own production. In standard terms the question is whether a distinguished choice is invariant under every automorphism of a specified finite relational observation. A symmetry of that observation exchanging accepted and refused witnesses rules out every deterministic test respecting renaming. The contribution sought here is an exact comparison on actually grown states, with no claim of a new general symmetry principle. No extension of this test to arbitrary rules or to the full pattern is presumed.

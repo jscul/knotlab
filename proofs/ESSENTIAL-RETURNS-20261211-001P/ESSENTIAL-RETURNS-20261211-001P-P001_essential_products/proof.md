@@ -1,0 +1,15 @@
+# First blocks that matter to the return
+
+**Claim.** In the two media in the [design](../../../research/ESSENTIAL-RETURNS-20261211-001/instrument.md) every A/B stream starts infinitely many different A/B streams. In the second one the first block of a new stream with arbitrarily long productive ancestry is necessary for another pulse. The positions of the pulses are conclusions of the proof.
+
+## Proof
+
+Use the [proof for the separate counter](../../../research/ESSENTIAL-RETURNS-20261211-001/lineage/proof.md) and [proof for the return that needs its product](../../../research/ESSENTIAL-RETURNS-20261211-001/supply/proof.md) as parts of this proof. Each contains its hypotheses, the physical omission argument and the controls. They derive the implications directly from the signed meeting argument of the closed predecessor.
+
+At first count 2ⁿ with n positive, the old A and B labels in the separate-counter example each run from 0 to 2ⁿ⁻¹−1. The opposite label is the old label subtracted from 2ⁿ−1. The new labels fill exactly the other half. An opposite meeting at the same index can only remake the arrival. No circular derivation can supply a missing arrival. Thus each stream has an unlimited supply of distinct children. Induction on the earlier definition of level puts every A/B stream at every finite level. These are nested predicates, not pairwise distinct ranks. In contrast, the history using every pulse has one additional necessary switch at each step. The exact counts of histories of length d through pulse 2ⁿ are the binomial coefficients for choosing d of n+1 switches.
+
+In the second example the corresponding count is 3j+5 in place of j. When i=2ⁿ, the required product at 5i for even n or 7i for odd n advances to the next required arrival. The repeated guide can read Q only at the very count at which it allowed P to start. This excludes a substitute supplied later. The return can meet H only at 2i. Conversely, the first seed gives the first product and induction gives every required return. Earlier links and the same-index meetings cannot yield a second source. Losing the single specified private knot therefore stops new unseeded first blocks at greater i. The old streams still advance. [Restoring the next pulse](../../../research/ESSENTIAL-RETURNS-20261211-001/repairs.md) buys one pulse. Restoring the product repairs every later primary reading.
+
+## Limits and verification
+
+These are existence results in the declared media. Equal gaps allow later recovery. The ancestry proof is about unique sequences of productive switches, not unique arbitrary derivations. The implication order adds no physical time. See the [ancestry tests](../../../research/ESSENTIAL-RETURNS-20261211-001/lineage/checks.json), [return tests](../../../research/ESSENTIAL-RETURNS-20261211-001/supply/check_results.json), and [independent review](../../../research/ESSENTIAL-RETURNS-20261211-001/referee/report.md). Symbolic proof with separate same-task reimplementations, no external replication or external novelty claim.

@@ -1,0 +1,9 @@
+# One physical omission
+
+**Claim.** In the two signed constructions a productive occurrence can be disabled on its own by omitting one internal knot. On stream and middle triples the resulting individual readings agree with disabling that occurrence. The other internal knot, all links and all distinctions are retained.
+
+## Proof
+
+The [complete argument and local witnesses](../../../research/ESSENTIAL-RETURNS-20261211-001/logic/proof.md) are part of this proof. Both inputs mixed ordinarily exclude an all-equal output. For first input sign s and odd place 2, deleting the first private knot permits the inner values (1−s,s,1−s,s,s,s) in the order p,q,r,q′,r′,p′. This has a one-colour private output with the required sign. Interchanging the last two places handles odd place 1 with the other deletion. The signed completion for the reduced closure can thus be extended independently to each private set. Surviving derivations still exclude both all-equal words. A single split realizes the finite-change source condition at every distinction. Opposite uniform letters on two parts and the free third part give all six mixed words. Complementing supplies the second all-equal word for every lost reading. Thus the intact relation on a made triple passes K1–K3, and the lost one fails K1.
+
+This is an assertion about individual readings. It does not assert that arbitrary assignments extend through an intact meeting. The [direct checks on allowed words](../../../research/ESSENTIAL-RETURNS-20261211-001/logic/checks.json) and [challenger](../../../research/ESSENTIAL-RETURNS-20261211-001/referee/report.md) distinguish the full deletion, the wrong occurrence and removal of only one forbidden word. The proof covers the endless medium by explicit assignments. The computations are independently implemented checks inside the same task.

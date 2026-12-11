@@ -1,0 +1,7 @@
+# Finite-start amendment after a failed premise
+
+The independent challenge supplied a concrete obstruction to the first F design. An advance can bring a V block with word 011 to the first product meeting, where A has word 100. With only one link into each private input these force opposite values of their common first distinction, even with a fresh output. Retain and check that obstruction.
+
+Before testing an alternative, keep every seed, count, kind, meeting, intervention and fair-order requirement fixed. Insert two further links before each meeting input, and two further links into each advance in the second construction. Thus an advance uses four successive links, either meeting input uses three and the output still uses one. Each intermediate triple is fresh and private. The proposed reason is that a link on mixed words permits staying put and moves among the six words. If any mixed word can reach any other in three links, old state compatibility may hold even for already present outputs. The even number added should preserve all signs. Test by exact completion and by the actual old-word counterexample.
+
+A surviving mismatch on an old mixed word, an unintended logical derivation after the private omission, or a failure of fair supply defeats the corresponding extension. Retain the difference between adjoining an entire meeting or advance and writing one physical knot at a time. No further changes of rule in this test.

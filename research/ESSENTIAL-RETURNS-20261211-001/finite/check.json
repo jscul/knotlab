@@ -1,0 +1,562 @@
+{
+  "local": {
+    "legacy_advance_reuse_mixed": [
+      30,
+      36
+    ],
+    "legacy_advance_fresh_any_input": [
+      8,
+      8
+    ],
+    "legacy_meeting_reuse_mixed": [
+      168,
+      216
+    ],
+    "legacy_meeting_fresh_any_inputs": [
+      62,
+      64
+    ],
+    "legacy_meeting_fresh_mixed_inputs": [
+      34,
+      36
+    ],
+    "legacy_meeting_fresh_rejections": [
+      [
+        "011",
+        "100"
+      ],
+      [
+        "100",
+        "011"
+      ]
+    ],
+    "padded_advance_reuse_mixed": [
+      36,
+      36
+    ],
+    "padded_meeting_reuse_mixed": [
+      216,
+      216
+    ],
+    "padded_advance_any_words": [
+      50,
+      64
+    ],
+    "padded_meeting_any_words": [
+      414,
+      512
+    ],
+    "padded_meeting_after_either_full_cut": [
+      512,
+      512
+    ]
+  },
+  "seed_witnesses": {
+    "legacy": {
+      "old_words_survive_fresh_product": false,
+      "old_words_survive_reused_reverse": false
+    },
+    "padded": {
+      "old_words_survive_fresh_product": true,
+      "old_words_survive_reused_reverse": true
+    }
+  },
+  "essential_knots_advance_and_meeting": {
+    "legacy": {
+      "fresh": [
+        6,
+        11
+      ],
+      "reused": [
+        6,
+        11
+      ]
+    },
+    "padded": {
+      "fresh": [
+        12,
+        23
+      ],
+      "reused": [
+        12,
+        23
+      ]
+    }
+  },
+  "single_input_controls": {
+    "free_input_target_words": 8,
+    "copied_input_target_words": 6
+  },
+  "bounded_replay": {
+    "bounds": [
+      8,
+      30
+    ],
+    "main_blocks": 281,
+    "occurrences": 284,
+    "fair_orders": [
+      "fifo",
+      "lifo",
+      "shuffled (seed 20261211)"
+    ],
+    "reads": [
+      {
+        "cuts": [],
+        "repairs": [],
+        "word_counts": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "cuts": [
+          [
+            [
+              [
+                "V",
+                1,
+                5
+              ],
+              [
+                "A",
+                1,
+                5
+              ]
+            ],
+            [
+              "B",
+              1,
+              5
+            ]
+          ]
+        ],
+        "repairs": [],
+        "word_counts": [
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "cuts": [
+          [
+            [
+              [
+                "V",
+                1,
+                5
+              ],
+              [
+                "B",
+                1,
+                5
+              ]
+            ],
+            [
+              "A",
+              1,
+              5
+            ]
+          ]
+        ],
+        "repairs": [],
+        "word_counts": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "cuts": [
+          [
+            [
+              [
+                "V",
+                1,
+                5
+              ],
+              [
+                "A",
+                1,
+                5
+              ]
+            ],
+            [
+              "B",
+              1,
+              5
+            ]
+          ]
+        ],
+        "repairs": [
+          [
+            "V",
+            2,
+            0
+          ]
+        ],
+        "word_counts": [
+          8,
+          6,
+          8
+        ]
+      },
+      {
+        "cuts": [
+          [
+            [
+              [
+                "V",
+                1,
+                5
+              ],
+              [
+                "A",
+                1,
+                5
+              ]
+            ],
+            [
+              "B",
+              1,
+              5
+            ]
+          ]
+        ],
+        "repairs": [
+          [
+            "B",
+            1,
+            5
+          ]
+        ],
+        "word_counts": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "cuts": [
+          [
+            [
+              [
+                "V",
+                1,
+                5
+              ],
+              [
+                "A",
+                1,
+                5
+              ]
+            ],
+            [
+              "B",
+              1,
+              5
+            ]
+          ],
+          [
+            [
+              [
+                "V",
+                2,
+                14
+              ],
+              [
+                "B",
+                2,
+                14
+              ]
+            ],
+            [
+              "A",
+              2,
+              14
+            ]
+          ]
+        ],
+        "repairs": [],
+        "word_counts": [
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "cuts": [
+          [
+            [
+              [
+                "V",
+                2,
+                14
+              ],
+              [
+                "B",
+                2,
+                14
+              ]
+            ],
+            [
+              "A",
+              2,
+              14
+            ]
+          ]
+        ],
+        "repairs": [],
+        "word_counts": [
+          6,
+          6,
+          8
+        ]
+      },
+      {
+        "cuts": [
+          [
+            [
+              [
+                "V",
+                2,
+                14
+              ],
+              [
+                "B",
+                2,
+                14
+              ]
+            ],
+            [
+              "A",
+              2,
+              14
+            ]
+          ]
+        ],
+        "repairs": [
+          [
+            "V",
+            4,
+            0
+          ]
+        ],
+        "word_counts": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "cuts": [
+          [
+            [
+              [
+                "V",
+                2,
+                14
+              ],
+              [
+                "B",
+                2,
+                14
+              ]
+            ],
+            [
+              "A",
+              2,
+              14
+            ]
+          ]
+        ],
+        "repairs": [
+          [
+            "A",
+            2,
+            14
+          ]
+        ],
+        "word_counts": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "cuts": [
+          [
+            [
+              [
+                "V",
+                4,
+                20
+              ],
+              [
+                "A",
+                4,
+                20
+              ]
+            ],
+            [
+              "B",
+              4,
+              20
+            ]
+          ]
+        ],
+        "repairs": [],
+        "word_counts": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "cuts": [
+          [
+            [
+              [
+                "V",
+                2,
+                8
+              ],
+              [
+                "A",
+                2,
+                8
+              ]
+            ],
+            [
+              "B",
+              2,
+              8
+            ]
+          ]
+        ],
+        "repairs": [],
+        "word_counts": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "cuts": [
+          [
+            [
+              [
+                "V",
+                2,
+                8
+              ],
+              [
+                "A",
+                2,
+                8
+              ]
+            ],
+            [
+              "B",
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              [
+                "V",
+                4,
+                20
+              ],
+              [
+                "A",
+                4,
+                20
+              ]
+            ],
+            [
+              "B",
+              4,
+              20
+            ]
+          ]
+        ],
+        "repairs": [],
+        "word_counts": [
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "reading_targets": [
+      [
+        "B",
+        1,
+        5
+      ],
+      [
+        "V",
+        2,
+        0
+      ],
+      [
+        "V",
+        4,
+        0
+      ]
+    ],
+    "one_polarity_cut_words": [
+      7,
+      7
+    ],
+    "physical_knots": 3710,
+    "fresh_only_loses_alternative": {
+      "meeting": [
+        [
+          [
+            "B",
+            4,
+            26
+          ],
+          [
+            "P0",
+            4,
+            26
+          ]
+        ],
+        [
+          "Q0",
+          4,
+          26
+        ]
+      ],
+      "cut": [
+        [
+          [
+            "V",
+            4,
+            20
+          ],
+          [
+            "A",
+            4,
+            20
+          ]
+        ],
+        [
+          "B",
+          4,
+          20
+        ]
+      ],
+      "word_counts": [
+        6,
+        6,
+        8
+      ]
+    }
+  }
+}

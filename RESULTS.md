@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**451 current results** and 5 superseded ones, from 876 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**454 current results** and 5 superseded ones, from 877 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 53 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 56 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 19 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 876 epics with their closures
+- [Epics](#epics): all 877 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -201,6 +201,15 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-11-10 · Which contact laws make rings native** (`RING-LAW-20261109-001-D001`).
   Of the 256 self-blind contact laws, exactly the 32 affine ones that read both arriving cells alike are blind to how rings are routed through a contact, so the 224 others make rings native; an affine law sees the routing only by cutting a ring, so a law under which both rings pass and are seen is nonlinear.
   [proof P001](proofs/RING-LAW-20261109-001A/RING-LAW-20261109-001A-P001_which_laws_see_rings/proof.md), [epic closure](proofs/RING-LAW-20261109-001Z/RING-LAW-20261109-001Z-P001_epic_closure/proof.md)
+- **2026-12-11 · Productive feedback with essential returns** (`ESSENTIAL-RETURNS-20261211-001-D001`).
+  Each A/B stream starts infinitely many more, and in the second design each new return needs the product at the preceding selected meeting. A single internal omission stops the returns, and restoring just a pulse does not restart them.
+  [proof P001](proofs/ESSENTIAL-RETURNS-20261211-001P/ESSENTIAL-RETURNS-20261211-001P-P001_essential_products/proof.md), [epic closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md)
+- **2026-12-11 · Realizing one lost meeting by one actual omission** (`ESSENTIAL-RETURNS-20261211-001-D002`).
+  Erasing one private knot realizes the disabled meeting on individual stream and middle readings. Lost blocks admit both previously forbidden all-equal words, and finite changes are witnessed at one common split solution.
+  [proof P001](proofs/ESSENTIAL-RETURNS-20261211-001K/ESSENTIAL-RETURNS-20261211-001K-P001_removing_one_knot/proof.md), [epic closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md)
+- **2026-12-11 · A finite start for necessary returns** (`ESSENTIAL-RETURNS-20261211-001-D003`).
+  The amended advances and meetings can grow from the five actual seeds with all old assignments preserved after complete additions. No ordering of the first advance preserves all old assignments after each knot.
+  [proof P001](proofs/ESSENTIAL-RETURNS-20261211-001F/ESSENTIAL-RETURNS-20261211-001F-P001_finite_start/proof.md), [epic closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -2372,4 +2381,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-10 | Where does a fixed set's hidden information level off, and is it local? (`LEVEL-LOCAL-20261210-001`) | [closure](proofs/LEVEL-LOCAL-20261210-001Z/LEVEL-LOCAL-20261210-001Z-P001_level_local_outcome/proof.md) | [folder](research/LEVEL-LOCAL-20261210-001/) |
 | 2026-12-10 | Two streams meeting in a medium repeated two ways (`MEET-STREAMS-20261210-001`) | [closure](proofs/MEET-STREAMS-20261210-001Z/MEET-STREAMS-20261210-001Z-P001_meet_streams_outcome/proof.md) | [folder](research/MEET-STREAMS-20261210-001/) |
 | 2026-12-10 | What survives without the order of births? (`ORDER-FREE-20261210-001`) | [closure](proofs/ORDER-FREE-20261210-001Z/ORDER-FREE-20261210-001Z-P001_order_free_outcome/proof.md) | [folder](research/ORDER-FREE-20261210-001/) |
+| 2026-12-11 | Does each round need what the last round made? (`ESSENTIAL-RETURNS-20261211-001`) | [closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md) | [folder](research/ESSENTIAL-RETURNS-20261211-001/) |
 

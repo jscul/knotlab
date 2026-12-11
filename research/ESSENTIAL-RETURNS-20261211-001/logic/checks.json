@@ -1,0 +1,594 @@
+{
+  "local_completion_cases": 72,
+  "counter": {
+    "registered_blocks": 940,
+    "distinctions": 2220,
+    "intact": {
+      "physical_knots": 2987,
+      "largest_source_change": 8
+    },
+    "unused_omission_changes_no_reading": {
+      "one": {
+        "physical_knots": 2986,
+        "largest_source_change": 8
+      },
+      "whole": {
+        "physical_knots": 2976,
+        "largest_source_change": 8
+      }
+    },
+    "cases": [
+      {
+        "selected": [
+          "AB",
+          1,
+          0
+        ],
+        "output": [
+          "B",
+          1,
+          0
+        ],
+        "descendants_read": [
+          [
+            "B",
+            2,
+            3
+          ],
+          [
+            "A",
+            2,
+            3
+          ],
+          [
+            "B",
+            4,
+            9
+          ]
+        ],
+        "made_readings_preserved": [
+          [
+            "A",
+            1,
+            0
+          ],
+          [
+            "A",
+            4,
+            3
+          ],
+          [
+            "V",
+            4,
+            0
+          ]
+        ],
+        "physical_cut_index": 2,
+        "intact_output_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "cut_output_words": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "output_K1_K2_K3": {
+          "intact": [
+            true,
+            true,
+            true
+          ],
+          "cut": [
+            false,
+            true,
+            true
+          ]
+        },
+        "pulse_indices_after_cut": [
+          1,
+          2,
+          4
+        ],
+        "one": {
+          "physical_knots": 2986,
+          "largest_source_change": 8,
+          "exterior_blocks_gaining_all_equal_words": 9
+        },
+        "whole": {
+          "physical_knots": 2976,
+          "largest_source_change": 8,
+          "exterior_blocks_gaining_all_equal_words": 9
+        },
+        "omitting_reciprocal_only_changes_its_private_readings": {
+          "one": {
+            "physical_knots": 2986,
+            "largest_source_change": 8
+          },
+          "whole": {
+            "physical_knots": 2976,
+            "largest_source_change": 8
+          }
+        },
+        "wrong_polarity_words": {
+          "('B', 1, 0)": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ],
+          "('B', 2, 3)": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ]
+        }
+      },
+      {
+        "selected": [
+          "BA",
+          2,
+          3
+        ],
+        "output": [
+          "A",
+          2,
+          3
+        ],
+        "descendants_read": [
+          [
+            "A",
+            3,
+            4
+          ],
+          [
+            "A",
+            4,
+            5
+          ],
+          [
+            "B",
+            4,
+            5
+          ]
+        ],
+        "made_readings_preserved": [
+          [
+            "B",
+            2,
+            3
+          ],
+          [
+            "B",
+            4,
+            9
+          ],
+          [
+            "V",
+            4,
+            0
+          ]
+        ],
+        "physical_cut_index": 1,
+        "intact_output_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "cut_output_words": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "output_K1_K2_K3": {
+          "intact": [
+            true,
+            true,
+            true
+          ],
+          "cut": [
+            false,
+            true,
+            true
+          ]
+        },
+        "pulse_indices_after_cut": [
+          1,
+          2,
+          4
+        ],
+        "one": {
+          "physical_knots": 2986,
+          "largest_source_change": 8,
+          "exterior_blocks_gaining_all_equal_words": 4
+        },
+        "whole": {
+          "physical_knots": 2976,
+          "largest_source_change": 8,
+          "exterior_blocks_gaining_all_equal_words": 4
+        },
+        "omitting_reciprocal_only_changes_its_private_readings": {
+          "one": {
+            "physical_knots": 2986,
+            "largest_source_change": 8
+          },
+          "whole": {
+            "physical_knots": 2976,
+            "largest_source_change": 8
+          }
+        },
+        "wrong_polarity_words": {
+          "('A', 2, 3)": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ],
+          "('A', 3, 4)": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ]
+        }
+      }
+    ],
+    "raw_knotlab_descendant": {
+      "intact": {
+        "allowed": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "one": {
+        "allowed": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ]
+      },
+      "polarity": {
+        "allowed": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  },
+  "returns": {
+    "registered_blocks": 5505,
+    "distinctions": 13215,
+    "intact": {
+      "physical_knots": 17415,
+      "largest_source_change": 10
+    },
+    "unused_omission_changes_no_reading": {
+      "one": {
+        "physical_knots": 17414,
+        "largest_source_change": 10
+      },
+      "whole": {
+        "physical_knots": 17404,
+        "largest_source_change": 10
+      }
+    },
+    "cases": [
+      {
+        "selected": [
+          "AB",
+          1,
+          5
+        ],
+        "output": [
+          "B",
+          1,
+          5
+        ],
+        "descendants_read": [
+          [
+            "B",
+            2,
+            14
+          ],
+          [
+            "A",
+            2,
+            14
+          ],
+          [
+            "V",
+            2,
+            0
+          ],
+          [
+            "V",
+            4,
+            0
+          ],
+          [
+            "A",
+            4,
+            20
+          ]
+        ],
+        "made_readings_preserved": [
+          [
+            "V",
+            1,
+            0
+          ],
+          [
+            "A",
+            1,
+            5
+          ],
+          [
+            "A",
+            4,
+            14
+          ]
+        ],
+        "physical_cut_index": 2,
+        "intact_output_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "cut_output_words": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "output_K1_K2_K3": {
+          "intact": [
+            true,
+            true,
+            true
+          ],
+          "cut": [
+            false,
+            true,
+            true
+          ]
+        },
+        "pulse_indices_after_cut": [
+          1
+        ],
+        "one": {
+          "physical_knots": 17414,
+          "largest_source_change": 10,
+          "exterior_blocks_gaining_all_equal_words": 177
+        },
+        "whole": {
+          "physical_knots": 17404,
+          "largest_source_change": 10,
+          "exterior_blocks_gaining_all_equal_words": 177
+        },
+        "omitting_reciprocal_only_changes_its_private_readings": {
+          "one": {
+            "physical_knots": 17414,
+            "largest_source_change": 10
+          },
+          "whole": {
+            "physical_knots": 17404,
+            "largest_source_change": 10
+          }
+        },
+        "wrong_polarity_words": {
+          "('B', 1, 5)": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ],
+          "('B', 2, 14)": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ]
+        }
+      },
+      {
+        "selected": [
+          "BA",
+          2,
+          14
+        ],
+        "output": [
+          "A",
+          2,
+          14
+        ],
+        "descendants_read": [
+          [
+            "A",
+            3,
+            17
+          ],
+          [
+            "A",
+            4,
+            20
+          ],
+          [
+            "V",
+            4,
+            0
+          ],
+          [
+            "B",
+            4,
+            20
+          ]
+        ],
+        "made_readings_preserved": [
+          [
+            "V",
+            2,
+            0
+          ],
+          [
+            "B",
+            2,
+            14
+          ],
+          [
+            "A",
+            4,
+            14
+          ]
+        ],
+        "physical_cut_index": 2,
+        "intact_output_words": [
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110"
+        ],
+        "cut_output_words": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "output_K1_K2_K3": {
+          "intact": [
+            true,
+            true,
+            true
+          ],
+          "cut": [
+            false,
+            true,
+            true
+          ]
+        },
+        "pulse_indices_after_cut": [
+          1,
+          2
+        ],
+        "one": {
+          "physical_knots": 17414,
+          "largest_source_change": 10,
+          "exterior_blocks_gaining_all_equal_words": 77
+        },
+        "whole": {
+          "physical_knots": 17404,
+          "largest_source_change": 10,
+          "exterior_blocks_gaining_all_equal_words": 77
+        },
+        "omitting_reciprocal_only_changes_its_private_readings": {
+          "one": {
+            "physical_knots": 17414,
+            "largest_source_change": 10
+          },
+          "whole": {
+            "physical_knots": 17404,
+            "largest_source_change": 10
+          }
+        },
+        "wrong_polarity_words": {
+          "('A', 2, 14)": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ],
+          "('A', 3, 17)": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ]
+        }
+      }
+    ]
+  },
+  "seconds": 4.529
+}

@@ -1,0 +1,7 @@
+# How much feedback does one rule supply?
+
+This is a synthesis of the [ancestry](../../../proofs/ESSENTIAL-RETURNS-20261211-001P/ESSENTIAL-RETURNS-20261211-001P-P001_essential_products/proof.md), [one-knot omission](../../../proofs/ESSENTIAL-RETURNS-20261211-001K/ESSENTIAL-RETURNS-20261211-001K-P001_removing_one_knot/proof.md) and [finite supply](../../../proofs/ESSENTIAL-RETURNS-20261211-001F/ESSENTIAL-RETURNS-20261211-001F-P001_finite_start/proof.md) proofs. No further source is added.
+
+Apply the finite supply result to the product-dependent design. The growth rule gives the same primary implications and carries the physical omission witnesses to its union. The ancestry calculation then gives every finite level, with one necessary new product on the continuing sequence for each further return. The rule uses five seed knots and the same indexed advances and meetings throughout. It writes several knots per addition. The first advance rules out replacing each of these additions by its own individual knots in any order while preserving every intermediate old assignment.
+
+A fixed finite roster alone has only finitely many distinct first triples. This result uses new distinctions and supplied kinds and counts. It does not derive a new kind of fact at each level, unmarked growth, a probability under a weighting, or time from implication. [Scope, checks and decision](../../../research/ESSENTIAL-RETURNS-20261211-001/decision.md).

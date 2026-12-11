@@ -1,0 +1,466 @@
+{
+  "closure_through_i": 256,
+  "separate": {
+    "feedback_firsts": 512,
+    "cuts_and_same_index_reverse_controls": [
+      {
+        "cut": [
+          "makeB",
+          1,
+          0
+        ],
+        "lost_blocks": 22101
+      },
+      {
+        "cut": [
+          "makeB",
+          2,
+          1
+        ],
+        "lost_blocks": 11050
+      },
+      {
+        "cut": [
+          "makeA",
+          2,
+          3
+        ],
+        "lost_blocks": 11050
+      },
+      {
+        "cut": [
+          "makeB",
+          4,
+          3
+        ],
+        "lost_blocks": 5524
+      },
+      {
+        "cut": [
+          "makeB",
+          4,
+          5
+        ],
+        "lost_blocks": 5524
+      },
+      {
+        "cut": [
+          "makeA",
+          4,
+          7
+        ],
+        "lost_blocks": 5524
+      },
+      {
+        "cut": [
+          "makeA",
+          4,
+          9
+        ],
+        "lost_blocks": 5524
+      },
+      {
+        "cut": [
+          "makeB",
+          16,
+          21
+        ],
+        "lost_blocks": 1376
+      },
+      {
+        "cut": [
+          "makeA",
+          16,
+          37
+        ],
+        "lost_blocks": 1376
+      }
+    ]
+  },
+  "coupled": {
+    "feedback_firsts": 512,
+    "cuts_and_same_index_reverse_controls": [
+      {
+        "cut": [
+          "makeB",
+          1,
+          5
+        ],
+        "pulse_starts": [
+          1
+        ],
+        "feedback_firsts": 1
+      },
+      {
+        "cut": [
+          "makeA",
+          2,
+          14
+        ],
+        "pulse_starts": [
+          1,
+          2
+        ],
+        "feedback_firsts": 3
+      },
+      {
+        "cut": [
+          "makeB",
+          4,
+          20
+        ],
+        "pulse_starts": [
+          1,
+          2,
+          4
+        ],
+        "feedback_firsts": 7
+      },
+      {
+        "cut": [
+          "makeA",
+          8,
+          56
+        ],
+        "pulse_starts": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "feedback_firsts": 15
+      },
+      {
+        "cut": [
+          "makeB",
+          16,
+          80
+        ],
+        "pulse_starts": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "feedback_firsts": 31
+      },
+      {
+        "cut": [
+          "makeA",
+          32,
+          224
+        ],
+        "pulse_starts": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "feedback_firsts": 63
+      },
+      {
+        "cut": [
+          "makeB",
+          64,
+          320
+        ],
+        "pulse_starts": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "feedback_firsts": 127
+      },
+      {
+        "cut": [
+          "makeA",
+          128,
+          896
+        ],
+        "pulse_starts": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "feedback_firsts": 255
+      }
+    ],
+    "off_branch_cut": [
+      "makeB",
+      2,
+      8
+    ],
+    "off_branch_lost_blocks": 11050
+  },
+  "equal_gaps": {
+    "cut": [
+      "makeB",
+      5,
+      4
+    ],
+    "recovered_at": [
+      "B",
+      7,
+      10
+    ],
+    "lost_blocks": 2
+  },
+  "allowed_states": {
+    "separate": {
+      "bounds_inclusive": [
+        8,
+        26
+      ],
+      "cut_made_and_tested": [
+        [
+          null,
+          195,
+          1458
+        ],
+        [
+          [
+            "makeB",
+            1,
+            0
+          ],
+          166,
+          1458
+        ],
+        [
+          [
+            "makeA",
+            1,
+            0
+          ],
+          195,
+          1458
+        ]
+      ],
+      "projections_by_retained_clause": {
+        "both": {
+          "cut_triple": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ],
+          "product": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ]
+        },
+        "positive": {
+          "cut_triple": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ],
+          "product": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ]
+        },
+        "negative": {
+          "cut_triple": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ],
+          "product": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ]
+        },
+        "none": {
+          "cut_triple": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ],
+          "product": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ]
+        }
+      }
+    },
+    "coupled": {
+      "bounds_inclusive": [
+        8,
+        77
+      ],
+      "cut_made_and_tested": [
+        [
+          null,
+          830,
+          8424
+        ],
+        [
+          [
+            "makeB",
+            1,
+            5
+          ],
+          174,
+          8424
+        ],
+        [
+          [
+            "makeA",
+            1,
+            5
+          ],
+          830,
+          8424
+        ],
+        [
+          [
+            "makeA",
+            2,
+            14
+          ],
+          406,
+          8424
+        ],
+        [
+          [
+            "makeB",
+            2,
+            8
+          ],
+          816,
+          8424
+        ]
+      ],
+      "projections_by_retained_clause": {
+        "both": {
+          "cut_triple": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ],
+          "product": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ]
+        },
+        "positive": {
+          "cut_triple": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ],
+          "product": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ]
+        },
+        "negative": {
+          "cut_triple": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110"
+          ],
+          "product": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ]
+        },
+        "none": {
+          "cut_triple": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ],
+          "product": [
+            "000",
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ]
+        }
+      }
+    }
+  }
+}

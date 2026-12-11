@@ -1,0 +1,41 @@
+{
+  "allowed_rows_in_1_knot_oracle": 6,
+  "allowed_rows_in_4_knot_oracle": 34,
+  "allowed_rows_in_8_knot_oracle": 290,
+  "negative_controls": {
+    "same_state_extra_written_triple": [
+      1,
+      2,
+      10
+    ],
+    "different_full_tables_equal_after_hiding": [
+      8,
+      9
+    ],
+    "visible_projection_equals_another_intact_start": true
+  },
+  "recovery": {
+    "chronologies": {
+      "interleaved_advances": {
+        "largest_width": 16,
+        "prefix_and_forget_checks": 119,
+        "largest_prefix_allowed_states": 3370,
+        "reverse_forget_checks": 15,
+        "permuted_name_checks": 15
+      },
+      "overlapping_binary_claims": {
+        "largest_width": 22,
+        "prefix_and_forget_checks": 195,
+        "largest_prefix_allowed_states": 37842,
+        "reverse_forget_checks": 21,
+        "permuted_name_checks": 21
+      }
+    },
+    "distinct_written_prefixes": 27,
+    "every_forget_order_on_small_interleaving": {
+      "distinct_projected_tables": 140,
+      "checked_forget_choices": 404
+    }
+  },
+  "seconds": 0.509
+}

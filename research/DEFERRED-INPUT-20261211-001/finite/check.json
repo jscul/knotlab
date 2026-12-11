@@ -1,0 +1,318 @@
+{
+  "early": {
+    "initial_pairs_tested": 3,
+    "core_first_claim_pairs_tested": 15,
+    "six_knots": [
+      1440,
+      15
+    ],
+    "one_claim": [
+      480,
+      10
+    ],
+    "opposite_finishes": [
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        8
+      ]
+    ],
+    "two_pending": [
+      240,
+      7
+    ],
+    "both_finished": [
+      120,
+      5
+    ]
+  },
+  "pair_only_fifo": {
+    "knots": 201,
+    "assignments": 1,
+    "offered_pairs": 9,
+    "first_unique_at": 127,
+    "unfinished_claims": [
+      7
+    ]
+  },
+  "advance_only_prefix": {
+    "advances": 80,
+    "knots": 166,
+    "assignments": 120,
+    "offered_pairs": 9
+  },
+  "guided_fixture": {
+    "knots": 184,
+    "assignments": 1,
+    "offers": 18,
+    "assignment_losses": [
+      [
+        6,
+        1440,
+        15
+      ],
+      [
+        7,
+        480,
+        10
+      ],
+      [
+        8,
+        240,
+        7
+      ],
+      [
+        9,
+        120,
+        5
+      ],
+      [
+        19,
+        12,
+        9
+      ],
+      [
+        21,
+        4,
+        7
+      ],
+      [
+        25,
+        2,
+        9
+      ],
+      [
+        31,
+        1,
+        9
+      ]
+    ],
+    "first_unique_at": 31,
+    "last_ambiguous": {
+      "knots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          3,
+          2,
+          8
+        ],
+        [
+          4,
+          2,
+          9
+        ],
+        [
+          0,
+          9,
+          10
+        ],
+        [
+          10,
+          2,
+          11
+        ],
+        [
+          0,
+          11,
+          12
+        ],
+        [
+          12,
+          2,
+          13
+        ],
+        [
+          0,
+          13,
+          14
+        ],
+        [
+          14,
+          2,
+          15
+        ],
+        [
+          0,
+          15,
+          16
+        ],
+        [
+          16,
+          2,
+          17
+        ],
+        [
+          0,
+          17,
+          18
+        ],
+        [
+          0,
+          8,
+          19
+        ],
+        [
+          18,
+          5,
+          20
+        ],
+        [
+          0,
+          20,
+          21
+        ],
+        [
+          6,
+          18,
+          22
+        ],
+        [
+          0,
+          22,
+          23
+        ],
+        [
+          21,
+          23,
+          24
+        ],
+        [
+          0,
+          24,
+          25
+        ],
+        [
+          25,
+          6,
+          26
+        ],
+        [
+          0,
+          26,
+          27
+        ],
+        [
+          27,
+          2,
+          28
+        ],
+        [
+          0,
+          28,
+          29
+        ],
+        [
+          19,
+          2,
+          30
+        ],
+        [
+          0,
+          30,
+          31
+        ]
+      ],
+      "assignments": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          7,
+          4,
+          5,
+          6,
+          3
+        ]
+      ]
+    },
+    "known_pulses_supplied": [
+      [
+        "V",
+        1,
+        0
+      ],
+      [
+        "V",
+        2,
+        0
+      ],
+      [
+        "V",
+        4,
+        0
+      ],
+      [
+        "V",
+        8,
+        0
+      ]
+    ],
+    "held_claim_after_other_writes": true,
+    "remaining_role_values": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ]
+  },
+  "malformed": {
+    "repeated_name": "each knot must have three distinct integer or string names",
+    "duplicate_knot": "duplicate physical knot",
+    "seventh_core_knot": "the common pair must occur six times and every other pair at most once",
+    "no_common_start": "all initial knots must use one common pair",
+    "both_finish_orientations": "only one common distinction can occur in a finish",
+    "private_name_used_again": "no assignment can reach the current knots",
+    "finish_without_claim": "no assignment can reach the current knots",
+    "reverse_introduction_cycle": "no assignment can reach the current knots",
+    "distinct_pairs_claim_same_pending_target": "no assignment can reach the current knots",
+    "distinct_pair_claims_existing_target": "no assignment can reach the current knots"
+  }
+}

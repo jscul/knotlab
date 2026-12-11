@@ -1,0 +1,5 @@
+# When can one tell the six roles apart?
+
+Additional question within the [registered test of identification](instrument.md), specified before the size check. Count the entire present, including the starting knot. Ask for the smallest reachable finite number of knots with exactly one assignment of the two common names and the six thirds to their roles. Keep a pending final claim in the present. A stop for an individual history need not hold at a fixed size in every history.
+
+Prediction: 31 knots. Try a V chain of five advances, then B, P, Q, R, the first R advance and two H advances. End with the bare claim of a V using H. Count the assignments at each step from the actual triples. Try interleaving H earlier and reversing the two first meetings. Seek a counterexample to the assertion that H and G₁ can be exchanged before any such claim. A successful list alone gives only an upper bound. Prove the lower bound from dependencies or report it as open. Also check that growth can defer the distinction for arbitrarily many knots with a fair continuation.

@@ -1,0 +1,31 @@
+{
+  "acceptance_gate": "Specify the permitted pairs, shared helper and fairness. Challenge reassignments on a prefix and private omissions.",
+  "completion_gate": "Counterexample or uniform proof for the stated rule, independent replay, assumptions and scope limits.",
+  "dependencies": [
+    "FRESH-RETURNS-20261211-001Z"
+  ],
+  "dependency_text": "",
+  "fields": {
+    "groups": [
+      "bases"
+    ],
+    "program": "foundations",
+    "takes": [
+      "FRESH-RETURNS-20261211-001#2"
+    ]
+  },
+  "id": "DEFERRED-INPUT-20261211-001",
+  "kind": "epic",
+  "legacy": {},
+  "objective": "Can one helper offered to all five inputs remove the hidden choice while preserving the unbounded chain of necessary returns? Test the rule from the unordered present.",
+  "ownership": {
+    "root": true,
+    "scope_id": "DEFERRED-INPUT-20261211-001"
+  },
+  "parent": null,
+  "schema_version": 1,
+  "status": "Complete. Delaying the choice works. The complete allowed states determine every offer under the specified rule from one knot, with unbounded necessary ancestry in every fair order.",
+  "status_class": "complete",
+  "stop_rule": "Stop at loss of the required dependence or a consistent growth rule, including its test without stored roles.",
+  "title": "Choosing an input only when growth writes it"
+}

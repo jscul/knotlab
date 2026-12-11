@@ -1,0 +1,3 @@
+# Does a draw from the current offers supply fairness?
+
+Additional mathematical check of the fairness condition. Use fresh draws, each uniform over the distinct offered physical pairs of the current knot set, conditional on the whole past. The new name carries no weight. A pair counts once however many assignments permit it. Try to bound the menu by a constant times the number of names, then test whether an always offered pair can be missed forever with positive probability. Stop at a proof for this weighting or the gap in the bound. This is a chosen weighting and no empirical frequency or finite waiting time will be estimated.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**457 current results** and 5 superseded ones, from 878 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**460 current results** and 5 superseded ones, from 879 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 59 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 62 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 19 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 878 epics with their closures
+- [Epics](#epics): all 879 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -201,6 +201,15 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-11-10 · Which contact laws make rings native** (`RING-LAW-20261109-001-D001`).
   Of the 256 self-blind contact laws, exactly the 32 affine ones that read both arriving cells alike are blind to how rings are routed through a contact, so the 224 others make rings native; an affine law sees the routing only by cutting a ring, so a law under which both rings pass and are seen is nonlinear.
   [proof P001](proofs/RING-LAW-20261109-001A/RING-LAW-20261109-001A-P001_which_laws_see_rings/proof.md), [epic closure](proofs/RING-LAW-20261109-001Z/RING-LAW-20261109-001Z-P001_epic_closure/proof.md)
+- **2026-12-11 · An unmarked first knot supplies a continuing family of returns** (`DEFERRED-INPUT-20261211-001-D001`).
+  Every fair order makes the productive family, including almost surely under uniform choices of distinct offered pairs. The first return claim determines every initial role and needs at least 31 knots, attained by a legal history.
+  [proof P001](proofs/DEFERRED-INPUT-20261211-001P/DEFERRED-INPUT-20261211-001P-P001_read_current_knots/proof.md), [epic closure](proofs/DEFERRED-INPUT-20261211-001Z/DEFERRED-INPUT-20261211-001Z-P001_delayed_choice/proof.md)
+- **2026-12-11 · One common helper keeps the dependence at every return** (`DEFERRED-INPUT-20261211-001-D002`).
+  Each selected meeting supplies a product necessary for every later return. Repairing only the next pulse buys one pulse, whereas removing the shared helper knot releases every advance together.
+  [proof P001](proofs/DEFERRED-INPUT-20261211-001K/DEFERRED-INPUT-20261211-001K-P001_reuse_one_helper/proof.md), [epic closure](proofs/DEFERRED-INPUT-20261211-001Z/DEFERRED-INPUT-20261211-001Z-P001_delayed_choice/proof.md)
+- **2026-12-11 · All present offers from the allowed states alone** (`DEFERRED-INPUT-20261211-001-D003`).
+  The allowed states uniquely recover each written knot even with arbitrarily many occurrences of a distinction. The complete set of next pairs is therefore determined without a list of the writes or their order.
+  [proof P001](proofs/DEFERRED-INPUT-20261211-001S/DEFERRED-INPUT-20261211-001S-P001_from_allowed_states/proof.md), [epic closure](proofs/DEFERRED-INPUT-20261211-001Z/DEFERRED-INPUT-20261211-001Z-P001_delayed_choice/proof.md)
 - **2026-12-11 · Productive feedback with essential returns** (`ESSENTIAL-RETURNS-20261211-001-D001`).
   Each A/B stream starts infinitely many more, and in the second design each new return needs the product at the preceding selected meeting. A single internal omission stops the returns, and restoring just a pulse does not restart them.
   [proof P001](proofs/ESSENTIAL-RETURNS-20261211-001P/ESSENTIAL-RETURNS-20261211-001P-P001_essential_products/proof.md), [epic closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md)
@@ -2390,6 +2399,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-10 | Where does a fixed set's hidden information level off, and is it local? (`LEVEL-LOCAL-20261210-001`) | [closure](proofs/LEVEL-LOCAL-20261210-001Z/LEVEL-LOCAL-20261210-001Z-P001_level_local_outcome/proof.md) | [folder](research/LEVEL-LOCAL-20261210-001/) |
 | 2026-12-10 | Two streams meeting in a medium repeated two ways (`MEET-STREAMS-20261210-001`) | [closure](proofs/MEET-STREAMS-20261210-001Z/MEET-STREAMS-20261210-001Z-P001_meet_streams_outcome/proof.md) | [folder](research/MEET-STREAMS-20261210-001/) |
 | 2026-12-10 | What survives without the order of births? (`ORDER-FREE-20261210-001`) | [closure](proofs/ORDER-FREE-20261210-001Z/ORDER-FREE-20261210-001Z-P001_order_free_outcome/proof.md) | [folder](research/ORDER-FREE-20261210-001/) |
+| 2026-12-11 | Choosing an input only when growth writes it (`DEFERRED-INPUT-20261211-001`) | [closure](proofs/DEFERRED-INPUT-20261211-001Z/DEFERRED-INPUT-20261211-001Z-P001_delayed_choice/proof.md) | [folder](research/DEFERRED-INPUT-20261211-001/) |
 | 2026-12-11 | Does each round need what the last round made? (`ESSENTIAL-RETURNS-20261211-001`) | [closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md) | [folder](research/ESSENTIAL-RETURNS-20261211-001/) |
 | 2026-12-11 | Necessary feedback with one fresh distinction at a time (`FRESH-RETURNS-20261211-001`) | [closure](proofs/FRESH-RETURNS-20261211-001Z/FRESH-RETURNS-20261211-001Z-P001_single_birth_obligation/proof.md) | [folder](research/FRESH-RETURNS-20261211-001/) |
 

@@ -52,3 +52,44 @@ The [design](instrument.md) kept the two earlier readings and compared every pai
 **Scaffolds:** The growth law, earlier readings, example orders, comparison of unused outputs and permitted queries are given.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 concern deletion and order. Neither can restore a missing candidate.
+
+## Final report as sent
+
+2026-12-11 14:52 PST
+
+**Yes for the two original choices. But two products can inherit the same restriction, and only one may be used next.**
+
+Reading the two candidates’ bindings together with the earlier bindings settled both original choices. A harder pair could look identical however many generations we decided in advance to read. Testing one extra distinction at a time separated that pair too. [Proof](https://github.com/jscul/knotlab/blob/main/research/CANDIDATE-BINDINGS-20261211-001/decision.md)
+
+**Then we removed the shortlist.** The test picked the right product out of three. Two legal births made a fourth product that shared one input with the right one. The test left out their shared input and looked for a remaining input that lost a possible value. At count 4 it tied. At 8 and 16 it picked the wrong product because the right product’s other input was already fixed by the earlier combination. [Replay](https://github.com/jscul/knotlab/blob/main/research/UNUSED-PRODUCTS-20261211-001/replay/replay.md)
+
+Keeping both inputs helped. When we tried the starting distinctions, exactly one input responded for the right product and two for its rival in all six examples. Then a separate check exposed a deeper problem. **Another birth can use the right product and leave it eligible.** A list of unused products then misses it entirely.
+
+The advisor predicted both failures. The [independent review](https://github.com/jscul/knotlab/blob/main/research/UNUSED-PRODUCTS-20261211-001/referee/review.md) confirmed them, and both replays agreed on all 144 comparisons.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Identifying the partner | **Status:** Successful · counterexample proved | One extra advance defeats the test |
+| Unused products | Retire | The only eligible product can be missing |
+| Successive bindings | Continue | The earlier restriction survives and can reach several products |
+| G5 Dynamics and G9 Witnesses | Obstruction learned | Inheriting a restriction does not establish eligibility |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Let the whole binding decide the offer | 3/3 — Barrier | 2/3 — Testable | Admit used products at the first two choices → unique partners through reuse or the first conflict | Selected · awaiting go-ahead |
+| 2 | Recover the two earlier readings | 2/3 — Substantial | 2/3 — Testable | Compare overlaps → unique readings or an ambiguity | Alternative · deferred |
+| 3 | Recover birth order | 1/3 — Incremental | 3/3 — Ready | Exchange the two known births → forced order or a valid reversal | Alternative · deferred |
+
+**STOP on unused products.** For #1, the right product completes a [wider binding](https://github.com/jscul/knotlab/blob/main/research/CANDIDATE-BINDINGS-20261211-001/extra.md) that needs every earlier selected product. I’d test whether that requirement singles it out even after reuse. Recovering the earlier readings would remove another supplied choice. Birth order matters less here because reversing the two meetings preserved the answer.
+
+**Corrections:** None. The research checks passed. A broader check still flags a pre-existing omission in unrelated project instructions.
+
+**Goals:** G5 and G9 advanced. Closed B403 and B404. Recorded #1 as B405.
+
+**Assumptions:** Updated A513 and added A514 and A515.
+
+**Scaffolds:** The growth rule, earlier readings, example orders and permitted questions were supplied.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 address deletion and order. Neither restores a missing candidate.

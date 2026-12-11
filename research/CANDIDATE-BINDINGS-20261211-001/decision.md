@@ -49,3 +49,11 @@ The restriction found this way is itself a knot. At count T equal to two to the 
 **Scaffolds:** The growth law, the earlier lists and the candidate pair are given. The extra joint queries are a separate choice.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 address deletion and order. Neither supplies the candidate list.
+
+## Follow-up checkpoint
+
+The proofs and independent review are published. I’m checking that the records make the limit clear. Growth could distinguish the two candidates we gave it. Whether it can find the right one among all unused products is still open.
+
+One check could change the practical answer. Another unused product might inherit the same restriction and pass the test too. I’ll let every unused product compete in the two smallest saved histories, including one extra legal advance, and stop at two unique choices or the first false match.
+
+[Follow-up completed](../UNUSED-PRODUCTS-20261211-001/decision.md). The extra advance provided a false match. The final report covers both questions.

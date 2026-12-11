@@ -570,6 +570,7 @@ evidence: results and their status come from the records each entry links.
 | [A512](#a512--let-each-selected-product-advance-the-other-input-to-a-return) | Let each selected product advance the other input to a return | scaffold | Assumed |
 | [A513](#a513--test-a-binding-by-restoring-all-and-only-its-allowed-words) | Test a binding by restoring all and only its allowed words | scaffold | Assumed |
 | [A514](#a514--compare-two-supplied-candidates-and-allow-an-earlier-name-to-be-read-with-them) | Compare two supplied candidates and allow an earlier name to be read with them | scaffold | Assumed |
+| [A515](#a515--treat-every-completed-output-used-only-in-its-finish-as-a-candidate) | Treat every completed output used only in its finish as a candidate | scaffold | Assumed |
 
 ## Entries
 
@@ -9585,4 +9586,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The bounds count generations of production, not steps from the common name. The further control compares both values of that name on a specified earlier combination. It may scan the original thirds in any order, or scan every name individually. The choice is scored against the unchanged law in A512. Identifying a partner among two candidates does not select the comparison from the whole history.
 - **Challenge.** Remove the supplied candidate pair or the two earlier lists. Look for a different unused output satisfying the same test.
 - **History.**
+  - 2026-12-11 · [Every unused product](../research/UNUSED-PRODUCTS-20261211-001/decision.md). An additional permitted advance can inherit the earlier dependence. The original two comparisons hold. Their success does not extend to every unused output.
   - 2026-12-11 · [Saved comparisons](../research/CANDIDATE-BINDINGS-20261211-001/saved/proof.md), [first distinguishing generation](../research/CANDIDATE-BINDINGS-20261211-001/boundary.md) and [one more name](../research/CANDIDATE-BINDINGS-20261211-001/extra.md). The two effects separate. One more name at a time suffices in both families. Reading a fixed number of generations does not.
+
+### A515 · Treat every completed output used only in its finish as a candidate
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Keep the earlier lists and earlier output of A514. Admit every completed output outside the lists which occurs only in its own finishing knot. Test all pairs by the same one-additional-name question, omitting inputs shared within each pair. Require a winner against every rival. Also keep the inputs when checking each product on its own. Compare all extra distinctions with only the original thirds, and count how many inputs respond.
+- **Why.** The candidate list can now be read from the written knots. The earlier positive comparisons supplied the two products to inspect.
+- **Rests on it.** These tests concern a proposed reading of actual eligibility under A512. The two saved orders and the extra advance are chosen examples. The candidate restriction governs the test and has no force in the law. In particular, a claim can use a name without ruling out its other uses.
+- **Challenge.** Admit products that have already taken part in another birth. Ask whether a binding involving the product itself can identify just the partner that the unchanged law offers, independently of the stated order.
+- **History.**
+  - 2026-12-11 · [Design](../research/UNUSED-PRODUCTS-20261211-001/instrument.md) · [Physical comparison](../research/UNUSED-PRODUCTS-20261211-001/decision.md) · [Persistence of the earlier queries](../research/UNUSED-PRODUCTS-20261211-001/persistence.md). The extra advance gives a tie at 4 and the wrong answer at 8 with all names available as probes. Counting each input separately with the original thirds identifies X in these examples, while another claim can remove X from the list without removing its offer.

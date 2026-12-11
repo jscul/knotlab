@@ -567,6 +567,7 @@ evidence: results and their status come from the records each entry links.
 | [A509](#a509--supply-the-counts-and-kinds-that-let-a-product-start-the-next-return) | Supply the counts and kinds that let a product start the next return | scaffold | Assumed |
 | [A510](#a510--share-two-names-and-keep-the-first-producer-of-each-signal) | Share two names and keep the first producer of each signal | scaffold | Assumed |
 | [A511](#a511--let-every-input-use-the-same-helper-and-try-all-roles-compatible-with-the-present) | Let every input use the same helper and try all roles compatible with the present | scaffold | Assumed |
+| [A512](#a512--let-each-selected-product-advance-the-other-input-to-a-return) | Let each selected product advance the other input to a return | scaffold | Assumed |
 
 ## Entries
 
@@ -9546,4 +9547,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The unmarked rule and its probability-one conclusion under this weighting. The early six-knot arrangement and the test of the whole current pattern are chosen. The complete allowed states of an intact prefix determine the next offers given this rule. They do not select the rule.
 - **Challenge.** Try letting a product take over the helper's work and repeat the private omissions and both repairs. Test whether a rule with bounded uses of each distinction can keep the necessary returns. Other weightings need their own proof of fairness.
 - **History.**
+  - 2026-12-11 · [Products as helpers](../research/PRODUCT-HELPER-20261211-001/decision.md) replaces the dedicated advance helper. The previous loss of all advances on omitting its initial knot still describes the older rule. One common name still finishes every production in the new rule.
   - 2026-12-11 · [First return](../research/DEFERRED-INPUT-20261211-001/roles.md), [full-state recovery](../research/DEFERRED-INPUT-20261211-001/recovery.md), [uniform draws](../research/DEFERRED-INPUT-20261211-001/random.md). Every fair history settles the roles at its first return claim. Removing the one helper knot releases every advance together.
+
+### A512 · Let each selected product advance the other input to a return
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Grow five knots on a pair chosen from one knot. Try every compatible reading of those five thirds and the common pair. The first advances use a supplied cycle of the five roles. At positive first count H advances with a product made by a meeting at the guide or with an interior R. Other advances use a parent determined by the actual producer. One common name finishes every claim. The rule reads all current knots with the stated count changes and meetings. Serve continuously offered pairs fairly. For random order use conditional uniform weight on distinct offered pairs.
+- **Why.** A signal cannot pay with itself. The H stream gives a selected product a second necessary use at the very return that product helps supply.
+- **Rests on it.** The fair-order and probability-one conclusions concern these rules. The six-knot comparison uses a separate helper for the seed advances. Measuring the products and hiding them are two chosen readings. The latter observes the initial guide inputs and up to two interior return signals per earlier interval. With equal weight on possible words before the constraint, the hidden amount is the negative base-two logarithm of the surviving fraction. The omissions and old-name repairs are interventions on a fixed history.
+- **Challenge.** Replace the common name used in every finish, or ask growth to supply the test for meeting without the given counts. Test another weighting before transferring the probability claim.
+- **History.**
+  - 2026-12-11 · [Rule](../research/PRODUCT-HELPER-20261211-001/instrument.md), [weighting](../research/PRODUCT-HELPER-20261211-001/offers.md), [products given](../research/PRODUCT-HELPER-20261211-001/width/proof.md), [products hidden](../research/PRODUCT-HELPER-20261211-001/hidden/proof.md). In both starts, m+1 products have to be made and used for the hidden reading on 2m+5 names. Its two missing words have the same form up to sign at every width.

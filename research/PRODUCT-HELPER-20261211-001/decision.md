@@ -61,3 +61,39 @@ At six hidden products, **all 24** individual omissions freed the 15-name readin
 **Scaffolds:** The starting roles, meeting arithmetic, access to the whole pattern and the chosen readings remain supplied.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 address other questions about deletion and order.
+
+## Final report as sent
+
+2026-12-11 13:52 PST
+
+**Yes. The products can take over the helper’s job.** Under one fixed rule, growth from a single knot keeps going in every fair order. Each return needs two inputs. The same product helps supply both. Restore the first input after removing that product, and the second still fails.
+
+**The stronger result came from hiding the products.** In the first example, seven visible distinctions allow every combination except **1111001 and 0000110**. Remove any one of the eight knots that make the two hidden products or use them to advance the second input, and both combinations become possible. [Seven-name example and proof](https://github.com/jscul/knotlab/blob/main/research/PRODUCT-HELPER-20261211-001/hidden/proof.md)
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Replace the advance helper | **Status:** Successful · proved | No separate starting helper is needed |
+| Successive returns | Proved at every finite depth | 2, 3, 4 hidden products bind 7, 9, 11 names, and so on |
+| G5 Dynamics and G6 Growth of emergent information | Capability gained | The binding widens while the same logical form repeats |
+| G17 Typical and rare meeting patterns | Proved for one weighting | Uniform draws among currently offered pairs give every finite level almost surely |
+
+At six hidden products, **all 24** individual omissions freed the 15-name reading. All 12 comparison omissions on the first input left it constrained. [Independent review](https://github.com/jscul/knotlab/blob/main/research/PRODUCT-HELPER-20261211-001/referee/review.md) · [Physical checks](https://github.com/jscul/knotlab/blob/main/research/PRODUCT-HELPER-20261211-001/hidden_audit.json)
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Limit how often every distinction is used | 2/3 — Substantial | 2/3 — Testable | Replace the one shared finishing name → two returns or a failed repair | Selected · awaiting go-ahead |
+| 2 | Let products determine when to meet | 2/3 — Substantial | 1/3 — Stated | Remove the supplied count test → necessary return or bypass | Alternative · deferred |
+
+**STOP on helper replacement.** I recommend #1 because every distinction except one already occurs in at most 13 knots. That last one is needed to finish every production. For #2 we still lack a way for growth to recognize the right meeting.
+
+**Corrections:** None. All five proof records passed their checks. A broader check flagged a pre-existing missing instruction about keeping other tasks separate.
+
+**Goals:** G5, G6 and G17 advanced.
+
+**Assumptions:** Updated A511 and added A512.
+
+**Scaffolds:** The starting roles, meeting arithmetic, access to the whole pattern and the chosen readings remain supplied.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 address other questions about deletion and order.

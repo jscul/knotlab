@@ -1,0 +1,500 @@
+{
+  "5": {
+    "start": {
+      "initial_pairs": 3,
+      "first_claim_pairs": 10,
+      "first_claim_targets": [
+        [
+          "A",
+          2,
+          8
+        ],
+        [
+          "G0",
+          4,
+          20
+        ],
+        [
+          "G1",
+          5,
+          35
+        ],
+        [
+          "H",
+          1,
+          0
+        ],
+        [
+          "V",
+          1,
+          1
+        ]
+      ],
+      "first_claim_input_orders": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "states": {
+        "core": [
+          240,
+          10
+        ],
+        "one_claim": [
+          120,
+          11
+        ],
+        "two_claims": [
+          40,
+          9
+        ],
+        "both_finished": [
+          20,
+          9
+        ]
+      }
+    },
+    "fifo": {
+      "knots": 161,
+      "first_unique_at": 19,
+      "assignments": 1,
+      "offers": 8
+    },
+    "fixture": {
+      "knots": 183,
+      "live_assignments": 1,
+      "offers": 17,
+      "returns": [
+        {
+          "pulse": [
+            "V",
+            2,
+            0
+          ],
+          "completed_at_knots": 31
+        },
+        {
+          "pulse": [
+            "V",
+            4,
+            0
+          ],
+          "completed_at_knots": 79
+        },
+        {
+          "pulse": [
+            "V",
+            8,
+            0
+          ],
+          "completed_at_knots": 183
+        }
+      ],
+      "assignment_changes": [
+        [
+          5,
+          240,
+          10
+        ],
+        [
+          6,
+          120,
+          11
+        ],
+        [
+          7,
+          40,
+          9
+        ],
+        [
+          8,
+          20,
+          8
+        ],
+        [
+          9,
+          8,
+          7
+        ],
+        [
+          18,
+          2,
+          9
+        ],
+        [
+          20,
+          1,
+          7
+        ]
+      ],
+      "first_unique_at": 20,
+      "h_services": [
+        {
+          "h": 1,
+          "partner": [
+            "B",
+            1,
+            5
+          ],
+          "actual_producer": "meeting"
+        },
+        {
+          "h": 2,
+          "partner": [
+            "A",
+            2,
+            14
+          ],
+          "actual_producer": "meeting"
+        },
+        {
+          "h": 3,
+          "partner": [
+            "R1",
+            3,
+            7
+          ],
+          "actual_producer": "advance"
+        },
+        {
+          "h": 4,
+          "partner": [
+            "B",
+            4,
+            20
+          ],
+          "actual_producer": "meeting"
+        },
+        {
+          "h": 5,
+          "partner": [
+            "R0",
+            5,
+            15
+          ],
+          "actual_producer": "advance"
+        },
+        {
+          "h": 6,
+          "partner": [
+            "R0",
+            6,
+            10
+          ],
+          "actual_producer": "advance"
+        },
+        {
+          "h": 7,
+          "partner": [
+            "R0",
+            7,
+            5
+          ],
+          "actual_producer": "advance"
+        }
+      ],
+      "initial_helper_uses": [],
+      "history_sensitive_control": {
+        "advance_target": [
+          "H",
+          6,
+          0
+        ],
+        "omitted_advance_partner": [
+          "A",
+          5,
+          35
+        ],
+        "offered_advance_partner": [
+          "R0",
+          5,
+          15
+        ],
+        "knots": 169
+      },
+      "malformed": {
+        "duplicate_knot": "duplicate physical knot",
+        "incompatible_start": "incompatible start",
+        "orphan_finish": "no role assignment can write these knots",
+        "cyclic_introductions": "no role assignment can write these knots",
+        "both_common_names_in_finishes": "only one common distinction can be used in finishes",
+        "wrong_version": "only the common pair may repeat, exactly as many times as the declared start",
+        "matching_product_address_but_wrong_producer": "no role assignment can write these knots"
+      }
+    },
+    "from_full_states": {
+      "names": 12,
+      "allowed_states": 458,
+      "knots": 10,
+      "assignments": 8,
+      "offers": 7
+    }
+  },
+  "6": {
+    "start": {
+      "initial_pairs": 3,
+      "first_claim_pairs": 15,
+      "first_claim_targets": [
+        [
+          "A",
+          2,
+          8
+        ],
+        [
+          "G0",
+          4,
+          20
+        ],
+        [
+          "G1",
+          5,
+          35
+        ],
+        [
+          "H",
+          1,
+          0
+        ],
+        [
+          "V",
+          1,
+          1
+        ]
+      ],
+      "first_claim_input_orders": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "states": {
+        "core": [
+          1440,
+          15
+        ],
+        "one_claim": [
+          480,
+          10
+        ],
+        "two_claims": [
+          240,
+          7
+        ],
+        "both_finished": [
+          120,
+          5
+        ]
+      }
+    },
+    "fifo": {
+      "knots": 161,
+      "first_unique_at": 62,
+      "assignments": 1,
+      "offers": 8
+    },
+    "fixture": {
+      "knots": 184,
+      "live_assignments": 1,
+      "offers": 17,
+      "returns": [
+        {
+          "pulse": [
+            "V",
+            2,
+            0
+          ],
+          "completed_at_knots": 32
+        },
+        {
+          "pulse": [
+            "V",
+            4,
+            0
+          ],
+          "completed_at_knots": 80
+        },
+        {
+          "pulse": [
+            "V",
+            8,
+            0
+          ],
+          "completed_at_knots": 184
+        }
+      ],
+      "assignment_changes": [
+        [
+          6,
+          1440,
+          15
+        ],
+        [
+          7,
+          480,
+          10
+        ],
+        [
+          8,
+          240,
+          7
+        ],
+        [
+          9,
+          120,
+          5
+        ],
+        [
+          10,
+          96,
+          5
+        ],
+        [
+          19,
+          12,
+          9
+        ],
+        [
+          21,
+          4,
+          8
+        ],
+        [
+          25,
+          2,
+          10
+        ],
+        [
+          27,
+          1,
+          9
+        ]
+      ],
+      "first_unique_at": 27,
+      "h_services": [
+        {
+          "h": 1,
+          "partner": [
+            "B",
+            1,
+            5
+          ],
+          "actual_producer": "meeting"
+        },
+        {
+          "h": 2,
+          "partner": [
+            "A",
+            2,
+            14
+          ],
+          "actual_producer": "meeting"
+        },
+        {
+          "h": 3,
+          "partner": [
+            "R1",
+            3,
+            7
+          ],
+          "actual_producer": "advance"
+        },
+        {
+          "h": 4,
+          "partner": [
+            "B",
+            4,
+            20
+          ],
+          "actual_producer": "meeting"
+        },
+        {
+          "h": 5,
+          "partner": [
+            "R0",
+            5,
+            15
+          ],
+          "actual_producer": "advance"
+        },
+        {
+          "h": 6,
+          "partner": [
+            "R0",
+            6,
+            10
+          ],
+          "actual_producer": "advance"
+        },
+        {
+          "h": 7,
+          "partner": [
+            "R0",
+            7,
+            5
+          ],
+          "actual_producer": "advance"
+        }
+      ],
+      "initial_helper_uses": [
+        [
+          "G0",
+          4,
+          20
+        ],
+        [
+          "H",
+          1,
+          0
+        ],
+        [
+          "V",
+          1,
+          1
+        ]
+      ],
+      "history_sensitive_control": {
+        "advance_target": [
+          "H",
+          6,
+          0
+        ],
+        "omitted_advance_partner": [
+          "A",
+          5,
+          35
+        ],
+        "offered_advance_partner": [
+          "R0",
+          5,
+          15
+        ],
+        "knots": 170
+      },
+      "malformed": {
+        "duplicate_knot": "duplicate physical knot",
+        "incompatible_start": "incompatible start",
+        "orphan_finish": "no role assignment can write these knots",
+        "cyclic_introductions": "no role assignment can write these knots",
+        "both_common_names_in_finishes": "only one common distinction can be used in finishes",
+        "wrong_version": "only the common pair may repeat, exactly as many times as the declared start",
+        "matching_product_address_but_wrong_producer": "no role assignment can write these knots"
+      }
+    },
+    "from_full_states": {
+      "names": 13,
+      "allowed_states": 914,
+      "knots": 11,
+      "assignments": 96,
+      "offers": 5
+    }
+  }
+}

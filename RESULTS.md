@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**460 current results** and 5 superseded ones, from 879 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**464 current results** and 5 superseded ones, from 880 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 62 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 66 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 19 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 879 epics with their closures
+- [Epics](#epics): all 880 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -228,6 +228,18 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · A maximum of eight signals in a minimal missing word** (`FRESH-RETURNS-20261211-001-D003`).
   A minimal missing word binds at most eight signals, and the first two selected positions attain eight. Omitting the intervening advance leaves the same words possible even when the return itself is lost.
   [proof P001](proofs/FRESH-RETURNS-20261211-001W/FRESH-RETURNS-20261211-001W-P001_width_with_hidden_pair/proof.md), [epic closure](proofs/FRESH-RETURNS-20261211-001Z/FRESH-RETURNS-20261211-001Z-P001_single_birth_obligation/proof.md)
+- **2026-12-11 · An unmarked start supports a product taking over the advance helper** (`PRODUCT-HELPER-20261211-001-D001`).
+  With a cycle of initial roles, every fair order supports all returns without a dedicated advance helper, including almost surely under uniform choices among offered pairs. Every name but one occurs in at most thirteen knots.
+  [proof P001](proofs/PRODUCT-HELPER-20261211-001P/PRODUCT-HELPER-20261211-001P-P001_product_helps_growth/proof.md), [epic closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md)
+- **2026-12-11 · One product supplies two independently necessary uses** (`PRODUCT-HELPER-20261211-001-D002`).
+  Restoring Q after removing a product brings back the whole R stream while H and the next return remain absent. Restoring the product instead restores all later made readings.
+  [proof P001](proofs/PRODUCT-HELPER-20261211-001K/PRODUCT-HELPER-20261211-001K-P001_two_needs/proof.md), [epic closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md)
+- **2026-12-11 · A joint reading that needs each use of a product** (`PRODUCT-HELPER-20261211-001-D003`).
+  The number of needed names grows as 5, 7, 10, 13 and onward with only one complementary pair missing. Removing a product’s creation leaves this reading intact, but removing the use on H releases every word.
+  [proof P001](proofs/PRODUCT-HELPER-20261211-001W/PRODUCT-HELPER-20261211-001W-P001_width_after_renewal/proof.md), [epic closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md)
+- **2026-12-11 · One knot needs each successive hidden product to be made and used** (`PRODUCT-HELPER-20261211-001-D004`).
+  For each positive m a knot on 2m+5 names needs m+1 successive products. Removing either written knot of the creation or the first H use of any one of them releases every word, while removing the Q use preserves the two missing words.
+  [proof P001](proofs/PRODUCT-HELPER-20261211-001H/PRODUCT-HELPER-20261211-001H-P001_hidden_products/proof.md), [epic closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -2402,4 +2414,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Choosing an input only when growth writes it (`DEFERRED-INPUT-20261211-001`) | [closure](proofs/DEFERRED-INPUT-20261211-001Z/DEFERRED-INPUT-20261211-001Z-P001_delayed_choice/proof.md) | [folder](research/DEFERRED-INPUT-20261211-001/) |
 | 2026-12-11 | Does each round need what the last round made? (`ESSENTIAL-RETURNS-20261211-001`) | [closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md) | [folder](research/ESSENTIAL-RETURNS-20261211-001/) |
 | 2026-12-11 | Necessary feedback with one fresh distinction at a time (`FRESH-RETURNS-20261211-001`) | [closure](proofs/FRESH-RETURNS-20261211-001Z/FRESH-RETURNS-20261211-001Z-P001_single_birth_obligation/proof.md) | [folder](research/FRESH-RETURNS-20261211-001/) |
+| 2026-12-11 | Can the products take over the helper’s work? (`PRODUCT-HELPER-20261211-001`) | [closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md) | [folder](research/PRODUCT-HELPER-20261211-001/) |
 

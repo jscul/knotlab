@@ -1,0 +1,9 @@
+# A product is necessary in two capacities
+
+**Theorem.** In either [version](../../../research/PRODUCT-HELPER-20261211-001/instrument.md), every selected product is necessary for the next pulse and every later one. It supplies Q and advances H. Restoring the entire Q and R supply after omitting the product's birth leaves the next pulse lost. Omitting the use on H alone also loses the pulse even though the product and the R stream remain made.
+
+**Proof.** Each physical write preserves every old assignment. At equal a and b a signal is made precisely if it follows from the original facts by forward implication. Either physical omission in a production removes exactly its implication. See the [complete projection and finite-change argument](../../../research/PRODUCT-HELPER-20261211-001/logic/proof.md). Every written knot and every made reading passes K1–K3. At one common solution each name changes with at most two other names, even in the infinite assembly.
+
+The [supply proof and controls](../../../research/PRODUCT-HELPER-20261211-001/supply/proof.md) show why the selected product cannot be replaced by a competitor, and why its first H use has no substitute. The simple intervention that restores the next pulse does not supply the first advance of that pulse. Restoring both terminal inputs makes that stream but misses the following selected arrival. Restoring the product replaces its lost derivation everywhere. An unselected product need have no such effect. Under the matched comparison with the old H helper, restoring Q alone restores the next pulse. These proofs use fixed omissions of written knots. The comparison with all rivals bounds alternate derivations on names, and does not add unwritten implications to the source or width claims.
+
+The [physical checks](../../../research/PRODUCT-HELPER-20261211-001/referee/review.md) are finite controls, separate from the proofs.

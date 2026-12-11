@@ -1,0 +1,21 @@
+# How to find the earlier requirements without naming their roles
+
+**Claim.** In either version of the rule, take the two actual earlier readings B(T/2) and B(T) at a doubling count T at least 4. Their membership and forbidden words, with the present unordered knots, identify the finishing distinction, both earlier outputs, the earlier selected products and their initial A input. This works before inspecting any offer or testing any candidate. The premise that these are the two correct earlier readings matters.
+
+[Earlier lists](../RELATION-RETURNS-20261211-001/whole.md) · [Products and their uses](../PRODUCT-HELPER-20261211-001/supply/proof.md) · [Reading the actual knots](../PRODUCT-HELPER-20261211-001/reading/proof.md)
+
+## What the reader can recover
+
+1. Find the only pair occurring together more than once. Its knots identify the original thirds. Exactly one member of the pair occurs in the given readings. It is the finishing name a. In either of the missing words on each reading exactly one other letter agrees with a. These other names are the two H outputs. This also works at width four where counting equal letters alone would give a tie. The larger reading identifies the H to be paired.
+2. Read the completed outputs and their two making inputs. Start with the original thirds. A noninitial knot on two already known signal names identifies a private claim name. A second knot on that private name and a produces a completed output. Add this output to the known signals and repeat. A pending claim needs no output. At each step, a private name is different from every signal and the only known signals on its claim are the original two inputs. Thus every identification is correct by induction. In an actual growth order every completed output eventually becomes identifiable by this procedure, also by induction. The procedure uses no clock. It does not identify advances or meetings by their counts.
+3. Within the union of the two readings, leave out a and the two H outputs. For each remaining name examine its two making inputs. Exclude it if both are original thirds or if one was a direct making input of the other. Keep all the rest. Among the making inputs of **the retained names**, exactly one is an original third. Use that distinction for A.
+
+## Why step 3 works
+
+By the [form of the readings](../RELATION-RETURNS-20261211-001/whole.md#why-it-repeats-without-a-last-step), the remaining names just before step 3 are H₁, each earlier selected product X and the first one or two interior R signals of each earlier return when available. After removing the H outputs, no other H is present.
+
+* H₁ is made from two original names. In the five-knot start these are the initial H and V, and in the six-knot start they are the initial H and the extra helper.
+* The first interior R uses the R made at the meeting and its Q input. The next uses the preceding two R names. In both cases one of the two names was used directly to make the other.
+* Each selected X uses the arriving A or B and the corresponding V. That V was produced by advances, the last of them using two V names. The arriving signal is either the initial A or was produced by an advance of an A or B signal. Its other input is also an A or B signal. Thus neither of the inputs of X directly made the other. Even at the first meeting V has already advanced five times and is not an original name. Exactly the initial A occurs as an original input, at this first X. These producer facts follow from [the two supplies](../PRODUCT-HELPER-20261211-001/supply/proof.md#the-two-supplies-at-every-pulse) for any order admitting the two readings.
+
+Thus the retained set is precisely the earlier selected products. It is unnecessary to give their order. After extracting the earlier requirements, the comparison over [all pairs of completed outputs](relations.md) need not see which inputs made a candidate. Recovering the earlier requirements **does** use information about the production of names in the earlier lists. Recovering the completed set uses the whole present record. No result here chooses the two earlier readings out of all possible readings or detects whether the next H claim has already been made.

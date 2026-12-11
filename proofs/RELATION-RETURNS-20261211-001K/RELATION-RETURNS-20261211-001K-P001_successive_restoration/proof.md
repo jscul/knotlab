@@ -1,0 +1,11 @@
+# Successive bindings in the same history
+
+**Theorem.** Under either [specified rule](../../../research/RELATION-RETURNS-20261211-001/instrument.md) the following hold in every fair history.
+
+1. At the powers of two starting from two, replace every knot through completion of H(T) by a single binding of the indicated names, with a itself an open letter. That binding, together with the writes through H(2T) that follow, gives exactly the next binding. It also suffices to keep just the two bindings on the two intervals and forget H(T). Widths are 4, 6, 9, 12, 15 and then increase by three indefinitely. No proper part suffices.
+2. When a is hidden the seven-name observation supports successive single-omission repairs at widths 8, 9 and 10 and further strict increases. There is also an exact two-binding composition at widths 7, 10, 13 and onward that uses the early condition again. The later writes alone with the earlier hidden reading do not replace the entire prefix.
+3. Recovering the later relation leaves the actual next offer undetermined on these restricted observations. This is a statement about what is supplied to a reader, with no change to the growth law.
+
+**Proof.** The [whole-prefix proof](../../../research/RELATION-RETURNS-20261211-001/whole.md) gives the projection formula, the strict chronological separation and both complete substitution arguments. The [symbolic proof](../../../research/RELATION-RETURNS-20261211-001/symbolic/proof.md) proves the hidden H sequence at intervening counts, including the effect of further fixed-sign conditions. The [renaming counterexamples](../../../research/RELATION-RETURNS-20261211-001/choice.md) settle the last assertion. Their two candidates have identical joint possibilities with the measured earlier names, but different eligibility under the full unordered reader. The linked proofs are part of this argument.
+
+[Single omissions](../../../research/RELATION-RETURNS-20261211-001/logic/replay.md) and [review](../../../research/RELATION-RETURNS-20261211-001/referee/review.md) give independent controls. The stronger [prefix check](../../../research/RELATION-RETURNS-20261211-001/whole.json) goes through H(32). The finite calculations are separate from the indefinite repetition proof.

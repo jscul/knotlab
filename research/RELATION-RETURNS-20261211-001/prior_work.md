@@ -1,0 +1,5 @@
+# When does a previous relation suffice?
+
+The [unchanged rule](../PRODUCT-HELPER-20261211-001/instrument.md) grows a family of [widening readings](../PRODUCT-HELPER-20261211-001/hidden/proof.md). Earlier physical omissions release all their missing words. A common dependence does not imply that one of those readings suffices to restore another.
+
+In the literature's terms the finite question is exact projection and conjunction of Boolean relations. Two copies sharing just the proposed interface give a direct test. The contribution sought here is a sequence of such projections on actual names supplied by one growing system, including the chronological and independent omission tests. No claim of a new general elimination method. The [supply](../PRODUCT-HELPER-20261211-001/supply/proof.md) and [physical interpretation](../PRODUCT-HELPER-20261211-001/logic/proof.md) are inherited. The result sought concerns the relation on allowed assignments. Whether the relation chooses a later legal birth is a separate question.

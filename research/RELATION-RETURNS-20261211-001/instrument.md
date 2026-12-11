@@ -1,0 +1,17 @@
+# Can one binding produce the next?
+
+Frozen before the checks. The owner selected the third suggestion in the direction review. No change to the [growth rule](../PRODUCT-HELPER-20261211-001/instrument.md). Use both its five-knot start and its six-knot comparison. All writing uses the original physical knots. A signal is available only when finished. The coordinating advisor and independent readers raised the collisions of required letters, the difference between a product and its use, and the danger of putting back an individual value.
+
+## What would count?
+
+On one history read an earlier relation B on completed names and a strictly wider later C with a new output written later. Both must constrain the whole, admit some word and leave all proper projections free. Omit one real knot from the earlier production, keeping all other knots and names, and require both readings to become free. Put back just B on its original names, allowing **every** assignment it admitted, without prescribing a value or adding a producer. Project again. Require exact C. Check both signs and either physical knot of the claimed production separately. Compare restoring a proper part, an irrelevant physical omission and putting the write back. Require the identical middle relation on two successive transitions. Check individual earlier cuts also against farther descendants where a proof allows. Report any additional fixed context and any other route that could suffice.
+
+These tests concern allowed states on the actual history. They do not rerun growth on a damaged pattern. A successful repair proves sufficiency in the remaining context. A stronger test keeps the earlier relation but drops the entire derivation that supplied it. Distinguish this from dropping one production. Neither test alone shows what selects future offers.
+
+## Comparisons and stopping rule
+
+1. Use the [original observations](../PRODUCT-HELPER-20261211-001/hidden/proof.md) at T = 2, 4, 8 against 2T. Test the old reading alone and augmented separately by every other distinction present at first completion of H(T+2) on the [saved replay order](../PRODUCT-HELPER-20261211-001/referee/replay.py), including both shared names and private names. Omit either knot making any selected product through T and either knot using it for H. Compare its Q use. No independent value is supplied. Allow a smaller timed prefix if needed.
+2. Try keeping the first seven-name reading and following H forward one actual use at a time, then extending this construction. Compare loss of a use with loss of an earlier production. Check sufficient readings including the finishing name separately.
+3. For the production test read the selected product itself with the inputs needed to force it. Try the common finishing name, then hide it using an actual earlier meeting or an early implication in the same history. Check whether later readings can be recovered even when the earlier output is no longer observed. Check the role of any common reference, whether it is written or supplied, and any remaining route through the old history.
+
+Stop at two strict restorations or a specific obstruction for each comparison. Give the proof of range where the argument repeats, with an extra finite size for stress. Independent review, actual not-all-equal constraints, knotlab and the inherited source test. No sampling, new growth rules or frequency claims. Time small checks first, cap memory and stay within the compute rule.

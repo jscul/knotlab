@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**464 current results** and 5 superseded ones, from 880 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**468 current results** and 5 superseded ones, from 881 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 66 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 70 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 19 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 880 epics with their closures
+- [Epics](#epics): all 881 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -240,6 +240,18 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · One knot needs each successive hidden product to be made and used** (`PRODUCT-HELPER-20261211-001-D004`).
   For each positive m a knot on 2m+5 names needs m+1 successive products. Removing either written knot of the creation or the first H use of any one of them releases every word, while removing the Q use preserves the two missing words.
   [proof P001](proofs/PRODUCT-HELPER-20261211-001H/PRODUCT-HELPER-20261211-001H-P001_hidden_products/proof.md), [epic closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md)
+- **2026-12-11 · The same earlier losses do not guarantee transmission** (`RELATION-RETURNS-20261211-001-D001`).
+  Each earlier missing word disagrees with both later missing words on a retained pair. The earlier reading cannot forbid a released later word.
+  [proof P001](proofs/RELATION-RETURNS-20261211-001P/RELATION-RETURNS-20261211-001P-P001_restoration/proof.md), [epic closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md)
+- **2026-12-11 · One binding replaces every earlier knot for the next reading** (`RELATION-RETURNS-20261211-001-D002`).
+  The widths are 4, 6, 9, 12 and then three more at every level. Replacing the entire earlier prefix by just its designated binding recovers the next reading with all later writes retained, and every proper part fails.
+  [proof P001](proofs/RELATION-RETURNS-20261211-001K/RELATION-RETURNS-20261211-001K-P001_successive_restoration/proof.md), [epic closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md)
+- **2026-12-11 · The bindings alone leave the next partner ambiguous** (`RELATION-RETURNS-20261211-001-D003`).
+  Their complete joint possibilities can be invariant under exchanging two newly finished names while only one may pair with the earlier output. The full pattern still distinguishes the offers.
+  [proof P001](proofs/RELATION-RETURNS-20261211-001K/RELATION-RETURNS-20261211-001K-P001_successive_restoration/proof.md), [epic closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md)
+- **2026-12-11 · A binding can repair a selected product birth** (`RELATION-RETURNS-20261211-001-D004`).
+  An earlier reading alone suffices after either physical omission in a product birth, through arbitrarily many subsequent levels. Losing the earlier arriving input as well defeats the repair.
+  [proof P001](proofs/RELATION-RETURNS-20261211-001W/RELATION-RETURNS-20261211-001W-P001_product/proof.md), [epic closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -2415,4 +2427,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Does each round need what the last round made? (`ESSENTIAL-RETURNS-20261211-001`) | [closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md) | [folder](research/ESSENTIAL-RETURNS-20261211-001/) |
 | 2026-12-11 | Necessary feedback with one fresh distinction at a time (`FRESH-RETURNS-20261211-001`) | [closure](proofs/FRESH-RETURNS-20261211-001Z/FRESH-RETURNS-20261211-001Z-P001_single_birth_obligation/proof.md) | [folder](research/FRESH-RETURNS-20261211-001/) |
 | 2026-12-11 | Can the products take over the helper’s work? (`PRODUCT-HELPER-20261211-001`) | [closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md) | [folder](research/PRODUCT-HELPER-20261211-001/) |
+| 2026-12-11 | Can an emergent binding produce the next one, repeatedly? (`RELATION-RETURNS-20261211-001`) | [closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md) | [folder](research/RELATION-RETURNS-20261211-001/) |
 

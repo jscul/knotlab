@@ -59,3 +59,39 @@ prlimit --as=805306368 -- .venv/bin/python -B research/DEFERRED-INPUT-20261211-0
 **Scaffolds:** Six initial knots on a pair, reusable helper, whole-pattern reading, supplied roles and count rules, fair order or uniform weighting.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 deferred. Neither requires recovery of the next actual offers.
+
+## Final report as sent
+
+2026-12-11 13:18 PST
+
+**Yes. Growth can wait to choose the input until it writes the knot that uses it.** We proved a stronger result. Starting from one unmarked knot, one fixed rule sustains an endless sequence of productive returns without storing the roles, earlier choices or birth order. It works in every fair order, and [with probability one](https://github.com/jscul/knotlab/blob/main/research/DEFERRED-INPUT-20261211-001/random.md) when each currently offered pair is equally likely.
+
+The key was to keep the sixth knot’s helper available to every input. At six knots, 1,440 assignments of roles fit. The seventh knot leaves 480. The first birth that starts a return settles the last ambiguity. **That can first happen at knot 31.** One replay took 127, and a fair order can delay it arbitrarily. [Why 31](https://github.com/jscul/knotlab/blob/main/research/DEFERRED-INPUT-20261211-001/roles.md)
+
+**The possible combinations alone tell us what can happen next.** Given the full allowed states on every distinction of an intact finite stage, we can recover every written knot and every legal next pair. The rule still supplies which kinds of streams may meet and how to compare their counts. [Proof and limits](https://github.com/jscul/knotlab/blob/main/research/DEFERRED-INPUT-20261211-001/recovery.md)
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Delayed choice | **Status:** Successful · proved | No hidden reservation is needed |
+| Fresh helper each time | Retire under pair fairness | One stream can take every new helper |
+| Productive feedback | Preserved | Restoring one pulse buys one return. Restoring the product brings back all later returns |
+| G5 Dynamics and G17 Typical and rare meeting patterns | Capability gained | One history reaches every finite level |
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Recover the next offers from possibilities alone | 3/3 — Barrier | 3/3 — Ready | Test changing one name at a time → proof or conflicting prefixes | Selected · started |
+| 2 | Let the products renew the helper | 2/3 — Substantial | 2/3 — Testable | Use the first product in place of the helper → two necessary returns or a failed repair | Alternative · deferred |
+
+**STOP on #1.** The proof covers every intact finite stage. I’d pursue **#2** next. Removing the shared helper’s knot releases every advance at once. Can what growth makes take over that job? [Omission tests](https://github.com/jscul/knotlab/blob/main/research/DEFERRED-INPUT-20261211-001/logic/proof.md)
+
+**Corrections:** None. The earlier obstruction still holds for choices made in advance.
+
+**Goals:** G5 and G17 advanced. B402 is answered for this rule.
+
+**Assumptions:** Updated A510 and added A511.
+
+**Scaffolds:** Six initial knots on a shared pair, one reusable helper, the meeting arithmetic, access to the whole pattern and the stated order conditions.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 were deferred. Neither requires recovery of the next offers.

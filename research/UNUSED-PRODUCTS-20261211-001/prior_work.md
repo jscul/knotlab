@@ -1,0 +1,5 @@
+# Why include every unused product?
+
+At each saved choice the [earlier readings and two supplied candidates](../CANDIDATE-BINDINGS-20261211-001/decision.md) leave a testable condition. An otherwise free input of the eligible product can be forced by fixing a single earlier letter in an allowed combination. [The exact question](../CANDIDATE-BINDINGS-20261211-001/extra.md) respects renaming and works for both kinds of rival tested. Those comparisons do not give a way to select the two candidates. The [unchanged rule](../PRODUCT-HELPER-20261211-001/instrument.md) already recovers actual offers from the whole record of knots. Here those offers score the proposed test. They cannot decide which products to show it.
+
+A consequence can have more than one use. The literature calls inference from two satisfied premises to their consequence forward chaining. We use only the explicit [extension argument on the physical knots](../PRODUCT-HELPER-20261211-001/logic/proof.md), already proved in this line. The question here is whether the particular restriction this growth produces carries enough information to choose its own next use.

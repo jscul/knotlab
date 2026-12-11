@@ -574,6 +574,7 @@ evidence: results and their status come from the records each entry links.
 | [A516](#a516--compare-whole-bindings-and-remember-the-product-when-its-pair-is-used) | Compare whole bindings and remember the product when its pair is used | scaffold | Assumed |
 | [A517](#a517--read-the-earlier-choices-from-the-current-knots) | Read the earlier choices from the current knots | scaffold | Assumed |
 | [A518](#a518--test-which-proposed-meeting-would-give-the-next-binding) | Test which proposed meeting would give the next binding | scaffold | Assumed |
+| [A519](#a519--substitute-an-earlier-arrival-on-the-written-record) | Substitute an earlier arrival on the written record | scaffold | Assumed |
 
 ## Entries
 
@@ -9637,4 +9638,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The law supplies the growth up to the observation, the two-knot form and the scoring standard. A trial may inspect the whole present record. A refused proposal has no standing as a legal history. The exact counts use the ordinary writer, with delays as controls. There is no weighting.
 - **Challenge.** Change the observations, especially which earlier names can be read together, or test whether different inputs are interchangeable in subsequent bindings. Identifying which pair the observer put into a trial leaves the intended choice unresolved.
 - **History.**
+  - 2026-12-11 · [Would the rival do the same work?](../research/RIVAL-RETURNS-20261211-001/decision.md). The alternative earlier input sustains two subsequent bindings with all later knots fixed. To dispense with the old input also requires changing the helper of the first advance. This is a test on fixed records.
   - 2026-12-11 · [Design](../research/BEFORE-MEETING-20261211-001/instrument.md) · [Proof](../research/BEFORE-MEETING-20261211-001/proof/proof.md) · [Census](../research/BEFORE-MEETING-20261211-001/replay/replay.md) · [Controls](../research/BEFORE-MEETING-20261211-001/controls.md). Holding the guide fixed, different proposed inputs preserve every named comparison. In the ordinary records 40, 224 and 640 pairs return the intended partner at 4, 8 and 16. Exactly one genuinely offered pair passes in every order with the intended meeting open. Choosing unused inputs fails under a legal delay.
+
+### A519 · Substitute an earlier arrival on the written record
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Take the two ordinary histories in A512. Compare the actual meeting at 4 with using the previous positive advance instead of the arrival. First keep all later knots, then also use the replacement for the first advance of the meeting product. Read the same later lists with the selected products hidden. Remove one physical knot at a time with every other name and knot fixed.
+- **Why.** Two proposals in A518 carry the same earlier dependence. A substitution checks how far this matters to later bindings without supplying the result of the meeting as an observed letter.
+- **Rests on it.** The original continuation, the places of substitution and the observed lists are supplied. Neither altered copy follows the unmodified law. The control that changes the other input keeps the original V visible.
+- **Challenge.** Let the earlier input win before its competitor exists. Check the actual later offers of a rule allowing that choice, in every order.
+- **History.**
+  - 2026-12-11 · [Design](../research/RIVAL-RETURNS-20261211-001/instrument.md) · [Proof](../research/RIVAL-RETURNS-20261211-001/proof/proof.md) · [Controls](../research/RIVAL-RETURNS-20261211-001/controls.md). Earlier arrival substitutions preserve later hidden readings when the intervening advances stay hidden and intact. An omission at the bypassed input distinguishes using it later as a helper from replacing it in both places.

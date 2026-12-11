@@ -1,0 +1,3 @@
+# Decision check · does the rule need its supplied record?
+
+Compare the five possible initial advances in the single-write instrument. Keep the seven original names and all seed assignments fixed. Retain the identities of all newly born names. Forget only the extra register that records the producer and position in its list of writes. Compare the history of the actual written knots through the first fresh distinction and the possible next physical knots using the new distinction. Stop at two identical visible histories needing different offers for the very same old pair, or agreement on all five choices. A clash rules out reading the exact current offers from those histories alone. It says nothing against changing the rule to defer commitment.

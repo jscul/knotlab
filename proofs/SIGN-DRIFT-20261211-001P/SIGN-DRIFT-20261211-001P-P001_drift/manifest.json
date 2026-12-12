@@ -1,0 +1,46 @@
+{
+  "artifact_id": "SIGN-DRIFT-20261211-001P-P001",
+  "bound_sources": {
+    "proofs/CLAMP-LEARN-20261112-001A/CLAMP-LEARN-20261112-001A-P001_a_clamped_phase/manifest.json": "be6aedfc0c822fce6abc42c0f657795fdfebea2550e7129a2daeb1fab871eac6",
+    "proofs/CLAMP-LEARN-20261112-001Z/CLAMP-LEARN-20261112-001Z-P001_epic_closure/manifest.json": "7a0683e65962c242cebe00e14377e16018e037ad8ea28cf0e32ba9fad58abbe7",
+    "proofs/NATIVE-GRADE-20261112-001A/NATIVE-GRADE-20261112-001A-P001_a_graded_native_rule/manifest.json": "cabb20120257f03c8d934bc7de479645cf952c0bc89c4a9e197126ef096970d9",
+    "proofs/SIGN-DRIFT-20261211-001P/SIGN-DRIFT-20261211-001P-P001_drift/proof.md": "f1521eb3d322505d5883742c0dda0b7dac94de00a3ce055086f631404f53c4bc",
+    "proofs/STEER-LEARN-20261112-001A/STEER-LEARN-20261112-001A-P001_steering_rules/manifest.json": "9b1996a60ac4e9d54d7ef901623bf9a0def7dc27220e03fa092938858994025e",
+    "research/SIGN-DRIFT-20261211-001/audit/review.md": "dcc5972983ca5a6da51c71a78d6248b76f0d5ba26c4854eaca48b4ee79ad9112",
+    "research/SIGN-DRIFT-20261211-001/controls/check.md": "f700999bf78f4723d8ec0a4b85dde869695461186fa427eae220e1c7ea55b72f",
+    "research/SIGN-DRIFT-20261211-001/controls/check.py": "65cfdd0bd3361d21796523ff727714ada6f66835658001fc6e4d251e0677ae66",
+    "research/SIGN-DRIFT-20261211-001/controls/compare.py": "ba33f8d76d313784d10438fb29b269474ea28595b64f7991af10029fe991b694",
+    "research/SIGN-DRIFT-20261211-001/controls/comparison.json": "29e851f66e3f7545c1c7b97d276103a6c5643dd18d5b66c25ef430c2cddde6f1",
+    "research/SIGN-DRIFT-20261211-001/controls/physical.py": "8e3ff26fa2323c6bf019e28376310a577f5b5d82b6d0bf72025b4585fdd80fb1",
+    "research/SIGN-DRIFT-20261211-001/controls/results.json": "41ca3a623509f7d0613b723daa888a2b3a26669d84e219f6d06f16157c5c315b",
+    "research/SIGN-DRIFT-20261211-001/instrument.md": "3b7c710a506d34cf0b803445a47cddafe2ad0757d0209f7716a04042ba3e0db9",
+    "research/SIGN-DRIFT-20261211-001/prior_work.md": "c803a1c6726d2e9a979eb9a571c638db4f0a4cced0b2a4de1a48dc7cf296d86c",
+    "research/SIGN-DRIFT-20261211-001/symmetry.md": "b4b774ced5259348688fc190380b42315154af1357c985a2119d88508938b516",
+    "research/SIGN-DRIFT-20261211-001/transition/check.cpp": "db2225925f8384dee2efcd04242f609d6fc4707c4de00864e68311939c9e682b",
+    "research/SIGN-DRIFT-20261211-001/transition/check.md": "4f05da9fd4043362701e99c7e152c3b9fce5c25cc76f9120680ef53c8bc0d98a",
+    "research/SIGN-DRIFT-20261211-001/transition/results.json": "5af7cb3a30535874c35c3acd7c07af5b343ce26377f131f34a54384e1671b974",
+    "research/SIGN-DRIFT-20261211-001/transition/summarize.py": "439aa78ded3093bc269be5dfd4102b730cbf62a50449b56546480b564d09b694"
+  },
+  "canonical_id": "SIGN-DRIFT-20261211-001P-P001",
+  "claim": "Proved. For the symmetric start the aggregate response to either one or two examples is the correct-teaching mean times one minus one quarter of the number of errors in a balanced answer table. The specified C rule fails the increasing-positive comparison at 5, 50 and 200 attempts on all six scores. Pure filtering can increase a raw contrast.",
+  "dependencies": [
+    "CLAMP-LEARN-20261112-001A",
+    "CLAMP-LEARN-20261112-001Z",
+    "NATIVE-GRADE-20261112-001A",
+    "STEER-LEARN-20261112-001A"
+  ],
+  "kind": "proof",
+  "novelty": "candidate-local-delta",
+  "paths": {
+    "manifest": "proofs/SIGN-DRIFT-20261211-001P/SIGN-DRIFT-20261211-001P-P001_drift/manifest.json",
+    "proof": "proofs/SIGN-DRIFT-20261211-001P/SIGN-DRIFT-20261211-001P-P001_drift/proof.md",
+    "result": "proofs/SIGN-DRIFT-20261211-001P/SIGN-DRIFT-20261211-001P-P001_drift/result.json"
+  },
+  "proof": "SIGN-DRIFT-20261211-001P-P001",
+  "remaining_obligations": [],
+  "schema_version": 3,
+  "source_contribution": 1,
+  "status": "Proved",
+  "ticket": "SIGN-DRIFT-20261211-001P",
+  "title": "Can a single held example move signs toward the count beyond what keeping compatible laws can explain?"
+}

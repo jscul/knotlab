@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**537 current results** and 5 superseded ones, from 911 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**539 current results** and 5 superseded ones, from 912 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -29,9 +29,9 @@ How to read an entry:
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 33 results
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
-- [Other results](#other-results): 32 results
+- [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 911 epics with their closures
+- [Epics](#epics): all 912 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1735,6 +1735,12 @@ Results not yet placed in a line of work.
 - **2026-12-11 · An exact census including completely hidden knots** (`PAIRED-STATS-20261211-001-D002`).
   The 142 physical records have distinct pair tables up to renaming and every table symmetry preserves the menus. The formula for two visible letters per knot already needs a correction beyond that hypothesis at four knots.
   [proof P001](proofs/PAIRED-STATS-20261211-001P/PAIRED-STATS-20261211-001P-P001_pairs/proof.md), [epic closure](proofs/PAIRED-STATS-20261211-001Z/PAIRED-STATS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · A shuffle test confounds steering with retention** (`SIGN-DRIFT-20261211-001-D001`).
+  Even with two examples, the aggregate score under any balanced answer table depends only on how many outputs it gets right. Solely increasing the weight of compatible presentations can give rising raw scores with no changes of sign.
+  [proof P001](proofs/SIGN-DRIFT-20261211-001P/SIGN-DRIFT-20261211-001P-P001_drift/proof.md), [epic closure](proofs/SIGN-DRIFT-20261211-001Z/SIGN-DRIFT-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · No increasing positive sign response at the three specified lengths** (`SIGN-DRIFT-20261211-001-D002`).
+  The ordinary rule fails the three-length test for both scores and both matching controls. When only the free letters can move first the raw nearest-law probe improves, but this increase does not survive the two matching controls.
+  [proof P001](proofs/SIGN-DRIFT-20261211-001P/SIGN-DRIFT-20261211-001P-P001_drift/proof.md), [epic closure](proofs/SIGN-DRIFT-20261211-001Z/SIGN-DRIFT-20261211-001Z-P001_decision/proof.md)
 
 ## Notes
 
@@ -2658,6 +2664,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | How many choices make even the easiest missing word hard to prove? (`RANDOM-WIDTH-20261211-001`) | [closure](proofs/RANDOM-WIDTH-20261211-001Z/RANDOM-WIDTH-20261211-001Z-P001_decision/proof.md) | [folder](research/RANDOM-WIDTH-20261211-001/) |
 | 2026-12-11 | Can an emergent binding produce the next one, repeatedly? (`RELATION-RETURNS-20261211-001`) | [closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md) | [folder](research/RELATION-RETURNS-20261211-001/) |
 | 2026-12-11 | Can a rival product do the same work? (`RIVAL-RETURNS-20261211-001`) | [closure](proofs/RIVAL-RETURNS-20261211-001Z/RIVAL-RETURNS-20261211-001Z-P001_decision/proof.md) | [folder](research/RIVAL-RETURNS-20261211-001/) |
+| 2026-12-11 | What a held example can teach the signs (`SIGN-DRIFT-20261211-001`) | [closure](proofs/SIGN-DRIFT-20261211-001Z/SIGN-DRIFT-20261211-001Z-P001_decision/proof.md) | [folder](research/SIGN-DRIFT-20261211-001/) |
 | 2026-12-11 | What the six-name rule carries from one choice to the next (`SIX-CHOICES-20261211-001`) | [closure](proofs/SIX-CHOICES-20261211-001Z/SIX-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/SIX-CHOICES-20261211-001/) |
 | 2026-12-11 | Can one law keep the same binding at different solutions? (`SOURCE-CHOICE-20261211-001`) | [closure](proofs/SOURCE-CHOICE-20261211-001Z/SOURCE-CHOICE-20261211-001Z-P001_decision/proof.md) | [folder](research/SOURCE-CHOICE-20261211-001/) |
 | 2026-12-11 | Information surviving beyond every finite list at bounded arity (`TAIL-READING-20261211-001`) | [closure](proofs/TAIL-READING-20261211-001Z/TAIL-READING-20261211-001Z-P001_decision/proof.md) | [folder](research/TAIL-READING-20261211-001/) |

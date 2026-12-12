@@ -1,0 +1,34 @@
+{
+  "authority_class": "proof",
+  "conclusion": "Even with two examples, the aggregate score under any balanced answer table depends only on how many outputs it gets right. Solely increasing the weight of compatible presentations can give rising raw scores with no changes of sign.",
+  "curated_at": "2026-12-11",
+  "epic_closure": {
+    "artifact_id": "SIGN-DRIFT-20261211-001Z-P001",
+    "dependency_graph_sha256": "0cf1076716deecf2ed10ebfe6607ef650c55a753500a5c2af849cad27067ea7b",
+    "manifest_path": "proofs/SIGN-DRIFT-20261211-001Z/SIGN-DRIFT-20261211-001Z-P001_decision/manifest.json",
+    "manifest_sha256": "be5a1d0632f1ebbf30e08cc0fd224cdc12cf5f292d7db499be5f5ec8ff9a46c8",
+    "report_path": "proofs/SIGN-DRIFT-20261211-001Z/SIGN-DRIFT-20261211-001Z-P001_decision/proof.md",
+    "ticket_id": "SIGN-DRIFT-20261211-001Z"
+  },
+  "evidence": [
+    {
+      "artifact_id": "SIGN-DRIFT-20261211-001P-P001",
+      "authority_path": "proofs/SIGN-DRIFT-20261211-001P/SIGN-DRIFT-20261211-001P-P001_drift/manifest.json",
+      "authority_sha256": "fb803ef9ee292a899427ebe6c116d3ee716b4ad04d1f873b748cfa3b0cf14654",
+      "explanation_path": "proofs/SIGN-DRIFT-20261211-001P/SIGN-DRIFT-20261211-001P-P001_drift/proof.md",
+      "explanation_sha256": "f1521eb3d322505d5883742c0dda0b7dac94de00a3ce055086f631404f53c4bc",
+      "kind": "proof",
+      "ticket_id": "SIGN-DRIFT-20261211-001P"
+    }
+  ],
+  "id": "SIGN-DRIFT-20261211-001-D001",
+  "schema_version": 3,
+  "scope_id": "SIGN-DRIFT-20261211-001",
+  "significance": [
+    "exact_obstruction"
+  ],
+  "status": "active",
+  "subject": "One or two examples in a sign learner with uniformly relabeled starts, symmetric state choices and the specified aggregate scores.",
+  "superseded_by": null,
+  "title": "A shuffle test confounds steering with retention"
+}

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**549 current results** and 5 superseded ones, from 916 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**551 current results** and 5 superseded ones, from 917 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,14 +24,14 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 176 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 178 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 33 results
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 916 epics with their closures
+- [Epics](#epics): all 917 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1360,6 +1360,12 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-11 · A change in what an identical local table can read** (`COLOURED-COUNTS-20261211-001-D002`).
   The unsigned three-letter sum sees orientability at equal ranks modulo two. A single signed nine-letter table with all proper projections free counts classes of flat differences modulo three after normalization.
   [proof P001](proofs/COLOURED-COUNTS-20261211-001P/COLOURED-COUNTS-20261211-001P-P001_places/proof.md), [epic closure](proofs/COLOURED-COUNTS-20261211-001Z/COLOURED-COUNTS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Complete classification of signed Boolean four-place counts** (`SIGNED-READING-20261211-001-D001`).
+  Only a constant, an orientability test and the number of binary flat classes survive up to scale. Two independent counts agree on the 512 labeled tables passing the required matched placements.
+  [proof P001](proofs/SIGNED-READING-20261211-001P/SIGNED-READING-20261211-001P-P001_cancellation/proof.md), [epic closure](proofs/SIGNED-READING-20261211-001Z/SIGNED-READING-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Eight holders suffice for a signed distinction invisible to the unsigned total** (`SIGNED-READING-20261211-001-D002`).
+  A negative sign on rows beginning in two ones gives sums 128 and 256 where both unsigned counts are 512 and all color-component counts agree. No smaller matched examples give different sums for this rule.
+  [proof P001](proofs/SIGNED-READING-20261211-001P/SIGNED-READING-20261211-001P-P001_cancellation/proof.md), [epic closure](proofs/SIGNED-READING-20261211-001Z/SIGNED-READING-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · The equal-mass bound for two shared bits** (`TWO-READERS-20261211-001-D001`).
   The odd-minus score has absolute value at most two. With unequal cells there are supplied examples strictly above two at arbitrarily small selector imbalance, but the exact unsmoothed examples omit physically required assignments.
   [proof P001](proofs/TWO-READERS-20261211-001P/TWO-READERS-20261211-001P-P001_settings/proof.md), [epic closure](proofs/TWO-READERS-20261211-001Z/TWO-READERS-20261211-001Z-P001_decision/proof.md)
@@ -2698,6 +2704,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Can a rival product do the same work? (`RIVAL-RETURNS-20261211-001`) | [closure](proofs/RIVAL-RETURNS-20261211-001Z/RIVAL-RETURNS-20261211-001Z-P001_decision/proof.md) | [folder](research/RIVAL-RETURNS-20261211-001/) |
 | 2026-12-11 | Proofs on a hierarchy of released pairs (`SHARED-PROOFS-20261211-001`) | [closure](proofs/SHARED-PROOFS-20261211-001Z/SHARED-PROOFS-20261211-001Z-P001_decision/proof.md) | [folder](research/SHARED-PROOFS-20261211-001/) |
 | 2026-12-11 | What a held example can teach the signs (`SIGN-DRIFT-20261211-001`) | [closure](proofs/SIGN-DRIFT-20261211-001Z/SIGN-DRIFT-20261211-001Z-P001_decision/proof.md) | [folder](research/SIGN-DRIFT-20261211-001/) |
+| 2026-12-11 | Two letters with signed weights (`SIGNED-READING-20261211-001`) | [closure](proofs/SIGNED-READING-20261211-001Z/SIGNED-READING-20261211-001Z-P001_decision/proof.md) | [folder](research/SIGNED-READING-20261211-001/) |
 | 2026-12-11 | What the six-name rule carries from one choice to the next (`SIX-CHOICES-20261211-001`) | [closure](proofs/SIX-CHOICES-20261211-001Z/SIX-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/SIX-CHOICES-20261211-001/) |
 | 2026-12-11 | Can one law keep the same binding at different solutions? (`SOURCE-CHOICE-20261211-001`) | [closure](proofs/SOURCE-CHOICE-20261211-001Z/SOURCE-CHOICE-20261211-001Z-P001_decision/proof.md) | [folder](research/SOURCE-CHOICE-20261211-001/) |
 | 2026-12-11 | Information surviving beyond every finite list at bounded arity (`TAIL-READING-20261211-001`) | [closure](proofs/TAIL-READING-20261211-001Z/TAIL-READING-20261211-001Z-P001_decision/proof.md) | [folder](research/TAIL-READING-20261211-001/) |

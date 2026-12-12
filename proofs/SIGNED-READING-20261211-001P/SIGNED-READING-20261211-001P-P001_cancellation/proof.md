@@ -1,0 +1,5 @@
+# The classification with two letters and local signs
+
+For one signed Boolean four-place table with K1–K3 support on all admitted closed connected colored three-manifold presentations, normalization by component counts gives only a constant, orientability or the number of binary flat classes up to scale. The two nonconstant readings each occur. Exactly 512 labeled signed tables survive all matched placements and their full formulas verify sufficiency.
+
+[Question](../../../research/SIGNED-READING-20261211-001/instrument.md) · [Placement and sufficiency](../../../research/SIGNED-READING-20261211-001/classification.md) · [Flat classes](../../../research/SIGNED-READING-20261211-001/binary/proof.md) · [Smallest examples](../../../research/SIGNED-READING-20261211-001/examples/proof.md) · [Integer census](../../../research/SIGNED-READING-20261211-001/census/check.md) · [Independent checks](../../../research/SIGNED-READING-20261211-001/audit/review.md) · [Context](../../../research/SIGNED-READING-20261211-001/prior_work.md)

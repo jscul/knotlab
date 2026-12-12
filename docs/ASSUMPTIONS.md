@@ -605,6 +605,7 @@ evidence: results and their status come from the records each entry links.
 | [A547](#a547--comparing-one-arithmetic-identity-with-a-proof-that-reuses-lines) | Comparing one arithmetic identity with a proof that reuses lines | scaffold | Assumed |
 | [A548](#a548--a-deadline-in-uses-or-in-total-births) | A deadline in uses or in total births | scaffold | Assumed |
 | [A549](#a549--two-letters-and-a-sign-on-each-permitted-word) | Two letters and a sign on each permitted word | scaffold | Assumed |
+| [A550](#a550--counting-expanded-terms-and-allowing-private-witnesses) | Counting expanded terms and allowing private witnesses | scaffold | Assumed |
 
 ## Entries
 
@@ -10015,3 +10016,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Change the magnitudes, change the letter set, or withhold the assignment of matching colors.
 - **History.**
   - 2026-12-11 · [Question](../research/SIGNED-READING-20261211-001/instrument.md) · [Classification](../research/SIGNED-READING-20261211-001/classification.md) · [Independent census](../research/SIGNED-READING-20261211-001/audit/review.md) · [Decision](../research/SIGNED-READING-20261211-001/decision.md). Only the number of binary flat classes can give a nonconstant reading on the orientable subfamily.
+
+### A550 · Counting expanded terms and allowing private witnesses
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Count expanded monomials in direct arithmetic identities and proofs reusing lines. Compare bit variables with formal complements and with sign variables outside characteristic two. Allow uniformly bounded Boolean replacements with private witness bits preserving all odd rows and forbidding every originally forbidden row. Keep the original missing pins and draw history.
+- **Why.** High degree alone permits a single long product. Replacing letters may change the cost of writing it out.
+- **Rests on it.** The size separation, its persistence under private witnesses and the search comparison with access to the growth history. The physical arity obstruction separately keeps the external letters singly exposed and other names used at most twice.
+- **Challenge.** Allow shared witnesses, change the proof rules or ask the search to reconstruct the history.
+- **History.**
+  - 2026-12-11 · [Question](../research/ARITHMETIC-SIZE-20261211-001/instrument.md) · [Restriction](../research/ARITHMETIC-SIZE-20261211-001/lower/proof.md) · [Sign identities](../research/ARITHMETIC-SIZE-20261211-001/sign/proof.md) · [Decision](../research/ARITHMETIC-SIZE-20261211-001/decision.md). Changing coordinates can remove exponential length while leaving degree high.

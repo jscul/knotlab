@@ -2351,6 +2351,8 @@ So holes come in two kinds:
 4. **Dynamics.** Are loops better modeled as processes whose outputs over time
    are the data, and does the static definition survive that change?
 
+   **2026-12-11 · How long is the same proof in different letters?** Write the two letters as 0 and 1, or as −1 and 1. Outside arithmetic in characteristic two, one writing can need exponentially many terms where the other takes polynomially many. **Intuition.** A long product of signs can name at once what takes many terms to write in bits. The degree can still be just as high. [Two ways of writing](../research/ARITHMETIC-SIZE-20261211-001/decision.md)
+
    **2026-12-11 · Can the same number of ways hide a difference?** Two eight-knot patterns each allow 512 assignments. Putting a minus sign on the same two local words gives totals 128 and 256. **Intuition.** Two ways can cancel in a sum while each remains a way the pattern can hold. The assignments of places and signs are supplied. [Two signed letters](../research/SIGNED-READING-20261211-001/decision.md)
 
    **2026-12-11 · Whose uses count as a wait?** Among the children of a knot at eight places, three further uses by children bringing another contributor suffice to keep two candidates. Two can be too soon. **Intuition.** Growth elsewhere can fill any wait counted in total births while this choice stays exactly where it was. [Counting the wait](../research/DELAYED-MARKS-20261211-001/decision.md)

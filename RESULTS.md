@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**569 current results** and 5 superseded ones, from 923 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**571 current results** and 5 superseded ones, from 924 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 130 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 132 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 923 epics with their closures
+- [Epics](#epics): all 924 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -313,6 +313,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · Distant recurring choices with no spent letters in the decision** (`LIVE-READING-20261211-001-D002`).
   One order uses pairs indistinguishable from refusals within arbitrarily large fixed ranges even at equal separations. Another has no refusal throughout.
   [proof P001](proofs/LIVE-READING-20261211-001P/LIVE-READING-20261211-001P-P001_available/proof.md), [epic closure](proofs/LIVE-READING-20261211-001Z/LIVE-READING-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · An irreversible assignment cannot keep witnessing a line** (`LIVE-SOLUTION-20261211-001-D001`).
+  Almost surely each such strategy has distance from the missing set growing linearly and witnesses only finitely many actual releases. This includes switching between younger parts based on the past.
+  [proof P001](proofs/LIVE-SOLUTION-20261211-001P/LIVE-SOLUTION-20261211-001P-P001_strategy/proof.md), [epic closure](proofs/LIVE-SOLUTION-20261211-001Z/LIVE-SOLUTION-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · One first use makes the loss permanent** (`LIVE-SOLUTION-20261211-001-D002`).
+  One of the fifteen first pairs forces positive distance however the strategy fills the new letters. Linearly many disjoint trials give an exponential bound on failure to reach linear distance by twice the starting size.
+  [proof P001](proofs/LIVE-SOLUTION-20261211-001P/LIVE-SOLUTION-20261211-001P-P001_strategy/proof.md), [epic closure](proofs/LIVE-SOLUTION-20261211-001Z/LIVE-SOLUTION-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · When several earlier names can enter one connected later part** (`MEETING-SUPPLY-20261211-001-D001`).
   A full missing parity class at a single fixed outside setting is necessary and sufficient, permitting every binary arrangement of the meetings. Minimal failures require at most seven names at the seed and six thereafter.
   [proof P001](proofs/MEETING-SUPPLY-20261211-001P/MEETING-SUPPLY-20261211-001P-P001_meeting/proof.md), [epic closure](proofs/MEETING-SUPPLY-20261211-001Z/MEETING-SUPPLY-20261211-001Z-P001_decision/proof.md)
@@ -2750,6 +2756,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Can hidden choices be learned before they matter? (`LEARN-PAIRING-20261211-001`) | [closure](proofs/LEARN-PAIRING-20261211-001Z/LEARN-PAIRING-20261211-001Z-P001_decision/proof.md) | [folder](research/LEARN-PAIRING-20261211-001/) |
 | 2026-12-11 | When the full counts at increasing cutoffs give a single weighting (`LIMIT-WEIGHT-20261211-001`) | [closure](proofs/LIMIT-WEIGHT-20261211-001Z/LIMIT-WEIGHT-20261211-001Z-P001_decision/proof.md) | [folder](research/LIMIT-WEIGHT-20261211-001/) |
 | 2026-12-11 | A binding on available names alone (`LIVE-READING-20261211-001`) | [closure](proofs/LIVE-READING-20261211-001Z/LIVE-READING-20261211-001Z-P001_decision/proof.md) | [folder](research/LIVE-READING-20261211-001/) |
+| 2026-12-11 | Can a solution follow growth without seeing the future? (`LIVE-SOLUTION-20261211-001`) | [closure](proofs/LIVE-SOLUTION-20261211-001Z/LIVE-SOLUTION-20261211-001Z-P001_decision/proof.md) | [folder](research/LIVE-SOLUTION-20261211-001/) |
 | 2026-12-11 | Hard proofs when many parts keep producing (`MANY-MAKERS-WIDTH-20261211-001`) | [closure](proofs/MANY-MAKERS-WIDTH-20261211-001Z/MANY-MAKERS-WIDTH-20261211-001Z-P001_decision/proof.md) | [folder](research/MANY-MAKERS-WIDTH-20261211-001/) |
 | 2026-12-11 | How many earlier names actually meet later? (`MEETING-SUPPLY-20261211-001`) | [closure](proofs/MEETING-SUPPLY-20261211-001Z/MEETING-SUPPLY-20261211-001Z-P001_decision/proof.md) | [folder](research/MEETING-SUPPLY-20261211-001/) |
 | 2026-12-11 | Excluding words by parity when the local knots also allow exceptions (`ODD-EXCEPTIONS-20261211-001`) | [closure](proofs/ODD-EXCEPTIONS-20261211-001Z/ODD-EXCEPTIONS-20261211-001Z-P001_decision/proof.md) | [folder](research/ODD-EXCEPTIONS-20261211-001/) |

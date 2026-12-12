@@ -1,0 +1,5 @@
+# Can letters chosen at birth keep one binding in use?
+
+Allow an arbitrary strategy after each observed eight-place birth, knowing the entire past, to choose any legal completion permanently, including at the seed. Given everything seen and done so far, draw a uniform available first name then a uniform partner. Keep this conditional law even given the strategy's randomness used so far.
+
+Test whether the strategy can ever witness infinitely many actual uses of separated pairs, holding the rest at their assigned values. A solution chosen on a completed order can follow any prescribed nested line. Try the first local draw on a newly launched six. Can spending the two minority letters make a positive contribution to distance unavoidable? Combine disjoint attempts in short intervals using the earlier protected groups. Seek linear growth of distance with exponentially small failure or give the strongest lower bound that holds. Check the local counts directly, compare future-dependent choices and seek independent review. Stop at the strategy or obstruction, with no exchange of order and strategy quantifiers.

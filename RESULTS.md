@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**586 current results** and 5 superseded ones, from 927 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**591 current results** and 5 superseded ones, from 928 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 147 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 152 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 927 epics with their closures
+- [Epics](#epics): all 928 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -484,6 +484,21 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · Share from coincident releases at a common age** (`RETURN-AND-REVISION-20261212-001-D004`).
   Coincidence gives the largest contribution from any one pair but its share tends to zero. At age 178 it accounts for 112896 of 207936 births.
   [proof P001](proofs/RETURN-AND-REVISION-20261212-001Q/RETURN-AND-REVISION-20261212-001Q-P001_returns/proof.md), [epic closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Recovery of a meeting rhythm after one extra birth** (`RHYTHM-RECOVERY-20261212-001-D001`).
+  Every permitted choice of a common preference restores zero then all 36 offers in eight to ten births. Both opening outputs contribute by descent.
+  [proof P001](proofs/RHYTHM-RECOVERY-20261212-001P/RHYTHM-RECOVERY-20261212-001P-P001_recovery/proof.md), [epic closure](proofs/RHYTHM-RECOVERY-20261212-001Z/RHYTHM-RECOVERY-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · A third meeting can silence a preference even with 718 legal pairs** (`RHYTHM-RECOVERY-20261212-001-D002`).
+  The old rule is silent on three classes comprising 56 extra births, including all six assignments of the third cross. Each still permits 718 legal pairs.
+  [proof P001](proofs/RHYTHM-RECOVERY-20261212-001P/RHYTHM-RECOVERY-20261212-001P-P001_recovery/proof.md), [epic closure](proofs/RHYTHM-RECOVERY-20261212-001Z/RHYTHM-RECOVERY-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Both actual comparisons can be identified after recovery** (`RHYTHM-RECOVERY-20261212-001-D003`).
+  Using the fresh outcome of the first return cross gives the same meeting and lets the present holdings identify both latest groups individually.
+  [proof P001](proofs/RHYTHM-RECOVERY-20261212-001P/RHYTHM-RECOVERY-20261212-001P-P001_recovery/proof.md), [epic closure](proofs/RHYTHM-RECOVERY-20261212-001Z/RHYTHM-RECOVERY-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Can the extra output help make both comparisons?** (`RHYTHM-RECOVERY-20261212-001-D004`).
+  A single preference guarantees contribution in 21 classes, and naming the output permits one more. In the remaining class the output was born on a permanently separated part.
+  [proof P001](proofs/RHYTHM-RECOVERY-20261212-001Q/RHYTHM-RECOVERY-20261212-001Q-P001_contribution/proof.md), [epic closure](proofs/RHYTHM-RECOVERY-20261212-001Z/RHYTHM-RECOVERY-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Two interchangeable outputs that cannot both help** (`RHYTHM-RECOVERY-20261212-001-D005`).
+  Meeting one with the outside separates the other, and meeting the two together separates their combined part. Either separation holds after any number of earlier internal uses.
+  [proof P001](proofs/RHYTHM-RECOVERY-20261212-001Q/RHYTHM-RECOVERY-20261212-001Q-P001_contribution/proof.md), [epic closure](proofs/RHYTHM-RECOVERY-20261212-001Z/RHYTHM-RECOVERY-20261212-001Z-P001_decision/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -2829,4 +2844,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can the current knots select a repeating change of partners? (`CHOOSING-PARTNERS-20261212-001`) | [closure](proofs/CHOOSING-PARTNERS-20261212-001Z/CHOOSING-PARTNERS-20261212-001Z-P001_decision/proof.md) | [folder](research/CHOOSING-PARTNERS-20261212-001/) |
 | 2026-12-12 | Can a meeting change what can happen later? (`MEETINGS-AND-RETURNS-20261212-001`) | [closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md) | [folder](research/MEETINGS-AND-RETURNS-20261212-001/) |
 | 2026-12-12 | Does revising old values or returning together help a binding continue? (`RETURN-AND-REVISION-20261212-001`) | [closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md) | [folder](research/RETURN-AND-REVISION-20261212-001/) |
+| 2026-12-12 | Can the rhythm recover after any one extra birth? (`RHYTHM-RECOVERY-20261212-001`) | [closure](proofs/RHYTHM-RECOVERY-20261212-001Z/RHYTHM-RECOVERY-20261212-001Z-P001_decision/proof.md) | [folder](research/RHYTHM-RECOVERY-20261212-001/) |
 

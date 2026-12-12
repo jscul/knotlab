@@ -2351,6 +2351,8 @@ So holes come in two kinds:
 4. **Dynamics.** Are loops better modeled as processes whose outputs over time
    are the data, and does the static definition survive that change?
 
+   **2026-12-11 · What changes when a small part gets a turn?** Two small pairs beside a larger group can have a chance of one in seven instead of one in 139. The larger chance is for a uniform first name. Uniform pairs give the smaller one. **Intuition.** Dividing future turns among more parts can slow growth of the largest set that needs to be understood together. Here it changes the exponent for the cost of a proof. [The two powers](../research/MANY-MAKERS-WIDTH-20261211-001/decision.md)
+
    **2026-12-11 · A product can be used again.** Under equal chances for eligible pairs at eight, earlier bindings can each supply one name for a new binding that needs all their knots. Almost surely one succession keeps doing this without end. **Intuition.** Look for independent possibilities before a meeting and for which possibilities depend on both parts afterwards. The meeting itself need never be specified by hand. [Actual joins](../research/JOINED-READINGS-20261211-001/decision.md)
 
    **2026-12-11 · What a ball count leaves out.** At six and eight places, uniform legal pairs give exponential growth of bond balls. The proof width stays bounded at six and grows in proportion to the history at eight. **Intuition.** Ask how many shared names must stay in view when the pattern is split. The bond distances recover enough to estimate that cost. [Splitting and proof width](../research/BOND-WIDTH-20261211-001/decision.md)

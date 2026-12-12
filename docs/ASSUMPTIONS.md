@@ -595,6 +595,7 @@ evidence: results and their status come from the records each entry links.
 | [A537](#a537--counting-distinct-words-and-measuring-proofs-on-the-physical-letters) | Counting distinct words and measuring proofs on the physical letters | scaffold | Assumed |
 | [A538](#a538--comparing-bond-growth-with-the-number-of-names-in-a-proof-line) | Comparing bond growth with the number of names in a proof line | scaffold | Assumed |
 | [A539](#a539--testing-a-product-on-the-names-its-part-has-used-once) | Testing a product on the names its part has used once | scaffold | Assumed |
+| [A540](#a540--proof-cost-with-an-equal-chance-for-every-eligible-first-name) | Proof cost with an equal chance for every eligible first name | scaffold | Assumed |
 
 ## Entries
 
@@ -9894,3 +9895,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Keep just names that remain available, impose matching availability on every rival, change the weighting, or require a single continuing family that can be followed without selecting a successful future.
 - **History.**
   - 2026-12-11 · [Design](../research/JOINED-READINGS-20261211-001/instrument.md) · [Decision](../research/JOINED-READINGS-20261211-001/decision.md) · [Independent review](../research/JOINED-READINGS-20261211-001/audit/review.md). Under uniform pairs a qualifying chain exists almost surely. Eventual use of every name by itself gives no such result.
+
+### A540 · Proof cost with an equal chance for every eligible first name
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Use the eight-place odd-or-constant table. Choose uniformly among eligible first names, then uniformly among legal partners. Charge width and lines of ordinary resolution on the physical forbidden-row clauses after pinning a missing word. Compare the same encoding with equal weight on legal unordered pairs.
+- **Why.** This draw lets separate parts keep making at the same time. How many future births they share need not be fixed in advance.
+- **Rests on it.** The sharp power for the largest complete menu, proof width and logarithm of proof length. The weights on mixed groups and the test on equally sized groups are used to analyze the draw and never to supply a birth.
+- **Challenge.** Give the first name a mild preference for many partners, or compare the same two orders using arithmetic modulo two.
+- **History.**
+  - 2026-12-11 · [Design](../research/MANY-MAKERS-WIDTH-20261211-001/instrument.md) · [Additional tests](../research/MANY-MAKERS-WIDTH-20261211-001/extension.md) · [Decision](../research/MANY-MAKERS-WIDTH-20261211-001/decision.md) · [Review](../research/MANY-MAKERS-WIDTH-20261211-001/audit/review.md). The proved exponent under equal first names is about 0.874. The exponent under equal pairs is one.

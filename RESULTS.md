@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**533 current results** and 5 superseded ones, from 909 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**535 current results** and 5 superseded ones, from 910 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 105 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 107 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 31 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 32 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 909 epics with their closures
+- [Epics](#epics): all 910 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -253,6 +253,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
   Almost surely each fixed nearby radius is insufficient at infinitely many actual meetings, even with equal step separations. Some fair orders take no meetings.
   *Review item 2 requires at least one available name in the parts being followed. A part with every name spent gets no turn. Every trial in the recurrence proof starts with two available names, so the conclusion stands.*
   [proof P001](proofs/FAR-CHOICES-20261211-001P/FAR-CHOICES-20261211-001P-P001_distant/proof.md), [epic closure](proofs/FAR-CHOICES-20261211-001Z/FAR-CHOICES-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · A single observer follows a continuing family of productive bindings** (`FORKING-READINGS-20261211-001-D001`).
+  Almost surely there are finitely many restarts. Every retained branch then produces two continuing children, each contributing through real shared names and a separate growing side with all single omissions essential.
+  [proof P001](proofs/FORKING-READINGS-20261211-001P/FORKING-READINGS-20261211-001P-P001_ongoing/proof.md), [epic closure](proofs/FORKING-READINGS-20261211-001Z/FORKING-READINGS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · What remains of birth order in unordered supports** (`FORKING-READINGS-20261211-001-D002`).
+  Possible seeds form the initial component joined by doubled uses. Changing seed reverses exactly the doubled path between the seeds, and under equal legal pairs that entire ambiguity is almost surely finite.
+  [proof P001](proofs/FORKING-READINGS-20261211-001P/FORKING-READINGS-20261211-001P-P001_ongoing/proof.md), [epic closure](proofs/FORKING-READINGS-20261211-001Z/FORKING-READINGS-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · Essential returns with one fresh distinction at a time** (`FRESH-RETURNS-20261211-001-D001`).
   Every fair order yields a family of streams each starting infinitely many other family members. The next return needs the last selected product even when every competing producer is allowed.
   [proof P001](proofs/FRESH-RETURNS-20261211-001P/FRESH-RETURNS-20261211-001P-P001_single_birth_implication/proof.md), [epic closure](proofs/FRESH-RETURNS-20261211-001Z/FRESH-RETURNS-20261211-001Z-P001_single_birth_obligation/proof.md)
@@ -2629,6 +2635,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | When one family can keep starting other families (`EIGHT-MAKERS-20261211-001`) | [closure](proofs/EIGHT-MAKERS-20261211-001Z/EIGHT-MAKERS-20261211-001Z-P001_decision/proof.md) | [folder](research/EIGHT-MAKERS-20261211-001/) |
 | 2026-12-11 | Does each round need what the last round made? (`ESSENTIAL-RETURNS-20261211-001`) | [closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md) | [folder](research/ESSENTIAL-RETURNS-20261211-001/) |
 | 2026-12-11 | Decisions that need distant earlier knots (`FAR-CHOICES-20261211-001`) | [closure](proofs/FAR-CHOICES-20261211-001Z/FAR-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/FAR-CHOICES-20261211-001/) |
+| 2026-12-11 | A continuing family of separate uses recognized during growth (`FORKING-READINGS-20261211-001`) | [closure](proofs/FORKING-READINGS-20261211-001Z/FORKING-READINGS-20261211-001Z-P001_decision/proof.md) | [folder](research/FORKING-READINGS-20261211-001/) |
 | 2026-12-11 | Necessary feedback with one fresh distinction at a time (`FRESH-RETURNS-20261211-001`) | [closure](proofs/FRESH-RETURNS-20261211-001Z/FRESH-RETURNS-20261211-001Z-P001_single_birth_obligation/proof.md) | [folder](research/FRESH-RETURNS-20261211-001/) |
 | 2026-12-11 | Short clause proofs and growing algebraic degree on the same histories (`GROWN-DEGREE-20261211-001`) | [closure](proofs/GROWN-DEGREE-20261211-001Z/GROWN-DEGREE-20261211-001Z-P001_decision/proof.md) | [folder](research/GROWN-DEGREE-20261211-001/) |
 | 2026-12-11 | When growing from one knot produces hard proofs and hard counts (`HARD-BINDING-20261211-001`) | [closure](proofs/HARD-BINDING-20261211-001Z/HARD-BINDING-20261211-001Z-P001_decision/proof.md) | [folder](research/HARD-BINDING-20261211-001/) |

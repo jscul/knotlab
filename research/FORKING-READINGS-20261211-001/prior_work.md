@@ -1,0 +1,5 @@
+# A continuing chain and two further questions
+
+[The preceding study](../JOINED-READINGS-20261211-001/decision.md) detects a joining birth as it occurs, yet identifying one infinite path used the future. Choosing a path in a finished description could be much easier than holding to a single growing witness. Nor did an infinite path by itself ensure two new opportunities at every later depth. The new observation must append to the **whole earlier selection**, even when another branch has already used a different output.
+
+[The uniform-pair count](../RANDOM-WIDTH-20261211-001/rate/proof.md) bounds the combined size outside a finite number of old collections. It leaves open whether one observed large collection will stay large. [The bond table](../BOND-WIDTH-20261211-001/decision.md) recovers the physical supports but leaves the direction of a use open. Here we ask for the directions separately, without granting the observer the order. The monitoring list, its priorities and restart test are supplied readings. None can influence growth.

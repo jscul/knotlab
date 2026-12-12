@@ -576,6 +576,7 @@ evidence: results and their status come from the records each entry links.
 | [A518](#a518--test-which-proposed-meeting-would-give-the-next-binding) | Test which proposed meeting would give the next binding | scaffold | Assumed |
 | [A519](#a519--substitute-an-earlier-arrival-on-the-written-record) | Substitute an earlier arrival on the written record | scaffold | Assumed |
 | [A520](#a520--admit-a-product-by-what-it-needs-from-earlier-returns) | Admit a product by what it needs from earlier returns | scaffold | Assumed |
+| [A521](#a521--let-all-or-some-of-the-missing-words-authorize-a-meeting) | Let all or some of the missing words authorize a meeting | scaffold | Assumed |
 
 ## Entries
 
@@ -9664,3 +9665,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Use the bindings of a single growing family without guide roles or count tests. Look for decisions that need arbitrarily distant earlier knots.
 - **History.**
   - 2026-12-11 · [Rule](../research/CHOSEN-ARRIVALS-20261211-001/instrument.md) · [Proof](../research/CHOSEN-ARRIVALS-20261211-001/proof/proof.md) · [Weighting](../research/CHOSEN-ARRIVALS-20261211-001/probability.md). Both choices sustain every doubling in every fair order. With V free, keeping the old measurement at 4 can lose all later hidden bindings.
+
+### A521 · Let all or some of the missing words authorize a meeting
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Grow one not-all-equal knot at a time from one such knot. Names used once are available. Read all bindings that measure every available name and need every written knot. In the four-name version let two available names meet if they differ in every missing word on every such list. A name with no offered partner may grow alone. Compare dropping the physical omission test, or requiring agreement of only some reading, also at arity three for the latter. On inheriting a binding a meeting retains one spent letter and hides the other.
+- **Why.** Test whether the earlier binding can give the next one with no assigned guide, counts or seed roles.
+- **Rests on it.** Availability, the arity, the test for pairs and the lists retained are chosen. No weighting. The all-readings rule also has a simpler decision using nearby knots. The continuing observation can include spent names.
+- **Challenge.** Require that only available names be observed after every birth, or test competing real meetings that no fixed range around the offered pair can distinguish.
+- **History.**
+  - 2026-12-11 · [Law](../research/WORD-GROWTH-20261211-001/instrument.md) · [Proof](../research/WORD-GROWTH-20261211-001/proof/proof.md) · [Controls](../research/WORD-GROWTH-20261211-001/controls.md). Agreement of all readings gives an unbounded succession in every order. A single inherited reading does not give all decisions. Hiding every spent name leaves the remaining words free from the first meeting on.

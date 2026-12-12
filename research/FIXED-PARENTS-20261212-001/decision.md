@@ -58,3 +58,39 @@ Completing the five births on the six made from (43,44), or the same named six i
 **Scaffolds:** The two prepared beginnings, fixed input and output names, the two prescribed middle births, the later four births and the outside tests. The choice of where to grow is supplied.
 
 **Basket:** Taken B434. The tests of repeated knots (FIX-PATTERNS-20261210-001#1) and order recovery (ORDER-FREE-20261210-001#2) do not test whether one decision creates another. The supply question B424 also needs a rule for continuing both parts.
+
+## Final report as sent
+
+2026-12-12 15:34 PST
+
+**Yes. Growth elsewhere changed the future of the very same group.** Its two original inputs stayed fixed. Only the pairings of four other names changed.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| [All six orders](https://github.com/jscul/knotlab/blob/main/research/FIXED-PARENTS-20261212-001/replay/check.md) | **Status:** Successful | Four lost all 36 meetings at birth four and another 36 at birth nine. Two kept both sets |
+| [Earlier-history control](https://github.com/jscul/knotlab/blob/main/research/FIXED-PARENTS-20261212-001/settings/check.md) | All six kept both sets | The effect depends on what grew before |
+| [How long it lasts](https://github.com/jscul/knotlab/blob/main/research/FIXED-PARENTS-20261212-001/criterion/proof.md#how-outside-writes-can-erase-the-difference) | Proved | A test remains possible after any amount of growth inside the group. Five births elsewhere can erase the difference |
+| G5 Dynamics, G16 Learning, G18 Comparing growth laws | Capability gained | Growth can revise what another part can do without using its names |
+
+**The most interesting finding is a choice.** We proved that two births can each be legal, yet taking either rules out the other. They share no input. In the control, both can happen in succession.
+
+The group alone still allows all 64 combinations of its six values. What changed was how those values could fit with the rest of the pattern.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can one choice create the next choice? | 3/3 — Barrier | 2/3 — Testable | Follow the group left untouched after either choice, then postpone that choice as a control → dependence on both branches or a failed branch | Selected · deferred |
+| 2 | Can random growth erase the difference? | 2/3 — Substantial | 2/3 — Testable | Draw legal pairs uniformly from the more restricted history → bound the chance of erasure or find a persistent alternative | Alternative · deferred |
+
+**STOP** on the [fixed-parent comparison](https://github.com/jscul/knotlab/blob/main/research/FIXED-PARENTS-20261212-001/decision.md). I’d pursue #1 because we can now test whether each new choice **needs the previous one**.
+
+**Corrections:** None. Independent review upheld the advisor’s prediction. All 108 prefix checks and 2,160 meeting trials passed. The broader policy check passed on committed files and failed on an unrelated local edit, left untouched.
+
+**Goals:** B434 closed. G5, G16 and G18 advanced. B435 records #1.
+
+**Assumptions:** A572 and A574 retained. A575 added.
+
+**Scaffolds:** Two prepared beginnings and prescribed births. The six orders give no frequency under random growth.
+
+**Basket:** Taken B434. B424 remains open on whether both parts can keep growing.

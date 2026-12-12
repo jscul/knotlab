@@ -2351,6 +2351,8 @@ So holes come in two kinds:
 4. **Dynamics.** Are loops better modeled as processes whose outputs over time
    are the data, and does the static definition survive that change?
 
+   **2026-12-11 · Can a maker be followed without knowing the future?** After four separate uses of a group of six, the two remaining names can act only together. Their use starts another group. Under uniform first names every choice in one continuing family can be kept. **Intuition.** The earlier binding can decide a partner while the moment of their meeting stays open. The same record may also admit an earlier use with several choices. [Permanent selections](../research/TIMELY-RELEASES-20261211-001/decision.md)
+
    **2026-12-11 · How many earlier names can meet later?** Already, at one setting of all the others, one whole parity class on those names must be impossible. In the eight-place law this suffices. **Intuition.** A supply of earlier names can allow a large meeting and make some earlier impossibilities costly to prove. In a chosen order the meetings can be large while the proofs stay short. [Drawn and chosen orders](../research/MEETING-SUPPLY-20261211-001/decision.md)
 
    **2026-12-11 · How long is the same proof in different letters?** Write the two letters as 0 and 1, or as −1 and 1. Outside arithmetic in characteristic two, one writing can need exponentially many terms where the other takes polynomially many. **Intuition.** A long product of signs can name at once what takes many terms to write in bits. The degree can still be just as high. [Two ways of writing](../research/ARITHMETIC-SIZE-20261211-001/decision.md)

@@ -607,6 +607,7 @@ evidence: results and their status come from the records each entry links.
 | [A549](#a549--two-letters-and-a-sign-on-each-permitted-word) | Two letters and a sign on each permitted word | scaffold | Assumed |
 | [A550](#a550--counting-expanded-terms-and-allowing-private-witnesses) | Counting expanded terms and allowing private witnesses | scaffold | Assumed |
 | [A551](#a551--earlier-inputs-of-one-connected-later-part) | Earlier inputs of one connected later part | scaffold | Assumed |
+| [A552](#a552--following-the-direct-uses-of-a-released-pair) | Following the direct uses of a released pair | scaffold | Assumed |
 
 ## Entries
 
@@ -10039,3 +10040,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Require every earlier input to be individually necessary to one specified later reading, change the alphabet or change the draw.
 - **History.**
   - 2026-12-11 · [Question](../research/MEETING-SUPPLY-20261211-001/instrument.md) · [Criterion](../research/MEETING-SUPPLY-20261211-001/criterion.md) · [Actual meetings](../research/MEETING-SUPPLY-20261211-001/seeds.md) · [Decision](../research/MEETING-SUPPLY-20261211-001/decision.md). Pairwise permission alone fails.
+
+### A552 · Following the direct uses of a released pair
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** In the eight-place odd-or-constant law take a fresh six with four single uses and follow the actual joint use of its two remaining names. Compare a finite observer keeping every registration with an unordered observer returning all certifiable uses outside the possible seeds. Count direct children and include all births in the depth rate.
+- **Why.** A family selected with hindsight need not tell an observer which choices can be kept. Erasing order is a further test.
+- **Rests on it.** The logarithmic complete families with uniform eligible first names then uniform partners, and the almost sure finite ceiling with uniform legal pairs. The physical comparison conditions on every setting that constrains the pair.
+- **Challenge.** Require the unordered record to mark exactly two children, ask if one solution needs their bindings, or change the weighting. A proof clock gives no prescribed schedule.
+- **History.**
+  - 2026-12-11 · [Question](../research/TIMELY-RELEASES-20261211-001/instrument.md) · [Observation](../research/TIMELY-RELEASES-20261211-001/online/proof.md) · [Physical comparison](../research/TIMELY-RELEASES-20261211-001/conditional.md) · [Decision](../research/TIMELY-RELEASES-20261211-001/decision.md). The same fifteen knots can conceal a change from many partners to one.

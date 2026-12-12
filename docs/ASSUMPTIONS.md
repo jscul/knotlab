@@ -594,6 +594,7 @@ evidence: results and their status come from the records each entry links.
 | [A536](#a536--learning-a-hidden-branching-from-the-visible-letters) | Learning a hidden branching from the visible letters | scaffold | Assumed |
 | [A537](#a537--counting-distinct-words-and-measuring-proofs-on-the-physical-letters) | Counting distinct words and measuring proofs on the physical letters | scaffold | Assumed |
 | [A538](#a538--comparing-bond-growth-with-the-number-of-names-in-a-proof-line) | Comparing bond growth with the number of names in a proof line | scaffold | Assumed |
+| [A539](#a539--testing-a-product-on-the-names-its-part-has-used-once) | Testing a product on the names its part has used once | scaffold | Assumed |
 
 ## Entries
 
@@ -9882,3 +9883,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Allow another occurrence of a shared name, drop one place, or hide all spent names from the observation. Compare the count of knots instead of their weights.
 - **History.**
   - 2026-12-11 · [Question](../research/BOND-WIDTH-20261211-001/instrument.md) · [Result](../research/BOND-WIDTH-20261211-001/decision.md) · [Independent review](../research/BOND-WIDTH-20261211-001/audit/review.md). The unweighted split also works within an absolute factor. Exponential balls occur both with and without large proof width.
+
+### A539 · Testing a product on the names its part has used once
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** On the eight-place odd-or-constant law choose uniformly among legal unordered pairs. Continue to check growth on all currently once-used names. To observe an earlier set of knots, project the whole stage onto the names used once within that set, even if spent elsewhere. Require a true product of allowed readings before use, a wider binding after it and full freedom after any contributing omission or either split of a joining name. Use recent ancestors and a priority for earlier beginnings to recognize witnesses.
+- **Why.** Proper subsets of the whole growth list are free by the erasure test. An independently bound earlier product may still be present in the physical record.
+- **Rests on it.** The claimed repeated use and its interpretation under A347. The observations and priority do not offer births or choose among them.
+- **Challenge.** Keep just names that remain available, impose matching availability on every rival, change the weighting, or require a single continuing family that can be followed without selecting a successful future.
+- **History.**
+  - 2026-12-11 · [Design](../research/JOINED-READINGS-20261211-001/instrument.md) · [Decision](../research/JOINED-READINGS-20261211-001/decision.md) · [Independent review](../research/JOINED-READINGS-20261211-001/audit/review.md). Under uniform pairs a qualifying chain exists almost surely. Eventual use of every name by itself gives no such result.

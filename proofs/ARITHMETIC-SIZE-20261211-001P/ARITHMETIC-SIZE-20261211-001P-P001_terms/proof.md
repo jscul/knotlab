@@ -1,0 +1,5 @@
+# The cost of expanded proof terms on the two drawn histories
+
+Outside characteristic two, expanded 0/1 proofs require exponentially many distinct monomials in the physical width scale, even with formal complementary bits and bounded private local replacements. Sign coordinates permit polynomial expanded proofs of optimal degree order. For fixed arity the sign construction covers all finite connected Boolean K2 assemblies with at most two occurrences per name.
+
+[Question](../../../research/ARITHMETIC-SIZE-20261211-001/instrument.md) · [Lower bounds](../../../research/ARITHMETIC-SIZE-20261211-001/lower/proof.md) · [Upper bounds](../../../research/ARITHMETIC-SIZE-20261211-001/upper.md) · [Sign variables](../../../research/ARITHMETIC-SIZE-20261211-001/sign/proof.md) · [Search](../../../research/ARITHMETIC-SIZE-20261211-001/search/proof.md) · [Minimum arity](../../../research/ARITHMETIC-SIZE-20261211-001/arity.md) · [Exact checks](../../../research/ARITHMETIC-SIZE-20261211-001/controls/check.md) · [Independent review](../../../research/ARITHMETIC-SIZE-20261211-001/audit/review.md) · [Related results](../../../research/ARITHMETIC-SIZE-20261211-001/prior_work.md)

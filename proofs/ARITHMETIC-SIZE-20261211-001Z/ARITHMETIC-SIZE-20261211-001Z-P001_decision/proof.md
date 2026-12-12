@@ -1,0 +1,3 @@
+# Distinguishing proof length from a search for one failed row
+
+The sharp logarithmic term count in Boolean coordinates and optimal query order are linear under uniform legal pairs and have exponent 0.873822… under uniform eligible first names. Exact replacement of the eight-place law by smaller K2 knots is impossible with the same two-occurrence discipline and exposed input places. [Proof and controls](../../ARITHMETIC-SIZE-20261211-001P/ARITHMETIC-SIZE-20261211-001P-P001_terms/proof.md) · [Decision](../../../research/ARITHMETIC-SIZE-20261211-001/decision.md). Source-zero summary. No new premise.

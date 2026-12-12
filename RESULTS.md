@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**551 current results** and 5 superseded ones, from 917 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**555 current results** and 5 superseded ones, from 918 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -20,7 +20,7 @@ How to read an entry:
 ## Lines of work
 
 - [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 116 results
-- [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 34 results
+- [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 917 epics with their closures
+- [Epics](#epics): all 918 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -454,6 +454,18 @@ How deep a hidden bit is: degree and size of refutations of charge networks, and
 - **2026-11-15 · Finding the independent choices that remove every product name** (`AFFINE-FACTOR-RANK-20261115-001-D002`).
   Selecting one original factor per declaration specializes Rank Vertex Cover. Allowing affine factors with a fixed sum gives a broader exact search in O(6^r poly(N)) and can reduce an arbitrarily large static factor rank to one.
   [proof P001](proofs/AFFINE-FACTOR-RANK-20261115-001B/AFFINE-FACTOR-RANK-20261115-001B-P001_finding_factors/proof.md), [proof P001](proofs/AFFINE-FACTOR-RANK-20261115-001C/AFFINE-FACTOR-RANK-20261115-001C-P001_affine_restrictions/proof.md), [epic closure](proofs/AFFINE-FACTOR-RANK-20261115-001Z/AFFINE-FACTOR-RANK-20261115-001Z-P001_synthesis/proof.md)
+- **2026-12-11 · The same arithmetic proof problem changes size under a change of letters** (`ARITHMETIC-SIZE-20261211-001-D001`).
+  In bit variables the logarithm of minimum expanded term count has order the ordinary resolution width, even counting only distinct terms and with bounded private Boolean replacements. In sign variables polynomially many terms suffice at the same optimal degree order.
+  [proof P001](proofs/ARITHMETIC-SIZE-20261211-001P/ARITHMETIC-SIZE-20261211-001P-P001_terms/proof.md), [epic closure](proofs/ARITHMETIC-SIZE-20261211-001Z/ARITHMETIC-SIZE-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · A polynomial-size sign identity for all bounded local Boolean K2 tables** (`ARITHMETIC-SIZE-20261211-001-D002`).
+  Every missing word admits a polynomial-size expanded sign identity and reusable proof. The identity is an ordinary polynomial equality without uncharged reductions.
+  [proof P001](proofs/ARITHMETIC-SIZE-20261211-001P/ARITHMETIC-SIZE-20261211-001P-P001_terms/proof.md), [epic closure](proofs/ARITHMETIC-SIZE-20261211-001Z/ARITHMETIC-SIZE-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Optimal violation search with polynomial work** (`ARITHMETIC-SIZE-20261211-001-D003`).
+  Searching in the order of menu ancestry attains the sharp query exponent with polynomial work. This finds a violation on a given assignment without expanding all possible query paths.
+  [proof P001](proofs/ARITHMETIC-SIZE-20261211-001P/ARITHMETIC-SIZE-20261211-001P-P001_terms/proof.md), [epic closure](proofs/ARITHMETIC-SIZE-20261211-001Z/ARITHMETIC-SIZE-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · An allowed word losing every two-letter change forces a large table** (`ARITHMETIC-SIZE-20261211-001-D004`).
+  Some holder has at least m places. At maximum arity m the measured support itself occurs there up to permuting and complementing letters.
+  [proof P001](proofs/ARITHMETIC-SIZE-20261211-001P/ARITHMETIC-SIZE-20261211-001P-P001_terms/proof.md), [epic closure](proofs/ARITHMETIC-SIZE-20261211-001Z/ARITHMETIC-SIZE-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · The degree needed when a proof cannot reuse intermediate equations** (`GROWN-DEGREE-20261211-001-D001`).
   Worst-case static degree grows logarithmically over every field, while proofs with reusable lines have degree at most six. In characteristic two the complete doubled tree has exact degree h plus five or h plus four according to whether the root pins agree or differ, for height h at least two.
   [proof P001](proofs/GROWN-DEGREE-20261211-001P/GROWN-DEGREE-20261211-001P-P001_degree/proof.md), [epic closure](proofs/GROWN-DEGREE-20261211-001Z/GROWN-DEGREE-20261211-001Z-P001_decision/proof.md)
@@ -2673,6 +2685,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-10 | Where does a fixed set's hidden information level off, and is it local? (`LEVEL-LOCAL-20261210-001`) | [closure](proofs/LEVEL-LOCAL-20261210-001Z/LEVEL-LOCAL-20261210-001Z-P001_level_local_outcome/proof.md) | [folder](research/LEVEL-LOCAL-20261210-001/) |
 | 2026-12-10 | Two streams meeting in a medium repeated two ways (`MEET-STREAMS-20261210-001`) | [closure](proofs/MEET-STREAMS-20261210-001Z/MEET-STREAMS-20261210-001Z-P001_meet_streams_outcome/proof.md) | [folder](research/MEET-STREAMS-20261210-001/) |
 | 2026-12-10 | What survives without the order of births? (`ORDER-FREE-20261210-001`) | [closure](proofs/ORDER-FREE-20261210-001Z/ORDER-FREE-20261210-001Z-P001_order_free_outcome/proof.md) | [folder](research/ORDER-FREE-20261210-001/) |
+| 2026-12-11 | How many terms must a proof keep? (`ARITHMETIC-SIZE-20261211-001`) | [closure](proofs/ARITHMETIC-SIZE-20261211-001Z/ARITHMETIC-SIZE-20261211-001Z-P001_decision/proof.md) | [folder](research/ARITHMETIC-SIZE-20261211-001/) |
 | 2026-12-11 | Which two inputs should meet to make the next product? (`BEFORE-MEETING-20261211-001`) | [closure](proofs/BEFORE-MEETING-20261211-001Z/BEFORE-MEETING-20261211-001Z-P001_decision/proof.md) | [folder](research/BEFORE-MEETING-20261211-001/) |
 | 2026-12-11 | Reading the cost of a proof from the bonds of a grown history (`BOND-WIDTH-20261211-001`) | [closure](proofs/BOND-WIDTH-20261211-001Z/BOND-WIDTH-20261211-001Z-P001_decision/proof.md) | [folder](research/BOND-WIDTH-20261211-001/) |
 | 2026-12-11 | Deciding whether a bond can keep reaching with a bounded number of members (`BOUNDED-REACH-20261211-001`) | [closure](proofs/BOUNDED-REACH-20261211-001Z/BOUNDED-REACH-20261211-001Z-P001_decision/proof.md) | [folder](research/BOUNDED-REACH-20261211-001/) |

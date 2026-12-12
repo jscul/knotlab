@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**555 current results** and 5 superseded ones, from 918 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**558 current results** and 5 superseded ones, from 919 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 116 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 119 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 918 epics with their closures
+- [Epics](#epics): all 919 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -304,6 +304,15 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · Distant recurring choices with no spent letters in the decision** (`LIVE-READING-20261211-001-D002`).
   One order uses pairs indistinguishable from refusals within arbitrarily large fixed ranges even at equal separations. Another has no refusal throughout.
   [proof P001](proofs/LIVE-READING-20261211-001P/LIVE-READING-20261211-001P-P001_available/proof.md), [epic closure](proofs/LIVE-READING-20261211-001Z/LIVE-READING-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · When several earlier names can enter one connected later part** (`MEETING-SUPPLY-20261211-001-D001`).
+  A full missing parity class at a single fixed outside setting is necessary and sufficient, permitting every binary arrangement of the meetings. Minimal failures require at most seven names at the seed and six thereafter.
+  [proof P001](proofs/MEETING-SUPPLY-20261211-001P/MEETING-SUPPLY-20261211-001P-P001_meeting/proof.md), [epic closure](proofs/MEETING-SUPPLY-20261211-001Z/MEETING-SUPPLY-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Actual later meetings grow at the rate of proof width under both draws** (`MEETING-SUPPLY-20261211-001-D002`).
+  By a constant multiple of the starting size one connected later part spends on the order of n to the power 0.873822… or n older names respectively. Earlier knots do not enter the paths in that part.
+  [proof P001](proofs/MEETING-SUPPLY-20261211-001P/MEETING-SUPPLY-20261211-001P-P001_meeting/proof.md), [epic closure](proofs/MEETING-SUPPLY-20261211-001Z/MEETING-SUPPLY-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Large actual meetings coexist with easy proofs** (`MEETING-SUPPLY-20261211-001-D003`).
+  At every n the next n knots form one component spending n plus one earlier names, with width at most logarithmic and polynomial length for all missing settings.
+  [proof P001](proofs/MEETING-SUPPLY-20261211-001P/MEETING-SUPPLY-20261211-001P-P001_meeting/proof.md), [epic closure](proofs/MEETING-SUPPLY-20261211-001Z/MEETING-SUPPLY-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · An unmarked start supports a product taking over the advance helper** (`PRODUCT-HELPER-20261211-001-D001`).
   With a cycle of initial roles, every fair order supports all returns without a dedicated advance helper, including almost surely under uniform choices among offered pairs. Every name but one occurs in at most thirteen knots.
   [proof P001](proofs/PRODUCT-HELPER-20261211-001P/PRODUCT-HELPER-20261211-001P-P001_product_helps_growth/proof.md), [epic closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md)
@@ -2708,6 +2717,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | When the full counts at increasing cutoffs give a single weighting (`LIMIT-WEIGHT-20261211-001`) | [closure](proofs/LIMIT-WEIGHT-20261211-001Z/LIMIT-WEIGHT-20261211-001Z-P001_decision/proof.md) | [folder](research/LIMIT-WEIGHT-20261211-001/) |
 | 2026-12-11 | A binding on available names alone (`LIVE-READING-20261211-001`) | [closure](proofs/LIVE-READING-20261211-001Z/LIVE-READING-20261211-001Z-P001_decision/proof.md) | [folder](research/LIVE-READING-20261211-001/) |
 | 2026-12-11 | Hard proofs when many parts keep producing (`MANY-MAKERS-WIDTH-20261211-001`) | [closure](proofs/MANY-MAKERS-WIDTH-20261211-001Z/MANY-MAKERS-WIDTH-20261211-001Z-P001_decision/proof.md) | [folder](research/MANY-MAKERS-WIDTH-20261211-001/) |
+| 2026-12-11 | How many earlier names actually meet later? (`MEETING-SUPPLY-20261211-001`) | [closure](proofs/MEETING-SUPPLY-20261211-001Z/MEETING-SUPPLY-20261211-001Z-P001_decision/proof.md) | [folder](research/MEETING-SUPPLY-20261211-001/) |
 | 2026-12-11 | Excluding words by parity when the local knots also allow exceptions (`ODD-EXCEPTIONS-20261211-001`) | [closure](proofs/ODD-EXCEPTIONS-20261211-001Z/ODD-EXCEPTIONS-20261211-001Z-P001_decision/proof.md) | [folder](research/ODD-EXCEPTIONS-20261211-001/) |
 | 2026-12-11 | Recovering addition and competing preferences from odd harmonies (`ODD-RECOVERY-20261211-001`) | [closure](proofs/ODD-RECOVERY-20261211-001Z/ODD-RECOVERY-20261211-001Z-P001_decision/proof.md) | [folder](research/ODD-RECOVERY-20261211-001/) |
 | 2026-12-11 | When pairs of letters reveal an earlier meeting (`PAIRED-STATS-20261211-001`) | [closure](proofs/PAIRED-STATS-20261211-001Z/PAIRED-STATS-20261211-001Z-P001_decision/proof.md) | [folder](research/PAIRED-STATS-20261211-001/) |

@@ -1,0 +1,5 @@
+# A single later component meeting specified older names
+
+For eight-place odd-or-constant growth a set of old inputs can be consumed by one connected later part exactly when some fixed outside assignment excludes a whole parity class on those inputs. Any binary meeting order then works. The maximal size and an actual meeting by a finite history-dependent multiple of each sufficiently late start have order n to the power 0.873822… under uniform eligible first names and order n under equal legal pairs, almost surely.
+
+[Question](../../../research/MEETING-SUPPLY-20261211-001/instrument.md) · [Exact criterion](../../../research/MEETING-SUPPLY-20261211-001/criterion.md) · [Minimal failures](../../../research/MEETING-SUPPLY-20261211-001/local/proof.md) · [Starting list](../../../research/MEETING-SUPPLY-20261211-001/seeds.md) · [Propagation](../../../research/MEETING-SUPPLY-20261211-001/propagation/proof.md) · [Exact checks](../../../research/MEETING-SUPPLY-20261211-001/controls/check.md) · [Review](../../../research/MEETING-SUPPLY-20261211-001/audit/review.md) · [Prior work](../../../research/MEETING-SUPPLY-20261211-001/prior_work.md)

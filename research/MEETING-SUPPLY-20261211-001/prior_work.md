@@ -1,0 +1,3 @@
+# Earlier refusals and what remains possible
+
+The [eight-place law](../EIGHT-MAKERS-20261211-001/decision.md) separates products of missing words permanently under its two-input changes. The [collection identities](../RANDOM-WIDTH-20261211-001/tracking/proof.md) and [complete menus](../MANY-MAKERS-WIDTH-20261211-001/growth/proof.md) say which **pairs** can meet now. The [ordinary proof rate](../MANY-MAKERS-WIDTH-20261211-001/rates.md) and [arithmetic comparison](../SHARED-PROOFS-20261211-001/decision.md) give a second reason to look at their sizes. A balanced split through older holders is allowed in the earlier proof. It would not witness one connected part of later births after those older holders are removed.

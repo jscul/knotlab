@@ -627,6 +627,8 @@ evidence: results and their status come from the records each entry links.
 | [A569](#a569--testing-whether-an-earlier-difference-remains-accessible) | Testing whether an earlier difference remains accessible | scaffold | Assumed |
 | [A570](#a570--make-the-same-random-draws-after-different-earlier-choices) | Make the same random draws after different earlier choices | scaffold | Assumed |
 | [A571](#a571--when-two-fresh-groups-show-a-new-division) | When two fresh groups show a new division | scaffold | Assumed |
+| [A572](#a572--watch-two-older-groups-across-a-birth-that-uses-neither) | Watch two older groups across a birth that uses neither | scaffold | Assumed |
+| [A573](#a573--compare-meetings-by-what-remains-after-forgetting-two-letters) | Compare meetings by what remains after forgetting two letters | scaffold | Assumed |
 
 ## Entries
 
@@ -10278,6 +10280,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Under each weighting, only finitely many new divisions appear on two consecutive intact outputs with probability one. Every exact finite number of further such reports has positive probability after every finite prefix. Inherited reports can occur infinitely often with positive probability under uniform first names. They almost surely occur only finitely often under uniform pairs.
 - **Challenge.** Let other older names act too, or draw in the other preparation until the first refusal. These would change what histories are observed. The results concern the coupled draws in the supplied part.
 - **History.**
+  - 2026-12-12 · [One birth and two untouched groups](../research/UNTOUCHED-GROUPS-20261212-001/decision.md). Kept both drawings and changed what was observed. Uniform first names then partners give infinitely many new losses between intact older groups almost surely. Uniform legal pairs give finitely many almost surely.
   - 2026-12-12 · [Instrument](../research/RANDOM-DIFFERENCES-20261212-001/instrument.md) · [Uniform names](../research/RANDOM-DIFFERENCES-20261212-001/counts/proof.md) · [Uniform pairs](../research/RANDOM-DIFFERENCES-20261212-001/pairs/proof.md) · [Every finite count](../research/RANDOM-DIFFERENCES-20261212-001/counts/exact.md).
 
 ### A571 · When two fresh groups show a new division
@@ -10289,4 +10292,27 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The difference on a given four names has an exact test on the earlier missing words. Swapping the births can change when the division was made. Under the two draws, comparisons on consecutive fresh groups make only finitely many new divisions almost surely. Even infinitely many inherited comparisons on distinct descendants need not include new divisions.
 - **Challenge.** Look for a birth removing a formerly legal meeting between untouched groups, without requiring the groups to have been born consecutively. The same growth could give different answers.
 - **History.**
+  - 2026-12-12 · [One birth and two untouched groups](../research/UNTOUCHED-GROUPS-20261212-001/decision.md). Challenged the consecutive-output requirement. A572 permits two intact groups born earlier, both left untouched by the measured birth. The result changes for uniform first names. The earlier consecutive result stands.
   - 2026-12-12 · [Four earlier names](../research/RANDOM-DIFFERENCES-20261212-001/criterion/proof.md) · [Early census](../research/RANDOM-DIFFERENCES-20261212-001/early/check.md) · [Inherited under uniform names](../research/RANDOM-DIFFERENCES-20261212-001/names/inherited.md) · [Inherited under uniform pairs](../research/RANDOM-DIFFERENCES-20261212-001/pairs/inherited.md).
+
+### A572 · Watch two older groups across a birth that uses neither
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Retain the two beginnings and the draws in A570. Before and after a single birth, compare two whole earlier groups of six names, each still entirely available. Count the birth when all 36 meetings were possible in both preparations and now none remain in the first while all remain in the other. Count the birth once regardless of how many group pairs it changes.
+- **Why.** A birth can change a meeting between older names it does not spend. Requiring both groups to be whole distinguishes this from the change between a partly spent group and an intact group.
+- **Rests on it.** Under uniform first names then partners such losses occur almost surely without end, including a succession carried by actual descendants. With uniform legal pairs there are almost surely only finitely many.
+- **Challenge.** A571 compared consecutive outputs and obtained finiteness under both draws. Replace descent by a requirement that changing the earlier birth removes the later difference while preserving the later choices. The present comparison does not establish that stronger condition.
+- **History.**
+  - 2026-12-12 · [Two older intact groups](../research/UNTOUCHED-GROUPS-20261212-001/decision.md). This observation changes no legal offer or draw.
+
+### A573 · Compare meetings by what remains after forgetting two letters
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** At a fixed setting of the older letters use the list of missing words of a single total parity. Compare the size of that list and its two projections forgetting respectively the spent pair and the watched pair. For the rank comparison use indicator arrays in the named letters over the rationals. The two additional eight-letter lists are supplied controls.
+- **Why.** Projection counts can sometimes settle whether a meeting survives a birth without enumerating settings for both changes together. This tests a calculation suggested by the arithmetic tensor paper within the growth question.
+- **Rests on it.** The two counts give sharp bounds. Matching every rank across splits and every first offer leaves zero versus all 15 old meetings possible on the supplied controls. At a real fourth birth the separate counts settle three of four cases.
+- **Challenge.** Require the comparison tables to come from legal histories, or observe frequencies under uniform physical assignments instead of counting projected words. The original four-word test and the two recurrence proofs do not depend on using the shortcut.
+- **History.**
+  - 2026-12-12 · [Projection counts in the growth law](../research/UNTOUCHED-GROUPS-20261212-001/tensor_checks/check.md). The needed finite identities have independent proofs. No external conjecture is assumed.

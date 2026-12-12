@@ -623,6 +623,8 @@ evidence: results and their status come from the records each entry links.
 | [A565](#a565--counting-contribution-by-descent-after-an-interruption) | Counting contribution by descent after an interruption | scaffold | Assumed |
 | [A566](#a566--one-preference-with-no-signal-to-recover) | One preference with no signal to recover | scaffold | Assumed |
 | [A567](#a567--which-later-groups-count-as-recovery) | Which later groups count as recovery | scaffold | Assumed |
+| [A568](#a568--the-same-internal-births-after-an-unannounced-interruption) | The same internal births after an unannounced interruption | scaffold | Assumed |
+| [A569](#a569--testing-whether-an-earlier-difference-remains-accessible) | Testing whether an earlier difference remains accessible | scaffold | Assumed |
 
 ## Entries
 
@@ -10145,6 +10147,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Repeated transmission through fresh names and the exact possible sequences of permissions under the five births. Taking across meetings whenever available is an additional preference. No weighting is imposed.
 - **Challenge.** Remove the supplied order, group roles and preference. Can the current relation determine the next choice up to renaming? A different start with only even words on the first group gives two initial refusals.
 - **History.**
+  - 2026-12-12 · [A difference after common growth](../research/DIFFERENCE-AFTER-20261212-001/decision.md). Challenged the supplied four choices. One fixed preference recovers the distinction twice after every single common interruption in the four positions. With the whole part retained a suitable continuation exists after every finite common internal growth. See A568 and A569.
   - 2026-12-12 · [Choosing the next pair without the saved order](../research/CHOOSING-PARTNERS-20261212-001/decision.md). Tested with birth order, step and group names hidden. Two inspections of the present knots suffice on the prescribed starts, although the law permits other choices. Reading only the allowed words can lose the intended physical class. See A562 and A563.
   - 2026-12-12 · [Question](../research/MEETINGS-AND-RETURNS-20261212-001/instrument.md) · [Matching](../research/MEETINGS-AND-RETURNS-20261212-001/partners/proof.md) · [Use](../research/MEETINGS-AND-RETURNS-20261212-001/use.md) · [Exception](../research/MEETINGS-AND-RETURNS-20261212-001/review/partners.md). The effect recurs, with a supplied schedule.
 
@@ -10236,4 +10239,27 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Any refusal between intact groups of six allows the required return in exactly three births. Both refused groups are used, but only one supplies the new pair. Among the 496 possible first interruptions, 156 prevent any later shared descendant of the first group and one specified partner, including 36 that exclude either partner.
 - **Challenge.** Require a difference in earlier bindings to change both later comparisons under the same later births. Test a second interruption or require both parents to be necessary.
 - **History.**
+  - 2026-12-12 · [A difference after common growth](../research/DIFFERENCE-AFTER-20261212-001/decision.md). Changed the question from restoring an answer to preserving different answers in two histories. Choosing one group of a fresh comparison works. Following only the other removes the difference from all future offers on those descendants. See A568 and A569.
   - 2026-12-12 · [Ancestry](../research/UNANNOUNCED-BIRTH-20261212-001/identity/proof.md) · [Shortest return](../research/UNANNOUNCED-BIRTH-20261212-001/return/proof.md) · [Checks](../research/UNANNOUNCED-BIRTH-20261212-001/checks.md).
+
+### A568 · The same internal births after an unannounced interruption
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Start from A559's two seven-knot histories just before the four common uses of their last six. Supply this six as the boundary of the part. Keep the whole older record for checking the binding. Give a fixed preference only the current unordered knots on that six and its descendants. Keep the ordinary choices on the ordinary prefixes. Allow one extra birth on the same pair legal in both histories before any one of the four choices, or none. Give no signal to switch.
+- **Why.** The return tested in A567 works from any intact six. Restoring that rhythm could erase the earlier difference. Identical later choices test whether the difference itself remains available.
+- **Rests on it.** All 272 position-specific interruptions in 15 classes permit a common rule giving two new differences in eight to eleven more births. With no interruption it takes twelve. A second choice with three doubles also works. The preference and the observed part remain supplied.
+- **Challenge.** Let the pairs be drawn freely with a declared weighting. Allow names from outside the part or require the rule to use only nearby shared knots.
+- **History.**
+  - 2026-12-12 · [Instrument](../research/DIFFERENCE-AFTER-20261212-001/instrument.md) · [Rule](../research/DIFFERENCE-AFTER-20261212-001/selection/proof.md) · [Census](../research/DIFFERENCE-AFTER-20261212-001/census/check.md).
+
+### A569 · Testing whether an earlier difference remains accessible
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Compare two consecutive groups of six new names with all names still available. Require zero legal meetings in the first history and 36 in the other, twice on fresh groups strictly after the intervention. Use a group of the first comparison in making the second. Withhold the meeting itself, since it is illegal in one history. For the test of permanent loss retain access to every available name descended from the initial six and allow a continuation chosen for the present collection.
+- **Why.** A difference between lists of missing words need not be visible among the current offers. A fresh comparison tests whether the same later actions can make the difference visible. Changing the group followed tests whether that choice was essential.
+- **Rests on it.** After any n common legal internal births there is such a first comparison within 7n+4 further births. Four more suffice for the next and the difference can recur. Following only the other fresh group gives agreeing offers on that part forever. At older settings supporting missing words in both preparations the internal readings agree. This tests access to earlier possibilities, with no frequency claim.
+- **Challenge.** Require one local preference after arbitrary common growth. Measure fresh differences under the two weightings of A525 and distinguish new divisions from already separate groups.
+- **History.**
+  - 2026-12-12 · [General proof](../research/DIFFERENCE-AFTER-20261212-001/limits/proof.md) · [Older settings](../research/DIFFERENCE-AFTER-20261212-001/controls/check.md) · [Review](../research/DIFFERENCE-AFTER-20261212-001/review/main.md).

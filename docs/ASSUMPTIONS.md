@@ -591,6 +591,7 @@ evidence: results and their status come from the records each entry links.
 | [A533](#a533--ruling-out-a-word-by-a-polynomial-identity) | Ruling out a word by a polynomial identity | scaffold | Assumed |
 | [A534](#a534--two-separated-readers-with-their-selectors-in-the-word) | Two separated readers with their selectors in the word | scaffold | Assumed |
 | [A535](#a535--what-a-free-cutoff-means-for-counting) | What a free cutoff means for counting | scaffold | Assumed |
+| [A536](#a536--learning-a-hidden-branching-from-the-visible-letters) | Learning a hidden branching from the visible letters | scaffold | Assumed |
 
 ## Entries
 
@@ -9846,3 +9847,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Ask whether a sequence remains readable outside every finite list at fixed arity. Compare observations of all distant names with conditioning on a chosen deterministic word.
 - **History.**
   - 2026-12-11 · [Comparison](../research/LIMIT-WEIGHT-20261211-001/instrument.md) · [Results](../research/LIMIT-WEIGHT-20261211-001/decision.md) · [Review](../research/LIMIT-WEIGHT-20261211-001/audit/review.md). One free law per order, with distinct consequences for finite changes at bounded and unbounded arity.
+
+### A536 · Learning a hidden branching from the visible letters
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** At six places let each birth take both inputs from one earlier knot. Observe independent samples from the uniform count of complete assignments, retaining all visible letters with their labels. Recover the physical incidence up to renaming spent names. Compare exact visible support and answers to later legal decisions, allowing those later questions to use two different knots.
+- **Why.** Giving up the condition of two visible letters at every knot tests whether an earlier meeting can disappear entirely from the sample.
+- **Rests on it.** The paired histories and cost measured in examples. No probability on branching shapes is assumed. Chronology is excluded from the target.
+- **Challenge.** Allow one pair with inputs from different knots. Compare the optimal cost of predicting the next decision alone with full reconstruction.
+- **History.**
+  - 2026-12-11 · [Design](../research/HIDDEN-PAIRS-20261211-001/instrument.md) · [Results](../research/HIDDEN-PAIRS-20261211-001/decision.md) · [Independent review](../research/HIDDEN-PAIRS-20261211-001/audit/review.md). The sharp sample order holds despite exact ambiguity in the support and all later menus.

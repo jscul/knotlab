@@ -619,6 +619,8 @@ evidence: results and their status come from the records each entry links.
 | [A561](#a561--testing-whether-common-births-enter-later-returns) | Testing whether common births enter later returns | scaffold | Assumed |
 | [A562](#a562--choosing-a-class-of-pairs-from-the-current-knots) | Choosing a class of pairs from the current knots | scaffold | Assumed |
 | [A563](#a563--recovering-a-physical-choice-from-allowed-words-alone) | Recovering a physical choice from allowed words alone | scaffold | Assumed |
+| [A564](#a564--recovering-a-meeting-after-one-extra-birth) | Recovering a meeting after one extra birth | scaffold | Assumed |
+| [A565](#a565--counting-contribution-by-descent-after-an-interruption) | Counting contribution by descent after an interruption | scaffold | Assumed |
 
 ## Entries
 
@@ -10175,6 +10177,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The repeating choice with two inspections and the failure of one on the same legal pair. Extra doubles on the specified separate part preserve the choice. One extra double on an opening output can defeat priority by age, and the local rule can subsequently lose the intended group.
 - **Challenge.** Hide the shared counts on the boundary, allow an arbitrary competing birth or require recovery of the repeated permission without insisting on the same physical roles. No probability or natural preference follows from this test.
 - **History.**
+  - 2026-12-12 · [Recovery after one extra birth](../research/RHYTHM-RECOVERY-20261212-001/decision.md). Challenged after two opening crosses of the affirmative start. The old two-inspection preference selects nothing after 56 of 576 legal interruptions. A different preference using the whole present collection recovers both changes of answer for all 576. See A564 and A565.
   - 2026-12-12 · [Instrument](../research/CHOOSING-PARTNERS-20261212-001/instrument.md) · [Choice up to renaming](../research/CHOOSING-PARTNERS-20261212-001/recognition/proof.md) · [Two inspections and interference](../research/CHOOSING-PARTNERS-20261212-001/local/proof.md). The order can be omitted within this family.
 
 ### A563 · Recovering a physical choice from allowed words alone
@@ -10187,3 +10190,25 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Count how many completions each allowed word has, or ask only for a recurring observable permission. Requiring the originating physical group can exclude an equally productive substitute.
 - **History.**
   - 2026-12-12 · [Question](../research/CHOOSING-PARTNERS-20261212-001/instrument.md) · [Exact classes and transport](../research/CHOOSING-PARTNERS-20261212-001/projection/proof.md) · [Physical controls](../research/CHOOSING-PARTNERS-20261212-001/replay/check.md). The distinction between the two kinds of choice already occurs at four knots in other preparations.
+
+### A564 · Recovering a meeting after one extra birth
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Start at the affirmative seven-knot preparation of A559. Take two meetings between the two groups, then one arbitrary legal birth. A fixed preference now reads the entire present collection of knots and their shared distinctions. It acts without a saved order, step number or marked names. Require a refusal followed by a meeting on successive fresh groups within fifteen further births. Both groups at the refusal must supply a birth and the second comparison must descend from the first.
+- **Why.** The preference of A562 can lose the next choice after a single extra birth. A rhythm may still recover through descendants. The point at which the new preference takes over is supplied.
+- **Rests on it.** All 576 interruptions admit the same preference. It takes eight to ten further births, with both opening outputs contributing. The first version identifies the last comparison up to exchange. A second fixed preference also identifies the two actual groups individually. Neither proves recovery under free choice.
+- **Challenge.** Start the same rule before any interruption. Allow a birth at an unknown point or none at all. Ask whether the rule can keep choosing, and whether recovery can be repeated without a signal.
+- **History.**
+  - 2026-12-12 · [Test](../research/RHYTHM-RECOVERY-20261212-001/instrument.md) · [Rule](../research/RHYTHM-RECOVERY-20261212-001/recovery/proof.md) · [Stricter control](../research/RHYTHM-RECOVERY-20261212-001/selection/control.md).
+
+### A565 · Counting contribution by descent after an interruption
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** A new knot descends from each earlier knot supplying an available name, and descent continues through later uses. Require a common descendant of the actual extra output and an opening output at the first comparison, followed by descent to the second comparison. For an unmarked choice the guarantee must hold for every assignment of those roles compatible with the same present knots.
+- **Why.** Recovery elsewhere in the pattern could ignore the interrupted groups. Asking for descent through the extra birth itself is stronger than asking for descent from the opening meetings. It tests which groups supplied the later ones. Logical necessity would need a separate test.
+- **Rests on it.** In 21 of 23 classes the extra output contributes even with the order erased. In one more class it can contribute if identified. An extra birth on the separated six cannot contribute even with its identity supplied. These counts have no weighting.
+- **Challenge.** Keep every later use possible but replace the relation made at the extra birth with a matched independent supply of names. Test whether the permitted meetings or missing words must change.
+- **History.**
+  - 2026-12-12 · [Two obstructions](../research/RHYTHM-RECOVERY-20261212-001/contribution/proof.md) · [Orders and alternative choices](../research/RHYTHM-RECOVERY-20261212-001/baseline/check.md).

@@ -1,0 +1,5 @@
+# Order and solution dependence of a growing binding
+
+Every finite-change class realizes all finite possibilities on a legal six-name order exactly when every remaining component after every finite prefix has a permanently unspent name. Otherwise the same order has a dense class and an individually flippable solution losing every late binding. Two uniform ways of sampling solutions each give density almost surely at every even arity at least six under the odd-or-constant rule.
+
+[Order criterion](../../../research/SOURCE-CHOICE-20261211-001/proof/proof.md) · [Order review](../../../research/SOURCE-CHOICE-20261211-001/audit/review.md) · [Physical controls](../../../research/SOURCE-CHOICE-20261211-001/controls/check.md) · [Weightings](../../../research/SOURCE-CHOICE-20261211-001/weightings.md) · [Review](../../../research/SOURCE-CHOICE-20261211-001/audit/weightings.md) · [Design](../../../research/SOURCE-CHOICE-20261211-001/instrument.md) · [Extension](../../../research/SOURCE-CHOICE-20261211-001/extension.md) · [Earlier tests](../../../research/SOURCE-CHOICE-20261211-001/prior_work.md)

@@ -609,6 +609,7 @@ evidence: results and their status come from the records each entry links.
 | [A551](#a551--earlier-inputs-of-one-connected-later-part) | Earlier inputs of one connected later part | scaffold | Assumed |
 | [A552](#a552--following-the-direct-uses-of-a-released-pair) | Following the direct uses of a released pair | scaffold | Assumed |
 | [A553](#a553--fewest-places-in-an-exact-realization-of-a-reading) | Fewest places in an exact realization of a reading | scaffold | Assumed |
+| [A554](#a554--witnessing-each-release-in-the-same-physical-solution) | Witnessing each release in the same physical solution | scaffold | Assumed |
 
 ## Entries
 
@@ -10063,3 +10064,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Require the recovered tables to be made by a given growth law, change which places can be used again, or weight possible words by the number of ways of completing them.
 - **History.**
   - 2026-12-11 · [Question](../research/ARITY-TEST-20261211-001/instrument.md) · [Exact criterion](../research/ARITY-TEST-20261211-001/criterion.md) · [Sampling](../research/ARITY-TEST-20261211-001/observation/proof.md) · [Decision](../research/ARITY-TEST-20261211-001/decision.md). An optimal realization need not identify the original one.
+
+### A554 · Witnessing each release in the same physical solution
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** At the actual use of each pair left after four single uses, hold the other available names at their values in one physical solution. Require these values to rule out the two mixed pairs. Compare uniform distinct exterior words, uniform complete physical counts and successive uniform completions on an independently fixed eight-place order.
+- **Why.** The growth rule tests the whole list of possibilities. This asks which part of that test a single assignment can show.
+- **Rests on it.** The exact nested-line criterion, the scarcity of forcing settings under these weightings, and the difference between force and mean agreement. The choice of one exceptional solution may use later births.
+- **Challenge.** Choose letters permanently as births occur, change their weighting or compare a weaker statistical signal.
+- **History.**
+  - 2026-12-11 · [Question](../research/RELEASE-CONTEXT-20261211-001/instrument.md) · [Nested lines](../research/RELEASE-CONTEXT-20261211-001/persistence/proof.md) · [Observed freedom](../research/RELEASE-CONTEXT-20261211-001/freedom.md) · [Decision](../research/RELEASE-CONTEXT-20261211-001/decision.md). A single solution cannot require both separated releases.

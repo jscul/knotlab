@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**547 current results** and 5 superseded ones, from 915 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**549 current results** and 5 superseded ones, from 916 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 114 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 116 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 34 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 915 epics with their closures
+- [Epics](#epics): all 916 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -231,6 +231,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · All present offers from the allowed states alone** (`DEFERRED-INPUT-20261211-001-D003`).
   The allowed states uniquely recover each written knot even with arbitrarily many occurrences of a distinction. The complete set of next pairs is therefore determined without a list of the writes or their order.
   [proof P001](proofs/DEFERRED-INPUT-20261211-001S/DEFERRED-INPUT-20261211-001S-P001_from_allowed_states/proof.md), [epic closure](proofs/DEFERRED-INPUT-20261211-001Z/DEFERRED-INPUT-20261211-001Z-P001_delayed_choice/proof.md)
+- **2026-12-11 · Three further single uses are necessary and sufficient for candidate marks** (`DELAYED-MARKS-20261211-001-D001`).
+  At three further uses a two-mark rule contains every principal choice of the continuing reading. At two or fewer there is almost surely one finite path bound common to all such observers and starts.
+  [proof P001](proofs/DELAYED-MARKS-20261211-001P/DELAYED-MARKS-20261211-001P-P001_deadline/proof.md), [epic closure](proofs/DELAYED-MARKS-20261211-001Z/DELAYED-MARKS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · A finite advance deadline in total births obstructs continuing marks** (`DELAYED-MARKS-20261211-001-D002`).
+  Almost surely one finite ceiling applies simultaneously even if each finite delay can depend on the prefix and proposed child. An unused separated pair permits arbitrary inserted births before four exchangeable children are completed.
+  [proof P001](proofs/DELAYED-MARKS-20261211-001P/DELAYED-MARKS-20261211-001P-P001_deadline/proof.md), [epic closure](proofs/DELAYED-MARKS-20261211-001Z/DELAYED-MARKS-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · A family can keep starting others that do the same** (`EIGHT-MAKERS-20261211-001-D001`).
   Almost surely the same physical history has a continuing family releasing infinitely many productive descendants, recursively at every finite depth. These are separated factors of missing words, each acting by its own choices within one binding.
   [proof P001](proofs/EIGHT-MAKERS-20261211-001P/EIGHT-MAKERS-20261211-001P-P001_production/proof.md), [epic closure](proofs/EIGHT-MAKERS-20261211-001Z/EIGHT-MAKERS-20261211-001Z-P001_decision/proof.md)
@@ -2668,6 +2674,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Can the earlier binding choose an arrival under growth? (`CHOSEN-ARRIVALS-20261211-001`) | [closure](proofs/CHOSEN-ARRIVALS-20261211-001Z/CHOSEN-ARRIVALS-20261211-001Z-P001_decision/proof.md) | [folder](research/CHOSEN-ARRIVALS-20261211-001/) |
 | 2026-12-11 | Counting at like places in a colored gluing (`COLOURED-COUNTS-20261211-001`) | [closure](proofs/COLOURED-COUNTS-20261211-001Z/COLOURED-COUNTS-20261211-001Z-P001_decision/proof.md) | [folder](research/COLOURED-COUNTS-20261211-001/) |
 | 2026-12-11 | Choosing an input only when growth writes it (`DEFERRED-INPUT-20261211-001`) | [closure](proofs/DEFERRED-INPUT-20261211-001Z/DEFERRED-INPUT-20261211-001Z-P001_delayed_choice/proof.md) | [folder](research/DEFERRED-INPUT-20261211-001/) |
+| 2026-12-11 | When can a continuing child be recognized? (`DELAYED-MARKS-20261211-001`) | [closure](proofs/DELAYED-MARKS-20261211-001Z/DELAYED-MARKS-20261211-001Z-P001_decision/proof.md) | [folder](research/DELAYED-MARKS-20261211-001/) |
 | 2026-12-11 | When one family can keep starting other families (`EIGHT-MAKERS-20261211-001`) | [closure](proofs/EIGHT-MAKERS-20261211-001Z/EIGHT-MAKERS-20261211-001Z-P001_decision/proof.md) | [folder](research/EIGHT-MAKERS-20261211-001/) |
 | 2026-12-11 | Does each round need what the last round made? (`ESSENTIAL-RETURNS-20261211-001`) | [closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md) | [folder](research/ESSENTIAL-RETURNS-20261211-001/) |
 | 2026-12-11 | Decisions that need distant earlier knots (`FAR-CHOICES-20261211-001`) | [closure](proofs/FAR-CHOICES-20261211-001Z/FAR-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/FAR-CHOICES-20261211-001/) |

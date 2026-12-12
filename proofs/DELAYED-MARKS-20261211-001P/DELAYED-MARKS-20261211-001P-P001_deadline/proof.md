@@ -1,0 +1,5 @@
+# Three later uses suffice for marking candidates
+
+Under uniform unordered pairs from the eight-place odd-or-constant seed, three further single uses of the same maker are sufficient for persistent order-independent candidate marks containing the earlier continuing families. At cap two or three the shorter deadlines give a common almost-sure bound on every marked path. The same obstruction holds for any finite number of further births fixed at the child's birth from that prefix alone.
+
+[Question](../../../research/DELAYED-MARKS-20261211-001/instrument.md) · [Exchange and selection](../../../research/DELAYED-MARKS-20261211-001/symmetry/proof.md) · [Path bound](../../../research/DELAYED-MARKS-20261211-001/paths/proof.md) · [Total births](../../../research/DELAYED-MARKS-20261211-001/births.md) · [Replays](../../../research/DELAYED-MARKS-20261211-001/controls/check.md) · [Independent review](../../../research/DELAYED-MARKS-20261211-001/audit/review.md) · [Context](../../../research/DELAYED-MARKS-20261211-001/prior_work.md)

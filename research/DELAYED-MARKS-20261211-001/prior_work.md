@@ -1,0 +1,3 @@
+# From an arrival to a decision
+
+A [queue](../FORKING-READINGS-20261211-001/online/proof.md) can follow both children. The [present record](../INTRINSIC-FORKS-20261211-001/decision.md) permits the same achievement using fixed tests on all possible starts, with a delay. Immediate selection is obstructed under the stated caps. The unresolved interval concerns **one maker's** next two or three uses. A bound in total births is a different promise because other parts may continue on their own. The uniform-pair estimates and [group updates](../RANDOM-WIDTH-20261211-001/tracking/proof.md) are inherited.

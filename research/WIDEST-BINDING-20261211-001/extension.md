@@ -1,0 +1,5 @@
+# Two meanings of the earlier width
+
+The advisor pointed out a distinction during review of the design. A particular missing word may become possible after **each single omission from that word**, yet other words on the remaining list can still be missing. Such a list fails K2. The proposed challenge in A347 can include these words too. Keep the original binding comparison and add this stronger test separately.
+
+Before calculating the new bounds, fix the test on all physically named letters, both at six and at eight. Seek a sharp maximum with n knots by counting pins on a connected unsatisfied component, including pinned internal names. The candidate bound is the number available plus n−1. Check the proposed chain taking the preceding two knots as inputs, with the last knot seeing two separate parts when the names pinned between those parts are removed. Verify legality of each prefix, every omission, two knots and the empty prefix cases. Test whether the random comparison follows at eight, and claim no corresponding upper bound at six without an argument controlling pins inside the component. Compare to limiting which earlier lists the new birth must exceed.

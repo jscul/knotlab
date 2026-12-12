@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**539 current results** and 5 superseded ones, from 912 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**541 current results** and 5 superseded ones, from 913 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 109 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 111 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 31 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 912 epics with their closures
+- [Epics](#epics): all 913 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -355,6 +355,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · Repeated choices after one initialization** (`WHOLE-CHOICE-20261211-001-D003`).
   The written pair records when to add the product to the earlier requirements while the claim preserves all the compared bindings. This gives the exact offer at every doubling H advance, and every fair order reaches every doubling.
   [proof P001](proofs/WHOLE-CHOICE-20261211-001P/WHOLE-CHOICE-20261211-001P-P001_whole/proof.md), [epic closure](proofs/WHOLE-CHOICE-20261211-001Z/WHOLE-CHOICE-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Sharp widths of earlier bindings and individual words** (`WIDEST-BINDING-20261211-001-D001`).
+  An individually minimal missing word can exceed the once-used width by exactly n minus one. The sharp full-binding excesses grow as two thirds and four fifths of n, with exact integer remainders.
+  [proof P001](proofs/WIDEST-BINDING-20261211-001P/WIDEST-BINDING-20261211-001P-P001_widest/proof.md), [epic closure](proofs/WIDEST-BINDING-20261211-001Z/WIDEST-BINDING-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Different width comparisons on one random order** (`WIDEST-BINDING-20261211-001-D002`).
+  At six the full-binding excess is tight at prescribed sizes and returns to zero infinitely often while the individual excess is eventually linear. At eight both excesses are eventually linear almost surely.
+  [proof P001](proofs/WIDEST-BINDING-20261211-001P/WIDEST-BINDING-20261211-001P-P001_widest/proof.md), [epic closure](proofs/WIDEST-BINDING-20261211-001Z/WIDEST-BINDING-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · Unbounded growth of a necessary binding without an appointed return** (`WORD-GROWTH-20261211-001-D001`).
   Every maximal order supports unboundedly many successively wider bindings needing every knot written so far, with no lookahead. The inherited readings alone can miss an actual refusal, and a local check gives all offers.
   [proof P001](proofs/WORD-GROWTH-20261211-001P/WORD-GROWTH-20261211-001P-P001_inheritance/proof.md), [epic closure](proofs/WORD-GROWTH-20261211-001Z/WORD-GROWTH-20261211-001Z-P001_decision/proof.md)
@@ -2671,6 +2677,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Two separated readers sharing two hidden names (`TWO-READERS-20261211-001`) | [closure](proofs/TWO-READERS-20261211-001Z/TWO-READERS-20261211-001Z-P001_decision/proof.md) | [folder](research/TWO-READERS-20261211-001/) |
 | 2026-12-11 | Choosing the next partner among all unused products (`UNUSED-PRODUCTS-20261211-001`) | [closure](proofs/UNUSED-PRODUCTS-20261211-001Z/UNUSED-PRODUCTS-20261211-001Z-P001_decision/proof.md) | [folder](research/UNUSED-PRODUCTS-20261211-001/) |
 | 2026-12-11 | Can the whole binding identify a partner already used? (`WHOLE-CHOICE-20261211-001`) | [closure](proofs/WHOLE-CHOICE-20261211-001Z/WHOLE-CHOICE-20261211-001Z-P001_decision/proof.md) | [folder](research/WHOLE-CHOICE-20261211-001/) |
+| 2026-12-11 | Which readings exceed the growing list (`WIDEST-BINDING-20261211-001`) | [closure](proofs/WIDEST-BINDING-20261211-001Z/WIDEST-BINDING-20261211-001Z-P001_decision/proof.md) | [folder](research/WIDEST-BINDING-20261211-001/) |
 | 2026-12-11 | Growth directed by missing words (`WORD-GROWTH-20261211-001`) | [closure](proofs/WORD-GROWTH-20261211-001Z/WORD-GROWTH-20261211-001Z-P001_decision/proof.md) | [folder](research/WORD-GROWTH-20261211-001/) |
 | 2026-12-11 | Can growth recover earlier choices from its present knots? (`WRITTEN-CHOICES-20261211-001`) | [closure](proofs/WRITTEN-CHOICES-20261211-001Z/WRITTEN-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/WRITTEN-CHOICES-20261211-001/) |
 

@@ -1,0 +1,5 @@
+# Two width tests for newness
+
+At six and eight, an earlier physical binding can match the new once-used width at births five and seven respectively. An individually minimal missing word can do so at births four and six. With equal legal pairs, the individual gap is eventually linear at both arities while the full binding gap returns to zero infinitely often at six.
+
+[Question](../../../research/WIDEST-BINDING-20261211-001/instrument.md) · [Two readings](../../../research/WIDEST-BINDING-20261211-001/extension.md) · [Full bindings](../../../research/WIDEST-BINDING-20261211-001/extreme/proof.md) · [Individual words](../../../research/WIDEST-BINDING-20261211-001/pins/proof.md) · [Uniform at six](../../../research/WIDEST-BINDING-20261211-001/six/proof.md) · [Uniform at eight](../../../research/WIDEST-BINDING-20261211-001/eight.md) · [Checks](../../../research/WIDEST-BINDING-20261211-001/controls/check.md) · [Review](../../../research/WIDEST-BINDING-20261211-001/audit/review.md) · [Earlier tests](../../../research/WIDEST-BINDING-20261211-001/prior_work.md)

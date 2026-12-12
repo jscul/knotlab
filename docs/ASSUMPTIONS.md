@@ -630,6 +630,7 @@ evidence: results and their status come from the records each entry links.
 | [A572](#a572--watch-two-older-groups-across-a-birth-that-uses-neither) | Watch two older groups across a birth that uses neither | scaffold | Assumed |
 | [A573](#a573--compare-meetings-by-what-remains-after-forgetting-two-letters) | Compare meetings by what remains after forgetting two letters | scaffold | Assumed |
 | [A574](#a574--change-partners-and-keep-the-later-births-the-same) | Change partners and keep the later births the same | scaffold | Assumed |
+| [A575](#a575--keep-both-inputs-while-changing-other-meetings) | Keep both inputs while changing other meetings | scaffold | Assumed |
 
 ## Entries
 
@@ -10305,6 +10306,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Under uniform first names then partners such losses occur almost surely without end, including a succession carried by actual descendants. With uniform legal pairs there are almost surely only finitely many.
 - **Challenge.** A571 compared consecutive outputs and obtained finiteness under both draws. Replace descent by a requirement that changing the earlier birth removes the later difference while preserving the later choices. The present comparison does not establish that stronger condition.
 - **History.**
+  - 2026-12-12 · [Can other births change the same group?](../research/FIXED-PARENTS-20261212-001/decision.md). Kept both groups intact at the two losses and distinguished an absence inherited at birth five from a new loss at nine. The same groups and their parents now survive the matched change.
   - 2026-12-12 · [Which group carries the next loss?](../research/LOSS-DEPENDENCE-20261212-001/decision.md). Kept the two older groups and required a matched change of earlier pairs. Keeping even one meeting forces the later 36 to survive here. The two order controls separate the time of the loss from which group carries the restriction.
   - 2026-12-12 · [Two older intact groups](../research/UNTOUCHED-GROUPS-20261212-001/decision.md). This observation changes no legal offer or draw.
 
@@ -10329,4 +10331,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** One exchange keeps both sets of meetings possible. It moves the restriction to a different group. Keeping both inputs to the group used next as well would force the later loss on this roster. The internal continuation theorem needs only an intact six and no outside writes.
 - **Challenge.** Allow one more pair before following the same group. Keep its own two inputs fixed and change only the pairings of other names. Separately, allow later births with outside partners.
 - **History.**
+  - 2026-12-12 · [Can other births change the same group?](../research/FIXED-PARENTS-20261212-001/decision.md). Added one earlier birth so both inputs of the reused group could stay unchanged. All six orders pass in both preparations. Four lose both sets of meetings in the first preparation and two retain them. The shorter obstruction still holds.
   - 2026-12-12 · [Which group carries the next loss?](../research/LOSS-DEPENDENCE-20261212-001/decision.md). Deterministic comparison, with no estimate of its frequency.
+
+### A575 · Keep both inputs while changing other meetings
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Use A574's two preparations. Keep the first three births exactly, including (41,42) making the group used next. Spend 43,44,47,48 in two births, varying only their partners and order. Keep all new names fixed by birth and make the same four later births from the same group. As a proof control also consider repeating those four births and one trial on another intact group.
+- **Why.** This separates a change to a group made by other births from following a group made on different inputs.
+- **Rests on it.** All six orders pass. Four lose both sets of 36 meetings in the first preparation and two keep them. Five outside births can erase the difference after any common internal history there. A pair of choices can exclude each other without sharing a name.
+- **Challenge.** Leave one of those two choices unmade, then determine whether the other could make a further such choice possible. Separately let growth choose among all legal pairs and test whether the difference disappears. None of the counts of ordered pairings gives a frequency under a random draw.
+- **History.**
+  - 2026-12-12 · [Can other births change the same group?](../research/FIXED-PARENTS-20261212-001/decision.md). The internal four births are supplied. The erasure and competing choices are deductions from the same lists.

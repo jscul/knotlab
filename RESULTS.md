@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**514 current results** and 5 superseded ones, from 901 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**516 current results** and 5 superseded ones, from 902 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,14 +24,14 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 169 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 171 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 33 results
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 30 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 901 epics with their closures
+- [Epics](#epics): all 902 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1273,6 +1273,12 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-11 · Six names can still require the last level in a broader model** (`BOUNDED-REACH-20261211-001-D003`).
   Bonds of at most six members reach all requested depths yet require the last level for all distant readings. No conjunction of ternary constraints on those same names gives those states.
   [proof P001](proofs/BOUNDED-REACH-20261211-001P/BOUNDED-REACH-20261211-001P-P001_limits/proof.md), [epic closure](proofs/BOUNDED-REACH-20261211-001Z/BOUNDED-REACH-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · The equal-mass bound for two shared bits** (`TWO-READERS-20261211-001-D001`).
+  The odd-minus score has absolute value at most two. With unequal cells there are supplied examples strictly above two at arbitrarily small selector imbalance, but the exact unsmoothed examples omit physically required assignments.
+  [proof P001](proofs/TWO-READERS-20261211-001P/TWO-READERS-20261211-001P-P001_settings/proof.md), [epic closure](proofs/TWO-READERS-20261211-001Z/TWO-READERS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Physical restrictions on two separated readers** (`TWO-READERS-20261211-001-D002`).
+  Full-register hiding limits the score to two if both shared names occur together on either side or each side has a once-used answer. The two archived stages have no full-register pass among 252 readings.
+  [proof P001](proofs/TWO-READERS-20261211-001P/TWO-READERS-20261211-001P-P001_settings/proof.md), [epic closure](proofs/TWO-READERS-20261211-001Z/TWO-READERS-20261211-001Z-P001_decision/proof.md)
 
 ## Space from a law: moves, signs, gaskets, rulers and circles
 
@@ -2583,6 +2589,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Can a rival product do the same work? (`RIVAL-RETURNS-20261211-001`) | [closure](proofs/RIVAL-RETURNS-20261211-001Z/RIVAL-RETURNS-20261211-001Z-P001_decision/proof.md) | [folder](research/RIVAL-RETURNS-20261211-001/) |
 | 2026-12-11 | What the six-name rule carries from one choice to the next (`SIX-CHOICES-20261211-001`) | [closure](proofs/SIX-CHOICES-20261211-001Z/SIX-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/SIX-CHOICES-20261211-001/) |
 | 2026-12-11 | Can one law keep the same binding at different solutions? (`SOURCE-CHOICE-20261211-001`) | [closure](proofs/SOURCE-CHOICE-20261211-001Z/SOURCE-CHOICE-20261211-001Z-P001_decision/proof.md) | [folder](research/SOURCE-CHOICE-20261211-001/) |
+| 2026-12-11 | Two separated readers sharing two hidden names (`TWO-READERS-20261211-001`) | [closure](proofs/TWO-READERS-20261211-001Z/TWO-READERS-20261211-001Z-P001_decision/proof.md) | [folder](research/TWO-READERS-20261211-001/) |
 | 2026-12-11 | Choosing the next partner among all unused products (`UNUSED-PRODUCTS-20261211-001`) | [closure](proofs/UNUSED-PRODUCTS-20261211-001Z/UNUSED-PRODUCTS-20261211-001Z-P001_decision/proof.md) | [folder](research/UNUSED-PRODUCTS-20261211-001/) |
 | 2026-12-11 | Can the whole binding identify a partner already used? (`WHOLE-CHOICE-20261211-001`) | [closure](proofs/WHOLE-CHOICE-20261211-001Z/WHOLE-CHOICE-20261211-001Z-P001_decision/proof.md) | [folder](research/WHOLE-CHOICE-20261211-001/) |
 | 2026-12-11 | Growth directed by missing words (`WORD-GROWTH-20261211-001`) | [closure](proofs/WORD-GROWTH-20261211-001Z/WORD-GROWTH-20261211-001Z-P001_decision/proof.md) | [folder](research/WORD-GROWTH-20261211-001/) |

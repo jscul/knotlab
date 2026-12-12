@@ -1,0 +1,7 @@
+# Who met can matter after both groups are replaced
+
+Pairing the same four names differently preserves the entire list of 276 legal next pairs in two histories. Two identical births then give 0 versus 36 meetings between fresh groups. The difference can be transmitted indefinitely. A separate five-birth prescription that takes the meeting when available reverses the answer at each round.
+
+The repeated comparison uses the eight-place odd-or-constant law. Equality is of the complete immediate offers at the initial comparison and of the internal offers in the stated early phases of the four-birth repetitions. In the five-birth prescription a choice between two across meetings and two within-group meetings gives opposite effects. Its sequence characterization starts at the matched groups, with the odd-word condition specified in the proof.
+
+[Matched histories and identical writes](../../../research/MEETINGS-AND-RETURNS-20261212-001/partners/proof.md) · [Actually taking the offer](../../../research/MEETINGS-AND-RETURNS-20261212-001/use.md) · [Physical replay](../../../research/MEETINGS-AND-RETURNS-20261212-001/replay/check.md) · [Independent review with the starting exception](../../../research/MEETINGS-AND-RETURNS-20261212-001/review/partners.md) · [Larger checks](../../../research/MEETINGS-AND-RETURNS-20261212-001/checks.md) · [Instrument](../../../research/MEETINGS-AND-RETURNS-20261212-001/instrument.md).

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**575 current results** and 5 superseded ones, from 925 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**581 current results** and 5 superseded ones, from 926 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 136 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 142 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 925 epics with their closures
+- [Epics](#epics): all 926 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -439,6 +439,24 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · Earlier requirements and the available doubling advance from unordered knots alone** (`WRITTEN-CHOICES-20261211-001-D002`).
   The written knots determine both starting readings and the exact set of previously chosen products. This supplies the comparison of whole bindings without replay, counts or a list kept between births.
   [proof P001](proofs/WRITTEN-CHOICES-20261211-001P/WRITTEN-CHOICES-20261211-001P-P001_recover/proof.md), [epic closure](proofs/WRITTEN-CHOICES-20261211-001Z/WRITTEN-CHOICES-20261211-001Z-P001_decision/proof.md)
+- **2026-12-12 · Later meetings after an initially invisible change of partners** (`MEETINGS-AND-RETURNS-20261212-001-D001`).
+  All 276 immediate offers agree. Two common writes give 0 versus 36 meetings of new groups, and the difference repeats using only the last six and their descendants.
+  [proof P001](proofs/MEETINGS-AND-RETURNS-20261212-001P/MEETINGS-AND-RETURNS-20261212-001P-P001_partners/proof.md), [epic closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Changing the next permission by actually taking a meeting** (`MEETINGS-AND-RETURNS-20261212-001-D002`).
+  Two meetings across the groups prevent the next two groups from meeting, while spending the same four names within groups permits it. Under this prescription all answer sequences with the given start and no successive refusals are possible.
+  [proof P001](proofs/MEETINGS-AND-RETURNS-20261212-001P/MEETINGS-AND-RETURNS-20261212-001P-P001_partners/proof.md), [epic closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Optimal wait to repair a prepared assignment** (`MEETINGS-AND-RETURNS-20261212-001-D003`).
+  The least worst waits at allowances zero through four are infinity, infinity, one, one and zero. Requiring odd physical rows on the old part precludes recovery for allowances through three.
+  [proof P001](proofs/MEETINGS-AND-RETURNS-20261212-001Q/MEETINGS-AND-RETURNS-20261212-001Q-P001_recovery/proof.md), [epic closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Time to repair grows with the number of middle knots** (`MEETINGS-AND-RETURNS-20261212-001-D004`).
+  The optimal worst wait is linear in N, with at most 4N minus 2 outside births at allowance two. Allowance one has no finite guarantee.
+  [proof P001](proofs/MEETINGS-AND-RETURNS-20261212-001Q/MEETINGS-AND-RETURNS-20261212-001Q-P001_recovery/proof.md), [epic closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · No feedback into the two continuing releases** (`MEETINGS-AND-RETURNS-20261212-001-D005`).
+  A mixed descendant cannot enter a later pure return or be a direct parent alongside one. The shared interval has length at most thirteen.
+  [proof P001](proofs/MEETINGS-AND-RETURNS-20261212-001R/MEETINGS-AND-RETURNS-20261212-001R-P001_influence/proof.md), [epic closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Effect of the third mark on common births** (`MEETINGS-AND-RETURNS-20261212-001-D006`).
+  Removing the third mark leaves the first common births intact and removes 4j+4k−2 distinct children per first birth. At the first indices this removes 20,160 common births.
+  [proof P001](proofs/MEETINGS-AND-RETURNS-20261212-001R/MEETINGS-AND-RETURNS-20261212-001R-P001_influence/proof.md), [epic closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md)
 - **2026-12-12 · Sharp repair cost for old letters on a released six** (`RETURN-AND-REVISION-20261212-001-D001`).
   A minority pair needs two changes and every other pair needs none. For N at least four the two interior challenges have exact minimum worst cost ceil((N−3)/2)+4.
   [proof P001](proofs/RETURN-AND-REVISION-20261212-001P/RETURN-AND-REVISION-20261212-001P-P001_revisions/proof.md), [epic closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md)
@@ -2793,5 +2811,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Which readings exceed the growing list (`WIDEST-BINDING-20261211-001`) | [closure](proofs/WIDEST-BINDING-20261211-001Z/WIDEST-BINDING-20261211-001Z-P001_decision/proof.md) | [folder](research/WIDEST-BINDING-20261211-001/) |
 | 2026-12-11 | Growth directed by missing words (`WORD-GROWTH-20261211-001`) | [closure](proofs/WORD-GROWTH-20261211-001Z/WORD-GROWTH-20261211-001Z-P001_decision/proof.md) | [folder](research/WORD-GROWTH-20261211-001/) |
 | 2026-12-11 | Can growth recover earlier choices from its present knots? (`WRITTEN-CHOICES-20261211-001`) | [closure](proofs/WRITTEN-CHOICES-20261211-001Z/WRITTEN-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/WRITTEN-CHOICES-20261211-001/) |
+| 2026-12-12 | Can a meeting change what can happen later? (`MEETINGS-AND-RETURNS-20261212-001`) | [closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md) | [folder](research/MEETINGS-AND-RETURNS-20261212-001/) |
 | 2026-12-12 | Does revising old values or returning together help a binding continue? (`RETURN-AND-REVISION-20261212-001`) | [closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md) | [folder](research/RETURN-AND-REVISION-20261212-001/) |
 

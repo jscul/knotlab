@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**614 current results** and 5 superseded ones, from 933 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**617 current results** and 5 superseded ones, from 934 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 175 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 178 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 933 epics with their closures
+- [Epics](#epics): all 934 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -469,6 +469,15 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · Two interchangeable doubles on the original six** (`DIFFERENCE-AFTER-20261212-001-D005`).
   Either product can supply the cross with the remaining original names. The unused product carries the earlier difference whichever birth intervened.
   [proof P001](proofs/DIFFERENCE-AFTER-20261212-001Q/DIFFERENCE-AFTER-20261212-001Q-P001_preference/proof.md), [epic closure](proofs/DIFFERENCE-AFTER-20261212-001Z/DIFFERENCE-AFTER-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Two outside births change later permissions of the same group** (`FIXED-PARENTS-20261212-001-D001`).
+  With the group born on 41,42 unchanged, four orders lose all 36 earlier and later meetings in the first preparation. Two orders keep all of them and all six retain them in the control.
+  [proof P001](proofs/FIXED-PARENTS-20261212-001P/FIXED-PARENTS-20261212-001P-P001_fixed_parents/proof.md), [epic closure](proofs/FIXED-PARENTS-20261212-001Z/FIXED-PARENTS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Internal detection can persist through any finite delay while outside births erase the difference** (`FIXED-PARENTS-20261212-001-D002`).
+  Every continuation legal after the crosses is legal after either double order. The difference stays detectable after every common internal history at even entrance but a prescribed sequence of five outside births makes the available relations equal.
+  [proof P001](proofs/FIXED-PARENTS-20261212-001P/FIXED-PARENTS-20261212-001P-P001_fixed_parents/proof.md), [epic closure](proofs/FIXED-PARENTS-20261212-001Z/FIXED-PARENTS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Two legal births on disjoint names can rule each other out** (`FIXED-PARENTS-20261212-001-D003`).
+  Both fifth trials are possible separately and performing either removes the other offer without spending its inputs. With the odd original entrance available both trials can be taken in succession.
+  [proof P001](proofs/FIXED-PARENTS-20261212-001P/FIXED-PARENTS-20261212-001P-P001_fixed_parents/proof.md), [epic closure](proofs/FIXED-PARENTS-20261212-001Z/FIXED-PARENTS-20261212-001Z-P001_decision/proof.md)
 - **2026-12-12 · The smallest matched change that prevents both losses** (`LOSS-DEPENDENCE-20261212-001-D001`).
   Exchanging 42 and 47 between births two and four keeps all eight writes legal and all 36 monitored meetings at each of the four checks. This changes two pairs, the least possible.
   [proof P001](proofs/LOSS-DEPENDENCE-20261212-001P/LOSS-DEPENDENCE-20261212-001P-P001_matched_necessity/proof.md), [epic closure](proofs/LOSS-DEPENDENCE-20261212-001Z/LOSS-DEPENDENCE-20261212-001Z-P001_decision/proof.md)
@@ -2912,6 +2921,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Can growth recover earlier choices from its present knots? (`WRITTEN-CHOICES-20261211-001`) | [closure](proofs/WRITTEN-CHOICES-20261211-001Z/WRITTEN-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/WRITTEN-CHOICES-20261211-001/) |
 | 2026-12-12 | Can the current knots select a repeating change of partners? (`CHOOSING-PARTNERS-20261212-001`) | [closure](proofs/CHOOSING-PARTNERS-20261212-001Z/CHOOSING-PARTNERS-20261212-001Z-P001_decision/proof.md) | [folder](research/CHOOSING-PARTNERS-20261212-001/) |
 | 2026-12-12 | Can a difference survive an unannounced birth? (`DIFFERENCE-AFTER-20261212-001`) | [closure](proofs/DIFFERENCE-AFTER-20261212-001Z/DIFFERENCE-AFTER-20261212-001Z-P001_decision/proof.md) | [folder](research/DIFFERENCE-AFTER-20261212-001/) |
+| 2026-12-12 | Can other births change the future of the same group? (`FIXED-PARENTS-20261212-001`) | [closure](proofs/FIXED-PARENTS-20261212-001Z/FIXED-PARENTS-20261212-001Z-P001_decision/proof.md) | [folder](research/FIXED-PARENTS-20261212-001/) |
 | 2026-12-12 | Is one loss needed for the next? (`LOSS-DEPENDENCE-20261212-001`) | [closure](proofs/LOSS-DEPENDENCE-20261212-001Z/LOSS-DEPENDENCE-20261212-001Z-P001_decision/proof.md) | [folder](research/LOSS-DEPENDENCE-20261212-001/) |
 | 2026-12-12 | Can a meeting change what can happen later? (`MEETINGS-AND-RETURNS-20261212-001`) | [closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md) | [folder](research/MEETINGS-AND-RETURNS-20261212-001/) |
 | 2026-12-12 | Can random growth keep exposing an earlier choice? (`RANDOM-DIFFERENCES-20261212-001`) | [closure](proofs/RANDOM-DIFFERENCES-20261212-001Z/RANDOM-DIFFERENCES-20261212-001Z-P001_decision/proof.md) | [folder](research/RANDOM-DIFFERENCES-20261212-001/) |

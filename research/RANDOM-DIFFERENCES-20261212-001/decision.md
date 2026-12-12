@@ -50,3 +50,41 @@ The two substantive results are the four-input test and the two probability argu
 **Scaffolds:** The matched beginnings, supplied six, coupled draws and consecutive-output comparison. Draws and the treatment of inheritance were varied. A prescribed finite beginning in a positive-probability proof does not prescribe the later random history.
 
 **Basket:** Deferred the repeated-knot deletion check and the order reconstruction question (FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2). Reconstructing the order would not test whether adjacency in that order explains the limit.
+
+## Final report as sent
+
+2026-12-12 13:01 PST
+
+**Under both random draws, consecutive births reveal only finitely many new divisions, with probability one.** Yet after any finite history, there’s a positive chance of exactly zero more, exactly one more, or any other finite number. Nothing in the present pattern announces the last one.
+
+We started with two histories that paired the same four names differently. We drew a name and then a legal partner uniformly, or drew a legal pair uniformly. We replayed the same births in both histories. Sometimes two fresh groups of six could meet in **all 36 ways** in one history and **none** in the other. We counted a division as new only if every pair among the four inputs was legal before either birth.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| New divisions | **Proved and reviewed** | Almost surely finite under both draws |
+| Old divisions on fresh descendants | The draws differ | Infinite repetition has positive probability with uniform first names and zero with uniform pairs |
+| First four births | Exact census of 8,680,905 histories | Chance of at least one by then was 8.42% with uniform first names and 5.63% with uniform pairs |
+| G5 Dynamics | Open beyond consecutive births | One birth can change a meeting between two names it never uses |
+
+**What matters for recursion is the difference between creating a division and passing it on.** Both sides can keep producing descendants that reveal the same old division. With uniform first names, this can happen infinitely often. Its exact probability remains open.
+
+[Published result](https://github.com/jscul/knotlab/blob/main/research/RANDOM-DIFFERENCES-20261212-001/decision.md) · [Exact census](https://github.com/jscul/knotlab/blob/main/research/RANDOM-DIFFERENCES-20261212-001/early/check.md) · [Independent review](https://github.com/jscul/knotlab/blob/main/research/RANDOM-DIFFERENCES-20261212-001/review/main.md)
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can births keep changing what untouched groups can do? | 3/3 — Barrier | 2/3 — Testable | Track formerly possible meetings lost in one birth → proof, obstruction or bounded estimate | Selected · deferred |
+| 2 | Can favoring small groups make another new division unavoidable? | 2/3 — Substantial | 2/3 — Testable | Give each complete menu equal chance → test whether the finiteness proof survives | Alternative · deferred |
+
+**STOP** on the consecutive-birth question. I’d take **#1**. We saw 43 and 57 lose the ability to meet when 47 and 51 met. That gives us a way to test your idea about revising earlier relationships while keeping the growth law and both draws unchanged. **#2** changes the weighting, which already affects inheritance.
+
+**Corrections:** None. We confirmed the advisor’s 16/455 chance by birth three and reproduced a four-input exception the referee found before publication. The proof covers it. Study checks passed. An unrelated instruction edit still fails the repository policy check.
+
+**Goals:** B431 closed. G5, G16, G17 and G18 advanced. B432 records #1.
+
+**Assumptions:** A525, A568 and A569 challenged and retained. Added A570 for the common draws and A571 for what counts as new.
+
+**Scaffolds:** Two prepared histories, a supplied starting six and identical later draws. The proof settled the question, so the planned 64 histories per weighting were not run.
+
+**Basket:** Deferred the deletion and order checks. Neither tests whether a birth changes an untouched group’s options.

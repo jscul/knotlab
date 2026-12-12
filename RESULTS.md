@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**496 current results** and 5 superseded ones, from 893 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**498 current results** and 5 superseded ones, from 894 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -29,9 +29,9 @@ How to read an entry:
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
-- [Other results](#other-results): 26 results
+- [Other results](#other-results): 28 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 893 epics with their closures
+- [Epics](#epics): all 894 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1612,6 +1612,12 @@ Results not yet placed in a line of work.
 - **2026-11-11 · An eight-point knot space of genus four computes the parity of three held points** (`UNATE-20261111-001-D001`).
   Hold three points of an eight-point knot space of genus four at any values and every floor state forces a fourth to their parity (exact, three independent readings). Small knot spaces compute majority often; the learned memories' interfaces stay unate, so their limit is their shape, not knot logic.
   [proof P001](proofs/UNATE-20261111-001A/UNATE-20261111-001A-P001_are_maps_of_held_points_unate/proof.md), [epic closure](proofs/UNATE-20261111-001Z/UNATE-20261111-001Z-P001_epic_closure/proof.md)
+- **2026-12-11 · Witness weighting changes the cost of learning a later menu** (`LEARN-PAIRING-20261211-001-D001`).
+  The sample requirement is of order 2^m log m under uniform distinct visible words and of order log m under uniform completing physical assignments. Both protocols have identical visible support at each fixed history.
+  [proof P001](proofs/LEARN-PAIRING-20261211-001P/LEARN-PAIRING-20261211-001P-P001_weightings/proof.md), [epic closure](proofs/LEARN-PAIRING-20261211-001Z/LEARN-PAIRING-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · The order of hidden pairs can survive in counts alone** (`LEARN-PAIRING-20261211-001-D002`).
+  Uniform physical examples recover the order with logarithmically many samples, while the exact visible support permits every order of the pairs. Common future permissions cannot tell those orders apart.
+  [proof P001](proofs/LEARN-PAIRING-20261211-001P/LEARN-PAIRING-20261211-001P-P001_weightings/proof.md), [epic closure](proofs/LEARN-PAIRING-20261211-001Z/LEARN-PAIRING-20261211-001Z-P001_decision/proof.md)
 
 ## Notes
 
@@ -2516,6 +2522,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Does each round need what the last round made? (`ESSENTIAL-RETURNS-20261211-001`) | [closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md) | [folder](research/ESSENTIAL-RETURNS-20261211-001/) |
 | 2026-12-11 | Decisions that need distant earlier knots (`FAR-CHOICES-20261211-001`) | [closure](proofs/FAR-CHOICES-20261211-001Z/FAR-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/FAR-CHOICES-20261211-001/) |
 | 2026-12-11 | Necessary feedback with one fresh distinction at a time (`FRESH-RETURNS-20261211-001`) | [closure](proofs/FRESH-RETURNS-20261211-001Z/FRESH-RETURNS-20261211-001Z-P001_single_birth_obligation/proof.md) | [folder](research/FRESH-RETURNS-20261211-001/) |
+| 2026-12-11 | Can hidden choices be learned before they matter? (`LEARN-PAIRING-20261211-001`) | [closure](proofs/LEARN-PAIRING-20261211-001Z/LEARN-PAIRING-20261211-001Z-P001_decision/proof.md) | [folder](research/LEARN-PAIRING-20261211-001/) |
 | 2026-12-11 | A binding on available names alone (`LIVE-READING-20261211-001`) | [closure](proofs/LIVE-READING-20261211-001Z/LIVE-READING-20261211-001Z-P001_decision/proof.md) | [folder](research/LIVE-READING-20261211-001/) |
 | 2026-12-11 | Can the products take over the helper’s work? (`PRODUCT-HELPER-20261211-001`) | [closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md) | [folder](research/PRODUCT-HELPER-20261211-001/) |
 | 2026-12-11 | Can an emergent binding produce the next one, repeatedly? (`RELATION-RETURNS-20261211-001`) | [closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md) | [folder](research/RELATION-RETURNS-20261211-001/) |

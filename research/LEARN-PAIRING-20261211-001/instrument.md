@@ -1,0 +1,21 @@
+# How much can the examples tell us before the next choice?
+
+**Frozen comparison.** G16, G6, G9 and G17. Start with the [six-name law](../LIVE-READING-20261211-001/instrument.md) and the [chain comparison](../SIX-CHOICES-20261211-001/memory.md). The earlier 105 examples disclose a pairing only after a common meeting. Here the observer sees examples drawn before that meeting. One chosen family of physical histories, not a claim about its frequency.
+
+## Input and decision
+
+There are two distinguished end groups of four visible names each and $2m$ separately named interior places. Each knot after the seed uses two names of the newest knot. Consecutive physical knots share two hidden names. The observer knows this family, the two ends, the current full table of permitted pairs, the sampling protocol and the common proposed next write using a fixed name in each end. Uniformly rename the interior columns, hiding their partition into pairs and their order. No record of the physical incidence, hidden values, time of introduction, absent words, adaptive queries, or later decisions is supplied. Samples are independent on a fixed unknown history. Each sample is the entire visible word.
+
+1. Give each distinct allowed visible word equal weight.
+2. Give each satisfying complete physical assignment equal weight, and reveal only its visible part.
+
+These are scaffolds. For each history they give weight to exactly the same set. Compare the number of samples required to recover the **whole named menu** on the interior after the common write, with probability at least two thirds. Give upper bounds for every hidden history and lower bounds even on average under uniform interior renaming. Check that recovering the menu is exactly recovering the earlier pairing. Do not confuse one random yes-or-no question, for which a constant refusal could do well, with the whole menu. As a stricter diagnostic ask if the order of pairs from the named left end to the named right end can be recovered. Compare what the exact support reveals.
+
+## Proposed proof and tests
+
+* Predict that the first protocol needs order $2^m\log m$ examples and the second order $\log m$, as $m$ grows. Test the first by counting the fraction missing and the overlap for two different pairings. Check whether the examples can reject each wrong pairing. Charge the size of the candidate list separately. Test the second by summing over the two shared letters and bounding correlations of the observed letters, including finite ends. For order, check whether adjacent pairs can be distinguished by a uniform gap from all further pairs, and whether a named end distinguishes the two orientations. Try to disprove the estimates at the smallest sizes and in the middle of a long list.
+* Give costs for obtaining samples, computing the statistic and identifying the rule instance. Compare with a guess without examples. Use the parity-only relation as a change of primitive. Test at least one pair of orders with the same support but different relative numbers of physical completions. Separate these from histories with different pairings and different supports. An additional cross between different makers may be used to challenge transfer beyond the chosen family.
+* Check literal physical counts and next permissions at small sizes, including $m=2,3$ if affordable. Use a second calculation for the counting identities and signed moments. Use the canonical knot check for the smallest relevant examples. Time before scaling, cap memory and state sample limits. These tests cannot establish an asymptotic bound.
+* Challenge reuse. At fixed observed names can identical Boolean readings hide different numbers of full extensions, even off the chain? Replay two four-knot candidates. Use names 1–6, then (5,6) making 7–10, then either (1,2),(7,11) or (1,7),(2,11), making 11–14 then 15–18. Compare all words, eligibility now and for every common continuation if implied by the projection. This check is separate from the prediction about sample requirements.
+
+**Stop** at proofs or precise gaps for each weighting and control. No unknown language, model-independent weighting or running-time lower bound is part of the prediction.

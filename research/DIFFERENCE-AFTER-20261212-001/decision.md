@@ -44,3 +44,39 @@ This additional theorem came from the attempt to erase the difference. Its bound
 **Scaffolds:** Matched starts, the supplied six, common internal births and a preference. The general proof chooses a continuation. The tests vary that choice, the group followed and the older values held fixed. No weighting in this result.
 
 **Basket:** Deferred the deletion and birth-order tests (`FIX-PATTERNS-20261210-001#1`, `ORDER-FREE-20261210-001#2`). Neither tests spontaneous recurrence.
+
+## Final report as sent
+
+2026-12-12 12:16 PST
+
+**Yes. In these two histories, the earlier choice remains recoverable after any finite stretch of shared growth within the starting group and its descendants.** The histories paired the same four names differently. We can choose identical later births in both and produce two fresh groups of six. In one history, **none of the 36 possible meetings** between them is legal. In the other, **all 36** are.
+
+**Which group we follow matters.** Start from the newer group and four chosen births repeat the contrast on fresh groups. Follow only the other group and the two histories agree on every future offer among its descendants. The earlier knots remain in place.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| One unannounced birth | **Proved and reviewed** | All 272 choices in 15 classes |
+| One rule reading the current knots | Successful | Two fresh comparisons in 8–11 births after the interruption, or 12 without it |
+| Any shared internal history of \(n\) births | Recoverable | First fresh difference within \(7n+4\) more births |
+| G5 Dynamics | Open under free growth | The general proof chooses where to continue |
+
+The difference comes from which older combinations remain possible. At all 21,449,520 older settings that support a missing word in both histories, the internal readings agree. The rule for one interruption sees neither the older knots nor the order of births. [Proof](https://github.com/jscul/knotlab/blob/main/research/DIFFERENCE-AFTER-20261212-001/limits/proof.md) · [Controls](https://github.com/jscul/knotlab/blob/main/research/DIFFERENCE-AFTER-20261212-001/controls/check.md) · [Independent review](https://github.com/jscul/knotlab/blob/main/research/DIFFERENCE-AFTER-20261212-001/review/main.md)
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Do fresh differences recur under random growth? | 3/3 — Barrier | 2/3 — Testable | Draw a name then a partner → recurrence, obstruction or bounded estimate | Selected · deferred |
+| 2 | Can nearby knots choose the recovery? | 2/3 — Substantial | 2/3 — Testable | Compare two inspections on the 15 cases → rule or conflicting views | Alternative · deferred |
+
+**STOP** on the interruption test. **#1** asks whether growth finds the continuation on its own. We can compare two weightings, uniform first names then uniform partners versus uniform pairs, on up to 64 histories of 256 births each per weighting. A possible continuation gives no guarantee of recurrence. **#2** could simplify the rule on the 15 known cases, but it still supplies a preference.
+
+**Corrections:** None. The study checks passed. An unrelated instruction edit still fails the repository policy check.
+
+**Goals:** B430 answered. G5, G16 and G18 advanced. B431 records #1.
+
+**Assumptions:** Challenged A559 and A567. Added A568 for the interruption and A569 for the two fresh comparisons.
+
+**Scaffolds:** Two prepared histories, a supplied starting group and chosen common births. An alternative that used all three pairs of the starting six also passed.
+
+**Basket:** Deferred the deletion and order checks (`FIX-PATTERNS-20261210-001#1`, `ORDER-FREE-20261210-001#2`). Neither tests spontaneous recurrence.

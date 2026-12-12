@@ -582,6 +582,7 @@ evidence: results and their status come from the records each entry links.
 | [A524](#a524--compare-present-offers-later-choices-and-uniform-draws) | Compare present offers, later choices and uniform draws | scaffold | Assumed |
 | [A525](#a525--draw-a-name-or-draw-a-pair-in-eight-name-growth) | Draw a name or draw a pair in eight-name growth | scaffold | Assumed |
 | [A526](#a526--learn-a-future-choice-from-possible-words-or-their-witnesses) | Learn a future choice from possible words or their witnesses | scaffold | Assumed |
+| [A527](#a527--how-hard-a-missing-word-is-to-prove) | How hard a missing word is to prove | scaffold | Assumed |
 
 ## Entries
 
@@ -9736,3 +9737,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Hide the ends, permit earlier meetings across unrelated makers, test identifiability from correlations or charge samples made by a different process.
 - **History.**
   - 2026-12-11 · [Design](../research/LEARN-PAIRING-20261211-001/instrument.md) · [Proof](../research/LEARN-PAIRING-20261211-001/proof/proof.md) · [Independent review](../research/LEARN-PAIRING-20261211-001/audit/review.md). Whole-menu sample scales separate exponentially. Physical sampling can also reveal the placement of the pairs which no visible support can identify. A control recovers the two ends up to reversal.
+
+### A527 · How hard a missing word is to prove
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** From one fixed Boolean knot, each birth spends two distinct names that occur once, adds a copy with fresh remaining places, and must leave a binding on the names occurring once. Names may fill any roles. Given a legal history and a visible word, substitute that word in the clauses forbidding each local impossibility. Count the maximum number of literals in one clause and the number of lines needed in ordinary resolution with weakening. For a possible word count all physical completions separately.
+- **Why.** Two readings may have the same number of letters and need every physical knot. Does this make them equally hard to prove or count?
+- **Rests on it.** The two-input history, freely assigned places, direct encoding, observation, proof system and promise are supplied. Random width at eight uses the divergent weighting of A525. The exponential lower bound in total size uses a chosen arrangement.
+- **Challenge.** Change the proof system or representation. Ask whether a bounded degree suffices in a polynomial identity proof. Compare uniform pairs with uniform first names.
+- **History.**
+  - 2026-12-11 · [Comparison](../research/HARD-BINDING-20261211-001/instrument.md) · [Proofs and results](../research/HARD-BINDING-20261211-001/decision.md) · [Independent checks](../research/HARD-BINDING-20261211-001/audit/review.md). A parity on five places after pinning is necessary and sufficient for attainable linear width. Some legal histories at eight also give hard counts on promised possible words.

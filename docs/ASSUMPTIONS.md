@@ -600,6 +600,7 @@ evidence: results and their status come from the records each entry links.
 | [A542](#a542--following-both-children-while-growth-chooses-the-pairs) | Following both children while growth chooses the pairs | scaffold | Assumed |
 | [A543](#a543--reading-every-physical-letter-outside-finite-lists) | Reading every physical letter outside finite lists | scaffold | Assumed |
 | [A544](#a544--measuring-sign-changes-during-an-example) | Measuring sign changes during an example | scaffold | Assumed |
+| [A545](#a545--comparing-all-earlier-widths-including-names-since-spent) | Comparing all earlier widths including names since spent | scaffold | Assumed |
 
 ## Entries
 
@@ -7464,6 +7465,7 @@ evidence: results and their status come from the records each entry links.
   Either would regrade the four studies.
   Keep the same names and states, allow only a single global sign reversal, or give a legal two-part construction surviving the original funding and independence checks. Either can distinguish levels that the present test treats alike. The grade concerns structure. The probability assigned to a sample is a separate question.
 - **History.**
+  - 2026-12-11 · [Two tests of the widest earlier reading](../research/WIDEST-BINDING-20261211-001/decision.md). The challenge about every earlier lost word has two readings. An individual missing word minimal under each single omission may use a longer list than any binding with all proper parts free. Both were tested without changing the separate joining clause.
   - 2026-12-06 · Each known paid upper join has positive probability on a ready lower. The lower supply theorem and the finite-depth possibility stand. A free upper can permanently lose the exact original inputs of a selected join. [Record](../research/RANDOM-UPPER-JOIN-20261206-001/decision.md).
   - 2026-12-06 · Almost surely, one weight-one A454 lower history repeatedly supports a join of every finite depth on its whole observed prefix. The upper order stays prescribed, and its free occurrence remains open. [Record](../research/ALMOST-SURE-JOIN-SUPPLY-20261206-001/decision.md).
   - 2026-12-06 · A single finite A454 history from one knot supplies a paid upper at every requested finite depth. Individual finite lowers have positive probability under the named weighting. The prescribed upper order gives an existence grade; free-upper frequency and almost-sure occurrence remain open. [Record](../research/FIFTH-JOIN-TAIL-20261206-001/decision.md).
@@ -9954,3 +9956,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Use three examples, retain a single target presentation, vary the lengths, or charge a full search including release.
 - **History.**
   - 2026-12-11 · [Design](../research/SIGN-DRIFT-20261211-001/instrument.md) · [Symmetry](../research/SIGN-DRIFT-20261211-001/symmetry.md) · [Decision](../research/SIGN-DRIFT-20261211-001/decision.md) · [Review](../research/SIGN-DRIFT-20261211-001/audit/review.md). Raw improvement alone is ambiguous. There was no increasing positive ordinary response at all three lengths.
+
+### A545 · Comparing all earlier widths including names since spent
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** At six and eight use the odd-or-constant table, one seed and two previously available inputs at each birth. Compare the new available list with every earlier physical binding and separately with every earlier impossible word repaired by any single omission. Permit names spent in later births. Draw uniformly among distinct legal unordered pairs for the probability statements.
+- **Why.** Comparing only with the immediate parents does not decide the strongest proposed width test under A347.
+- **Rests on it.** The exact maxima, first ties and random excesses. Attaining histories and the doubled-chain comparison are chosen. The sharp deterministic bounds apply to every legal order of these two rules.
+- **Challenge.** Restrict to earlier inputs available at the current birth, change the weighting, or require the earlier lists to have been recognized when made.
+- **History.**
+  - 2026-12-11 · [Question](../research/WIDEST-BINDING-20261211-001/instrument.md) · [Individual words](../research/WIDEST-BINDING-20261211-001/extension.md) · [Decision](../research/WIDEST-BINDING-20261211-001/decision.md) · [Review](../research/WIDEST-BINDING-20261211-001/audit/review.md). Earlier individual words catch the available width sooner at both arities.

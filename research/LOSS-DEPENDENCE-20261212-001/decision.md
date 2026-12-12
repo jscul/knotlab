@@ -43,3 +43,39 @@ The exchange moves the even-only restriction from B to the fourth group, D. At t
 **Scaffolds:** The two preparations, the matched spent names and outputs, the monitored groups, the choice to follow B and the prescribed last four births. No random frequency is claimed.
 
 **Basket:** Taken B433. The repeated-knot deletion test (FIX-PATTERNS-20261210-001#1) and the birth-order question (ORDER-FREE-20261210-001#2) do not hold the later supplier fixed. B426 supplies the alternative.
+
+## Final report as sent
+
+2026-12-12 15:06 PST
+
+**Keeping even one earlier meeting possible saves all 36 later meetings in this replay.** What matters is which group carries the restriction into the next four births.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| [Eight births](https://github.com/jscul/knotlab/blob/main/research/LOSS-DEPENDENCE-20261212-001/replay/check.md) | **Status:** Successful | Swapping 42 and 47 kept every birth legal and prevented both losses |
+| [Two order controls](https://github.com/jscul/knotlab/blob/main/research/LOSS-DEPENDENCE-20261212-001/review/main.md) | Timing alone fails | One kept only the first loss. In the other, the first refusal was already present and the second loss still happened |
+| [All later births within one group](https://github.com/jscul/knotlab/blob/main/research/LOSS-DEPENDENCE-20261212-001/criterion/proof.md) | One bit suffices | It determines every legal continuation confined to that group and its descendants |
+| G5 Dynamics, G16 Learning, G18 Comparing growth laws | Capability gained | We can say exactly what later growth depends on. We still chose which group to follow |
+
+That bit asks **whether any combination ruled out by the knots has an odd number of ones in the group we follow**. Originally only even counts occurred there. After the swap, that restriction applied to the fourth group instead. We kept following the second.
+
+There’s a catch. The exchange changed one of the two inputs that made the second group. Keep both inputs and the same eight spent names, and the later loss is unavoidable.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can other births change the future of the very same group? | 3/3 — Barrier | 2/3 — Testable | Keep its parents, allow one extra birth elsewhere → a changed later loss or all six ordered pairings checked | Selected · deferred |
+| 2 | Can identical observations hide different future meetings? | 3/3 — Barrier | 1/3 — Stated | Compare two-name frequencies → a match with different offers or an obstruction | Alternative · deferred |
+
+**STOP** on [this replay](https://github.com/jscul/knotlab/blob/main/research/LOSS-DEPENDENCE-20261212-001/decision.md). #1 would separate revising a relationship from changing which inputs made it.
+
+**Corrections:** None. All 64 prefixes and 1,152 meeting trials passed. The broader policy check passed on committed files and failed on an unrelated local edit, left untouched.
+
+**Goals:** B433 closed. G5, G16 and G18 advanced. B434 records #1.
+
+**Assumptions:** A572 and A573 retained. A574 added.
+
+**Scaffolds:** Two prepared beginnings, fixed names, a chosen group and four prescribed later births.
+
+**Basket:** Taken B433. B426 remains open.

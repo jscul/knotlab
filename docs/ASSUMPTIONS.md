@@ -625,6 +625,8 @@ evidence: results and their status come from the records each entry links.
 | [A567](#a567--which-later-groups-count-as-recovery) | Which later groups count as recovery | scaffold | Assumed |
 | [A568](#a568--the-same-internal-births-after-an-unannounced-interruption) | The same internal births after an unannounced interruption | scaffold | Assumed |
 | [A569](#a569--testing-whether-an-earlier-difference-remains-accessible) | Testing whether an earlier difference remains accessible | scaffold | Assumed |
+| [A570](#a570--make-the-same-random-draws-after-different-earlier-choices) | Make the same random draws after different earlier choices | scaffold | Assumed |
+| [A571](#a571--when-two-fresh-groups-show-a-new-division) | When two fresh groups show a new division | scaffold | Assumed |
 
 ## Entries
 
@@ -9770,6 +9772,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The law, observation, meaning of continued production and weightings are chosen. A split is an exact product of missing words on disjoint lists of available names. Each part is followed with its descendants. There is only one binding on the allowed words.
 - **Challenge.** Ask for separately bound readings or for daughters able to meet again. Vary the partner draw or allow some eligible names zero weight. Test the arrangement of the written knots by the cost of ruling out an impossible word.
 - **History.**
+  - 2026-12-12 · [Drawing the same pairs after different beginnings](../research/RANDOM-DIFFERENCES-20261212-001/decision.md). Challenged the weighting in the last six and descendants. Newly divided consecutive outputs occur only finitely often almost surely under either draw. Inherited divisions can recur without end with positive probability under uniform first names, while uniform pairs give only finitely many almost surely.
   - 2026-12-11 · [Original design](../research/EIGHT-MAKERS-20261211-001/instrument.md) · [Extension](../research/EIGHT-MAKERS-20261211-001/extension.md) · [Proof](../research/EIGHT-MAKERS-20261211-001/threshold.md) · [Review](../research/EIGHT-MAKERS-20261211-001/audit/review.md). Uniform first names give recursive production almost surely. Uniform pairs almost surely let only one part of any finite division act infinitely often, counting its descendants. The dividing test is the sum of 1/(d f(d)).
 
 ### A526 · Learn a future choice from possible words or their witnesses
@@ -10251,6 +10254,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** All 272 position-specific interruptions in 15 classes permit a common rule giving two new differences in eight to eleven more births. With no interruption it takes twelve. A second choice with three doubles also works. The preference and the observed part remain supplied.
 - **Challenge.** Let the pairs be drawn freely with a declared weighting. Allow names from outside the part or require the rule to use only nearby shared knots.
 - **History.**
+  - 2026-12-12 · [Drawing the same pairs after different beginnings](../research/RANDOM-DIFFERENCES-20261212-001/decision.md). Replaced the supplied continuation by common random pairs drawn in the earlier-cross history. Every finite count of further new differences has positive probability after any finite common prefix under both draws.
   - 2026-12-12 · [Instrument](../research/DIFFERENCE-AFTER-20261212-001/instrument.md) · [Rule](../research/DIFFERENCE-AFTER-20261212-001/selection/proof.md) · [Census](../research/DIFFERENCE-AFTER-20261212-001/census/check.md).
 
 ### A569 · Testing whether an earlier difference remains accessible
@@ -10262,4 +10266,27 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** After any n common legal internal births there is such a first comparison within 7n+4 further births. Four more suffice for the next and the difference can recur. Following only the other fresh group gives agreeing offers on that part forever. At older settings supporting missing words in both preparations the internal readings agree. This tests access to earlier possibilities, with no frequency claim.
 - **Challenge.** Require one local preference after arbitrary common growth. Measure fresh differences under the two weightings of A525 and distinguish new divisions from already separate groups.
 - **History.**
+  - 2026-12-12 · [Drawing the same pairs after different beginnings](../research/RANDOM-DIFFERENCES-20261212-001/decision.md). Challenged the meaning of recovery on fresh groups. Four earlier names decide the meeting by one common setting supporting eight missing words. Requiring that those names could all meet before both births distinguishes a new division from an inherited one.
   - 2026-12-12 · [General proof](../research/DIFFERENCE-AFTER-20261212-001/limits/proof.md) · [Older settings](../research/DIFFERENCE-AFTER-20261212-001/controls/check.md) · [Review](../research/DIFFERENCE-AFTER-20261212-001/review/main.md).
+
+### A570 · Make the same random draws after different earlier choices
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Keep the two seven-knot preparations in A568. Choose only from the last six and their descendants. Give each eligible name equal chance and then choose one of its permitted partners uniformly, or give each permitted pair equal chance as in A525. Draw in the preparation made with two crosses and use the same pair in the preparation made with two doubles. Keep the older names in both tests of permission.
+- **Why.** A continuation capable of exposing the earlier choice exists after every finite prefix. Letting growth choose tests whether it keeps finding such continuations.
+- **Rests on it.** Under each weighting, only finitely many new divisions appear on two consecutive intact outputs with probability one. Every exact finite number of further such reports has positive probability after every finite prefix. Inherited reports can occur infinitely often with positive probability under uniform first names. They almost surely occur only finitely often under uniform pairs.
+- **Challenge.** Let other older names act too, or draw in the other preparation until the first refusal. These would change what histories are observed. The results concern the coupled draws in the supplied part.
+- **History.**
+  - 2026-12-12 · [Instrument](../research/RANDOM-DIFFERENCES-20261212-001/instrument.md) · [Uniform names](../research/RANDOM-DIFFERENCES-20261212-001/counts/proof.md) · [Uniform pairs](../research/RANDOM-DIFFERENCES-20261212-001/pairs/proof.md) · [Every finite count](../research/RANDOM-DIFFERENCES-20261212-001/counts/exact.md).
+
+### A571 · When two fresh groups show a new division
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Compare two consecutive groups of six still wholly available after the second birth, using all births of A570. Require zero of the 36 meetings in the first preparation and all 36 in the second. Count the division as new only when all six pairs on their four inputs were legal in the first preparation before either birth. Otherwise the division was inherited. Report overlapping comparisons separately from repetitions on disjoint outputs. Descent uses actually spent names.
+- **Why.** A new group can carry a much older separation. The test distinguishes creating a division from seeing it again. Immediately before the second birth can already be too late to see what changed.
+- **Rests on it.** The difference on a given four names has an exact test on the earlier missing words. Swapping the births can change when the division was made. Under the two draws, comparisons on consecutive fresh groups make only finitely many new divisions almost surely. Even infinitely many inherited comparisons on distinct descendants need not include new divisions.
+- **Challenge.** Look for a birth removing a formerly legal meeting between untouched groups, without requiring the groups to have been born consecutively. The same growth could give different answers.
+- **History.**
+  - 2026-12-12 · [Four earlier names](../research/RANDOM-DIFFERENCES-20261212-001/criterion/proof.md) · [Early census](../research/RANDOM-DIFFERENCES-20261212-001/early/check.md) · [Inherited under uniform names](../research/RANDOM-DIFFERENCES-20261212-001/names/inherited.md) · [Inherited under uniform pairs](../research/RANDOM-DIFFERENCES-20261212-001/pairs/inherited.md).

@@ -608,6 +608,7 @@ evidence: results and their status come from the records each entry links.
 | [A550](#a550--counting-expanded-terms-and-allowing-private-witnesses) | Counting expanded terms and allowing private witnesses | scaffold | Assumed |
 | [A551](#a551--earlier-inputs-of-one-connected-later-part) | Earlier inputs of one connected later part | scaffold | Assumed |
 | [A552](#a552--following-the-direct-uses-of-a-released-pair) | Following the direct uses of a released pair | scaffold | Assumed |
+| [A553](#a553--fewest-places-in-an-exact-realization-of-a-reading) | Fewest places in an exact realization of a reading | scaffold | Assumed |
 
 ## Entries
 
@@ -10051,3 +10052,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Require the unordered record to mark exactly two children, ask if one solution needs their bindings, or change the weighting. A proof clock gives no prescribed schedule.
 - **History.**
   - 2026-12-11 · [Question](../research/TIMELY-RELEASES-20261211-001/instrument.md) · [Observation](../research/TIMELY-RELEASES-20261211-001/online/proof.md) · [Physical comparison](../research/TIMELY-RELEASES-20261211-001/conditional.md) · [Decision](../research/TIMELY-RELEASES-20261211-001/decision.md). The same fifteen knots can conceal a change from many partners to one.
+
+### A553 · Fewest places in an exact realization of a reading
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Require each exposed name of a finite Boolean reading to occur once, other names at most twice and every local table to have all proper projections free. Count all places including fixed letters. Compare exact equality of possible words. Vary the measurement limit to two and compare actual word queries with uniform allowed examples.
+- **Why.** A small proof of impossibility need not give a small physical realization of every possibility. The least maximum number of places is a test of what the individual knots must contribute.
+- **Rests on it.** The tree criterion, recovery algorithm and four-name census. The independent sampling threshold uses known locations of repeated positions and an unknown translation of two specified lists.
+- **Challenge.** Require the recovered tables to be made by a given growth law, change which places can be used again, or weight possible words by the number of ways of completing them.
+- **History.**
+  - 2026-12-11 · [Question](../research/ARITY-TEST-20261211-001/instrument.md) · [Exact criterion](../research/ARITY-TEST-20261211-001/criterion.md) · [Sampling](../research/ARITY-TEST-20261211-001/observation/proof.md) · [Decision](../research/ARITY-TEST-20261211-001/decision.md). An optimal realization need not identify the original one.

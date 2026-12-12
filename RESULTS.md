@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**606 current results** and 5 superseded ones, from 931 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**611 current results** and 5 superseded ones, from 932 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 167 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 172 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 931 epics with their closures
+- [Epics](#epics): all 932 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -544,6 +544,21 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · A partner fixed before an opening can be lost permanently** (`UNANNOUNCED-BIRTH-20261212-001-D005`).
   An immediate joint use remains possible in 340 cases and any joint descendant is impossible in 156. In 36 cases both possible partners are excluded forever.
   [proof P001](proofs/UNANNOUNCED-BIRTH-20261212-001Q/UNANNOUNCED-BIRTH-20261212-001Q-P001_identities/proof.md), [epic closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · A single birth can remove all meetings of two older intact groups** (`UNTOUCHED-GROUPS-20261212-001-D001`).
+  Four simultaneous missing words decide whether an old meeting survives. The first differential loss occurs at birth four with chance 16/4641 under both draws.
+  [proof P001](proofs/UNTOUCHED-GROUPS-20261212-001P/UNTOUCHED-GROUPS-20261212-001P-P001_untouched/proof.md), [epic closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · A succession of new losses by actual descent under uniform first names** (`UNTOUCHED-GROUPS-20261212-001-D002`).
+  Almost surely infinitely many different births remove all 36 old meetings only in the first history. One affected group can supply descendants for the next such loss indefinitely.
+  [proof P001](proofs/UNTOUCHED-GROUPS-20261212-001Q/UNTOUCHED-GROUPS-20261212-001Q-P001_recurrence/proof.md), [epic closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Only finitely many new losses on intact older groups under uniform pairs** (`UNTOUCHED-GROUPS-20261212-001-D003`).
+  Almost surely only finitely many losses occur even with unlimited gaps between the births of the groups. All sufficiently late intact outputs agree with each other across the two preparations on which meetings they allow.
+  [proof P001](proofs/UNTOUCHED-GROUPS-20261212-001Q/UNTOUCHED-GROUPS-20261212-001Q-P001_recurrence/proof.md), [epic closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Sharp bounds on simultaneous changes from two projection counts** (`UNTOUCHED-GROUPS-20261212-001-D004`).
+  The two individual projection sizes and table size give the exact attainable interval of simultaneous witness counts, restricted to even counts under complement symmetry beyond four places. They certify all three survivals in the matched four-birth test.
+  [proof P001](proofs/UNTOUCHED-GROUPS-20261212-001T/UNTOUCHED-GROUPS-20261212-001T-P001_projection_and_permission/proof.md), [epic closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Matching all split ranks and initial offers leaves the next meeting open** (`UNTOUCHED-GROUPS-20261212-001-D005`).
+  Both tables agree in every split rank and all 28 first offers. Spending the same pair leaves zero versus all 15 meetings between the six remaining old names.
+  [proof P001](proofs/UNTOUCHED-GROUPS-20261212-001T/UNTOUCHED-GROUPS-20261212-001T-P001_projection_and_permission/proof.md), [epic closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -2893,4 +2908,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Does revising old values or returning together help a binding continue? (`RETURN-AND-REVISION-20261212-001`) | [closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md) | [folder](research/RETURN-AND-REVISION-20261212-001/) |
 | 2026-12-12 | Can the rhythm recover after any one extra birth? (`RHYTHM-RECOVERY-20261212-001`) | [closure](proofs/RHYTHM-RECOVERY-20261212-001Z/RHYTHM-RECOVERY-20261212-001Z-P001_decision/proof.md) | [folder](research/RHYTHM-RECOVERY-20261212-001/) |
 | 2026-12-12 | Can one rule recover without being told that a birth intervened? (`UNANNOUNCED-BIRTH-20261212-001`) | [closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md) | [folder](research/UNANNOUNCED-BIRTH-20261212-001/) |
+| 2026-12-12 | Can one birth repeatedly change what untouched groups can do? (`UNTOUCHED-GROUPS-20261212-001`) | [closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md) | [folder](research/UNTOUCHED-GROUPS-20261212-001/) |
 

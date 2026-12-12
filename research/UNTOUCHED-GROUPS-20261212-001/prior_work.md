@@ -1,0 +1,7 @@
+# What survives when a different pair meets?
+
+**Standard statement.** Two finite Boolean relations admit identical successive extensions, adjoining an odd-or-constant relation on two old and six fresh variables and projecting out the two old variables. When can a single common extension eliminate all admissible cross pairs on two previously untouched output sets of size six in just one system? Can this happen repeatedly under either of two fixed sampling laws?
+
+**Nearest known result.** [Consecutive outputs](../RANDOM-DIFFERENCES-20261212-001/decision.md) differ newly only finitely often almost surely. Its [small replay](../RANDOM-DIFFERENCES-20261212-001/early/check.md) also found one meeting lost between individual unused names. [Complete menus](../MANY-MAKERS-WIDTH-20261211-001/growth/proof.md), [simultaneous tracking](../RANDOM-WIDTH-20261211-001/tracking/proof.md) and the [two-completion identity](../EIGHT-MAKERS-20261211-001/proof/identities.md) concern actual permissions, irrespective of when the groups were born.
+
+**What this adds.** Compare the same two older whole groups on both sides of a single birth, even if many other births intervened. A count of draws on two separated groups, or of fresh groups created by the tested birth, cannot answer this. No external theorem is used. A separate comparison with arithmetic tensors tests which information a change of representation keeps.

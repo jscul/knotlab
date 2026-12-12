@@ -2351,6 +2351,8 @@ So holes come in two kinds:
 4. **Dynamics.** Are loops better modeled as processes whose outputs over time
    are the data, and does the static definition survive that change?
 
+   **2026-12-11 · Can the whole distant pattern remember?** An earlier choice can change the distribution of twelve letters even when it leaves their total parity unchanged. On any six-place order both specified weightings lose every such distinction at infinity. **Intuition.** The number of chances to remove a difference can matter as much as the chance at any one knot. [The test at every level](../research/TAIL-READING-20261211-001/decision.md)
+
    **2026-12-11 · Can both children keep making?** At eight names per knot, one observer can keep both children of each fork and continue following them as the births happen. This succeeds almost surely after finitely many restarts with equal weight on every legal pair. **Intuition.** A pattern can retain who supplied a use even after losing the order of two unrelated births. The observer still keeps a queue. [Following both](../research/FORKING-READINGS-20261211-001/decision.md)
 
    **2026-12-11 · What can one count miss?** Even when we know exactly which places meet, two different patterns can have the same number of allowed assignments. A three-letter count can see a difference the Boolean test missed. **Intuition.** Knowing how to put the pattern back together can be stronger than counting what it allows. [Matched counts](../research/COLOURED-COUNTS-20261211-001/decision.md)

@@ -598,6 +598,7 @@ evidence: results and their status come from the records each entry links.
 | [A540](#a540--proof-cost-with-an-equal-chance-for-every-eligible-first-name) | Proof cost with an equal chance for every eligible first name | scaffold | Assumed |
 | [A541](#a541--counting-with-four-places-matched-by-color) | Counting with four places matched by color | scaffold | Assumed |
 | [A542](#a542--following-both-children-while-growth-chooses-the-pairs) | Following both children while growth chooses the pairs | scaffold | Assumed |
+| [A543](#a543--reading-every-physical-letter-outside-finite-lists) | Reading every physical letter outside finite lists | scaffold | Assumed |
 
 ## Entries
 
@@ -9930,3 +9931,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Erase the queue, remove comparisons by birth number, or require the pattern to select a unique pair.
 - **History.**
   - 2026-12-11 · [Question](../research/FORKING-READINGS-20261211-001/instrument.md) · [Proof](../research/FORKING-READINGS-20261211-001/online/proof.md) · [Decision](../research/FORKING-READINGS-20261211-001/decision.md) · [Independent review](../research/FORKING-READINGS-20261211-001/audit/review.md). Every retained branch eventually forks almost surely on the final run. Its two children share the earlier history.
+
+### A543 · Reading every physical letter outside finite lists
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Fix the growth order. Compare successive uniform completion with the limit from uniform complete counts with the last names free. Observe all physical letters outside each finite list. For the series comparison use histories spending every pair with a specified number of places at each level.
+- **Why.** Losing one statistic can hide what all the distant letters together still reveal.
+- **Rests on it.** The loss claims and exact series. The repeated example at eight was chosen to test branching. These draws do not describe a law with distant values prescribed.
+- **Challenge.** Compare the two weightings on a single realization. Test unrestricted eight-place histories or a rule allowing a larger alphabet.
+- **History.**
+  - 2026-12-11 · [Question](../research/TAIL-READING-20261211-001/instrument.md) · [Paired test](../research/TAIL-READING-20261211-001/paired/proof.md) · [Decision](../research/TAIL-READING-20261211-001/decision.md) · [Review](../research/TAIL-READING-20261211-001/audit/review.md). Both draws have trivial tail on every legal six-place order.

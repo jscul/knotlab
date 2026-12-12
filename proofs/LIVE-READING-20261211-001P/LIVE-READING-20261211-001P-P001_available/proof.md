@@ -1,0 +1,5 @@
+# Full elimination of spent names in a continuing law
+
+At six names, forbidding exactly two and four ones gives the least arity in this comparison with selective births and strict width gain. Two available names can meet exactly if flipping them together preserves some missing word as a missing word. Every maximal order gives indefinite growth, with every earlier physical knot necessary for the current projected relation. One history spends every name while repeatedly using arbitrarily distant decisions. Another spends every name without ever having a refusal.
+
+[Design](../../../research/LIVE-READING-20261211-001/instrument.md) · [Proof](../../../research/LIVE-READING-20261211-001/proof/proof.md) · [Earlier comparison](../../../research/LIVE-READING-20261211-001/prior_work.md) · [Audit](../../../research/LIVE-READING-20261211-001/audit/review.md) · [Early census and omissions](../../../research/LIVE-READING-20261211-001/census/census.md) · [Continuing history](../../../research/LIVE-READING-20261211-001/replay/replay.md)

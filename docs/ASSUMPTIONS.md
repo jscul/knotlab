@@ -611,6 +611,7 @@ evidence: results and their status come from the records each entry links.
 | [A553](#a553--fewest-places-in-an-exact-realization-of-a-reading) | Fewest places in an exact realization of a reading | scaffold | Assumed |
 | [A554](#a554--witnessing-each-release-in-the-same-physical-solution) | Witnessing each release in the same physical solution | scaffold | Assumed |
 | [A555](#a555--reading-visible-groups-from-independent-solutions) | Reading visible groups from independent solutions | scaffold | Assumed |
+| [A556](#a556--choosing-letters-permanently-at-birth) | Choosing letters permanently at birth | scaffold | Assumed |
 
 ## Entries
 
@@ -10087,3 +10088,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Vary the observation cutoff, hide the identities between samples or require recovery of the invisible knots.
 - **History.**
   - 2026-12-11 · [Question](../research/VISIBLE-MAKERS-20261211-001/instrument.md) · [Full counts](../research/VISIBLE-MAKERS-20261211-001/physical/proof.md) · [Decision](../research/VISIBLE-MAKERS-20261211-001/decision.md). The visible partition survives under both draws.
+
+### A556 · Choosing letters permanently at birth
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Let the strategy see every birth and all earlier letters before choosing a legal completion. No later revision is allowed. Given its entire observed past the next first name is uniform and the next partner uniform among those permitted.
+- **Why.** A solution of the complete history can use knowledge of subsequent meetings. This tests a choice that has to be made before those meetings.
+- **Rests on it.** Linear growth of the minimum number of changes to reach any missing word and the almost sure loss of every continuing line for each fixed strategy.
+- **Challenge.** Allow changes to earlier values under a bounded budget, let the values influence the next offer or allow a strategy to see future draws.
+- **History.**
+  - 2026-12-11 · [Question](../research/LIVE-SOLUTION-20261211-001/instrument.md) · [Local test](../research/LIVE-SOLUTION-20261211-001/local.md) · [Simultaneous trials](../research/LIVE-SOLUTION-20261211-001/phases/proof.md) · [Decision](../research/LIVE-SOLUTION-20261211-001/decision.md). Seeing the whole past does not suffice.

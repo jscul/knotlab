@@ -2351,6 +2351,8 @@ So holes come in two kinds:
 4. **Dynamics.** Are loops better modeled as processes whose outputs over time
    are the data, and does the static definition survive that change?
 
+   **2026-12-11 · Can a solution keep up as the knots arrive?** Once the future is known a solution can be found that witnesses every use along one nested line. Give each first name and partner equal chance and require permanent choices at birth. Any such strategy almost surely witnesses just finitely many uses. **Intuition.** One of the fifteen first pairs in a released six can undo what the earlier letters had to preserve. [Present choices](../research/LIVE-SOLUTION-20261211-001/decision.md)
+
    **2026-12-11 · Can observations show which names were made together?** At eight places, equal weighting of complete assignments gives a small preference for letters from a common maker to agree. Other makers cannot imitate its size. **Intuition.** The way one counts solutions can carry a record of a meeting that possible words alone obscure. [Agreement test](../research/VISIBLE-MAKERS-20261211-001/decision.md)
 
    **2026-12-11 · Which continuing relationships can one solution need?** At one use of a released pair hold the other available letters at their actual values. They can require the pair to agree. One solution can carry that requirement along a whole nested line, but cannot carry it into both separated parts. **Intuition.** A history of possibilities can hold more continuing relationships than one way of filling it can witness. [Exceptional lines and sampled words](../research/RELEASE-CONTEXT-20261211-001/decision.md)

@@ -587,6 +587,7 @@ evidence: results and their status come from the records each entry links.
 | [A529](#a529--which-depths-a-bond-must-reach-together) | Which depths a bond must reach together | scaffold | Assumed |
 | [A530](#a530--reading-meetings-from-pairs-of-visible-letters) | Reading meetings from pairs of visible letters | scaffold | Assumed |
 | [A531](#a531--drawing-an-order-and-drawing-letters-on-it) | Drawing an order and drawing letters on it | scaffold | Assumed |
+| [A532](#a532--counting-histories-by-the-cheapest-exclusion) | Counting histories by the cheapest exclusion | scaffold | Assumed |
 
 ## Entries
 
@@ -9798,3 +9799,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Test whether full prefix counts converge uniquely regardless of which cutoffs are used. Change the available completion weights, fix the unseen letters, or ask for a bound on the number of changes.
 - **History.**
   - 2026-12-11 · [Design](../research/SOURCE-CHOICE-20261211-001/instrument.md) · [Solution protocols](../research/SOURCE-CHOICE-20261211-001/extension.md) · [Findings](../research/SOURCE-CHOICE-20261211-001/decision.md). The two uniform letter weightings preserve every finite possibility almost surely. For the six-name rule and uniform eligible pairs, almost every order also admits an exceptional solution.
+
+### A532 · Counting histories by the cheapest exclusion
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Use the two-name growth and direct clauses in A527. Keep every physically distinct pair on the offered list, draw uniformly among those pairs, and test the least ordinary resolution width and size over all missing words at each reached stage. Histories count actual birth orders with fixed fresh positions.
+- **Why.** The uniform-pair draw in A525 lets just one part per finite separation continue indefinitely. It asks whether repeated separate production is necessary for growing proof costs.
+- **Rests on it.** The weighting supplies the rate. The primitive, direct encoding, pinning and proof system supply the observation. The upper count of narrow histories is independent of a weighting.
+- **Challenge.** Test uniform first names, or preserve the draw and allow new algebraic proof rules. The absolute constant in the lower bound need not be common across histories by this argument.
+- **History.**
+  - 2026-12-11 · [Question](../research/RANDOM-WIDTH-20261211-001/instrument.md) · [Conclusion](../research/RANDOM-WIDTH-20261211-001/decision.md) · [Independent review](../research/RANDOM-WIDTH-20261211-001/audit/review.md). At eight, linear least width and exponential least proof size hold almost surely from a finite stage onward.

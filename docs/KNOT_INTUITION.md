@@ -2351,6 +2351,8 @@ So holes come in two kinds:
 4. **Dynamics.** Are loops better modeled as processes whose outputs over time
    are the data, and does the static definition survive that change?
 
+   **2026-12-11 · What can one count miss?** Even when we know exactly which places meet, two different patterns can have the same number of allowed assignments. A three-letter count can see a difference the Boolean test missed. **Intuition.** Knowing how to put the pattern back together can be stronger than counting what it allows. [Matched counts](../research/COLOURED-COUNTS-20261211-001/decision.md)
+
    **2026-12-11 · What changes when a small part gets a turn?** Two small pairs beside a larger group can have a chance of one in seven instead of one in 139. The larger chance is for a uniform first name. Uniform pairs give the smaller one. **Intuition.** Dividing future turns among more parts can slow growth of the largest set that needs to be understood together. Here it changes the exponent for the cost of a proof. [The two powers](../research/MANY-MAKERS-WIDTH-20261211-001/decision.md)
 
    **2026-12-11 · A product can be used again.** Under equal chances for eligible pairs at eight, earlier bindings can each supply one name for a new binding that needs all their knots. Almost surely one succession keeps doing this without end. **Intuition.** Look for independent possibilities before a meeting and for which possibilities depend on both parts afterwards. The meeting itself need never be specified by hand. [Actual joins](../research/JOINED-READINGS-20261211-001/decision.md)

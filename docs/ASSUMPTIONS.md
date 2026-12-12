@@ -596,6 +596,7 @@ evidence: results and their status come from the records each entry links.
 | [A538](#a538--comparing-bond-growth-with-the-number-of-names-in-a-proof-line) | Comparing bond growth with the number of names in a proof line | scaffold | Assumed |
 | [A539](#a539--testing-a-product-on-the-names-its-part-has-used-once) | Testing a product on the names its part has used once | scaffold | Assumed |
 | [A540](#a540--proof-cost-with-an-equal-chance-for-every-eligible-first-name) | Proof cost with an equal chance for every eligible first name | scaffold | Assumed |
+| [A541](#a541--counting-with-four-places-matched-by-color) | Counting with four places matched by color | scaffold | Assumed |
 
 ## Entries
 
@@ -9906,3 +9907,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Give the first name a mild preference for many partners, or compare the same two orders using arithmetic modulo two.
 - **History.**
   - 2026-12-11 · [Design](../research/MANY-MAKERS-WIDTH-20261211-001/instrument.md) · [Additional tests](../research/MANY-MAKERS-WIDTH-20261211-001/extension.md) · [Decision](../research/MANY-MAKERS-WIDTH-20261211-001/decision.md) · [Review](../research/MANY-MAKERS-WIDTH-20261211-001/audit/review.md). The proved exponent under equal first names is about 0.874. The exponent under equal pairs is one.
+
+### A541 · Counting with four places matched by color
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Use supplied closed colored presentations. Identify like places in pairs, with one identical four-place knot and unit counts on Boolean words. Any nonzero normalization by numbers of components for each color set is allowed. Vary the alphabet and allow signed integer weights in separate comparisons.
+- **Why.** This lets the count use which places meet without introducing a different local table at each meeting.
+- **Rests on it.** The Boolean obstruction and its comparison with the larger alphabets. The signed sum is a reading of the supplied table. Its terms are not probabilities.
+- **Challenge.** Keep the two letters and add signs alone. Restrict the presentations to one corner per color. Test what an unchanged rule could grow.
+- **History.**
+  - 2026-12-11 · [Design](../research/COLOURED-COUNTS-20261211-001/instrument.md) · [Decision](../research/COLOURED-COUNTS-20261211-001/decision.md) · [Review](../research/COLOURED-COUNTS-20261211-001/audit/review.md). Only parity survives the twelve Boolean comparisons. Three letters can see orientability.

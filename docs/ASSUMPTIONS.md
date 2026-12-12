@@ -614,6 +614,9 @@ evidence: results and their status come from the records each entry links.
 | [A556](#a556--choosing-letters-permanently-at-birth) | Choosing letters permanently at birth | scaffold | Assumed |
 | [A557](#a557--charging-changes-to-all-earlier-letters) | Charging changes to all earlier letters | scaffold | Assumed |
 | [A558](#a558--counting-first-births-from-two-fresh-releases) | Counting first births from two fresh releases | scaffold | Assumed |
+| [A559](#a559--pairing-the-same-four-names-and-comparing-new-groups) | Pairing the same four names and comparing new groups | scaffold | Assumed |
+| [A560](#a560--allowing-a-repair-at-each-birth-elsewhere) | Allowing a repair at each birth elsewhere | scaffold | Assumed |
+| [A561](#a561--testing-whether-common-births-enter-later-returns) | Testing whether common births enter later returns | scaffold | Assumed |
 
 ## Entries
 
@@ -10112,6 +10115,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The two-change repair at a first use, the unbounded worst cost of preserving the missing factor and the unbounded losses under the stated draw. Staying ready at all steps is stronger than recovering by a particular later use.
 - **Challenge.** Count only changes to available letters, allow unused changes to accumulate or test only the times when the chosen pair is actually used. A law which changes earlier knots would require a separate test.
 - **History.**
+  - 2026-12-12 · [What earlier meetings change](../research/MEETINGS-AND-RETURNS-20261212-001/decision.md). Recovery after outside births is weaker than continuous readiness. With opposite entering letters fixed and two earlier changes per birth the six-knot challenge needs one outside birth in the worst case. See A560.
   - 2026-12-12 · [Question](../research/RETURN-AND-REVISION-20261212-001/instrument.md) · [First use and chain](../research/RETURN-AND-REVISION-20261212-001/revision/proof.md) · [Random draws](../research/RETURN-AND-REVISION-20261212-001/global.md) · [Decision](../research/RETURN-AND-REVISION-20261212-001/decision.md). Repairs can be forced on spent names.
 
 ### A558 · Counting first births from two fresh releases
@@ -10123,4 +10127,38 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The first common age, the count of different births, and the share due to simultaneous releases at ages where such a contribution exists. All are counts under complete ordinary growth. No random selection of a birth or clock is assumed.
 - **Challenge.** Require direct parentage by intact packets or an effect on what gets made on a subsequent return. Change the spacings or which exceptional marks agree. The latter two controls preserve the need to distinguish ancestry from control of growth.
 - **History.**
+  - 2026-12-12 · [What earlier meetings change](../research/MEETINGS-AND-RETURNS-20261212-001/decision.md). Tested actual ancestry and production at later returns. A common descendant cannot re-enter either pure return. A matched preparation changes the number of later births without changing the two return schedules. See A561.
   - 2026-12-12 · [Question](../research/RETURN-AND-REVISION-20261212-001/instrument.md) · [First common births](../research/RETURN-AND-REVISION-20261212-001/rhythm/proof.md) · [Share of coincidences](../research/RETURN-AND-REVISION-20261212-001/coincidence.md) · [Decision](../research/RETURN-AND-REVISION-20261212-001/decision.md).
+
+### A559 · Pairing the same four names and comparing new groups
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Use the eight-place odd-or-constant law on the whole available list. Change only the partners of the same four consumed names, identifying fresh groups by birth. For transmission prescribe four common births among descendants of the last six. For actual use take two groups of six with an odd word possible on the first in the missing list. Pair two names from each across or within groups, then use the same three subsequent pairs. Repeat on the last two outputs.
+- **Why.** Equality of all immediate offers makes a later difference informative. Spending the same four names distinguishes a choice of partners from a change in the number of inputs used.
+- **Rests on it.** Repeated transmission through fresh names and the exact possible sequences of permissions under the five births. Taking across meetings whenever available is an additional preference. No weighting is imposed.
+- **Challenge.** Remove the supplied order, group roles and preference. Can the current relation determine the next choice up to renaming? A different start with only even words on the first group gives two initial refusals.
+- **History.**
+  - 2026-12-12 · [Question](../research/MEETINGS-AND-RETURNS-20261212-001/instrument.md) · [Matching](../research/MEETINGS-AND-RETURNS-20261212-001/partners/proof.md) · [Use](../research/MEETINGS-AND-RETURNS-20261212-001/use.md) · [Exception](../research/MEETINGS-AND-RETURNS-20261212-001/review/partners.md). The effect recurs, with a supplied schedule.
+
+### A560 · Allowing a repair at each birth elsewhere
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Use A557's count of changed names on a prepared chain with opposite entering letters fixed. One assignment must handle any of the specified marker pairs. At the challenge, fill the fresh six freely. At every following birth outside the part another response is allowed. Count changes on all earlier letters, including the former fresh six, and keep every physical knot satisfied. Test recovery of the missing factor on this part.
+- **Why.** Failure to stay ready continuously leaves the question of recovery before the next use. Other legal births can supply opportunities for repair without drawing on the part being repaired.
+- **Rests on it.** The sharp wait table on six knots and the linear order of the worst wait on longer chains. The stricter controls disallow constant letters at specified old knots during repairs, without changing the target.
+- **Challenge.** Allow a new demand inside the part before recovery or let the two entering values change. An existence proof of enough outside births gives no guarantee that they will occur in time.
+- **History.**
+  - 2026-12-12 · [Question](../research/MEETINGS-AND-RETURNS-20261212-001/instrument.md) · [Proof](../research/MEETINGS-AND-RETURNS-20261212-001/recovery/proof.md) · [Physical replay](../research/MEETINGS-AND-RETURNS-20261212-001/repairs/check.md). Two changes allow recovery after a wait, while one change can fail permanently.
+
+### A561 · Testing whether common births enter later returns
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Retain A558's two families in complete ordinary growth. Compare a release of one family with every later pure release of the other through actual parentage, including mixed descendants. Separately test direct co-parenthood and what changes when the unused third mark and its two witnesses are removed at the start. Keep both clock readings.
+- **Why.** A common descendant can be produced long after the two releases. It need not affect either source of returns. Changing the preparation can distinguish a change in supply from a change in the schedule.
+- **Rests on it.** The exclusion of reciprocal influence through these returns in both preparations, the identical first common births and the exact loss in the number of common births one step later.
+- **Challenge.** Test a release in which an earlier common birth itself supplies a required input. The obstruction here uses pure returns with a fixed bound on their shared part. Withholding a required ordinary birth would change the law.
+- **History.**
+  - 2026-12-12 · [Question](../research/MEETINGS-AND-RETURNS-20261212-001/instrument.md) · [Proof and checks](../research/MEETINGS-AND-RETURNS-20261212-001/clocks/proof.md) · [Review](../research/MEETINGS-AND-RETURNS-20261212-001/review/clocks.md). The change in supply occurs without a change in the times of the pure returns.

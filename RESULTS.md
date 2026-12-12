@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**516 current results** and 5 superseded ones, from 902 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**518 current results** and 5 superseded ones, from 903 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 100 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 102 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 26 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 30 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 902 epics with their closures
+- [Epics](#epics): all 903 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -262,6 +262,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · A maximum of eight signals in a minimal missing word** (`FRESH-RETURNS-20261211-001-D003`).
   A minimal missing word binds at most eight signals, and the first two selected positions attain eight. Omitting the intervening advance leaves the same words possible even when the return itself is lost.
   [proof P001](proofs/FRESH-RETURNS-20261211-001W/FRESH-RETURNS-20261211-001W-P001_width_with_hidden_pair/proof.md), [epic closure](proofs/FRESH-RETURNS-20261211-001Z/FRESH-RETURNS-20261211-001Z-P001_single_birth_obligation/proof.md)
+- **2026-12-11 · The free counting limit is independent of the exhaustion** (`LIMIT-WEIGHT-20261211-001-D001`).
+  All increasing finite induced exhaustions give the same probability law on finite physical prescriptions. Convergence has a uniform geometric factor in complete neighborhoods but no uniform chronological rate.
+  [proof P001](proofs/LIMIT-WEIGHT-20261211-001P/LIMIT-WEIGHT-20261211-001P-P001_horizons/proof.md), [epic closure](proofs/LIMIT-WEIGHT-20261211-001Z/LIMIT-WEIGHT-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · A residual reading outside every finite list** (`LIMIT-WEIGHT-20261211-001-D002`).
+  At bounded arity almost surely every finite prescription possible globally can be realized by finite changes. The paired order can instead keep late pair parities rigid and retain an atomless tail under its unique free limit while each individual name can change.
+  [proof P001](proofs/LIMIT-WEIGHT-20261211-001P/LIMIT-WEIGHT-20261211-001P-P001_horizons/proof.md), [epic closure](proofs/LIMIT-WEIGHT-20261211-001Z/LIMIT-WEIGHT-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · One binding can decide the next pair and become a wider binding** (`LIVE-READING-20261211-001-D001`).
   Every maximal order sustains exact inheritance from one binding on the available names, growing by two names per birth and needing every physical knot. Arity six is minimal in this symmetric binary comparison with selective offers.
   [proof P001](proofs/LIVE-READING-20261211-001P/LIVE-READING-20261211-001P-P001_available/proof.md), [epic closure](proofs/LIVE-READING-20261211-001Z/LIVE-READING-20261211-001Z-P001_decision/proof.md)
@@ -2580,6 +2586,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Short clause proofs and growing algebraic degree on the same histories (`GROWN-DEGREE-20261211-001`) | [closure](proofs/GROWN-DEGREE-20261211-001Z/GROWN-DEGREE-20261211-001Z-P001_decision/proof.md) | [folder](research/GROWN-DEGREE-20261211-001/) |
 | 2026-12-11 | When growing from one knot produces hard proofs and hard counts (`HARD-BINDING-20261211-001`) | [closure](proofs/HARD-BINDING-20261211-001Z/HARD-BINDING-20261211-001Z-P001_decision/proof.md) | [folder](research/HARD-BINDING-20261211-001/) |
 | 2026-12-11 | Can hidden choices be learned before they matter? (`LEARN-PAIRING-20261211-001`) | [closure](proofs/LEARN-PAIRING-20261211-001Z/LEARN-PAIRING-20261211-001Z-P001_decision/proof.md) | [folder](research/LEARN-PAIRING-20261211-001/) |
+| 2026-12-11 | When the full counts at increasing cutoffs give a single weighting (`LIMIT-WEIGHT-20261211-001`) | [closure](proofs/LIMIT-WEIGHT-20261211-001Z/LIMIT-WEIGHT-20261211-001Z-P001_decision/proof.md) | [folder](research/LIMIT-WEIGHT-20261211-001/) |
 | 2026-12-11 | A binding on available names alone (`LIVE-READING-20261211-001`) | [closure](proofs/LIVE-READING-20261211-001Z/LIVE-READING-20261211-001Z-P001_decision/proof.md) | [folder](research/LIVE-READING-20261211-001/) |
 | 2026-12-11 | Recovering addition and competing preferences from odd harmonies (`ODD-RECOVERY-20261211-001`) | [closure](proofs/ODD-RECOVERY-20261211-001Z/ODD-RECOVERY-20261211-001Z-P001_decision/proof.md) | [folder](research/ODD-RECOVERY-20261211-001/) |
 | 2026-12-11 | When pairs of letters reveal an earlier meeting (`PAIRED-STATS-20261211-001`) | [closure](proofs/PAIRED-STATS-20261211-001Z/PAIRED-STATS-20261211-001Z-P001_decision/proof.md) | [folder](research/PAIRED-STATS-20261211-001/) |

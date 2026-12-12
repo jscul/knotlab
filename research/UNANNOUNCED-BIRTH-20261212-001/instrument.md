@@ -1,0 +1,21 @@
+# Can one preference handle an unannounced birth?
+
+B429 under G5. The [eight-place law](../EIGHT-MAKERS-20261211-001/proof/identities.md) accepts odd weights and both constant words. Keep every physical knot. Each birth takes two names occurring once, adds six new names, and leaves the allowed relation on all available names a binding after forgetting the names occurring twice. A choice among admissible pairs is a further preference. No probability is attached to this test.
+
+## Inputs and the clock withheld from the preference
+
+Begin at the [affirmative seven-knot preparation](../MEETINGS-AND-RETURNS-20261212-001/partners/proof.md#a-distinction-on-two-new-sixes). Keep the full [ordinary first five choices](../CHOOSING-PARTNERS-20261212-001/recognition/proof.md#the-selection-rule) up to physical symmetry whenever the current record is such a prefix. In proof notation they cross F with G twice, yielding U and V, then F twice with one of those outputs, then use the remaining pair on F. At the opening the two fresh doubles on the exhausted knot can exchange roles. No one has yet picked which is G. Accept either. Each choice also allows every exchange of equivalent names and groups.
+
+One trial has no extra birth. In the other trials allow **any** legal birth immediately before the first, second, third, fourth or fifth ordinary choice. Include one identical to the choice the preference would itself make. Cover all physical classes at each position. After this birth resume the same preference. Never pass the intervention, its timing, the names of the roles, birth order, a step counter or a saved decision to the preference. Give it only the current unordered knots with shared names identified. An unlabelled decision may examine the whole collection. It may use structural patterns, but no lookup of a particular history, replay of the choices or clock based on total size. Any fresh numbers used for simulation are hidden from the decision.
+
+## Pass condition
+
+Report a refusal, then a meeting. At each comparison take two groups of six produced by consecutive births, still wholly available, identifiable up to symmetry. All 36 cross pairs must fail, then all 36 must succeed. **Both groups at each comparison must have been born strictly after the interruption** (after the start for the untouched case). The preference may leave an earlier opportunity unreported. A reported comparison must work under every compatible assignment of the interruption, including the untouched case when applicable. Allow fifteen further births after intervention, or fifteen from the seven knots without intervention. Require every choice returned by the preference to work.
+
+Use actual descent as in [the preceding test](../RHYTHM-RECOVERY-20261212-001/instrument.md). Each of the four reported groups must descend via uses of names from F. Whenever an ordinary opening has taken place, require at least one first comparison group with an actual such opening as ancestor, for every compatible choice of the extra output. This includes descent from both of the participating original groups. Before the first ordinary choice, test separately whether joint descent from a particular second group can be required. Use both refusal groups in the continuation. Both final groups must descend from the first comparison. Claim no logical necessity merely from use.
+
+## Controls and stop
+
+First compare ordinary and interrupted holdings for conflicts, including all cases that imitate an ordinary choice. Contrast keeping the earlier comparison schedule with finding later comparisons. Distinguish returning through a different group from reconstructing the author of a birth. Recheck the separated part and the three interchangeable openings. Test which original joint ancestry can fail at the first position. Inspect physical incidences under renaming and all choices of eligible groups, test exact projected legality at every prefix and use independent proof review. Time small controls first, cap memory and state any computational reductions. Computations check the proof. They cannot establish a claim for untested histories.
+
+Stop at one common rule, a proved obstruction, or the complete bounded comparison. No second interruption, weighting or assertion about growth choosing the preference for itself.

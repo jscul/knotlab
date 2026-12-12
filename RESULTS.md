@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**591 current results** and 5 superseded ones, from 928 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**596 current results** and 5 superseded ones, from 929 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 152 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 157 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 928 epics with their closures
+- [Epics](#epics): all 929 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -499,6 +499,21 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · Two interchangeable outputs that cannot both help** (`RHYTHM-RECOVERY-20261212-001-D005`).
   Meeting one with the outside separates the other, and meeting the two together separates their combined part. Either separation holds after any number of earlier internal uses.
   [proof P001](proofs/RHYTHM-RECOVERY-20261212-001Q/RHYTHM-RECOVERY-20261212-001Q-P001_contribution/proof.md), [epic closure](proofs/RHYTHM-RECOVERY-20261212-001Z/RHYTHM-RECOVERY-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · One preference before and after an unannounced birth** (`UNANNOUNCED-BIRTH-20261212-001-D001`).
+  All 129 interruption classes give a refusal and then a meeting on wholly later descendants in five to ten further births. Without interruption the shorter preference takes ten births.
+  [proof P001](proofs/UNANNOUNCED-BIRTH-20261212-001P/UNANNOUNCED-BIRTH-20261212-001P-P001_preference/proof.md), [epic closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Any intact group of six supplies the two comparisons** (`UNANNOUNCED-BIRTH-20261212-001-D002`).
+  Six births inside the group and its descendants produce a complete refusal, and three more restore all 36 meetings. This works even when the original group occurs only at even weights in missing words.
+  [proof P001](proofs/UNANNOUNCED-BIRTH-20261212-001P/UNANNOUNCED-BIRTH-20261212-001P-P001_preference/proof.md), [epic closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Shortest return after a refusal** (`UNANNOUNCED-BIRTH-20261212-001-D003`).
+  Three births are necessary and sufficient. Two could only succeed if a pair across the original groups had already been legal.
+  [proof P001](proofs/UNANNOUNCED-BIRTH-20261212-001P/UNANNOUNCED-BIRTH-20261212-001P-P001_preference/proof.md), [epic closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Five interruptions indistinguishable from ordinary choices** (`UNANNOUNCED-BIRTH-20261212-001-D004`).
+  One class per position leaves exactly the same record as ordinary growth. A matching fourth or fifth birth disqualifies the scheduled first refusal because it uses a group born too early.
+  [proof P001](proofs/UNANNOUNCED-BIRTH-20261212-001Q/UNANNOUNCED-BIRTH-20261212-001Q-P001_identities/proof.md), [epic closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · A partner fixed before an opening can be lost permanently** (`UNANNOUNCED-BIRTH-20261212-001-D005`).
+  An immediate joint use remains possible in 340 cases and any joint descendant is impossible in 156. In 36 cases both possible partners are excluded forever.
+  [proof P001](proofs/UNANNOUNCED-BIRTH-20261212-001Q/UNANNOUNCED-BIRTH-20261212-001Q-P001_identities/proof.md), [epic closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -2845,4 +2860,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can a meeting change what can happen later? (`MEETINGS-AND-RETURNS-20261212-001`) | [closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md) | [folder](research/MEETINGS-AND-RETURNS-20261212-001/) |
 | 2026-12-12 | Does revising old values or returning together help a binding continue? (`RETURN-AND-REVISION-20261212-001`) | [closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md) | [folder](research/RETURN-AND-REVISION-20261212-001/) |
 | 2026-12-12 | Can the rhythm recover after any one extra birth? (`RHYTHM-RECOVERY-20261212-001`) | [closure](proofs/RHYTHM-RECOVERY-20261212-001Z/RHYTHM-RECOVERY-20261212-001Z-P001_decision/proof.md) | [folder](research/RHYTHM-RECOVERY-20261212-001/) |
+| 2026-12-12 | Can one rule recover without being told that a birth intervened? (`UNANNOUNCED-BIRTH-20261212-001`) | [closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md) | [folder](research/UNANNOUNCED-BIRTH-20261212-001/) |
 

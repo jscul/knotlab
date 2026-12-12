@@ -602,6 +602,7 @@ evidence: results and their status come from the records each entry links.
 | [A544](#a544--measuring-sign-changes-during-an-example) | Measuring sign changes during an example | scaffold | Assumed |
 | [A545](#a545--comparing-all-earlier-widths-including-names-since-spent) | Comparing all earlier widths including names since spent | scaffold | Assumed |
 | [A546](#a546--reading-a-continuing-family-after-erasing-the-order) | Reading a continuing family after erasing the order | scaffold | Assumed |
+| [A547](#a547--comparing-one-arithmetic-identity-with-a-proof-that-reuses-lines) | Comparing one arithmetic identity with a proof that reuses lines | scaffold | Assumed |
 
 ## Entries
 
@@ -9979,3 +9980,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Vary the allowance for later uses, restrict how much of the earlier record the reader can see, or require every level to fork.
 - **History.**
   - 2026-12-11 · [Question](../research/INTRINSIC-FORKS-20261211-001/instrument.md) · [Probability](../research/INTRINSIC-FORKS-20261211-001/probability/proof.md) · [Immediate marks](../research/INTRINSIC-FORKS-20261211-001/immediate/proof.md) · [Decision](../research/INTRINSIC-FORKS-20261211-001/decision.md). Waiting suffices for almost all starts in the density sense. The common immediate bound depends on the history.
+
+### A547 · Comparing one arithmetic identity with a proof that reuses lines
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Start from one eight-place odd-or-constant knot. Give each eligible first name equal weight and then choose a uniform legal partner. Keep the same directly forbidden tuples, physical variables and Boolean axioms for the comparison with equal unordered pairs. Also count queries of hidden letters needed to show a violation, permitting arbitrary preparation with the history and pins known.
+- **Why.** The two draws let different numbers of separate parts keep acting. A degree increase for one kind of proof might disappear with reuse.
+- **Rests on it.** Almost sure degree orders, the query comparison and the number of completed levels in one retrospectively selected family. The physical calculation at a given release is independent of the draw.
+- **Challenge.** Charge for preparing the query strategy, count actual proof terms, or require a timely choice of the continuing family.
+- **History.**
+  - 2026-12-11 · [Question](../research/SHARED-PROOFS-20261211-001/instrument.md) · [Degree](../research/SHARED-PROOFS-20261211-001/algebra/proof.md) · [Queries](../research/SHARED-PROOFS-20261211-001/epochs.md) · [Review](../research/SHARED-PROOFS-20261211-001/audit/review.md) · [Decision](../research/SHARED-PROOFS-20261211-001/decision.md). Reuse keeps degree exactly eight in characteristic two once a fully hidden knot is present.

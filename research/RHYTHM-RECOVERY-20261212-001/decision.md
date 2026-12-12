@@ -40,3 +40,39 @@
 **Scaffolds:** One prepared start, the moment of the extra birth, the supplied preference, the whole present pattern as its input and contribution measured by descent. No weighting.
 
 **Basket:** Took B428. The earlier order question (ORDER-FREE-20261210-001#2) asks what history can be recovered. A choice that works for every compatible history may need less. The deletion question on fixing patterns (FIX-PATTERNS-20261210-001#1) targets another family. These proofs and reproductions already supply a record for independent checking.
+
+## Final report as sent
+
+2026-12-12 11:19 PST
+
+**Yes. Let the two groups meet twice, then allow any legal birth. One rule restored the yes → no → yes rhythm in 8–10 more births.** It read the surviving knots without a saved order.
+
+The clearest case was a third meeting of the same two groups. All three products looked alike. The old rule went silent despite 718 legal choices. The new rule let any two products meet, then brought in the third. **All three contributed, whichever came last.**
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| One extra birth after two meetings | **Successful · proved and reviewed** | All 576 choices across 23 classes recovered |
+| The rhythm | Restored | 0 of 36 pairs could meet, then all 36 could |
+| Using the extra product | Guaranteed in 21 classes | Naming it adds one class. The last stays separate |
+| G5 Dynamics | Capability gained | Different waits lead back to the same answer |
+
+The limit matters for your idea about loops. **The possibility of meeting returned.** Both groups at the refusal produced something, but only one supplied the later pair. The separated groups never rejoined. [Proof and replay](https://github.com/jscul/knotlab/blob/main/research/RHYTHM-RECOVERY-20261212-001/decision.md) · [Independent review](https://github.com/jscul/knotlab/blob/main/research/RHYTHM-RECOVERY-20261212-001/review/main.md)
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can one rule recover without a signal? | 3/3 — Barrier | 2/3 — Testable | Interrupt before any of five choices, or never → common rule, clash or 15 births | Selected · deferred |
+| 2 | Is the extra binding necessary? | 2/3 — Substantial | 2/3 — Testable | Replace one of the three products → changed answer, agreement or failed control | Alternative · deferred |
+
+**STOP** on the fixed interruption. I’d take **#1** because we still chose when recovery began. We have working rules for before and after that moment. The question is whether one rule can do both. **#2** tests whether using a product means needing it, provided we can replace it fairly.
+
+**Corrections:** None.
+
+**Goals:** B428 answered. G5, G16 and G18 advanced. B429 records #1.
+
+**Assumptions:** A562 challenged. A564 and A565 added.
+
+**Scaffolds:** Prepared start, supplied preference and switch point, contribution measured by descent.
+
+**Basket:** B428 published and verified. The study checks passed. An unrelated instruction edit still fails the repository policy check.

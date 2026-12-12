@@ -604,6 +604,7 @@ evidence: results and their status come from the records each entry links.
 | [A546](#a546--reading-a-continuing-family-after-erasing-the-order) | Reading a continuing family after erasing the order | scaffold | Assumed |
 | [A547](#a547--comparing-one-arithmetic-identity-with-a-proof-that-reuses-lines) | Comparing one arithmetic identity with a proof that reuses lines | scaffold | Assumed |
 | [A548](#a548--a-deadline-in-uses-or-in-total-births) | A deadline in uses or in total births | scaffold | Assumed |
+| [A549](#a549--two-letters-and-a-sign-on-each-permitted-word) | Two letters and a sign on each permitted word | scaffold | Assumed |
 
 ## Entries
 
@@ -10003,3 +10004,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Relax permanence, allow occasional violations charged against the draw, or require a whole level to pass its independent checks by the same deadline.
 - **History.**
   - 2026-12-11 · [Question](../research/DELAYED-MARKS-20261211-001/instrument.md) · [Exchanges](../research/DELAYED-MARKS-20261211-001/symmetry/proof.md) · [Independent check](../research/DELAYED-MARKS-20261211-001/audit/review.md) · [Decision](../research/DELAYED-MARKS-20261211-001/decision.md). The threshold concerns candidates. No deadline for a completed level was assumed.
+
+### A549 · Two letters and a sign on each permitted word
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Use the matched colored presentations of A541. At every knot keep the same four-place K1–K3 table and allow a sign of either plus or minus one on each permitted word. Sum products across complete assignments. Permit division by any nonzero function of all the supplied component counts.
+- **Why.** Counting each possibility once is blind in the unsigned Boolean test. Opposite signs can distinguish contributions even with the same support.
+- **Rests on it.** The four classes of formulas and the minimum eight-knot comparison for the number of binary flat classes. These sums are separate from sampling probabilities.
+- **Challenge.** Change the magnitudes, change the letter set, or withhold the assignment of matching colors.
+- **History.**
+  - 2026-12-11 · [Question](../research/SIGNED-READING-20261211-001/instrument.md) · [Classification](../research/SIGNED-READING-20261211-001/classification.md) · [Independent census](../research/SIGNED-READING-20261211-001/audit/review.md) · [Decision](../research/SIGNED-READING-20261211-001/decision.md). Only the number of binary flat classes can give a nonconstant reading on the orientable subfamily.

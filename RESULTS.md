@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**501 current results** and 5 superseded ones, from 895 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**503 current results** and 5 superseded ones, from 896 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -27,11 +27,11 @@ How to read an entry:
 - [Native creation, genus and selection](#native-creation-genus-and-selection): 166 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
-- [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 31 results
+- [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 33 results
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 28 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 895 epics with their closures
+- [Epics](#epics): all 896 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1526,6 +1526,12 @@ Patterns of patterns in three dimensions: when counting colourings of knots and 
 - **2026-11-12 · Nesting by substitution pins values across the whole pattern** (`SUBST-NEST-20261112-001-D001`).
   With the block's own knots between copies, a block distinction's part is tied across the whole pattern exactly when the block cannot spare it, in all 87 blocks tested (exact; spare ones never, proved), so 47 blocks pin values everywhere from patterns with no ties. Nesting by unlagged stitches pins nothing.
   [proof P001](proofs/SUBST-NEST-20261112-001A/SUBST-NEST-20261112-001A-P001_block_substitution/proof.md), [epic closure](proofs/SUBST-NEST-20261112-001Z/SUBST-NEST-20261112-001Z-P001_epic_closure/proof.md)
+- **2026-12-11 · Simultaneous translations recovered from one binary comparison** (`ODD-RECOVERY-20261211-001-D001`).
+  The successful threshold intervals are exactly 11 through 29, 18 through 35 and 19 through 95 respectively. At 73 one simultaneous translation group acts across all five classes.
+  [proof P001](proofs/ODD-RECOVERY-20261211-001P/ODD-RECOVERY-20261211-001P-P001_recovery/proof.md), [epic closure](proofs/ODD-RECOVERY-20261211-001Z/ODD-RECOVERY-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · An extra freedom in the costs agreeing on all strict words** (`ODD-RECOVERY-20261211-001-D002`).
+  Besides the 292 triple contributions exactly one further independent direction preserves equality on the strict roster. Equal unit costs exclude all strict words from the minima, while an exact test characterizes positive costs selecting the strict words.
+  [proof P001](proofs/ODD-RECOVERY-20261211-001P/ODD-RECOVERY-20261211-001P-P001_recovery/proof.md), [epic closure](proofs/ODD-RECOVERY-20261211-001Z/ODD-RECOVERY-20261211-001Z-P001_decision/proof.md)
 
 ## Res(⊕) follow-ups
 
@@ -2534,6 +2540,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | When growing from one knot produces hard proofs and hard counts (`HARD-BINDING-20261211-001`) | [closure](proofs/HARD-BINDING-20261211-001Z/HARD-BINDING-20261211-001Z-P001_decision/proof.md) | [folder](research/HARD-BINDING-20261211-001/) |
 | 2026-12-11 | Can hidden choices be learned before they matter? (`LEARN-PAIRING-20261211-001`) | [closure](proofs/LEARN-PAIRING-20261211-001Z/LEARN-PAIRING-20261211-001Z-P001_decision/proof.md) | [folder](research/LEARN-PAIRING-20261211-001/) |
 | 2026-12-11 | A binding on available names alone (`LIVE-READING-20261211-001`) | [closure](proofs/LIVE-READING-20261211-001Z/LIVE-READING-20261211-001Z-P001_decision/proof.md) | [folder](research/LIVE-READING-20261211-001/) |
+| 2026-12-11 | Recovering addition and competing preferences from odd harmonies (`ODD-RECOVERY-20261211-001`) | [closure](proofs/ODD-RECOVERY-20261211-001Z/ODD-RECOVERY-20261211-001Z-P001_decision/proof.md) | [folder](research/ODD-RECOVERY-20261211-001/) |
 | 2026-12-11 | Can the products take over the helper’s work? (`PRODUCT-HELPER-20261211-001`) | [closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md) | [folder](research/PRODUCT-HELPER-20261211-001/) |
 | 2026-12-11 | Can an emergent binding produce the next one, repeatedly? (`RELATION-RETURNS-20261211-001`) | [closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md) | [folder](research/RELATION-RETURNS-20261211-001/) |
 | 2026-12-11 | Can a rival product do the same work? (`RIVAL-RETURNS-20261211-001`) | [closure](proofs/RIVAL-RETURNS-20261211-001Z/RIVAL-RETURNS-20261211-001Z-P001_decision/proof.md) | [folder](research/RIVAL-RETURNS-20261211-001/) |

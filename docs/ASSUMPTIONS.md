@@ -583,6 +583,7 @@ evidence: results and their status come from the records each entry links.
 | [A525](#a525--draw-a-name-or-draw-a-pair-in-eight-name-growth) | Draw a name or draw a pair in eight-name growth | scaffold | Assumed |
 | [A526](#a526--learn-a-future-choice-from-possible-words-or-their-witnesses) | Learn a future choice from possible words or their witnesses | scaffold | Assumed |
 | [A527](#a527--how-hard-a-missing-word-is-to-prove) | How hard a missing word is to prove | scaffold | Assumed |
+| [A528](#a528--which-information-to-keep-about-the-harmonies) | Which information to keep about the harmonies | scaffold | Assumed |
 
 ## Entries
 
@@ -9748,3 +9749,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Change the proof system or representation. Ask whether a bounded degree suffices in a polynomial identity proof. Compare uniform pairs with uniform first names.
 - **History.**
   - 2026-12-11 · [Comparison](../research/HARD-BINDING-20261211-001/instrument.md) · [Proofs and results](../research/HARD-BINDING-20261211-001/decision.md) · [Independent checks](../research/HARD-BINDING-20261211-001/audit/review.md). A parity on five places after pinning is necessary and sufficient for attainable linear width. Some legal histories at eight also give hard counts on promised possible words.
+
+### A528 · Which information to keep about the harmonies
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Start with the finite harmonies at periods 61, 73 and 193. Identify each allowed word with its complement and keep a yes-or-no comparison of their disagreement count up to sign against one threshold. Separately, on the period-73 law, charge a positive cost for equal letters at each distinct co-occurring pair, counting a pair once.
+- **Why.** Ask what arithmetic remains readable without an ordering of the alternatives or the names. Ask which costs make the strict allowed states precisely the states of least cost.
+- **Rests on it.** The original cyclic law, the sign identification and the observation rule are supplied. All thresholds were tested. The cost comparison changes what repeated meetings contribute. No weighting on growth or on solutions is inferred.
+- **Challenge.** Recover an arithmetic operation without supplying the original cyclic law. Compare the selected words under other ways of counting repeated pair occurrences or on an independent harmony.
+- **History.**
+  - 2026-12-11 · [Design](../research/ODD-RECOVERY-20261211-001/instrument.md) · [Results](../research/ODD-RECOVERY-20261211-001/decision.md) · [Independent review](../research/ODD-RECOVERY-20261211-001/audit/review.md). All three periods permit recovery from a single comparison. Equal unit cost per pair excludes all the strict words at 73.

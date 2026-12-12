@@ -585,6 +585,7 @@ evidence: results and their status come from the records each entry links.
 | [A527](#a527--how-hard-a-missing-word-is-to-prove) | How hard a missing word is to prove | scaffold | Assumed |
 | [A528](#a528--which-information-to-keep-about-the-harmonies) | Which information to keep about the harmonies | scaffold | Assumed |
 | [A529](#a529--which-depths-a-bond-must-reach-together) | Which depths a bond must reach together | scaffold | Assumed |
+| [A530](#a530--reading-meetings-from-pairs-of-visible-letters) | Reading meetings from pairs of visible letters | scaffold | Assumed |
 
 ## Entries
 
@@ -9772,3 +9773,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Require the target to follow a single infinite path. Ask whether bounded pieces at the two ends always suffice for the original addressed placements with three-name knots, rather than for general block tables.
 - **History.**
   - 2026-12-11 · [Questions](../research/BOUNDED-REACH-20261211-001/instrument.md) · [Results](../research/BOUNDED-REACH-20261211-001/decision.md) · [Review](../research/BOUNDED-REACH-20261211-001/audit/review.md). Both boundedness questions admit decisions. A general block example needs names at the last level and cannot be transferred directly to the three-name law.
+
+### A530 · Reading meetings from pairs of visible letters
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** At a finite stage of A523, draw full allowed assignments independently with equal probabilities and keep the visible names fixed. Read the agreement probability for each pair. For the general recovery theorem require at least two visible names on each physical knot.
+- **Why.** Which earlier meetings can an observer recover without seeing the hidden letters or being told how the knots were made?
+- **Rests on it.** Identification concerns incidence up to renaming of knots and hidden names. No chronology is supplied or recovered. The prediction concerns the menu after a specified common legal birth. The census drops the visibility condition only through six knots.
+- **Challenge.** Hide every name on earlier knots in a branching pattern. Compare recovery with the sample size needed for it. Test weightings other than a uniform draw of the full assignment.
+- **History.**
+  - 2026-12-11 · [Design](../research/PAIRED-STATS-20261211-001/instrument.md) · [Proof](../research/PAIRED-STATS-20261211-001/proof/proof.md) · [Review](../research/PAIRED-STATS-20261211-001/audit/review.md). Four uniformly separated ranges suffice under the two-visible condition. With no such condition all 142 records through six knots are identified.

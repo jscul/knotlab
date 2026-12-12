@@ -577,6 +577,7 @@ evidence: results and their status come from the records each entry links.
 | [A519](#a519--substitute-an-earlier-arrival-on-the-written-record) | Substitute an earlier arrival on the written record | scaffold | Assumed |
 | [A520](#a520--admit-a-product-by-what-it-needs-from-earlier-returns) | Admit a product by what it needs from earlier returns | scaffold | Assumed |
 | [A521](#a521--let-all-or-some-of-the-missing-words-authorize-a-meeting) | Let all or some of the missing words authorize a meeting | scaffold | Assumed |
+| [A522](#a522--permit-every-available-name-to-grow-alone) | Permit every available name to grow alone | scaffold | Assumed |
 
 ## Entries
 
@@ -9676,3 +9677,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Require that only available names be observed after every birth, or test competing real meetings that no fixed range around the offered pair can distinguish.
 - **History.**
   - 2026-12-11 · [Law](../research/WORD-GROWTH-20261211-001/instrument.md) · [Proof](../research/WORD-GROWTH-20261211-001/proof/proof.md) · [Controls](../research/WORD-GROWTH-20261211-001/controls.md). Agreement of all readings gives an unbounded succession in every order. A single inherited reading does not give all decisions. Hiding every spent name leaves the remaining words free from the first meeting on.
+
+### A522 · Permit every available name to grow alone
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Use four-name not-all-equal knots and the universal meeting rule of A521. Permit every name used once to start a one-input birth, even if it has an offered opponent. For the random comparison count every such name and each offered unordered physical pair once. Give all these choices equal weight at each stage.
+- **Why.** The one-input restriction made a nearby decision sufficient. Does removing it give distant earlier knots a continuing role in actual offers?
+- **Rests on it.** The decision range and the continuing four-name history use this law. Repeated choices almost surely use this weighting. Fairness alone permits a history with no meeting. The example chosen to distinguish two views is a finite test, and is never installed as a seed of the random growth.
+- **Challenge.** Hide all spent names and ask if one binding can continue to decide meetings, or change the weighting to suppress births on one name.
+- **History.**
+  - 2026-12-11 · [Rule](../research/FAR-CHOICES-20261211-001/instrument.md) · [Distant change](../research/FAR-CHOICES-20261211-001/proof/matched.md) · [Repetition](../research/FAR-CHOICES-20261211-001/probability.md). For every fixed range, uniform physical draws almost surely give infinitely many actual meetings with a refused alternative of identical nearby words and equal separation.

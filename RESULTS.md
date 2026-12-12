@@ -245,6 +245,7 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
   [proof P001](proofs/FAR-CHOICES-20261211-001P/FAR-CHOICES-20261211-001P-P001_distant/proof.md), [epic closure](proofs/FAR-CHOICES-20261211-001Z/FAR-CHOICES-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · Distant decisions recur under uniform physical draws** (`FAR-CHOICES-20261211-001-D002`).
   Almost surely each fixed nearby radius is insufficient at infinitely many actual meetings, even with equal step separations. Some fair orders take no meetings.
+  *Review item 2 requires at least one available name in the parts being followed. A part with every name spent gets no turn. Every trial in the recurrence proof starts with two available names, so the conclusion stands.*
   [proof P001](proofs/FAR-CHOICES-20261211-001P/FAR-CHOICES-20261211-001P-P001_distant/proof.md), [epic closure](proofs/FAR-CHOICES-20261211-001Z/FAR-CHOICES-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · Essential returns with one fresh distinction at a time** (`FRESH-RETURNS-20261211-001-D001`).
   Every fair order yields a family of streams each starting infinitely many other family members. The next return needs the last selected product even when every competing producer is allowed.

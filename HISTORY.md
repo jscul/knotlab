@@ -3,6 +3,10 @@
 Corrections are added here as new entries. Earlier versions stay in the git
 history. A withdrawn result keeps its files, with a notice explaining the gap.
 
+## 11 December 2026 · A part needs an available name to take another turn
+
+In [the review of distant choices](research/FAR-CHOICES-20261211-001/audit/review.md), the waiting argument in item 2 applies to parts with at least one available name among them. One knot shared by two closed chains can already have every name spent. The [probability proof](research/FAR-CHOICES-20261211-001/probability.md) begins each trial with two available names, so its conclusion stands. [Clarification](research/FAR-CHOICES-20261211-001/decision.md).
+
 ## 29 November 2026 · Even bound refereed: the theorem stands; one corollary narrowed
 
 **Corrections from [an independent referee's report](research/EVEN-BOUND-20261129-001/referee-R1/report.md), folded into [the decision](research/EVEN-BOUND-20261129-001/decision.md).** The theorem stands, checked against its literature: on every patch whose distinctions off the selvage hold an even count of six or more knots, the not-all-equal law has no shortcut. Withdrawn: that the law's own reading cannot single out six. The law's states recover every knot, and so every count. What holds is that the shortcut veto, at every depth and with faithfulness required, accepts every even patch. Also narrowed: "read exactly" to "no shortcut", since not every pair attains equality.

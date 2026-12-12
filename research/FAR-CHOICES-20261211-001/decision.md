@@ -27,7 +27,7 @@ From one four-name not-all-equal knot, allow every name used just once to start 
 
 **GO on #1.** The six-name rule can test survival without a spent letter in the binding. Whether random growth actually uses the resulting choices matters more than refining the rate here. Direction 3 would supply a length preference.
 
-**Corrections:** None.
+**Corrections:** One qualification to [item 2 of the independent review](audit/review.md#random-draws-interference-and-quantifiers) · Narrowing. Pool any fixed finite collection of parts **with at least one available name among them** and then follow all their descendants during a trial. A singleton whose four names are spent can have no turns, as at the common knot of the two chains checked in that review. The [recurrence proof](probability.md) starts each trial with two available names and maintains a nonempty supply. This clarification leaves the conclusion unchanged.
 
 **Goals:** G5 and G17 advanced. B410 closed. B412 selected.
 

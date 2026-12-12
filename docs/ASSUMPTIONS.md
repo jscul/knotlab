@@ -588,6 +588,7 @@ evidence: results and their status come from the records each entry links.
 | [A530](#a530--reading-meetings-from-pairs-of-visible-letters) | Reading meetings from pairs of visible letters | scaffold | Assumed |
 | [A531](#a531--drawing-an-order-and-drawing-letters-on-it) | Drawing an order and drawing letters on it | scaffold | Assumed |
 | [A532](#a532--counting-histories-by-the-cheapest-exclusion) | Counting histories by the cheapest exclusion | scaffold | Assumed |
+| [A533](#a533--ruling-out-a-word-by-a-polynomial-identity) | Ruling out a word by a polynomial identity | scaffold | Assumed |
 
 ## Entries
 
@@ -9810,3 +9811,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Test uniform first names, or preserve the draw and allow new algebraic proof rules. The absolute constant in the lower bound need not be common across histories by this argument.
 - **History.**
   - 2026-12-11 · [Question](../research/RANDOM-WIDTH-20261211-001/instrument.md) · [Conclusion](../research/RANDOM-WIDTH-20261211-001/decision.md) · [Independent review](../research/RANDOM-WIDTH-20261211-001/audit/review.md). At eight, linear least width and exponential least proof size hold almost surely from a finite stage onward.
+
+### A533 · Ruling out a word by a polynomial identity
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Keep the legal histories of A527. For every impossible local assignment after pinning, use its full indicator, the product of letters or their complements specifying that assignment. In a chosen field, measure the greatest degree of a summand in one identity expressing one as a sum of multiples of these indicators and the Boolean equations. Compare with a proof that can reuse equations it derived.
+- **Why.** A short clause proof can use an earlier result without repeating its justification. Does a static identity lose something measurable?
+- **Rests on it.** The field, direct tuple indicators, proof measures, pins and chosen branching examples. Changing the generators to short equations may change the degree.
+- **Challenge.** Determine the greatest possible cost of allowing constant words at eight places. Test other presentations of exactly the same constraints.
+- **History.**
+  - 2026-12-11 · [Question](../research/GROWN-DEGREE-20261211-001/instrument.md) · [Answer](../research/GROWN-DEGREE-20261211-001/decision.md) · [Independent checks](../research/GROWN-DEGREE-20261211-001/audit/review.md). Static degree can grow even with bounded reusable degree, and two fields can disagree on one legal family.

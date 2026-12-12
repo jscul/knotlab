@@ -1,0 +1,3 @@
+# What a missing word can expose
+
+[One missing-word certificate](../ODD-EXCEPTIONS-20261211-001/messages/proof.md) per forbidden word suffices on Boolean two-occurrence records. [The eight-place example](../ARITHMETIC-SIZE-20261211-001/arity.md) forces one knot of full size by all changes of two letters. Neither statement yet says which other tables force this, nor how to construct the least possible realization. In a [different observation test](../HIDDEN-PAIRS-20261211-001/decision.md) equal weight per full physical assignment can disclose information that is absent even from all visible words. Here the target depends only on the visible possibilities.

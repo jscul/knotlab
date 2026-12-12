@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**561 current results** and 5 superseded ones, from 920 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**564 current results** and 5 superseded ones, from 921 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 122 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 125 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 920 epics with their closures
+- [Epics](#epics): all 921 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -201,6 +201,15 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-11-10 · Which contact laws make rings native** (`RING-LAW-20261109-001-D001`).
   Of the 256 self-blind contact laws, exactly the 32 affine ones that read both arriving cells alike are blind to how rings are routed through a contact, so the 224 others make rings native; an affine law sees the routing only by cutting a ring, so a law under which both rings pass and are seen is nonlinear.
   [proof P001](proofs/RING-LAW-20261109-001A/RING-LAW-20261109-001A-P001_which_laws_see_rings/proof.md), [epic closure](proofs/RING-LAW-20261109-001Z/RING-LAW-20261109-001Z-P001_epic_closure/proof.md)
+- **2026-12-11 · Recovering the least number of places per knot from missing words** (`ARITY-TEST-20261211-001-D001`).
+  A tree of missing-word splits into at most two rectangles disjoint on each side is exact. Any permitted split can be imposed without increasing the optimum, giving a polynomial construction for each fixed cap.
+  [proof P001](proofs/ARITY-TEST-20261211-001P/ARITY-TEST-20261211-001P-P001_arity/proof.md), [epic closure](proofs/ARITY-TEST-20261211-001Z/ARITY-TEST-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · What a second measured occurrence permits** (`ARITY-TEST-20261211-001-D002`).
+  Maximum arity n minus one suffices and is necessary in the worst case for all sufficiently large n. All 742 four-letter targets now admit ternaries compared with 430 under single exposure.
+  [proof P001](proofs/ARITY-TEST-20261211-001P/ARITY-TEST-20261211-001P-P001_arity/proof.md), [epic closure](proofs/ARITY-TEST-20261211-001Z/ARITY-TEST-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Exponential observation cost for the ternary threshold** (`ARITY-TEST-20261211-001-D003`).
+  For K equal to two to the power n divided by eight, independent uniform allowed-word samples have leading threshold K log K. The exact critical-window comparison gives limiting success about 68 percent at its center.
+  [proof P001](proofs/ARITY-TEST-20261211-001P/ARITY-TEST-20261211-001P-P001_arity/proof.md), [epic closure](proofs/ARITY-TEST-20261211-001Z/ARITY-TEST-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · Different proposed meetings with identical named readings** (`BEFORE-MEETING-20261211-001-D001`).
   Holding the guide fixed, all positive advances of the last selected product give the same named tables and intended partner. The full count returning the intended partner is 40, 224 and 640 in the ordinary records at 4, 8 and 16 and has no upper bound over orders even at a fixed return.
   [proof P001](proofs/BEFORE-MEETING-20261211-001P/BEFORE-MEETING-20261211-001P-P001_trials/proof.md), [epic closure](proofs/BEFORE-MEETING-20261211-001Z/BEFORE-MEETING-20261211-001Z-P001_decision/proof.md)
@@ -2704,6 +2713,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-10 | Two streams meeting in a medium repeated two ways (`MEET-STREAMS-20261210-001`) | [closure](proofs/MEET-STREAMS-20261210-001Z/MEET-STREAMS-20261210-001Z-P001_meet_streams_outcome/proof.md) | [folder](research/MEET-STREAMS-20261210-001/) |
 | 2026-12-10 | What survives without the order of births? (`ORDER-FREE-20261210-001`) | [closure](proofs/ORDER-FREE-20261210-001Z/ORDER-FREE-20261210-001Z-P001_order_free_outcome/proof.md) | [folder](research/ORDER-FREE-20261210-001/) |
 | 2026-12-11 | How many terms must a proof keep? (`ARITHMETIC-SIZE-20261211-001`) | [closure](proofs/ARITHMETIC-SIZE-20261211-001Z/ARITHMETIC-SIZE-20261211-001Z-P001_decision/proof.md) | [folder](research/ARITHMETIC-SIZE-20261211-001/) |
+| 2026-12-11 | How small can the knots giving one reading be? (`ARITY-TEST-20261211-001`) | [closure](proofs/ARITY-TEST-20261211-001Z/ARITY-TEST-20261211-001Z-P001_decision/proof.md) | [folder](research/ARITY-TEST-20261211-001/) |
 | 2026-12-11 | Which two inputs should meet to make the next product? (`BEFORE-MEETING-20261211-001`) | [closure](proofs/BEFORE-MEETING-20261211-001Z/BEFORE-MEETING-20261211-001Z-P001_decision/proof.md) | [folder](research/BEFORE-MEETING-20261211-001/) |
 | 2026-12-11 | Reading the cost of a proof from the bonds of a grown history (`BOND-WIDTH-20261211-001`) | [closure](proofs/BOND-WIDTH-20261211-001Z/BOND-WIDTH-20261211-001Z-P001_decision/proof.md) | [folder](research/BOND-WIDTH-20261211-001/) |
 | 2026-12-11 | Deciding whether a bond can keep reaching with a bounded number of members (`BOUNDED-REACH-20261211-001`) | [closure](proofs/BOUNDED-REACH-20261211-001Z/BOUNDED-REACH-20261211-001Z-P001_decision/proof.md) | [folder](research/BOUNDED-REACH-20261211-001/) |

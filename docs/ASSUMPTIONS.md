@@ -581,6 +581,7 @@ evidence: results and their status come from the records each entry links.
 | [A523](#a523--make-the-next-choice-on-the-names-used-once) | Make the next choice on the names used once | scaffold | Assumed |
 | [A524](#a524--compare-present-offers-later-choices-and-uniform-draws) | Compare present offers, later choices and uniform draws | scaffold | Assumed |
 | [A525](#a525--draw-a-name-or-draw-a-pair-in-eight-name-growth) | Draw a name or draw a pair in eight-name growth | scaffold | Assumed |
+| [A526](#a526--learn-a-future-choice-from-possible-words-or-their-witnesses) | Learn a future choice from possible words or their witnesses | scaffold | Assumed |
 
 ## Entries
 
@@ -9724,3 +9725,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Ask for separately bound readings or for daughters able to meet again. Vary the partner draw or allow some eligible names zero weight. Test the arrangement of the written knots by the cost of ruling out an impossible word.
 - **History.**
   - 2026-12-11 · [Original design](../research/EIGHT-MAKERS-20261211-001/instrument.md) · [Extension](../research/EIGHT-MAKERS-20261211-001/extension.md) · [Proof](../research/EIGHT-MAKERS-20261211-001/threshold.md) · [Review](../research/EIGHT-MAKERS-20261211-001/audit/review.md). Uniform first names give recursive production almost surely. Uniform pairs almost surely let only one part of any finite division act infinitely often, counting its descendants. The dividing test is the sum of 1/(d f(d)).
+
+### A526 · Learn a future choice from possible words or their witnesses
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** In a chain grown by A523, present only independent examples of the currently available names. The family of chains, named ends and a common next meeting are given. Hide the interior pairing and its order. Draw either distinct allowed words uniformly with replacement or uniform physical solutions and erase the witnesses. Require recovery of every interior offer after the meeting with probability at least two thirds.
+- **Why.** A complete present menu can leave a future menu hidden. Can a learner see the difference before making the change?
+- **Rests on it.** Exact sample requirements concern a fixed history, a known family and one specified intervention. Uniform interior renaming is a comparison for lower bounds. These samples are not a weighting on histories.
+- **Challenge.** Hide the ends, permit earlier meetings across unrelated makers, test identifiability from correlations or charge samples made by a different process.
+- **History.**
+  - 2026-12-11 · [Design](../research/LEARN-PAIRING-20261211-001/instrument.md) · [Proof](../research/LEARN-PAIRING-20261211-001/proof/proof.md) · [Independent review](../research/LEARN-PAIRING-20261211-001/audit/review.md). Whole-menu sample scales separate exponentially. Physical sampling can also reveal the placement of the pairs which no visible support can identify. A control recovers the two ends up to reversal.

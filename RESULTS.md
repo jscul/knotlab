@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**506 current results** and 5 superseded ones, from 897 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**508 current results** and 5 superseded ones, from 898 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -29,9 +29,9 @@ How to read an entry:
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 33 results
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
-- [Other results](#other-results): 28 results
+- [Other results](#other-results): 30 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 897 epics with their closures
+- [Epics](#epics): all 898 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1642,6 +1642,12 @@ Results not yet placed in a line of work.
 - **2026-12-11 · The order of hidden pairs can survive in counts alone** (`LEARN-PAIRING-20261211-001-D002`).
   Uniform physical examples recover the order with logarithmically many samples, while the exact visible support permits every order of the pairs. Common future permissions cannot tell those orders apart.
   [proof P001](proofs/LEARN-PAIRING-20261211-001P/LEARN-PAIRING-20261211-001P-P001_weightings/proof.md), [epic closure](proofs/LEARN-PAIRING-20261211-001Z/LEARN-PAIRING-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Pairs revealing earlier meetings** (`PAIRED-STATS-20261211-001-D001`).
+  Visible pair correlations recover the physical incidence up to hidden names and knots. The worst-case sample order for predicting the whole next menu is logarithmic in the number of visible names divided by the target error.
+  [proof P001](proofs/PAIRED-STATS-20261211-001P/PAIRED-STATS-20261211-001P-P001_pairs/proof.md), [epic closure](proofs/PAIRED-STATS-20261211-001Z/PAIRED-STATS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · An exact census including completely hidden knots** (`PAIRED-STATS-20261211-001-D002`).
+  The 142 physical records have distinct pair tables up to renaming and every table symmetry preserves the menus. The formula for two visible letters per knot already needs a correction beyond that hypothesis at four knots.
+  [proof P001](proofs/PAIRED-STATS-20261211-001P/PAIRED-STATS-20261211-001P-P001_pairs/proof.md), [epic closure](proofs/PAIRED-STATS-20261211-001Z/PAIRED-STATS-20261211-001Z-P001_decision/proof.md)
 
 ## Notes
 
@@ -2551,6 +2557,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Can hidden choices be learned before they matter? (`LEARN-PAIRING-20261211-001`) | [closure](proofs/LEARN-PAIRING-20261211-001Z/LEARN-PAIRING-20261211-001Z-P001_decision/proof.md) | [folder](research/LEARN-PAIRING-20261211-001/) |
 | 2026-12-11 | A binding on available names alone (`LIVE-READING-20261211-001`) | [closure](proofs/LIVE-READING-20261211-001Z/LIVE-READING-20261211-001Z-P001_decision/proof.md) | [folder](research/LIVE-READING-20261211-001/) |
 | 2026-12-11 | Recovering addition and competing preferences from odd harmonies (`ODD-RECOVERY-20261211-001`) | [closure](proofs/ODD-RECOVERY-20261211-001Z/ODD-RECOVERY-20261211-001Z-P001_decision/proof.md) | [folder](research/ODD-RECOVERY-20261211-001/) |
+| 2026-12-11 | When pairs of letters reveal an earlier meeting (`PAIRED-STATS-20261211-001`) | [closure](proofs/PAIRED-STATS-20261211-001Z/PAIRED-STATS-20261211-001Z-P001_decision/proof.md) | [folder](research/PAIRED-STATS-20261211-001/) |
 | 2026-12-11 | Can the products take over the helper’s work? (`PRODUCT-HELPER-20261211-001`) | [closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md) | [folder](research/PRODUCT-HELPER-20261211-001/) |
 | 2026-12-11 | Can an emergent binding produce the next one, repeatedly? (`RELATION-RETURNS-20261211-001`) | [closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md) | [folder](research/RELATION-RETURNS-20261211-001/) |
 | 2026-12-11 | Can a rival product do the same work? (`RIVAL-RETURNS-20261211-001`) | [closure](proofs/RIVAL-RETURNS-20261211-001Z/RIVAL-RETURNS-20261211-001Z-P001_decision/proof.md) | [folder](research/RIVAL-RETURNS-20261211-001/) |

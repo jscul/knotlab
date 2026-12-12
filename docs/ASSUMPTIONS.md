@@ -629,6 +629,7 @@ evidence: results and their status come from the records each entry links.
 | [A571](#a571--when-two-fresh-groups-show-a-new-division) | When two fresh groups show a new division | scaffold | Assumed |
 | [A572](#a572--watch-two-older-groups-across-a-birth-that-uses-neither) | Watch two older groups across a birth that uses neither | scaffold | Assumed |
 | [A573](#a573--compare-meetings-by-what-remains-after-forgetting-two-letters) | Compare meetings by what remains after forgetting two letters | scaffold | Assumed |
+| [A574](#a574--change-partners-and-keep-the-later-births-the-same) | Change partners and keep the later births the same | scaffold | Assumed |
 
 ## Entries
 
@@ -10304,6 +10305,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Under uniform first names then partners such losses occur almost surely without end, including a succession carried by actual descendants. With uniform legal pairs there are almost surely only finitely many.
 - **Challenge.** A571 compared consecutive outputs and obtained finiteness under both draws. Replace descent by a requirement that changing the earlier birth removes the later difference while preserving the later choices. The present comparison does not establish that stronger condition.
 - **History.**
+  - 2026-12-12 · [Which group carries the next loss?](../research/LOSS-DEPENDENCE-20261212-001/decision.md). Kept the two older groups and required a matched change of earlier pairs. Keeping even one meeting forces the later 36 to survive here. The two order controls separate the time of the loss from which group carries the restriction.
   - 2026-12-12 · [Two older intact groups](../research/UNTOUCHED-GROUPS-20261212-001/decision.md). This observation changes no legal offer or draw.
 
 ### A573 · Compare meetings by what remains after forgetting two letters
@@ -10315,4 +10317,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The two counts give sharp bounds. Matching every rank across splits and every first offer leaves zero versus all 15 old meetings possible on the supplied controls. At a real fourth birth the separate counts settle three of four cases.
 - **Challenge.** Require the comparison tables to come from legal histories, or observe frequencies under uniform physical assignments instead of counting projected words. The original four-word test and the two recurrence proofs do not depend on using the shortcut.
 - **History.**
+  - 2026-12-12 · [Which group carries the next loss?](../research/LOSS-DEPENDENCE-20261212-001/decision.md). Tested on the changed physical history. The separate counts alone certify survival after the exchange. On the original history they leave zero possible, and the exact four-word count gives zero. No arithmetic claim enters this calculation.
   - 2026-12-12 · [Projection counts in the growth law](../research/UNTOUCHED-GROUPS-20261212-001/tensor_checks/check.md). The needed finite identities have independent proofs. No external conjecture is assumed.
+
+### A574 · Change partners and keep the later births the same
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** On the two preparations of A572, hold the eight earlier spent names, the fresh names at each birth and all four later pairs fixed. Permit only a change of partners or order at the first four births. To prevent both losses require all 36 meetings in each preparation immediately before and after each measured birth.
+- **Why.** If the earlier refusal had only moved to an earlier birth, observing the later stages alone would make it look as though the change had prevented the refusal.
+- **Rests on it.** One exchange keeps both sets of meetings possible. It moves the restriction to a different group. Keeping both inputs to the group used next as well would force the later loss on this roster. The internal continuation theorem needs only an intact six and no outside writes.
+- **Challenge.** Allow one more pair before following the same group. Keep its own two inputs fixed and change only the pairings of other names. Separately, allow later births with outside partners.
+- **History.**
+  - 2026-12-12 · [Which group carries the next loss?](../research/LOSS-DEPENDENCE-20261212-001/decision.md). Deterministic comparison, with no estimate of its frequency.

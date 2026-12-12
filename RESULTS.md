@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**571 current results** and 5 superseded ones, from 924 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**575 current results** and 5 superseded ones, from 925 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 132 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 136 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 924 epics with their closures
+- [Epics](#epics): all 925 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -439,6 +439,18 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · Earlier requirements and the available doubling advance from unordered knots alone** (`WRITTEN-CHOICES-20261211-001-D002`).
   The written knots determine both starting readings and the exact set of previously chosen products. This supplies the comparison of whole bindings without replay, counts or a list kept between births.
   [proof P001](proofs/WRITTEN-CHOICES-20261211-001P/WRITTEN-CHOICES-20261211-001P-P001_recover/proof.md), [epic closure](proofs/WRITTEN-CHOICES-20261211-001Z/WRITTEN-CHOICES-20261211-001Z-P001_decision/proof.md)
+- **2026-12-12 · Sharp repair cost for old letters on a released six** (`RETURN-AND-REVISION-20261212-001-D001`).
+  A minority pair needs two changes and every other pair needs none. For N at least four the two interior challenges have exact minimum worst cost ceil((N−3)/2)+4.
+  [proof P001](proofs/RETURN-AND-REVISION-20261212-001P/RETURN-AND-REVISION-20261212-001P-P001_revisions/proof.md), [epic closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Loss and possible recovery under bounded changes** (`RETURN-AND-REVISION-20261212-001-D002`).
+  The minimum distance of the available letters to the missing list exceeds every fixed bound infinitely often almost surely. This leaves recovery at particular uses open.
+  [proof P001](proofs/RETURN-AND-REVISION-20261212-001P/RETURN-AND-REVISION-20261212-001P-P001_revisions/proof.md), [epic closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · First common births of two fresh packets** (`RETURN-AND-REVISION-20261212-001-D003`).
+  Earliest common age is m+n−14 even for unequal release ages. The exact count of distinct births is ((m/16−1)(n/24−1)+1)(m−12)(n−12).
+  [proof P001](proofs/RETURN-AND-REVISION-20261212-001Q/RETURN-AND-REVISION-20261212-001Q-P001_returns/proof.md), [epic closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Share from coincident releases at a common age** (`RETURN-AND-REVISION-20261212-001-D004`).
+  Coincidence gives the largest contribution from any one pair but its share tends to zero. At age 178 it accounts for 112896 of 207936 births.
+  [proof P001](proofs/RETURN-AND-REVISION-20261212-001Q/RETURN-AND-REVISION-20261212-001Q-P001_returns/proof.md), [epic closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -2781,4 +2793,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Which readings exceed the growing list (`WIDEST-BINDING-20261211-001`) | [closure](proofs/WIDEST-BINDING-20261211-001Z/WIDEST-BINDING-20261211-001Z-P001_decision/proof.md) | [folder](research/WIDEST-BINDING-20261211-001/) |
 | 2026-12-11 | Growth directed by missing words (`WORD-GROWTH-20261211-001`) | [closure](proofs/WORD-GROWTH-20261211-001Z/WORD-GROWTH-20261211-001Z-P001_decision/proof.md) | [folder](research/WORD-GROWTH-20261211-001/) |
 | 2026-12-11 | Can growth recover earlier choices from its present knots? (`WRITTEN-CHOICES-20261211-001`) | [closure](proofs/WRITTEN-CHOICES-20261211-001Z/WRITTEN-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/WRITTEN-CHOICES-20261211-001/) |
+| 2026-12-12 | Does revising old values or returning together help a binding continue? (`RETURN-AND-REVISION-20261212-001`) | [closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md) | [folder](research/RETURN-AND-REVISION-20261212-001/) |
 

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**498 current results** and 5 superseded ones, from 894 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**501 current results** and 5 superseded ones, from 895 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -20,7 +20,7 @@ How to read an entry:
 ## Lines of work
 
 - [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 98 results
-- [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 19 results
+- [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 22 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 28 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 894 epics with their closures
+- [Epics](#epics): all 895 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -400,6 +400,15 @@ How deep a hidden bit is: degree and size of refutations of charge networks, and
 - **2026-11-15 · Finding the independent choices that remove every product name** (`AFFINE-FACTOR-RANK-20261115-001-D002`).
   Selecting one original factor per declaration specializes Rank Vertex Cover. Allowing affine factors with a fixed sum gives a broader exact search in O(6^r poly(N)) and can reduce an arbitrarily large static factor rank to one.
   [proof P001](proofs/AFFINE-FACTOR-RANK-20261115-001B/AFFINE-FACTOR-RANK-20261115-001B-P001_finding_factors/proof.md), [proof P001](proofs/AFFINE-FACTOR-RANK-20261115-001C/AFFINE-FACTOR-RANK-20261115-001C-P001_affine_restrictions/proof.md), [epic closure](proofs/AFFINE-FACTOR-RANK-20261115-001Z/AFFINE-FACTOR-RANK-20261115-001Z-P001_synthesis/proof.md)
+- **2026-12-11 · The five-place test for bounded proof width** (`HARD-BINDING-20261211-001-D001`).
+  A parity obtained by fixing all but five places permits linear width and exponential size for every missing word on some histories. Without it, width at most max(arity,6) and polynomial-time exact counting hold at every stage.
+  [proof P001](proofs/HARD-BINDING-20261211-001P/HARD-BINDING-20261211-001P-P001_threshold/proof.md), [epic closure](proofs/HARD-BINDING-20261211-001Z/HARD-BINDING-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Random growth making every exclusion hard to prove** (`HARD-BINDING-20261211-001-D002`).
+  Almost surely the least refutation width among missing words tends to infinity on one growing history. There is no rate in total births here.
+  [proof P001](proofs/HARD-BINDING-20261211-001P/HARD-BINDING-20261211-001P-P001_threshold/proof.md), [epic closure](proofs/HARD-BINDING-20261211-001Z/HARD-BINDING-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Counting completions under a promise of possibility** (`HARD-BINDING-20261211-001-D003`).
+  Counting satisfying assignments reduces by polynomially many exact queries to counting hidden completions of possible words. Equal named support need not fix these counts.
+  [proof P001](proofs/HARD-BINDING-20261211-001P/HARD-BINDING-20261211-001P-P001_threshold/proof.md), [epic closure](proofs/HARD-BINDING-20261211-001Z/HARD-BINDING-20261211-001Z-P001_decision/proof.md)
 
 ## Composing like cycles: the algebra of knots
 
@@ -2522,6 +2531,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Does each round need what the last round made? (`ESSENTIAL-RETURNS-20261211-001`) | [closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md) | [folder](research/ESSENTIAL-RETURNS-20261211-001/) |
 | 2026-12-11 | Decisions that need distant earlier knots (`FAR-CHOICES-20261211-001`) | [closure](proofs/FAR-CHOICES-20261211-001Z/FAR-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/FAR-CHOICES-20261211-001/) |
 | 2026-12-11 | Necessary feedback with one fresh distinction at a time (`FRESH-RETURNS-20261211-001`) | [closure](proofs/FRESH-RETURNS-20261211-001Z/FRESH-RETURNS-20261211-001Z-P001_single_birth_obligation/proof.md) | [folder](research/FRESH-RETURNS-20261211-001/) |
+| 2026-12-11 | When growing from one knot produces hard proofs and hard counts (`HARD-BINDING-20261211-001`) | [closure](proofs/HARD-BINDING-20261211-001Z/HARD-BINDING-20261211-001Z-P001_decision/proof.md) | [folder](research/HARD-BINDING-20261211-001/) |
 | 2026-12-11 | Can hidden choices be learned before they matter? (`LEARN-PAIRING-20261211-001`) | [closure](proofs/LEARN-PAIRING-20261211-001Z/LEARN-PAIRING-20261211-001Z-P001_decision/proof.md) | [folder](research/LEARN-PAIRING-20261211-001/) |
 | 2026-12-11 | A binding on available names alone (`LIVE-READING-20261211-001`) | [closure](proofs/LIVE-READING-20261211-001Z/LIVE-READING-20261211-001Z-P001_decision/proof.md) | [folder](research/LIVE-READING-20261211-001/) |
 | 2026-12-11 | Can the products take over the helper’s work? (`PRODUCT-HELPER-20261211-001`) | [closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md) | [folder](research/PRODUCT-HELPER-20261211-001/) |

@@ -1,0 +1,3 @@
+# A six-place control with distinguished roles
+
+The [six-place example](../blocks/proof.md#additional-control-with-freely-assigned-places) gives one letter a special role. It is the first position in the [canonical check](primitive.py), called a by the script and b in the proof. Zero there permits every remaining word. One there requires even parity on the other five letters. Of the 64 words, 48 are allowed. Forgetting any one letter leaves every word possible, including when the special letter itself is forgotten. The [result](result.json) records all 48, K1–K3 and the erasure test. Run from the root with Python 3 using the checker in tools. Assigning the other roles differently only permutes these variables.

@@ -606,6 +606,7 @@ evidence: results and their status come from the records each entry links.
 | [A548](#a548--a-deadline-in-uses-or-in-total-births) | A deadline in uses or in total births | scaffold | Assumed |
 | [A549](#a549--two-letters-and-a-sign-on-each-permitted-word) | Two letters and a sign on each permitted word | scaffold | Assumed |
 | [A550](#a550--counting-expanded-terms-and-allowing-private-witnesses) | Counting expanded terms and allowing private witnesses | scaffold | Assumed |
+| [A551](#a551--earlier-inputs-of-one-connected-later-part) | Earlier inputs of one connected later part | scaffold | Assumed |
 
 ## Entries
 
@@ -10027,3 +10028,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Allow shared witnesses, change the proof rules or ask the search to reconstruct the history.
 - **History.**
   - 2026-12-11 · [Question](../research/ARITHMETIC-SIZE-20261211-001/instrument.md) · [Restriction](../research/ARITHMETIC-SIZE-20261211-001/lower/proof.md) · [Sign identities](../research/ARITHMETIC-SIZE-20261211-001/sign/proof.md) · [Decision](../research/ARITHMETIC-SIZE-20261211-001/decision.md). Changing coordinates can remove exponential length while leaving degree high.
+
+### A551 · Earlier inputs of one connected later part
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Mark every available name at a chosen stage. Read only connections between later knots to count the largest single part and count the distinct marks it spends. Compare the eight-place odd-or-constant rule under uniform eligible first name then uniform partner, and uniform legal pairs.
+- **Why.** Connecting through earlier knots would put separate later meetings together without requiring any further use between them.
+- **Rests on it.** The sharp actual and possible orders and their comparison with proof cost. Necessity and permanent separation for a product of missing factors use the stated exposure and completion tests.
+- **Challenge.** Require every earlier input to be individually necessary to one specified later reading, change the alphabet or change the draw.
+- **History.**
+  - 2026-12-11 · [Question](../research/MEETING-SUPPLY-20261211-001/instrument.md) · [Criterion](../research/MEETING-SUPPLY-20261211-001/criterion.md) · [Actual meetings](../research/MEETING-SUPPLY-20261211-001/seeds.md) · [Decision](../research/MEETING-SUPPLY-20261211-001/decision.md). Pairwise permission alone fails.

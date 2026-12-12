@@ -1,0 +1,5 @@
+# The size of the decision
+
+The [six-name rule](../LIVE-READING-20261211-001/decision.md) permits a continued succession of decisions using only one current relation. It already has two extreme orders and explicit matching examples. That does not settle the forms of the projected relation on all continuations. Nor does it settle what physical draws do. The [earlier recurrence argument](../FAR-CHOICES-20261211-001/probability.md) requires that unrelated changes cannot disturb a trial. Here a later meeting may remove many choices of the same family at once.
+
+In standard terms, seek closed forms for a projected constraint under every allowed two-variable elimination, a minimum-state obstruction for its induced menu, and growth bounds under successive uniform choices. The ingredients of the probability comparisons are conditional counting and elementary sums. The proposed contribution is an exact description on every admitted record, giving structural bounds on productive choices despite unbounded width. No external result or general priority claim is assumed.

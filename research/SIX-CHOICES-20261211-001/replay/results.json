@@ -1,0 +1,1052 @@
+{
+  "outside_matching_collision": {
+    "initial_matched_groups": [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        8,
+        9,
+        10
+      ]
+    ],
+    "same_current_menu": true,
+    "distinct_current_allowed_words": true,
+    "matching_representations_with_same_menu": 10,
+    "matching_representations_with_same_words": [
+      [
+        2,
+        3,
+        4
+      ]
+    ],
+    "claim_in_both": [
+      2,
+      3
+    ],
+    "successor_probe": [
+      {
+        "pair": [
+          4,
+          9
+        ],
+        "width_after_trial": 18,
+        "mode": "between_odd_outside",
+        "excluded": 6048,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "pair": [
+          4,
+          9
+        ],
+        "width_after_trial": 18,
+        "mode": "refused_between_sets",
+        "excluded": 0,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ]
+      }
+    ],
+    "before": [
+      {
+        "physical_knots": 5,
+        "width": 14,
+        "offers": 43,
+        "all_pair_verdicts_compared": 91,
+        "missing": 1512,
+        "active_names_recovered_from_words": [
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "symmetric_name_classes_recovered": 5,
+        "active_sets": [
+          [
+            [
+              14
+            ],
+            [
+              16,
+              17,
+              18
+            ]
+          ],
+          [
+            [
+              19,
+              20,
+              21,
+              22
+            ]
+          ]
+        ],
+        "outside_shape_counts": {
+          "(3, 3)": 1
+        }
+      },
+      {
+        "physical_knots": 5,
+        "width": 14,
+        "offers": 43,
+        "all_pair_verdicts_compared": 91,
+        "missing": 1512,
+        "active_names_recovered_from_words": [
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "symmetric_name_classes_recovered": 5,
+        "active_sets": [
+          [
+            [
+              14
+            ],
+            [
+              16,
+              17,
+              18
+            ]
+          ],
+          [
+            [
+              19,
+              20,
+              21,
+              22
+            ]
+          ]
+        ],
+        "outside_shape_counts": {
+          "(3, 3)": 1
+        }
+      }
+    ],
+    "after": [
+      {
+        "physical_knots": 6,
+        "width": 16,
+        "offers": 40,
+        "all_pair_verdicts_compared": 120,
+        "missing": 3024,
+        "active_names_recovered_from_words": [
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "symmetric_name_classes_recovered": 5,
+        "active_sets": [
+          [
+            [
+              14
+            ],
+            [
+              16,
+              17,
+              18
+            ]
+          ],
+          [
+            [
+              19,
+              20,
+              21,
+              22
+            ]
+          ]
+        ],
+        "outside_shape_counts": {
+          "(1, 3)": 1,
+          "(4,)": 1
+        }
+      },
+      {
+        "physical_knots": 6,
+        "width": 16,
+        "offers": 36,
+        "all_pair_verdicts_compared": 120,
+        "missing": 2016,
+        "active_names_recovered_from_words": [
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "symmetric_name_classes_recovered": 6,
+        "active_sets": [
+          [
+            [
+              14
+            ],
+            [
+              16,
+              17,
+              18
+            ]
+          ],
+          [
+            [
+              19,
+              20,
+              21,
+              22
+            ]
+          ]
+        ],
+        "outside_shape_counts": {
+          "(2,)": 2,
+          "(4,)": 1
+        }
+      }
+    ],
+    "full_sat_check": {
+      "words": 16384,
+      "excluded": 1512
+    },
+    "cuts_at_first_retirement": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "hypothetical_trials_outside_fixed_two_input_growth": [
+      {
+        "inputs": [
+          1,
+          2,
+          3
+        ],
+        "new_names": [
+          7,
+          8,
+          9
+        ],
+        "observed_width": 6,
+        "excluded": 18,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "used_as_growth": false
+      },
+      {
+        "inputs": [
+          2,
+          14,
+          16
+        ],
+        "new_names": [
+          23,
+          24,
+          25
+        ],
+        "observed_width": 14,
+        "excluded": 0,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ],
+        "used_as_growth": false
+      },
+      {
+        "inputs": [
+          2,
+          8,
+          14
+        ],
+        "new_names": [
+          23,
+          24,
+          25
+        ],
+        "observed_width": 14,
+        "excluded": 0,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ],
+        "used_as_growth": false
+      },
+      {
+        "inputs": [
+          2,
+          14,
+          16,
+          17
+        ],
+        "new_names": [
+          23,
+          24
+        ],
+        "observed_width": 12,
+        "excluded": 0,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ],
+        "used_as_growth": false
+      }
+    ],
+    "equivalent_ordinary_1_3_all_internal_successors_checked": 6,
+    "inequivalent_active_1_3_as_simple_four": {
+      "names": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "unexpected_missing_word": "00101101110011"
+    }
+  },
+  "active_family_ambiguity": {
+    "same_current_menu": true,
+    "equivalent_active_1_1_and_even_2": true,
+    "two_six_cliques": [
+      [
+        18,
+        22,
+        31,
+        32,
+        33,
+        34
+      ],
+      [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10
+      ]
+    ],
+    "possible_totals_in_missing_words": [
+      [
+        [
+          2,
+          4
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        [
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    ],
+    "claim_in_both": [
+      18,
+      31
+    ],
+    "successor_probe": [
+      {
+        "pair": [
+          22,
+          35
+        ],
+        "width_after_trial": 24,
+        "mode": "cross_consumes_odd_1",
+        "excluded": 163296,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "pair": [
+          22,
+          35
+        ],
+        "width_after_trial": 24,
+        "mode": "refused_between_sets",
+        "excluded": 0,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ]
+      }
+    ],
+    "before": [
+      {
+        "physical_knots": 8,
+        "width": 20,
+        "offers": 42,
+        "all_pair_verdicts_compared": 190,
+        "missing": 18144,
+        "active_names_recovered_from_words": [
+          18,
+          22,
+          31,
+          32,
+          33,
+          34
+        ],
+        "symmetric_name_classes_recovered": 6,
+        "active_sets": [
+          [
+            [
+              18
+            ],
+            [
+              22
+            ]
+          ],
+          [
+            [
+              31,
+              32,
+              33,
+              34
+            ]
+          ]
+        ],
+        "outside_shape_counts": {
+          "(3, 3)": 1,
+          "(4,)": 2
+        }
+      },
+      {
+        "physical_knots": 8,
+        "width": 20,
+        "offers": 42,
+        "all_pair_verdicts_compared": 190,
+        "missing": 18144,
+        "active_names_recovered_from_words": [
+          2,
+          3,
+          4,
+          8,
+          9,
+          10
+        ],
+        "symmetric_name_classes_recovered": 6,
+        "active_sets": [
+          [
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              8,
+              9,
+              10
+            ]
+          ]
+        ],
+        "outside_shape_counts": {
+          "(3, 3)": 1,
+          "(4,)": 2
+        }
+      }
+    ],
+    "after": [
+      {
+        "physical_knots": 9,
+        "width": 22,
+        "offers": 55,
+        "all_pair_verdicts_compared": 231,
+        "missing": 54432,
+        "active_names_recovered_from_words": [
+          22,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "symmetric_name_classes_recovered": 7,
+        "active_sets": [
+          [
+            [
+              22
+            ],
+            [
+              32,
+              33,
+              34
+            ]
+          ],
+          [
+            [
+              35,
+              36,
+              37,
+              38
+            ]
+          ]
+        ],
+        "outside_shape_counts": {
+          "(3, 3)": 1,
+          "(4,)": 2
+        }
+      },
+      {
+        "physical_knots": 9,
+        "width": 22,
+        "offers": 39,
+        "all_pair_verdicts_compared": 231,
+        "missing": 36288,
+        "active_names_recovered_from_words": [
+          2,
+          3,
+          4,
+          8,
+          9,
+          10
+        ],
+        "symmetric_name_classes_recovered": 6,
+        "active_sets": [
+          [
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              8,
+              9,
+              10
+            ]
+          ]
+        ],
+        "outside_shape_counts": {
+          "(1, 3)": 1,
+          "(4,)": 3
+        }
+      }
+    ]
+  },
+  "long_mixed": {
+    "simultaneous_earlier_and_later_independent": [
+      [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          8,
+          9,
+          10
+        ]
+      ],
+      [
+        [
+          16,
+          17,
+          18
+        ],
+        [
+          20,
+          21,
+          22
+        ]
+      ]
+    ],
+    "simultaneous_active_pairing": [
+      [
+        28,
+        29,
+        30
+      ],
+      [
+        32,
+        33,
+        34
+      ]
+    ],
+    "at_joint_setup": {
+      "physical_knots": 9,
+      "width": 22,
+      "offers": 75,
+      "all_pair_verdicts_compared": 231,
+      "missing": 81648,
+      "active_names_recovered_from_words": [
+        28,
+        29,
+        30,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "symmetric_name_classes_recovered": 7,
+      "active_sets": [
+        [
+          [
+            28,
+            29,
+            30
+          ],
+          [
+            32,
+            33,
+            34
+          ]
+        ],
+        [
+          [
+            35,
+            36,
+            37,
+            38
+          ]
+        ]
+      ],
+      "outside_shape_counts": {
+        "(3, 3)": 2
+      }
+    },
+    "separation_trials": [
+      {
+        "pair": [
+          2,
+          16
+        ],
+        "width_after_trial": 24,
+        "mode": "refused_between_sets",
+        "excluded": 0,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "pair": [
+          16,
+          28
+        ],
+        "width_after_trial": 24,
+        "mode": "refused_between_sets",
+        "excluded": 0,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ]
+      }
+    ],
+    "steps_per_arm": 10,
+    "alternate_active_between_blocks": {
+      "trial": {
+        "pair": [
+          28,
+          32
+        ],
+        "width_after_trial": 24,
+        "mode": "between_odd_active",
+        "excluded": 124416,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "after": {
+        "physical_knots": 10,
+        "width": 24,
+        "offers": 60,
+        "all_pair_verdicts_compared": 276,
+        "missing": 124416,
+        "active_names_recovered_from_words": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42
+        ],
+        "symmetric_name_classes_recovered": 8,
+        "active_sets": [
+          [
+            [
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          [
+            [
+              39,
+              40,
+              41,
+              42
+            ]
+          ]
+        ],
+        "outside_shape_counts": {
+          "(2,)": 2,
+          "(3, 3)": 2
+        }
+      }
+    },
+    "before_end_claim": {
+      "physical_knots": 33,
+      "width": 70,
+      "offers": 415,
+      "all_pair_verdicts_compared": 2415,
+      "missing": 4827006369792,
+      "active_names_recovered_from_words": [
+        30,
+        36,
+        37,
+        38,
+        51,
+        52,
+        55,
+        56,
+        63,
+        64,
+        71,
+        72,
+        79,
+        80,
+        87,
+        88,
+        95,
+        96,
+        103,
+        104,
+        111,
+        112,
+        119,
+        120,
+        127,
+        128,
+        129,
+        130
+      ],
+      "symmetric_name_classes_recovered": 30,
+      "active_sets": [
+        [
+          [
+            30
+          ],
+          [
+            36,
+            37,
+            38
+          ]
+        ],
+        [
+          [
+            51,
+            52
+          ]
+        ],
+        [
+          [
+            55,
+            56
+          ]
+        ],
+        [
+          [
+            63,
+            64
+          ]
+        ],
+        [
+          [
+            71,
+            72
+          ]
+        ],
+        [
+          [
+            79,
+            80
+          ]
+        ],
+        [
+          [
+            87,
+            88
+          ]
+        ],
+        [
+          [
+            95,
+            96
+          ]
+        ],
+        [
+          [
+            103,
+            104
+          ]
+        ],
+        [
+          [
+            111,
+            112
+          ]
+        ],
+        [
+          [
+            119,
+            120
+          ]
+        ],
+        [
+          [
+            127,
+            128,
+            129,
+            130
+          ]
+        ]
+      ],
+      "outside_shape_counts": {
+        "(1, 3)": 1,
+        "(2,)": 13,
+        "(4,)": 3
+      }
+    },
+    "omitted_knots_at_end_claim": [
+      1,
+      17,
+      33
+    ],
+    "trials_at_end_claim": [
+      {
+        "pair": [
+          51,
+          127
+        ],
+        "width_after_trial": 72,
+        "mode": "cross_even_even",
+        "excluded": 2739652263936,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "pair": [
+          51,
+          131
+        ],
+        "width_after_trial": 72,
+        "mode": "refused_between_sets",
+        "excluded": 0,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ]
+      }
+    ],
+    "earlier_later_offer_revoked": [
+      {
+        "pair": [
+          55,
+          119
+        ],
+        "width_after_trial": 72,
+        "mode": "cross_even_even",
+        "excluded": 2739652263936,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "pair": [
+          55,
+          119
+        ],
+        "width_after_trial": 74,
+        "mode": "refused_between_sets",
+        "excluded": 0,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ]
+      }
+    ],
+    "after_end_claim": {
+      "physical_knots": 34,
+      "width": 72,
+      "offers": 80,
+      "all_pair_verdicts_compared": 2556,
+      "missing": 2739652263936,
+      "active_names_recovered_from_words": [
+        52,
+        128,
+        129,
+        130,
+        135,
+        136,
+        137,
+        138
+      ],
+      "symmetric_name_classes_recovered": 30,
+      "active_sets": [
+        [
+          [
+            52
+          ],
+          [
+            128,
+            129,
+            130
+          ]
+        ],
+        [
+          [
+            135,
+            136,
+            137,
+            138
+          ]
+        ]
+      ],
+      "outside_shape_counts": {
+        "(1, 3)": 2,
+        "(2,)": 22,
+        "(4,)": 3
+      }
+    },
+    "unrelated_later_meeting_control": {
+      "pair": [
+        119,
+        135
+      ],
+      "width_after_trial": 76,
+      "mode": "refused_between_sets",
+      "excluded": 0,
+      "K1_K2_K3": [
+        false,
+        true,
+        true
+      ]
+    },
+    "final": {
+      "physical_knots": 35,
+      "width": 74,
+      "offers": 85,
+      "all_pair_verdicts_compared": 2701,
+      "missing": 8218956791808,
+      "active_names_recovered_from_words": [
+        52,
+        128,
+        129,
+        130,
+        135,
+        136,
+        137,
+        138
+      ],
+      "symmetric_name_classes_recovered": 30,
+      "active_sets": [
+        [
+          [
+            52
+          ],
+          [
+            128,
+            129,
+            130
+          ]
+        ],
+        [
+          [
+            135,
+            136,
+            137,
+            138
+          ]
+        ]
+      ],
+      "outside_shape_counts": {
+        "(1, 3)": 2,
+        "(2,)": 21,
+        "(4,)": 4
+      }
+    },
+    "chosen_transitions": {
+      "between_odd_outside": 1,
+      "cross_consumes_odd_1": 2,
+      "cross_consumes_odd_3": 1,
+      "cross_even_even": 4,
+      "even_active": 13,
+      "even_outside": 11,
+      "within_odd_active": 1,
+      "within_odd_outside": 1
+    },
+    "diagram_rebases": 0
+  },
+  "seconds": 0.918,
+  "peak_kib": 88352
+}

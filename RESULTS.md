@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**544 current results** and 5 superseded ones, from 914 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**547 current results** and 5 superseded ones, from 915 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -20,7 +20,7 @@ How to read an entry:
 ## Lines of work
 
 - [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 114 results
-- [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 31 results
+- [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 34 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 914 epics with their closures
+- [Epics](#epics): all 915 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -484,6 +484,15 @@ How deep a hidden bit is: degree and size of refutations of charge networks, and
 - **2026-12-11 · Counting legal histories with even one narrow exclusion** (`RANDOM-WIDTH-20261211-001-D002`).
   At n copies and width w the upper count is the factorial of n times a constant to power n times min(n,w) to power n minus two, for n at least two. The count is sharp up to a constant to power n at eight for w at least eight.
   [proof P001](proofs/RANDOM-WIDTH-20261211-001P/RANDOM-WIDTH-20261211-001P-P001_rates/proof.md), [epic closure](proofs/RANDOM-WIDTH-20261211-001Z/RANDOM-WIDTH-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Repeated production forces a growing degree in one identity** (`SHARED-PROOFS-20261211-001-D001`).
+  Almost surely every missing word eventually needs logarithmic degree for a single identity in characteristic two while reusable degree is exactly eight. An actual binary family of h completed splits with fully hidden terminal knots forces degree at least eight plus h in any single identity.
+  [proof P001](proofs/SHARED-PROOFS-20261211-001P/SHARED-PROOFS-20261211-001P-P001_release/proof.md), [epic closure](proofs/SHARED-PROOFS-20261211-001Z/SHARED-PROOFS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · One failed projection gives sharp costs in every other characteristic** (`SHARED-PROOFS-20261211-001-D002`).
+  For fields outside characteristic two the minimum reusable and static degrees both have the same order as ordinary resolution width. That power also gives the optimal worst-case number of bit queries to exhibit a violation and the logarithm of minimum tree-like resolution length.
+  [proof P001](proofs/SHARED-PROOFS-20261211-001P/SHARED-PROOFS-20261211-001P-P001_release/proof.md), [epic closure](proofs/SHARED-PROOFS-20261211-001Z/SHARED-PROOFS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · The same binary family persists through logarithmically many generations** (`SHARED-PROOFS-20261211-001-D003`).
+  Almost surely a single selected family has two disjoint continuing parts at every level and has completed logarithmically many levels by every sufficiently late size. This selection can inspect the future and cannot choose the draws.
+  [proof P001](proofs/SHARED-PROOFS-20261211-001P/SHARED-PROOFS-20261211-001P-P001_release/proof.md), [epic closure](proofs/SHARED-PROOFS-20261211-001Z/SHARED-PROOFS-20261211-001Z-P001_decision/proof.md)
 
 ## Composing like cycles: the algebra of knots
 
@@ -2680,6 +2689,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | How many choices make even the easiest missing word hard to prove? (`RANDOM-WIDTH-20261211-001`) | [closure](proofs/RANDOM-WIDTH-20261211-001Z/RANDOM-WIDTH-20261211-001Z-P001_decision/proof.md) | [folder](research/RANDOM-WIDTH-20261211-001/) |
 | 2026-12-11 | Can an emergent binding produce the next one, repeatedly? (`RELATION-RETURNS-20261211-001`) | [closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md) | [folder](research/RELATION-RETURNS-20261211-001/) |
 | 2026-12-11 | Can a rival product do the same work? (`RIVAL-RETURNS-20261211-001`) | [closure](proofs/RIVAL-RETURNS-20261211-001Z/RIVAL-RETURNS-20261211-001Z-P001_decision/proof.md) | [folder](research/RIVAL-RETURNS-20261211-001/) |
+| 2026-12-11 | Proofs on a hierarchy of released pairs (`SHARED-PROOFS-20261211-001`) | [closure](proofs/SHARED-PROOFS-20261211-001Z/SHARED-PROOFS-20261211-001Z-P001_decision/proof.md) | [folder](research/SHARED-PROOFS-20261211-001/) |
 | 2026-12-11 | What a held example can teach the signs (`SIGN-DRIFT-20261211-001`) | [closure](proofs/SIGN-DRIFT-20261211-001Z/SIGN-DRIFT-20261211-001Z-P001_decision/proof.md) | [folder](research/SIGN-DRIFT-20261211-001/) |
 | 2026-12-11 | What the six-name rule carries from one choice to the next (`SIX-CHOICES-20261211-001`) | [closure](proofs/SIX-CHOICES-20261211-001Z/SIX-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/SIX-CHOICES-20261211-001/) |
 | 2026-12-11 | Can one law keep the same binding at different solutions? (`SOURCE-CHOICE-20261211-001`) | [closure](proofs/SOURCE-CHOICE-20261211-001Z/SOURCE-CHOICE-20261211-001Z-P001_decision/proof.md) | [folder](research/SOURCE-CHOICE-20261211-001/) |

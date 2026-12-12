@@ -1,0 +1,5 @@
+# How continuing production affects arithmetic proof cost
+
+Choose a uniform eligible first name and then a uniform legal partner at eight places. For every missing word on all available names, eventually almost surely, single-identity degree in characteristic two has logarithmic order while reusable degree is exactly eight. In all other characteristics both have order n to the power 0.87382233467…, as do violation search depth and the logarithm of tree-like resolution size.
+
+[Question](../../../research/SHARED-PROOFS-20261211-001/instrument.md) · [Supply](../../../research/SHARED-PROOFS-20261211-001/supply/proof.md) · [Physical interfaces](../../../research/SHARED-PROOFS-20261211-001/release.md) · [Degree](../../../research/SHARED-PROOFS-20261211-001/algebra/proof.md) · [One failed projection](../../../research/SHARED-PROOFS-20261211-001/epochs.md) · [Physical controls](../../../research/SHARED-PROOFS-20261211-001/controls/check.md) · [Independent review](../../../research/SHARED-PROOFS-20261211-001/audit/review.md) · [Context](../../../research/SHARED-PROOFS-20261211-001/prior_work.md)

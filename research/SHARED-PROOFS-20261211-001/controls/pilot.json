@@ -1,0 +1,443 @@
+{
+  "seed": {
+    "allowed_words": 130,
+    "knotlab_K1_K2_K3": [
+      true,
+      true,
+      true
+    ]
+  },
+  "modules": {
+    "root": {
+      "ordered_pairs": [
+        [
+          7,
+          8
+        ],
+        [
+          49,
+          50
+        ],
+        [
+          55,
+          56
+        ]
+      ],
+      "knots": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "exterior_one_names": [
+        43,
+        59,
+        60,
+        63,
+        64,
+        69,
+        70,
+        75,
+        76,
+        81,
+        82
+      ],
+      "physical_words": 56,
+      "odd_only_words": 32,
+      "connected_after_omitting_either": [
+        "B",
+        "C"
+      ],
+      "either_can_be_constant_zero_at_000": true,
+      "product_rows_physical_weights": {
+        "000": {
+          "A": 3,
+          "B": 0,
+          "C": 3,
+          "D": 5,
+          "E": 3,
+          "F": 3,
+          "G": 3,
+          "H": 3
+        },
+        "001": {
+          "A": 3,
+          "B": 3,
+          "C": 5,
+          "D": 5,
+          "E": 3,
+          "F": 3,
+          "G": 3,
+          "H": 3
+        },
+        "010": {
+          "A": 3,
+          "B": 5,
+          "C": 3,
+          "D": 5,
+          "E": 3,
+          "F": 3,
+          "G": 3,
+          "H": 3
+        },
+        "111": {
+          "A": 5,
+          "B": 5,
+          "C": 5,
+          "D": 5,
+          "E": 3,
+          "F": 3,
+          "G": 3,
+          "H": 3
+        }
+      },
+      "knotlab_K1_K2_K3_on_six_pinned_interface_names": [
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "negative_before_late_use": {
+    "physical_knots": 16,
+    "exterior_one_names": [
+      13,
+      15,
+      21,
+      22,
+      27,
+      28,
+      33,
+      34,
+      43,
+      59,
+      60,
+      63,
+      64,
+      69,
+      70,
+      75,
+      76,
+      81,
+      82,
+      87,
+      88,
+      93,
+      94
+    ],
+    "exterior_bits": 68,
+    "complement_missing": true,
+    "one_bit_changes_allowed": 68,
+    "one_knot_omissions_allow_word": 16,
+    "pair_sides": {
+      "root.A": {
+        "pair": [
+          7,
+          8
+        ],
+        "earlier_side": [
+          "00",
+          "11"
+        ],
+        "new_side": [
+          "01",
+          "10"
+        ],
+        "knots_on_sides": [
+          6,
+          10
+        ]
+      },
+      "rootL.A": {
+        "pair": [
+          49,
+          50
+        ],
+        "earlier_side": [
+          "00",
+          "11"
+        ],
+        "new_side": [
+          "01",
+          "10"
+        ],
+        "knots_on_sides": [
+          15,
+          1
+        ]
+      },
+      "rootR.A": {
+        "pair": [
+          55,
+          56
+        ],
+        "earlier_side": [
+          "00",
+          "11"
+        ],
+        "new_side": [
+          "01",
+          "10"
+        ],
+        "knots_on_sides": [
+          15,
+          1
+        ]
+      }
+    }
+  },
+  "refused_pairs": [
+    [
+      43,
+      75
+    ]
+  ],
+  "stages_all_verified_K1_K2_K3": [
+    {
+      "knot": "seed",
+      "exterior": 8,
+      "missing": 126
+    },
+    {
+      "knot": "prelude.second",
+      "exterior": 12,
+      "missing": 1920
+    },
+    {
+      "knot": "prelude.cross0",
+      "exterior": 16,
+      "missing": 27900
+    },
+    {
+      "knot": "prelude.cross1",
+      "exterior": 20,
+      "missing": 376704
+    },
+    {
+      "knot": "prelude.cross2",
+      "exterior": 24,
+      "missing": 4289904
+    },
+    {
+      "knot": "prelude.cross3",
+      "exterior": 28,
+      "missing": 29552640
+    },
+    {
+      "knot": "root.A",
+      "exterior": 32,
+      "missing": 443289600
+    },
+    {
+      "knot": "root.B",
+      "exterior": 36,
+      "missing": 6383370240
+    },
+    {
+      "knot": "root.C",
+      "exterior": 40,
+      "missing": 82451865600
+    },
+    {
+      "knot": "root.D",
+      "exterior": 44,
+      "missing": 795084226560
+    },
+    {
+      "knot": "root.E",
+      "exterior": 48,
+      "missing": 10224031334400
+    },
+    {
+      "knot": "root.F",
+      "exterior": 52,
+      "missing": 98604629360640
+    },
+    {
+      "knot": "root.G",
+      "exterior": 56,
+      "missing": 1267779885465600
+    },
+    {
+      "knot": "root.H",
+      "exterior": 60,
+      "missing": 12227030781788160
+    },
+    {
+      "knot": "rootL.A",
+      "exterior": 64,
+      "missing": 183405461726822400
+    },
+    {
+      "knot": "rootR.A",
+      "exterior": 68,
+      "missing": 2751081925902336000
+    }
+  ],
+  "all_ordered_physical_knots": {
+    "seed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "prelude.second": [
+      1,
+      2,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "prelude.cross0": [
+      3,
+      9,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "prelude.cross1": [
+      4,
+      10,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "prelude.cross2": [
+      5,
+      11,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "prelude.cross3": [
+      6,
+      12,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "root.A": [
+      7,
+      8,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "root.B": [
+      39,
+      40,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "root.C": [
+      41,
+      45,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "root.D": [
+      42,
+      46,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "root.E": [
+      47,
+      51,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+    ],
+    "root.F": [
+      48,
+      52,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "root.G": [
+      53,
+      57,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "root.H": [
+      54,
+      58,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86
+    ],
+    "rootL.A": [
+      49,
+      50,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "rootR.A": [
+      55,
+      56,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ]
+  }
+}

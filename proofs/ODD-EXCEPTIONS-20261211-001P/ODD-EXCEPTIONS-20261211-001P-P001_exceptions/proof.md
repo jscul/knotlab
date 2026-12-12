@@ -1,0 +1,5 @@
+# One parity certificate per missing word
+
+For connected finite Boolean K2 tables using each name at most twice, one parity certificate characterizes each missing exterior word. With reuse the exact degree in characteristic two is the maximum hidden arity. Under uniform pairs at eight the static degree has a random finite cap, whereas in other characteristics even reusable degree is eventually linear for every missing word almost surely.
+
+[Question](../../../research/ODD-EXCEPTIONS-20261211-001/instrument.md) · [Additional comparison](../../../research/ODD-EXCEPTIONS-20261211-001/extension.md) · [Uniqueness and counting](../../../research/ODD-EXCEPTIONS-20261211-001/messages/proof.md) · [Characteristic two](../../../research/ODD-EXCEPTIONS-20261211-001/algebra/proof.md) · [Reusable proofs](../../../research/ODD-EXCEPTIONS-20261211-001/dynamic/proof.md) · [Random order](../../../research/ODD-EXCEPTIONS-20261211-001/random.md) · [Controls](../../../research/ODD-EXCEPTIONS-20261211-001/controls/check.md) · [Independent review](../../../research/ODD-EXCEPTIONS-20261211-001/audit/review.md) · [Context](../../../research/ODD-EXCEPTIONS-20261211-001/prior_work.md)

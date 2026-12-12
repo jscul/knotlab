@@ -1,0 +1,32 @@
+{
+  "acceptance_gate": "Settle the eight-place upper bound in characteristic two or exhibit its obstruction. Test extension to unrestricted Boolean one-place completion tables with at most two uses per name and the random weightings.",
+  "completion_gate": "Individual proof checks, independent challenge of generality and finite verification on parallel names, hidden knots and actual birth histories.",
+  "dependencies": [
+    "GROWN-DEGREE-20261211-001Z"
+  ],
+  "dependency_text": "",
+  "fields": {
+    "groups": [
+      "bases"
+    ],
+    "program": "proof-complexity",
+    "takes": [
+      "GROWN-DEGREE-20261211-001#1",
+      "RANDOM-WIDTH-20261211-001#2"
+    ]
+  },
+  "id": "ODD-EXCEPTIONS-20261211-001",
+  "kind": "epic",
+  "legacy": {},
+  "objective": "B420. G3, G9, G16 and G17. Compare actual proof systems on random growth and test the broader algorithmic consequences of the parity of missing words.",
+  "ownership": {
+    "root": true,
+    "scope_id": "ODD-EXCEPTIONS-20261211-001"
+  },
+  "parent": null,
+  "schema_version": 1,
+  "status": "Complete. The certificate gives a polynomial count for explicit tables. Reusable degree outside characteristic two follows weighted splitting within constant factors. These are restricted systems and direct encodings.",
+  "status_class": "complete",
+  "stop_rule": "At a proof or explicit failed step per claim, with no inference beyond the specified presentation and order.",
+  "title": "Excluding words by parity when the local knots also allow exceptions"
+}

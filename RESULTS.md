@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**567 current results** and 5 superseded ones, from 922 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**569 current results** and 5 superseded ones, from 923 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 128 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 130 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 922 epics with their closures
+- [Epics](#epics): all 923 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -397,6 +397,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · The successful probes for an old input persist** (`UNUSED-PRODUCTS-20261211-001-D002`).
   No successful probe is lost and no newly written name can become a successful probe for a previously tested input. The set of competing products and actual offers can change.
   [proof P001](proofs/UNUSED-PRODUCTS-20261211-001P/UNUSED-PRODUCTS-20261211-001P-P001_unused/proof.md), [epic closure](proofs/UNUSED-PRODUCTS-20261211-001Z/UNUSED-PRODUCTS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Recovering visible groups across arbitrary hidden knots** (`VISIBLE-MAKERS-20261211-001-D001`).
+  A fixed agreement threshold separates names made together from all other pairs, even with hidden knots. The worst-case number of examples is logarithmic in the number of visible names divided by the error probability.
+  [proof P001](proofs/VISIBLE-MAKERS-20261211-001P/VISIBLE-MAKERS-20261211-001P-P001_agreements/proof.md), [epic closure](proofs/VISIBLE-MAKERS-20261211-001Z/VISIBLE-MAKERS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Visible sharing counts under successive completion** (`VISIBLE-MAKERS-20261211-001-D002`).
+  Agreement recovers visible makers and whether different visible makers share zero, one or two names. The history can contain entirely invisible knots.
+  [proof P001](proofs/VISIBLE-MAKERS-20261211-001P/VISIBLE-MAKERS-20261211-001P-P001_agreements/proof.md), [epic closure](proofs/VISIBLE-MAKERS-20261211-001Z/VISIBLE-MAKERS-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · Two whole bindings can favor different products** (`WHOLE-CHOICE-20261211-001-D001`).
   The product and its first advance both complete the required binding, even with another use pending. Only the product is offered for that H advance.
   [proof P001](proofs/WHOLE-CHOICE-20261211-001P/WHOLE-CHOICE-20261211-001P-P001_whole/proof.md), [epic closure](proofs/WHOLE-CHOICE-20261211-001Z/WHOLE-CHOICE-20261211-001Z-P001_decision/proof.md)
@@ -2763,6 +2769,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | A family recognized as the births occur (`TIMELY-RELEASES-20261211-001`) | [closure](proofs/TIMELY-RELEASES-20261211-001Z/TIMELY-RELEASES-20261211-001Z-P001_decision/proof.md) | [folder](research/TIMELY-RELEASES-20261211-001/) |
 | 2026-12-11 | Two separated readers sharing two hidden names (`TWO-READERS-20261211-001`) | [closure](proofs/TWO-READERS-20261211-001Z/TWO-READERS-20261211-001Z-P001_decision/proof.md) | [folder](research/TWO-READERS-20261211-001/) |
 | 2026-12-11 | Choosing the next partner among all unused products (`UNUSED-PRODUCTS-20261211-001`) | [closure](proofs/UNUSED-PRODUCTS-20261211-001Z/UNUSED-PRODUCTS-20261211-001Z-P001_decision/proof.md) | [folder](research/UNUSED-PRODUCTS-20261211-001/) |
+| 2026-12-11 | Which visible names were made together? (`VISIBLE-MAKERS-20261211-001`) | [closure](proofs/VISIBLE-MAKERS-20261211-001Z/VISIBLE-MAKERS-20261211-001Z-P001_decision/proof.md) | [folder](research/VISIBLE-MAKERS-20261211-001/) |
 | 2026-12-11 | Can the whole binding identify a partner already used? (`WHOLE-CHOICE-20261211-001`) | [closure](proofs/WHOLE-CHOICE-20261211-001Z/WHOLE-CHOICE-20261211-001Z-P001_decision/proof.md) | [folder](research/WHOLE-CHOICE-20261211-001/) |
 | 2026-12-11 | Which readings exceed the growing list (`WIDEST-BINDING-20261211-001`) | [closure](proofs/WIDEST-BINDING-20261211-001Z/WIDEST-BINDING-20261211-001Z-P001_decision/proof.md) | [folder](research/WIDEST-BINDING-20261211-001/) |
 | 2026-12-11 | Growth directed by missing words (`WORD-GROWTH-20261211-001`) | [closure](proofs/WORD-GROWTH-20261211-001Z/WORD-GROWTH-20261211-001Z-P001_decision/proof.md) | [folder](research/WORD-GROWTH-20261211-001/) |

@@ -1,0 +1,5 @@
+# Permanently following direct children without hindsight
+
+Under uniform first names followed by uniform partners, finite observation of the eight-place odd-or-constant history yields complete direct families of every fixed finite branching number to depth of order log n almost surely, at every sufficiently late size n. The unordered record certifies those direct links without identifying the historical order. Under uniform legal pairs every such nested chain has a common almost surely finite bound.
+
+[Question](../../../research/TIMELY-RELEASES-20261211-001/instrument.md) · [Timing](../../../research/TIMELY-RELEASES-20261211-001/online/proof.md) · [Erasure](../../../research/TIMELY-RELEASES-20261211-001/erasure/proof.md) · [Physical reading](../../../research/TIMELY-RELEASES-20261211-001/conditional.md) · [Matched orders](../../../research/TIMELY-RELEASES-20261211-001/controls/check.md) · [Review](../../../research/TIMELY-RELEASES-20261211-001/audit/review.md) · [Prior work](../../../research/TIMELY-RELEASES-20261211-001/prior_work.md)

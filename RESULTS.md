@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**558 current results** and 5 superseded ones, from 919 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**561 current results** and 5 superseded ones, from 920 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 119 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 122 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 919 epics with their closures
+- [Epics](#epics): all 920 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -364,6 +364,15 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · An exact test for information surviving paired growth** (`TAIL-READING-20261211-001-D002`).
   Sum the number of knots at each level divided by four to the number of outgoing pairs there. Divergence gives a trivial tail and convergence gives an atomless sequence of signs.
   [proof P001](proofs/TAIL-READING-20261211-001P/TAIL-READING-20261211-001P-P001_tail/proof.md), [epic closure](proofs/TAIL-READING-20261211-001Z/TAIL-READING-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Permanent finite observation of directly nested releases** (`TIMELY-RELEASES-20261211-001-D001`).
+  At all sufficiently late sizes a complete family of any fixed finite branching number reaches depth of order log n almost surely. Every registration is permanent and the child is actually launched.
+  [proof P001](proofs/TIMELY-RELEASES-20261211-001P/TIMELY-RELEASES-20261211-001P-P001_timely/proof.md), [epic closure](proofs/TIMELY-RELEASES-20261211-001Z/TIMELY-RELEASES-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Direct links survive erasing the birth order** (`TIMELY-RELEASES-20261211-001-D002`).
+  The erased record certifies the direct family even though an alternative order may have spent its pairs early. Under equal weight per legal pair all such nested depths have a common finite random bound almost surely.
+  [proof P001](proofs/TIMELY-RELEASES-20261211-001P/TIMELY-RELEASES-20261211-001P-P001_timely/proof.md), [epic closure](proofs/TIMELY-RELEASES-20261211-001Z/TIMELY-RELEASES-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · The conditional contribution of one released pair** (`TIMELY-RELEASES-20261211-001-D003`).
+  Both inputs must agree and their double use admits 34 of 64 words. Splitting either physical input or forgetting the other names restores the full table.
+  [proof P001](proofs/TIMELY-RELEASES-20261211-001P/TIMELY-RELEASES-20261211-001P-P001_timely/proof.md), [epic closure](proofs/TIMELY-RELEASES-20261211-001Z/TIMELY-RELEASES-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · A new advance inherits the earlier dependence** (`UNUSED-PRODUCTS-20261211-001-D001`).
   The all-name test ties at 4 and picks a refused product at 8. A different claim can remove the eligible product from the unused list without removing its offer.
   [proof P001](proofs/UNUSED-PRODUCTS-20261211-001P/UNUSED-PRODUCTS-20261211-001P-P001_unused/proof.md), [epic closure](proofs/UNUSED-PRODUCTS-20261211-001Z/UNUSED-PRODUCTS-20261211-001Z-P001_decision/proof.md)
@@ -2731,6 +2740,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | What the six-name rule carries from one choice to the next (`SIX-CHOICES-20261211-001`) | [closure](proofs/SIX-CHOICES-20261211-001Z/SIX-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/SIX-CHOICES-20261211-001/) |
 | 2026-12-11 | Can one law keep the same binding at different solutions? (`SOURCE-CHOICE-20261211-001`) | [closure](proofs/SOURCE-CHOICE-20261211-001Z/SOURCE-CHOICE-20261211-001Z-P001_decision/proof.md) | [folder](research/SOURCE-CHOICE-20261211-001/) |
 | 2026-12-11 | Information surviving beyond every finite list at bounded arity (`TAIL-READING-20261211-001`) | [closure](proofs/TAIL-READING-20261211-001Z/TAIL-READING-20261211-001Z-P001_decision/proof.md) | [folder](research/TAIL-READING-20261211-001/) |
+| 2026-12-11 | A family recognized as the births occur (`TIMELY-RELEASES-20261211-001`) | [closure](proofs/TIMELY-RELEASES-20261211-001Z/TIMELY-RELEASES-20261211-001Z-P001_decision/proof.md) | [folder](research/TIMELY-RELEASES-20261211-001/) |
 | 2026-12-11 | Two separated readers sharing two hidden names (`TWO-READERS-20261211-001`) | [closure](proofs/TWO-READERS-20261211-001Z/TWO-READERS-20261211-001Z-P001_decision/proof.md) | [folder](research/TWO-READERS-20261211-001/) |
 | 2026-12-11 | Choosing the next partner among all unused products (`UNUSED-PRODUCTS-20261211-001`) | [closure](proofs/UNUSED-PRODUCTS-20261211-001Z/UNUSED-PRODUCTS-20261211-001Z-P001_decision/proof.md) | [folder](research/UNUSED-PRODUCTS-20261211-001/) |
 | 2026-12-11 | Can the whole binding identify a partner already used? (`WHOLE-CHOICE-20261211-001`) | [closure](proofs/WHOLE-CHOICE-20261211-001Z/WHOLE-CHOICE-20261211-001Z-P001_decision/proof.md) | [folder](research/WHOLE-CHOICE-20261211-001/) |

@@ -1,0 +1,3 @@
+# Which part of the earlier argument used foresight?
+
+The [release bound](../SHARED-PROOFS-20261211-001/supply/proof.md) proves the existence of a complete binary family to logarithmic depth. It chooses successful subfamilies by their later outcomes. A [different unordered observer](../INTRINSIC-FORKS-20261211-001/decision.md) kept actual single children at selected levels under uniform pairs. Its [three-use threshold](../DELAYED-MARKS-20261211-001/decision.md) applies to candidate marks, a different demand from certifying a released pair. We ask which steps of this first construction can be done as growth proceeds, and what remains after the order is gone.

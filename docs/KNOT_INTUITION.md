@@ -2351,6 +2351,8 @@ So holes come in two kinds:
 4. **Dynamics.** Are loops better modeled as processes whose outputs over time
    are the data, and does the static definition survive that change?
 
+   **2026-12-11 · Can observations show which names were made together?** At eight places, equal weighting of complete assignments gives a small preference for letters from a common maker to agree. Other makers cannot imitate its size. **Intuition.** The way one counts solutions can carry a record of a meeting that possible words alone obscure. [Agreement test](../research/VISIBLE-MAKERS-20261211-001/decision.md)
+
    **2026-12-11 · Which continuing relationships can one solution need?** At one use of a released pair hold the other available letters at their actual values. They can require the pair to agree. One solution can carry that requirement along a whole nested line, but cannot carry it into both separated parts. **Intuition.** A history of possibilities can hold more continuing relationships than one way of filling it can witness. [Exceptional lines and sampled words](../research/RELEASE-CONTEXT-20261211-001/decision.md)
 
    **2026-12-11 · Does one wide binding need a wide knot?** Split the missing words by the choices on two lists of names. At each join of a smallest realization with one exposure per measured name, the two sides need agree on at most one bit. **Intuition.** Agreement about an impossibility can reveal where smaller knots suffice. Repeated measurements change the answer. [Exact replacement and observations](../research/ARITY-TEST-20261211-001/decision.md)

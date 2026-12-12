@@ -610,6 +610,7 @@ evidence: results and their status come from the records each entry links.
 | [A552](#a552--following-the-direct-uses-of-a-released-pair) | Following the direct uses of a released pair | scaffold | Assumed |
 | [A553](#a553--fewest-places-in-an-exact-realization-of-a-reading) | Fewest places in an exact realization of a reading | scaffold | Assumed |
 | [A554](#a554--witnessing-each-release-in-the-same-physical-solution) | Witnessing each release in the same physical solution | scaffold | Assumed |
+| [A555](#a555--reading-visible-groups-from-independent-solutions) | Reading visible groups from independent solutions | scaffold | Assumed |
 
 ## Entries
 
@@ -10075,3 +10076,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Choose letters permanently as births occur, change their weighting or compare a weaker statistical signal.
 - **History.**
   - 2026-12-11 · [Question](../research/RELEASE-CONTEXT-20261211-001/instrument.md) · [Nested lines](../research/RELEASE-CONTEXT-20261211-001/persistence/proof.md) · [Observed freedom](../research/RELEASE-CONTEXT-20261211-001/freedom.md) · [Decision](../research/RELEASE-CONTEXT-20261211-001/decision.md). A single solution cannot require both separated releases.
+
+### A555 · Reading visible groups from independent solutions
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Reveal the same named available letters on independent assignments of one fixed growth history. Compare uniform full physical counts at the current cutoff with successive uniform completions. Ask for the grouping by maker.
+- **Why.** Exposed letters can have a common maker even if other knots are hidden completely.
+- **Rests on it.** The uniform separation and logarithmic worst-case example count at eight, and sharing counts under successive sampling.
+- **Challenge.** Vary the observation cutoff, hide the identities between samples or require recovery of the invisible knots.
+- **History.**
+  - 2026-12-11 · [Question](../research/VISIBLE-MAKERS-20261211-001/instrument.md) · [Full counts](../research/VISIBLE-MAKERS-20261211-001/physical/proof.md) · [Decision](../research/VISIBLE-MAKERS-20261211-001/decision.md). The visible partition survives under both draws.

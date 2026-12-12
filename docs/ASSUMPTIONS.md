@@ -584,6 +584,7 @@ evidence: results and their status come from the records each entry links.
 | [A526](#a526--learn-a-future-choice-from-possible-words-or-their-witnesses) | Learn a future choice from possible words or their witnesses | scaffold | Assumed |
 | [A527](#a527--how-hard-a-missing-word-is-to-prove) | How hard a missing word is to prove | scaffold | Assumed |
 | [A528](#a528--which-information-to-keep-about-the-harmonies) | Which information to keep about the harmonies | scaffold | Assumed |
+| [A529](#a529--which-depths-a-bond-must-reach-together) | Which depths a bond must reach together | scaffold | Assumed |
 
 ## Entries
 
@@ -9760,3 +9761,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Recover an arithmetic operation without supplying the original cyclic law. Compare the selected words under other ways of counting repeated pair occurrences or on an independent harmony.
 - **History.**
   - 2026-12-11 · [Design](../research/ODD-RECOVERY-20261211-001/instrument.md) · [Results](../research/ODD-RECOVERY-20261211-001/decision.md) · [Independent review](../research/ODD-RECOVERY-20261211-001/audit/review.md). All three periods permit recovery from a single comparison. Equal unit cost per pair excludes all the strict words at 73.
+
+### A529 · Which depths a bond must reach together
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Measure the fewest members of a minimal constrained set meeting both requested levels. Allow the members and target to vary with the depths. In the living recursive limit admit the covered calls and arbitrary additional members. In the addressed case fix the first level and require one uniform bound at every positive separation and every common stopping depth reaching it.
+- **Why.** The earlier tests left open whether boundedness is decidable without guessing a size bound. A path chosen once and a target chosen afresh can give different answers.
+- **Rests on it.** The supplied finite description, limit, eligibility, height synchronization and projection reading matter. A separate control permits general Boolean block tables. It is outside the original law.
+- **Challenge.** Require the target to follow a single infinite path. Ask whether bounded pieces at the two ends always suffice for the original addressed placements with three-name knots, rather than for general block tables.
+- **History.**
+  - 2026-12-11 · [Questions](../research/BOUNDED-REACH-20261211-001/instrument.md) · [Results](../research/BOUNDED-REACH-20261211-001/decision.md) · [Review](../research/BOUNDED-REACH-20261211-001/audit/review.md). Both boundedness questions admit decisions. A general block example needs names at the last level and cannot be transferred directly to the three-name law.

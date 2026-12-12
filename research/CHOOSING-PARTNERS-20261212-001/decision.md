@@ -42,3 +42,41 @@
 **Scaffolds:** Two prepared starts, the rule choosing among legal pairs, the information included in each inspection and the controlled interruptions. No weighting on histories.
 
 **Basket:** Took B427. The earlier question about recovering order (ORDER-FREE-20261210-001#2) is related, but erased order need not prevent the next choice here. The repeated-deletion control (FIX-PATTERNS-20261210-001#1) asks about a different family.
+
+## Final report as sent
+
+2026-12-12 10:26 PST
+
+**Yes. A fixed rule can keep the yes → no → yes rhythm going indefinitely from the present knots alone.** The question each round is whether two new groups can meet. On both seven-knot starts we can erase the birth order, group names and step counter. The rule still supplies a preference among legal births.
+
+One legal pair has to wait. A birth elsewhere changes how many fresh knots share exactly one name with a knot that has used all its names. The count falls from three to two. Now the waiting pair qualifies. Its own knot hasn’t changed.
+
+**Two inspections suffice, and one can fail.** Starting at the knots holding a proposed pair, look at the knots sharing names with them, then one round farther. Read which knots share names and how many each shares. That identifies the next choices up to renaming. [Proof and working rule](https://github.com/jscul/knotlab/blob/main/research/CHOOSING-PARTNERS-20261212-001/local/proof.md)
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Choosing the next meeting | **Proved** | Every interchangeable choice keeps the rule going |
+| Allowed words alone | Lose physical identity | In one start, 45 pairs look alike where the rule selects 15 |
+| After an interruption | Birth order can be lost | Identical knots give 16 versus 24 choices if we insist on using the first-born group |
+| Growth choosing its own rhythm | Open | The original law permits other meetings at every step |
+
+The extra 30 pairs can reproduce the same future allowed words under matching choices. **Keeping the rhythm may be easier than recovering exactly who made it.**
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can the rhythm recover after an interruption? | 3/3 — Barrier | 2/3 — Testable | Try every extra birth after the opening crosses → two more alternations, a clash or 15 births | Selected · deferred |
+| 2 | Can counting hidden solutions distinguish the 15 pairs? | 2/3 — Substantial | 3/3 — Ready | Compare the exchanged groups → different counts or an exact tie | Alternative · deferred |
+
+**STOP** on the original question. I’d pursue **#1**. One interruption already changed the chosen group while preserving the next refusal. That gives us a concrete way to test whether the rhythm can recover through a different group. **#2** has a direct counting test for what the allowed words hide.
+
+**Corrections:** None.
+
+**Goals:** B427 answered. G5, G16 and G18 advanced. B428 records #1.
+
+**Assumptions:** A559 tested. A562 and A563 added.
+
+**Scaffolds:** Two prepared starts, the selection rule and the information available at each inspection.
+
+**Basket:** [Proofs, replays and independent review](https://github.com/jscul/knotlab/blob/main/research/CHOOSING-PARTNERS-20261212-001/decision.md) published. The advisor’s proposed controls passed. The replay agreed through 27 knots per history. An unrelated instruction edit still fails the repository policy check.

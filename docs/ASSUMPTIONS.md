@@ -590,6 +590,7 @@ evidence: results and their status come from the records each entry links.
 | [A532](#a532--counting-histories-by-the-cheapest-exclusion) | Counting histories by the cheapest exclusion | scaffold | Assumed |
 | [A533](#a533--ruling-out-a-word-by-a-polynomial-identity) | Ruling out a word by a polynomial identity | scaffold | Assumed |
 | [A534](#a534--two-separated-readers-with-their-selectors-in-the-word) | Two separated readers with their selectors in the word | scaffold | Assumed |
+| [A535](#a535--what-a-free-cutoff-means-for-counting) | What a free cutoff means for counting | scaffold | Assumed |
 
 ## Entries
 
@@ -9834,3 +9835,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Produce a strict excess at unequal masses by ordinary growth alone, with no imposed multiplicities. Check the compulsory answer patterns before optimizing a score.
 - **History.**
   - 2026-12-11 · [Design](../research/TWO-READERS-20261211-001/instrument.md) · [Findings](../research/TWO-READERS-20261211-001/decision.md) · [Review](../research/TWO-READERS-20261211-001/audit/review.md). Equal chances force a bound of two. The contrasting supplied examples do not establish an ordinary realization.
+
+### A535 · What a free cutoff means for counting
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Condition on a fixed growth order. Count complete physical assignments on a finite induced part with all boundary letters free. Read earlier probabilities along increasing exhaustions. Test the two-input rule permitting odd totals and constants with finite even arities at least six, including different arities at different births.
+- **Why.** The source comparison in A531 addressed every limiting distribution without establishing that they agree.
+- **Rests on it.** The order, uniform counting, end conditions and growth rule. The paired rising-arity example and the contrasting fixed terminal letters are supplied.
+- **Challenge.** Ask whether a sequence remains readable outside every finite list at fixed arity. Compare observations of all distant names with conditioning on a chosen deterministic word.
+- **History.**
+  - 2026-12-11 · [Comparison](../research/LIMIT-WEIGHT-20261211-001/instrument.md) · [Results](../research/LIMIT-WEIGHT-20261211-001/decision.md) · [Review](../research/LIMIT-WEIGHT-20261211-001/audit/review.md). One free law per order, with distinct consequences for finite changes at bounded and unbounded arity.

@@ -1,0 +1,7 @@
+# Additional rate test before extending the bounds
+
+With a candidate power $\alpha=\lambda/4$ for individual collections and a separation proof that can use a restricted set of links, test **matching bounds for width and the logarithm of length**. Keep the [law, weighting and encoding](instrument.md) unchanged.
+
+1. Use the proof that the true menu partitions into separate complete menus. Retain all mixed groups simultaneously. Track a sum of squared weights over the menus, with weight $a_s$ for a group of size $s$ and one quarter per other name. Charge released pairs separately. Bound the maximum menu ever present through size $n$ and use its earlier and later membership to give a proof upper bound. Check that a menu broken into several children cannot later reunite.
+2. In the split test retain just the old tree, the selected forest connections and temporary links actually used to charge a coloring. Reduce to a connected presentation of order the number of marks by fixing letters outside and identifying letters on the intervening chains with appropriate signs. Check that every original clause becomes an allowed axiom or tautology, that resolution survives collisions of variables, and that the reduced presentation still needs linear width in its own size. Test all later extensions, as the missing word may change.
+3. Stop at a matching exponent for both measures, or the surviving upper and lower bounds and the failed step. No comparison of unrestricted algorithms. The recorded rates are a proof target, not an extrapolation from finite data.

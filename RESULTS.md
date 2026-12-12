@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**529 current results** and 5 superseded ones, from 907 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**531 current results** and 5 superseded ones, from 908 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -20,7 +20,7 @@ How to read an entry:
 ## Lines of work
 
 - [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 105 results
-- [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 29 results
+- [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 31 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 32 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 907 epics with their closures
+- [Epics](#epics): all 908 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -436,6 +436,12 @@ How deep a hidden bit is: degree and size of refutations of charge networks, and
 - **2026-12-11 · Counting completions under a promise of possibility** (`HARD-BINDING-20261211-001-D003`).
   Counting satisfying assignments reduces by polynomially many exact queries to counting hidden completions of possible words. Equal named support need not fix these counts.
   [proof P001](proofs/HARD-BINDING-20261211-001P/HARD-BINDING-20261211-001P-P001_threshold/proof.md), [epic closure](proofs/HARD-BINDING-20261211-001Z/HARD-BINDING-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Exact size exponent for a continuing collection** (`MANY-MAKERS-WIDTH-20261211-001-D001`).
+  Every tracked collection surviving from a finite launch grows with exponent equal to one quarter of the positive root of the stated quartic. Each of its four size classes converges to a positive random multiple of the same power.
+  [proof P001](proofs/MANY-MAKERS-WIDTH-20261211-001P/MANY-MAKERS-WIDTH-20261211-001P-P001_weighted/proof.md), [epic closure](proofs/MANY-MAKERS-WIDTH-20261211-001Z/MANY-MAKERS-WIDTH-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · A change of proof exponent under two natural draws** (`MANY-MAKERS-WIDTH-20261211-001-D002`).
+  With uniform first names both width and logarithm of proof length have that same sublinear power almost surely for every late missing word. With uniform unordered pairs both measures grow linearly.
+  [proof P001](proofs/MANY-MAKERS-WIDTH-20261211-001P/MANY-MAKERS-WIDTH-20261211-001P-P001_weighted/proof.md), [epic closure](proofs/MANY-MAKERS-WIDTH-20261211-001Z/MANY-MAKERS-WIDTH-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · A unique parity certificate for every missing word** (`ODD-EXCEPTIONS-20261211-001-D001`).
   Distinct missing words and legal two-input offers can be counted in polynomial time by one parity bit per group. Counting the completions of one possible word can still be hard.
   [proof P001](proofs/ODD-EXCEPTIONS-20261211-001P/ODD-EXCEPTIONS-20261211-001P-P001_exceptions/proof.md), [epic closure](proofs/ODD-EXCEPTIONS-20261211-001Z/ODD-EXCEPTIONS-20261211-001Z-P001_decision/proof.md)
@@ -2624,6 +2630,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Can hidden choices be learned before they matter? (`LEARN-PAIRING-20261211-001`) | [closure](proofs/LEARN-PAIRING-20261211-001Z/LEARN-PAIRING-20261211-001Z-P001_decision/proof.md) | [folder](research/LEARN-PAIRING-20261211-001/) |
 | 2026-12-11 | When the full counts at increasing cutoffs give a single weighting (`LIMIT-WEIGHT-20261211-001`) | [closure](proofs/LIMIT-WEIGHT-20261211-001Z/LIMIT-WEIGHT-20261211-001Z-P001_decision/proof.md) | [folder](research/LIMIT-WEIGHT-20261211-001/) |
 | 2026-12-11 | A binding on available names alone (`LIVE-READING-20261211-001`) | [closure](proofs/LIVE-READING-20261211-001Z/LIVE-READING-20261211-001Z-P001_decision/proof.md) | [folder](research/LIVE-READING-20261211-001/) |
+| 2026-12-11 | Hard proofs when many parts keep producing (`MANY-MAKERS-WIDTH-20261211-001`) | [closure](proofs/MANY-MAKERS-WIDTH-20261211-001Z/MANY-MAKERS-WIDTH-20261211-001Z-P001_decision/proof.md) | [folder](research/MANY-MAKERS-WIDTH-20261211-001/) |
 | 2026-12-11 | Excluding words by parity when the local knots also allow exceptions (`ODD-EXCEPTIONS-20261211-001`) | [closure](proofs/ODD-EXCEPTIONS-20261211-001Z/ODD-EXCEPTIONS-20261211-001Z-P001_decision/proof.md) | [folder](research/ODD-EXCEPTIONS-20261211-001/) |
 | 2026-12-11 | Recovering addition and competing preferences from odd harmonies (`ODD-RECOVERY-20261211-001`) | [closure](proofs/ODD-RECOVERY-20261211-001Z/ODD-RECOVERY-20261211-001Z-P001_decision/proof.md) | [folder](research/ODD-RECOVERY-20261211-001/) |
 | 2026-12-11 | When pairs of letters reveal an earlier meeting (`PAIRED-STATS-20261211-001`) | [closure](proofs/PAIRED-STATS-20261211-001Z/PAIRED-STATS-20261211-001Z-P001_decision/proof.md) | [folder](research/PAIRED-STATS-20261211-001/) |

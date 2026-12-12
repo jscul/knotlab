@@ -1,0 +1,5 @@
+# Why take a different first name?
+
+[Equal weights on legal unordered pairs](../RANDOM-WIDTH-20261211-001/decision.md) gave a quadratic supply of choices and linear least clause width eventually, with probability one. The argument that counted descriptions of whole histories used that abundant supply. Under [equal weights on eligible first names](../EIGHT-MAKERS-20261211-001/decision.md), even a part with a single pair keeps its chance to act, and different parts keep making further parts at each finite depth. The earlier width argument in this case only gave divergence. Counting every choice as if it came from a big set could give a false rate.
+
+Use the [actual projection identities](../EIGHT-MAKERS-20261211-001/proof/identities.md), the [earlier lower test on restricted sets](../RANDOM-WIDTH-20261211-001/count/proof.md), and the [direct width criterion](../HARD-BINDING-20261211-001/decision.md). Our comparison asks for a rate in all the births, even the ones spent on small parts. The candidate power and the exchangeability test were suggested before proof. A successful lower estimate does not make the exponent exact.

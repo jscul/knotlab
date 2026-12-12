@@ -1,0 +1,5 @@
+# Sharp resolution rates with many continuing makers
+
+When each eligible first name is equally probable and the partner is uniform, both resolution width and log size have order n to the power 0.87382233467 and further digits given by the positive quartic root divided by four. This holds for all missing words simultaneously at all sufficiently late stages almost surely.
+
+[Question](../../../research/MANY-MAKERS-WIDTH-20261211-001/instrument.md) · [Extension](../../../research/MANY-MAKERS-WIDTH-20261211-001/extension.md) · [Growth](../../../research/MANY-MAKERS-WIDTH-20261211-001/growth/proof.md) · [Splitting](../../../research/MANY-MAKERS-WIDTH-20261211-001/split/proof.md) · [Rate proof](../../../research/MANY-MAKERS-WIDTH-20261211-001/rates.md) · [Controls](../../../research/MANY-MAKERS-WIDTH-20261211-001/controls/check.md) · [Independent review](../../../research/MANY-MAKERS-WIDTH-20261211-001/audit/review.md) · [Context](../../../research/MANY-MAKERS-WIDTH-20261211-001/prior_work.md)

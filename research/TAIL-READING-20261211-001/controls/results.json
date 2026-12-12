@@ -1,0 +1,996 @@
+{
+  "matching": [
+    {
+      "fresh_names": 4,
+      "routed_integer_units_per_constant": 64,
+      "single_input_disagreement_coalescence": "1/9",
+      "two_input_disagreements_mean_new_disagreements": "25/27",
+      "two_input_disagreements_maximum_new_disagreements": 2
+    },
+    {
+      "fresh_names": 6,
+      "routed_integer_units_per_constant": 1024,
+      "single_input_disagreement_coalescence": "1/33",
+      "two_input_disagreements_mean_new_disagreements": "467/968",
+      "two_input_disagreements_maximum_new_disagreements": 2
+    },
+    {
+      "fresh_names": 8,
+      "routed_integer_units_per_constant": 16384,
+      "single_input_disagreement_coalescence": "1/129",
+      "two_input_disagreements_mean_new_disagreements": "49477/266256",
+      "two_input_disagreements_maximum_new_disagreements": 2
+    },
+    {
+      "fresh_names": 10,
+      "routed_integer_units_per_constant": 262144,
+      "single_input_disagreement_coalescence": "1/513",
+      "two_input_disagreements_mean_new_disagreements": "2112103/33685632",
+      "two_input_disagreements_maximum_new_disagreements": 2
+    }
+  ],
+  "cross_e6": {
+    "rows": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        2,
+        6,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        3,
+        7,
+        14,
+        15,
+        16,
+        17
+      ],
+      [
+        10,
+        11,
+        18,
+        19,
+        20,
+        21
+      ]
+    ],
+    "observed_names": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "comparisons": {
+      "one_earlier_letter_changes": {
+        "complete_counts": {
+          "whole_observation": "4946049/31162666",
+          "parity_of_whole_observation": "146328/15581333",
+          "best_single_letter": "56844/916549"
+        },
+        "successive_uniform": {
+          "whole_observation": "95/648",
+          "parity_of_whole_observation": "28/2187",
+          "best_single_letter": "1/18"
+        }
+      },
+      "all_earlier_letters_complemented": {
+        "complete_counts": {
+          "whole_observation": "691/5623",
+          "parity_of_whole_observation": "0",
+          "best_single_letter": "387/5623"
+        },
+        "successive_uniform": {
+          "whole_observation": "55/486",
+          "parity_of_whole_observation": "0",
+          "best_single_letter": "5/81"
+        }
+      }
+    },
+    "completion_totals_by_seed": [
+      5623,
+      5542,
+      5623
+    ],
+    "unconditioned_seed_protocol_difference": "44984/1520361",
+    "one_seed_protocol_difference": "1883939/43724448"
+  },
+  "untouched_birth": [
+    {
+      "rows": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          6,
+          10,
+          11,
+          12,
+          13
+        ]
+      ],
+      "complete_count_first_name_zero": [
+        "45/77",
+        "10/19"
+      ],
+      "successive_uniform_first_name_zero": [
+        "5/9",
+        "5/9"
+      ],
+      "complete_count_variation": "85/1463",
+      "successive_uniform_variation": "0"
+    },
+    {
+      "rows": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        [
+          3,
+          4,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          14,
+          15,
+          18,
+          19,
+          20,
+          21
+        ]
+      ],
+      "complete_count_first_name_zero": [
+        "45/77",
+        "10/19"
+      ],
+      "successive_uniform_first_name_zero": [
+        "5/9",
+        "5/9"
+      ],
+      "complete_count_variation": "85/1463",
+      "successive_uniform_variation": "0"
+    }
+  ],
+  "abstract_weighted_local_obstruction": {
+    "weights": "abstract product with probability 7/10 of one per letter",
+    "constant_under_equal_input": "27/1651",
+    "constant_under_mixed_input": "81/5128",
+    "strictly_excess_constant_mass": "4725/8466328"
+  },
+  "asymmetric_6_6_8": {
+    "conditional_part_knots": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        4,
+        5,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    ],
+    "observations": [
+      {
+        "observed_depth": 1,
+        "observed_names": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "message_rows_checked": 16,
+        "complete_counts": {
+          "orientation_comparison": {
+            "whole_observation": "99/835",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "99/835"
+          },
+          "equal_mixture_vs_mixed": "736/835",
+          "max_conditional_variation": "736/835",
+          "all_observed_pairs_mixed_given_each_input": [
+            "0",
+            "256/553",
+            "256/553",
+            "0"
+          ],
+          "free_input_equal_to_mixed_ratio": "2505/2212",
+          "mean_absolute_parity_bias": "4123/4717",
+          "centered_parity_error": "19536384/22250089",
+          "mean_absolute_orientation_bias": "297/4717",
+          "full_physical_assignments_by_entering_word": [
+            2505,
+            2212,
+            2212,
+            2505
+          ]
+        },
+        "successive_uniform": {
+          "orientation_comparison": {
+            "whole_observation": "1/9",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "1/9"
+          },
+          "equal_mixture_vs_mixed": "8/9",
+          "max_conditional_variation": "8/9",
+          "all_observed_pairs_mixed_given_each_input": [
+            "0",
+            "1/2",
+            "1/2",
+            "0"
+          ],
+          "common_integer_probability_denominator": 5474304
+        },
+        "one_input_protocol_difference": "172/7515"
+      },
+      {
+        "observed_depth": 2,
+        "observed_names": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "message_rows_checked": 1024,
+        "complete_counts": {
+          "orientation_comparison": {
+            "whole_observation": "41/2505",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "11/835"
+          },
+          "equal_mixture_vs_mixed": "351488/461755",
+          "max_conditional_variation": "351488/461755",
+          "all_observed_pairs_mixed_given_each_input": [
+            "128/2505",
+            "0",
+            "0",
+            "128/2505"
+          ],
+          "free_input_equal_to_mixed_ratio": "2505/2212",
+          "mean_absolute_parity_bias": "3563/4717",
+          "centered_parity_error": "16871424/22250089",
+          "mean_absolute_orientation_bias": "41/4717",
+          "full_physical_assignments_by_entering_word": [
+            2505,
+            2212,
+            2212,
+            2505
+          ]
+        },
+        "successive_uniform": {
+          "orientation_comparison": {
+            "whole_observation": "41/2673",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "1/81"
+          },
+          "equal_mixture_vs_mixed": "188/243",
+          "max_conditional_variation": "188/243",
+          "all_observed_pairs_mixed_given_each_input": [
+            "16/297",
+            "0",
+            "0",
+            "16/297"
+          ],
+          "common_integer_probability_denominator": 5474304
+        },
+        "one_input_protocol_difference": "784253/35711280"
+      }
+    ]
+  },
+  "cross_e8": {
+    "rows": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        2,
+        8,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        3,
+        9,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    ],
+    "observed_names": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "comparisons": {
+      "one_earlier_letter_changes": {
+        "complete_counts": {
+          "whole_observation": "54627575/1216090984",
+          "parity_of_whole_observation": "4256640/152011373",
+          "best_single_letter": "2338603/152011373"
+        },
+        "successive_uniform": {
+          "whole_observation": "1535/34848",
+          "parity_of_whole_observation": "992/35937",
+          "best_single_letter": "1/66"
+        }
+      },
+      "all_earlier_letters_complemented": {
+        "complete_counts": {
+          "whole_observation": "1081/34889",
+          "parity_of_whole_observation": "0",
+          "best_single_letter": "553/34889"
+        },
+        "successive_uniform": {
+          "whole_observation": "731/23958",
+          "parity_of_whole_observation": "0",
+          "best_single_letter": "17/1089"
+        }
+      }
+    },
+    "completion_totals_by_seed": [
+      34889,
+      34856,
+      34889
+    ],
+    "unconditioned_seed_protocol_difference": "1116448/145072785",
+    "one_seed_protocol_difference": "3413456/417935331"
+  },
+  "paired_with_terminal": {
+    "conditional_part_knots": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ]
+    ],
+    "observations": [
+      {
+        "observed_depth": 1,
+        "observed_names": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "message_rows_checked": 16,
+        "complete_counts": {
+          "orientation_comparison": {
+            "whole_observation": "9/77",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "9/77"
+          },
+          "equal_mixture_vs_mixed": "68/77",
+          "max_conditional_variation": "68/77",
+          "all_observed_pairs_mixed_given_each_input": [
+            "0",
+            "8/17",
+            "8/17",
+            "0"
+          ],
+          "free_input_equal_to_mixed_ratio": "77/68",
+          "mean_absolute_parity_bias": "127/145",
+          "centered_parity_error": "18496/21025",
+          "mean_absolute_orientation_bias": "9/145",
+          "full_physical_assignments_by_entering_word": [
+            77,
+            68,
+            68,
+            77
+          ]
+        },
+        "successive_uniform": {
+          "orientation_comparison": {
+            "whole_observation": "1/9",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "1/9"
+          },
+          "equal_mixture_vs_mixed": "8/9",
+          "max_conditional_variation": "8/9",
+          "all_observed_pairs_mixed_given_each_input": [
+            "0",
+            "1/2",
+            "1/2",
+            "0"
+          ],
+          "common_integer_probability_denominator": 5184
+        },
+        "one_input_protocol_difference": "20/693"
+      },
+      {
+        "observed_depth": 2,
+        "observed_names": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "message_rows_checked": 16,
+        "complete_counts": {
+          "orientation_comparison": {
+            "whole_observation": "1/77",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "1/77"
+          },
+          "equal_mixture_vs_mixed": "64/1309",
+          "max_conditional_variation": "135/2618",
+          "all_observed_pairs_mixed_given_each_input": [
+            "16/77",
+            "4/17",
+            "4/17",
+            "16/77"
+          ],
+          "free_input_equal_to_mixed_ratio": "77/68",
+          "mean_absolute_parity_bias": "9/145",
+          "centered_parity_error": "1024/21025",
+          "mean_absolute_orientation_bias": "1/145",
+          "full_physical_assignments_by_entering_word": [
+            77,
+            68,
+            68,
+            77
+          ]
+        },
+        "successive_uniform": {
+          "orientation_comparison": {
+            "whole_observation": "1/81",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "1/81"
+          },
+          "equal_mixture_vs_mixed": "4/81",
+          "max_conditional_variation": "67/1296",
+          "all_observed_pairs_mixed_given_each_input": [
+            "2/9",
+            "1/4",
+            "1/4",
+            "2/9"
+          ],
+          "common_integer_probability_denominator": 5184
+        },
+        "one_input_protocol_difference": "160/6237"
+      }
+    ]
+  },
+  "paired_regular": {
+    "conditional_part_knots": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        6,
+        7,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        8,
+        9,
+        14,
+        15,
+        16,
+        17
+      ],
+      [
+        4,
+        5,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        18,
+        19,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        20,
+        21,
+        26,
+        27,
+        28,
+        29
+      ]
+    ],
+    "observations": [
+      {
+        "observed_depth": 1,
+        "observed_names": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "message_rows_checked": 16,
+        "complete_counts": {
+          "orientation_comparison": {
+            "whole_observation": "657/5297",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "657/5297"
+          },
+          "equal_mixture_vs_mixed": "4640/5297",
+          "max_conditional_variation": "4640/5297",
+          "all_observed_pairs_mixed_given_each_input": [
+            "0",
+            "336400/768049",
+            "336400/768049",
+            "0"
+          ],
+          "free_input_equal_to_mixed_ratio": "3480129/3072196",
+          "mean_absolute_parity_bias": "5689027/6552325",
+          "centered_parity_error": "7492422449664/8586592581125",
+          "mean_absolute_orientation_bias": "431649/6552325",
+          "full_physical_assignments_by_entering_word": [
+            3480129,
+            3072196,
+            3072196,
+            3480129
+          ]
+        },
+        "successive_uniform": {
+          "orientation_comparison": {
+            "whole_observation": "1/9",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "1/9"
+          },
+          "equal_mixture_vs_mixed": "8/9",
+          "max_conditional_variation": "8/9",
+          "all_observed_pairs_mixed_given_each_input": [
+            "0",
+            "1/2",
+            "1/2",
+            "0"
+          ],
+          "common_integer_probability_denominator": 10030613004288
+        },
+        "one_input_protocol_difference": "616/47673"
+      },
+      {
+        "observed_depth": 2,
+        "observed_names": [
+          6,
+          7,
+          8,
+          9,
+          18,
+          19,
+          20,
+          21
+        ],
+        "message_rows_checked": 256,
+        "complete_counts": {
+          "orientation_comparison": {
+            "whole_observation": "11097/386681",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "81/5297"
+          },
+          "equal_mixture_vs_mixed": "199960985600/296989955369",
+          "max_conditional_variation": "199960985600/296989955369",
+          "all_observed_pairs_mixed_given_each_input": [
+            "0",
+            "65536/768049",
+            "65536/768049",
+            "0"
+          ],
+          "free_input_equal_to_mixed_ratio": "3480129/3072196",
+          "mean_absolute_parity_bias": "175099/262093",
+          "centered_parity_error": "1151775277056/1717318516225",
+          "mean_absolute_orientation_bias": "99873/6552325",
+          "full_physical_assignments_by_entering_word": [
+            3480129,
+            3072196,
+            3072196,
+            3480129
+          ]
+        },
+        "successive_uniform": {
+          "orientation_comparison": {
+            "whole_observation": "17/729",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "1/81"
+          },
+          "equal_mixture_vs_mixed": "520/729",
+          "max_conditional_variation": "520/729",
+          "all_observed_pairs_mixed_given_each_input": [
+            "0",
+            "1/8",
+            "1/8",
+            "0"
+          ],
+          "common_integer_probability_denominator": 10030613004288
+        },
+        "one_input_protocol_difference": "2756/47673"
+      },
+      {
+        "observed_depth": 3,
+        "observed_names": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "message_rows_checked": 65536,
+        "complete_counts": {
+          "orientation_comparison": {
+            "whole_observation": "2193/386681",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "9/5297"
+          },
+          "equal_mixture_vs_mixed": "375149821952/890969866107",
+          "max_conditional_variation": "375149821952/890969866107",
+          "all_observed_pairs_mixed_given_each_input": [
+            "0",
+            "4096/768049",
+            "4096/768049",
+            "0"
+          ],
+          "free_input_equal_to_mixed_ratio": "3480129/3072196",
+          "mean_absolute_parity_bias": "2739069/6552325",
+          "centered_parity_error": "18007191453696/42932962905625",
+          "mean_absolute_orientation_bias": "19737/6552325",
+          "full_physical_assignments_by_entering_word": [
+            3480129,
+            3072196,
+            3072196,
+            3480129
+          ]
+        },
+        "successive_uniform": {
+          "orientation_comparison": {
+            "whole_observation": "21896/4782969",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "1/729"
+          },
+          "equal_mixture_vs_mixed": "2197000/4782969",
+          "max_conditional_variation": "2197000/4782969",
+          "all_observed_pairs_mixed_given_each_input": [
+            "0",
+            "1/128",
+            "1/128",
+            "0"
+          ],
+          "common_integer_probability_denominator": 10030613004288
+        },
+        "one_input_protocol_difference": "33442295344/616494411963"
+      }
+    ]
+  },
+  "paired_e8_root": {
+    "conditional_part_knots": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        4,
+        5,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    ],
+    "observations": [
+      {
+        "observed_depth": 1,
+        "observed_names": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "message_rows_checked": 64,
+        "complete_counts": {
+          "orientation_comparison": {
+            "whole_observation": "297/9137",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "297/9137"
+          },
+          "equal_mixture_vs_mixed": "8840/9137",
+          "max_conditional_variation": "8840/9137",
+          "all_observed_pairs_mixed_given_each_input": [
+            "2048/9137",
+            "0",
+            "0",
+            "2048/9137"
+          ],
+          "free_input_equal_to_mixed_ratio": "9137/8840",
+          "mean_absolute_parity_bias": "17383/17977",
+          "centered_parity_error": "312582400/323172529",
+          "mean_absolute_orientation_bias": "297/17977",
+          "full_physical_assignments_by_entering_word": [
+            9137,
+            8840,
+            8840,
+            9137
+          ]
+        },
+        "successive_uniform": {
+          "orientation_comparison": {
+            "whole_observation": "1/33",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "1/33"
+          },
+          "equal_mixture_vs_mixed": "32/33",
+          "max_conditional_variation": "32/33",
+          "all_observed_pairs_mixed_given_each_input": [
+            "8/33",
+            "0",
+            "0",
+            "8/33"
+          ],
+          "common_integer_probability_denominator": 80289792
+        },
+        "one_input_protocol_difference": "8912/301521"
+      },
+      {
+        "observed_depth": 2,
+        "observed_names": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "message_rows_checked": 1024,
+        "complete_counts": {
+          "orientation_comparison": {
+            "whole_observation": "41/9137",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "33/9137"
+          },
+          "equal_mixture_vs_mixed": "215408/10096385",
+          "max_conditional_variation": "934659/40385540",
+          "all_observed_pairs_mixed_given_each_input": [
+            "256/9137",
+            "32/1105",
+            "32/1105",
+            "256/9137"
+          ],
+          "free_input_equal_to_mixed_ratio": "9137/8840",
+          "mean_absolute_parity_bias": "297/17977",
+          "centered_parity_error": "6893056/323172529",
+          "mean_absolute_orientation_bias": "41/17977",
+          "full_physical_assignments_by_entering_word": [
+            9137,
+            8840,
+            8840,
+            9137
+          ]
+        },
+        "successive_uniform": {
+          "orientation_comparison": {
+            "whole_observation": "41/9801",
+            "parity_of_whole_observation": "0",
+            "best_single_letter": "1/297"
+          },
+          "equal_mixture_vs_mixed": "533/26136",
+          "max_conditional_variation": "20137/912384",
+          "all_observed_pairs_mixed_given_each_input": [
+            "32/1089",
+            "1/33",
+            "1/33",
+            "32/1089"
+          ],
+          "common_integer_probability_denominator": 80289792
+        },
+        "one_input_protocol_difference": "71296/2713689"
+      }
+    ]
+  },
+  "paired_frontier_and_descendants": {
+    "first_frontier_names": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "all_names_at_or_beyond_frontier": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "checks": {
+      "complete_counts": {
+        "comparisons": 16,
+        "max_conditional_variation": "736/835"
+      },
+      "successive_uniform": {
+        "comparisons": 16,
+        "max_conditional_variation": "8/9"
+      }
+    }
+  }
+}

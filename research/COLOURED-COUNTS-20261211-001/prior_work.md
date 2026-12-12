@@ -1,0 +1,5 @@
+# The earlier blindness argument left a qualifier
+
+The [earlier three-dimensional test](../HUB-DIMENSION-20261024-001/dimension_three.md) used two different ways of sharing. A drawing with unnamed identifications can forget how two sides were glued. A different model placed a bit on each edge, sharing it through many constraints. The symmetric rules in that census saw at most ordinary parity classes. [The signed variant](../SIGNED-3D-20261029-001/interference_in_three_dimensions.md) also used these multiply shared names. Neither argument decides what an identical four-place table can count if each name occurs twice and its place must match.
+
+We use the literature's colored graphs and their dipole moves as context ([Basak and Spreer, §2.3](https://arxiv.org/pdf/1407.0752#page=6), [moves on four-colored graphs](https://revistas.ucm.es/index.php/REMA/es/article/download/REMA9797130129A/16645)). No classification, existence of a representing graph for an arbitrary space, or completeness of the moves is needed for the Boolean test. Our question is how much the count from a single bit table can tell apart even when the full incidence data specifies the gluing.

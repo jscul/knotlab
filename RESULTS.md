@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**531 current results** and 5 superseded ones, from 908 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**533 current results** and 5 superseded ones, from 909 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,14 +24,14 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 174 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 176 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 33 results
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 32 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 908 epics with their closures
+- [Epics](#epics): all 909 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1312,6 +1312,12 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-11 · Six names can still require the last level in a broader model** (`BOUNDED-REACH-20261211-001-D003`).
   Bonds of at most six members reach all requested depths yet require the last level for all distant readings. No conjunction of ternary constraints on those same names gives those states.
   [proof P001](proofs/BOUNDED-REACH-20261211-001P/BOUNDED-REACH-20261211-001P-P001_limits/proof.md), [epic closure](proofs/BOUNDED-REACH-20261211-001Z/BOUNDED-REACH-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · A Boolean obstruction even at matching places** (`COLOURED-COUNTS-20261211-001-D001`).
+  A count normalized by any nonzero function of all color-component counts is constant if invariant, even on orientable presentations alone. Two placements force even or odd parity and the component counts themselves can be aligned.
+  [proof P001](proofs/COLOURED-COUNTS-20261211-001P/COLOURED-COUNTS-20261211-001P-P001_places/proof.md), [epic closure](proofs/COLOURED-COUNTS-20261211-001Z/COLOURED-COUNTS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · A change in what an identical local table can read** (`COLOURED-COUNTS-20261211-001-D002`).
+  The unsigned three-letter sum sees orientability at equal ranks modulo two. A single signed nine-letter table with all proper projections free counts classes of flat differences modulo three after normalization.
+  [proof P001](proofs/COLOURED-COUNTS-20261211-001P/COLOURED-COUNTS-20261211-001P-P001_places/proof.md), [epic closure](proofs/COLOURED-COUNTS-20261211-001Z/COLOURED-COUNTS-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · The equal-mass bound for two shared bits** (`TWO-READERS-20261211-001-D001`).
   The odd-minus score has absolute value at most two. With unequal cells there are supplied examples strictly above two at arbitrarily small selector imbalance, but the exact unsmoothed examples omit physically required assignments.
   [proof P001](proofs/TWO-READERS-20261211-001P/TWO-READERS-20261211-001P-P001_settings/proof.md), [epic closure](proofs/TWO-READERS-20261211-001Z/TWO-READERS-20261211-001Z-P001_decision/proof.md)
@@ -2618,6 +2624,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Deciding whether a bond can keep reaching with a bounded number of members (`BOUNDED-REACH-20261211-001`) | [closure](proofs/BOUNDED-REACH-20261211-001Z/BOUNDED-REACH-20261211-001Z-P001_decision/proof.md) | [folder](research/BOUNDED-REACH-20261211-001/) |
 | 2026-12-11 | Can the candidates’ own bindings tell growth which one to use? (`CANDIDATE-BINDINGS-20261211-001`) | [closure](proofs/CANDIDATE-BINDINGS-20261211-001Z/CANDIDATE-BINDINGS-20261211-001Z-P001_choice/proof.md) | [folder](research/CANDIDATE-BINDINGS-20261211-001/) |
 | 2026-12-11 | Can the earlier binding choose an arrival under growth? (`CHOSEN-ARRIVALS-20261211-001`) | [closure](proofs/CHOSEN-ARRIVALS-20261211-001Z/CHOSEN-ARRIVALS-20261211-001Z-P001_decision/proof.md) | [folder](research/CHOSEN-ARRIVALS-20261211-001/) |
+| 2026-12-11 | Counting at like places in a colored gluing (`COLOURED-COUNTS-20261211-001`) | [closure](proofs/COLOURED-COUNTS-20261211-001Z/COLOURED-COUNTS-20261211-001Z-P001_decision/proof.md) | [folder](research/COLOURED-COUNTS-20261211-001/) |
 | 2026-12-11 | Choosing an input only when growth writes it (`DEFERRED-INPUT-20261211-001`) | [closure](proofs/DEFERRED-INPUT-20261211-001Z/DEFERRED-INPUT-20261211-001Z-P001_delayed_choice/proof.md) | [folder](research/DEFERRED-INPUT-20261211-001/) |
 | 2026-12-11 | When one family can keep starting other families (`EIGHT-MAKERS-20261211-001`) | [closure](proofs/EIGHT-MAKERS-20261211-001Z/EIGHT-MAKERS-20261211-001Z-P001_decision/proof.md) | [folder](research/EIGHT-MAKERS-20261211-001/) |
 | 2026-12-11 | Does each round need what the last round made? (`ESSENTIAL-RETURNS-20261211-001`) | [closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md) | [folder](research/ESSENTIAL-RETURNS-20261211-001/) |

@@ -2351,6 +2351,8 @@ So holes come in two kinds:
 4. **Dynamics.** Are loops better modeled as processes whose outputs over time
    are the data, and does the static definition survive that change?
 
+   **2026-12-12 · Can a relationship recover in time for its next use?** Changing two earlier letters can repair the first difficult draw, but later draws can require a change on many already spent pairs. In a separate test two returns need not coincide for their first common births to come at the same age. **Intuition.** A family might need time to recover between demands. Neither test establishes such recovery. [Two tests](../research/RETURN-AND-REVISION-20261212-001/decision.md)
+
    **2026-12-11 · Can a solution keep up as the knots arrive?** Once the future is known a solution can be found that witnesses every use along one nested line. Give each first name and partner equal chance and require permanent choices at birth. Any such strategy almost surely witnesses just finitely many uses. **Intuition.** One of the fifteen first pairs in a released six can undo what the earlier letters had to preserve. [Present choices](../research/LIVE-SOLUTION-20261211-001/decision.md)
 
    **2026-12-11 · Can observations show which names were made together?** At eight places, equal weighting of complete assignments gives a small preference for letters from a common maker to agree. Other makers cannot imitate its size. **Intuition.** The way one counts solutions can carry a record of a meeting that possible words alone obscure. [Agreement test](../research/VISIBLE-MAKERS-20261211-001/decision.md)

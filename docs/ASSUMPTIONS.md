@@ -612,6 +612,8 @@ evidence: results and their status come from the records each entry links.
 | [A554](#a554--witnessing-each-release-in-the-same-physical-solution) | Witnessing each release in the same physical solution | scaffold | Assumed |
 | [A555](#a555--reading-visible-groups-from-independent-solutions) | Reading visible groups from independent solutions | scaffold | Assumed |
 | [A556](#a556--choosing-letters-permanently-at-birth) | Choosing letters permanently at birth | scaffold | Assumed |
+| [A557](#a557--charging-changes-to-all-earlier-letters) | Charging changes to all earlier letters | scaffold | Assumed |
+| [A558](#a558--counting-first-births-from-two-fresh-releases) | Counting first births from two fresh releases | scaffold | Assumed |
 
 ## Entries
 
@@ -10098,4 +10100,27 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Linear growth of the minimum number of changes to reach any missing word and the almost sure loss of every continuing line for each fixed strategy.
 - **Challenge.** Allow changes to earlier values under a bounded budget, let the values influence the next offer or allow a strategy to see future draws.
 - **History.**
+  - 2026-12-12 · [Changing earlier letters and comparing two returning families](../research/RETURN-AND-REVISION-20261212-001/decision.md). Allow a fixed number of changes to any earlier letters per birth. Continuous readiness still fails almost surely. Recovery at actual uses stays open.
   - 2026-12-11 · [Question](../research/LIVE-SOLUTION-20261211-001/instrument.md) · [Local test](../research/LIVE-SOLUTION-20261211-001/local.md) · [Simultaneous trials](../research/LIVE-SOLUTION-20261211-001/phases/proof.md) · [Decision](../research/LIVE-SOLUTION-20261211-001/decision.md). Seeing the whole past does not suffice.
+
+### A557 · Charging changes to all earlier letters
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** After each actual pair is known, a strategy can change up to a fixed number of earlier letters simultaneously. Count every changed distinction once, even one that has been spent. The six fresh letters are free to choose. Every written knot must hold afterwards. First test one separate part with opposite entering letters, then allow changes throughout the whole history. For the random conclusion keep the uniform eligible first name and uniform legal partner conditional on all choices so far.
+- **Why.** This tests the challenge in A556. A present solution can change its letters without changing which distinctions a knot holds. Counting only the remaining available letters can hide the cost of doing this.
+- **Rests on it.** The two-change repair at a first use, the unbounded worst cost of preserving the missing factor and the unbounded losses under the stated draw. Staying ready at all steps is stronger than recovering by a particular later use.
+- **Challenge.** Count only changes to available letters, allow unused changes to accumulate or test only the times when the chosen pair is actually used. A law which changes earlier knots would require a separate test.
+- **History.**
+  - 2026-12-12 · [Question](../research/RETURN-AND-REVISION-20261212-001/instrument.md) · [First use and chain](../research/RETURN-AND-REVISION-20261212-001/revision/proof.md) · [Random draws](../research/RETURN-AND-REVISION-20261212-001/global.md) · [Decision](../research/RETURN-AND-REVISION-20261212-001/decision.md). Repairs can be forced on spent names.
+
+### A558 · Counting first births from two fresh releases
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Keep A150's supplied 21-knot source and the two readings that return every 16 and 24 parent steps. At each release take every phase of that new packet. Count each distinct earliest common descendant once per pair of releases, allowing other intervening births. Compare coincidences with unequal ages at the same sum of sizes.
+- **Why.** Earlier work tested a fresh packet against an existing family. Testing two fresh packets asks what coincidence itself contributes to joint ancestry.
+- **Rests on it.** The first common age, the count of different births, and the share due to simultaneous releases at ages where such a contribution exists. All are counts under complete ordinary growth. No random selection of a birth or clock is assumed.
+- **Challenge.** Require direct parentage by intact packets or an effect on what gets made on a subsequent return. Change the spacings or which exceptional marks agree. The latter two controls preserve the need to distinguish ancestry from control of growth.
+- **History.**
+  - 2026-12-12 · [Question](../research/RETURN-AND-REVISION-20261212-001/instrument.md) · [First common births](../research/RETURN-AND-REVISION-20261212-001/rhythm/proof.md) · [Share of coincidences](../research/RETURN-AND-REVISION-20261212-001/coincidence.md) · [Decision](../research/RETURN-AND-REVISION-20261212-001/decision.md).

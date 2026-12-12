@@ -580,6 +580,7 @@ evidence: results and their status come from the records each entry links.
 | [A522](#a522--permit-every-available-name-to-grow-alone) | Permit every available name to grow alone | scaffold | Assumed |
 | [A523](#a523--make-the-next-choice-on-the-names-used-once) | Make the next choice on the names used once | scaffold | Assumed |
 | [A524](#a524--compare-present-offers-later-choices-and-uniform-draws) | Compare present offers, later choices and uniform draws | scaffold | Assumed |
+| [A525](#a525--draw-a-name-or-draw-a-pair-in-eight-name-growth) | Draw a name or draw a pair in eight-name growth | scaffold | Assumed |
 
 ## Entries
 
@@ -9712,3 +9713,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Supply the actual binding or the written knots instead. Compare choosing a name first with drawing a pair directly. Vary the primitive and test whether more than one family can keep expanding.
 - **History.**
   - 2026-12-11 · [Design](../research/SIX-CHOICES-20261211-001/instrument.md) · [Classification](../research/SIX-CHOICES-20261211-001/proof/proof.md) · [Cost](../research/SIX-CHOICES-20261211-001/memory.md) · [Uniform draws](../research/SIX-CHOICES-20261211-001/probability/proof.md). A common write can reveal unbounded earlier information. Exactly one family has unbounded capacity to expand. Choices that distinguish distant earlier parts recur almost surely with a vanishing share.
+
+### A525 · Draw a name or draw a pair in eight-name growth
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** In A523 replace six by eight names and allow odd words and both constants. Each write spends two available names and adds six, always hiding spent names. Choose a first name with d permitted partners using a positive finite nondecreasing weight f(d) and choose its partner uniformly. Compare equal first-name weight with weight d, which gives uniform pairs.
+- **Why.** A six-name knot can keep the next choice alive, but only one family can keep enlarging the set of partners. Can a family give rise to others that also keep producing?
+- **Rests on it.** The law, observation, meaning of continued production and weightings are chosen. A split is an exact product of missing words on disjoint lists of available names. Each part is followed with its descendants. There is only one binding on the allowed words.
+- **Challenge.** Ask for separately bound readings or for daughters able to meet again. Vary the partner draw or allow some eligible names zero weight. Test the arrangement of the written knots by the cost of ruling out an impossible word.
+- **History.**
+  - 2026-12-11 · [Original design](../research/EIGHT-MAKERS-20261211-001/instrument.md) · [Extension](../research/EIGHT-MAKERS-20261211-001/extension.md) · [Proof](../research/EIGHT-MAKERS-20261211-001/threshold.md) · [Review](../research/EIGHT-MAKERS-20261211-001/audit/review.md). Uniform first names give recursive production almost surely. Uniform pairs almost surely let only one part of any finite division act infinitely often, counting its descendants. The dividing test is the sum of 1/(d f(d)).

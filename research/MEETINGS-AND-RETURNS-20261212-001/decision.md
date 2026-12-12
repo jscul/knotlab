@@ -40,3 +40,43 @@ There are two different results here. Under identical later births the differenc
 **Scaffolds:** Chosen pairs and schedule, a prepared chain with fixed entering letters and supplied outside births, and two specified returns in matched ordinary sources. No frequency claim.
 
 **Basket:** Took [the earlier revision and return questions](../RETURN-AND-REVISION-20261212-001/decision.md), directions 1 and 2, together with the requested change of partners.
+
+## Final report as sent
+
+2026-12-12 09:55 PST
+
+**Using a meeting can prevent the next one. That effect can repeat indefinitely.**
+
+We paired the same four distinctions differently. Both histories still offered the same **276** next pairs. Two identical births later, one allowed **all 36** meetings between the new groups. The other allowed **none**.
+
+Start where the groups can meet. Pairing across groups whenever possible gives **yes → no → yes → no** on successive fresh groups. Pairing the same names within groups instead lets **yes** repeat. We proved both patterns and replayed three reversals through 22 knots per history. After a refusal, both new groups come from the same side. The separated groups stay separate. [Proof and controls](https://github.com/jscul/knotlab/blob/main/research/MEETINGS-AND-RETURNS-20261212-001/use.md)
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Changing partners | **Successful** | Earlier choices change later permissions |
+| [Repairing earlier values](https://github.com/jscul/knotlab/blob/main/research/MEETINGS-AND-RETURNS-20261212-001/review/recovery.md) | **Sharp wait proved** | At two changes per birth, the worst wait is one birth elsewhere |
+| [Two rhythms](https://github.com/jscul/knotlab/blob/main/research/MEETINGS-AND-RETURNS-20261212-001/clocks/proof.md) | **Feedback ruled out here** | Neither clock can change when the other returns |
+| Continuing production | Open | We still choose the groups and schedule |
+
+With one change per birth, some draws can never be repaired. With two, the fastest repair briefly gives the middle knot all zeros. Keeping it odd raises the wait to three births. Keeping all six old knots odd can prevent recovery forever.
+
+Changing the clocks’ starting supply preserved all 1,440 first common births but removed 20,160 births one step later. Both rhythms kept their timing.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can the current knots select the next meeting? | 3/3 — Barrier | 2/3 — Testable | Hide birth order and group names → a conflict, a repeating rule or three rounds checked | Selected · deferred |
+| 2 | Can repair keep up with another demand? | 2/3 — Substantial | 3/3 — Ready | Try every legal second draw on the same part → a common repair or a defeating draw | Alternative · deferred |
+
+**STOP** on these three tests. I’d pursue **#1**. We supplied the five-birth schedule. The saved histories let us test whether the present pattern itself tells growth what to do next. **#2** has an exact checker ready and would settle recovery in the small example.
+
+**Corrections:** None. The repetition proof specifies its starts. A different start can give two initial refusals.
+
+**Goals:** G5, G7, G9, G16 and G18 advanced. B427 records #1.
+
+**Assumptions:** A559–A561 added. A557 and A558 tested.
+
+**Scaffolds:** Chosen five-birth schedule, supplied repair opportunities and two prepared clocks.
+
+**Basket:** [All three studies and independent reviews](https://github.com/jscul/knotlab/blob/main/research/MEETINGS-AND-RETURNS-20261212-001/decision.md) published. Study checks passed. The tracker has 148 pre-existing warnings. An unrelated instruction edit still fails the repository policy check.

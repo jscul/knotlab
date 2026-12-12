@@ -575,6 +575,7 @@ evidence: results and their status come from the records each entry links.
 | [A517](#a517--read-the-earlier-choices-from-the-current-knots) | Read the earlier choices from the current knots | scaffold | Assumed |
 | [A518](#a518--test-which-proposed-meeting-would-give-the-next-binding) | Test which proposed meeting would give the next binding | scaffold | Assumed |
 | [A519](#a519--substitute-an-earlier-arrival-on-the-written-record) | Substitute an earlier arrival on the written record | scaffold | Assumed |
+| [A520](#a520--admit-a-product-by-what-it-needs-from-earlier-returns) | Admit a product by what it needs from earlier returns | scaffold | Assumed |
 
 ## Entries
 
@@ -9650,4 +9651,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The original continuation, the places of substitution and the observed lists are supplied. Neither altered copy follows the unmodified law. The control that changes the other input keeps the original V visible.
 - **Challenge.** Let the earlier input win before its competitor exists. Check the actual later offers of a rule allowing that choice, in every order.
 - **History.**
+  - 2026-12-11 · [Can the earlier binding admit the arrival?](../research/CHOSEN-ARRIVALS-20261211-001/decision.md). With the changed rule the substitute can win before its rival exists. Every fair order makes both uses of the actual product.
   - 2026-12-11 · [Design](../research/RIVAL-RETURNS-20261211-001/instrument.md) · [Proof](../research/RIVAL-RETURNS-20261211-001/proof/proof.md) · [Controls](../research/RIVAL-RETURNS-20261211-001/controls.md). Earlier arrival substitutions preserve later hidden readings when the intervening advances stay hidden and intact. An omission at the bypassed input distinguishes using it later as a helper from replacing it in both places.
+
+### A520 · Admit a product by what it needs from earlier returns
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Retain both starts in A512. From 4 on suppress both ordinary meeting directions at the assigned guide. Offer a claim with the guide V, or in a second version any positive V advance at that return. Allow another completed product precisely by its binding with the finishing name, the initial A and the earlier products actually used to advance H. Use that input as the new product's first advance helper. Claim a target once. Test every fair order, and separately equal weight per distinct physical offer.
+- **Why.** The earlier substitution kept a later history fixed. The two rules let a rival actually win before the original arrival exists.
+- **Rests on it.** The guide kind and counts, the selected earlier requirements, the two physical writes, suppression at the guide and ordinary operations remain supplied. Observing the V used at 4 is an additional choice when V can vary. The almost-sure claim uses the weighting.
+- **Challenge.** Use the bindings of a single growing family without guide roles or count tests. Look for decisions that need arbitrarily distant earlier knots.
+- **History.**
+  - 2026-12-11 · [Rule](../research/CHOSEN-ARRIVALS-20261211-001/instrument.md) · [Proof](../research/CHOSEN-ARRIVALS-20261211-001/proof/proof.md) · [Weighting](../research/CHOSEN-ARRIVALS-20261211-001/probability.md). Both choices sustain every doubling in every fair order. With V free, keeping the old measurement at 4 can lose all later hidden bindings.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**510 current results** and 5 superseded ones, from 899 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**512 current results** and 5 superseded ones, from 900 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -20,7 +20,7 @@ How to read an entry:
 ## Lines of work
 
 - [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 100 results
-- [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 22 results
+- [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 24 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 30 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 899 epics with their closures
+- [Epics](#epics): all 900 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -415,6 +415,12 @@ How deep a hidden bit is: degree and size of refutations of charge networks, and
 - **2026-12-11 · Counting completions under a promise of possibility** (`HARD-BINDING-20261211-001-D003`).
   Counting satisfying assignments reduces by polynomially many exact queries to counting hidden completions of possible words. Equal named support need not fix these counts.
   [proof P001](proofs/HARD-BINDING-20261211-001P/HARD-BINDING-20261211-001P-P001_threshold/proof.md), [epic closure](proofs/HARD-BINDING-20261211-001Z/HARD-BINDING-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Random histories forcing exponential ordinary proofs** (`RANDOM-WIDTH-20261211-001-D001`).
+  Almost surely, every missing word at every sufficiently late stage has linear proof width and exponential size in ordinary resolution on the pinned direct clauses. Almost surely the number of available pairs is eventually of quadratic order.
+  [proof P001](proofs/RANDOM-WIDTH-20261211-001P/RANDOM-WIDTH-20261211-001P-P001_rates/proof.md), [epic closure](proofs/RANDOM-WIDTH-20261211-001Z/RANDOM-WIDTH-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Counting legal histories with even one narrow exclusion** (`RANDOM-WIDTH-20261211-001-D002`).
+  At n copies and width w the upper count is the factorial of n times a constant to power n times min(n,w) to power n minus two, for n at least two. The count is sharp up to a constant to power n at eight for w at least eight.
+  [proof P001](proofs/RANDOM-WIDTH-20261211-001P/RANDOM-WIDTH-20261211-001P-P001_rates/proof.md), [epic closure](proofs/RANDOM-WIDTH-20261211-001Z/RANDOM-WIDTH-20261211-001Z-P001_decision/proof.md)
 
 ## Composing like cycles: the algebra of knots
 
@@ -2565,6 +2571,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Recovering addition and competing preferences from odd harmonies (`ODD-RECOVERY-20261211-001`) | [closure](proofs/ODD-RECOVERY-20261211-001Z/ODD-RECOVERY-20261211-001Z-P001_decision/proof.md) | [folder](research/ODD-RECOVERY-20261211-001/) |
 | 2026-12-11 | When pairs of letters reveal an earlier meeting (`PAIRED-STATS-20261211-001`) | [closure](proofs/PAIRED-STATS-20261211-001Z/PAIRED-STATS-20261211-001Z-P001_decision/proof.md) | [folder](research/PAIRED-STATS-20261211-001/) |
 | 2026-12-11 | Can the products take over the helper’s work? (`PRODUCT-HELPER-20261211-001`) | [closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md) | [folder](research/PRODUCT-HELPER-20261211-001/) |
+| 2026-12-11 | How many choices make even the easiest missing word hard to prove? (`RANDOM-WIDTH-20261211-001`) | [closure](proofs/RANDOM-WIDTH-20261211-001Z/RANDOM-WIDTH-20261211-001Z-P001_decision/proof.md) | [folder](research/RANDOM-WIDTH-20261211-001/) |
 | 2026-12-11 | Can an emergent binding produce the next one, repeatedly? (`RELATION-RETURNS-20261211-001`) | [closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md) | [folder](research/RELATION-RETURNS-20261211-001/) |
 | 2026-12-11 | Can a rival product do the same work? (`RIVAL-RETURNS-20261211-001`) | [closure](proofs/RIVAL-RETURNS-20261211-001Z/RIVAL-RETURNS-20261211-001Z-P001_decision/proof.md) | [folder](research/RIVAL-RETURNS-20261211-001/) |
 | 2026-12-11 | What the six-name rule carries from one choice to the next (`SIX-CHOICES-20261211-001`) | [closure](proofs/SIX-CHOICES-20261211-001Z/SIX-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/SIX-CHOICES-20261211-001/) |

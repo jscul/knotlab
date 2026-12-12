@@ -1,0 +1,6267 @@
+{
+  "tracked_collisions_and_releases": {
+    "chronological_rows": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        2,
+        8,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        14,
+        15,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        9,
+        20,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      [
+        10,
+        21,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        22,
+        26,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      [
+        11,
+        23,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      [
+        3,
+        4,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      [
+        38,
+        50,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      [
+        12,
+        13,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ]
+    ],
+    "stages": [
+      {
+        "label": "seed",
+        "written_knots": 1,
+        "width": 8,
+        "new_knot": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "masked_word_count": 126,
+        "pair_checks": 28,
+        "actual_offers": 28,
+        "bdd_nodes": 122,
+        "untracked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 8,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 8,
+          "true_predicate_rows": 126
+        }
+      },
+      {
+        "label": "first six tracked from seed",
+        "written_knots": 2,
+        "width": 12,
+        "new_knot": [
+          0,
+          1,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "masked_word_count": 1920,
+        "pair_checks": 66,
+        "actual_offers": 66,
+        "bdd_nodes": 343,
+        "untracked": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 6,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": 7,
+          "true_predicate_rows": 62
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -64
+        }
+      },
+      {
+        "label": "join tracked and untracked",
+        "written_knots": 3,
+        "width": 16,
+        "new_knot": [
+          2,
+          8,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "masked_word_count": 27900,
+        "pair_checks": 120,
+        "actual_offers": 120,
+        "bdd_nodes": 856,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 5,
+          "tracked": 11,
+          "groups": 2,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 7,
+          "excess": 0,
+          "largest_W": 7,
+          "within_group_pairs": 25,
+          "abstract_predicate_bits": 6,
+          "true_predicate_rows": 30
+        },
+        "mode": "group and untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -1,
+          "tracked": 5,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 3,
+          "excess": 0,
+          "largest_W": 3,
+          "within_group_pairs": 10,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -32
+        }
+      },
+      {
+        "label": "one group retires to untracked with a new six",
+        "written_knots": 4,
+        "width": 20,
+        "new_knot": [
+          14,
+          15,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "masked_word_count": 417600,
+        "pair_checks": 190,
+        "actual_offers": 190,
+        "bdd_nodes": 2095,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            ]
+          },
+          {
+            "id": 20,
+            "groups": [
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 9,
+          "tracked": 11,
+          "groups": 2,
+          "collections": 2,
+          "released_pairs": 0,
+          "W": 7,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 25,
+          "abstract_predicate_bits": 11,
+          "true_predicate_rows": 900
+        },
+        "mode": "within group",
+        "detached": [],
+        "changes": {
+          "untracked": 4,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 0,
+          "largest_W": -3,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 5,
+          "true_predicate_rows": 870
+        }
+      },
+      {
+        "label": "crossing two collections really merges them",
+        "written_knots": 5,
+        "width": 24,
+        "new_knot": [
+          9,
+          20,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "masked_word_count": 5468400,
+        "pair_checks": 276,
+        "actual_offers": 276,
+        "bdd_nodes": 3421,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                10,
+                11,
+                12,
+                13
+              ],
+              [
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              [
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 9,
+          "tracked": 15,
+          "groups": 3,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 9,
+          "excess": 0,
+          "largest_W": 9,
+          "within_group_pairs": 31,
+          "abstract_predicate_bits": 10,
+          "true_predicate_rows": 420
+        },
+        "mode": "merge collections",
+        "detached": [],
+        "changes": {
+          "untracked": 0,
+          "tracked": 4,
+          "groups": 1,
+          "collections": -1,
+          "released_pairs": 0,
+          "W": 2,
+          "excess": 0,
+          "largest_W": 5,
+          "within_group_pairs": 6,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -480
+        }
+      },
+      {
+        "label": "cross in one collection shortens a four",
+        "written_knots": 6,
+        "width": 28,
+        "new_knot": [
+          10,
+          21,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "masked_word_count": 67808160,
+        "pair_checks": 378,
+        "actual_offers": 378,
+        "bdd_nodes": 5823,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                22,
+                23,
+                24,
+                25
+              ],
+              [
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 9,
+          "tracked": 19,
+          "groups": 4,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 11,
+          "excess": 0,
+          "largest_W": 11,
+          "within_group_pairs": 39,
+          "abstract_predicate_bits": 10,
+          "true_predicate_rows": 420
+        },
+        "mode": "cross within collection",
+        "detached": [],
+        "changes": {
+          "untracked": 0,
+          "tracked": 4,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 2,
+          "excess": 0,
+          "largest_W": 2,
+          "within_group_pairs": 8,
+          "abstract_predicate_bits": 0,
+          "true_predicate_rows": 0
+        }
+      },
+      {
+        "label": "another cross retains the same collection",
+        "written_knots": 7,
+        "width": 32,
+        "new_knot": [
+          22,
+          26,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "masked_word_count": 871819200,
+        "pair_checks": 496,
+        "actual_offers": 496,
+        "bdd_nodes": 7467,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                23,
+                24,
+                25
+              ],
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ],
+              [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 9,
+          "tracked": 23,
+          "groups": 5,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 13,
+          "excess": 0,
+          "largest_W": 13,
+          "within_group_pairs": 46,
+          "abstract_predicate_bits": 10,
+          "true_predicate_rows": 420
+        },
+        "mode": "cross within collection",
+        "detached": [],
+        "changes": {
+          "untracked": 0,
+          "tracked": 4,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 2,
+          "excess": 0,
+          "largest_W": 2,
+          "within_group_pairs": 7,
+          "abstract_predicate_bits": 0,
+          "true_predicate_rows": 0
+        }
+      },
+      {
+        "label": "one cross releases two mixed pairs",
+        "written_knots": 8,
+        "width": 36,
+        "new_knot": [
+          11,
+          23,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "masked_word_count": 6005865600,
+        "pair_checks": 630,
+        "actual_offers": 498,
+        "bdd_nodes": 14625,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ],
+              [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ],
+              [
+                44,
+                45,
+                46,
+                47,
+                48,
+                49
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [
+          [
+            12,
+            13
+          ],
+          [
+            24,
+            25
+          ]
+        ],
+        "counts": {
+          "untracked": 9,
+          "tracked": 23,
+          "groups": 4,
+          "collections": 1,
+          "released_pairs": 2,
+          "W": 15,
+          "excess": 0,
+          "largest_W": 15,
+          "within_group_pairs": 55,
+          "abstract_predicate_bits": 10,
+          "true_predicate_rows": 420
+        },
+        "mode": "cross within collection",
+        "detached": [
+          [
+            12,
+            13
+          ],
+          [
+            24,
+            25
+          ]
+        ],
+        "changes": {
+          "untracked": 0,
+          "tracked": 0,
+          "groups": -1,
+          "collections": 0,
+          "released_pairs": 2,
+          "W": 2,
+          "excess": 0,
+          "largest_W": 2,
+          "within_group_pairs": 9,
+          "abstract_predicate_bits": 0,
+          "true_predicate_rows": 0
+        }
+      },
+      {
+        "label": "two untracked inputs while groups and released pairs persist",
+        "written_knots": 9,
+        "width": 40,
+        "new_knot": [
+          3,
+          4,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "masked_word_count": 86484464640,
+        "pair_checks": 780,
+        "actual_offers": 632,
+        "bdd_nodes": 32534,
+        "untracked": [
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ],
+              [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ],
+              [
+                44,
+                45,
+                46,
+                47,
+                48,
+                49
+              ]
+            ]
+          },
+          {
+            "id": 50,
+            "groups": [
+              [
+                50,
+                51,
+                52,
+                53,
+                54,
+                55
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [
+          [
+            12,
+            13
+          ],
+          [
+            24,
+            25
+          ]
+        ],
+        "counts": {
+          "untracked": 7,
+          "tracked": 29,
+          "groups": 5,
+          "collections": 2,
+          "released_pairs": 2,
+          "W": 19,
+          "excess": 0,
+          "largest_W": 15,
+          "within_group_pairs": 70,
+          "abstract_predicate_bits": 9,
+          "true_predicate_rows": 196
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -224
+        }
+      },
+      {
+        "label": "a delayed merge skips both released pairs",
+        "written_knots": 10,
+        "width": 44,
+        "new_knot": [
+          38,
+          50,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61
+        ],
+        "masked_word_count": 1081055808000,
+        "pair_checks": 946,
+        "actual_offers": 782,
+        "bdd_nodes": 36185,
+        "untracked": [
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ],
+              [
+                39,
+                40,
+                41,
+                42,
+                43
+              ],
+              [
+                44,
+                45,
+                46,
+                47,
+                48,
+                49
+              ],
+              [
+                51,
+                52,
+                53,
+                54,
+                55
+              ],
+              [
+                56,
+                57,
+                58,
+                59,
+                60,
+                61
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [
+          [
+            12,
+            13
+          ],
+          [
+            24,
+            25
+          ]
+        ],
+        "counts": {
+          "untracked": 7,
+          "tracked": 33,
+          "groups": 6,
+          "collections": 1,
+          "released_pairs": 2,
+          "W": 21,
+          "excess": 0,
+          "largest_W": 21,
+          "within_group_pairs": 75,
+          "abstract_predicate_bits": 8,
+          "true_predicate_rows": 84
+        },
+        "mode": "merge collections",
+        "detached": [],
+        "changes": {
+          "untracked": 0,
+          "tracked": 4,
+          "groups": 1,
+          "collections": -1,
+          "released_pairs": 0,
+          "W": 2,
+          "excess": 0,
+          "largest_W": 6,
+          "within_group_pairs": 5,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -112
+        }
+      },
+      {
+        "label": "spend a released pair after two unrelated writes",
+        "written_knots": 11,
+        "width": 48,
+        "new_knot": [
+          12,
+          13,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67
+        ],
+        "masked_word_count": 16215837120000,
+        "pair_checks": 1128,
+        "actual_offers": 796,
+        "bdd_nodes": 35618,
+        "untracked": [
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ],
+              [
+                39,
+                40,
+                41,
+                42,
+                43
+              ],
+              [
+                44,
+                45,
+                46,
+                47,
+                48,
+                49
+              ],
+              [
+                51,
+                52,
+                53,
+                54,
+                55
+              ],
+              [
+                56,
+                57,
+                58,
+                59,
+                60,
+                61
+              ]
+            ]
+          },
+          {
+            "id": 62,
+            "groups": [
+              [
+                62,
+                63,
+                64,
+                65,
+                66,
+                67
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [
+          [
+            24,
+            25
+          ]
+        ],
+        "counts": {
+          "untracked": 7,
+          "tracked": 39,
+          "groups": 7,
+          "collections": 2,
+          "released_pairs": 1,
+          "W": 25,
+          "excess": 0,
+          "largest_W": 21,
+          "within_group_pairs": 90,
+          "abstract_predicate_bits": 9,
+          "true_predicate_rows": 84
+        },
+        "mode": "spend released pair",
+        "detached": [],
+        "changes": {
+          "untracked": 0,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": -1,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": 1,
+          "true_predicate_rows": 0
+        }
+      }
+    ],
+    "factor_checks": [
+      {
+        "label": "distinct active collections remain coupled",
+        "stage": 4,
+        "queried_names": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "missing_set_factors_at_cut": false,
+        "weights_of_missing_margin": null,
+        "plain_allowed_projection_free": true,
+        "counterexample_word": "00001000010001000001"
+      },
+      {
+        "label": "the first released pair really factors",
+        "stage": 8,
+        "queried_names": [
+          12,
+          13
+        ],
+        "missing_set_factors_at_cut": true,
+        "weights_of_missing_margin": [
+          1
+        ],
+        "plain_allowed_projection_free": true,
+        "counterexample_word": null
+      },
+      {
+        "label": "the second released pair really factors",
+        "stage": 8,
+        "queried_names": [
+          24,
+          25
+        ],
+        "missing_set_factors_at_cut": true,
+        "weights_of_missing_margin": [
+          1
+        ],
+        "plain_allowed_projection_free": true,
+        "counterexample_word": null
+      },
+      {
+        "label": "fresh mixed even six is independent of the other choices",
+        "stage": 11,
+        "queried_names": [
+          62,
+          63,
+          64,
+          65,
+          66,
+          67
+        ],
+        "missing_set_factors_at_cut": true,
+        "weights_of_missing_margin": [
+          2,
+          4
+        ],
+        "plain_allowed_projection_free": true,
+        "counterexample_word": null
+      }
+    ],
+    "shortcut_counterexamples": {
+      "replace_collection_parities_with_their_XOR": {
+        "stage": 4,
+        "names": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12,
+          13,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "incorrectly_predicted_missing_word": "00001000010000000001",
+        "shape": {
+          "untracked": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            16,
+            17,
+            18,
+            19
+          ],
+          "collections": [
+            {
+              "id": 8,
+              "groups": [
+                [
+                  9,
+                  10,
+                  11,
+                  12,
+                  13
+                ]
+              ]
+            },
+            {
+              "id": 20,
+              "groups": [
+                [
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  25
+                ]
+              ]
+            }
+          ],
+          "marked_released_pairs": [],
+          "counts": {
+            "untracked": 9,
+            "tracked": 11,
+            "groups": 2,
+            "collections": 2,
+            "released_pairs": 0,
+            "W": 7,
+            "excess": 0,
+            "largest_W": 4,
+            "within_group_pairs": 25,
+            "abstract_predicate_bits": 11,
+            "true_predicate_rows": 900
+          }
+        }
+      }
+    },
+    "move_counts": {
+      "two untracked": 2,
+      "group and untracked": 1,
+      "within group": 1,
+      "merge collections": 2,
+      "cross within collection": 3,
+      "spend released pair": 1
+    },
+    "within_group_input_sizes": [
+      6
+    ],
+    "refused_trial_appends": [
+      {
+        "stage": 8,
+        "inputs": [
+          12,
+          24
+        ],
+        "trial_append_is_free": true
+      },
+      {
+        "stage": 9,
+        "inputs": [
+          12,
+          24
+        ],
+        "trial_append_is_free": true
+      },
+      {
+        "stage": 11,
+        "inputs": [
+          24,
+          62
+        ],
+        "trial_append_is_free": true
+      }
+    ],
+    "direct_small_checks": {
+      "stages": 1,
+      "individually_checked_words": 256,
+      "append_projections": 28
+    },
+    "physical_omissions_at_last_stage": 11
+  },
+  "untracked_release": {
+    "chronological_rows": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        2,
+        8,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        3,
+        9,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        4,
+        10,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      [
+        5,
+        11,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        6,
+        7,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ]
+    ],
+    "stages": [
+      {
+        "label": "seed",
+        "written_knots": 1,
+        "width": 8,
+        "new_knot": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "masked_word_count": 126,
+        "pair_checks": 28,
+        "actual_offers": 28,
+        "bdd_nodes": 122,
+        "untracked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 8,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 8,
+          "true_predicate_rows": 126
+        }
+      },
+      {
+        "label": "first six only",
+        "written_knots": 2,
+        "width": 12,
+        "new_knot": [
+          0,
+          1,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "masked_word_count": 1920,
+        "pair_checks": 66,
+        "actual_offers": 66,
+        "bdd_nodes": 343,
+        "untracked": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 6,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": 7,
+          "true_predicate_rows": 62
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -64
+        }
+      },
+      {
+        "label": "group with previously untracked name 1",
+        "written_knots": 3,
+        "width": 16,
+        "new_knot": [
+          2,
+          8,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "masked_word_count": 27900,
+        "pair_checks": 120,
+        "actual_offers": 120,
+        "bdd_nodes": 856,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 5,
+          "tracked": 11,
+          "groups": 2,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 7,
+          "excess": 0,
+          "largest_W": 7,
+          "within_group_pairs": 25,
+          "abstract_predicate_bits": 6,
+          "true_predicate_rows": 30
+        },
+        "mode": "group and untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -1,
+          "tracked": 5,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 3,
+          "excess": 0,
+          "largest_W": 3,
+          "within_group_pairs": 10,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -32
+        }
+      },
+      {
+        "label": "group with previously untracked name 2",
+        "written_knots": 4,
+        "width": 20,
+        "new_knot": [
+          3,
+          9,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "masked_word_count": 376704,
+        "pair_checks": 190,
+        "actual_offers": 190,
+        "bdd_nodes": 2099,
+        "untracked": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                10,
+                11,
+                12,
+                13
+              ],
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ],
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 4,
+          "tracked": 16,
+          "groups": 3,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 10,
+          "excess": 0,
+          "largest_W": 10,
+          "within_group_pairs": 36,
+          "abstract_predicate_bits": 5,
+          "true_predicate_rows": 14
+        },
+        "mode": "group and untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -1,
+          "tracked": 5,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 3,
+          "excess": 0,
+          "largest_W": 3,
+          "within_group_pairs": 11,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -16
+        }
+      },
+      {
+        "label": "group with previously untracked name 3",
+        "written_knots": 5,
+        "width": 24,
+        "new_knot": [
+          4,
+          10,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "masked_word_count": 4289904,
+        "pair_checks": 276,
+        "actual_offers": 276,
+        "bdd_nodes": 5190,
+        "untracked": [
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ],
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              [
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 3,
+          "tracked": 21,
+          "groups": 4,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 13,
+          "excess": 0,
+          "largest_W": 13,
+          "within_group_pairs": 48,
+          "abstract_predicate_bits": 4,
+          "true_predicate_rows": 6
+        },
+        "mode": "group and untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -1,
+          "tracked": 5,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 3,
+          "excess": 0,
+          "largest_W": 3,
+          "within_group_pairs": 12,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -8
+        }
+      },
+      {
+        "label": "group with previously untracked name 4",
+        "written_knots": 6,
+        "width": 28,
+        "new_knot": [
+          5,
+          11,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "masked_word_count": 29552640,
+        "pair_checks": 378,
+        "actual_offers": 278,
+        "bdd_nodes": 11837,
+        "untracked": [
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ],
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              [
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [
+          [
+            12,
+            13
+          ]
+        ],
+        "counts": {
+          "untracked": 2,
+          "tracked": 24,
+          "groups": 4,
+          "collections": 1,
+          "released_pairs": 1,
+          "W": 16,
+          "excess": 0,
+          "largest_W": 16,
+          "within_group_pairs": 60,
+          "abstract_predicate_bits": 3,
+          "true_predicate_rows": 2
+        },
+        "mode": "group and untracked",
+        "detached": [
+          [
+            12,
+            13
+          ]
+        ],
+        "changes": {
+          "untracked": -1,
+          "tracked": 3,
+          "groups": 0,
+          "collections": 0,
+          "released_pairs": 1,
+          "W": 3,
+          "excess": 0,
+          "largest_W": 3,
+          "within_group_pairs": 12,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -4
+        }
+      },
+      {
+        "label": "two untracked names in one genuinely separate factor",
+        "written_knots": 7,
+        "width": 32,
+        "new_knot": [
+          6,
+          7,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "masked_word_count": 443289600,
+        "pair_checks": 496,
+        "actual_offers": 292,
+        "bdd_nodes": 19795,
+        "untracked": [],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ],
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              [
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ]
+            ]
+          },
+          {
+            "id": 38,
+            "groups": [
+              [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [
+          [
+            12,
+            13
+          ]
+        ],
+        "counts": {
+          "untracked": 0,
+          "tracked": 30,
+          "groups": 5,
+          "collections": 2,
+          "released_pairs": 1,
+          "W": 20,
+          "excess": 0,
+          "largest_W": 16,
+          "within_group_pairs": 75,
+          "abstract_predicate_bits": 2,
+          "true_predicate_rows": 1
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -1
+        }
+      }
+    ],
+    "factor_checks": [
+      {
+        "label": "untracked names can be an independent pair without a marked release",
+        "stage": 6,
+        "queried_names": [
+          6,
+          7
+        ],
+        "missing_set_factors_at_cut": true,
+        "weights_of_missing_margin": [
+          1
+        ],
+        "plain_allowed_projection_free": true,
+        "counterexample_word": null
+      },
+      {
+        "label": "the tracked pair is independently released",
+        "stage": 6,
+        "queried_names": [
+          12,
+          13
+        ],
+        "missing_set_factors_at_cut": true,
+        "weights_of_missing_margin": [
+          1
+        ],
+        "plain_allowed_projection_free": true,
+        "counterexample_word": null
+      },
+      {
+        "label": "untracked hidden split produces its own mixed even six",
+        "stage": 7,
+        "queried_names": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "missing_set_factors_at_cut": true,
+        "weights_of_missing_margin": [
+          2,
+          4
+        ],
+        "plain_allowed_projection_free": true,
+        "counterexample_word": null
+      }
+    ],
+    "shortcut_counterexamples": {},
+    "move_counts": {
+      "two untracked": 2,
+      "group and untracked": 4
+    },
+    "within_group_input_sizes": [],
+    "refused_trial_appends": [],
+    "direct_small_checks": null
+  },
+  "sole_group": {
+    "chronological_rows": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        8,
+        9,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        2,
+        3,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    ],
+    "stages": [
+      {
+        "label": "seed",
+        "written_knots": 1,
+        "width": 8,
+        "new_knot": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "masked_word_count": 126,
+        "pair_checks": 28,
+        "actual_offers": 28,
+        "bdd_nodes": 122,
+        "untracked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 8,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 8,
+          "true_predicate_rows": 126
+        }
+      },
+      {
+        "label": "start with one tracked group",
+        "written_knots": 2,
+        "width": 12,
+        "new_knot": [
+          0,
+          1,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "masked_word_count": 1920,
+        "pair_checks": 66,
+        "actual_offers": 66,
+        "bdd_nodes": 343,
+        "untracked": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 6,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": 7,
+          "true_predicate_rows": 62
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -64
+        }
+      },
+      {
+        "label": "retire the only group of a collection",
+        "written_knots": 3,
+        "width": 16,
+        "new_knot": [
+          8,
+          9,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "masked_word_count": 28704,
+        "pair_checks": 120,
+        "actual_offers": 120,
+        "bdd_nodes": 836,
+        "untracked": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          12,
+          13
+        ],
+        "collections": [
+          {
+            "id": 14,
+            "groups": [
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 10,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": 11,
+          "true_predicate_rows": 928
+        },
+        "mode": "within group",
+        "detached": [],
+        "changes": {
+          "untracked": 4,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 4,
+          "true_predicate_rows": 866
+        }
+      },
+      {
+        "label": "a later two-untracked choice updates the parity predicate",
+        "written_knots": 4,
+        "width": 20,
+        "new_knot": [
+          2,
+          3,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "masked_word_count": 428544,
+        "pair_checks": 190,
+        "actual_offers": 190,
+        "bdd_nodes": 1761,
+        "untracked": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          12,
+          13
+        ],
+        "collections": [
+          {
+            "id": 14,
+            "groups": [
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ]
+          },
+          {
+            "id": 20,
+            "groups": [
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 8,
+          "tracked": 12,
+          "groups": 2,
+          "collections": 2,
+          "released_pairs": 0,
+          "W": 8,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 30,
+          "abstract_predicate_bits": 10,
+          "true_predicate_rows": 448
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -480
+        }
+      }
+    ],
+    "factor_checks": [],
+    "shortcut_counterexamples": {},
+    "move_counts": {
+      "two untracked": 2,
+      "within group": 1
+    },
+    "within_group_input_sizes": [
+      6
+    ],
+    "refused_trial_appends": [],
+    "direct_small_checks": {
+      "stages": 2,
+      "individually_checked_words": 4096,
+      "append_projections": 66
+    }
+  },
+  "releasing_merge": {
+    "chronological_rows": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        2,
+        8,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        14,
+        15,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        9,
+        20,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      [
+        10,
+        21,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        22,
+        26,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      [
+        3,
+        4,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      [
+        11,
+        44,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    ],
+    "stages": [
+      {
+        "label": "seed",
+        "written_knots": 1,
+        "width": 8,
+        "new_knot": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "masked_word_count": 126,
+        "pair_checks": 28,
+        "actual_offers": 28,
+        "bdd_nodes": 122,
+        "untracked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 8,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 8,
+          "true_predicate_rows": 126
+        }
+      },
+      {
+        "label": "first six tracked from seed",
+        "written_knots": 2,
+        "width": 12,
+        "new_knot": [
+          0,
+          1,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "masked_word_count": 1920,
+        "pair_checks": 66,
+        "actual_offers": 66,
+        "bdd_nodes": 343,
+        "untracked": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 6,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": 7,
+          "true_predicate_rows": 62
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -64
+        }
+      },
+      {
+        "label": "join tracked and untracked",
+        "written_knots": 3,
+        "width": 16,
+        "new_knot": [
+          2,
+          8,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "masked_word_count": 27900,
+        "pair_checks": 120,
+        "actual_offers": 120,
+        "bdd_nodes": 856,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 5,
+          "tracked": 11,
+          "groups": 2,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 7,
+          "excess": 0,
+          "largest_W": 7,
+          "within_group_pairs": 25,
+          "abstract_predicate_bits": 6,
+          "true_predicate_rows": 30
+        },
+        "mode": "group and untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -1,
+          "tracked": 5,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 3,
+          "excess": 0,
+          "largest_W": 3,
+          "within_group_pairs": 10,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -32
+        }
+      },
+      {
+        "label": "one group retires to untracked with a new six",
+        "written_knots": 4,
+        "width": 20,
+        "new_knot": [
+          14,
+          15,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "masked_word_count": 417600,
+        "pair_checks": 190,
+        "actual_offers": 190,
+        "bdd_nodes": 2095,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            ]
+          },
+          {
+            "id": 20,
+            "groups": [
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 9,
+          "tracked": 11,
+          "groups": 2,
+          "collections": 2,
+          "released_pairs": 0,
+          "W": 7,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 25,
+          "abstract_predicate_bits": 11,
+          "true_predicate_rows": 900
+        },
+        "mode": "within group",
+        "detached": [],
+        "changes": {
+          "untracked": 4,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 0,
+          "largest_W": -3,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 5,
+          "true_predicate_rows": 870
+        }
+      },
+      {
+        "label": "crossing two collections really merges them",
+        "written_knots": 5,
+        "width": 24,
+        "new_knot": [
+          9,
+          20,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "masked_word_count": 5468400,
+        "pair_checks": 276,
+        "actual_offers": 276,
+        "bdd_nodes": 3421,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                10,
+                11,
+                12,
+                13
+              ],
+              [
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              [
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 9,
+          "tracked": 15,
+          "groups": 3,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 9,
+          "excess": 0,
+          "largest_W": 9,
+          "within_group_pairs": 31,
+          "abstract_predicate_bits": 10,
+          "true_predicate_rows": 420
+        },
+        "mode": "merge collections",
+        "detached": [],
+        "changes": {
+          "untracked": 0,
+          "tracked": 4,
+          "groups": 1,
+          "collections": -1,
+          "released_pairs": 0,
+          "W": 2,
+          "excess": 0,
+          "largest_W": 5,
+          "within_group_pairs": 6,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -480
+        }
+      },
+      {
+        "label": "cross in one collection shortens a four",
+        "written_knots": 6,
+        "width": 28,
+        "new_knot": [
+          10,
+          21,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "masked_word_count": 67808160,
+        "pair_checks": 378,
+        "actual_offers": 378,
+        "bdd_nodes": 5823,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                22,
+                23,
+                24,
+                25
+              ],
+              [
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 9,
+          "tracked": 19,
+          "groups": 4,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 11,
+          "excess": 0,
+          "largest_W": 11,
+          "within_group_pairs": 39,
+          "abstract_predicate_bits": 10,
+          "true_predicate_rows": 420
+        },
+        "mode": "cross within collection",
+        "detached": [],
+        "changes": {
+          "untracked": 0,
+          "tracked": 4,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 2,
+          "excess": 0,
+          "largest_W": 2,
+          "within_group_pairs": 8,
+          "abstract_predicate_bits": 0,
+          "true_predicate_rows": 0
+        }
+      },
+      {
+        "label": "another cross retains the same collection",
+        "written_knots": 7,
+        "width": 32,
+        "new_knot": [
+          22,
+          26,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "masked_word_count": 871819200,
+        "pair_checks": 496,
+        "actual_offers": 496,
+        "bdd_nodes": 7467,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                23,
+                24,
+                25
+              ],
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ],
+              [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 9,
+          "tracked": 23,
+          "groups": 5,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 13,
+          "excess": 0,
+          "largest_W": 13,
+          "within_group_pairs": 46,
+          "abstract_predicate_bits": 10,
+          "true_predicate_rows": 420
+        },
+        "mode": "cross within collection",
+        "detached": [],
+        "changes": {
+          "untracked": 0,
+          "tracked": 4,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 2,
+          "excess": 0,
+          "largest_W": 2,
+          "within_group_pairs": 7,
+          "abstract_predicate_bits": 0,
+          "true_predicate_rows": 0
+        }
+      },
+      {
+        "label": "a second collection arrives while the tracked three waits",
+        "written_knots": 8,
+        "width": 36,
+        "new_knot": [
+          3,
+          4,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "masked_word_count": 12554196480,
+        "pair_checks": 630,
+        "actual_offers": 630,
+        "bdd_nodes": 16228,
+        "untracked": [
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                23,
+                24,
+                25
+              ],
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ],
+              [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ]
+            ]
+          },
+          {
+            "id": 44,
+            "groups": [
+              [
+                44,
+                45,
+                46,
+                47,
+                48,
+                49
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 7,
+          "tracked": 29,
+          "groups": 6,
+          "collections": 2,
+          "released_pairs": 0,
+          "W": 17,
+          "excess": 0,
+          "largest_W": 13,
+          "within_group_pairs": 61,
+          "abstract_predicate_bits": 9,
+          "true_predicate_rows": 196
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -224
+        }
+      },
+      {
+        "label": "merge with a tracked three and release its unused names",
+        "written_knots": 9,
+        "width": 40,
+        "new_knot": [
+          11,
+          44,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "masked_word_count": 108105580800,
+        "pair_checks": 780,
+        "actual_offers": 704,
+        "bdd_nodes": 27956,
+        "untracked": [
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                23,
+                24,
+                25
+              ],
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ],
+              [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ],
+              [
+                45,
+                46,
+                47,
+                48,
+                49
+              ],
+              [
+                50,
+                51,
+                52,
+                53,
+                54,
+                55
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [
+          [
+            12,
+            13
+          ]
+        ],
+        "counts": {
+          "untracked": 7,
+          "tracked": 31,
+          "groups": 6,
+          "collections": 1,
+          "released_pairs": 1,
+          "W": 19,
+          "excess": 0,
+          "largest_W": 19,
+          "within_group_pairs": 68,
+          "abstract_predicate_bits": 8,
+          "true_predicate_rows": 84
+        },
+        "mode": "merge collections",
+        "detached": [
+          [
+            12,
+            13
+          ]
+        ],
+        "changes": {
+          "untracked": 0,
+          "tracked": 2,
+          "groups": 0,
+          "collections": -1,
+          "released_pairs": 1,
+          "W": 2,
+          "excess": 0,
+          "largest_W": 6,
+          "within_group_pairs": 7,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -112
+        }
+      }
+    ],
+    "factor_checks": [
+      {
+        "label": "distinct active collections remain coupled",
+        "stage": 4,
+        "queried_names": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "missing_set_factors_at_cut": false,
+        "weights_of_missing_margin": null,
+        "plain_allowed_projection_free": true,
+        "counterexample_word": "00001000010001000001"
+      },
+      {
+        "label": "the mixed pair produced at a merge factors",
+        "stage": 9,
+        "queried_names": [
+          12,
+          13
+        ],
+        "missing_set_factors_at_cut": true,
+        "weights_of_missing_margin": [
+          1
+        ],
+        "plain_allowed_projection_free": true,
+        "counterexample_word": null
+      }
+    ],
+    "shortcut_counterexamples": {
+      "replace_collection_parities_with_their_XOR": {
+        "stage": 4,
+        "names": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12,
+          13,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "incorrectly_predicted_missing_word": "00001000010000000001",
+        "shape": {
+          "untracked": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            16,
+            17,
+            18,
+            19
+          ],
+          "collections": [
+            {
+              "id": 8,
+              "groups": [
+                [
+                  9,
+                  10,
+                  11,
+                  12,
+                  13
+                ]
+              ]
+            },
+            {
+              "id": 20,
+              "groups": [
+                [
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  25
+                ]
+              ]
+            }
+          ],
+          "marked_released_pairs": [],
+          "counts": {
+            "untracked": 9,
+            "tracked": 11,
+            "groups": 2,
+            "collections": 2,
+            "released_pairs": 0,
+            "W": 7,
+            "excess": 0,
+            "largest_W": 4,
+            "within_group_pairs": 25,
+            "abstract_predicate_bits": 11,
+            "true_predicate_rows": 900
+          }
+        }
+      }
+    },
+    "move_counts": {
+      "two untracked": 2,
+      "group and untracked": 1,
+      "within group": 1,
+      "merge collections": 2,
+      "cross within collection": 2
+    },
+    "within_group_input_sizes": [
+      6
+    ],
+    "refused_trial_appends": [],
+    "direct_small_checks": null
+  },
+  "positive_excess": {
+    "chronological_rows": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        2,
+        8,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        14,
+        15,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        9,
+        20,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      [
+        10,
+        21,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        22,
+        26,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      [
+        3,
+        4,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      [
+        5,
+        6,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      [
+        7,
+        16,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      [
+        17,
+        18,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      [
+        32,
+        33,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      [
+        38,
+        39,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ]
+    ],
+    "stages": [
+      {
+        "label": "seed",
+        "written_knots": 1,
+        "width": 8,
+        "new_knot": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "masked_word_count": 126,
+        "pair_checks": 28,
+        "actual_offers": 28,
+        "bdd_nodes": 122,
+        "untracked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 8,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 8,
+          "true_predicate_rows": 126
+        }
+      },
+      {
+        "label": "fixed continuation toward positive excess",
+        "written_knots": 2,
+        "width": 12,
+        "new_knot": [
+          0,
+          1,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "masked_word_count": 1920,
+        "pair_checks": 66,
+        "actual_offers": 66,
+        "bdd_nodes": 343,
+        "untracked": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 6,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": 7,
+          "true_predicate_rows": 62
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -64
+        }
+      },
+      {
+        "label": "fixed continuation toward positive excess",
+        "written_knots": 3,
+        "width": 16,
+        "new_knot": [
+          2,
+          8,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "masked_word_count": 27900,
+        "pair_checks": 120,
+        "actual_offers": 120,
+        "bdd_nodes": 856,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 5,
+          "tracked": 11,
+          "groups": 2,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 7,
+          "excess": 0,
+          "largest_W": 7,
+          "within_group_pairs": 25,
+          "abstract_predicate_bits": 6,
+          "true_predicate_rows": 30
+        },
+        "mode": "group and untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -1,
+          "tracked": 5,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 3,
+          "excess": 0,
+          "largest_W": 3,
+          "within_group_pairs": 10,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -32
+        }
+      },
+      {
+        "label": "fixed continuation toward positive excess",
+        "written_knots": 4,
+        "width": 20,
+        "new_knot": [
+          14,
+          15,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "masked_word_count": 417600,
+        "pair_checks": 190,
+        "actual_offers": 190,
+        "bdd_nodes": 2095,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            ]
+          },
+          {
+            "id": 20,
+            "groups": [
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 9,
+          "tracked": 11,
+          "groups": 2,
+          "collections": 2,
+          "released_pairs": 0,
+          "W": 7,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 25,
+          "abstract_predicate_bits": 11,
+          "true_predicate_rows": 900
+        },
+        "mode": "within group",
+        "detached": [],
+        "changes": {
+          "untracked": 4,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 0,
+          "largest_W": -3,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 5,
+          "true_predicate_rows": 870
+        }
+      },
+      {
+        "label": "fixed continuation toward positive excess",
+        "written_knots": 5,
+        "width": 24,
+        "new_knot": [
+          9,
+          20,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "masked_word_count": 5468400,
+        "pair_checks": 276,
+        "actual_offers": 276,
+        "bdd_nodes": 3421,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                10,
+                11,
+                12,
+                13
+              ],
+              [
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              [
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 9,
+          "tracked": 15,
+          "groups": 3,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 9,
+          "excess": 0,
+          "largest_W": 9,
+          "within_group_pairs": 31,
+          "abstract_predicate_bits": 10,
+          "true_predicate_rows": 420
+        },
+        "mode": "merge collections",
+        "detached": [],
+        "changes": {
+          "untracked": 0,
+          "tracked": 4,
+          "groups": 1,
+          "collections": -1,
+          "released_pairs": 0,
+          "W": 2,
+          "excess": 0,
+          "largest_W": 5,
+          "within_group_pairs": 6,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -480
+        }
+      },
+      {
+        "label": "fixed continuation toward positive excess",
+        "written_knots": 6,
+        "width": 28,
+        "new_knot": [
+          10,
+          21,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "masked_word_count": 67808160,
+        "pair_checks": 378,
+        "actual_offers": 378,
+        "bdd_nodes": 5823,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                22,
+                23,
+                24,
+                25
+              ],
+              [
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 9,
+          "tracked": 19,
+          "groups": 4,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 11,
+          "excess": 0,
+          "largest_W": 11,
+          "within_group_pairs": 39,
+          "abstract_predicate_bits": 10,
+          "true_predicate_rows": 420
+        },
+        "mode": "cross within collection",
+        "detached": [],
+        "changes": {
+          "untracked": 0,
+          "tracked": 4,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 2,
+          "excess": 0,
+          "largest_W": 2,
+          "within_group_pairs": 8,
+          "abstract_predicate_bits": 0,
+          "true_predicate_rows": 0
+        }
+      },
+      {
+        "label": "fixed continuation toward positive excess",
+        "written_knots": 7,
+        "width": 32,
+        "new_knot": [
+          22,
+          26,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "masked_word_count": 871819200,
+        "pair_checks": 496,
+        "actual_offers": 496,
+        "bdd_nodes": 7467,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                23,
+                24,
+                25
+              ],
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ],
+              [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 9,
+          "tracked": 23,
+          "groups": 5,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 13,
+          "excess": 0,
+          "largest_W": 13,
+          "within_group_pairs": 46,
+          "abstract_predicate_bits": 10,
+          "true_predicate_rows": 420
+        },
+        "mode": "cross within collection",
+        "detached": [],
+        "changes": {
+          "untracked": 0,
+          "tracked": 4,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 2,
+          "excess": 0,
+          "largest_W": 2,
+          "within_group_pairs": 7,
+          "abstract_predicate_bits": 0,
+          "true_predicate_rows": 0
+        }
+      },
+      {
+        "label": "fixed continuation toward positive excess",
+        "written_knots": 8,
+        "width": 36,
+        "new_knot": [
+          3,
+          4,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "masked_word_count": 12554196480,
+        "pair_checks": 630,
+        "actual_offers": 630,
+        "bdd_nodes": 16228,
+        "untracked": [
+          5,
+          6,
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                23,
+                24,
+                25
+              ],
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ],
+              [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ]
+            ]
+          },
+          {
+            "id": 44,
+            "groups": [
+              [
+                44,
+                45,
+                46,
+                47,
+                48,
+                49
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 7,
+          "tracked": 29,
+          "groups": 6,
+          "collections": 2,
+          "released_pairs": 0,
+          "W": 17,
+          "excess": 0,
+          "largest_W": 13,
+          "within_group_pairs": 61,
+          "abstract_predicate_bits": 9,
+          "true_predicate_rows": 196
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -224
+        }
+      },
+      {
+        "label": "fixed continuation toward positive excess",
+        "written_knots": 9,
+        "width": 40,
+        "new_knot": [
+          5,
+          6,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "masked_word_count": 163902009600,
+        "pair_checks": 780,
+        "actual_offers": 780,
+        "bdd_nodes": 12186,
+        "untracked": [
+          7,
+          16,
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                23,
+                24,
+                25
+              ],
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ],
+              [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ]
+            ]
+          },
+          {
+            "id": 44,
+            "groups": [
+              [
+                44,
+                45,
+                46,
+                47,
+                48,
+                49
+              ]
+            ]
+          },
+          {
+            "id": 50,
+            "groups": [
+              [
+                50,
+                51,
+                52,
+                53,
+                54,
+                55
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 5,
+          "tracked": 35,
+          "groups": 7,
+          "collections": 3,
+          "released_pairs": 0,
+          "W": 21,
+          "excess": 0,
+          "largest_W": 13,
+          "within_group_pairs": 76,
+          "abstract_predicate_bits": 8,
+          "true_predicate_rows": 84
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -112
+        }
+      },
+      {
+        "label": "fixed continuation toward positive excess",
+        "written_knots": 10,
+        "width": 44,
+        "new_knot": [
+          7,
+          16,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61
+        ],
+        "masked_word_count": 2177555270400,
+        "pair_checks": 946,
+        "actual_offers": 946,
+        "bdd_nodes": 16823,
+        "untracked": [
+          17,
+          18,
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                23,
+                24,
+                25
+              ],
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ],
+              [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ]
+            ]
+          },
+          {
+            "id": 44,
+            "groups": [
+              [
+                44,
+                45,
+                46,
+                47,
+                48,
+                49
+              ]
+            ]
+          },
+          {
+            "id": 50,
+            "groups": [
+              [
+                50,
+                51,
+                52,
+                53,
+                54,
+                55
+              ]
+            ]
+          },
+          {
+            "id": 56,
+            "groups": [
+              [
+                56,
+                57,
+                58,
+                59,
+                60,
+                61
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 3,
+          "tracked": 41,
+          "groups": 8,
+          "collections": 4,
+          "released_pairs": 0,
+          "W": 25,
+          "excess": 0,
+          "largest_W": 13,
+          "within_group_pairs": 91,
+          "abstract_predicate_bits": 7,
+          "true_predicate_rows": 36
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -48
+        }
+      },
+      {
+        "label": "fixed continuation toward positive excess",
+        "written_knots": 11,
+        "width": 48,
+        "new_knot": [
+          17,
+          18,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67
+        ],
+        "masked_word_count": 21775552704000,
+        "pair_checks": 1128,
+        "actual_offers": 876,
+        "bdd_nodes": 26615,
+        "untracked": [
+          19
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                23,
+                24,
+                25
+              ],
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ],
+              [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ]
+            ]
+          },
+          {
+            "id": 44,
+            "groups": [
+              [
+                44,
+                45,
+                46,
+                47,
+                48,
+                49
+              ]
+            ]
+          },
+          {
+            "id": 50,
+            "groups": [
+              [
+                50,
+                51,
+                52,
+                53,
+                54,
+                55
+              ]
+            ]
+          },
+          {
+            "id": 56,
+            "groups": [
+              [
+                56,
+                57,
+                58,
+                59,
+                60,
+                61
+              ]
+            ]
+          },
+          {
+            "id": 62,
+            "groups": [
+              [
+                62,
+                63,
+                64,
+                65,
+                66,
+                67
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 1,
+          "tracked": 47,
+          "groups": 9,
+          "collections": 5,
+          "released_pairs": 0,
+          "W": 29,
+          "excess": 0,
+          "largest_W": 13,
+          "within_group_pairs": 106,
+          "abstract_predicate_bits": 6,
+          "true_predicate_rows": 12
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -24
+        }
+      },
+      {
+        "label": "fixed continuation toward positive excess",
+        "written_knots": 12,
+        "width": 52,
+        "new_knot": [
+          32,
+          33,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73
+        ],
+        "masked_word_count": 325930853376000,
+        "pair_checks": 1326,
+        "actual_offers": 1050,
+        "bdd_nodes": 32349,
+        "untracked": [
+          19,
+          34,
+          35,
+          36,
+          37
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                23,
+                24,
+                25
+              ],
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ],
+              [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ]
+            ]
+          },
+          {
+            "id": 44,
+            "groups": [
+              [
+                44,
+                45,
+                46,
+                47,
+                48,
+                49
+              ]
+            ]
+          },
+          {
+            "id": 50,
+            "groups": [
+              [
+                50,
+                51,
+                52,
+                53,
+                54,
+                55
+              ]
+            ]
+          },
+          {
+            "id": 56,
+            "groups": [
+              [
+                56,
+                57,
+                58,
+                59,
+                60,
+                61
+              ]
+            ]
+          },
+          {
+            "id": 62,
+            "groups": [
+              [
+                62,
+                63,
+                64,
+                65,
+                66,
+                67
+              ]
+            ]
+          },
+          {
+            "id": 68,
+            "groups": [
+              [
+                68,
+                69,
+                70,
+                71,
+                72,
+                73
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 5,
+          "tracked": 47,
+          "groups": 9,
+          "collections": 6,
+          "released_pairs": 0,
+          "W": 29,
+          "excess": 0,
+          "largest_W": 9,
+          "within_group_pairs": 106,
+          "abstract_predicate_bits": 11,
+          "true_predicate_rows": 360
+        },
+        "mode": "within group",
+        "detached": [],
+        "changes": {
+          "untracked": 4,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 0,
+          "largest_W": -4,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 5,
+          "true_predicate_rows": 348
+        }
+      },
+      {
+        "label": "fixed continuation toward positive excess",
+        "written_knots": 13,
+        "width": 56,
+        "new_knot": [
+          38,
+          39,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "masked_word_count": 4878448902144000,
+        "pair_checks": 1540,
+        "actual_offers": 1240,
+        "bdd_nodes": 42997,
+        "untracked": [
+          19,
+          34,
+          35,
+          36,
+          37,
+          40,
+          41,
+          42,
+          43
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                23,
+                24,
+                25
+              ],
+              [
+                27,
+                28,
+                29,
+                30,
+                31
+              ]
+            ]
+          },
+          {
+            "id": 44,
+            "groups": [
+              [
+                44,
+                45,
+                46,
+                47,
+                48,
+                49
+              ]
+            ]
+          },
+          {
+            "id": 50,
+            "groups": [
+              [
+                50,
+                51,
+                52,
+                53,
+                54,
+                55
+              ]
+            ]
+          },
+          {
+            "id": 56,
+            "groups": [
+              [
+                56,
+                57,
+                58,
+                59,
+                60,
+                61
+              ]
+            ]
+          },
+          {
+            "id": 62,
+            "groups": [
+              [
+                62,
+                63,
+                64,
+                65,
+                66,
+                67
+              ]
+            ]
+          },
+          {
+            "id": 68,
+            "groups": [
+              [
+                68,
+                69,
+                70,
+                71,
+                72,
+                73
+              ]
+            ]
+          },
+          {
+            "id": 74,
+            "groups": [
+              [
+                74,
+                75,
+                76,
+                77,
+                78,
+                79
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 9,
+          "tracked": 47,
+          "groups": 9,
+          "collections": 7,
+          "released_pairs": 0,
+          "W": 29,
+          "excess": 1,
+          "largest_W": 5,
+          "within_group_pairs": 106,
+          "abstract_predicate_bits": 16,
+          "true_predicate_rows": 10800
+        },
+        "mode": "within group",
+        "detached": [],
+        "changes": {
+          "untracked": 4,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 1,
+          "largest_W": -4,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 5,
+          "true_predicate_rows": 10440
+        }
+      }
+    ],
+    "factor_checks": [],
+    "shortcut_counterexamples": {},
+    "move_counts": {
+      "two untracked": 5,
+      "group and untracked": 1,
+      "within group": 3,
+      "merge collections": 1,
+      "cross within collection": 2
+    },
+    "within_group_input_sizes": [
+      6,
+      6,
+      6
+    ],
+    "refused_trial_appends": [],
+    "direct_small_checks": null,
+    "collection_violating_g_at_most_twice_W": [
+      [
+        11,
+        12,
+        13
+      ],
+      [
+        23,
+        24,
+        25
+      ],
+      [
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    ]
+  },
+  "within_size_3": {
+    "chronological_rows": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        2,
+        8,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        3,
+        9,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        4,
+        10,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      [
+        11,
+        12,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    ],
+    "stages": [
+      {
+        "label": "seed",
+        "written_knots": 1,
+        "width": 8,
+        "new_knot": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "masked_word_count": 126,
+        "pair_checks": 28,
+        "actual_offers": 28,
+        "bdd_nodes": 122,
+        "untracked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 8,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 8,
+          "true_predicate_rows": 126
+        }
+      },
+      {
+        "label": "start with six to be shortened",
+        "written_knots": 2,
+        "width": 12,
+        "new_knot": [
+          0,
+          1,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "masked_word_count": 1920,
+        "pair_checks": 66,
+        "actual_offers": 66,
+        "bdd_nodes": 343,
+        "untracked": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 6,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": 7,
+          "true_predicate_rows": 62
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -64
+        }
+      },
+      {
+        "label": "shorten the original six with untracked input 1",
+        "written_knots": 3,
+        "width": 16,
+        "new_knot": [
+          2,
+          8,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "masked_word_count": 27900,
+        "pair_checks": 120,
+        "actual_offers": 120,
+        "bdd_nodes": 856,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 5,
+          "tracked": 11,
+          "groups": 2,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 7,
+          "excess": 0,
+          "largest_W": 7,
+          "within_group_pairs": 25,
+          "abstract_predicate_bits": 6,
+          "true_predicate_rows": 30
+        },
+        "mode": "group and untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -1,
+          "tracked": 5,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 3,
+          "excess": 0,
+          "largest_W": 3,
+          "within_group_pairs": 10,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -32
+        }
+      },
+      {
+        "label": "shorten the original six with untracked input 2",
+        "written_knots": 4,
+        "width": 20,
+        "new_knot": [
+          3,
+          9,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "masked_word_count": 376704,
+        "pair_checks": 190,
+        "actual_offers": 190,
+        "bdd_nodes": 2099,
+        "untracked": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                10,
+                11,
+                12,
+                13
+              ],
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ],
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 4,
+          "tracked": 16,
+          "groups": 3,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 10,
+          "excess": 0,
+          "largest_W": 10,
+          "within_group_pairs": 36,
+          "abstract_predicate_bits": 5,
+          "true_predicate_rows": 14
+        },
+        "mode": "group and untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -1,
+          "tracked": 5,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 3,
+          "excess": 0,
+          "largest_W": 3,
+          "within_group_pairs": 11,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -16
+        }
+      },
+      {
+        "label": "shorten the original six with untracked input 3",
+        "written_knots": 5,
+        "width": 24,
+        "new_knot": [
+          4,
+          10,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "masked_word_count": 4289904,
+        "pair_checks": 276,
+        "actual_offers": 276,
+        "bdd_nodes": 5190,
+        "untracked": [
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                11,
+                12,
+                13
+              ],
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ],
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              [
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 3,
+          "tracked": 21,
+          "groups": 4,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 13,
+          "excess": 0,
+          "largest_W": 13,
+          "within_group_pairs": 48,
+          "abstract_predicate_bits": 4,
+          "true_predicate_rows": 6
+        },
+        "mode": "group and untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -1,
+          "tracked": 5,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 3,
+          "excess": 0,
+          "largest_W": 3,
+          "within_group_pairs": 12,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -8
+        }
+      },
+      {
+        "label": "write within a tracked group of size 3",
+        "written_knots": 6,
+        "width": 28,
+        "new_knot": [
+          11,
+          12,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "masked_word_count": 42899040,
+        "pair_checks": 378,
+        "actual_offers": 246,
+        "bdd_nodes": 6798,
+        "untracked": [
+          5,
+          6,
+          7,
+          13
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ],
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              [
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+              ]
+            ]
+          },
+          {
+            "id": 32,
+            "groups": [
+              [
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 4,
+          "tracked": 24,
+          "groups": 4,
+          "collections": 2,
+          "released_pairs": 0,
+          "W": 16,
+          "excess": 0,
+          "largest_W": 12,
+          "within_group_pairs": 60,
+          "abstract_predicate_bits": 6,
+          "true_predicate_rows": 12
+        },
+        "mode": "within group",
+        "detached": [],
+        "changes": {
+          "untracked": 1,
+          "tracked": 3,
+          "groups": 0,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 3,
+          "excess": 0,
+          "largest_W": -1,
+          "within_group_pairs": 12,
+          "abstract_predicate_bits": 2,
+          "true_predicate_rows": 6
+        }
+      }
+    ],
+    "factor_checks": [
+      {
+        "label": "a leftover of size one cannot supply mixed bits",
+        "stage": 6,
+        "queried_names": [
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "missing_set_factors_at_cut": true,
+        "weights_of_missing_margin": [
+          2,
+          4
+        ],
+        "plain_allowed_projection_free": true,
+        "counterexample_word": null
+      }
+    ],
+    "shortcut_counterexamples": {},
+    "move_counts": {
+      "two untracked": 1,
+      "group and untracked": 3,
+      "within group": 1
+    },
+    "within_group_input_sizes": [
+      3
+    ],
+    "refused_trial_appends": [],
+    "direct_small_checks": null
+  },
+  "within_size_4": {
+    "chronological_rows": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        2,
+        8,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        3,
+        9,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        10,
+        11,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    ],
+    "stages": [
+      {
+        "label": "seed",
+        "written_knots": 1,
+        "width": 8,
+        "new_knot": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "masked_word_count": 126,
+        "pair_checks": 28,
+        "actual_offers": 28,
+        "bdd_nodes": 122,
+        "untracked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 8,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 8,
+          "true_predicate_rows": 126
+        }
+      },
+      {
+        "label": "start with six to be shortened",
+        "written_knots": 2,
+        "width": 12,
+        "new_knot": [
+          0,
+          1,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "masked_word_count": 1920,
+        "pair_checks": 66,
+        "actual_offers": 66,
+        "bdd_nodes": 343,
+        "untracked": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 6,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": 7,
+          "true_predicate_rows": 62
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -64
+        }
+      },
+      {
+        "label": "shorten the original six with untracked input 1",
+        "written_knots": 3,
+        "width": 16,
+        "new_knot": [
+          2,
+          8,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "masked_word_count": 27900,
+        "pair_checks": 120,
+        "actual_offers": 120,
+        "bdd_nodes": 856,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 5,
+          "tracked": 11,
+          "groups": 2,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 7,
+          "excess": 0,
+          "largest_W": 7,
+          "within_group_pairs": 25,
+          "abstract_predicate_bits": 6,
+          "true_predicate_rows": 30
+        },
+        "mode": "group and untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -1,
+          "tracked": 5,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 3,
+          "excess": 0,
+          "largest_W": 3,
+          "within_group_pairs": 10,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -32
+        }
+      },
+      {
+        "label": "shorten the original six with untracked input 2",
+        "written_knots": 4,
+        "width": 20,
+        "new_knot": [
+          3,
+          9,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "masked_word_count": 376704,
+        "pair_checks": 190,
+        "actual_offers": 190,
+        "bdd_nodes": 2099,
+        "untracked": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                10,
+                11,
+                12,
+                13
+              ],
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ],
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 4,
+          "tracked": 16,
+          "groups": 3,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 10,
+          "excess": 0,
+          "largest_W": 10,
+          "within_group_pairs": 36,
+          "abstract_predicate_bits": 5,
+          "true_predicate_rows": 14
+        },
+        "mode": "group and untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -1,
+          "tracked": 5,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 3,
+          "excess": 0,
+          "largest_W": 3,
+          "within_group_pairs": 11,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -16
+        }
+      },
+      {
+        "label": "write within a tracked group of size 4",
+        "written_knots": 5,
+        "width": 24,
+        "new_knot": [
+          10,
+          11,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "masked_word_count": 4950816,
+        "pair_checks": 276,
+        "actual_offers": 276,
+        "bdd_nodes": 3519,
+        "untracked": [
+          4,
+          5,
+          6,
+          7,
+          12,
+          13
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ],
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ]
+            ]
+          },
+          {
+            "id": 26,
+            "groups": [
+              [
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 6,
+          "tracked": 18,
+          "groups": 3,
+          "collections": 2,
+          "released_pairs": 0,
+          "W": 12,
+          "excess": 0,
+          "largest_W": 8,
+          "within_group_pairs": 45,
+          "abstract_predicate_bits": 8,
+          "true_predicate_rows": 84
+        },
+        "mode": "within group",
+        "detached": [],
+        "changes": {
+          "untracked": 2,
+          "tracked": 2,
+          "groups": 0,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 2,
+          "excess": 0,
+          "largest_W": -2,
+          "within_group_pairs": 9,
+          "abstract_predicate_bits": 3,
+          "true_predicate_rows": 70
+        }
+      }
+    ],
+    "factor_checks": [],
+    "shortcut_counterexamples": {},
+    "move_counts": {
+      "two untracked": 1,
+      "group and untracked": 2,
+      "within group": 1
+    },
+    "within_group_input_sizes": [
+      4
+    ],
+    "refused_trial_appends": [],
+    "direct_small_checks": null
+  },
+  "within_size_5": {
+    "chronological_rows": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        2,
+        8,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        9,
+        10,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    ],
+    "stages": [
+      {
+        "label": "seed",
+        "written_knots": 1,
+        "width": 8,
+        "new_knot": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "masked_word_count": 126,
+        "pair_checks": 28,
+        "actual_offers": 28,
+        "bdd_nodes": 122,
+        "untracked": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 8,
+          "tracked": 0,
+          "groups": 0,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 0,
+          "excess": 0,
+          "largest_W": 0,
+          "within_group_pairs": 0,
+          "abstract_predicate_bits": 8,
+          "true_predicate_rows": 126
+        }
+      },
+      {
+        "label": "start with six to be shortened",
+        "written_knots": 2,
+        "width": 12,
+        "new_knot": [
+          0,
+          1,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "masked_word_count": 1920,
+        "pair_checks": 66,
+        "actual_offers": 66,
+        "bdd_nodes": 343,
+        "untracked": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 6,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": 7,
+          "true_predicate_rows": 62
+        },
+        "mode": "two untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -2,
+          "tracked": 6,
+          "groups": 1,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 4,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 15,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -64
+        }
+      },
+      {
+        "label": "shorten the original six with untracked input 1",
+        "written_knots": 3,
+        "width": 16,
+        "new_knot": [
+          2,
+          8,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "masked_word_count": 27900,
+        "pair_checks": 120,
+        "actual_offers": 120,
+        "bdd_nodes": 856,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 5,
+          "tracked": 11,
+          "groups": 2,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 7,
+          "excess": 0,
+          "largest_W": 7,
+          "within_group_pairs": 25,
+          "abstract_predicate_bits": 6,
+          "true_predicate_rows": 30
+        },
+        "mode": "group and untracked",
+        "detached": [],
+        "changes": {
+          "untracked": -1,
+          "tracked": 5,
+          "groups": 1,
+          "collections": 0,
+          "released_pairs": 0,
+          "W": 3,
+          "excess": 0,
+          "largest_W": 3,
+          "within_group_pairs": 10,
+          "abstract_predicate_bits": -1,
+          "true_predicate_rows": -32
+        }
+      },
+      {
+        "label": "write within a tracked group of size 5",
+        "written_knots": 4,
+        "width": 20,
+        "new_knot": [
+          9,
+          10,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "masked_word_count": 401760,
+        "pair_checks": 190,
+        "actual_offers": 190,
+        "bdd_nodes": 1738,
+        "untracked": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          11,
+          12,
+          13
+        ],
+        "collections": [
+          {
+            "id": 8,
+            "groups": [
+              [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ]
+          },
+          {
+            "id": 20,
+            "groups": [
+              [
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ]
+            ]
+          }
+        ],
+        "marked_released_pairs": [],
+        "counts": {
+          "untracked": 8,
+          "tracked": 12,
+          "groups": 2,
+          "collections": 2,
+          "released_pairs": 0,
+          "W": 8,
+          "excess": 0,
+          "largest_W": 4,
+          "within_group_pairs": 30,
+          "abstract_predicate_bits": 10,
+          "true_predicate_rows": 420
+        },
+        "mode": "within group",
+        "detached": [],
+        "changes": {
+          "untracked": 3,
+          "tracked": 1,
+          "groups": 0,
+          "collections": 1,
+          "released_pairs": 0,
+          "W": 1,
+          "excess": 0,
+          "largest_W": -3,
+          "within_group_pairs": 5,
+          "abstract_predicate_bits": 4,
+          "true_predicate_rows": 390
+        }
+      }
+    ],
+    "factor_checks": [],
+    "shortcut_counterexamples": {},
+    "move_counts": {
+      "two untracked": 1,
+      "group and untracked": 1,
+      "within group": 1
+    },
+    "within_group_input_sizes": [
+      5
+    ],
+    "refused_trial_appends": [],
+    "direct_small_checks": null
+  }
+}

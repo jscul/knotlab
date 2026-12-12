@@ -599,6 +599,7 @@ evidence: results and their status come from the records each entry links.
 | [A541](#a541--counting-with-four-places-matched-by-color) | Counting with four places matched by color | scaffold | Assumed |
 | [A542](#a542--following-both-children-while-growth-chooses-the-pairs) | Following both children while growth chooses the pairs | scaffold | Assumed |
 | [A543](#a543--reading-every-physical-letter-outside-finite-lists) | Reading every physical letter outside finite lists | scaffold | Assumed |
+| [A544](#a544--measuring-sign-changes-during-an-example) | Measuring sign changes during an example | scaffold | Assumed |
 
 ## Entries
 
@@ -9942,3 +9943,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare the two weightings on a single realization. Test unrestricted eight-place histories or a rule allowing a larger alphabet.
 - **History.**
   - 2026-12-11 · [Question](../research/TAIL-READING-20261211-001/instrument.md) · [Paired test](../research/TAIL-READING-20261211-001/paired/proof.md) · [Decision](../research/TAIL-READING-20261211-001/decision.md) · [Review](../research/TAIL-READING-20261211-001/audit/review.md). Both draws have trivial tail on every legal six-place order.
+
+### A544 · Measuring sign changes during an example
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Use the earlier eight-row graded copy with an equal draw of its resting laws and a uniform satisfying assignment at each. Compare one and two examples with every balanced shuffle. Score the nearest counting laws and the untaught inputs, with separate controls matching the two output counts or just feasibility. Require positive and strictly increasing contrasts over 5, 50 and 200 attempts.
+- **Why.** To separate the direction of the next change from a search finishing earlier and test whether simple retention can give the same apparent signal.
+- **Rests on it.** The shuffle identity, finite drift results and interpretation of the matching test. The earlier solver-selected start is different. The control changes only free letters before one sign attempt.
+- **Challenge.** Use three examples, retain a single target presentation, vary the lengths, or charge a full search including release.
+- **History.**
+  - 2026-12-11 · [Design](../research/SIGN-DRIFT-20261211-001/instrument.md) · [Symmetry](../research/SIGN-DRIFT-20261211-001/symmetry.md) · [Decision](../research/SIGN-DRIFT-20261211-001/decision.md) · [Review](../research/SIGN-DRIFT-20261211-001/audit/review.md). Raw improvement alone is ambiguous. There was no increasing positive ordinary response at all three lengths.

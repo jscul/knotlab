@@ -1,0 +1,5 @@
+# From a visible chain to an invisible branching
+
+[Counts and possible words](../LEARN-PAIRING-20261211-001/decision.md) gave quite different costs for predicting a single later menu on chains. [Pair statistics](../PAIRED-STATS-20261211-001/decision.md) recovered incidence when every knot still had two visible names or more. [The law for six](../SIX-CHOICES-20261211-001/decision.md) also gives exact decisions after a meeting. Here entire parts may have lost every visible letter. The past order may be unknowable even with the exact incidence.
+
+**Intuition.** A very weak influence at each pair of ends could leave an appreciable influence after combining many ends. Reconstruction from many descendants of a hidden branching is known in the literature. Here each intermediate relation is on both children together, and the input keeps none of the shared names. The growth rule may erase a distinction between two arrangements in every menu while leaving it visible in the physical counts. Each claim needs a separate test.

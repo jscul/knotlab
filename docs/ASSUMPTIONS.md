@@ -597,6 +597,7 @@ evidence: results and their status come from the records each entry links.
 | [A539](#a539--testing-a-product-on-the-names-its-part-has-used-once) | Testing a product on the names its part has used once | scaffold | Assumed |
 | [A540](#a540--proof-cost-with-an-equal-chance-for-every-eligible-first-name) | Proof cost with an equal chance for every eligible first name | scaffold | Assumed |
 | [A541](#a541--counting-with-four-places-matched-by-color) | Counting with four places matched by color | scaffold | Assumed |
+| [A542](#a542--following-both-children-while-growth-chooses-the-pairs) | Following both children while growth chooses the pairs | scaffold | Assumed |
 
 ## Entries
 
@@ -9918,3 +9919,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Keep the two letters and add signs alone. Restrict the presentations to one corner per color. Test what an unchanged rule could grow.
 - **History.**
   - 2026-12-11 · [Design](../research/COLOURED-COUNTS-20261211-001/instrument.md) · [Decision](../research/COLOURED-COUNTS-20261211-001/decision.md) · [Review](../research/COLOURED-COUNTS-20261211-001/audit/review.md). Only parity survives the twelve Boolean comparisons. Three letters can see orientability.
+
+### A542 · Following both children while growth chooses the pairs
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Start with one eight-place odd-or-constant knot and draw uniformly among legal unordered pairs. Follow a largest collection at each restart. Keep a queue of waiting branches, a square-root restart threshold and a growing side height fixed in advance. Require independence of each new contribution from the entire earlier selection before joining.
+- **Why.** Recognizing only an infinite path after the history is known could miss repeated productive use of the same product.
+- **Rests on it.** The branching guarantee and rates under this observation. The order-erasure theorem concerns the supports alone. Only its finiteness conclusion needs a weighting.
+- **Challenge.** Erase the queue, remove comparisons by birth number, or require the pattern to select a unique pair.
+- **History.**
+  - 2026-12-11 · [Question](../research/FORKING-READINGS-20261211-001/instrument.md) · [Proof](../research/FORKING-READINGS-20261211-001/online/proof.md) · [Decision](../research/FORKING-READINGS-20261211-001/decision.md) · [Independent review](../research/FORKING-READINGS-20261211-001/audit/review.md). Every retained branch eventually forks almost surely on the final run. Its two children share the earlier history.

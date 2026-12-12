@@ -40,3 +40,39 @@
 **Assumptions:** A564 challenged. A566 and A567 added.
 
 **Scaffolds:** Prepared seven-knot start, fixed preference reading all current knots, five possible interruption positions, and the comparison and descent requirements. No weighting.
+
+## Final report as sent
+
+2026-12-12 11:45 PST
+
+**Yes. One fixed rule recovers the rhythm without being told that a birth intervened.** It reads only the current knots. Without interruption, none of 36 pairs can meet at birth 7. At birth 10, all 36 pairs between two new groups can meet. With one legal interruption just before any of the first five choices, recovery takes **5–10 more births**.
+
+The hardest case is when the extra birth does exactly what the rule would have done. There’s no trace of who made that choice. The rule skips the early refusal and uses both possible opening histories, so it works either way.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| One unannounced birth | **Successful · proved and reviewed** | All 129 classes across five positions |
+| Return after refusal | **Exactly three births** | Both groups used, all 36 pairs offered |
+| Continuing the same relationship | Open | One group supplies both later groups |
+| G5 Dynamics | Capability gained | No signal or saved order needed |
+
+**A rhythm can restart even if an earlier difference is lost.** Any untouched group of six can produce this refusal and return. The two groups that separated never have to rejoin. [Proof and replay](https://github.com/jscul/knotlab/blob/main/research/UNANNOUNCED-BIRTH-20261212-001/decision.md) · [Three-birth minimum](https://github.com/jscul/knotlab/blob/main/research/UNANNOUNCED-BIRTH-20261212-001/return/proof.md) · [Independent review](https://github.com/jscul/knotlab/blob/main/research/UNANNOUNCED-BIRTH-20261212-001/review/main.md)
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can the earlier difference survive an interruption? | 3/3 — Barrier | 2/3 — Testable | Interrupt two matched histories → two later differences, obstruction or 15 births | Selected · deferred |
+| 2 | Can one preference repeat the return indefinitely? | 2/3 — Substantial | 2/3 — Testable | Continue from the last two groups → invariant or conflicting choices | Alternative · deferred |
+
+**STOP** on the single interruption. I’d take **#1** because we already have two beginnings where identical later births give different answers. Can the same interruption erase that difference? **#2** tests whether the rule can keep finding the next group after recovery, but it could succeed by restarting each time.
+
+**Corrections:** None. The study checks passed. An unrelated instruction edit still fails the repository policy check.
+
+**Goals:** B429 answered. G5, G16 and G18 advanced. B430 records #1.
+
+**Assumptions:** A564 challenged. A566 and A567 added.
+
+**Scaffolds:** Prepared seven-knot start, supplied preference reading all current knots, five interruption positions and descent through actual use.
+
+**Basket:** Held the deletion and birth-order checks (`FIX-PATTERNS-20261210-001#1`, `ORDER-FREE-20261210-001#2`) for later. Neither tests whether the original difference survives.

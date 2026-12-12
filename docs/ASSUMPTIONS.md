@@ -589,6 +589,7 @@ evidence: results and their status come from the records each entry links.
 | [A531](#a531--drawing-an-order-and-drawing-letters-on-it) | Drawing an order and drawing letters on it | scaffold | Assumed |
 | [A532](#a532--counting-histories-by-the-cheapest-exclusion) | Counting histories by the cheapest exclusion | scaffold | Assumed |
 | [A533](#a533--ruling-out-a-word-by-a-polynomial-identity) | Ruling out a word by a polynomial identity | scaffold | Assumed |
+| [A534](#a534--two-separated-readers-with-their-selectors-in-the-word) | Two separated readers with their selectors in the word | scaffold | Assumed |
 
 ## Entries
 
@@ -9822,3 +9823,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Determine the greatest possible cost of allowing constant words at eight places. Test other presentations of exactly the same constraints.
 - **History.**
   - 2026-12-11 · [Question](../research/GROWN-DEGREE-20261211-001/instrument.md) · [Answer](../research/GROWN-DEGREE-20261211-001/decision.md) · [Independent checks](../research/GROWN-DEGREE-20261211-001/audit/review.md). Static degree can grow even with bounded reusable degree, and two fields can disagree on one legal family.
+
+### A534 · Two separated readers with their selectors in the word
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Condition the two readings on selectors already in a sampled assignment. Require the entire pair of local answers to have the same distribution at both remote selector values. Compare equal and unequal selector chances, keeping all four cells nonempty. Use uniform physical assignments on the two fixed rosters. Separately supply two-bit hidden tables and check fresh independent indices on the same assignments.
+- **Why.** Distinguish a conditional effect of sorting the words from what ordinary physical completions can supply.
+- **Rests on it.** The marks, weighting, separation by two unmarked names, complement symmetry and complete hiding test. The comparison tables and the two archived rosters are chosen.
+- **Challenge.** Produce a strict excess at unequal masses by ordinary growth alone, with no imposed multiplicities. Check the compulsory answer patterns before optimizing a score.
+- **History.**
+  - 2026-12-11 · [Design](../research/TWO-READERS-20261211-001/instrument.md) · [Findings](../research/TWO-READERS-20261211-001/decision.md) · [Review](../research/TWO-READERS-20261211-001/audit/review.md). Equal chances force a bound of two. The contrasting supplied examples do not establish an ordinary realization.

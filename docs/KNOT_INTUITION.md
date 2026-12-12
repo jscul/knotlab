@@ -2351,6 +2351,8 @@ So holes come in two kinds:
 4. **Dynamics.** Are loops better modeled as processes whose outputs over time
    are the data, and does the static definition survive that change?
 
+   **2026-12-11 · How the four choices arise can matter.** Two readers share two hidden names. When all four selector combinations occur equally often and neither local register discloses the other selector, the conditional score is at most two under the stated symmetry. A supplied table with slightly unequal chances can exceed two. **Intuition.** Sorting states by letters already written can do something that independently choosing what to read cannot. [Exact tests and limits](../research/TWO-READERS-20261211-001/decision.md)
+
    **2026-12-11 · Reusing the earlier proof can matter.** At six names, a proof using earlier equations as it goes can always keep the degree at six. A single identity in terms of the original equations can require degree growing like the logarithm of the number of knots. **Intuition.** Settling one part once can save carrying its earlier conditions at every later use. [Proofs and limits](../research/GROWN-DEGREE-20261211-001/decision.md)
 
    **2026-12-11 · Many choices can make the easiest exclusion expensive.** At eight names the uniform choice among eligible pairs eventually offers quadratically many choices, almost surely. Very few orders fit the condition for even one narrow proof. **Intuition.** A wide choice of births can lead to relations whose exclusions are hard to justify by short clauses, even while only one part keeps producing. [Counting argument](../research/RANDOM-WIDTH-20261211-001/count/proof.md) · [What it proves](../research/RANDOM-WIDTH-20261211-001/decision.md)

@@ -1,0 +1,5 @@
+# Transmission from one knot without an assigned return
+
+On the stated rules, four-name agreement of all complete readings has an unbounded succession in every maximal order. Once a write is authorized, one carried reading suffices with it and can be advanced without future knowledge. Each earlier physical knot is necessary. The same rule admits a local decision on the reached family. Retaining just the inherited readings does not characterize the offers. On the alternative four-name law a compatible succession can already fail at five knots, and with three names it can require one step of lookahead.
+
+[Exact law](../../../research/WORD-GROWTH-20261211-001/instrument.md) · [Proof and sources](../../../research/WORD-GROWTH-20261211-001/proof/proof.md) · [Independent review](../../../research/WORD-GROWTH-20261211-001/audit/review.md) · [Direct projection controls](../../../research/WORD-GROWTH-20261211-001/controls.md) · [Small rosters](../../../research/WORD-GROWTH-20261211-001/census/census.md) · [Calibration](../../../research/WORD-GROWTH-20261211-001/prior_work.md)

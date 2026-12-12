@@ -617,6 +617,8 @@ evidence: results and their status come from the records each entry links.
 | [A559](#a559--pairing-the-same-four-names-and-comparing-new-groups) | Pairing the same four names and comparing new groups | scaffold | Assumed |
 | [A560](#a560--allowing-a-repair-at-each-birth-elsewhere) | Allowing a repair at each birth elsewhere | scaffold | Assumed |
 | [A561](#a561--testing-whether-common-births-enter-later-returns) | Testing whether common births enter later returns | scaffold | Assumed |
+| [A562](#a562--choosing-a-class-of-pairs-from-the-current-knots) | Choosing a class of pairs from the current knots | scaffold | Assumed |
+| [A563](#a563--recovering-a-physical-choice-from-allowed-words-alone) | Recovering a physical choice from allowed words alone | scaffold | Assumed |
 
 ## Entries
 
@@ -10139,6 +10141,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Repeated transmission through fresh names and the exact possible sequences of permissions under the five births. Taking across meetings whenever available is an additional preference. No weighting is imposed.
 - **Challenge.** Remove the supplied order, group roles and preference. Can the current relation determine the next choice up to renaming? A different start with only even words on the first group gives two initial refusals.
 - **History.**
+  - 2026-12-12 · [Choosing the next pair without the saved order](../research/CHOOSING-PARTNERS-20261212-001/decision.md). Tested with birth order, step and group names hidden. Two inspections of the present knots suffice on the prescribed starts, although the law permits other choices. Reading only the allowed words can lose the intended physical class. See A562 and A563.
   - 2026-12-12 · [Question](../research/MEETINGS-AND-RETURNS-20261212-001/instrument.md) · [Matching](../research/MEETINGS-AND-RETURNS-20261212-001/partners/proof.md) · [Use](../research/MEETINGS-AND-RETURNS-20261212-001/use.md) · [Exception](../research/MEETINGS-AND-RETURNS-20261212-001/review/partners.md). The effect recurs, with a supplied schedule.
 
 ### A560 · Allowing a repair at each birth elsewhere
@@ -10162,3 +10165,25 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Test a release in which an earlier common birth itself supplies a required input. The obstruction here uses pure returns with a fixed bound on their shared part. Withholding a required ordinary birth would change the law.
 - **History.**
   - 2026-12-12 · [Question](../research/MEETINGS-AND-RETURNS-20261212-001/instrument.md) · [Proof and checks](../research/MEETINGS-AND-RETURNS-20261212-001/clocks/proof.md) · [Review](../research/MEETINGS-AND-RETURNS-20261212-001/review/clocks.md). The change in supply occurs without a change in the times of the pure returns.
+
+### A562 · Choosing a class of pairs from the current knots
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Begin at the two seven-knot starts of A559. Keep the actual unordered knots and which distinctions they share. Return the whole class of pairs equivalent to the preferred one under a consistent renaming of the physical pattern. Accept any pair in that class. For a proposed pair begin on its holding knots and inspect neighbors twice, retaining the numbers of shared names of all included knots and their sharing with one another. Require exactly that membership decision. The underlying eight-place law permits other choices.
+- **Why.** If a birth already identifies an earlier one as used, a stored order may be unnecessary. Selecting an individual name from among equivalent ones would ask for an extra distinction. Giving the shared counts at the limit of each view matters to the inspection bound.
+- **Rests on it.** The repeating choice with two inspections and the failure of one on the same legal pair. Extra doubles on the specified separate part preserve the choice. One extra double on an opening output can defeat priority by age, and the local rule can subsequently lose the intended group.
+- **Challenge.** Hide the shared counts on the boundary, allow an arbitrary competing birth or require recovery of the repeated permission without insisting on the same physical roles. No probability or natural preference follows from this test.
+- **History.**
+  - 2026-12-12 · [Instrument](../research/CHOOSING-PARTNERS-20261212-001/instrument.md) · [Choice up to renaming](../research/CHOOSING-PARTNERS-20261212-001/recognition/proof.md) · [Two inspections and interference](../research/CHOOSING-PARTNERS-20261212-001/local/proof.md). The order can be omitted within this family.
+
+### A563 · Recovering a physical choice from allowed words alone
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Give the entire set of allowed words on the available names after forgetting every shared name. Retain no physical incidences, order, distinguished names or counts of hidden completions. Require the same class of pairs as in the physical test. A permutation of the available names must transport the answer.
+- **Why.** All future allowed words after any particular legal pair are determined by this relation and the pair. It is a further question whether this information distinguishes the same physical choices as the unordered knots.
+- **Rests on it.** At one seven-knot start 45 pairs are equivalent under the allowed words, including the 15 required physical pairs. At the other start both tests identify the same 72. A projection-equivalent substitute can still preserve every projected future under matched choices.
+- **Challenge.** Count how many completions each allowed word has, or ask only for a recurring observable permission. Requiring the originating physical group can exclude an equally productive substitute.
+- **History.**
+  - 2026-12-12 · [Question](../research/CHOOSING-PARTNERS-20261212-001/instrument.md) · [Exact classes and transport](../research/CHOOSING-PARTNERS-20261212-001/projection/proof.md) · [Physical controls](../research/CHOOSING-PARTNERS-20261212-001/replay/check.md). The distinction between the two kinds of choice already occurs at four knots in other preparations.

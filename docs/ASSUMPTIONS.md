@@ -579,6 +579,7 @@ evidence: results and their status come from the records each entry links.
 | [A521](#a521--let-all-or-some-of-the-missing-words-authorize-a-meeting) | Let all or some of the missing words authorize a meeting | scaffold | Assumed |
 | [A522](#a522--permit-every-available-name-to-grow-alone) | Permit every available name to grow alone | scaffold | Assumed |
 | [A523](#a523--make-the-next-choice-on-the-names-used-once) | Make the next choice on the names used once | scaffold | Assumed |
+| [A524](#a524--compare-present-offers-later-choices-and-uniform-draws) | Compare present offers, later choices and uniform draws | scaffold | Assumed |
 
 ## Entries
 
@@ -9700,3 +9701,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Study the exact earlier information future decisions can still use. Test whether repeated distant choices occur in growth with each offered pair equally weighted. Vary the primitive or number of names to test whether more than one family can keep growing.
 - **History.**
   - 2026-12-11 · [Design](../research/LIVE-READING-20261211-001/instrument.md) · [Proof](../research/LIVE-READING-20261211-001/proof/proof.md) · [Checks](../research/LIVE-READING-20261211-001/census/census.md). Each admitted binding authorizes its own use through two missing words differing exactly at that pair. Every order gains two names per birth. A repeated distinction between locally identical pairs is possible, though it can be avoided even when all names are eventually used.
+
+### A524 · Compare present offers, later choices and uniform draws
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Keep A523. For a question about information, fix the same available identities, supply their entire table of allowed meetings and at most a bounded number of recent writes. Ask for exact updating. For the random order give each distinct legal unordered pair equal conditional weight at each birth.
+- **Why.** A binding that keeps widening might still leave only a few names that can continue meeting different partners. The table may also hide information that a later change reveals.
+- **Rests on it.** The information cost is relative to the supplied table and identities. The timing, recurrence and size claims assume these draws. The classification holds for every admitted history.
+- **Challenge.** Supply the actual binding or the written knots instead. Compare choosing a name first with drawing a pair directly. Vary the primitive and test whether more than one family can keep expanding.
+- **History.**
+  - 2026-12-11 · [Design](../research/SIX-CHOICES-20261211-001/instrument.md) · [Classification](../research/SIX-CHOICES-20261211-001/proof/proof.md) · [Cost](../research/SIX-CHOICES-20261211-001/memory.md) · [Uniform draws](../research/SIX-CHOICES-20261211-001/probability/proof.md). A common write can reveal unbounded earlier information. Exactly one family has unbounded capacity to expand. Choices that distinguish distant earlier parts recur almost surely with a vanishing share.

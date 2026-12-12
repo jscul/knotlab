@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**601 current results** and 5 superseded ones, from 930 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**606 current results** and 5 superseded ones, from 931 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 162 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 167 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 930 epics with their closures
+- [Epics](#epics): all 931 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -487,6 +487,21 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · Effect of the third mark on common births** (`MEETINGS-AND-RETURNS-20261212-001-D006`).
   Removing the third mark leaves the first common births intact and removes 4j+4k−2 distinct children per first birth. At the first indices this removes 20,160 common births.
   [proof P001](proofs/MEETINGS-AND-RETURNS-20261212-001R/MEETINGS-AND-RETURNS-20261212-001R-P001_influence/proof.md), [epic closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Four earlier names decide the meetings of two fresh groups** (`RANDOM-DIFFERENCES-20261212-001-D001`).
+  One fixed setting supporting all eight missing words of a parity on the four old names is necessary and sufficient for all 36 meetings. Swapping the births can change which one makes the division, even arbitrarily far from the original group.
+  [proof P001](proofs/RANDOM-DIFFERENCES-20261212-001P/RANDOM-DIFFERENCES-20261212-001P-P001_separation/proof.md), [epic closure](proofs/RANDOM-DIFFERENCES-20261212-001Z/RANDOM-DIFFERENCES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Exact chances of seeing a new division early** (`RANDOM-DIFFERENCES-20261212-001-D002`).
+  Both draws give 16/455 by birth three, increasing to 5864/69615 by birth four under uniform first names and 1423064/25270245 under uniform pairs. No two reports through four use disjoint outputs.
+  [proof P001](proofs/RANDOM-DIFFERENCES-20261212-001P/RANDOM-DIFFERENCES-20261212-001P-P001_separation/proof.md), [epic closure](proofs/RANDOM-DIFFERENCES-20261212-001Z/RANDOM-DIFFERENCES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · New differences are almost surely finite on consecutive outputs** (`RANDOM-DIFFERENCES-20261212-001-D003`).
+  Only finitely many new differences occur almost surely under either weighting. Under uniform first names even the expected total is finite.
+  [proof P001](proofs/RANDOM-DIFFERENCES-20261212-001Q/RANDOM-DIFFERENCES-20261212-001Q-P001_random_return/proof.md), [epic closure](proofs/RANDOM-DIFFERENCES-20261212-001Z/RANDOM-DIFFERENCES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Every finite number of further new differences stays possible** (`RANDOM-DIFFERENCES-20261212-001-D004`).
+  Under both weightings every exact finite remaining count has positive probability, including zero. From the original start any finite count can also be achieved on disjoint comparisons with actual descent.
+  [proof P001](proofs/RANDOM-DIFFERENCES-20261212-001Q/RANDOM-DIFFERENCES-20261212-001Q-P001_random_return/proof.md), [epic closure](proofs/RANDOM-DIFFERENCES-20261212-001Z/RANDOM-DIFFERENCES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Infinite repetition by inheritance depends on how pairs are drawn** (`RANDOM-DIFFERENCES-20261212-001-D005`).
+  Infinitely many inherited differences on disjoint descendants of two earlier outputs have positive probability under uniform first names. Under uniform pairs even the total including inherited reports is almost surely finite.
+  [proof P001](proofs/RANDOM-DIFFERENCES-20261212-001Q/RANDOM-DIFFERENCES-20261212-001Q-P001_random_return/proof.md), [epic closure](proofs/RANDOM-DIFFERENCES-20261212-001Z/RANDOM-DIFFERENCES-20261212-001Z-P001_decision/proof.md)
 - **2026-12-12 · Sharp repair cost for old letters on a released six** (`RETURN-AND-REVISION-20261212-001-D001`).
   A minority pair needs two changes and every other pair needs none. For N at least four the two interior challenges have exact minimum worst cost ceil((N−3)/2)+4.
   [proof P001](proofs/RETURN-AND-REVISION-20261212-001P/RETURN-AND-REVISION-20261212-001P-P001_revisions/proof.md), [epic closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md)
@@ -2874,6 +2889,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can the current knots select a repeating change of partners? (`CHOOSING-PARTNERS-20261212-001`) | [closure](proofs/CHOOSING-PARTNERS-20261212-001Z/CHOOSING-PARTNERS-20261212-001Z-P001_decision/proof.md) | [folder](research/CHOOSING-PARTNERS-20261212-001/) |
 | 2026-12-12 | Can a difference survive an unannounced birth? (`DIFFERENCE-AFTER-20261212-001`) | [closure](proofs/DIFFERENCE-AFTER-20261212-001Z/DIFFERENCE-AFTER-20261212-001Z-P001_decision/proof.md) | [folder](research/DIFFERENCE-AFTER-20261212-001/) |
 | 2026-12-12 | Can a meeting change what can happen later? (`MEETINGS-AND-RETURNS-20261212-001`) | [closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md) | [folder](research/MEETINGS-AND-RETURNS-20261212-001/) |
+| 2026-12-12 | Can random growth keep exposing an earlier choice? (`RANDOM-DIFFERENCES-20261212-001`) | [closure](proofs/RANDOM-DIFFERENCES-20261212-001Z/RANDOM-DIFFERENCES-20261212-001Z-P001_decision/proof.md) | [folder](research/RANDOM-DIFFERENCES-20261212-001/) |
 | 2026-12-12 | Does revising old values or returning together help a binding continue? (`RETURN-AND-REVISION-20261212-001`) | [closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md) | [folder](research/RETURN-AND-REVISION-20261212-001/) |
 | 2026-12-12 | Can the rhythm recover after any one extra birth? (`RHYTHM-RECOVERY-20261212-001`) | [closure](proofs/RHYTHM-RECOVERY-20261212-001Z/RHYTHM-RECOVERY-20261212-001Z-P001_decision/proof.md) | [folder](research/RHYTHM-RECOVERY-20261212-001/) |
 | 2026-12-12 | Can one rule recover without being told that a birth intervened? (`UNANNOUNCED-BIRTH-20261212-001`) | [closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md) | [folder](research/UNANNOUNCED-BIRTH-20261212-001/) |

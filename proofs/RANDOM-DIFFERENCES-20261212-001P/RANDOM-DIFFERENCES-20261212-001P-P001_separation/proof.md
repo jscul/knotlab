@@ -1,0 +1,7 @@
+# A test on the four earlier variables
+
+**Standard statement.** After two consecutive legal extensions on four old names the 36 possible meetings between their fresh outputs are all offered precisely when at one assignment to every other name all eight words of a parity on the four inputs are missing. A new difference needs all six pairs on those inputs offered beforehand in the first history. Which birth makes the division can change on reversal.
+
+**Nearest known result.** The two-completion identity for one use is in the [eight-place law](../../../research/RANDOM-DIFFERENCES-20261212-001/../EIGHT-MAKERS-20261211-001/proof/identities.md). Here the two updates use the same remaining letters in all eight words. All pairs alone do not suffice. [Calculation and arbitrarily long examples](../../../research/RANDOM-DIFFERENCES-20261212-001/criterion/proof.md).
+
+There were 8,680,905 named paths to four extensions with their multiplicities retained. The exact chances of at least one new difference by then are 5864/69615 under uniform first choice then uniform partner and 1423064/25270245 under uniform pairs. The two counts keep both whole relations for the legality test. [Enumeration](../../../research/RANDOM-DIFFERENCES-20261212-001/early/check.md) · [Second computation](../../../research/RANDOM-DIFFERENCES-20261212-001/draw/check.md) · [Review](../../../research/RANDOM-DIFFERENCES-20261212-001/review/main.md) · [Instrument](../../../research/RANDOM-DIFFERENCES-20261212-001/instrument.md).

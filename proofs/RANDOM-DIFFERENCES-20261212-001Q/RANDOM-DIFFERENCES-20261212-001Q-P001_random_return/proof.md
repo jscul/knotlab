@@ -1,0 +1,12 @@
+# An ever-available continuation need not recur under either drawing
+
+**Standard statement.** Under uniform first names then uniform partners, or uniform legal pairs, in the first of the two matched histories, new differences on consecutive fresh outputs occur only finitely often almost surely. Every exact finite number of additional new reports has positive probability after any finite prefix. Infinitely many inherited reports on disjoint outputs have positive probability under uniform first names and probability zero under uniform pairs.
+
+**Nearest known result.** [Prescribed continuations](../../../research/RANDOM-DIFFERENCES-20261212-001/../DIFFERENCE-AFTER-20261212-001/limits/proof.md) establish possibility. The [two earlier draw rules](../../../research/RANDOM-DIFFERENCES-20261212-001/../EIGHT-MAKERS-20261211-001/decision.md) give different results on coexisting families. Here the question is when the same randomly selected extensions distinguish two Boolean systems through a newly made division. The starting six and the two earlier systems are supplied.
+
+1. [Common four-input bound](../../../research/RANDOM-DIFFERENCES-20261212-001/counts/support.md), including the single-group exception. This proves the required part independently of the structural refinement.
+2. Uniform first input. [A summable share](../../../research/RANDOM-DIFFERENCES-20261212-001/names/proof.md) and [the conditional expectation bound](../../../research/RANDOM-DIFFERENCES-20261212-001/counts/proof.md) give finite expected total. [The inherited case](../../../research/RANDOM-DIFFERENCES-20261212-001/names/inherited.md) supplies an infinite sequence on a positive-probability event.
+3. Uniform legal pairs. [Quadratic offer counts and two disjoint pairs](../../../research/RANDOM-DIFFERENCES-20261212-001/pairs/proof.md) give almost-sure finiteness. [Even the inherited count is almost surely finite](../../../research/RANDOM-DIFFERENCES-20261212-001/pairs/inherited.md).
+4. [Every exact finite count remains possible](../../../research/RANDOM-DIFFERENCES-20261212-001/counts/exact.md), with explicit controls. [Review](../../../research/RANDOM-DIFFERENCES-20261212-001/review/main.md) · [Scope](../../../research/RANDOM-DIFFERENCES-20261212-001/instrument.md).
+
+The two draws use the first system and replay its choices in the second. No probability of one for the infinite inherited sequence is asserted. Births changing available meetings far from the last two outputs are outside the count.

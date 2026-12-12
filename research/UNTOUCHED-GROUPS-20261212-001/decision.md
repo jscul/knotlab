@@ -53,3 +53,41 @@ On the [actual fourth birth](tensor_replay/check.md), those counts alone certify
 **Scaffolds:** Two supplied beginnings, the restricted common draws, both weightings, the untouched-group test and the designed tensor controls. No later birth was prescribed in the recurrence theorem.
 
 **Basket:** The unresolved hidden-history comparison B426 supplies the alternative. The earlier order reconstruction and repeated-knot deletion checks remain separate.
+
+## Final report as sent
+
+2026-12-12 14:08 PST
+
+**One affected group can grow the groups affected next, without end.** We replayed the same births after two different beginnings. One birth removed all 36 meetings between two groups without using either group. In the other history, all 36 remained possible.
+
+Choose a name uniformly, then a legal partner uniformly, and an endless succession of these losses through actual descendants occurs with probability one. Choose uniformly among legal pairs, and almost surely there are only finitely many losses. [Proof and independent review](https://github.com/jscul/knotlab/blob/main/research/UNTOUCHED-GROUPS-20261212-001/decision.md)
+
+**The OpenAI connection is concrete.** The [December release](https://github.com/openai/math/blob/main/history.md#december-12-2026) connects the transcendence papers to earlier work on algorithms. I rederived the [binary projection formula](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L7006-L7038) and built a [reusable test](https://github.com/jscul/knotlab/blob/main/research/UNTOUCHED-GROUPS-20261212-001/tensor_checks/check.md) for which meetings survive. No unverified conjecture enters our proof. The [release notes](https://github.com/openai/math/pull/8) list 27 new verification challenges and say Lean and Comparator weren’t run during preparation.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| First loss | **Successful · verified** | Birth four, 16/4,641 (0.345%) under either draw |
+| Repeated losses | Proved and reviewed | The weighting changes the infinite answer |
+| Tensor test | Useful with a limit | Two counts settled [three of four cases](https://github.com/jscul/knotlab/blob/main/research/UNTOUCHED-GROUPS-20261212-001/tensor_replay/check.md). The loss itself required checking four words together |
+| G5 Dynamics and G18 Comparing growth laws | Causation open | We proved descent. The next loss might still happen without the first |
+
+Two designed examples agreed on **all 127 split ranks** and all 28 starting offers. After the same birth, one kept all 15 old meetings and the other kept none.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Does one loss enable the next? | 3/3 — Barrier | 2/3 — Testable | Re-pair the first four births, keep the next four fixed → a legal change preventing the second loss or exhaustion | Selected · deferred |
+| 2 | Can grown histories hide different choices behind identical observations? | 3/3 — Barrier | 1/3 — Stated | Try to realize the matched statistics in grown histories → a collision or obstruction | Alternative · deferred |
+
+**STOP** on recurrence. Both draws are settled. I’d choose #1 because the eight-birth replay gives a direct test of dependence. #2 would limit what a learner can recover, but matching ranks alone doesn’t match observed frequencies.
+
+**Corrections:** None. The earlier finiteness result concerned consecutive newborn groups.
+
+**Goals:** B432 closed. G5, G16, G17 and G18 advanced. B433 records #1. B426 remains open.
+
+**Assumptions:** A570 and A571 retained. A572 and A573 added.
+
+**Scaffolds:** Two prepared beginnings, restricted draws and designed tensor controls. The random proof prescribes no later births.
+
+All four replays reproduced exactly. The tracker found zero problems and 121 unrelated warnings. A wider check still flags a pre-existing wording change in the direction-search skill.

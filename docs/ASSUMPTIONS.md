@@ -593,6 +593,7 @@ evidence: results and their status come from the records each entry links.
 | [A535](#a535--what-a-free-cutoff-means-for-counting) | What a free cutoff means for counting | scaffold | Assumed |
 | [A536](#a536--learning-a-hidden-branching-from-the-visible-letters) | Learning a hidden branching from the visible letters | scaffold | Assumed |
 | [A537](#a537--counting-distinct-words-and-measuring-proofs-on-the-physical-letters) | Counting distinct words and measuring proofs on the physical letters | scaffold | Assumed |
+| [A538](#a538--comparing-bond-growth-with-the-number-of-names-in-a-proof-line) | Comparing bond growth with the number of names in a proof line | scaffold | Assumed |
 
 ## Entries
 
@@ -9870,3 +9871,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Allow a name to occur three times, hide a local table in a short formula, or draw a first name uniformly before its partner.
 - **History.**
   - 2026-12-11 · [Design](../research/ODD-EXCEPTIONS-20261211-001/instrument.md) · [Extension](../research/ODD-EXCEPTIONS-20261211-001/extension.md) · [Result](../research/ODD-EXCEPTIONS-20261211-001/decision.md) · [Independent review](../research/ODD-EXCEPTIONS-20261211-001/audit/review.md). A proof rule that can cancel repeated letters admits lower degrees than other arithmetic on the same random order.
+
+### A538 · Comparing bond growth with the number of names in a proof line
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Use the same local Boolean knot throughout, at least five places, with two inputs used once before a birth and a binding on all the names used once afterwards. Observe all pairwise bond distances on the physical names. Pin the current once-used names to a missing word and use the direct clauses of the knots. To test a split, allow weights on knots with no knot holding over a third of the total.
+- **Why.** This compares an intrinsic observation and the cost of proving the very same constraints impossible under pins. Weights may focus the comparison on a particular subset.
+- **Rests on it.** Recovery of written supports and the factor-four estimate. The ball comparison separately uses the six- and eight-place rules with uniform legal pairs or uniform eligible first names and then uniform partners.
+- **Challenge.** Allow another occurrence of a shared name, drop one place, or hide all spent names from the observation. Compare the count of knots instead of their weights.
+- **History.**
+  - 2026-12-11 · [Question](../research/BOND-WIDTH-20261211-001/instrument.md) · [Result](../research/BOND-WIDTH-20261211-001/decision.md) · [Independent review](../research/BOND-WIDTH-20261211-001/audit/review.md). The unweighted split also works within an absolute factor. Exponential balls occur both with and without large proof width.

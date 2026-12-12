@@ -2351,6 +2351,8 @@ So holes come in two kinds:
 4. **Dynamics.** Are loops better modeled as processes whose outputs over time
    are the data, and does the static definition survive that change?
 
+   **2026-12-11 · What a ball count leaves out.** At six and eight places, uniform legal pairs give exponential growth of bond balls. The proof width stays bounded at six and grows in proportion to the history at eight. **Intuition.** Ask how many shared names must stay in view when the pattern is split. The bond distances recover enough to estimate that cost. [Splitting and proof width](../research/BOND-WIDTH-20261211-001/decision.md)
+
    **2026-12-11 · A missing word can have a unique explanation.** Across the shared names leading to a separate part, two incompatible readings each allowing any one letter to be forgotten must alternate with every one-letter change. **Intuition.** That is how parity can appear in a proof even though the local rules allow exceptions. [Missing words and proofs](../research/ODD-EXCEPTIONS-20261211-001/decision.md)
 
    **2026-12-11 · The order can forget a meeting that the counts retain.** Two arrangements can allow the same visible words and the same future choices. With equal weight on complete assignments, the agreement of visible pairs can still identify which earlier knots met. **Intuition.** To recover an earlier meeting, it can help to combine small effects at many later names. [How many examples](../research/HIDDEN-PAIRS-20261211-001/decision.md)

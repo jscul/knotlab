@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**482 current results** and 5 superseded ones, from 887 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**484 current results** and 5 superseded ones, from 888 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 84 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 86 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 19 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 26 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 887 epics with their closures
+- [Epics](#epics): all 888 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -216,6 +216,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · A single extra name per query recovers the choice for both families** (`CANDIDATE-BINDINGS-20261211-001-D003`).
   One can scan the original thirds or all available names individually without supplying the role of the successful one. The forcing implication and its next use form knots of widths m+3 and m+4 at a count of two to the power m.
   [proof P001](proofs/CANDIDATE-BINDINGS-20261211-001K/CANDIDATE-BINDINGS-20261211-001K-P001_competing_products/proof.md), [epic closure](proofs/CANDIDATE-BINDINGS-20261211-001Z/CANDIDATE-BINDINGS-20261211-001Z-P001_choice/proof.md)
+- **2026-12-11 · Earlier dependence can admit the arrival in every fair order** (`CHOSEN-ARRIVALS-20261211-001-D001`).
+  The exact binding admits any positive advance of the preceding selected product, including one made before the formerly required arrival. Every fair history uses the winner twice at each doubling, and equal physical weights give fairness almost surely.
+  [proof P001](proofs/CHOSEN-ARRIVALS-20261211-001P/CHOSEN-ARRIVALS-20261211-001P-P001_admission/proof.md), [epic closure](proofs/CHOSEN-ARRIVALS-20261211-001Z/CHOSEN-ARRIVALS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Which observation survives a choice made by growth** (`CHOSEN-ARRIVALS-20261211-001-D002`).
+  At every return from 4 onward the original observation allows all words unless the original V won at 4. Measuring the actual V chosen there restores the complementary exclusions and the necessity of creation and H use.
+  [proof P001](proofs/CHOSEN-ARRIVALS-20261211-001P/CHOSEN-ARRIVALS-20261211-001P-P001_admission/proof.md), [epic closure](proofs/CHOSEN-ARRIVALS-20261211-001Z/CHOSEN-ARRIVALS-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · An unmarked first knot supplies a continuing family of returns** (`DEFERRED-INPUT-20261211-001-D001`).
   Every fair order makes the productive family, including almost surely under uniform choices of distinct offered pairs. The first return claim determines every initial role and needs at least 31 knots, attained by a legal history.
   [proof P001](proofs/DEFERRED-INPUT-20261211-001P/DEFERRED-INPUT-20261211-001P-P001_read_current_knots/proof.md), [epic closure](proofs/DEFERRED-INPUT-20261211-001Z/DEFERRED-INPUT-20261211-001Z-P001_delayed_choice/proof.md)
@@ -2467,6 +2473,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-10 | What survives without the order of births? (`ORDER-FREE-20261210-001`) | [closure](proofs/ORDER-FREE-20261210-001Z/ORDER-FREE-20261210-001Z-P001_order_free_outcome/proof.md) | [folder](research/ORDER-FREE-20261210-001/) |
 | 2026-12-11 | Which two inputs should meet to make the next product? (`BEFORE-MEETING-20261211-001`) | [closure](proofs/BEFORE-MEETING-20261211-001Z/BEFORE-MEETING-20261211-001Z-P001_decision/proof.md) | [folder](research/BEFORE-MEETING-20261211-001/) |
 | 2026-12-11 | Can the candidates’ own bindings tell growth which one to use? (`CANDIDATE-BINDINGS-20261211-001`) | [closure](proofs/CANDIDATE-BINDINGS-20261211-001Z/CANDIDATE-BINDINGS-20261211-001Z-P001_choice/proof.md) | [folder](research/CANDIDATE-BINDINGS-20261211-001/) |
+| 2026-12-11 | Can the earlier binding choose an arrival under growth? (`CHOSEN-ARRIVALS-20261211-001`) | [closure](proofs/CHOSEN-ARRIVALS-20261211-001Z/CHOSEN-ARRIVALS-20261211-001Z-P001_decision/proof.md) | [folder](research/CHOSEN-ARRIVALS-20261211-001/) |
 | 2026-12-11 | Choosing an input only when growth writes it (`DEFERRED-INPUT-20261211-001`) | [closure](proofs/DEFERRED-INPUT-20261211-001Z/DEFERRED-INPUT-20261211-001Z-P001_delayed_choice/proof.md) | [folder](research/DEFERRED-INPUT-20261211-001/) |
 | 2026-12-11 | Does each round need what the last round made? (`ESSENTIAL-RETURNS-20261211-001`) | [closure](proofs/ESSENTIAL-RETURNS-20261211-001Z/ESSENTIAL-RETURNS-20261211-001Z-P001_feedback_outcome/proof.md) | [folder](research/ESSENTIAL-RETURNS-20261211-001/) |
 | 2026-12-11 | Necessary feedback with one fresh distinction at a time (`FRESH-RETURNS-20261211-001`) | [closure](proofs/FRESH-RETURNS-20261211-001Z/FRESH-RETURNS-20261211-001Z-P001_single_birth_obligation/proof.md) | [folder](research/FRESH-RETURNS-20261211-001/) |

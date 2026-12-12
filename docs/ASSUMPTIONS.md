@@ -601,6 +601,7 @@ evidence: results and their status come from the records each entry links.
 | [A543](#a543--reading-every-physical-letter-outside-finite-lists) | Reading every physical letter outside finite lists | scaffold | Assumed |
 | [A544](#a544--measuring-sign-changes-during-an-example) | Measuring sign changes during an example | scaffold | Assumed |
 | [A545](#a545--comparing-all-earlier-widths-including-names-since-spent) | Comparing all earlier widths including names since spent | scaffold | Assumed |
+| [A546](#a546--reading-a-continuing-family-after-erasing-the-order) | Reading a continuing family after erasing the order | scaffold | Assumed |
 
 ## Entries
 
@@ -9967,3 +9968,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Restrict to earlier inputs available at the current birth, change the weighting, or require the earlier lists to have been recognized when made.
 - **History.**
   - 2026-12-11 · [Question](../research/WIDEST-BINDING-20261211-001/instrument.md) · [Individual words](../research/WIDEST-BINDING-20261211-001/extension.md) · [Decision](../research/WIDEST-BINDING-20261211-001/decision.md) · [Review](../research/WIDEST-BINDING-20261211-001/audit/review.md). Earlier individual words catch the available width sooner at both arities.
+
+### A546 · Reading a continuing family after erasing the order
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Use the eight-place odd-or-constant rule from one knot with equal weights on legal unordered pairs. Allow every starting knot outside the initial part of doubled uses. Rank four single children by the types of their other contributors, failing ties. Keep two at levels that are powers of two and one elsewhere. Test separated contributions of increasing height and release whole levels. Compare with persistent marks due at birth for every order.
+- **Why.** Reading a continuing family after unrelated births have lost their order asks what growth itself preserves.
+- **Rests on it.** The abundance of continuing families and their sizes, and the path bound at birth with caps of two and three. Neither reader directs a birth.
+- **Challenge.** Vary the allowance for later uses, restrict how much of the earlier record the reader can see, or require every level to fork.
+- **History.**
+  - 2026-12-11 · [Question](../research/INTRINSIC-FORKS-20261211-001/instrument.md) · [Probability](../research/INTRINSIC-FORKS-20261211-001/probability/proof.md) · [Immediate marks](../research/INTRINSIC-FORKS-20261211-001/immediate/proof.md) · [Decision](../research/INTRINSIC-FORKS-20261211-001/decision.md). Waiting suffices for almost all starts in the density sense. The common immediate bound depends on the history.

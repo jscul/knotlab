@@ -586,6 +586,7 @@ evidence: results and their status come from the records each entry links.
 | [A528](#a528--which-information-to-keep-about-the-harmonies) | Which information to keep about the harmonies | scaffold | Assumed |
 | [A529](#a529--which-depths-a-bond-must-reach-together) | Which depths a bond must reach together | scaffold | Assumed |
 | [A530](#a530--reading-meetings-from-pairs-of-visible-letters) | Reading meetings from pairs of visible letters | scaffold | Assumed |
+| [A531](#a531--drawing-an-order-and-drawing-letters-on-it) | Drawing an order and drawing letters on it | scaffold | Assumed |
 
 ## Entries
 
@@ -614,6 +615,7 @@ evidence: results and their status come from the records each entry links.
   bound knots join far points without a chain would remove the reason for the assumption, and so would a law in which the label
   discards knots that every other test treats as emergence.
 - **History.**
+  - 2026-12-11 · [Every name can change while a pair stays tied](../research/SOURCE-CHOICE-20261211-001/decision.md). One nonlinear grown history now exhibits both outcomes at different solutions. At the exceptional solution every name can flip but a proper pair constraint survives in every later measured list under finite changes. The two uniform protocols each give full density almost surely.
   - 2026-11-07 · Recorded as an assumption at the owner's request, instead of a decision on the request. The canonical text of
     the source condition is unchanged.
   - 2026-11-07 · Raised as a decision request by `LOGIC-AXIS-20261107-001`, which recommended it.
@@ -771,6 +773,7 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** The source-blind reading counts end-supplied distinctions too. Both verdicts are recorded for every claim, so
   reopening needs no new derivation. A challenge would look for a result that the source-blind reading makes more interesting.
 - **History.**
+  - 2026-12-11 · [Every name can change while a pair stays tied](../research/SOURCE-CHOICE-20261211-001/decision.md). The six-name construction separates individual flippability from density of finite changes, without changing the adopted source label.
   - 2026-11-07 · Strengthened by A1 (natively bound).
   - 2026-10-20 · Adopted by the owner, reopenable.
 
@@ -9784,3 +9787,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Hide every name on earlier knots in a branching pattern. Compare recovery with the sample size needed for it. Test weightings other than a uniform draw of the full assignment.
 - **History.**
   - 2026-12-11 · [Design](../research/PAIRED-STATS-20261211-001/instrument.md) · [Proof](../research/PAIRED-STATS-20261211-001/proof/proof.md) · [Review](../research/PAIRED-STATS-20261211-001/audit/review.md). Four uniformly separated ranges suffice under the two-visible condition. With no such condition all 142 records through six knots are identified.
+
+### A531 · Drawing an order and drawing letters on it
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Use A523 at six. On any fixed order compare all global words with those obtained by finite alterations at a specified solution. Separately consider the uniform unordered pair draw for orders. For letters use uniform completion of one knot at a time or any limiting law of equal probabilities on full assignments through a finite cutoff.
+- **Why.** Every distinction may be able to change even if no finite change lets a particular pair agree. A weighting on orders cannot specify which solutions to use.
+- **Rests on it.** The order criterion is for six. The two sampling results extend to any fixed even arity of at least six with the same odd-or-constant rule and two old inputs. A legal doubled construction with decreasing but positive chances is a control. The two uniform weightings need not agree.
+- **Challenge.** Test whether full prefix counts converge uniquely regardless of which cutoffs are used. Change the available completion weights, fix the unseen letters, or ask for a bound on the number of changes.
+- **History.**
+  - 2026-12-11 · [Design](../research/SOURCE-CHOICE-20261211-001/instrument.md) · [Solution protocols](../research/SOURCE-CHOICE-20261211-001/extension.md) · [Findings](../research/SOURCE-CHOICE-20261211-001/decision.md). The two uniform letter weightings preserve every finite possibility almost surely. For the six-name rule and uniform eligible pairs, almost every order also admits an exceptional solution.

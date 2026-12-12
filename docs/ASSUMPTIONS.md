@@ -621,6 +621,8 @@ evidence: results and their status come from the records each entry links.
 | [A563](#a563--recovering-a-physical-choice-from-allowed-words-alone) | Recovering a physical choice from allowed words alone | scaffold | Assumed |
 | [A564](#a564--recovering-a-meeting-after-one-extra-birth) | Recovering a meeting after one extra birth | scaffold | Assumed |
 | [A565](#a565--counting-contribution-by-descent-after-an-interruption) | Counting contribution by descent after an interruption | scaffold | Assumed |
+| [A566](#a566--one-preference-with-no-signal-to-recover) | One preference with no signal to recover | scaffold | Assumed |
+| [A567](#a567--which-later-groups-count-as-recovery) | Which later groups count as recovery | scaffold | Assumed |
 
 ## Entries
 
@@ -10200,6 +10202,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** All 576 interruptions admit the same preference. It takes eight to ten further births, with both opening outputs contributing. The first version identifies the last comparison up to exchange. A second fixed preference also identifies the two actual groups individually. Neither proves recovery under free choice.
 - **Challenge.** Start the same rule before any interruption. Allow a birth at an unknown point or none at all. Ask whether the rule can keep choosing, and whether recovery can be repeated without a signal.
 - **History.**
+  - 2026-12-12 · [Recovery without a signal](../research/UNANNOUNCED-BIRTH-20261212-001/decision.md). The moment of switching need no longer be supplied. One preference keeps the five ordinary choices and handles an extra legal birth before any of them, or none. The shorter version takes at most ten births and reads the entire present collection. See A566 and A567.
   - 2026-12-12 · [Test](../research/RHYTHM-RECOVERY-20261212-001/instrument.md) · [Rule](../research/RHYTHM-RECOVERY-20261212-001/recovery/proof.md) · [Stricter control](../research/RHYTHM-RECOVERY-20261212-001/selection/control.md).
 
 ### A565 · Counting contribution by descent after an interruption
@@ -10212,3 +10215,25 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Keep every later use possible but replace the relation made at the extra birth with a matched independent supply of names. Test whether the permitted meetings or missing words must change.
 - **History.**
   - 2026-12-12 · [Two obstructions](../research/RHYTHM-RECOVERY-20261212-001/contribution/proof.md) · [Orders and alternative choices](../research/RHYTHM-RECOVERY-20261212-001/baseline/check.md).
+
+### A566 · One preference with no signal to recover
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Begin with the affirmative seven knots of A559. Require a single fixed preference on the unordered present knots to keep all five ordinary choices of A562 whenever their records are present. Allow one unannounced legal birth before any one of these choices, or none. Keep every physical knot in view. Give the rule no clock, saved order, name of a group or notice to start recovering. Require success under every choice the preference permits.
+- **Why.** A564 supplied the moment of switching to recovery. An extra birth can be identical to an ordinary one. Holding the preference fixed tests whether that missing signal matters.
+- **Rests on it.** The first preference works within fifteen births. The shorter preference meets the same test in ten from the untouched start or five to ten after an intervention. It may inspect the entire collection. The eight-place law alone does not choose this preference.
+- **Challenge.** Allow the next interruption during recovery, hide the earlier knots or require a single preference to keep working through arbitrarily many returns.
+- **History.**
+  - 2026-12-12 · [Instrument](../research/UNANNOUNCED-BIRTH-20261212-001/instrument.md) · [Both preferences](../research/UNANNOUNCED-BIRTH-20261212-001/selection/proof.md) · [Review](../research/UNANNOUNCED-BIRTH-20261212-001/review/main.md).
+
+### A567 · Which later groups count as recovery
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** For A566 compare two wholly available groups of six from consecutive births. Require zero legal pairs across them, then all 36 on two new groups. All four groups must have arisen strictly after the interruption, or after the start if there was none. Allow earlier comparisons to pass unreported. Use at most fifteen further births. Require descent from the first group and, when an ordinary opening occurred, at least one group at the refusal descended from a genuine opening. Use both groups at the refusal and require the last pair to descend from that comparison.
+- **Why.** An extra birth can itself supply a group in a scheduled refusal. Counting it would make a comparison seem to have recovered before the two new groups existed. Demanding a specific second partner before any opening would also change the test.
+- **Rests on it.** Any refusal between intact groups of six allows the required return in exactly three births. Both refused groups are used, but only one supplies the new pair. Among the 496 possible first interruptions, 156 prevent any later shared descendant of the first group and one specified partner, including 36 that exclude either partner.
+- **Challenge.** Require a difference in earlier bindings to change both later comparisons under the same later births. Test a second interruption or require both parents to be necessary.
+- **History.**
+  - 2026-12-12 · [Ancestry](../research/UNANNOUNCED-BIRTH-20261212-001/identity/proof.md) · [Shortest return](../research/UNANNOUNCED-BIRTH-20261212-001/return/proof.md) · [Checks](../research/UNANNOUNCED-BIRTH-20261212-001/checks.md).

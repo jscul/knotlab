@@ -1,0 +1,5 @@
+# Deciding bounded reach on recursive calls and common truncations
+
+The minimum bond to an eligible depth in the living recursive limit is eventually affine or absent on each effective residue. On the promised bounded-orbit addressed descriptions the least uniform bound over separations and truncation depths, and the two-piece condition, are computable. A counterexample separating those two conditions uses general block tables.
+
+[Recursive calls](../../../research/BOUNDED-REACH-20261211-001/recursive/proof.md) · [Addressed levels](../../../research/BOUNDED-REACH-20261211-001/addressed/proof.md) · [Effective limits](../../../research/BOUNDED-REACH-20261211-001/limits/proof.md) · [The last level](../../../research/BOUNDED-REACH-20261211-001/third/proof.md) · [Exact tests](../../../research/BOUNDED-REACH-20261211-001/controls/check.md) · [Review](../../../research/BOUNDED-REACH-20261211-001/audit/review.md) · [Plan](../../../research/BOUNDED-REACH-20261211-001/instrument.md) · [Context](../../../research/BOUNDED-REACH-20261211-001/prior_work.md)

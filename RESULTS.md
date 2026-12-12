@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**503 current results** and 5 superseded ones, from 896 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**506 current results** and 5 superseded ones, from 897 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -24,14 +24,14 @@ How to read an entry:
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
 - [Three-fold spaces and counting on them](#three-fold-spaces-and-counting-on-them): 32 results
-- [Native creation, genus and selection](#native-creation-genus-and-selection): 166 results
+- [Native creation, genus and selection](#native-creation-genus-and-selection): 169 results
 - [Space from a law: moves, signs, gaskets, rulers and circles](#space-from-a-law-moves-signs-gaskets-rulers-and-circles): 38 results
 - [Tori, twists and direction](#tori-twists-and-direction): 14 results
 - [Counting maps from three-manifold groups](#counting-maps-from-three-manifold-groups): 33 results
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 28 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 896 epics with their closures
+- [Epics](#epics): all 897 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1246,6 +1246,15 @@ What a removal creates in the knot's spaces, how far it reaches, and how selecti
 - **2026-12-07 · Substitution routes complete only finitely often on one random upper** (`SUBSTITUTE-UPPER-THIRDS-20261206-001-D001`).
   A route enrolled at a fresh preparation that writes any old third on the enrolled pair and then at least two later old writes from a bounded menu completes only finitely often almost surely, and so does one with a single later write whose first third comes from a fixed finite set. Every credited route found for the 1,110 substitute old thirds is of one of these kinds, while joins of unrestricted ancestry remain open.
   [proof P001](proofs/SUBSTITUTE-UPPER-THIRDS-20261206-001P/SUBSTITUTE-UPPER-THIRDS-20261206-001P-P001_unrestricted_upper_opportunities/proof.md), [epic closure](proofs/SUBSTITUTE-UPPER-THIRDS-20261206-001Z/SUBSTITUTE-UPPER-THIRDS-20261206-001Z-P001_substitution_outcome/proof.md)
+- **2026-12-11 · Eventual bond cost by depth residue** (`BOUNDED-REACH-20261211-001-D001`).
+  An effective period and initial segment leave exactly an affine minimum or absence on each depth residue. A three-member bond at every depth need not be available along one infinite path.
+  [proof P001](proofs/BOUNDED-REACH-20261211-001P/BOUNDED-REACH-20261211-001P-P001_limits/proof.md), [epic closure](proofs/BOUNDED-REACH-20261211-001Z/BOUNDED-REACH-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Deciding bounded reach over common stopping depths** (`BOUNDED-REACH-20261211-001-D002`).
+  An effective synchronized recurrence decides the least uniform bound, absence and unbounded finite costs over all requested depths. The same method decides the anchored two-piece condition separately.
+  [proof P001](proofs/BOUNDED-REACH-20261211-001P/BOUNDED-REACH-20261211-001P-P001_limits/proof.md), [epic closure](proofs/BOUNDED-REACH-20261211-001Z/BOUNDED-REACH-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Six names can still require the last level in a broader model** (`BOUNDED-REACH-20261211-001-D003`).
+  Bonds of at most six members reach all requested depths yet require the last level for all distant readings. No conjunction of ternary constraints on those same names gives those states.
+  [proof P001](proofs/BOUNDED-REACH-20261211-001P/BOUNDED-REACH-20261211-001P-P001_limits/proof.md), [epic closure](proofs/BOUNDED-REACH-20261211-001Z/BOUNDED-REACH-20261211-001Z-P001_decision/proof.md)
 
 ## Space from a law: moves, signs, gaskets, rulers and circles
 
@@ -2530,6 +2539,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-10 | Two streams meeting in a medium repeated two ways (`MEET-STREAMS-20261210-001`) | [closure](proofs/MEET-STREAMS-20261210-001Z/MEET-STREAMS-20261210-001Z-P001_meet_streams_outcome/proof.md) | [folder](research/MEET-STREAMS-20261210-001/) |
 | 2026-12-10 | What survives without the order of births? (`ORDER-FREE-20261210-001`) | [closure](proofs/ORDER-FREE-20261210-001Z/ORDER-FREE-20261210-001Z-P001_order_free_outcome/proof.md) | [folder](research/ORDER-FREE-20261210-001/) |
 | 2026-12-11 | Which two inputs should meet to make the next product? (`BEFORE-MEETING-20261211-001`) | [closure](proofs/BEFORE-MEETING-20261211-001Z/BEFORE-MEETING-20261211-001Z-P001_decision/proof.md) | [folder](research/BEFORE-MEETING-20261211-001/) |
+| 2026-12-11 | Deciding whether a bond can keep reaching with a bounded number of members (`BOUNDED-REACH-20261211-001`) | [closure](proofs/BOUNDED-REACH-20261211-001Z/BOUNDED-REACH-20261211-001Z-P001_decision/proof.md) | [folder](research/BOUNDED-REACH-20261211-001/) |
 | 2026-12-11 | Can the candidates’ own bindings tell growth which one to use? (`CANDIDATE-BINDINGS-20261211-001`) | [closure](proofs/CANDIDATE-BINDINGS-20261211-001Z/CANDIDATE-BINDINGS-20261211-001Z-P001_choice/proof.md) | [folder](research/CANDIDATE-BINDINGS-20261211-001/) |
 | 2026-12-11 | Can the earlier binding choose an arrival under growth? (`CHOSEN-ARRIVALS-20261211-001`) | [closure](proofs/CHOSEN-ARRIVALS-20261211-001Z/CHOSEN-ARRIVALS-20261211-001Z-P001_decision/proof.md) | [folder](research/CHOSEN-ARRIVALS-20261211-001/) |
 | 2026-12-11 | Choosing an input only when growth writes it (`DEFERRED-INPUT-20261211-001`) | [closure](proofs/DEFERRED-INPUT-20261211-001Z/DEFERRED-INPUT-20261211-001Z-P001_delayed_choice/proof.md) | [folder](research/DEFERRED-INPUT-20261211-001/) |

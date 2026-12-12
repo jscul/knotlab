@@ -1,0 +1,32 @@
+{
+  "acceptance_gate": "Trace the optimizations to the physical definitions and give an effective decision or a precise obstruction under each quantifier.",
+  "completion_gate": "Independent review of the finite recurrences, early and absent depths, arbitrary side branches, and the separation of costs from tests of existence.",
+  "dependencies": [
+    "READ-RULE-20261114-001Z"
+  ],
+  "dependency_text": "",
+  "fields": {
+    "groups": [
+      "spacing"
+    ],
+    "program": "topology",
+    "takes": [
+      "DECIDE-SMALL-20261117-001#1",
+      "TOP-INFO-20261114-001#2"
+    ]
+  },
+  "id": "BOUNDED-REACH-20261211-001",
+  "kind": "epic",
+  "legacy": {},
+  "objective": "G17 and G1. Reopen B179 and B196 with exact algorithms rather than longer finite searches. Compare synchronized truncations with the living limit.",
+  "ownership": {
+    "root": true,
+    "scope_id": "BOUNDED-REACH-20261211-001"
+  },
+  "parent": null,
+  "schema_version": 1,
+  "status": "Complete. The recursive and addressed boundedness questions are decidable. Completeness of the five tests and the universal converse for actual addressed not-all-equal placements are left open.",
+  "status_class": "complete",
+  "stop_rule": "At an exact decision or a precise obstruction on each setting. No requirement to prove the five tests complete or the two-end conjecture.",
+  "title": "Deciding whether a bond can keep reaching with a bounded number of members"
+}

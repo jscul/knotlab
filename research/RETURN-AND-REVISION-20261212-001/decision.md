@@ -43,3 +43,40 @@ Later, a chain of knots can require the successive pairs to disagree only after 
 **Scaffolds:** A fixed allowance on old values, the prepared chain, the conditional uniform draw, the supplied clock source, the packet readings and the count of first common births.
 
 **Basket:** Took [the cost of revising earlier letters](../LIVE-SOLUTION-20261211-001/decision.md), direction 1. The second test revisits [two internal clocks](../FREEDOM-CLOCKS-AND-BIRTHS-20261120-001B/clock_proof.md) with both packets fresh.
+
+## Final report as sent
+
+2026-12-12 09:18 PST
+
+I’d pursue **whether a binding can recover in time for its next use**. Both tests point there.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| [Revising earlier values](https://github.com/jscul/knotlab/blob/main/research/RETURN-AND-REVISION-20261212-001/revision/proof.md) | **Successful** | Two changes suffice on the first draw. Later costs have no fixed bound. |
+| [Different rhythms](https://github.com/jscul/knotlab/blob/main/research/RETURN-AND-REVISION-20261212-001/coincidence.md) | **Successful** | Staggered releases can first contribute together at the same age as simultaneous ones. |
+| G5 Dynamics and G18 Comparing growth laws | Open | Neither test shows that a binding schedules its next use. |
+
+**Revision.** We kept every knot and changed only values. To keep the chain ready, successive pairs must go from agreeing to disagreeing at most once, like `000111`. The next birth can force that switch to move. Each place it moves costs at least one earlier change.
+
+When a binding forces a pair to agree, flipping one letter can make the word impossible. Draw the first name uniformly, then its legal partner uniformly. For [any strategy with a fixed allowance per birth](https://github.com/jscul/knotlab/blob/main/research/RETURN-AND-REVISION-20261212-001/global.md), the fewest flips needed to reach an impossible word almost surely exceeds every fixed bound infinitely often. Recovery between uses remains open.
+
+**Rhythm.** Under a different growth law, releases at ages **95 and 95**, **47 and 143**, and **143 and 47** all first produced common descendants at age **178**. The simultaneous pair contributed 112,896 of 207,936 first common births. It contributes the most of any one pair, but its share tends to zero as more staggered pairs contribute.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can a binding recover between uses? | 2/3 | 3/3 | Allow two changes per birth → shortest recovery or proof it cannot recover in the small example | Selected · deferred |
+| 2 | Can a joint birth change the next return? | 2/3 | 2/3 | Preserve both clocks → changed output or no matched case | Alternative · deferred |
+
+**STOP** after this breadth-first comparison. The first test has a six-knot example that can demand four changes. The second still needs a way to vary the joint birth while preserving both clocks.
+
+**Corrections:** None.
+
+**Goals:** G5, G7, G9, G17 and G18 advanced.
+
+**Assumptions:** A557 and A558 added. A556 challenged.
+
+**Scaffolds:** The change allowance, draw weighting, supplied clock start and release readings.
+
+**Basket:** [Both studies and independent reviews](https://github.com/jscul/knotlab/blob/main/research/RETURN-AND-REVISION-20261212-001/decision.md) published. Study checks passed. An unrelated skill edit still fails the repository policy check.

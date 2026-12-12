@@ -578,6 +578,7 @@ evidence: results and their status come from the records each entry links.
 | [A520](#a520--admit-a-product-by-what-it-needs-from-earlier-returns) | Admit a product by what it needs from earlier returns | scaffold | Assumed |
 | [A521](#a521--let-all-or-some-of-the-missing-words-authorize-a-meeting) | Let all or some of the missing words authorize a meeting | scaffold | Assumed |
 | [A522](#a522--permit-every-available-name-to-grow-alone) | Permit every available name to grow alone | scaffold | Assumed |
+| [A523](#a523--make-the-next-choice-on-the-names-used-once) | Make the next choice on the names used once | scaffold | Assumed |
 
 ## Entries
 
@@ -9688,3 +9689,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Hide all spent names and ask if one binding can continue to decide meetings, or change the weighting to suppress births on one name.
 - **History.**
   - 2026-12-11 · [Rule](../research/FAR-CHOICES-20261211-001/instrument.md) · [Distant change](../research/FAR-CHOICES-20261211-001/proof/matched.md) · [Repetition](../research/FAR-CHOICES-20261211-001/probability.md). For every fixed range, uniform physical draws almost surely give infinitely many actual meetings with a refused alternative of identical nearby words and equal separation.
+
+### A523 · Make the next choice on the names used once
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Start from one knot on six binary names forbidding exactly two or four ones. Reuse the same kind throughout. Each birth takes two names occurring once, adds four fresh names and hides all spent names. Permit the birth exactly when the list of all available names then passes K1–K3. Compare every primitive through this arity invariant under permutations and a common exchange of letters.
+- **Why.** The earlier four-name meeting leaves every word possible on the names still available. Can both inputs disappear while one binding still determines the next meeting and its own successor?
+- **Rests on it.** The six-name primitive, availability, exactly two names spent, four fresh and the choice of observation are supplied. No randomness or scheduling assumption. Two particular orders test the range of decisions.
+- **Challenge.** Study the exact earlier information future decisions can still use. Test whether repeated distant choices occur in growth with each offered pair equally weighted. Vary the primitive or number of names to test whether more than one family can keep growing.
+- **History.**
+  - 2026-12-11 · [Design](../research/LIVE-READING-20261211-001/instrument.md) · [Proof](../research/LIVE-READING-20261211-001/proof/proof.md) · [Checks](../research/LIVE-READING-20261211-001/census/census.md). Each admitted binding authorizes its own use through two missing words differing exactly at that pair. Every order gains two names per birth. A repeated distinction between locally identical pairs is possible, though it can be avoided even when all names are eventually used.

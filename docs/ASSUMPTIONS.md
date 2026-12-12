@@ -603,6 +603,7 @@ evidence: results and their status come from the records each entry links.
 | [A545](#a545--comparing-all-earlier-widths-including-names-since-spent) | Comparing all earlier widths including names since spent | scaffold | Assumed |
 | [A546](#a546--reading-a-continuing-family-after-erasing-the-order) | Reading a continuing family after erasing the order | scaffold | Assumed |
 | [A547](#a547--comparing-one-arithmetic-identity-with-a-proof-that-reuses-lines) | Comparing one arithmetic identity with a proof that reuses lines | scaffold | Assumed |
+| [A548](#a548--a-deadline-in-uses-or-in-total-births) | A deadline in uses or in total births | scaffold | Assumed |
 
 ## Entries
 
@@ -9991,3 +9992,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Charge for preparing the query strategy, count actual proof terms, or require a timely choice of the continuing family.
 - **History.**
   - 2026-12-11 · [Question](../research/SHARED-PROOFS-20261211-001/instrument.md) · [Degree](../research/SHARED-PROOFS-20261211-001/algebra/proof.md) · [Queries](../research/SHARED-PROOFS-20261211-001/epochs.md) · [Review](../research/SHARED-PROOFS-20261211-001/audit/review.md) · [Decision](../research/SHARED-PROOFS-20261211-001/decision.md). Reuse keeps degree exactly eight in characteristic two once a fully hidden knot is present.
+
+### A548 · A deadline in uses or in total births
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** On the eight-place histories of A546, permit two or three permanent marks on single children for each starting knot and maker. The reader respects renaming and receives no birth order. If a mark occurs, it is due in every legal presentation within the chosen number of further single uses of the maker, or within a finite number of further births declared at that child's birth.
+- **Why.** The present record may show who supplied a use after losing the order of unrelated births. The two deadlines differ on exactly these unrelated births.
+- **Rests on it.** The three-use threshold and the obstruction to any finite total allowance on almost every history drawn by equal legal pairs.
+- **Challenge.** Relax permanence, allow occasional violations charged against the draw, or require a whole level to pass its independent checks by the same deadline.
+- **History.**
+  - 2026-12-11 · [Question](../research/DELAYED-MARKS-20261211-001/instrument.md) · [Exchanges](../research/DELAYED-MARKS-20261211-001/symmetry/proof.md) · [Independent check](../research/DELAYED-MARKS-20261211-001/audit/review.md) · [Decision](../research/DELAYED-MARKS-20261211-001/decision.md). The threshold concerns candidates. No deadline for a completed level was assumed.

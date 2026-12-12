@@ -2351,6 +2351,8 @@ So holes come in two kinds:
 4. **Dynamics.** Are loops better modeled as processes whose outputs over time
    are the data, and does the static definition survive that change?
 
+   **2026-12-11 · Whose uses count as a wait?** Among the children of a knot at eight places, three further uses by children bringing another contributor suffice to keep two candidates. Two can be too soon. **Intuition.** Growth elsewhere can fill any wait counted in total births while this choice stays exactly where it was. [Counting the wait](../research/DELAYED-MARKS-20261211-001/decision.md)
+
    **2026-12-11 · What is saved by using an answer twice?** At eight names per knot, choosing a uniform eligible first name and then a uniform partner lets separate parts keep producing more. A single proof in arithmetic modulo two then needs products of growing degree, while reusing an earlier answer keeps the degree at eight. **Intuition.** A proof that must expand each earlier answer can pay for each generation. [Repeated production](../research/SHARED-PROOFS-20261211-001/decision.md)
 
    **2026-12-11 · Which children kept making?** After four uses of a knot by children that each bring another contributor, the earlier uses can tell the children apart. A fixed reading can follow both children through repeated forks almost surely under uniform legal pairs at eight. **Intuition.** Erasing the order may cost a wait. What the knots tell us later need not have been readable at the birth. [Delay and immediate choice](../research/INTRINSIC-FORKS-20261211-001/decision.md)

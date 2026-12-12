@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**541 current results** and 5 superseded ones, from 913 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**544 current results** and 5 superseded ones, from 914 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 111 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 114 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 31 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 913 epics with their closures
+- [Epics](#epics): all 914 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -268,6 +268,15 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · A maximum of eight signals in a minimal missing word** (`FRESH-RETURNS-20261211-001-D003`).
   A minimal missing word binds at most eight signals, and the first two selected positions attain eight. Omitting the intervening advance leaves the same words possible even when the return itself is lost.
   [proof P001](proofs/FRESH-RETURNS-20261211-001W/FRESH-RETURNS-20261211-001W-P001_width_with_hidden_pair/proof.md), [epic closure](proofs/FRESH-RETURNS-20261211-001Z/FRESH-RETURNS-20261211-001Z-P001_single_birth_obligation/proof.md)
+- **2026-12-11 · A continuing fork needs no saved order** (`INTRINSIC-FORKS-20261211-001-D001`).
+  Almost surely all but a subpower number of the first n makers start families with repeated forks. Each released level persists with independent new contributions at both children and every retained knot essential in the connected reading.
+  [proof P001](proofs/INTRINSIC-FORKS-20261211-001P/INTRINSIC-FORKS-20261211-001P-P001_recognition/proof.md), [epic closure](proofs/INTRINSIC-FORKS-20261211-001Z/INTRINSIC-FORKS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · Immediate marks have a common finite path bound** (`INTRINSIC-FORKS-20261211-001-D002`).
+  Almost surely the lengths of all marked paths have a finite upper bound simultaneous over every such observer. Four raw marks per maker permit infinite paths, and under other legal orders even cap one can do so.
+  [proof P001](proofs/INTRINSIC-FORKS-20261211-001P/INTRINSIC-FORKS-20261211-001P-P001_recognition/proof.md), [epic closure](proofs/INTRINSIC-FORKS-20261211-001Z/INTRINSIC-FORKS-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · The cost of proving a selected binding differs from the full reading** (`INTRINSIC-FORKS-20261211-001-D003`).
+  A missing word on a selected tree with m knots has resolution width at most four and takes order m lines in the full record. The full available list instead has eventual linear width and exponential length under these same draws.
+  [proof P001](proofs/INTRINSIC-FORKS-20261211-001P/INTRINSIC-FORKS-20261211-001P-P001_recognition/proof.md), [epic closure](proofs/INTRINSIC-FORKS-20261211-001Z/INTRINSIC-FORKS-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · Actual use of two independent bindings on one growing history** (`JOINED-READINGS-20261211-001-D001`).
   Almost surely an infinite chain of births reuses its earlier product with disjoint independently bound contributions of unbounded size. Deleting any participating knot or splitting either joining identity frees the whole resulting list.
   [proof P001](proofs/JOINED-READINGS-20261211-001P/JOINED-READINGS-20261211-001P-P001_independent/proof.md), [epic closure](proofs/JOINED-READINGS-20261211-001Z/JOINED-READINGS-20261211-001Z-P001_decision/proof.md)
@@ -2658,6 +2667,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Short clause proofs and growing algebraic degree on the same histories (`GROWN-DEGREE-20261211-001`) | [closure](proofs/GROWN-DEGREE-20261211-001Z/GROWN-DEGREE-20261211-001Z-P001_decision/proof.md) | [folder](research/GROWN-DEGREE-20261211-001/) |
 | 2026-12-11 | When growing from one knot produces hard proofs and hard counts (`HARD-BINDING-20261211-001`) | [closure](proofs/HARD-BINDING-20261211-001Z/HARD-BINDING-20261211-001Z-P001_decision/proof.md) | [folder](research/HARD-BINDING-20261211-001/) |
 | 2026-12-11 | Reading earlier branching from the last visible letters (`HIDDEN-PAIRS-20261211-001`) | [closure](proofs/HIDDEN-PAIRS-20261211-001Z/HIDDEN-PAIRS-20261211-001Z-P001_decision/proof.md) | [folder](research/HIDDEN-PAIRS-20261211-001/) |
+| 2026-12-11 | A continuing family read from the knots alone (`INTRINSIC-FORKS-20261211-001`) | [closure](proofs/INTRINSIC-FORKS-20261211-001Z/INTRINSIC-FORKS-20261211-001Z-P001_decision/proof.md) | [folder](research/INTRINSIC-FORKS-20261211-001/) |
 | 2026-12-11 | Two separately bound readings used at the next birth (`JOINED-READINGS-20261211-001`) | [closure](proofs/JOINED-READINGS-20261211-001Z/JOINED-READINGS-20261211-001Z-P001_decision/proof.md) | [folder](research/JOINED-READINGS-20261211-001/) |
 | 2026-12-11 | Can hidden choices be learned before they matter? (`LEARN-PAIRING-20261211-001`) | [closure](proofs/LEARN-PAIRING-20261211-001Z/LEARN-PAIRING-20261211-001Z-P001_decision/proof.md) | [folder](research/LEARN-PAIRING-20261211-001/) |
 | 2026-12-11 | When the full counts at increasing cutoffs give a single weighting (`LIMIT-WEIGHT-20261211-001`) | [closure](proofs/LIMIT-WEIGHT-20261211-001Z/LIMIT-WEIGHT-20261211-001Z-P001_decision/proof.md) | [folder](research/LIMIT-WEIGHT-20261211-001/) |

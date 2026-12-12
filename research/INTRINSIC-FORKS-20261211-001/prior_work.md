@@ -1,0 +1,3 @@
+# The part the previous test supplied
+
+The [online family](../FORKING-READINGS-20261211-001/decision.md) required a queue and a decision at each observed birth. Uses [survive erasing order](../FORKING-READINGS-20261211-001/erasure.md) up to changing the start in one part of the record. Unrelated births need have no recoverable order. It may still be possible to recognize a continuing family at each finite stage, using only the unordered pattern and allowing a delay. The [test on the full binding](../JOINED-READINGS-20261211-001/physical/proof.md) also distinguishes the physical contribution of two parents from what admits their meeting.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**564 current results** and 5 superseded ones, from 921 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**567 current results** and 5 superseded ones, from 922 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 125 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 128 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 921 epics with their closures
+- [Epics](#epics): all 922 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -346,6 +346,15 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · A binding can repair a selected product birth** (`RELATION-RETURNS-20261211-001-D004`).
   An earlier reading alone suffices after either physical omission in a product birth, through arbitrarily many subsequent levels. Losing the earlier arriving input as well defeats the repair.
   [proof P001](proofs/RELATION-RETURNS-20261211-001W/RELATION-RETURNS-20261211-001W-P001_product/proof.md), [epic closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md)
+- **2026-12-11 · Exactly one nested direction can be witnessed in one solution** (`RELEASE-CONTEXT-20261211-001-D001`).
+  One physical solution witnesses every requested release at a forcing context if and only if the requested younger parts are nested. An infinite binary family yields continuum many distinct finite-change classes.
+  [proof P001](proofs/RELEASE-CONTEXT-20261211-001P/RELEASE-CONTEXT-20261211-001P-P001_context/proof.md), [epic closure](proofs/RELEASE-CONTEXT-20261211-001Z/RELEASE-CONTEXT-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · A sampled exterior permits every simultaneous change on a small linear fraction of the names** (`RELEASE-CONTEXT-20261211-001-D002`).
+  Except with exponentially small probability the nearest missing word differs at linearly many places. Almost surely all sufficiently late releases have unconstraining sampled contexts under both infinite solution laws.
+  [proof P001](proofs/RELEASE-CONTEXT-20261211-001P/RELEASE-CONTEXT-20261211-001P-P001_context/proof.md), [epic closure](proofs/RELEASE-CONTEXT-20261211-001Z/RELEASE-CONTEXT-20261211-001Z-P001_decision/proof.md)
+- **2026-12-11 · A sustained statistical preference without an observed exclusion** (`RELEASE-CONTEXT-20261211-001-D003`).
+  Signed agreement exceeds one over seven hundred under uniform complete counts and is at least one over sixty-six under successive choices. At large sizes it remains positive when pooling only unconstrained contexts, although a particular context can reverse it.
+  [proof P001](proofs/RELEASE-CONTEXT-20261211-001P/RELEASE-CONTEXT-20261211-001P-P001_context/proof.md), [epic closure](proofs/RELEASE-CONTEXT-20261211-001Z/RELEASE-CONTEXT-20261211-001Z-P001_decision/proof.md)
 - **2026-12-11 · A different production with the same subsequent hidden bindings** (`RIVAL-RETURNS-20261211-001-D001`).
   Substitution preserves the words and individual product creation and H-use necessities across subsequent returns when the carrying advances stay hidden and intact. The law refuses the alternate meeting.
   [proof P001](proofs/RIVAL-RETURNS-20261211-001P/RIVAL-RETURNS-20261211-001P-P001_substitution/proof.md), [epic closure](proofs/RIVAL-RETURNS-20261211-001Z/RIVAL-RETURNS-20261211-001Z-P001_decision/proof.md)
@@ -2743,6 +2752,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Can the products take over the helper’s work? (`PRODUCT-HELPER-20261211-001`) | [closure](proofs/PRODUCT-HELPER-20261211-001Z/PRODUCT-HELPER-20261211-001Z-P001_product_helper/proof.md) | [folder](research/PRODUCT-HELPER-20261211-001/) |
 | 2026-12-11 | How many choices make even the easiest missing word hard to prove? (`RANDOM-WIDTH-20261211-001`) | [closure](proofs/RANDOM-WIDTH-20261211-001Z/RANDOM-WIDTH-20261211-001Z-P001_decision/proof.md) | [folder](research/RANDOM-WIDTH-20261211-001/) |
 | 2026-12-11 | Can an emergent binding produce the next one, repeatedly? (`RELATION-RETURNS-20261211-001`) | [closure](proofs/RELATION-RETURNS-20261211-001Z/RELATION-RETURNS-20261211-001Z-P001_binding_returns/proof.md) | [folder](research/RELATION-RETURNS-20261211-001/) |
+| 2026-12-11 | How often does a sampled word need a released pair? (`RELEASE-CONTEXT-20261211-001`) | [closure](proofs/RELEASE-CONTEXT-20261211-001Z/RELEASE-CONTEXT-20261211-001Z-P001_decision/proof.md) | [folder](research/RELEASE-CONTEXT-20261211-001/) |
 | 2026-12-11 | Can a rival product do the same work? (`RIVAL-RETURNS-20261211-001`) | [closure](proofs/RIVAL-RETURNS-20261211-001Z/RIVAL-RETURNS-20261211-001Z-P001_decision/proof.md) | [folder](research/RIVAL-RETURNS-20261211-001/) |
 | 2026-12-11 | Proofs on a hierarchy of released pairs (`SHARED-PROOFS-20261211-001`) | [closure](proofs/SHARED-PROOFS-20261211-001Z/SHARED-PROOFS-20261211-001Z-P001_decision/proof.md) | [folder](research/SHARED-PROOFS-20261211-001/) |
 | 2026-12-11 | What a held example can teach the signs (`SIGN-DRIFT-20261211-001`) | [closure](proofs/SIGN-DRIFT-20261211-001Z/SIGN-DRIFT-20261211-001Z-P001_decision/proof.md) | [folder](research/SIGN-DRIFT-20261211-001/) |

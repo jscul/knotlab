@@ -1,0 +1,3 @@
+# One binding and the words that use it
+
+The [release construction](../SHARED-PROOFS-20261211-001/supply/proof.md) follows a group down to a remaining pair that can act only together. A [meeting test](../MEETING-SUPPLY-20261211-001/criterion.md) uses one setting of the other letters. [Completing a solution](../SOURCE-CHOICE-20261211-001/weightings.md) makes every possible finite setting attainable by finite changes almost surely under two weightings. The [tail test](../TAIL-READING-20261211-001/decision.md) considers events observable after deleting every finite set. None of these statements determines whether a sampled exterior is even near a setting that constrains an available pair.

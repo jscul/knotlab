@@ -1,0 +1,5 @@
+# The simultaneous observation and exceptional solutions of releases
+
+A physical solution witnesses a collection of actually used four-single releases at their forcing contexts precisely when the requested younger parts are nested. On any fixed legal eight-place order the distance of the sampled exterior from the entire missing list grows at least linearly almost surely under both uniform physical solution laws, with exponential finite-size failure bounds.
+
+[Question](../../../research/RELEASE-CONTEXT-20261211-001/instrument.md) · [Support bound](../../../research/RELEASE-CONTEXT-20261211-001/freedom.md) · [Nested lines](../../../research/RELEASE-CONTEXT-20261211-001/persistence/proof.md) · [Preference](../../../research/RELEASE-CONTEXT-20261211-001/preference/proof.md) · [Finite checks](../../../research/RELEASE-CONTEXT-20261211-001/controls/check.md) · [Review](../../../research/RELEASE-CONTEXT-20261211-001/audit/review.md) · [Prior results](../../../research/RELEASE-CONTEXT-20261211-001/prior_work.md)

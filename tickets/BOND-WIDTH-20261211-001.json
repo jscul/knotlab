@@ -1,0 +1,29 @@
+{
+  "acceptance_gate": "Identify the bonds or give a counterexample, quantify the resulting distances, and decide what geometric information controls proof width.",
+  "completion_gate": "Verify sharpness and global projection versus a fixed solution, with independent review and literal controls.",
+  "dependencies": [
+    "RANDOM-WIDTH-20261211-001Z"
+  ],
+  "dependency_text": "",
+  "fields": {
+    "groups": [
+      "spacing"
+    ],
+    "program": "topology",
+    "takes": []
+  },
+  "id": "BOND-WIDTH-20261211-001",
+  "kind": "epic",
+  "legacy": {},
+  "objective": "G1, G3 and G17. Compare anchored intrinsic growth with proof complexity on the same random histories.",
+  "ownership": {
+    "root": true,
+    "scope_id": "BOND-WIDTH-20261211-001"
+  },
+  "parent": null,
+  "schema_version": 1,
+  "status": "Complete. The two random choices at six and eight give exponential bond balls around every fixed name almost surely. The contrasting proof costs are controlled by balanced splits read from those distances.",
+  "status_class": "complete",
+  "stop_rule": "At the strongest warranted bond and proof-width comparison on finite histories and an anchored growth bound or an explicit obstruction at infinity.",
+  "title": "Reading the cost of a proof from the bonds of a grown history"
+}

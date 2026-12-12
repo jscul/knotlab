@@ -1,0 +1,7 @@
+# What a previous comparison missed
+
+The [earlier work with parity](../BOND-CLOSURE-20261120-001/criterion.md) computed a bond from a separation into two connected sides with an auxiliary outside vertex. [The later review](../LAW-OR-HISTORY-20261128-001/decision.md) gives two pitfalls for transferring such a rule. Two names can be too few for the knot test, and a shortest route may leave some knots separated from the outside. We give the arguments here directly under the growth and arity assumptions.
+
+[Proof width](../HARD-BINDING-20261211-001/decision.md) separated six and eight places. [Uniform legal pairs](../RANDOM-WIDTH-20261211-001/decision.md) gave the linear rate at eight. The [six](../SIX-CHOICES-20261211-001/decision.md) and [eight](../EIGHT-MAKERS-20261211-001/decision.md) choice laws also separate the two weightings. The [infinite-source comparison](../SOURCE-CHOICE-20261211-001/decision.md) shows why an infinite answer needs a statement about allowed changes.
+
+**Intuition.** Many names could be nearby either because separate parts keep growing or because returns between earlier parts are plentiful. A ball count alone might not decide between these two causes. The literature relates proof width to graph separators. The test here is whether the bond distances of the allowed assignments determine a two-sided estimate for the cost of every missing word on these histories.

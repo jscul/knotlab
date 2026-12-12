@@ -1,0 +1,7 @@
+# Does descent carry a necessary restriction?
+
+**Standard statement.** Start with the same two finite Boolean relations as in the [preceding study](../UNTOUCHED-GROUPS-20261212-001/decision.md). An extension adjoins the eight-place relation admitting odd words and the two constants on two current variables and six new ones, then quantifies out the two used variables. In the fixed eight-step example, can changing the matching of the first eight inputs prevent both measured losses while keeping the variables at every later birth and the offers before the two tested births?
+
+**Nearest known result.** [An exact replay](../UNTOUCHED-GROUPS-20261212-001/early/check.md) gives two losses at births four and eight. Its [local calculation](../UNTOUCHED-GROUPS-20261212-001/criterion/proof.md) describes what a missing row must allow. The [recurrence theorem](../UNTOUCHED-GROUPS-20261212-001/names/path.md) shows actual descent under uniform first names, and the [projection method](../UNTOUCHED-GROUPS-20261212-001/tensors/proof.md) counts witnesses at one setting. None of those conclusions by itself says that the first observed change was required to obtain the second.
+
+**What changes here.** Check what happens if the earlier groups still can meet and the same later choices actually take place. Distinguish a loss newly made at a particular birth, an absence already present, and the condition transmitted by the particular group subsequently used. The claims are local to this law and comparison. No outside theorem enters the argument.

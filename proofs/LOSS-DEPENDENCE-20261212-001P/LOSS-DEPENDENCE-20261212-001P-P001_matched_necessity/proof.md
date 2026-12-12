@@ -1,0 +1,9 @@
+# What later births need from an intact group
+
+**Standard statement.** One exchange between births two and four preserves all 36 measured meetings through both losses on the fixed eight-birth history. For an intact six in this law, the presence of an odd word on that six among the full missing words determines exactly which finite lists of births confined to that six and its descendants are legal.
+
+**Nearest known result.** [Two successive losses](../../../research/LOSS-DEPENDENCE-20261212-001/../UNTOUCHED-GROUPS-20261212-001/early/check.md) showed descent. [Odd support](../../../research/LOSS-DEPENDENCE-20261212-001/../DIFFERENCE-AFTER-20261212-001/limits/proof.md) provides the inclusion of possible continuation lists. Here the same four prescribed later choices are retained when varying the earlier pairings. A concrete probe separates the two classes of all internal permission lists.
+
+**Proof.** [Physical update, full criterion, six possible orders and minimality](../../../research/LOSS-DEPENDENCE-20261212-001/criterion/proof.md). [Scope and stop](../../../research/LOSS-DEPENDENCE-20261212-001/instrument.md). [Primitive relation check](../../../research/LOSS-DEPENDENCE-20261212-001/primitive.json). [All eight births, two starts, two order controls and complete monitored pairs](../../../research/LOSS-DEPENDENCE-20261212-001/replay/check.md). [Exact settings and four-word counts](../../../research/LOSS-DEPENDENCE-20261212-001/settings/check.md). [Independent challenge to necessity, parent identity and fixed exteriors](../../../research/LOSS-DEPENDENCE-20261212-001/review/main.md).
+
+The loss of a visible set of meetings alone does not specify which group is restricted. The equivalence of all later permissions assumes no exterior writes or cross-group trials. There is no estimate of a draw probability.

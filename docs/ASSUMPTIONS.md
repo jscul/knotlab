@@ -592,6 +592,7 @@ evidence: results and their status come from the records each entry links.
 | [A534](#a534--two-separated-readers-with-their-selectors-in-the-word) | Two separated readers with their selectors in the word | scaffold | Assumed |
 | [A535](#a535--what-a-free-cutoff-means-for-counting) | What a free cutoff means for counting | scaffold | Assumed |
 | [A536](#a536--learning-a-hidden-branching-from-the-visible-letters) | Learning a hidden branching from the visible letters | scaffold | Assumed |
+| [A537](#a537--counting-distinct-words-and-measuring-proofs-on-the-physical-letters) | Counting distinct words and measuring proofs on the physical letters | scaffold | Assumed |
 
 ## Entries
 
@@ -9858,3 +9859,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Allow one pair with inputs from different knots. Compare the optimal cost of predicting the next decision alone with full reconstruction.
 - **History.**
   - 2026-12-11 · [Design](../research/HIDDEN-PAIRS-20261211-001/instrument.md) · [Results](../research/HIDDEN-PAIRS-20261211-001/decision.md) · [Independent review](../research/HIDDEN-PAIRS-20261211-001/audit/review.md). The sharp sample order holds despite exact ambiguity in the support and all later menus.
+
+### A537 · Counting distinct words and measuring proofs on the physical letters
+
+**Assumed** · 2026-12-11 · scaffold
+
+- **Statement.** Each binary name occurs in one or two distinct tables, at most once per table. Each local table admits completion at any single place. Observe the once-used names, and present forbidden rows directly with one variable per shared name after pinning. Count each distinct visible word once. The random comparison uses the eight-place odd-or-constant rule with uniform unordered legal pairs.
+- **Why.** The proof and the count can then refer to precisely the same words. Introducing more variables or counting every completion would change the comparison.
+- **Rests on it.** The unique certificate, the counting algorithm for explicit tables, and the reusable and single-identity degree bounds. Only the almost-sure comparison needs the weighting.
+- **Challenge.** Allow a name to occur three times, hide a local table in a short formula, or draw a first name uniformly before its partner.
+- **History.**
+  - 2026-12-11 · [Design](../research/ODD-EXCEPTIONS-20261211-001/instrument.md) · [Extension](../research/ODD-EXCEPTIONS-20261211-001/extension.md) · [Result](../research/ODD-EXCEPTIONS-20261211-001/decision.md) · [Independent review](../research/ODD-EXCEPTIONS-20261211-001/audit/review.md). A proof rule that can cancel repeated letters admits lower degrees than other arithmetic on the same random order.

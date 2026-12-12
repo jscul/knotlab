@@ -1,0 +1,31 @@
+{
+  "acceptance_gate": "For each first decision, try the same next two options with and without that decision, holding the other births fixed. Record the effect or the first failed branch.",
+  "completion_gate": "Every prefix and both next orders checked. Test the postponed write after both later births and independently challenge the mechanism and the interpretation.",
+  "dependencies": [
+    "FIXED-PARENTS-20261212-001Z"
+  ],
+  "dependency_text": "",
+  "fields": {
+    "groups": [
+      "bases"
+    ],
+    "program": "foundations",
+    "takes": [
+      "FIXED-PARENTS-20261212-001#1"
+    ]
+  },
+  "id": "CHOICE-FROM-CHOICE-20261212-001",
+  "kind": "epic",
+  "legacy": {},
+  "objective": "B435 under G5 Dynamics. Test whether the condition that lets two births rule each other out can itself be supplied by either outcome of an earlier such choice.",
+  "ownership": {
+    "root": true,
+    "scope_id": "CHOICE-FROM-CHOICE-20261212-001"
+  },
+  "parent": null,
+  "schema_version": 1,
+  "status": "Complete. Either choice makes the two later offers incompatible. The intact six on the opposite side supplies the same condition again. Which group to follow is supplied.",
+  "status_class": "complete",
+  "stop_rule": "Both first decisions and their matched controls, or a failed branch. No further search or sampling.",
+  "title": "Can one choice make the next two births exclude each other?"
+}

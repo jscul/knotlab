@@ -1,0 +1,6458 @@
+{
+  "earlier_crosses": {
+    "branches": [
+      {
+        "deferred_joint_reading": {
+          "actual_three_write_cube_at_that_setting": false,
+          "deliberately_wrong_accept_three_from_separate_offers": true,
+          "fixed_outside_names": [
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            49,
+            50,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            78,
+            79,
+            80,
+            82,
+            83,
+            84,
+            85,
+            86,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            102,
+            103,
+            104,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            133,
+            134,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            162,
+            163,
+            164,
+            166,
+            167,
+            168,
+            169,
+            170,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            186,
+            187,
+            188,
+            190,
+            191,
+            192,
+            193,
+            194,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206
+          ],
+          "fixed_outside_word": "0010000100000100000100001100000001100000110010000100001000001000000011000011000000011000001100100001000010000010010000100001000001",
+          "input_order_X_then_Y_then_Z": [
+            81,
+            87,
+            165,
+            171,
+            189,
+            195
+          ],
+          "missing_word_count_at_that_setting": 13,
+          "missing_words_at_that_setting": [
+            "010111",
+            "011011",
+            "011101",
+            "011110",
+            "100111",
+            "101011",
+            "101101",
+            "101110",
+            "110101",
+            "110110",
+            "111001",
+            "111010",
+            "111111"
+          ],
+          "one_word_supporting_all_three_two_write_faces": [],
+          "one_word_with_all_three_single_flip_neighbors": [],
+          "some_exterior_supports_a_cube_for_these_writes": {
+            "X": true,
+            "XY": true,
+            "XYZ": false,
+            "XZ": true,
+            "Y": true,
+            "YZ": true,
+            "Z": true
+          },
+          "word_has_every_orientation_of_given_writes": {
+            "X": [
+              "010111",
+              "011011",
+              "011101",
+              "011110",
+              "100111",
+              "101011",
+              "101101",
+              "101110"
+            ],
+            "XY": [
+              "010111",
+              "011011",
+              "100111",
+              "101011"
+            ],
+            "XYZ": [],
+            "XZ": [
+              "011101",
+              "011110",
+              "101101",
+              "101110"
+            ],
+            "Y": [
+              "010111",
+              "011011",
+              "100111",
+              "101011",
+              "110101",
+              "110110",
+              "111001",
+              "111010"
+            ],
+            "YZ": [
+              "110101",
+              "110110",
+              "111001",
+              "111010"
+            ],
+            "Z": [
+              "011101",
+              "011110",
+              "101101",
+              "101110",
+              "110101",
+              "110110",
+              "111001",
+              "111010"
+            ]
+          }
+        },
+        "deferred_orders": [
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "X",
+              "Y",
+              "Z"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  81,
+                  87
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "X",
+              "Z",
+              "Y"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  81,
+                  87
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Y",
+              "X",
+              "Z"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  81,
+                  87
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Y",
+              "Z",
+              "X"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  81,
+                  87
+                ],
+                "role": "X",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Z",
+              "X",
+              "Y"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  81,
+                  87
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Z",
+              "Y",
+              "X"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  81,
+                  87
+                ],
+                "role": "X",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          }
+        ],
+        "deferred_preparation": [
+          {
+            "fresh_output": [
+              129,
+              130,
+              131,
+              132,
+              133,
+              134
+            ],
+            "inputs": [
+              105,
+              106
+            ],
+            "role": "second.A",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              135,
+              136,
+              137,
+              138,
+              139,
+              140
+            ],
+            "inputs": [
+              107,
+              108
+            ],
+            "role": "second.B",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146
+            ],
+            "inputs": [
+              129,
+              130
+            ],
+            "role": "second.C",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              147,
+              148,
+              149,
+              150,
+              151,
+              152
+            ],
+            "inputs": [
+              109,
+              110
+            ],
+            "role": "second.D",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              153,
+              154,
+              155,
+              156,
+              157,
+              158
+            ],
+            "inputs": [
+              131,
+              132
+            ],
+            "role": "second.E",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              159,
+              160,
+              161,
+              162,
+              163,
+              164
+            ],
+            "inputs": [
+              135,
+              136
+            ],
+            "role": "second.B.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              165,
+              166,
+              167,
+              168,
+              169,
+              170
+            ],
+            "inputs": [
+              137,
+              138
+            ],
+            "role": "second.B.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              171,
+              172,
+              173,
+              174,
+              175,
+              176
+            ],
+            "inputs": [
+              159,
+              160
+            ],
+            "role": "second.B.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              177,
+              178,
+              179,
+              180,
+              181,
+              182
+            ],
+            "inputs": [
+              139,
+              161
+            ],
+            "role": "second.B.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              183,
+              184,
+              185,
+              186,
+              187,
+              188
+            ],
+            "inputs": [
+              147,
+              148
+            ],
+            "role": "second.D.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              189,
+              190,
+              191,
+              192,
+              193,
+              194
+            ],
+            "inputs": [
+              149,
+              150
+            ],
+            "role": "second.D.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              195,
+              196,
+              197,
+              198,
+              199,
+              200
+            ],
+            "inputs": [
+              183,
+              184
+            ],
+            "role": "second.D.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206
+            ],
+            "inputs": [
+              151,
+              185
+            ],
+            "role": "second.D.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "equal_relations_at_repeated_deferred_subsets": 6,
+        "equal_relations_at_repeated_immediate_subsets": 0,
+        "first_X": {
+          "fresh_output": [
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "inputs": [
+            81,
+            87
+          ],
+          "role": "X",
+          "status": "written",
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "first_selected_side": "B",
+        "immediate_orders": [
+          {
+            "intact_S_after_first_write": {
+              "parities_in_full_missing_words": [
+                0
+              ],
+              "untouched_side": "Z",
+              "wholly_available": [
+                189,
+                190,
+                191,
+                192,
+                193,
+                194
+              ]
+            },
+            "order": [
+              "Y",
+              "Z"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": {
+              "parities_in_full_missing_words": [
+                0
+              ],
+              "untouched_side": "Y",
+              "wholly_available": [
+                165,
+                166,
+                167,
+                168,
+                169,
+                170
+              ]
+            },
+            "order": [
+              "Z",
+              "Y"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          }
+        ],
+        "immediate_preparation": [
+          {
+            "fresh_output": [
+              129,
+              130,
+              131,
+              132,
+              133,
+              134
+            ],
+            "inputs": [
+              105,
+              106
+            ],
+            "role": "second.A",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              135,
+              136,
+              137,
+              138,
+              139,
+              140
+            ],
+            "inputs": [
+              107,
+              108
+            ],
+            "role": "second.B",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146
+            ],
+            "inputs": [
+              129,
+              130
+            ],
+            "role": "second.C",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              147,
+              148,
+              149,
+              150,
+              151,
+              152
+            ],
+            "inputs": [
+              109,
+              110
+            ],
+            "role": "second.D",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              153,
+              154,
+              155,
+              156,
+              157,
+              158
+            ],
+            "inputs": [
+              131,
+              132
+            ],
+            "role": "second.E",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              159,
+              160,
+              161,
+              162,
+              163,
+              164
+            ],
+            "inputs": [
+              135,
+              136
+            ],
+            "role": "second.B.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              165,
+              166,
+              167,
+              168,
+              169,
+              170
+            ],
+            "inputs": [
+              137,
+              138
+            ],
+            "role": "second.B.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              171,
+              172,
+              173,
+              174,
+              175,
+              176
+            ],
+            "inputs": [
+              159,
+              160
+            ],
+            "role": "second.B.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              177,
+              178,
+              179,
+              180,
+              181,
+              182
+            ],
+            "inputs": [
+              139,
+              161
+            ],
+            "role": "second.B.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              183,
+              184,
+              185,
+              186,
+              187,
+              188
+            ],
+            "inputs": [
+              147,
+              148
+            ],
+            "role": "second.D.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              189,
+              190,
+              191,
+              192,
+              193,
+              194
+            ],
+            "inputs": [
+              149,
+              150
+            ],
+            "role": "second.D.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              195,
+              196,
+              197,
+              198,
+              199,
+              200
+            ],
+            "inputs": [
+              183,
+              184
+            ],
+            "role": "second.D.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206
+            ],
+            "inputs": [
+              151,
+              185
+            ],
+            "role": "second.D.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "intact_other_side_S_after_X": {
+          "parities_in_full_missing_words": [
+            0
+          ],
+          "wholly_available": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ]
+        },
+        "moving_X_past_thirteen_births": {
+          "available_names": 140,
+          "physical_knots": 34,
+          "unordered_physical_rosters_equal": true,
+          "whole_relations_equal_on_identical_names": true
+        },
+        "old_alternative_after_X": {
+          "fresh_output": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "inputs": [
+            105,
+            111
+          ],
+          "role": "old_alternative",
+          "status": "refused",
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "old_alternative_after_postponing_X_and_preparing": {
+          "fresh_output": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "inputs": [
+            105,
+            111
+          ],
+          "role": "old_alternative",
+          "status": "unavailable",
+          "unavailable_names": [
+            105
+          ]
+        },
+        "old_alternative_before_X": {
+          "fresh_output": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "inputs": [
+            105,
+            111
+          ],
+          "role": "old_alternative",
+          "status": "written",
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "old_alternative_side": "D"
+      },
+      {
+        "deferred_joint_reading": {
+          "actual_three_write_cube_at_that_setting": false,
+          "deliberately_wrong_accept_three_from_separate_offers": true,
+          "fixed_outside_names": [
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            49,
+            50,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            78,
+            79,
+            80,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            102,
+            103,
+            104,
+            106,
+            107,
+            108,
+            109,
+            110,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            133,
+            134,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            162,
+            163,
+            164,
+            166,
+            167,
+            168,
+            169,
+            170,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            186,
+            187,
+            188,
+            190,
+            191,
+            192,
+            193,
+            194,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206
+          ],
+          "fixed_outside_word": "0010000100000100000100001100000001100000110000000110000110010000100001000001000000011000001100100001000010000010010000100001000001",
+          "input_order_X_then_Y_then_Z": [
+            105,
+            111,
+            165,
+            171,
+            189,
+            195
+          ],
+          "missing_word_count_at_that_setting": 13,
+          "missing_words_at_that_setting": [
+            "010111",
+            "011011",
+            "011101",
+            "011110",
+            "100111",
+            "101011",
+            "101101",
+            "101110",
+            "110101",
+            "110110",
+            "111001",
+            "111010",
+            "111111"
+          ],
+          "one_word_supporting_all_three_two_write_faces": [],
+          "one_word_with_all_three_single_flip_neighbors": [],
+          "some_exterior_supports_a_cube_for_these_writes": {
+            "X": true,
+            "XY": true,
+            "XYZ": false,
+            "XZ": true,
+            "Y": true,
+            "YZ": true,
+            "Z": true
+          },
+          "word_has_every_orientation_of_given_writes": {
+            "X": [
+              "010111",
+              "011011",
+              "011101",
+              "011110",
+              "100111",
+              "101011",
+              "101101",
+              "101110"
+            ],
+            "XY": [
+              "010111",
+              "011011",
+              "100111",
+              "101011"
+            ],
+            "XYZ": [],
+            "XZ": [
+              "011101",
+              "011110",
+              "101101",
+              "101110"
+            ],
+            "Y": [
+              "010111",
+              "011011",
+              "100111",
+              "101011",
+              "110101",
+              "110110",
+              "111001",
+              "111010"
+            ],
+            "YZ": [
+              "110101",
+              "110110",
+              "111001",
+              "111010"
+            ],
+            "Z": [
+              "011101",
+              "011110",
+              "101101",
+              "101110",
+              "110101",
+              "110110",
+              "111001",
+              "111010"
+            ]
+          }
+        },
+        "deferred_orders": [
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "X",
+              "Y",
+              "Z"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  105,
+                  111
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "X",
+              "Z",
+              "Y"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  105,
+                  111
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Y",
+              "X",
+              "Z"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  105,
+                  111
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Y",
+              "Z",
+              "X"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  105,
+                  111
+                ],
+                "role": "X",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Z",
+              "X",
+              "Y"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  105,
+                  111
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Z",
+              "Y",
+              "X"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  105,
+                  111
+                ],
+                "role": "X",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          }
+        ],
+        "deferred_preparation": [
+          {
+            "fresh_output": [
+              129,
+              130,
+              131,
+              132,
+              133,
+              134
+            ],
+            "inputs": [
+              81,
+              82
+            ],
+            "role": "second.A",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              135,
+              136,
+              137,
+              138,
+              139,
+              140
+            ],
+            "inputs": [
+              83,
+              84
+            ],
+            "role": "second.B",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146
+            ],
+            "inputs": [
+              129,
+              130
+            ],
+            "role": "second.C",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              147,
+              148,
+              149,
+              150,
+              151,
+              152
+            ],
+            "inputs": [
+              85,
+              86
+            ],
+            "role": "second.D",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              153,
+              154,
+              155,
+              156,
+              157,
+              158
+            ],
+            "inputs": [
+              131,
+              132
+            ],
+            "role": "second.E",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              159,
+              160,
+              161,
+              162,
+              163,
+              164
+            ],
+            "inputs": [
+              135,
+              136
+            ],
+            "role": "second.B.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              165,
+              166,
+              167,
+              168,
+              169,
+              170
+            ],
+            "inputs": [
+              137,
+              138
+            ],
+            "role": "second.B.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              171,
+              172,
+              173,
+              174,
+              175,
+              176
+            ],
+            "inputs": [
+              159,
+              160
+            ],
+            "role": "second.B.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              177,
+              178,
+              179,
+              180,
+              181,
+              182
+            ],
+            "inputs": [
+              139,
+              161
+            ],
+            "role": "second.B.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              183,
+              184,
+              185,
+              186,
+              187,
+              188
+            ],
+            "inputs": [
+              147,
+              148
+            ],
+            "role": "second.D.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              189,
+              190,
+              191,
+              192,
+              193,
+              194
+            ],
+            "inputs": [
+              149,
+              150
+            ],
+            "role": "second.D.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              195,
+              196,
+              197,
+              198,
+              199,
+              200
+            ],
+            "inputs": [
+              183,
+              184
+            ],
+            "role": "second.D.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206
+            ],
+            "inputs": [
+              151,
+              185
+            ],
+            "role": "second.D.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "equal_relations_at_repeated_deferred_subsets": 6,
+        "equal_relations_at_repeated_immediate_subsets": 0,
+        "first_X": {
+          "fresh_output": [
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "inputs": [
+            105,
+            111
+          ],
+          "role": "X",
+          "status": "written",
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "first_selected_side": "D",
+        "immediate_orders": [
+          {
+            "intact_S_after_first_write": {
+              "parities_in_full_missing_words": [
+                0
+              ],
+              "untouched_side": "Z",
+              "wholly_available": [
+                189,
+                190,
+                191,
+                192,
+                193,
+                194
+              ]
+            },
+            "order": [
+              "Y",
+              "Z"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": {
+              "parities_in_full_missing_words": [
+                0
+              ],
+              "untouched_side": "Y",
+              "wholly_available": [
+                165,
+                166,
+                167,
+                168,
+                169,
+                170
+              ]
+            },
+            "order": [
+              "Z",
+              "Y"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "refused",
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          }
+        ],
+        "immediate_preparation": [
+          {
+            "fresh_output": [
+              129,
+              130,
+              131,
+              132,
+              133,
+              134
+            ],
+            "inputs": [
+              81,
+              82
+            ],
+            "role": "second.A",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              135,
+              136,
+              137,
+              138,
+              139,
+              140
+            ],
+            "inputs": [
+              83,
+              84
+            ],
+            "role": "second.B",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146
+            ],
+            "inputs": [
+              129,
+              130
+            ],
+            "role": "second.C",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              147,
+              148,
+              149,
+              150,
+              151,
+              152
+            ],
+            "inputs": [
+              85,
+              86
+            ],
+            "role": "second.D",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              153,
+              154,
+              155,
+              156,
+              157,
+              158
+            ],
+            "inputs": [
+              131,
+              132
+            ],
+            "role": "second.E",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              159,
+              160,
+              161,
+              162,
+              163,
+              164
+            ],
+            "inputs": [
+              135,
+              136
+            ],
+            "role": "second.B.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              165,
+              166,
+              167,
+              168,
+              169,
+              170
+            ],
+            "inputs": [
+              137,
+              138
+            ],
+            "role": "second.B.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              171,
+              172,
+              173,
+              174,
+              175,
+              176
+            ],
+            "inputs": [
+              159,
+              160
+            ],
+            "role": "second.B.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              177,
+              178,
+              179,
+              180,
+              181,
+              182
+            ],
+            "inputs": [
+              139,
+              161
+            ],
+            "role": "second.B.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              183,
+              184,
+              185,
+              186,
+              187,
+              188
+            ],
+            "inputs": [
+              147,
+              148
+            ],
+            "role": "second.D.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              189,
+              190,
+              191,
+              192,
+              193,
+              194
+            ],
+            "inputs": [
+              149,
+              150
+            ],
+            "role": "second.D.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              195,
+              196,
+              197,
+              198,
+              199,
+              200
+            ],
+            "inputs": [
+              183,
+              184
+            ],
+            "role": "second.D.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206
+            ],
+            "inputs": [
+              151,
+              185
+            ],
+            "role": "second.D.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "intact_other_side_S_after_X": {
+          "parities_in_full_missing_words": [
+            0
+          ],
+          "wholly_available": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ]
+        },
+        "moving_X_past_thirteen_births": {
+          "available_names": 140,
+          "physical_knots": 34,
+          "unordered_physical_rosters_equal": true,
+          "whole_relations_equal_on_identical_names": true
+        },
+        "old_alternative_after_X": {
+          "fresh_output": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "inputs": [
+            81,
+            87
+          ],
+          "role": "old_alternative",
+          "status": "refused",
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "old_alternative_after_postponing_X_and_preparing": {
+          "fresh_output": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "inputs": [
+            81,
+            87
+          ],
+          "role": "old_alternative",
+          "status": "unavailable",
+          "unavailable_names": [
+            81
+          ]
+        },
+        "old_alternative_before_X": {
+          "fresh_output": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "inputs": [
+            81,
+            87
+          ],
+          "role": "old_alternative",
+          "status": "written",
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "old_alternative_side": "B"
+      }
+    ],
+    "first_preparation": [
+      {
+        "fresh_output": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "inputs": [
+          39,
+          40
+        ],
+        "role": "first.A",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "inputs": [
+          41,
+          42
+        ],
+        "role": "first.B",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "inputs": [
+          45,
+          46
+        ],
+        "role": "first.C",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "inputs": [
+          43,
+          44
+        ],
+        "role": "first.D",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "inputs": [
+          47,
+          48
+        ],
+        "role": "first.E",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          75,
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "inputs": [
+          51,
+          52
+        ],
+        "role": "first.B.P",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          81,
+          82,
+          83,
+          84,
+          85,
+          86
+        ],
+        "inputs": [
+          53,
+          54
+        ],
+        "role": "first.B.S",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          87,
+          88,
+          89,
+          90,
+          91,
+          92
+        ],
+        "inputs": [
+          75,
+          76
+        ],
+        "role": "first.B.T",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          93,
+          94,
+          95,
+          96,
+          97,
+          98
+        ],
+        "inputs": [
+          55,
+          77
+        ],
+        "role": "first.B.W",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          99,
+          100,
+          101,
+          102,
+          103,
+          104
+        ],
+        "inputs": [
+          63,
+          64
+        ],
+        "role": "first.D.P",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ],
+        "inputs": [
+          65,
+          66
+        ],
+        "role": "first.D.S",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ],
+        "inputs": [
+          99,
+          100
+        ],
+        "role": "first.D.T",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          117,
+          118,
+          119,
+          120,
+          121,
+          122
+        ],
+        "inputs": [
+          67,
+          101
+        ],
+        "role": "first.D.W",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  "earlier_doubles": {
+    "branches": [
+      {
+        "deferred_joint_reading": {
+          "actual_three_write_cube_at_that_setting": true,
+          "deliberately_wrong_accept_three_from_separate_offers": true,
+          "fixed_outside_names": [
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            49,
+            50,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            78,
+            79,
+            80,
+            82,
+            83,
+            84,
+            85,
+            86,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            102,
+            103,
+            104,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            133,
+            134,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            162,
+            163,
+            164,
+            166,
+            167,
+            168,
+            169,
+            170,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            186,
+            187,
+            188,
+            190,
+            191,
+            192,
+            193,
+            194,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206
+          ],
+          "fixed_outside_word": "0000000100001100001100001100000001100000110010000100001000001000000011000011000000011000001100100001000010000010010000100001000001",
+          "input_order_X_then_Y_then_Z": [
+            81,
+            87,
+            165,
+            171,
+            189,
+            195
+          ],
+          "missing_word_count_at_that_setting": 14,
+          "missing_words_at_that_setting": [
+            "010101",
+            "010110",
+            "011001",
+            "011010",
+            "011111",
+            "100101",
+            "100110",
+            "101001",
+            "101010",
+            "101111",
+            "110111",
+            "111011",
+            "111101",
+            "111110"
+          ],
+          "one_word_supporting_all_three_two_write_faces": [
+            "010101",
+            "010110",
+            "011001",
+            "011010",
+            "100101",
+            "100110",
+            "101001",
+            "101010"
+          ],
+          "one_word_with_all_three_single_flip_neighbors": [
+            "010101",
+            "010110",
+            "011001",
+            "011010",
+            "100101",
+            "100110",
+            "101001",
+            "101010"
+          ],
+          "some_exterior_supports_a_cube_for_these_writes": {
+            "X": true,
+            "XY": true,
+            "XYZ": true,
+            "XZ": true,
+            "Y": true,
+            "YZ": true,
+            "Z": true
+          },
+          "word_has_every_orientation_of_given_writes": {
+            "X": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "011111",
+              "100101",
+              "100110",
+              "101001",
+              "101010",
+              "101111"
+            ],
+            "XY": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "100101",
+              "100110",
+              "101001",
+              "101010"
+            ],
+            "XYZ": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "100101",
+              "100110",
+              "101001",
+              "101010"
+            ],
+            "XZ": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "100101",
+              "100110",
+              "101001",
+              "101010"
+            ],
+            "Y": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "100101",
+              "100110",
+              "101001",
+              "101010",
+              "110111",
+              "111011"
+            ],
+            "YZ": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "100101",
+              "100110",
+              "101001",
+              "101010"
+            ],
+            "Z": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "100101",
+              "100110",
+              "101001",
+              "101010",
+              "111101",
+              "111110"
+            ]
+          }
+        },
+        "deferred_orders": [
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "X",
+              "Y",
+              "Z"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  81,
+                  87
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "X",
+              "Z",
+              "Y"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  81,
+                  87
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Y",
+              "X",
+              "Z"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  81,
+                  87
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Y",
+              "Z",
+              "X"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  81,
+                  87
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Z",
+              "X",
+              "Y"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  81,
+                  87
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Z",
+              "Y",
+              "X"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  81,
+                  87
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          }
+        ],
+        "deferred_preparation": [
+          {
+            "fresh_output": [
+              129,
+              130,
+              131,
+              132,
+              133,
+              134
+            ],
+            "inputs": [
+              105,
+              106
+            ],
+            "role": "second.A",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              135,
+              136,
+              137,
+              138,
+              139,
+              140
+            ],
+            "inputs": [
+              107,
+              108
+            ],
+            "role": "second.B",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146
+            ],
+            "inputs": [
+              129,
+              130
+            ],
+            "role": "second.C",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              147,
+              148,
+              149,
+              150,
+              151,
+              152
+            ],
+            "inputs": [
+              109,
+              110
+            ],
+            "role": "second.D",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              153,
+              154,
+              155,
+              156,
+              157,
+              158
+            ],
+            "inputs": [
+              131,
+              132
+            ],
+            "role": "second.E",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              159,
+              160,
+              161,
+              162,
+              163,
+              164
+            ],
+            "inputs": [
+              135,
+              136
+            ],
+            "role": "second.B.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              165,
+              166,
+              167,
+              168,
+              169,
+              170
+            ],
+            "inputs": [
+              137,
+              138
+            ],
+            "role": "second.B.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              171,
+              172,
+              173,
+              174,
+              175,
+              176
+            ],
+            "inputs": [
+              159,
+              160
+            ],
+            "role": "second.B.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              177,
+              178,
+              179,
+              180,
+              181,
+              182
+            ],
+            "inputs": [
+              139,
+              161
+            ],
+            "role": "second.B.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              183,
+              184,
+              185,
+              186,
+              187,
+              188
+            ],
+            "inputs": [
+              147,
+              148
+            ],
+            "role": "second.D.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              189,
+              190,
+              191,
+              192,
+              193,
+              194
+            ],
+            "inputs": [
+              149,
+              150
+            ],
+            "role": "second.D.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              195,
+              196,
+              197,
+              198,
+              199,
+              200
+            ],
+            "inputs": [
+              183,
+              184
+            ],
+            "role": "second.D.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206
+            ],
+            "inputs": [
+              151,
+              185
+            ],
+            "role": "second.D.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "equal_relations_at_repeated_deferred_subsets": 11,
+        "equal_relations_at_repeated_immediate_subsets": 1,
+        "first_X": {
+          "fresh_output": [
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "inputs": [
+            81,
+            87
+          ],
+          "role": "X",
+          "status": "written",
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "first_selected_side": "B",
+        "immediate_orders": [
+          {
+            "intact_S_after_first_write": {
+              "parities_in_full_missing_words": [
+                0,
+                1
+              ],
+              "untouched_side": "Z",
+              "wholly_available": [
+                189,
+                190,
+                191,
+                192,
+                193,
+                194
+              ]
+            },
+            "order": [
+              "Y",
+              "Z"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": {
+              "parities_in_full_missing_words": [
+                0,
+                1
+              ],
+              "untouched_side": "Y",
+              "wholly_available": [
+                165,
+                166,
+                167,
+                168,
+                169,
+                170
+              ]
+            },
+            "order": [
+              "Z",
+              "Y"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          }
+        ],
+        "immediate_preparation": [
+          {
+            "fresh_output": [
+              129,
+              130,
+              131,
+              132,
+              133,
+              134
+            ],
+            "inputs": [
+              105,
+              106
+            ],
+            "role": "second.A",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              135,
+              136,
+              137,
+              138,
+              139,
+              140
+            ],
+            "inputs": [
+              107,
+              108
+            ],
+            "role": "second.B",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146
+            ],
+            "inputs": [
+              129,
+              130
+            ],
+            "role": "second.C",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              147,
+              148,
+              149,
+              150,
+              151,
+              152
+            ],
+            "inputs": [
+              109,
+              110
+            ],
+            "role": "second.D",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              153,
+              154,
+              155,
+              156,
+              157,
+              158
+            ],
+            "inputs": [
+              131,
+              132
+            ],
+            "role": "second.E",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              159,
+              160,
+              161,
+              162,
+              163,
+              164
+            ],
+            "inputs": [
+              135,
+              136
+            ],
+            "role": "second.B.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              165,
+              166,
+              167,
+              168,
+              169,
+              170
+            ],
+            "inputs": [
+              137,
+              138
+            ],
+            "role": "second.B.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              171,
+              172,
+              173,
+              174,
+              175,
+              176
+            ],
+            "inputs": [
+              159,
+              160
+            ],
+            "role": "second.B.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              177,
+              178,
+              179,
+              180,
+              181,
+              182
+            ],
+            "inputs": [
+              139,
+              161
+            ],
+            "role": "second.B.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              183,
+              184,
+              185,
+              186,
+              187,
+              188
+            ],
+            "inputs": [
+              147,
+              148
+            ],
+            "role": "second.D.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              189,
+              190,
+              191,
+              192,
+              193,
+              194
+            ],
+            "inputs": [
+              149,
+              150
+            ],
+            "role": "second.D.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              195,
+              196,
+              197,
+              198,
+              199,
+              200
+            ],
+            "inputs": [
+              183,
+              184
+            ],
+            "role": "second.D.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206
+            ],
+            "inputs": [
+              151,
+              185
+            ],
+            "role": "second.D.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "intact_other_side_S_after_X": {
+          "parities_in_full_missing_words": [
+            0,
+            1
+          ],
+          "wholly_available": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ]
+        },
+        "moving_X_past_thirteen_births": {
+          "available_names": 140,
+          "physical_knots": 34,
+          "unordered_physical_rosters_equal": true,
+          "whole_relations_equal_on_identical_names": true
+        },
+        "old_alternative_after_X": {
+          "fresh_output": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "inputs": [
+            105,
+            111
+          ],
+          "role": "old_alternative",
+          "status": "written",
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "old_alternative_after_postponing_X_and_preparing": {
+          "fresh_output": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "inputs": [
+            105,
+            111
+          ],
+          "role": "old_alternative",
+          "status": "unavailable",
+          "unavailable_names": [
+            105
+          ]
+        },
+        "old_alternative_before_X": {
+          "fresh_output": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "inputs": [
+            105,
+            111
+          ],
+          "role": "old_alternative",
+          "status": "written",
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "old_alternative_side": "D"
+      },
+      {
+        "deferred_joint_reading": {
+          "actual_three_write_cube_at_that_setting": true,
+          "deliberately_wrong_accept_three_from_separate_offers": true,
+          "fixed_outside_names": [
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            49,
+            50,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            78,
+            79,
+            80,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            102,
+            103,
+            104,
+            106,
+            107,
+            108,
+            109,
+            110,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            133,
+            134,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            162,
+            163,
+            164,
+            166,
+            167,
+            168,
+            169,
+            170,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            186,
+            187,
+            188,
+            190,
+            191,
+            192,
+            193,
+            194,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206
+          ],
+          "fixed_outside_word": "0000000100001100001100001100000001100000110000000110000110010000100001000001000000011000001100100001000010000010010000100001000001",
+          "input_order_X_then_Y_then_Z": [
+            105,
+            111,
+            165,
+            171,
+            189,
+            195
+          ],
+          "missing_word_count_at_that_setting": 14,
+          "missing_words_at_that_setting": [
+            "010101",
+            "010110",
+            "011001",
+            "011010",
+            "011111",
+            "100101",
+            "100110",
+            "101001",
+            "101010",
+            "101111",
+            "110111",
+            "111011",
+            "111101",
+            "111110"
+          ],
+          "one_word_supporting_all_three_two_write_faces": [
+            "010101",
+            "010110",
+            "011001",
+            "011010",
+            "100101",
+            "100110",
+            "101001",
+            "101010"
+          ],
+          "one_word_with_all_three_single_flip_neighbors": [
+            "010101",
+            "010110",
+            "011001",
+            "011010",
+            "100101",
+            "100110",
+            "101001",
+            "101010"
+          ],
+          "some_exterior_supports_a_cube_for_these_writes": {
+            "X": true,
+            "XY": true,
+            "XYZ": true,
+            "XZ": true,
+            "Y": true,
+            "YZ": true,
+            "Z": true
+          },
+          "word_has_every_orientation_of_given_writes": {
+            "X": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "011111",
+              "100101",
+              "100110",
+              "101001",
+              "101010",
+              "101111"
+            ],
+            "XY": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "100101",
+              "100110",
+              "101001",
+              "101010"
+            ],
+            "XYZ": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "100101",
+              "100110",
+              "101001",
+              "101010"
+            ],
+            "XZ": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "100101",
+              "100110",
+              "101001",
+              "101010"
+            ],
+            "Y": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "100101",
+              "100110",
+              "101001",
+              "101010",
+              "110111",
+              "111011"
+            ],
+            "YZ": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "100101",
+              "100110",
+              "101001",
+              "101010"
+            ],
+            "Z": [
+              "010101",
+              "010110",
+              "011001",
+              "011010",
+              "100101",
+              "100110",
+              "101001",
+              "101010",
+              "111101",
+              "111110"
+            ]
+          }
+        },
+        "deferred_orders": [
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "X",
+              "Y",
+              "Z"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  105,
+                  111
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "X",
+              "Z",
+              "Y"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  105,
+                  111
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Y",
+              "X",
+              "Z"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  105,
+                  111
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Y",
+              "Z",
+              "X"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  105,
+                  111
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Z",
+              "X",
+              "Y"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  105,
+                  111
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": null,
+            "order": [
+              "Z",
+              "Y",
+              "X"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  123,
+                  124,
+                  125,
+                  126,
+                  127,
+                  128
+                ],
+                "inputs": [
+                  105,
+                  111
+                ],
+                "role": "X",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          }
+        ],
+        "deferred_preparation": [
+          {
+            "fresh_output": [
+              129,
+              130,
+              131,
+              132,
+              133,
+              134
+            ],
+            "inputs": [
+              81,
+              82
+            ],
+            "role": "second.A",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              135,
+              136,
+              137,
+              138,
+              139,
+              140
+            ],
+            "inputs": [
+              83,
+              84
+            ],
+            "role": "second.B",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146
+            ],
+            "inputs": [
+              129,
+              130
+            ],
+            "role": "second.C",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              147,
+              148,
+              149,
+              150,
+              151,
+              152
+            ],
+            "inputs": [
+              85,
+              86
+            ],
+            "role": "second.D",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              153,
+              154,
+              155,
+              156,
+              157,
+              158
+            ],
+            "inputs": [
+              131,
+              132
+            ],
+            "role": "second.E",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              159,
+              160,
+              161,
+              162,
+              163,
+              164
+            ],
+            "inputs": [
+              135,
+              136
+            ],
+            "role": "second.B.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              165,
+              166,
+              167,
+              168,
+              169,
+              170
+            ],
+            "inputs": [
+              137,
+              138
+            ],
+            "role": "second.B.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              171,
+              172,
+              173,
+              174,
+              175,
+              176
+            ],
+            "inputs": [
+              159,
+              160
+            ],
+            "role": "second.B.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              177,
+              178,
+              179,
+              180,
+              181,
+              182
+            ],
+            "inputs": [
+              139,
+              161
+            ],
+            "role": "second.B.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              183,
+              184,
+              185,
+              186,
+              187,
+              188
+            ],
+            "inputs": [
+              147,
+              148
+            ],
+            "role": "second.D.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              189,
+              190,
+              191,
+              192,
+              193,
+              194
+            ],
+            "inputs": [
+              149,
+              150
+            ],
+            "role": "second.D.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              195,
+              196,
+              197,
+              198,
+              199,
+              200
+            ],
+            "inputs": [
+              183,
+              184
+            ],
+            "role": "second.D.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206
+            ],
+            "inputs": [
+              151,
+              185
+            ],
+            "role": "second.D.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "equal_relations_at_repeated_deferred_subsets": 11,
+        "equal_relations_at_repeated_immediate_subsets": 1,
+        "first_X": {
+          "fresh_output": [
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "inputs": [
+            105,
+            111
+          ],
+          "role": "X",
+          "status": "written",
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "first_selected_side": "D",
+        "immediate_orders": [
+          {
+            "intact_S_after_first_write": {
+              "parities_in_full_missing_words": [
+                0,
+                1
+              ],
+              "untouched_side": "Z",
+              "wholly_available": [
+                189,
+                190,
+                191,
+                192,
+                193,
+                194
+              ]
+            },
+            "order": [
+              "Y",
+              "Z"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "intact_S_after_first_write": {
+              "parities_in_full_missing_words": [
+                0,
+                1
+              ],
+              "untouched_side": "Y",
+              "wholly_available": [
+                165,
+                166,
+                167,
+                168,
+                169,
+                170
+              ]
+            },
+            "order": [
+              "Z",
+              "Y"
+            ],
+            "trials": [
+              {
+                "fresh_output": [
+                  213,
+                  214,
+                  215,
+                  216,
+                  217,
+                  218
+                ],
+                "inputs": [
+                  189,
+                  195
+                ],
+                "role": "Z",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "fresh_output": [
+                  207,
+                  208,
+                  209,
+                  210,
+                  211,
+                  212
+                ],
+                "inputs": [
+                  165,
+                  171
+                ],
+                "role": "Y",
+                "status": "written",
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            ]
+          }
+        ],
+        "immediate_preparation": [
+          {
+            "fresh_output": [
+              129,
+              130,
+              131,
+              132,
+              133,
+              134
+            ],
+            "inputs": [
+              81,
+              82
+            ],
+            "role": "second.A",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              135,
+              136,
+              137,
+              138,
+              139,
+              140
+            ],
+            "inputs": [
+              83,
+              84
+            ],
+            "role": "second.B",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146
+            ],
+            "inputs": [
+              129,
+              130
+            ],
+            "role": "second.C",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              147,
+              148,
+              149,
+              150,
+              151,
+              152
+            ],
+            "inputs": [
+              85,
+              86
+            ],
+            "role": "second.D",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              153,
+              154,
+              155,
+              156,
+              157,
+              158
+            ],
+            "inputs": [
+              131,
+              132
+            ],
+            "role": "second.E",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              159,
+              160,
+              161,
+              162,
+              163,
+              164
+            ],
+            "inputs": [
+              135,
+              136
+            ],
+            "role": "second.B.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              165,
+              166,
+              167,
+              168,
+              169,
+              170
+            ],
+            "inputs": [
+              137,
+              138
+            ],
+            "role": "second.B.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              171,
+              172,
+              173,
+              174,
+              175,
+              176
+            ],
+            "inputs": [
+              159,
+              160
+            ],
+            "role": "second.B.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              177,
+              178,
+              179,
+              180,
+              181,
+              182
+            ],
+            "inputs": [
+              139,
+              161
+            ],
+            "role": "second.B.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              183,
+              184,
+              185,
+              186,
+              187,
+              188
+            ],
+            "inputs": [
+              147,
+              148
+            ],
+            "role": "second.D.P",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              189,
+              190,
+              191,
+              192,
+              193,
+              194
+            ],
+            "inputs": [
+              149,
+              150
+            ],
+            "role": "second.D.S",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              195,
+              196,
+              197,
+              198,
+              199,
+              200
+            ],
+            "inputs": [
+              183,
+              184
+            ],
+            "role": "second.D.T",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "fresh_output": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206
+            ],
+            "inputs": [
+              151,
+              185
+            ],
+            "role": "second.D.W",
+            "status": "written",
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "intact_other_side_S_after_X": {
+          "parities_in_full_missing_words": [
+            0,
+            1
+          ],
+          "wholly_available": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ]
+        },
+        "moving_X_past_thirteen_births": {
+          "available_names": 140,
+          "physical_knots": 34,
+          "unordered_physical_rosters_equal": true,
+          "whole_relations_equal_on_identical_names": true
+        },
+        "old_alternative_after_X": {
+          "fresh_output": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "inputs": [
+            81,
+            87
+          ],
+          "role": "old_alternative",
+          "status": "written",
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "old_alternative_after_postponing_X_and_preparing": {
+          "fresh_output": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "inputs": [
+            81,
+            87
+          ],
+          "role": "old_alternative",
+          "status": "unavailable",
+          "unavailable_names": [
+            81
+          ]
+        },
+        "old_alternative_before_X": {
+          "fresh_output": [
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "inputs": [
+            81,
+            87
+          ],
+          "role": "old_alternative",
+          "status": "written",
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "old_alternative_side": "B"
+      }
+    ],
+    "first_preparation": [
+      {
+        "fresh_output": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "inputs": [
+          39,
+          40
+        ],
+        "role": "first.A",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "inputs": [
+          41,
+          42
+        ],
+        "role": "first.B",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "inputs": [
+          45,
+          46
+        ],
+        "role": "first.C",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "inputs": [
+          43,
+          44
+        ],
+        "role": "first.D",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "inputs": [
+          47,
+          48
+        ],
+        "role": "first.E",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          75,
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "inputs": [
+          51,
+          52
+        ],
+        "role": "first.B.P",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          81,
+          82,
+          83,
+          84,
+          85,
+          86
+        ],
+        "inputs": [
+          53,
+          54
+        ],
+        "role": "first.B.S",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          87,
+          88,
+          89,
+          90,
+          91,
+          92
+        ],
+        "inputs": [
+          75,
+          76
+        ],
+        "role": "first.B.T",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          93,
+          94,
+          95,
+          96,
+          97,
+          98
+        ],
+        "inputs": [
+          55,
+          77
+        ],
+        "role": "first.B.W",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          99,
+          100,
+          101,
+          102,
+          103,
+          104
+        ],
+        "inputs": [
+          63,
+          64
+        ],
+        "role": "first.D.P",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ],
+        "inputs": [
+          65,
+          66
+        ],
+        "role": "first.D.S",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ],
+        "inputs": [
+          99,
+          100
+        ],
+        "role": "first.D.T",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "fresh_output": [
+          117,
+          118,
+          119,
+          120,
+          121,
+          122
+        ],
+        "inputs": [
+          67,
+          101
+        ],
+        "role": "first.D.W",
+        "status": "written",
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  }
+}

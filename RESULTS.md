@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**617 current results** and 5 superseded ones, from 934 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**620 current results** and 5 superseded ones, from 935 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 178 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 181 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 934 epics with their closures
+- [Epics](#epics): all 935 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -439,6 +439,15 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-11 · Earlier requirements and the available doubling advance from unordered knots alone** (`WRITTEN-CHOICES-20261211-001-D002`).
   The written knots determine both starting readings and the exact set of previously chosen products. This supplies the comparison of whole bindings without replay, counts or a list kept between births.
   [proof P001](proofs/WRITTEN-CHOICES-20261211-001P/WRITTEN-CHOICES-20261211-001P-P001_recover/proof.md), [epic closure](proofs/WRITTEN-CHOICES-20261211-001Z/WRITTEN-CHOICES-20261211-001Z-P001_decision/proof.md)
+- **2026-12-12 · Either first choice turns two later legal births into alternatives** (`CHOICE-FROM-CHOICE-20261212-001-D001`).
+  After either first decision the next two trials exclude each other in the first preparation. Withholding that decision allows both in either order and the withheld trial then fails on still available inputs, while the control allows all three.
+  [proof P001](proofs/CHOICE-FROM-CHOICE-20261212-001P/CHOICE-FROM-CHOICE-20261212-001P-P001_postponed_choice/proof.md), [epic closure](proofs/CHOICE-FROM-CHOICE-20261212-001Z/CHOICE-FROM-CHOICE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Each earlier choice can be necessary for the last two offers to exclude each other** (`CHOICE-FROM-CHOICE-20261212-001-D002`).
+  Every proper subset is legal in every order after preparation, and whichever trial is last fails. An odd entrance permits all k trials together.
+  [proof P001](proofs/CHOICE-FROM-CHOICE-20261212-001P/CHOICE-FROM-CHOICE-20261212-001P-P001_postponed_choice/proof.md), [epic closure](proofs/CHOICE-FROM-CHOICE-20261212-001Z/CHOICE-FROM-CHOICE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Grouping the inputs can remove a distinction detectable on individual names** (`CHOICE-FROM-CHOICE-20261212-001-D003`).
+  The 13-word and 14-word indicators are exchanged by an invertible map on a single grouped pair. With six individual factors, four of 31 unordered divisions have ranks five and eight respectively and the other 27 agree.
+  [proof P001](proofs/CHOICE-FROM-CHOICE-20261212-001P/CHOICE-FROM-CHOICE-20261212-001P-P001_postponed_choice/proof.md), [epic closure](proofs/CHOICE-FROM-CHOICE-20261212-001Z/CHOICE-FROM-CHOICE-20261212-001Z-P001_decision/proof.md)
 - **2026-12-12 · A repeating choice from unordered physical knots** (`CHOOSING-PARTNERS-20261212-001-D001`).
   The current pattern recognizes the next class without order or labels. Only the fifth birth of a block has one individually fixed pair in that class, and other legal classes remain available.
   [proof P001](proofs/CHOOSING-PARTNERS-20261212-001P/CHOOSING-PARTNERS-20261212-001P-P001_recognition/proof.md), [epic closure](proofs/CHOOSING-PARTNERS-20261212-001Z/CHOOSING-PARTNERS-20261212-001Z-P001_decision/proof.md)
@@ -2919,6 +2928,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Which readings exceed the growing list (`WIDEST-BINDING-20261211-001`) | [closure](proofs/WIDEST-BINDING-20261211-001Z/WIDEST-BINDING-20261211-001Z-P001_decision/proof.md) | [folder](research/WIDEST-BINDING-20261211-001/) |
 | 2026-12-11 | Growth directed by missing words (`WORD-GROWTH-20261211-001`) | [closure](proofs/WORD-GROWTH-20261211-001Z/WORD-GROWTH-20261211-001Z-P001_decision/proof.md) | [folder](research/WORD-GROWTH-20261211-001/) |
 | 2026-12-11 | Can growth recover earlier choices from its present knots? (`WRITTEN-CHOICES-20261211-001`) | [closure](proofs/WRITTEN-CHOICES-20261211-001Z/WRITTEN-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/WRITTEN-CHOICES-20261211-001/) |
+| 2026-12-12 | Can one choice make the next two births exclude each other? (`CHOICE-FROM-CHOICE-20261212-001`) | [closure](proofs/CHOICE-FROM-CHOICE-20261212-001Z/CHOICE-FROM-CHOICE-20261212-001Z-P001_decision/proof.md) | [folder](research/CHOICE-FROM-CHOICE-20261212-001/) |
 | 2026-12-12 | Can the current knots select a repeating change of partners? (`CHOOSING-PARTNERS-20261212-001`) | [closure](proofs/CHOOSING-PARTNERS-20261212-001Z/CHOOSING-PARTNERS-20261212-001Z-P001_decision/proof.md) | [folder](research/CHOOSING-PARTNERS-20261212-001/) |
 | 2026-12-12 | Can a difference survive an unannounced birth? (`DIFFERENCE-AFTER-20261212-001`) | [closure](proofs/DIFFERENCE-AFTER-20261212-001Z/DIFFERENCE-AFTER-20261212-001Z-P001_decision/proof.md) | [folder](research/DIFFERENCE-AFTER-20261212-001/) |
 | 2026-12-12 | Can other births change the future of the same group? (`FIXED-PARENTS-20261212-001`) | [closure](proofs/FIXED-PARENTS-20261212-001Z/FIXED-PARENTS-20261212-001Z-P001_decision/proof.md) | [folder](research/FIXED-PARENTS-20261212-001/) |

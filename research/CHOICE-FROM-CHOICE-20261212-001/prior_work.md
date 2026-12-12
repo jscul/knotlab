@@ -1,0 +1,7 @@
+# Does one choice create a second exclusion?
+
+**Standard statement.** A step conjoins an eight-variable Boolean relation admitting odd weights and both constants, then existentially quantifies its two used variables. Given two separately feasible extensions with disjoint inputs that cannot both be made, choose either one. Can common further steps on a still available six produce a new pair of individually feasible, jointly infeasible extensions, where delaying the first extension allows both of the new ones?
+
+**Nearest known result.** The [preceding exact comparison](../FIXED-PARENTS-20261212-001/criterion/proof.md#how-outside-writes-can-erase-the-difference) supplies one such incompatible pair. It also gives an outside change that erases a difference. The [internal permission criterion](../LOSS-DEPENDENCE-20261212-001/criterion/proof.md#what-follows-from-keeping-the-earlier-meeting) says how to distinguish the two possible futures of an intact group. The earlier [repetition result](../UNTOUCHED-GROUPS-20261212-001/decision.md) concerns descent through losses of meetings. It does not require a matched history with a previous choice withheld.
+
+**Local addition.** B435 under G5 Dynamics, question four. Test the very same next births while the earlier decision is open and after either decision. Distinguish a choice that creates an incompatibility from a particular required order. Establishing a continuation under prescribed pairings does not establish how the pairings arise. No external theorem is a premise.

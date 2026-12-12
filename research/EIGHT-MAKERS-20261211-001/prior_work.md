@@ -1,0 +1,5 @@
+# What needs proving here
+
+The [six-name rule](../SIX-CHOICES-20261211-001/decision.md) has one family that can keep expanding. The question here is whether an unchanged rule at higher arity can keep making families that each do so again. It concerns the action of earlier missing words in a single growing binding. It does not assume a list of independent bindings or start with several available copies.
+
+Choosing a name first and choosing a pair first are different weightings. In the literature, [reinforced urns](https://arxiv.org/abs/2303.01210) illustrate the use of independent exponential waiting times to compare persistent competitors. Here neither the number of parts nor their menus are fixed. The proposed advance is a derivation from exact projections, including the possibility of a new split inside a separated part and of new groups becoming ineligible. The auxiliary waiting times have no physical interpretation. The elementary clock comparison is given in the proof. No external result supplies a premise. No claim of external priority.

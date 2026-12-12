@@ -1,0 +1,1839 @@
+{
+  "small_literal_checks": [
+    {
+      "width": 8,
+      "allowed": 130,
+      "excluded": 126,
+      "knotlab_K1_K2_K3": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 12,
+      "allowed": 2176,
+      "excluded": 1920
+    }
+  ],
+  "completion_counts_for_00_01_10_11": [
+    33,
+    32,
+    32,
+    33
+  ],
+  "seed_launch": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "seed_launch_refusal": {
+    "pair": [
+      13,
+      39
+    ],
+    "width_after_trial": 36,
+    "K1_K2_K3": [
+      false,
+      true,
+      true
+    ],
+    "excluded_after_trial": 0
+  },
+  "seed_route_cuts": {
+    "knots": 7,
+    "omitted_one_at_a_time": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "all_words": true
+  },
+  "constant_controls": {
+    "constant_four_witness_missing": true,
+    "groups_with_constant_triple": [
+      [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        12,
+        13,
+        14
+      ],
+      [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    ],
+    "physical_knots": 4,
+    "observed_names": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "controls": [
+      {
+        "group_weights": [
+          2,
+          0,
+          2,
+          1
+        ],
+        "allowed": false,
+        "word": "11000000011000100000"
+      },
+      {
+        "group_weights": [
+          1,
+          0,
+          2,
+          2
+        ],
+        "allowed": true,
+        "word": "10000000011000110000"
+      }
+    ]
+  },
+  "seven_write_template": {
+    "released_pairs": [
+      [
+        43,
+        44
+      ],
+      [
+        49,
+        50
+      ]
+    ],
+    "released_e6": [
+      [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ]
+    ],
+    "A_cross_before_and_after_release": [
+      {
+        "pair": [
+          43,
+          56
+        ],
+        "width_after_trial": 44,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "excluded_after_trial": 824518656000
+      },
+      {
+        "pair": [
+          43,
+          56
+        ],
+        "width_after_trial": 48,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ],
+        "excluded_after_trial": 0
+      }
+    ],
+    "B_cross_before_and_after_release": [
+      {
+        "pair": [
+          49,
+          68
+        ],
+        "width_after_trial": 52,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "excluded_after_trial": 102240313344000
+      },
+      {
+        "pair": [
+          49,
+          68
+        ],
+        "width_after_trial": 56,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ],
+        "excluded_after_trial": 0
+      }
+    ],
+    "cuts_at_both_launches": {
+      "knots": 14,
+      "omitted_one_at_a_time": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "all_words": true
+    },
+    "refused_between_children": {
+      "pair": [
+        75,
+        81
+      ],
+      "width_after_trial": 64,
+      "K1_K2_K3": [
+        false,
+        true,
+        true
+      ],
+      "excluded_after_trial": 0
+    },
+    "conditional_and_unconditional_reads": {
+      "names": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "unconditional_allowed": 64,
+      "unconditional_K1_K2_K3": [
+        false,
+        true,
+        true
+      ],
+      "missing_with_complement_fixed": 30,
+      "fixed_complement": [
+        [
+          13,
+          0
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          16,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          22,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          24,
+          0
+        ],
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          27,
+          0
+        ],
+        [
+          28,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          31,
+          0
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          33,
+          0
+        ],
+        [
+          34,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          37,
+          1
+        ],
+        [
+          38,
+          1
+        ],
+        [
+          53,
+          0
+        ],
+        [
+          54,
+          0
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          56,
+          1
+        ],
+        [
+          57,
+          0
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          59,
+          0
+        ],
+        [
+          60,
+          0
+        ],
+        [
+          61,
+          0
+        ],
+        [
+          62,
+          1
+        ],
+        [
+          63,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          65,
+          0
+        ],
+        [
+          66,
+          0
+        ],
+        [
+          67,
+          0
+        ],
+        [
+          68,
+          1
+        ],
+        [
+          69,
+          0
+        ],
+        [
+          70,
+          0
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          73,
+          1
+        ],
+        [
+          74,
+          1
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          82,
+          0
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          85,
+          1
+        ],
+        [
+          86,
+          1
+        ]
+      ]
+    }
+  },
+  "both_children_used": [
+    [
+      [
+        77,
+        78,
+        79,
+        80
+      ],
+      [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ]
+    ],
+    [
+      [
+        83,
+        84,
+        85,
+        86
+      ],
+      [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ]
+    ]
+  ],
+  "both_children_used_cuts": {
+    "knots": 16,
+    "omitted_one_at_a_time": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "all_words": true
+  },
+  "earlier_readings_persist": [
+    {
+      "initial_knots": 1,
+      "later_knots": 16,
+      "measured_names": 8,
+      "allowed_at_both": 130
+    },
+    {
+      "initial_knots": 7,
+      "later_knots": 16,
+      "measured_names": 32,
+      "allowed_at_both": 3851677696
+    },
+    {
+      "initial_knots": 14,
+      "later_knots": 16,
+      "measured_names": 60,
+      "allowed_at_both": 1130735463000702976
+    }
+  ],
+  "newest_only_control": {
+    "writes": 8,
+    "width": 40,
+    "all_mixed_subfamily_exists": true,
+    "every_pair_offered": 780,
+    "nontrivial_product_of_missing_words_impossible": true
+  },
+  "common_source": {
+    "solution": "all zero",
+    "distinct_names": 98,
+    "maximum_changes": 1
+  },
+  "physical_prefixes": [
+    {
+      "label": "eight-name seed",
+      "physical_knots": 1,
+      "width": 8,
+      "missing": 126,
+      "predicted_legal_pairs": 28,
+      "all_pair_verdicts_checked": 28,
+      "parts": [
+        {
+          "groups": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          ],
+          "parity": 0
+        }
+      ]
+    },
+    {
+      "label": "seed written on two names",
+      "physical_knots": 2,
+      "width": 12,
+      "missing": 1920,
+      "predicted_legal_pairs": 66,
+      "all_pair_verdicts_checked": 66,
+      "parts": [
+        {
+          "groups": [
+            [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        }
+      ]
+    },
+    {
+      "label": "seed route cross 1",
+      "physical_knots": 3,
+      "width": 16,
+      "missing": 27900,
+      "predicted_legal_pairs": 120,
+      "all_pair_verdicts_checked": 120,
+      "parts": [
+        {
+          "groups": [
+            [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ]
+          ],
+          "parity": 0
+        }
+      ]
+    },
+    {
+      "label": "seed route cross 2",
+      "physical_knots": 4,
+      "width": 20,
+      "missing": 376704,
+      "predicted_legal_pairs": 190,
+      "all_pair_verdicts_checked": 190,
+      "parts": [
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          ],
+          "parity": 1
+        }
+      ]
+    },
+    {
+      "label": "seed route cross 3",
+      "physical_knots": 5,
+      "width": 24,
+      "missing": 4289904,
+      "predicted_legal_pairs": 276,
+      "all_pair_verdicts_checked": 276,
+      "parts": [
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              6,
+              7,
+              8
+            ],
+            [
+              12,
+              13,
+              14
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ]
+          ],
+          "parity": 0
+        }
+      ]
+    },
+    {
+      "label": "seed route cross 4",
+      "physical_knots": 6,
+      "width": 28,
+      "missing": 29552640,
+      "predicted_legal_pairs": 278,
+      "all_pair_verdicts_checked": 378,
+      "parts": [
+        {
+          "groups": [
+            [
+              7,
+              8
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          "parity": 1
+        }
+      ]
+    },
+    {
+      "label": "seed route launches E6",
+      "physical_knots": 7,
+      "width": 32,
+      "missing": 443289600,
+      "predicted_legal_pairs": 292,
+      "all_pair_verdicts_checked": 496,
+      "parts": [
+        {
+          "groups": [
+            [
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              39,
+              40,
+              41,
+              42,
+              43,
+              44
+            ]
+          ],
+          "parity": 0
+        }
+      ]
+    },
+    {
+      "label": "first family write 1",
+      "physical_knots": 8,
+      "width": 36,
+      "missing": 6383370240,
+      "predicted_legal_pairs": 322,
+      "all_pair_verdicts_checked": 630,
+      "parts": [
+        {
+          "groups": [
+            [
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              41,
+              42,
+              43,
+              44
+            ],
+            [
+              45,
+              46,
+              47,
+              48,
+              49,
+              50
+            ]
+          ],
+          "parity": 1
+        }
+      ]
+    },
+    {
+      "label": "first family write 2",
+      "physical_knots": 9,
+      "width": 40,
+      "missing": 82451865600,
+      "predicted_legal_pairs": 368,
+      "all_pair_verdicts_checked": 780,
+      "parts": [
+        {
+          "groups": [
+            [
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              42,
+              43,
+              44
+            ],
+            [
+              46,
+              47,
+              48,
+              49,
+              50
+            ],
+            [
+              51,
+              52,
+              53,
+              54,
+              55,
+              56
+            ]
+          ],
+          "parity": 0
+        }
+      ]
+    },
+    {
+      "label": "first family write 3 releases pair A",
+      "physical_knots": 10,
+      "width": 44,
+      "missing": 795084226560,
+      "predicted_legal_pairs": 398,
+      "all_pair_verdicts_checked": 946,
+      "parts": [
+        {
+          "groups": [
+            [
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              43,
+              44
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              51,
+              52,
+              53,
+              54,
+              55,
+              56
+            ],
+            [
+              47,
+              48,
+              49,
+              50
+            ],
+            [
+              57,
+              58,
+              59,
+              60,
+              61,
+              62
+            ]
+          ],
+          "parity": 0
+        }
+      ]
+    },
+    {
+      "label": "first family write 4",
+      "physical_knots": 11,
+      "width": 48,
+      "missing": 10224031334400,
+      "predicted_legal_pairs": 468,
+      "all_pair_verdicts_checked": 1128,
+      "parts": [
+        {
+          "groups": [
+            [
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              43,
+              44
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              57,
+              58,
+              59,
+              60,
+              61,
+              62
+            ],
+            [
+              48,
+              49,
+              50
+            ],
+            [
+              52,
+              53,
+              54,
+              55,
+              56
+            ],
+            [
+              63,
+              64,
+              65,
+              66,
+              67,
+              68
+            ]
+          ],
+          "parity": 1
+        }
+      ]
+    },
+    {
+      "label": "first family write 5 releases pair B",
+      "physical_knots": 12,
+      "width": 52,
+      "missing": 98604629360640,
+      "predicted_legal_pairs": 510,
+      "all_pair_verdicts_checked": 1326,
+      "parts": [
+        {
+          "groups": [
+            [
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              43,
+              44
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              49,
+              50
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              57,
+              58,
+              59,
+              60,
+              61,
+              62
+            ],
+            [
+              63,
+              64,
+              65,
+              66,
+              67,
+              68
+            ],
+            [
+              53,
+              54,
+              55,
+              56
+            ],
+            [
+              69,
+              70,
+              71,
+              72,
+              73,
+              74
+            ]
+          ],
+          "parity": 1
+        }
+      ]
+    },
+    {
+      "label": "first family write 6 launches child A",
+      "physical_knots": 13,
+      "width": 56,
+      "missing": 1479069440409600,
+      "predicted_legal_pairs": 524,
+      "all_pair_verdicts_checked": 1540,
+      "parts": [
+        {
+          "groups": [
+            [
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              49,
+              50
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              57,
+              58,
+              59,
+              60,
+              61,
+              62
+            ],
+            [
+              63,
+              64,
+              65,
+              66,
+              67,
+              68
+            ],
+            [
+              53,
+              54,
+              55,
+              56
+            ],
+            [
+              69,
+              70,
+              71,
+              72,
+              73,
+              74
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              75,
+              76,
+              77,
+              78,
+              79,
+              80
+            ]
+          ],
+          "parity": 0
+        }
+      ]
+    },
+    {
+      "label": "first family write 7 launches child B",
+      "physical_knots": 14,
+      "width": 60,
+      "missing": 22186041606144000,
+      "predicted_legal_pairs": 538,
+      "all_pair_verdicts_checked": 1770,
+      "parts": [
+        {
+          "groups": [
+            [
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              57,
+              58,
+              59,
+              60,
+              61,
+              62
+            ],
+            [
+              63,
+              64,
+              65,
+              66,
+              67,
+              68
+            ],
+            [
+              53,
+              54,
+              55,
+              56
+            ],
+            [
+              69,
+              70,
+              71,
+              72,
+              73,
+              74
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              75,
+              76,
+              77,
+              78,
+              79,
+              80
+            ]
+          ],
+          "parity": 0
+        },
+        {
+          "groups": [
+            [
+              81,
+              82,
+              83,
+              84,
+              85,
+              86
+            ]
+          ],
+          "parity": 0
+        }
+      ]
+    },
+    {
+      "label": "first child used",
+      "physical_knots": 15,
+      "width": 64,
+      "missing": 319478999128473600,
+      "predicted_legal_pairs": 568,
+      "all_pair_verdicts_checked": 2016,
+      "parts": [
+        {
+          "groups": [
+            [
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              57,
+              58,
+              59,
+              60,
+              61,
+              62
+            ],
+            [
+              63,
+              64,
+              65,
+              66,
+              67,
+              68
+            ],
+            [
+              53,
+              54,
+              55,
+              56
+            ],
+            [
+              69,
+              70,
+              71,
+              72,
+              73,
+              74
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              81,
+              82,
+              83,
+              84,
+              85,
+              86
+            ]
+          ],
+          "parity": 0
+        },
+        {
+          "groups": [
+            [
+              77,
+              78,
+              79,
+              80
+            ],
+            [
+              87,
+              88,
+              89,
+              90,
+              91,
+              92
+            ]
+          ],
+          "parity": 1
+        }
+      ]
+    },
+    {
+      "label": "second child used",
+      "physical_knots": 16,
+      "width": 68,
+      "missing": 4600497587450019840,
+      "predicted_legal_pairs": 598,
+      "all_pair_verdicts_checked": 2278,
+      "parts": [
+        {
+          "groups": [
+            [
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              57,
+              58,
+              59,
+              60,
+              61,
+              62
+            ],
+            [
+              63,
+              64,
+              65,
+              66,
+              67,
+              68
+            ],
+            [
+              53,
+              54,
+              55,
+              56
+            ],
+            [
+              69,
+              70,
+              71,
+              72,
+              73,
+              74
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              77,
+              78,
+              79,
+              80
+            ],
+            [
+              87,
+              88,
+              89,
+              90,
+              91,
+              92
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              83,
+              84,
+              85,
+              86
+            ],
+            [
+              93,
+              94,
+              95,
+              96,
+              97,
+              98
+            ]
+          ],
+          "parity": 1
+        }
+      ]
+    }
+  ],
+  "seconds": 1.989,
+  "peak_kib": 103552
+}

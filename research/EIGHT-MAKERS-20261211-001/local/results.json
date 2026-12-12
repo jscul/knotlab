@@ -1,0 +1,457 @@
+{
+  "max_bad_names": 3,
+  "direct_control": {
+    "word_choices": 512,
+    "input_assignments_per_choice": 4
+  },
+  "generic": {
+    "local_word_set_checks": {
+      "cross groups": 11120,
+      "within group": 4448,
+      "group-z": 12864,
+      "outside": 6272
+    },
+    "empty_trial_projections": {
+      "cross groups": 160,
+      "within group": 64,
+      "group-z": 4224,
+      "outside": 2400
+    },
+    "exact_splits_by_number_of_released_pairs": {
+      "2": 1096,
+      "1": 5448
+    },
+    "counter_controls": {
+      "reject all constant residues": {
+        "groups": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "bad": [],
+        "predicate": 1,
+        "parity": 0,
+        "pair": [
+          0,
+          1
+        ],
+        "survivor_names": [
+          2
+        ],
+        "survivor_word": "1",
+        "fresh_word": "110000",
+        "literally_missing": true,
+        "wrong_prediction_missing": false
+      }
+    }
+  },
+  "special": {
+    "local_word_set_checks": {
+      "inside U": 556,
+      "inside R": 556,
+      "U-R": 556,
+      "U-z": 1608,
+      "R-z": 1608,
+      "outside": 1568
+    },
+    "full_literal_menus": 548,
+    "sharp_minima": {
+      "pair_first": {
+        "bad_width": 0,
+        "B_words": [
+          ""
+        ],
+        "parity": 0,
+        "single_flip_names": [],
+        "degrees": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "pair_first": "8/15",
+        "name_first": "8/15"
+      },
+      "name_first": {
+        "bad_width": 0,
+        "B_words": [
+          ""
+        ],
+        "parity": 0,
+        "single_flip_names": [],
+        "degrees": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "pair_first": "8/15",
+        "name_first": "8/15"
+      }
+    },
+    "counter_controls": {
+      "always mixed triple": {
+        "bad_names": [],
+        "predicate": 1,
+        "parity": 0,
+        "pair": [
+          0,
+          6
+        ],
+        "survivor_names": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9
+        ],
+        "survivor_word": "11000000",
+        "fresh_word": "100000",
+        "literally_missing": true,
+        "wrong_prediction_missing": false
+      },
+      "ignore triple whenever constant": {
+        "bad_names": [],
+        "predicate": 1,
+        "parity": 1,
+        "pair": [
+          0,
+          6
+        ],
+        "survivor_names": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9
+        ],
+        "survivor_word": "10000000",
+        "fresh_word": "100000",
+        "literally_missing": false,
+        "wrong_prediction_missing": true
+      },
+      "bad marginals do not give single flips": {
+        "bad_names": [
+          10,
+          11
+        ],
+        "B_words": [
+          "00",
+          "11"
+        ]
+      },
+      "equal choices do not mean equal weights": {
+        "bad_width": 3,
+        "B_words": [
+          "000",
+          "100",
+          "110",
+          "001"
+        ],
+        "parity": 0,
+        "single_flip_names": [
+          10,
+          11,
+          12
+        ],
+        "degrees": [
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            12,
+            11
+          ]
+        ],
+        "pair_first": "14/25",
+        "name_first": "468/835"
+      },
+      "m alone does not fix name-first": [
+        {
+          "bad_width": 3,
+          "B_words": [
+            "000",
+            "100",
+            "010",
+            "001"
+          ],
+          "parity": 0,
+          "single_flip_names": [
+            10,
+            11,
+            12
+          ],
+          "degrees": [
+            [
+              0,
+              12
+            ],
+            [
+              1,
+              12
+            ],
+            [
+              2,
+              12
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              12
+            ],
+            [
+              6,
+              12
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              9,
+              12
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              11,
+              12
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "pair_first": "14/25",
+          "name_first": "14/25"
+        },
+        {
+          "bad_width": 3,
+          "B_words": [
+            "000",
+            "100",
+            "110",
+            "001"
+          ],
+          "parity": 0,
+          "single_flip_names": [
+            10,
+            11,
+            12
+          ],
+          "degrees": [
+            [
+              0,
+              12
+            ],
+            [
+              1,
+              12
+            ],
+            [
+              2,
+              12
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              12
+            ],
+            [
+              6,
+              12
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              9,
+              12
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              11
+            ]
+          ],
+          "pair_first": "14/25",
+          "name_first": "468/835"
+        }
+      ]
+    }
+  },
+  "tracked_weights": {
+    "weighted_menu_checks": 9316,
+    "sharp_examples_both_weightings": {
+      "sizes": [
+        6,
+        6
+      ],
+      "flippable_bad_names": 0,
+      "pair_first_unfavorable": "5/11",
+      "name_first_unfavorable": "5/11"
+    }
+  },
+  "arbitrary_restart_checks": {
+    "2": 8,
+    "3": 32,
+    "4": 512
+  }
+}

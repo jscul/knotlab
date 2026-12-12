@@ -1,0 +1,472 @@
+{
+  "small_literal_checks": [
+    {
+      "width": 8,
+      "allowed": 130,
+      "excluded": 126,
+      "knotlab_K1_K2_K3": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 12,
+      "allowed": 2176,
+      "excluded": 1920
+    }
+  ],
+  "completion_counts_for_00_01_10_11": [
+    33,
+    32,
+    32,
+    33
+  ],
+  "seed_launch": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "seed_launch_refusal": {
+    "pair": [
+      13,
+      39
+    ],
+    "width_after_trial": 36,
+    "K1_K2_K3": [
+      false,
+      true,
+      true
+    ],
+    "excluded_after_trial": 0
+  },
+  "seed_route_cuts": {
+    "knots": 7,
+    "omitted_one_at_a_time": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "all_words": true
+  },
+  "constant_controls": {
+    "constant_four_witness_missing": true,
+    "groups_with_constant_triple": [
+      [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        12,
+        13,
+        14
+      ],
+      [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    ],
+    "physical_knots": 4,
+    "observed_names": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "controls": [
+      {
+        "group_weights": [
+          2,
+          0,
+          2,
+          1
+        ],
+        "allowed": false,
+        "word": "11000000011000100000"
+      },
+      {
+        "group_weights": [
+          1,
+          0,
+          2,
+          2
+        ],
+        "allowed": true,
+        "word": "10000000011000110000"
+      }
+    ]
+  },
+  "newest_only_control": {
+    "writes": 4,
+    "width": 24,
+    "all_mixed_subfamily_exists": true,
+    "every_pair_offered": 276,
+    "nontrivial_product_of_missing_words_impossible": true
+  },
+  "common_source": {
+    "solution": "all zero",
+    "distinct_names": 44,
+    "maximum_changes": 1
+  },
+  "physical_prefixes": [
+    {
+      "label": "eight-name seed",
+      "physical_knots": 1,
+      "width": 8,
+      "missing": 126,
+      "predicted_legal_pairs": 28,
+      "all_pair_verdicts_checked": 28,
+      "parts": [
+        {
+          "groups": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          ],
+          "parity": 0
+        }
+      ]
+    },
+    {
+      "label": "seed written on two names",
+      "physical_knots": 2,
+      "width": 12,
+      "missing": 1920,
+      "predicted_legal_pairs": 66,
+      "all_pair_verdicts_checked": 66,
+      "parts": [
+        {
+          "groups": [
+            [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        }
+      ]
+    },
+    {
+      "label": "seed route cross 1",
+      "physical_knots": 3,
+      "width": 16,
+      "missing": 27900,
+      "predicted_legal_pairs": 120,
+      "all_pair_verdicts_checked": 120,
+      "parts": [
+        {
+          "groups": [
+            [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ]
+          ],
+          "parity": 0
+        }
+      ]
+    },
+    {
+      "label": "seed route cross 2",
+      "physical_knots": 4,
+      "width": 20,
+      "missing": 376704,
+      "predicted_legal_pairs": 190,
+      "all_pair_verdicts_checked": 190,
+      "parts": [
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ]
+          ],
+          "parity": 1
+        }
+      ]
+    },
+    {
+      "label": "seed route cross 3",
+      "physical_knots": 5,
+      "width": 24,
+      "missing": 4289904,
+      "predicted_legal_pairs": 276,
+      "all_pair_verdicts_checked": 276,
+      "parts": [
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              6,
+              7,
+              8
+            ],
+            [
+              12,
+              13,
+              14
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ]
+          ],
+          "parity": 0
+        }
+      ]
+    },
+    {
+      "label": "seed route cross 4",
+      "physical_knots": 6,
+      "width": 28,
+      "missing": 29552640,
+      "predicted_legal_pairs": 278,
+      "all_pair_verdicts_checked": 378,
+      "parts": [
+        {
+          "groups": [
+            [
+              7,
+              8
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          "parity": 1
+        }
+      ]
+    },
+    {
+      "label": "seed route launches E6",
+      "physical_knots": 7,
+      "width": 32,
+      "missing": 443289600,
+      "predicted_legal_pairs": 292,
+      "all_pair_verdicts_checked": 496,
+      "parts": [
+        {
+          "groups": [
+            [
+              13,
+              14
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ]
+          ],
+          "parity": 1
+        },
+        {
+          "groups": [
+            [
+              39,
+              40,
+              41,
+              42,
+              43,
+              44
+            ]
+          ],
+          "parity": 0
+        }
+      ]
+    }
+  ],
+  "seconds": 0.424,
+  "peak_kib": 32856
+}

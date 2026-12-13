@@ -29,9 +29,14 @@ The repository has two layers:
 
 **John Cullen · Prespatial Labs**
 
-These five manuscripts include the proofs, the role of AI in the work and
+These manuscripts include the proofs, the role of AI in the work and
 instructions for checking the result. They have not been reviewed by a
 human expert. The dates below identify the manuscript versions.
+
+The [paper catalogue](data/flagships.json) records the author, summaries,
+AI assistance and exact PDF checksums. Both [Prespatial](https://prespatial.org/papers)
+and the paper archive read this public catalogue. Each paper has its own
+version history, separate from the archive of the whole repository.
 
 | Paper | Manuscript | Reproduce the work |
 | --- | --- | --- |

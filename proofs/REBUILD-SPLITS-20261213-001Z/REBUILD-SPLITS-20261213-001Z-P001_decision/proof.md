@@ -1,0 +1,5 @@
+**Standard statement.** Rebuilding the preparation works indefinitely from one actual loss in a prescribed legal history. Every fixed finite demand recurs almost surely under first names with different starts. The covered ways of renewing have zero probability of continuing forever there. General survival under first names remains open. Uniform legal pairs already exclude every such endless line almost surely.
+
+**Nearest known result.** [First departures](../../../research/REBUILD-SPLITS-20261213-001/../FIRST-DEPARTURE-20261213-001/decision.md) left open even a prescribed return to multiple fresh tens after paying for the whole preparation.
+
+[Construction and controls](../../REBUILD-SPLITS-20261213-001P/REBUILD-SPLITS-20261213-001P-P001_renew/proof.md) · [Survival estimates and limits](../../REBUILD-SPLITS-20261213-001Q/REBUILD-SPLITS-20261213-001Q-P001_survival/proof.md) · [Scope and conclusion](../../../research/REBUILD-SPLITS-20261213-001/decision.md). Source-zero synthesis of the two proofs and their stated dependencies.

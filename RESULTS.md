@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**684 current results** and 5 superseded ones, from 943 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**693 current results** and 5 superseded ones, from 944 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 245 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 254 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 943 epics with their closures
+- [Epics](#epics): all 944 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -778,6 +778,33 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-13 · A prepared earlier choice can matter separately at many later losses** (`FREE-CAUSE-20261212-001-D011`).
   One high payment can be individually necessary at arbitrarily many later losses and the conditional chance of many can approach one under either draw. The separate restorations need not be jointly usable.
   [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · A single loss can rebuild a split repeatedly on the same history** (`REBUILD-SPLITS-20261213-001-D001`).
+  Each sixteen pays for a fresh preparation. A 59-birth replay has exactly nine immediate restorations among 60 comparisons omitting earlier losing births, and other preparatory payments can matter too.
+  [proof P001](proofs/REBUILD-SPLITS-20261213-001P/REBUILD-SPLITS-20261213-001P-P001_renew/proof.md), [epic closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · All restored meetings can be paid together** (`REBUILD-SPLITS-20261213-001-D002`).
+  One exterior supports all 2^m orientations after omitting the common payment and retaining all child losses. Every order of the restored proposals works, and the actual construction can branch indefinitely.
+  [proof P001](proofs/REBUILD-SPLITS-20261213-001P/REBUILD-SPLITS-20261213-001P-P001_renew/proof.md), [epic closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · The sizes at successive separations can grow without bound** (`REBUILD-SPLITS-20261213-001-D003`).
+  The common payment can separate complete parts on 14+4L names. In each, exactly 6(6+4L) payments release the specified opposite pair and leave 16+4L names for the next preparation.
+  [proof P001](proofs/REBUILD-SPLITS-20261213-001P/REBUILD-SPLITS-20261213-001P-P001_renew/proof.md), [epic closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Identical present relations can conceal which earlier loss matters** (`REBUILD-SPLITS-20261213-001-D004`).
+  Omitting birth 13 restores the meeting lost at 32 on only one of the matched histories. Omitting 15 restores it on both, even though all actual forward permissions agree throughout the comparison.
+  [proof P001](proofs/REBUILD-SPLITS-20261213-001P/REBUILD-SPLITS-20261213-001P-P001_renew/proof.md), [epic closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · An intervening meeting can remove a whole set of possible causes** (`REBUILD-SPLITS-20261213-001-D005`).
+  A meeting between two classes can prevent a restoration through a specified four. The expected sum of family sizes at eligible losses is O(L) over all earlier positions and waits, with a coefficient insufficient to prove general extinction.
+  [proof P001](proofs/REBUILD-SPLITS-20261213-001Q/REBUILD-SPLITS-20261213-001Q-P001_survival/proof.md), [epic closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · The number of directly reached parts has no fixed maximum even from the first sixteen** (`REBUILD-SPLITS-20261213-001-D006`).
+  Arbitrarily many direct returns occur on positive-probability finite continuations. The number of safe local draws has tail of order k to the power minus three halves, which describes the time available for preparation.
+  [proof P001](proofs/REBUILD-SPLITS-20261213-001Q/REBUILD-SPLITS-20261213-001Q-P001_survival/proof.md), [epic closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A price for one lost meeting may miss simultaneous separations** (`REBUILD-SPLITS-20261213-001-D007`).
+  At one local draw the expected number of newly separate even sixes at a direct successor can approach one, even with the expected total number of direct loss births bounded by 49/120.
+  [proof P001](proofs/REBUILD-SPLITS-20261213-001Q/REBUILD-SPLITS-20261213-001Q-P001_survival/proof.md), [epic closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Expected weight decreases through changes on both inputs** (`REBUILD-SPLITS-20261213-001-D008`).
+  Counting all eligible paths at observed times gives a factor below 0.99 per passage, even allowing simultaneous directions and unbounded intervening preparations. Large monitored excursions can also be included under the specified entrance tests.
+  [proof P001](proofs/REBUILD-SPLITS-20261213-001Q/REBUILD-SPLITS-20261213-001Q-P001_survival/proof.md), [epic closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Increasing the prepared widths need not allow survival** (`REBUILD-SPLITS-20261213-001-D009`).
+  A quadratic weight after a payment between intact sixes gives contraction for all L, including all eligible subsequent times after two single hits on any earlier four. The alternative first service through an earlier four has different conditions.
+  [proof P001](proofs/REBUILD-SPLITS-20261213-001Q/REBUILD-SPLITS-20261213-001Q-P001_survival/proof.md), [epic closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -3139,4 +3166,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can one birth repeatedly change what untouched groups can do? (`UNTOUCHED-GROUPS-20261212-001`) | [closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md) | [folder](research/UNTOUCHED-GROUPS-20261212-001/) |
 | 2026-12-12 | Can growth pass on which choice it made? (`WHICH-CHOICE-20261212-001`) | [closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md) | [folder](research/WHICH-CHOICE-20261212-001/) |
 | 2026-12-13 | Can one loss keep reaching new parts? (`FIRST-DEPARTURE-20261213-001`) | [closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md) | [folder](research/FIRST-DEPARTURE-20261213-001/) |
+| 2026-12-13 | Can one line rebuild the ability to split? (`REBUILD-SPLITS-20261213-001`) | [closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md) | [folder](research/REBUILD-SPLITS-20261213-001/) |
 

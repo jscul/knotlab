@@ -48,3 +48,43 @@ The positive and negative claims therefore fit together. The construction spends
 **Scaffolds:** We chose the draws, monitoring rules, finite preparations and proposed meetings. The random histories use no preference for them.
 
 **Basket:** Took B443 over the repeated-knot deletion and birth-order checks. The one-bit comparison helps distinguish repeated use from a growing number of necessary inputs. The causal test directly answers the selected first-departure question.
+
+## Final report as sent
+
+2026-12-13 09:31 PST
+
+**Yes, for any finite number of parts and any finite number of further links in each.** Start from one knot, draw an eligible name uniformly, then draw a legal partner uniformly. Almost surely, one history contains every such example, each with a common earlier cause. [Proof](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/renewal/long.md)
+
+A loss means two surviving names could meet before a birth and cannot meet afterwards. In [one replay](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/fan_check/check.md), omitting that payment restored meetings in **five separate parts**. Omitting the original cause alone restored none of those meetings. In [a separate three-round replay](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/fan_check/hits.md), only the immediately preceding loss restored all eight watched meetings each time.
+
+We also found [a twelve-name part that makes another of its kind in three births](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/challenge/twelve.md). It can repeat indefinitely by prescription. Under uniform first names, each exact return has chance **1 in 4,180**.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt · first departures | **Status:** Successful | A bound below one and a family that defeats it outside its scope |
+| Local direction · counting departures alone | Retire | A single prepared group can release arbitrarily many parts |
+| Broader · one endless line | Unresolved | Different demands can use different starting losses |
+| G5 Dynamics · G17 Typical and rare meeting patterns | Capability gained | Each later loss can need its immediate predecessor alone |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can one line rebuild the ability to split? | 3/3 — Barrier | 2/3 — Testable | Follow the sixteen after a split → a second split needing that loss or an obstruction | Selected · deferred |
+| 2 | Can the present identify the one necessary payment? | 2/3 — Substantial | 3/3 — Ready | Exchange the two fives → recover the cause or exhibit a tie | Alternative · deferred |
+
+**STOP** on counting departures alone. After the tested loss inside a ten, [the chance of even one further loss needing that payment](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/restart/after.md) is below **13.5%** under uniform first names. A later payment can leave a different pattern, so that bound cannot settle survival forever. Uniform legal pairs still exclude an endless line almost surely.
+
+#1 starts with the sixteen names left together and asks whether they can produce two fresh parts that both still need the earlier loss. That tests renewal directly. #2 has an immediate exchange test for what the present pattern remembers.
+
+**Corrections:** None.
+
+**Goals:** G5, G6 and G17 advanced. B443 closed. B444 records #1.
+
+**Assumptions:** A584 added. A583 retained.
+
+**Scaffolds:** We chose the drawings, comparisons and finite examples. No preference steered the random births.
+
+**Basket:** Took the first-departure question over repeated-knot deletion and birth-order recovery.
+
+[Published study](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/decision.md). The replays reproduced after a memory-capped attempt was replaced by exact checks in stages. The tracker found zero problems and 121 warnings on other records. The policy check passed on committed files. An unrelated local instruction edit still fails it.

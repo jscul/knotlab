@@ -53,9 +53,9 @@ The positive and negative claims therefore fit together. The construction spends
 
 2026-12-13 09:31 PST
 
-**Yes, for any finite number of parts and any finite number of further links in each.** Start from one knot, draw an eligible name uniformly, then draw a legal partner uniformly. Almost surely, one history contains every such example, each with a common earlier cause. [Proof](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/renewal/long.md)
+**Yes, for any finite number of parts and any finite number of further links in each.** Start from one knot, draw an eligible name uniformly, then draw a legal partner uniformly. Almost surely, one history meets every such finite demand. For each, the separate effects share a common earlier cause. [Proof](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/renewal/long.md)
 
-A loss means two surviving names could meet before a birth and cannot meet afterwards. In [one replay](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/fan_check/check.md), omitting that payment restored meetings in **five separate parts**. Omitting the original cause alone restored none of those meetings. In [a separate three-round replay](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/fan_check/hits.md), only the immediately preceding loss restored all eight watched meetings each time.
+A loss means two surviving names could meet before a birth and cannot meet afterwards. In [one replay](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/fan_check/check.md), an earlier loss mattered to a second one. Omitting the second payment restored meetings in **five separate parts**. Omitting the original cause alone restored none of those meetings. In [a separate three-round replay](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/fan_check/hits.md), only omitting the immediately preceding loss restored all eight watched meetings each time.
 
 We also found [a twelve-name part that makes another of its kind in three births](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/challenge/twelve.md). It can repeat indefinitely by prescription. Under uniform first names, each exact return has chance **1 in 4,180**.
 
@@ -71,9 +71,9 @@ We also found [a twelve-name part that makes another of its kind in three births
 | # | Direction | Payoff | Concreteness | First step → stop when | Status |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Can one line rebuild the ability to split? | 3/3 — Barrier | 2/3 — Testable | Follow the sixteen after a split → a second split needing that loss or an obstruction | Selected · deferred |
-| 2 | Can the present identify the one necessary payment? | 2/3 — Substantial | 3/3 — Ready | Exchange the two fives → recover the cause or exhibit a tie | Alternative · deferred |
+| 2 | Can the present identify the one necessary payment? | 2/3 — Substantial | 3/3 — Ready | Exchange two five-name groups → recover the cause or exhibit a tie | Alternative · deferred |
 
-**STOP** on counting departures alone. After the tested loss inside a ten, [the chance of even one further loss needing that payment](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/restart/after.md) is below **13.5%** under uniform first names. A later payment can leave a different pattern, so that bound cannot settle survival forever. Uniform legal pairs still exclude an endless line almost surely.
+**STOP** on counting departures alone. After the tested loss inside a ten-name part, [the chance of even one further loss needing that payment](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/restart/after.md) is below **13.5%** under uniform first names. A later payment can leave a different pattern, so that bound cannot settle survival forever. Uniform legal pairs still exclude an endless line almost surely.
 
 #1 starts with the sixteen names left together and asks whether they can produce two fresh parts that both still need the earlier loss. That tests renewal directly. #2 has an immediate exchange test for what the present pattern remembers.
 
@@ -87,4 +87,4 @@ We also found [a twelve-name part that makes another of its kind in three births
 
 **Basket:** Took the first-departure question over repeated-knot deletion and birth-order recovery.
 
-[Published study](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/decision.md). The replays reproduced after a memory-capped attempt was replaced by exact checks in stages. The tracker found zero problems and 121 warnings on other records. The policy check passed on committed files. An unrelated local instruction edit still fails it.
+[Published study](https://github.com/jscul/knotlab/blob/main/research/FIRST-DEPARTURE-20261213-001/decision.md). The replays reproduced. One calculation hit its memory cap and passed when checked in stages. The tracker found zero problems and 121 warnings on other records. The policy check passed on committed files. An unrelated local instruction edit still fails it.

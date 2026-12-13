@@ -2,12 +2,14 @@
 """Build the generated parts of this repository from the records and data/.
 
 Usage: python3 scripts/build.py            write RESULTS.md, RANKING.md, data/results.json,
-                                          data/ranking.json, data/epics.json and README.md's counts
+                                          data/ranking.json, data/epics.json and README.md's counts and papers
        python3 scripts/build.py --check    exit 1 if any of them is out of date
 
 Inputs: research/*/discoveries/*.json (the records), tickets/*.json (epic titles and programs),
 data/lines.json, data/notes.json, data/qualifications.json and data/tiers.json. Standard library only.
 """
+from datetime import date
+import hashlib
 import json
 import re
 import sys
@@ -17,10 +19,39 @@ from pathlib import Path
 K = Path(__file__).resolve().parent.parent
 BLOB = "https://github.com/jscul/knotlab/blob/main/"
 COUNTS = re.compile(r"<!-- counts -->.*?<!-- /counts -->", re.S)
+PAPERS = re.compile(r"<!-- papers -->.*?<!-- /papers -->", re.S)
 
 
 def load(path):
     return json.loads((K / path).read_text())
+
+
+def paper_table():
+    """Use a version DOI only when it identifies these exact PDF bytes."""
+    citations = load("data/paper-dois.json")
+    rows = ["<!-- papers -->", "| Paper | Manuscript | Cite | Reproduce |", "| --- | --- | --- | --- |"]
+    for filename, paper in load("data/flagships.json")["papers"].items():
+        slug, path = filename[:-4], paper["path"]
+        if not re.fullmatch(r"[a-z0-9-]+\.pdf", filename) or not re.fullmatch(
+                "notes/"+slug+r"/[a-zA-Z0-9_-]+\.pdf", path):
+            raise SystemExit(f"Unexpected flagship path for {filename}")
+        digest = hashlib.sha256((K / path).read_bytes()).hexdigest()
+        if digest != paper["sha256"]:
+            raise SystemExit(f"Update the reviewed paper digest for {filename}")
+        issued = date.fromisoformat(paper["date"])
+        label = f"{issued.day} {issued:%B %Y}"
+        if paper.get("version"):
+            label += " · v" + paper["version"]
+        title = paper["title"] + (" — "+paper["subtitle"] if paper.get("subtitle") else "")
+        cite = "Pending"
+        if digest in citations:
+            c = citations[digest]
+            if c["file"] != filename or not all(re.fullmatch(r"10\.5281/zenodo\.\d+", c[k])
+                                                 for k in ("doi", "seriesDoi")):
+                raise SystemExit(f"Invalid DOI record for {filename}")
+            cite = f"[This PDF](https://doi.org/{c['doi']}) · [All versions](https://doi.org/{c['seriesDoi']})"
+        rows.append(f"| [{title}]({path}) | {label} | {cite} | [Source and checks](notes/{slug}/) |")
+    return "\n".join(rows + ["<!-- /papers -->"])
 
 
 def clean(text):
@@ -265,6 +296,9 @@ def outputs():
     if not COUNTS.search(readme):
         raise SystemExit("README.md has no <!-- counts --> block")
     readme = COUNTS.sub(f"<!-- counts -->{n_active} current results and {n_superseded} superseded ones<!-- /counts -->", readme)
+    if len(PAPERS.findall(readme)) != 1:
+        raise SystemExit("README.md needs one <!-- papers --> block")
+    readme = PAPERS.sub(lambda _: paper_table(), readme)
     files = {
         "RESULTS.md": results_md, "RANKING.md": ranking_md, "README.md": readme,
         "data/results.json": dump(results_json), "data/ranking.json": dump(ranking_json), "data/epics.json": dump(epic_rows),

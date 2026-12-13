@@ -38,13 +38,15 @@ AI assistance and exact PDF checksums. Both [Prespatial](https://prespatial.org/
 and the paper archive read this public catalogue. Each paper has its own
 version history, separate from the archive of the whole repository.
 
-| Paper | Manuscript | Reproduce the work |
-| --- | --- | --- |
-| [What the Present Remembers — Exact Prediction and Lost Causes in a Growing Logic](notes/what-the-present-remembers/what_the_present_remembers.pdf) | 13 December 2026 · v1.0 | [Source and checks](notes/what-the-present-remembers/) |
-| [The pinwheel tilings have no undecorated local rules](notes/pinwheel-local-rules/pinwheel_local_rules.pdf) | 8 November 2026 | [Source and checks](notes/pinwheel-local-rules/) |
-| [Counting homomorphisms from knot groups to solvable groups can be #P-hard](notes/knot-group-counting/rowell_note.pdf) | 6 November 2026 | [Source and checks](notes/knot-group-counting/) |
-| [Counting 2-colourings of 3-regular hypergraphs with Pfaffian incidence graphs](notes/pfaffian-hypergraph-colourings/counting_note.pdf) | 31 October 2026 | [Source and checks](notes/pfaffian-hypergraph-colourings/) |
-| [The Nullstellensatz degree of Tseitin formulas is the toggle width](notes/tseitin-nullstellensatz-degree/tseitin_ns_degree.pdf) | 20 October 2026 | [Source and checks](notes/tseitin-nullstellensatz-degree/) |
+<!-- papers -->
+| Paper | Manuscript | Cite | Reproduce |
+| --- | --- | --- | --- |
+| [What the Present Remembers — Exact prediction and lost causes in a growing logic](notes/what-the-present-remembers/what_the_present_remembers.pdf) | 13 December 2026 · v1.0 | [This PDF](https://doi.org/10.5281/zenodo.25166465) · [All versions](https://doi.org/10.5281/zenodo.25166464) | [Source and checks](notes/what-the-present-remembers/) |
+| [The pinwheel tilings have no undecorated local rules](notes/pinwheel-local-rules/pinwheel_local_rules.pdf) | 8 November 2026 | [This PDF](https://doi.org/10.5281/zenodo.25166475) · [All versions](https://doi.org/10.5281/zenodo.25166474) | [Source and checks](notes/pinwheel-local-rules/) |
+| [Counting homomorphisms from knot groups to solvable groups can be #P-hard](notes/knot-group-counting/rowell_note.pdf) | 6 November 2026 | [This PDF](https://doi.org/10.5281/zenodo.25166477) · [All versions](https://doi.org/10.5281/zenodo.25166476) | [Source and checks](notes/knot-group-counting/) |
+| [Counting 2-colourings of 3-regular hypergraphs with Pfaffian incidence graphs](notes/pfaffian-hypergraph-colourings/counting_note.pdf) | 31 October 2026 | [This PDF](https://doi.org/10.5281/zenodo.25166482) · [All versions](https://doi.org/10.5281/zenodo.25166481) | [Source and checks](notes/pfaffian-hypergraph-colourings/) |
+| [The Nullstellensatz degree of Tseitin formulas is the toggle width](notes/tseitin-nullstellensatz-degree/tseitin_ns_degree.pdf) | 20 October 2026 | [This PDF](https://doi.org/10.5281/zenodo.25166484) · [All versions](https://doi.org/10.5281/zenodo.25166483) | [Source and checks](notes/tseitin-nullstellensatz-degree/) |
+<!-- /papers -->
 
 ## The idea in five lines
 

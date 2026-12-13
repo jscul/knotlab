@@ -1,0 +1,6200 @@
+{
+  "fixed_entrances": {
+    "opening": [
+      {
+        "role": "opening",
+        "inputs": [
+          1,
+          2
+        ],
+        "fresh_output": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      }
+    ],
+    "settings": {
+      "0": {
+        "3": 1,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      },
+      "1": {
+        "3": 1,
+        "4": 1,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      }
+    },
+    "outcomes": {
+      "X": {
+        "eight_initial_writes": {
+          "actual_births": [
+            {
+              "role": "H",
+              "inputs": [
+                9,
+                10
+              ],
+              "fresh_output": [
+                1000,
+                1001,
+                1002,
+                1003,
+                1004,
+                1005
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "K",
+              "inputs": [
+                1000,
+                1001
+              ],
+              "fresh_output": [
+                1006,
+                1007,
+                1008,
+                1009,
+                1010,
+                1011
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "L",
+              "inputs": [
+                1002,
+                1006
+              ],
+              "fresh_output": [
+                1012,
+                1013,
+                1014,
+                1015,
+                1016,
+                1017
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "M",
+              "inputs": [
+                1007,
+                1012
+              ],
+              "fresh_output": [
+                1018,
+                1019,
+                1020,
+                1021,
+                1022,
+                1023
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "N",
+              "inputs": [
+                1008,
+                1013
+              ],
+              "fresh_output": [
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "X",
+              "inputs": [
+                1009,
+                11
+              ],
+              "fresh_output": [
+                1030,
+                1031,
+                1032,
+                1033,
+                1034,
+                1035
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "V",
+              "inputs": [
+                12,
+                13
+              ],
+              "fresh_output": [
+                1036,
+                1037,
+                1038,
+                1039,
+                1040,
+                1041
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "W",
+              "inputs": [
+                1003,
+                1004
+              ],
+              "fresh_output": [
+                1042,
+                1043,
+                1044,
+                1045,
+                1046,
+                1047
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            }
+          ],
+          "refused_original_rival": {
+            "role": "Y",
+            "inputs": [
+              1010,
+              1018
+            ],
+            "fresh_output": [
+              1048,
+              1049,
+              1050,
+              1051,
+              1052,
+              1053
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          }
+        },
+        "masses_before_cleanup": {
+          "0": {
+            "00": 12011731200
+          },
+          "1": {
+            "00": 12011731200,
+            "10": 12812513280
+          }
+        },
+        "cleanup_writes": [
+          {
+            "role": "K pair",
+            "inputs": [
+              1010,
+              1011
+            ],
+            "fresh_output": [
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "T",
+            "inputs": [
+              1018,
+              14
+            ],
+            "fresh_output": [
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "H6 with M2",
+            "inputs": [
+              1005,
+              1019
+            ],
+            "fresh_output": [
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "L remainder",
+            "inputs": [
+              1014,
+              1015
+            ],
+            "fresh_output": [
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "L remainder",
+            "inputs": [
+              1016,
+              1017
+            ],
+            "fresh_output": [
+              2024,
+              2025,
+              2026,
+              2027,
+              2028,
+              2029
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "M remainder",
+            "inputs": [
+              1020,
+              1021
+            ],
+            "fresh_output": [
+              2030,
+              2031,
+              2032,
+              2033,
+              2034,
+              2035
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "M remainder",
+            "inputs": [
+              1022,
+              1023
+            ],
+            "fresh_output": [
+              2036,
+              2037,
+              2038,
+              2039,
+              2040,
+              2041
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "N",
+            "inputs": [
+              1024,
+              1025
+            ],
+            "fresh_output": [
+              2042,
+              2043,
+              2044,
+              2045,
+              2046,
+              2047
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "N",
+            "inputs": [
+              1026,
+              1027
+            ],
+            "fresh_output": [
+              2048,
+              2049,
+              2050,
+              2051,
+              2052,
+              2053
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "N",
+            "inputs": [
+              1028,
+              1029
+            ],
+            "fresh_output": [
+              2054,
+              2055,
+              2056,
+              2057,
+              2058,
+              2059
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              1030,
+              1031
+            ],
+            "fresh_output": [
+              2060,
+              2061,
+              2062,
+              2063,
+              2064,
+              2065
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              1032,
+              1033
+            ],
+            "fresh_output": [
+              2066,
+              2067,
+              2068,
+              2069,
+              2070,
+              2071
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              1034,
+              1035
+            ],
+            "fresh_output": [
+              2072,
+              2073,
+              2074,
+              2075,
+              2076,
+              2077
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          }
+        ],
+        "masses_after_cleanup": {
+          "0": {
+            "00": 17437775435034624000000000
+          },
+          "1": {
+            "00": 17437896025198456320000000,
+            "10": 18600293797370265600000000
+          }
+        },
+        "active_sixes": 15,
+        "alternate_cleanup": {
+          "birth": {
+            "role": "alternate cleanup",
+            "inputs": [
+              1005,
+              1018
+            ],
+            "fresh_output": [
+              2200,
+              2201,
+              2202,
+              2203,
+              2204,
+              2205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "masses": {
+            "0": {
+              "00": 180175968000
+            },
+            "1": {
+              "00": 180175968000,
+              "10": 192187699200
+            }
+          }
+        }
+      },
+      "Y": {
+        "eight_initial_writes": {
+          "actual_births": [
+            {
+              "role": "H",
+              "inputs": [
+                9,
+                10
+              ],
+              "fresh_output": [
+                1000,
+                1001,
+                1002,
+                1003,
+                1004,
+                1005
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "K",
+              "inputs": [
+                1000,
+                1001
+              ],
+              "fresh_output": [
+                1006,
+                1007,
+                1008,
+                1009,
+                1010,
+                1011
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "L",
+              "inputs": [
+                1002,
+                1006
+              ],
+              "fresh_output": [
+                1012,
+                1013,
+                1014,
+                1015,
+                1016,
+                1017
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "M",
+              "inputs": [
+                1007,
+                1012
+              ],
+              "fresh_output": [
+                1018,
+                1019,
+                1020,
+                1021,
+                1022,
+                1023
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "N",
+              "inputs": [
+                1008,
+                1013
+              ],
+              "fresh_output": [
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "Y",
+              "inputs": [
+                1010,
+                1018
+              ],
+              "fresh_output": [
+                1048,
+                1049,
+                1050,
+                1051,
+                1052,
+                1053
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "V",
+              "inputs": [
+                12,
+                13
+              ],
+              "fresh_output": [
+                1036,
+                1037,
+                1038,
+                1039,
+                1040,
+                1041
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "W",
+              "inputs": [
+                1003,
+                1004
+              ],
+              "fresh_output": [
+                1042,
+                1043,
+                1044,
+                1045,
+                1046,
+                1047
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            }
+          ],
+          "refused_original_rival": {
+            "role": "X",
+            "inputs": [
+              1009,
+              11
+            ],
+            "fresh_output": [
+              1030,
+              1031,
+              1032,
+              1033,
+              1034,
+              1035
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          }
+        },
+        "masses_before_cleanup": {
+          "0": {
+            "00": 11624256000,
+            "01": 6199603200,
+            "10": 6199603200
+          },
+          "1": {
+            "00": 11624256000,
+            "01": 6199603200,
+            "10": 12399206400,
+            "11": 6612910080
+          }
+        },
+        "cleanup_writes": [
+          {
+            "role": "K pair",
+            "inputs": [
+              1009,
+              1011
+            ],
+            "fresh_output": [
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "T",
+            "inputs": [
+              11,
+              14
+            ],
+            "fresh_output": [
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "H6 with M2",
+            "inputs": [
+              1005,
+              1019
+            ],
+            "fresh_output": [
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "L remainder",
+            "inputs": [
+              1014,
+              1015
+            ],
+            "fresh_output": [
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "L remainder",
+            "inputs": [
+              1016,
+              1017
+            ],
+            "fresh_output": [
+              2024,
+              2025,
+              2026,
+              2027,
+              2028,
+              2029
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "M remainder",
+            "inputs": [
+              1020,
+              1021
+            ],
+            "fresh_output": [
+              2030,
+              2031,
+              2032,
+              2033,
+              2034,
+              2035
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "M remainder",
+            "inputs": [
+              1022,
+              1023
+            ],
+            "fresh_output": [
+              2036,
+              2037,
+              2038,
+              2039,
+              2040,
+              2041
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "N",
+            "inputs": [
+              1024,
+              1025
+            ],
+            "fresh_output": [
+              2042,
+              2043,
+              2044,
+              2045,
+              2046,
+              2047
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "N",
+            "inputs": [
+              1026,
+              1027
+            ],
+            "fresh_output": [
+              2048,
+              2049,
+              2050,
+              2051,
+              2052,
+              2053
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "N",
+            "inputs": [
+              1028,
+              1029
+            ],
+            "fresh_output": [
+              2054,
+              2055,
+              2056,
+              2057,
+              2058,
+              2059
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              1048,
+              1049
+            ],
+            "fresh_output": [
+              2060,
+              2061,
+              2062,
+              2063,
+              2064,
+              2065
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              1050,
+              1051
+            ],
+            "fresh_output": [
+              2066,
+              2067,
+              2068,
+              2069,
+              2070,
+              2071
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              1052,
+              1053
+            ],
+            "fresh_output": [
+              2072,
+              2073,
+              2074,
+              2075,
+              2076,
+              2077
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          }
+        ],
+        "masses_after_cleanup": {
+          "0": {
+            "00": 17437775435034624000000000,
+            "01": 8999208558749491200000000,
+            "10": 8999208558749491200000000
+          },
+          "1": {
+            "00": 17437896025198456320000000,
+            "01": 9599155795999457280000000,
+            "10": 18600293797370265600000000,
+            "11": 9599155795999457280000000
+          }
+        },
+        "active_sixes": 15,
+        "alternate_cleanup": {
+          "birth": {
+            "role": "alternate cleanup",
+            "inputs": [
+              1005,
+              11
+            ],
+            "fresh_output": [
+              2200,
+              2201,
+              2202,
+              2203,
+              2204,
+              2205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "masses": {
+            "0": {
+              "00": 180175968000
+            },
+            "1": {
+              "00": 180175968000,
+              "10": 192187699200
+            }
+          }
+        }
+      },
+      "private_matching_for_cleanup": [
+        [
+          1010,
+          1009
+        ],
+        [
+          1018,
+          11
+        ],
+        [
+          1030,
+          1048
+        ],
+        [
+          1031,
+          1049
+        ],
+        [
+          1032,
+          1050
+        ],
+        [
+          1033,
+          1051
+        ],
+        [
+          1034,
+          1052
+        ],
+        [
+          1035,
+          1053
+        ]
+      ]
+    }
+  },
+  "ordinary_released": {
+    "opening": [
+      {
+        "role": "opening",
+        "inputs": [
+          1,
+          2
+        ],
+        "fresh_output": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "opening",
+        "inputs": [
+          3,
+          9
+        ],
+        "fresh_output": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "opening",
+        "inputs": [
+          4,
+          10
+        ],
+        "fresh_output": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "opening",
+        "inputs": [
+          5,
+          11
+        ],
+        "fresh_output": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "opening",
+        "inputs": [
+          6,
+          12
+        ],
+        "fresh_output": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "opening",
+        "inputs": [
+          7,
+          8
+        ],
+        "fresh_output": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      }
+    ],
+    "outcomes": {
+      "X": {
+        "eight_initial_writes": {
+          "actual_births": [
+            {
+              "role": "H",
+              "inputs": [
+                39,
+                40
+              ],
+              "fresh_output": [
+                1000,
+                1001,
+                1002,
+                1003,
+                1004,
+                1005
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "K",
+              "inputs": [
+                1000,
+                1001
+              ],
+              "fresh_output": [
+                1006,
+                1007,
+                1008,
+                1009,
+                1010,
+                1011
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "L",
+              "inputs": [
+                1002,
+                1006
+              ],
+              "fresh_output": [
+                1012,
+                1013,
+                1014,
+                1015,
+                1016,
+                1017
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "M",
+              "inputs": [
+                1007,
+                1012
+              ],
+              "fresh_output": [
+                1018,
+                1019,
+                1020,
+                1021,
+                1022,
+                1023
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "N",
+              "inputs": [
+                1008,
+                1013
+              ],
+              "fresh_output": [
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "X",
+              "inputs": [
+                1009,
+                41
+              ],
+              "fresh_output": [
+                1030,
+                1031,
+                1032,
+                1033,
+                1034,
+                1035
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "V",
+              "inputs": [
+                42,
+                43
+              ],
+              "fresh_output": [
+                1036,
+                1037,
+                1038,
+                1039,
+                1040,
+                1041
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "W",
+              "inputs": [
+                1003,
+                1004
+              ],
+              "fresh_output": [
+                1042,
+                1043,
+                1044,
+                1045,
+                1046,
+                1047
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            }
+          ],
+          "refused_original_rival": {
+            "role": "Y",
+            "inputs": [
+              1010,
+              1018
+            ],
+            "fresh_output": [
+              1048,
+              1049,
+              1050,
+              1051,
+              1052,
+              1053
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          }
+        },
+        "masses_before_cleanup": {
+          "0": {
+            "00": 177489183965184000
+          }
+        },
+        "cleanup_writes": [
+          {
+            "role": "K pair",
+            "inputs": [
+              1010,
+              1011
+            ],
+            "fresh_output": [
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "T",
+            "inputs": [
+              1018,
+              44
+            ],
+            "fresh_output": [
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "H6 with M2",
+            "inputs": [
+              1005,
+              1019
+            ],
+            "fresh_output": [
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "L remainder",
+            "inputs": [
+              1014,
+              1015
+            ],
+            "fresh_output": [
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "L remainder",
+            "inputs": [
+              1016,
+              1017
+            ],
+            "fresh_output": [
+              2024,
+              2025,
+              2026,
+              2027,
+              2028,
+              2029
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "M remainder",
+            "inputs": [
+              1020,
+              1021
+            ],
+            "fresh_output": [
+              2030,
+              2031,
+              2032,
+              2033,
+              2034,
+              2035
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "M remainder",
+            "inputs": [
+              1022,
+              1023
+            ],
+            "fresh_output": [
+              2036,
+              2037,
+              2038,
+              2039,
+              2040,
+              2041
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "N",
+            "inputs": [
+              1024,
+              1025
+            ],
+            "fresh_output": [
+              2042,
+              2043,
+              2044,
+              2045,
+              2046,
+              2047
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "N",
+            "inputs": [
+              1026,
+              1027
+            ],
+            "fresh_output": [
+              2048,
+              2049,
+              2050,
+              2051,
+              2052,
+              2053
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "N",
+            "inputs": [
+              1028,
+              1029
+            ],
+            "fresh_output": [
+              2054,
+              2055,
+              2056,
+              2057,
+              2058,
+              2059
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              1030,
+              1031
+            ],
+            "fresh_output": [
+              2060,
+              2061,
+              2062,
+              2063,
+              2064,
+              2065
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              1032,
+              1033
+            ],
+            "fresh_output": [
+              2066,
+              2067,
+              2068,
+              2069,
+              2070,
+              2071
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              1034,
+              1035
+            ],
+            "fresh_output": [
+              2072,
+              2073,
+              2074,
+              2075,
+              2076,
+              2077
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          }
+        ],
+        "masses_after_cleanup": {
+          "0": {
+            "00": 257666149916210815303680000000000
+          }
+        },
+        "active_sixes": 15,
+        "alternate_cleanup": {
+          "birth": {
+            "role": "alternate cleanup",
+            "inputs": [
+              1005,
+              1018
+            ],
+            "fresh_output": [
+              2200,
+              2201,
+              2202,
+              2203,
+              2204,
+              2205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "masses": {
+            "0": {
+              "00": 2662337759477760000
+            }
+          }
+        },
+        "refresh_W_then_V": {
+          "refresh_W": {
+            "preparations_and_read": [
+              {
+                "role": "W double",
+                "inputs": [
+                  1042,
+                  1043
+                ],
+                "fresh_output": [
+                  3000,
+                  3001,
+                  3002,
+                  3003,
+                  3004,
+                  3005
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "W double",
+                "inputs": [
+                  1044,
+                  1045
+                ],
+                "fresh_output": [
+                  3006,
+                  3007,
+                  3008,
+                  3009,
+                  3010,
+                  3011
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "W double",
+                "inputs": [
+                  1046,
+                  1047
+                ],
+                "fresh_output": [
+                  3012,
+                  3013,
+                  3014,
+                  3015,
+                  3016,
+                  3017
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "W read",
+                "inputs": [
+                  3000,
+                  3006
+                ],
+                "fresh_output": [
+                  3018,
+                  3019,
+                  3020,
+                  3021,
+                  3022,
+                  3023
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              }
+            ],
+            "cleanup": [
+              {
+                "role": "first five",
+                "inputs": [
+                  3001,
+                  3002
+                ],
+                "fresh_output": [
+                  3024,
+                  3025,
+                  3026,
+                  3027,
+                  3028,
+                  3029
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "first five",
+                "inputs": [
+                  3003,
+                  3004
+                ],
+                "fresh_output": [
+                  3030,
+                  3031,
+                  3032,
+                  3033,
+                  3034,
+                  3035
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "second five",
+                "inputs": [
+                  3007,
+                  3008
+                ],
+                "fresh_output": [
+                  3036,
+                  3037,
+                  3038,
+                  3039,
+                  3040,
+                  3041
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "second five",
+                "inputs": [
+                  3009,
+                  3010
+                ],
+                "fresh_output": [
+                  3042,
+                  3043,
+                  3044,
+                  3045,
+                  3046,
+                  3047
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "last two",
+                "inputs": [
+                  3005,
+                  3011
+                ],
+                "fresh_output": [
+                  3048,
+                  3049,
+                  3050,
+                  3051,
+                  3052,
+                  3053
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "read output",
+                "inputs": [
+                  3018,
+                  3019
+                ],
+                "fresh_output": [
+                  3054,
+                  3055,
+                  3056,
+                  3057,
+                  3058,
+                  3059
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "read output",
+                "inputs": [
+                  3020,
+                  3021
+                ],
+                "fresh_output": [
+                  3060,
+                  3061,
+                  3062,
+                  3063,
+                  3064,
+                  3065
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "read output",
+                "inputs": [
+                  3022,
+                  3023
+                ],
+                "fresh_output": [
+                  3066,
+                  3067,
+                  3068,
+                  3069,
+                  3070,
+                  3071
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              }
+            ],
+            "retained": [
+              3012,
+              3013,
+              3014,
+              3015,
+              3016,
+              3017
+            ]
+          },
+          "next_masses": {
+            "00": 13048593157556176335892212665548800000000000000
+          },
+          "refresh_V": {
+            "preparations_and_read": [
+              {
+                "role": "V double",
+                "inputs": [
+                  1036,
+                  1037
+                ],
+                "fresh_output": [
+                  4000,
+                  4001,
+                  4002,
+                  4003,
+                  4004,
+                  4005
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "V double",
+                "inputs": [
+                  1038,
+                  1039
+                ],
+                "fresh_output": [
+                  4006,
+                  4007,
+                  4008,
+                  4009,
+                  4010,
+                  4011
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "V double",
+                "inputs": [
+                  1040,
+                  1041
+                ],
+                "fresh_output": [
+                  4012,
+                  4013,
+                  4014,
+                  4015,
+                  4016,
+                  4017
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "V read",
+                "inputs": [
+                  4000,
+                  4006
+                ],
+                "fresh_output": [
+                  4018,
+                  4019,
+                  4020,
+                  4021,
+                  4022,
+                  4023
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              }
+            ],
+            "cleanup": [
+              {
+                "role": "first five",
+                "inputs": [
+                  4001,
+                  4002
+                ],
+                "fresh_output": [
+                  4024,
+                  4025,
+                  4026,
+                  4027,
+                  4028,
+                  4029
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "first five",
+                "inputs": [
+                  4003,
+                  4004
+                ],
+                "fresh_output": [
+                  4030,
+                  4031,
+                  4032,
+                  4033,
+                  4034,
+                  4035
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "second five",
+                "inputs": [
+                  4007,
+                  4008
+                ],
+                "fresh_output": [
+                  4036,
+                  4037,
+                  4038,
+                  4039,
+                  4040,
+                  4041
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "second five",
+                "inputs": [
+                  4009,
+                  4010
+                ],
+                "fresh_output": [
+                  4042,
+                  4043,
+                  4044,
+                  4045,
+                  4046,
+                  4047
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "last two",
+                "inputs": [
+                  4005,
+                  4011
+                ],
+                "fresh_output": [
+                  4048,
+                  4049,
+                  4050,
+                  4051,
+                  4052,
+                  4053
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "read output",
+                "inputs": [
+                  4018,
+                  4019
+                ],
+                "fresh_output": [
+                  4054,
+                  4055,
+                  4056,
+                  4057,
+                  4058,
+                  4059
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "read output",
+                "inputs": [
+                  4020,
+                  4021
+                ],
+                "fresh_output": [
+                  4060,
+                  4061,
+                  4062,
+                  4063,
+                  4064,
+                  4065
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "read output",
+                "inputs": [
+                  4022,
+                  4023
+                ],
+                "fresh_output": [
+                  4066,
+                  4067,
+                  4068,
+                  4069,
+                  4070,
+                  4071
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              }
+            ],
+            "retained": [
+              4012,
+              4013,
+              4014,
+              4015,
+              4016,
+              4017
+            ]
+          },
+          "final_masses": {
+            "00": 660799967115547597550136296463188946321408000000000000000000
+          },
+          "literal_fresh_proposals": [
+            {
+              "names": [
+                4012,
+                4013,
+                4014,
+                4015,
+                4016,
+                4017
+              ],
+              "preparations": [
+                [
+                  4012,
+                  4013
+                ],
+                [
+                  4014,
+                  4015
+                ],
+                [
+                  4016,
+                  4017
+                ]
+              ],
+              "proposals": [
+                [
+                  20000,
+                  20012
+                ],
+                [
+                  20006,
+                  20013
+                ]
+              ],
+              "individual_trials": [
+                {
+                  "role": "V/I",
+                  "inputs": [
+                    20000,
+                    20012
+                  ],
+                  "fresh_output": [
+                    20018,
+                    20019,
+                    20020,
+                    20021,
+                    20022,
+                    20023
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                },
+                {
+                  "role": "V/J",
+                  "inputs": [
+                    20006,
+                    20013
+                  ],
+                  "fresh_output": [
+                    20024,
+                    20025,
+                    20026,
+                    20027,
+                    20028,
+                    20029
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                }
+              ],
+              "both_orders": [
+                [
+                  {
+                    "role": "V/I",
+                    "inputs": [
+                      20000,
+                      20012
+                    ],
+                    "fresh_output": [
+                      20018,
+                      20019,
+                      20020,
+                      20021,
+                      20022,
+                      20023
+                    ],
+                    "whole_K1_K2_K3": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "status": "written"
+                  },
+                  {
+                    "role": "V/J",
+                    "inputs": [
+                      20006,
+                      20013
+                    ],
+                    "fresh_output": [
+                      20024,
+                      20025,
+                      20026,
+                      20027,
+                      20028,
+                      20029
+                    ],
+                    "whole_K1_K2_K3": [
+                      false,
+                      true,
+                      true
+                    ],
+                    "status": "refused"
+                  }
+                ],
+                [
+                  {
+                    "role": "V/J",
+                    "inputs": [
+                      20006,
+                      20013
+                    ],
+                    "fresh_output": [
+                      20024,
+                      20025,
+                      20026,
+                      20027,
+                      20028,
+                      20029
+                    ],
+                    "whole_K1_K2_K3": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "status": "written"
+                  },
+                  {
+                    "role": "V/I",
+                    "inputs": [
+                      20000,
+                      20012
+                    ],
+                    "fresh_output": [
+                      20018,
+                      20019,
+                      20020,
+                      20021,
+                      20022,
+                      20023
+                    ],
+                    "whole_K1_K2_K3": [
+                      false,
+                      true,
+                      true
+                    ],
+                    "status": "refused"
+                  }
+                ]
+              ],
+              "joint_by_entrance": {
+                "0": false
+              }
+            },
+            {
+              "names": [
+                3012,
+                3013,
+                3014,
+                3015,
+                3016,
+                3017
+              ],
+              "preparations": [
+                [
+                  3012,
+                  3013
+                ],
+                [
+                  3014,
+                  3015
+                ],
+                [
+                  3016,
+                  3017
+                ]
+              ],
+              "proposals": [
+                [
+                  20000,
+                  20012
+                ],
+                [
+                  20006,
+                  20013
+                ]
+              ],
+              "individual_trials": [
+                {
+                  "role": "W/I",
+                  "inputs": [
+                    20000,
+                    20012
+                  ],
+                  "fresh_output": [
+                    20018,
+                    20019,
+                    20020,
+                    20021,
+                    20022,
+                    20023
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                },
+                {
+                  "role": "W/J",
+                  "inputs": [
+                    20006,
+                    20013
+                  ],
+                  "fresh_output": [
+                    20024,
+                    20025,
+                    20026,
+                    20027,
+                    20028,
+                    20029
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                }
+              ],
+              "both_orders": [
+                [
+                  {
+                    "role": "W/I",
+                    "inputs": [
+                      20000,
+                      20012
+                    ],
+                    "fresh_output": [
+                      20018,
+                      20019,
+                      20020,
+                      20021,
+                      20022,
+                      20023
+                    ],
+                    "whole_K1_K2_K3": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "status": "written"
+                  },
+                  {
+                    "role": "W/J",
+                    "inputs": [
+                      20006,
+                      20013
+                    ],
+                    "fresh_output": [
+                      20024,
+                      20025,
+                      20026,
+                      20027,
+                      20028,
+                      20029
+                    ],
+                    "whole_K1_K2_K3": [
+                      false,
+                      true,
+                      true
+                    ],
+                    "status": "refused"
+                  }
+                ],
+                [
+                  {
+                    "role": "W/J",
+                    "inputs": [
+                      20006,
+                      20013
+                    ],
+                    "fresh_output": [
+                      20024,
+                      20025,
+                      20026,
+                      20027,
+                      20028,
+                      20029
+                    ],
+                    "whole_K1_K2_K3": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "status": "written"
+                  },
+                  {
+                    "role": "W/I",
+                    "inputs": [
+                      20000,
+                      20012
+                    ],
+                    "fresh_output": [
+                      20018,
+                      20019,
+                      20020,
+                      20021,
+                      20022,
+                      20023
+                    ],
+                    "whole_K1_K2_K3": [
+                      false,
+                      true,
+                      true
+                    ],
+                    "status": "refused"
+                  }
+                ]
+              ],
+              "joint_by_entrance": {
+                "0": false
+              }
+            }
+          ],
+          "collective_requests": {
+            "proposals": [
+              [
+                [
+                  30000,
+                  30012
+                ],
+                [
+                  30006,
+                  30013
+                ]
+              ],
+              [
+                [
+                  30030,
+                  30042
+                ],
+                [
+                  30036,
+                  30043
+                ]
+              ]
+            ],
+            "demands": {
+              "00": {
+                "0": true
+              },
+              "01": {
+                "0": false
+              },
+              "10": {
+                "0": false
+              },
+              "11": {
+                "0": false
+              }
+            },
+            "smallest_full_request_on_V_and_every_Y_record": [
+              [
+                30000,
+                30012
+              ],
+              [
+                30006,
+                30013
+              ]
+            ],
+            "omitting_each_single_proposal_restores_permission_at_even_source": true,
+            "both_orders": [
+              [
+                {
+                  "role": "V/I",
+                  "inputs": [
+                    30000,
+                    30012
+                  ],
+                  "fresh_output": [
+                    30018,
+                    30019,
+                    30020,
+                    30021,
+                    30022,
+                    30023
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                },
+                {
+                  "role": "V/J",
+                  "inputs": [
+                    30006,
+                    30013
+                  ],
+                  "fresh_output": [
+                    30024,
+                    30025,
+                    30026,
+                    30027,
+                    30028,
+                    30029
+                  ],
+                  "whole_K1_K2_K3": [
+                    false,
+                    true,
+                    true
+                  ],
+                  "status": "refused"
+                }
+              ],
+              [
+                {
+                  "role": "V/J",
+                  "inputs": [
+                    30006,
+                    30013
+                  ],
+                  "fresh_output": [
+                    30024,
+                    30025,
+                    30026,
+                    30027,
+                    30028,
+                    30029
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                },
+                {
+                  "role": "V/I",
+                  "inputs": [
+                    30000,
+                    30012
+                  ],
+                  "fresh_output": [
+                    30018,
+                    30019,
+                    30020,
+                    30021,
+                    30022,
+                    30023
+                  ],
+                  "whole_K1_K2_K3": [
+                    false,
+                    true,
+                    true
+                  ],
+                  "status": "refused"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "Y": {
+        "eight_initial_writes": {
+          "actual_births": [
+            {
+              "role": "H",
+              "inputs": [
+                39,
+                40
+              ],
+              "fresh_output": [
+                1000,
+                1001,
+                1002,
+                1003,
+                1004,
+                1005
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "K",
+              "inputs": [
+                1000,
+                1001
+              ],
+              "fresh_output": [
+                1006,
+                1007,
+                1008,
+                1009,
+                1010,
+                1011
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "L",
+              "inputs": [
+                1002,
+                1006
+              ],
+              "fresh_output": [
+                1012,
+                1013,
+                1014,
+                1015,
+                1016,
+                1017
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "M",
+              "inputs": [
+                1007,
+                1012
+              ],
+              "fresh_output": [
+                1018,
+                1019,
+                1020,
+                1021,
+                1022,
+                1023
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "N",
+              "inputs": [
+                1008,
+                1013
+              ],
+              "fresh_output": [
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "Y",
+              "inputs": [
+                1010,
+                1018
+              ],
+              "fresh_output": [
+                1048,
+                1049,
+                1050,
+                1051,
+                1052,
+                1053
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "V",
+              "inputs": [
+                42,
+                43
+              ],
+              "fresh_output": [
+                1036,
+                1037,
+                1038,
+                1039,
+                1040,
+                1041
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            },
+            {
+              "role": "W",
+              "inputs": [
+                1003,
+                1004
+              ],
+              "fresh_output": [
+                1042,
+                1043,
+                1044,
+                1045,
+                1046,
+                1047
+              ],
+              "whole_K1_K2_K3": [
+                true,
+                true,
+                true
+              ],
+              "status": "written"
+            }
+          ],
+          "refused_original_rival": {
+            "role": "X",
+            "inputs": [
+              1009,
+              41
+            ],
+            "fresh_output": [
+              1030,
+              1031,
+              1032,
+              1033,
+              1034,
+              1035
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          }
+        },
+        "masses_before_cleanup": {
+          "0": {
+            "00": 171763726417920000,
+            "01": 91607320756224000,
+            "10": 91607320756224000
+          }
+        },
+        "cleanup_writes": [
+          {
+            "role": "K pair",
+            "inputs": [
+              1009,
+              1011
+            ],
+            "fresh_output": [
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "T",
+            "inputs": [
+              41,
+              44
+            ],
+            "fresh_output": [
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "H6 with M2",
+            "inputs": [
+              1005,
+              1019
+            ],
+            "fresh_output": [
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "L remainder",
+            "inputs": [
+              1014,
+              1015
+            ],
+            "fresh_output": [
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "L remainder",
+            "inputs": [
+              1016,
+              1017
+            ],
+            "fresh_output": [
+              2024,
+              2025,
+              2026,
+              2027,
+              2028,
+              2029
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "M remainder",
+            "inputs": [
+              1020,
+              1021
+            ],
+            "fresh_output": [
+              2030,
+              2031,
+              2032,
+              2033,
+              2034,
+              2035
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "M remainder",
+            "inputs": [
+              1022,
+              1023
+            ],
+            "fresh_output": [
+              2036,
+              2037,
+              2038,
+              2039,
+              2040,
+              2041
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "N",
+            "inputs": [
+              1024,
+              1025
+            ],
+            "fresh_output": [
+              2042,
+              2043,
+              2044,
+              2045,
+              2046,
+              2047
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "N",
+            "inputs": [
+              1026,
+              1027
+            ],
+            "fresh_output": [
+              2048,
+              2049,
+              2050,
+              2051,
+              2052,
+              2053
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "N",
+            "inputs": [
+              1028,
+              1029
+            ],
+            "fresh_output": [
+              2054,
+              2055,
+              2056,
+              2057,
+              2058,
+              2059
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              1048,
+              1049
+            ],
+            "fresh_output": [
+              2060,
+              2061,
+              2062,
+              2063,
+              2064,
+              2065
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              1050,
+              1051
+            ],
+            "fresh_output": [
+              2066,
+              2067,
+              2068,
+              2069,
+              2070,
+              2071
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              1052,
+              1053
+            ],
+            "fresh_output": [
+              2072,
+              2073,
+              2074,
+              2075,
+              2076,
+              2077
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          }
+        ],
+        "masses_after_cleanup": {
+          "0": {
+            "00": 257666149916210815303680000000000,
+            "01": 132975185410821281808384000000000,
+            "10": 132975185410821281808384000000000
+          }
+        },
+        "active_sixes": 15,
+        "alternate_cleanup": {
+          "birth": {
+            "role": "alternate cleanup",
+            "inputs": [
+              1005,
+              41
+            ],
+            "fresh_output": [
+              2200,
+              2201,
+              2202,
+              2203,
+              2204,
+              2205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "masses": {
+            "0": {
+              "00": 2662337759477760000
+            }
+          }
+        },
+        "refresh_W_then_V": {
+          "refresh_W": {
+            "preparations_and_read": [
+              {
+                "role": "W double",
+                "inputs": [
+                  1042,
+                  1043
+                ],
+                "fresh_output": [
+                  3000,
+                  3001,
+                  3002,
+                  3003,
+                  3004,
+                  3005
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "W double",
+                "inputs": [
+                  1044,
+                  1045
+                ],
+                "fresh_output": [
+                  3006,
+                  3007,
+                  3008,
+                  3009,
+                  3010,
+                  3011
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "W double",
+                "inputs": [
+                  1046,
+                  1047
+                ],
+                "fresh_output": [
+                  3012,
+                  3013,
+                  3014,
+                  3015,
+                  3016,
+                  3017
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "W read",
+                "inputs": [
+                  3000,
+                  3006
+                ],
+                "fresh_output": [
+                  3018,
+                  3019,
+                  3020,
+                  3021,
+                  3022,
+                  3023
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              }
+            ],
+            "cleanup": [
+              {
+                "role": "first five",
+                "inputs": [
+                  3001,
+                  3002
+                ],
+                "fresh_output": [
+                  3024,
+                  3025,
+                  3026,
+                  3027,
+                  3028,
+                  3029
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "first five",
+                "inputs": [
+                  3003,
+                  3004
+                ],
+                "fresh_output": [
+                  3030,
+                  3031,
+                  3032,
+                  3033,
+                  3034,
+                  3035
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "second five",
+                "inputs": [
+                  3007,
+                  3008
+                ],
+                "fresh_output": [
+                  3036,
+                  3037,
+                  3038,
+                  3039,
+                  3040,
+                  3041
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "second five",
+                "inputs": [
+                  3009,
+                  3010
+                ],
+                "fresh_output": [
+                  3042,
+                  3043,
+                  3044,
+                  3045,
+                  3046,
+                  3047
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "last two",
+                "inputs": [
+                  3005,
+                  3011
+                ],
+                "fresh_output": [
+                  3048,
+                  3049,
+                  3050,
+                  3051,
+                  3052,
+                  3053
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "read output",
+                "inputs": [
+                  3018,
+                  3019
+                ],
+                "fresh_output": [
+                  3054,
+                  3055,
+                  3056,
+                  3057,
+                  3058,
+                  3059
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "read output",
+                "inputs": [
+                  3020,
+                  3021
+                ],
+                "fresh_output": [
+                  3060,
+                  3061,
+                  3062,
+                  3063,
+                  3064,
+                  3065
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "read output",
+                "inputs": [
+                  3022,
+                  3023
+                ],
+                "fresh_output": [
+                  3066,
+                  3067,
+                  3068,
+                  3069,
+                  3070,
+                  3071
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              }
+            ],
+            "retained": [
+              3012,
+              3013,
+              3014,
+              3015,
+              3016,
+              3017
+            ]
+          },
+          "next_masses": {
+            "00": 19370271598631781063740708125409280000000000000,
+            "01": 6734059149952944105434792790589440000000000000,
+            "10": 6734059149952944105434792790589440000000000000
+          },
+          "refresh_V": {
+            "preparations_and_read": [
+              {
+                "role": "V double",
+                "inputs": [
+                  1036,
+                  1037
+                ],
+                "fresh_output": [
+                  4000,
+                  4001,
+                  4002,
+                  4003,
+                  4004,
+                  4005
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "V double",
+                "inputs": [
+                  1038,
+                  1039
+                ],
+                "fresh_output": [
+                  4006,
+                  4007,
+                  4008,
+                  4009,
+                  4010,
+                  4011
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "V double",
+                "inputs": [
+                  1040,
+                  1041
+                ],
+                "fresh_output": [
+                  4012,
+                  4013,
+                  4014,
+                  4015,
+                  4016,
+                  4017
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "V read",
+                "inputs": [
+                  4000,
+                  4006
+                ],
+                "fresh_output": [
+                  4018,
+                  4019,
+                  4020,
+                  4021,
+                  4022,
+                  4023
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              }
+            ],
+            "cleanup": [
+              {
+                "role": "first five",
+                "inputs": [
+                  4001,
+                  4002
+                ],
+                "fresh_output": [
+                  4024,
+                  4025,
+                  4026,
+                  4027,
+                  4028,
+                  4029
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "first five",
+                "inputs": [
+                  4003,
+                  4004
+                ],
+                "fresh_output": [
+                  4030,
+                  4031,
+                  4032,
+                  4033,
+                  4034,
+                  4035
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "second five",
+                "inputs": [
+                  4007,
+                  4008
+                ],
+                "fresh_output": [
+                  4036,
+                  4037,
+                  4038,
+                  4039,
+                  4040,
+                  4041
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "second five",
+                "inputs": [
+                  4009,
+                  4010
+                ],
+                "fresh_output": [
+                  4042,
+                  4043,
+                  4044,
+                  4045,
+                  4046,
+                  4047
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "last two",
+                "inputs": [
+                  4005,
+                  4011
+                ],
+                "fresh_output": [
+                  4048,
+                  4049,
+                  4050,
+                  4051,
+                  4052,
+                  4053
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "read output",
+                "inputs": [
+                  4018,
+                  4019
+                ],
+                "fresh_output": [
+                  4054,
+                  4055,
+                  4056,
+                  4057,
+                  4058,
+                  4059
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "read output",
+                "inputs": [
+                  4020,
+                  4021
+                ],
+                "fresh_output": [
+                  4060,
+                  4061,
+                  4062,
+                  4063,
+                  4064,
+                  4065
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "read output",
+                "inputs": [
+                  4022,
+                  4023
+                ],
+                "fresh_output": [
+                  4066,
+                  4067,
+                  4068,
+                  4069,
+                  4070,
+                  4071
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              }
+            ],
+            "retained": [
+              4012,
+              4013,
+              4014,
+              4015,
+              4016,
+              4017
+            ]
+          },
+          "final_masses": {
+            "00": 1301078172671952472111144215520010737129881600000000000000000,
+            "01": 341022668966135284225412163800003835749990400000000000000000,
+            "10": 341022668966135284225412163800003835749990400000000000000000
+          },
+          "literal_fresh_proposals": [
+            {
+              "names": [
+                4012,
+                4013,
+                4014,
+                4015,
+                4016,
+                4017
+              ],
+              "preparations": [
+                [
+                  4012,
+                  4013
+                ],
+                [
+                  4014,
+                  4015
+                ],
+                [
+                  4016,
+                  4017
+                ]
+              ],
+              "proposals": [
+                [
+                  20000,
+                  20012
+                ],
+                [
+                  20006,
+                  20013
+                ]
+              ],
+              "individual_trials": [
+                {
+                  "role": "V/I",
+                  "inputs": [
+                    20000,
+                    20012
+                  ],
+                  "fresh_output": [
+                    20018,
+                    20019,
+                    20020,
+                    20021,
+                    20022,
+                    20023
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                },
+                {
+                  "role": "V/J",
+                  "inputs": [
+                    20006,
+                    20013
+                  ],
+                  "fresh_output": [
+                    20024,
+                    20025,
+                    20026,
+                    20027,
+                    20028,
+                    20029
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                }
+              ],
+              "both_orders": [
+                [
+                  {
+                    "role": "V/I",
+                    "inputs": [
+                      20000,
+                      20012
+                    ],
+                    "fresh_output": [
+                      20018,
+                      20019,
+                      20020,
+                      20021,
+                      20022,
+                      20023
+                    ],
+                    "whole_K1_K2_K3": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "status": "written"
+                  },
+                  {
+                    "role": "V/J",
+                    "inputs": [
+                      20006,
+                      20013
+                    ],
+                    "fresh_output": [
+                      20024,
+                      20025,
+                      20026,
+                      20027,
+                      20028,
+                      20029
+                    ],
+                    "whole_K1_K2_K3": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "status": "written"
+                  }
+                ],
+                [
+                  {
+                    "role": "V/J",
+                    "inputs": [
+                      20006,
+                      20013
+                    ],
+                    "fresh_output": [
+                      20024,
+                      20025,
+                      20026,
+                      20027,
+                      20028,
+                      20029
+                    ],
+                    "whole_K1_K2_K3": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "status": "written"
+                  },
+                  {
+                    "role": "V/I",
+                    "inputs": [
+                      20000,
+                      20012
+                    ],
+                    "fresh_output": [
+                      20018,
+                      20019,
+                      20020,
+                      20021,
+                      20022,
+                      20023
+                    ],
+                    "whole_K1_K2_K3": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "status": "written"
+                  }
+                ]
+              ],
+              "joint_by_entrance": {
+                "0": true
+              }
+            },
+            {
+              "names": [
+                3012,
+                3013,
+                3014,
+                3015,
+                3016,
+                3017
+              ],
+              "preparations": [
+                [
+                  3012,
+                  3013
+                ],
+                [
+                  3014,
+                  3015
+                ],
+                [
+                  3016,
+                  3017
+                ]
+              ],
+              "proposals": [
+                [
+                  20000,
+                  20012
+                ],
+                [
+                  20006,
+                  20013
+                ]
+              ],
+              "individual_trials": [
+                {
+                  "role": "W/I",
+                  "inputs": [
+                    20000,
+                    20012
+                  ],
+                  "fresh_output": [
+                    20018,
+                    20019,
+                    20020,
+                    20021,
+                    20022,
+                    20023
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                },
+                {
+                  "role": "W/J",
+                  "inputs": [
+                    20006,
+                    20013
+                  ],
+                  "fresh_output": [
+                    20024,
+                    20025,
+                    20026,
+                    20027,
+                    20028,
+                    20029
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                }
+              ],
+              "both_orders": [
+                [
+                  {
+                    "role": "W/I",
+                    "inputs": [
+                      20000,
+                      20012
+                    ],
+                    "fresh_output": [
+                      20018,
+                      20019,
+                      20020,
+                      20021,
+                      20022,
+                      20023
+                    ],
+                    "whole_K1_K2_K3": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "status": "written"
+                  },
+                  {
+                    "role": "W/J",
+                    "inputs": [
+                      20006,
+                      20013
+                    ],
+                    "fresh_output": [
+                      20024,
+                      20025,
+                      20026,
+                      20027,
+                      20028,
+                      20029
+                    ],
+                    "whole_K1_K2_K3": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "status": "written"
+                  }
+                ],
+                [
+                  {
+                    "role": "W/J",
+                    "inputs": [
+                      20006,
+                      20013
+                    ],
+                    "fresh_output": [
+                      20024,
+                      20025,
+                      20026,
+                      20027,
+                      20028,
+                      20029
+                    ],
+                    "whole_K1_K2_K3": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "status": "written"
+                  },
+                  {
+                    "role": "W/I",
+                    "inputs": [
+                      20000,
+                      20012
+                    ],
+                    "fresh_output": [
+                      20018,
+                      20019,
+                      20020,
+                      20021,
+                      20022,
+                      20023
+                    ],
+                    "whole_K1_K2_K3": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "status": "written"
+                  }
+                ]
+              ],
+              "joint_by_entrance": {
+                "0": true
+              }
+            }
+          ],
+          "collective_requests": {
+            "proposals": [
+              [
+                [
+                  30000,
+                  30012
+                ],
+                [
+                  30006,
+                  30013
+                ]
+              ],
+              [
+                [
+                  30030,
+                  30042
+                ],
+                [
+                  30036,
+                  30043
+                ]
+              ]
+            ],
+            "demands": {
+              "00": {
+                "0": true
+              },
+              "01": {
+                "0": true
+              },
+              "10": {
+                "0": true
+              },
+              "11": {
+                "0": false
+              }
+            },
+            "smallest_full_request_on_V_and_every_Y_record": [
+              [
+                30000,
+                30012
+              ],
+              [
+                30006,
+                30013
+              ],
+              [
+                30030,
+                30042
+              ],
+              [
+                30036,
+                30043
+              ]
+            ],
+            "omitting_each_single_proposal_restores_permission_at_even_source": true,
+            "both_orders": [
+              [
+                {
+                  "role": "V/I",
+                  "inputs": [
+                    30000,
+                    30012
+                  ],
+                  "fresh_output": [
+                    30018,
+                    30019,
+                    30020,
+                    30021,
+                    30022,
+                    30023
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                },
+                {
+                  "role": "V/J",
+                  "inputs": [
+                    30006,
+                    30013
+                  ],
+                  "fresh_output": [
+                    30024,
+                    30025,
+                    30026,
+                    30027,
+                    30028,
+                    30029
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                },
+                {
+                  "role": "W/I",
+                  "inputs": [
+                    30030,
+                    30042
+                  ],
+                  "fresh_output": [
+                    30048,
+                    30049,
+                    30050,
+                    30051,
+                    30052,
+                    30053
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                },
+                {
+                  "role": "W/J",
+                  "inputs": [
+                    30036,
+                    30043
+                  ],
+                  "fresh_output": [
+                    30054,
+                    30055,
+                    30056,
+                    30057,
+                    30058,
+                    30059
+                  ],
+                  "whole_K1_K2_K3": [
+                    false,
+                    true,
+                    true
+                  ],
+                  "status": "refused"
+                }
+              ],
+              [
+                {
+                  "role": "W/J",
+                  "inputs": [
+                    30036,
+                    30043
+                  ],
+                  "fresh_output": [
+                    30054,
+                    30055,
+                    30056,
+                    30057,
+                    30058,
+                    30059
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                },
+                {
+                  "role": "W/I",
+                  "inputs": [
+                    30030,
+                    30042
+                  ],
+                  "fresh_output": [
+                    30048,
+                    30049,
+                    30050,
+                    30051,
+                    30052,
+                    30053
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                },
+                {
+                  "role": "V/J",
+                  "inputs": [
+                    30006,
+                    30013
+                  ],
+                  "fresh_output": [
+                    30024,
+                    30025,
+                    30026,
+                    30027,
+                    30028,
+                    30029
+                  ],
+                  "whole_K1_K2_K3": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "status": "written"
+                },
+                {
+                  "role": "V/I",
+                  "inputs": [
+                    30000,
+                    30012
+                  ],
+                  "fresh_output": [
+                    30018,
+                    30019,
+                    30020,
+                    30021,
+                    30022,
+                    30023
+                  ],
+                  "whole_K1_K2_K3": [
+                    false,
+                    true,
+                    true
+                  ],
+                  "status": "refused"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "private_matching_for_cleanup": [
+        [
+          1010,
+          1009
+        ],
+        [
+          1018,
+          41
+        ],
+        [
+          1030,
+          1048
+        ],
+        [
+          1031,
+          1049
+        ],
+        [
+          1032,
+          1050
+        ],
+        [
+          1033,
+          1051
+        ],
+        [
+          1034,
+          1052
+        ],
+        [
+          1035,
+          1053
+        ]
+      ]
+    }
+  },
+  "short_fork": {
+    "opening": [
+      {
+        "role": "opening",
+        "inputs": [
+          1,
+          2
+        ],
+        "fresh_output": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "opening",
+        "inputs": [
+          3,
+          9
+        ],
+        "fresh_output": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "opening",
+        "inputs": [
+          4,
+          10
+        ],
+        "fresh_output": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "opening",
+        "inputs": [
+          5,
+          11
+        ],
+        "fresh_output": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "opening",
+        "inputs": [
+          6,
+          12
+        ],
+        "fresh_output": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "opening",
+        "inputs": [
+          7,
+          8
+        ],
+        "fresh_output": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      }
+    ],
+    "preparations": [
+      {
+        "role": "double",
+        "inputs": [
+          39,
+          40
+        ],
+        "fresh_output": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "cross",
+        "inputs": [
+          41,
+          45
+        ],
+        "fresh_output": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      }
+    ],
+    "private_matching_for_cleanup": [
+      [
+        43,
+        42
+      ],
+      [
+        51,
+        46
+      ],
+      [
+        57,
+        600
+      ],
+      [
+        58,
+        601
+      ],
+      [
+        59,
+        602
+      ],
+      [
+        60,
+        603
+      ],
+      [
+        61,
+        604
+      ],
+      [
+        62,
+        605
+      ]
+    ],
+    "outcomes": {
+      "X": {
+        "choice": {
+          "role": "X",
+          "inputs": [
+            42,
+            46
+          ],
+          "fresh_output": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "refused_rival": {
+          "role": "Y",
+          "inputs": [
+            43,
+            51
+          ],
+          "fresh_output": [
+            600,
+            601,
+            602,
+            603,
+            604,
+            605
+          ],
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ],
+          "status": "refused"
+        },
+        "common_writes": [
+          {
+            "role": "U",
+            "inputs": [
+              52,
+              53
+            ],
+            "fresh_output": [
+              63,
+              64,
+              65,
+              66,
+              67,
+              68
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "V",
+            "inputs": [
+              54,
+              55
+            ],
+            "fresh_output": [
+              69,
+              70,
+              71,
+              72,
+              73,
+              74
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "W",
+            "inputs": [
+              47,
+              48
+            ],
+            "fresh_output": [
+              75,
+              76,
+              77,
+              78,
+              79,
+              80
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          }
+        ],
+        "cleanup_writes": [
+          {
+            "role": "opposite G pair",
+            "inputs": [
+              43,
+              44
+            ],
+            "fresh_output": [
+              81,
+              82,
+              83,
+              84,
+              85,
+              86
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "L",
+            "inputs": [
+              51,
+              56
+            ],
+            "fresh_output": [
+              87,
+              88,
+              89,
+              90,
+              91,
+              92
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "P",
+            "inputs": [
+              49,
+              50
+            ],
+            "fresh_output": [
+              93,
+              94,
+              95,
+              96,
+              97,
+              98
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              57,
+              58
+            ],
+            "fresh_output": [
+              99,
+              100,
+              101,
+              102,
+              103,
+              104
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              59,
+              60
+            ],
+            "fresh_output": [
+              105,
+              106,
+              107,
+              108,
+              109,
+              110
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              61,
+              62
+            ],
+            "fresh_output": [
+              111,
+              112,
+              113,
+              114,
+              115,
+              116
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              13,
+              14
+            ],
+            "fresh_output": [
+              900,
+              901,
+              902,
+              903,
+              904,
+              905
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              15,
+              16
+            ],
+            "fresh_output": [
+              906,
+              907,
+              908,
+              909,
+              910,
+              911
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              17,
+              18
+            ],
+            "fresh_output": [
+              912,
+              913,
+              914,
+              915,
+              916,
+              917
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              19,
+              20
+            ],
+            "fresh_output": [
+              918,
+              919,
+              920,
+              921,
+              922,
+              923
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              21,
+              22
+            ],
+            "fresh_output": [
+              924,
+              925,
+              926,
+              927,
+              928,
+              929
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              23,
+              24
+            ],
+            "fresh_output": [
+              930,
+              931,
+              932,
+              933,
+              934,
+              935
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              25,
+              26
+            ],
+            "fresh_output": [
+              936,
+              937,
+              938,
+              939,
+              940,
+              941
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              27,
+              28
+            ],
+            "fresh_output": [
+              942,
+              943,
+              944,
+              945,
+              946,
+              947
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              29,
+              30
+            ],
+            "fresh_output": [
+              948,
+              949,
+              950,
+              951,
+              952,
+              953
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              31,
+              32
+            ],
+            "fresh_output": [
+              954,
+              955,
+              956,
+              957,
+              958,
+              959
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              33,
+              34
+            ],
+            "fresh_output": [
+              960,
+              961,
+              962,
+              963,
+              964,
+              965
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              35,
+              36
+            ],
+            "fresh_output": [
+              966,
+              967,
+              968,
+              969,
+              970,
+              971
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              37,
+              38
+            ],
+            "fresh_output": [
+              972,
+              973,
+              974,
+              975,
+              976,
+              977
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          }
+        ],
+        "unspent_names_from_fork": [],
+        "projections_and_trials": {
+          "whole_active_projection_matches_formula": true,
+          "common_pin": {
+            "900": 0,
+            "901": 0,
+            "902": 0,
+            "903": 0,
+            "904": 1,
+            "905": 1,
+            "906": 0,
+            "907": 0,
+            "908": 0,
+            "909": 0,
+            "910": 0,
+            "911": 1,
+            "912": 0,
+            "913": 0,
+            "914": 0,
+            "915": 0,
+            "916": 0,
+            "917": 1,
+            "918": 0,
+            "919": 0,
+            "920": 0,
+            "921": 0,
+            "922": 1,
+            "923": 1,
+            "924": 0,
+            "925": 0,
+            "926": 0,
+            "927": 0,
+            "928": 0,
+            "929": 1,
+            "930": 0,
+            "931": 0,
+            "932": 0,
+            "933": 0,
+            "934": 0,
+            "935": 1,
+            "936": 0,
+            "937": 0,
+            "938": 0,
+            "939": 0,
+            "940": 1,
+            "941": 1,
+            "942": 0,
+            "943": 0,
+            "944": 0,
+            "945": 0,
+            "946": 0,
+            "947": 1,
+            "948": 0,
+            "949": 0,
+            "950": 0,
+            "951": 0,
+            "952": 0,
+            "953": 1,
+            "954": 0,
+            "955": 0,
+            "956": 0,
+            "957": 0,
+            "958": 1,
+            "959": 1,
+            "960": 0,
+            "961": 0,
+            "962": 0,
+            "963": 0,
+            "964": 0,
+            "965": 1,
+            "966": 0,
+            "967": 0,
+            "968": 0,
+            "969": 0,
+            "970": 1,
+            "971": 1,
+            "972": 0,
+            "973": 0,
+            "974": 0,
+            "975": 0,
+            "976": 1,
+            "977": 1,
+            "64": 1,
+            "65": 1,
+            "66": 0,
+            "67": 0,
+            "68": 0,
+            "70": 1,
+            "71": 1,
+            "72": 0,
+            "73": 0,
+            "74": 0,
+            "77": 1,
+            "78": 1,
+            "79": 0,
+            "80": 0,
+            "81": 1,
+            "82": 1,
+            "83": 0,
+            "84": 0,
+            "85": 0,
+            "86": 0,
+            "87": 1,
+            "88": 1,
+            "89": 0,
+            "90": 0,
+            "91": 0,
+            "92": 0,
+            "93": 1,
+            "94": 1,
+            "95": 0,
+            "96": 0,
+            "97": 0,
+            "98": 0,
+            "99": 1,
+            "100": 1,
+            "101": 0,
+            "102": 0,
+            "103": 0,
+            "104": 0,
+            "105": 1,
+            "106": 1,
+            "107": 0,
+            "108": 0,
+            "109": 0,
+            "110": 0,
+            "111": 1,
+            "112": 1,
+            "113": 0,
+            "114": 0,
+            "115": 0,
+            "116": 0
+          },
+          "four_names": [
+            63,
+            69,
+            75,
+            76
+          ],
+          "four_bit_missing_words": [
+            "0000",
+            "0011",
+            "0101",
+            "0110",
+            "1001",
+            "1010",
+            "1100",
+            "1111"
+          ],
+          "pinned_parities_of_U_V_W": [
+            "000",
+            "011",
+            "101",
+            "110"
+          ],
+          "proposals": [
+            [
+              63,
+              75
+            ],
+            [
+              69,
+              76
+            ]
+          ],
+          "both_orders": [
+            [
+              {
+                "role": "I",
+                "inputs": [
+                  63,
+                  75
+                ],
+                "fresh_output": [
+                  2500,
+                  2501,
+                  2502,
+                  2503,
+                  2504,
+                  2505
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "K",
+                "inputs": [
+                  69,
+                  76
+                ],
+                "fresh_output": [
+                  2506,
+                  2507,
+                  2508,
+                  2509,
+                  2510,
+                  2511
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              }
+            ],
+            [
+              {
+                "role": "K",
+                "inputs": [
+                  69,
+                  76
+                ],
+                "fresh_output": [
+                  2506,
+                  2507,
+                  2508,
+                  2509,
+                  2510,
+                  2511
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "I",
+                "inputs": [
+                  63,
+                  75
+                ],
+                "fresh_output": [
+                  2500,
+                  2501,
+                  2502,
+                  2503,
+                  2504,
+                  2505
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              }
+            ]
+          ]
+        }
+      },
+      "Y": {
+        "choice": {
+          "role": "Y",
+          "inputs": [
+            43,
+            51
+          ],
+          "fresh_output": [
+            600,
+            601,
+            602,
+            603,
+            604,
+            605
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "refused_rival": {
+          "role": "X",
+          "inputs": [
+            42,
+            46
+          ],
+          "fresh_output": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ],
+          "status": "refused"
+        },
+        "common_writes": [
+          {
+            "role": "U",
+            "inputs": [
+              52,
+              53
+            ],
+            "fresh_output": [
+              63,
+              64,
+              65,
+              66,
+              67,
+              68
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "V",
+            "inputs": [
+              54,
+              55
+            ],
+            "fresh_output": [
+              69,
+              70,
+              71,
+              72,
+              73,
+              74
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "W",
+            "inputs": [
+              47,
+              48
+            ],
+            "fresh_output": [
+              75,
+              76,
+              77,
+              78,
+              79,
+              80
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          }
+        ],
+        "cleanup_writes": [
+          {
+            "role": "opposite G pair",
+            "inputs": [
+              42,
+              44
+            ],
+            "fresh_output": [
+              81,
+              82,
+              83,
+              84,
+              85,
+              86
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "L",
+            "inputs": [
+              46,
+              56
+            ],
+            "fresh_output": [
+              87,
+              88,
+              89,
+              90,
+              91,
+              92
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "P",
+            "inputs": [
+              49,
+              50
+            ],
+            "fresh_output": [
+              93,
+              94,
+              95,
+              96,
+              97,
+              98
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              600,
+              601
+            ],
+            "fresh_output": [
+              99,
+              100,
+              101,
+              102,
+              103,
+              104
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              602,
+              603
+            ],
+            "fresh_output": [
+              105,
+              106,
+              107,
+              108,
+              109,
+              110
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "decision output",
+            "inputs": [
+              604,
+              605
+            ],
+            "fresh_output": [
+              111,
+              112,
+              113,
+              114,
+              115,
+              116
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              13,
+              14
+            ],
+            "fresh_output": [
+              900,
+              901,
+              902,
+              903,
+              904,
+              905
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              15,
+              16
+            ],
+            "fresh_output": [
+              906,
+              907,
+              908,
+              909,
+              910,
+              911
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              17,
+              18
+            ],
+            "fresh_output": [
+              912,
+              913,
+              914,
+              915,
+              916,
+              917
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              19,
+              20
+            ],
+            "fresh_output": [
+              918,
+              919,
+              920,
+              921,
+              922,
+              923
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              21,
+              22
+            ],
+            "fresh_output": [
+              924,
+              925,
+              926,
+              927,
+              928,
+              929
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              23,
+              24
+            ],
+            "fresh_output": [
+              930,
+              931,
+              932,
+              933,
+              934,
+              935
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              25,
+              26
+            ],
+            "fresh_output": [
+              936,
+              937,
+              938,
+              939,
+              940,
+              941
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              27,
+              28
+            ],
+            "fresh_output": [
+              942,
+              943,
+              944,
+              945,
+              946,
+              947
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              29,
+              30
+            ],
+            "fresh_output": [
+              948,
+              949,
+              950,
+              951,
+              952,
+              953
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              31,
+              32
+            ],
+            "fresh_output": [
+              954,
+              955,
+              956,
+              957,
+              958,
+              959
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              33,
+              34
+            ],
+            "fresh_output": [
+              960,
+              961,
+              962,
+              963,
+              964,
+              965
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              35,
+              36
+            ],
+            "fresh_output": [
+              966,
+              967,
+              968,
+              969,
+              970,
+              971
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          {
+            "role": "independent spare",
+            "inputs": [
+              37,
+              38
+            ],
+            "fresh_output": [
+              972,
+              973,
+              974,
+              975,
+              976,
+              977
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          }
+        ],
+        "unspent_names_from_fork": [],
+        "projections_and_trials": {
+          "whole_active_projection_matches_formula": true,
+          "common_pin": {
+            "900": 0,
+            "901": 0,
+            "902": 0,
+            "903": 0,
+            "904": 1,
+            "905": 1,
+            "906": 0,
+            "907": 0,
+            "908": 0,
+            "909": 0,
+            "910": 0,
+            "911": 1,
+            "912": 0,
+            "913": 0,
+            "914": 0,
+            "915": 0,
+            "916": 0,
+            "917": 1,
+            "918": 0,
+            "919": 0,
+            "920": 0,
+            "921": 0,
+            "922": 1,
+            "923": 1,
+            "924": 0,
+            "925": 0,
+            "926": 0,
+            "927": 0,
+            "928": 0,
+            "929": 1,
+            "930": 0,
+            "931": 0,
+            "932": 0,
+            "933": 0,
+            "934": 0,
+            "935": 1,
+            "936": 0,
+            "937": 0,
+            "938": 0,
+            "939": 0,
+            "940": 1,
+            "941": 1,
+            "942": 0,
+            "943": 0,
+            "944": 0,
+            "945": 0,
+            "946": 0,
+            "947": 1,
+            "948": 0,
+            "949": 0,
+            "950": 0,
+            "951": 0,
+            "952": 0,
+            "953": 1,
+            "954": 0,
+            "955": 0,
+            "956": 0,
+            "957": 0,
+            "958": 1,
+            "959": 1,
+            "960": 0,
+            "961": 0,
+            "962": 0,
+            "963": 0,
+            "964": 0,
+            "965": 1,
+            "966": 0,
+            "967": 0,
+            "968": 0,
+            "969": 0,
+            "970": 1,
+            "971": 1,
+            "972": 0,
+            "973": 0,
+            "974": 0,
+            "975": 0,
+            "976": 1,
+            "977": 1,
+            "64": 1,
+            "65": 1,
+            "66": 0,
+            "67": 0,
+            "68": 0,
+            "70": 1,
+            "71": 1,
+            "72": 0,
+            "73": 0,
+            "74": 0,
+            "77": 1,
+            "78": 1,
+            "79": 0,
+            "80": 0,
+            "81": 1,
+            "82": 1,
+            "83": 0,
+            "84": 0,
+            "85": 0,
+            "86": 0,
+            "87": 1,
+            "88": 1,
+            "89": 0,
+            "90": 0,
+            "91": 0,
+            "92": 0,
+            "93": 1,
+            "94": 1,
+            "95": 0,
+            "96": 0,
+            "97": 0,
+            "98": 0,
+            "99": 1,
+            "100": 1,
+            "101": 0,
+            "102": 0,
+            "103": 0,
+            "104": 0,
+            "105": 1,
+            "106": 1,
+            "107": 0,
+            "108": 0,
+            "109": 0,
+            "110": 0,
+            "111": 1,
+            "112": 1,
+            "113": 0,
+            "114": 0,
+            "115": 0,
+            "116": 0
+          },
+          "four_names": [
+            63,
+            69,
+            75,
+            76
+          ],
+          "four_bit_missing_words": [
+            "0000",
+            "0011",
+            "0101",
+            "0110",
+            "1001",
+            "1010"
+          ],
+          "pinned_parities_of_U_V_W": [
+            "000",
+            "011",
+            "101"
+          ],
+          "proposals": [
+            [
+              63,
+              75
+            ],
+            [
+              69,
+              76
+            ]
+          ],
+          "both_orders": [
+            [
+              {
+                "role": "I",
+                "inputs": [
+                  63,
+                  75
+                ],
+                "fresh_output": [
+                  2500,
+                  2501,
+                  2502,
+                  2503,
+                  2504,
+                  2505
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "K",
+                "inputs": [
+                  69,
+                  76
+                ],
+                "fresh_output": [
+                  2506,
+                  2507,
+                  2508,
+                  2509,
+                  2510,
+                  2511
+                ],
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ],
+                "status": "refused"
+              }
+            ],
+            [
+              {
+                "role": "K",
+                "inputs": [
+                  69,
+                  76
+                ],
+                "fresh_output": [
+                  2506,
+                  2507,
+                  2508,
+                  2509,
+                  2510,
+                  2511
+                ],
+                "whole_K1_K2_K3": [
+                  true,
+                  true,
+                  true
+                ],
+                "status": "written"
+              },
+              {
+                "role": "I",
+                "inputs": [
+                  63,
+                  75
+                ],
+                "fresh_output": [
+                  2500,
+                  2501,
+                  2502,
+                  2503,
+                  2504,
+                  2505
+                ],
+                "whole_K1_K2_K3": [
+                  false,
+                  true,
+                  true
+                ],
+                "status": "refused"
+              }
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

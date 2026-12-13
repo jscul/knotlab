@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**637 current results** and 5 superseded ones, from 938 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**644 current results** and 5 superseded ones, from 939 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 198 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 205 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 938 epics with their closures
+- [Epics](#epics): all 939 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -637,6 +637,27 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · Matching all split ranks and initial offers leaves the next meeting open** (`UNTOUCHED-GROUPS-20261212-001-D005`).
   Both tables agree in every split rank and all 28 first offers. Spending the same pair leaves zero versus all 15 meetings between the six remaining old names.
   [proof P001](proofs/UNTOUCHED-GROUPS-20261212-001T/UNTOUCHED-GROUPS-20261212-001T-P001_projection_and_permission/proof.md), [epic closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Paying the unique available proposal in a specified pair reverses the next permissions indefinitely** (`WHICH-CHOICE-20261212-001-D001`).
+  Each paid proposal rules out the next one on its own side, while postponing just that use permits both next proposals together. All finite sets are characterized by these consecutive exclusions and the original incompatibility.
+  [proof P001](proofs/WHICH-CHOICE-20261212-001P/WHICH-CHOICE-20261212-001P-P001_carried_choices/proof.md), [epic closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Two actual competing choices change joint permission on the same new descendants** (`WHICH-CHOICE-20261212-001-D002`).
+  The earliest individual difference takes seven births per history and the earliest joint difference takes eight. Three common births are necessary for the joint test even from arbitrary earlier stages.
+  [proof P001](proofs/WHICH-CHOICE-20261212-001P/WHICH-CHOICE-20261212-001P-P001_carried_choices/proof.md), [epic closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · An interruption can supply both alternatives of the next choice** (`WHICH-CHOICE-20261212-001-D003`).
+  Both new alternatives together need the earlier decision postponed. Three-birth and four-birth returns concatenate in any prescribed sequence of lengths, though the asymmetric four-birth design has only one intact return.
+  [proof P001](proofs/WHICH-CHOICE-20261212-001P/WHICH-CHOICE-20261212-001P-P001_carried_choices/proof.md), [epic closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Every past decision can remain individually readable and collectively consequential** (`WHICH-CHOICE-20261212-001-D004`).
+  One infinite order can spend every name and repeatedly read and refresh every earlier record. A list of two requests per continuing or positive record can be refused as a whole with every proper sublist permitted.
+  [proof P001](proofs/WHICH-CHOICE-20261212-001P/WHICH-CHOICE-20261212-001P-P001_carried_choices/proof.md), [epic closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Sizes of the present meeting parts recover the order of earlier decisions** (`WHICH-CHOICE-20261212-001-D005`).
+  One simple size rule recovers the full ordered past. At the prepared choice the relation locates eligible physical inputs even when the original ones are no longer uniquely identifiable.
+  [proof P001](proofs/WHICH-CHOICE-20261212-001P/WHICH-CHOICE-20261212-001P-P001_carried_choices/proof.md), [epic closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Exact permissions separate while all named measurements approach each other** (`WHICH-CHOICE-20261212-001-D006`).
+  The exact whole tables can be arbitrarily close at opposite permissions. For each fixed positive binary precision their nearest roundings eventually agree in the four-extra-replacement construction even though a joint descendant test still differs.
+  [proof P001](proofs/WHICH-CHOICE-20261212-001P/WHICH-CHOICE-20261212-001P-P001_carried_choices/proof.md), [epic closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · A fixed preference can read and reuse a decision at later births without a saved phase** (`WHICH-CHOICE-20261212-001-D007`).
+  All preferred ties permit a continuing record under this construction. Changing the last decision of a prefix changes a later choice and its reversal, with the distinction returning at indefinitely many later positions.
+  [proof P001](proofs/WHICH-CHOICE-20261212-001P/WHICH-CHOICE-20261212-001P-P001_carried_choices/proof.md), [epic closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -2993,4 +3014,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can two counts on each pair predict how growth changes them? (`TWO-COUNTS-20261212-001`) | [closure](proofs/TWO-COUNTS-20261212-001Z/TWO-COUNTS-20261212-001Z-P001_decision/proof.md) | [folder](research/TWO-COUNTS-20261212-001/) |
 | 2026-12-12 | Can one rule recover without being told that a birth intervened? (`UNANNOUNCED-BIRTH-20261212-001`) | [closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md) | [folder](research/UNANNOUNCED-BIRTH-20261212-001/) |
 | 2026-12-12 | Can one birth repeatedly change what untouched groups can do? (`UNTOUCHED-GROUPS-20261212-001`) | [closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md) | [folder](research/UNTOUCHED-GROUPS-20261212-001/) |
+| 2026-12-12 | Can growth pass on which choice it made? (`WHICH-CHOICE-20261212-001`) | [closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md) | [folder](research/WHICH-CHOICE-20261212-001/) |
 

@@ -1,0 +1,21 @@
+# Comparing two actual choices
+
+Use the [registered law](../READ-THE-NEXT-SIX-20261212-001/instrument.md) throughout. The [prior work](prior_work.md) distinguishes the complementary list of missing words from the allowed relation. Keep all available names unless using the proved independent-factor rule. Every choice and proposed preparation in the tests is supplied, so no claim of occurrence under a random weighting follows from discovery. Use the exact complete relation or the proved physical reductions for reference. Time small checks first and cap each run.
+
+## Which choice
+
+An initial stage from one seed offers two **disjoint** input pairs. Each is legal and both orders of the two together fail without a spent input. Follow taking one and taking the other. Fix the names of all common old survivors. Use the same ordered pairs at every later step in the two histories. Match fresh names by the common write and position. Prefer histories in which neither the private survivors of the alternatives nor either alternative's own output is ever used. A test uses only names produced in the common continuation. Separate a different single offer from the stronger case of two disjoint proposals each offered on both sides whose joint permission differs. Check both orders. Prove lower bounds on the length of the common continuation first. Try the shortest fork on a released six with two preparatory births, then three. Keep bounded enumeration by simultaneous name classes if useful. A verified strict witness at a proved minimum suffices. Check also the advisor's independent prediction on the first 13 writes of the earlier 49-birth tape.
+
+Keep one whole matching. Check whether a renaming respecting the inputs, producers and proposed later tests can remove a distinction. Withhold the earlier choice as a separate control. Removing independent spare groups cannot change the test. Distinguish leaving old names out of the final tests, spending all names common to the two stages and spending private survivors under a declared correspondence. Check that no use of these private names is needed to produce the initial difference. If measured tables agree identically under a matching, the [earlier theorem](../OLD-MEETS-NEW-20261212-001/general/proof.md) forbids a discrepancy under that matching. Test the witness against that criterion.
+
+After a first witness seek another transfer through identical births and derive a repeated rule with exact conditions. Separate a non-destructive question about permissions, a legal birth consuming some inputs, and two actual competing choices. Look for a transformation or combination preserving earlier dependence. Distinguish every finite length from a single legal infinite history.
+
+## Interrupted renewal
+
+Within a released six allow one extra in-part birth through four local births. Require a next competing choice still depending on the earlier decision, with the later inputs held fixed and both orders checked when the earlier decision is withheld. An independent spare, an irrelevant extra birth or just a permutation of the same three-birth comparison does not count. Test three disjoint doubles exhausting the original six, with both alternatives using the third double, and separately a birth on the result of the first double. Stop this check at a genuine repair or a complete four-birth refusal. On success test repeated mixed lengths.
+
+## Precision
+
+Give one unit to each distinct missing word. Compare all exchange-loss and disagreement fractions in maximum absolute difference over one matching of all available names. Preserve the marked pair and survivor throughout. Start with the earlier 49-birth construction, varying the three counts as $t,2t-1,2t+1$ and swapping two whole loose pairs at different sites. Compare genuinely distinct histories as well. Test fixed rounding grids and the transfer and renewal controls. Separate exact sufficiency, required precision and runtime.
+
+**Checkpoints.** These are first tests. Continue toward a proof of indefinite reuse or a precise limit. The initial designs were challenged by the advisor, including the separate 13-birth control, mixed lengths and exact ties. Record changed tests before scoring. Review the arguments independently.

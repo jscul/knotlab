@@ -63,3 +63,41 @@ The reverse count can also be large. [One earlier payment](cost/branch.md) can b
 **Scaffolds:** Both weightings, the intervention and matching, the watched losses and the constructed examples are supplied. No growth preference acts in the probability proofs.
 
 **Basket:** Took B442 on causal identity. Compared repeated-knot deletion (FIX-PATTERNS-20261210-001#1), recovering birth order (ORDER-FREE-20261210-001#2) and information per split (FAMILY-SHAPE-20261210-001#1). Recovering order informed #2. Survival from one loss bears more directly on continuing causation.
+
+## Final report as sent
+
+2026-12-13 00:44 PST
+
+**Both draws almost surely produce chains of actual consequences of every finite length.** Whether one chain continues forever is [open under uniform first names](https://github.com/jscul/knotlab/blob/main/research/FREE-CAUSE-20261212-001/turnover/frontier.md) and [ruled out almost surely under uniform legal pairs](https://github.com/jscul/knotlab/blob/main/research/FREE-CAUSE-20261212-001/turnover/pairs.md).
+
+In the [eight-birth example](https://github.com/jscul/knotlab/blob/main/research/FREE-CAUSE-20261212-001/replay/check.md), withholding birth four alone restored all 36 meetings lost at eight. That held after 361 of 370 matched interruptions. Nine erased the effect. Another 90 left a required input unavailable. Each link tests a change in permission. The earlier birth needn’t force the next draw.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt · one endless line | **Status:** Partially successful | With a uniform eligible first name then a uniform partner, every name eventually goes. The chance of an endless line is zero or one. Which remains open. |
+| Local direction · passing between groups | Retire the tested routes | Even a line alternating among pairs, intact sixes and [the prepared tens](https://github.com/jscul/knotlab/blob/main/research/FREE-CAUSE-20261212-001/turnover/ten.md) almost surely ends. |
+| Broader exploration · rhythms and dependence | Searching | Meetings can need both contributions. The tested five- and six-birth returns almost surely end under either draw. |
+| G5 Dynamics · G17 Typical and rare meeting patterns | Capability gained | Under first names one refusal can need arbitrarily many independent earlier choices. Under uniform pairs the [sharp eventual limit is three](https://github.com/jscul/knotlab/blob/main/research/FREE-CAUSE-20261212-001/turnover/price.md). |
+
+The strongest first-name result is that increasingly long stretches occur **inside descendants of the previous stretch**. Across those stretches we verified ancestry. Whether the earlier effect survives too is the gap. Requiring every old name to go before the very next test almost surely ends the chain. One bit can summarize the tested choices, so increasing dependence alone establishes no computational hardness.
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can one loss keep reaching new parts? | 3/3 — Barrier | 2/3 — Testable | Count departures reached from one loss → a decreasing bound or a family defeating it | Selected · deferred |
+| 2 | What minimum record distinguishes the actual cause? | 2/3 — Substantial | 3/3 — Ready | Add shared-name counts to the triple exchange → recover the cause or find another tie | Alternative · deferred |
+
+**STOP** on repeating these preparations. #1 targets the remaining probability question. Start with one continuing collection and one exceptional group. A positive chance of survival from one fixed loss would settle existence with probability one. #2 starts from two groups with identical present possibilities and different causes. It would tell us what a predictor needs.
+
+**Corrections:** None.
+
+**Goals:** G1, G5, G6, G16 and G17 advanced. B443 records #1.
+
+**Assumptions:** A583 added. A582 retained.
+
+**Scaffolds:** We supplied the draws, comparisons and constructed examples. No preference steered the random histories.
+
+**Basket:** Took B442 on causal identity over repeated-knot deletion and birth-order recovery.
+
+[Published study and independent checks](https://github.com/jscul/knotlab/blob/main/research/FREE-CAUSE-20261212-001/decision.md). All five replays reproduced. The tracker found zero problems and 121 warnings on other records. The policy check passed on committed files. An unrelated local instruction edit still fails that check. The native goal is complete after about 58 minutes.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**715 current results** and 5 superseded ones, from 946 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**726 current results** and 5 superseded ones, from 947 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 276 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 287 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 946 epics with their closures
+- [Epics](#epics): all 947 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -778,6 +778,39 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-13 · A prepared earlier choice can matter separately at many later losses** (`FREE-CAUSE-20261212-001-D011`).
   One high payment can be individually necessary at arbitrarily many later losses and the conditional chance of many can approach one under either draw. The separate restorations need not be jointly usable.
   [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · How deep actual branching grows on its own** (`PAY-RETURNS-20261213-001-D001`).
+  Every finite depth of two-child causal branching appears in infinitely many disjoint families almost surely, but no fixed root sustains these blocks forever. The maximum through birth n in the seven-payment test is log₂ log n + O(1) almost surely with separate sibling orders, or log₂ log n − log₂ log log n + O(1) with the specified whole order.
+  [proof P001](proofs/PAY-RETURNS-20261213-001P/PAY-RETURNS-20261213-001P-P001_survival/proof.md), [epic closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A preparation started before the preceding loss** (`PAY-RETURNS-20261213-001-D002`).
+  Two doubles paid early lead to a repeatable return where the specified next three local services have chance 5/119784. The estimate covers one successor recognized from the prefix, with outside competition.
+  [proof P001](proofs/PAY-RETURNS-20261213-001P/PAY-RETURNS-20261213-001P-P001_survival/proof.md), [epic closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A receipt can stop transmitting before it is spent** (`PAY-RETURNS-20261213-001-D003`).
+  An isolated receipt cannot explain a future loss, and with two companions any service in that menu ends the test. The effective ending rate of eight per whole population is sharp.
+  [proof P001](proofs/PAY-RETURNS-20261213-001P/PAY-RETURNS-20261213-001P-P001_survival/proof.md), [epic closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Rebuilding a productive group after replacement** (`PAY-RETURNS-20261213-001-D004`).
+  Before any preparation the expected number of first losses with an actual further effect is below one quarter. At the specified two releases the mean number of distinct second targets is at most 0.758013 across both.
+  [proof P001](proofs/PAY-RETURNS-20261213-001P/PAY-RETURNS-20261213-001P-P001_survival/proof.md), [epic closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · How much one return can supply** (`PAY-RETURNS-20261213-001-D005`).
+  The weighted price through two causal links is at most 0.947504. Including both continuing branches and the specified preparations with arbitrarily many triples gives at most 0.9948792 candidate returns after sterility exclusions, which rules out endless repetition almost surely.
+  [proof P001](proofs/PAY-RETURNS-20261213-001P/PAY-RETURNS-20261213-001P-P001_survival/proof.md), [epic closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Late effects of one fixed loss** (`PAY-RETURNS-20261213-001-D006`).
+  Counts at any fixed positive depth have moments of every order below two, and late arrivals require at least (1−o(1)) log n / log log n links almost surely. The maximal residual outside ordinary physical groups through n births has logarithmic order.
+  [proof P001](proofs/PAY-RETURNS-20261213-001P/PAY-RETURNS-20261213-001P-P001_survival/proof.md), [epic closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · All competing causes of one renewed six** (`PAY-RETURNS-20261213-001-D007`).
+  A growing number of causes can share a growing number of actual further losses with logarithmically many additional returns even after expiry. The specified preparation has a summable price.
+  [proof P001](proofs/PAY-RETURNS-20261213-001P/PAY-RETURNS-20261213-001P-P001_survival/proof.md), [epic closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · How often growth must use a different way to return** (`PAY-RETURNS-20261213-001-D008`).
+  Positive lower average charge is necessary for an endless sequence. Bounded causal lengths of the uncovered passages imply positive lower frequency among the returns, however long the physical waits.
+  [proof P001](proofs/PAY-RETURNS-20261213-001P/PAY-RETURNS-20261213-001P-P001_survival/proof.md), [epic closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Two new losses for every preceding loss** (`PAY-RETURNS-20261213-001-D009`).
+  The children both need their parent and can make two more after the earlier receipt is spent. Reversing the two branches can preserve the present while removing one causal link.
+  [proof P001](proofs/PAY-RETURNS-20261213-001Q/PAY-RETURNS-20261213-001Q-P001_effects/proof.md), [epic closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Arbitrarily many actual children at a single exterior** (`PAY-RETURNS-20261213-001-D010`).
+  The same later loss enables r actual children with all 2^r restorations at one exterior. After preparing r paired fours the conditional expected number of later effects after expiry grows at least logarithmically, but the specified preparation from the root costs exp(−5r log r+O(r)).
+  [proof P001](proofs/PAY-RETURNS-20261213-001Q/PAY-RETURNS-20261213-001Q-P001_effects/proof.md), [epic closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Which earlier losses still have effects after expiry** (`PAY-RETURNS-20261213-001-D011`).
+  One common payment can be used on all histories and after all original receipts are spent, the same k+1 paid losses descend from exactly the selected earlier causes. The 339-versus-none pair separates a positive chance from zero.
+  [proof P001](proofs/PAY-RETURNS-20261213-001Q/PAY-RETURNS-20261213-001Q-P001_effects/proof.md), [epic closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md)
 - **2026-12-13 · A single loss can rebuild a split repeatedly on the same history** (`REBUILD-SPLITS-20261213-001-D001`).
   Each sixteen pays for a fresh preparation. A 59-birth replay has exactly nine immediate restorations among 60 comparisons omitting earlier losing births, and other preparatory payments can matter too.
   [proof P001](proofs/REBUILD-SPLITS-20261213-001P/REBUILD-SPLITS-20261213-001P-P001_renew/proof.md), [epic closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md)
@@ -3232,6 +3265,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can one birth repeatedly change what untouched groups can do? (`UNTOUCHED-GROUPS-20261212-001`) | [closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md) | [folder](research/UNTOUCHED-GROUPS-20261212-001/) |
 | 2026-12-12 | Can growth pass on which choice it made? (`WHICH-CHOICE-20261212-001`) | [closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md) | [folder](research/WHICH-CHOICE-20261212-001/) |
 | 2026-12-13 | Can one loss keep reaching new parts? (`FIRST-DEPARTURE-20261213-001`) | [closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md) | [folder](research/FIRST-DEPARTURE-20261213-001/) |
+| 2026-12-13 | Can a fresh six pay for its own returns? (`PAY-RETURNS-20261213-001`) | [closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md) | [folder](research/PAY-RETURNS-20261213-001/) |
 | 2026-12-13 | Can one line rebuild the ability to split? (`REBUILD-SPLITS-20261213-001`) | [closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md) | [folder](research/REBUILD-SPLITS-20261213-001/) |
 | 2026-12-13 | What can growth forget while keeping its permitted future? (`REMEMBER-CAUSES-20261213-001`) | [closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/REMEMBER-CAUSES-20261213-001/) |
 | 2026-12-13 | Can a usable cause replenish the next one? (`RENEW-CAUSES-20261213-001`) | [closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/RENEW-CAUSES-20261213-001/) |

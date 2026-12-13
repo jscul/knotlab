@@ -1,0 +1,7 @@
+# The price of replacing every old name by a return
+
+For the [delayed calculation](../lasting/renewal.md) retain the requirement of complete spending of the two sending groups and of every name present before report $j$, strictly before its read at $2j+2$. Keep a fixed matching of all proposals at each omission. Relax the number of complete passes before the read. Compare width and cumulative births by report $n$, and the largest cost of a single occasion. Seek sharp order bounds for all $n$, permitting unequal gaps.
+
+Use depths $4,7$. At a first cleanup finish the new work from that comparison as above. On the following occasion also finish all previously reserved groups except pending receipts. At the end of each initial cleanup date its new idle groups by that occasion $i$. Keep these mixed fives and sixes intact until the cleanup at $2i+2$. Then replace them internally by three new groups per group. This includes the residual five after the delayed use of a terminal. Keep a receipt aside until its own read, then replace it. Compare moving half of each batch one occasion earlier. No age is given to a predictor of unlabelled patterns.
+
+Test what information survives up to renaming in the synchronized version. Compare the number of complete present patterns at a known cut with the number of distinct future responses. Do not treat a timing-dependent obstruction as a lower bound for other ways of producing patterns. Keep the number of required bits, the size of the available population and the work of a specific method separate.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**653 current results** and 5 superseded ones, from 940 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**664 current results** and 5 superseded ones, from 941 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 214 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 225 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 940 epics with their closures
+- [Epics](#epics): all 941 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -541,6 +541,39 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · Effect of the third mark on common births** (`MEETINGS-AND-RETURNS-20261212-001-D006`).
   Removing the third mark leaves the first common births intact and removes 4j+4k−2 distinct children per first birth. At the first indices this removes 20,160 common births.
   [proof P001](proofs/MEETINGS-AND-RETURNS-20261212-001R/MEETINGS-AND-RETURNS-20261212-001R-P001_influence/proof.md), [epic closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · The same two later payments keep opposite permissions after complete sender replacement** (`MOVE-CHOICES-20261212-001-D001`).
+  After all 46 earlier sender names and all 138 replacements go, only one of the two fixed proposals can be paid, opposite on the two histories. Withholding the first public report restores both together in either order.
+  [proof P001](proofs/MOVE-CHOICES-20261212-001P/MOVE-CHOICES-20261212-001P-P001_turnover/proof.md), [epic closure](proofs/MOVE-CHOICES-20261212-001Z/MOVE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · The last receiver name obstructs omission until the earlier preparation changes** (`MOVE-CHOICES-20261212-001-D002`).
+  Spending the singleton reinstates the exclusion even in the omission. The alternative preparation lets its eleven effective names turn over repeatedly with the same omission control.
+  [proof P001](proofs/MOVE-CHOICES-20261212-001P/MOVE-CHOICES-20261212-001P-P001_turnover/proof.md), [epic closure](proofs/MOVE-CHOICES-20261212-001Z/MOVE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · A paid result can matter again after every earlier name is gone** (`MOVE-CHOICES-20261212-001-D003`).
+  After every pre-payment name has gone, each report excludes a delayed payment and changes a new result which returns in turn. Exactly n minus max(0, floor((n-2)/2)) bits predict all future reports at known n.
+  [proof P001](proofs/MOVE-CHOICES-20261212-001P/MOVE-CHOICES-20261212-001P-P001_turnover/proof.md), [epic closure](proofs/MOVE-CHOICES-20261212-001Z/MOVE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Two unequal returns can meet repeatedly without preset meeting times** (`MOVE-CHOICES-20261212-001-D004`).
+  Every maximal preferred history reaches every meeting, with the first shared answer possible at birth 64, 74 or 76. At each odd meeting either actual deposit is necessary for exclusive permission, even on ties.
+  [proof P001](proofs/MOVE-CHOICES-20261212-001P/MOVE-CHOICES-20261212-001P-P001_turnover/proof.md), [epic closure](proofs/MOVE-CHOICES-20261212-001Z/MOVE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Even overlapping internal replacements cannot continue down one random line** (`MOVE-CHOICES-20261212-001-D005`).
+  The chance of h complete parents from a specified intact six is bounded by (40/19)(199/200)^h, even with concurrent unfinished generations and retrospective choice of child. Almost surely no such infinite line exists.
+  [proof P001](proofs/MOVE-CHOICES-20261212-001P/MOVE-CHOICES-20261212-001P-P001_turnover/proof.md), [epic closure](proofs/MOVE-CHOICES-20261212-001Z/MOVE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Finite replacement calculations recur under one weighting** (`MOVE-CHOICES-20261212-001-D006`).
+  Every fixed finite post-seed-double calculation occurs on separate parts infinitely often almost surely under the first weighting. Under uniform pairs only finitely many physical producers ever have two internal doubles almost surely.
+  [proof P001](proofs/MOVE-CHOICES-20261212-001P/MOVE-CHOICES-20261212-001P-P001_turnover/proof.md), [epic closure](proofs/MOVE-CHOICES-20261212-001Z/MOVE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · The turnover deadlines fix a sharp growth exponent** (`MOVE-CHOICES-20261212-001-D007`).
+  Available names and cumulative births have sharp order n^(log_2 3). With a prescribed schedule the maximum cost of one occasion through n can also have optimal order n^(log_2(3/2)).
+  [proof P001](proofs/MOVE-CHOICES-20261212-001P/MOVE-CHOICES-20261212-001P-P001_turnover/proof.md), [epic closure](proofs/MOVE-CHOICES-20261212-001Z/MOVE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · A synchronized optimal schedule can forget the order** (`MOVE-CHOICES-20261212-001-D008`).
+  The histories with ones only at 10 and 11 or only at 12 and 13 have isomorphic complete present relations at cleanup 16. A common zero continuation first separates their reports at 22.
+  [proof P001](proofs/MOVE-CHOICES-20261212-001P/MOVE-CHOICES-20261212-001P-P001_turnover/proof.md), [epic closure](proofs/MOVE-CHOICES-20261212-001Z/MOVE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Two lengths keep the raw history legible at optimal cumulative order** (`MOVE-CHOICES-20261212-001-D009`).
+  The ordered raw word is determined even partway through a replacement and all ties give the same committed word and numerical reports. Only consistent physical matches guarantee the actual-name intervention.
+  [proof P001](proofs/MOVE-CHOICES-20261212-001P/MOVE-CHOICES-20261212-001P-P001_turnover/proof.md), [epic closure](proofs/MOVE-CHOICES-20261212-001Z/MOVE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Widths alone cost more than widths and counts** (`MOVE-CHOICES-20261212-001-D010`).
+  Reading all n bits from widths alone requires at least order n squared names. From widths and counts the two-length construction needs order n^(log_2 3) names and permits decoding in O(N squared) bit operations and O(N) bits of storage, excluding the work to obtain counts.
+  [proof P001](proofs/MOVE-CHOICES-20261212-001P/MOVE-CHOICES-20261212-001P-P001_turnover/proof.md), [epic closure](proofs/MOVE-CHOICES-20261212-001Z/MOVE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Fixed measurement precision can miss the surviving permission** (`MOVE-CHOICES-20261212-001-D011`).
+  An exchange of grown groups can preserve both rounded tables at any fixed positive precision while exchanging the permitted and refused named offers. The exact tables still differ.
+  [proof P001](proofs/MOVE-CHOICES-20261212-001P/MOVE-CHOICES-20261212-001P-P001_turnover/proof.md), [epic closure](proofs/MOVE-CHOICES-20261212-001Z/MOVE-CHOICES-20261212-001Z-P001_decision/proof.md)
 - **2026-12-12 · Two exact fractions on every available pair identify the named missing relation** (`OLD-MEETS-NEW-20261212-001-D001`).
   Any matching preserving both complete tables preserves the normalized typed tree and all its physical signs. All future pair measurements therefore agree under the same choices and the same correspondence of surviving names.
   [proof P001](proofs/OLD-MEETS-NEW-20261212-001P/OLD-MEETS-NEW-20261212-001P-P001_next_meetings/proof.md), [epic closure](proofs/OLD-MEETS-NEW-20261212-001Z/OLD-MEETS-NEW-20261212-001Z-P001_decision/proof.md)
@@ -3034,6 +3067,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can other births change the future of the same group? (`FIXED-PARENTS-20261212-001`) | [closure](proofs/FIXED-PARENTS-20261212-001Z/FIXED-PARENTS-20261212-001Z-P001_decision/proof.md) | [folder](research/FIXED-PARENTS-20261212-001/) |
 | 2026-12-12 | Is one loss needed for the next? (`LOSS-DEPENDENCE-20261212-001`) | [closure](proofs/LOSS-DEPENDENCE-20261212-001Z/LOSS-DEPENDENCE-20261212-001Z-P001_decision/proof.md) | [folder](research/LOSS-DEPENDENCE-20261212-001/) |
 | 2026-12-12 | Can a meeting change what can happen later? (`MEETINGS-AND-RETURNS-20261212-001`) | [closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md) | [folder](research/MEETINGS-AND-RETURNS-20261212-001/) |
+| 2026-12-12 | Can growth keep using a decision after spending both senders? (`MOVE-CHOICES-20261212-001`) | [closure](proofs/MOVE-CHOICES-20261212-001Z/MOVE-CHOICES-20261212-001Z-P001_decision/proof.md) | [folder](research/MOVE-CHOICES-20261212-001/) |
 | 2026-12-12 | Can a survivor meet a new name? (`OLD-MEETS-NEW-20261212-001`) | [closure](proofs/OLD-MEETS-NEW-20261212-001Z/OLD-MEETS-NEW-20261212-001Z-P001_decision/proof.md) | [folder](research/OLD-MEETS-NEW-20261212-001/) |
 | 2026-12-12 | Can random growth keep exposing an earlier choice? (`RANDOM-DIFFERENCES-20261212-001`) | [closure](proofs/RANDOM-DIFFERENCES-20261212-001Z/RANDOM-DIFFERENCES-20261212-001Z-P001_decision/proof.md) | [folder](research/RANDOM-DIFFERENCES-20261212-001/) |
 | 2026-12-12 | Can the current pattern identify the group that renews a choice? (`READ-THE-NEXT-SIX-20261212-001`) | [closure](proofs/READ-THE-NEXT-SIX-20261212-001Z/READ-THE-NEXT-SIX-20261212-001Z-P001_decision/proof.md) | [folder](research/READ-THE-NEXT-SIX-20261212-001/) |

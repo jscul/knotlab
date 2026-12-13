@@ -643,6 +643,7 @@ evidence: results and their status come from the records each entry links.
 | [A585](#a585--what-counts-as-rebuilding-a-split-from-an-actual-loss) | What counts as rebuilding a split from an actual loss | scaffold | Assumed |
 | [A586](#a586--what-we-allow-an-observer-of-earlier-causes-to-keep) | What we allow an observer of earlier causes to keep | scaffold | Assumed |
 | [A587](#a587--when-several-earlier-losses-can-still-matter) | When several earlier losses can still matter | scaffold | Assumed |
+| [A588](#a588--what-counts-as-coming-back-to-a-newly-released-six) | What counts as coming back to a newly released six | scaffold | Assumed |
 
 ## Entries
 
@@ -10508,4 +10509,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The bounds with first names include choices made in hindsight, except where a restricted observer is specified. A continuing line would have to return to parts of bounded size and evade the stated loss estimates. Arbitrarily many actual earlier causes can reach one six. The price of the specific preparation is included. A separate comparison admits either order of the disjoint payments making the triples and the loss that uses the two sixes. Both orders can follow from the same fixed earlier loss.
 - **Challenge.** Change the drawing, lift the restrictions on successive intervening losses and the partner's contribution, or count all the ways to replace the incoming causes at successive small parts. Test real shared receipts and competing draws. Do not assume that separate explanations give independent trials.
 - **History.**
+  - 2026-12-13 · [Can a fresh six pay for its own returns?](../research/PAY-RETURNS-20261213-001/decision.md). Counting each payment once gives a decreasing bound for a new six through two links and selected longer routes, even with shared preparations. Distinct causes at one observed return still need their own tests.
   - 2026-12-13 · [Can a usable cause replenish the next one?](../research/RENEW-CAUSES-20261213-001/decision.md). The control drawing uniform legal pairs already rules out an infinite line. The lead drawing is open.
+
+### A588 · What counts as coming back to a newly released six
+
+**Assumed** · 2026-12-13 · scaffold
+
+- **Statement.** Keep the eight-name law (A525), the individual omission test (A583), both drawings (A584) and the pooled count (A587). Lead with a uniform eligible name and then a uniform legal partner. At a new independent six of names from one payment, require the missing words to be exactly the mixed words of even parity. Begin with one earlier loss whose six new names are outside and still unused. A return on a line requires at least one new actual causal link. The next link has to occur inside the new six's descendants. Keep every intervening payment on the physical history. A release elsewhere or a repeated observation of the same waiting cause is insufficient.
+- **Why.** Counting work from a release charges preparations that can be invisible at a later loss. This tests an observation of growth. No name, pair or order of service receives a preference.
+- **Rests on it.** The decreasing count covers all preparations through two links and the precise additional routes in the [continuation proof](../research/PAY-RETURNS-20261213-001/accounting/continuing.md). When a proof allows one later choice inside a part, use one fixed instruction based only on the history so far. The [bound on all other returns](../research/PAY-RETURNS-20261213-001/accounting/budget.md) prices these choices at first release. Extra marks, deadlines, numerical weights and the prescribed orders are tests. A named order with two children per loss and an order with advance preparation give no probability-one or positive-survival result. The [two branching tests](../research/PAY-RETURNS-20261213-001/accounting/occurrence.md) begin at separate pair redemptions. Observe either one ordered list across the family or seven local payments per parent with separate child families free to act in either order. The rates refer to those observations only. Neither changes a draw.
+- **Challenge.** Count all competing ways to continue in the part with the receipt, including choices made after seeing the subsequent draws. Replace an untouched six by an arbitrary part at a bounded visit. Dropping the discount for redeeming pairs makes the present estimate exceed one. The other drawing, uniform legal pairs, already excludes every infinite line.
+- **History.**
+  - 2026-12-13 · [Can a fresh six pay for its own returns?](../research/PAY-RETURNS-20261213-001/decision.md). The rule for counting is open to challenge. The general question with uniform first names remains open.

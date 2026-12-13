@@ -634,6 +634,7 @@ evidence: results and their status come from the records each entry links.
 | [A576](#a576--follow-the-group-left-intact-by-either-choice) | Follow the group left intact by either choice | scaffold | Assumed |
 | [A577](#a577--read-exchanges-and-prefer-the-group-that-can-renew-a-choice) | Read exchanges and prefer the group that can renew a choice | scaffold | Assumed |
 | [A578](#a578--predict-the-next-measurements-using-only-the-present-pair-measurements) | Predict the next measurements using only the present pair measurements | scaffold | Assumed |
+| [A579](#a579--read-a-survivors-next-permission-from-all-present-pair-measurements) | Read a survivor's next permission from all present pair measurements | scaffold | Assumed |
 
 ## Entries
 
@@ -9779,6 +9780,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The law, observation, meaning of continued production and weightings are chosen. A split is an exact product of missing words on disjoint lists of available names. Each part is followed with its descendants. There is only one binding on the allowed words.
 - **Challenge.** Ask for separately bound readings or for daughters able to meet again. Vary the partner draw or allow some eligible names zero weight. Test the arrangement of the written knots by the cost of ruling out an impossible word.
 - **History.**
+  - 2026-12-12 · [Can a survivor meet a new name?](../research/OLD-MEETS-NEW-20261212-001/decision.md). No weighting of birth orders is needed to recover the complete permission and measurement update from the two current fractions. Predicting what can be chosen supplies no preference among choices.
   - 2026-12-12 · [Can two counts on each pair predict how growth changes them?](../research/TWO-COUNTS-20261212-001/decision.md). The next measurements among the six new names are determined by the present pair counts under every legal order. No weighting of histories is needed for this result.
   - 2026-12-12 · [Can growth find the next choice?](../research/READ-THE-NEXT-SIX-20261212-001/decision.md). Under uniform eligible first names then uniform legal partners, every finite length of the three-birth renewal recurs infinitely often almost surely. No single line continues these particular immediate returns forever almost surely. This uses separate local futures after release.
   - 2026-12-12 · [Drawing the same pairs after different beginnings](../research/RANDOM-DIFFERENCES-20261212-001/decision.md). Challenged the weighting in the last six and descendants. Newly divided consecutive outputs occur only finitely often almost surely under either draw. Inherited divisions can recur without end with positive probability under uniform first names, while uniform pairs give only finitely many almost surely.
@@ -10374,6 +10376,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Under the preference, two preparations and a resolution repeat indefinitely from the first usable six. The exchange geometry recovers the whole preferred relation. On unrestricted histories it still recognizes every current meeting, but an additional count is needed to distinguish two sixes with different futures. All finite lengths of renewal occur almost surely under the stated first-name weighting.
 - **Challenge.** Change which ties may be neglected or how names are drawn. Ask whether the two counts together suffice to update the comparison without retaining the full missing list. The 41-birth example, fixed exterior tests, matched postponements, selected pairs of trial inputs and tie replays are supplied comparisons. The preference is global and can leave other legal groups idle.
 - **History.**
+  - 2026-12-12 · [Can a survivor meet a new name?](../research/OLD-MEETS-NEW-20261212-001/decision.md). Comparisons with the other names distinguish the one-zero requirement from the ordinary parity equation even at the tied 49-birth example. All named missing words are recoverable, without the preference for a renewing group.
   - 2026-12-12 · [Can two counts on each pair predict how growth changes them?](../research/TWO-COUNTS-20261212-001/decision.md). The two counts recover both common input counts, including when an isolated pair has no third correlate. They determine the complete update through the tenth birth and in any acting part with up to eighteen names. The unrestricted update involving survivors stays open.
   - 2026-12-12 · [Can growth find the next choice?](../research/READ-THE-NEXT-SIX-20261212-001/decision.md). The predictions use the original law, including when the control steps outside the preference. No conclusion on physical space or a single infinite unaided line of these returns.
 
@@ -10386,4 +10389,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The two measurements always predict both numbers among the new six and their unequal share with survivors. They give the whole update through birth ten and for a birth in a part with up to eighteen available names, regardless of age. Certain larger families also admit reconstruction.
 - **Challenge.** Seek two reachable patterns with the same two measurements on every corresponding pair, but different updates of a survivor after corresponding births. For comparison count sets of settings on up to four names that work with the same exterior. This added measurement always suffices for one update. Its own continued update is a separate question.
 - **History.**
+  - 2026-12-12 · [Can a survivor meet a new name?](../research/OLD-MEETS-NEW-20261212-001/decision.md). Answered positively at every finite stage of this law. The two fractions determine the entire named relation, and hence both fractions on every pair after a specified legal birth. This uses the physical signs and one matching for all names.
   - 2026-12-12 · [Can two counts on each pair predict how growth changes them?](../research/TWO-COUNTS-20261212-001/decision.md). The 41-birth contrast defeats the first count alone. The 18-birth comparison defeats using just the chosen pair. Neither defeats both counts on the whole pattern. The finite lists, additional common settings, and deliberately chosen replays serve as controls. No frequency under free growth is inferred.
+
+### A579 · Read a survivor's next permission from all present pair measurements
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Under A525, A577 and A578, use one unit per distinct missing word. Give the exact exchange-loss and unequal-letter fractions for every pair of available names. Keep one correspondence of all names, the proposed legal pair and each survivor. The test asks which surviving names can meet a fresh name after that birth. No previous grouping, history, outside setting or future preference is given.
+- **Why.** A relationship which looks the same in isolation may play a different part in the whole pattern. The all-half case gives a direct test even when three products tie.
+- **Rests on it.** The complete named relation and both fractions after every proposed birth are proved to be determined for all finite reachable histories of this law. The choice of measurements, their exact precision and the eight-name law delimit that theorem. The result supplies no choice of birth and no guarantee that one line of productive choices continues.
+- **Challenge.** Test the dependence on precision by asking whether the two full tables can come arbitrarily close under one matching while giving opposite permissions. Alternatively change the law and require a new sign and grouping proof. An arbitrary list of missing words need not be recoverable.
+- **History.**
+  - 2026-12-12 · [Can a survivor meet a new name?](../research/OLD-MEETS-NEW-20261212-001/decision.md). The measured reader resolved the 49-birth comparison and a second tie in a 132-birth construction. In a ten-birth control, 507 readings inside two branches missed a distinction recovered by the whole pattern. The specific histories and temporary roots test the argument. No weighting of histories is used.

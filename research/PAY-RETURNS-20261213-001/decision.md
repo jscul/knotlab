@@ -50,3 +50,45 @@ The same 132 names with exactly the same present admit [339 opportunities versus
 **Scaffolds:** The eight-name law, two drawings, selected orders and observation rules. The charges and auxiliary clocks change no draw.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 considered. Neither taken. The second bears on erased order. The returned 24 bears directly on survival.
+
+## Final report as sent
+
+2026-12-13 15:35 PST
+
+**One random history from one knot almost surely contains causal branching to every finite depth.** The starting loss changes. Whether one fixed loss can keep going forever remains open under uniform choice of an eligible name, then a legal partner.
+
+One loss causes two more. Omit the first birth and replay the rest on the same names. At each child, a meeting that was lost stays possible. Both children can repeat this after two of the parent’s six new names are spent.
+
+[Every finite depth recurs infinitely often](https://github.com/jscul/knotlab/blob/main/research/PAY-RETURNS-20261213-001/accounting/occurrence.md). For the tested seven-birth pattern, letting siblings proceed independently, the greatest depth by birth \(n\) is almost surely \(\log_2\log n+O(1)\). [One prescribed order](https://github.com/jscul/knotlab/blob/main/research/PAY-RETURNS-20261213-001/returns/another.md) branches forever.
+
+From an unprepared group of six, the [covered routes](https://github.com/jscul/knotlab/blob/main/research/PAY-RETURNS-20261213-001/accounting/continuing.md) give at most **0.9948792 candidate returns in expectation**, including preparation, waits and outside competition. The bound applies again after replacement. These routes die out almost surely, even in hindsight. Under [uniform legal pairs](https://github.com/jscul/knotlab/blob/main/research/FREE-CAUSE-20261212-001/turnover/pairs.md), every line dies out almost surely.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Survival from one loss | **Status:** Partially successful | Proved extinction for the covered returns |
+| More prescribed orders | Practically exhausted | They miss competition among successors |
+| Unrestricted growth | Searching | A small part can return already prepared |
+| G5 Dynamics | Capability gained | Causal branching recurs without steering |
+
+Two histories with the [same present](https://github.com/jscul/knotlab/blob/main/research/PAY-RETURNS-20261213-001/memory/price.md) hid 339 possible next uses of an earlier loss versus none. Only the first history could carry its effect past replacement. [Different intervals and shared causes](https://github.com/jscul/knotlab/blob/main/research/PAY-RETURNS-20261213-001/replay/check.md) also work.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Count all successors in the [returned 24 names](https://github.com/jscul/knotlab/blob/main/research/PAY-RETURNS-20261213-001/returns/advance.md) | 3/3 — Barrier | 2/3 — Testable | Include earlier preparation → reusable bound or paid counterexample | Selected · deferred |
+| 2 | Measure how much order one present hides | 2/3 — Substantial | 2/3 — Testable | Compare matched orders → bound their shares | Alternative · deferred |
+
+In the group of 24, two preparations can precede the loss. The bound covers one successor identified as growth unfolds. **#1 tests whether choosing among all later successes changes the answer.** A small group can also return without releasing a fresh six.
+
+**Corrections:** None to earlier results.
+
+**Goals:** G5, G6 and G17 advanced. B447 closed at this boundary. B448 records #1.
+
+**Assumptions:** [A588](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a588--what-counts-as-coming-back-to-a-newly-released-six) records the return tests. A587 counts each payment once.
+
+**Scaffolds:** Two drawings and chosen observation rules. No observation steered growth.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 address survival less directly.
+
+[Published record](https://github.com/jscul/knotlab/blob/main/research/PAY-RETURNS-20261213-001/decision.md) verified. Tracker checks found zero problems and 121 unrelated warnings. The policy check passed on committed files. An unrelated local skill edit still fails it.

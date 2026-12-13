@@ -92,3 +92,5 @@ The sharpest limit came [after 41 births](https://github.com/jscul/knotlab/blob/
 **Assumptions:** A525, A573 and A576 retained. A577 added.
 
 **Scaffolds:** The eight-name law, the weighting, the extra preference and the chosen control histories.
+
+**Codex goal:** Complete in about 45 minutes.

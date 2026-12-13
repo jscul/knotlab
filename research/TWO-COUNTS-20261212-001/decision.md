@@ -51,3 +51,41 @@ For the **permission** of a meeting between old and new, only whether the three-
 **Scaffolds:** The two chosen shares weight each missing word equally. The common-setting queries, reduced descriptions and specific replays are comparisons. The two-number predictor gets none of them as extra input. No weighting over histories.
 
 **Basket:** B437 taken. Repairing a missed return in the earlier [directions](../READ-THE-NEXT-SIX-20261212-001/decision.md) could extend a particular history but would leave the predictive question unanswered.
+
+## Final report as sent
+
+2026-12-12 17:56 PST
+
+**The relationships carry part of the growth law forward.** At every finite stage of the eight-name law, the two fractions on all pairs and a chosen legal birth predict both fractions between any two new names. They also give the factor by which the missing list grows. An old and a new name differ in exactly half the new missing words. [Proof](https://github.com/jscul/knotlab/blob/main/research/TWO-COUNTS-20261212-001/transfer/proof.md)
+
+The rest of the pattern matters. In one history, exchanging either of two pairs leaves the missing list unchanged. In both pairs the letters differ in two thirds of the missing words. Yet spending one gives an unequal share of **8/15** on the new six and spending the other gives **12/23**. The full comparison recovers how often 00 and 11 are both missing with the other letters held fixed. That explains the difference.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| B437 · Complete update | **Status:** Partially successful | Every birth through ten, and any acting part of up to 18 names at any age |
+| Local direction · Which meetings remain possible? | Continue | One hidden restriction remains for old and new |
+| Broader exploration · Repeated prediction | Known alternatives | Common settings on up to four old names suffice for one step |
+| G16 · Learning the rules behind what a system allows | Capability gained | Some predictions hold at every size |
+
+[All 1,104 initial choices and the 41-birth control passed](https://github.com/jscul/knotlab/blob/main/research/TWO-COUNTS-20261212-001/first/check.md). The [larger checks](https://github.com/jscul/knotlab/blob/main/research/TWO-COUNTS-20261212-001/decision.md) preserved the same surviving names across histories and symmetries. The two numbers even recover the whole missing list for [arbitrarily many mixed sixes with exactly one odd six per word](https://github.com/jscul/knotlab/blob/main/research/TWO-COUNTS-20261212-001/hidden/divisions.md).
+
+**The full update involving surviving names remains open.** Take the two spent names and one survivor. If any pair among those three differs in more than half the missing words, we can tell whether that survivor may meet a new name. When all three shares equal half, a [49-birth replay](https://github.com/jscul/knotlab/blob/main/research/TWO-COUNTS-20261212-001/reduced/control.md) defeats a simpler comparison. The unresolved case involves a hidden requirement that exactly one branch value be zero. No counterexample to the full two-number rule appeared.
+
+This shows how relationships can carry information into the next birth. It leaves open whether they can do so indefinitely and which birth gets chosen.
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can an old name meet a new one? | 3/3 — Barrier | 2/3 — Testable | Use all entries in the tied family → locate that restriction or replay a mismatch | Selected · deferred |
+| 2 | Can two survivors still meet? | 2/3 — Substantial | 2/3 — Testable | Extend the nine-birth refusal → a criterion there or a mismatch | Alternative · deferred |
+
+I’d prioritize #1 because it isolates one cause of refusal. #2 requires tracking two proposals together. **Stopped at the requested bounded outcome.**
+
+**Corrections:** None. The tracker found zero problems and 122 warnings, including the deferred follow-up. A wider policy check failed on an unrelated local edit and passed on committed files.
+
+**Goals:** B437 Codex goal complete in about 43 minutes. G1, G5 and G16 advanced. B438 records #1.
+
+**Assumptions:** A578 added. A525 and A577 retained.
+
+**Scaffolds:** Missing words count equally. The chosen replays and extra counts are controls. No weighting of histories.

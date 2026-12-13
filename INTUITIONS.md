@@ -152,6 +152,7 @@ PYTHONPATH=tools python3 -m knotlab demo
   - [13.2 How a word becomes impossible](#132-how-a-word-becomes-impossible)
   - [13.3 Reading one distinction as the answer](#133-reading-one-distinction-as-the-answer)
   - [13.4 Is this logic itself?](#134-is-this-logic-itself)
+  - [13.5 What the pairs remember](#135-what-the-pairs-remember)
 - [Glossary](#glossary)
 
 ## Chapter 1. Bits and rules
@@ -6720,6 +6721,7 @@ fault belongs to the three together.
 - [13.2 How a word becomes impossible](#132-how-a-word-becomes-impossible) follows a word that still had a completion at one birth and lost its last one at another.
 - [13.3 Reading one distinction as the answer](#133-reading-one-distinction-as-the-answer) asks a grown knot for an output and compares its answers with those of a supplied adder.
 - [13.4 Is this logic itself?](#134-is-this-logic-itself) asks how far a description in terms of possibilities can take us.
+- [13.5 What the pairs remember](#135-what-the-pairs-remember) recovers what the whole pattern forbids by asking two questions about each pair.
 
 **The intuition.** To ask whether a conclusion follows, try to keep the
 assumptions and make the conclusion false. If you can do it, you have found
@@ -6851,6 +6853,82 @@ new knot can change the answer to the same question. Whether every aspect of
 logic can be recovered from possibilities alone is open. Even for these
 small examples, someone must specify the distinctions, the assumptions
 and the question before a list of possible words can answer it.
+
+### 13.5 What the pairs remember
+
+**Four answers every time.** Pick any two distinctions in the pattern we
+are about to grow. Ask which values they can have together. The answer is
+always `00`, `01`, `10` and `11`. How could we ever learn what the whole
+pattern forbids by looking at pairs?
+
+**Two questions about a pair.** Read all the available distinctions in a
+fixed order. A word is missing if no allowed state gives that word. Count
+each missing word once and ask the same two questions about every pair.
+
+1. In what fraction of the missing words would exchanging the two letters
+   make the word possible?
+2. In what fraction are the two letters different?
+
+Changing a word and making it possible are two different things. We can
+see the difference after a single birth.
+
+**One birth.** Start with eight distinctions. Allow a word if it has an
+odd number of ones or if its letters are all alike. At each birth use two
+available distinctions and six fresh ones in a new knot with the same rule.
+Forget the two used distinctions. A word on the remaining names is possible
+if some choice of the two forgotten letters works for both the old pattern
+and the new knot. Keep the birth only if the result passes the
+[knot test](#chapter-2-the-knot-test).
+
+Read the six names left from the start, then the six fresh names. Try
+`100000 011000`. The first six need the forgotten letters to be alike to
+make an odd total. The second six need them to differ. So the word is missing.
+
+- Exchange letters 1 and 2. The word becomes `010000 011000`. The two
+  requirements still disagree.
+- Exchange letters 1 and 7. The word becomes `000000 111000`. Now `00`
+  works for the forgotten letters. The first knot has all zeros and the
+  second has three ones.
+
+**Recover the two sixes.** A word is missing exactly when each six contains
+both letters and one six has an odd number of ones while the other has an
+even number. There are 32 odd choices and 30 even choices once we leave out
+the two with all letters alike. Either six can be the odd one. That gives
+2 × 32 × 30 = 1,920 missing words.
+
+| Where the two names belong | Exchange makes the word possible | Letters differ |
+| --- | ---: | ---: |
+| In the same six | 0 / 1,920 | 992 / 1,920 |
+| In different sixes | 60 / 1,920 | 960 / 1,920 |
+
+Now mix up the names and hide which six each came from. Pick one name.
+The five others for which the first count is zero belong with it. That
+recovers the grouping. Applying the odd and even test to those two sixes
+gives us every missing word again. We never had to decide which six came first.
+
+**What keeps working.** After **every finite history** of this eight-name
+law, the two exact fractions for every named pair together determine the
+whole list of possible and impossible words. The grouping gets harder to
+read. In [one ten-birth example](research/OLD-MEETS-NEW-20261212-001/fair/replay.md),
+all 507 comparisons within two parts stayed the same when each part's
+number of ones was fixed to be odd or even. Comparisons with the remaining
+names revealed how the parts were bound.
+
+From that list we can test which pairs growth may use next. Choose one
+legal pair and we can work out both fractions again for every pair now
+available. Repeat for any finite sequence of choices.
+The [proof](research/OLD-MEETS-NEW-20261212-001/general/proof.md)
+and its [review within the study](research/OLD-MEETS-NEW-20261212-001/review/referee.md)
+cover the stated law. External replication and a check by a proof assistant
+remain open.
+
+**The intuition.** What two parts seem to have forgotten can survive in
+their relationships with the rest. The law matters. On four names, try
+forbidding all words with an even number of ones, then try forbidding all
+those with an odd number. Every pair gives the same two fractions in both
+cases, zero and one half, yet the two lists are disjoint. Even where the
+fractions recover the whole present, they leave open which past occurred
+and which permitted birth will happen next.
 
 ## Glossary
 

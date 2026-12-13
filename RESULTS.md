@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**702 current results** and 5 superseded ones, from 945 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**715 current results** and 5 superseded ones, from 946 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 263 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 276 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 945 epics with their closures
+- [Epics](#epics): all 946 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -832,6 +832,45 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-13 · Growing ambiguity survives the eventual use of every name** (`REMEMBER-CAUSES-20261213-001-D009`).
   At successive actual losses the number of hidden answers about the same refused pair grows without bound. Each particular omission ends when its receipt is used and the continuing schedule is chosen.
   [proof P001](proofs/REMEMBER-CAUSES-20261213-001Q/REMEMBER-CAUSES-20261213-001Q-P001_explanations/proof.md), [epic closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · The order of preparation changes the expected number of children at birth** (`RENEW-CAUSES-20261213-001-D001`).
+  From one fixed earlier loss, the upper limit on the mean direct count before the pairings is at most 1267/1375, while the mean after pairing grows without bound. The latter specified family costs exp(−5r log r + O(r)).
+  [proof P001](proofs/RENEW-CAUSES-20261213-001P/RENEW-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Expected direct children stay bounded before the triples are prepared** (`RENEW-CAUSES-20261213-001-D002`).
+  Across every watch in the family the expected count of direct successors is bounded uniformly in L, with expected tail after t services of order at most the square root of (4L+18)/(4L+18+4t). This counts actual links through any waits.
+  [proof P001](proofs/RENEW-CAUSES-20261213-001P/RENEW-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A gain can persist beyond use of the original receipt** (`RENEW-CAUSES-20261213-001-D003`).
+  With probability bounded below for increasing r, order log r direct children of the old loss survive its receipt and later each have a realized child. The specified adjacent pairings in all orders cost exp(−r log r + O(r)) from the unpaired cut.
+  [proof P001](proofs/RENEW-CAUSES-20261213-001P/RENEW-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · An infinite causal line must return through bounded parts** (`RENEW-CAUSES-20261213-001-D004`).
+  Pruning at the first child smaller than a fixed sufficiently large K leaves only finitely many divisions with two retained children almost surely. Every infinite causal line would pass below K infinitely often on its ancestry, possibly between the losses themselves.
+  [proof P001](proofs/RENEW-CAUSES-20261213-001P/RENEW-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · The largest second child and a continuing choice** (`RENEW-CAUSES-20261213-001-D005`).
+  Maximum second-child size has logarithmic order almost surely even for divisions with a causal incoming link. Staying with one fixed largest-child rule eventually cannot support an infinite causal succession.
+  [proof P001](proofs/RENEW-CAUSES-20261213-001P/RENEW-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A test at a bounded visit for the sign of survival** (`RENEW-CAUSES-20261213-001-D006`).
+  Positive survival is equivalent to positive survival on some attainable bounded entrance with its local factor, local receipt names and a single omitted section. An auxiliary first-link deadline gives a decreasing sequence of approximable finite-depth probabilities.
+  [proof P001](proofs/RENEW-CAUSES-20261213-001P/RENEW-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Overlapping causes can beat the single-comparison price** (`RENEW-CAUSES-20261213-001-D007`).
+  The probability of a new causal loss by three local services tends to 128/455, exceeding the single-cause all-time bound 881/6240 already at 8192 incoming causes. The specified preparation costs exp(−9k log k + O(k)).
+  [proof P001](proofs/RENEW-CAUSES-20261213-001P/RENEW-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · One additional loss on a repeated passage** (`RENEW-CAUSES-20261213-001-D008`).
+  The conditional expected weight at the next ordinary loss directly or through one other loss is below 19/20, giving extinction at full weight even in hindsight. Survival would require repeated consecutive other losses or the specified cost of larger partners.
+  [proof P001](proofs/RENEW-CAUSES-20261213-001P/RENEW-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · The cost of a list of earlier comparisons** (`RENEW-CAUSES-20261213-001-D009`).
+  A list of k inherited receipts and b names permits at most order b k^(2/3) expected services before all expire, excluding new transfers. The shared count charges one addition for each real successor even when many omissions restore meetings there.
+  [proof P001](proofs/RENEW-CAUSES-20261213-001P/RENEW-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · How far the paired preparation can go** (`RENEW-CAUSES-20261213-001-D010`).
+  The initial 54r²+51r qualifying choices yield logarithmic expected count on original triple survivors across all waits. Longest lines in the stated full-weight classes have order log log r with probability tending to one as preparation grows.
+  [proof P001](proofs/RENEW-CAUSES-20261213-001P/RENEW-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · How often a second choice must be restored** (`RENEW-CAUSES-20261213-001-D011`).
+  A uniform upper bound strictly below four on the defined refill rate would imply extinction, but reachable histories can exceed it. Requiring paid losses while allowing switches between independent families without causal tests can give positive survival.
+  [proof P001](proofs/RENEW-CAUSES-20261213-001P/RENEW-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · The complete named present can hide permanent inability to affect later losses** (`RENEW-CAUSES-20261213-001-D012`).
+  Every subset of k marked losses can be permanently unable to cause a further loss with the others able to affect the same next payment, giving 0 versus 339 of 2126 at k=1. The actual relation plus one exceptional set per live comparison and ancestry flags suffice for updates.
+  [proof P001](proofs/RENEW-CAUSES-20261213-001Q/RENEW-CAUSES-20261213-001Q-P001_effects/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · An actual two-cause preparation can be rebuilt** (`RENEW-CAUSES-20261213-001-D013`).
+  One payment leaves 99 opportunities for the earlier cause and zero immediate opportunities for the new one, yet thirteen payments restore both menu shapes with two actual links. Three separate omissions in a second history each restore the same twenty terminal losses.
+  [proof P001](proofs/RENEW-CAUSES-20261213-001Q/RENEW-CAUSES-20261213-001Q-P001_effects/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -3195,4 +3234,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-13 | Can one loss keep reaching new parts? (`FIRST-DEPARTURE-20261213-001`) | [closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md) | [folder](research/FIRST-DEPARTURE-20261213-001/) |
 | 2026-12-13 | Can one line rebuild the ability to split? (`REBUILD-SPLITS-20261213-001`) | [closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md) | [folder](research/REBUILD-SPLITS-20261213-001/) |
 | 2026-12-13 | What can growth forget while keeping its permitted future? (`REMEMBER-CAUSES-20261213-001`) | [closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/REMEMBER-CAUSES-20261213-001/) |
+| 2026-12-13 | Can a usable cause replenish the next one? (`RENEW-CAUSES-20261213-001`) | [closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/RENEW-CAUSES-20261213-001/) |
 

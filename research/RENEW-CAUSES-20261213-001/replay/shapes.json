@@ -1,0 +1,2107 @@
+{
+  "q3 initial": {
+    "groups": {
+      "T": 3
+    },
+    "word_count": 6,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "2": 3
+      },
+      "double": {
+        "6": 3
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T1"
+        ],
+        "multiplicity": 3,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2
+        },
+        "resulting_word_count": 2,
+        "t": 2,
+        "marks_without_single_flip": [
+          "T2",
+          "T3"
+        ]
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T1",
+          "T2"
+        ],
+        "multiplicity": 3,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 6
+        },
+        "resulting_word_count": 60,
+        "t": 6,
+        "marks_without_single_flip": [
+          "U1",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6"
+        ]
+      }
+    }
+  },
+  "q3 S(T)": {
+    "groups": {
+      "T": 2
+    },
+    "word_count": 2,
+    "without_single_flip_before": [
+      "T2",
+      "T3"
+    ],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "unavailable": 2
+      },
+      "double": {
+        "6": 1
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T2"
+        ],
+        "multiplicity": 2,
+        "legal": false
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T2",
+          "T3"
+        ],
+        "multiplicity": 1,
+        "legal": true,
+        "resulting_groups": {
+          "U": 6
+        },
+        "resulting_word_count": 30,
+        "t": 6,
+        "marks_without_single_flip": [
+          "U1",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6"
+        ]
+      }
+    }
+  },
+  "q3 D(TT)": {
+    "groups": {
+      "T": 1,
+      "U": 6
+    },
+    "word_count": 60,
+    "without_single_flip_before": [
+      "U1",
+      "U2",
+      "U3",
+      "U4",
+      "U5",
+      "U6"
+    ],
+    "without_double_flip_before": [
+      [
+        "T3",
+        "U1"
+      ],
+      [
+        "T3",
+        "U2"
+      ],
+      [
+        "T3",
+        "U3"
+      ],
+      [
+        "T3",
+        "U4"
+      ],
+      [
+        "T3",
+        "U5"
+      ],
+      [
+        "T3",
+        "U6"
+      ]
+    ],
+    "counts_by_t": {
+      "single": {
+        "6": 1,
+        "unavailable": 6
+      },
+      "double": {
+        "unavailable": 6,
+        "10": 15
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T3"
+        ],
+        "multiplicity": 1,
+        "legal": true,
+        "resulting_groups": {
+          "U": 6
+        },
+        "resulting_word_count": 30,
+        "t": 6,
+        "marks_without_single_flip": [
+          "U1",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6"
+        ]
+      },
+      "S(U)": {
+        "representative_input": [
+          "U1"
+        ],
+        "multiplicity": 6,
+        "legal": false
+      },
+      "D(TU)": {
+        "representative_input": [
+          "T3",
+          "U1"
+        ],
+        "multiplicity": 6,
+        "legal": false
+      },
+      "D(UU)": {
+        "representative_input": [
+          "U1",
+          "U2"
+        ],
+        "multiplicity": 15,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 4,
+          "K": 6
+        },
+        "resulting_word_count": 864,
+        "t": 10,
+        "marks_without_single_flip": [
+          "U3",
+          "U4",
+          "U5",
+          "U6",
+          "K1",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6"
+        ]
+      }
+    }
+  },
+  "q4 initial": {
+    "groups": {
+      "T": 4
+    },
+    "word_count": 14,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "0": 4
+      },
+      "double": {
+        "0": 6
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T1"
+        ],
+        "multiplicity": 4,
+        "legal": true,
+        "resulting_groups": {
+          "T": 3
+        },
+        "resulting_word_count": 6,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T1",
+          "T2"
+        ],
+        "multiplicity": 6,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 6
+        },
+        "resulting_word_count": 184,
+        "t": 0,
+        "marks_without_single_flip": []
+      }
+    }
+  },
+  "q4 S(T)": {
+    "groups": {
+      "T": 3
+    },
+    "word_count": 6,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "2": 3
+      },
+      "double": {
+        "6": 3
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T2"
+        ],
+        "multiplicity": 3,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2
+        },
+        "resulting_word_count": 2,
+        "t": 2,
+        "marks_without_single_flip": [
+          "T3",
+          "T4"
+        ]
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T2",
+          "T3"
+        ],
+        "multiplicity": 3,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 6
+        },
+        "resulting_word_count": 60,
+        "t": 6,
+        "marks_without_single_flip": [
+          "U1",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6"
+        ]
+      }
+    }
+  },
+  "q4 D(TT)": {
+    "groups": {
+      "T": 2,
+      "U": 6
+    },
+    "word_count": 184,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "6": 2,
+        "2": 6
+      },
+      "double": {
+        "0": 16,
+        "12": 12
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T3"
+        ],
+        "multiplicity": 2,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 6
+        },
+        "resulting_word_count": 60,
+        "t": 6,
+        "marks_without_single_flip": [
+          "U1",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6"
+        ]
+      },
+      "S(U)": {
+        "representative_input": [
+          "U1"
+        ],
+        "multiplicity": 6,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 5
+        },
+        "resulting_word_count": 60,
+        "t": 2,
+        "marks_without_single_flip": [
+          "T3",
+          "T4"
+        ]
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T3",
+          "T4"
+        ],
+        "multiplicity": 1,
+        "legal": true,
+        "resulting_groups": {
+          "U": 6,
+          "K": 6
+        },
+        "resulting_word_count": 2820,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(TU)": {
+        "representative_input": [
+          "T3",
+          "U1"
+        ],
+        "multiplicity": 12,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 5,
+          "K": 6
+        },
+        "resulting_word_count": 1860,
+        "t": 12,
+        "marks_without_single_flip": [
+          "T4",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6",
+          "K1",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6"
+        ]
+      },
+      "D(UU)": {
+        "representative_input": [
+          "U1",
+          "U2"
+        ],
+        "multiplicity": 15,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 4,
+          "K": 6
+        },
+        "resulting_word_count": 2720,
+        "t": 0,
+        "marks_without_single_flip": []
+      }
+    }
+  },
+  "q5 initial": {
+    "groups": {
+      "T": 5
+    },
+    "word_count": 30,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "0": 5
+      },
+      "double": {
+        "0": 10
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T1"
+        ],
+        "multiplicity": 5,
+        "legal": true,
+        "resulting_groups": {
+          "T": 4
+        },
+        "resulting_word_count": 14,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T1",
+          "T2"
+        ],
+        "multiplicity": 10,
+        "legal": true,
+        "resulting_groups": {
+          "T": 3,
+          "U": 6
+        },
+        "resulting_word_count": 432,
+        "t": 0,
+        "marks_without_single_flip": []
+      }
+    }
+  },
+  "q5 S(T)": {
+    "groups": {
+      "T": 4
+    },
+    "word_count": 14,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "0": 4
+      },
+      "double": {
+        "0": 6
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T2"
+        ],
+        "multiplicity": 4,
+        "legal": true,
+        "resulting_groups": {
+          "T": 3
+        },
+        "resulting_word_count": 6,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T2",
+          "T3"
+        ],
+        "multiplicity": 6,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 6
+        },
+        "resulting_word_count": 184,
+        "t": 0,
+        "marks_without_single_flip": []
+      }
+    }
+  },
+  "q5 S(T)/S(T)": {
+    "groups": {
+      "T": 3
+    },
+    "word_count": 6,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "2": 3
+      },
+      "double": {
+        "6": 3
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T3"
+        ],
+        "multiplicity": 3,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2
+        },
+        "resulting_word_count": 2,
+        "t": 2,
+        "marks_without_single_flip": [
+          "T4",
+          "T5"
+        ]
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T3",
+          "T4"
+        ],
+        "multiplicity": 3,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 6
+        },
+        "resulting_word_count": 60,
+        "t": 6,
+        "marks_without_single_flip": [
+          "U1",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6"
+        ]
+      }
+    }
+  },
+  "q5 S(T)/D(TT)": {
+    "groups": {
+      "T": 2,
+      "U": 6
+    },
+    "word_count": 184,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "6": 2,
+        "2": 6
+      },
+      "double": {
+        "0": 16,
+        "12": 12
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T4"
+        ],
+        "multiplicity": 2,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 6
+        },
+        "resulting_word_count": 60,
+        "t": 6,
+        "marks_without_single_flip": [
+          "U1",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6"
+        ]
+      },
+      "S(U)": {
+        "representative_input": [
+          "U1"
+        ],
+        "multiplicity": 6,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 5
+        },
+        "resulting_word_count": 60,
+        "t": 2,
+        "marks_without_single_flip": [
+          "T4",
+          "T5"
+        ]
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T4",
+          "T5"
+        ],
+        "multiplicity": 1,
+        "legal": true,
+        "resulting_groups": {
+          "U": 6,
+          "K": 6
+        },
+        "resulting_word_count": 2820,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(TU)": {
+        "representative_input": [
+          "T4",
+          "U1"
+        ],
+        "multiplicity": 12,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 5,
+          "K": 6
+        },
+        "resulting_word_count": 1860,
+        "t": 12,
+        "marks_without_single_flip": [
+          "T5",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6",
+          "K1",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6"
+        ]
+      },
+      "D(UU)": {
+        "representative_input": [
+          "U1",
+          "U2"
+        ],
+        "multiplicity": 15,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 4,
+          "K": 6
+        },
+        "resulting_word_count": 2720,
+        "t": 0,
+        "marks_without_single_flip": []
+      }
+    }
+  },
+  "q5 D(TT)": {
+    "groups": {
+      "T": 3,
+      "U": 6
+    },
+    "word_count": 432,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "0": 9
+      },
+      "double": {
+        "0": 36
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T3"
+        ],
+        "multiplicity": 3,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 6
+        },
+        "resulting_word_count": 184,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "S(U)": {
+        "representative_input": [
+          "U1"
+        ],
+        "multiplicity": 6,
+        "legal": true,
+        "resulting_groups": {
+          "T": 3,
+          "U": 5
+        },
+        "resulting_word_count": 180,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T3",
+          "T4"
+        ],
+        "multiplicity": 3,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 6,
+          "K": 6
+        },
+        "resulting_word_count": 5640,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(TU)": {
+        "representative_input": [
+          "T3",
+          "U1"
+        ],
+        "multiplicity": 18,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 5,
+          "K": 6
+        },
+        "resulting_word_count": 5580,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(UU)": {
+        "representative_input": [
+          "U1",
+          "U2"
+        ],
+        "multiplicity": 15,
+        "legal": true,
+        "resulting_groups": {
+          "T": 3,
+          "U": 4,
+          "K": 6
+        },
+        "resulting_word_count": 6432,
+        "t": 0,
+        "marks_without_single_flip": []
+      }
+    }
+  },
+  "q5 D(TT)/S(T)": {
+    "groups": {
+      "T": 2,
+      "U": 6
+    },
+    "word_count": 184,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "6": 2,
+        "2": 6
+      },
+      "double": {
+        "0": 16,
+        "12": 12
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T4"
+        ],
+        "multiplicity": 2,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 6
+        },
+        "resulting_word_count": 60,
+        "t": 6,
+        "marks_without_single_flip": [
+          "U1",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6"
+        ]
+      },
+      "S(U)": {
+        "representative_input": [
+          "U1"
+        ],
+        "multiplicity": 6,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 5
+        },
+        "resulting_word_count": 60,
+        "t": 2,
+        "marks_without_single_flip": [
+          "T4",
+          "T5"
+        ]
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T4",
+          "T5"
+        ],
+        "multiplicity": 1,
+        "legal": true,
+        "resulting_groups": {
+          "U": 6,
+          "K": 6
+        },
+        "resulting_word_count": 2820,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(TU)": {
+        "representative_input": [
+          "T4",
+          "U1"
+        ],
+        "multiplicity": 12,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 5,
+          "K": 6
+        },
+        "resulting_word_count": 1860,
+        "t": 12,
+        "marks_without_single_flip": [
+          "T5",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6",
+          "K1",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6"
+        ]
+      },
+      "D(UU)": {
+        "representative_input": [
+          "U1",
+          "U2"
+        ],
+        "multiplicity": 15,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 4,
+          "K": 6
+        },
+        "resulting_word_count": 2720,
+        "t": 0,
+        "marks_without_single_flip": []
+      }
+    }
+  },
+  "q5 D(TT)/S(U)": {
+    "groups": {
+      "T": 3,
+      "U": 5
+    },
+    "word_count": 180,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "2": 3,
+        "0": 5
+      },
+      "double": {
+        "6": 3,
+        "2": 15,
+        "0": 10
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T3"
+        ],
+        "multiplicity": 3,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 5
+        },
+        "resulting_word_count": 60,
+        "t": 2,
+        "marks_without_single_flip": [
+          "T4",
+          "T5"
+        ]
+      },
+      "S(U)": {
+        "representative_input": [
+          "U2"
+        ],
+        "multiplicity": 5,
+        "legal": true,
+        "resulting_groups": {
+          "T": 3,
+          "U": 4
+        },
+        "resulting_word_count": 84,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T3",
+          "T4"
+        ],
+        "multiplicity": 3,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 5,
+          "K": 6
+        },
+        "resulting_word_count": 1800,
+        "t": 6,
+        "marks_without_single_flip": [
+          "K1",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6"
+        ]
+      },
+      "D(TU)": {
+        "representative_input": [
+          "T3",
+          "U2"
+        ],
+        "multiplicity": 15,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 4,
+          "K": 6
+        },
+        "resulting_word_count": 1736,
+        "t": 2,
+        "marks_without_single_flip": [
+          "T4",
+          "T5"
+        ]
+      },
+      "D(UU)": {
+        "representative_input": [
+          "U2",
+          "U3"
+        ],
+        "multiplicity": 10,
+        "legal": true,
+        "resulting_groups": {
+          "T": 3,
+          "U": 3,
+          "K": 6
+        },
+        "resulting_word_count": 2592,
+        "t": 0,
+        "marks_without_single_flip": []
+      }
+    }
+  },
+  "q5 D(TT)/D(TT)": {
+    "groups": {
+      "T": 1,
+      "U": 6,
+      "K": 6
+    },
+    "word_count": 5640,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "0": 1,
+        "6": 12
+      },
+      "double": {
+        "6": 12,
+        "0": 30,
+        "16": 36
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T5"
+        ],
+        "multiplicity": 1,
+        "legal": true,
+        "resulting_groups": {
+          "U": 6,
+          "K": 6
+        },
+        "resulting_word_count": 2820,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "S(U)": {
+        "representative_input": [
+          "U1"
+        ],
+        "multiplicity": 6,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 5,
+          "K": 6
+        },
+        "resulting_word_count": 1800,
+        "t": 6,
+        "marks_without_single_flip": [
+          "K1",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6"
+        ]
+      },
+      "S(K)": {
+        "representative_input": [
+          "K1"
+        ],
+        "multiplicity": 6,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 6,
+          "K": 5
+        },
+        "resulting_word_count": 1800,
+        "t": 6,
+        "marks_without_single_flip": [
+          "U1",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6"
+        ]
+      },
+      "D(TU)": {
+        "representative_input": [
+          "T5",
+          "U1"
+        ],
+        "multiplicity": 6,
+        "legal": true,
+        "resulting_groups": {
+          "U": 5,
+          "K": 6,
+          "L": 6
+        },
+        "resulting_word_count": 55800,
+        "t": 6,
+        "marks_without_single_flip": [
+          "K1",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6"
+        ]
+      },
+      "D(TK)": {
+        "representative_input": [
+          "T5",
+          "K1"
+        ],
+        "multiplicity": 6,
+        "legal": true,
+        "resulting_groups": {
+          "U": 6,
+          "K": 5,
+          "L": 6
+        },
+        "resulting_word_count": 55800,
+        "t": 6,
+        "marks_without_single_flip": [
+          "U1",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6"
+        ]
+      },
+      "D(UU)": {
+        "representative_input": [
+          "U1",
+          "U2"
+        ],
+        "multiplicity": 15,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 4,
+          "K": 6,
+          "L": 6
+        },
+        "resulting_word_count": 83328,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(UK)": {
+        "representative_input": [
+          "U1",
+          "K1"
+        ],
+        "multiplicity": 36,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 5,
+          "K": 5,
+          "L": 6
+        },
+        "resulting_word_count": 55800,
+        "t": 16,
+        "marks_without_single_flip": [
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6",
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5",
+          "L6"
+        ]
+      },
+      "D(KK)": {
+        "representative_input": [
+          "K1",
+          "K2"
+        ],
+        "multiplicity": 15,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 6,
+          "K": 4,
+          "L": 6
+        },
+        "resulting_word_count": 83328,
+        "t": 0,
+        "marks_without_single_flip": []
+      }
+    }
+  },
+  "q5 D(TT)/D(TU)": {
+    "groups": {
+      "T": 2,
+      "U": 5,
+      "K": 6
+    },
+    "word_count": 5580,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "12": 2,
+        "2": 11
+      },
+      "double": {
+        "6": 1,
+        "16": 22,
+        "0": 55
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T4"
+        ],
+        "multiplicity": 2,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 5,
+          "K": 6
+        },
+        "resulting_word_count": 1860,
+        "t": 12,
+        "marks_without_single_flip": [
+          "T5",
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6",
+          "K1",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6"
+        ]
+      },
+      "S(U)": {
+        "representative_input": [
+          "U2"
+        ],
+        "multiplicity": 5,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 4,
+          "K": 6
+        },
+        "resulting_word_count": 1736,
+        "t": 2,
+        "marks_without_single_flip": [
+          "T4",
+          "T5"
+        ]
+      },
+      "S(K)": {
+        "representative_input": [
+          "K1"
+        ],
+        "multiplicity": 6,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 5,
+          "K": 5
+        },
+        "resulting_word_count": 1800,
+        "t": 2,
+        "marks_without_single_flip": [
+          "T4",
+          "T5"
+        ]
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T4",
+          "T5"
+        ],
+        "multiplicity": 1,
+        "legal": true,
+        "resulting_groups": {
+          "U": 5,
+          "K": 6,
+          "L": 6
+        },
+        "resulting_word_count": 55800,
+        "t": 6,
+        "marks_without_single_flip": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5",
+          "L6"
+        ]
+      },
+      "D(TU)": {
+        "representative_input": [
+          "T4",
+          "U2"
+        ],
+        "multiplicity": 10,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 4,
+          "K": 6,
+          "L": 6
+        },
+        "resulting_word_count": 53808,
+        "t": 16,
+        "marks_without_single_flip": [
+          "U3",
+          "U4",
+          "U5",
+          "U6",
+          "K1",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6",
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5",
+          "L6"
+        ]
+      },
+      "D(TK)": {
+        "representative_input": [
+          "T4",
+          "K1"
+        ],
+        "multiplicity": 12,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 5,
+          "K": 5,
+          "L": 6
+        },
+        "resulting_word_count": 55800,
+        "t": 16,
+        "marks_without_single_flip": [
+          "U2",
+          "U3",
+          "U4",
+          "U5",
+          "U6",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6",
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5",
+          "L6"
+        ]
+      },
+      "D(UU)": {
+        "representative_input": [
+          "U2",
+          "U3"
+        ],
+        "multiplicity": 10,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 3,
+          "K": 6,
+          "L": 6
+        },
+        "resulting_word_count": 80352,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(UK)": {
+        "representative_input": [
+          "U2",
+          "K1"
+        ],
+        "multiplicity": 30,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 4,
+          "K": 5,
+          "L": 6
+        },
+        "resulting_word_count": 78120,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(KK)": {
+        "representative_input": [
+          "K1",
+          "K2"
+        ],
+        "multiplicity": 15,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 5,
+          "K": 4,
+          "L": 6
+        },
+        "resulting_word_count": 83520,
+        "t": 0,
+        "marks_without_single_flip": []
+      }
+    }
+  },
+  "q5 D(TT)/D(UU)": {
+    "groups": {
+      "T": 3,
+      "U": 4,
+      "K": 6
+    },
+    "word_count": 6432,
+    "without_single_flip_before": [],
+    "without_double_flip_before": [],
+    "counts_by_t": {
+      "single": {
+        "0": 13
+      },
+      "double": {
+        "0": 78
+      }
+    },
+    "classes": {
+      "S(T)": {
+        "representative_input": [
+          "T3"
+        ],
+        "multiplicity": 3,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 4,
+          "K": 6
+        },
+        "resulting_word_count": 2720,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "S(U)": {
+        "representative_input": [
+          "U3"
+        ],
+        "multiplicity": 4,
+        "legal": true,
+        "resulting_groups": {
+          "T": 3,
+          "U": 3,
+          "K": 6
+        },
+        "resulting_word_count": 2592,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "S(K)": {
+        "representative_input": [
+          "K1"
+        ],
+        "multiplicity": 6,
+        "legal": true,
+        "resulting_groups": {
+          "T": 3,
+          "U": 4,
+          "K": 5
+        },
+        "resulting_word_count": 2520,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(TT)": {
+        "representative_input": [
+          "T3",
+          "T4"
+        ],
+        "multiplicity": 3,
+        "legal": true,
+        "resulting_groups": {
+          "T": 1,
+          "U": 4,
+          "K": 6,
+          "L": 6
+        },
+        "resulting_word_count": 83328,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(TU)": {
+        "representative_input": [
+          "T3",
+          "U3"
+        ],
+        "multiplicity": 12,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 3,
+          "K": 6,
+          "L": 6
+        },
+        "resulting_word_count": 80352,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(TK)": {
+        "representative_input": [
+          "T3",
+          "K1"
+        ],
+        "multiplicity": 18,
+        "legal": true,
+        "resulting_groups": {
+          "T": 2,
+          "U": 4,
+          "K": 5,
+          "L": 6
+        },
+        "resulting_word_count": 78120,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(UU)": {
+        "representative_input": [
+          "U3",
+          "U4"
+        ],
+        "multiplicity": 6,
+        "legal": true,
+        "resulting_groups": {
+          "T": 3,
+          "U": 2,
+          "K": 6,
+          "L": 6
+        },
+        "resulting_word_count": 91248,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(UK)": {
+        "representative_input": [
+          "U3",
+          "K1"
+        ],
+        "multiplicity": 24,
+        "legal": true,
+        "resulting_groups": {
+          "T": 3,
+          "U": 3,
+          "K": 5,
+          "L": 6
+        },
+        "resulting_word_count": 89280,
+        "t": 0,
+        "marks_without_single_flip": []
+      },
+      "D(KK)": {
+        "representative_input": [
+          "K1",
+          "K2"
+        ],
+        "multiplicity": 15,
+        "legal": true,
+        "resulting_groups": {
+          "T": 3,
+          "U": 4,
+          "K": 4,
+          "L": 6
+        },
+        "resulting_word_count": 96000,
+        "t": 0,
+        "marks_without_single_flip": []
+      }
+    }
+  },
+  "physical_control_using_W1_93": [
+    [
+      {
+        "row": [
+          82,
+          46,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 14,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          83,
+          47,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 6,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          84,
+          48,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 2,
+        "marked_names_no_meeting_with_W1": [
+          85,
+          86
+        ]
+      }
+    ],
+    [
+      {
+        "row": [
+          82,
+          46,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 14,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          83,
+          84,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 184,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          85,
+          105,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 1860,
+        "marked_names_no_meeting_with_W1": [
+          86,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ]
+      }
+    ],
+    [
+      {
+        "row": [
+          82,
+          83,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 432,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          99,
+          46,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 180,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          84,
+          100,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 1736,
+        "marked_names_no_meeting_with_W1": [
+          85,
+          86
+        ]
+      }
+    ],
+    [
+      {
+        "row": [
+          82,
+          83,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 432,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          84,
+          85,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 5640,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          99,
+          105,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 55800,
+        "marked_names_no_meeting_with_W1": [
+          100,
+          101,
+          102,
+          103,
+          104,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ]
+      }
+    ],
+    [
+      {
+        "row": [
+          82,
+          83,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 432,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          84,
+          99,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 5580,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          85,
+          105,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 55800,
+        "marked_names_no_meeting_with_W1": [
+          100,
+          101,
+          102,
+          103,
+          104,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ]
+      }
+    ],
+    [
+      {
+        "row": [
+          82,
+          83,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 432,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          84,
+          99,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 5580,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          85,
+          46,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 1860,
+        "marked_names_no_meeting_with_W1": [
+          86,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ]
+      }
+    ],
+    [
+      {
+        "row": [
+          82,
+          83,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 432,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          99,
+          100,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 6432,
+        "marked_names_no_meeting_with_W1": []
+      },
+      {
+        "row": [
+          101,
+          102,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ],
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "projected_missing_words": 91248,
+        "marked_names_no_meeting_with_W1": []
+      }
+    ]
+  ]
+}

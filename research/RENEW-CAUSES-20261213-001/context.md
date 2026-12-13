@@ -1,0 +1,10 @@
+# What the earlier proofs leave open
+
+The erasure question here is about changes to permitted continuations under a single historical omission. It differs from forgetting a variable in the canonical test for a knot. Every physical growth step remains a relation on the actual open names. The seed allows the odd and the constant words. The missing relation update requires a mixed receipt and both previous completions of the spent pair with sum one plus its parity. Permission of a pair is a simultaneous flip at one setting of all other unspent names. [Derivation](../EIGHT-MAKERS-20261211-001/proof/identities.md)
+
+* [Reconstruction](../OLD-MEETS-NEW-20261212-001/general/proof.md) determines the present from two fractions on all pairs. [Different explanations](../REMEMBER-CAUSES-20261213-001/decision.md) can still be hidden behind that same present. Our question concerns predicting which of those comparisons are usable in a free continuation.
+* [Two current causes](../REMEMBER-CAUSES-20261213-001/union/two_live.md) defeat the raw size count, even allowing any intermediate price before returning to one comparison. That estimate checked unused receipts. [A persistent collection](../FREE-CAUSE-20261212-001/turnover/names.md) cannot carry an endless line. A line changing collections is left open.
+* [The marked triple result](../REBUILD-SPLITS-20261213-001/mark/proof.md) limits the immediate successor count from certain actual losses, with arbitrary preparations. [An individual successor can release many further parts](../REMEMBER-CAUSES-20261213-001/union/stock.md). These counts have different subjects.
+* [Uniform legal pairs](../FREE-CAUSE-20261212-001/turnover/pairs.md) exclude every endless line of these losses. Equal first-name weights can give more service to small parts, which prevents transferring that result by assertion.
+
+The present study works on the remaining question within this law. Any statements of scope are relative to those comparisons. No priority claim is made.

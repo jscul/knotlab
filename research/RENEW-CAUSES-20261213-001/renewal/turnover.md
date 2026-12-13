@@ -1,0 +1,28 @@
+# Even waiting for all the old comparisons to end is insufficient
+
+**Claim.** Use uniform eligible first names followed by uniform partners. Start at the [paired preparation](../paired/proof.md) with $r$ pairs and take $G$ as the one original loss. Even at the **first cut after that one receipt has been used**, there is a probability bounded below by a positive constant, as $r$ increases, of having order $\log r$ distinct replacements in the main continuing part, each of which **actually goes on to affect a further loss**. This last property is assessed in hindsight.
+
+For the [shared price](shared.md) over all live causes, that one part alone can consequently have value greater than the starting value by a factor at least $c(\log r)^{2/3}$, with a fixed $c>0$. For any sufficiently large size bound $K$, one can take $r=\lfloor K/100\rfloor$ so the receiving part is still below $K$. This disproves uniform contraction from arbitrary bounded entrances to the first such visits after their incoming receipts are spent, for this price and all sufficiently large bounds. It concerns a prepared entrance. It does not require the principal part to have crossed above $K$ in between.
+
+## A round in which the old receipt expires
+
+Use the [initial interval](../paired/wait.md#many-witnessed-losses-in-the-early-draws) and the [simultaneous comparison](../paired/lines.md#simultaneous-actual-payments). Except with probability tending to zero the early draws have already given $M=\lfloor(\log r)/32\rfloor$ distinct direct children of $G$ in the continuing menu. Each has an unspent receipt and five untouched names on the other supplier, disjoint across the list. The receipt of $G$ is an additional disjoint ordinary six.
+
+Add a preliminary round of $\lfloor c_0/8\rfloor$ principal services from that cut, where $c_0$ is the size then. Track these $11M+6$ names until first hit on each set. The same bounds apply. The principal size remains at least $6r$ with probability tending to one, and is at most $3c_0/2$ throughout this round. While each set is being followed its names remain in this part. In the coupling, propose independently on each slot with probability $4/c_0$ per service, accepting with probability at least $1/3$ when still tracked. The chance of any coupling failure including two simultaneous marked hits is $O((\log r)^2/r)=o(1)$. The count of untouched sets of eleven is at least the number with no proposals. This last binomial count has success probability tending to $e^{-11/2}$ and therefore exceeds a positive constant times $M$ with probability tending to one.
+
+The old six has a positive chance of a hit in that round. For instance the probability of a proposal with acceptance number below $1/3$ on one designated slot is at least $1-(1-4/(3c_0))^{\lfloor c_0/8\rfloor}$, tending to $1-e^{-1/6}$. An earlier hit of the six already suffices. This lower bound less the vanishing failure probabilities proves the joint assertion. In particular the set of retained children was still available at the **first** service spending $G$'s receipt.
+
+Use one further round of the cited construction on those surviving sets of eleven. The lower bound on their number at the start of this round can be tested at that cut. The independent proposals have a fixed positive success chance for the three specified single hits, including an intact mate at the third one. The unconditional probability of a failed coupling or failed supply still tends to zero over these two rounds. A positive fraction of those sets thus give actual new links on the joint event, except for a probability tending to zero. The earlier $G$ comparison is then undefined. Every surviving claimed effect is tested by withholding its own parent alone, retaining the service that spent the old receipt. This is actual replacement even where no shortcut via $G$ could be tested.
+
+The value at the initial part is $(12r+16)v(1)$, and at the expiry visit the main part alone gives at least $6r v(c'\log r)$, using an integer lower bound on the number of children. The separate original opposite pair, if included at the start, adds only $2v(1)$. This proves the increase. Even counting only those departing labels that will actually have a child in the next round gives the same order lower bound at that visit.
+
+## The preparation on its original menu
+
+Start just after $G$ with the $2r$ supplied fours, before turning them into triples. For this calculation accept **any order** and any slots in the $r$ specified adjacent pairings. The next $r$ principal services must be those pairings, with arbitrary other work elsewhere. At step $a$ there are $16(r-a)$ choices and a complete menu of size $8r+16+4a$. Each such payment keeps the same group form with another two triples and a fresh six. Thus the conditional chance is exactly
+$$
+ r!\prod_{a=0}^{r-1}\frac{16}{\binom{8r+16+4a}{2}}
+                     =\exp[-r\log r+O(r)] .
+$$
+Here the integral bounds on $\sum\log i$ suffice. The preparation is inside the earlier history and the menu is granted every service it needs. The estimate does not price the still earlier supply of the fours, nor alternative routes that dispense with the exact pairings. [Counting arbitrary alternative payments from that earlier cut](unprepared.md)
+
+The paired gain can be genuine after replacement and yet tell little about survival from a fixed earlier loss. Even the first-moment obstruction here uses prepared widths growing with the example. A proof covering the unrestricted law needs to distinguish freshly paid incoming preparation from the same supply observed after it has already been built.

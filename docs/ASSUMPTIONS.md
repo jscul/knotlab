@@ -641,6 +641,7 @@ evidence: results and their status come from the records each entry links.
 | [A583](#a583--test-one-actual-earlier-payment-at-each-new-loss) | Test one actual earlier payment at each new loss | scaffold | Assumed |
 | [A584](#a584--count-the-distinct-parts-reached-from-one-actual-loss) | Count the distinct parts reached from one actual loss | scaffold | Assumed |
 | [A585](#a585--what-counts-as-rebuilding-a-split-from-an-actual-loss) | What counts as rebuilding a split from an actual loss | scaffold | Assumed |
+| [A586](#a586--what-we-allow-an-observer-of-earlier-causes-to-keep) | What we allow an observer of earlier causes to keep | scaffold | Assumed |
 
 ## Entries
 
@@ -10482,4 +10483,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** One prescribed legal history renews indefinitely. Under uniform first names every fixed finite demand on that construction recurs almost surely at different starts. The decreasing estimates exclude survival through their listed returns, including specified changes of receipt and unbounded sizes. The precise lists, alternative first services and stopping rules differ among the estimates. They neither select actual births nor exhaust the unrestricted history.
 - **Challenge.** Count every subsequent loss needing the earlier birth, even after a different combination of groups has formed. Test whether the same preparations can be assigned once across the possible changes of cause. Compare with a requirement that the present identify what to follow, or that the omitted birth be the only individually necessary earlier payment. The matched exchanges test an obstruction to reconstruction, while the uniform legal pair comparison changes the probabilities.
 - **History.**
+  - 2026-12-13 · [What can the present forget about one refusal?](../research/REMEMBER-CAUSES-20261213-001/decision.md). Every earlier four, including the last with arbitrary waits and partners, fits a decreasing count on the exact stated returns. Two growing lists also admit a repeated chosen history and a decreasing estimate within the specified scope. Every fixed observer with one comparison per part loses them all. A586 distinguishes selection from survival in hindsight.
   - 2026-12-13 · [Can one line rebuild the ability to split?](../research/REBUILD-SPLITS-20261213-001/decision.md). The covered ways die out under first names. Arbitrary waits and changes of shared conditions still prevent a general verdict for that weighting.
+
+### A586 · What we allow an observer of earlier causes to keep
+
+**Assumed** · 2026-12-13 · scaffold
+
+- **Statement.** Use A525's eight-name law, A583's actual omissions and A584's two drawings. Lead with a uniform eligible first name followed by a uniform legal partner. For a history question give the observer the whole named present, the same proposed meeting and the same named earlier losses. Withhold them individually and keep every other payment. A missing input is a separate outcome. For a selection question allow knowledge of every payment to date, but require a decision on retaining or advancing a current cause when the new loss occurs. Begin with one current cause per separate part. In a comparison allow two. Keeping interpretations alive never supplies a birth. The separate question about existence in hindsight permits selecting among the successes after they occur. Retain A585's physical suppliers, specified return classes and new variants in the record. Their proof weights are allowances only.
+- **Why.** Recovering all current permissions, identifying an earlier cause and keeping a succession of live causes are different tests. Allowing a discarded choice to be recovered from history changes the selection problem. The exact comparison histories and the parts measured in hindsight are chosen by us.
+- **Rests on it.** Every subset of a specified finite list of earlier losses can be the set of individually necessary causes of one common refusal behind one present. The matched tapes in one construction have equal weight conditional on that list alone. Each fixed observer keeping one cause per part dies out almost surely under uniform first names. Two live causes defeat the size estimate. Even in hindsight the specified ways of renewing die out under that drawing.
+- **Challenge.** Retain competing live causes in the same part and charge the cost of renewing the distinctions they need, including after a change of cause. Compare with the unrestricted existence question. For the historical question, change the conditioning from explicitly matched named tapes to all histories with one given present. Neither conditioning is forced by the law.
+- **History.**
+  - 2026-12-13 · [What can the present forget about one refusal?](../research/REMEMBER-CAUSES-20261213-001/decision.md). This records the tests and their limits. The earlier general exclusion with uniform legal pairs is unchanged.

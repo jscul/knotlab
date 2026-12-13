@@ -642,6 +642,7 @@ evidence: results and their status come from the records each entry links.
 | [A584](#a584--count-the-distinct-parts-reached-from-one-actual-loss) | Count the distinct parts reached from one actual loss | scaffold | Assumed |
 | [A585](#a585--what-counts-as-rebuilding-a-split-from-an-actual-loss) | What counts as rebuilding a split from an actual loss | scaffold | Assumed |
 | [A586](#a586--what-we-allow-an-observer-of-earlier-causes-to-keep) | What we allow an observer of earlier causes to keep | scaffold | Assumed |
+| [A587](#a587--when-several-earlier-losses-can-still-matter) | When several earlier losses can still matter | scaffold | Assumed |
 
 ## Entries
 
@@ -10495,4 +10496,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Every subset of a specified finite list of earlier losses can be the set of individually necessary causes of one common refusal behind one present. The matched tapes in one construction have equal weight conditional on that list alone. Each fixed observer keeping one cause per part dies out almost surely under uniform first names. Two live causes defeat the size estimate. Even in hindsight the specified ways of renewing die out under that drawing.
 - **Challenge.** Retain competing live causes in the same part and charge the cost of renewing the distinctions they need, including after a change of cause. Compare with the unrestricted existence question. For the historical question, change the conditioning from explicitly matched named tapes to all histories with one given present. Neither conditioning is forced by the law.
 - **History.**
+  - 2026-12-13 · [Can a usable cause replenish the next one?](../research/RENEW-CAUSES-20261213-001/decision.md). An unused comparison can be permanently unable to change a later permission. Two reachable comparisons can also support different losses at once. A587 keeps every live explanation for the physical test and counts a shared payment just once.
   - 2026-12-13 · [What can the present forget about one refusal?](../research/REMEMBER-CAUSES-20261213-001/decision.md). This records the tests and their limits. The earlier general exclusion with uniform legal pairs is unchanged.
+
+### A587 · When several earlier losses can still matter
+
+**Assumed** · 2026-12-13 · scaffold
+
+- **Statement.** Keep A525's eight-name law, A583's literal omissions and A584's two drawings. Lead with a uniformly drawn eligible name and then a uniformly drawn legal partner. Use A586 for observers who must settle on one or two causes. For the unrestricted test take one fixed loss and allow the line to be recognized after seeing the physical history. A comparison may remain available until the first use of its six names, although no later loss may need it. Count one possible next payment once even when several omissions or watched meetings certify it. A payment becomes a successor only when actually drawn. In the specified return test allow an ordinary loss followed by the next ordinary loss, directly or through one other loss on the line. Affected lists and outside partners are read as in the proof. All other intervening work is unrestricted.
+- **Why.** Several opportunities can share the same payment. A calculation that selects just one in advance can miss the extra chance. Charging every explanation as a new physical success can buy the same work several times. Chosen preparations, auxiliary waiting times, ancestry records and weights used to count eligible routes never steer a physical draw.
+- **Rests on it.** The bounds with first names include choices made in hindsight, except where a restricted observer is specified. A continuing line would have to return to parts of bounded size and evade the stated loss estimates. Arbitrarily many actual earlier causes can reach one six. The price of the specific preparation is included. A separate comparison admits either order of the disjoint payments making the triples and the loss that uses the two sixes. Both orders can follow from the same fixed earlier loss.
+- **Challenge.** Change the drawing, lift the restrictions on successive intervening losses and the partner's contribution, or count all the ways to replace the incoming causes at successive small parts. Test real shared receipts and competing draws. Do not assume that separate explanations give independent trials.
+- **History.**
+  - 2026-12-13 · [Can a usable cause replenish the next one?](../research/RENEW-CAUSES-20261213-001/decision.md). The control drawing uniform legal pairs already rules out an infinite line. The lead drawing is open.

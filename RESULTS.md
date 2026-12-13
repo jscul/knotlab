@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**620 current results** and 5 superseded ones, from 935 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**627 current results** and 5 superseded ones, from 936 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 181 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 188 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 935 epics with their closures
+- [Epics](#epics): all 936 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -529,6 +529,27 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · Infinite repetition by inheritance depends on how pairs are drawn** (`RANDOM-DIFFERENCES-20261212-001-D005`).
   Infinitely many inherited differences on disjoint descendants of two earlier outputs have positive probability under uniform first names. Under uniform pairs even the total including inherited reports is almost surely finite.
   [proof P001](proofs/RANDOM-DIFFERENCES-20261212-001Q/RANDOM-DIFFERENCES-20261212-001Q-P001_random_return/proof.md), [epic closure](proofs/RANDOM-DIFFERENCES-20261212-001Z/RANDOM-DIFFERENCES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · The exchange comparison recovers every legal pair at one threshold** (`READ-THE-NEXT-SIX-20261212-001-D001`).
+  Exchanging two names changes fewer than half the missing words exactly when they can meet. At one half they are in separate parts and at zero their roles are interchangeable.
+  [proof P001](proofs/READ-THE-NEXT-SIX-20261212-001P/READ-THE-NEXT-SIX-20261212-001P-P001_intrinsic_choice/proof.md), [epic closure](proofs/READ-THE-NEXT-SIX-20261212-001Z/READ-THE-NEXT-SIX-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · One additional count recognizes every six that can renew a choice** (`READ-THE-NEXT-SIX-20261212-001-D002`).
+  A fixed pair differs on eight fifteenths of the missing words exactly for a mixed even six. A legal 41-birth history exchanges two sixes without changing the exchange matrix or any immediate joint permission, yet corresponding births give different future joint permissions.
+  [proof P001](proofs/READ-THE-NEXT-SIX-20261212-001P/READ-THE-NEXT-SIX-20261212-001P-P001_intrinsic_choice/proof.md), [epic closure](proofs/READ-THE-NEXT-SIX-20261212-001Z/READ-THE-NEXT-SIX-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · A common missing word predicts which legal births work together** (`READ-THE-NEXT-SIX-20261212-001-D003`).
+  All proposed births work together exactly when every combination of their pair flips stays in the missing list starting at a single word. An actual birth leaves a disjoint family possible exactly when it was jointly possible with that birth.
+  [proof P001](proofs/READ-THE-NEXT-SIX-20261212-001P/READ-THE-NEXT-SIX-20261212-001P-P001_intrinsic_choice/proof.md), [epic closure](proofs/READ-THE-NEXT-SIX-20261212-001Z/READ-THE-NEXT-SIX-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Two preparations suffice for an indefinitely renewable choice** (`READ-THE-NEXT-SIX-20261212-001-D004`).
+  Two preparatory births are necessary and sufficient there to expose a joint refusal on disjoint pairs. Every allowed tie gives another such six and withholding any preceding resolution restores joint permission to the last two offers under the underlying law.
+  [proof P001](proofs/READ-THE-NEXT-SIX-20261212-001P/READ-THE-NEXT-SIX-20261212-001P-P001_intrinsic_choice/proof.md), [epic closure](proofs/READ-THE-NEXT-SIX-20261212-001Z/READ-THE-NEXT-SIX-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Every finite length of dependence recurs without the preference** (`READ-THE-NEXT-SIX-20261212-001-D005`).
+  Almost surely every finite number of consecutive short returns occurs infinitely many times in separate families with the matched dependence. Almost surely no single line continues these immediate local returns forever.
+  [proof P001](proofs/READ-THE-NEXT-SIX-20261212-001P/READ-THE-NEXT-SIX-20261212-001P-P001_intrinsic_choice/proof.md), [epic closure](proofs/READ-THE-NEXT-SIX-20261212-001Z/READ-THE-NEXT-SIX-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Exchange geometry reconstructs the full relation under a fixed preference** (`READ-THE-NEXT-SIX-20261212-001-D006`).
+  Three categories of comparison suffice for exact reconstruction throughout these histories, with an explicit legal counterexample off the preference. From the ninth birth the comparisons cannot themselves be Euclidean distances but their square roots can, in minimum dimension one less than the number of single-swap classes.
+  [proof P001](proofs/READ-THE-NEXT-SIX-20261212-001P/READ-THE-NEXT-SIX-20261212-001P-P001_intrinsic_choice/proof.md), [epic closure](proofs/READ-THE-NEXT-SIX-20261212-001Z/READ-THE-NEXT-SIX-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · The maximum-rank divisions recover supplied trial pairs only under the stated conditioning** (`READ-THE-NEXT-SIX-20261212-001-D007`).
+  At fixed settings the maximum-rank divisions recover the pairs and a two-letter projection count does too. With all other available names retained as columns the named row sets all have full rank.
+  [proof P001](proofs/READ-THE-NEXT-SIX-20261212-001P/READ-THE-NEXT-SIX-20261212-001P-P001_intrinsic_choice/proof.md), [epic closure](proofs/READ-THE-NEXT-SIX-20261212-001Z/READ-THE-NEXT-SIX-20261212-001Z-P001_decision/proof.md)
 - **2026-12-12 · Sharp repair cost for old letters on a released six** (`RETURN-AND-REVISION-20261212-001-D001`).
   A minority pair needs two changes and every other pair needs none. For N at least four the two interior challenges have exact minimum worst cost ceil((N−3)/2)+4.
   [proof P001](proofs/RETURN-AND-REVISION-20261212-001P/RETURN-AND-REVISION-20261212-001P-P001_revisions/proof.md), [epic closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md)
@@ -2935,6 +2956,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Is one loss needed for the next? (`LOSS-DEPENDENCE-20261212-001`) | [closure](proofs/LOSS-DEPENDENCE-20261212-001Z/LOSS-DEPENDENCE-20261212-001Z-P001_decision/proof.md) | [folder](research/LOSS-DEPENDENCE-20261212-001/) |
 | 2026-12-12 | Can a meeting change what can happen later? (`MEETINGS-AND-RETURNS-20261212-001`) | [closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md) | [folder](research/MEETINGS-AND-RETURNS-20261212-001/) |
 | 2026-12-12 | Can random growth keep exposing an earlier choice? (`RANDOM-DIFFERENCES-20261212-001`) | [closure](proofs/RANDOM-DIFFERENCES-20261212-001Z/RANDOM-DIFFERENCES-20261212-001Z-P001_decision/proof.md) | [folder](research/RANDOM-DIFFERENCES-20261212-001/) |
+| 2026-12-12 | Can the current pattern identify the group that renews a choice? (`READ-THE-NEXT-SIX-20261212-001`) | [closure](proofs/READ-THE-NEXT-SIX-20261212-001Z/READ-THE-NEXT-SIX-20261212-001Z-P001_decision/proof.md) | [folder](research/READ-THE-NEXT-SIX-20261212-001/) |
 | 2026-12-12 | Does revising old values or returning together help a binding continue? (`RETURN-AND-REVISION-20261212-001`) | [closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md) | [folder](research/RETURN-AND-REVISION-20261212-001/) |
 | 2026-12-12 | Can the rhythm recover after any one extra birth? (`RHYTHM-RECOVERY-20261212-001`) | [closure](proofs/RHYTHM-RECOVERY-20261212-001Z/RHYTHM-RECOVERY-20261212-001Z-P001_decision/proof.md) | [folder](research/RHYTHM-RECOVERY-20261212-001/) |
 | 2026-12-12 | Can one rule recover without being told that a birth intervened? (`UNANNOUNCED-BIRTH-20261212-001`) | [closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md) | [folder](research/UNANNOUNCED-BIRTH-20261212-001/) |

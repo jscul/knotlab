@@ -1,0 +1,7 @@
+# Can we remove the preference from the meeting test?
+
+After the reconstruction and the four-name control, challenge the half threshold on all finite legal histories from the original eight-name start. Use all current missing words, with no outside letters fixed. Check the count of exchanges by multiplying the counts of two kinds of fillings in the existing tree proof. Focus on fixed incidence values and the tied case. Check against the four existing histories with uniformly weighted legal pairs. Compare all pair predictions with the offer test at all nine stages of each.
+
+A distinct question is whether this geometry predicts the change in what can be done together. Take three batches of three crosses after the seed write. In each batch use two entire mixed sixes in order of creation, taking one name from each three times. On the five remaining sixes perform the five writes possible only at odd entrance. Then spend two letters within each remaining triple. Check whether one odd six and six mixed even sixes result. At the same stage exchange the odd six with the first even six in the measurement. Take two names in each corresponding comparison and try three disjoint meetings of old survivors with the fresh six, in every order. Compare with one extra count on two names before the birth.
+
+This is a proof check, with a supplied finite legal route. A failure of prediction after a birth does not itself imply different simultaneous permission at the original stage. Stop with the threshold proved or refuted and this distinction tested.

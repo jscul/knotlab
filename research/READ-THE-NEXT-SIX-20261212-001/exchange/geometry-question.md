@@ -1,0 +1,5 @@
+# Does the exchange comparison itself suffice on all preferred histories?
+
+After the advisor's check, use every component type in the proved preference. Keep a separate name for every member of a class. Normalize the count of changed swaps by the number of missing words, calling it d. Test whether d = 1/2 exactly between components, with all other values strictly below it. If so, test whether the multiset of the resulting class sizes identifies the full table of each component, hence the whole present relation without the order. Point out any dependence on the known law.
+
+Check by exact signs on all types whether the matrices with entries 1 − 2d are positive definite on representatives. Also try 1 − 4d² to distinguish squared Euclidean differences from ordinary ones. If the second fails, examine the actual centered matrix before inferring impossibility. Give the exact dimension for a successful realization. Compare different sizes using the normalization above. This extension is a mathematical consequence or limit of the preference, and is separate from all questions of physical distance.

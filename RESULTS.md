@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**675 current results** and 5 superseded ones, from 942 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**684 current results** and 5 superseded ones, from 943 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 236 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 245 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 942 epics with their closures
+- [Epics](#epics): all 943 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -718,6 +718,33 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · A fixed preference can read and reuse a decision at later births without a saved phase** (`WHICH-CHOICE-20261212-001-D007`).
   All preferred ties permit a continuing record under this construction. Changing the last decision of a prefix changes a later choice and its reversal, with the distinction returning at indefinitely many later positions.
   [proof P001](proofs/WHICH-CHOICE-20261212-001P/WHICH-CHOICE-20261212-001P-P001_carried_choices/proof.md), [epic closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · A loss passes through a different later division** (`FIRST-DEPARTURE-20261213-001-D001`).
+  Either release of the four can transmit, but using one prevents the other. For the five the earlier payment restores ten meetings and removing just the dividing payment restores none.
+  [proof P001](proofs/FIRST-DEPARTURE-20261213-001P/FIRST-DEPARTURE-20261213-001P-P001_passage/proof.md), [epic closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Each starting loss reaches finitely many first departing parts** (`FIRST-DEPARTURE-20261213-001-D002`).
+  The possible first departures from each individual start are finite almost surely. On any surviving collection infinitely many different initiating losses have such departures almost surely.
+  [proof P001](proofs/FIRST-DEPARTURE-20261213-001P/FIRST-DEPARTURE-20261213-001P-P001_passage/proof.md), [epic closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · The late price depends on untracked names** (`FIRST-DEPARTURE-20261213-001-D003`).
+  The direct first-departure chance is O(1/n). With internal links the expected count of distinct departing parts is O((1+U)/n) and logarithmically many different initiating losses occur on survival.
+  [proof P001](proofs/FIRST-DEPARTURE-20261213-001P/FIRST-DEPARTURE-20261213-001P-P001_passage/proof.md), [epic closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Losses contract through repeated ordinary changes of part** (`FIRST-DEPARTURE-20261213-001-D004`).
+  The conditional expected number of covered direct successor births is at most 552/721. The conditional expected count of distinct first departing families with arbitrary later service is at most 26135/34944.
+  [proof P001](proofs/FIRST-DEPARTURE-20261213-001Q/FIRST-DEPARTURE-20261213-001Q-P001_departures/proof.md), [epic closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A separating payment can produce another of its own kind every three local births** (`FIRST-DEPARTURE-20261213-001-D005`).
+  The three-payment return costs 1/4180 per return under first names, including equivalent slots. All direct successors inside the twelve together cost at most 1365/3344 in conditional expectation.
+  [proof P001](proofs/FIRST-DEPARTURE-20261213-001Q/FIRST-DEPARTURE-20261213-001Q-P001_departures/proof.md), [epic closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Depletion bounds how often a separate six can divide** (`FIRST-DEPARTURE-20261213-001-D006`).
+  At most one new independent parity equation per supplier reduced to two original names or fewer bounds the expected increase in parts by 4/5. The probability of any causal arrival in that family is at most 881/6240.
+  [proof P001](proofs/FIRST-DEPARTURE-20261213-001Q/FIRST-DEPARTURE-20261213-001Q-P001_departures/proof.md), [epic closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · One prepared loss can send its effect into many separate continuing families** (`FIRST-DEPARTURE-20261213-001-D007`).
+  With probability tending to one at least floor(sqrt(m)) parts reached through the same necessary intervening loss each support floor(log m/(30 log log m)) further links with a unique immediate cause at each of those later tests. The starting histories change with m.
+  [proof P001](proofs/FIRST-DEPARTURE-20261213-001Q/FIRST-DEPARTURE-20261213-001Q-P001_departures/proof.md), [epic closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A single free history contains separate consequences with arbitrarily large finite demands** (`FIRST-DEPARTURE-20261213-001-D008`).
+  Almost surely every finite number of first departures from a common loss with every finite further length occurs infinitely often. The roots can differ and the result supplies no continuing line from one fixed root.
+  [proof P001](proofs/FIRST-DEPARTURE-20261213-001Q/FIRST-DEPARTURE-20261213-001Q-P001_departures/proof.md), [epic closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · The tested exit from a prepared ten has a bounded number of direct successors in expectation** (`FIRST-DEPARTURE-20261213-001-D009`).
+  All actual directly dependent loss births together have conditional expected count at most 59249/87400, including arbitrary later divisions and intervening activity.
+  [proof P001](proofs/FIRST-DEPARTURE-20261213-001Q/FIRST-DEPARTURE-20261213-001Q-P001_departures/proof.md), [epic closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md)
 - **2026-12-13 · The actual fourth payment is necessary for the later loss** (`FREE-CAUSE-20261212-001-D001`).
   Omitting four restores the 36 meetings removed at eight. Of 460 possible single insertions, 361 retain that effect, nine mask it and 90 lack a matched input.
   [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
@@ -3111,4 +3138,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can one rule recover without being told that a birth intervened? (`UNANNOUNCED-BIRTH-20261212-001`) | [closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md) | [folder](research/UNANNOUNCED-BIRTH-20261212-001/) |
 | 2026-12-12 | Can one birth repeatedly change what untouched groups can do? (`UNTOUCHED-GROUPS-20261212-001`) | [closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md) | [folder](research/UNTOUCHED-GROUPS-20261212-001/) |
 | 2026-12-12 | Can growth pass on which choice it made? (`WHICH-CHOICE-20261212-001`) | [closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md) | [folder](research/WHICH-CHOICE-20261212-001/) |
+| 2026-12-13 | Can one loss keep reaching new parts? (`FIRST-DEPARTURE-20261213-001`) | [closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md) | [folder](research/FIRST-DEPARTURE-20261213-001/) |
 

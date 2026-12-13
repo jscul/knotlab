@@ -1,0 +1,5 @@
+**Standard statement.** One common earlier loss can have arbitrarily many distinct first departures with arbitrarily long continued effects in the same first-name history, using different starting losses for the different demands. A uniform size-free bound fails. The proved contracting estimates exclude endless lines in the stated classes. Survival from one fixed loss across unrestricted changes of part remains open under first names.
+
+**Nearest known result.** [One loss kept fixed](../../../research/FIRST-DEPARTURE-20261213-001/../FREE-CAUSE-20261212-001/turnover/frontier.md) reduces the first-name question to a positive chance of survival from some single birth number. The new results distinguish unbounded demands met at different roots from survival at any particular one.
+
+[Individual passages and late occurrence](../../FIRST-DEPARTURE-20261213-001P/FIRST-DEPARTURE-20261213-001P-P001_passage/proof.md) · [Counting, prepared families and recurrence](../../FIRST-DEPARTURE-20261213-001Q/FIRST-DEPARTURE-20261213-001Q-P001_departures/proof.md) · [Synthesis](../../../research/FIRST-DEPARTURE-20261213-001/decision.md). Source-zero synthesis. No further premise.

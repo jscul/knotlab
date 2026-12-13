@@ -1,0 +1,1749 @@
+{
+  "initial_part": {
+    "f": {
+      "role": "cross the two root halves",
+      "inputs": [
+        1208,
+        1508
+      ],
+      "fresh_output": [
+        10000,
+        10001,
+        10002,
+        10003,
+        10004,
+        10005
+      ],
+      "whole_K1_K2_K3": [
+        true,
+        true,
+        true
+      ],
+      "status": "written"
+    },
+    "second_double_in_departed_part": {
+      "role": "second terminal double 2",
+      "inputs": [
+        1214,
+        1215
+      ],
+      "fresh_output": [
+        1278,
+        1279,
+        1280,
+        1281,
+        1282,
+        1283
+      ],
+      "whole_K1_K2_K3": [
+        true,
+        true,
+        true
+      ],
+      "status": "written"
+    },
+    "g": {
+      "role": "terminal loss 2",
+      "inputs": [
+        1272,
+        1278
+      ],
+      "fresh_output": [
+        1284,
+        1285,
+        1286,
+        1287,
+        1288,
+        1289
+      ],
+      "whole_K1_K2_K3": [
+        true,
+        true,
+        true
+      ],
+      "status": "written"
+    },
+    "g_test_actual_f_omitted_e_omitted": [
+      {
+        "before_g": {
+          "role": "control pair",
+          "inputs": [
+            1216,
+            1273
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "after_g": {
+          "role": "control pair",
+          "inputs": [
+            1216,
+            1273
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ],
+          "status": "refused"
+        },
+        "equivalent_named_offers_before_after": [
+          10,
+          0
+        ]
+      },
+      {
+        "before_g": {
+          "role": "control pair",
+          "inputs": [
+            1216,
+            1273
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "after_g": {
+          "role": "control pair",
+          "inputs": [
+            1216,
+            1273
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "equivalent_named_offers_before_after": [
+          10,
+          10
+        ]
+      },
+      {
+        "before_g": {
+          "role": "control pair",
+          "inputs": [
+            1216,
+            1273
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "after_g": {
+          "role": "control pair",
+          "inputs": [
+            1216,
+            1273
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ],
+          "status": "refused"
+        },
+        "equivalent_named_offers_before_after": [
+          10,
+          0
+        ]
+      }
+    ],
+    "A_B_D_in_order": [
+      [
+        1273,
+        1274,
+        1275,
+        1276,
+        1277
+      ],
+      [
+        1279,
+        1280,
+        1281,
+        1282,
+        1283
+      ],
+      [
+        1284,
+        1285,
+        1286,
+        1287,
+        1288,
+        1289
+      ]
+    ]
+  },
+  "first_hits_tested": 45,
+  "second_hits_by_first_hit_class": {
+    "double": {
+      "first_pair": [
+        1273,
+        1274
+      ],
+      "pairs_in_each_class": {
+        "S of H3 / S of H3": 3,
+        "B / S of H3": 15,
+        "S of H3 / U of H3": 18,
+        "B / B": 10,
+        "B / U of H3": 30,
+        "U of H3 / U of H3": 15
+      },
+      "literal_second_hits": 91,
+      "old_offer_losses": 0
+    },
+    "cross": {
+      "first_pair": [
+        1273,
+        1279
+      ],
+      "pairs_in_each_class": {
+        "A / A": 6,
+        "A / B": 16,
+        "A / new six": 24,
+        "B / B": 6,
+        "B / new six": 24,
+        "new six / new six": 15
+      },
+      "literal_second_hits": 91,
+      "old_offer_losses": 0
+    }
+  },
+  "second_histories_covered_by_symmetry": 4095,
+  "sharpness_on_one_actual_tape": [
+    {
+      "cross": {
+        "role": "shorten original fives 1",
+        "inputs": [
+          1273,
+          1279
+        ],
+        "fresh_output": [
+          21000,
+          21001,
+          21002,
+          21003,
+          21004,
+          21005
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "old_offers_lost": 0,
+      "before_actual_g_omitted_f_omitted_e_omitted": [],
+      "after_actual_g_omitted_f_omitted_e_omitted": [
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ]
+    },
+    {
+      "cross": {
+        "role": "shorten original fives 2",
+        "inputs": [
+          1274,
+          1280
+        ],
+        "fresh_output": [
+          21006,
+          21007,
+          21008,
+          21009,
+          21010,
+          21011
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "old_offers_lost": 0,
+      "before_actual_g_omitted_f_omitted_e_omitted": [
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "after_actual_g_omitted_f_omitted_e_omitted": [
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ]
+    },
+    {
+      "cross": {
+        "role": "shorten original fives 3",
+        "inputs": [
+          1275,
+          1281
+        ],
+        "fresh_output": [
+          21012,
+          21013,
+          21014,
+          21015,
+          21016,
+          21017
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "old_offers_lost": 76,
+      "before_actual_g_omitted_f_omitted_e_omitted": [
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "after_actual_g_omitted_f_omitted_e_omitted": [
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ],
+          "status": "refused"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ],
+          "status": "refused"
+        },
+        {
+          "role": "control pair",
+          "inputs": [
+            1276,
+            21000
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ],
+          "status": "refused"
+        }
+      ]
+    }
+  ],
+  "renewal_on_successive_fives": [
+    {
+      "loss": "renewed loss h1",
+      "new_omission_restoring_all_watched_pairs": "g",
+      "preparation": [
+        {
+          "role": "cross A and B",
+          "inputs": [
+            1273,
+            1279
+          ],
+          "fresh_output": [
+            22000,
+            22001,
+            22002,
+            22003,
+            22004,
+            22005
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "cross A with the first output",
+          "inputs": [
+            1274,
+            22000
+          ],
+          "fresh_output": [
+            22006,
+            22007,
+            22008,
+            22009,
+            22010,
+            22011
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "h": {
+        "role": "renewed loss h1",
+        "inputs": [
+          1275,
+          22006
+        ],
+        "fresh_output": [
+          22012,
+          22013,
+          22014,
+          22015,
+          22016,
+          22017
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "watched_names": [
+        [
+          1276,
+          1277
+        ],
+        [
+          1280,
+          1281,
+          1282,
+          1283
+        ]
+      ],
+      "trials_by_single_omission": {
+        "actual": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              1276,
+              1280
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              1276,
+              1280
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            0
+          ]
+        },
+        "g": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              1276,
+              1280
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              1276,
+              1280
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            8
+          ]
+        },
+        "f": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              1276,
+              1280
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              1276,
+              1280
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            0
+          ]
+        },
+        "e": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              1276,
+              1280
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              1276,
+              1280
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "loss": "renewed loss h2",
+      "new_omission_restoring_all_watched_pairs": "h1",
+      "preparation": [
+        {
+          "role": "cross A and B",
+          "inputs": [
+            22007,
+            22001
+          ],
+          "fresh_output": [
+            22018,
+            22019,
+            22020,
+            22021,
+            22022,
+            22023
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "cross A with the first output",
+          "inputs": [
+            22008,
+            22018
+          ],
+          "fresh_output": [
+            22024,
+            22025,
+            22026,
+            22027,
+            22028,
+            22029
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "h": {
+        "role": "renewed loss h2",
+        "inputs": [
+          22009,
+          22024
+        ],
+        "fresh_output": [
+          22030,
+          22031,
+          22032,
+          22033,
+          22034,
+          22035
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "watched_names": [
+        [
+          22010,
+          22011
+        ],
+        [
+          22002,
+          22003,
+          22004,
+          22005
+        ]
+      ],
+      "trials_by_single_omission": {
+        "actual": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              22010,
+              22002
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              22010,
+              22002
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            0
+          ]
+        },
+        "g": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              22010,
+              22002
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              22010,
+              22002
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            0
+          ]
+        },
+        "f": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              22010,
+              22002
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              22010,
+              22002
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            0
+          ]
+        },
+        "e": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              22010,
+              22002
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              22010,
+              22002
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            0
+          ]
+        },
+        "h1": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              22010,
+              22002
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              22010,
+              22002
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "loss": "renewed loss h3",
+      "new_omission_restoring_all_watched_pairs": "h2",
+      "preparation": [
+        {
+          "role": "cross A and B",
+          "inputs": [
+            22025,
+            22019
+          ],
+          "fresh_output": [
+            22036,
+            22037,
+            22038,
+            22039,
+            22040,
+            22041
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "cross A with the first output",
+          "inputs": [
+            22026,
+            22036
+          ],
+          "fresh_output": [
+            22042,
+            22043,
+            22044,
+            22045,
+            22046,
+            22047
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "h": {
+        "role": "renewed loss h3",
+        "inputs": [
+          22027,
+          22042
+        ],
+        "fresh_output": [
+          22048,
+          22049,
+          22050,
+          22051,
+          22052,
+          22053
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "watched_names": [
+        [
+          22028,
+          22029
+        ],
+        [
+          22020,
+          22021,
+          22022,
+          22023
+        ]
+      ],
+      "trials_by_single_omission": {
+        "actual": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              22028,
+              22020
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              22028,
+              22020
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            0
+          ]
+        },
+        "g": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              22028,
+              22020
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              22028,
+              22020
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            0
+          ]
+        },
+        "f": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              22028,
+              22020
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              22028,
+              22020
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            0
+          ]
+        },
+        "e": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              22028,
+              22020
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              22028,
+              22020
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            0
+          ]
+        },
+        "h1": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              22028,
+              22020
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              22028,
+              22020
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              false,
+              true,
+              true
+            ],
+            "status": "refused"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            0
+          ]
+        },
+        "h2": {
+          "before_h": {
+            "role": "control pair",
+            "inputs": [
+              22028,
+              22020
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "after_h": {
+            "role": "control pair",
+            "inputs": [
+              22028,
+              22020
+            ],
+            "fresh_output": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "whole_K1_K2_K3": [
+              true,
+              true,
+              true
+            ],
+            "status": "written"
+          },
+          "equivalent_offers_before_after": [
+            8,
+            8
+          ]
+        }
+      }
+    }
+  ]
+}

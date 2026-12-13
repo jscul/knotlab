@@ -1,0 +1,3796 @@
+{
+  "opening_from_seed": [
+    {
+      "role": "ordinary mixed group opening",
+      "inputs": [
+        1,
+        2
+      ],
+      "fresh_output": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "whole_K1_K2_K3": [
+        true,
+        true,
+        true
+      ],
+      "status": "written"
+    },
+    {
+      "role": "ordinary mixed group opening",
+      "inputs": [
+        3,
+        9
+      ],
+      "fresh_output": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "whole_K1_K2_K3": [
+        true,
+        true,
+        true
+      ],
+      "status": "written"
+    },
+    {
+      "role": "ordinary mixed group opening",
+      "inputs": [
+        4,
+        10
+      ],
+      "fresh_output": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "whole_K1_K2_K3": [
+        true,
+        true,
+        true
+      ],
+      "status": "written"
+    },
+    {
+      "role": "ordinary mixed group opening",
+      "inputs": [
+        5,
+        11
+      ],
+      "fresh_output": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "whole_K1_K2_K3": [
+        true,
+        true,
+        true
+      ],
+      "status": "written"
+    },
+    {
+      "role": "ordinary mixed group opening",
+      "inputs": [
+        15,
+        21
+      ],
+      "fresh_output": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "whole_K1_K2_K3": [
+        true,
+        true,
+        true
+      ],
+      "status": "written"
+    },
+    {
+      "role": "ordinary mixed group opening",
+      "inputs": [
+        16,
+        22
+      ],
+      "fresh_output": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "whole_K1_K2_K3": [
+        true,
+        true,
+        true
+      ],
+      "status": "written"
+    }
+  ],
+  "ordinary_triple_then_double": {
+    "actual_writes": [
+      {
+        "role": "e on ordinary triple and four",
+        "inputs": [
+          6,
+          17
+        ],
+        "fresh_output": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "release U by doubling the remaining G triple",
+        "inputs": [
+          18,
+          19
+        ],
+        "fresh_output": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner double on first pair",
+        "inputs": [
+          51,
+          52
+        ],
+        "fresh_output": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner double on second pair",
+        "inputs": [
+          53,
+          54
+        ],
+        "fresh_output": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner loss on cross of the two outputs",
+        "inputs": [
+          57,
+          63
+        ],
+        "fresh_output": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      }
+    ],
+    "one_e_omission": [
+      {
+        "omitted_row": [
+          6,
+          17,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "role": "release U by doubling the remaining G triple",
+        "inputs": [
+          18,
+          19
+        ],
+        "fresh_output": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner double on first pair",
+        "inputs": [
+          51,
+          52
+        ],
+        "fresh_output": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner double on second pair",
+        "inputs": [
+          53,
+          54
+        ],
+        "fresh_output": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner loss on cross of the two outputs",
+        "inputs": [
+          57,
+          63
+        ],
+        "fresh_output": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      }
+    ],
+    "release_omission_first_block": {
+      "role": "inner double on first pair",
+      "inputs": [
+        51,
+        52
+      ],
+      "fresh_output": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "status": "unavailable",
+      "unavailable_names": [
+        51,
+        52
+      ]
+    },
+    "first_loss": {
+      "before": {
+        "names": [
+          [
+            7,
+            8
+          ],
+          [
+            27
+          ]
+        ],
+        "offers": 2,
+        "literal_trials": 2,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "after": {
+        "names": [
+          [
+            7,
+            8
+          ],
+          [
+            27
+          ]
+        ],
+        "offers": 0,
+        "literal_trials": 2,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    "separating_double_removes_no_offer_on_surviving_old_names": true,
+    "opposite_pair_after_e": {
+      "names": [
+        7,
+        8
+      ],
+      "missing_weights": [
+        1
+      ],
+      "separate_factor": true,
+      "missing_words": 2
+    },
+    "U_after_release": {
+      "names": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "missing_weights": [
+        2,
+        4
+      ],
+      "separate_factor": true,
+      "missing_words": 30,
+      "factor_complement_K1_K2_K3": [
+        true,
+        true,
+        true
+      ]
+    },
+    "U_with_e_omitted": {
+      "names": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "missing_weights": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "separate_factor": false,
+      "missing_words": 62
+    },
+    "actual_later_loss": {
+      "before_f": {
+        "names": [
+          [
+            55,
+            56
+          ],
+          [
+            58,
+            59,
+            60,
+            61,
+            62
+          ]
+        ],
+        "offers": 10,
+        "literal_trials": 10,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "after_f": {
+        "names": [
+          [
+            55,
+            56
+          ],
+          [
+            58,
+            59,
+            60,
+            61,
+            62
+          ]
+        ],
+        "offers": 0,
+        "literal_trials": 10,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ]
+      },
+      "fresh_trial_with_old_output": {
+        "role": "control pair",
+        "inputs": [
+          69,
+          58
+        ],
+        "fresh_output": [
+          200,
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "fresh_trial_with_old_entrance": {
+        "role": "control pair",
+        "inputs": [
+          55,
+          69
+        ],
+        "fresh_output": [
+          200,
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "whole_K1_K2_K3": [
+          false,
+          true,
+          true
+        ],
+        "status": "refused"
+      }
+    },
+    "e_omitted_later_loss": {
+      "before_f": {
+        "names": [
+          [
+            55,
+            56
+          ],
+          [
+            58,
+            59,
+            60,
+            61,
+            62
+          ]
+        ],
+        "offers": 10,
+        "literal_trials": 10,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "after_f": {
+        "names": [
+          [
+            55,
+            56
+          ],
+          [
+            58,
+            59,
+            60,
+            61,
+            62
+          ]
+        ],
+        "offers": 10,
+        "literal_trials": 10,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "fresh_trial_with_old_output": {
+        "role": "control pair",
+        "inputs": [
+          69,
+          58
+        ],
+        "fresh_output": [
+          200,
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "fresh_trial_with_old_entrance": {
+        "role": "control pair",
+        "inputs": [
+          55,
+          69
+        ],
+        "fresh_output": [
+          200,
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      }
+    },
+    "redeeming_the_first_pair_before_release": {
+      "actual_writes": [
+        {
+          "role": "e on ordinary triple and four",
+          "inputs": [
+            6,
+            17
+          ],
+          "fresh_output": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "redeem the first triple's remaining pair",
+          "inputs": [
+            7,
+            8
+          ],
+          "fresh_output": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "release U by doubling the remaining G triple",
+          "inputs": [
+            18,
+            19
+          ],
+          "fresh_output": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on first pair",
+          "inputs": [
+            51,
+            52
+          ],
+          "fresh_output": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on second pair",
+          "inputs": [
+            53,
+            54
+          ],
+          "fresh_output": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner loss on cross of the two outputs",
+          "inputs": [
+            57,
+            63
+          ],
+          "fresh_output": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "e_omitted_writes": [
+        {
+          "omitted_row": [
+            6,
+            17,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ]
+        },
+        {
+          "role": "redeem the first triple's remaining pair",
+          "inputs": [
+            7,
+            8
+          ],
+          "fresh_output": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "release U by doubling the remaining G triple",
+          "inputs": [
+            18,
+            19
+          ],
+          "fresh_output": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on first pair",
+          "inputs": [
+            51,
+            52
+          ],
+          "fresh_output": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on second pair",
+          "inputs": [
+            53,
+            54
+          ],
+          "fresh_output": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner loss on cross of the two outputs",
+          "inputs": [
+            57,
+            63
+          ],
+          "fresh_output": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "new_six_on_actual_tape": {
+        "names": [
+          75,
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "missing_weights": [
+          2,
+          4
+        ],
+        "separate_factor": true,
+        "missing_words": 30,
+        "factor_complement_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "same_new_six_on_omitted_tape": {
+        "names": [
+          75,
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "missing_weights": [
+          2,
+          4
+        ],
+        "separate_factor": true,
+        "missing_words": 30,
+        "factor_complement_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "later_actual": {
+        "before_f": {
+          "names": [
+            [
+              55,
+              56
+            ],
+            [
+              58,
+              59,
+              60,
+              61,
+              62
+            ]
+          ],
+          "offers": 10,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "after_f": {
+          "names": [
+            [
+              55,
+              56
+            ],
+            [
+              58,
+              59,
+              60,
+              61,
+              62
+            ]
+          ],
+          "offers": 0,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "fresh_trial_with_old_output": {
+          "role": "control pair",
+          "inputs": [
+            69,
+            58
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "fresh_trial_with_old_entrance": {
+          "role": "control pair",
+          "inputs": [
+            55,
+            69
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ],
+          "status": "refused"
+        }
+      },
+      "later_e_omitted": {
+        "before_f": {
+          "names": [
+            [
+              55,
+              56
+            ],
+            [
+              58,
+              59,
+              60,
+              61,
+              62
+            ]
+          ],
+          "offers": 10,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "after_f": {
+          "names": [
+            [
+              55,
+              56
+            ],
+            [
+              58,
+              59,
+              60,
+              61,
+              62
+            ]
+          ],
+          "offers": 10,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "fresh_trial_with_old_output": {
+          "role": "control pair",
+          "inputs": [
+            69,
+            58
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "fresh_trial_with_old_entrance": {
+          "role": "control pair",
+          "inputs": [
+            55,
+            69
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      }
+    }
+  },
+  "doubled_four_rivals": {
+    "doubled_four_full_table_verified": true,
+    "two_rival_crosses_in_both_orders": {
+      "pairs": [
+        [
+          19,
+          23
+        ],
+        [
+          45,
+          33
+        ]
+      ],
+      "joint": false,
+      "K1_K2_K3_in_both_orders": [
+        [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ]
+        ],
+        [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ]
+        ]
+      ]
+    },
+    "release_U": {
+      "actual_writes": [
+        {
+          "role": "double on the mixed four",
+          "inputs": [
+            17,
+            18
+          ],
+          "fresh_output": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "cross on S and an ordinary spare",
+          "inputs": [
+            19,
+            23
+          ],
+          "fresh_output": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on first pair",
+          "inputs": [
+            45,
+            46
+          ],
+          "fresh_output": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on second pair",
+          "inputs": [
+            47,
+            48
+          ],
+          "fresh_output": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner loss on cross of the two outputs",
+          "inputs": [
+            69,
+            75
+          ],
+          "fresh_output": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "cross_omitted_writes": [
+        {
+          "role": "double on the mixed four",
+          "inputs": [
+            17,
+            18
+          ],
+          "fresh_output": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "omitted_row": [
+            19,
+            23,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ]
+        },
+        {
+          "role": "inner double on first pair",
+          "inputs": [
+            45,
+            46
+          ],
+          "fresh_output": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on second pair",
+          "inputs": [
+            47,
+            48
+          ],
+          "fresh_output": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner loss on cross of the two outputs",
+          "inputs": [
+            69,
+            75
+          ],
+          "fresh_output": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "first_block_when_double_omitted": {
+        "role": "inner double on first pair",
+        "inputs": [
+          45,
+          46
+        ],
+        "fresh_output": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "status": "unavailable",
+        "unavailable_names": [
+          45,
+          46
+        ]
+      },
+      "actual_division_loss": {
+        "before": {
+          "names": [
+            [
+              45,
+              46,
+              47,
+              48,
+              49,
+              50
+            ],
+            [
+              27
+            ]
+          ],
+          "offers": 6,
+          "literal_trials": 6,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "after": {
+          "names": [
+            [
+              45,
+              46,
+              47,
+              48,
+              49,
+              50
+            ],
+            [
+              27
+            ]
+          ],
+          "offers": 0,
+          "literal_trials": 6,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        }
+      },
+      "released_factor": {
+        "names": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "missing_weights": [
+          2,
+          4
+        ],
+        "separate_factor": true,
+        "missing_words": 30,
+        "factor_complement_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "internal_entrance_actual": {
+        "names": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "missing_weights": [
+          2,
+          4
+        ],
+        "separate_factor": true,
+        "missing_words": 30,
+        "factor_complement_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "internal_entrance_cross_omitted": {
+        "names": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "missing_weights": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "separate_factor": false,
+        "missing_words": 62
+      },
+      "actual_later_loss": {
+        "before_f": {
+          "names": [
+            [
+              49,
+              50
+            ],
+            [
+              70,
+              71,
+              72,
+              73,
+              74
+            ]
+          ],
+          "offers": 10,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "after_f": {
+          "names": [
+            [
+              49,
+              50
+            ],
+            [
+              70,
+              71,
+              72,
+              73,
+              74
+            ]
+          ],
+          "offers": 0,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "fresh_trial_with_old_output": {
+          "role": "control pair",
+          "inputs": [
+            81,
+            70
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "fresh_trial_with_old_entrance": {
+          "role": "control pair",
+          "inputs": [
+            49,
+            81
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ],
+          "status": "refused"
+        }
+      },
+      "cross_omitted_later_loss": {
+        "before_f": {
+          "names": [
+            [
+              49,
+              50
+            ],
+            [
+              70,
+              71,
+              72,
+              73,
+              74
+            ]
+          ],
+          "offers": 10,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "after_f": {
+          "names": [
+            [
+              49,
+              50
+            ],
+            [
+              70,
+              71,
+              72,
+              73,
+              74
+            ]
+          ],
+          "offers": 10,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "fresh_trial_with_old_output": {
+          "role": "control pair",
+          "inputs": [
+            81,
+            70
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "fresh_trial_with_old_entrance": {
+          "role": "control pair",
+          "inputs": [
+            49,
+            81
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      }
+    },
+    "release_S_and_redeem": {
+      "actual_writes": [
+        {
+          "role": "double on the mixed four",
+          "inputs": [
+            17,
+            18
+          ],
+          "fresh_output": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "cross on U and a different ordinary spare",
+          "inputs": [
+            45,
+            33
+          ],
+          "fresh_output": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "redeem the opposite S pair",
+          "inputs": [
+            19,
+            20
+          ],
+          "fresh_output": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on first pair",
+          "inputs": [
+            63,
+            64
+          ],
+          "fresh_output": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on second pair",
+          "inputs": [
+            65,
+            66
+          ],
+          "fresh_output": [
+            93,
+            94,
+            95,
+            96,
+            97,
+            98
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner loss on cross of the two outputs",
+          "inputs": [
+            87,
+            93
+          ],
+          "fresh_output": [
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "cross_omitted_writes": [
+        {
+          "role": "double on the mixed four",
+          "inputs": [
+            17,
+            18
+          ],
+          "fresh_output": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "omitted_row": [
+            45,
+            33,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ]
+        },
+        {
+          "role": "redeem the opposite S pair",
+          "inputs": [
+            19,
+            20
+          ],
+          "fresh_output": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on first pair",
+          "inputs": [
+            63,
+            64
+          ],
+          "fresh_output": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on second pair",
+          "inputs": [
+            65,
+            66
+          ],
+          "fresh_output": [
+            93,
+            94,
+            95,
+            96,
+            97,
+            98
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner loss on cross of the two outputs",
+          "inputs": [
+            87,
+            93
+          ],
+          "fresh_output": [
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "first_block_when_double_omitted": {
+        "role": "cross on U and a different ordinary spare",
+        "inputs": [
+          45,
+          33
+        ],
+        "fresh_output": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "status": "unavailable",
+        "unavailable_names": [
+          45
+        ]
+      },
+      "actual_division_loss": {
+        "before": {
+          "names": [
+            [
+              19,
+              20
+            ],
+            [
+              27
+            ]
+          ],
+          "offers": 2,
+          "literal_trials": 2,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "after": {
+          "names": [
+            [
+              19,
+              20
+            ],
+            [
+              27
+            ]
+          ],
+          "offers": 0,
+          "literal_trials": 2,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        }
+      },
+      "released_factor": {
+        "names": [
+          19,
+          20
+        ],
+        "missing_weights": [
+          1
+        ],
+        "separate_factor": true,
+        "missing_words": 2
+      },
+      "internal_entrance_actual": {
+        "names": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "missing_weights": [
+          2,
+          4
+        ],
+        "separate_factor": true,
+        "missing_words": 30,
+        "factor_complement_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "internal_entrance_cross_omitted": {
+        "names": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "missing_weights": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "separate_factor": false,
+        "missing_words": 62
+      },
+      "actual_later_loss": {
+        "before_f": {
+          "names": [
+            [
+              67,
+              68
+            ],
+            [
+              88,
+              89,
+              90,
+              91,
+              92
+            ]
+          ],
+          "offers": 10,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "after_f": {
+          "names": [
+            [
+              67,
+              68
+            ],
+            [
+              88,
+              89,
+              90,
+              91,
+              92
+            ]
+          ],
+          "offers": 0,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "fresh_trial_with_old_output": {
+          "role": "control pair",
+          "inputs": [
+            99,
+            88
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "fresh_trial_with_old_entrance": {
+          "role": "control pair",
+          "inputs": [
+            67,
+            99
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ],
+          "status": "refused"
+        }
+      },
+      "cross_omitted_later_loss": {
+        "before_f": {
+          "names": [
+            [
+              67,
+              68
+            ],
+            [
+              88,
+              89,
+              90,
+              91,
+              92
+            ]
+          ],
+          "offers": 10,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "after_f": {
+          "names": [
+            [
+              67,
+              68
+            ],
+            [
+              88,
+              89,
+              90,
+              91,
+              92
+            ]
+          ],
+          "offers": 10,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "fresh_trial_with_old_output": {
+          "role": "control pair",
+          "inputs": [
+            99,
+            88
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "fresh_trial_with_old_entrance": {
+          "role": "control pair",
+          "inputs": [
+            67,
+            99
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      },
+      "first_block_when_redemption_omitted": {
+        "role": "inner double on first pair",
+        "inputs": [
+          63,
+          64
+        ],
+        "fresh_output": [
+          87,
+          88,
+          89,
+          90,
+          91,
+          92
+        ],
+        "status": "unavailable",
+        "unavailable_names": [
+          63,
+          64
+        ]
+      }
+    }
+  },
+  "doubled_five_residual": {
+    "actual_writes": [
+      {
+        "role": "double on the mixed five",
+        "inputs": [
+          16,
+          17
+        ],
+        "fresh_output": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "earlier loss by crossing U and an ordinary triple",
+        "inputs": [
+          39,
+          6
+        ],
+        "fresh_output": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "later division by shortening the residual S triple",
+        "inputs": [
+          18,
+          22
+        ],
+        "fresh_output": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "redeem the S pair",
+        "inputs": [
+          19,
+          20
+        ],
+        "fresh_output": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner double on first pair",
+        "inputs": [
+          57,
+          58
+        ],
+        "fresh_output": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner double on second pair",
+        "inputs": [
+          59,
+          60
+        ],
+        "fresh_output": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner loss on cross of the two outputs",
+        "inputs": [
+          63,
+          69
+        ],
+        "fresh_output": [
+          75,
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      }
+    ],
+    "e_omitted_writes": [
+      {
+        "role": "double on the mixed five",
+        "inputs": [
+          16,
+          17
+        ],
+        "fresh_output": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "omitted_row": [
+          39,
+          6,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "role": "later division by shortening the residual S triple",
+        "inputs": [
+          18,
+          22
+        ],
+        "fresh_output": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "redeem the S pair",
+        "inputs": [
+          19,
+          20
+        ],
+        "fresh_output": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner double on first pair",
+        "inputs": [
+          57,
+          58
+        ],
+        "fresh_output": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner double on second pair",
+        "inputs": [
+          59,
+          60
+        ],
+        "fresh_output": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner loss on cross of the two outputs",
+        "inputs": [
+          63,
+          69
+        ],
+        "fresh_output": [
+          75,
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      }
+    ],
+    "division_omitted_writes": [
+      {
+        "role": "double on the mixed five",
+        "inputs": [
+          16,
+          17
+        ],
+        "fresh_output": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "earlier loss by crossing U and an ordinary triple",
+        "inputs": [
+          39,
+          6
+        ],
+        "fresh_output": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "omitted_row": [
+          18,
+          22,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ]
+      },
+      {
+        "role": "redeem the S pair",
+        "inputs": [
+          19,
+          20
+        ],
+        "fresh_output": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner double on first pair",
+        "inputs": [
+          57,
+          58
+        ],
+        "fresh_output": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner double on second pair",
+        "inputs": [
+          59,
+          60
+        ],
+        "fresh_output": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      {
+        "role": "inner loss on cross of the two outputs",
+        "inputs": [
+          63,
+          69
+        ],
+        "fresh_output": [
+          75,
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      }
+    ],
+    "double_omitted_first_block": {
+      "role": "earlier loss by crossing U and an ordinary triple",
+      "inputs": [
+        39,
+        6
+      ],
+      "fresh_output": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "status": "unavailable",
+      "unavailable_names": [
+        39
+      ]
+    },
+    "redemption_omitted_first_block": {
+      "role": "inner double on first pair",
+      "inputs": [
+        57,
+        58
+      ],
+      "fresh_output": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "status": "unavailable",
+      "unavailable_names": [
+        57,
+        58
+      ]
+    },
+    "first_loss": {
+      "before": {
+        "names": [
+          [
+            7,
+            8
+          ],
+          [
+            27
+          ]
+        ],
+        "offers": 2,
+        "literal_trials": 2,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "after": {
+        "names": [
+          [
+            7,
+            8
+          ],
+          [
+            27
+          ]
+        ],
+        "offers": 0,
+        "literal_trials": 2,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    "later_division_loss": {
+      "before": {
+        "names": [
+          [
+            19,
+            20
+          ],
+          [
+            27
+          ]
+        ],
+        "offers": 2,
+        "literal_trials": 2,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "after": {
+        "names": [
+          [
+            19,
+            20
+          ],
+          [
+            27
+          ]
+        ],
+        "offers": 0,
+        "literal_trials": 2,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    "earlier_omission_restores_the_division_loss_too": {
+      "names": [
+        [
+          19,
+          20
+        ],
+        [
+          27
+        ]
+      ],
+      "offers": 2,
+      "literal_trials": 2,
+      "K1_K2_K3": [
+        true,
+        true,
+        true
+      ]
+    },
+    "released_S_pair": {
+      "names": [
+        19,
+        20
+      ],
+      "missing_weights": [
+        1
+      ],
+      "separate_factor": true,
+      "missing_words": 2
+    },
+    "redeemed_six_actual": {
+      "names": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "missing_weights": [
+        2,
+        4
+      ],
+      "separate_factor": true,
+      "missing_words": 30,
+      "factor_complement_K1_K2_K3": [
+        true,
+        true,
+        true
+      ]
+    },
+    "redeemed_six_e_omitted": {
+      "names": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "missing_weights": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "separate_factor": false,
+      "missing_words": 62
+    },
+    "redeemed_six_division_omitted": {
+      "names": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "missing_weights": [
+        2,
+        4
+      ],
+      "separate_factor": true,
+      "missing_words": 30,
+      "factor_complement_K1_K2_K3": [
+        true,
+        true,
+        true
+      ]
+    },
+    "actual_later_loss": {
+      "before_f": {
+        "names": [
+          [
+            61,
+            62
+          ],
+          [
+            64,
+            65,
+            66,
+            67,
+            68
+          ]
+        ],
+        "offers": 10,
+        "literal_trials": 10,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "after_f": {
+        "names": [
+          [
+            61,
+            62
+          ],
+          [
+            64,
+            65,
+            66,
+            67,
+            68
+          ]
+        ],
+        "offers": 0,
+        "literal_trials": 10,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ]
+      },
+      "fresh_trial_with_old_output": {
+        "role": "control pair",
+        "inputs": [
+          75,
+          64
+        ],
+        "fresh_output": [
+          200,
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "fresh_trial_with_old_entrance": {
+        "role": "control pair",
+        "inputs": [
+          61,
+          75
+        ],
+        "fresh_output": [
+          200,
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "whole_K1_K2_K3": [
+          false,
+          true,
+          true
+        ],
+        "status": "refused"
+      }
+    },
+    "e_omitted_later_loss": {
+      "before_f": {
+        "names": [
+          [
+            61,
+            62
+          ],
+          [
+            64,
+            65,
+            66,
+            67,
+            68
+          ]
+        ],
+        "offers": 10,
+        "literal_trials": 10,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "after_f": {
+        "names": [
+          [
+            61,
+            62
+          ],
+          [
+            64,
+            65,
+            66,
+            67,
+            68
+          ]
+        ],
+        "offers": 10,
+        "literal_trials": 10,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "fresh_trial_with_old_output": {
+        "role": "control pair",
+        "inputs": [
+          75,
+          64
+        ],
+        "fresh_output": [
+          200,
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "fresh_trial_with_old_entrance": {
+        "role": "control pair",
+        "inputs": [
+          61,
+          75
+        ],
+        "fresh_output": [
+          200,
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      }
+    },
+    "division_omitted_later_loss": {
+      "before_f": {
+        "names": [
+          [
+            61,
+            62
+          ],
+          [
+            64,
+            65,
+            66,
+            67,
+            68
+          ]
+        ],
+        "offers": 10,
+        "literal_trials": 10,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "after_f": {
+        "names": [
+          [
+            61,
+            62
+          ],
+          [
+            64,
+            65,
+            66,
+            67,
+            68
+          ]
+        ],
+        "offers": 0,
+        "literal_trials": 10,
+        "K1_K2_K3": [
+          false,
+          true,
+          true
+        ]
+      },
+      "fresh_trial_with_old_output": {
+        "role": "control pair",
+        "inputs": [
+          75,
+          64
+        ],
+        "fresh_output": [
+          200,
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "fresh_trial_with_old_entrance": {
+        "role": "control pair",
+        "inputs": [
+          61,
+          75
+        ],
+        "fresh_output": [
+          200,
+          201,
+          202,
+          203,
+          204,
+          205
+        ],
+        "whole_K1_K2_K3": [
+          false,
+          true,
+          true
+        ],
+        "status": "refused"
+      }
+    }
+  },
+  "ordinary_shortening_control": {
+    "actual": {
+      "writes": [
+        {
+          "role": "earlier loss on other triple",
+          "inputs": [
+            6,
+            17
+          ],
+          "fresh_output": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "shorten an ordinary mixed triple",
+          "inputs": [
+            18,
+            23
+          ],
+          "fresh_output": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "redeem the remaining names of the ordinary triple",
+          "inputs": [
+            19,
+            20
+          ],
+          "fresh_output": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on first pair",
+          "inputs": [
+            57,
+            58
+          ],
+          "fresh_output": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on second pair",
+          "inputs": [
+            59,
+            60
+          ],
+          "fresh_output": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner loss on cross of the two outputs",
+          "inputs": [
+            63,
+            69
+          ],
+          "fresh_output": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "redeemed_six": {
+        "names": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "missing_weights": [
+          2,
+          4
+        ],
+        "separate_factor": true,
+        "missing_words": 30,
+        "factor_complement_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "final_read": {
+        "before_f": {
+          "names": [
+            [
+              61,
+              62
+            ],
+            [
+              64,
+              65,
+              66,
+              67,
+              68
+            ]
+          ],
+          "offers": 10,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "after_f": {
+          "names": [
+            [
+              61,
+              62
+            ],
+            [
+              64,
+              65,
+              66,
+              67,
+              68
+            ]
+          ],
+          "offers": 0,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "fresh_trial_with_old_output": {
+          "role": "control pair",
+          "inputs": [
+            75,
+            64
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "fresh_trial_with_old_entrance": {
+          "role": "control pair",
+          "inputs": [
+            61,
+            75
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ],
+          "status": "refused"
+        }
+      }
+    },
+    "e_omitted": {
+      "writes": [
+        {
+          "omitted_row": [
+            6,
+            17,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ]
+        },
+        {
+          "role": "shorten an ordinary mixed triple",
+          "inputs": [
+            18,
+            23
+          ],
+          "fresh_output": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "redeem the remaining names of the ordinary triple",
+          "inputs": [
+            19,
+            20
+          ],
+          "fresh_output": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on first pair",
+          "inputs": [
+            57,
+            58
+          ],
+          "fresh_output": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on second pair",
+          "inputs": [
+            59,
+            60
+          ],
+          "fresh_output": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner loss on cross of the two outputs",
+          "inputs": [
+            63,
+            69
+          ],
+          "fresh_output": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "redeemed_six": {
+        "names": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "missing_weights": [
+          2,
+          4
+        ],
+        "separate_factor": true,
+        "missing_words": 30,
+        "factor_complement_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "final_read": {
+        "before_f": {
+          "names": [
+            [
+              61,
+              62
+            ],
+            [
+              64,
+              65,
+              66,
+              67,
+              68
+            ]
+          ],
+          "offers": 10,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "after_f": {
+          "names": [
+            [
+              61,
+              62
+            ],
+            [
+              64,
+              65,
+              66,
+              67,
+              68
+            ]
+          ],
+          "offers": 0,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "fresh_trial_with_old_output": {
+          "role": "control pair",
+          "inputs": [
+            75,
+            64
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "fresh_trial_with_old_entrance": {
+          "role": "control pair",
+          "inputs": [
+            61,
+            75
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ],
+          "status": "refused"
+        }
+      }
+    },
+    "divide_omitted": {
+      "writes": [
+        {
+          "role": "earlier loss on other triple",
+          "inputs": [
+            6,
+            17
+          ],
+          "fresh_output": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "omitted_row": [
+            18,
+            23,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ]
+        },
+        {
+          "role": "redeem the remaining names of the ordinary triple",
+          "inputs": [
+            19,
+            20
+          ],
+          "fresh_output": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on first pair",
+          "inputs": [
+            57,
+            58
+          ],
+          "fresh_output": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner double on second pair",
+          "inputs": [
+            59,
+            60
+          ],
+          "fresh_output": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "inner loss on cross of the two outputs",
+          "inputs": [
+            63,
+            69
+          ],
+          "fresh_output": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "redeemed_six": {
+        "names": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "missing_weights": [
+          2,
+          4
+        ],
+        "separate_factor": true,
+        "missing_words": 30,
+        "factor_complement_K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "final_read": {
+        "before_f": {
+          "names": [
+            [
+              61,
+              62
+            ],
+            [
+              64,
+              65,
+              66,
+              67,
+              68
+            ]
+          ],
+          "offers": 10,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "after_f": {
+          "names": [
+            [
+              61,
+              62
+            ],
+            [
+              64,
+              65,
+              66,
+              67,
+              68
+            ]
+          ],
+          "offers": 0,
+          "literal_trials": 10,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "fresh_trial_with_old_output": {
+          "role": "control pair",
+          "inputs": [
+            75,
+            64
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        "fresh_trial_with_old_entrance": {
+          "role": "control pair",
+          "inputs": [
+            61,
+            75
+          ],
+          "fresh_output": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "whole_K1_K2_K3": [
+            false,
+            true,
+            true
+          ],
+          "status": "refused"
+        }
+      }
+    }
+  }
+}

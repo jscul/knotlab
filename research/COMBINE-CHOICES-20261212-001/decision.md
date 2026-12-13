@@ -66,3 +66,41 @@ All ties of the final preference give the specified answers. A particular tie ma
 **Scaffolds:** The comparison templates, the timing and lengths, the matching in interventions, and the two named weightings. No weighting selects the preference by itself.
 
 **Basket:** The repeated-knot deletion test (FIX-PATTERNS-20261210-001#1), recovering birth order (ORDER-FREE-20261210-001#2) and the information in a split (FAMILY-SHAPE-20261210-001#1) were compared. B440 was taken because the causal use and loss of a past decision directly test the owner's question.
+
+## Final report as sent
+
+2026-12-12 22:07 PST
+
+**An earlier choice can come back and rule out a later birth.** We proved this can repeat indefinitely from one eight-name beginning under a fixed preference that reads the present pattern. It needs no saved names or instructions arriving from outside. We still designed the rule that chooses which comparisons to prepare and when to return.
+
+The clearest [replay](https://github.com/jscul/knotlab/blob/main/research/COMBINE-CHOICES-20261212-001/direct_replay/check.md) starts with `110` and `011`. Both end in zero. Give both another zero. At 776 names, the same two proposals have **opposite permissions**. Withhold only the first report, and both proposals work together in either order. A [separate reader](https://github.com/jscul/knotlab/blob/main/research/COMBINE-CHOICES-20261212-001/direct/read.md) found both old groups without the birth history.
+
+| Scope | Verdict | Why |
+|---|---|---|
+| Combining choices | **Status:** Successful | Two independent decisions determine a new permission. The paid result combines with a third choice. |
+| Choosing where to act | Partly resolved | [Every tie of our preference works](https://github.com/jscul/knotlab/blob/main/research/COMBINE-CHOICES-20261212-001/direct/proof.md). A fair order under the bare law can avoid every competing choice. |
+| Different rhythms | Proved | Returns of five and six births meet repeatedly. At alternate meetings either omission changes what is possible. We set the timing. |
+| G5 Dynamics and G6 Growth of emergent information | Capability gained | After 100 inputs, predicting all future answers takes [exactly 51 bits](https://github.com/jscul/knotlab/blob/main/research/COMBINE-CHOICES-20261212-001/delay/memory.md), even with future inputs all zero. One named offer still takes one exact query. |
+
+**The limit matters for your revision idea.** Choosing a uniform eligible name then a uniform partner realizes every finite input string of this construction in separate attempts almost surely. Under that weighting or a uniform legal pair, [one continuing line cannot keep these growing groups intact forever](https://github.com/jscul/knotlab/blob/main/research/COMBINE-CHOICES-20261212-001/direct/paths.md), even with arbitrary pauses. The information might survive by moving.
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+|---|---|---|---|---|---|
+| 1 | Can a choice move when its old names are spent? | 3/3 — Barrier | 2/3 — Testable | Replace both old groups → recover the refusal on fresh names or exclude that replacement | Selected · deferred |
+| 2 | How much order can the pattern reveal? | 2/3 — Substantial | 3/3 — Ready | Compare two delayed stages → recover the order or find a collision | Alternative · deferred |
+
+#1 tests a way around the obstruction using the same two histories. Spending the old names may erase the choice. #2 has exact records ready, but reading a choice needn’t let growth use it.
+
+**STOP** on the requested goal after about 75 minutes. [Published findings](https://github.com/jscul/knotlab/blob/main/research/COMBINE-CHOICES-20261212-001/decision.md) and independent checks are complete. The tracker found 0 problems and 122 warnings, including the deferred follow-up. A pre-existing local instruction edit failed one policy check. The committed version passed.
+
+**Corrections:** None to prior results.
+
+**Goals:** B440 answered. G1, G5, G6, G16 and G17 advanced. B441 records #1.
+
+**Assumptions:** A581 added. A580 retained.
+
+**Scaffolds:** Comparison rules, lengths, timing, matched interventions and the two weightings.
+
+**Basket:** B440 led over repeated-knot deletion, birth-order recovery and information per split because it tests causal reuse.

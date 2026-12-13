@@ -55,3 +55,39 @@ A birth involving names from two specified classes can erase an earlier cause fo
 **Scaffolds:** The two weightings, chosen histories, named tests, registrations and estimates are explicit. Only the drawing rule chooses births in the random histories.
 
 **Basket:** Took the selected renewal question over a repeated-knot deletion and a reconstruction of order. The one-bit comparison in the earlier family-shape question bears on the difference between many consequences and independent causes. The exchanged fours give a direct control on that distinction.
+
+## Final report as sent
+
+2026-12-13 10:47 PST
+
+**One loss can start a line that branches forever on a chosen legal history.** The sixteen names left together after a loss can prepare two groups of ten. Each can lose a meeting because of the common split and then rebuild the same opportunity. [The construction](https://github.com/jscul/knotlab/blob/main/research/REBUILD-SPLITS-20261213-001/inside/all.md) pays for every generation from one knot.
+
+In a [59-birth replay](https://github.com/jscul/knotlab/blob/main/research/REBUILD-SPLITS-20261213-001/replay/check.md), we withheld earlier losing births one at a time. Exactly nine of 60 comparisons restored a watched meeting, each at the immediately preceding loss on that line. Some preparatory births mattered too.
+
+**Growth can also forget which earlier loss mattered.** In [two replays](https://github.com/jscul/knotlab/blob/main/research/REBUILD-SPLITS-20261213-001/short/remaining.md), every allowed word matched under one exchange of names from birth 13 through 33. Withholding birth 15 restored the meeting lost at 32 in both histories. Withholding 13 restored it in only one.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| B444 · rebuilding the split | **Status:** Successful | Each new part can repeat the construction |
+| Uniform eligible name, then uniform legal partner | Unresolved | Every finite depth recurs almost surely, possibly from different starts. All routes covered by the proof die out |
+| Uniform legal unordered pair | Settled earlier | [Every endless line of these losses dies out almost surely](https://github.com/jscul/knotlab/blob/main/research/FREE-CAUSE-20261212-001/turnover/pairs.md) |
+| G5 Dynamics · G6 Growth of emergent information · G17 Typical and rare meeting patterns | Capability gained | The same future permissions can have different causes |
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can shared preparation be counted just once? | 3/3 — Barrier | 2/3 — Testable | Allow arbitrary waits at the last earlier four → a decreasing count or forced reuse | Selected · deferred |
+| 2 | How many earlier causes can one present forget? | 2/3 — Substantial | 3/3 — Ready | Test two exchanges in one part → four answers or a failed matching | Alternative · deferred |
+
+**STOP** at the [survival frontier](https://github.com/jscul/knotlab/blob/main/research/REBUILD-SPLITS-20261213-001/mix/other.md). For the original return through tens, the expected number of renewals is at most **3/26** under uniform first names. With arbitrary waits in groups of four, our wider bound can count the same preparation several times. #1 addresses that gap in survival from one fixed loss. #2 builds on the verified exchange, but two exchanges may interfere.
+
+**Corrections:** None to earlier results.
+
+**Goals:** B444 answered. B445 records #1.
+
+**Assumptions:** A585 added. A584 retained.
+
+**Scaffolds:** We chose the examples, drawings and meetings to watch. Watching never steered a random draw.
+
+[Published record](https://github.com/jscul/knotlab/blob/main/research/REBUILD-SPLITS-20261213-001/decision.md). Proof and publication checks passed. The tracker found zero problems and 121 warnings elsewhere. An unrelated local edit to the research instructions fails a policy check that passes on the committed files.

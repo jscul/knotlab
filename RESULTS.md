@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**644 current results** and 5 superseded ones, from 939 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**653 current results** and 5 superseded ones, from 940 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 205 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 214 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 939 epics with their closures
+- [Epics](#epics): all 940 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -463,6 +463,33 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · First discrepancy in physical pair classes** (`CHOOSING-PARTNERS-20261212-001-D005`).
   Through three knots every projected coordinate symmetry lifts physically. A legal fourth knot allows a swap of two five-name groups with different physical attachments.
   [proof P001](proofs/CHOOSING-PARTNERS-20261212-001Q/CHOOSING-PARTNERS-20261212-001Q-P001_projection/proof.md), [epic closure](proofs/CHOOSING-PARTNERS-20261212-001Z/CHOOSING-PARTNERS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Two actual choices determine opposing individual offers** (`COMBINE-CHOICES-20261212-001-D001`).
+  On separate groups the three-case complement is absent among 1,128 proposals, but shared groups with disjoint slots give exactly one legal alternative throughout. Omission at the double-positive input restores joint permission, and payment can feed a third choice.
+  [proof P001](proofs/COMBINE-CHOICES-20261212-001P/COMBINE-CHOICES-20261212-001P-P001_combine/proof.md), [epic closure](proofs/COMBINE-CHOICES-20261212-001Z/COMBINE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · A paid parity makes every earlier decision pivotal** (`COMBINE-CHOICES-20261212-001-D002`).
+  Every input can reverse every later running parity. A fixed preference recognizes the present comparison, while a separate construction admits arbitrary orders of specified connections.
+  [proof P001](proofs/COMBINE-CHOICES-20261212-001P/COMBINE-CHOICES-20261212-001P-P001_combine/proof.md), [epic closure](proofs/COMBINE-CHOICES-20261212-001Z/COMBINE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Unequal returns meet again with both contributions essential** (`COMBINE-CHOICES-20261212-001-D003`).
+  The two lines renew indefinitely under the supplied schedule. On one continuing history either omission restores both proposals at every odd meeting, including births 81 and 215.
+  [proof P001](proofs/COMBINE-CHOICES-20261212-001P/COMBINE-CHOICES-20261212-001P-P001_combine/proof.md), [epic closure](proofs/COMBINE-CHOICES-20261212-001Z/COMBINE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · What is lost on forgetting the order** (`COMBINE-CHOICES-20261212-001-D004`).
+  At k inputs there are 1+k(k+1)/2 marked and k+1 unmarked types on the fixed order, with additional forms possible on changed matches. Separate growing markers retain the inputs but leave both delayed inputs legal.
+  [proof P001](proofs/COMBINE-CHOICES-20261212-001P/COMBINE-CHOICES-20261212-001P-P001_combine/proof.md), [epic closure](proofs/COMBINE-CHOICES-20261212-001Z/COMBINE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Delayed reports require a growing amount of predictive memory** (`COMBINE-CHOICES-20261212-001-D005`).
+  At known n, predicting all later answers takes exactly n minus max(0, floor((n-2)/2)) bits, even for a future of all zeros. The last that many inputs are pivotal on every word.
+  [proof P001](proofs/COMBINE-CHOICES-20261212-001P/COMBINE-CHOICES-20261212-001P-P001_combine/proof.md), [epic closure](proofs/COMBINE-CHOICES-20261212-001Z/COMBINE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · The present pattern identifies the earlier physical sender** (`COMBINE-CHOICES-20261212-001-D006`).
+  Lengths grown before payment identify the actual old sending groups, and payment excludes the wrong delayed input. Omitting just that payment restores both proposals together in the matched histories.
+  [proof P001](proofs/COMBINE-CHOICES-20261212-001P/COMBINE-CHOICES-20261212-001P-P001_combine/proof.md), [epic closure](proofs/COMBINE-CHOICES-20261212-001Z/COMBINE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · What exact single and joint permission cost** (`COMBINE-CHOICES-20261212-001-D007`).
+  A single exact entry decides a named offer, while obtaining all offers requires order N squared queries and optimal labelled storage has order N log N bits. One joint comparison needs order log N fractional places even given all the individual offers.
+  [proof P001](proofs/COMBINE-CHOICES-20261212-001P/COMBINE-CHOICES-20261212-001P-P001_combine/proof.md), [epic closure](proofs/COMBINE-CHOICES-20261212-001Z/COMBINE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Unrestricted growth can make every finite comparison without making one endless one** (`COMBINE-CHOICES-20261212-001-D008`).
+  Under uniform first names every finite word occurs in separate calculations almost surely, while uniform pairs give a finite random ceiling on literal successive doubles. Uninterrupted adherence has probability zero under both weightings.
+  [proof P001](proofs/COMBINE-CHOICES-20261212-001P/COMBINE-CHOICES-20261212-001P-P001_combine/proof.md), [epic closure](proofs/COMBINE-CHOICES-20261212-001Z/COMBINE-CHOICES-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · A growing group cannot wait untouched through every delayed use** (`COMBINE-CHOICES-20261212-001-D009`).
+  Almost surely no single continuing line keeps groups of size at least c times j intact from stage j through stage 2j for every sufficiently large j, even with arbitrary interruptions. The argument leaves open replacement or movement of the information.
+  [proof P001](proofs/COMBINE-CHOICES-20261212-001P/COMBINE-CHOICES-20261212-001P-P001_combine/proof.md), [epic closure](proofs/COMBINE-CHOICES-20261212-001Z/COMBINE-CHOICES-20261212-001Z-P001_decision/proof.md)
 - **2026-12-12 · Any finite common growth can be followed by a fresh difference** (`DIFFERENCE-AFTER-20261212-001-D001`).
   A common extension of at most 7n+4 births gives two untouched new groups with zero versus 36 meetings. The answer can then recur on new groups every four births.
   [proof P001](proofs/DIFFERENCE-AFTER-20261212-001P/DIFFERENCE-AFTER-20261212-001P-P001_transmission/proof.md), [epic closure](proofs/DIFFERENCE-AFTER-20261212-001Z/DIFFERENCE-AFTER-20261212-001Z-P001_decision/proof.md)
@@ -3002,6 +3029,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-11 | Can growth recover earlier choices from its present knots? (`WRITTEN-CHOICES-20261211-001`) | [closure](proofs/WRITTEN-CHOICES-20261211-001Z/WRITTEN-CHOICES-20261211-001Z-P001_decision/proof.md) | [folder](research/WRITTEN-CHOICES-20261211-001/) |
 | 2026-12-12 | Can one choice make the next two births exclude each other? (`CHOICE-FROM-CHOICE-20261212-001`) | [closure](proofs/CHOICE-FROM-CHOICE-20261212-001Z/CHOICE-FROM-CHOICE-20261212-001Z-P001_decision/proof.md) | [folder](research/CHOICE-FROM-CHOICE-20261212-001/) |
 | 2026-12-12 | Can the current knots select a repeating change of partners? (`CHOOSING-PARTNERS-20261212-001`) | [closure](proofs/CHOOSING-PARTNERS-20261212-001Z/CHOOSING-PARTNERS-20261212-001Z-P001_decision/proof.md) | [folder](research/CHOOSING-PARTNERS-20261212-001/) |
+| 2026-12-12 | Can two earlier choices determine a new choice together? (`COMBINE-CHOICES-20261212-001`) | [closure](proofs/COMBINE-CHOICES-20261212-001Z/COMBINE-CHOICES-20261212-001Z-P001_decision/proof.md) | [folder](research/COMBINE-CHOICES-20261212-001/) |
 | 2026-12-12 | Can a difference survive an unannounced birth? (`DIFFERENCE-AFTER-20261212-001`) | [closure](proofs/DIFFERENCE-AFTER-20261212-001Z/DIFFERENCE-AFTER-20261212-001Z-P001_decision/proof.md) | [folder](research/DIFFERENCE-AFTER-20261212-001/) |
 | 2026-12-12 | Can other births change the future of the same group? (`FIXED-PARENTS-20261212-001`) | [closure](proofs/FIXED-PARENTS-20261212-001Z/FIXED-PARENTS-20261212-001Z-P001_decision/proof.md) | [folder](research/FIXED-PARENTS-20261212-001/) |
 | 2026-12-12 | Is one loss needed for the next? (`LOSS-DEPENDENCE-20261212-001`) | [closure](proofs/LOSS-DEPENDENCE-20261212-001Z/LOSS-DEPENDENCE-20261212-001Z-P001_decision/proof.md) | [folder](research/LOSS-DEPENDENCE-20261212-001/) |

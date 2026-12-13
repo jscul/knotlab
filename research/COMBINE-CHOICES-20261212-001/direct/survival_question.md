@@ -1,0 +1,9 @@
+# Could unrelated births be interleaved without losing the records?
+
+Last challenge to the [two probability results](free.md), after consulting the advisor. Fix the same two weightings. Allow an arbitrary finite start, pauses of any length, unrelated births inside or outside the continuing part, and retrospective selection of an apparent computation. Do not require an uninterrupted preferred history. Test three nested scopes.
+
+1. Under uniform first name, can each disabled separate part of size at least $8j$ remain untouched from its separation until the immediate use of report $2j$, as required when report $j$ is used at $2j+2$? Bound survival uniformly over starts and parts by comparing logarithms of stage numbers.
+2. Under uniform legal pair, can strings of consecutive derivation by doubles of unbounded length arise anywhere, even with arbitrary gaps? Use the already admitted quadratic bound on menu size. Count actual physical outputs and do not silently assume a table isomorphism preserves their parents.
+3. For either weighting, can intact active groups in one continuing part do better? Follow the part containing the waiting names through each split. Measure the accumulated sum of reciprocals of part sizes at its own births. Try a simultaneous bound over all descendant paths by assigning fractions of one unit in proportion to the sizes at each split. Require a present-identifiable pending set or a bounded list of candidate sets specified without later draws. Keep intact survival separate from reading the same bit after a change to its carrier. Stop at an obstruction on the stated scopes or a precise gap in the bound.
+
+Use probability arguments only. No timing estimate or empirical probability is needed. This is the last test of the present mechanisms. The next distinct issue would be a different growth design allowing its persistent information to change places or be renewed.

@@ -1,0 +1,76 @@
+# Independent review of the delayed second use
+
+## Exact predictive memory
+
+Fix the comparison after $n$ completed public reports, before doing any later work. Its number $n$, the delay $j\mapsto 2j+2$, and the correspondence of the two future result proposals are known. Define
+
+$$
+ S_n=\{j:1\le j\le n,\ 2j+2>n\},\qquad
+ d_n=n-\max(0,\lfloor(n-2)/2\rfloor).
+$$
+
+The last report $r_n$ belongs to $S_n$ whenever $n>0$. These $d_n$ bits suffice. At a new index use the latest report and supplied raw bit, also take the oldest pending report if due, and retain the new one. Every public prefix occurs: prescribing its $r_i$ determines the admissible free inputs uniquely by the recurrence itself. In particular every assignment to the pending word occurs.
+
+For necessity, keep all subsequent free inputs zero. At the due time for any pending $j$, the difference modulo two of successive reports $r_{2j+2}+r_{2j+1}$ recovers $r_j$. For odd $n\ge3$, the first due time can be $n+1$ and thus seems to require the unknown $r_n$. First recover $r_n$ at its own due time $2n+2$ from two genuinely future reports. Then the first due difference is available too. All $2^{d_n}$ pending words have distinct zero-tail outputs. Therefore $d_n$ bits are necessary and sufficient in the worst case for exact prediction at this cut. A clock or an identification of the cut is a separate input to this statement.
+
+There is a sharp finite observation horizon. For even $n\ge2$ the first future report equals $r_n$, and time $2n$ reads the latest other pending report $r_{n-1}$. Changing just $r_{n-1}$ leaves every earlier future report through $2n-1$ fixed. For odd $n\ge3$ change $r_n$ and $r_{(n-1)/2}$ together. Their contributions to the first future report cancel, and the later reports agree through $2n+1$. The due use of $r_n$ first separates them at $2n+2$. Thus the minimum number of future reports determining the pending word is $n$ for even $n\ge2$, $n+2$ for odd $n\ge3$, one for $n=1$, and zero for $n=0$. Prediction of the entire suffix is stronger than predicting one particular report.
+
+## Four actual deliveries from an old report
+
+At a paid public result the indicated $A$ group has five names and its counterpart has six. After the two common crosses and the two doubles, the inactive flag is a separate mixed-even six. The active flag has the guard $M(C)$ or even flag parity on two old survivors $C$. Its first delivery to an ordinary target forces $C$ opposite; the five remaining flag letters are then ordinary mixed letters subject only to the global parity. The second delivery leaves a mixed four. The third leaves a mixed triple and the fourth leaves an independent opposite pair. All four chosen target pairs can be paid using different preassigned source slots. Their unconstrained receipt sixes are distinct. A fifth outside delivery would fail. This verifies the capacity used by the immediate and delayed XORs.
+
+The two common births on distinct $I,Z$ slots make two separate ordinary output groups in the sense that their mixing and total are the only conditions on them. They lie in the same continuing part. Each of the two sends needs its own group for the four crosses that provide its targets. The later send cannot be released before its actual originally paid report: its target needs the appropriate group made with a slot of that receipt. Both immediate and delayed receiver directions are thus guarded by actual producers even if their other preparations have moved earlier. The argument that a wrong single offer is already excluded by the time its target is available is the [unordered protocol's prerequisite argument](../order/proof.md#what-any-order-can-and-cannot-change). All sends of a particular flag use different slots. Nonconsecutive indices supply a specific earlier source by correspondence.
+
+Omitting the public report withholds its ordinary receipt and can prevent either target ever existing. That intervention alone cannot show the effect of changing a pending bit on a pair of later *legal* candidates. Change that past bit through a legal prefix, keep the future free inputs fixed and actually pay the intervening XOR outputs. The later uses then have the required receipts on both histories and give physical contrary permissions whenever the public reports differ. Another control is to withhold a delivery at the final comparison while keeping the two common crosses and two doubles on the receivers. When the retained input is true this gives both proposals jointly, as in the [matched omissions](../parity/proof.md#what-is-essential-and-at-which-step).
+
+## Full unlabelled relations at the three-report comparison
+
+The raw portion here uses the 51-birth protocol. Its complete relation can be counted directly. Use the list of types $(O_2,E_6,F,M_3,M_4,M_5,M_6)$. Here $O_2$ is an independent opposite pair, $E_6$ is an independent mixed-even six, $F$ is a free place in the continuing part, and $M_s$ is an ordinary mixed $s$-group in that part. Its one remaining condition is total parity. In a canonical raw XOR operation consuming the previous ordinary receipt, let $c$ denote its output. The net increase of the numbers of those types, retaining the new entrance groups, is
+
+$$
+ (6+c,\ 5,\ 3+c,\ 6-c,\ 4,\ 25,\ 0).
+$$
+
+Here is my count for the [actual 51 connections](../order/question.md). On the $A$ side, its short group leaves a free letter, its other group leaves an opposite pair, its two flags end as a mixed four and an even six. The crosses $F,T$ and the groups $I,Z_A$ retain five each, and $K_a$ retains an opposite pair. On the raw side, $L,S,B_b$ retain three each, $U,V,Z_B$ retain five each, and $K_b$ gives another opposite pair. The other raw $B$ is an even six. Each of the three conjunctions gives one further even six and an ordinary five from the used flag. With $h$ true arrivals its two old remainders contribute $M_3$ if $h=0$ and $O_2,F$ if $h=1$ or $2$. Exactly one conjunction has $h=0$ when $c=0$; none has $h=0$ when $c=1$. The six $F_i,T_i$ and six $P_i,Q_i^*$ each retain five. The groups $D_1,E_1,D_2,E_2,D_3,E_3$ retain $4,5,5,5,3,3$. The three $K_i$ retain $4,4,2$, the last pair opposite. Finally the next entrance again consists of a mixed five and four mixed sixes, including the ordinary result receipt. These replace the incoming five and four sixes. The net size increase is 204. Every condition used in the count is mixing, a fixed parity on an isolated factor, or the global total. Thus matching every type gives an isomorphism of the *entire* missing table; equal cardinalities alone would not suffice.
+
+A saved second $K$ on unused $I,Z$ slots changes two ordinary fives into fours and adds an ordinary six. This change is independent of the value of the sender. A pending report that has made its two immediate deliveries retains a mixed four on its active flag and an even six on its other side. Before its due use the missing relation carries no age label on either group. If the newest public sender is prepared before its first use, its unsent active six and two old names retain the guard $M(C)$ or even flag parity; the same guard occurs on either value with exchanged roles. Equal treatment of that newest sender in the compared histories preserves the isomorphisms here.
+
+- **Raw input histories $110$ and $011$.** The pending public reports at cut three are $100$ and $010$. The three raw XOR outputs each contain one one; all public sends of the same age have had the same number of uses. Thus one permutation of available names identifies their complete unlabelled states. At future input zero the fourth public report equals $r_3+r_1$, giving one and zero respectively. The later matched result proposals have opposite physical permissions.
+- **Pending report words $110$ and $011$.** The corresponding raw input prefixes are $101$ and $010$. The sums of the three XOR outputs again agree, now at two. The unlabelled states again agree. The first four zero-tail reports, at indices $4$ through $7$, are $1,1,0,0$ in both. The eighth reads their different $r_3$ and produces zero and one respectively. This is the sharp odd-cut observation delay above.
+
+There has been no delayed XOR through cut three. Group counts of the two pending prior flags, the two older saved receipt groups, the newest output and any equal opening conventions agree in these comparisons. A type match need not preserve which earlier producer was called $j$ or which of its two sending sets had value one. Those identifications are precisely what the later fixed connections inspect. A bare unlabelled present relation and a common suffix of free inputs therefore do not identify the future of the *historically addressed* prescription. The prescribed addressing carries information in addition to ordinary pair permission.
+
+## The loss up to renaming grows with the number of pending reports
+
+For an exact classification take the unmarked [reference wiring](../delay/proof.md#the-named-connections) at the clean chronological cut. Make the second $K$ of each public report at its first immediate use, retain both ordinary reserve sixes from a raw XOR that leads to a delayed XOR, and stop just after the latest public payment. The optional change to a raw $U$ at the end of that proof, lookahead into later occasions and other interleavings are separate questions.
+
+Let $m=\max(0,\lfloor(n-2)/2\rfloor)$, $e=\max(n-1,0)$. There are $n$ raw XORs, $m$ further delayed XORs and $e$ extra saved $K$ births. Write $s$ for the sum as ordinary integers of the $n+m$ XOR outputs, including intermediate outputs. A **delayed** XOR with result $c$ has the net increment
+
+$$
+ (7+c,\ 4,\ 3+c,\ 4-c,\ 3,\ 21,\ 1).
+$$
+
+To derive this from the raw count, compare the parts changed during this one additional XOR. On its first side it spends $I_3,I_4$ as spares, leaving a mixed three instead of a five. On its second side the saved active mixed four and $K^{(2)}$ six now each leave an opposite pair. There are no raw $B$ leftovers. In the raw version those leftovers were three mixed threes, three mixed fives, an opposite pair and an even six. The entire list of input groups to subtract for the delayed XOR is one mixed five, three mixed sixes and the saved mixed four: the previous two unused reserves retire, their places having been included in the prior cut. The three conjunctions and the new entrance groups contribute exactly as counted above. The width increase in this increment is 176, the 44 births in the extra calculation. In particular every value-dependent change is the replacement of one ordinary mixed triple by an independent opposite pair and a free letter at a true XOR result.
+
+Adding the eight-birth opening and these increments gives the full inventory
+
+$$
+ \big(1+6n+7m+s,\ \ 5n+4m,\ \ 3n+3m+s,\ \ 3+6n+4m-s,\
+       4n+3m+2e,\ \ 1+25n+21m-2e,\ \ 4+m+e\big).
+$$
+
+The opening has one opposite pair, three spare mixed triples and the five-group entrance. The total number of physical births on this cut is $8+51n+e+44m$. Hence the global parity is known at fixed $n$, and the parity of the continuing part follows on subtracting the contribution of the opposite pairs. Every ordinary or free position in that part can flip with a member of an ordinary six, fitting parity on an unused group. The part is connected and has more than six names. Thus the recorded opposite-pair count is the number of two-name meeting parts and reads $s$ at fixed $n$. Conversely, matching every group by its type and matching free places gives an isomorphism whenever $s$ agrees. At the three-input examples the width is 660; the raw $110,011$ state types have counts $(20,15,10,20,16,72,6)$, and the pending $110,011$ state types have $(21,15,11,19,16,72,6)$. The all-orders protocol supplies named representatives of each; the classification is for the stated cuts.
+
+The exact number of these unlabelled types can also be found. Write the indices $1,\ldots,n$ in disjoint lists by following each link $j\mapsto2j+2$ that stays within this range, beginning at indices with no predecessor. Then $s$ is the number of ones in the public report word plus the number of unequal consecutive reports in those lists. The raw XOR at a due time produces $r_i\mathbin{\mathrm{XOR}}r_j$ before the additional XOR produces $r_i$. At every other time only $r_i$ is produced. Every report word is attainable, so the list contributions can be varied separately.
+
+A list of length $\ell=1$ contributes 0 or 1. For $\ell\ge2$ its attainable contributions are 0 and every integer from 2 to $\ell+\lfloor(\ell-1)/2\rfloor$. Indeed a proper nonempty prefix of ones gives scores 2 through $\ell$. Beginning at all ones and making up to $\lfloor(\ell-1)/2\rfloor$ nonadjacent interior places zero gives every higher score stated. For the upper bound, $z$ zeros permit at most $\min(2z,\ell-1)$ changes. The largest odd index at every $n\ge1$ is a singleton list. Its choices 0 and 1 fill the gap when adding each other list in turn. Therefore the number of complete unlabelled types at cut $n$ is exactly
+
+$$
+ B_n=1+n+\sum_{\text{lists }C}\left\lfloor\frac{|C|-1}{2}\right\rfloor .
+$$
+
+This is linear in $n$, whereas the exact named future has $2^{d_n}$ behaviors. Even giving the entire unlabelled relation to a predictor, some state type still needs at least $\lceil\log_2\lceil 2^{d_n}/B_n\rceil\rceil$ supplemental bits in the worst case, in the fixed-length encoding model. To see this, choose one actual history for each pending vector and partition these representatives by their unlabelled type. The withheld information can reside in the producer/slot matching and the future connections; this bound does not charge the growth law for a memory register.
+
+As a separate numerical check, I started from the physical opening, applied the two-orientation missing-table operation to the [literal selected connections](../delayed_replay/check.py) and counted the whole resulting relation after **each** occasion of the raw-input prefixes $1100,0110,1010,0100$, including the first delayed use. All widths and counts agreed with the inventory. In this check its prediction is $2^{O_2+F-1}30^{E_6+M_5}6^{M_3}14^{M_4}62^{M_6}$, since a mixed triple balances the two total parities. All four histories reached 1,044 names; their respective total XOR output counts $s$ were $2,1,3,4$. The one-occasion pilot took 0.45 seconds. A four-occasion run took 5.96 seconds and the other three took 17.81 seconds together, each under a 512 MiB cap. The widths and masses alone do not prove isomorphism; the full local factor calculation does. Direct enumeration of report words also agreed with the attained $s$ intervals through $n=12$ and with the minimum zero-tail horizons through $n=8$.
+
+I find the [physical proof](../delay/proof.md) and its [memory conclusion](../delay/memory.md) sound at their stated cuts. An infinite listed execution cannot bypass a missing public result: after the next immediate guard is blocked, only a finite set of previously created reports and finite work on their specified later uses can remain. Withholding a receipt removes a producer, while changing its value in a legal matched history changes which fresh pair can be paid. These give different causal comparisons.

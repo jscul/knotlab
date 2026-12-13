@@ -631,6 +631,7 @@ evidence: results and their status come from the records each entry links.
 | [A573](#a573--compare-meetings-by-what-remains-after-forgetting-two-letters) | Compare meetings by what remains after forgetting two letters | scaffold | Assumed |
 | [A574](#a574--change-partners-and-keep-the-later-births-the-same) | Change partners and keep the later births the same | scaffold | Assumed |
 | [A575](#a575--keep-both-inputs-while-changing-other-meetings) | Keep both inputs while changing other meetings | scaffold | Assumed |
+| [A576](#a576--follow-the-group-left-intact-by-either-choice) | Follow the group left intact by either choice | scaffold | Assumed |
 
 ## Entries
 
@@ -10331,6 +10332,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** One exchange keeps both sets of meetings possible. It moves the restriction to a different group. Keeping both inputs to the group used next as well would force the later loss on this roster. The internal continuation theorem needs only an intact six and no outside writes.
 - **Challenge.** Allow one more pair before following the same group. Keep its own two inputs fixed and change only the pairings of other names. Separately, allow later births with outside partners.
 - **History.**
+  - 2026-12-12 · [Can one choice make the next two births exclude each other?](../research/CHOICE-FROM-CHOICE-20261212-001/decision.md). Kept the later names matched across the two original preparations. Moving a selected birth past all thirteen preparatory births gives exactly the same allowed words whenever it is taken on both histories.
   - 2026-12-12 · [Can other births change the same group?](../research/FIXED-PARENTS-20261212-001/decision.md). Added one earlier birth so both inputs of the reused group could stay unchanged. All six orders pass in both preparations. Four lose both sets of meetings in the first preparation and two retain them. The shorter obstruction still holds.
   - 2026-12-12 · [Which group carries the next loss?](../research/LOSS-DEPENDENCE-20261212-001/decision.md). Deterministic comparison, with no estimate of its frequency.
 
@@ -10343,4 +10345,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** All six orders pass. Four lose both sets of 36 meetings in the first preparation and two keep them. Five outside births can erase the difference after any common internal history there. A pair of choices can exclude each other without sharing a name.
 - **Challenge.** Leave one of those two choices unmade, then determine whether the other could make a further such choice possible. Separately let growth choose among all legal pairs and test whether the difference disappears. None of the counts of ordered pairings gives a frequency under a random draw.
 - **History.**
+  - 2026-12-12 · [Can one choice make the next two births exclude each other?](../research/CHOICE-FROM-CHOICE-20261212-001/decision.md). Followed the group left intact after either first decision. Two later offers exclude each other only when the selected decision is taken. With that decision withheld both are possible and the postponed birth is then refused.
   - 2026-12-12 · [Can other births change the same group?](../research/FIXED-PARENTS-20261212-001/decision.md). The internal four births are supplied. The erasure and competing choices are deductions from the same lists.
+
+### A576 · Follow the group left intact by either choice
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Use A575's competing pair in each earlier preparation. Take either birth and follow the intact second group of six on the opposite side. Prepare the same thirteen births on that group. Compare with postponing the selected birth, matching every later name by the birth and its place within it. Repeat only on prescribed routes. For a separate comparison, fix the other available letters and read the missing list once on six names and once on three paired inputs, over the rationals.
+- **Why.** Postponement separates needing an earlier choice from needing it to happen first. The two descriptions test whether the identity of each individual input matters.
+- **Rests on it.** In the first preparation each earlier choice can be necessary for two later births to exclude each other, for any finite number of decisions. The control allows them together. The ranks on the six separate names distinguish the two fixed lists in four divisions. A reversible linear change on one grouped input exchanges them.
+- **Challenge.** Hide birth order and renumber the names. Test whether the remaining pattern identifies the next six, whether other groups would work equally well and whether retaining the other letters changes the rank comparison. There is no probability claim about how growth would select this route.
+- **History.**
+  - 2026-12-12 · [Can one choice make the next two births exclude each other?](../research/CHOICE-FROM-CHOICE-20261212-001/decision.md). Both branches and all six orders verified. The finite extension is proved for supplied preparations.

@@ -1,0 +1,22 @@
+# Independent check of the ten-name extension
+
+**Verdict.** The [ten-name extension](../turnover/ten.md) of the [maker-slot bound](../line/switch.md) gives the claimed contraction $257/260$ under uniform first names. The ten is an entire permission part consisting of a four-name remainder $W_4$ and its intact double child $U_6$. All six original $W$ letters were intact until its single internal double, and all ten resulting names survive to the tested separation.
+
+In the prescribed construction the advance inside $B$ uses none of the separating cross's inputs. At even $b$ it gives a mixed four and a mixed six of odd combined parity, hence $6\cdot32+8\cdot30=432$ missing words. Before the cross, the outside conditions permit $b$ and the parity of $C$ to toggle together. Withhold just the cross and an odd $b$ can still be used for the next block, whose first double has already been paid. This checks the successive-comparison interpretation and the 60 actual lost meetings.
+
+A given original $W$ cannot earn both an intact-six credit and a subsequent ten credit. If $W$ first separates intact, its first local payment must double it. The four and the child six share a menu by the physical block test, so they already form the whole ten upon that double. No later outside payment can newly separate the same ten. Conversely, once the ten has occurred, $W$ is shortened. A double on a wholly intact $W$ cannot itself cause a loss of a surviving old meeting: in $M(W)B(p(W),z)$ put the paid pair opposite and fit the initial $W$ parity with a surviving unmarked slot. Both paid orientations work in both pre-existing flip witnesses, even when the flip uses two other $W$ letters. Thus a ten first issued at that very double cannot supply an intermediate loss.
+
+For ten intact slots competing against the disjoint six-name receipt, the maker's down-to-two probabilities at $r=3,4,5$ are bounded by $3/16,3/65,1/78$. After a double of $W$, a maker with three loose names remains linked to $W_4$ and hence to $U_6$. Before that double the fifteen $W$ pairs can earn weight two. This adds $30q'_r$ to the finite-menu numerator and gives $q_3=1/4$, $q_4=4/39$, $q_5=10/273$ for the weighted choice of outcomes.
+
+At the small-maker boundary the weighted credit is bounded by one. With $z$ other names in the menu of a still-intact $W$, a first payment avoiding it has at most one unit of conditional future credit by induction on the remaining finite horizon. A double on $W$ requires another later payment avoiding all ten slots; their menu has size at most $10+z$. Together the two possibilities give
+
+$$
+ T_z=\frac{z(z-1)}{(z+5)(z+12)}
+       \left(1+\frac{60}{(z+9)(z+16)}\right).
+$$
+
+This is at most one: with the common positive denominator the difference from one has numerator $18z^3+450z^2+4152z+8640$. The numerator of $T_{z+1}-T_z$ on the product of the positive denominators is $z(4692240+1843524z+283086z^2+22338z^3+954z^4+18z^5)$. Thus the input-menu bound $T_{c-2}$ is valid. A double-touching case which makes the ten immediately whole cannot later get the older-ten credit.
+
+I evaluated the slot inequality in exact fractions with $V=(0,1/8,1/4,3/8,7/24,1/4,41/208)$ and the cap $T_{c-2}$. Over even $r\le c\le80$, with $c\ge2$, the minimum left side minus right side for $r=1,\ldots,6$ was respectively $1,2,4722/539,41669/59340,3743/2652,0$. With the cap replaced by one the difference is affine in $c$. At $c=80$ its values are $0,0,0,1/12,2147/52,8843/364$ and its increases from $80$ to $82$ are $0,0,0,1/6,89/78,239/364$. These checks cover every menu size.
+
+At a ten start the already issued $U$ needs one extra prospective credit, bounded by $q_4$ because its sole maker still has four names. $V_4$ covers only future issues by that maker. $V_6$ covers the initial $U$'s future issues and each of at most five further producers in conditional expectation. Pair releases have weighted bound $(2/5+6/5)/4=2/5$. The old $W$ already forms the incoming ten and can never newly release those same ten again. With starting weights $1,2,1/4$ for six, ten and pair, the six-start ratio is $4V_6+1/5=257/260$ and the ten-start ratio is $(q_4+V_4+6V_6+2/5)/2=257/260$. A pair must first redeem before the same deadline, of conditional probability at most $1/4$, so it has the same bound relative to its own weight. The earlier conditional counting argument therefore covers simultaneous releases, arbitrary intervening work and retrospective selection.

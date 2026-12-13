@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**664 current results** and 5 superseded ones, from 941 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**675 current results** and 5 superseded ones, from 942 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 225 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 236 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 941 epics with their closures
+- [Epics](#epics): all 942 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -718,6 +718,39 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · A fixed preference can read and reuse a decision at later births without a saved phase** (`WHICH-CHOICE-20261212-001-D007`).
   All preferred ties permit a continuing record under this construction. Changing the last decision of a prefix changes a later choice and its reversal, with the distinction returning at indefinitely many later positions.
   [proof P001](proofs/WHICH-CHOICE-20261212-001P/WHICH-CHOICE-20261212-001P-P001_carried_choices/proof.md), [epic closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · The actual fourth payment is necessary for the later loss** (`FREE-CAUSE-20261212-001-D001`).
+  Omitting four restores the 36 meetings removed at eight. Of 460 possible single insertions, 361 retain that effect, nine mask it and 90 lack a matched input.
+  [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · The present relation can omit the identity of the cause** (`FREE-CAUSE-20261212-001-D002`).
+  A single exchange preserves all current and subsequent allowed words while only one of the matched losses needs the earlier payment. Such discrepancies recur arbitrarily late under both unrestricted draws.
+  [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · Actual causal lines of unbounded finite length occur under both draws** (`FREE-CAUSE-20261212-001-D003`).
+  Almost surely actual lines of every finite length recur arbitrarily late with intervening births retained. The ordinary crossing passage cannot continue forever.
+  [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · Uniform legal pairs rule out one endless line of individual causal losses** (`FREE-CAUSE-20261212-001-D004`).
+  Almost surely under uniform legal pairs no infinite line of these losses occurs. Ordinary continuation has a geometric bound and only finitely many exceptional returns can bridge it.
+  [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · One fixed earlier loss suffices to test first-name survival** (`FREE-CAUSE-20261212-001-D005`).
+  Existence of any infinite line has probability zero or one. Positive limiting probabilities of arbitrarily long continuation from a fixed birth would suffice for probability one.
+  [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · Turnover of every name does not imply turnover before the next causal use** (`FREE-CAUSE-20261212-001-D006`).
+  Every name goes eventually almost surely but only finitely many payments can be withheld on those names through spending the whole earlier roster. Uniform legal pairs leave some names permanently.
+  [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · The tested transfers cannot last through arbitrary changes between them** (`FREE-CAUSE-20261212-001-D007`).
+  Almost surely no infinite causal line stays with any one surviving collection or eventually uses just these types in any order. The joint weighted upper bound for changes of type is 257/260 per unit starting weight.
+  [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · Earlier preparation preserves the actual cause through ten names** (`FREE-CAUSE-20261212-001-D008`).
+  Each loss removes 60 watched meetings and omission of the preceding separator restores them. Every fixed length recurs under first names but this passage almost surely cannot continue forever.
+  [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · Two contributions really matter under matched omission** (`FREE-CAUSE-20261212-001-D009`).
+  Withholding either actual payment restores the same meeting while both lines can continue in scheduled examples. The specific returns cannot renew forever under either unrestricted draw almost surely.
+  [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · The two drawings have different limits on individual dependence** (`FREE-CAUSE-20261212-001-D010`).
+  Under first names one history almost surely shows unboundedly many independently variable earlier decisions essential in nested finite stretches. Under uniform pairs the sharp eventual bound is three.
+  [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · A prepared earlier choice can matter separately at many later losses** (`FREE-CAUSE-20261212-001-D011`).
+  One high payment can be individually necessary at arbitrarily many later losses and the conditional chance of many can approach one under either draw. The separate restorations need not be jointly usable.
+  [proof P001](proofs/FREE-CAUSE-20261212-001P/FREE-CAUSE-20261212-001P-P001_causes/proof.md), [epic closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -3065,6 +3098,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can two earlier choices determine a new choice together? (`COMBINE-CHOICES-20261212-001`) | [closure](proofs/COMBINE-CHOICES-20261212-001Z/COMBINE-CHOICES-20261212-001Z-P001_decision/proof.md) | [folder](research/COMBINE-CHOICES-20261212-001/) |
 | 2026-12-12 | Can a difference survive an unannounced birth? (`DIFFERENCE-AFTER-20261212-001`) | [closure](proofs/DIFFERENCE-AFTER-20261212-001Z/DIFFERENCE-AFTER-20261212-001Z-P001_decision/proof.md) | [folder](research/DIFFERENCE-AFTER-20261212-001/) |
 | 2026-12-12 | Can other births change the future of the same group? (`FIXED-PARENTS-20261212-001`) | [closure](proofs/FIXED-PARENTS-20261212-001Z/FIXED-PARENTS-20261212-001Z-P001_decision/proof.md) | [folder](research/FIXED-PARENTS-20261212-001/) |
+| 2026-12-12 | Can growth keep making its own earlier payments matter? (`FREE-CAUSE-20261212-001`) | [closure](proofs/FREE-CAUSE-20261212-001Z/FREE-CAUSE-20261212-001Z-P001_decision/proof.md) | [folder](research/FREE-CAUSE-20261212-001/) |
 | 2026-12-12 | Is one loss needed for the next? (`LOSS-DEPENDENCE-20261212-001`) | [closure](proofs/LOSS-DEPENDENCE-20261212-001Z/LOSS-DEPENDENCE-20261212-001Z-P001_decision/proof.md) | [folder](research/LOSS-DEPENDENCE-20261212-001/) |
 | 2026-12-12 | Can a meeting change what can happen later? (`MEETINGS-AND-RETURNS-20261212-001`) | [closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md) | [folder](research/MEETINGS-AND-RETURNS-20261212-001/) |
 | 2026-12-12 | Can growth keep using a decision after spending both senders? (`MOVE-CHOICES-20261212-001`) | [closure](proofs/MOVE-CHOICES-20261212-001Z/MOVE-CHOICES-20261212-001Z-P001_decision/proof.md) | [folder](research/MOVE-CHOICES-20261212-001/) |

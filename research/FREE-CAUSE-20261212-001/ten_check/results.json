@@ -1,0 +1,1232 @@
+{
+  "start": "actual earlier-cross preparation",
+  "first_double": {
+    "role": "first double on the initial Q",
+    "inputs": [
+      39,
+      40
+    ],
+    "fresh_output": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "whole_K1_K2_K3": [
+      true,
+      true,
+      true
+    ],
+    "status": "written"
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "Q": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "A": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "preparation": [
+        {
+          "role": "B from Q3 and Q4",
+          "inputs": [
+            41,
+            42
+          ],
+          "fresh_output": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "C from A1 and A2",
+          "inputs": [
+            45,
+            46
+          ],
+          "fresh_output": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "next A prepaid on B1 and B2",
+          "inputs": [
+            51,
+            52
+          ],
+          "fresh_output": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "e_write": {
+        "role": "e on Q5 and A3",
+        "inputs": [
+          43,
+          47
+        ],
+        "fresh_output": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "actual_before_e": {
+        "first_names": [
+          53,
+          54,
+          55,
+          56
+        ],
+        "second_names": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "offers": 24,
+        "named_pair_trials": 24,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "prepayment_output_to_C_before_e": {
+        "first_names": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "second_names": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ],
+        "offers": 36,
+        "named_pair_trials": 36,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "actual_after_e": {
+        "B_survivors_to_C": {
+          "first_names": [
+            53,
+            54,
+            55,
+            56
+          ],
+          "second_names": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "offers": 0,
+          "named_pair_trials": 24,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "prepayment_output_to_C": {
+          "first_names": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "second_names": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "offers": 0,
+          "named_pair_trials": 36,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "B_survivors_to_prepaid_output": {
+          "first_names": [
+            53,
+            54,
+            55,
+            56
+          ],
+          "second_names": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "offers": 24,
+          "named_pair_trials": 24,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "fresh_receipt_name_to_C": {
+          "first_names": [
+            69
+          ],
+          "second_names": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "offers": 6,
+          "named_pair_trials": 6,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "B_survivors_to_fresh_receipt_name": {
+          "first_names": [
+            53,
+            54,
+            55,
+            56
+          ],
+          "second_names": [
+            69
+          ],
+          "offers": 0,
+          "named_pair_trials": 4,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        }
+      },
+      "separated_ten": {
+        "ten_names": [
+          53,
+          54,
+          55,
+          56,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "part_sizes_at_cut": [
+          10,
+          16,
+          26
+        ],
+        "internal_offers": 45,
+        "external_offers_from_the_ten": 0,
+        "whole_relation_product_verified": true,
+        "missing_words_on_the_ten": 432
+      }
+    },
+    {
+      "round": 2,
+      "Q": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "A": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "preparation": [
+        {
+          "role": "B from Q3 and Q4",
+          "inputs": [
+            53,
+            54
+          ],
+          "fresh_output": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "C from A1 and A2",
+          "inputs": [
+            63,
+            64
+          ],
+          "fresh_output": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "next A prepaid on B1 and B2",
+          "inputs": [
+            75,
+            76
+          ],
+          "fresh_output": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "e_write": {
+        "role": "e on Q5 and A3",
+        "inputs": [
+          55,
+          65
+        ],
+        "fresh_output": [
+          93,
+          94,
+          95,
+          96,
+          97,
+          98
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "actual_before_e": {
+        "first_names": [
+          77,
+          78,
+          79,
+          80
+        ],
+        "second_names": [
+          81,
+          82,
+          83,
+          84,
+          85,
+          86
+        ],
+        "offers": 24,
+        "named_pair_trials": 24,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "prepayment_output_to_C_before_e": {
+        "first_names": [
+          87,
+          88,
+          89,
+          90,
+          91,
+          92
+        ],
+        "second_names": [
+          81,
+          82,
+          83,
+          84,
+          85,
+          86
+        ],
+        "offers": 36,
+        "named_pair_trials": 36,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "actual_after_e": {
+        "B_survivors_to_C": {
+          "first_names": [
+            77,
+            78,
+            79,
+            80
+          ],
+          "second_names": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "offers": 0,
+          "named_pair_trials": 24,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "prepayment_output_to_C": {
+          "first_names": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ],
+          "second_names": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "offers": 0,
+          "named_pair_trials": 36,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "B_survivors_to_prepaid_output": {
+          "first_names": [
+            77,
+            78,
+            79,
+            80
+          ],
+          "second_names": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ],
+          "offers": 24,
+          "named_pair_trials": 24,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "fresh_receipt_name_to_C": {
+          "first_names": [
+            93
+          ],
+          "second_names": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "offers": 6,
+          "named_pair_trials": 6,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "B_survivors_to_fresh_receipt_name": {
+          "first_names": [
+            77,
+            78,
+            79,
+            80
+          ],
+          "second_names": [
+            93
+          ],
+          "offers": 0,
+          "named_pair_trials": 4,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        }
+      },
+      "separated_ten": {
+        "ten_names": [
+          77,
+          78,
+          79,
+          80,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92
+        ],
+        "part_sizes_at_cut": [
+          10,
+          16,
+          16,
+          26
+        ],
+        "internal_offers": 45,
+        "external_offers_from_the_ten": 0,
+        "whole_relation_product_verified": true,
+        "missing_words_on_the_ten": 432
+      },
+      "previous_e_omitted": {
+        "removed_knot": [
+          43,
+          47,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "before_current_e": {
+          "first_names": [
+            77,
+            78,
+            79,
+            80
+          ],
+          "second_names": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "offers": 24,
+          "named_pair_trials": 24,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "prepayment_output_to_C_before_current_e": {
+          "first_names": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ],
+          "second_names": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "offers": 36,
+          "named_pair_trials": 36,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "after_current_e": {
+          "B_survivors_to_C": {
+            "first_names": [
+              77,
+              78,
+              79,
+              80
+            ],
+            "second_names": [
+              81,
+              82,
+              83,
+              84,
+              85,
+              86
+            ],
+            "offers": 24,
+            "named_pair_trials": 24,
+            "K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          "prepayment_output_to_C": {
+            "first_names": [
+              87,
+              88,
+              89,
+              90,
+              91,
+              92
+            ],
+            "second_names": [
+              81,
+              82,
+              83,
+              84,
+              85,
+              86
+            ],
+            "offers": 36,
+            "named_pair_trials": 36,
+            "K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          "B_survivors_to_prepaid_output": {
+            "first_names": [
+              77,
+              78,
+              79,
+              80
+            ],
+            "second_names": [
+              87,
+              88,
+              89,
+              90,
+              91,
+              92
+            ],
+            "offers": 24,
+            "named_pair_trials": 24,
+            "K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          "fresh_receipt_name_to_C": {
+            "first_names": [
+              93
+            ],
+            "second_names": [
+              81,
+              82,
+              83,
+              84,
+              85,
+              86
+            ],
+            "offers": 6,
+            "named_pair_trials": 6,
+            "K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          "B_survivors_to_fresh_receipt_name": {
+            "first_names": [
+              77,
+              78,
+              79,
+              80
+            ],
+            "second_names": [
+              93
+            ],
+            "offers": 4,
+            "named_pair_trials": 4,
+            "K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          }
+        }
+      }
+    },
+    {
+      "round": 3,
+      "Q": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "A": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "preparation": [
+        {
+          "role": "B from Q3 and Q4",
+          "inputs": [
+            77,
+            78
+          ],
+          "fresh_output": [
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "C from A1 and A2",
+          "inputs": [
+            87,
+            88
+          ],
+          "fresh_output": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        },
+        {
+          "role": "next A prepaid on B1 and B2",
+          "inputs": [
+            99,
+            100
+          ],
+          "fresh_output": [
+            111,
+            112,
+            113,
+            114,
+            115,
+            116
+          ],
+          "whole_K1_K2_K3": [
+            true,
+            true,
+            true
+          ],
+          "status": "written"
+        }
+      ],
+      "e_write": {
+        "role": "e on Q5 and A3",
+        "inputs": [
+          79,
+          89
+        ],
+        "fresh_output": [
+          117,
+          118,
+          119,
+          120,
+          121,
+          122
+        ],
+        "whole_K1_K2_K3": [
+          true,
+          true,
+          true
+        ],
+        "status": "written"
+      },
+      "actual_before_e": {
+        "first_names": [
+          101,
+          102,
+          103,
+          104
+        ],
+        "second_names": [
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ],
+        "offers": 24,
+        "named_pair_trials": 24,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "prepayment_output_to_C_before_e": {
+        "first_names": [
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ],
+        "second_names": [
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ],
+        "offers": 36,
+        "named_pair_trials": 36,
+        "K1_K2_K3": [
+          true,
+          true,
+          true
+        ]
+      },
+      "actual_after_e": {
+        "B_survivors_to_C": {
+          "first_names": [
+            101,
+            102,
+            103,
+            104
+          ],
+          "second_names": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "offers": 0,
+          "named_pair_trials": 24,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "prepayment_output_to_C": {
+          "first_names": [
+            111,
+            112,
+            113,
+            114,
+            115,
+            116
+          ],
+          "second_names": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "offers": 0,
+          "named_pair_trials": 36,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        },
+        "B_survivors_to_prepaid_output": {
+          "first_names": [
+            101,
+            102,
+            103,
+            104
+          ],
+          "second_names": [
+            111,
+            112,
+            113,
+            114,
+            115,
+            116
+          ],
+          "offers": 24,
+          "named_pair_trials": 24,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "fresh_receipt_name_to_C": {
+          "first_names": [
+            117
+          ],
+          "second_names": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "offers": 6,
+          "named_pair_trials": 6,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "B_survivors_to_fresh_receipt_name": {
+          "first_names": [
+            101,
+            102,
+            103,
+            104
+          ],
+          "second_names": [
+            117
+          ],
+          "offers": 0,
+          "named_pair_trials": 4,
+          "K1_K2_K3": [
+            false,
+            true,
+            true
+          ]
+        }
+      },
+      "separated_ten": {
+        "ten_names": [
+          101,
+          102,
+          103,
+          104,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ],
+        "part_sizes_at_cut": [
+          10,
+          16,
+          16,
+          16,
+          26
+        ],
+        "internal_offers": 45,
+        "external_offers_from_the_ten": 0,
+        "whole_relation_product_verified": true,
+        "missing_words_on_the_ten": 432
+      },
+      "previous_e_omitted": {
+        "removed_knot": [
+          55,
+          65,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98
+        ],
+        "before_current_e": {
+          "first_names": [
+            101,
+            102,
+            103,
+            104
+          ],
+          "second_names": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "offers": 24,
+          "named_pair_trials": 24,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "prepayment_output_to_C_before_current_e": {
+          "first_names": [
+            111,
+            112,
+            113,
+            114,
+            115,
+            116
+          ],
+          "second_names": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "offers": 36,
+          "named_pair_trials": 36,
+          "K1_K2_K3": [
+            true,
+            true,
+            true
+          ]
+        },
+        "after_current_e": {
+          "B_survivors_to_C": {
+            "first_names": [
+              101,
+              102,
+              103,
+              104
+            ],
+            "second_names": [
+              105,
+              106,
+              107,
+              108,
+              109,
+              110
+            ],
+            "offers": 24,
+            "named_pair_trials": 24,
+            "K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          "prepayment_output_to_C": {
+            "first_names": [
+              111,
+              112,
+              113,
+              114,
+              115,
+              116
+            ],
+            "second_names": [
+              105,
+              106,
+              107,
+              108,
+              109,
+              110
+            ],
+            "offers": 36,
+            "named_pair_trials": 36,
+            "K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          "B_survivors_to_prepaid_output": {
+            "first_names": [
+              101,
+              102,
+              103,
+              104
+            ],
+            "second_names": [
+              111,
+              112,
+              113,
+              114,
+              115,
+              116
+            ],
+            "offers": 24,
+            "named_pair_trials": 24,
+            "K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          "fresh_receipt_name_to_C": {
+            "first_names": [
+              117
+            ],
+            "second_names": [
+              105,
+              106,
+              107,
+              108,
+              109,
+              110
+            ],
+            "offers": 6,
+            "named_pair_trials": 6,
+            "K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          },
+          "B_survivors_to_fresh_receipt_name": {
+            "first_names": [
+              101,
+              102,
+              103,
+              104
+            ],
+            "second_names": [
+              117
+            ],
+            "offers": 4,
+            "named_pair_trials": 4,
+            "K1_K2_K3": [
+              true,
+              true,
+              true
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

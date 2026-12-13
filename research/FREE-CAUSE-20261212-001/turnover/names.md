@@ -1,0 +1,64 @@
+# A continuing collection cannot carry an endless line of losses
+
+**Theorem.** Draw a uniform eligible first name and then a uniform partner on the full history from the seed. Start anywhere with a collection of mixed groups as defined below. Follow the permission part containing the collection, keeping the other parts in the actual history. Almost surely no infinite chain of the [specified causal losses](proof.md) stays in that succession of parts. This holds simultaneously for **all** such starts. No condition on a minimum collection size, rate of growth, local timing, prescribed suppliers of the lost meeting or choice of a particular line is necessary. A line would have to leave every such continuation, or see the collection disappear. These alternatives are still open in general.
+
+**Nearest result.** Under this very weighting, [a collection that keeps releasing pairs](../../EIGHT-MAKERS-20261211-001/names/proof.md) exists almost surely. Tracking releases or their shared ancestry does not imply an infinite sequence of physical dependencies. The [uniform-pair proof](pairs.md) uses global estimates false for a uniform first name. The earlier [growth-rate calculation](../../MANY-MAKERS-WIDTH-20261211-001/growth/proof.md#the-outside-contribution-to-that-menu) already bounds the outside count on a successful large launch in physical time. We derive the local estimates directly here for any surviving collection and all restarts, then use them to bound causation.
+
+## How to follow one part
+
+A permission part is one of the complete menus. Its missing relation is an independent factor of fixed parity. Conditioned on the next draw in a given part, the pair there is uniform. While no such draw occurs its menu cannot change. Almost surely there is a next draw there since the first-choice probabilities of even one of its names have divergent sum. This applies separately at every finite cut. After each division we can follow one specified child. The successive draws in the parts so chosen have the conditional uniform-pair rule, regardless of other service. This is a way of reading the history. It never directs a draw.
+
+At a finite stage choose any nonempty collection in one part with the [mixed-group description](../../EIGHT-MAKERS-20261211-001/proof/identities.md#groups-that-can-still-meet-one-another). Besides the total parity condition, the test for a missing word is a separate mixing test for each tracked group of size three through six and an arbitrary joint condition on the other names. In particular, we can begin with one newly born six. Follow these fixed bookkeeping instructions.
+
+* A cross involving the collection shortens every touched group by one. Drop remainders of size two as independent opposite pairs. Add the fresh six to the collection. Never add a partner's previously existing group.
+* A double inside one tracked group removes that group from the collection. The remainder and new six go into the untracked predicate.
+* On a draw avoiding all tracked names the collection is unchanged.
+
+Whenever the collection is still nonempty, all its members belong to a single permission part. Continue with that part. Projecting away the others preserves the description, since they have fixed parity and contain no retained groups. Stop this tracking if the collection empties. All possible finite starts, even all choices of finite groupings, form a countable list, so it suffices to prove the assertion from one such start.
+
+## Linear growth or extinction of the collection
+
+Index only the successive local draws of the followed part by $n$. Just before its next draw let $N$ be its size, $g$ the number of tracked names, $W$ the sum of group sizes minus two per tracked group, and $x=g/N$. Write $T_n=N_0+4n$. We have
+$$
+            \tfrac32 W\le g\le3W,\qquad g\le N\le T_n.
+$$
+Call a local draw touching a tracked name a hit. The number of hits tends to infinity on nonextinction, since while the collection is live its hit probability is at least $1/T_n$. Conditional on a hit, the chance of two names in one tracked group is at most $5/(g-1)$. Indeed at most $5g/2$ such pairs are among at least $\binom g2$ touching pairs. A hit on different tracked groups gains two units of $W$. A hit on one tracked and one other name gains three. A same-group hit loses between one and four.
+
+On nonextinction, $W$ tends to infinity almost surely. To justify this, for any fixed $b$, on $1\le W\le b$ there is a uniform positive chance of either exiting that interval or reaching zero in at most $b+1$ hits. Take the first local draw while $W$ is in the interval. If $N>12b+20$, the untracked list may shrink before a hit. At every actual hit with pre-draw size above that threshold the conditional chance of a gain exceeds $1/2$. At a pre-draw cut with $N\le12b+20$ the chance of immediate extinction within $b$ **draws** is at least $\binom{16b+20}{2}^{-b}$ by successively paying two names of a tracked group. At cuts above the threshold, wait for a hit or entry into the small-size range. Thus with a uniform positive probability the process leaves upwards by successive gains or enters the small-size range and empties. Repeating proves exit or extinction. To exclude repeated returns, for $W$ above a fixed large threshold the chance of a negative increment at a hit is at most $5/(3W/2-1)$. With $\lambda>0$ small, $\exp(-\lambda W)$ has nonpositive conditional drift there (use gains of at least two and losses of at most four). Starting at height $a$ the chance of returning to a fixed height $b$ above that threshold is at most $\exp(-\lambda(a-b))$ by stopping. Apply this for arbitrarily large $a$ and each fixed $b$. This proves the assertion.
+
+Let $h$ count hits. Then $W\ge(2-o(1))h$ on nonextinction. Indeed the conditional upper bounds on bad hits tend to zero and the difference between their count and the sum of their conditional chances is $o(h)$. The elementary probabilistic estimates used here and below can be obtained as follows. Center bounded increments and divide the $j$th by $j$. Their squared expectations sum, so their series converges almost surely. To see this directly, the expected square of a tail sum is the sum of its squared expectations by conditional centering. The chance of any partial tail reaching absolute size $\delta$ is at most this sum divided by $\delta^2$, by stopping at first crossing. Take tails with sums at most $2^{-4k}$ and $\delta=2^{-k}$. Summation by parts yields the asserted $o(h)$ estimate. After a finite stopping index one can fill unused increments with zeros.
+
+On local draws the two-group gain, outside gain and at most $5g/2$ same-group pairs give
+$$
+       \mathbb E[\Delta W\mid\text{past}]\ge6x-4x^2-O(x/g),
+       \qquad \Pr(\text{hit}\mid\text{past})\le2x .
+$$
+In fact assigning gain two to all internal hits before correction gives $[2g(g-1)+6g(N-g)]/[N(N-1)]$. The possible correction is at most six times the same-group probability.
+
+To see that $W/T_n$ stays bounded away from zero, use $\log W$ once $W\ge 10$. Its conditional drift is at least
+$$
+                    \frac{6x-4x^2-O(x/g)-O(x/W)}{W}.
+$$
+This follows from the bounded increments and the hit probability. The centered log increments have a convergent series on nonextinction. Indeed retain only increments with $W\ge\max(10,h)$ at their start, where $h$ is the hit count so far. The sum of actual squared retained log increments is bounded by a constant times $\sum_{h\ge0}1/\max(10,h)^2$, since only hits contribute. The centered series therefore converges by the same squared-tail argument. Only finitely many increments are skipped on survival.
+
+Put $y=W/T_n$. If $y\le1/10$, then $x\in[3y/2,1]$ and $6x-4x^2\ge\min(9y-9y^2,2)$. Since $6x-4x^2\ge2x$, the error is a vanishing relative fraction. Eventually the conditional drift of $\log W$ at such cuts is at least $7/T_n$, whereas $\log T_n$ increases by at most $4/T_n$. Thus $y$ cannot stay below $1/10$ forever. On a later downcrossing the overshoot in $\log y$ tends to zero, the centered total on any subsequent excursion tends uniformly to zero and the drift on that excursion is positive. Hence $\ell=\liminf y\ge1/10$.
+
+Finally the bounded-increment average applied to $W$, with $x\ge3y/2$, gives $4\ell\ge\min(9\ell-9\ell^2,2)$. For $0<\ell<1/2$ the right side exceeds $4\ell$. Thus $\liminf W/T_n\ge1/2$ and $\liminf g/N\ge3/4$.
+
+## The remaining names rarely meet one another
+
+Let $U=N-g$. Discarding a separated part can only reduce $U$. Before discarding, upper bounds on its change are four on an outside pair, minus one on a cross to the outside, zero on two different tracked groups, and ten on a same-group hit. The minus one holds even when a triple drops out, since the separate pair leaves the part as well. For $u=U/N$ the mean of these bounded upper increments is at most
+$$
+                    4u^2-2(1-u)u+O(1/N).
+$$
+Their second moment is $O(u+1/N)$. On the eventual range $x\ge0.7$, the quadratic expression is at most $-u/5$. By expanding the exponential for the bounded upper increments, there are fixed $\theta>0$ and $b$ such that the conditional expectation of $\exp(\theta U)$ does not increase when $U\ge b$. Below $b$ its expected increase is bounded by a constant. Localize from each fixed starting time with $x\ge0.7$ and $N$ at least a fixed positive fraction of $n$, stopping if these bounds fail or the tag expires. One may use value zero on stopping. The expectation through time $n$ is $O(n+1)$ for each start, hence $U=O(\log(n+2))$ almost surely by summing the tail probabilities at a sufficiently large multiple of $\log(n+2)$. Every surviving trajectory qualifies eventually.
+
+There are consequently only finitely many local draws on two untracked names, by the summable $O(\log^2(n+2)/n^2)$ conditional bound stopped at fixed constants. This includes all possible redevelopments of the untracked predicate using two of its names. From some cut on, the remaining draws are ordinary crosses, doubles on one ordinary group, or crosses of one ordinary group with one untracked name. The untracked list there can be treated as one finite exceptional factor and each later double starts another factor of size at most ten.
+
+## Why activity elsewhere does not invalidate this exclusion
+
+An actual link $e\to f$ staying in these parts gives a necessary link on the local draws alone. Freeze every part once it separates from the tracked groups, omitting its further draws. In the actual history this leaves the followed parts and all their permissions unchanged. The pair lost at $f$ must be in the part that pays $f$, since other parts are independent. On the history omitting $e$, pull the restored meeting back over the omitted outside work. Its two witnesses can be completed with the same discarded input orientations, since no erased output is used in a retained row or in that meeting. Equivalently undo outside work in reverse order after commuting it beyond the retained rows. This does **not** require independence of the other parts in the omission. The test only became easier.
+
+In this calculation keep the unused dropped names as frozen witnesses when needed. They have no further draws. A local flip test in a factor retained across a division is the test on that factor with those frozen letters present. There are always spare ordinary groups for total parity. The [factor argument for uniform pairs](pairs.md#when-can-a-loss-need-a-preceding-birth) therefore applies. Crosses restrict each predicate separately. The only ordinary exit toward another ordinary loss is a triple shortened to a pair. At each outgoing direction its at most five survivors compete with the preceding six in the same menu until the first relevant touch. Hence there is probability at most $5/11$ of following the next ordinary link. A discarded exceptional factor can only be touched on its still-retained names, at most ten times for a newly made one. The chance of a new exceptional touch along one ordinary direction starting at $t$ is $O(\log(t+2)/t)$, and the exceptional cross initiating that direction already has chance $O(\log(t+2)/t)$. The [same summable bound](pairs.md#returning-to-exceptional-factors-is-summably-difficult) excludes infinitely many returns to exceptional factors and the geometric bound excludes an infinite ordinary tail. Only the logarithmic **live** untracked count enters those odds.
+
+This proves the theorem on each surviving tracked succession. Following a part after a fixed old choice of names is an observation. It is not a restriction on the actual growth. The argument does **not** select out of the infinite future an arbitrary sequence of smaller separated parts as if their draws were unconditioned. A putative endless line would have to evade every one of these persistent collections.

@@ -52,3 +52,39 @@ In the [ten-birth control](fair/replay.md) fixing either value on an attachment 
 **Scaffolds:** The eight-name law, both exact fractions on every available pair, equal weight on missing words and a proposed birth. The roots, replays and finite lists are checks or calculation choices. No grouping, chronology, preference or weighting of histories is supplied to the theorem.
 
 **Basket:** B438 taken. The earlier [interrupted return](../READ-THE-NEXT-SIX-20261212-001/decision.md) becomes the selected test. The competing precision question leaves the existence of such a repair open.
+
+## Final report as sent
+
+2026-12-12 18:47 PST
+
+**Yes. Under the eight-name law, the two fractions on every pair determine every next meeting.** Two reachable patterns with identical measurements under one matching cannot disagree about which survivor can meet a fresh name after the same birth.
+
+The [proof](https://github.com/jscul/knotlab/blob/main/research/OLD-MEETS-NEW-20261212-001/general/proof.md) goes further. Count how often exchanging two letters takes a word off the missing list, and how often those letters differ. Together these fractions recover **the entire set of missing words**, with each name in its place. That settles the earlier numerical question too. After any chosen birth, both fractions can be determined again, and the calculation can repeat after every further choice.
+
+The key was comparing the branches with the rest of the pattern. In one [ten-birth replay](https://github.com/jscul/knotlab/blob/main/research/OLD-MEETS-NEW-20261212-001/fair/replay.md), all 507 comparisons inside them stayed unchanged when their branch values were fixed. Comparisons with the remaining names revealed which restriction joined them.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| B438 · Old names meeting new ones | **Status:** Successful · proved | Every finite reachable history, including symmetries |
+| Predicting changes | Continue | At [49 births](https://github.com/jscul/knotlab/blob/main/research/OLD-MEETS-NEW-20261212-001/replay/check.md), all 108 permissions and 94 refusals matched despite the tied products |
+| Continuing production | Open | Predicting the options leaves the choice of birth open |
+| G16 Learning the rules behind what a system allows, G5 Dynamics and G1 Space from a law | Capability gained | The relationships recover the grouping without supplied order or layout |
+
+The [reader](https://github.com/jscul/knotlab/blob/main/research/OLD-MEETS-NEW-20261212-001/general/check.md) recovered all 34,930 tested patterns through 18 names. A [separate check](https://github.com/jscul/knotlab/blob/main/research/OLD-MEETS-NEW-20261212-001/bound/proof.md) covered 925,868 through 22. The [independent referee](https://github.com/jscul/knotlab/blob/main/research/OLD-MEETS-NEW-20261212-001/review/referee.md) upheld the proof within this task. External replication and formal verification remain open.
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can an interrupted choice renew itself? | 3/3 — Barrier | 2/3 — Testable | Allow one intervening birth → a return still needing the earlier choice, or exhaustion through four births | Selected · deferred |
+| 2 | How precise must the fractions be? | 2/3 — Substantial | 2/3 — Testable | Vary the tied examples → arbitrarily close tables with opposite permissions, or a separation bound | Alternative · deferred |
+
+I’d pursue #1 because it tests whether growth can keep one productive line alive. #2 tests how much precision that prediction costs. **Stopped here as requested.**
+
+**Corrections:** None. The tracker found zero problems and 122 warnings, including the deferred follow-up. A wider policy check failed on an unrelated local edit and passed on committed files.
+
+**Goals:** B438 complete in about 43 minutes. G1, G5 and G16 advanced. B439 records #1.
+
+**Assumptions:** A579 added. A525, A577 and A578 retained.
+
+**Scaffolds:** Both fractions are exact and every missing word counts equally. The chosen histories are controls. No weighting of histories.

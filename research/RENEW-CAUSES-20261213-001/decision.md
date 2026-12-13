@@ -51,3 +51,44 @@ Begin from one knot using the [unchanged eight-name law and named controls](inst
 **Scaffolds:** The eight-name law, the two drawings, chosen histories and tests of what an observer retains. All prices and auxiliary clocks are for observation only.
 
 **Basket:** FIX-PATTERNS-20261210-001#1, ORDER-FREE-20261210-001#2 and FAMILY-SHAPE-20261210-001#1. None taken. The second bears on erased order, while paying for unrestricted renewal is closer to the fixed-loss question.
+
+## Final report as sent
+
+2026-12-13 14:12 PST
+
+**Survival from one fixed loss is still open** when growth draws an eligible name uniformly, then a legal partner uniformly. We proved that any endless line would have to return to parts below **one fixed finite size** infinitely often, even if we choose the line in hindsight. Those visits can happen between losses. The proof gives no practical size cutoff. Under uniform legal pairs, every line dies out almost surely. [Return proof](https://github.com/jscul/knotlab/blob/main/research/RENEW-CAUSES-20261213-001/renewal/bounded.md) · [Control](https://github.com/jscul/knotlab/blob/main/research/FREE-CAUSE-20261212-001/turnover/pairs.md)
+
+**The order of preparation matters.** From one fixed earlier loss, the same later loss can happen before or after several preparatory births. Count a successor only if withholding that loss restores a meeting on the same names.
+
+* **Before preparation**, the expected number of direct successors is below 0.922 for all sufficiently long lists. [Proof](https://github.com/jscul/knotlab/blob/main/research/RENEW-CAUSES-20261213-001/renewal/strict.md)
+* **After preparation**, the mean grows without bound across list sizes. Some successors cause further losses after the original comparison expires. But reaching those starts by the specified routes costs \(\exp[-5r\log r+O(r)]\) for \(r\) pairings. That gain alone cannot establish survival. [Order and cost](https://github.com/jscul/knotlab/blob/main/research/RENEW-CAUSES-20261213-001/renewal/move.md) · [Replay](https://github.com/jscul/knotlab/blob/main/research/RENEW-CAUSES-20261213-001/replay/move.md)
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt · survival from one loss | **Status:** Partially successful | Necessary returns proved |
+| Counting at each loss | Practically exhausted | Earlier work can supply the gain |
+| Unrestricted growth | Searching | Other preparations remain unpriced |
+| G5 Dynamics | Capability gained | Effects can survive replacement |
+
+Every fixed observer keeping one cause per part fails. Keeping two remains open. In two histories with the same complete present, the same earlier loss had **339** possible next uses in one history and **no possible direct use ever again** in the other. Keeping the extra possibilities exposed by each omission suffices to update those comparisons. [Evidence](https://github.com/jscul/knotlab/blob/main/research/RENEW-CAUSES-20261213-001/decision.md)
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Charge all preparations from a newly released six | 3/3 — Barrier | 2/3 — Testable | Pool the returning causes → a reusable bound or a paid counterexample | Selected · deferred |
+| 2 | How much of the order is hidden? | 2/3 — Substantial | 2/3 — Testable | Count equivalent orders → a weighted ambiguity bound | Alternative · deferred |
+
+The missing step for #1 is to count all ways of preparing a successor during one release and show the bound still works after replacement. The chosen orders alone cannot settle that. #2 has matched histories to start from, but measuring how often they occur would still leave survival open.
+
+**Corrections:** None to earlier results.
+
+**Goals:** G5, G6 and G17 advanced. B446 closed at this boundary. B447 records #1.
+
+**Assumptions:** A587 records how shared causes are counted.
+
+**Scaffolds:** Chosen preparations, observer limits and the two drawings. No count steered growth.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 were less direct tests of survival.
+
+The records were published and verified. Tracker checks found zero problems and 121 warnings outside this study. An unrelated local skill edit failed the workspace policy check, which passed on the committed files. I left the website, paper and DOI automation untouched.

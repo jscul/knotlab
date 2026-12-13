@@ -66,3 +66,41 @@ All ties admitted by this preference keep the record and another birth possible.
 **Scaffolds:** The fixed preparations, the two designated proposals and their correspondence, the additional preference, the readings and rounding choices. The two unrestricted weightings are used only in the schedule control.
 
 **Basket:** Both earlier directions on interrupted renewal and precision were taken. The separate comparison of actual alternatives led to the repeated reversal. The selected two-input question is recorded separately.
+
+## Final report as sent
+
+2026-12-12 20:38 PST
+
+**Yes, in one indefinitely continuing history.** Under the unchanged eight-name law, growth can retain a choice and use it to change which later birth is possible.
+
+Take X or Y, then make the same four births in both histories. Test two proposals using only newly made names. **After X, only Y works. After Y, only X works.** Take the permitted one and the answer reverses again, indefinitely. Leave out just the latest use, keep the four births fixed, and **both proposals work together in either order**. That’s how we know the earlier choice matters. [Proof](https://github.com/jscul/knotlab/blob/main/research/WHICH-CHOICE-20261212-001/opposed/proof.md) · [Exact checks](https://github.com/jscul/knotlab/blob/main/research/WHICH-CHOICE-20261212-001/opposed/exact.md)
+
+A [second construction](https://github.com/jscul/knotlab/blob/main/research/WHICH-CHOICE-20261212-001/every/proof.md) retains a growing history. One added preference reads the present pattern at every birth, without a saved counter or birth order. It leaves every third decision free. Change decision 7 alone among the free choices and decision 20 reverses it, 21 repeats it, and the effect continues indefinitely. One such history eventually spends every name.
+
+**The law supplies the refusals. We supplied the preparations and the preference.** Under either uniform legal pairs or a uniform eligible name followed by a uniform partner, the chance of following that exact preference forever is zero. Other routes to memory under random growth remain open.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Which choice survives? | **Status:** Successful · proved | After eight births, two proposals can each work in both histories but work together in only one |
+| Interrupted renewal | Proved | [Three- and four-birth returns](https://github.com/jscul/knotlab/blob/main/research/WHICH-CHOICE-20261212-001/renewal/proof.md) can alternate indefinitely |
+| Precision | Exactness matters | At any fixed positive number of binary fractional bits, [whole tables can round identically](https://github.com/jscul/knotlab/blob/main/research/WHICH-CHOICE-20261212-001/aging/rounding.md) while permissions differ |
+| G5 Dynamics and G6 Growth of emergent information | Capability gained | Three decisions can [jointly rule out eight births](https://github.com/jscul/knotlab/blob/main/research/WHICH-CHOICE-20261212-001/combination/check.md) while allowing any seven |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can two decisions together reverse which birth is legal? | 3/3 — Barrier | 2/3 — Testable | Compare all four histories → opposite permissions needing both decisions, or exclusion on this preparation | Selected · deferred |
+| 2 | Can an unscheduled order retain the decision? | 2/3 — Substantial | 2/3 — Testable | Draw a uniform eligible name then partner → check retention after departures in a bounded sample | Alternative · deferred |
+
+**Stopped with the [capability question](https://github.com/jscul/knotlab/blob/main/research/WHICH-CHOICE-20261212-001/decision.md) resolved.** #1 would combine the separate results on reversal and joint refusal. #2 tests how much the preference contributes, with a finite sample only.
+
+**Corrections:** None. The tracker found zero problems and 122 warnings, including the deferred follow-up. A policy check failed on an unrelated local edit and passed on committed files.
+
+**Goals:** Completed in about an hour. B439 settled. G1, G5, G6 and G16 advanced. B440 records #1.
+
+**Assumptions:** A580 added. A525, A577, A578 and A579 retained.
+
+**Scaffolds:** Chosen preparations, matched proposals, preference, readings and rounding. The two weightings apply only to the schedule check.
+
+**Basket:** Took both earlier directions, interrupted renewal and precision (B438’s #1 and #2).

@@ -69,3 +69,45 @@ Under uniform eligible first name then uniform legal partner, almost surely [eac
 **Scaffolds:** The preparation, return dates, two lengths, comparison pairs, preference, intervention matching, deadlines, observations, rounding and both draw rules are supplied.
 
 **Basket:** B441 led over repeated-knot deletion, recovering birth order and information per split because it directly tests causal dependence through replacement. The latter two also informed the order and cost checks.
+
+## Final report as sent
+
+2026-12-12 23:23 PST
+
+**Yes, with a fixed preference.** For every stream of fresh choices, one continuing history can use a decision after every name present just before its payment has gone. Its consequence can do the same, indefinitely.
+
+In the [replay](https://github.com/jscul/knotlab/blob/main/research/MOVE-CHOICES-20261212-001/replay/check.md), we spent all 46 sending names, then all 138 replacements. The same two proposals gave opposite winners, 1 for `1100` and 0 for `0110`. **Withholding just the first report restored both proposals in either order.** The [proof](https://github.com/jscul/knotlab/blob/main/research/MOVE-CHOICES-20261212-001/lasting/renewal.md) follows actual reuse through reports 1 → 4 → 10 → 22 and onward.
+
+| Scope | Verdict | Why |
+|---|---|---|
+| Replacement | **Status:** Successful | The earlier payment still decides permission |
+| Five- and six-birth returns | Continue | Both contributions matter at alternate meetings |
+| Unrestricted growth | Searching | Two weightings rule out this particular renewal |
+| G5 Dynamics and G6 Growth of emergent information | Capability gained | Predicting all future reports after 100 inputs still takes 51 bits |
+
+**What we supplied matters.** The unchanged law decides permission. Our preference prepares the alternatives and sets return dates. [Two lengths grown before each choice](https://github.com/jscul/knotlab/blob/main/research/MOVE-CHOICES-20261212-001/lengths/present.md) keep the entire input order readable at the minimum cumulative growth rate for those deadlines, about \(n^{1.585}\) births. Every tie preserves the answer. Exchanging identical groups can still make it impossible to omit the actual earlier payment while keeping later inputs fixed.
+
+[Fixed rounding can hide a permission](https://github.com/jscul/knotlab/blob/main/research/MOVE-CHOICES-20261212-001/cost/precision.md) even when both complete pair tables are supplied.
+
+The [unequal returns](https://github.com/jscul/knotlab/blob/main/research/MOVE-CHOICES-20261212-001/rhythms/receivers.md) protect both causes even on ties at odd meetings. From the same start, the first meeting can occur at birth 64, 74 or 76. Under [uniform eligible first name then partner, or uniform legal pair](https://github.com/jscul/knotlab/blob/main/research/MOVE-CHOICES-20261212-001/free/overlap.md), an endless line replacing each six by three internal doubles has probability zero, even with overlaps. Transfers across groups remain open.
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+|---|---|---|---|---|---|
+| 1 | Can every tie preserve the actual cause? | 3/3 — Barrier | 2/3 — Testable | Protect the first report through input four → all matches pass or an exchange is unavoidable | Selected · deferred |
+| 2 | Can the cheaper peak schedule keep the order? | 2/3 — Substantial | 3/3 — Ready | Split the first large replacement → readable partial steps or a collision | Alternative · deferred |
+
+#1 could remove the need to track physical identities. The two receivers give a starting point, though interchangeable helpers may defeat it. #2 has exact size counts ready and could reduce the busiest step, though partial records may look alike.
+
+**STOP** on this goal after about an hour. [Published findings and independent checks](https://github.com/jscul/knotlab/blob/main/research/MOVE-CHOICES-20261212-001/decision.md). The tracker found 0 problems and 122 warnings, including the deferred follow-up. An unrelated local instruction edit fails one policy wording check. The committed version passed.
+
+**Corrections:** None to prior results.
+
+**Goals:** B441 answered. G1, G5, G6, G16 and G17 advanced. B442 records #1.
+
+**Assumptions:** A582 added. A581 retained.
+
+**Scaffolds:** The preference, matching, deadlines, measurements and draw rules are supplied.
+
+**Basket:** Replacement led over birth-order recovery because it tests causal reuse.

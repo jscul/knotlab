@@ -49,3 +49,37 @@
 **Scaffolds:** The eight-name law, the two named drawings, chosen comparison histories, the observed return classes and restrictions on observers. The proof weights never guide a draw.
 
 **Basket:** Compared the selected renewal and erasure questions with repeated deletion, reconstructing order and the information in a family of histories. The matched omission separates recovery of the present from recovery of a cause. The competing comparisons bear directly on survival.
+
+## Final report as sent
+
+2026-12-13 12:42 PST
+
+**The present can determine every permitted next step while hiding which earlier losses caused one refusal.** For any \(k\), we found histories with exactly the same named present and the same refused pair. Withhold each of \(k\) earlier births in turn. All \(2^k\) subsets occur as the ones that bring the meeting back. [Four replays](https://github.com/jscul/knotlab/blob/main/research/REMEMBER-CAUSES-20261213-001/record/review.md) · [General proof](https://github.com/jscul/knotlab/blob/main/research/REMEMBER-CAUSES-20261213-001/exchange/proof.md)
+
+**Survival from one fixed loss remains open under uniform first names.** Draw an eligible name uniformly, then a legal partner uniformly. Every fixed observer keeping one current cause per separate part eventually loses them all, almost surely. This holds even with the full past available. Keeping two causes briefly can defeat that count. In a prepared example, 6,160 names under observation became more than 6,167 in expectation after returning to one cause per part. Those extra names do not guarantee another causal loss. [One-cause proof](https://github.com/jscul/knotlab/blob/main/research/REMEMBER-CAUSES-20261213-001/union/observe.md) · [Two-cause counterexample](https://github.com/jscul/knotlab/blob/main/research/REMEMBER-CAUSES-20261213-001/union/two_live.md)
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Shared preparation | **Proved within scope** | The [counted returns](https://github.com/jscul/knotlab/blob/main/research/REMEMBER-CAUSES-20261213-001/union/both.md) die out even in hindsight. The bound contracts by 0.99 per passage, allowing arbitrary waits at the last earlier four. |
+| One continuing history | **Possible by prescription** | [Every name can be spent eventually](https://github.com/jscul/knotlab/blob/main/research/REMEMBER-CAUSES-20261213-001/record/rolling.md). Recurrence at every finite length from different starts gives no guarantee from one start. |
+| Unrestricted survival | **Open for first names** | Competing causes and other preparations remain. [Uniform legal pairs](https://github.com/jscul/knotlab/blob/main/research/FREE-CAUSE-20261212-001/turnover/pairs.md) exclude survival almost surely. |
+| G5, G6, G17 | **Capability gained** | Predicting what can happen and explaining what happened require different information. |
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can growth renew the advantage of two causes? | 3/3 — Barrier | 2/3 — Testable | Charge the preparation too → a decreasing count of usable losses or a repeatable gain | Selected · deferred |
+| 2 | How much ambiguity remains across all histories reaching one present? | 2/3 — Substantial | 1/3 — Stated | Count a complete weighted example → a distribution or a precise limit | Alternative · deferred |
+
+I’d reopen #1 when we can measure which comparisons can still change a later permission. Counting unused names alone has reached its limit.
+
+**Corrections:** None to earlier results.
+
+**Goals:** G5, G6 and G17 advanced. B445 closed. B446 records #1.
+
+**Assumptions:** A586 records what an observer may retain.
+
+**Scaffolds:** The eight-name law, the two drawings, chosen histories and observation rules. No proof weight steered growth.
+
+[Research record](https://github.com/jscul/knotlab/blob/main/research/REMEMBER-CAUSES-20261213-001/decision.md) · [Evidence and prior work for *What the Present Remembers*](https://github.com/jscul/knotlab/blob/main/research/REMEMBER-CAUSES-20261213-001/prior_work.md). I left the separately published working paper and the site untouched. The proof records and public copies checked out. The tracker found no errors. An unrelated local skill edit failed the policy check, which passed on the committed files.

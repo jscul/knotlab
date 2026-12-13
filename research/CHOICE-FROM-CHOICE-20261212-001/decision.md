@@ -55,3 +55,41 @@ The [manuscripts and exact comparison](comparison/check.md) point to a shared in
 **Scaffolds:** Supplied preparations, pairings, route and the choice of names for each trial. The fixed outside settings and the two groupings belong to the comparison. No weighting or spontaneous selection is inferred.
 
 **Basket:** Taken B435. Recovering birth order (ORDER-FREE-20261210-001#2) asks more than recognizing the next usable six. The repeated-knot test (FIX-PATTERNS-20261210-001#1) and B424's supply question do not by themselves select it.
+
+## Final report as sent
+
+2026-12-12 16:02 PST
+
+**Lateral overall. The closest overlap is G1, space from a law.** OpenAI’s [November manuscript](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex#L167-L203) asks how geometry can follow from the rules for sharing information. Two links through a common party can supply one direct link. That forces the costs to obey the triangle inequality.
+
+**They’re further along on the mathematics of those costs** and their [proposed applications to number theory](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/history.md#december-12-2026). They start with parties and allowed operations. We ask how the relationships themselves arise and whether one can produce the conditions for the next. I see a shared intuition. I don’t see evidence they’re converging on our full goal.
+
+[Their December example](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L310-L334) shows how every division into two groups can give the same rank while the cost differs. In [two examples we designed](https://github.com/jscul/knotlab/blob/main/research/UNTOUCHED-GROUPS-20261212-001/tensors/proof.md#all-cuts-of-the-eight-letter-tables), all 127 ranks and all 28 initial offers agreed. After the same birth, one kept **all 15** remaining meetings between old names. The other kept **none**.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Can one choice produce another? | **Status:** Successful | Either first choice works |
+| Prescribed repetition | Settled | Any finite number of choices |
+| Growth choosing its own route | Open | We still picked the next six |
+| G5 Dynamics | Capability gained | Each earlier decision can matter to the last |
+
+[The new proof](https://github.com/jscul/knotlab/blob/main/research/CHOICE-FROM-CHOICE-20261212-001/criterion/proof.md#corollary-for-any-fixed-finite-route) gives a simple example. Take X and you can have Y or Z. Postpone X and you can have both, but then X fails. We proved this for arbitrarily many prepared offers. Any one can be omitted and all the others work in any order. Whichever comes last fails.
+
+[In our direct comparison](https://github.com/jscul/knotlab/blob/main/research/CHOICE-FROM-CHOICE-20261212-001/comparison/check.md), a reversible linear change exchanges the 13-word and 14-word lists of missing combinations when we group the six inputs into pairs. Keep the six names separate and four of 31 divisions distinguish them. **The grouping can hide a difference that matters to growth.**
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can growth recognize the next six? | 3/3 — Barrier | 2/3 — Testable | Hide order and names → recognition twice or a competing symmetry | Selected · started |
+| 2 | Do the ranks still differ with outside values free? | 2/3 — Substantial | 2/3 — Testable | Check the four divisions → difference or agreement | Alternative · deferred |
+
+**GO** on #1 under the new goal. I’ll hide the order and names at the two saved choices and check for rival groups. If several groups look identical, the crucial test is whether any of them can renew the choice. #2 tests the reach of the comparison, but it still supplies the six inputs.
+
+**Corrections:** None. The research checks passed. A wider check flagged an unrelated local policy edit and passed on committed files.
+
+**Goals:** G5, G16 and G18 advanced. B435 closed. B436 records #1.
+
+**Assumptions:** A574 and A575 retained. A576 added.
+
+**Scaffolds:** We supplied the preparations, route and grouping. No claim about spontaneous growth.

@@ -632,6 +632,7 @@ evidence: results and their status come from the records each entry links.
 | [A574](#a574--change-partners-and-keep-the-later-births-the-same) | Change partners and keep the later births the same | scaffold | Assumed |
 | [A575](#a575--keep-both-inputs-while-changing-other-meetings) | Keep both inputs while changing other meetings | scaffold | Assumed |
 | [A576](#a576--follow-the-group-left-intact-by-either-choice) | Follow the group left intact by either choice | scaffold | Assumed |
+| [A577](#a577--read-exchanges-and-prefer-the-group-that-can-renew-a-choice) | Read exchanges and prefer the group that can renew a choice | scaffold | Assumed |
 
 ## Entries
 
@@ -9777,6 +9778,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The law, observation, meaning of continued production and weightings are chosen. A split is an exact product of missing words on disjoint lists of available names. Each part is followed with its descendants. There is only one binding on the allowed words.
 - **Challenge.** Ask for separately bound readings or for daughters able to meet again. Vary the partner draw or allow some eligible names zero weight. Test the arrangement of the written knots by the cost of ruling out an impossible word.
 - **History.**
+  - 2026-12-12 · [Can growth find the next choice?](../research/READ-THE-NEXT-SIX-20261212-001/decision.md). Under uniform eligible first names then uniform legal partners, every finite length of the three-birth renewal recurs infinitely often almost surely. No single line continues these particular immediate returns forever almost surely. This uses separate local futures after release.
   - 2026-12-12 · [Drawing the same pairs after different beginnings](../research/RANDOM-DIFFERENCES-20261212-001/decision.md). Challenged the weighting in the last six and descendants. Newly divided consecutive outputs occur only finitely often almost surely under either draw. Inherited divisions can recur without end with positive probability under uniform first names, while uniform pairs give only finitely many almost surely.
   - 2026-12-11 · [Original design](../research/EIGHT-MAKERS-20261211-001/instrument.md) · [Extension](../research/EIGHT-MAKERS-20261211-001/extension.md) · [Proof](../research/EIGHT-MAKERS-20261211-001/threshold.md) · [Review](../research/EIGHT-MAKERS-20261211-001/audit/review.md). Uniform first names give recursive production almost surely. Uniform pairs almost surely let only one part of any finite division act infinitely often, counting its descendants. The dividing test is the sum of 1/(d f(d)).
 
@@ -10320,6 +10322,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The two counts give sharp bounds. Matching every rank across splits and every first offer leaves zero versus all 15 old meetings possible on the supplied controls. At a real fourth birth the separate counts settle three of four cases.
 - **Challenge.** Require the comparison tables to come from legal histories, or observe frequencies under uniform physical assignments instead of counting projected words. The original four-word test and the two recurrence proofs do not depend on using the shortcut.
 - **History.**
+  - 2026-12-12 · [Can growth find the next choice?](../research/READ-THE-NEXT-SIX-20261212-001/decision.md). At a fixed exterior, dividing separate inputs by maximum rank recovers the pairs of three or more trials. Two-name projection counts do too. With the exterior retained as columns every named row set reaches full rank. The common missing word test works without fixing the exterior.
   - 2026-12-12 · [Which group carries the next loss?](../research/LOSS-DEPENDENCE-20261212-001/decision.md). Tested on the changed physical history. The separate counts alone certify survival after the exchange. On the original history they leave zero possible, and the exact four-word count gives zero. No arithmetic claim enters this calculation.
   - 2026-12-12 · [Projection counts in the growth law](../research/UNTOUCHED-GROUPS-20261212-001/tensor_checks/check.md). The needed finite identities have independent proofs. No external conjecture is assumed.
 
@@ -10357,4 +10360,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** In the first preparation each earlier choice can be necessary for two later births to exclude each other, for any finite number of decisions. The control allows them together. The ranks on the six separate names distinguish the two fixed lists in four divisions. A reversible linear change on one grouped input exchanges them.
 - **Challenge.** Hide birth order and renumber the names. Test whether the remaining pattern identifies the next six, whether other groups would work equally well and whether retaining the other letters changes the rank comparison. There is no probability claim about how growth would select this route.
 - **History.**
+  - 2026-12-12 · [Can growth find the next choice?](../research/READ-THE-NEXT-SIX-20261212-001/decision.md). The current relation identifies every usable independent six, even where a symmetry loses its historical origin. Two preparations suffice. A single added preference chooses a route with endless dependence in every order of ties.
   - 2026-12-12 · [Can one choice make the next two births exclude each other?](../research/CHOICE-FROM-CHOICE-20261212-001/decision.md). Both branches and all six orders verified. The finite extension is proved for supplied preparations.
+
+### A577 · Read exchanges and prefer the group that can renew a choice
+
+**Assumed** · 2026-12-12 · scaffold
+
+- **Statement.** Keep every available input under A525. Count each missing word equally. Compare the share changed by an exchange and the share with different letters there. For a separate preference, take the largest group of possible meetings whose size is not divisible by four, falling back to a largest group. Within it take any pair if names are interchangeable, a pair inside a unique smallest class of size above two, or a pair between two smallest classes otherwise. Keep every tie and fall back to the legal menu if needed. Compare with no preference under uniform first names followed by uniform partners.
+- **Why.** Test whether a route can be found from the current possibilities without marking its groups, recording its history or fixing exterior values. Compare the two-letter counts with ranks on the earlier supplied inputs.
+- **Rests on it.** Under the preference, two preparations and a resolution repeat indefinitely from the first usable six. The exchange geometry recovers the whole preferred relation. On unrestricted histories it still recognizes every current meeting, but an additional count is needed to distinguish two sixes with different futures. All finite lengths of renewal occur almost surely under the stated first-name weighting.
+- **Challenge.** Change which ties may be neglected or how names are drawn. Ask whether the two counts together suffice to update the comparison without retaining the full missing list. The 41-birth example, fixed exterior tests, matched postponements, selected pairs of trial inputs and tie replays are supplied comparisons. The preference is global and can leave other legal groups idle.
+- **History.**
+  - 2026-12-12 · [Can growth find the next choice?](../research/READ-THE-NEXT-SIX-20261212-001/decision.md). The predictions use the original law, including when the control steps outside the preference. No conclusion on physical space or a single infinite unaided line of these returns.

@@ -1,0 +1,45 @@
+# Two fair terminals distinguish the one-zero and four-place sites
+
+**Verdict.** For two fair terminal branches at a common restrictive site, the threshold $3/(a+2)$ distinguishes $Q$ from $T$ throughout the normalized $P,Q,T$ class. Both the common site and its type can be tested. The argument assumes that the branches under test are genuine terminal branches in the competing presentations. The final section checks this condition for successive contractions.
+
+## The comparison
+
+Use one positive-flip probe per terminal. For two fair terminals $i,j$ let $H=h_{ij}/(w_iw_j)$, where $w$ is the free probability that the probe and its entrance flip together. Take $H<1$ and put $a=2/H-2$. For different outside terminals $k,l$, join them when
+
+$$R_{kl}=\frac{h_{ij}h_{kl}}{h_{ik}h_{jl}}\ \ge\ \frac{3}{a+2}.$$
+
+The quartet ratio can use raw entries because each probe occurs once on both sides of the quotient. Keep one vertex per outside terminal, even when it contains many names. A one-vertex graph is connected. First verify common incidence, for example by checking $h_{ik}/w_i=h_{jk}/w_j$ for every other terminal as in [the twins calculation](twins.md). Outside probes do not need a known scale for either comparison.
+
+At $T$ denote the defect odds from its two other directions by $c,d\ge1$. Local weights for defects are one for the empty set and the pair products for the six pairs. Writing $D=2(1+c+d)+cd$ gives $H=2(1+c+d)/D$ and $a=cd/(1+c+d)$. If $k,l$ lie in opposite outside directions, their local factors give
+
+$$R_{kl}=\frac{3(1+c+d)}{(2+c)(2+d)}<\frac{3}{a+2}.$$
+
+Indeed $(2+c)(2+d)=2(1+c+d)+cd+2$. Both outside directions are nonempty, so the graph is disconnected.
+
+At $Q$ the other odds sum to $a$ and $H=2/(2+a)$. With at least two outside directions $a\ge2$, and every cross-direction score is one by the product formula at $Q$. These links connect all outside terminals. If there is a single outside branch and it is itself one terminal, the graph is connected by definition. Otherwise follow the branch to its first site; no $Q$ is adjacent to another $Q$. At a $P$ the score across different outgoing directions is $3/(1+a)$, strictly above threshold, by the [four-probe identity](../../TWO-COUNTS-20261212-001/transfer/vanishing.md#a-quartet-tie-on-an-actual-one-zero-table).
+
+At a first $T$, let $c,d,e\ge1$ be its outward odds. Put $S=c+d+e$. Its output odds are $a=(1+cd+ce+de)/S$, and the odds entering it from the two fair $Q$ terminals are two. The free probe gain from its $c$ direction is multiplied by $(1+d+e)/S$ on passage to the $Q$ side, and likewise for $d$. Its joint flip numerator for those two probes is proportional to $3+e$. Substitution gives
+
+$$R_{kl}=\frac{S(3+e)}{(1+d+e)(1+c+e)}>\frac3{a+2}.$$
+
+After clearing positive denominators the difference has numerator
+
+$$cde+(c+d-1)e^2+(2c+2d+1)e+3(c+d)>0.$$
+
+Every pair of outward directions therefore joins throughout, sufficient for connectivity. These cases prove the test. At either shared site each fair terminal has defect marginal $H/2$. At $Q$ their combined one-defect event has probability $H$, free odds two compared to no defect, and the old free gain from either terminal. At $T$ the third-arm calculation supplies its different contraction.
+
+## Why equal normalized rows have a common site
+
+Here is an independent way to check the premise of the threshold. Propagate a fair probe toward the other terminal, dividing out its original flip fraction. At each entrance write $b\ge1$ for the heavy-to-light odds, and $L$ for the directional flip count divided by the light-mode mass and by the original free flip fraction. Initially $(b,L)=(1,1)$. A $Q$ leaves $L$ unchanged and sends strict bias. A $T$ changes $L$ to $L(1+S)/(b+S)$, where $S$ is the sum of its two other child odds, and sends strict bias. At a $P$ combine its other child bits by parity with effective odds $c\ge1$. Then $L$ becomes $L(1+c)/(b+c)$ and the emitted odds are $(1+bc)/(b+c)$. In particular $L$ never increases, $P,T$ strictly reduce it on biased input, and $P$ preserves a fair input. These recursions follow from the [mode counts](../decompose/biased.md#two-identities-with-exact-equality-tests) and the [four-place calculation](../decompose/four.md#three-observable-marginals).
+
+Suppose the two terminals are at different sites. There is an outside terminal in each off-path direction used below. At a $P$ endpoint with a fair input the local success probability is one half. Equality of the two normalized rows against an offshoot requires the distant endpoint's normalized free flip probability $2L/(1+b)$ to equal one. This would give $H=1$. At a $T$ endpoint, compare against a probe in a third direction, writing $d$ for the odds in the fourth. Equality requires $L(2+d)/(1+b+d)=1$. It follows that $b=L=1$. If the distant endpoint began at $Q$ or $T$, its message first became biased; any subsequent $P$ that could restore fairness would already decrease $L$. A distant $P$ endpoint was just excluded. Finally, if both endpoints lie at different $Q$ sites, the first emits strict bias and the intervening next site is $P$ or $T$, strictly decreasing $L$. Equality against an offshoot at the other $Q$ requires $L=1$. Thus identical normalized rows with $H<1$ force one shared $Q$ or $T$. At either site the two fair inputs indeed have identical normalized rows. A shared $P$ gives $H=1$.
+
+## Successive operations preserve genuine terminal branches
+
+The following statements need the initial terminals identified in **each** competitor. They hold after every earlier contraction has preserved a simultaneous presentation with the resulting branches.
+
+* **Ordinary parity.** If every supporting exterior permits the entire two-mode parity class, toggling both modes always works. A $Q$ on their path has an extendible row whose unique defect is on a third port, preventing such a toggle. A $T$ has an extendible row with the other two ports carrying its two defects, again preventing the toggle. Hence the two terminals meet at one $P$; adjacent $P$ sites have already merged.
+* **One zero.** The exact $Q$ certificate omits at least one particular pair of modes globally, allowing for a fixed reversal of a fair mode. At the same $P$ or $T$ every assigned pair of incident bits extends, since there is at least one other place at $P$, and $T$ allows 0 or 2 defects at its four places. At different sites *every* assigned terminal pair also extends. On the path choose zero defect at each path port of a $Q$, satisfying any endpoint prescription there using a third direction if necessary. No two such constrained sites are adjacent. Fill the intervening $P,T$ using their full two-port projections, and extend the offshoots. Therefore the omitted pair forces a single common $Q$.
+* **Four invariant places.** Both outgoing modes have positive mass. The [three-branch certificates](../decompose/four.md) therefore give exactly seven triples in the full projection, and every supported exterior permits both values at each of the three terminals. This holds under either fixed reversal of a fair terminal. Consider the routes to their true common meeting site. An intervening $P$ or $T$ has a full two-port projection. On forgetting all offshoots, this makes that terminal independent of the other two: both its values extend on its own side, and either value at the intervening site can be combined with each attainable setting on the other side. The projected size would then be even. Once these sites are excluded, an intervening $Q$ can be the only intervening site on its leg. Put its unique defect on a third, off-path port and extend the row. At the resulting exterior the terminal's value is forced, a contradiction. Thus the three terminals attach directly to their meeting site. At $Q$ their total projection has at most four rows. At $P$ it has four or eight. The seven rows force $T$. Using the projection over **all** exteriors matters here; an intervening parity equation merely translates a path bit at an individual fixed exterior.
+
+At a shared $P$ or $Q$, grouping a proper subset of its arms uses an equivalent refinement of that same equation. Once the site is complete its binary link is suppressed with its correct sign. At $T$ all three children have just been recovered. This establishes the structural invariant needed to reuse the fair-terminal test after contraction. A rootward branch may be uncalibrated as a probe; it must still be a genuine single terminal if counted as one vertex. Every nonempty outside direction must be represented. The invariant, the local certificates and their free counts can thus be used together on an arbitrarily large $P,Q,T$ interior with recognized terminal data. A final undetermined fair-mode reversal does not alter permission at a three-way site. Exact internal meetings within a terminal, or involving two names in it, still require that terminal's own conditional lists or permission test. This audit supplies no method for recognizing arbitrary terminal classes in an unrestricted physical tree.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**632 current results** and 5 superseded ones, from 937 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**637 current results** and 5 superseded ones, from 938 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 193 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 198 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 937 epics with their closures
+- [Epics](#epics): all 938 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -514,6 +514,21 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · Effect of the third mark on common births** (`MEETINGS-AND-RETURNS-20261212-001-D006`).
   Removing the third mark leaves the first common births intact and removes 4j+4k−2 distinct children per first birth. At the first indices this removes 20,160 common births.
   [proof P001](proofs/MEETINGS-AND-RETURNS-20261212-001R/MEETINGS-AND-RETURNS-20261212-001R-P001_influence/proof.md), [epic closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Two exact fractions on every available pair identify the named missing relation** (`OLD-MEETS-NEW-20261212-001-D001`).
+  Any matching preserving both complete tables preserves the normalized typed tree and all its physical signs. All future pair measurements therefore agree under the same choices and the same correspondence of surviving names.
+  [proof P001](proofs/OLD-MEETS-NEW-20261212-001P/OLD-MEETS-NEW-20261212-001P-P001_next_meetings/proof.md), [epic closure](proofs/OLD-MEETS-NEW-20261212-001Z/OLD-MEETS-NEW-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Every survivor permission after a proposed birth is determined before the birth** (`OLD-MEETS-NEW-20261212-001-D002`).
+  The two fractions identify whether the three names meet at a restriction requiring one zero or a four-changing restriction. The 49-birth control permits 108 survivors out of 202, despite three tied products.
+  [proof P001](proofs/OLD-MEETS-NEW-20261212-001P/OLD-MEETS-NEW-20261212-001P-P001_next_meetings/proof.md), [epic closure](proofs/OLD-MEETS-NEW-20261212-001Z/OLD-MEETS-NEW-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Two balanced branches reveal which restriction binds them through the other comparisons** (`OLD-MEETS-NEW-20261212-001-D003`).
+  After checking the normalized comparisons to each remaining name, connectivity at three halves of the normalized common flip share distinguishes a one-zero restriction from a four-place invariant one. A ten-birth replay checks every trial even when 507 internal readings do not vary.
+  [proof P001](proofs/OLD-MEETS-NEW-20261212-001P/OLD-MEETS-NEW-20261212-001P-P001_next_meetings/proof.md), [epic closure](proofs/OLD-MEETS-NEW-20261212-001Z/OLD-MEETS-NEW-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · A tie beside a changing restriction is resolved by the other branch counts** (`OLD-MEETS-NEW-20261212-001-D004`).
+  The measured comparisons identify the outward parts even when the internal division ties. Their free odds then identify the division and the 132-birth replay confirms all 278 permissions and 256 refusals.
+  [proof P001](proofs/OLD-MEETS-NEW-20261212-001P/OLD-MEETS-NEW-20261212-001P-P001_next_meetings/proof.md), [epic closure](proofs/OLD-MEETS-NEW-20261212-001Z/OLD-MEETS-NEW-20261212-001Z-P001_decision/proof.md)
+- **2026-12-12 · Matching the full measured pattern preserves every named role through 22 available names** (`OLD-MEETS-NEW-20261212-001-D005`).
+  Every one of 1275399 class symmetry generators preserves the typed tree and no distinct descriptions match. The executable reconstruction recovers every partition at every site on 34930 descriptions through eighteen names.
+  [proof P001](proofs/OLD-MEETS-NEW-20261212-001P/OLD-MEETS-NEW-20261212-001P-P001_next_meetings/proof.md), [epic closure](proofs/OLD-MEETS-NEW-20261212-001Z/OLD-MEETS-NEW-20261212-001Z-P001_decision/proof.md)
 - **2026-12-12 · Four earlier names decide the meetings of two fresh groups** (`RANDOM-DIFFERENCES-20261212-001-D001`).
   One fixed setting supporting all eight missing words of a parity on the four old names is necessary and sufficient for all 36 meetings. Swapping the births can change which one makes the division, even arbitrarily far from the original group.
   [proof P001](proofs/RANDOM-DIFFERENCES-20261212-001P/RANDOM-DIFFERENCES-20261212-001P-P001_separation/proof.md), [epic closure](proofs/RANDOM-DIFFERENCES-20261212-001Z/RANDOM-DIFFERENCES-20261212-001Z-P001_decision/proof.md)
@@ -2970,6 +2985,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can other births change the future of the same group? (`FIXED-PARENTS-20261212-001`) | [closure](proofs/FIXED-PARENTS-20261212-001Z/FIXED-PARENTS-20261212-001Z-P001_decision/proof.md) | [folder](research/FIXED-PARENTS-20261212-001/) |
 | 2026-12-12 | Is one loss needed for the next? (`LOSS-DEPENDENCE-20261212-001`) | [closure](proofs/LOSS-DEPENDENCE-20261212-001Z/LOSS-DEPENDENCE-20261212-001Z-P001_decision/proof.md) | [folder](research/LOSS-DEPENDENCE-20261212-001/) |
 | 2026-12-12 | Can a meeting change what can happen later? (`MEETINGS-AND-RETURNS-20261212-001`) | [closure](proofs/MEETINGS-AND-RETURNS-20261212-001Z/MEETINGS-AND-RETURNS-20261212-001Z-P001_decision/proof.md) | [folder](research/MEETINGS-AND-RETURNS-20261212-001/) |
+| 2026-12-12 | Can a survivor meet a new name? (`OLD-MEETS-NEW-20261212-001`) | [closure](proofs/OLD-MEETS-NEW-20261212-001Z/OLD-MEETS-NEW-20261212-001Z-P001_decision/proof.md) | [folder](research/OLD-MEETS-NEW-20261212-001/) |
 | 2026-12-12 | Can random growth keep exposing an earlier choice? (`RANDOM-DIFFERENCES-20261212-001`) | [closure](proofs/RANDOM-DIFFERENCES-20261212-001Z/RANDOM-DIFFERENCES-20261212-001Z-P001_decision/proof.md) | [folder](research/RANDOM-DIFFERENCES-20261212-001/) |
 | 2026-12-12 | Can the current pattern identify the group that renews a choice? (`READ-THE-NEXT-SIX-20261212-001`) | [closure](proofs/READ-THE-NEXT-SIX-20261212-001Z/READ-THE-NEXT-SIX-20261212-001Z-P001_decision/proof.md) | [folder](research/READ-THE-NEXT-SIX-20261212-001/) |
 | 2026-12-12 | Does revising old values or returning together help a binding continue? (`RETURN-AND-REVISION-20261212-001`) | [closure](proofs/RETURN-AND-REVISION-20261212-001Z/RETURN-AND-REVISION-20261212-001Z-P001_decision/proof.md) | [folder](research/RETURN-AND-REVISION-20261212-001/) |

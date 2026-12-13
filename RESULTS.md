@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**693 current results** and 5 superseded ones, from 944 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**702 current results** and 5 superseded ones, from 945 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 254 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 263 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 944 epics with their closures
+- [Epics](#epics): all 945 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -805,6 +805,33 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-13 · Increasing the prepared widths need not allow survival** (`REBUILD-SPLITS-20261213-001-D009`).
   A quadratic weight after a payment between intact sixes gives contraction for all L, including all eligible subsequent times after two single hits on any earlier four. The alternative first service through an earlier four has different conditions.
   [proof P001](proofs/REBUILD-SPLITS-20261213-001Q/REBUILD-SPLITS-20261213-001Q-P001_survival/proof.md), [epic closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · One current cause in every part still dies out** (`REMEMBER-CAUSES-20261213-001-D001`).
+  Survival to birth n is at most a constant times n^(-1/2) with one comparison per separate part, or n^(-3/2) with one comparison overall. Any surviving route requires at least half a logarithm in base two of n in take-or-skip decisions along its parts, up to an additive constant.
+  [proof P001](proofs/REMEMBER-CAUSES-20261213-001P/REMEMBER-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A second live cause defeats the size estimate** (`REMEMBER-CAUSES-20261213-001-D002`).
+  Starting with one cause and 6160 names, a rule briefly keeping two alternatives returns to at most one per part with more than 6167 names still marked in expectation. No nonnegative decreasing price agreeing with size at all such single-cause cuts can cover that policy.
+  [proof P001](proofs/REMEMBER-CAUSES-20261213-001P/REMEMBER-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Direct releases and changes through earlier fours at every width** (`REMEMBER-CAUSES-20261213-001-D003`).
+  Looking two services ahead disqualifies at least half the conditional fours in expectation. Counting their physical suppliers gives contraction by 0.99 per passage through all specified returns, including changes after arbitrary waits.
+  [proof P001](proofs/REMEMBER-CAUSES-20261213-001P/REMEMBER-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Growing both sixes admits another indefinitely repeated legal history** (`REMEMBER-CAUSES-20261213-001-D004`).
+  The share releasing the original pair at the first local service tends to one half for equal large lengths. The specified routes through both earlier fours still die out under uniform first names when the work to renew is counted.
+  [proof P001](proofs/REMEMBER-CAUSES-20261213-001P/REMEMBER-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A separate six supports a count without restricting the sizes it produces** (`REMEMBER-CAUSES-20261213-001-D005`).
+  Counting all qualifying next losses inside those sixes and the first three subsequent qualifying losses per resulting family costs at most 14/15 in expectation. Quotas apply across the entire subsequent family.
+  [proof P001](proofs/REMEMBER-CAUSES-20261213-001P/REMEMBER-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Counting only one success still depends on when preparation is charged** (`REMEMBER-CAUSES-20261213-001-D006`).
+  The best chance over prepared cuts has order p log(1/p) divided by log log(1/p). At the earlier specified loss before making those lists the chance for the same routes is of order p.
+  [proof P001](proofs/REMEMBER-CAUSES-20261213-001P/REMEMBER-CAUSES-20261213-001P-P001_survival/proof.md), [epic closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A single named refusal can have every subset of a given list as its causes** (`REMEMBER-CAUSES-20261213-001-D007`).
+  All 2^k individual omission vectors occur behind the same complete named present in 9k+32 births. The fixed list of historical answers consequently needs k extra bits in the worst case.
+  [proof P001](proofs/REMEMBER-CAUSES-20261213-001Q/REMEMBER-CAUSES-20261213-001Q-P001_explanations/proof.md), [epic closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · The same continuing six can transmit a hidden difference at each round** (`REMEMBER-CAUSES-20261213-001-D008`).
+  The named states agree after each round, with a fixed physical successor. The 2^k specified tapes have equal conditional weights within that list under each of the two drawings.
+  [proof P001](proofs/REMEMBER-CAUSES-20261213-001Q/REMEMBER-CAUSES-20261213-001Q-P001_explanations/proof.md), [epic closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Growing ambiguity survives the eventual use of every name** (`REMEMBER-CAUSES-20261213-001-D009`).
+  At successive actual losses the number of hidden answers about the same refused pair grows without bound. Each particular omission ends when its receipt is used and the continuing schedule is chosen.
+  [proof P001](proofs/REMEMBER-CAUSES-20261213-001Q/REMEMBER-CAUSES-20261213-001Q-P001_explanations/proof.md), [epic closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -3167,4 +3194,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can growth pass on which choice it made? (`WHICH-CHOICE-20261212-001`) | [closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md) | [folder](research/WHICH-CHOICE-20261212-001/) |
 | 2026-12-13 | Can one loss keep reaching new parts? (`FIRST-DEPARTURE-20261213-001`) | [closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md) | [folder](research/FIRST-DEPARTURE-20261213-001/) |
 | 2026-12-13 | Can one line rebuild the ability to split? (`REBUILD-SPLITS-20261213-001`) | [closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md) | [folder](research/REBUILD-SPLITS-20261213-001/) |
+| 2026-12-13 | What can growth forget while keeping its permitted future? (`REMEMBER-CAUSES-20261213-001`) | [closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/REMEMBER-CAUSES-20261213-001/) |
 

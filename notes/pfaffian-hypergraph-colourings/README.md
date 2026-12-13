@@ -1,5 +1,9 @@
 # Counting 2-colourings of 3-regular hypergraphs with Pfaffian incidence graphs
 
+**John Cullen · Prespatial Labs**
+
+Prepared with Claude (Anthropic).
+
 [PDF](counting_note.pdf) · [TeX source](counting_note.tex) ·
 [independent.py](independent.py) · 10 pages · draft of 31 October 2026
 

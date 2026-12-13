@@ -25,6 +25,22 @@ The repository has two layers:
   published automatically when they close. The documents that define the
   working perspective are in [docs/](docs/).
 
+## Flagship papers
+
+**John Cullen · Prespatial Labs**
+
+These five manuscripts include the proofs, the role of AI in the work and
+instructions for checking the result. They have not been reviewed by a
+human expert. The dates below identify the manuscript versions.
+
+| Paper | Manuscript | Reproduce the work |
+| --- | --- | --- |
+| [What the Present Remembers — Exact Prediction and Lost Causes in a Growing Logic](notes/what-the-present-remembers/what_the_present_remembers.pdf) | 13 December 2026 · v1.0 | [Source and checks](notes/what-the-present-remembers/) |
+| [The pinwheel tilings have no undecorated local rules](notes/pinwheel-local-rules/pinwheel_local_rules.pdf) | 8 November 2026 | [Source and checks](notes/pinwheel-local-rules/) |
+| [Counting homomorphisms from knot groups to solvable groups can be #P-hard](notes/knot-group-counting/rowell_note.pdf) | 6 November 2026 | [Source and checks](notes/knot-group-counting/) |
+| [Counting 2-colourings of 3-regular hypergraphs with Pfaffian incidence graphs](notes/pfaffian-hypergraph-colourings/counting_note.pdf) | 31 October 2026 | [Source and checks](notes/pfaffian-hypergraph-colourings/) |
+| [The Nullstellensatz degree of Tseitin formulas is the toggle width](notes/tseitin-nullstellensatz-degree/tseitin_ns_degree.pdf) | 20 October 2026 | [Source and checks](notes/tseitin-nullstellensatz-degree/) |
+
 ## The idea in five lines
 
 - A **loop** brings an open distinction: a bit it leaves free.
@@ -56,6 +72,7 @@ python3 -m unittest tests.test_records tests.test_curation  # the record is comp
 cd lean && python3 check.py && cd ..
 
 # the notes
+(cd notes/what-the-present-remembers && python3 replay.py)             # standard library
 (cd notes/tseitin-nullstellensatz-degree && python3 replay.py)        # standard library
 (cd notes/pfaffian-hypergraph-colourings && python3 independent.py)   # numpy, sympy, networkx
 (cd notes/knot-group-counting/links && python3 run_all.py)           # numpy; about 3 minutes
@@ -80,7 +97,7 @@ hours.
 | [tools/knotlab](tools/knotlab/) | Tools that test the knot definition on any finite system of constraints |
 | [tests](tests/) | Exhaustive checks of the finite facts the intuitions rely on, and checks of the labels and links of THEORY.md and the register of assumptions |
 | [lean](lean/) | Five kernel-checked proofs: the knot test, competing pairs, the ring theorem, loop nerves |
-| [notes](notes/) | Three self-contained notes with PDFs, sources and check scripts |
+| [notes](notes/) | [Flagship papers](#flagship-papers) with PDFs, sources and check scripts |
 | [RESULTS.md](RESULTS.md) | Every result since 19 October 2026, dated, grouped by line of work, with links |
 | [RANKING.md](RANKING.md) | The results ranked in five tiers by significance to the theory |
 | [tickets](tickets/) | The ticket that set each piece of work: objective, stop rule and outcome |

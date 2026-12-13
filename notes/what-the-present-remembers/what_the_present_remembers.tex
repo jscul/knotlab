@@ -1,0 +1,425 @@
+\documentclass[11pt,letterpaper]{article}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\usepackage[margin=1in,headheight=15pt,headsep=18pt,footskip=34pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,microtype,fancyhdr,xcolor,enumitem}
+\usepackage{libertine}
+\usepackage[scale=.94]{sourcesanspro}
+\usepackage{inconsolata}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D36}
+\definecolor{teal}{HTML}{086455}
+\definecolor{muted}{HTML}{465D65}
+\hypersetup{colorlinks=true,allcolors=teal,pdftitle={What the Present Remembers},
+ pdfsubject={Exact prediction and lost causes in a growing logic},
+ pdfauthor={John Cullen},pdfkeywords={Prespatial Labs, logical knot, reconstruction, counterfactual dependence}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{.3pt}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{teal}PRESPATIAL LABS}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}What the Present Remembers}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Working paper 1.0\quad / \quad 13 December 2026}
+\fancyfoot[R]{\footnotesize\sffamily\color{muted}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\heading}[2]{{\sffamily\bfseries\color{teal}\small #1\par}
+ {\sffamily\bfseries\color{ink}\LARGE #2\par}\smallskip}
+\newcommand{\sub}[1]{\par\medskip{\sffamily\bfseries\large\color{teal}#1}\par}
+\newcommand{\paper}{https://github.com/jscul/knotlab/tree/main/notes/what-the-present-remembers}
+\newcommand{\base}{https://github.com/jscul/knotlab/blob/aadc5d1ec8517ef1d6803c93ecf23b2513c6a72c/research}
+\newcommand{\source}[2]{\href{\base/#1}{#2}}
+\newcommand{\mix}{\mathop{\rm mix}}
+\newcommand{\X}{\mathbin{\oplus}}
+\newcommand{\bits}{\{0,1\}}
+\newcommand{\code}[1]{\texttt{#1}}
+\begin{document}
+\color{ink}
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}PRESPATIAL LABS\hfill WORKING PAPER 1.0}
+\par\vspace{10pt}\hrule\vspace{18pt}
+{\sffamily\bfseries\fontsize{31}{35}\selectfont What the Present Remembers\par}
+{\sffamily\Large Exact prediction and lost causes in a growing logic\par}
+\vspace{10pt}
+{\sffamily\Large\bfseries John Cullen}\quad
+{\sffamily\color{muted}Prespatial Labs\quad / \quad 13 December 2026}
+
+\vspace{11pt}
+\textbf{Abstract.} Can a system retain every possibility for its future and still lose
+the answer to a question about its past? We study a Boolean growth law in which
+each birth spends two available names and introduces six. A previous reconstruction
+theorem for this law recovers the whole present relation from two exact statistics
+per pair. We derive the consequence for arbitrary finite continuations and give a
+short proof that even this complete relation can fail to identify an earlier cause.
+Two histories permit the same 632 next pairs under a fixed exchange of names.
+Leaving out the same earlier birth gives 630 pairs in one replay and 562 in the
+other. A longer example keeps the full relations matched for 21 successive stages.
+A standalone checker reproduces both examples.
+
+\sub{The question behind the test}
+In the program's \href{https://prespatial.org/timeline}{account of its origins}, Cullen asks
+\textquotedblleft what happened to the larger structure when you broke or disconnected a loop\textquotedblright.
+There are two ways to make that question precise. We can hide a distinction and
+ask what the remaining distinctions allow. Or we can go back, leave out a birth
+and ask whether a particular meeting would still be impossible. The first operation
+is part of growth. The second asks what difference an earlier event made.
+
+Imagine seeing every possible assignment to the available names, and even
+being told the inputs and outputs of the earlier birth. You can calculate the
+result of every next choice. Can you also undo the effect of that birth?
+The example on pages 3--4 shows exactly where the information goes.
+
+\sub{One question, asked twice}
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+& Left history & Right history \\
+\midrule
+Can the watched pair meet before birth 8? & Yes & Yes \\
+Can it meet after birth 8? & No & No \\
+If we leave out birth 7, can it meet after 8? &
+\textbf{\color{teal}Yes} & \textbf{No} \\
+\bottomrule
+\end{tabular}
+\end{center}
+The match identifies the two watched pairs. It also preserves every permitted
+continuation. Only the question about undoing an earlier birth separates them.
+
+\vfill
+\hrule\smallskip
+{\small\sffamily\color{muted}
+\textbf{Authorship and review.} John Cullen framed the research question and directed the
+program. AI systems carried out most of the proof work, computation and internal review
+in the cited studies. OpenAI's Codex prepared this synthesis and its replay code.
+The reconstruction theorem received a separate AI review within the project.
+External replication, human expert review and formal verification of the general
+theorem remain open.\par
+\href{\paper}{Manuscript source and reproducible checks}\quad / \quad
+\href{https://creativecommons.org/licenses/by/4.0/}{Text licensed CC BY 4.0}\par}
+
+\newpage
+\heading{01\quad THE LAW}{What a meeting changes}
+A \emph{name} identifies a binary distinction. A \emph{word} assigns one letter, 0 or 1,
+to each available name. Write $R$ for the allowed words, $H$ for their complement
+and $p$ for parity (sum modulo two). A word is \emph{mixed} when it contains both letters.
+
+Start with names $1,\ldots,8$. The seed allows a word exactly when it has odd parity
+or is constant. Thus $H$ consists of words of weights $2,4,6$. We call a relation a
+\emph{knot} when it excludes some word, every proper projection is full, and some
+word is allowed. The seed passes all three tests. Given any seven letters,
+choose the eighth for odd parity.
+
+A \emph{birth} chooses two available names $i,j$ and six fresh names $U$. Impose the
+seed rule on those eight names, using the very same $i,j$ as in the old relation.
+Forget $i,j$ by keeping each visible word for which some choice of the two hidden
+letters satisfies both rules. With $z$ the surviving old letters and $u$ the fresh six,
+\[
+ R'(z,u)\iff \exists a,b\in\bits\quad R(z,i{=}a,j{=}b)\ \land\ R_{\rm seed}(a,b,u).
+\]
+The pair can \emph{meet} exactly when $R'$ passes the knot test. A birth adds four
+available names overall. No preference for choosing a pair enters the test.
+
+\sub{A rule on the missing words}
+Suppose all of $H$ has parity $h$, initially zero. When $u$ is constant, three
+input pairs satisfy the new knot and at most two can be missing at $z$.
+When $u$ is mixed, exactly the two input pairs of parity $1\X p(u)$ satisfy it.
+Hence
+\[
+ (z,u)\in H'\iff \mix(u)\ \land\
+ \bigl[\ (z,a,b)\in H\ \text{for both pairs with }a\X b=1\X p(u)\ \bigr].
+\]
+Here we insert letters at the named positions. Every word in $H'$ has
+parity $h\X1$. In particular, two completions differing in one letter cannot both
+be missing. This proves fullness of every proper projection. The all-zero
+assignment always works. The only remaining test is $H'\ne\varnothing$.
+
+\textbf{Meeting criterion.} A pair can meet precisely when two missing words differ
+on those two names alone. Indeed, the two required completions differ there,
+and mixed sixes realize either parity. This gives a direct way to test a proposed
+birth, including inside a replay with a birth omitted. See the
+\source{EIGHT-MAKERS-20261211-001/proof/identities.md}{original derivation}.
+
+\sub{Why the present suffices going forward}
+An exchange of names that identifies two relations carries every legal birth
+to a legal birth by the displayed update. Match the fresh six in any order.
+The new relations agree under the extended matching on the surviving and
+fresh names. Induction gives agreement after every corresponding finite
+continuation, including exactly where a proposed continuation would fail.
+
+\newpage
+\heading{02\quad AN EIGHT-BIRTH WITNESS}{How a difference disappears}
+Call an earlier birth necessary for a particular refusal in a replay if omitting
+just that birth restores the watched meeting. We require the meeting to be
+possible immediately before the tested birth in both runs. Keep every later
+input and fresh name fixed. Require all retained births to remain legal. If an
+input disappears or a birth fails, that replay cannot establish the claim.
+
+For birth $k$ use fresh names $6k+3,\ldots,6k+8$. The first seven births are
+identical. Only the eighth choice differs.
+\begin{center}
+\small
+\begin{tabular}{@{}cll@{}}
+\toprule
+Birth & Input pair or pairs in order & Fresh names \\
+\midrule
+1 & $(1,2)$ & $9$--$14$ \\
+2--4 & $(3,9),\ (4,10),\ (5,11)$ & $15$--$32$ \\
+5--6 & $(15,21),\ (16,22)$ & $33$--$44$ \\
+7 & $(6,17)$ & $45$--$50$ \\
+8 & Left $(18,23)$\quad or\quad Right $(12,23)$ & $51$--$56$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\sub{A calculation with groups}
+After birth 1, the missing words are precisely the words in which each six
+is mixed and the total parity is odd. Indeed, if the old remainder is constant
+it has even parity. Both completions could be missing only for equal input
+letters, and one such completion is constant, hence allowed. With a mixed
+remainder both are missing exactly when the old total is even. Apply page 2.
+
+All later choices in the table take one letter from each of two different
+groups. If $H$ is described by mixed groups and one total parity, the update
+shortens each of the two groups by one, requires both remainders mixed,
+adds a fresh mixed six and reverses the total parity. To see necessity, each
+spent letter takes both values across the two completions. A constant
+remainder would fail one of them. Conversely, mixed remainders make
+both completions mixed and the parity test supplies the rest.
+
+After birth 6 the groups, each required to be mixed, are
+\[
+ \underbrace{6,7,8}_{S}\quad
+ \underbrace{12,13,14}_{A}\quad
+ \underbrace{17,18,19,20}_{B}\quad
+ \underbrace{23,24,25,26}_{C}\quad
+ (27\text{--}32)\quad(33\text{--}38)\quad(39\text{--}44).
+\]
+Birth 7 reduces $S$ to a pair and $B$ to a triple. The crucial change is
+that $A$ and what remains of $B$ now have the same requirement on the same
+number of letters. The exchange
+\[
+ \sigma=(12\;18)(13\;19)(14\;20)
+\]
+preserves the entire missing set. It fixes the names used and made at birth 7.
+It takes the left choice at birth 8 to the right choice. Thus all present words
+match after either choice, and so do all corresponding future permissions.
+
+\newpage
+\heading{03\quad THE OMISSION TEST}{What the present cannot answer}
+A mixed pair has to be $01$ or $10$. Flipping just one letter would make it
+constant. By the meeting criterion, its two names can meet one another and
+neither can meet any outside name.
+
+Every pair avoiding these isolated pairs is permitted in the stages below.
+For names in different groups of size at least three, make both remainders
+mixed. Both chosen letters can then flip together. Within one group, choose
+the two letters opposite and exchange them. In either case there is a spare
+group of size at least three that can supply either parity. At every prefix
+after birth 1, including the omission runs, the groups have size at least two
+and some group has size at least three. Thus every missing set is nonempty.
+
+For $n$ available names with $b$ isolated mixed pairs, the number of
+permitted meetings in these examples is therefore
+\[
+                    \binom{n-2b}{2}+b.
+\]
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Stage & Names & Mixed pairs & Permitted meetings \\
+\midrule
+After 6 & 32 & 0 & 496 \\
+After 7 & 36 & 1 & 562 \\
+After 8, either choice & 40 & 2 & 632 \\
+\midrule
+Omit 7, retain left 8 & 36 & 0 & \textbf{630} \\
+Omit 7, retain right 8 & 36 & 1 & \textbf{562} \\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Left.} Watch $(19,24)$. Birth 8 shortens the triple $18,19,20$ to
+a mixed pair, so the meeting is lost. If we omit birth 7, name 17 is still
+there. Spending 18 leaves a triple, and the meeting survives.
+
+\textbf{Right.} Watch the image $(13,24)$. Birth 8 spends 12, leaving the
+mixed pair $13,14$. Omitting birth 7 cannot change the size of $A$.
+The meeting is still lost. Both watched meetings were possible immediately
+before birth 8, including in the omission runs.
+
+\sub{The separation}
+The two actual presents agree under $\sigma$, including the watched names.
+Even the identity of birth 7 is preserved. Yet the answer to \emph{was birth 7
+needed for this refusal?} differs. The unequal counts rule out repairing the
+two omission results by any further renaming. The distinction would be
+visible from the earlier grouping on page 3 or the full history of written knots.
+
+Omitting birth 7 leaves its inputs available and removes its six outputs.
+It changes the list of names. A comparison of 632 with 630 alone would
+therefore be misleading. The decisive comparison is between the two
+36-name replays, and between the matched meetings they permit.
+
+\newpage
+\heading{04\quad THE FORWARD THEOREM}{Two numbers on each pair}
+Every assignment on any two available names extends to a possible word.
+That ordinary pair projection reveals nothing here. Instead, give every
+\emph{missing} word equal weight. Write $\tau_{ij}$ for swapping two letters.
+For each named pair measure
+\[
+ d_{ij}=\frac{|\{w\in H:\tau_{ij}w\notin H\}|}{|H|},
+ \qquad
+ u_{ij}=\frac{|\{w\in H:w_i\ne w_j\}|}{|H|}.
+\]
+The first asks when exchanging two letters restores a possibility. The second
+asks how often the letters differ. Both use the whole missing relation.
+
+\sub{One birth, worked out}
+There are 32 odd mixed sixes and 30 even mixed sixes. After one birth the
+two groups have opposite parity, giving $2\cdot32\cdot30=1{,}920$ missing
+words. The following counts are the numerators of the fractions.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Locations & Exchange restores a word & Letters differ \\
+\midrule
+Same six & 0 & 992 \\
+Different sixes & 60 & 960 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Within one six, exchanging letters preserves mixing and parity. Opposite
+letters give 16 choices at either parity, hence $16(30+32)=992$. Across
+sixes, complementing one six gives disagreement half the time. An exchange
+can leave a constant six only by removing the lone exceptional letter from
+the odd six. Choose that six and the exceptional bit in four ways. The even
+six has 15 mixed completions with the required letter. This gives 60.
+The zero entries of $d$ recover the two sixes and hence the whole relation.
+
+\sub{What holds after arbitrary finite growth}
+\textbf{Reconstruction theorem (cited).} For two finite stages reachable by the
+law on page 2, any bijection of their available names preserving both exact
+tables carries one missing relation to the other. The
+\source{OLD-MEETS-NEW-20261212-001/general/proof.md}{full proof} recovers a
+description of the groups and restrictions they share. In its induction,
+comparisons with the remaining names can resolve a tie left by all internal
+comparisons. The law then fixes the signs. The
+\source{OLD-MEETS-NEW-20261212-001/review/referee.md}{internal review} addresses
+these steps. We use the theorem here as a prior result.
+
+\textbf{Consequence.} Apply the theorem once to recover $H$, use page 2 to
+obtain $H'$ and count the fractions again. For an existence argument one can
+even enumerate the finitely many histories of length $(n-8)/4$ and all
+matchings on $n$ available names. Every match gives the same $H$.
+The resulting procedure can be repeated after any finite sequence of choices.
+Pages 3--4 prove that even
+the whole relation can fail the earlier omission test. This separation does
+not depend on the reconstruction proof. Outside the reachable family, even
+and odd missing parity classes on four names both give $d=0$, $u=1/2$ on
+every pair, though the classes are disjoint.
+
+\newpage
+\heading{05\quad A LONGER CHECK}{Twenty-one matched stages}
+Could the forgotten distinction be recovered by watching growth for longer?
+The following replay from the
+\source{REBUILD-SPLITS-20261213-001/short/remaining.md}{longer study} matches
+the entire relation at each stage from 13 through 33. Use the numbering
+convention of page 3 and these input pairs in order for the left history.
+\begin{center}
+\small
+\begin{tabular}{@{}rl@{}}
+\toprule
+Births & Pairs \\
+\midrule
+1--6 & $(1,2),(3,9),(4,10),(5,11),(6,12),(7,8)$ \\
+7--12 & $(39,40),(41,42),(45,46),(57,58),(63,64),(69,70)$ \\
+13--18 & $(71,51),(65,47),(66,59),(87,88),(89,90),(91,92)$ \\
+19--23 & $(99,100),(101,102),(117,118),(103,119),(129,135)$ \\
+24--28 & $(123,120),(105,106),(111,112),(113,114),(159,160)$ \\
+29--33 & $(171,172),(177,178),(183,184),(60,153),(185,165)$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+The right history agrees through birth 13. Thereafter exchange $47$--$50$
+with $59$--$62$ in order in the input pairs. This single permutation fails
+to preserve the relation at 12 and succeeds at 13. It fixes the names spent
+and made at 13. All proposed births from 14 on correspond, so the agreement
+continues by page 2.
+
+Watch $(43,77)$ at 13, $(67,52)$ at 15, $(61,53)$ at 32 and $(115,191)$ at 33
+on the left. Use their images on the right. Each meeting is possible immediately
+before the indicated birth, even in the omission trials. Each digit below
+reports whether it is still possible afterwards, in that order. A 1 at the
+omitted birth itself is a control.
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Omit & Left & Right \\
+\midrule
+Nothing & \code{0000} & \code{0000} \\
+13 & \code{1100} & \code{1110} \\
+15 & \code{0110} & \code{0110} \\
+32 & \code{0011} & \code{0011} \\
+\bottomrule
+\end{tabular}
+\end{center}
+Read the third digit. Omitting birth 15 restores the meeting at 32 in
+both histories. Omitting birth 13 restores it only on the right. Knowing the
+matched sequence of actual relations from 13 onward still leaves the earlier
+question unanswered.
+
+\textbf{Evidence.} This second example is a finite computation. The checker
+compares canonical Boolean functions at every stage and replays the
+specified omissions with the same later inputs. It does not establish a
+bound on how many independent causes a single present can hide.
+
+\newpage
+\heading{06\quad SCOPE AND SOURCES}{How to check the result}
+The \href{\paper}{paper folder} contains the source and \code{replay.py}. Download
+the script alone or run it from that folder with Python 3.9 or later.
+\begin{center}
+\code{python3 replay.py}
+\end{center}
+The checker uses only the standard library. It constructs the missing function
+by trying all four assignments to the two spent names. An assignment fails
+when either the old relation or the new knot forbids it. A word is missing
+when all four assignments fail. This calculation works without the simplification
+on page 2.
+
+The checker represents Boolean functions by reduced ordered binary decision
+diagrams, following \href{https://www.cs.cmu.edu/~bryant/pubdir/ieeetc86.pdf}{Bryant}.
+It orders names by number, merges identical choices and discards tests
+with identical outcomes. In one table two functions then agree exactly when
+their roots agree. The left run is also constructed under the stated exchange
+of names, including the names at their introduction. Comparing roots after
+that change checks all words at once. The two overall counts alone would
+never establish equality.
+
+\sub{What is special about this question?}
+\href{https://www.jmlr.org/papers/v12/choi11b.html}{Choi, Tan, Anandkumar and Willsky}
+study recovery of latent tree models from observations. Here we ask for an
+exact inverse on a family produced by one growth law. The measurements
+are global functions of the missing words. We give no sample bound or
+guarantee for rounded measurements.
+
+\href{https://www.vldb.org/pvldb/vol4/p34-meliou.pdf}{Meliou, Gatterbauer, Moore and Suciu}
+analyze causes of database answers by varying inputs. Our omission keeps a
+sequence of later births fixed and requires every retained birth to be legal.
+The claim concerns that particular test of dependence. We make no priority
+claim for the general distinction between prediction and explanation.
+
+\sub{Evidence and open questions}
+\begin{itemize}[leftmargin=1.25em,itemsep=3pt]
+\item \source{EIGHT-MAKERS-20261211-001/proof/identities.md}{The birth rule and the mixed-group calculation}.
+The \href{https://prespatial.org/intuitions/what-the-pairs-remember}{guide} works through the first birth.
+\item \source{OLD-MEETS-NEW-20261212-001/general/proof.md}{Reconstruction for every finite stage},
+with \source{OLD-MEETS-NEW-20261212-001/general/check.md}{separate finite checks}.
+\item \source{FREE-CAUSE-20261212-001/tie_check/check.md}{The eight-birth exchange}
+and \source{REBUILD-SPLITS-20261213-001/short/remaining.md}{the 33-birth exchange}.
+The two input lists were chosen. No frequency is inferred.
+\end{itemize}
+Predicting a permission leaves the choice of birth open. It also leaves a
+quantitative question. How many independent answers about earlier causes
+can differ while the whole present and one watched refusal stay the same?
+
+\vfill
+{\small\sffamily\color{muted}
+\textbf{Suggested citation.} John Cullen. \emph{What the Present Remembers.
+Exact Prediction and Lost Causes in a Growing Logic.}
+Prespatial Labs, working paper 1.0, 2026.\\
+\url{https://github.com/jscul/knotlab/tree/main/notes/what-the-present-remembers}\par}
+\end{document}

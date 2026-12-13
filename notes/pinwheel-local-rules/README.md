@@ -1,5 +1,9 @@
 # The pinwheel tilings have no undecorated local rules
 
+**John Cullen · Prespatial Labs**
+
+Prepared with Claude (Anthropic).
+
 [PDF](pinwheel_local_rules.pdf) · [TeX source](pinwheel_local_rules.tex) ·
 [replay.py](replay.py) · 5 pages · draft of 8 November 2026
 

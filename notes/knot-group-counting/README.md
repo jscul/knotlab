@@ -1,5 +1,9 @@
 # Counting homomorphisms from knot groups to solvable groups can be #P-hard
 
+**John Cullen · Prespatial Labs**
+
+Claude assisted with the proofs, code and writing. Codex provided two AI reviews of the underlying proofs.
+
 [PDF](rowell_note.pdf) · [TeX source](rowell_note.tex) · [link checks](links/) ·
 14 pages · version of 6 November 2026, prepared for arXiv
 

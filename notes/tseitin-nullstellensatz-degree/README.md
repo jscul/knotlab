@@ -1,5 +1,9 @@
 # The Nullstellensatz degree of Tseitin formulas is the toggle width
 
+**John Cullen · Prespatial Labs**
+
+Prepared with Claude (Anthropic).
+
 [PDF](tseitin_ns_degree.pdf) · [TeX source](tseitin_ns_degree.tex) ·
 [replay.py](replay.py) · 7 pages · draft of 20 October 2026
 

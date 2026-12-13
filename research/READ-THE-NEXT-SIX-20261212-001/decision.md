@@ -56,3 +56,39 @@ The [source comparison](../CHOICE-FROM-CHOICE-20261212-001/comparison/check.md) 
 **Scaffolds:** The eight-name law, the extra preference, the separate first-name weighting and the supplied routes used for controls. Rank comparisons at fixed settings are separate from the full reading.
 
 **Basket:** B436 taken. Recovering actual order (ORDER-FREE-20261210-001#2) is stronger than recovering usable groups and can be impossible. The repeated-pattern question (FIX-PATTERNS-20261210-001#1) by itself would not test whether the earlier choice was necessary.
+
+## Final report as sent
+
+2026-12-12 16:46 PST
+
+**Lateral, with a real overlap.** [OpenAI’s tensor manuscript](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex#L167-L203) derives geometry from the cost of sharing information among given parties. We ask how the groups themselves arise and how they change. They’re further along on those costs. Our [new result](https://github.com/jscul/knotlab/blob/main/research/READ-THE-NEXT-SIX-20261212-001/decision.md) answers a different part of the intuition.
+
+**For one unchanged growth law, the same set of impossibilities gives both a geometry of roles and a way to predict growth.** Start with one eight-name knot. At any stage, count each impossible combination on the available names once. Swap two names. If fewer than half the missing combinations become possible, those names can meet. At exactly half, they belong to separate groups. [This holds for every finite history](https://github.com/jscul/knotlab/blob/main/research/READ-THE-NEXT-SIX-20261212-001/exchange/threshold.md), without supplying groups, layout or birth order. All 11,856 replayed pair tests agreed.
+
+The sharpest limit came [after 41 births](https://github.com/jscul/knotlab/blob/main/research/READ-THE-NEXT-SIX-20261212-001/exchange/sixes.md). Two groups agreed on every exchange count and **everything that could happen together right then**. After the same next birth, three later proposals could all happen in one group. In the other, whichever came third failed. One extra count told them apart beforehand. Two letters differed in **½ versus 8/15** of the missing combinations.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| Find groups and predict choices | **Status:** Successful | [One missing combination](https://github.com/jscul/knotlab/blob/main/research/READ-THE-NEXT-SIX-20261212-001/criterion/proof.md#predicting-joint-permission-before-any-birth) must stay missing under every combination of the proposed pair flips |
+| Exchange counts alone | Insufficient | They recover every legal pair but can miss a future difference |
+| Continuing production | Proved within scope | Withhold any earlier choice and the final two alternatives can both happen |
+| G1 Space from a law · G5 Dynamics | Capability gained | Roles and dependence emerge. Physical space and unlimited new kinds remain open |
+
+[Choose a first name uniformly, then a legal partner uniformly](https://github.com/jscul/knotlab/blob/main/research/READ-THE-NEXT-SIX-20261212-001/policy/random.md). Almost surely, one history contains **every finite length** of this dependence, infinitely often. The chance that any single line repeats this exact three-birth return forever is zero. A [fixed added preference](https://github.com/jscul/knotlab/blob/main/research/READ-THE-NEXT-SIX-20261212-001/policy/proof.md) does sustain it indefinitely.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can the two counts predict their own change? | 3/3 — Barrier | 2/3 — Testable | Compare three second-birth choices and each next birth → an ambiguity or complete reconstruction there | Selected · deferred |
+| 2 | Can a missed return be repaired? | 2/3 — Substantial | 2/3 — Testable | Allow one intervening birth → renewed dependence or exhaustion at four births | Alternative · deferred |
+
+**STOP** on the stated goal, now met for this law. #1 asks how much of the full list growth can dispense with. #2 tests a longer route to renewal.
+
+**Corrections:** None. Tracker checks found zero problems and 122 warnings, including the deferred #1. An unrelated local policy edit failed a wider check that passed on committed files.
+
+**Goals:** B436 closed. G1, G2, G5, G16, G17 and G18 advanced. B437 records #1.
+
+**Assumptions:** A525, A573 and A576 retained. A577 added.
+
+**Scaffolds:** The eight-name law, the weighting, the extra preference and the chosen control histories.

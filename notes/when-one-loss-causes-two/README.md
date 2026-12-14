@@ -6,6 +6,8 @@
 
 Working paper 1.0 · 13 December 2026 · 9 pages
 
+[Version 1.0](https://doi.org/10.5281/zenodo.25174592) · [All versions](https://doi.org/10.5281/zenodo.25174591)
+
 [Read the paper](when_one_loss_causes_two.pdf) · [LaTeX source](when_one_loss_causes_two.tex) · [Check the example](replay.py) · [Citation](CITATION.cff)
 
 **Can losing one possibility make two later losses possible?**

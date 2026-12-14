@@ -52,3 +52,39 @@ The [finite criterion](../CARRY-CAUSES-20261213-001/accumulation/finite.md) asks
 **Scaffolds:** The first-name weighting, fixed opening, named demonstrations and finite search limits. Prices only bound counts. [Uniform legal pairs](../FREE-CAUSE-20261212-001/turnover/pairs.md) still give extinction.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 tests deletion and ORDER-FREE-20261210-001#2 tests recovery of birth order. Neither tests whether a cause can keep renewing.
+
+## Final report as sent
+
+2026-12-14 09:13 PST
+
+**Survival from birth 35 remains open. We proved where a surviving line would have to keep returning.** Draw an eligible name uniformly, then a legal partner uniformly. Almost surely, any endless causal line would repeatedly need losses **outside the 112 early kinds, acting on at least 20 names**. They must account for a positive fraction of visits within some finite size range. [The proof](https://github.com/jscul/knotlab/blob/main/research/OFFERED-RETURNS-20261214-001/checks/middle.md) gives no numerical upper end.
+
+| Scope | Verdict | Why |
+|---|---|---|
+| #1 · Continuing causes | **Status:** Partially successful | The 112 kinds plus every loss acting on at most 18 names can replace one another only finitely often along a line, almost surely. The [mean offer bound](https://github.com/jscul/knotlab/blob/main/research/OFFERED-RETURNS-20261214-001/checks/proof.md) covers every birth count and both parts after a division. |
+| #2 · Positive survival | **Status:** Partially successful | Allowing every later kind of cause, [none of the 112](https://github.com/jscul/knotlab/blob/main/research/OFFERED-RETURNS-20261214-001/horizons/proof.md) averaged more than one unused copy through 98 family births. For 75, that holds through 512. |
+| Local direction · Estimate by size alone at 20 | Retire | The estimate allows every pair to divide a newly formed 24. At least [15 pairs must keep all 28 together](https://github.com/jscul/knotlab/blob/main/research/OFFERED-RETURNS-20261214-001/review/joint.md). |
+| G5 Dynamics and G17 Meeting patterns | Capability gained | We can focus the survival test on recurring exceptions. |
+
+The [144 offers and the route past the expired first copy](https://github.com/jscul/knotlab/blob/main/research/OFFERED-RETURNS-20261214-001/review/controls.md) both checked out. The strongest positive example was a different loss at birth 47. It made two unused copies at 58 and 69. Yet at that same count of 22 family births, the mean over **all** routes was [below 0.389](https://github.com/jscul/knotlab/blob/main/research/OFFERED-RETURNS-20261214-001/positive/ranks.md). Survival requires a mean above one for some reachable kind at some fixed count.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+|---|---|---|---|---|---|
+| 1 | Keep the actual next division after twenty | 3/3 — Barrier | 2/3 — Testable | Follow the same omission through one birth at 22 or 24 → a reusable bound below one or a compatible case it misses | Selected · deferred |
+| 2 | Extend the finite test on the triple meeting a six | 2/3 — Substantial | 3/3 — Ready | Keep one more preparation for the 24-name candidate at 99 → a tighter bound or the remaining gap | Alternative · deferred |
+
+I recommend **#1** because the 15 pairs show exactly where the estimate allows too much. One more birth tests whether correcting that is enough. #2 has a ready calculation but would extend only one finite exclusion.
+
+**Corrections:** None to earlier claims.
+
+**Goals:** G5 and G17 advanced. B452 closed at the documented boundary. B453 records #1.
+
+**Assumptions:** A593 records the observation and search limits.
+
+**Scaffolds:** The drawing, fixed start and chosen demonstration histories. The observer never steered the random draws.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 tests deletion and ORDER-FREE-20261210-001#2 tests recovery of birth order. Neither tests renewal.
+
+[Published record](https://github.com/jscul/knotlab/blob/main/research/OFFERED-RETURNS-20261214-001/decision.md). Proof, scope and public-file checks passed. A separate policy check failed on an unrelated local skill edit and passed on the committed files.

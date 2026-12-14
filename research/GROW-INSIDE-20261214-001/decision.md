@@ -67,7 +67,7 @@ hazard range, the switching condition, and the scores of P2 and P3).
 
 **Goals:** G5 and G17 checkpoint (capability gained); no goal change.
 
-**Assumptions:** A new scaffold entry records the inside-birth rules.
+**Assumptions:** A597 records the inside-birth rules as a scaffold.
 
 **Scaffolds:** The three rules for which births land inside, the start, the 30-birth length, the size limit and the
 signature reading. The proof of growth is about the law along same-six orders; the dissolution rate is about the

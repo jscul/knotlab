@@ -52,3 +52,42 @@ The [finite-branching theorem](review/occurrence.md) is ready to develop into a 
 **Scaffolds:** Both drawings, selected histories and named comparisons. Auxiliary clocks and charges do not change growth.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 considered. They address information and the order already written. Neither directly prices another return.
+
+## Final report as sent
+
+2026-12-13 19:54 PST
+
+**One loss can keep producing new causes indefinitely in a chosen order. Whether it can do so with positive probability under uniform first names and then uniform legal partners remains open.** Under uniform legal pairs, every such line dies out almost surely.
+
+The clearest handoff is the [72-birth replay](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/replay/nested.md). At birth 68, withholding 46 restored the lost meeting. Withholding 42 left it refused. At birth 72, only withholding 68 worked among the three tested predecessors. All the comparisons stayed legal.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| #1 · All competing continuations | **Status:** Successful | [Under 0.854427 expected direct successors](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/accounting/raw.md) from the prepared loss |
+| #2 · Unequal rhythms | **Status:** Successful | [Gaps of three and four versus seven](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/rhythms/rates.md), with both predecessors needed at each switch |
+| Local direction · Prescribed orders | Practically exhausted | [Any finite number of branches from two up](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/accounting/successive.md) |
+| Broader question · Unrestricted survival | Searching | Small parts can return already prepared |
+| G5 Dynamics | Capability gained | A new loss can take over from its predecessor |
+
+**The two results meet at the same prepared group of 24.** A later payment can use two of eight names and release arbitrarily many groups prepared elsewhere in the same part. Its expected number of children grows with that preparation. Once we charge the preparation, the [tested cycle](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/accounting/successive.md#paying-the-complete-cycle) gives **under 0.276 expected returns per fresh start**. That rules out endless repetition of this cycle. Even a line that never releases a fresh six [must repeatedly leave the cases we can bound](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/accounting/departures.md).
+
+**Flagship paper:** The [finite-branching theorem](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/accounting/paper.md) is ready to develop. Almost surely every finite depth occurs at different starts under the main drawing. It still needs external proof review and a literature comparison. No manuscript was released.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Returns without a fresh six | 3/3 — Barrier | 2/3 — Testable | Price returns to 10 or 12 names → reusable bound or paid counterexample | Selected · deferred |
+| 2 | Which later double carries a cause? | 2/3 — Substantial | 2/3 — Testable | Test later replacements → repeated dependence or forced break | Alternative · deferred |
+
+**Corrections:** None to earlier results.
+
+**Goals:** G5, G6 and G17 advanced. B448 closed. B449 records #1.
+
+**Assumptions:** [A589](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a589--counting-competing-losses-and-two-lines-that-renew-one-another) records the tests. Two omissions together can differ from either alone.
+
+**Scaffolds:** Both drawings, prescribed orders and named observations. The observations never steered a random draw.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 address survival less directly.
+
+[Published record](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/decision.md) verified. The tracker found zero problems and 122 warnings, including B449 awaiting a study. The committed policy passed. An unrelated local skill edit still fails the workspace policy check.

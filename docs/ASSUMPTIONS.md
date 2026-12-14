@@ -649,6 +649,7 @@ evidence: results and their status come from the records each entry links.
 | [A591](#a591--which-visit-between-losses-carries-earlier-work) | Which visit between losses carries earlier work | scaffold | Assumed |
 | [A592](#a592--counting-the-earlier-causes-that-can-still-act) | Counting the earlier causes that can still act | scaffold | Assumed |
 | [A593](#a593--following-all-available-returns-from-one-fixed-loss) | Following all available returns from one fixed loss | scaffold | Assumed |
+| [A594](#a594--what-must-stay-the-same-when-testing-a-change-of-cause) | What must stay the same when testing a change of cause | scaffold | Assumed |
 
 ## Entries
 
@@ -10586,4 +10587,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Both tests](../research/OFFERED-RETURNS-20261214-001/decision.md) use a chosen start, one set of four family births to find candidates, named preparations, exact early tests and bounded upper estimates. The all-rank proof restricts which losses can pass the cause on. It permits any other legal birth. Charges can exceed actual counts and have no effect on the drawing.
 - **Challenge.** Allow every later kind as a cause, or retain the exact postpayment and omitted tables through a further service at 22 and 24. A different drawing needs its own estimate. Uniform legal pairs already give extinction.
 - **History.**
+  - 2026-12-14 · [Can a loss survive by changing what carries it?](../research/AFTER-TWENTY-20261214-001/decision.md). The estimate now follows the actual family through one or two further services. The fifteen compulsory pairs stay together. Every transmitting kind through twenty and nine more above twenty can be included together with the original 112.
   - 2026-12-14 · [Which later losses could still carry a line?](../research/OFFERED-RETURNS-20261214-001/decision.md) The first unpriced width is twenty. No tested kind has yet certified positive survival.
+
+### A594 · What must stay the same when testing a change of cause
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep the unchanged eight-name law, uniform eligible first name then uniform legal partner as in A525, and the single named omissions and unused-copy test in A593. Start at the loss at birth 35, including both parts. For the all-count comparison include all transmitting losses acting on at most twenty names, the earlier 112 kinds and the nine reached marks on three additional larger tables. For the finite test allow every causal intermediary and choose starting marks on 20, 22 and 24 names. The choice of what to count never directs a birth.
+- **Why.** Matching the complete relation before a payment and the pair under one naming preserves what a new comparison can do. Matching the present after a payment can hide which earlier loss caused it. A count of offers or lost meetings cannot replace a paid causal return.
+- **Rests on it.** [The joint bound and physical tests](../research/AFTER-TWENTY-20261214-001/decision.md) use the selected start, observation ranges and named preparations. Prices are upper estimates for this drawing. A sufficient event pays for every required choice. It need not exhaust the possible histories.
+- **Challenge.** Include the other losses on twenty-two and look for a return through an unlisted cause. The largest size that could be needed is unknown. A different drawing needs another proof. Under uniform legal pairs the earlier extinction result stands.
+- **History.**
+  - 2026-12-14 · [Can a loss survive by changing what carries it?](../research/AFTER-TWENTY-20261214-001/decision.md) An endless line would need repeated unlisted losses acting on at least twenty-two names. All 22 additional kinds tested fail the unrestricted mean test through 107 family births.

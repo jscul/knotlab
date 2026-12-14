@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**732 current results** and 5 superseded ones, from 948 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**738 current results** and 5 superseded ones, from 949 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 293 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 299 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 948 epics with their closures
+- [Epics](#epics): all 949 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -922,6 +922,24 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-13 · An actual two-cause preparation can be rebuilt** (`RENEW-CAUSES-20261213-001-D013`).
   One payment leaves 99 opportunities for the earlier cause and zero immediate opportunities for the new one, yet thirteen payments restore both menu shapes with two actual links. Three separate omissions in a second history each restore the same twenty terminal losses.
   [proof P001](proofs/RENEW-CAUSES-20261213-001Q/RENEW-CAUSES-20261213-001Q-P001_effects/proof.md), [epic closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · The number of direct successors of any small source** (`SMALL-RETURNS-20261213-001-D001`).
+  The conditional expected number of all distinct directly dependent losses is below 0.564950 on ten names, 0.704020 on twelve and 0.993889 on fourteen. Six is the least size with an outgoing loss and eight the least with both links.
+  [proof P001](proofs/SMALL-RETURNS-20261213-001P/SMALL-RETURNS-20261213-001P-P001_returns/proof.md), [epic closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Returning after an earlier double** (`SMALL-RETURNS-20261213-001-D002`).
+  An infinite chosen order of prepared tens exists without an independent six on the selected line. Under uniform eligible first names and uniform legal partners the conditional mean number of distinct returns after 500 links from one qualifying part is below two thirds and tends to zero with further links.
+  [proof P001](proofs/SMALL-RETURNS-20261213-001P/SMALL-RETURNS-20261213-001P-P001_returns/proof.md), [epic closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A sharp split count and many prepared parts** (`SMALL-RETURNS-20261213-001-D003`).
+  At most 18 pairs out of 120 on sixteen leave eight including the new receipt and a separate twelve, with equality, while one larger loss can release arbitrarily many prepared parts. The pooled large releases of the proved type cost O(1/m) expected parts from the indicated earlier six with live exterior comparison.
+  [proof P001](proofs/SMALL-RETURNS-20261213-001P/SMALL-RETURNS-20261213-001P-P001_returns/proof.md), [epic closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A change of cause before the next small loss** (`SMALL-RETURNS-20261213-001-D004`).
+  The conditional expected price ratio is below 0.986747 with all intermediate work. The same calculation cannot pay even for the twelve row alone if early intermediates of size 26 are included.
+  [proof P001](proofs/SMALL-RETURNS-20261213-001P/SMALL-RETURNS-20261213-001P-P001_returns/proof.md), [epic closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A ten with no visible record of which earlier loss matters** (`SMALL-RETURNS-20261213-001-D005`).
+  At birth 24 withholding just birth 15 restores all 20 lost meetings on one tape and none on the other. The three-single and four-single preparations already exhibit the difference with the same local ten.
+  [proof P001](proofs/SMALL-RETURNS-20261213-001Q/SMALL-RETURNS-20261213-001Q-P001_omissions/proof.md), [epic closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Erasing two possible causes in one outside payment** (`SMALL-RETURNS-20261213-001-D006`).
+  The same later loss can need each of two earlier losses under separate single omissions. A payment outside the prepared ten can defeat both single omissions while preserving actual local permissions and the restoration on a joint omission.
+  [proof P001](proofs/SMALL-RETURNS-20261213-001Q/SMALL-RETURNS-20261213-001Q-P001_omissions/proof.md), [epic closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -3288,4 +3306,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-13 | Can one line rebuild the ability to split? (`REBUILD-SPLITS-20261213-001`) | [closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md) | [folder](research/REBUILD-SPLITS-20261213-001/) |
 | 2026-12-13 | What can growth forget while keeping its permitted future? (`REMEMBER-CAUSES-20261213-001`) | [closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/REMEMBER-CAUSES-20261213-001/) |
 | 2026-12-13 | Can a usable cause replenish the next one? (`RENEW-CAUSES-20261213-001`) | [closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/RENEW-CAUSES-20261213-001/) |
+| 2026-12-13 | Can one cause continue through small prepared parts? (`SMALL-RETURNS-20261213-001`) | [closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md) | [folder](research/SMALL-RETURNS-20261213-001/) |
 

@@ -1,0 +1,45 @@
+# A stronger price for the four-single test and a general physical control
+
+Under uniform first name and uniform legal partner, the explicit saving exponent in the [four-single proof](../causal/pruning.md) can be taken as $\delta=2/1001$. For **every fixed full marked type $Y$ physically reachable in 35's family**, the number of physically matching proposed pairs in whole parts which demonstrably cannot inherit 35 has mean $\Theta_Y(n)$ at every sufficiently large family rank $n$. This includes the types whose own fresh self-return counts vanish. Thus a raw physical match can be abundant even for such a type. The following argument uses the earlier [first-double construction](../../COMPETING-RETURNS-20261213-001/accounting/first.md#why-the-fourth-single-matters).
+
+## One switch at a paid double
+
+At every newly issued six $P$, wait for its first touch. If this is a single use, follow $P$. If it is an internal double, call its receipt $Q$ and its four old survivors $R$. Require the next touch of $Q\cup R$ to use one $Q$ with an outsider to $Q$; then follow $Q$. In both cases the followed supplier has five original slots left after one single use. When $r=5,4,3$ of them remain, require the first touch of these $r$ or the last receipt's six to pay an original slot against an outsider to the $r$. Success leaves the certified independent opposite pair. A failed requirement ends only this calculation. Every physical birth remains.
+
+Immediately after the initial double and until these ten are touched, the actual relation allows the subrelation $M(R)M(Q)$ with any supported combined parity. The exact requirement beyond mixing on $Q$ is $M(R)$ or $p(Q)=0$, together with the earlier condition on the combined parity and outside settings. Every pair among the ten belongs to one menu at either combined parity. After a single, the remaining $r$ and the new six at that use have $M(P_r)M(F)$ together with an exterior predicate in which they enter only through $p(P_r)+p(F)$. This follows by requiring both old input orientations. With $r\ge3$, every one of their pairs can still flip in that menu by keeping mixed companions or exchanging two opposite letters. Work outside these named sets preserves the descriptions at each supporting parity. When the four singles are complete, withholding any earlier single payment restores at most one original letter. The others still require a mixed remainder in the omission. At redemption an odd receipt would demand both equal orientations of the two final names at a fixed restored letter, including the orientation violating mixing. The actual full mixed-even six therefore dominates every later comparison. This also covers all earlier sources through an arbitrary number of causal changes.
+
+Use a killing clock of rate four solely to measure $e^{-4T}$ for a success at elapsed time $T$. All other rates count first-name clocks. After a single, let $z$ count extra names beyond $r+6$ in the complete menu. Among the first relevant touch or killing, the instantaneous favorable share is
+$$
+\frac{2r(6+z)}{(r+6)(r+5+2z)+4(r+5+z)}
+\ \ge\ \frac r{r+8}.
+$$
+It is a ratio of affine functions. At $z=0$ the share is $12r/[(r+5)(r+10)]$, at least the displayed limit for $r=3,4,5$. After the initial double the share permitting the switch, in a menu of size $10+z$, is $12(4+z)/(126+24z)\ge8/21$. Initially, with extra $z$ beyond the six, the first single and double have rates $12z/(5+z)$ and $30/(5+z)$. A single has already completed the first stage; a double still has switch price $8/21$. The resulting favorable share including that price and discount is
+$$
+\frac{12z+30(8/21)}{50+16z}\ge\frac8{35}.
+$$
+These are lower bounds at each waiting prefix, with an integrable wait because every tested name can fire its own clock. Summing their rates through intervening unrelated work and multiplying the conditional lower bounds gives
+$$
+ \mathbb E[e^{-4T}\mathbf1_{\rm success}\mid P\text{ just issued}]
+ \ \ge\ \frac8{35}\frac5{13}\frac4{12}\frac3{11}
+ =\frac8{1001}.
+$$
+The same bound holds at a later cut for an original six still untouched there.
+
+Discard certified pairs and their future families for this calculation only. Let $A$ count the retained names. No attempt can be discarded while running: its current supplier has at least three original names and they occupy the same part. If it switches, it switches to the child of an internal double of its starting supplier. That child has a unique such physical parent. Each supplier can thus be followed by at most two attempts, and each certified pair can complete at most two attempts. Let $L$ sum the conditional future discounted successes of the running attempts, measured from the present. Since their distinct followed suppliers each use at least three of the $A$ names, $0\le L\le 2A/3$.
+
+Set $U=A-L$. In the discount-$4$ balance, the increase of four names at retained service rate $A$ cancels the ordinary discount on $A$. Each pair discard debits two, paying at most two successes. Each newly started attempt at the same service incurs a debit of at least $8/1001$. The discounted conditional success plus the amount already paid by one attempt has constant conditional expectation between admissions. Summing as in the [population proof](../causal/pruning.md#discount-every-newly-issued-supplier-on-the-same-history) gives
+$$
+ \mathbb E[e^{-4t}U(t)]\le A(0)e^{-(8/1001)t},
+ \qquad \mathbb E A(t)\le 3 A(0)e^{(4-8/1001)t}.
+$$
+Truncate at finite times, for which the full population has finite mean. A retained service can finish at most two physical pairs and first adds four names, so retained mass is nondecreasing. The whole family's $n$-th waiting time is a sum of independent exponentials at rates $v+4i$, independent of its ranked choices. Its mean is $\tfrac14\log(n+1)+O_v(1)$ and its variance is bounded. Hence at rank $n$ the expected retained mass is $O_v((n+1)^{1-2/1001})$. This bounds the true offer count for every specified finite acting width by multiplying the retained mass by its maximum number of offers per name. It does not establish a bound uniform in rank.
+
+## Which raw marks survive this negative control
+
+Starting with an independent opposite pair, a finite *physical* word reaches the ready table and marked pair for any $Y$ reachable from 35. Redeem the pair into a mixed-even six, take two disjoint doubles and, for $Y\ne X$, pay the cross giving the physical type of 35. Follow the indicated further family word to the prepayment of $Y$. All unrelated earlier parts of the original history factor independently. For $Y=X$ stop just before that first cross. Once the ready table is present it gives at least its one named proposed pair for as long as this part stays idle. The finite prescription has strictly positive probability of completing in one auxiliary time unit. This step reproduces the physical marked relation; the certified pair has already broken ancestry from the old source.
+
+For the count at every late rank, write $S_i=18+4i$ and take an integer $k$ proportional to $n$, with the proportion fixed below. In expectation at least $c k$ suppliers born in $[\lceil k/2\rceil,k]$ are still completely untouched at $k$. Their conditional touch rate while intact is at most 12, and $\prod_{i=\lceil k/2\rceil}^{k-1}(1-12/S_i)$ is bounded away from zero. Observe them at the common cut. For some fixed $T$, chosen with $e^{-4T}<4/1001$, each has conditional chance at least $4/1001$ to produce a certified pair within $T$ more time units. Use the finite word for $Y$ there and keep its ready part idle through time $T+3$ after the common cut. Conditional on the pair's actual issue, the required word and wait have a positive lower probability depending only on $Y,T$. Its other descendants and all outside physical histories can proceed. Thus a positive expected fraction of the cohort has such a ready part throughout times $[T+1,T+3]$.
+
+These successes have disjoint terminal parts. In this simultaneous cohort a switch uses a receipt issued strictly after $k$ by a double on its unique parent. Distinct starting suppliers cannot switch to the same receipt. Another running attempt has at least three original names of its own current supplier at the time a certified pair is put aside. It cannot enter that pair from the exterior. Splits never bring two actual parts together. This reasoning needs no probabilistic independence of the attempts.
+
+Take $k=\lfloor n e^{-4(T+2)}\rfloor$. The elapsed time from ranks $k$ to $n$ has mean tending to $T+2$ and variance $O(1/k)$. Even if success is correlated with missing the indicated time interval, the number of cohort members lost on that event is at most $k$, so the expected loss is $o(k)$. This gives the stated linear lower bound on distinct physically matching proposals at rank $n$ already certified unreachable from 35. The upper bound follows from $S_n$ and the fixed acting width. The result applies equally to a later hypothetical fresh start of the same width with a prescribed physical recipe, while any genuine return still requires a separate surviving omission.

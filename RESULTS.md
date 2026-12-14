@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**751 current results** and 5 superseded ones, from 951 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**756 current results** and 5 superseded ones, from 952 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 312 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 317 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 951 epics with their closures
+- [Epics](#epics): all 952 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -979,6 +979,21 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-13 · Erasing two possible causes in one outside payment** (`SMALL-RETURNS-20261213-001-D006`).
   The same later loss can need each of two earlier losses under separate single omissions. A payment outside the prepared ten can defeat both single omissions while preserving actual local permissions and the restoration on a joint omission.
   [proof P001](proofs/SMALL-RETURNS-20261213-001Q/SMALL-RETURNS-20261213-001Q-P001_omissions/proof.md), [epic closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-14 · An all-rank bound for genuine offers through eighteen and the 112 reached kinds** (`OFFERED-RETURNS-20261214-001-D001`).
+  The union of the 112 kinds and every kind acting on at most eighteen admits a common expected price ratio of at most 99/100. Any infinite line must use other losses repeatedly in a bounded range beginning at twenty.
+  [proof P001](proofs/OFFERED-RETURNS-20261214-001P/OFFERED-RETURNS-20261214-001P-P001_offers/proof.md), [epic closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A failure of the size estimate at twenty** (`OFFERED-RETURNS-20261214-001-D002`).
+  Thirty-two nonnegative linear comparisons contradict a positive price, even with an allowance of 110 percent. After a whole part goes from 20 to 24 without dividing, the estimate permits a division on all pairs although at least fifteen keep the part whole.
+  [proof P001](proofs/OFFERED-RETURNS-20261214-001P/OFFERED-RETURNS-20261214-001P-P001_offers/proof.md), [epic closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Unrestricted offer growth is sublinear** (`OFFERED-RETURNS-20261214-001-D003`).
+  Their mean after n family services is at most a constant times (1+n) to the power 999/1001. The four single uses discard a linear number of matches in mean from 35, yet counting every remaining match still gives at least a positive power.
+  [proof P001](proofs/OFFERED-RETURNS-20261214-001P/OFFERED-RETURNS-20261214-001P-P001_offers/proof.md), [epic closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · An unrestricted finite-rank exclusion across reachable kinds** (`OFFERED-RETURNS-20261214-001-D004`).
+  None has a mean above one through 98 whole-family services even with arbitrary changes of cause, and 75 are excluded through 512. Among the exact short tests the largest mean is 16/5577 for a different fourteen-name loss.
+  [proof P001](proofs/OFFERED-RETURNS-20261214-001Q/OFFERED-RETURNS-20261214-001Q-P001_witness/proof.md), [epic closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A paid two-copy return with an unconditional mean below one** (`OFFERED-RETURNS-20261214-001-D005`).
+  Two distinct reached copies can occur with every daughter unused, but the mean at that service count is below 0.388733. Increasing the number of sixes makes nearly every pair a matching proposal without providing a positive survival certificate.
+  [proof P001](proofs/OFFERED-RETURNS-20261214-001Q/OFFERED-RETURNS-20261214-001Q-P001_witness/proof.md), [epic closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -3348,4 +3363,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-13 | What can growth forget while keeping its permitted future? (`REMEMBER-CAUSES-20261213-001`) | [closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/REMEMBER-CAUSES-20261213-001/) |
 | 2026-12-13 | Can a usable cause replenish the next one? (`RENEW-CAUSES-20261213-001`) | [closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/RENEW-CAUSES-20261213-001/) |
 | 2026-12-13 | Can one cause continue through small prepared parts? (`SMALL-RETURNS-20261213-001`) | [closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md) | [folder](research/SMALL-RETURNS-20261213-001/) |
+| 2026-12-14 | Can one loss keep making new causes under unrestricted growth? (`OFFERED-RETURNS-20261214-001`) | [closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/OFFERED-RETURNS-20261214-001/) |
 

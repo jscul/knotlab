@@ -1,0 +1,22 @@
+# Independent check of the opening charge through eighteen names
+
+The opening charge pays the continuing comparison and the acquisition of the new comparison on the same draw. The first-service saving belongs to each *initial exterior part*. It can be used once per such part when opening that source. The ordinary continuation in the row uses the undiscounted prices. I checked this accounting against the [proposal](../checks/propose.py) and the [rational row bill](../checks/bill.py). The numerical inequalities for the [integer vector](../checks/price18.json) have a separate check.
+
+## One exterior, including everything its first service can earn
+
+Let $c$ be the present size of the part containing the new source's intact receipt. Fix one initial exterior of size $s$, with account $D=U(s)$, or $D=F(s)$ when it has a known extra intact six. Follow all direct targets in the descendants of this exterior. Until the first service of either selected part, services elsewhere preserve both parts. Their rates stay $s,c$. If the exterior acts first, its row bounds the conditional expected sum of its continuing daughter accounts **and its target acquisition on that service** by $(s+8)D/s$. If the receipt part acts first and the comparison survives, the exterior still has the same table and its original price $D$ suffices under any remaining effective deadline of rate at least eight. If that service ends the comparison, the exterior earns zero. For $c\ge10$ the rate of using the six is $k=12-30/(c-1)$. Hence the initial exterior needs at most
+
+$$
+ \frac{s}{s+c}\frac{s+8}{s}D+\frac{c-k}{s+c}D
+ =\left(1-\frac{4c-34}{(c-1)(s+c)}\right)D.
+$$
+
+At eight use $k=8$, including payment of the other two letters. At six the source is already sterile. The payment first isolating the receipt can still be a target **in its own acting part**. Its available reward stays in the interior row. All exterior accounts may use the same ending because it cancels every one of them simultaneously. The comparison uses only rates conditional on the observed cut. [Effective stopping lemma](../../PAY-RETURNS-20261213-001/review/isolation.md#the-rate)
+
+## Which six is protected
+
+Write $W$ for the earlier receipt and $J$ for the receipt issued on the payment being tested. If they remain together, $R$ applies twice in different accounts. The old account protects $W$ and permits the next service to use $J$. The new account protects $J$ and permits the next service to use $W$. At their common cut these are distinct suppliers with all six outputs unused. In a part larger than six each occupies a terminal restrictive site because its attachment carries its parity and a fixed attachment would isolate it. The restricted rows require two distinct sites, enumerate each choice of protected site, and omit only the pairs using that designated six. [Restricted rows](../sizes/check.md)
+
+If they separate, the old account uses $V$ on $W$'s part and $F$ on $J$'s part. For the new account the roles reverse. Its initial exterior containing $W$ therefore earns the one-off saving on $F$. When the payment occurs outside $W$'s part, the old account has simply acquired a daughter known to contain $J$, while the new account starts on the descendants of its own acting part. If $W$ first isolates, the old continuation ends and the current admissible acquisition is still paid. If $J$ is isolated, it has zero acquisition cost and the old account retains its own applicable continuation. These rules distinguish loss of a surviving meeting from later use of a receipt absent in a particular omission.
+
+For a finite service cutoff one can sum the two bills on the common tape, even when both accounts later pay for the same birth. Increasing the cutoff preserves the upper bound. The estimate requires the extra six or an applicable restricted row at the cut where the cheaper price is used. A source charged after a protected predecessor may consequently have a different opening bill from its bare opening. To obtain a price depending only on the complete paid type, take the least valid opening over its realizations. The prepayment relation and pair determine that source's own omitted and actual local continuation under one common naming. Each later target's least price is bounded by the charge in the witnessing realization. This transfer requires equality of the full marked relation. Widths alone provide the specified row bounds.

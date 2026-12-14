@@ -1,0 +1,5 @@
+# What both survival tests leave open
+
+**Synthesis.** No positive certificate found. Any surviving line must use kinds outside the catalogue in a bounded range from twenty upwards. The failure of the size-only comparison at twenty is proved and is insufficient for survival.
+
+The [offer argument](../../OFFERED-RETURNS-20261214-001P/OFFERED-RETURNS-20261214-001P-P001_offers/proof.md) covers every rank with restrictions on the successive causes. The [finite search](../../OFFERED-RETURNS-20261214-001Q/OFFERED-RETURNS-20261214-001Q-P001_witness/proof.md) covers unrestricted changes of cause over a finite number of services. Neither restriction can be dropped by combining the two statements. A positive witness would require some reachable kind outside the 112 acting at a size of at least twenty and at most some finite, unspecified value. The large simultaneous release and the two-copy example each demonstrate why offers, realized copies and copies left unused at a common observation are different counts. [Evidence and limitations](../../../research/OFFERED-RETURNS-20261214-001/context.md)

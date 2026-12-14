@@ -8,8 +8,10 @@ genuinely kept and their kept sets keep growing. Three of them set a whole six o
 later differences under this test is not the inheritance of a division: withholding a birth that divides nothing
 spreads at least as far as withholding a loss.
 
-**Correction (narrowing, same day).** One of the four, the loss at birth 213 of seed 103, was waiting for one name:
-paying it in a hand-built continuation heals it with four of five partners. Three of the four stay kept under that test
+**Correction (narrowing, same day, then corrected by the second study's referee).** Of the four, the losses at birth 213
+of seed 103 and birth 135 of seed 106 were waiting for one name: paying it heals them whenever the payment reaches the
+replay. Seed 110's birth 89 stays kept after its only possible payment, and seed 105's birth 33 through its replay's size
+limit
 ([DEEP-PARTS-20261214-001](../DEEP-PARTS-20261214-001/results.md#are-the-kept-kinds-waiting-for-one-name),
 [log](../../docs/CORRECTIONS.md)).
 

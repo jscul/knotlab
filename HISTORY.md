@@ -3,6 +3,12 @@
 Corrections are added here as new entries. Earlier versions stay in the git
 history. A withdrawn result keeps its files, with a notice explaining the gap.
 
+## 14 December 2026 · What a closed family can tell the rest
+
+The [one-bit result](research/SECOND-KIND-20261214-001/decision.md) holds for one closed family. Its extension to any collection of whole births is withdrawn. [Four payments](research/PRODUCTIVE-CHOICES-20261214-001/continuation/whole.md) already give three distinct nonempty sets of missing completions. The original argument uses connected knots on each side.
+
+The [comparison of rival payments](research/PRODUCTIVE-CHOICES-20261214-001/switch/proof.md) also separates two ending rates. Just after birth 35 the rate averages 140/27 over its 90 rivals. Just before 49 the rate averages 214/65 over the 65 replays that reach that stage. That later stage is where the bound fails under switching.
+
 ## 11 December 2026 · A part needs an available name to take another turn
 
 In [the review of distant choices](research/FAR-CHOICES-20261211-001/audit/review.md), the waiting argument in item 2 applies to parts with at least one available name among them. One knot shared by two closed chains can already have every name spent. The [probability proof](research/FAR-CHOICES-20261211-001/probability.md) begins each trial with two available names, so its conclusion stands. [Clarification](research/FAR-CHOICES-20261211-001/decision.md).

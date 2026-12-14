@@ -1044,6 +1044,7 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
   [proof P001](proofs/PRODUCTIVE-CHOICES-20261214-001P/PRODUCTIVE-CHOICES-20261214-001P-P001_combine/proof.md), [epic closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md)
 - **2026-12-14 · Whole births can give more than two nonempty readings** (`PRODUCTIVE-CHOICES-20261214-001-D004`).
   Four disjoint payments give three readings, and n groups each used twice give exactly 2^(n+1) nonempty readings in either direction for n at least two. The two-reading bound for one closed family stands.
+  *Correction to the earlier one-bit decision (SECOND-KIND-20261214-001). The bound applies to one closed family. Its extension to all unions of whole births fails when one side is disconnected. Four payments already give three nonempty readings.*
   [proof P001](proofs/PRODUCTIVE-CHOICES-20261214-001V/PRODUCTIVE-CHOICES-20261214-001V-P001_third/proof.md), [epic closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md)
 - **2026-12-14 · An earlier cause can be charged at actual use of its affected names** (`PRODUCTIVE-CHOICES-20261214-001-D005`).
   The joint extinction price extends to all sufficiently wide two-double preparations and their first crosses from the triple. A single fresh return can need two losses, and indefinite survival remains open.

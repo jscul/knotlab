@@ -41,7 +41,7 @@ version history, separate from the archive of the whole repository.
 <!-- papers -->
 | Paper | Manuscript | Cite | Reproduce |
 | --- | --- | --- | --- |
-| [When One Loss Causes Two — Spontaneous branching at every finite depth in a growing Boolean relation](notes/when-one-loss-causes-two/when_one_loss_causes_two.pdf) | 13 December 2026 · v1.0 | Pending | [Source and checks](notes/when-one-loss-causes-two/) |
+| [When One Loss Causes Two — Spontaneous branching at every finite depth in a growing Boolean relation](notes/when-one-loss-causes-two/when_one_loss_causes_two.pdf) | 13 December 2026 · v1.0 | [This PDF](https://doi.org/10.5281/zenodo.25174592) · [All versions](https://doi.org/10.5281/zenodo.25174591) | [Source and checks](notes/when-one-loss-causes-two/) |
 | [What the Present Remembers — Exact prediction and lost causes in a growing logic](notes/what-the-present-remembers/what_the_present_remembers.pdf) | 13 December 2026 · v1.0 | [This PDF](https://doi.org/10.5281/zenodo.25166465) · [All versions](https://doi.org/10.5281/zenodo.25166464) | [Source and checks](notes/what-the-present-remembers/) |
 | [The pinwheel tilings have no undecorated local rules](notes/pinwheel-local-rules/pinwheel_local_rules.pdf) | 8 November 2026 | [This PDF](https://doi.org/10.5281/zenodo.25166475) · [All versions](https://doi.org/10.5281/zenodo.25166474) | [Source and checks](notes/pinwheel-local-rules/) |
 | [Counting homomorphisms from knot groups to solvable groups can be #P-hard](notes/knot-group-counting/rowell_note.pdf) | 6 November 2026 | [This PDF](https://doi.org/10.5281/zenodo.25166477) · [All versions](https://doi.org/10.5281/zenodo.25166476) | [Source and checks](notes/knot-group-counting/) |

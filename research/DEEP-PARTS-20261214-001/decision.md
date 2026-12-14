@@ -38,6 +38,9 @@ difference that holds two lineages under one relation on the replay, which the r
 | Broader exploration · a hierarchy under this law | Known alternatives | Runs of births inside one condition; relations held across lineages |
 | G5 Dynamics and G17 Typical and rare meeting patterns | Obstruction learned | No deepening on average under this weighting |
 
+**Referee pending.** An independent referee (R1, [brief](referee-R1/brief.md)) is checking the counts, the
+factorization, the side look and the waiting test; until it reports these are internal computations.
+
 **STOP** on depth inside one part under this weighting, by the frozen rule: the mean width is stationary and bounded.
 Settled: the typical condition and the number per part do not change with history length. Open: the law of the tail
 (the widest grows, in a vanishing share of names), and whether the law itself, drawn without dilution, carries a

@@ -43,6 +43,10 @@ spectator sixes of the previous study's one-odd family, where withholding leaves
 | Broader exploration · what "depending on what came before" should mean | Searching | Single, switched and with-users tests all fail to show inheritance of one division |
 | G5 Dynamics and G17 Typical and rare meeting patterns | Capability gained | Kept divisions are rare and mostly whole sixes set apart |
 
+**Referee pending.** An independent referee (R1, [brief](referee-R1/brief.md)) is checking the instrument, the proof,
+the kept fractions and the control on the [named histories](results/tapes/). Until it reports, the counts are internal
+computations and the proof an internal proof.
+
 The study leaves open whether the four kept kinds stay kept for ever with positive probability, and how much of their
 keeping is the withheld birth's own restriction rather than the absence of its builders. Broader exploration has not
 assessed lines that include births dividing nothing, though under single withholding these births are the commoner

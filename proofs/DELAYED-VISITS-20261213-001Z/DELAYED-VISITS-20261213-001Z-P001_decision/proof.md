@@ -1,0 +1,5 @@
+**Standard statement.** Earlier influence can cross a delayed whole ten. The covered classes die out almost surely, including unrestricted waits and competition. The preparation cost and the necessary exception inequality do not settle unrestricted survival from one fixed loss under the first-name drawing.
+
+**Nearest result.** The [immediate-return estimate](../../../research/DELAYED-VISITS-20261213-001/../SMALL-RETURNS-20261213-001/decision.md) leaves prior work at a delayed visit open. [All competing returns and their prices](../../DELAYED-VISITS-20261213-001P/DELAYED-VISITS-20261213-001P-P001_visits/proof.md) · [Physical histories and costs](../../DELAYED-VISITS-20261213-001Q/DELAYED-VISITS-20261213-001Q-P001_omissions/proof.md) · [Context](../../../research/DELAYED-VISITS-20261213-001/context.md).
+
+The uniform legal-pair control rules out continuing lines. Under first-name draws, unbounded conditional gain does not show survival. Closing the remaining question would require paying for repeated early entries and changes that precede a useful small visit, or a construction financing these from one fixed loss.

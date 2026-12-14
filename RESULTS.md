@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**738 current results** and 5 superseded ones, from 949 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**744 current results** and 5 superseded ones, from 950 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 299 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 305 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 949 epics with their closures
+- [Epics](#epics): all 950 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -736,6 +736,24 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-13 · Why continuing suppliers can lose causal history** (`COMPETING-RETURNS-20261213-001-D006`).
   The succession taking each first double continues forever but has at least 8/495 four-single breaks in lower limiting proportion almost surely. Choosing later doubles can avoid every such break on an infinite supplier succession, without ensuring a continuing line of actual causes.
   [proof P001](proofs/COMPETING-RETURNS-20261213-001Q/COMPETING-RETURNS-20261213-001Q-P001_rhythms/proof.md), [epic closure](proofs/COMPETING-RETURNS-20261213-001Z/COMPETING-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Earlier influence at any observed ten** (`DELAYED-VISITS-20261213-001-D001`).
+  The conditional expected number of distinct directly dependent losses over all future draws is at most 0.981256 per earlier loss. This uses localization at one place for a receipt outside and includes all competing descendants.
+  [proof P001](proofs/DELAYED-VISITS-20261213-001P/DELAYED-VISITS-20261213-001P-P001_visits/proof.md), [epic closure](proofs/DELAYED-VISITS-20261213-001Z/DELAYED-VISITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Renewal through a first small visit** (`DELAYED-VISITS-20261213-001-D002`).
+  Three exact price inequalities give extinction through a visit to ten, ten or fewer, or twelve or fewer, with respective full delayed-entry coverage through initial sizes twenty, eighteen and fourteen and a waiting factor beyond. The certificates are separate.
+  [proof P001](proofs/DELAYED-VISITS-20261213-001P/DELAYED-VISITS-20261213-001P-P001_visits/proof.md), [epic closure](proofs/DELAYED-VISITS-20261213-001Z/DELAYED-VISITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · A necessary cost on every surviving line** (`DELAYED-VISITS-20261213-001-D003`).
+  If the followed daughters after losses eventually have at most twenty names, more than one percent of transitions on any surviving line must miss or arrive too early for the ten-or-fewer test. Without a size bound a logarithmic cost condition remains.
+  [proof P001](proofs/DELAYED-VISITS-20261213-001P/DELAYED-VISITS-20261213-001P-P001_visits/proof.md), [epic closure](proofs/DELAYED-VISITS-20261213-001Z/DELAYED-VISITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Counting delayed visits across changes of cause** (`DELAYED-VISITS-20261213-001-D004`).
+  From one earlier loss at a small visit, the expected sum over visits after j changes weighted by a sublinear power of the service index is bounded by a constant to the power j plus one times j factorial. The bound restarts at observed entries without presuming that the earlier comparison is recoverable from the current relation.
+  [proof P001](proofs/DELAYED-VISITS-20261213-001P/DELAYED-VISITS-20261213-001P-P001_visits/proof.md), [epic closure](proofs/DELAYED-VISITS-20261213-001Z/DELAYED-VISITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Many earlier causes at the same first ten** (`DELAYED-VISITS-20261213-001-D005`).
+  A finite prescribed preparation makes any number of earlier losses reach the same first ten on one ancestry. The conditional mean count of distinct productive returns grows without bound as the preparation grows, while its named entrance costs exp(−9 k log k + O(k)).
+  [proof P001](proofs/DELAYED-VISITS-20261213-001Q/DELAYED-VISITS-20261213-001Q-P001_omissions/proof.md), [epic closure](proofs/DELAYED-VISITS-20261213-001Z/DELAYED-VISITS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Two orders with the same present and different earlier influence** (`DELAYED-VISITS-20261213-001-D006`).
+  After birth 22 both histories allow exactly the same named assignments and lose the same twenty meetings at birth 24. Withholding birth 15 restores all twenty in one history and none in the other even in the delayed control.
+  [proof P001](proofs/DELAYED-VISITS-20261213-001Q/DELAYED-VISITS-20261213-001Q-P001_omissions/proof.md), [epic closure](proofs/DELAYED-VISITS-20261213-001Z/DELAYED-VISITS-20261213-001Z-P001_decision/proof.md)
 - **2026-12-13 · A loss passes through a different later division** (`FIRST-DEPARTURE-20261213-001-D001`).
   Either release of the four can transmit, but using one prevents the other. For the five the earlier payment restores ten meetings and removing just the dividing payment restores none.
   [proof P001](proofs/FIRST-DEPARTURE-20261213-001P/FIRST-DEPARTURE-20261213-001P-P001_passage/proof.md), [epic closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md)
@@ -3301,6 +3319,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can one birth repeatedly change what untouched groups can do? (`UNTOUCHED-GROUPS-20261212-001`) | [closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md) | [folder](research/UNTOUCHED-GROUPS-20261212-001/) |
 | 2026-12-12 | Can growth pass on which choice it made? (`WHICH-CHOICE-20261212-001`) | [closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md) | [folder](research/WHICH-CHOICE-20261212-001/) |
 | 2026-12-13 | Can competing losses and unequal returns keep one cause going? (`COMPETING-RETURNS-20261213-001`) | [closure](proofs/COMPETING-RETURNS-20261213-001Z/COMPETING-RETURNS-20261213-001Z-P001_decision/proof.md) | [folder](research/COMPETING-RETURNS-20261213-001/) |
+| 2026-12-13 | Can a loss still act at a visit between losses? (`DELAYED-VISITS-20261213-001`) | [closure](proofs/DELAYED-VISITS-20261213-001Z/DELAYED-VISITS-20261213-001Z-P001_decision/proof.md) | [folder](research/DELAYED-VISITS-20261213-001/) |
 | 2026-12-13 | Can one loss keep reaching new parts? (`FIRST-DEPARTURE-20261213-001`) | [closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md) | [folder](research/FIRST-DEPARTURE-20261213-001/) |
 | 2026-12-13 | Can a fresh six pay for its own returns? (`PAY-RETURNS-20261213-001`) | [closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md) | [folder](research/PAY-RETURNS-20261213-001/) |
 | 2026-12-13 | Can one line rebuild the ability to split? (`REBUILD-SPLITS-20261213-001`) | [closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md) | [folder](research/REBUILD-SPLITS-20261213-001/) |

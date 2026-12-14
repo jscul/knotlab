@@ -56,3 +56,48 @@ The difficult direction is necessity. [Bounded visits](accumulation/all.md) pay 
 **Scaffolds:** The drawing, named preparations, correspondence, and rules for counting visits and unused families. No price, observer or auxiliary clock chooses a birth.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 test information in the present. Neither prices repeated offers under the actual omissions.
+
+## Final report as sent
+
+2026-12-13 23:25 PST
+
+**Growth can replace the causes doing the work. Whether that can continue forever under random draws remains open.**
+
+We proved an [exact survival test](https://github.com/jscul/knotlab/blob/main/research/CARRY-CAUSES-20261213-001/accumulation/finite.md). Draw an eligible name uniformly, then a legal partner uniformly. Survival from one fixed loss has positive probability **if and only if** some reachable kind of loss produces **more than one fresh copy of itself on average** after some finite number of births in its family.
+
+A copy must match the whole local pattern and paid pair. All its resulting parts must still be unused. Each causal link must pass the same test. Withholding the earlier birth alone restores the same meeting, with all other births kept on their original inputs in order.
+
+| Scope | Verdict | Why |
+|---|---|---|
+| #1 · Second loss before ten | **Status:** Successful | The old and new causes can both remain useful |
+| #3 · Replenishing causes | **Status:** Partially successful | Rebuilding works in a prescribed order |
+| Local direction · Count all copies after one link | Retire | Unrelated copies overwhelm that count |
+| Broader question · Random survival | Searching | No kind of loss has yet passed the test |
+| G5 Dynamics | Capability gained | Survival would require many separate families at once |
+
+**#1.** The [bound from twelve](https://github.com/jscul/knotlab/blob/main/research/CARRY-CAUSES-20261213-001/bill/proof.md) is 24/5 in units of a ten, including all competing returns. Reusing it requires **168/143 against a budget of one** because it gives the same part two incompatible futures. The actual mean remains unresolved.
+
+**#3.** Omitting **16, 25 or 32** separately restored the same twenty meetings at 35. After those earlier effects ended, 35 helped produce 54, 63 and 70. Each mattered at 80, after 35’s own effect ended. [Replay and controls](https://github.com/jscul/knotlab/blob/main/research/CARRY-CAUSES-20261213-001/replay/check.md) · [Preparation costs](https://github.com/jscul/knotlab/blob/main/research/CARRY-CAUSES-20261213-001/turnover/proof.md).
+
+For the kind of loss at 35, the mean stayed below one through **[387 family births with one observation time](https://github.com/jscul/knotlab/blob/main/research/CARRY-CAUSES-20261213-001/accumulation/idle.md)** and **[161 with separate counting times](https://github.com/jscul/knotlab/blob/main/research/CARRY-CAUSES-20261213-001/accumulation/accept.md)**. The estimates became inconclusive at 388 and 162. We did not exhaust longer histories or other kinds. Under [uniform legal pairs](https://github.com/jscul/knotlab/blob/main/research/FREE-CAUSE-20261212-001/turnover/pairs.md), the earlier extinction proof stands.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+|---|---|---|---|---|---|
+| 1 | Bound the mean number of offers that keep a real cause | 3/3 — Barrier | 2/3 — Testable | Start from birth 35 and retain each later link → a bound valid at all sizes or the first unpaid way to renew | Selected · deferred |
+| 2 | Check the chance of even one successor more tightly | 2/3 — Substantial | 3/3 — Ready | Resolve one more service in both daughters → a sharper rational ceiling or no gain | Alternative · deferred |
+
+I recommend #1. After 44 births, [one history offered 144 qualifying returns while the mean was below 38.07](https://github.com/jscul/knotlab/blob/main/research/CARRY-CAUSES-20261213-001/accumulation/offers.md). Bound that mean through both parts of one division. A bound that repeats indefinitely would rule out this kind of loss. The alternative is easier but covers only the first link.
+
+**STOP** at the requested checkpoint. Started 21:51:21 PST, moved to #3 at 21:59:10 and finished before 23:51:21. The earlier #2 stayed deferred.
+
+**Corrections:** None to earlier claims. [Independent checks](https://github.com/jscul/knotlab/blob/main/research/CARRY-CAUSES-20261213-001/context.md) passed. An unrelated local skill edit failed the workspace policy check. The committed policy passed. Git flagged one TeX spacing command in the sealed proof.
+
+**Goals:** G5, G6 and G17 advanced. B451 closed. B452 records the recommendation.
+
+**Assumptions:** [A592](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a592--counting-the-earlier-causes-that-can-still-act) records the observation rules.
+
+**Scaffolds:** Drawing, prescribed preparations and counting rules. Observation never steered growth.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 concern what the present reveals. Neither prices renewal.

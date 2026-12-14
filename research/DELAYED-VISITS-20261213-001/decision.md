@@ -47,3 +47,41 @@ For a scale comparison at 8,192 causes, within two local services the chance som
 **Scaffolds:** Both drawings, prescribed preparations, physical correspondence and what counts as an observed visit. Proof prices cannot select a birth.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 concern how much is learned or forgotten. Neither prices a change of cause before the next visit.
+
+## Final report as sent
+
+2026-12-13 21:38 PST
+
+**Yes. Earlier losses can still matter after a delayed return to ten names.** In the [checked history](https://github.com/jscul/knotlab/blob/main/research/DELAYED-VISITS-20261213-001/advanced/check.md), losses at births 16, 25 and 32 first reach the same ten at birth 33. Withholding any one of them restores all twenty meetings lost at birth 35. We counted birth 35 once.
+
+Under a uniform eligible first name followed by a uniform legal partner, one earlier loss specified at the visit has at most **0.981256** expected direct successors. With many earlier causes still usable, the expected number of distinct productive returns can grow without bound **conditional on reaching that preparation**. The [chance of the prescribed preparation](https://github.com/jscul/knotlab/blob/main/research/DELAYED-VISITS-20261213-001/many/proof.md) falls as exp(−9 k log k + O(k)) for k causes. [Unrestricted survival remains open.](https://github.com/jscul/knotlab/blob/main/research/DELAYED-VISITS-20261213-001/decision.md)
+
+| Scope | Verdict | Why |
+|---|---|---|
+| B450 · delayed visits | **Status:** Successful | [Three reusable bounds](https://github.com/jscul/knotlab/blob/main/research/DELAYED-VISITS-20261213-001/accounting/renew.md) count every competing part. One pays for returns to ten from parts through size 20 with a factor of 199/200 per change of cause. |
+| Local direction · one charge per ten | Retire | The same ten can carry arbitrarily many earlier causes. |
+| Broader question · survival | Searching | If the parts followed just after losses eventually stay at 20 names or fewer, over 1% of transitions must miss a visit to ten or fewer before the next loss, or arrive too early for the bound. |
+| G5 Dynamics and G16 Learning | Capability gained | We can bound future influence even when the present hides which earlier birth mattered. |
+
+**[What the Present Remembers v1.1](https://prespatial.org/papers#what-the-present-remembers) is published.** The [independent replay](https://github.com/jscul/knotlab/blob/main/research/DELAYED-VISITS-20261213-001/verification/check.md) confirmed identical allowed assignments on all 96 names at birth 22. Both histories lose the same twenty meetings at 24. Omitting birth 15 restores **twenty versus zero**. The present determines future permissions while concealing past causes.
+
+[PDF](https://prespatial.org/notes/what-the-present-remembers.pdf) · [Source and replay](https://github.com/jscul/knotlab/tree/main/notes/what-the-present-remembers) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25177118) · [Series](https://doi.org/10.5281/zenodo.25166464) · [Preserved v1.0](https://doi.org/10.5281/zenodo.25166465). I verified the files, byline and citation links.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+|---|---|---|---|---|---|
+| 1 | A second loss before the return | 3/3 — Barrier | 2/3 — Testable | From twelve, pay every change before reaching ten or fewer → a reusable bound with one such change, or the first unpaid case | Selected · deferred |
+| 2 | Early visits from a large part | 2/3 — Substantial | 2/3 — Testable | From 22 names, keep the actual receipt location → cover early first tens or isolate the split that exceeds the allowance | Alternative · deferred |
+
+**STOP** on treating a ten as one opportunity. I recommend **#1** because it tests how a continuing line could escape the bound. The first pass needs one intervening loss and the existing finite checks. Its competing outcomes are the uncertainty. #2 could tighten the timing estimate but leaves skipped visits open. The separate 26-name refinement stayed deferred.
+
+**Corrections:** None. The scoped checks passed. An unrelated local skill edit failed the workspace policy check. The committed policy files passed.
+
+**Goals:** G5, G6, G16 and G17 advanced. B450 closed. B451 records #1.
+
+**Assumptions:** A591 records how visits are counted.
+
+**Scaffolds:** The drawings, chosen preparations and visit tests. Under [uniform legal pairs](https://github.com/jscul/knotlab/blob/main/research/FREE-CAUSE-20261212-001/turnover/pairs.md) every line dies out almost surely.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 were deferred. Neither prices the missed visit.

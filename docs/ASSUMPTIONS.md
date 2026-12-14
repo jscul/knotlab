@@ -647,6 +647,7 @@ evidence: results and their status come from the records each entry links.
 | [A589](#a589--counting-competing-losses-and-two-lines-that-renew-one-another) | Counting competing losses and two lines that renew one another | scaffold | Assumed |
 | [A590](#a590--where-a-prepared-part-is-counted-on-its-return) | Where a prepared part is counted on its return | scaffold | Assumed |
 | [A591](#a591--which-visit-between-losses-carries-earlier-work) | Which visit between losses carries earlier work | scaffold | Assumed |
+| [A592](#a592--counting-the-earlier-causes-that-can-still-act) | Counting the earlier causes that can still act | scaffold | Assumed |
 
 ## Entries
 
@@ -10560,4 +10561,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Conditional prices](../research/DELAYED-VISITS-20261213-001/bounds/proof.md) and [separate return tests](../research/DELAYED-VISITS-20261213-001/accounting/renew.md). Whole tens, parts through ten or through twelve, the indicated size and delay thresholds and the [named preparations](../research/DELAYED-VISITS-20261213-001/many/proof.md) are choices of tests. The proofs allow arbitrarily many past losses and charge only actual physical continuations for the causal claims. Accounting may overpay for the same return. No drawing reads an indicated price, a clock, a preferred ancestry or a comparison.
 - **Challenge.** Count one further loss before a small visit and retain both causes. Test larger initial parts at shorter delays and allow all bounded visits. Under uniform legal pairs the earlier extinction result holds without a visit restriction.
 - **History.**
+  - 2026-12-13 · [Can accumulated influence pay for its next renewal?](../research/CARRY-CAUSES-20261213-001/decision.md). The twelve-name test keeps a change before the first small visit. The old and new causes can both remain useful. Pricing the most favorable continuations for each separately can demand incompatible futures.
   - 2026-12-13 · [Can a loss still act at a visit between losses?](../research/DELAYED-VISITS-20261213-001/decision.md). An observed ten can carry unboundedly many different earlier losses. The frequency of such preparations does not follow from the count after reaching them.
+
+### A592 · Counting the earlier causes that can still act
+
+**Assumed** · 2026-12-13 · scaffold
+
+- **Statement.** Keep the eight-name law and the drawings in A525. Lead with uniform choice of an eligible first name followed by uniform choice of a legal partner. Use the literal omissions in A583 and the physical counting rules in A584, A587, A589, A590 and A591. Start at a fixed loss. Withhold only the tested earlier birth. Require the same two survivors to retain their meeting before and after the later payment with all other work kept on its named inputs in order. A missing input ends that comparison. Pool the actual later payment across all qualifying explanations. For a fresh return match the whole acting table and paid pair under one naming and leave every resulting part unused. Count every qualifying offered pair once.
+- **Why.** Growth can spend an earlier effect yet leave another explanation for a later payment. Counting paths can multiply a single event. Observing only the first return can hide later ones.
+- **Rests on it.** [Two questions](../research/CARRY-CAUSES-20261213-001/instrument.md), [named controls](../research/CARRY-CAUSES-20261213-001/replay/bypass.md), [finite survival criterion](../research/CARRY-CAUSES-20261213-001/accumulation/finite.md) and [qualifying offers](../research/CARRY-CAUSES-20261213-001/accumulation/offers.md). The observer can use different acceptance times on disjoint unused families. It cannot inspect their future before claiming a fresh start. The survival event itself permits choosing a path in hindsight. Visit sizes, prepared histories, time of observation and which type to test are supplied. The auxiliary clock reproduces the drawing. It never steers the growth.
+- **Challenge.** Test another consequence besides single omission, or change the drawing. With uniform legal pairs, all lines die out almost surely. Counting a receipt as fresh after other work in its family requires a new justification.
+- **History.**
+  - 2026-12-13 · [Can accumulated influence pay for its next renewal?](../research/CARRY-CAUSES-20261213-001/decision.md). One effect can be renewed by prescription. The existence of a qualifying finite test in the unrestricted drawing remains undecided.

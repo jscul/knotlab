@@ -7,6 +7,11 @@ genuinely kept and their kept sets keep growing. Three of them set a whole six o
 later differences under this test is not the inheritance of a division: withholding a birth that divides nothing
 spreads at least as far as withholding a loss.
 
+**Correction (narrowing, same day).** One of the four, the loss at birth 213 of seed 103, was waiting for one name:
+paying it in a hand-built continuation heals it with four of five partners. Three of the four stay kept under that test
+([DEEP-PARTS-20261214-001](../DEEP-PARTS-20261214-001/results.md#are-the-kept-kinds-waiting-for-one-name),
+[log](../../docs/CORRECTIONS.md)).
+
 [The question](context.md) · [Frozen definitions and predictions](instrument.md) · [All results](results.md) ·
 [Ordinary releases heal](proof/heal.md)
 

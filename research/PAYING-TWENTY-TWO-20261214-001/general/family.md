@@ -1,0 +1,58 @@
+# An unbounded class that can be charged one unit
+
+**Standard statement.** A changed mixed triple in a separated part, alongside disjoint required factors, has a uniform first-touch price. Combining it with the odd-factor estimate gives a family of mutually accessible losses of unbounded width containing birth 35. Each has expected total number of **all** genuine direct successors at most $4/5$. This excludes an infinite causal line confined to these types, allowing arbitrary physical preparations, other activity and overlap among the individual omissions. Each wide type can both follow 35 directly and cause a fresh 35 directly.
+
+**Nearest known result.** A [protected ordinary triple](../../OFFERED-RETURNS-20261214-001/returns/mixed.md) can be priced with the receipt fitting the total. Here the triple is in the *other* part. The receipt cannot fit its total, and the omission may relax both the triple and the exterior total. The other prepared factors can be of arbitrary odd size and need not be ordinary mixing tests.
+
+## A changed triple with an outside deadline
+
+In a separate actual family of size $s$ assume one total, $M(R)$ on three names, and an otherwise disjoint predicate $B$. On omission all local sections still require $B$, but the triple may be free and the total different. In $B$ begin with the selected independent factors of [the all-rank estimate](proof.md#opposite-totals-in-a-separated-family), of combined allowance $H$. They are common necessities of every omitted section. Then all distinct genuine direct targets in this family cost, in expectation, at most
+$$
+                \frac{45}{98}+\frac{s+4}{4}(3/5)^{\lceil H/2\rceil}.       \tag{2}
+$$
+
+Until the first touch of $R$, payments elsewhere preserve its whole mixing test. While any tracked factor remains, a draw that avoids $R$ cannot lose an old watch restored by this omission. For its $R$ part take the flip of an actual prepayment witness. For its other letters take the flip from the omitted witness in the mandatory updated $B$. One may choose the orientation of a one-letter flip either way. The remaining total can be fitted using the tracked factor, even when it contains a watched name, by the complement or mixed-word construction. A watch entirely in the unmarked letters uses any fixed mixed $R$ word.
+
+The first touch of $R$ is of two kinds.
+
+* A cross with another predicate leaves the two remaining $R$ letters opposite, separate from the other descendants. Charge at most one for this payment. A future payment in their family must first redeem them, which loses no old survivor meeting. The redemption before an outside rate-eight stop has probability at most $2/10$. The new actual six is mixed even. The expected number of *all physical* losses in it before the stop is at most $5/14$, by the [six-supplier calculation](../../OFFERED-RETURNS-20261214-001/returns/mixed.md#why-the-charge-counts-even-a-large-division). The full conditional cost is thus at most $1+(2/10)(5/14)=15/14$. In the remaining family the other predicate's shortened member still has to satisfy its two-orientation update, and the new six must mix, also on omission. The only relaxation still to pay there is a possible change of total.
+* A double inside $R$ leaves a free old letter and an independent mixed-even six. This draw keeps every prior old watch: at the two opposite backward orientations the triple mixes, and the remaining free letter fits the total. Its new six costs at most $5/14$. Outside that six all old requirements are still mandatory, apart from a possible change of total.
+
+Each endpoint has the uniform marginal on eligible names. The total first-touch rate of the three original slots is at most six, while the outside stopping rate is at least eight. Through every unchanged or divided intervening state the probability of a first touch before stopping is at most $6/(6+8)$. Multiplying by the larger conditional cost $15/14$ gives $45/98$. All sums use the actual reported payments, including when their two actual daughter families are later served in either order.
+
+For the remaining pure-total comparison, follow the unaffected marked factors of $B$ throughout. A cross that spends one of them on $R$ supplies a new ordinary six in the remaining family. After the first $R$ touch, ignore work in the separate pair or six already charged above when updating $H$. All tracked factors then stay in the remainder and can fit its total until extinction. An omitted local satisfying word need only imply the updated $B$; it need not be a product with the separated pair or six. If the collection has become empty, charge all later family services, using the mass of the original entire family in (1). Its last internal double preserves old watches by choosing its new receipt even, whether it occurred before or after the $R$ touch. This proves (2) without assuming independence between the first touch and collection extinction.
+
+## An actual family from the eight-name seed
+
+Starting immediately after 35, redeem its separate opposite pair to $E$ as in the [physical named opening](../../CARRY-CAUSES-20261213-001/turnover/proof.md#what-35-changes-in-each-part). Its entrance parity $q$ is zero and the single omission of 35 admits full odd $E$ at a fixed exterior. Double two of $E$ to $X$. Its four old survivors $C$ and $X$ now satisfy
+$$
+ M(X),\qquad q=1\ \text{or}\ M(C),\qquad p(C)+x=1+q,\quad x=p(X).
+$$
+Double two names of $X$, then cross a surviving old $X$ name with one from that new receipt. Write $R$ for the remaining old triple, $B$ for the five and $L$ for the new six. Exactly
+$$
+ (x=1\ \text{or}\ M(R))\,M(B)M(L),\qquad p(R)+p(B)+p(L)=x .
+$$
+Indeed in the possible constant completion of $R$ the earlier new six has to be even; the original total makes this condition equivalent to $x=1$. This is also the [two-orientation computation from the six](../../FIRST-DEPARTURE-20261213-001/restart/earliest.md#the-first-three-local-draws).
+
+Prepare $B,L$ at their common sum independently of $R,C$:
+
+1. Cross $B,L$ twice. Their survivors are a triple and a four, besides two new sixes. Double in the triple, leaving a free singleton $b$ and putting a private even six aside. In the four, double its two disjoint pairs and cross the two resulting sixes to impose odd original parity; this puts its private factor aside.
+2. Amplify the two stock sixes to any even number $k\ge2$ of stock sixes. Three disjoint crosses of two sixes leave two triples and three sixes. Double in each triple to put two private even sixes aside, and spend the two old singletons together. This gives four stock sixes where the two original stock parities entered only by their sum.
+3. Pair up the $k$ stocks and cross each pair once, giving $k$ mixed fives and $k/2$ new sixes. Impose odd parity on each of these new sixes using its private four-payment word. A physical description of all these private restrictions and both supporting sections is in the [list preparation](../../SMALL-RETURNS-20261213-001/parts/proof.md#preparing-the-lists).
+4. In each of the $k$ fives make one double, then $d_i\ge0$ more doubles successively inside its newest six. The result on its $9+4d_i$ surviving names is one complement-symmetric odd predicate $O_i$. For example with $d_i=0$ it is $M(S_6)[M(S_3)\ \text{or}\ p(S_6)=0]$. Under a subsequent internal double its total changes by one and it remains complement-symmetric. With all residual groups and the terminal six mixed, each of its two total parities and every two-letter flip at fixed such parity are possible.
+
+The independent private factors fit at either allowed incoming sum. The unspent part of $X$ now consists precisely of $R,b,O_1,\ldots,O_k$ with $x=1$ or $M(R)$ and one total equal to $x$ up to a fixed sign. The free $b$ fits either total even if the $O_i$ are all fixed. The assertion about two-letter flips in an all-mixed subtable uses opposite marked letters within a group (a third sets the parity), or fixed mixed remainders in the two marked groups. Here every group used for these fillers has at least three letters.
+
+Double the two disjoint pairs of $C$ to sixes $U,V$. Write $u,v$ for their parities. The old four has parity $u+v$. Its mixing requirement, when present, excludes exactly $u=v=1$. Now pay $h=(U_1,V_1)$ to issue $W$. At $q=0$ the two orientations force $u,v$ opposite and therefore $x=0$. The actual parts are precisely the ordinary sixteen $M(U_{2:6})M(V_{2:6})M(W)$ at even total and the $s=4+9k+4\sum_i d_i$ names of the $X$ part with $R$ mixed at the indicated total. In the latter the all-mixed fillers and $b$ witness every pair, so it is a whole part. The same fillers gave every old name a meeting with $b$, and $b$ a meeting with $U_2$ in the prepayment history by holding $v=0$ and varying $u,x$ together. Hence these were in one physical whole part before payment. The meeting $b,U_2$ is now lost. On omitting 35, $q=1$ removes the guard on $C$ and $x=p(C)$ can take either value after $h$. Hold $R$ mixed, all $O_i$ fixed, and toggle $b,U_2$. The two tails and one fixed $W$ fit both orientations. The same watch therefore works before and after $h$ on this single omission. This proves $35\to h$.
+
+Omit just $h$ instead. Choose $U,V$ both mixed even at their fixed original input letters to obtain $x=1$, all prior payments including 35 retained. Then $R$ is free and the exterior $X$ total changes. To see $h\to35'$ directly, double two of $R$ to $K$. The actual mandatory triple gives a separate even $K$. At the $x=1$ entrance the triple is free. Fix its third original letter, $b$ and a supporting assignment of the $O_i$ to fit an odd $K$. Both equal input orientations now work, so all mixed odd words of $K$ are available at that fixed exterior. Two disjoint doubles in $K$ followed by a cross of their two receipts lose the standard 35 watch actually and keep it on this omission. No payment uses $W$. All named preparations in either direction have strictly positive probability: a specified sequence of $L$ services from a whole starting family of size $v$ costs at least $\prod_{j=0}^{L-1}\binom{v+4j}{2}^{-1}$. This includes sibling competition; it does not give a positive probability of following prescribed preparations forever.
+
+## All later work, including competing kinds
+
+The protected sixteen has just two marked fives with cost at most $2(25/154)=25/77$. The detached $X$ comparison satisfies (2) with one odd factor per $O_i$ and one for $b$, giving $H=k+1$. Thus the conditional mean of all direct successors, with unit price, is at most
+$$
+              \frac{845}{1078}+\frac{s+4}{4}(3/5)^{\lceil(k+1)/2\rceil}.
+$$
+For example choose every even $k\ge50$ and any $0\le d_i\le k$. Then $s+4\le 5k^2$. The last term is at most $(5/4)k^2(3/5)^{k/2}$, decreasing on these even $k$ since $(1+2/k)^2(3/5)<1$. Already $845/1078+3125(3/5)^{25}<4/5$. Include 35 itself at unit price using its [earlier direct bound](../../CARRY-CAUSES-20261213-001/turnover/price.md). These types therefore obey a common strict upper ratio for every generation of paths through them. The preparations and all direct successors are unrestricted; a path transmitting through a further kind needs that kind's own estimate.
+
+Even at $d_i=0$ the last six inside each nine is coupled to its triple by parity. Simply charging those sixes as disjoint ordinary groups of the two-total predicate would be invalid. For example the triple can be constant at even six parity and cannot at odd six parity. Tracking each whole odd nine avoids that assumption. With $d_i=k$ the same proof allows every such factor to grow without a uniform size bound.

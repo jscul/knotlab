@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**762 current results** and 5 superseded ones, from 953 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**769 current results** and 5 superseded ones, from 954 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 323 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 330 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 953 epics with their closures
+- [Epics](#epics): all 954 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1012,6 +1012,27 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · A paid two-copy return with an unconditional mean below one** (`OFFERED-RETURNS-20261214-001-D005`).
   Two distinct reached copies can occur with every daughter unused, but the mean at that service count is below 0.388733. Increasing the number of sixes makes nearly every pair a matching proposal without providing a positive survival certificate.
   [proof P001](proofs/OFFERED-RETURNS-20261214-001Q/OFFERED-RETURNS-20261214-001Q-P001_witness/proof.md), [epic closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · An endless line would need repeated exceptions above twenty-two** (`PAYING-TWENTY-TWO-20261214-001-D001`).
+  The expected sum of prices of direct successors in this class is at most 999/1000 of the starting price. Almost surely an endless line must repeatedly use uncovered losses from 24 through some finite but unknown upper size.
+  [proof P001](proofs/PAYING-TWENTY-TWO-20261214-001P/PAYING-TWENTY-TWO-20261214-001P-P001_general/proof.md), [epic closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · No uniform strict decrease can price a loss only by size** (`PAYING-TWENTY-TWO-20261214-001-D002`).
+  A payment with just two daughters forces a size-only price to grow at least exponentially in the acting size. A second preparation reaches transmitting losses at these widths at only a power cost in probability.
+  [proof P001](proofs/PAYING-TWENTY-TWO-20261214-001P/PAYING-TWENTY-TWO-20261214-001P-P001_general/proof.md), [epic closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A single changed group can be priced regardless of the number of ordinary groups** (`PAYING-TWENTY-TWO-20261214-001-D003`).
+  An allowance of five plus three fifths per name in the other, nonordinary predicates covers the continuing comparison in the proof units. The same contraction includes all ordinary lists at total width at least 36, and all losses on the specified stocks of once-paid sixes.
+  [proof P001](proofs/PAYING-TWENTY-TWO-20261214-001P/PAYING-TWENTY-TWO-20261214-001P-P001_general/proof.md), [epic closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A fixed number of further services need not price a returning loss** (`PAYING-TWENTY-TWO-20261214-001-D004`).
+  The first subsequent use can release another six and cause a loss. Buying even a fixed number of further services before resuming the ordinary size charges cannot cover these arrivals under the generic exterior allowance.
+  [proof P001](proofs/PAYING-TWENTY-TWO-20261214-001P/PAYING-TWENTY-TWO-20261214-001P-P001_general/proof.md), [epic closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Sixteen further kinds can all return and none gives the required mean through 142** (`PAYING-TWENTY-TWO-20261214-001-D005`).
+  Of 24375 named routes 15780 give a loss directly caused by 35, in 16 new kinds that can all reproduce. With arbitrary intervening kinds each has fresh-copy mean below one at each positive count through 142.
+  [proof P001](proofs/PAYING-TWENTY-TWO-20261214-001Q/PAYING-TWENTY-TWO-20261214-001Q-P001_survival/proof.md), [epic closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Two direct copies can conceal which loss is doing the work** (`PAYING-TWENTY-TWO-20261214-001-D006`).
+  Two unused causal copies can occur at 13 family births, when their mean under unrestricted changes of cause is below 0.149186. Changing one earlier pair preserves both physical copies but removes one causal link.
+  [proof P001](proofs/PAYING-TWENTY-TWO-20261214-001Q/PAYING-TWENTY-TWO-20261214-001Q-P001_survival/proof.md), [epic closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Two different earlier losses can pass the same comparison on to a fresh return** (`PAYING-TWENTY-TWO-20261214-001-D007`).
+  At births 49 and 50 two successive losses each directly cause the same returning loss at 53. The original 35 directly causes 49 and does not restore the later tested meetings.
+  [proof P001](proofs/PAYING-TWENTY-TWO-20261214-001Q/PAYING-TWENTY-TWO-20261214-001Q-P001_survival/proof.md), [epic closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -3383,4 +3404,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-13 | Can one cause continue through small prepared parts? (`SMALL-RETURNS-20261213-001`) | [closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md) | [folder](research/SMALL-RETURNS-20261213-001/) |
 | 2026-12-14 | Can a change of cause at twenty keep a loss alive? (`AFTER-TWENTY-20261214-001`) | [closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-TWENTY-20261214-001/) |
 | 2026-12-14 | Can one loss keep making new causes under unrestricted growth? (`OFFERED-RETURNS-20261214-001`) | [closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/OFFERED-RETURNS-20261214-001/) |
+| 2026-12-14 | Can a loss carry its cause through any number of further births? (`PAYING-TWENTY-TWO-20261214-001`) | [closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PAYING-TWENTY-TWO-20261214-001/) |
 

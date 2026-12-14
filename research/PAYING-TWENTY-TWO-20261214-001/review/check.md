@@ -1,0 +1,7 @@
+# Before the literal shape check
+
+Enumerate every earlier reduced description at even widths six through fourteen. Keep its individual letter identities through each two-changing-site substitution and every adjacent parity-equation merger. Then put each connected set of one-zero trivalent sites in a path with its outside arms ordered by their numbers of leaves. Require an encoding of the result in the new generator, the exact same old missing word table on the same physical letters, and exactly the same collection of distinguished terminal sixes. These are finite checks of the rewrite and its signs. They do not replace the all-width argument.
+
+Pilot through twelve. Extend to fourteen if the estimate from the twelve-name pilot and the known number of earlier descriptions is below 30 seconds under 256 MiB. Retain a deterministic higher-width prefix only if the complete coverage and its bound are clearly distinguished. No timing cutoff is imposed on the mathematical proof.
+
+For a separate representation count, contract all adjacent trivalent invariant clusters, canonically code the resulting unlabelled trees, and compare the counts with the previous exact whole-table census. Measure through sixteen before eighteen. Run eighteen only if its projected requirement is at most one minute and 256 MiB. Equality of counts can check the absence of other redundancies at these finite widths. It supplies no all-width uniqueness theorem.

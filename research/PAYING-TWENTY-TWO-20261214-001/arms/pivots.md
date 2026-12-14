@@ -1,0 +1,44 @@
+# A price for an alternative with many unused single-letter translations
+
+Suppose an actually separated family starts with mass $s$ and section $H_1$. On the indicated earlier omission an extra section $H_0$ can also support a restored meeting. Suppose that, for each of $\ell$ distinct physical names $v$ in it, flipping that one letter sends **every** word of $H_0$ into $H_1$. One-way inclusion suffices. Count all later losses physically acting anywhere in this family which fail on $H_1$ but succeed on $H_0$, prior to a separate outside ending of conditional rate at least eight. Under the uniform eligible first-name and then uniform partner rule their expected number is at most
+$$
+                         \frac{2(s+4)}{(\ell+2)(\ell+4)} .
+$$
+The comparison repeated on several alternative sections must cover their union. At a [detached exactly-one-zero arm](proof.md), one alternative and one outside stopping event suffice.
+
+While such a name $v$ remains unused, changing it commutes with every local backward orientation. Hence it translates the entire continued alternative into the actual table. Applying the same translation to two words preserves exactly their two-letter difference, including a watch on $v$. If the current payment uses the last available translation, that **very payment** still cannot lose a restored old meeting. Apply the translation to both its old input completions. This reverses the paid pair's parity. Choose one mixed word of the opposite parity on the fresh receipt and keep it fixed in both witnesses. The two translated old completions of each witness now give its actual missing word. All watched names survived the payment and precede the fresh receipt.
+
+Let $m$ be the total current mass, counting all later daughters of this family, and $r$ its unused translations. Every service adds four to $m$. Across all its complete menus the rate of single and double hits on remaining translations, $u,v$, satisfies $u+2v=2r$; each available name has total endpoint rate two. At each observed stage, put
+$$
+         C_r=\frac{2}{(r+2)(r+4)},\qquad F(m,r)=(m+4)C_r .
+$$
+For $r\ge2$, convexity of the decreasing sequence $C_r$ and $r(C_{r-2}-C_r)=4C_r$ give
+$$
+   u(C_{r-1}-C_r)+v(C_{r-2}-C_r)\le4C_r .
+$$
+Convexity follows by integrating $x^{r+1}(1-x^2)$ over $0\le x\le1$; its second difference in $r$ has the nonnegative factor $(1-x)^2$. For $r=1$, $u=2,v=0$ and the same inequality holds. Thus the local drift of $F$, including an outside killing rate at least eight, is nonpositive: after dividing by $m+8$, it is bounded above by the left side minus $4C_r$. At $r=0$ charge one for **every** family service. The drift including this charge is at most $m-4(m+8)C_0=-8$. Stopping first at a finite service or time bound and increasing the bound proves the stated estimate. Arbitrary intervening services and fixed-exterior restrictions in the alternative can only reduce the count. The unbiased-name condition is used for both endpoint marginals.
+
+The same argument gives a smaller coefficient when $\ell$ is odd. Set $C_0=1/4,C_1=1/12$. For $r\ge2$ use
+$$
+ C_r=\max\!\left\{\frac r{r+2}C_{r-1},\ \frac r{r+4}C_{r-2}\right\}.
+$$
+These are the two possible extreme allocations of the fixed endpoint rate; they need not both be physically attainable. The resulting coefficients at even $r$ are as above. At odd $r$ they are $2r/((r+1)(r+2)(r+3))$, as follows by substitution. This refinement does not assert optimality for a specified assembly.
+
+A sufficient structural witness is a direct leaf on a parity site adjacent to the pin of the detached arm. A flip of that leaf plus the changed pin preserves the site's equation and all other sites. More generally, along a proposed pin-to-leaf route in the section tree, one can test every locally attainable alternative row at each site: changing its two route positions must leave an allowed row. Original branch parities determine the two positions that change; off-route assignments stay fixed. A failing row on a feasible alternative filling disproves the claimed translation. Separate two-orientation witnesses for each leaf on some chosen filling do not imply this whole-section property.
+
+For instance, if the two sections are full opposite parity classes on a large even set, all $s$ names are translations, giving $2/(s+2)$. A whole mixed six with parity either even or odd has no single-letter translation from its mixed odd section into its mixed even section: take the word with the sole one in the chosen letter. The many simultaneously released sixes in [the physical control](wide.md) are of this latter kind. Supplying six pivot credits for each of them would count a translation that fails already at issue.
+
+There is a restricted all-rank consequence. At each loss that a passage admits, sum the smaller of this estimate, the [deadline estimate](proof.md), and any verified local price over its newly issued eligible $Q$ arms. If the sum for the admitted family of issuers is uniformly at most $\rho<1$, then the expected number of length-$k$ chains moving each time to a target *within one of these initially detached arms* is at most $\rho^k$. Apply the estimate conditionally at each actual issuer and sum; duplicate explanations only increase the upper bound. This permits arbitrary work, independent component sizes and changes of issuer within that condition. Targets inside a receipt component, daughters first detached at a later service there, and releases with large uncompensated sums require further prices.
+
+For an explicit price, an opposite pair has no physically losing service before its fourth. There the even-six census gives the **exact physical loss share** $128/455$, before testing any particular omission. Before an independent rate-eight deadline the probability of reaching that fourth service is $1/33$. Its expected service count from then onwards, including the fourth, is $1/6$. Hence the mean number of direct losses is at most
+$$
+    v_2=\frac16-\frac1{33}\left(1-\frac{128}{455}\right)
+       =\frac{4351}{30030}.
+$$
+A whole mixed even six costs at most $5v_2$ by the same calculation one service later at the entrance: the initial pair redemption beats rate eight with probability $1/5$, contributes zero and then has that very six. These prices bound any exposed $Q$ arms with those actual tables, regardless of how much of their reverse section can transmit. [Initial census](../../FIRST-DEPARTURE-20261213-001/restart/earliest.md#the-first-three-local-draws)
+
+Consequently all such exterior passages die out almost surely if every issuer's eligible arms consist of at most six pair units, counting a mixed even six as five units. Receipt widths, sterile $C_4$ daughters and the sizes of intermediate preparations have no cap. The ratio is at most $6v_2=4351/5005<1$. Another explicit class permits $k$ full-parity arms, each with $s\ge4k-2$ names and full reverse-to-actual single-letter translations; their aggregate price is at most $1/2$, uniformly in $k$. Both conclusions cover actual changes of cause on the indicated separated routes. There can be additional routes through the same issuer.
+
+There is a condition under which these same bounds cover *every* direct child of the issuer. Require each passing site on the input route to be an ordinary parity site. At each such site, both route orientations impose no new local requirement on its off-route arms. At each blocking site, the only change to the route itself is that the two route positions must be opposite. Combining those equations along the route leaves the continuing component with $M(W)$, its single total and only the unchanged branch predicates. Each unchanged predicate is necessary on omission too. At subsequent payments in this entire family avoiding $W$, both backward lifts necessarily satisfy the updated common predicates. For an omitted witness pair, all its lifts have the same common-name total at the original cut, so one mixed $W$ of matching parity supplies the actual witness. A later draw touching $W$ ends the test. This proves zero incoming charge throughout the continuing family, including daughters later leaving it. Equivalently this is the empty marked set in the [general internal-predicate proof](../general/proof.md). Thus either explicit exterior bound above gives all-successor extinction for paths staying in that class of issuers with only passing parity sites. Leaving the class can transmit the cause again.
+
+The exact opening at birth 35 can be included in the same class, with unboundedly many switches to or from it: its separate bound on **all** direct children is below $0.279779$. Thus the same ratio $4351/5005$ suffices for this joint class starting at 35. [Price for the two daughters of birth 35](../../CARRY-CAUSES-20261213-001/turnover/price.md)

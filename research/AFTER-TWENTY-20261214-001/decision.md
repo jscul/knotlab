@@ -41,3 +41,44 @@
 **Scaffolds:** The chosen drawing, fixed start, named preparations and bounded observations. Prices do not steer growth. [Uniform legal pairs](../FREE-CAUSE-20261212-001/turnover/pairs.md) still give extinction.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 tests deletion and ORDER-FREE-20261210-001#2 tests recovery of order. Neither tests survival from a fixed loss.
+
+## Final report as sent
+
+2026-12-14 09:59 PST
+
+**The twenty-name barrier is resolved. Survival from birth 35 remains open.**
+
+Draw an eligible name uniformly, then a legal partner uniformly. We [proved](https://github.com/jscul/knotlab/blob/main/research/AFTER-TWENTY-20261214-001/estimate/proof.md) almost-sure extinction for lines whose causes stay among **all kinds through twenty names**, the earlier 112 kinds and nine additional kinds at 22 and 24. Every intervening birth is allowed. The expected total price of the next causes is at most **0.999** times the current price.
+
+An endless line would have to keep using unlisted kinds on **at least 22 names**. They would account for a positive fraction of its visits within some bounded range. The upper end is unknown.
+
+The [strongest example](https://github.com/jscul/knotlab/blob/main/research/AFTER-TWENTY-20261214-001/repeat/proof.md) makes **two fresh copies together after 13 family births**. Changing the order can keep both copies and break one causal link. Counting all competing draws puts the mean below **0.035** there. [All 22 additional kinds](https://github.com/jscul/knotlab/blob/main/research/AFTER-TWENTY-20261214-001/ranks/proof.md) have means below one through 107 births, allowing any change of cause. At 108 the first upper estimate exceeds one. The actual mean is unknown.
+
+| Scope | Verdict | Why |
+|---|---|---|
+| This attempt · the twenty-name bound | **Status:** Successful | All changes among the covered kinds die out almost surely |
+| This attempt · positive survival | **Status:** Partially successful | Two fresh copies together, no qualifying mean |
+| Local direction · following actual payments | Continue | Two further births resolved the expensive 22-name case |
+| Broader question · survival from birth 35 | Searching | Other kinds at 22 or more could transmit the loss |
+| G5 Dynamics and G17 Typical and rare meeting patterns | Capability gained | An endless line would need repeated exceptions |
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+|---|---|---|---|---|---|
+| 1 | Cover every kind at 22 | 3/3 — Barrier | 2/3 — Testable | Keep the same earlier six through the hardest 22-name cases → a joint bound or a compatible unpaid return | Selected · deferred |
+| 2 | Look for a way around the bound | 2/3 — Substantial | 3/3 — Ready | Follow the 75 moves keeping 26 together → an unlisted loss needing 35 or exhaustion | Alternative · deferred |
+
+I’d choose #1. All fifteen pairs in the new six [keep 28 together](https://github.com/jscul/knotlab/blob/main/research/AFTER-TWENTY-20261214-001/compatible/proof.md), and following the actual next births resolved one difficult case at 22. The 75 alternatives in #2 are ready to replay, but even a successful link would need to recur. Both are deferred.
+
+**Corrections:** **Not a block.** [44 of 91](https://github.com/jscul/knotlab/blob/main/research/AFTER-TWENTY-20261214-001/compatible/entry.md) counts possible births for which omitting the issuer restores at least one meeting. I initially called it a count of meetings.
+
+**Goals:** G5 and G17 advanced. B453 closed. B454 records #1.
+
+**Assumptions:** [A594](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a594--what-must-stay-the-same-when-testing-a-change-of-cause) records the scope.
+
+**Scaffolds:** The drawing, fixed start, named examples and search limits. Uniform legal pairs still give extinction.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 tests deletion and ORDER-FREE-20261210-001#2 tests recovery of order. Neither tests survival from a fixed loss.
+
+[Published record](https://github.com/jscul/knotlab/blob/main/research/AFTER-TWENTY-20261214-001/decision.md) verified. The live checkpoint flagged a missing instruction in an unrelated edited skill. The committed policy files passed.

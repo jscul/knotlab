@@ -1,0 +1,10 @@
+**Standard statement.** Two physical supplier successions can need one another repeatedly at any prescribed positive rational ratio, with the same later meeting tested on both individual omissions. This can start at the prepared 24. The two roles using first doubles cannot continue forever under either random drawing, even chosen retrospectively. Later doubles evade the physical break without proving survival.
+
+**Nearest result.** The [earlier order test](../../../research/COMPETING-RETURNS-20261213-001/../PAY-RETURNS-20261213-001/replay/another.md) could erase one causal link while preserving final permissions. A return in one of two independent families does not give repeated mutual dependence. [Test](../../../research/COMPETING-RETURNS-20261213-001/instrument.md) · [Validation](../../../research/COMPETING-RETURNS-20261213-001/context.md).
+
+1. [Separation](../../../research/COMPETING-RETURNS-20261213-001/rhythms/separate.md) · [Two necessary predecessors](../../../research/COMPETING-RETURNS-20261213-001/rhythms/proof.md) · [Different intervals](../../../research/COMPETING-RETURNS-20261213-001/rhythms/rates.md).
+2. [Physical comparisons and order changes](../../../research/COMPETING-RETURNS-20261213-001/replay/check.md) · [Independent review and replacement control](../../../research/COMPETING-RETURNS-20261213-001/structure/rhythm_review.md).
+3. [Paid entrance from the prepared 24](../../../research/COMPETING-RETURNS-20261213-001/accounting/bridge.md) · [Named witnesses](../../../research/COMPETING-RETURNS-20261213-001/replay/bridge.md).
+4. [Why first doubles interrupt the transfer](../../../research/COMPETING-RETURNS-20261213-001/accounting/first.md) · [Sharp control](../../../research/COMPETING-RETURNS-20261213-001/review/first.md) · [Later double paths](../../../research/COMPETING-RETURNS-20261213-001/rhythms/later.md) · [Review](../../../research/COMPETING-RETURNS-20261213-001/review/renew.md#later-double-children).
+
+The effect of a named payment is tested with the rest of the history retained. Another operation can sometimes do the same work. Neither the tested ratio nor the next meeting is forced.

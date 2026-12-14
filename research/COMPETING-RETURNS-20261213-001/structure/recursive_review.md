@@ -1,0 +1,44 @@
+# Independent check of repeating the division on every branch
+
+The [successive divisions](../accounting/successive.md) work on one prescribed history for every sequence of finite arities at least two. Each new division needs its designated preceding loss. Every designated child needs that division, and earlier designated single omissions give legal refusals after the stated exterior payment. The sibling comparisons can all retain one another's actual payments. Two different children can require different words on the omission.
+
+## Two different parity bits in one division
+
+Write $v$ for the effective parity of the incoming six $A$ and $q$ for that of the six $Q$ on which the nine-payment cells run. Both are read from their present descendants with the parity change of one per local payment. A payment inside that family has the same effective entrance parity in both backward orientations.
+
+In the [four outside preparations](../accounting/outside.md#pay-the-preparations-first), put $P=(A_5,A_6)$, $a=B_5$, $b=B_6$, $t=p(K)$. The first double gives the other four $A$ names the guard that they are mixed or $v=1$. The two following crosses reduce that four to $P$, mandatory opposite at $v=0$, unrestricted at $v=1$. They require both shortened $B$ tails mixed. The fourth payment gives the guard $a\ne b$ or $t=0$. The separate five payments on $C$ require $p(C)=1$: the last two crossings independently change the parities of the three first receipts through all four triples of the given sum; an odd sum would include the forbidden $111$. With even sum, mixed tails of lengths four, five and five suffice.
+
+At $f=(a,K_1)\to Y$ put $e=p(K_{2:6})+p(Y)$. Then $a+t=1+e$. Testing the old orientation $a=b$ requires $b+e=1$. The total equation becomes
+
+$$
+                    p(P)+q=1+v .
+$$
+
+Conversely these conditions suffice with $K_{2:6}$ and $Y$ mixed. In particular $q=0$ in actuality, and $q=1$ is available at an odd $v$ by holding $P$ opposite. Before $f$ take $P$ opposite, $a\ne b$ and $K$ even to obtain $q=1$ at the actual $v=0$. Omitting $f$ also admits all leaves even, by taking $a=b$, $K$ even, still at $v=0$. This separate even choice is what lets the omission retain arbitrary later actual work. It need not use the same outside values as the cross-leaf witness.
+
+For each paid nine-payment cell, the private family has fixed effective parity one and its full private factor is independent of both daughter parities. At input zero the daughters both have parity zero. At input one they have opposite parities and either order works. Induction along the continuing daughter gives all even leaves for $q=0$ and precisely one odd leaf, at any position, for $q=1$. One fixed supported private assignment works throughout. At each admissible vector the leaf sections are the Cartesian product of the complete mixed sections. Two marks in distinct leaves therefore flip at fixed $q=1$ by moving the odd position, with their other five letters mixed. These are the before and restored after witnesses for $f$. [Exact private cell](../../REMEMBER-CAUSES-20261213-001/merge/proof.md#the-opening-and-the-private-table-at-a-high)
+
+## A single leaf and its next six
+
+For one terminal six $D$ let $d$ denote its effective entrance parity. After the double to $B'$ and first cross to $Z$, the remaining triple $D_{4:6}$ is mandatory mixed at $d=0$, unrestricted at $d=1$. The $B'$ five and $Z$ six are mixed. The next payment $g=(D_4,Z_1)$ shortens these to the pair $D_5,D_6$ and mixed $Z_{2:6}$. At zero the pair is opposite and separates. At one the pair is free apart from the total. Thus the actual loss of $(D_5,B'_2)$ is restored with the selected leaf odd on omission of $f$. Its partners elsewhere may do all their actual work in their full even sections. In particular it is unnecessary to omit a birth in any sibling.
+
+Keep $g$'s receipt. Pay $(Z_2,B'_2)\to X$, $(Z_3,B'_3)\to Y'$, and $(Z_4,Z_5)\to V'$. With $g$ paid the two singles on the mandatory five leave a mixed triple. The double on it forces $v'=p(V')=0$ and gives the entire independent mixed-even six. This still **requires even parity on every earlier omission** for which these inputs exist and $g$ is retained: $Z$ was issued mixed, $g$ requires both $Z_1$ orientations, and each single requires both values of its own $Z$ slot. With only $g$ omitted instead, $Z_1=\zeta$ returns. The two singles leave a mixed four. Write $z=Z_6$. The exact remaining guard from $Z$ is
+
+$$
+                      v'=0\quad\text{or}\quad \zeta\ne z.
+$$
+
+An odd new six requires both equal old fillings on $Z_4,Z_5$. They are both allowed precisely when $\zeta,z$ are opposite. Fix them opposite, keep $D_5,D_6$ opposite and $B'_{4:6}$ mixed, choose mixed $X,Y'$, and use the restored $D_4$ to fit the total. This gives all 32 odd $V'$ words at one fixed exterior. At $v'=0$ keep the same mixed tails and allow both orientations of $z$. This gives a full even section too. A finite direct check of the displayed equations agreed in all 32 outer $(v,p(P),b,e,q)$ cases and all eight $(\zeta,z,v')$ cases.
+
+Use $V'$ as the entrance to the next complete division, with its own internal tower parity. The established odd $v'$ gives the parent link $g\to f'$. The earlier $f$ omission keeps $g$ and forces $v'=0$, so its cross-leaf watch at $f'$ is still lost. Now pay $(z,X_1)$ after $f'$ and before its children. With $g$ withheld, its two compulsory old orientations vary $z$ while $\zeta$ and the entire $V'$ family are fixed. They eliminate $v'=1$. At $v'=0$ the shortened $X$ tail can stay mixed, the orientation sum preserves the total and $D_4$ can fit it. Thus this is a defined refusal. With $f'$ alone omitted the flag acts entirely outside the separate even $V'$ family. At that **even entrance** the *internal* tower parity may still be one when $f'$ is absent. This restores each $g'$ on its own watch, with all sibling births retained.
+
+## Interleavings and two controls
+
+At each finite generation pay its divisions and their outside flags before testing the children. All child losses of that generation can be paid before using their watch names for replenishment. Every operation belonging to one earlier leaf, including the later flags outside its own replenished six, stays inside the descendants of that earlier leaf. On omitting a division, select the single odd terminal for the child under test and keep the other terminals even. On an omission tested farther downstream the all-even section supports all actual sibling histories. Private factors at the paid high cells and original even leaf histories can be retained in full. This proves the comparisons at every finite cut of a single breadth-first history. The selected $f,g$ receipts themselves remain unused on it. It does not require paying the restored probes or jointly assigning an odd entrance to two siblings.
+
+At the root the single exterior cross $(s,U_2)$ disables $h$ and $p$ individually as claimed. With $p$ omitted, odd $V$ would require $U$ even in both orientations. With $h$ omitted and $p$ retained, odd $V$ requires $\beta\ne s$ in both. At even $V$ fixed mixed $B,U$ tails and a restored bit fitting the invariant total preserve each comparison. There are two exact limits.
+
+* The **joint** omission of $h,p$ need not be disabled by that single cross. In the actual-twelve section take $v=1$, $p(B)=0$, $\alpha=\beta=0$, a mixed even $U$ tail excluding $U_2$, and a mixed odd receipt of $(s,U_2)$. Its old orientations have $u=s$. In both, the guard $uv=0$ or $\beta\ne s$ holds, and the invariant total is one. An optional second outside cross $(U_3,B_2)$ would remove that joint exception. At $v=1$ the first cross with receipt $L$ has already forced $\beta=s+u=1+p(L)+p(U\setminus\{U_2\})$. The second would vary the right-hand side at fixed $\beta$. The other twelve section would already have required $u=0$ through the first cross. [Root omission equations](proof.md#both-sections-of-the-physical-omission)
+* The **first private high** used to prepare the tower can itself cause a child's loss through the retained division and flag. Omit that paid high at tower entrance zero. Its private parity zero is then available, making the daughter parities $10$ or $01$. Route the odd position through subsequent paid cells to the chosen terminal. This restores its $g$ watch, while the first high's untouched receipt is absent throughout and no retained row needs it. The high was an actual loss on its own private watch. The no-shortcut conclusion concerns the designated ancestral losses. [Omitted high at fixed incoming parity](../../FREE-CAUSE-20261212-001/cost/proof.md#repetition-with-literal-omissions)
+
+The [named opening](../replay/outer.py) and [two-level replay](../replay/nested.py) exercise the fixed small cases. General arity and continuation through every sibling follow from the section argument above.

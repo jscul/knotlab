@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**726 current results** and 5 superseded ones, from 947 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**732 current results** and 5 superseded ones, from 948 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 287 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 293 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 947 epics with their closures
+- [Epics](#epics): all 948 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -718,6 +718,24 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · A fixed preference can read and reuse a decision at later births without a saved phase** (`WHICH-CHOICE-20261212-001-D007`).
   All preferred ties permit a continuing record under this construction. Changing the last decision of a prefix changes a later choice and its reversal, with the distinction returning at indefinitely many later positions.
   [proof P001](proofs/WHICH-CHOICE-20261212-001P/WHICH-CHOICE-20261212-001P-P001_carried_choices/proof.md), [epic closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · Every direct successor of the advanced loss** (`COMPETING-RETURNS-20261213-001-D001`).
+  The conditional mean count of all distinct later loss payments requiring this source is at least 9/23 and below 0.854427. Individual histories can have arbitrarily many such payments in each of three families.
+  [proof P001](proofs/COMPETING-RETURNS-20261213-001P/COMPETING-RETURNS-20261213-001P-P001_successors/proof.md), [epic closure](proofs/COMPETING-RETURNS-20261213-001Z/COMPETING-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · What an endless line must do differently** (`COMPETING-RETURNS-20261213-001-D002`).
+  The covered returns have conditional mean below 0.950326, even with the next double paid early. Among d steps at least (−log 0.951−o(1))d/log d sources must fall outside these classes, even without new sixes.
+  [proof P001](proofs/COMPETING-RETURNS-20261213-001P/COMPETING-RETURNS-20261213-001P-P001_successors/proof.md), [epic closure](proofs/COMPETING-RETURNS-20261213-001Z/COMPETING-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Eight names at the payment and many separate effects** (`COMPETING-RETURNS-20261213-001-D003`).
+  A payment on a factor of eight in a menu of 6r+8 can have expected direct successor count of order r. From a fresh six the expected pooled count of all direct children of first losses releasing at least r such groups is O(1/r) under uniform eligible names then partners.
+  [proof P001](proofs/COMPETING-RETURNS-20261213-001P/COMPETING-RETURNS-20261213-001P-P001_successors/proof.md), [epic closure](proofs/COMPETING-RETURNS-20261213-001Z/COMPETING-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Rebuilding a division with any finite number of children** (`COMPETING-RETURNS-20261213-001-D004`).
+  For any sequence of finite branching counts at least two, each child can prepare the next division with legal negative tests on the designated earlier losses. The specified passages average fewer than 0.275892 new entries per fresh start under first-name draws.
+  [proof P001](proofs/COMPETING-RETURNS-20261213-001P/COMPETING-RETURNS-20261213-001P-P001_successors/proof.md), [epic closure](proofs/COMPETING-RETURNS-20261213-001Z/COMPETING-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Two series of losses renewing one another** (`COMPETING-RETURNS-20261213-001-D005`).
+  Each return needs its own predecessor and each change also needs the latest opposite return on the same watch. At two for one the respective gaps are three and four versus seven.
+  [proof P001](proofs/COMPETING-RETURNS-20261213-001Q/COMPETING-RETURNS-20261213-001Q-P001_rhythms/proof.md), [epic closure](proofs/COMPETING-RETURNS-20261213-001Z/COMPETING-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-13 · Why continuing suppliers can lose causal history** (`COMPETING-RETURNS-20261213-001-D006`).
+  The succession taking each first double continues forever but has at least 8/495 four-single breaks in lower limiting proportion almost surely. Choosing later doubles can avoid every such break on an infinite supplier succession, without ensuring a continuing line of actual causes.
+  [proof P001](proofs/COMPETING-RETURNS-20261213-001Q/COMPETING-RETURNS-20261213-001Q-P001_rhythms/proof.md), [epic closure](proofs/COMPETING-RETURNS-20261213-001Z/COMPETING-RETURNS-20261213-001Z-P001_decision/proof.md)
 - **2026-12-13 · A loss passes through a different later division** (`FIRST-DEPARTURE-20261213-001-D001`).
   Either release of the four can transmit, but using one prevents the other. For the five the earlier payment restores ten meetings and removing just the dividing payment restores none.
   [proof P001](proofs/FIRST-DEPARTURE-20261213-001P/FIRST-DEPARTURE-20261213-001P-P001_passage/proof.md), [epic closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md)
@@ -3264,6 +3282,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can one rule recover without being told that a birth intervened? (`UNANNOUNCED-BIRTH-20261212-001`) | [closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md) | [folder](research/UNANNOUNCED-BIRTH-20261212-001/) |
 | 2026-12-12 | Can one birth repeatedly change what untouched groups can do? (`UNTOUCHED-GROUPS-20261212-001`) | [closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md) | [folder](research/UNTOUCHED-GROUPS-20261212-001/) |
 | 2026-12-12 | Can growth pass on which choice it made? (`WHICH-CHOICE-20261212-001`) | [closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md) | [folder](research/WHICH-CHOICE-20261212-001/) |
+| 2026-12-13 | Can competing losses and unequal returns keep one cause going? (`COMPETING-RETURNS-20261213-001`) | [closure](proofs/COMPETING-RETURNS-20261213-001Z/COMPETING-RETURNS-20261213-001Z-P001_decision/proof.md) | [folder](research/COMPETING-RETURNS-20261213-001/) |
 | 2026-12-13 | Can one loss keep reaching new parts? (`FIRST-DEPARTURE-20261213-001`) | [closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md) | [folder](research/FIRST-DEPARTURE-20261213-001/) |
 | 2026-12-13 | Can a fresh six pay for its own returns? (`PAY-RETURNS-20261213-001`) | [closure](proofs/PAY-RETURNS-20261213-001Z/PAY-RETURNS-20261213-001Z-P001_decision/proof.md) | [folder](research/PAY-RETURNS-20261213-001/) |
 | 2026-12-13 | Can one line rebuild the ability to split? (`REBUILD-SPLITS-20261213-001`) | [closure](proofs/REBUILD-SPLITS-20261213-001Z/REBUILD-SPLITS-20261213-001Z-P001_decision/proof.md) | [folder](research/REBUILD-SPLITS-20261213-001/) |

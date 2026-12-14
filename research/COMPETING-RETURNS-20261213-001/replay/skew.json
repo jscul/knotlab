@@ -1,0 +1,1088 @@
+{
+  "rows_by_payment": {
+    "seed double": [
+      1,
+      2,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "first preparation": [
+      3,
+      9,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "second preparation": [
+      4,
+      15,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "red1 first double": [
+      5,
+      6,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "red1.1": [
+      27,
+      21,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "neutral1": [
+      28,
+      22,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "red1 second double": [
+      29,
+      30,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "red1.2": [
+      45,
+      10,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "blue1 double": [
+      11,
+      12,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "blue1": [
+      57,
+      46,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+    ],
+    "red2 first double": [
+      47,
+      48,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "red2.1": [
+      69,
+      39,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "neutral2": [
+      70,
+      40,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86
+    ],
+    "red2 second double": [
+      71,
+      72,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "red2.2": [
+      87,
+      58,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ],
+    "blue2 double": [
+      59,
+      60,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "blue2": [
+      99,
+      88,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+    ],
+    "red3 first double": [
+      89,
+      90,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116
+    ],
+    "red3.1": [
+      111,
+      81,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "neutral3": [
+      112,
+      82,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128
+    ],
+    "red3 second double": [
+      113,
+      114,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134
+    ],
+    "red3.2": [
+      129,
+      100,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
+    ],
+    "blue3 double": [
+      101,
+      102,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146
+    ],
+    "blue3": [
+      141,
+      130,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152
+    ]
+  },
+  "two_red_one_blue": {
+    "physical_order": [
+      "seed double",
+      "first preparation",
+      "second preparation",
+      "red1 first double",
+      "red1.1",
+      "neutral1",
+      "red1 second double",
+      "red1.2",
+      "blue1 double",
+      "blue1",
+      "red2 first double",
+      "red2.1",
+      "neutral2",
+      "red2 second double",
+      "red2.2",
+      "blue2 double",
+      "blue2",
+      "red3 first double",
+      "red3.1",
+      "neutral3",
+      "red3 second double",
+      "red3.2",
+      "blue3 double",
+      "blue3"
+    ],
+    "returns": {
+      "red1.1": {
+        "slot": 5,
+        "watch": [
+          7,
+          32
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 40
+      },
+      "red1.2": {
+        "slot": 8,
+        "watch": [
+          31,
+          50
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 60,
+        "omissions": {
+          "red1.1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 48,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "neutral1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 48,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red1.1 + neutral1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 36,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 48
+          }
+        },
+        "neutral_preparation_actual_losses": 0
+      },
+      "blue1": {
+        "slot": 10,
+        "watch": [
+          13,
+          62
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 72
+      },
+      "red2.1": {
+        "slot": 12,
+        "watch": [
+          49,
+          74
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 84,
+        "omissions": {
+          "red1.2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 72,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "blue1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 72,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red1.2 + blue1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 60,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 76
+          }
+        },
+        "other_source_keeps_its_loss_under_own_omission": {
+          "earlier_loss": "blue1",
+          "watch_from_omitted_own_source": [
+            31,
+            50
+          ],
+          "before_after": [
+            "written",
+            "refused"
+          ]
+        }
+      },
+      "red2.2": {
+        "slot": 15,
+        "watch": [
+          73,
+          92
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 104,
+        "omissions": {
+          "red2.1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 92,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "neutral2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 92,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red2.1 + neutral2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 80,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 92
+          }
+        },
+        "neutral_preparation_actual_losses": 0,
+        "previous_blue_omitted": {
+          "watched_before_after": [
+            "written",
+            "refused"
+          ],
+          "restored_pairs": 0,
+          "restored_the_watch": false,
+          "lost_pairs_on_this_tape": 204
+        }
+      },
+      "blue2": {
+        "slot": 17,
+        "watch": [
+          61,
+          104
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 116,
+        "omissions": {
+          "blue1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 104,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red2.2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 104,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 112
+          },
+          "blue1 + red2.2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 92,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 220
+          }
+        },
+        "other_source_keeps_its_loss_under_own_omission": {
+          "earlier_loss": "red2.2",
+          "watch_from_omitted_own_source": [
+            13,
+            62
+          ],
+          "before_after": [
+            "written",
+            "refused"
+          ]
+        }
+      },
+      "red3.1": {
+        "slot": 19,
+        "watch": [
+          91,
+          116
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 128,
+        "omissions": {
+          "red2.2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 116,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "blue2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 116,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red2.2 + blue2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 104,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 120
+          }
+        },
+        "other_source_keeps_its_loss_under_own_omission": {
+          "earlier_loss": "blue2",
+          "watch_from_omitted_own_source": [
+            73,
+            92
+          ],
+          "before_after": [
+            "written",
+            "refused"
+          ]
+        }
+      },
+      "red3.2": {
+        "slot": 22,
+        "watch": [
+          115,
+          134
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 148,
+        "omissions": {
+          "red3.1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 136,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "neutral3": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 136,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red3.1 + neutral3": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 124,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 136
+          }
+        },
+        "neutral_preparation_actual_losses": 0,
+        "previous_blue_omitted": {
+          "watched_before_after": [
+            "written",
+            "refused"
+          ],
+          "restored_pairs": 0,
+          "restored_the_watch": false,
+          "lost_pairs_on_this_tape": 292
+        }
+      },
+      "blue3": {
+        "slot": 24,
+        "watch": [
+          103,
+          146
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 160,
+        "omissions": {
+          "blue2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 148,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red3.2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 148,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 156
+          },
+          "blue2 + red3.2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 136,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 308
+          }
+        },
+        "other_source_keeps_its_loss_under_own_omission": {
+          "earlier_loss": "red3.2",
+          "watch_from_omitted_own_source": [
+            61,
+            104
+          ],
+          "before_after": [
+            "written",
+            "refused"
+          ]
+        }
+      }
+    },
+    "red_slots": [
+      5,
+      8,
+      12,
+      15,
+      19,
+      22
+    ],
+    "blue_slots": [
+      10,
+      17,
+      24
+    ]
+  },
+  "early_blue_double": {
+    "physical_order": [
+      "seed double",
+      "first preparation",
+      "second preparation",
+      "red1 first double",
+      "red1.1",
+      "neutral1",
+      "red1 second double",
+      "red1.2",
+      "blue1 double",
+      "blue1",
+      "red2 first double",
+      "red2.1",
+      "neutral2",
+      "red2 second double",
+      "blue2 double",
+      "red2.2",
+      "blue2",
+      "red3 first double",
+      "red3.1",
+      "neutral3",
+      "red3 second double",
+      "red3.2",
+      "blue3 double",
+      "blue3"
+    ],
+    "returns": {
+      "red1.1": {
+        "slot": 5,
+        "watch": [
+          7,
+          32
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 40
+      },
+      "red1.2": {
+        "slot": 8,
+        "watch": [
+          31,
+          50
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 60,
+        "omissions": {
+          "red1.1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 48,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "neutral1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 48,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red1.1 + neutral1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 36,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 48
+          }
+        },
+        "neutral_preparation_actual_losses": 0
+      },
+      "blue1": {
+        "slot": 10,
+        "watch": [
+          13,
+          62
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 72
+      },
+      "red2.1": {
+        "slot": 12,
+        "watch": [
+          49,
+          74
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 84,
+        "omissions": {
+          "red1.2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 72,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "blue1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 72,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red1.2 + blue1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 60,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 76
+          }
+        },
+        "other_source_keeps_its_loss_under_own_omission": {
+          "earlier_loss": "blue1",
+          "watch_from_omitted_own_source": [
+            31,
+            50
+          ],
+          "before_after": [
+            "written",
+            "refused"
+          ]
+        }
+      },
+      "red2.2": {
+        "slot": 16,
+        "watch": [
+          73,
+          92
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 112,
+        "omissions": {
+          "red2.1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 100,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "neutral2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 100,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red2.1 + neutral2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 88,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 100
+          }
+        },
+        "neutral_preparation_actual_losses": 0,
+        "previous_blue_omitted": {
+          "watched_before_after": [
+            "written",
+            "refused"
+          ],
+          "restored_pairs": 0,
+          "restored_the_watch": false,
+          "lost_pairs_on_this_tape": 220
+        }
+      },
+      "blue2": {
+        "slot": 17,
+        "watch": [
+          61,
+          104
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 116,
+        "omissions": {
+          "blue1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 104,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red2.2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 104,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 112
+          },
+          "blue1 + red2.2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 92,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 220
+          }
+        },
+        "other_source_keeps_its_loss_under_own_omission": {
+          "earlier_loss": "red2.2",
+          "watch_from_omitted_own_source": [
+            13,
+            62
+          ],
+          "before_after": [
+            "written",
+            "refused"
+          ]
+        }
+      },
+      "red3.1": {
+        "slot": 19,
+        "watch": [
+          91,
+          116
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 128,
+        "omissions": {
+          "red2.2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 116,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "blue2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 116,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red2.2 + blue2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 104,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 120
+          }
+        },
+        "other_source_keeps_its_loss_under_own_omission": {
+          "earlier_loss": "blue2",
+          "watch_from_omitted_own_source": [
+            73,
+            92
+          ],
+          "before_after": [
+            "written",
+            "refused"
+          ]
+        }
+      },
+      "red3.2": {
+        "slot": 22,
+        "watch": [
+          115,
+          134
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 148,
+        "omissions": {
+          "red3.1": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 136,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "neutral3": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 136,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red3.1 + neutral3": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 124,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 136
+          }
+        },
+        "neutral_preparation_actual_losses": 0,
+        "previous_blue_omitted": {
+          "watched_before_after": [
+            "written",
+            "refused"
+          ],
+          "restored_pairs": 0,
+          "restored_the_watch": false,
+          "lost_pairs_on_this_tape": 292
+        }
+      },
+      "blue3": {
+        "slot": 24,
+        "watch": [
+          103,
+          146
+        ],
+        "actual_before_after": [
+          "written",
+          "refused"
+        ],
+        "actual_lost_pairs": 160,
+        "omissions": {
+          "blue2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 148,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 0
+          },
+          "red3.2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 148,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 156
+          },
+          "blue2 + red3.2": {
+            "watched_before_after": [
+              "written",
+              "written"
+            ],
+            "restored_pairs": 136,
+            "restored_the_watch": true,
+            "lost_pairs_on_this_tape": 308
+          }
+        },
+        "other_source_keeps_its_loss_under_own_omission": {
+          "earlier_loss": "red3.2",
+          "watch_from_omitted_own_source": [
+            61,
+            104
+          ],
+          "before_after": [
+            "written",
+            "refused"
+          ]
+        }
+      }
+    },
+    "red_slots": [
+      5,
+      8,
+      12,
+      16,
+      19,
+      22
+    ],
+    "blue_slots": [
+      10,
+      17,
+      24
+    ],
+    "final_equality": {
+      "available_names": 104,
+      "physical_knots": 25,
+      "whole_relations_equal_on_identical_names": true,
+      "unordered_physical_rosters_equal": true
+    }
+  }
+}

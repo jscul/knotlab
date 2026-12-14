@@ -2,7 +2,8 @@
 
 **Healed, almost always, once the change has been tested.** Withhold a birth together with everything built from its
 six and replay the rest. A division stays unmade on that replay while one of its separated sides is still idle; once
-every side has had a birth of its own, the replay makes the same division in all but 4 of 421 cases. Those four are
+every side has had a birth of its own, the replay makes the same division in all but 4 of 421 cases (7 of 427 with the
+comparisons that stopped at the size limit completed, per the referee). Those four are
 genuinely kept and their kept sets keep growing. Three of them set a whole six of old names apart. The wider spread of
 later differences under this test is not the inheritance of a division: withholding a birth that divides nothing
 spreads at least as far as withholding a loss.
@@ -43,14 +44,15 @@ spectator sixes of the previous study's one-odd family, where withholding leaves
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt · kept or healed under withholding with users | **Status:** Successful | Healing is the rule once a side acts; 4 of 421 kept, with growing kept sets |
+| This attempt · kept or healed under withholding with users | **Status:** Successful, refereed with fixes | Healing is the rule once a side acts; 7 of 427 kept |
 | Local direction · withholding with users as a test of inheritance | Retire as that test; keep to find kept kinds | Its spread is as large for births that divide nothing |
 | Broader exploration · what "depending on what came before" should mean | Searching | Single, switched and with-users tests all fail to show inheritance of one division |
 | G5 Dynamics and G17 Typical and rare meeting patterns | Capability gained | Kept divisions are rare and mostly whole sixes set apart |
 
-**Referee pending.** An independent referee (R1, [brief](referee-R1/brief.md)) is checking the instrument, the proof,
-the kept fractions and the control on the [named histories](results/tapes/). Until it reports, the counts are internal
-computations and the proof an internal proof.
+**Referee: confirmed with fixes** ([report](referee-R1/report.md); [what changed](results.md#referee-r1-confirmed-with-fixes)).
+Uncensored, 7 of 427 losses stay directly kept once every side has acted, all to the end of their tapes. The healing
+proof holds per label only. The control survives a one-to-one match, and with the birth kept and only its users
+withheld, most of the later restored losses remain, so the spread is mostly the builders'.
 
 The study leaves open whether the four kept kinds stay kept for ever with positive probability, and how much of their
 keeping is the withheld birth's own restriction rather than the absence of its builders. Broader exploration has not

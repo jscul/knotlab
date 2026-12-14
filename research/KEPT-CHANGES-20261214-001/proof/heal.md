@@ -4,9 +4,17 @@
 is mixed, seen by the rest of its part only through its parity at one total. Let *h* pay *t*₁ with a name *y* outside *T*,
 so that in fact *T* is shortened to the opposite pair *O* = {*t*₂, *t*₃}, which separates. Withhold *h* together with every
 later birth that uses a name issued by a withheld birth (the [instrument](../instrument.md)). Then from the birth that
-redeems *O* on, no pair of the direct kept set has a name of *O*'s label. If *h* releases no other pair, the direct kept
-set is then empty for ever. If *h* crosses two ordinary triples and releases two pairs, it empties at the redemption of
-the second. Before the redemption it is generally not empty, and it never empties if *O* is never redeemed.
+redeems *O* on, no pair of the direct kept set has a name of *O*'s label.
+
+**Correction after the referee (R1).** As first written, the claim went on: "If *h* releases no other pair, the direct
+kept set is then empty for ever. If *h* crosses two ordinary triples and releases two pairs, it empties at the redemption
+of the second. Before the redemption it is generally not empty, and it never empties if *O* is never redeemed." Only the
+per-label statement above is proved. The referee found reachable counterexamples to the rest: when *y* is an arbitrary
+outside name, *h* can also set an old six apart, and redeeming the only released pair then leaves direct pairs between
+the other labels (seed 110, birth 478: 144 remain after the redemption at birth 611); a two-pair release can empty at the
+first redemption; and an unredeemed pair can lose its last common partner to the withheld births. What does hold: if *h*
+is a cross between two ordinary mixed groups, the direct kept set is empty by the last redemption of a released pair
+([referee report](../referee-R1/report.md#where-the-healing-proof-holds)).
 
 **Proof.** Label the side of *O* by 1 and the other resulting part of *h* by 2. In fact *O* is a part of its own whose
 missing words are 01 and 10, so its only possible birth is the double (*t*₂, *t*₃). That birth uses no name issued by a
@@ -27,8 +35,8 @@ After the redemption the only label-1 common names are those of *V* and their la
 two pairs, the same argument applies to each at its own redemption). *V* is a part of its
 own both in fact and on the replay. Every later name of label 1 lies in a part descended from *V* on both tapes, since
 kept births act inside one part and parts never rejoin. So no label-1 common name ever shares a replay part with a
-label-2 name. So label 1 contributes no pair to the direct kept set from then on, and the set is empty once every
-released pair is redeemed. It empties by healing: a kept birth divides the labels on the replay. ∎
+label-2 name. So label 1 contributes no pair to the direct kept set from then on: a kept birth has divided that label
+from the others on the replay. ∎
 
 The advisor (Fable 5.2) pointed out the two-pair case and the never-redeemed case in its check of the design; both are taken into
 the claim above.

@@ -90,13 +90,39 @@ that divide nothing are needed for later losses more often (0.170 over 2,197 clo
 (0.098 over 2,234), and about twice as often in parts of 100 names or more. A transfer is read just after the later
 loss; whether it lasts after that loss's own sides act was not followed.
 
+## Referee (R1): confirmed with fixes
+
+An independent referee ([report](referee-R1/report.md), its own implementation) reproduced the recorded losses, the
+single-omission table, the 35 trajectory (20, 60 at birth 43, 480 at birth 83) and every count above on the completed
+comparisons. Its fixes, taken in here:
+
+* **Censored comparisons included.** Without the size limit, 1,238 losses have 240 later family births: directly kept
+  84.3%, 75.3% and 65.8% at 60, 120 and 240; 807 of 811 with a side idle and **7 of 427** with every side acted (the
+  three added cases are seed 106 births 14, 31 and 33). All seven stay directly kept to the end of their tapes, after 261
+  to 1,370 later family births. All 424 emptyings happen at kept births, also with labels kept on names the withheld
+  births consumed.
+* **The healing proof holds per label only.** Redeeming an ordinary released pair ends that pair's contribution (all 210
+  observed ordinary redemptions did), but the whole direct set can survive it when the birth also set something else
+  apart, can empty before the last redemption, and can empty with an idle pair. [The proof](proof/heal.md) now says so.
+* **The control survives a one-to-one match.** Pairing each loss with a birth that divides nothing in the same history
+  and part, of nearly the same size and at most 25 births apart: 819 pairs, 2.05 later restored losses per control birth
+  against 1.62 per loss, higher in all ten histories; under single withholding 258 against 115 over 1,086 pairs.
+* **Keeping the birth and withholding only its users** splits the later restored losses: of the 2,241 counted for
+  losses, 1,844 still occur with the loss itself kept and 397 disappear; for the controls 1,683 of 2,403 still occur and
+  720 disappear. So most of the spread comes from the withheld builders, and the part due to the withheld birth itself is
+  not larger for losses than for births that divide nothing. All four later losses of the 35 loss on the 83-birth tape
+  disappear when 35 is kept, so those are 35's own.
+* **Words.** "Transfer" in this study's instrument and tables means a later loss whose division the replay does not make
+  (a later loss the replay undoes). The glossary already uses "transfer" for a later birth passing on a word ruled out by
+  an earlier one; read this study's word in the narrower sense.
+
 ## The predictions
 
 | Prediction | Outcome |
 | --- | --- |
 | P1 literal 0.08–0.13, switched 0.13–0.22 | Held: 0.098 and 0.150 |
 | P2 whole kept above 80% at 60, directly kept under half | First half held (92.0%); second failed (84.5%), because of idle sides (the advisor predicted this failure at the design check) |
-| P3a ordinary releases heal at redemption | Proved, with the two-pair case added after the advisor's check; 401 of 402 |
+| P3a ordinary releases heal at redemption | Proved per label only; the whole-set statement failed (referee counterexamples); 401 of 402 |
 | P3b 35 directly kept through birth 83 | Held |
 | P4 deepest kept chain deeper than literal | Held (7–12 against 2–4), but weakly true by construction |
 | P5 directly kept lower at 240 than at 60 | Held (65.8% against 84.5%), but monotone by construction |

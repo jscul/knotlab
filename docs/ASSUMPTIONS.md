@@ -646,6 +646,7 @@ evidence: results and their status come from the records each entry links.
 | [A588](#a588--what-counts-as-coming-back-to-a-newly-released-six) | What counts as coming back to a newly released six | scaffold | Assumed |
 | [A589](#a589--counting-competing-losses-and-two-lines-that-renew-one-another) | Counting competing losses and two lines that renew one another | scaffold | Assumed |
 | [A590](#a590--where-a-prepared-part-is-counted-on-its-return) | Where a prepared part is counted on its return | scaffold | Assumed |
+| [A591](#a591--which-visit-between-losses-carries-earlier-work) | Which visit between losses carries earlier work | scaffold | Assumed |
 
 ## Entries
 
@@ -10547,4 +10548,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The [three estimates](../research/SMALL-RETURNS-20261213-001/decision.md) have separate scopes. Their prices are upper bounds used in the proof. No draw is steered by a price, a clock, a proposed role or the knowledge of an earlier cause. The [prescribed order](../research/SMALL-RETURNS-20261213-001/accounting/exchange.md) demonstrates possibility. Its selection is supplied.
 - **Challenge.** Charge all live earlier comparisons together on a visit made between losses. Allow any number of larger causes before returning. Compare two histories with the [same entire present](../research/SMALL-RETURNS-20261213-001/replay/check.md). The uniform legal-pair control already excludes an infinite line at any sizes.
 - **History.**
+  - 2026-12-13 · [Can a loss still act at a visit between losses?](../research/DELAYED-VISITS-20261213-001/decision.md). The part can first reach ten after arbitrarily many earlier losses. Three price inequalities admit delays in every daughter. Consecutive changes before useful visits remain open.
   - 2026-12-13 · [Can one cause continue through small prepared parts?](../research/SMALL-RETURNS-20261213-001/decision.md). Keep the timing of the observation open to challenge.
+
+### A591 · Which visit between losses carries earlier work
+
+**Assumed** · 2026-12-13 · scaffold
+
+- **Statement.** Retain the unchanged eight-name law and the two drawings of A525, the single omission on the actual inputs of A583 and the counts of A584, A587, A589 and A590. Lead with a uniform eligible first name and then a uniform legal partner. Test whole parts created after the earlier loss along each actual ancestry, including positive delay. Count the first qualifying visit on each ancestry per change of cause. Keep every competing use of the earlier comparison. Count a physical payment once even if it has several explanations. A missing input fails the test.
+- **Why.** A part may already hold work paid at an earlier stage. Its size when a loss is paid or immediately afterward need not show its size between losses.
+- **Rests on it.** [Conditional prices](../research/DELAYED-VISITS-20261213-001/bounds/proof.md) and [separate return tests](../research/DELAYED-VISITS-20261213-001/accounting/renew.md). Whole tens, parts through ten or through twelve, the indicated size and delay thresholds and the [named preparations](../research/DELAYED-VISITS-20261213-001/many/proof.md) are choices of tests. The proofs allow arbitrarily many past losses and charge only actual physical continuations for the causal claims. Accounting may overpay for the same return. No drawing reads an indicated price, a clock, a preferred ancestry or a comparison.
+- **Challenge.** Count one further loss before a small visit and retain both causes. Test larger initial parts at shorter delays and allow all bounded visits. Under uniform legal pairs the earlier extinction result holds without a visit restriction.
+- **History.**
+  - 2026-12-13 · [Can a loss still act at a visit between losses?](../research/DELAYED-VISITS-20261213-001/decision.md). An observed ten can carry unboundedly many different earlier losses. The frequency of such preparations does not follow from the count after reaching them.

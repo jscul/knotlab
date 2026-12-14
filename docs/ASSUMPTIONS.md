@@ -650,6 +650,7 @@ evidence: results and their status come from the records each entry links.
 | [A592](#a592--counting-the-earlier-causes-that-can-still-act) | Counting the earlier causes that can still act | scaffold | Assumed |
 | [A593](#a593--following-all-available-returns-from-one-fixed-loss) | Following all available returns from one fixed loss | scaffold | Assumed |
 | [A594](#a594--what-must-stay-the-same-when-testing-a-change-of-cause) | What must stay the same when testing a change of cause | scaffold | Assumed |
+| [A595](#a595--which-changes-of-cause-count-in-the-same-estimate) | Which changes of cause count in the same estimate | scaffold | Assumed |
 
 ## Entries
 
@@ -10599,4 +10600,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [The joint bound and physical tests](../research/AFTER-TWENTY-20261214-001/decision.md) use the selected start, observation ranges and named preparations. Prices are upper estimates for this drawing. A sufficient event pays for every required choice. It need not exhaust the possible histories.
 - **Challenge.** Include the other losses on twenty-two and look for a return through an unlisted cause. The largest size that could be needed is unknown. A different drawing needs another proof. Under uniform legal pairs the earlier extinction result stands.
 - **History.**
+  - 2026-12-14 · [Can one loss go on making causes?](../research/PAYING-TWENTY-TWO-20261214-001/decision.md). The all-count bound now includes all kinds through 22 together, 128 further marked kinds and several families with no upper size. The 75 remaining choices were tested separately with every causal intermediary allowed.
   - 2026-12-14 · [Can a loss survive by changing what carries it?](../research/AFTER-TWENTY-20261214-001/decision.md) An endless line would need repeated unlisted losses acting on at least twenty-two names. All 22 additional kinds tested fail the unrestricted mean test through 107 family births.
+
+### A595 · Which changes of cause count in the same estimate
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep the eight-name law and the drawing of A525, a uniform eligible first name then a uniform legal partner. Keep the literal single omissions and unused-copy test in A593 and the fixed loss at birth 35 from A594. For the joint bound choose every kind through 22 names, 128 further marked kinds and the stated larger families. For the separate search choose every one of the 75 undivided payments at the given 22 and all 325 next pairs. At each reached kind allow every later kind in the finite-count mean. The observations never select a draw.
+- **Why.** Two earlier losses can each explain the same later refusal. Counting that actual birth once preserves the distinction between many explanations and many independent chances to continue. Prices can overcount for an upper bound.
+- **Rests on it.** [Joint bound and physical tests](../research/PAYING-TWENTY-TWO-20261214-001/decision.md). The chosen prices and preparation routes are aids to the proofs. The number of transmitting kinds outside the estimate and the full chance of a continuing line remain open.
+- **Challenge.** Test every way a group in which two payments have already occurred can release a fresh six, keeping the earlier omission and intervening work. Look for another fixed count where the expected number of unused matching copies exceeds one, or pay their joint expense. Under uniform legal pairs the separate extinction theorem stands.
+- **History.**
+  - 2026-12-14 · [Can one loss go on making causes?](../research/PAYING-TWENTY-TWO-20261214-001/decision.md) A continuing line would have to revisit unlisted kinds in a bounded range beginning at 24. None of the 16 added kinds yields a witness through 142 family births.

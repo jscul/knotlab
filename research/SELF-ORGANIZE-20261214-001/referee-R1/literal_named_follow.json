@@ -1,0 +1,1279 @@
+{
+  "meaning": "a 1 in an outside word's row means there exists a filling of closure names with no satisfying filling of paid names",
+  "three_births_using_successive_products": {
+    "history_order": [
+      "AA",
+      "AB",
+      "BA",
+      "BB"
+    ],
+    "physically_paid_pairs": {
+      "AA": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          45
+        ],
+        [
+          20,
+          51
+        ],
+        [
+          52,
+          57
+        ]
+      ],
+      "AB": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          33
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          45
+        ],
+        [
+          20,
+          51
+        ],
+        [
+          52,
+          57
+        ]
+      ],
+      "BA": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          45
+        ],
+        [
+          20,
+          51
+        ],
+        [
+          52,
+          57
+        ]
+      ],
+      "BB": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          33
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          45
+        ],
+        [
+          20,
+          51
+        ],
+        [
+          52,
+          57
+        ]
+      ]
+    },
+    "whole_conjunction_and_reversed_name_validation": {
+      "histories": 4,
+      "menu_pairs_compared": 4512
+    },
+    "cuts": [
+      {
+        "live_names": 36,
+        "part_sizes": {
+          "AA": [
+            36
+          ],
+          "AB": [
+            36
+          ],
+          "BA": [
+            36
+          ],
+          "BB": [
+            36
+          ]
+        },
+        "histories_without_complete_menus": [],
+        "patterns": {
+          "1111": 630
+        },
+        "claim_checks": {
+          "L4_side_one": 506,
+          "L4_side_two": 506,
+          "L5_no_matching": 630,
+          "corollary_outside_both": 45,
+          "corollary_join_name_with_outside_partner": 39,
+          "L5_cross_closure_AND": 169
+        },
+        "violations": [],
+        "witnesses": {},
+        "paid_to_reach_cut": [
+          13,
+          19
+        ],
+        "unrenamed_pair_patterns_verified_by_physical_payment": {
+          "(22, 34)": "1111",
+          "(22, 46)": "1111"
+        },
+        "outside_missing_word_projection": {
+          "unpaid_names_outside_both_closures": [
+            5,
+            6,
+            7,
+            8,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "counts_by_history_pattern_as_even_and_odd": {
+            "0000": [
+              76,
+              80
+            ],
+            "1111": [
+              436,
+              432
+            ]
+          },
+          "different_outcomes_witnesses": {}
+        }
+      },
+      {
+        "live_names": 40,
+        "part_sizes": {
+          "AA": [
+            40
+          ],
+          "AB": [
+            40
+          ],
+          "BA": [
+            12,
+            28
+          ],
+          "BB": [
+            12,
+            28
+          ]
+        },
+        "histories_without_complete_menus": [],
+        "patterns": {
+          "1100": 336,
+          "1111": 444
+        },
+        "claim_checks": {
+          "L4_side_one": 756,
+          "L4_side_two": 702,
+          "L5_no_matching": 780,
+          "corollary_outside_both": 105,
+          "corollary_join_name_with_outside_partner": 60,
+          "corollary_join_descendant_with_outside_partner": 69,
+          "L5_cross_closure_AND": 156
+        },
+        "violations": [],
+        "witnesses": {
+          "any_changed_pair": {
+            "pair": [
+              5,
+              21
+            ],
+            "pattern": "1100"
+          },
+          "join_name_changed_partner": {
+            "pair": [
+              21,
+              46
+            ],
+            "pattern": "1100"
+          },
+          "join_descendant_changed_partner": {
+            "pair": [
+              21,
+              51
+            ],
+            "pattern": "1100"
+          }
+        },
+        "paid_to_reach_cut": [
+          14,
+          45
+        ],
+        "unrenamed_pair_patterns_verified_by_physical_payment": {
+          "(22, 34)": "1100",
+          "(22, 46)": "1100",
+          "(22, 51)": "1100",
+          "(46, 53)": "1111"
+        },
+        "outside_missing_word_projection": {
+          "unpaid_names_outside_both_closures": [
+            5,
+            6,
+            7,
+            8,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "counts_by_history_pattern_as_even_and_odd": {
+            "0000": [
+              3364,
+              3364
+            ],
+            "1111": [
+              13020,
+              13020
+            ]
+          },
+          "different_outcomes_witnesses": {}
+        }
+      },
+      {
+        "live_names": 44,
+        "part_sizes": {
+          "AA": [
+            44
+          ],
+          "AB": [
+            12,
+            32
+          ],
+          "BA": [
+            12,
+            32
+          ],
+          "BB": [
+            12,
+            12,
+            20
+          ]
+        },
+        "histories_without_complete_menus": [],
+        "patterns": {
+          "1000": 144,
+          "1010": 240,
+          "1100": 240,
+          "1111": 322
+        },
+        "claim_checks": {
+          "L4_side_one": 992,
+          "L4_side_two": 992,
+          "L5_no_matching": 946,
+          "corollary_outside_both": 190,
+          "corollary_join_name_with_outside_partner": 85,
+          "corollary_join_descendant_with_outside_partner": 154,
+          "L5_cross_closure_AND": 144
+        },
+        "violations": [],
+        "witnesses": {
+          "any_changed_pair": {
+            "pair": [
+              5,
+              21
+            ],
+            "pattern": "1100"
+          },
+          "one_or_three_histories": {
+            "pair": [
+              21,
+              33
+            ],
+            "pattern": "1000"
+          },
+          "join_name_changed_partner": {
+            "pair": [
+              21,
+              46
+            ],
+            "pattern": "1100"
+          },
+          "join_descendant_changed_partner": {
+            "pair": [
+              21,
+              52
+            ],
+            "pattern": "1100"
+          }
+        },
+        "paid_to_reach_cut": [
+          20,
+          51
+        ],
+        "unrenamed_pair_patterns_verified_by_physical_payment": {
+          "(22, 34)": "1000",
+          "(22, 46)": "1100",
+          "(34, 57)": "1010",
+          "(46, 53)": "1111",
+          "(46, 58)": "1111",
+          "(53, 58)": "1111"
+        },
+        "outside_missing_word_projection": {
+          "unpaid_names_outside_both_closures": [
+            5,
+            6,
+            7,
+            8,
+            46,
+            47,
+            48,
+            49,
+            50,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "counts_by_history_pattern_as_even_and_odd": {
+            "0000": [
+              133688,
+              133688
+            ],
+            "1110": [
+              390600,
+              0
+            ],
+            "1111": [
+              0,
+              390600
+            ]
+          },
+          "different_outcomes_witnesses": {
+            "1110": {
+              "outside_names_set_to_one": [
+                8,
+                50,
+                56,
+                62
+              ],
+              "missing_extensions": {
+                "AA": {
+                  "unpaid_names_set_to_one": [
+                    8,
+                    26,
+                    31,
+                    32,
+                    37,
+                    38,
+                    43,
+                    44,
+                    50,
+                    56,
+                    62
+                  ],
+                  "explicit_paid_fillings_all_rejected": 262144
+                },
+                "AB": {
+                  "unpaid_names_set_to_one": [
+                    8,
+                    25,
+                    26,
+                    31,
+                    32,
+                    38,
+                    43,
+                    44,
+                    50,
+                    56,
+                    62
+                  ],
+                  "explicit_paid_fillings_all_rejected": 262144
+                },
+                "BA": {
+                  "unpaid_names_set_to_one": [
+                    8,
+                    26,
+                    31,
+                    32,
+                    37,
+                    38,
+                    43,
+                    44,
+                    50,
+                    56,
+                    62
+                  ],
+                  "explicit_paid_fillings_all_rejected": 262144
+                },
+                "BB": null
+              }
+            }
+          }
+        }
+      },
+      {
+        "live_names": 48,
+        "part_sizes": {
+          "AA": [
+            48
+          ],
+          "AB": [
+            12,
+            36
+          ],
+          "BA": [
+            12,
+            36
+          ],
+          "BB": [
+            12,
+            12,
+            24
+          ]
+        },
+        "histories_without_complete_menus": [],
+        "patterns": {
+          "1000": 144,
+          "1010": 288,
+          "1100": 288,
+          "1111": 408
+        },
+        "claim_checks": {
+          "L4_side_one": 1260,
+          "L4_side_two": 1260,
+          "L5_no_matching": 1128,
+          "corollary_outside_both": 276,
+          "corollary_join_name_with_outside_partner": 105,
+          "corollary_join_descendant_with_outside_partner": 240,
+          "L5_cross_closure_AND": 144
+        },
+        "violations": [],
+        "witnesses": {
+          "any_changed_pair": {
+            "pair": [
+              5,
+              21
+            ],
+            "pattern": "1100"
+          },
+          "one_or_three_histories": {
+            "pair": [
+              21,
+              33
+            ],
+            "pattern": "1000"
+          },
+          "join_name_changed_partner": {
+            "pair": [
+              21,
+              46
+            ],
+            "pattern": "1100"
+          },
+          "join_descendant_changed_partner": {
+            "pair": [
+              21,
+              53
+            ],
+            "pattern": "1100"
+          }
+        },
+        "paid_to_reach_cut": [
+          52,
+          57
+        ],
+        "unrenamed_pair_patterns_verified_by_physical_payment": {
+          "(22, 34)": "1000",
+          "(22, 46)": "1100",
+          "(46, 53)": "1111",
+          "(46, 58)": "1111",
+          "(53, 58)": "1111",
+          "(58, 63)": "1111"
+        },
+        "outside_missing_word_projection": {
+          "unpaid_names_outside_both_closures": [
+            5,
+            6,
+            7,
+            8,
+            46,
+            47,
+            48,
+            49,
+            50,
+            53,
+            54,
+            55,
+            56,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "counts_by_history_pattern_as_even_and_odd": {
+            "0000": [
+              2920208,
+              2920208
+            ],
+            "1110": [
+              0,
+              5468400
+            ],
+            "1111": [
+              5468400,
+              0
+            ]
+          },
+          "different_outcomes_witnesses": {
+            "1110": {
+              "outside_names_set_to_one": [
+                8,
+                50,
+                56,
+                62,
+                68
+              ],
+              "missing_extensions": {
+                "AA": {
+                  "unpaid_names_set_to_one": [
+                    8,
+                    26,
+                    31,
+                    32,
+                    37,
+                    38,
+                    43,
+                    44,
+                    50,
+                    56,
+                    62,
+                    68
+                  ]
+                },
+                "AB": {
+                  "unpaid_names_set_to_one": [
+                    8,
+                    25,
+                    26,
+                    31,
+                    32,
+                    38,
+                    43,
+                    44,
+                    50,
+                    56,
+                    62,
+                    68
+                  ]
+                },
+                "BA": {
+                  "unpaid_names_set_to_one": [
+                    8,
+                    26,
+                    31,
+                    32,
+                    37,
+                    38,
+                    43,
+                    44,
+                    50,
+                    56,
+                    62,
+                    68
+                  ]
+                },
+                "BB": null
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "two_closure_joins_then_use_of_both_products": {
+    "history_order": [
+      "AA",
+      "AB",
+      "BA",
+      "BB"
+    ],
+    "physically_paid_pairs": {
+      "AA": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          45,
+          51
+        ]
+      ],
+      "AB": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          33
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          45,
+          51
+        ]
+      ],
+      "BA": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          45,
+          51
+        ]
+      ],
+      "BB": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          33
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          45,
+          51
+        ]
+      ]
+    },
+    "whole_conjunction_and_reversed_name_validation": {
+      "histories": 4,
+      "menu_pairs_compared": 3784
+    },
+    "cuts": [
+      {
+        "live_names": 36,
+        "part_sizes": {
+          "AA": [
+            36
+          ],
+          "AB": [
+            36
+          ],
+          "BA": [
+            36
+          ],
+          "BB": [
+            36
+          ]
+        },
+        "histories_without_complete_menus": [],
+        "patterns": {
+          "1111": 630
+        },
+        "claim_checks": {
+          "L4_side_one": 506,
+          "L4_side_two": 506,
+          "L5_no_matching": 630,
+          "corollary_outside_both": 45,
+          "corollary_join_name_with_outside_partner": 39,
+          "L5_cross_closure_AND": 169
+        },
+        "violations": [],
+        "witnesses": {},
+        "paid_to_reach_cut": [
+          13,
+          19
+        ],
+        "unrenamed_pair_patterns_verified_by_physical_payment": {
+          "(22, 34)": "1111",
+          "(22, 46)": "1111"
+        },
+        "outside_missing_word_projection": {
+          "unpaid_names_outside_both_closures": [
+            5,
+            6,
+            7,
+            8,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "counts_by_history_pattern_as_even_and_odd": {
+            "0000": [
+              76,
+              80
+            ],
+            "1111": [
+              436,
+              432
+            ]
+          },
+          "different_outcomes_witnesses": {}
+        }
+      },
+      {
+        "live_names": 40,
+        "part_sizes": {
+          "AA": [
+            40
+          ],
+          "AB": [
+            12,
+            28
+          ],
+          "BA": [
+            12,
+            28
+          ],
+          "BB": [
+            12,
+            12,
+            16
+          ]
+        },
+        "histories_without_complete_menus": [],
+        "patterns": {
+          "1000": 144,
+          "1010": 192,
+          "1100": 192,
+          "1111": 252
+        },
+        "claim_checks": {
+          "L4_side_one": 756,
+          "L4_side_two": 756,
+          "L5_no_matching": 780,
+          "corollary_outside_both": 120,
+          "corollary_join_name_with_outside_partner": 75,
+          "L5_cross_closure_AND": 144
+        },
+        "violations": [],
+        "witnesses": {
+          "any_changed_pair": {
+            "pair": [
+              5,
+              21
+            ],
+            "pattern": "1100"
+          },
+          "one_or_three_histories": {
+            "pair": [
+              21,
+              33
+            ],
+            "pattern": "1000"
+          },
+          "join_name_changed_partner": {
+            "pair": [
+              21,
+              45
+            ],
+            "pattern": "1100"
+          }
+        },
+        "paid_to_reach_cut": [
+          14,
+          20
+        ],
+        "unrenamed_pair_patterns_verified_by_physical_payment": {
+          "(22, 34)": "1000",
+          "(22, 46)": "1100",
+          "(46, 52)": "1111"
+        },
+        "outside_missing_word_projection": {
+          "unpaid_names_outside_both_closures": [
+            5,
+            6,
+            7,
+            8,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "counts_by_history_pattern_as_even_and_odd": {
+            "0000": [
+              5864,
+              5856
+            ],
+            "1110": [
+              0,
+              26912
+            ],
+            "1111": [
+              26904,
+              0
+            ]
+          },
+          "different_outcomes_witnesses": {
+            "1110": {
+              "outside_names_set_to_one": [
+                8,
+                50,
+                56
+              ],
+              "missing_extensions": {
+                "AA": {
+                  "unpaid_names_set_to_one": [
+                    8,
+                    26,
+                    31,
+                    32,
+                    37,
+                    38,
+                    43,
+                    44,
+                    50,
+                    56
+                  ]
+                },
+                "AB": {
+                  "unpaid_names_set_to_one": [
+                    8,
+                    25,
+                    26,
+                    31,
+                    32,
+                    38,
+                    43,
+                    44,
+                    50,
+                    56
+                  ]
+                },
+                "BA": {
+                  "unpaid_names_set_to_one": [
+                    8,
+                    26,
+                    31,
+                    32,
+                    37,
+                    38,
+                    43,
+                    44,
+                    50,
+                    56
+                  ]
+                },
+                "BB": null
+              }
+            }
+          }
+        }
+      },
+      {
+        "live_names": 44,
+        "part_sizes": {
+          "AA": [
+            44
+          ],
+          "AB": [
+            12,
+            32
+          ],
+          "BA": [
+            12,
+            32
+          ],
+          "BB": [
+            12,
+            12,
+            20
+          ]
+        },
+        "histories_without_complete_menus": [],
+        "patterns": {
+          "1000": 144,
+          "1010": 240,
+          "1100": 240,
+          "1111": 322
+        },
+        "claim_checks": {
+          "L4_side_one": 992,
+          "L4_side_two": 992,
+          "L5_no_matching": 946,
+          "corollary_outside_both": 190,
+          "corollary_join_name_with_outside_partner": 85,
+          "corollary_join_descendant_with_outside_partner": 99,
+          "L5_cross_closure_AND": 144
+        },
+        "violations": [],
+        "witnesses": {
+          "any_changed_pair": {
+            "pair": [
+              5,
+              21
+            ],
+            "pattern": "1100"
+          },
+          "one_or_three_histories": {
+            "pair": [
+              21,
+              33
+            ],
+            "pattern": "1000"
+          },
+          "join_name_changed_partner": {
+            "pair": [
+              21,
+              46
+            ],
+            "pattern": "1100"
+          },
+          "join_descendant_changed_partner": {
+            "pair": [
+              21,
+              57
+            ],
+            "pattern": "1100"
+          }
+        },
+        "paid_to_reach_cut": [
+          45,
+          51
+        ],
+        "unrenamed_pair_patterns_verified_by_physical_payment": {
+          "(22, 34)": "1000",
+          "(22, 46)": "1100",
+          "(46, 52)": "1111",
+          "(46, 57)": "1111",
+          "(52, 57)": "1111"
+        },
+        "outside_missing_word_projection": {
+          "unpaid_names_outside_both_closures": [
+            5,
+            6,
+            7,
+            8,
+            46,
+            47,
+            48,
+            49,
+            50,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "counts_by_history_pattern_as_even_and_odd": {
+            "0000": [
+              133688,
+              133688
+            ],
+            "1110": [
+              390600,
+              0
+            ],
+            "1111": [
+              0,
+              390600
+            ]
+          },
+          "different_outcomes_witnesses": {
+            "1110": {
+              "outside_names_set_to_one": [
+                8,
+                50,
+                56,
+                62
+              ],
+              "missing_extensions": {
+                "AA": {
+                  "unpaid_names_set_to_one": [
+                    8,
+                    26,
+                    31,
+                    32,
+                    37,
+                    38,
+                    43,
+                    44,
+                    50,
+                    56,
+                    62
+                  ],
+                  "explicit_paid_fillings_all_rejected": 262144
+                },
+                "AB": {
+                  "unpaid_names_set_to_one": [
+                    8,
+                    25,
+                    26,
+                    31,
+                    32,
+                    38,
+                    43,
+                    44,
+                    50,
+                    56,
+                    62
+                  ],
+                  "explicit_paid_fillings_all_rejected": 262144
+                },
+                "BA": {
+                  "unpaid_names_set_to_one": [
+                    8,
+                    26,
+                    31,
+                    32,
+                    37,
+                    38,
+                    43,
+                    44,
+                    50,
+                    56,
+                    62
+                  ],
+                  "explicit_paid_fillings_all_rejected": 262144
+                },
+                "BB": null
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "elapsed_seconds": 37.92279251595028
+}

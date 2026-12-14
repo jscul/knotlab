@@ -1,0 +1,38 @@
+# Why an agreement-only or disagreement-only pair is impossible
+
+This referee proof preserves the four-pattern conclusion of L5 for disjoint issued-six closures, coherent name matchings by contribution, and a common legally executable continuation. The outside partition may depend on both choices. The proof works with the whole finite history.
+
+## One closure
+
+Write the missing set as
+
+$$
+ I(s)\;O(o)\;[p(s)+p(o)=h],
+$$
+
+where multiplication of Boolean predicates means conjunction, addition in a parity equation is modulo two, and $s$ runs over the currently unpaid names in one closure. At issue, $I$ is the requirement that the new six is mixed. The old missing parity specifies the sum on the two paid names from the surviving old word alone. Testing both old completions gives $O$. A payment wholly inside updates only $I$ by the two-completion rule, including the mixing requirement on its new six. A payment wholly outside updates only $O$. A mixed payment universally forgets its inside name in $I$ and its outside name in $O$, and adds the new mixed six to the outside. Indeed the two required old assignments test each value of each paid name once. The total parity flips at each payment. These steps prove the display throughout a comparison. Varying births inside changes only the inside predicate and the parity offset. [Two-completion identity](../../EIGHT-MAKERS-20261211-001/proof/identities.md) · [Earlier referee's one-closure argument](../../SECOND-KIND-20261214-001/referee-R1/report.md)
+
+Let $m$ count the issuing knot and all knots born entirely inside this closure. **If $I$ is nonempty then it has a word with $p(s)=m\pmod{2}$.** In particular the possible values of $m+p(s)$ are either the singleton containing 0 or the set containing both 0 and 1.
+
+To prove this, postpone universal forgetting of the names spent in mixed payments to the end of the inside calculation. Each such name is used once. Universal forgetting commutes with subsequent inside updates because those updates require a conjunction on two completions of other names. Keep all of the deferred names $c$. Make an auxiliary holder with one parity rule $r$, on all the names $c$ and the two paid names of the original issuing knot. All ordinary holders are the physical knots inside the closure. The auxiliary holder is a proof device. Removing it leaves the ordinary knots connected. For a remaining word $s$, the augmented system is missing exactly when
+
+$$
+ I(s)\;[p(s)=m+1+r].
+$$
+
+For detail, hold $c$ fixed. The ordinary odd requirements permit every root input pair of parity $m+p(s)+p(c)$, by solving the parity equations in the connected ordinary system. An inside word qualifying for $I$ permits just this pair class, for **every** $c$. An additional allowed pair belongs to the opposite class and supplies a completion for the auxiliary holder at the displayed parity. The equivalence between the original unforgotten inside predicate and offering exactly its odd-equation class is the closed-set argument, or follows by induction from the primitive with its root pair exposed. The auxiliary holder asks for input-pair parity $r+p(c)$. These observations give the formula, including the universal quantifier over $c$. [Closed-set proof](../../SECOND-KIND-20261214-001/proof/interface.md)
+
+It suffices to prove that existence of a missing exterior word for $r=0$ implies existence for $r=1$. Use the block and holder tables from the complete-menu proof. Its reduction applies with an auxiliary pure parity. An odd total mismatch is soluble by exceptions exactly when one ordinary constant exception suffices. In any satisfying filling with several exceptional knots, choose an outermost exception in a spanning tree connecting them. The other exceptional knots lie in one component after it is removed, and their number is even. Linear parity filling in the remaining components permits that exception alone. The auxiliary holder has no constant exception to test. Thus the same missing-word equations apply. [Derivation of the tables](../../MANY-MAKERS-WIDTH-20261211-001/growth/proof.md#why-the-physical-menus-are-disjoint-complete-menus)
+
+For clarity, an ordinary holder's table on its exterior bits and incident auxiliary bits has even parity and excludes the zero row and at most one further row. A block on $d$ holders requires its $d$ incident bits to sum to $d-1$ modulo two. Root the incidence tree at the auxiliary holder. A message toward the root is the set of attainable values of the bit shared with the parent, allowing choices of every exterior bit below it. Existence for $r=0$ makes the required messages nonempty. Prove the following simultaneously from the leaves.
+
+- A block can send 0. Set each of its $d-1$ child-holder bits to 1.
+- An ordinary holder can send 1. Each child block offers 0. If the holder can send 0, any witnessing row has even weight and differs from the forbidden zero row. At least two other positions can therefore take value 1. Each can also take 0, either as a free exterior name or from a child block. To send 1, choose just one of these two positions to be 1 and set all others to 0. At most one of the two candidate rows can be the further exclusion. If 0 cannot be sent, nonemptiness already gives 1.
+
+Since deleting the auxiliary holder leaves the ordinary system connected, it belongs to a single block. It has no exterior names, and its sole incident bit must equal $1+r$ in the missing-word equations. Its block can send 0, so the augmented system has a missing word at $r=1$. This proves the asserted parity of some inside word. As a finite check, all inside payment choices up to permutations of surviving names from the same issue, through five inside births, and all subsequent universal deletions of subsets of the surviving names gave only the asserted parity whenever the predicate had a single parity. The proof supplies the all-size result. [Check](parity_search.py) · [Output](parity_depth5.json)
+
+## Two contributions
+
+Fix the second contribution's way. For a pair wholly outside the first closure, select any outside word that satisfies $O$ both before and after the two flips. Its outside parity is the same in both words. It witnesses legality exactly when the inside offers the required value of $m+p(s)$. That required value depends on the outside word and the outside knots since $h+m$ equals one plus the number of outside knots modulo two. The two alternatives of the first contribution thus give nested sets of eligible parities. Which alternative offers the larger set is independent of the second way, because the first closure's predicate is updated only by its own tape and the common list of payments at its names. This comparison can never reverse direction when the second way changes. Either matching pattern would reverse it. Interchanging the closures covers any pair wholly outside the second closure as well.
+
+The only other pair has one name in each closure. Using the first closure's display, it needs a one-name flip feasible in $I$ and a one-name flip feasible in $O$. Those conditions depend separately on the first and second ways. Orient the two feasible flips independently to satisfy the total parity. Legality is their conjunction. Such a pair can be legal in exactly one history and cannot be legal in exactly three. A pair outside both closures can be legal in exactly three, as the literal 18-birth example shows. The argument is unchanged if ordinary parts separate or the two contributions have since been joined. Overlapping or nested initial closures do not provide this independent comparison. [Literal example](joined_short.json)

@@ -1,0 +1,1113 @@
+{
+  "R_then_C": {
+    "rows": {
+      "opening 1": [
+        1,
+        2,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "opening 2": [
+        3,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "opening 3": [
+        4,
+        10,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "opening 4": [
+        5,
+        11,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "opening 5": [
+        6,
+        7,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "high B": [
+        33,
+        34,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "high D": [
+        35,
+        36,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "high side C": [
+        37,
+        38,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "high I": [
+        39,
+        40,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "high S": [
+        41,
+        42,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "high T": [
+        57,
+        58,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "high W": [
+        43,
+        59,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "high J": [
+        69,
+        75,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "first double inside D": [
+        45,
+        46,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "cross inside D": [
+        47,
+        87,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "shorten four supplier": [
+        93,
+        94,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "odd first double": [
+        99,
+        100,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "odd second double": [
+        101,
+        102,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116
+      ],
+      "odd cross": [
+        105,
+        111,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "require odd entrance": [
+        103,
+        106,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128
+      ],
+      "h": [
+        63,
+        60,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      "f": [
+        48,
+        95,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "redeem R pair": [
+        49,
+        50,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "double C triple": [
+        96,
+        97,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "g_R first double": [
+        141,
+        142,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158
+      ],
+      "g_R second double": [
+        143,
+        144,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "g_R": [
+        153,
+        159,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "g_C first double": [
+        147,
+        148,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176
+      ],
+      "g_C second double": [
+        149,
+        150,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182
+      ],
+      "g_C": [
+        171,
+        177,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188
+      ]
+    },
+    "raw_SAT_checks": {
+      "actual": 30,
+      "h": 29,
+      "f": 29,
+      "h + f": 28
+    },
+    "all_actual_births_pass_K1_K2_K3": true,
+    "released_twelve": [
+      [
+        48,
+        49,
+        50
+      ],
+      [
+        95,
+        96,
+        97,
+        98
+      ],
+      [
+        88,
+        89,
+        90,
+        91,
+        92
+      ]
+    ],
+    "initial_pair_released_by_f": [
+      49,
+      50
+    ],
+    "losses": {
+      "h": {
+        "slot": 21,
+        "watch": [
+          49,
+          51
+        ],
+        "actual": [
+          "written",
+          "refused"
+        ],
+        "actual_loss_count": 548,
+        "omissions": {}
+      },
+      "f": {
+        "slot": 22,
+        "watch": [
+          49,
+          96
+        ],
+        "actual": [
+          "written",
+          "refused"
+        ],
+        "actual_loss_count": 16,
+        "omissions": {
+          "h": {
+            "watch_before_after": [
+              "written",
+              "written"
+            ],
+            "restore_count": 16
+          }
+        }
+      },
+      "g_R": {
+        "slot": 27,
+        "watch": [
+          145,
+          154
+        ],
+        "actual": [
+          "written",
+          "refused"
+        ],
+        "actual_loss_count": 20,
+        "omissions": {
+          "h": {
+            "watch_before_after": [
+              "written",
+              "written"
+            ],
+            "restore_count": 20
+          },
+          "f": {
+            "watch_before_after": [
+              "written",
+              "refused"
+            ],
+            "restore_count": 0
+          },
+          "h + f": {
+            "watch_before_after": [
+              "written",
+              "written"
+            ],
+            "restore_count": 20
+          }
+        }
+      },
+      "g_C": {
+        "slot": 30,
+        "watch": [
+          151,
+          172
+        ],
+        "actual": [
+          "written",
+          "refused"
+        ],
+        "actual_loss_count": 20,
+        "omissions": {
+          "h": {
+            "watch_before_after": [
+              "written",
+              "refused"
+            ],
+            "restore_count": 0
+          },
+          "f": {
+            "watch_before_after": [
+              "written",
+              "written"
+            ],
+            "restore_count": 20
+          },
+          "h + f": {
+            "watch_before_after": [
+              "written",
+              "written"
+            ],
+            "restore_count": 20
+          }
+        }
+      }
+    },
+    "six_names": [
+      [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      [
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ]
+    ],
+    "daughter_entrance_parities": {
+      "actual": [
+        [
+          0,
+          0
+        ]
+      ],
+      "h": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h + f": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "both_watches_at_end": {
+      "actual": {
+        "g_R": "refused",
+        "g_C": "refused"
+      },
+      "h": {
+        "g_R": "written",
+        "g_C": "refused"
+      },
+      "f": {
+        "g_R": "refused",
+        "g_C": "written"
+      },
+      "h + f": {
+        "g_R": "written",
+        "g_C": "written"
+      }
+    },
+    "unused_h_and_f_receipt_names": [
+      [
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ]
+    ],
+    "fresh_controls_offered_at_end": {
+      "g_R": [
+        154,
+        165
+      ],
+      "g_C": [
+        172,
+        183
+      ]
+    },
+    "old_losses_at_preparation_payments": {
+      "redeem R pair": 0,
+      "double C triple": 0
+    }
+  },
+  "C_then_R": {
+    "rows": {
+      "opening 1": [
+        1,
+        2,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "opening 2": [
+        3,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "opening 3": [
+        4,
+        10,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "opening 4": [
+        5,
+        11,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "opening 5": [
+        6,
+        7,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "high B": [
+        33,
+        34,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "high D": [
+        35,
+        36,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "high side C": [
+        37,
+        38,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "high I": [
+        39,
+        40,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "high S": [
+        41,
+        42,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "high T": [
+        57,
+        58,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "high W": [
+        43,
+        59,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "high J": [
+        69,
+        75,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "first double inside D": [
+        45,
+        46,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "cross inside D": [
+        47,
+        87,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "shorten four supplier": [
+        93,
+        94,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "odd first double": [
+        99,
+        100,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "odd second double": [
+        101,
+        102,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116
+      ],
+      "odd cross": [
+        105,
+        111,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "require odd entrance": [
+        103,
+        106,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128
+      ],
+      "h": [
+        63,
+        60,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      "f": [
+        48,
+        95,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "redeem R pair": [
+        49,
+        50,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "double C triple": [
+        96,
+        97,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "g_C first double": [
+        147,
+        148,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176
+      ],
+      "g_C second double": [
+        149,
+        150,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182
+      ],
+      "g_C": [
+        171,
+        177,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188
+      ],
+      "g_R first double": [
+        141,
+        142,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158
+      ],
+      "g_R second double": [
+        143,
+        144,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "g_R": [
+        153,
+        159,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ]
+    },
+    "raw_SAT_checks": {
+      "actual": 30,
+      "h": 29,
+      "f": 29,
+      "h + f": 28
+    },
+    "all_actual_births_pass_K1_K2_K3": true,
+    "released_twelve": [
+      [
+        48,
+        49,
+        50
+      ],
+      [
+        95,
+        96,
+        97,
+        98
+      ],
+      [
+        88,
+        89,
+        90,
+        91,
+        92
+      ]
+    ],
+    "initial_pair_released_by_f": [
+      49,
+      50
+    ],
+    "losses": {
+      "h": {
+        "slot": 21,
+        "watch": [
+          49,
+          51
+        ],
+        "actual": [
+          "written",
+          "refused"
+        ],
+        "actual_loss_count": 548,
+        "omissions": {}
+      },
+      "f": {
+        "slot": 22,
+        "watch": [
+          49,
+          96
+        ],
+        "actual": [
+          "written",
+          "refused"
+        ],
+        "actual_loss_count": 16,
+        "omissions": {
+          "h": {
+            "watch_before_after": [
+              "written",
+              "written"
+            ],
+            "restore_count": 16
+          }
+        }
+      },
+      "g_R": {
+        "slot": 30,
+        "watch": [
+          145,
+          154
+        ],
+        "actual": [
+          "written",
+          "refused"
+        ],
+        "actual_loss_count": 20,
+        "omissions": {
+          "h": {
+            "watch_before_after": [
+              "written",
+              "written"
+            ],
+            "restore_count": 20
+          },
+          "f": {
+            "watch_before_after": [
+              "written",
+              "refused"
+            ],
+            "restore_count": 0
+          },
+          "h + f": {
+            "watch_before_after": [
+              "written",
+              "written"
+            ],
+            "restore_count": 20
+          }
+        }
+      },
+      "g_C": {
+        "slot": 27,
+        "watch": [
+          151,
+          172
+        ],
+        "actual": [
+          "written",
+          "refused"
+        ],
+        "actual_loss_count": 20,
+        "omissions": {
+          "h": {
+            "watch_before_after": [
+              "written",
+              "refused"
+            ],
+            "restore_count": 0
+          },
+          "f": {
+            "watch_before_after": [
+              "written",
+              "written"
+            ],
+            "restore_count": 20
+          },
+          "h + f": {
+            "watch_before_after": [
+              "written",
+              "written"
+            ],
+            "restore_count": 20
+          }
+        }
+      }
+    },
+    "six_names": [
+      [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      [
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ]
+    ],
+    "daughter_entrance_parities": {
+      "actual": [
+        [
+          0,
+          0
+        ]
+      ],
+      "h": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h + f": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "both_watches_at_end": {
+      "actual": {
+        "g_R": "refused",
+        "g_C": "refused"
+      },
+      "h": {
+        "g_R": "written",
+        "g_C": "refused"
+      },
+      "f": {
+        "g_R": "refused",
+        "g_C": "written"
+      },
+      "h + f": {
+        "g_R": "written",
+        "g_C": "written"
+      }
+    },
+    "unused_h_and_f_receipt_names": [
+      [
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ]
+    ],
+    "fresh_controls_offered_at_end": {
+      "g_R": [
+        154,
+        165
+      ],
+      "g_C": [
+        172,
+        183
+      ]
+    },
+    "old_losses_at_preparation_payments": {
+      "redeem R pair": 0,
+      "double C triple": 0
+    }
+  },
+  "same_whole_final_relation_on_original_names": true
+}

@@ -1,0 +1,9 @@
+**Standard statement.** From a twelve the expected sum of first-visit sizes in units of a ten, carrying the old or one new cause, is at most 24/5. A separate size estimate cannot contract, and multiple productive visits can be genuine on one record.
+
+**Nearest result.** [First visits with an unchanged cause](../../../research/CARRY-CAUSES-20261213-001/../DELAYED-VISITS-20261213-001/accounting/renew.md) allow arbitrary waiting. Here we also admit a genuine change before or at that first visit. Use [the same two-name test](../../../research/CARRY-CAUSES-20261213-001/instrument.md) and keep all other work and names in the replay. [Premises and checks](../../../research/CARRY-CAUSES-20261213-001/context.md).
+
+1. [Counting convention and calculation](../../../research/CARRY-CAUSES-20261213-001/bill/proof.md) · [Sharp estimate for the separated price](../../../research/CARRY-CAUSES-20261213-001/review/twelve.md) · [Independent finite calculation](../../../research/CARRY-CAUSES-20261213-001/review/bill.md) · [Delay estimate](../../../research/CARRY-CAUSES-20261213-001/tail/proof.md).
+2. [Real narrow divisions](../../../research/CARRY-CAUSES-20261213-001/review/thin.md) · [Two separately necessary effects on one tape](../../../research/CARRY-CAUSES-20261213-001/controlled/check.md).
+3. [Many competing first tens after a shared preparation](../../../research/CARRY-CAUSES-20261213-001/entry/proof.md) · [Independent check](../../../research/CARRY-CAUSES-20261213-001/review/entry.md).
+
+This accounts for all earlier work and competing draws. The price is allowed to count distinct surviving comparisons at the same visit. Physical payments are pooled for the actual link count. The lower bound on a price of 168/143 is an obstruction for separately maximized charges. It does not imply that any legal continuation earns this amount.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**744 current results** and 5 superseded ones, from 950 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**751 current results** and 5 superseded ones, from 951 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 305 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 312 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 950 epics with their closures
+- [Epics](#epics): all 951 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -718,6 +718,27 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-12 · A fixed preference can read and reuse a decision at later births without a saved phase** (`WHICH-CHOICE-20261212-001-D007`).
   All preferred ties permit a continuing record under this construction. Changing the last decision of a prefix changes a later choice and its reversal, with the distinction returning at indefinitely many later positions.
   [proof P001](proofs/WHICH-CHOICE-20261212-001P/WHICH-CHOICE-20261212-001P-P001_carried_choices/proof.md), [epic closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md)
+- **2026-12-13 · One loss before the first small visit** (`CARRY-CAUSES-20261213-001-D001`).
+  The total size price in units of a ten has mean at most 24/5. The separate size charges require 168/143 on a route back from a ten, using incompatible futures.
+  [proof P001](proofs/CARRY-CAUSES-20261213-001P/CARRY-CAUSES-20261213-001P-P001_intervening/proof.md), [epic closure](proofs/CARRY-CAUSES-20261213-001Z/CARRY-CAUSES-20261213-001Z-P001_synthesis/proof.md)
+- **2026-12-13 · Shared work in two later parts** (`CARRY-CAUSES-20261213-001-D002`).
+  The old loss and its successor can each be needed in a different daughter on one legal tape. The conditional number of productive visits can be arbitrarily large after a chosen preparation.
+  [proof P001](proofs/CARRY-CAUSES-20261213-001P/CARRY-CAUSES-20261213-001P-P001_intervening/proof.md), [epic closure](proofs/CARRY-CAUSES-20261213-001Z/CARRY-CAUSES-20261213-001Z-P001_synthesis/proof.md)
+- **2026-12-13 · Three older effects can be rebuilt** (`CARRY-CAUSES-20261213-001-D003`).
+  Three old losses separately restore the same twenty meetings. Their consequence can be used to make three replacements whose common later consequence survives the retirement of the older sources.
+  [proof P001](proofs/CARRY-CAUSES-20261213-001Q/CARRY-CAUSES-20261213-001Q-P001_replenish/proof.md), [epic closure](proofs/CARRY-CAUSES-20261213-001Z/CARRY-CAUSES-20261213-001Z-P001_synthesis/proof.md)
+- **2026-12-13 · A finite test for an endless succession** (`CARRY-CAUSES-20261213-001-D004`).
+  Survival has positive probability exactly when some reachable type gives more than one still unused copy of itself in expectation at a finite family rank. The probability can be approximated by rational bounds to any additive tolerance.
+  [proof P001](proofs/CARRY-CAUSES-20261213-001Q/CARRY-CAUSES-20261213-001Q-P001_replenish/proof.md), [epic closure](proofs/CARRY-CAUSES-20261213-001Z/CARRY-CAUSES-20261213-001Z-P001_synthesis/proof.md)
+- **2026-12-13 · Growth of the whole set of consequences** (`CARRY-CAUSES-20261213-001-D005`).
+  Both the mean and the individual count have growth exponents under uniform eligible first names then partners, with the latter positive almost surely on survival. A strict sublinear power bounds both.
+  [proof P001](proofs/CARRY-CAUSES-20261213-001Q/CARRY-CAUSES-20261213-001Q-P001_replenish/proof.md), [epic closure](proofs/CARRY-CAUSES-20261213-001Z/CARRY-CAUSES-20261213-001Z-P001_synthesis/proof.md)
+- **2026-12-13 · Offers before the draw and acceptances at different times** (`CARRY-CAUSES-20261213-001-D006`).
+  A finite test succeeds exactly when the mean number of currently qualifying offered returns is unbounded. Deciding when to count each unused copy separately gives the same sign criterion.
+  [proof P001](proofs/CARRY-CAUSES-20261213-001Q/CARRY-CAUSES-20261213-001Q-P001_replenish/proof.md), [epic closure](proofs/CARRY-CAUSES-20261213-001Z/CARRY-CAUSES-20261213-001Z-P001_synthesis/proof.md)
+- **2026-12-13 · Limits for the fourteen at birth 35** (`CARRY-CAUSES-20261213-001-D007`).
+  The mean stays below one through 387 services at one common cut and through 161 with separate observed acceptance times. At 44 a chosen history offers 144 qualifying returns while the unrestricted mean is below 38.07.
+  [proof P001](proofs/CARRY-CAUSES-20261213-001Q/CARRY-CAUSES-20261213-001Q-P001_replenish/proof.md), [epic closure](proofs/CARRY-CAUSES-20261213-001Z/CARRY-CAUSES-20261213-001Z-P001_synthesis/proof.md)
 - **2026-12-13 · Every direct successor of the advanced loss** (`COMPETING-RETURNS-20261213-001-D001`).
   The conditional mean count of all distinct later loss payments requiring this source is at least 9/23 and below 0.854427. Individual histories can have arbitrarily many such payments in each of three families.
   [proof P001](proofs/COMPETING-RETURNS-20261213-001P/COMPETING-RETURNS-20261213-001P-P001_successors/proof.md), [epic closure](proofs/COMPETING-RETURNS-20261213-001Z/COMPETING-RETURNS-20261213-001Z-P001_decision/proof.md)
@@ -3318,6 +3339,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-12 | Can one rule recover without being told that a birth intervened? (`UNANNOUNCED-BIRTH-20261212-001`) | [closure](proofs/UNANNOUNCED-BIRTH-20261212-001Z/UNANNOUNCED-BIRTH-20261212-001Z-P001_decision/proof.md) | [folder](research/UNANNOUNCED-BIRTH-20261212-001/) |
 | 2026-12-12 | Can one birth repeatedly change what untouched groups can do? (`UNTOUCHED-GROUPS-20261212-001`) | [closure](proofs/UNTOUCHED-GROUPS-20261212-001Z/UNTOUCHED-GROUPS-20261212-001Z-P001_decision/proof.md) | [folder](research/UNTOUCHED-GROUPS-20261212-001/) |
 | 2026-12-12 | Can growth pass on which choice it made? (`WHICH-CHOICE-20261212-001`) | [closure](proofs/WHICH-CHOICE-20261212-001Z/WHICH-CHOICE-20261212-001Z-P001_decision/proof.md) | [folder](research/WHICH-CHOICE-20261212-001/) |
+| 2026-12-13 | Can accumulated influence pay for its next renewal? (`CARRY-CAUSES-20261213-001`) | [closure](proofs/CARRY-CAUSES-20261213-001Z/CARRY-CAUSES-20261213-001Z-P001_synthesis/proof.md) | [folder](research/CARRY-CAUSES-20261213-001/) |
 | 2026-12-13 | Can competing losses and unequal returns keep one cause going? (`COMPETING-RETURNS-20261213-001`) | [closure](proofs/COMPETING-RETURNS-20261213-001Z/COMPETING-RETURNS-20261213-001Z-P001_decision/proof.md) | [folder](research/COMPETING-RETURNS-20261213-001/) |
 | 2026-12-13 | Can a loss still act at a visit between losses? (`DELAYED-VISITS-20261213-001`) | [closure](proofs/DELAYED-VISITS-20261213-001Z/DELAYED-VISITS-20261213-001Z-P001_decision/proof.md) | [folder](research/DELAYED-VISITS-20261213-001/) |
 | 2026-12-13 | Can one loss keep reaching new parts? (`FIRST-DEPARTURE-20261213-001`) | [closure](proofs/FIRST-DEPARTURE-20261213-001Z/FIRST-DEPARTURE-20261213-001Z-P001_decision/proof.md) | [folder](research/FIRST-DEPARTURE-20261213-001/) |

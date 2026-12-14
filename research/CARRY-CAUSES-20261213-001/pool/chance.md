@@ -1,0 +1,35 @@
+# Computing the chance of survival from a fixed loss
+
+**Result.** Given the named finite history through a source loss $h$ and a positive rational tolerance, two finite rational sums determine its survival probability to that tolerance. The algorithm takes uniform eligible first names and uniform legal partners, retaining every intervening payment in each single omission. It needs neither the bounded-size threshold nor an estimate of when to stop. [Finite reproduction test](../accumulation/finite.md) · [Population on survival](../accumulation/population.md)
+
+At global rank $N$ after $h$, enumerate the finite tree of actual named histories with their rational draw weights. In each prefix record $h$ and every later **distinct** loss reached from it by the literal tests. Let $A_N$ mean at least one of their receipts has never been spent. Let $D_N$ list the reached losses whose **entire postpayment family** has never been serviced. A loss belongs to the second list only while *all* its daughters remain untouched.
+
+For a type $X$ enumerate $j$ services of its whole fresh family. Let $g_{X,j}(s)=\mathbb E s^Z$, where $Z$ counts the strictly later reached copies of $X$ whose whole families are still unused after those services. This is an exactly computable rational polynomial. For each type on $D_N$, set
+$$
+c_N(X)=\max\Big(\{0\}\,\cup
+ \{1-s:1\le j\le N,\ 0<s<1,\ s\text{ rational of denominator at most }N,\ g_{X,j}(s)<s\}\Big).
+$$
+Iteration of the offspring polynomial from zero gives the embedded process's extinction probability in the limit. A qualifying $s$ bounds every iterate from above. Thus the fresh family survives with probability at least $1-s$. Maximizing over these finite choices selects one test from the observed prefix. It never counts the tests on a single family as independent.
+
+The two requested numbers are
+$$
+ L_N=\mathbb E\!\left[1-\prod_{e\in D_N}(1-c_N(X_e))\right],
+ \qquad U_N=\Pr(A_N).
+$$
+The empty product is one. Distinct wholly unused families in one prefix are disjoint. Creating a new loss inside an earlier family would have serviced it. Their future trials from these sources are independent conditional on the entire prefix, even when the explanations that reached them overlap. A successful trial gives an actual infinite line from $h$. Consequently $L_N\le p_h\le U_N$. Enumerating only the future of a chosen daughter, or multiplying chances for receipts whose families already acted, would lose this justification. [Type and family law](../accumulation/finite.md#why-the-fresh-starting-data-suffice)
+
+As a one-birth check, write $P$ for the global opening size and $m$ for the actual menu containing the source's six. The first global payment kills the only reached receipt exactly when it uses one of those six names. The omitted tape then lacks an input, so the payment cannot be a successor. Thus $U_1=1-[12-30/(m-1)]/P$, and $L_1=0$. This includes arbitrary outside work on that first draw.
+
+**Why the interval closes.** An empty set of untouched reached receipts is absorbing. Every previously reached single omission has already failed on the service of one of its receipt names, so none can supply a first later link. Each individual receipt is touched after finite time almost surely. There are finitely many births during that time, so each loss has finite direct offspring. On extinction only finitely many reached losses ever occur, and eventually every one of their receipts has been touched. Thus $\mathbf1_{A_N}$ decreases almost surely to the survival indicator.
+
+On survival the population proof supplies a fixed type $X$ with a successful finite self-reproduction test and unboundedly many wholly unused reached copies at every sufficiently late rank. In fact their number grows at least as a positive power. For its successful $j$, $g'_{X,j}(1)>1$ gives a rational $s<1$ with $g_{X,j}(s)<s$. Eventually the search always includes that same pair $j,s$. With $k$ such copies, the conditional failure product is at most $s^k$, which tends to zero. On extinction $D_N$ is eventually empty. Bounded convergence gives $L_N\to p_h$ as well. Taking the running maximum of lower bounds makes the reported intervals nested. Stop when their observed width is below the tolerance. All calculations at each rank are finite, and convergence proves termination on every input. No useful work bound or finite zero test follows. The same brackets can start from a specified *later* prefix by keeping its genuine reached history and then continuing the enumeration. Every attainable finite prefix has positive probability, so the almost-sure convergence persists under that conditioning. [Opening-cut control](criteria.md)
+
+## A specified positive growth exponent
+
+Write $\alpha$ for the almost sure limit of $\log(1+H_h(n))/\log n$, with $H_h(n)$ the cumulative reached count. For rational $q>0$ there is a uniform approximation **from below** to $\Pr(\alpha>q)$. In the calculation of $c_N(X)$ require the same $j$ also to pass the rational test
+$$
+  g'_{X,j}(1)>\prod_{i=0}^{j-1}\left(1+\frac{4q}{v_X+4i}\right),
+$$
+where $v_X$ is the initial size of the whole postpayment family. This strict test implies $\lambda_X/4>q$. Survival of its embedded reproduction makes $X$ recur. At recurrent occurrences the fixed-time reproduction proof for this type yields actual growth above $q$ almost surely. Conversely, on $\{\alpha>q\}$ the pathwise theorem supplies one recurrent bounded type with $\lambda_X/4>q$. It passes some finite strict test and has arbitrarily many wholly unused copies at every late rank. The same product therefore tends to one there. On the complement it is the **lower success bound** that tends to zero, since it is bounded by the conditional probability of $\{\alpha>q\}$ given the prefix. Averaging and taking running maxima gives the asserted lower approximation. [Finite rate test and pathwise theorem](../accumulation/rate.md)
+
+The unrestricted upper event $A_N$ still tends to *all* survival. It cannot distinguish slower survival from growth above $q$. If given the finite list of bounded types from which no $Y$ with $\lambda_Y/4>q$ is reachable (including the type itself), suppress later reached payments of those types as issuers, keeping every physical draw. Every true chain to a faster type avoids that list. Every infinite remaining line recurs at bounded types outside the list and therefore has a recurrent occurrence with forward exponent above $q$. The pathwise theorem then gives $\alpha>q$. Untouched receipts of this restricted process provide a convergent upper bound by the same finite-offspring argument. For each fixed $q$ such a finite list exists, so a machine with that list built in computes the probability for any given opening. This nonuniform existence leaves the list unidentified. At $q=0$ the explicit survival algorithm works directly, and at $q\ge1$ the strict event is empty. A two-sided procedure uniform in an arbitrary supplied positive $q$, or a test deciding equality at $q$, remains unproved here.

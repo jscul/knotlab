@@ -1,0 +1,516 @@
+\documentclass[11pt,letterpaper]{article}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\usepackage[margin=1in,headheight=15pt,headsep=18pt,footskip=34pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,microtype,fancyhdr,xcolor,enumitem}
+\usepackage{libertine}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[scale=.94]{sourcesanspro}
+\usepackage{inconsolata}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D36}
+\definecolor{teal}{HTML}{086455}
+\definecolor{muted}{HTML}{465D65}
+\definecolor{wash}{HTML}{ECF5F1}
+\hypersetup{colorlinks=true,allcolors=teal,pdftitle={When One Loss Causes Two},
+ pdfsubject={Spontaneous branching at every finite depth in a growing Boolean relation},
+ pdfauthor={John Cullen},pdfkeywords={Prespatial Labs, logical knot, random growth, counterfactual dependence}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{.3pt}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{teal}PRESPATIAL LABS}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}When One Loss Causes Two}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Working paper 1.0\quad / \quad 13 December 2026}
+\fancyfoot[R]{\footnotesize\sffamily\color{muted}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\heading}[2]{\newpage{\sffamily\bfseries\color{teal}\small #1\par}
+ {\sffamily\bfseries\color{ink}\LARGE #2\par}\smallskip}
+\newcommand{\sub}[1]{\par\medskip{\sffamily\bfseries\large\color{teal}#1}\par}
+\newcommand{\aside}[1]{\par\medskip\begingroup\setlength{\fboxsep}{10pt}%
+ \noindent\colorbox{wash}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par}
+\newcommand{\paper}{https://github.com/jscul/knotlab/tree/main/notes/when-one-loss-causes-two}
+\newcommand{\base}{https://github.com/jscul/knotlab/blob/743ad96df63e9f7f35f00c5594bbb670d53a5b3e/research}
+\newcommand{\source}[2]{\href{\base/#1}{#2}}
+\newcommand{\pay}[2]{\source{PAY-RETURNS-20261213-001/#1}{#2}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\ev}{E_6}
+\newcommand{\mix}{M}
+\newcommand{\logtwo}{\log_2}
+\newcommand{\law}{\source{EIGHT-MAKERS-20261211-001/proof/identities.md}{two-completion rule}}
+\begin{document}
+\color{ink}
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}PRESPATIAL LABS\hfill WORKING PAPER 1.0}
+\par\vspace{10pt}\hrule\vspace{18pt}
+{\sffamily\bfseries\fontsize{31}{35}\selectfont When One Loss Causes Two\par}
+{\sffamily\large Spontaneous branching at every finite depth in a growing Boolean relation\par}
+\vspace{10pt}
+{\sffamily\Large\bfseries John Cullen}\quad
+{\sffamily\color{muted}Prespatial Labs\quad / \quad 13 December 2026}
+
+\vspace{11pt}
+\textbf{Abstract.} Can losing one possibility make two later losses possible?
+In a growing system of binary constraints, a birth can rule out a future meeting
+between two names it leaves untouched. We hold the later births fixed and
+omit one earlier birth. If a lost meeting survives that replay, we can say
+exactly what difference the earlier birth made.
+
+Start with eight names. At each birth choose a first name uniformly, then a
+partner uniformly from those it may meet. With probability one, a single
+history contains full binary branching of these dependencies at every finite
+depth, infinitely often in disjoint families. Both children need the same
+earlier birth. This remains true when we require growth to spend two of
+each parent's six outputs after both children and before any grandchild.
+
+\sub{What would have been different without birth 14?}
+In one example, birth 14 rules out a meeting of names 45 and 51. Then two
+further meetings disappear. Neither uses any of the six names issued at birth 14.
+
+\begin{center}
+\begin{tabular}{@{}llcc@{}}
+\toprule
+& & \multicolumn{2}{c}{Can the pair meet? Before $\to$ after}\\
+\cmidrule(l){3-4}
+Birth & Pair watched & Actual history & Omit only birth 14\\
+\midrule
+17 & 55 and 94  & Yes $\to$ No & Yes $\to$ Yes\\
+20 & 49 and 112 & Yes $\to$ No & Yes $\to$ Yes\\
+\bottomrule
+\end{tabular}
+\end{center}
+The second comparison keeps birth 17. As a control, omit just birth 17
+instead of 14. The pair 49 and 112 still loses its meeting at birth 20.
+Both births 17 and 20 go on to have two children of their own. The \href{https://github.com/jscul/knotlab/blob/main/notes/when-one-loss-causes-two/replay.py}{standalone replay} checks three generations.
+
+\aside{\textbf{How far does one cause reach?} Every finite depth occurs somewhere
+in one random history. The starting birth can change with the depth. For the
+particular pattern proved here, every fixed start eventually fails. Whether a
+single loss can continue through other patterns remains open.}
+
+\vfill
+{\small\color{muted}John Cullen framed the question and directed the research. AI systems
+performed most proof work and internal review. OpenAI's Codex prepared this
+manuscript and replay. External review and formal verification remain open.\par}
+
+\heading{01 \enspace / \enspace THE LAW}{When two names can meet}
+
+A \emph{name} identifies a binary distinction. A \emph{word} assigns one letter,
+0 or 1, to each available name. A relation specifies which words are allowed.
+Call it a \emph{knot} when some word is allowed, some word is missing, and
+forgetting any one name leaves all words on the others possible. Forgetting
+means retaining a word if it has at least one allowed completion.
+
+The seed is a single knot on eight names. It allows a word if the number
+of ones is odd or if all eight letters agree. Its missing set $H$ consists of
+the 126 words of weights 2, 4 and 6. Throughout the paper, $\mix(U)$ means that
+$U$ contains both letters, and $p(U)$ is its parity. Letter sums are modulo two.
+
+\sub{One unchanged operation}
+Choose two available names, attach a copy of the same eight-name rule to
+them and six fresh names, then forget the two spent names. The birth is legal
+if the result remains a knot. Two names \emph{can meet} if this birth is legal.
+
+Let $z$ assign the untouched names and $U$ the new six. Write $H(z,a,b)$
+when the old word with the two chosen letters $a,b$ is missing. The new word
+is missing exactly when
+\[
+ H'(z,U)\quad\Longleftrightarrow\quad
+ \mix(U)\ \text{ and }\ H(z,a,b)\ \text{for both choices with }a+b=1+p(U).
+ \tag{1}
+\]
+Indeed, for a mixed $U$ the fresh knot allows just those two choices.
+For constant $U$ it allows a third with the other parity. All missing words
+have one parity, initially even, and (1) reverses it at each birth. Thus the
+three choices cannot all be missing. This proves the \law{} by induction.
+
+The all-zero word remains allowed. Fixed parity of missing words makes
+every one-name projection free, since its two lifts have opposite parities.
+Legality therefore reduces to $H'\ne\varnothing$. By (1), two names can meet
+exactly when two missing words differ on those two names alone.
+
+\sub{How we test an earlier cause}
+A \emph{loss} is a birth that removes a meeting between two surviving names.
+Write $h\to f$ if both births are losses and a pair lost at $f$ can meet both
+before and after $f$ in a legal replay omitting only $h$. Replay through $f$,
+keeping every other input, output name and birth order fixed. The inputs of
+$h$ remain available. Its outputs never appear. A replay requiring one of
+those outputs fails the test.
+
+\aside{\textbf{What the arrow means.} The earlier birth was necessary for that
+particular loss with the intervening choices held fixed. The test allows other
+necessary causes. It measures the effect of omitting a birth as a whole.}
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\sffamily\small},
+ loss/.style={rounded corners=3pt,fill=wash,text=teal,minimum width=1.1cm,
+ minimum height=.58cm,font=\sffamily\bfseries},link/.style={-{Stealth[length=4pt]},teal,semithick}]
+\node[loss,fill=teal,text=white] (a) at (0,0) {14};
+\node[loss] (b) at (2.3,.68) {17};
+\node[loss] (c) at (2.3,-.68) {20};
+\foreach \id/\yy in {24/1.05,27/.35,31/-.35,34/-1.05}
+  \node[loss] (d\id) at (4.6,\yy) {\id};
+\foreach \u/\v in {a/b,a/c,b/d24,b/d27,c/d31,c/d34}
+  \draw[link] (\u) -- (\v);
+\node[anchor=west,align=left,text=muted,text width=6.6cm] at (6,0)
+{Each number is a birth. Each arrow is a separate omission test.
+Birth 21 spends outputs of birth 14. Its presence prevents us from
+simply omitting birth 14 again when we test birth 24.};
+\end{tikzpicture}
+\end{center}
+
+\heading{02 \enspace / \enspace THE FIRST LOSS}{How one birth separates two choices}
+
+When $H$ is a product on disjoint groups, each factor has fixed parity.
+A two-letter change staying in $H$ must lie in a single factor. Equation (1)
+then leaves all other factors unchanged. We follow a factor with all its
+subsequent parts and call this its \emph{family}. All products below refer
+to missing words.
+
+Write $\ev$ for a separate six with all mixed even words. A separate pair
+whose words are $01,10$ produces exactly $\ev$ at its sole local birth by (1).
+For the numbered example, let birth $i$ issue names $6i+3,\ldots,6i+8$.
+From names 1 through 8 spend
+\[
+ (1,2),\quad (3,9),\quad (4,10),\quad (5,11),\quad (6,7).
+\]
+The first birth leaves two mixed sixes at one total parity. Each of the next
+three takes one name from each, so both remaining groups must stay mixed
+at both old orientations. The new sixes are mixed too. The last birth
+takes two names of the residual triple $(6,7,8)$. They must be opposite
+to keep the triple mixed in both orientations. Its output $Q$ is $\ev$.
+
+\sub{Nine local births beginning at any such six}
+Number each group internally from 1. Each entry gives the two spent names
+and the six issued. The last entry is the root loss, birth 14 in the example.
+\begin{center}
+\begin{tabular}{@{}rl@{\qquad}rl@{\qquad}rl@{}}
+\toprule
+1 & $Q_1,Q_2\to B$ & 4 & $B_1,B_2\to P$ & 7 & $B_5,P_3\to W$\\
+2 & $Q_3,Q_4\to D$ & 5 & $B_3,B_4\to S$ & 8 & $T_1,W_1\to J$\\
+3 & $Q_5,Q_6\to C$ & 6 & $P_1,P_2\to T$ & 9 & $S_1,P_4\to X$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Lowercase group letters denote parities. After row 3 the exact requirements
+are mixing of $B,C,D$ and
+\[
+ b+c+d=1,\qquad (b,c,d)\ne(1,1,1).
+\]
+Three odd outputs would permit three equal-letter input pairs, simultaneously
+constant in one backward choice. An even output ensures an opposite pair.
+
+\textbf{The selection.} Rows 4--8 allow either original $b$. Row 9 requires
+$b=1$ (calculation on page 4). Hence $c=d=0$, with independent $\ev$ factors
+on $C$ and $D$. Just before row 9 one can fix the outside at $b=0$ and use either
+$(c,d)=(0,1)$ or $(1,0)$. Choose the last five letters in each group mixed.
+Flipping $C_1,D_1$ then witnesses their meeting. Afterwards it is impossible.
+Omitting row 9 restores both parity choices with the same outside.
+
+\heading{03 \enspace / \enspace THE COMPARISON}{Why both children need the same birth}
+
+\textbf{Verifying the selection on page 3.} Set $z=B_6$ and
+$G=(P_4,P_5,P_6)$. After row 7 the part replacing $B$ requires $S,T,W$
+mixed and exactly
+\begin{align*}
+ b&=z+p(G)+s+t+w,\\
+ &\big(\mix(G)\ \text{or}\ t=0\big)\quad\text{and}\quad
+   \big(b=1\ \text{or}\ s=0\big).
+\end{align*}
+To see this, rows 4 and 5 require $p(P)=0$ or $s=0$ or $B_5\ne z$.
+Row 6 sets $p(P)=1+t+P_3+p(G)$ and requires $t=0$ or $\mix(P_3,G)$.
+Row 7 flips $B_5,P_3$ together at fixed sum $1+w$. In the orientation with
+$B_5=z$, the old identity $b=B_5+z+p(P)+s$ gives $p(P)=b+s$.
+Requiring both orientations gives exactly the two conditions above.
+
+Row 8 tries both values of $t$ and forces $G$ mixed. It leaves $S$, the
+two tails of $T,W$ and $J$ mixed, with total parity including $G,z$ equal to
+$b+1$. The condition $b=1$ or $s=0$ persists. Row 9 tries both values of
+$s$ and thus requires $b=1$. This suffices by keeping $P_5,P_6$ opposite,
+the tail of $S$ mixed and fitting the total with $z$. Both $b$ values work
+through row 8 by choosing $s=0$. This proves the
+\source{FREE-CAUSE-20261212-001/cost/proof.md}{nine-birth calculation}.
+
+\sub{Three births in each of the two sixes}
+Take $R=C$ and then $R=D$. Spend $(R_1,R_2)$ for $U$, $(R_3,R_4)$ for
+$V$, then $(U_1,V_1)$ for $F$. Write $r=R_5$, $z'=R_6$ and $q=p(R)$
+at entry. After the first two births the mixed $U,V$ satisfy
+\[
+ r+z'+u+v=q,\qquad uv=0\ \text{or}\ r\ne z'.
+\]
+Only two odd output parities could let both old pairs agree with a constant
+remainder. At $q=0$ the condition reduces to $uv=0$. The third birth tries
+both simultaneous orientations of $u,v$, forcing $u+v=1$ and $r\ne z'$.
+Writing $U^-,V^-$ for the remaining fives, we obtain a separate part
+\[
+ \mix(U^-)\mix(V^-)\mix(F),\qquad p(U^-)+p(V^-)+p(F)=0. \tag{2}
+\]
+
+Before that birth, $r,U_2$ can flip together with $v=0$ and the rest of
+$U$ mixed. Afterwards they are separate. With row 9 omitted choose $q=1$
+on the side being tested and $q=0$ on the other. At $q=1$ the guard is
+automatic. Both before and after, the same flip works with the other
+letters of the affected group mixed. For the second test the first side
+therefore retains its actual three births. Both losses have the same cause.
+
+\textbf{The first use of $X$.} The two children use none of $X$. Spend
+$X_1,X_2$ now. With the other four letters mixed, both old orientations
+work at a supported parity of $X$. This birth is legal. The two child
+comparisons that follow can each keep this use of $X$.
+
+\heading{04 \enspace / \enspace INDUCTION}{How the two children can branch again}
+
+Each child now has sixteen names in (2). Call its fives $A,B$ and its six
+outputs $W$. We need a comparison as well as an actual part. If we omit
+the birth that made this child, its spent names $\beta,\alpha$ return and
+$W$ disappears. At \emph{every actual setting outside the sixteen} the
+omission permits at least
+\[
+ \mix(\beta,A)\mix(\alpha,B),\qquad p(\beta,A)+p(\alpha,B)=1. \tag{3}
+\]
+This holds on page 4 since $r\ne z'$ fixes the combined sum at one before
+the third birth. Both orientations work, independently of the other side.
+
+\sub{Turning a five into another sixteen}
+Spend two disjoint pairs of $A$ for $U,V$, leaving one letter $s_A$.
+As before, both sixes must be mixed. The guard is $uv=0$, since two
+equal-letter pairs could both match the singleton. The total is
+$s_A+u+v+p(B)+p(W)=0$. Spending $(U_1,V_1)$ for $F$ forces $u+v=1$
+and gives (2) again. The watch $s_A,U_2$ works before at $v=0$ and
+fails afterwards by separation.
+
+In (3) the guard becomes $uv=0$ or $\beta\ne s_A$. For the two watched
+words after the birth, the lifted sum $u+v$ changes when $U_2$ flips.
+It is fixed across the two backward orientations within each word.
+Choose $\beta$ opposite $s_A$ in the word with sum zero. The other word
+has sum one and needs no such choice. The total on this side is unchanged
+by the watched flip. Keep the other mixed six fixed at the required parity.
+The same choice works before the birth by taking one backward orientation
+for both words. Repeat on $B$. In its comparison keep the first side at
+sum one. The singleton $s_A$ and restored letter $\beta$ can fit either
+required parity, and sum one already guarantees mixing. Thus both are
+direct links, even with the first side's births retained.
+
+\sub{Why other work does not erase the comparison}
+Let $t_A,t_B$ be the two sums like $u+v$. The old total gives
+$t_A+t_B+s_A+s_B+p(W)=0$. With both children made, $t_A=t_B=1$.
+If the first is omitted, the second still forces $t_B=1$. Every actual
+setting of the eight remaining names has $s_A+s_B+p(W)=0$, so it
+forces $t_A=1$ as well. This gives (3) for the first child with the whole
+second part intact. Exchanging sides proves the other case.
+
+Spend two names of $W$ as the seventh birth. Keeping its other four mixed
+suffices. This and all subsequent births outside a child preserve (3), since
+both backward orientations have actual outside settings. Induction now
+works in either order on the separate parts. Processing parents one level
+at a time reaches depth $d$ in $14+7(2^d-1)$ births from the seed.
+
+\aside{\textbf{Why the order matters.} Each parent loses a meeting, makes
+two children and has two outputs spent. When we test a grandchild, we
+omit the intervening child alone. Every earlier use remains in place.}
+
+\heading{05 \enspace / \enspace RANDOM GROWTH}{Which part of the order did we choose?}
+
+The construction so far prescribes an order. Now give every eligible name
+the same chance to be first and then choose uniformly among its legal
+partners. This weighting is a choice in the model. Giving equal weight to
+all legal pairs would be a different question.
+
+\sub{Two inputs from earlier proofs}
+\textbf{The available partners.} At every legal stage, the names divide into
+groups of size at least two. Within each group every pair can meet. No pair
+can meet across groups. We use this
+\source{MANY-MAKERS-WIDTH-20261211-001/growth/proof.md}{complete-menu theorem}
+for all legal stages, including those outside the prescribed example.
+
+The argument represents each spent name at the two knots that use it.
+Solving the odd parity equations leaves the constant exceptions to check.
+Splitting at knots whose removal separates the equations gives a tree of
+local parity tables, each with at most two excluded rows. Substitute every
+forced entry. In a remaining table any two positions can flip together.
+At arity at least four, there are at least four candidate pairs of rows and
+at most two exclusions. At arity three, losing both candidates would force
+a position. At arity two the two rows must remain. Joining these flips
+along the tree gives the complete menus. The cited proof establishes the
+reduction including the constant exceptions.
+
+\textbf{The supply of starts.} The
+\source{EIGHT-MAKERS-20261211-001/names/proof.md}{release theorem} proves
+that the seed and every separate opposite pair almost surely yield infinitely
+many further disjoint opposite pairs. It tracks mixed groups in one
+continuing family. A uniform positive chance of entering a persistent
+phase allows restarts. In that phase repeated shortenings release pairs.
+Their designation uses no future draws inside those pairs. This last
+property lets us reserve a trial without selecting it for its outcome.
+
+\sub{From separated parts to random trials}
+Assign independent exponential clocks of rate one to available names.
+At a ring, draw the partner as above. The next first name is uniform.
+Clocks give an equivalent ordering and introduce no condition on the
+physical births. A family of $m$ names acts at rate $m$. At its next birth,
+a particular unordered pair in a menu of size $c$ has probability
+\[
+                         \frac{2}{m(c-1)}. \tag{4}
+\]
+Either end may ring. Because a product never permits a meeting between its
+parts, disjoint families can run on independent draws. The physical indices
+of their births are interleaved. A separate opposite pair acts at rate two
+until it issues $\ev$. That issue is the start of a trial.
+
+\heading{06 \enspace / \enspace TWO OBSERVATIONS}{What it costs to see both children}
+
+Count depth in links below the root. In both tests, require the nine
+opening births and the first seven births that give the two children and
+spend a pair of the root's outputs, in the exact slots shown. Use the first
+two outputs for this last pair. Count \emph{all} births of the family,
+including activity in parts no longer needed. The outside runs freely.
+
+\textbf{One order.} Continue counting that whole family. Require the exact
+level order, with the first five before the second, and with the same slots
+at every step. For depth $d\ge1$ there are $L=9+7(2^d-1)$ local births
+after issue, with $m_i=6+4i$ names at step $i$, starting at zero.
+By (4) each step costs between $2/[m_i(m_i-1)]$ and $2/m_i$. Summing
+negative logarithms gives a total cost of order $L\log L$, so the probability
+is $\exp[-\Theta(d\,2^d)]$.
+
+\sub{Separate orders after each group of seven}
+In the second test, after the seventh birth start observing the two new
+sixteens separately. Each must take its own next seven births in the form
+on page 5. Either five may go first. Allow any slots of the indicated
+kind. Count all births in that sixteen's family until its seventh, including
+any premature activity in its first child. Only then allow the next two
+children to proceed separately. Growth elsewhere can continue.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Local birth & 1 & 2 & 3 & 4 & 5 & 6 & 7\\
+\midrule
+All family names $m_i$ & 16 & 20 & 24 & 28 & 32 & 36 & 40\\
+Acting menu $c_i$ & 16 & 20 & 24 & 12 & 16 & 20 & 8\\
+Qualifying pairs $a_i$ & 20 & 3 & 36 & 10 & 3 & 36 & 15\\
+\bottomrule
+\end{tabular}
+\end{center}
+Two fives offer $2\binom52$ first pairs. The remaining three offer three,
+and the two sixes offer $6\cdot6$ crossings. The second five repeats this
+count without the choice of side. Any pair of the six old outputs works.
+After the first crossing the sixteen separates, leaving $28-16=12$.
+After the second, $40-32=8$ remain. The
+\pay{accounting/blocks.py}{menu check} verifies the sizes. Permuting slots within either five or
+a fresh six preserves the calculation on page 5.
+Thus for a later sixteen and for a whole depth-$d$ trial, respectively,
+\[
+ p=\prod_{i=1}^7\frac{2a_i}{m_i(c_i-1)}=\frac{9}{2864202880},
+ \qquad \Prob(\text{depth }d)=p_0\,p^{2^d-2}.
+\]
+Here $p_0$ pays for the first sixteen fixed births. The exponent counts the
+remaining parents. Even fixing all slots gives a positive constant per
+later parent, $1/11136020797440000$. The improvement to
+$\exp[-\Theta(2^d)]$ comes from allowing the orders to separate.
+
+\heading{07 \enspace / \enspace THE DEPTH THEOREM}{How far one random history gets}
+
+Let $D_1(n),D_2(n)$ be the largest depths completed by global birth $n$
+in the two tests on page 7. Count all starts where separate opposite pairs
+issue $\ev$. Use zero if none is complete. Almost surely,
+\begin{align*}
+ D_1(n)&=\logtwo\log n-\logtwo\log\log n+O(1),\\
+ D_2(n)&=\logtwo\log n+O(1).
+\end{align*}
+Unmarked logs are natural. These are bounds for the specified observations.
+Every success is also an example in unrestricted growth. In terms of
+the number of last-generation losses, separate orders improve the
+guaranteed scale from $\log n/\log\log n$ to $\log n$.
+
+\textbf{Upper bound.} Take $F(d)=d\,2^d$ or $2^d$ respectively. The trial
+probability lies between $e^{-CF(d)}$ and $e^{-cF(d)}$ for constants $C,c>0$.
+At most $n$ starts can occur by birth $n$. Conditioning at each possible
+start and summing gives an upper bound $ne^{-cF(d)}$, even for overlapping
+trials. At $n=2^j$ take the least $d$ with $cF(d)\ge3\log n$.
+These bounds sum, hence only finitely many such exceedances occur.
+
+\textbf{Enough independent trials.} By page 6 choose a finite clock time
+$T$ in which an opposite pair can release three disjoint pairs with
+probability $a>1/2$. On success designate two to repeat this construction
+and reserve the third for a trial. On failure designate none. Measure each
+interval from the pair's release and leave its future draws unexamined
+until needed. The number $Z_j$ designated in generation $j$ has independent
+offspring counts two or zero of mean $\mu=2a>1$. The martingale
+$Z_j/\mu^j$ has mean one and bounded second moments, since the expected
+squared increments are $\operatorname{Var}(Z_1)\mu^{-j-2}$ for $Z_0=1$.
+It converges almost surely and in $L^2$, with positive probability of a
+positive limit. The seed supplies infinitely many independent starts.
+Almost surely one succeeds. For $1<\rho<\mu$, eventually at least
+$\rho^j/2$ trials are reserved by $jT+O_\omega(1)$, since each successful
+designation supplies two children and one trial.
+
+\textbf{Enough time.} Take $d$ maximal with $F(d)\le\eta j$. Conditional
+on successful choices the mean duration, including issue, is at most
+$C'(1+2^d)$ by summing all required waiting times, even for separate
+families. The sizes determining rates are fixed within each test.
+Choose $\eta>0$ small enough that this mean is eventually below $j/2$
+and $C\eta<\log\rho$. By Markov's inequality each reserved trial succeeds
+within time $j$ with probability at least $e^{-C\eta j}/2$. Conditional on
+designations the chance all fail is eventually at most
+$\exp[-(\rho e^{-C\eta})^j/4]$, summable. Thus every late generation
+succeeds by $j(T+1)+O_\omega(1)$, on disjoint trials.
+
+Global birth $n$ occurs at $\frac14\log(n+2)+O_\omega(1)$ by summing
+independent waiting times of rates $8+4i$ with summable variances.
+Monotonicity between cutoffs gives $F(D_i(n))=\Theta(\log n)$ for the
+respective $F$. Inversion proves the two estimates. \hfill$\square$
+
+\heading{08 \enspace / \enspace SCOPE AND REPRODUCTION}{Every depth and one beginning}
+
+For each finite depth, the proof on page 8 supplies infinitely many
+occurrences in disjoint families in one history. Truncate deeper examples
+after the desired number of generations. Countably many depths can be
+covered simultaneously. The same reasoning gives no practical waiting
+time for a first example.
+
+\sub{What survives from one particular loss?}
+In the second test a later sixteen yields two further trials with probability
+$p$ and none otherwise. Starting from the two children, the expected number
+of still qualifying trials after $j$ further generations is $2(2p)^j$.
+Since $2p<1$, the chance that even one such line reaches generation $j$
+tends to zero. This includes choosing the line after seeing all the draws.
+The first test is stricter. Taking a countable union over possible starting
+births leaves probability zero for any infinite line of this tested kind.
+
+The legal level order on page 5 gives a single prescribed sequence with
+all finite depths. Its probability under the stated draws is zero. Other
+ways of losing a meeting could keep a line alive. The
+\pay{decision.md}{broader survival question} remains unresolved.
+
+\aside{\textbf{Interpretation.} Growth can create two later dependencies on one
+event, then repeat that relationship without a new rule. The two separated
+families never have to help each other. The proof leaves open whether
+continuing interaction can keep a particular cause productive.}
+
+\sub{Reproduce the finite evidence}
+Run \href{https://github.com/jscul/knotlab/blob/main/notes/when-one-loss-causes-two/replay.py}{\texttt{python3 replay.py}} with Python 3.9 or later.
+The script projects the allowed words over all four input choices. It checks
+the knot conditions at each actual and omitted stage, 14 direct links and
+seven first uses through birth 63. It tests possible partners for both ends
+of each specified pair. The first sixteen acting menu sizes are
+\[
+ 6,10,14,18,22,26,30,34,38,\ 6,10,14,\ 6,10,14,\ 28 .
+\]
+Using (4) with $m_i=6+4i$ from $i=0$ gives
+$p_0=1/10817811549395939093747510211802734375$.
+The replay verifies finite instances. Induction and probability arguments
+supply the unbounded statements.
+
+\sub{Proof record and attribution}
+{\small
+The public proofs give the \pay{returns/another.md}{two-child induction},
+\pay{accounting/occurrence.md}{depth estimates},
+\source{RENEW-CAUSES-20261213-001/escape/sharp.md}{clock construction} and
+\pay{first/occurrence_review.md}{internal check}. For the standard probability
+tools, see R. Durrett, \href{https://sites.math.duke.edu/~rtd/PTE/PTE5_011119.pdf}{\emph{Probability:
+Theory and Examples}}, 5th ed., chapters 2 and 4. The contribution here
+is to verify both dependencies through interleaved growth and compute the
+cost of recognizing them under a specified law. \href{\paper}{Source and citation files}.\par}
+\end{document}

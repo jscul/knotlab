@@ -645,6 +645,7 @@ evidence: results and their status come from the records each entry links.
 | [A587](#a587--when-several-earlier-losses-can-still-matter) | When several earlier losses can still matter | scaffold | Assumed |
 | [A588](#a588--what-counts-as-coming-back-to-a-newly-released-six) | What counts as coming back to a newly released six | scaffold | Assumed |
 | [A589](#a589--counting-competing-losses-and-two-lines-that-renew-one-another) | Counting competing losses and two lines that renew one another | scaffold | Assumed |
+| [A590](#a590--where-a-prepared-part-is-counted-on-its-return) | Where a prepared part is counted on its return | scaffold | Assumed |
 
 ## Entries
 
@@ -10534,4 +10535,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The [whole count](../research/COMPETING-RETURNS-20261213-001/accounting/raw.md) prices the actual prepared comparison. The [entry estimate](../research/COMPETING-RETURNS-20261213-001/accounting/iteration.md) includes specified trials and prefix-based nominations. The [departures bound](../research/COMPETING-RETURNS-20261213-001/accounting/departures.md) applies without nominations. In the [prescribed repetitions](../research/COMPETING-RETURNS-20261213-001/accounting/successive.md), negative controls concern designated earlier single omissions. Observing the same effect in several children can require different omitted words. Selected work, clocks used to count, and prices do not choose a random birth.
 - **Challenge.** Require simultaneous restoration, omit more than one payment, or allow a replacement doing the same work. The [control with both receipts still free](../research/COMPETING-RETURNS-20261213-001/replay/outer.md) gives a different answer with two omissions. Price repeated small visits that need no fresh six. Uniform legal pairs already rule out every infinite line.
 - **History.**
+  - 2026-12-13 · [Can one cause continue through small prepared parts?](../research/SMALL-RETURNS-20261213-001/decision.md). The whole part at a loss and the parts left to continue it give different decreasing bounds. A chosen return to ten can renew through a protected sixteen without encountering an independent six. A visit between losses need not be covered.
   - 2026-12-13 · [Can one loss keep producing more losses without a chosen order?](../research/COMPETING-RETURNS-20261213-001/decision.md). The choices of observation remain open to challenge.
+
+### A590 · Where a prepared part is counted on its return
+
+**Assumed** · 2026-12-13 · scaffold
+
+- **Statement.** Keep the eight-name law and both drawings of A525, the literal comparison of A583, and the counts of A584, A587 and A589. Lead with a uniform eligible first name and then a uniform legal partner. Observe (i) the whole part acting at a loss, (ii) each whole part left immediately by that loss through which a further loss may be reached, and (iii) a later loss on ten or twelve reached directly or through one change of cause. Count an actual returning payment once. Keep all other work on its named inputs. A missing input cannot restore a meeting. Include competitors chosen in hindsight.
+- **Why.** Growth can pay for the preparation before a part separates. The size at the next loss can differ from the size it inherits, and a small part visited between losses may be present at neither end.
+- **Rests on it.** The [three estimates](../research/SMALL-RETURNS-20261213-001/decision.md) have separate scopes. Their prices are upper bounds used in the proof. No draw is steered by a price, a clock, a proposed role or the knowledge of an earlier cause. The [prescribed order](../research/SMALL-RETURNS-20261213-001/accounting/exchange.md) demonstrates possibility. Its selection is supplied.
+- **Challenge.** Charge all live earlier comparisons together on a visit made between losses. Allow any number of larger causes before returning. Compare two histories with the [same entire present](../research/SMALL-RETURNS-20261213-001/replay/check.md). The uniform legal-pair control already excludes an infinite line at any sizes.
+- **History.**
+  - 2026-12-13 · [Can one cause continue through small prepared parts?](../research/SMALL-RETURNS-20261213-001/decision.md). Keep the timing of the observation open to challenge.

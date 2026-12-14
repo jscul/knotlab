@@ -648,6 +648,7 @@ evidence: results and their status come from the records each entry links.
 | [A590](#a590--where-a-prepared-part-is-counted-on-its-return) | Where a prepared part is counted on its return | scaffold | Assumed |
 | [A591](#a591--which-visit-between-losses-carries-earlier-work) | Which visit between losses carries earlier work | scaffold | Assumed |
 | [A592](#a592--counting-the-earlier-causes-that-can-still-act) | Counting the earlier causes that can still act | scaffold | Assumed |
+| [A593](#a593--following-all-available-returns-from-one-fixed-loss) | Following all available returns from one fixed loss | scaffold | Assumed |
 
 ## Entries
 
@@ -10573,4 +10574,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Two questions](../research/CARRY-CAUSES-20261213-001/instrument.md), [named controls](../research/CARRY-CAUSES-20261213-001/replay/bypass.md), [finite survival criterion](../research/CARRY-CAUSES-20261213-001/accumulation/finite.md) and [qualifying offers](../research/CARRY-CAUSES-20261213-001/accumulation/offers.md). The observer can use different acceptance times on disjoint unused families. It cannot inspect their future before claiming a fresh start. The survival event itself permits choosing a path in hindsight. Visit sizes, prepared histories, time of observation and which type to test are supplied. The auxiliary clock reproduces the drawing. It never steers the growth.
 - **Challenge.** Test another consequence besides single omission, or change the drawing. With uniform legal pairs, all lines die out almost surely. Counting a receipt as fresh after other work in its family requires a new justification.
 - **History.**
+  - 2026-12-14 · [Which later losses could still carry a line?](../research/OFFERED-RETURNS-20261214-001/decision.md). Birth 35 can still matter after a first copy expires. The all-rank estimate tracks changes of cause jointly through eighteen names and all 112 early kinds.
   - 2026-12-13 · [Can accumulated influence pay for its next renewal?](../research/CARRY-CAUSES-20261213-001/decision.md). One effect can be renewed by prescription. The existence of a qualifying finite test in the unrestricted drawing remains undecided.
+
+### A593 · Following all available returns from one fixed loss
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep the eight-name law, the first-name drawing of A525, and the physical single omissions and fresh-copy test of A592. Start with the fixed loss at birth 35 and follow both resulting parts. Count a legal pair once if drawing it now would give a reached loss of the required kind. Match the complete relation on the acting part and its paid pair under one common naming. Count a realized copy at the observation only when every resulting part has remained unused.
+- **Why.** An earlier comparison may still apply after the first copy has ceased to matter. Several older losses may explain one payment. The same physical record supplies all comparisons.
+- **Rests on it.** [Both tests](../research/OFFERED-RETURNS-20261214-001/decision.md) use a chosen start, one set of four family births to find candidates, named preparations, exact early tests and bounded upper estimates. The all-rank proof restricts which losses can pass the cause on. It permits any other legal birth. Charges can exceed actual counts and have no effect on the drawing.
+- **Challenge.** Allow every later kind as a cause, or retain the exact postpayment and omitted tables through a further service at 22 and 24. A different drawing needs its own estimate. Uniform legal pairs already give extinction.
+- **History.**
+  - 2026-12-14 · [Which later losses could still carry a line?](../research/OFFERED-RETURNS-20261214-001/decision.md) The first unpriced width is twenty. No tested kind has yet certified positive survival.

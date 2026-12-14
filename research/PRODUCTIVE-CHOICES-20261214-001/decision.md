@@ -70,3 +70,40 @@ With the ordinary visible names, a first third use of one name makes all exterio
 **Scaffolds:** Uniform first eligible name then uniform legal partner, named starting loss, role matching and prescribed examples. The changes of visibility and of the number of permitted uses are separate controls.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 tests deletion, and ORDER-FREE-20261210-001#2 tests recovering order. Neither tests whether a touched group can carry the next answer.
+
+## Final report as sent
+
+2026-12-14 15:50 PST
+
+**A product can help determine its next use, and the number of earlier choices that matter can grow without bound.** Under unrestricted random growth, every fixed finite example recurs almost surely in separate families. The [repeated comparisons we priced](https://github.com/jscul/knotlab/blob/main/research/PRODUCTIVE-CHOICES-20261214-001/continuation/proof.md) each end almost surely. Whether growth can organize an endless line another way remains open.
+
+The clearest case is [birth 22](https://github.com/jscul/knotlab/blob/main/research/PRODUCTIVE-CHOICES-20261214-001/replay/check.md). Two independently grown contributions determine which of four meetings can happen. Pay it and only one later vote is possible. Withhold it, keep the next twelve births identical, and **both votes can happen together**. The difference comes from which old names were spent. The six new names went unused.
+
+| Scope | Verdict | Why |
+|---|---|---|
+| Increasing dependence | **Successful** | [All 16 histories](https://github.com/jscul/knotlab/blob/main/research/PRODUCTIVE-CHOICES-20261214-001/replay/many.md) selected different winners from the same 16 proposals. Each answer remained usable after 200 births. |
+| Information beyond one bit | **Proved** | Two histories paid the same pair at 140 but allowed opposite answers at 266. For `k` earlier products, [later questions distinguish `k−1` bits](https://github.com/jscul/knotlab/blob/main/research/PRODUCTIVE-CHOICES-20261214-001/continuation/memory.md) beyond that common answer. |
+| Unrestricted reuse | **Limited** | [Five- and six-birth returns](https://github.com/jscul/knotlab/blob/main/research/PRODUCTIVE-CHOICES-20261214-001/rhythms/proof.md) can contribute without synchronized timing. Even allowing all six votes and both suppliers, the [direct comparison](https://github.com/jscul/knotlab/blob/main/research/PRODUCTIVE-CHOICES-20261214-001/continuation/partners.md) averages at most 5,184/7,475 continuing reports. |
+| Survival from birth 35 | **Open** | [The extinction bound covers more families](https://github.com/jscul/knotlab/blob/main/research/PRODUCTIVE-CHOICES-20261214-001/regenerate/proof.md). Births 49 and 50 both matter to the same return at 53. At 38 names, [204 of 703 choices](https://github.com/jscul/knotlab/blob/main/research/PRODUCTIVE-CHOICES-20261214-001/switch/review.md) defeat the old estimate collectively. |
+| One name held by three knots | **Blocked** | [No first third use passes](https://github.com/jscul/knotlab/blob/main/research/PRODUCTIVE-CHOICES-20261214-001/third/proof.md) with the original visible names. Changing visibility too gives four conditional readings and a further use. |
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+|---|---|---|---|---|---|
+| 1 | Can already used groups carry the next answer? | 3/3 — Barrier | 2/3 — Testable | After 98, spend one reporting name early → renewed dependence or exclusion of every single early use | Selected · deferred |
+| 2 | Reprice the 38-name part | 2/3 — Substantial | 3/3 — Ready | Follow the 204 choices → reusable bound or first unpaid case | Alternative |
+
+I’d choose #1 because keeping the reporting groups untouched is what made the probability bound work.
+
+**Corrections:** [One closed family has at most two nonempty readings. Four disjoint payments already give three for a union. The rival comparison’s ending rate averages 140/27 over 90 rivals just after 35 and 214/65 over 65 just before 49.](https://github.com/jscul/knotlab/blob/main/docs/CORRECTIONS.md)
+
+**Goals:** G5, G6, G17 and G18 advanced. G6 is active again. B456 records #1.
+
+**Assumptions:** [A599](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a599--what-a-product-decides-about-its-own-use) separates independent binding from the one-bit test.
+
+**Scaffolds:** We chose the comparisons and matched names. The probability results use a uniform eligible first name, then a uniform legal partner. No preference favored our proposals.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 test deletion and order recovery. Neither tests reuse after interruption.
+
+[Published record](https://github.com/jscul/knotlab/blob/main/research/PRODUCTIVE-CHOICES-20261214-001/decision.md) · All 61 research files matched. An unrelated local policy edit failed the workspace check. The committed policy passed.

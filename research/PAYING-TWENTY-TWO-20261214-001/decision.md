@@ -50,3 +50,42 @@
 **Scaffolds:** The drawing, starting loss, named preparations and observations. The prices select what is counted, never which birth occurs. [Uniform legal pairs](../FREE-CAUSE-20261212-001/turnover/pairs.md) still give extinction.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 tests deletion and ORDER-FREE-20261210-001#2 tests recovering birth order. Neither tests the repeated transmission of a fixed loss.
+
+## Final report as sent
+
+2026-12-14 11:08 PST
+
+**Survival from birth 35 remains open.** With a uniform eligible name followed by a uniform legal partner, we proved that an endless line would have to revisit [uncovered losses in a bounded range starting at 24 names](https://github.com/jscul/knotlab/blob/main/research/PAYING-TWENTY-TWO-20261214-001/price/escape.md). We don’t yet know the upper end.
+
+The [joint extinction proof](https://github.com/jscul/knotlab/blob/main/research/PAYING-TWENTY-TWO-20261214-001/price/extend.md) covers every kind through 22, 128 larger kinds and several families of unlimited size. [Size alone cannot give a uniform decrease](https://github.com/jscul/knotlab/blob/main/research/PAYING-TWENTY-TWO-20261214-001/price/size.md). What matters is which earlier restrictions can still change a meeting.
+
+**The clearest example is [35 → 49 → 50 → 53](https://github.com/jscul/knotlab/blob/main/research/PAYING-TWENTY-TWO-20261214-001/reaches/second/check.md).** Withholding either 49 or 50 restores all 20 meetings lost at 53. Withholding 35 alone restores none of them. Two earlier losses each mattered, and growth produced one fresh return.
+
+We exhausted [all 75 choices and 24,375 continuations](https://github.com/jscul/knotlab/blob/main/research/PAYING-TWENTY-TWO-20261214-001/reaches/check.md). Of those, 15,780 gave a loss needing 35. All 16 new kinds can reproduce. One can leave two fresh copies at 13 family births, but its mean there is below 0.149186. With every intervening kind allowed, [all 16 means stay below one through 142](https://github.com/jscul/knotlab/blob/main/research/PAYING-TWENTY-TWO-20261214-001/positive/later.md). At 143 the first upper bound becomes inconclusive.
+
+| Scope | Verdict | Why |
+|---|---|---|
+| Extinction through 22 | **Status:** Successful | All cases pass together with several unlimited families |
+| Survival from the 75 choices | **Status:** Partially successful | Two fresh copies, no qualifying mean through 142 |
+| Local approach · pricing by size alone | Retire | Two reachable preparations demand incompatible prices |
+| Broader question · survival from birth 35 | Searching | A first use can cause an immediate further loss |
+| G5 Dynamics and G17 Typical and rare meeting patterns | Capability gained | A surviving line must revisit bounded exceptions |
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+|---|---|---|---|---|---|
+| 1 | Count what the newly separated six can pass on | 3/3 — Barrier | 2/3 — Testable | Start at 49 and 50 → one reusable bound or an unpaid route | Selected · deferred |
+| 2 | Look for survival through the new returns | 2/3 — Substantial | 3/3 — Ready | Restart the 36 and 38 → a qualifying mean or the first inconclusive count | Alternative · deferred |
+
+I’d choose **#1** because [a second payment inside a six](https://github.com/jscul/knotlab/blob/main/research/PAYING-TWENTY-TWO-20261214-001/price/limit.md) lets its very next use pass the effect on. Looking a fixed number of births ahead misses that mechanism at large sizes. The replay gives us a direct test of whether the same bound can pay for overlapping causes. #2 has a ready test, but a negative result would cover only the counts checked.
+
+**Corrections:** None to earlier results.
+
+**Goals:** G5 and G17 advanced. B454 closed. B455 records #1.
+
+**Assumptions:** A595 records the drawing and observation limits.
+
+**Scaffolds:** We chose the starting history and test preparations. The estimates include competing draws.
+
+[Published record](https://github.com/jscul/knotlab/blob/main/research/PAYING-TWENTY-TWO-20261214-001/decision.md) verified. The proof and tracker checks passed. An unrelated local instruction edit failed one workspace check, which passed on the committed files.

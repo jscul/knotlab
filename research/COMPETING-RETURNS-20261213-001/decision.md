@@ -57,9 +57,9 @@ The [finite-branching theorem](review/occurrence.md) is ready to develop into a 
 
 2026-12-13 19:54 PST
 
-**One loss can keep producing new causes indefinitely in a chosen order. Whether it can do so with positive probability under uniform first names and then uniform legal partners remains open.** Under uniform legal pairs, every such line dies out almost surely.
+**One loss can keep producing new causes indefinitely in a chosen order. Whether it can do so with positive probability when growth draws an eligible name uniformly and then a legal partner uniformly remains open.** Under uniform legal pairs, every such line dies out almost surely.
 
-The clearest handoff is the [72-birth replay](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/replay/nested.md). At birth 68, withholding 46 restored the lost meeting. Withholding 42 left it refused. At birth 72, only withholding 68 worked among the three tested predecessors. All the comparisons stayed legal.
+The clearest handoff is in the [72-birth replay](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/replay/nested.md). At birth 68, withholding 46 restored the lost meeting. Withholding 42 left it refused. At birth 72, only withholding 68 worked among the three tested predecessors. All the comparisons stayed legal.
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
@@ -69,9 +69,9 @@ The clearest handoff is the [72-birth replay](https://github.com/jscul/knotlab/b
 | Broader question · Unrestricted survival | Searching | Small parts can return already prepared |
 | G5 Dynamics | Capability gained | A new loss can take over from its predecessor |
 
-**The two results meet at the same prepared group of 24.** A later payment can use two of eight names and release arbitrarily many groups prepared elsewhere in the same part. Its expected number of children grows with that preparation. Once we charge the preparation, the [tested cycle](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/accounting/successive.md#paying-the-complete-cycle) gives **under 0.276 expected returns per fresh start**. That rules out endless repetition of this cycle. Even a line that never releases a fresh six [must repeatedly leave the cases we can bound](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/accounting/departures.md).
+**The two results meet at the same prepared group of 24.** A later payment can use two of eight names and release arbitrarily many groups prepared elsewhere in the same part. Its expected number of children grows with that preparation. Once we charge the preparation, the [tested cycle](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/accounting/successive.md#paying-the-complete-cycle) gives **under 0.276 expected returns per fresh start**. Under the main drawing, that cycle and the tested two rhythms each die out almost surely. Even an infinite line that never releases a fresh six [must repeatedly leave the cases we can bound](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/accounting/departures.md).
 
-**Flagship paper:** The [finite-branching theorem](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/accounting/paper.md) is ready to develop. Almost surely every finite depth occurs at different starts under the main drawing. It still needs external proof review and a literature comparison. No manuscript was released.
+The [finite-branching theorem](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/accounting/paper.md) is ready to develop into a **flagship paper**. Almost surely every finite depth occurs at different starts under the main drawing. It still needs external proof review and a literature comparison. No manuscript was released.
 
 **Next step:** Research directions — selected: #1
 

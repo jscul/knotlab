@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**756 current results** and 5 superseded ones, from 952 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**762 current results** and 5 superseded ones, from 953 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 317 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 323 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 952 epics with their closures
+- [Epics](#epics): all 953 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -979,6 +979,24 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-13 · Erasing two possible causes in one outside payment** (`SMALL-RETURNS-20261213-001-D006`).
   The same later loss can need each of two earlier losses under separate single omissions. A payment outside the prepared ten can defeat both single omissions while preserving actual local permissions and the restoration on a joint omission.
   [proof P001](proofs/SMALL-RETURNS-20261213-001Q/SMALL-RETURNS-20261213-001Q-P001_omissions/proof.md), [epic closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-14 · All changes of cause through twenty have a common decreasing bound** (`AFTER-TWENTY-20261214-001-D001`).
+  Across all acting sizes through twenty, the earlier 112 kinds and nine further marks above twenty, expected next causal price is at most 999/1000 of the current price. Almost surely an endless line would need a positive fraction of its visits through some finite size M to be unlisted kinds on 22 to M names.
+  [proof P001](proofs/AFTER-TWENTY-20261214-001P/AFTER-TWENTY-20261214-001P-P001_next/proof.md), [epic closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · The same twenty and the same location of the six can retain zero or 44 uses** (`AFTER-TWENTY-20261214-001-D002`).
+  In each comparison one omission restores a meeting on 44 possible payments and the other does so on none. In one continuation 24 first choices lead to 52 further choices all requiring the original issuer even though none of those first losses did.
+  [proof P001](proofs/AFTER-TWENTY-20261214-001P/AFTER-TWENTY-20261214-001P-P001_next/proof.md), [epic closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · What an untouched six can still change inside an eight** (`AFTER-TWENTY-20261214-001-D003`).
+  Only the arms of a single restriction requiring one zero can carry further effects outside the eight, with one alternative attachment value per arm. Without that restriction no further effect is possible.
+  [proof P001](proofs/AFTER-TWENTY-20261214-001P/AFTER-TWENTY-20261214-001P-P001_next/proof.md), [epic closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Twenty-two additional reached kinds fail the survival test through 107 family births** (`AFTER-TWENTY-20261214-001-D004`).
+  With unrestricted changes of cause, each newly tested kind leaves fewer than one fresh self-copy in expectation at every fixed positive count through 107. Three pass the exclusion through 1024 and the earliest inconclusive ceiling at 108 is an upper estimate.
+  [proof P001](proofs/AFTER-TWENTY-20261214-001Q/AFTER-TWENTY-20261214-001Q-P001_repeat/proof.md), [epic closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Two fresh returns in thirteen births can depend on their order** (`AFTER-TWENTY-20261214-001-D005`).
+  A fresh source can yield two causally reached unused copies at family count 13, one through an essential different loss, but the mean there is below 0.034409. Reversing the order can preserve both physical copies and remove one causal link.
+  [proof P001](proofs/AFTER-TWENTY-20261214-001Q/AFTER-TWENTY-20261214-001Q-P001_repeat/proof.md), [epic closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A repeated release can make two direct copies and still fall short** (`AFTER-TWENTY-20261214-001-D006`).
+  Two direct unused copies occur on one tape at rank 33, with mean below 0.193472 allowing every later kind. A separate proof bounds changes of cause among the tested releases and three families with arbitrarily many sixes.
+  [proof P001](proofs/AFTER-TWENTY-20261214-001Q/AFTER-TWENTY-20261214-001Q-P001_repeat/proof.md), [epic closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md)
 - **2026-12-14 · An all-rank bound for genuine offers through eighteen and the 112 reached kinds** (`OFFERED-RETURNS-20261214-001-D001`).
   The union of the 112 kinds and every kind acting on at most eighteen admits a common expected price ratio of at most 99/100. Any infinite line must use other losses repeatedly in a bounded range beginning at twenty.
   [proof P001](proofs/OFFERED-RETURNS-20261214-001P/OFFERED-RETURNS-20261214-001P-P001_offers/proof.md), [epic closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md)
@@ -3363,5 +3381,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-13 | What can growth forget while keeping its permitted future? (`REMEMBER-CAUSES-20261213-001`) | [closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/REMEMBER-CAUSES-20261213-001/) |
 | 2026-12-13 | Can a usable cause replenish the next one? (`RENEW-CAUSES-20261213-001`) | [closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/RENEW-CAUSES-20261213-001/) |
 | 2026-12-13 | Can one cause continue through small prepared parts? (`SMALL-RETURNS-20261213-001`) | [closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md) | [folder](research/SMALL-RETURNS-20261213-001/) |
+| 2026-12-14 | Can a change of cause at twenty keep a loss alive? (`AFTER-TWENTY-20261214-001`) | [closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-TWENTY-20261214-001/) |
 | 2026-12-14 | Can one loss keep making new causes under unrestricted growth? (`OFFERED-RETURNS-20261214-001`) | [closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/OFFERED-RETURNS-20261214-001/) |
 

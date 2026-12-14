@@ -72,7 +72,7 @@ denominator and the skipped expansions) were taken in before publication.
 
 **Goals:** G5 and G17 checkpoint (obstruction learned); no goal change.
 
-**Assumptions:** A new entry records the closed set and the weightings as this study's scaffolds, and that the north
+**Assumptions:** A598 records the closed set and the weightings as this study's scaffolds, and that the north
 star asks for relations beyond one parity bit per level.
 
 **Scaffolds:** The closed set as the unit, the same-six weighting, the cross-root family and its inside chance, and the

@@ -52,11 +52,18 @@ emptying time are 25, 69 and 128 family births.
 | Other losses | 59 of 59 | 3 of 19 |
 
 A released pair is served at rate two against a family serving at its size, so it can wait hundreds of family births
-for its redemption. Once every side has acted, 4 of 421 losses are still directly kept. Those four keep growing: their
+for its redemption. Once every side has acted, 4 of 421 losses are still directly kept. Of the 421, 402 are pair
+releases, where healing at redemption is the proof of task 2 when the release is ordinary; the one kept pair release
+need not be ordinary, since its count 132 = 2 × 66 also fits a pair set apart as at birth 35. Of the 19 other losses with every side acted, 3 are kept; 59 more
+still had an idle side. "Acted" means one birth in a part of that label, which for a six leaves four of its old names
+untouched. The kept pair counts of the four grow: their
 direct sets at 60, 120 and 240 family births are 4,806, 17,658, 29,150 (birth 213 of seed 103, a six separated from a
 part of 614), 3,408, 10,704, 30,800 (birth 33 of seed 105, a six from 122), 2,226, 4,378, 7,164 (birth 135 of seed 106,
 a six from 82) and 432, 660, 2,496 (birth 89 of seed 110, a pair from 70). Three of the four separate a whole six of
-old names, the shape of the spectators of `PAYING-TWENTY-TWO-20261214-001/price/size.md`.
+old names, the shape of the spectators of `PAYING-TWENTY-TWO-20261214-001/price/size.md`. The counts are products of
+the two sides' common names, so they grow with the family even where the share of the other side still joined falls
+(for birth 213 of seed 103, about 95% at 60 and 90% at 240, by the advisor's factoring), and birth 33 of seed 105
+reaches 30,800 pairs with a single transfer.
 
 Under uniform legal pairs (seeds 201, 202) 99.1% are directly kept at 240, nearly all with a side idle: small parts
 almost never act under that weighting.
@@ -67,24 +74,28 @@ almost never act under that weighting.
 | --- | ---: | ---: | ---: |
 | Losses (uniform name) | 0.098 (2,234) | 0.150 (1,696) | 1.81 (1,231) |
 | Losses (uniform pairs) | 0.119 (540) | 0.214 (448) | 0.91 (582) |
-| Births that divide nothing (control, every fourth) | 0.165 (3,008) | not run | 2.34 (1,013) |
+| Births that divide nothing (control, every fourth) | 0.170 (2,197) | not run | 2.34 (1,013) |
 
 Of the 1.81 transfers per loss, 0.115 fall before the loss's six is first used, where withholding with users coincides
 with single withholding, and 1.69 after it. Deepest chains per history (uniform name): literal 2 to 4, switched 3 to 4,
 transfers 7 to 12.
 
 The control decides the reading. Withholding a birth that divides nothing, with its users, changes later divisions
-**more** often than withholding a loss. So transfers measure how far the removal of a birth and its builders spreads
-through later divisions, not the inheritance of a division. Under single withholding too, births that divide nothing
-are needed for later losses more often (0.165) than losses are (0.098): most dependence of a loss is on births that
-only shortened a group.
+no less often than withholding a loss: paired by history, the control's mean is higher in all ten histories. Matched
+on the size of the acting part, transfers per withheld birth are 5.63 for losses against 5.16 for the control below
+100 names, 5.20 against 6.35 from 100 to 399, and 0.81 against 1.08 from 400 up; transfers fall with that size, since
+in a small family the withheld builders soon hold most names. So transfers measure how far the removal of a birth and
+its builders spreads through later divisions, not the inheritance of a division. Under single withholding too, births
+that divide nothing are needed for later losses more often (0.170 over 2,197 closed comparisons) than losses are
+(0.098 over 2,234), and about twice as often in parts of 100 names or more. A transfer is read just after the later
+loss; whether it lasts after that loss's own sides act was not followed.
 
 ## The predictions
 
 | Prediction | Outcome |
 | --- | --- |
 | P1 literal 0.08–0.13, switched 0.13–0.22 | Held: 0.098 and 0.150 |
-| P2 whole kept above 80% at 60, directly kept under half | First half held (92.0%); second failed (84.5%), because of idle sides |
+| P2 whole kept above 80% at 60, directly kept under half | First half held (92.0%); second failed (84.5%), because of idle sides (the advisor predicted this failure at the design check) |
 | P3a ordinary releases heal at redemption | Proved, with the two-pair case added after the advisor's check; 401 of 402 |
 | P3b 35 directly kept through birth 83 | Held |
 | P4 deepest kept chain deeper than literal | Held (7–12 against 2–4), but weakly true by construction |

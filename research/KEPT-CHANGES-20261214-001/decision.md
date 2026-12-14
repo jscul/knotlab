@@ -5,7 +5,7 @@ six and replay the rest. A division stays unmade on that replay while one of its
 every side has had a birth of its own, the replay makes the same division in all but 4 of 421 cases. Those four are
 genuinely kept and their kept sets keep growing. Three of them set a whole six of old names apart. The wider spread of
 later differences under this test is not the inheritance of a division: withholding a birth that divides nothing
-spreads further than withholding a loss.
+spreads at least as far as withholding a loss.
 
 [The question](context.md) · [Frozen definitions and predictions](instrument.md) · [All results](results.md) ·
 [Ordinary releases heal](proof/heal.md)
@@ -25,8 +25,9 @@ spreads further than withholding a loss.
   those are kept; of the 421 with every side acted, 4 are.
 * **Three tests and a control on the same histories.** Later losses needing a withheld loss: 0.098 per loss under single
   withholding, 0.150 under a switched pair, 1.81 transfers within 240 family births under withholding with users. For
-  births that divide nothing: 0.165 under single withholding and 2.34 transfers. Kept chains reach depth 7 to 12 per
-  history against 2 to 4 under single withholding.
+  births that divide nothing: 0.170 under single withholding and 2.34 transfers, higher in all ten histories and in
+  two of three size classes of the acting part. Kept chains reach depth 7 to 12 per history against 2 to 4 under
+  single withholding.
 
 **Intuition.** A division leaves a lasting mark only if the law, run without it, never makes it. Under this weighting
 the law nearly always makes it again as soon as the separated names are used. What lasts is the removal of whatever was
@@ -51,15 +52,35 @@ cause of a later loss.
 
 | # | Direction | Payoff | Concreteness | First step → stop when | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Characterize the kept kinds | 2/3 — Substantial | 2/3 — Testable | Restart the four kept kinds and the 35 kind alone, read keeping after every side acts → a kept-for-ever proof for one kind, or all heal | Selected · awaiting go-ahead |
-| 2 | Split relational from material keeping | 2/3 — Substantial | 3/3 — Ready | Replay keeping the birth and withholding only its users → kept sets that need the birth itself, or none | Alternative · deferred |
-| 3 | Lines through births that divide nothing | 2/3 — Substantial | 2/3 — Testable | Single-withholding links among all births → offspring mean of the full relation | Alternative · deferred |
+| 1 | What deepens in fact: founding kinds and block sizes | 2/3 — Substantial | 3/3 — Ready | Record each new part's kind at founding and its block sizes on the ten tapes → sizes keep growing, or stationary | Selected · awaiting go-ahead |
+| 2 | The kept relation among lineages | 2/3 — Substantial | 2/3 — Testable | Dump the replay blocks of the four kept losses and of 35 at birth 83 → a relation among three or more lineages, or one parity | Alternative · deferred |
+| 3 | Need over all births: preparation and the rest | 2/3 — Substantial | 3/3 — Ready | Single-withholding links by how many groups the earlier birth shortened → a residue of division-specific links, or near zero | Alternative · deferred |
+| 4 | Keep the birth, withhold only its users, and pair the control | 1/3 — Incremental | 3/3 — Ready | Split the whole kept set and the transfers into relational and material on three histories → a relational part, or all material | Alternative · deferred |
 
-*Provisional: the advisor's ranked directions for this close are pending and will replace this table.*
+These are the advisor's directions (Fable 5.2, extra-high effort, at this close), with its ratings. My checks:
 
-**Corrections:** One, Not a block. The review of the causal-survival line read 87% of changes kept at 60 family births
-as largely material; most of it is the division waiting for an idle side
-([log](../../docs/CORRECTIONS.md)).
+1. Its premise holds in the record: in fact a redeemed opposite pair is a mixed even six whatever came before
+   ([proof](proof/heal.md)), so descent between separated parts carries nothing, and any lasting depth must sit inside
+   one part, in large blocks that do not split. The rating fits: likely a description of stationary block sizes, a
+   negative for the north star under this weighting, and a barrier only if sizes keep growing.
+2. Its hand computation that the replay of 35 after birth 43 holds "exactly one of three parities odd" agrees with the 60
+   kept pairs my replay counts at 43; the rest is untested. I would rank it level with #1, since it is the only
+   candidate here for a relation whose places are themselves lineages.
+3. My corrected counts support its starting point: births that divide nothing are needed for later losses at 0.170 per
+   birth against 0.098 for losses, about twice as often in parts of 100 names or more. Its proposed cause (a release
+   needs the earlier shortenings of its own group) is unverified.
+4. The relational and material split is clean by construction (with the birth kept, the direct set is empty), and the
+   paired, size-matched control it asks for is in [the results](results.md) already; the rest is bookkeeping.
+
+**GO** on the four kept kinds, as the frozen rule says (a kind directly kept through 240 family births with transfers),
+through #1 and #2. **Survival from 35 under single withholding: park it**, as the advisor proposes; its live part, the
+set-apart six, moves into #2. Reopen it if #3 leaves division-specific links with means near one, or #2 finds a relation
+among lineages that later losses need.
+
+**Corrections:** Two, both Not a block ([log](../../docs/CORRECTIONS.md)). The review of the causal-survival line read
+87% of changes kept at 60 family births as largely material; most of it is the division waiting for an idle side. And
+this study's first summary gave the control's single-withholding rate as 0.165 over 3,008 births; over the 2,197
+comparisons that closed inside the runs it is 0.170.
 
 **Goals:** G5 and G17 checkpoint (capability gained); no goal change.
 

@@ -17,7 +17,7 @@
 \pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{.3pt}
 \fancyhead[L]{\footnotesize\sffamily\bfseries\color{teal}PRESPATIAL LABS}
 \fancyhead[R]{\footnotesize\sffamily\color{muted}What the Present Remembers}
-\fancyfoot[L]{\footnotesize\sffamily\color{muted}Working paper 1.0\quad / \quad 13 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Working paper 1.1\quad / \quad 13 December 2026}
 \fancyfoot[R]{\footnotesize\sffamily\color{muted}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
 \newcommand{\heading}[2]{{\sffamily\bfseries\color{teal}\small #1\par}
@@ -25,6 +25,7 @@
 \newcommand{\sub}[1]{\par\medskip{\sffamily\bfseries\large\color{teal}#1}\par}
 \newcommand{\paper}{https://github.com/jscul/knotlab/tree/main/notes/what-the-present-remembers}
 \newcommand{\base}{https://github.com/jscul/knotlab/blob/aadc5d1ec8517ef1d6803c93ecf23b2513c6a72c/research}
+\newcommand{\newbase}{https://github.com/jscul/knotlab/blob/90de8c71eafacc26b318e9b0fb7f2ee330664bfe/research/SMALL-RETURNS-20261213-001}
 \newcommand{\source}[2]{\href{\base/#1}{#2}}
 \newcommand{\mix}{\mathop{\rm mix}}
 \newcommand{\X}{\mathbin{\oplus}}
@@ -33,7 +34,7 @@
 \begin{document}
 \color{ink}
 \thispagestyle{empty}
-{\sffamily\small\bfseries\color{teal}PRESPATIAL LABS\hfill WORKING PAPER 1.0}
+{\sffamily\small\bfseries\color{teal}PRESPATIAL LABS\hfill WORKING PAPER 1.1}
 \par\vspace{10pt}\hrule\vspace{18pt}
 {\sffamily\bfseries\fontsize{31}{35}\selectfont What the Present Remembers\par}
 {\sffamily\Large Exact prediction and lost causes in a growing logic\par}
@@ -51,7 +52,8 @@ short proof that even this complete relation can fail to identify an earlier cau
 Two histories permit the same 632 next pairs under a fixed exchange of names.
 Leaving out the same earlier birth gives 630 pairs in one replay and 562 in the
 other. A longer example keeps the full relations matched for 21 successive stages.
-A standalone checker reproduces both examples.
+A third example matches all 96 names without renaming. Removing one birth
+restores all twenty lost meetings in one history and none in the other.
 
 \sub{The question behind the test}
 In the program's \href{https://prespatial.org/timeline}{account of its origins}, Cullen asks
@@ -64,7 +66,7 @@ is part of growth. The second asks what difference an earlier event made.
 Imagine seeing every possible assignment to the available names, and even
 being told the inputs and outputs of the earlier birth. You can calculate the
 result of every next choice. Can you also undo the effect of that birth?
-The example on pages 3--4 shows exactly where the information goes.
+Pages 3--4 show where the information goes. Pages 7--8 remove the renaming.
 
 \sub{One question, asked twice}
 \begin{center}
@@ -368,7 +370,122 @@ specified omissions with the same later inputs. It does not establish a
 bound on how many independent causes a single present can hide.
 
 \newpage
-\heading{06\quad SCOPE AND SOURCES}{How to check the result}
+\heading{06\quad THE SAME NAMES}{Twenty meetings lost at once}
+
+The two earlier examples use a matching of names. What if we keep every name
+exactly as written? Here two histories agree at birth 22 on the \emph{same}
+96 names. They then take the same two steps. In one history a single earlier
+birth is needed for every meeting lost at the last step. In the other it is
+needed for none of them.
+
+\sub{Only three choices differ}
+Start with the same seed and use the numbering on page 3. Each row below
+lists input pairs in order. At births 16--18 use row A or row B throughout.
+\begin{center}
+\small
+\begin{tabular}{@{}rl@{}}
+\toprule
+Births & Inputs \\
+\midrule
+1--5 & $(1,2), (3,9), (4,10), (5,11), (6,7)$ \\
+6--10 & $(33,34), (35,36), (37,38), (39,40), (41,42)$ \\
+11--15 & $(57,58), (43,59), (69,75), (52,53), \mathbf{(63,60)}$ \\
+\midrule
+16--18 A & $(70,76), (64,65), (71,77)$ \\
+16--18 B & $(64,76), (70,71), (65,77)$ \\
+\midrule
+19--22 & $(105,106), (107,108), (117,123), (109,118)$ \\
+23--24 & $(54,55), (87,141)$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Birth 15 takes away the meeting of 45 and 51. It spends 63 and 60 and
+makes names 93 through 98. All six remain available through birth 24.
+The histories differ in a way that renaming cannot remove. In A the birth
+that made both inputs of birth 17 also made an input of birth 15. In B it
+made neither.
+
+\sub{Where the evidence disappears}
+After birth 18 the same names remain available but the allowed relations
+differ. The four common births through 22 erase that difference. The checker
+compares the whole Boolean functions on $8+4\cdot22=96$ names.
+Every word agrees without a permutation. By page 2, every corresponding
+finite continuation must now agree on permission.
+
+Omit birth 15 alone. Keep 63 and 60 available, omit 93 through 98 and
+retain every other input and fresh name in its original place. All 23
+remaining births pass in each replay. The following counts use exactly
+the twenty meetings lost at birth 24 in the actual histories.
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Meetings still possible & A & B \\
+\midrule
+Before 24, with or without 15 & 20 & 20 \\
+After 24, with 15 & 0 & 0 \\
+After 24, without 15 & \textbf{\color{teal}20} & \textbf{0} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\heading{07\quad INSIDE THE REPLAY}{Why all twenty change together}
+
+Focus on ten names already together at birth 15. At birth 22 the missing
+words factor into an outside condition and a condition on these two groups,
+\[
+ F=(51,54,55,56),\qquad U=(87,\ldots,92).
+\]
+Both groups must be mixed and $p(F)\X p(U)=1$. This gives
+$6\cdot32+8\cdot30=432$ local missing words. The checker verifies the
+factorization against the full function. Each of the 45 first choices here
+preserves the meetings among its surviving names.
+
+\sub{The two common births}
+Birth 23 spends 54 and 55. Write $P=(51,56)$ and $V=(141,\ldots,146)$
+for the remaining pair and the new six. Now $U,V$ must be mixed and
+\[
+ p(P)\X p(U)\X p(V)=0,\qquad
+                 p(V)=0\ \text{or}\ p(P)=1.
+\]
+Indeed, if $V$ is even the two old inputs are opposite. If $V$ is odd
+the inputs can be $00$ or $11$, and the old four must be mixed in
+both cases. This requires opposite letters on $P$.
+
+Birth 24 spends 87 and 141. The two required completions differ at 141,
+so one has odd $V$. Thus $P$ must be opposite. The remaining five in
+each of $U,V$ and the new six must be mixed. The total fixes their
+combined parity, independently of which letter of $P$ is 1.
+
+Before 24 either member of $P$ can flip with any of the ten survivors
+in $U,V$ at one fixed setting of the other names. For a partner in $U$,
+take $V$ even. For one in $V$, take $P$ opposite on the odd side.
+Keep the remaining letters mixed and fit the total. Afterwards the two
+members of $P$ can only flip together. The other survivors can still
+meet each other. Thus exactly $2\cdot10$ meetings disappear.
+
+\sub{What the earlier choice changed}
+In the omission of 15, history A admits a setting of the outside letters
+where $U$ must still be mixed, $p(F)\X p(U)=0$, and $F$ need no longer be
+mixed. The restriction on $P$ then never arises. In B only the original
+case survives. The \href{\newbase/replay/check.md}{named checks} and
+\href{\newbase/replay/results.json}{saved witnesses} give the two
+replays, including the meeting of 51 and 88. Thus the same ten can lead to different answers
+about birth 15, even when we also know the other 86 names and the entire
+relation on all 96 at birth 22.
+
+The loss takes place in a group that has grown to fourteen names. Each
+meeting is tested separately. Several use the same input, so the twenty
+restorations cannot all be taken together. They reveal one shared difference
+in the past.
+
+\textbf{Control.} Insert a birth on 93 and 94 just before 24. The watched
+meeting still disappears. Now omitting 15 makes those inputs absent.
+That replay cannot answer the omission question.
+
+\newpage
+\heading{08\quad SCOPE AND SOURCES}{How to check the result}
 The \href{\paper}{paper folder} contains the source and \code{replay.py}. Download
 the script alone or run it from that folder with Python 3.9 or later.
 \begin{center}
@@ -384,10 +501,9 @@ The checker represents Boolean functions by reduced ordered binary decision
 diagrams, following \href{https://www.cs.cmu.edu/~bryant/pubdir/ieeetc86.pdf}{Bryant}.
 It orders names by number, merges identical choices and discards tests
 with identical outcomes. In one table two functions then agree exactly when
-their roots agree. The left run is also constructed under the stated exchange
-of names, including the names at their introduction. Comparing roots after
-that change checks all words at once. The two overall counts alone would
-never establish equality.
+their roots agree. For the first two comparisons we
+apply the exchange from the introduction of the names. Pages 7--8 compare
+roots under the identity. Counts alone would never establish equality.
 
 \sub{What is special about this question?}
 \href{https://www.jmlr.org/papers/v12/choi11b.html}{Choi, Tan, Anandkumar and Willsky}
@@ -410,16 +526,17 @@ The \href{https://prespatial.org/intuitions/what-the-pairs-remember}{guide} work
 with \source{OLD-MEETS-NEW-20261212-001/general/check.md}{separate finite checks}.
 \item \source{FREE-CAUSE-20261212-001/tie_check/check.md}{The eight-birth exchange}
 and \source{REBUILD-SPLITS-20261213-001/short/remaining.md}{the 33-birth exchange}.
-The two input lists were chosen. No frequency is inferred.
+\item \href{\newbase/replay/check.md}{The 96-name check}. Run \code{python3 replay.py -{}-prepared-only} for this case
+and the controls. All three examples use chosen histories. No frequency is inferred.
 \end{itemize}
-Predicting a permission leaves the choice of birth open. It also leaves a
-quantitative question. How many independent answers about earlier causes
-can differ while the whole present and one watched refusal stay the same?
+A \href{https://github.com/jscul/knotlab/blob/90de8c71eafacc26b318e9b0fb7f2ee330664bfe/research/REMEMBER-CAUSES-20261213-001/merge/proof.md}{separate construction} realizes every list of $k$ yes-or-no omission answers
+for one refusal at a common present, for any finite $k$. The twenty meetings
+on page 8 concern one omission. The law leaves the choice of birth open.
 
 \vfill
 {\small\sffamily\color{muted}
 \textbf{Suggested citation.} John Cullen. \emph{What the Present Remembers.
 Exact Prediction and Lost Causes in a Growing Logic.}
-Prespatial Labs, working paper 1.0, 2026.\\
-\url{https://github.com/jscul/knotlab/tree/main/notes/what-the-present-remembers}\par}
+Prespatial Labs, working paper 1.1, 2026.\\
+\href{https://doi.org/10.5281/zenodo.25166464}{Series DOI 10.5281/zenodo.25166464}\quad / \quad\href{\paper}{Source, replay and version citation}\par}
 \end{document}

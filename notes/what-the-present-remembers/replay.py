@@ -1,4 +1,5 @@
 """Exact finite witnesses for What the Present Remembers. Python 3.9+, no packages."""
+from argparse import ArgumentParser
 from functools import cache
 from itertools import combinations, product
 
@@ -44,7 +45,7 @@ def fix(root, name, bit):
 
 
 def table(names, predicate):
-    """Construct an ordered diagram from a truth table of at most 8 bits."""
+    """Construct an ordered diagram from a small table by weight."""
     def visit(k, ones):
         if k == len(names):
             return int(predicate(ones))
@@ -68,18 +69,34 @@ def birth(h, pair, fresh):
     return result
 
 
-def replay(pairs, omit=None, rename=None):
+class UnavailableInputs(AssertionError):
+    def __init__(self, slot, names):
+        self.slot = slot
+        self.names = tuple(sorted(names))
+        super().__init__(f"birth {slot} needs unavailable names {self.names}")
+
+
+def replay(pairs, omit=None, rename=None, *, starts=None):
     names = set(range(1, 9))
+    issued = names.copy()
     h = table(sorted(names), forbidden)
+    assert starts is None or len(starts) == len(pairs)
     yield frozenset(names), h
     for k, inputs in enumerate(pairs, 1):
+        first = 6*k + 3 if starts is None else starts[k-1]
+        fresh = tuple(range(first, first + 6))
+        if rename:
+            inputs = tuple(map(rename, inputs))
+            fresh = tuple(map(rename, fresh))
+        # Reserve even the names of the omitted receipt so later births keep their slots.
+        assert len(set(fresh)) == 6 and issued.isdisjoint(fresh)
+        issued.update(fresh)
         if k != omit:
-            fresh = range(6*k + 3, 6*k + 9)
-            if rename:
-                inputs = tuple(map(rename, inputs))
-                fresh = tuple(map(rename, fresh))
-            assert len(set(inputs)) == 2 and set(inputs) <= names
-            assert names.isdisjoint(fresh) and len(set(fresh)) == 6
+            missing = set(inputs) - names
+            if missing:
+                raise UnavailableInputs(k, missing)
+            assert len(set(inputs)) == 2
+            assert offered((names, h), inputs), f"refused inputs at birth {k}"
             h = birth(h, inputs, fresh)
             assert h != 0, f"illegal birth {k}"
             names.difference_update(inputs)
@@ -186,9 +203,145 @@ def longer():
             print(f"{side}: omit {str(omit):>4}, meetings after 13,15,32,33 = {flags}")
 
 
+def prepared_histories():
+    opening = [(1, 2), (3, 9), (4, 10), (5, 11), (6, 7), (33, 34), (35, 36), (37, 38),
+               (39, 40), (41, 42), (57, 58), (43, 59), (69, 75), (52, 53), (63, 60)]
+    finish = [(105, 106), (107, 108), (117, 123), (109, 118), (54, 55), (87, 141)]
+    return {
+        "A": opening + [(70, 76), (64, 65), (71, 77)] + finish,
+        "B": opening + [(64, 76), (70, 71), (65, 77)] + finish,
+    }
+
+
+def surviving_losses(before, after):
+    survivors = sorted(before[0] & after[0])
+    return {pair for pair in combinations(survivors, 2)
+            if offered(before, pair) and not offered(after, pair)}
+
+
+def missing_projection(root, keep):
+    """Project the missing words onto the named distinctions."""
+    @cache
+    def project(h):
+        if h <= 1:
+            return h
+        name, low, high = nodes[h]
+        a, b = project(low), project(high)
+        return node(name, a, b) if name in keep else combine(True, a, b)
+
+    return project(root)
+
+
+def prepared_factor(state, four, six):
+    names, missing = state
+    ten = frozenset(four + six)
+    assert ten <= names
+    local = missing_projection(missing, ten)
+    outside = missing_projection(missing, names - ten)
+    assert combine(False, local, outside) == missing
+    mixed_four = table(sorted(four), lambda w: 0 < w < 4)
+    mixed_six = table(sorted(six), lambda w: 0 < w < 6)
+    odd = table(sorted(ten), lambda w: w % 2 == 1)
+    assert local == combine(False, combine(False, mixed_four, mixed_six), odd)
+    return ten, local
+
+
+def prepared_receipt_control(pairs, watched):
+    # Insert a payment on the birth-15 receipt before the last birth.
+    # Keep the last birth's original output names 147 through 152.
+    changed = pairs[:-1] + [(93, 94), pairs[-1]]
+    starts = list(range(9, 147, 6)) + [153, 147]
+    actual = list(replay(changed, starts=starts))
+    assert offered(actual[-2], watched) and not offered(actual[-1], watched)
+    try:
+        list(replay(changed, omit=15, starts=starts))
+    except UnavailableInputs as error:
+        assert (error.slot, error.names) == (24, (93, 94))
+    else:
+        raise AssertionError("the payment on the omitted receipt should be unavailable")
+
+
+def prepared_singles_control():
+    opening = [(1, 2), (9, 3), (10, 4), (5, 15), (11, 6)]
+    tail = [(39, 40), (41, 42), (51, 57)]
+    starts = [9, 15, 21, 27, 33]
+    histories = [
+        ("three", opening + [(12, 13)] + tail, starts + [39, 51, 57, 63]),
+        ("four", opening + [(12, 21), (13, 14)] + tail, starts + [45, 39, 51, 57, 63]),
+    ]
+    whole, local = [], []
+    for label, pairs, slots in histories:
+        actual = list(replay(pairs, starts=slots))
+        omitted = list(replay(pairs, omit=5, starts=slots))
+        assert offered(actual[4], (7, 14)) and not offered(actual[5], (7, 14))
+        whole.append(actual[-3])
+        local.append(prepared_factor(actual[-3], (41, 42, 43, 44), tuple(range(51, 57))))
+        losses = surviving_losses(actual[-2], actual[-1])
+        assert len(losses) == 20 and (43, 52) in losses
+        assert all(offered(omitted[-2], pair) for pair in losses)
+        after = {pair for pair in losses if offered(omitted[-1], pair)}
+        assert after == (losses if label == "three" else set())
+        print(f"With {label} singles and birth 5 omitted, {len(after)} of 20 losses are restored after the probe.")
+    assert local[0] == local[1] and whole[0][0] != whole[1][0]
+    print("Three and four singles agree on the local ten. Their whole rosters differ.")
+
+
+def prepared():
+    histories = prepared_histories()
+    actual = {label: list(replay(pairs)) for label, pairs in histories.items()}
+    a, b = actual["A"], actual["B"]
+    assert a[:16] == b[:16] and a[18][0] == b[18][0] and a[18][1] != b[18][1]
+    assert len(a[22][0]) == 96 and a[22:] == b[22:]
+    print("Prepared A and B have the same whole present on the same 96 names at birth 22.")
+
+    # The inputs of the birth-17 double come from one earlier producer.
+    # A uses a producer of a birth-15 input. B uses a different producer.
+    for label, pairs in histories.items():
+        suppliers_15 = {(name - 3)//6 for name in pairs[14]}
+        suppliers_17 = {(name - 3)//6 for name in pairs[16]}
+        assert len(suppliers_17) == 1 and bool(suppliers_15 & suppliers_17) == (label == "A")
+
+    four, six = (51, 54, 55, 56), tuple(range(87, 93))
+    ten = prepared_factor(a[22], four, six)
+    assert prepared_factor(a[15], four, six) == ten
+    expected = set(product((51, 56), tuple(range(88, 93)) + tuple(range(142, 147))))
+    lost = surviving_losses(a[23], a[24])
+    assert lost == expected and len(lost) == 20
+    watched = (51, 88)
+    for label, pairs in histories.items():
+        run = actual[label]
+        omitted = list(replay(pairs, omit=15))
+        assert offered(run[14], (45, 51)) and not offered(run[15], (45, 51))
+        receipt = set(range(93, 99))
+        assert receipt <= run[24][0] and offered(run[24], (93, 94))
+        assert omitted[14] == run[14]
+        for slot in (23, 24):
+            assert omitted[slot][0] == (run[slot][0] - receipt) | set(pairs[14])
+        before = {pair for pair in lost if offered(omitted[23], pair)}
+        after = {pair for pair in lost if offered(omitted[24], pair)}
+        assert before == lost and after == (lost if label == "A" else set())
+        print(f"With birth 15 omitted in prepared {label}, {len(before)} of the 20 lost meetings are offered "
+              f"before birth 24 and {len(after)} afterward.")
+        prepared_receipt_control(pairs, watched)
+    print("The receipt-spend control stops the omission at birth 24 on missing names 93 and 94 in both histories.")
+
+    for inputs in combinations(sorted(ten[0]), 2):
+        fresh = set(range(7900, 7906))
+        assert offered(ten, inputs)
+        after = (ten[0].difference(inputs) | fresh, birth(ten[1], inputs, fresh))
+        assert after[1] and not surviving_losses(ten, after)
+    print("Each of the 45 first payments of the independent ten preserves its surviving meetings.")
+    prepared_singles_control()
+
+
 if __name__ == '__main__':
     if not __debug__:
         raise SystemExit("Run Python without -O so the certificate checks are enabled.")
-    first_birth()
-    small()
-    longer()
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--prepared-only", action="store_true", help="check the prepared-ten example and its controls")
+    options = parser.parse_args()
+    if not options.prepared_only:
+        first_birth()
+        small()
+        longer()
+    prepared()

@@ -4,9 +4,10 @@
 histories of 10,000 births, the joint conditions that bind several names and do not factor stay the same in kind and
 in typical width (mean 10.0 to 10.6 names), one per sixteen parts throughout. Most are a single relation made by one
 birth. Their widths have a long tail, so the widest present grows slowly with the number of births. Under uniform legal
-pairs there are almost none. The kept losses of the previous study are a different matter: in four of five the replay
-binds the two separated lineages by one wide condition, and two of those stay kept even when the last name holding the
-lineages together is paid.
+pairs there are almost none. The kept losses of the previous study are mostly waiting: of the three tested, two heal as
+soon as the one name holding the two lineages together is paid, seed 110's stays kept after its only possible
+payment, and only the loss at birth 35 of the recorded tape still binds the two lineages by a condition once replay-only
+names are forgotten (corrected after the referee).
 
 [The question](context.md) · [Frozen observables and predictions](instrument.md) · [All results](results.md)
 
@@ -21,13 +22,13 @@ lineages together is paid.
   97% to 98% of them.
 * **The kept losses** (side look). The replay binds the two lineages by one condition of 24 to 54 names in four of five
   cases (the fifth only by the total parity). In three of those the block holds just one or two common names of the
-  other side, never paid in the tape. Paying that name in a hand-built continuation heals seed 103's loss with four of
-  five partners and leaves seed 106's and seed 110's kept.
+  other side, never paid in the tape. Paying that name in a hand-built continuation heals seed 103's and seed 106's
+  losses whenever the payment reaches the replay, and leaves seed 110's kept (corrected by the referee).
 
 **Intuition.** Under this weighting a part spends most of its births on names outside any one condition, so a condition
 is diluted faster than it can grow: it is made, used and replaced, and the population of conditions looks the same at
 every size. What could deepen is a condition that keeps being paid from inside, which this weighting rarely does, or a
-difference that holds two lineages under one relation on the replay, which the rare kept losses show.
+difference that holds two lineages under one relation on the replay, which the loss at birth 35 shows.
 
 ## Decision
 
@@ -38,8 +39,9 @@ difference that holds two lineages under one relation on the replay, which the r
 | Broader exploration · a hierarchy under this law | Known alternatives | Runs of births inside one condition; relations held across lineages |
 | G5 Dynamics and G17 Typical and rare meeting patterns | Obstruction learned | No deepening on average under this weighting |
 
-**Referee pending.** An independent referee (R1, [brief](referee-R1/brief.md)) is checking the counts, the
-factorization, the side look and the waiting test; until it reports these are internal computations.
+**Referee: confirmed with fixes** ([report](referee-R1/report.md); [what changed](results.md#referee-r1-confirmed-with-fixes)).
+The counts and the level widths stand. Two of the three kept losses tested were waiting for one name, and after
+forgetting replay-only names only the loss at birth 35 still binds the two lineages.
 
 **STOP** on depth inside one part under this weighting, by the frozen rule: the mean width is stationary and bounded.
 Settled: the typical condition and the number per part do not change with history length. Open: the law of the tail
@@ -69,8 +71,9 @@ for the north star and 2/3 for G17. My checks:
    waiting, which raises this direction's interest somewhat above its rating, though it stays a check on the previous
    study.
 
-Where we differ: the advisor reads the side look's wide blocks as only a consequence of keeping; the pay-the-name test
-shows that for two of them the binding survives the one payment it predicted would end it.
+Where we differed: I read the pay-the-name test as showing that two of the bindings survive the payment the advisor
+predicted would end them. The referee showed my seed-106 payments never reached the replay; counted properly, the
+advisor was right for two of the three, and only seed 110 stays kept.
 
 **Corrections:** One, Narrowing, to the previous study: its "four genuinely kept" overstated one of them (seed 103,
 birth 213), which was waiting for one name ([log](../../docs/CORRECTIONS.md)).

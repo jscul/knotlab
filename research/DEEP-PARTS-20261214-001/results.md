@@ -58,7 +58,9 @@ tape), the replay part that still holds names of both labels:
 | Seed 110, birth 89 | 172 names | 1 | 32 names, 11 variables |
 | Birth 35, 83-birth tape | 60 names | 1 | 54 names, 21 variables |
 
-In four of the five, the world without the loss and its builders binds the two separated lineages by one joint
+**Narrowed by the referee:** after forgetting the replay-only names in those blocks, only the loss at birth 35 still
+binds the two labels' common names; for seeds 103, 106 and 110 every combination of the two labels' words is then
+allowed. As first read: in four of the five, the world without the loss and its builders binds the two separated lineages by one joint
 condition of 24 to 54 names, wider than 98% of the joint conditions present in fact at 10,000 births. In the fifth, the replay differs
 from the fact only by one parity shared between the two sides.
 
@@ -75,11 +77,24 @@ continuation (a scaffold) appends one birth paying that name with a partner from
 | Kept loss | Name paid | Direct kept set after the added birth |
 | --- | --- | --- |
 | Seed 103, birth 213 | 581 | empty (healed) with four of five partners; 146,068 of 146,120 pairs left with the fifth |
-| Seed 106, birth 135 | 480 | 6,912 of 6,948 pairs left with every partner |
+| Seed 106, birth 135 | 480 | 6,912 of 6,948 pairs left with every partner; but every one of these five partners was issued by a withheld birth, so the added birth never reached the replay (referee) |
 | Seed 110, birth 89 | 213 with 218 (its only possible birth) | grows from 5,808 to 6,000 |
 
-So one of the four kept losses was waiting for one name, and two stay kept when that name is paid. The fourth (seed 105,
+**Corrected by the referee.** An added birth whose partner was issued by a withheld birth is itself withheld, so it
+does not reach the replay. Counting only payments that reach it: seed 103 heals with all four; seed 106 heals with every
+one of the 94 partners legal on both tapes; seed 110, whose only possible birth pays both binding names, stays kept. So
+two of the three were waiting for one name and one stays kept. The fourth (seed 105,
 birth 33, bound only by the total parity) stayed kept until the replay reached the size limit at birth 734.
+
+## Referee (R1): confirmed with fixes
+
+An independent referee ([report](referee-R1/report.md)) regrew all twelve histories and reproduced the counts (285 of
+4,354 parts at 2,000 births, 1,379 of 21,567 at 10,000; mean widths 10.04, 10.51, 10.60). Its fixes, taken in above:
+three blocks above eight variables at the 5,000 and 7,000 checkpoints were products of two joint conditions (all 80 at
+10,000 are prime; the 5,000 count is 668, not 667); the waiting test and the side look are corrected as marked; P3 failed
+as frozen. It adds that width alone cannot show depth (one legal history grew a condition from 10 to 14 to 18 names while
+its variables fell from five to four to three), and that a mixed even six written as a group plus one name equal to its
+parity passes this study's syntactic "joint" test while being plain.
 
 ## The predictions
 
@@ -87,6 +102,6 @@ birth 33, bound only by the total parity) stayed kept until the replay reached t
 | --- | --- |
 | P1 mean width within 15% from 2,000 to 10,000; largest at most doubles | Held: 10.04 to 10.60; 30 to 42 |
 | P2 at least three times as many joint conditions at 10,000 as at 2,000 | Held: 4.8 times |
-| P3 fewer than 20 kinds, five commonest at least 95%, fewer new kinds after 5,000 | Held in nine of ten histories; seed 308 had 7 new kinds after 5,000 against 5 before |
+| P3 fewer than 20 kinds, five commonest at least 95%, fewer new kinds after 5,000 | Failed as frozen (it asked for every history): seed 308 had 7 new kinds after 5,000 against 5 before; held in the other nine |
 | P4 largest part without a joint condition at 80% of checkpoints | Failed: 72.5% |
-| P5 fewer joint conditions per birth under uniform legal pairs | Held: none through 5,000 |
+| P5 fewer joint conditions per birth under uniform legal pairs | Held: none at the 2,000 and 5,000 checkpoints (the referee found some at 500) |

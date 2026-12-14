@@ -651,6 +651,7 @@ evidence: results and their status come from the records each entry links.
 | [A593](#a593--following-all-available-returns-from-one-fixed-loss) | Following all available returns from one fixed loss | scaffold | Assumed |
 | [A594](#a594--what-must-stay-the-same-when-testing-a-change-of-cause) | What must stay the same when testing a change of cause | scaffold | Assumed |
 | [A595](#a595--which-changes-of-cause-count-in-the-same-estimate) | Which changes of cause count in the same estimate | scaffold | Assumed |
+| [A596](#a596--withholding-a-birth-with-its-users-as-the-test-of-keeping) | Withholding a birth with its users as the test of keeping | scaffold | Assumed |
 
 ## Entries
 
@@ -10613,3 +10614,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Test every way a group in which two payments have already occurred can release a fresh six, keeping the earlier omission and intervening work. Look for another fixed count where the expected number of unused matching copies exceeds one, or pay their joint expense. Under uniform legal pairs the separate extinction theorem stands.
 - **History.**
   - 2026-12-14 · [Can one loss go on making causes?](../research/PAYING-TWENTY-TWO-20261214-001/decision.md) A continuing line would have to revisit unlisted kinds in a bounded range beginning at 24. None of the 16 added kinds yields a witness through 142 family births.
+
+### A596 · Withholding a birth with its users as the test of keeping
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep the eight-name law and the drawing of A525, a uniform eligible first name then a uniform legal partner. To ask whether a birth's change is kept, withhold that birth together with every later birth that uses a name issued by a withheld birth, and replay the rest on its own names in its order. Read "what it separated" as the pairs of surviving names whose parts descend from different resulting parts of that birth. Follow each loss for 60, 120 and 240 later births of its family, on ten histories of 1,500 births from the seed (seeds 101 to 110) and two under uniform legal pairs, and on the recorded 83-birth history. Compare on the same histories with single withholding and with paying a uniformly chosen rival pair. Control with births that divide nothing.
+- **Why.** Single withholding ends each comparison when the earlier six is first used, so it measures one restriction over a short window. Withholding the users too removes that clock and asks whether the law, run without the birth and what was built from it, makes the same division by itself.
+- **Rests on it.** [Kept or healed](../research/KEPT-CHANGES-20261214-001/decision.md). The kept fractions, the transfers and the depth of kept chains are about this test, these horizons and this weighting.
+- **Challenge.** Separate what the withheld builders contribute from what the withheld birth contributes, for instance by a test that keeps the builders on substituted names. Follow kept losses past 240 family births. Try the test on sampled starts other than the seed.
+- **History.**
+  - 2026-12-14 · [Kept or healed](../research/KEPT-CHANGES-20261214-001/decision.md) Adopted for this study, following an independent review of the causal-survival line.

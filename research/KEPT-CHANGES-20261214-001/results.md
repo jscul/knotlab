@@ -1,0 +1,91 @@
+# Kept or healed: results
+
+All counts are exact on the stated histories under the [frozen definitions](instrument.md). The instrument is
+[`code/law3.py`](code/law3.py) and [`code/engine.py`](code/engine.py), with [`code/kept.py`](code/kept.py) for the replays.
+
+## Checks of the instrument
+
+* On the recorded 35-birth tape it reproduces the record's losses (608, 608, 368 and 20 meetings at births 16, 25, 32
+  and 35) and the whole single-omission table (84, 36, 20; 36, 20; 20). On the 83-birth tape it reproduces the losses at
+  16, 25, 32, 35, 54, 63, 70 and 80 (608, 608, 368, 20, 608, 608, 368, 20).
+* Every pair meets in every part: on six random histories of 400 births, on the replays of a 600-birth history
+  (136,156 pairs) and on the replays of the 83-birth tape withholding 35, 54, 63 and 70 (178,847 pairs). No failure.
+* Every replay asserts that each kept birth is legal and that the replay's division is no finer than the actual one.
+  No assertion failed. A brute-force replay with explicit two-flip tests agrees with the fast single-omission links on
+  four histories.
+* Censoring: 12 of 2,986 random-history losses stopped at the instrument's size limit (22 variables per block); they are
+  left out of the follow-up counts. On the 83-birth tape the replays withholding 16, 25 and 32 stopped at births 51, 47
+  and 51 (limit 24), directly kept up to there.
+
+## Task 1: the recorded 83-birth tape
+
+Every loss from birth 16 on is directly kept through the end of the tape or of its replay. The loss at birth 35 starts
+with 20 direct pairs, has 60 at the redemption of its pair at birth 43 (as the advisor computed by hand beforehand) and
+480 at birth 83. Its transfers are the later losses at 54, 63, 70 and 80; single withholding finds 54, 63 and 70 and
+misses 80 because the omission stops at the spend of 35's six at birth 71. [Raw](results/task1.json) ·
+[Replay check](results/valrep_task1.out)
+
+## Task 2: ordinary releases heal
+
+[Proof](proof/heal.md). A pair released by an ordinary cross stays separate in fact and joins nothing on the replay once
+it is redeemed. In the random histories, 401 of the 402 pair releases whose pair had been redeemed by 240 family births
+had healed.
+
+## Task 3: random histories
+
+Ten histories of 1,500 births from the seed under uniform name then uniform partner (seeds 101 to 110). Of 2,986 losses,
+1,231 had 240 later family births inside the run.
+
+| Family births after the loss | 60 | 120 | 240 |
+| --- | ---: | ---: | ---: |
+| Whole kept set nonempty | 92.0% | 90.5% | 91.3% |
+| Directly kept | 84.5% | 75.4% | 65.8% |
+
+Every one of the 421 direct sets that emptied did so at a kept birth (healed); none was used up. The quartiles of the
+emptying time are 25, 69 and 128 family births.
+
+**Almost all keeping is waiting.** Split by whether every separated side has had a birth of its own:
+
+| At 240 family births | A separated side still idle | Every side has acted |
+| --- | ---: | ---: |
+| Pair releases | 747 of 751 directly kept | 1 of 402 |
+| Other losses | 59 of 59 | 3 of 19 |
+
+A released pair is served at rate two against a family serving at its size, so it can wait hundreds of family births
+for its redemption. Once every side has acted, 4 of 421 losses are still directly kept. Those four keep growing: their
+direct sets at 60, 120 and 240 family births are 4,806, 17,658, 29,150 (birth 213 of seed 103, a six separated from a
+part of 614), 3,408, 10,704, 30,800 (birth 33 of seed 105, a six from 122), 2,226, 4,378, 7,164 (birth 135 of seed 106,
+a six from 82) and 432, 660, 2,496 (birth 89 of seed 110, a pair from 70). Three of the four separate a whole six of
+old names, the shape of the spectators of `PAYING-TWENTY-TWO-20261214-001/price/size.md`.
+
+Under uniform legal pairs (seeds 201, 202) 99.1% are directly kept at 240, nearly all with a side idle: small parts
+almost never act under that weighting.
+
+## Task 4: the same histories under three tests, and a control
+
+| Births withheld | Literal: later losses needing it | Switched pair | Transfers within 240 family births |
+| --- | ---: | ---: | ---: |
+| Losses (uniform name) | 0.098 (2,234) | 0.150 (1,696) | 1.81 (1,231) |
+| Losses (uniform pairs) | 0.119 (540) | 0.214 (448) | 0.91 (582) |
+| Births that divide nothing (control, every fourth) | 0.165 (3,008) | not run | 2.34 (1,013) |
+
+Of the 1.81 transfers per loss, 0.115 fall before the loss's six is first used, where withholding with users coincides
+with single withholding, and 1.69 after it. Deepest chains per history (uniform name): literal 2 to 4, switched 3 to 4,
+transfers 7 to 12.
+
+The control decides the reading. Withholding a birth that divides nothing, with its users, changes later divisions
+**more** often than withholding a loss. So transfers measure how far the removal of a birth and its builders spreads
+through later divisions, not the inheritance of a division. Under single withholding too, births that divide nothing
+are needed for later losses more often (0.165) than losses are (0.098): most dependence of a loss is on births that
+only shortened a group.
+
+## The predictions
+
+| Prediction | Outcome |
+| --- | --- |
+| P1 literal 0.08–0.13, switched 0.13–0.22 | Held: 0.098 and 0.150 |
+| P2 whole kept above 80% at 60, directly kept under half | First half held (92.0%); second failed (84.5%), because of idle sides |
+| P3a ordinary releases heal at redemption | Proved, with the two-pair case added after the advisor's check; 401 of 402 |
+| P3b 35 directly kept through birth 83 | Held |
+| P4 deepest kept chain deeper than literal | Held (7–12 against 2–4), but weakly true by construction |
+| P5 directly kept lower at 240 than at 60 | Held (65.8% against 84.5%), but monotone by construction |

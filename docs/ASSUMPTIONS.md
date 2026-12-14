@@ -654,6 +654,7 @@ evidence: results and their status come from the records each entry links.
 | [A596](#a596--withholding-a-birth-with-its-users-as-the-test-of-keeping) | Withholding a birth with its users as the test of keeping | scaffold | Assumed |
 | [A597](#a597--births-chosen-inside-one-condition) | Births chosen inside one condition | scaffold | Assumed |
 | [A598](#a598--closed-sets-as-the-unit-of-a-kind-of-relation) | Closed sets as the unit of a kind of relation | scaffold | Assumed |
+| [A599](#a599--what-a-product-decides-about-its-own-use) | What a product decides about its own use | scaffold | Assumed |
 
 ## Entries
 
@@ -7518,6 +7519,7 @@ evidence: results and their status come from the records each entry links.
   Either would regrade the four studies.
   Keep the same names and states, allow only a single global sign reversal, or give a legal two-part construction surviving the original funding and independence checks. Either can distinguish levels that the present test treats alike. The grade concerns structure. The probability assigned to a sample is a separate question.
 - **History.**
+  - 2026-12-14 · [Can a result help decide its own next use?](../research/PRODUCTIVE-CHOICES-20261214-001/decision.md). A direct payment can need both separately grown contributions, with the full product of their allowed readings before it. Withhold it and two later votes can meet together. This passes the independent binding clause even when an answer is binary. The way of recognizing these events and the continuing use are separate questions.
   - 2026-12-11 · [Two tests of the widest earlier reading](../research/WIDEST-BINDING-20261211-001/decision.md). The challenge about every earlier lost word has two readings. An individual missing word minimal under each single omission may use a longer list than any binding with all proper parts free. Both were tested without changing the separate joining clause.
   - 2026-12-06 · Each known paid upper join has positive probability on a ready lower. The lower supply theorem and the finite-depth possibility stand. A free upper can permanently lose the exact original inputs of a selected join. [Record](../research/RANDOM-UPPER-JOIN-20261206-001/decision.md).
   - 2026-12-06 · Almost surely, one weight-one A454 lower history repeatedly supports a join of every finite depth on its whole observed prefix. The upper order stays prescribed, and its free occurrence remains open. [Record](../research/ALMOST-SURE-JOIN-SUPPLY-20261206-001/decision.md).
@@ -10615,6 +10617,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Joint bound and physical tests](../research/PAYING-TWENTY-TWO-20261214-001/decision.md). The chosen prices and preparation routes are aids to the proofs. The number of transmitting kinds outside the estimate and the full chance of a continuing line remain open.
 - **Challenge.** Test every way a group in which two payments have already occurred can release a fresh six, keeping the earlier omission and intervening work. Look for another fixed count where the expected number of unused matching copies exceeds one, or pay their joint expense. Under uniform legal pairs the separate extinction theorem stands.
 - **History.**
+  - 2026-12-14 · [Can a result help decide its own next use?](../research/PRODUCTIVE-CHOICES-20261214-001/decision.md). The joint estimate includes the stated large preparations with two payments in each six. The named comparison through 53 supplies one return explained by both 49 and 50. Its two omissions count a single birth. Changing the old payment has a different ending rate and breaks the old estimate at 36.
   - 2026-12-14 · [Can one loss go on making causes?](../research/PAYING-TWENTY-TWO-20261214-001/decision.md) A continuing line would have to revisit unlisted kinds in a bounded range beginning at 24. None of the 16 added kinds yields a witness through 142 family births.
 
 ### A596 · Withholding a birth with its users as the test of keeping
@@ -10649,4 +10652,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Does the law ever make a second kind of relation?](../research/SECOND-KIND-20261214-001/decision.md). The answer "one parity bit" is a theorem for every order; the search counts are about these weightings.
 - **Challenge.** Read kinds inside a closure, where one six's unpaid names are read through parity and constancy; compare a history with its replay; change the law's form (a name held by three or more knots, a third letter, knots without K2) with this law as the control arm; or restate the north star so that a composite which is again one distinction counts as a level.
 - **History.**
+  - 2026-12-14 · [Can a result help decide its own next use?](../research/PRODUCTIVE-CHOICES-20261214-001/decision.md). The two nonempty readings remain a bound when each side is connected. Whole births alone are insufficient. Four payments already yield three readings. A third use of one name fails with the original exterior. The separate odd-count exterior admits four readings at fixed outside settings.
   - 2026-12-14 · [Does the law ever make a second kind of relation?](../research/SECOND-KIND-20261214-001/decision.md) Adopted; the theorem is a case of the record's one-parity-bit theorem for holders and blocks.
+
+### A599 · What a product decides about its own use
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Under the eight-name law draw an eligible first name uniformly, then its legal partner uniformly. Compare the same named proposals after independent choices, allowing their earlier legal responses to change. A product contributes if its actual payment changes the later alternatives with those preparations fixed. Grade separate growth by A347 and a single closed family's nonempty readings by A598. For causal survival keep the literal test of A595 distinct from changing a pair. For a first third use keep the names held once visible, and test showing all names held an odd number of times only as a second modification.
+- **Why.** A binary answer can require both inputs. Preserving the proposals and withholding individual payments tests which decisions really matter. An arranged list of useful operations can still give a misleading picture of what persists under unrestricted draws.
+- **Rests on it.** [Can a result help decide its own next use?](../research/PRODUCTIVE-CHOICES-20261214-001/decision.md). The names, roles, fixed-word probes, opening histories, repeated uses and drawing identify a class of observations. The observation does not change the next draw. The two visibility choices are separate model tests. The ordinary proof of at most two nonempty readings holds in every order when each side is connected.
+- **Challenge.** Allow the reporting groups to be used beforehand or assembled from several issuing births. Test what can still be recognized from the current permissions alone. Compare the upper bound under a different weighting before attributing it to the growth law.
+- **History.**
+  - 2026-12-14 · [A paid combination and its cost](../research/PRODUCTIVE-CHOICES-20261214-001/decision.md). Each fixed finite example recurs in separate trials almost surely. The specified ways of continuing it from a single start end almost surely. Survival by another means remains open.

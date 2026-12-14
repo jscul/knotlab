@@ -655,6 +655,7 @@ evidence: results and their status come from the records each entry links.
 | [A597](#a597--births-chosen-inside-one-condition) | Births chosen inside one condition | scaffold | Assumed |
 | [A598](#a598--closed-sets-as-the-unit-of-a-kind-of-relation) | Closed sets as the unit of a kind of relation | scaffold | Assumed |
 | [A599](#a599--what-a-product-decides-about-its-own-use) | What a product decides about its own use | scaffold | Assumed |
+| [A600](#a600--matched-histories-as-the-test-of-whether-a-product-organizes-its-later-use) | Matched histories as the test of whether a product organizes its later use | scaffold | Assumed |
 
 ## Entries
 
@@ -10665,3 +10666,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Allow the reporting groups to be used beforehand or assembled from several issuing births. Test what can still be recognized from the current permissions alone. Compare the upper bound under a different weighting before attributing it to the growth law.
 - **History.**
   - 2026-12-14 · [A paid combination and its cost](../research/PRODUCTIVE-CHOICES-20261214-001/decision.md). Each fixed finite example recurs in separate trials almost surely. The specified ways of continuing it from a single start end almost surely. Survival by another means remains open.
+
+### A600 · Matched histories as the test of whether a product organizes its later use
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep the eight-name law with complete menus. To ask whether a product joined from two contributions organizes its later use, grow one six (and, two by two, a second six of the same part) in two ways that differ in one name of one inside birth, with the same number of births and the unpaid names matched by a swap; join the two sixes by the same named birth; then draw 40 later births uniformly among the pairs legal in a reference history, or aimed at the contributions' names half the time, and pay each in every history while it is legal in all of them, skipping it otherwise. Read legality as part membership. Read a joint effect as a matching pattern: a pair legal exactly when the two contributions' ways agree, or exactly when they differ. Prefixes of 10, 20 and 40 births under uniform name then partner.
+- **Why.** Matching names and births isolates the contributions' inside histories, as the owner asked ("while controlling for available names, competing births and physical history"); a matching pattern is the smallest effect on legality that neither contribution has alone.
+- **Rests on it.** [Can growth organize its own increasing complexity under the existing law?](../research/SELF-ORGANIZE-20261214-001/decision.md). In these samples (about 1,550 sets of four, two engines and the referee's) no pair outside a varied contribution changed and no joint control occurred; that absence is about these choices, and the 40-birth horizon and the skipping rule were not varied. Joint control itself exists under the law on chosen legal orders, and the proof that it is never a matching pattern holds for every order. The test is a measurement and is not expected to be replaced by the model.
+- **Challenge.** Look for a joint effect weaker than a matching pattern: in the readings rather than in legality, in which sets of disjoint pairs are payable together, or in when factors withdraw. Vary the contributions by different numbers of births. Run the same test on a changed form of law with this one as control.
+- **History.**
+  - 2026-12-14 · [Can growth organize its own increasing complexity under the existing law?](../research/SELF-ORGANIZE-20261214-001/decision.md) Adopted. Refereed (R1): the study's draft locality proofs refuted by witnesses; joint control shown on a chosen order; no matching pattern proved by the referee.

@@ -100,10 +100,10 @@ the cited studies. OpenAI’s Codex drafted this paper and the standalone replay
 External replication, human expert review and formal verification of the
 general theorem remain open.
 
-**Version 1.1** adds the 96-name comparison, the calculation behind its
+**[Version 1.1](https://doi.org/10.5281/zenodo.25177118)** adds the 96-name comparison, the calculation behind its
 twenty losses and a standalone replay with controls. The preceding examples
 and the distinction between finite checks and the general theorem remain.
-[All editions](https://doi.org/10.5281/zenodo.25166464).
+[Version 1.1 source and replay](https://github.com/jscul/knotlab/tree/2effe1f8b5508b77d086e9bd9167f97789ee9505/notes/what-the-present-remembers) · [All editions](https://doi.org/10.5281/zenodo.25166464).
 
 **[Version 1.0](https://doi.org/10.5281/zenodo.25166465)** presents the
 forward consequence, the eight-birth hand proof and the longer example.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**769 current results** and 5 superseded ones, from 958 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**776 current results** and 5 superseded ones, from 959 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 330 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 337 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 958 epics with their closures
+- [Epics](#epics): all 959 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1033,6 +1033,27 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · Two different earlier losses can pass the same comparison on to a fresh return** (`PAYING-TWENTY-TWO-20261214-001-D007`).
   At births 49 and 50 two successive losses each directly cause the same returning loss at 53. The original 35 directly causes 49 and does not restore the later tested meetings.
   [proof P001](proofs/PAYING-TWENTY-TWO-20261214-001Q/PAYING-TWENTY-TWO-20261214-001Q-P001_survival/proof.md), [epic closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A product changes which later payment can be made** (`PRODUCTIVE-CHOICES-20261214-001-D001`).
+  One of four meetings between independent restricted readings can be paid, after which one of two later votes is possible. Withhold it and both votes can be paid together, with every earlier choice still able to change the final answer on repeated use.
+  [proof P001](proofs/PRODUCTIVE-CHOICES-20261214-001P/PRODUCTIVE-CHOICES-20261214-001P-P001_combine/proof.md), [epic closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · The same paid answer can leave an unbounded number of later answers distinguishable** (`PRODUCTIVE-CHOICES-20261214-001-D002`).
+  At fixed parity there are exactly 2^(k−1) functions of the later choices, requiring k−1 bits given the parity and named roles. All 3k individual choices can be pivotal together.
+  [proof P001](proofs/PRODUCTIVE-CHOICES-20261214-001P/PRODUCTIVE-CHOICES-20261214-001P-P001_combine/proof.md), [epic closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Unrestricted growth gives every finite example but stops each line of this form** (`PRODUCTIVE-CHOICES-20261214-001-D003`).
+  Every fixed finite example recurs almost surely in separate trials, yet one succession of any tested form ends almost surely. For the binary roles the mean number of continuing reports is at most 5184/7475 even identifying both receivers from the births.
+  [proof P001](proofs/PRODUCTIVE-CHOICES-20261214-001P/PRODUCTIVE-CHOICES-20261214-001P-P001_combine/proof.md), [epic closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Whole births can give more than two nonempty readings** (`PRODUCTIVE-CHOICES-20261214-001-D004`).
+  Four disjoint payments give three readings, and n groups each used twice give exactly 2^(n+1) nonempty readings in either direction for n at least two. The two-reading bound for one closed family stands.
+  [proof P001](proofs/PRODUCTIVE-CHOICES-20261214-001V/PRODUCTIVE-CHOICES-20261214-001V-P001_third/proof.md), [epic closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · An earlier cause can be charged at actual use of its affected names** (`PRODUCTIVE-CHOICES-20261214-001-D005`).
+  The joint extinction price extends to all sufficiently wide two-double preparations and their first crosses from the triple. A single fresh return can need two losses, and indefinite survival remains open.
+  [proof P001](proofs/PRODUCTIVE-CHOICES-20261214-001S/PRODUCTIVE-CHOICES-20261214-001S-P001_regeneration/proof.md), [epic closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Changing an earlier payment and withholding it give different limits** (`PRODUCTIVE-CHOICES-20261214-001-D006`).
+  Thirty rivals restore all 64 meetings lost at 49, and the transferred estimate fails before it under switching. Just after it, 204 of 703 choices lose a meeting requiring 49 under omission and defeat the ordinary price even there.
+  [proof P001](proofs/PRODUCTIVE-CHOICES-20261214-001S/PRODUCTIVE-CHOICES-20261214-001S-P001_regeneration/proof.md), [epic closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A first third use needs more than a change in the number of holders** (`PRODUCTIVE-CHOICES-20261214-001-D007`).
+  With the usual exterior no third use is legal. A separate rule showing names held an odd number of times has four distinct nonempty readings and a later use at fixed outside settings.
+  [proof P001](proofs/PRODUCTIVE-CHOICES-20261214-001V/PRODUCTIVE-CHOICES-20261214-001V-P001_third/proof.md), [epic closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -3408,5 +3429,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Is a change kept or healed when everything built from its six is withheld too? (`KEPT-CHANGES-20261214-001`) | — | [folder](research/KEPT-CHANGES-20261214-001/) |
 | 2026-12-14 | Can one loss keep making new causes under unrestricted growth? (`OFFERED-RETURNS-20261214-001`) | [closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/OFFERED-RETURNS-20261214-001/) |
 | 2026-12-14 | Can a loss carry its cause through any number of further births? (`PAYING-TWENTY-TWO-20261214-001`) | [closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PAYING-TWENTY-TWO-20261214-001/) |
+| 2026-12-14 | Can a product help determine its own later use? (`PRODUCTIVE-CHOICES-20261214-001`) | [closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PRODUCTIVE-CHOICES-20261214-001/) |
 | 2026-12-14 | Does the law ever make a second kind of relation? (`SECOND-KIND-20261214-001`) | — | [folder](research/SECOND-KIND-20261214-001/) |
 

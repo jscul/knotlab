@@ -1,0 +1,2046 @@
+{
+  "tape_sha256": "936966b457d43088871e1b16dff1aea19cc09b91298c18146e3bd8b041c4e5d2",
+  "price_sha256": "fd11f9dd38a898b0da119d9949d04ea64bc4251c2c1c8a2b52be5c36f1eaf93a",
+  "pilot": false,
+  "original_losses": {
+    "35": 20,
+    "49": 64,
+    "50": 180,
+    "53": 20
+  },
+  "by_source": {
+    "35": {
+      "payer": [
+        201,
+        207
+      ],
+      "all_rivals": 90,
+      "tested_rivals": 90,
+      "controls": {
+        "literal": {
+          "cut 35": {
+            "rate_missing_inside": 0,
+            "rate_illegal_inside": 0,
+            "rate_missing_outside": "10",
+            "rate_illegal_outside": 0,
+            "total_ending_rate": "10",
+            "family_ending_probability": "5/9",
+            "local_continuation_in_C_per_local_draw": "8875975/3474782",
+            "margin_in_C_per_local_draw": "2675195/3474782",
+            "physical_loss_choices": 0,
+            "switched_or_omitted_restoring_choices": 0,
+            "total_restored_pairs_over_local_choices": 0
+          },
+          "41": {
+            "restored": 0,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 60
+          },
+          "44": {
+            "restored": 0,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 320
+          },
+          "cut 48": {
+            "rate_missing_inside": 0,
+            "rate_illegal_inside": 0,
+            "rate_missing_outside": "10",
+            "rate_illegal_outside": 0,
+            "total_ending_rate": "10",
+            "family_ending_probability": "1/7",
+            "local_continuation_in_C_per_local_draw": "2899915213/72970422",
+            "margin_in_C_per_local_draw": "456724199/72970422",
+            "physical_loss_choices": 99,
+            "switched_or_omitted_restoring_choices": 99,
+            "total_restored_pairs_over_local_choices": 6336
+          },
+          "49": {
+            "restored": 64,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 0,
+            "named_before": "offered",
+            "named_after": "offered"
+          },
+          "50": {
+            "restored": 0,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 264,
+            "named_before": "offered",
+            "named_after": "apart"
+          },
+          "53": {
+            "restored": 0,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 20,
+            "named_before": "offered",
+            "named_after": "apart"
+          },
+          "first_ended": null
+        },
+        "same paid pair": {
+          "source_losses_between_old_survivors": 20,
+          "41": {
+            "restored": 0,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 36
+          },
+          "44": {
+            "restored": 0,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 200
+          },
+          "49": {
+            "restored": 0,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 64,
+            "named_before": "offered",
+            "named_after": "apart"
+          },
+          "50": {
+            "restored": 0,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 180,
+            "named_before": "offered",
+            "named_after": "apart"
+          },
+          "53": {
+            "restored": 0,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 20,
+            "named_before": "offered",
+            "named_after": "apart"
+          },
+          "first_ended": null
+        }
+      },
+      "path_results": [
+        {
+          "example": [
+            151,
+            152
+          ],
+          "multiplicity": 1,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "first_ended": [
+              36,
+              "absent"
+            ]
+          },
+          "rivals": [
+            [
+              151,
+              152
+            ]
+          ]
+        },
+        {
+          "example": [
+            151,
+            201
+          ],
+          "multiplicity": 24,
+          "result": {
+            "source_losses_between_old_survivors": 36,
+            "first_ended": [
+              36,
+              "absent"
+            ]
+          },
+          "rivals": [
+            [
+              151,
+              201
+            ],
+            [
+              151,
+              202
+            ],
+            [
+              151,
+              203
+            ],
+            [
+              151,
+              204
+            ],
+            [
+              151,
+              205
+            ],
+            [
+              151,
+              206
+            ],
+            [
+              151,
+              207
+            ],
+            [
+              151,
+              208
+            ],
+            [
+              151,
+              209
+            ],
+            [
+              151,
+              210
+            ],
+            [
+              151,
+              211
+            ],
+            [
+              151,
+              212
+            ],
+            [
+              152,
+              201
+            ],
+            [
+              152,
+              202
+            ],
+            [
+              152,
+              203
+            ],
+            [
+              152,
+              204
+            ],
+            [
+              152,
+              205
+            ],
+            [
+              152,
+              206
+            ],
+            [
+              152,
+              207
+            ],
+            [
+              152,
+              208
+            ],
+            [
+              152,
+              209
+            ],
+            [
+              152,
+              210
+            ],
+            [
+              152,
+              211
+            ],
+            [
+              152,
+              212
+            ]
+          ]
+        },
+        {
+          "example": [
+            201,
+            202
+          ],
+          "multiplicity": 30,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "41": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 68
+            },
+            "44": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 360
+            },
+            "49": {
+              "restored": 64,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "50": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 288,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 20,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": null
+          },
+          "rivals": [
+            [
+              201,
+              202
+            ],
+            [
+              201,
+              203
+            ],
+            [
+              201,
+              204
+            ],
+            [
+              201,
+              205
+            ],
+            [
+              201,
+              206
+            ],
+            [
+              202,
+              203
+            ],
+            [
+              202,
+              204
+            ],
+            [
+              202,
+              205
+            ],
+            [
+              202,
+              206
+            ],
+            [
+              203,
+              204
+            ],
+            [
+              203,
+              205
+            ],
+            [
+              203,
+              206
+            ],
+            [
+              204,
+              205
+            ],
+            [
+              204,
+              206
+            ],
+            [
+              205,
+              206
+            ],
+            [
+              207,
+              208
+            ],
+            [
+              207,
+              209
+            ],
+            [
+              207,
+              210
+            ],
+            [
+              207,
+              211
+            ],
+            [
+              207,
+              212
+            ],
+            [
+              208,
+              209
+            ],
+            [
+              208,
+              210
+            ],
+            [
+              208,
+              211
+            ],
+            [
+              208,
+              212
+            ],
+            [
+              209,
+              210
+            ],
+            [
+              209,
+              211
+            ],
+            [
+              209,
+              212
+            ],
+            [
+              210,
+              211
+            ],
+            [
+              210,
+              212
+            ],
+            [
+              211,
+              212
+            ]
+          ]
+        },
+        {
+          "example": [
+            201,
+            208
+          ],
+          "multiplicity": 35,
+          "result": {
+            "source_losses_between_old_survivors": 20,
+            "41": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 36
+            },
+            "44": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 200
+            },
+            "49": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 64,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "50": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 180,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 20,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": null
+          },
+          "rivals": [
+            [
+              201,
+              208
+            ],
+            [
+              201,
+              209
+            ],
+            [
+              201,
+              210
+            ],
+            [
+              201,
+              211
+            ],
+            [
+              201,
+              212
+            ],
+            [
+              202,
+              207
+            ],
+            [
+              202,
+              208
+            ],
+            [
+              202,
+              209
+            ],
+            [
+              202,
+              210
+            ],
+            [
+              202,
+              211
+            ],
+            [
+              202,
+              212
+            ],
+            [
+              203,
+              207
+            ],
+            [
+              203,
+              208
+            ],
+            [
+              203,
+              209
+            ],
+            [
+              203,
+              210
+            ],
+            [
+              203,
+              211
+            ],
+            [
+              203,
+              212
+            ],
+            [
+              204,
+              207
+            ],
+            [
+              204,
+              208
+            ],
+            [
+              204,
+              209
+            ],
+            [
+              204,
+              210
+            ],
+            [
+              204,
+              211
+            ],
+            [
+              204,
+              212
+            ],
+            [
+              205,
+              207
+            ],
+            [
+              205,
+              208
+            ],
+            [
+              205,
+              209
+            ],
+            [
+              205,
+              210
+            ],
+            [
+              205,
+              211
+            ],
+            [
+              205,
+              212
+            ],
+            [
+              206,
+              207
+            ],
+            [
+              206,
+              208
+            ],
+            [
+              206,
+              209
+            ],
+            [
+              206,
+              210
+            ],
+            [
+              206,
+              211
+            ],
+            [
+              206,
+              212
+            ]
+          ]
+        }
+      ],
+      "targets": {
+        "49": {
+          "ended before payment": 25,
+          "replayed payment": 65,
+          "any restored meeting": 30,
+          "named meeting restored": 30,
+          "named meeting absent": 0,
+          "any restored meeting using source six": 0
+        },
+        "50": {
+          "ended before payment": 25,
+          "replayed payment": 65,
+          "any restored meeting": 0,
+          "named meeting restored": 0,
+          "named meeting absent": 0,
+          "any restored meeting using source six": 0
+        },
+        "53": {
+          "ended before payment": 25,
+          "replayed payment": 65,
+          "any restored meeting": 0,
+          "named meeting restored": 0,
+          "named meeting absent": 0,
+          "any restored meeting using source six": 0
+        }
+      },
+      "immediate_receipt_double_213_214": {
+        "rivals": {
+          "offered": 90
+        },
+        "literal": "absent"
+      },
+      "cuts": {
+        "35": {
+          "acting_size": 2,
+          "whole_family": 18,
+          "compatible": 90,
+          "actual_daughter_sizes_by_local_pair": {
+            "6": 1
+          },
+          "mean_given_compatible": {
+            "rate_missing_inside": "5/9",
+            "rate_illegal_inside": "0",
+            "rate_missing_outside": "127/45",
+            "rate_illegal_outside": "244/135",
+            "total_ending_rate": "140/27",
+            "family_ending_probability": "70/243",
+            "local_continuation_in_C_per_local_draw": "115387675/62546076",
+            "margin_in_C_per_local_draw": "-388280/46909557",
+            "physical_loss_choices": "0",
+            "switched_or_omitted_restoring_choices": "0",
+            "total_restored_pairs_over_local_choices": "0"
+          },
+          "literal_margin_at_generic_eight": "375000/1737391",
+          "individual_result_groups": [
+            {
+              "example": [
+                151,
+                152
+              ],
+              "multiplicity": 1,
+              "result": {
+                "rate_missing_inside": "2",
+                "rate_illegal_inside": 0,
+                "rate_missing_outside": 0,
+                "rate_illegal_outside": 0,
+                "total_ending_rate": "2",
+                "family_ending_probability": "1/9",
+                "local_continuation_in_C_per_local_draw": "0",
+                "margin_in_C_per_local_draw": "1925195/3474782",
+                "physical_loss_choices": 0,
+                "switched_or_omitted_restoring_choices": 0,
+                "total_restored_pairs_over_local_choices": 0
+              }
+            },
+            {
+              "example": [
+                151,
+                201
+              ],
+              "multiplicity": 4,
+              "result": {
+                "rate_missing_inside": "2",
+                "rate_illegal_inside": 0,
+                "rate_missing_outside": 0,
+                "rate_illegal_outside": "22/3",
+                "total_ending_rate": "28/3",
+                "family_ending_probability": "14/27",
+                "local_continuation_in_C_per_local_draw": "0",
+                "margin_in_C_per_local_draw": "13476365/5212173",
+                "physical_loss_choices": 0,
+                "switched_or_omitted_restoring_choices": 0,
+                "total_restored_pairs_over_local_choices": 0
+              }
+            },
+            {
+              "example": [
+                151,
+                202
+              ],
+              "multiplicity": 20,
+              "result": {
+                "rate_missing_inside": "2",
+                "rate_illegal_inside": 0,
+                "rate_missing_outside": "2",
+                "rate_illegal_outside": "20/3",
+                "total_ending_rate": "32/3",
+                "family_ending_probability": "16/27",
+                "local_continuation_in_C_per_local_draw": "0",
+                "margin_in_C_per_local_draw": "15401560/5212173",
+                "physical_loss_choices": 0,
+                "switched_or_omitted_restoring_choices": 0,
+                "total_restored_pairs_over_local_choices": 0
+              }
+            },
+            {
+              "example": [
+                201,
+                202
+              ],
+              "multiplicity": 20,
+              "result": {
+                "rate_missing_inside": 0,
+                "rate_illegal_inside": 0,
+                "rate_missing_outside": "2",
+                "rate_illegal_outside": 0,
+                "total_ending_rate": "2",
+                "family_ending_probability": "1/9",
+                "local_continuation_in_C_per_local_draw": "8875975/3474782",
+                "margin_in_C_per_local_draw": "-5025585/3474782",
+                "physical_loss_choices": 0,
+                "switched_or_omitted_restoring_choices": 0,
+                "total_restored_pairs_over_local_choices": 0
+              }
+            },
+            {
+              "example": [
+                202,
+                203
+              ],
+              "multiplicity": 45,
+              "result": {
+                "rate_missing_inside": 0,
+                "rate_illegal_inside": 0,
+                "rate_missing_outside": "58/15",
+                "rate_illegal_outside": 0,
+                "total_ending_rate": "58/15",
+                "family_ending_probability": "29/135",
+                "local_continuation_in_C_per_local_draw": "8875975/3474782",
+                "margin_in_C_per_local_draw": "-9686209/10424346",
+                "physical_loss_choices": 0,
+                "switched_or_omitted_restoring_choices": 0,
+                "total_restored_pairs_over_local_choices": 0
+              }
+            }
+          ]
+        },
+        "48": {
+          "acting_size": 36,
+          "whole_family": 70,
+          "compatible": 65,
+          "actual_daughter_sizes_by_local_pair": {
+            "6+34": 3,
+            "2+38": 99,
+            "40": 528
+          },
+          "mean_given_compatible": {
+            "rate_missing_inside": "0",
+            "rate_illegal_inside": "0",
+            "rate_missing_outside": "214/65",
+            "rate_illegal_outside": "0",
+            "total_ending_rate": "214/65",
+            "family_ending_probability": "107/2275",
+            "local_continuation_in_C_per_local_draw": "2899915213/72970422",
+            "margin_in_C_per_local_draw": "-2128031057/4743077430",
+            "physical_loss_choices": "99",
+            "switched_or_omitted_restoring_choices": "594/13",
+            "total_restored_pairs_over_local_choices": "38016/13"
+          },
+          "literal_margin_at_generic_eight": "310783355/72970422",
+          "individual_result_groups": [
+            {
+              "example": [
+                201,
+                202
+              ],
+              "multiplicity": 10,
+              "result": {
+                "rate_missing_inside": 0,
+                "rate_illegal_inside": 0,
+                "rate_missing_outside": "2",
+                "rate_illegal_outside": 0,
+                "total_ending_rate": "2",
+                "family_ending_probability": "1/35",
+                "local_continuation_in_C_per_local_draw": "2899915213/72970422",
+                "margin_in_C_per_local_draw": "-127039177/72970422",
+                "physical_loss_choices": 99,
+                "switched_or_omitted_restoring_choices": 99,
+                "total_restored_pairs_over_local_choices": 6336
+              }
+            },
+            {
+              "example": [
+                201,
+                208
+              ],
+              "multiplicity": 10,
+              "result": {
+                "rate_missing_inside": 0,
+                "rate_illegal_inside": 0,
+                "rate_missing_outside": "2",
+                "rate_illegal_outside": 0,
+                "total_ending_rate": "2",
+                "family_ending_probability": "1/35",
+                "local_continuation_in_C_per_local_draw": "2899915213/72970422",
+                "margin_in_C_per_local_draw": "-127039177/72970422",
+                "physical_loss_choices": 99,
+                "switched_or_omitted_restoring_choices": 0,
+                "total_restored_pairs_over_local_choices": 0
+              }
+            },
+            {
+              "example": [
+                202,
+                203
+              ],
+              "multiplicity": 20,
+              "result": {
+                "rate_missing_inside": 0,
+                "rate_illegal_inside": 0,
+                "rate_missing_outside": "58/15",
+                "rate_illegal_outside": 0,
+                "total_ending_rate": "58/15",
+                "family_ending_probability": "29/525",
+                "local_continuation_in_C_per_local_draw": "2899915213/72970422",
+                "margin_in_C_per_local_draw": "15287129/121617370",
+                "physical_loss_choices": 99,
+                "switched_or_omitted_restoring_choices": 99,
+                "total_restored_pairs_over_local_choices": 6336
+              }
+            },
+            {
+              "example": [
+                202,
+                208
+              ],
+              "multiplicity": 25,
+              "result": {
+                "rate_missing_inside": 0,
+                "rate_illegal_inside": 0,
+                "rate_missing_outside": "58/15",
+                "rate_illegal_outside": 0,
+                "total_ending_rate": "58/15",
+                "family_ending_probability": "29/525",
+                "local_continuation_in_C_per_local_draw": "2899915213/72970422",
+                "margin_in_C_per_local_draw": "15287129/121617370",
+                "physical_loss_choices": 99,
+                "switched_or_omitted_restoring_choices": 0,
+                "total_restored_pairs_over_local_choices": 0
+              }
+            }
+          ]
+        }
+      }
+    },
+    "49": {
+      "payer": [
+        222,
+        273
+      ],
+      "all_rivals": 629,
+      "tested_rivals": 629,
+      "controls": {
+        "literal": {
+          "50": {
+            "restored": 144,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 0,
+            "named_before": "offered",
+            "named_after": "offered"
+          },
+          "53": {
+            "restored": 20,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 0,
+            "named_before": "offered",
+            "named_after": "offered"
+          },
+          "first_ended": null
+        },
+        "same paid pair": {
+          "source_losses_between_old_survivors": 64,
+          "50": {
+            "restored": 0,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 180,
+            "named_before": "offered",
+            "named_after": "apart"
+          },
+          "53": {
+            "restored": 0,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 20,
+            "named_before": "offered",
+            "named_after": "apart"
+          },
+          "first_ended": null
+        }
+      },
+      "path_results": [
+        {
+          "example": [
+            222,
+            223
+          ],
+          "multiplicity": 3,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 144,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "53": {
+              "restored": 20,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            222,
+            238
+          ],
+          "multiplicity": 6,
+          "result": {
+            "source_losses_between_old_survivors": 64,
+            "first_ended": [
+              50,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            222,
+            239
+          ],
+          "multiplicity": 3,
+          "result": {
+            "source_losses_between_old_survivors": 64,
+            "50": {
+              "restored": 174,
+              "restored_using_source_six": 36,
+              "losses_on_replay": 0,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "53": {
+              "restored": 20,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            222,
+            240
+          ],
+          "multiplicity": 54,
+          "result": {
+            "source_losses_between_old_survivors": 64,
+            "50": {
+              "restored": 174,
+              "restored_using_source_six": 36,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "53": {
+              "restored": 20,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            222,
+            274
+          ],
+          "multiplicity": 17,
+          "result": {
+            "source_losses_between_old_survivors": 64,
+            "50": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 180,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 20,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            222,
+            279
+          ],
+          "multiplicity": 3,
+          "result": {
+            "source_losses_between_old_survivors": 64,
+            "50": {
+              "restored": 125,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 180,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": [
+              51,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            222,
+            280
+          ],
+          "multiplicity": 3,
+          "result": {
+            "source_losses_between_old_survivors": 64,
+            "50": {
+              "restored": 125,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 180,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "first_ended": [
+              51,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            222,
+            281
+          ],
+          "multiplicity": 6,
+          "result": {
+            "source_losses_between_old_survivors": 64,
+            "50": {
+              "restored": 125,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 180,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "first_ended": [
+              52,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            222,
+            283
+          ],
+          "multiplicity": 3,
+          "result": {
+            "source_losses_between_old_survivors": 64,
+            "50": {
+              "restored": 125,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 180,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 320,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            222,
+            284
+          ],
+          "multiplicity": 3,
+          "result": {
+            "source_losses_between_old_survivors": 64,
+            "50": {
+              "restored": 125,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 180,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 320,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            238,
+            239
+          ],
+          "multiplicity": 63,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "first_ended": [
+              50,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            239,
+            240
+          ],
+          "multiplicity": 18,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 168,
+              "restored_using_source_six": 36,
+              "losses_on_replay": 0,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "53": {
+              "restored": 20,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            239,
+            273
+          ],
+          "multiplicity": 6,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 192,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 20,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            239,
+            279
+          ],
+          "multiplicity": 20,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 120,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 192,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": [
+              51,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            239,
+            281
+          ],
+          "multiplicity": 2,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 120,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 192,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": [
+              52,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            239,
+            283
+          ],
+          "multiplicity": 1,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 120,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 192,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 340,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            239,
+            284
+          ],
+          "multiplicity": 1,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 120,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 192,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 340,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            240,
+            241
+          ],
+          "multiplicity": 163,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 168,
+              "restored_using_source_six": 36,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "53": {
+              "restored": 20,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            240,
+            273
+          ],
+          "multiplicity": 108,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 192,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 20,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            240,
+            280
+          ],
+          "multiplicity": 18,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 120,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 192,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "first_ended": [
+              51,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            240,
+            281
+          ],
+          "multiplicity": 36,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 120,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 192,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "first_ended": [
+              52,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            240,
+            283
+          ],
+          "multiplicity": 18,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 120,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 192,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 340,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            240,
+            284
+          ],
+          "multiplicity": 18,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 120,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 192,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 340,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            273,
+            274
+          ],
+          "multiplicity": 5,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 174,
+              "restored_using_source_six": 36,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "53": {
+              "restored": 20,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            273,
+            279
+          ],
+          "multiplicity": 1,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 55,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 352,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": [
+              51,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            273,
+            280
+          ],
+          "multiplicity": 1,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 55,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 352,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": [
+              51,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            273,
+            281
+          ],
+          "multiplicity": 2,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 55,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 352,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": [
+              52,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            273,
+            283
+          ],
+          "multiplicity": 1,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 55,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 352,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 120,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            273,
+            284
+          ],
+          "multiplicity": 1,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 55,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 352,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 120,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            274,
+            279
+          ],
+          "multiplicity": 5,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 50,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 352,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": [
+              51,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            274,
+            280
+          ],
+          "multiplicity": 5,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 50,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 352,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": [
+              51,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            274,
+            281
+          ],
+          "multiplicity": 10,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 50,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 352,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": [
+              52,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            274,
+            283
+          ],
+          "multiplicity": 5,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 50,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 352,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 120,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            274,
+            284
+          ],
+          "multiplicity": 5,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 50,
+              "restored_using_source_six": 30,
+              "losses_on_replay": 352,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 120,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            279,
+            280
+          ],
+          "multiplicity": 5,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 120,
+              "restored_using_source_six": 24,
+              "losses_on_replay": 0,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": [
+              51,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            280,
+            281
+          ],
+          "multiplicity": 4,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 120,
+              "restored_using_source_six": 24,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "first_ended": [
+              51,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            281,
+            282
+          ],
+          "multiplicity": 5,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 120,
+              "restored_using_source_six": 24,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "first_ended": [
+              52,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            283,
+            284
+          ],
+          "multiplicity": 1,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "50": {
+              "restored": 120,
+              "restored_using_source_six": 24,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 0,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": null
+          }
+        }
+      ],
+      "targets": {
+        "50": {
+          "replayed payment": 560,
+          "any restored meeting": 429,
+          "named meeting restored": 340,
+          "named meeting absent": 65,
+          "any restored meeting using source six": 426,
+          "ended before payment": 69
+        },
+        "53": {
+          "replayed payment": 434,
+          "any restored meeting": 246,
+          "named meeting restored": 246,
+          "named meeting absent": 29,
+          "any restored meeting using source six": 0,
+          "ended before payment": 195
+        }
+      }
+    },
+    "50": {
+      "payer": [
+        238,
+        247
+      ],
+      "all_rivals": 702,
+      "tested_rivals": 702,
+      "controls": {
+        "literal": {
+          "53": {
+            "restored": 20,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 0,
+            "named_before": "offered",
+            "named_after": "offered"
+          },
+          "first_ended": null
+        },
+        "same paid pair": {
+          "source_losses_between_old_survivors": 180,
+          "53": {
+            "restored": 0,
+            "restored_using_source_six": 0,
+            "losses_on_replay": 20,
+            "named_before": "offered",
+            "named_after": "apart"
+          },
+          "first_ended": null
+        }
+      },
+      "path_results": [
+        {
+          "example": [
+            238,
+            239
+          ],
+          "multiplicity": 436,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "53": {
+              "restored": 20,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 0,
+              "named_before": "offered",
+              "named_after": "offered"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            238,
+            248
+          ],
+          "multiplicity": 59,
+          "result": {
+            "source_losses_between_old_survivors": 180,
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 20,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            238,
+            279
+          ],
+          "multiplicity": 60,
+          "result": {
+            "source_losses_between_old_survivors": 68,
+            "first_ended": [
+              51,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            238,
+            281
+          ],
+          "multiplicity": 60,
+          "result": {
+            "source_losses_between_old_survivors": 68,
+            "first_ended": [
+              52,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            238,
+            283
+          ],
+          "multiplicity": 30,
+          "result": {
+            "source_losses_between_old_survivors": 68,
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 360,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            238,
+            284
+          ],
+          "multiplicity": 30,
+          "result": {
+            "source_losses_between_old_survivors": 68,
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 360,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            247,
+            279
+          ],
+          "multiplicity": 4,
+          "result": {
+            "source_losses_between_old_survivors": 180,
+            "first_ended": [
+              51,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            247,
+            281
+          ],
+          "multiplicity": 4,
+          "result": {
+            "source_losses_between_old_survivors": 180,
+            "first_ended": [
+              52,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            247,
+            283
+          ],
+          "multiplicity": 2,
+          "result": {
+            "source_losses_between_old_survivors": 180,
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 80,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            247,
+            284
+          ],
+          "multiplicity": 2,
+          "result": {
+            "source_losses_between_old_survivors": 180,
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 80,
+              "named_before": "offered",
+              "named_after": "apart"
+            },
+            "first_ended": null
+          }
+        },
+        {
+          "example": [
+            279,
+            280
+          ],
+          "multiplicity": 9,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "first_ended": [
+              51,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            281,
+            282
+          ],
+          "multiplicity": 5,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "first_ended": [
+              52,
+              "absent"
+            ]
+          }
+        },
+        {
+          "example": [
+            283,
+            284
+          ],
+          "multiplicity": 1,
+          "result": {
+            "source_losses_between_old_survivors": 0,
+            "53": {
+              "restored": 0,
+              "restored_using_source_six": 0,
+              "losses_on_replay": 0,
+              "named_before": "absent",
+              "named_after": "absent"
+            },
+            "first_ended": null
+          }
+        }
+      ],
+      "targets": {
+        "53": {
+          "replayed payment": 560,
+          "any restored meeting": 436,
+          "named meeting restored": 436,
+          "named meeting absent": 33,
+          "any restored meeting using source six": 0,
+          "ended before payment": 142
+        }
+      }
+    }
+  }
+}

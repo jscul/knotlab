@@ -1,0 +1,5 @@
+# The two sides of the one-bit proof
+
+**Standard statement.** Each side connected suffices for at most two nonempty readings. Whole births alone allow an unbounded number. A third use with unchanged visibility gives no legal addition. Also changing visibility gives four conditional readings with a further use. [Fixed test](../../../research/PRODUCTIVE-CHOICES-20261214-001/instrument.md)
+
+The [parity proof and physical checks](../../../research/PRODUCTIVE-CHOICES-20261214-001/third/proof.md) handle an original closed set, exclude both first exceptional uses, and check a separate visibility choice with the same local knots. The [whole-birth example](../../../research/PRODUCTIVE-CHOICES-20261214-001/continuation/whole.md) uses only the original law. Its outside is disconnected. It has three nonempty answers for one stock and exactly twice two to the power of the stock count from two stocks onward. The individual fixed-word probes measure missing completions. The unconditioned offers in those probes always work. [Independent check](../../../research/PRODUCTIVE-CHOICES-20261214-001/regenerate/independent.md)

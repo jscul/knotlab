@@ -1,0 +1,45 @@
+# The two contributions need no common time
+
+**Result.** Both lines may contribute in either order, after any positive numbers of their own five- and six-birth returns. Either line may keep working even **after it contributes and before the other contributes**. Each deposit can be essential to excluding the rival of the shared payment. The paid option itself remains legal on withholding either deposit. That payment in turn changes the permissions of the next local return. Under uniform eligible first name then uniform legal partner, arbitrarily long finite versions occur almost surely on one history. For the actual line of carrier pairs defined below, the probability that it returns indefinitely is zero. These claims allow interruptions. The deposits, preparations and compared pairs describe which events are observed.
+
+[Previous meeting with a prescribed count](../../COMBINE-CHOICES-20261212-001/rhythms/proof.md) · [Previous test with a readiness preference](../../MOVE-CHOICES-20261212-001/rhythms/receivers.md) · [Physical check](check.py) · [All checks](checks.json)
+
+## Work before the meeting
+
+Use the earlier twelve-birth opening. The two independent alternatives for each line shorten either $H$ or $J$ in slot 1. Call these results $X,Y$ respectively. Each line now has these two groups with sizes five and six. As before, on both lines pay
+
+$$F=(H_2,J_2),\qquad W=(H_5,H_6),\qquad V=(J_5,J_6).$$
+
+Between $F$ and $W$ the short line pays $T=(H_3,J_3)$. The long line pays $U=(H_3,s)$ and then $T=(U_1,J_3)$. The first $s$ is from a spare ordinary six and the next is $U_2$. End the return with the only permitted one of $(W_1,F_1),(V_1,T_1)$, again called $X,Y$. The earlier shortened group now has size three at its double, so the corresponding signal separates with fixed even parity. The other has size four and can leave its two survivors opposite. This proves reversal. The next carriers are $F,T$. Their ordinary mixing conditions and the common total persist. A payment withheld on its own leaves both carriers intact and permits the two next alternatives together on the same names.
+
+Either line can now deposit one result into the same two receiving sixes $C,D$ using its successful signal's second slot, into $C$ for $X$ and $D$ for $Y$. Use receiving slot 1 for the short line and 2 for the long line. The same inactive signal that could not pay the local alternative cannot pay its deposit. There is no need to wait for the other line. Interleave any further local returns in either line. Each chosen deposit has its own payer slots. The carriers advance without them.
+
+After both deposits, write
+
+$$ F_*=(C_3,D_3),\quad T_*=(U_5,D_4),\quad W_*=(C_5,C_6),\quad V_*=(D_5,D_6).$$
+
+Here $U$ comes from the **contributing** long return. Even if a further long return has spent $U_2$, the uses of $U_1,U_2,U_5$ leave three mixed-capable names. Use **new** partners for the two common offers
+
+$$ P=(W_{*,1},F_{*,1}),\qquad Q=(V_{*,1},T_{*,1}). $$
+
+This matters for the joint omission control. Using $U_3,U_4$ as the two final partners after $U_2$ went to the next return would leave only one unmarked name in that group.
+
+If $x,y$ are the numbers actually deposited into $C,D$, the groups at their doubles have sizes $5-x,4-y$. Hence $P$ works exactly when $x\le1$, and $Q$ exactly when $y=0$. If both work their two opposite-capable remnants, the two fresh partner tails, and the earlier live groups can be held mixed simultaneously. Adjust parity on one of the unused receipt sixes from the initial decisions. All four joint orientations work. This argument uses the [two-orientation identity](../../EIGHT-MAKERS-20261211-001/proof/identities.md) on the actual named groups. Changing the relative order of disjoint local steps changes no test. The proof also permits partial later returns between a deposit and the comparison, by completing their disjoint operations first. Paid extra returns on the same line preserve the earlier contribution's effect.
+
+At $XX$ the sole payment is $Q$. Flip either starting choice with the same numbers of returns and the sole payment becomes $P$. Withhold either actual deposit alone and $P,Q$ can be paid jointly in either order. The output six of the omitted payment is not requested by this comparison. Pay the actual winner. Now $F_*,T_*$ themselves are a new pair of carriers with one of their first slots spent. On a further short return the opposite sole choice is forced among its two proposals. Withhold just the shared payment and both of those are possible together in either order. Thus the shared result has a subsequent effect, beyond coincident arrivals. The six issued by the shared winner need not carry it.
+
+One can either use the two deposit receipts as untouched $C,D$ for another meeting of the original lines, or take the paid result as the first input for another combination. In the former case each new long deposit uses a new $U$. In the latter case add a new independent starting choice from spare mixed groups. To stock any finite number of groups, repeat the three-cross step on two intact sixes, gaining one full six and two mixed triples per step. The two ways of continuing ask different questions. Timing variation by itself adds no independent choice to the initial two.
+
+## A bound with no assigned slots or common clock
+
+Consider the two actual ordered local return lists above, allowing either length at each return, any permutations of the slots, either orientation of the two groups, either winner and any delays. At entry the groups have five and six available names. Their **first touch** must be from one to the other, producing $F$. The second is either another mutual payment producing $T$ or a payment with a third group producing $U$, in which case the next required touch with the opposite group produces $T$. For this enlarged observation, keep the original local order: neither group may have other touches before the two crosses from it, and neither $F$ nor $T$ may be touched before the return payment. The rival offers use these same two fresh groups. Retain arbitrary outside work. These conditions include the five- and six-birth returns just constructed. A missing operation or a spoiled group is a failed occurrence.
+
+If the groups belong to different parts, their required payment is impossible. If they are together, the 55 pairs on their eleven names all compete with equal weight, in addition to all other pairs touching them. At most 30 of those 55 can start the return. The chance of eventual success is at most $6/11$ at every entry. Indeed condition just before each possible first touch. The same ratio holds there, whatever the elapsed work. Sum over those mutually exclusive first touches. No assumption of future service or an independent wait is needed.
+
+There is **at most one next unordered pair of carriers** per actual entry: the second touch fixes which case applies and the actual births fix $F,T$. The first payment touching these two groups fixes the next entry if it qualifies. A relaxed check may discard all further conditions on the signals. To bound the probability, take these successive first touches as stopping times, even if the finer historical test will only be made later. Consequently $h$ linked returns have probability at most $(6/11)^h$. A countable union over all physical starting cuts and pairs excludes an endless line even in hindsight. This particular first-touch argument does not cover reordering a line's own preparations, changing to arbitrary replacement groups, or a sequence that takes a new common result instead of following the same carriers. It is independent of the bound for [direct products](../continuation/proof.md).
+
+For each **finite** length there is a positive chance of the displayed payments. In the [separate trials after a released six](../../MOVE-CHOICES-20261212-001/free/occurrences.md), each such continuation recurs infinitely often almost surely. This includes arbitrarily delayed contributions, with no preference for those times. In using the proof for literal omissions, work outside the entire registered family stays independent, and inside the family the local tape records every service. Distinct successful trials need not share an origin. All these statements concern actual physical births observed under the stated weighting.
+
+## Checks
+
+Run `.venv/bin/python -B research/PRODUCTIVE-CHOICES-20261214-001/rhythms/check.py` from the repository root. The code projects the physical allowed tables and checks the two offers singly, all four joint orientations, both possible payment orders on restoration, the actual winner and the next return. In the order strings A and B denote a short or long return with a deposit, lowercase a and b are returns without one. The first two examples allow the first line to continue before the other deposits. The third allows the long line two more returns before the short deposit. All four initial choices are replayed at each order on the same named proposals. A pilot took 1.46 seconds. All twelve took 17.15 seconds within 57,420 KiB peak resident memory under a 512 MiB cap.

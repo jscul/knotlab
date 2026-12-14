@@ -53,3 +53,39 @@ One [large payment](parts/many.md) can leave arbitrarily many prepared parts. Ea
 **Scaffolds:** Both drawings, prescribed histories and choices of what to count. Prices and clocks are proof devices only.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 address information and the order already written. Neither prices every prepared visit.
+
+## Final report as sent
+
+2026-12-13 20:47 PST
+
+**Yes, a loss can keep renewing through a prepared ten without a fresh independent six.** We proved it for one chosen order. Under uniform eligible first name followed by uniform legal partner, every line covered by the new bounds dies out almost surely. **Survival by another route remains open.**
+
+[Six births bring back the ten](https://github.com/jscul/knotlab/blob/main/research/SMALL-RETURNS-20261213-001/accounting/exchange.md). The key is doing the preparatory work *before* the ten separates. We counted all competing returns, including those identifiable only in hindsight. Each test withheld one birth, kept every other birth on its original inputs, and counted a shared return once.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt · prepared returns | **Status:** Successful | From one qualifying part, the [expected number of distinct returns after 500 causal links](https://github.com/jscul/knotlab/blob/main/research/SMALL-RETURNS-20261213-001/accounting/bill.md) is below **⅔** and tends to zero. Intervening growth is unrestricted. |
+| Local direction · losses on small parts | Bound proved | From a loss acting on 10, 12 or 14 names, the [expected number of all direct successors](https://github.com/jscul/knotlab/blob/main/research/SMALL-RETURNS-20261213-001/sources/proof.md) is below **0.564950, 0.704020 or 0.993889**, respectively. |
+| Broader exploration · survival | Open | The first bound covers parts of at most twelve left for the next link and the [particular sixteen](https://github.com/jscul/knotlab/blob/main/research/SMALL-RETURNS-20261213-001/accounting/sixteen.md) used in the repeat. A small visit can happen between losses instead. |
+| G5 Dynamics · G16 Learning the rules | Capability gained | [Two histories agree on all 96 names](https://github.com/jscul/knotlab/blob/main/research/SMALL-RETURNS-20261213-001/replay/check.md). Withholding birth 15 restores all 20 meetings lost at birth 24 in one and none in the other. The three- versus four-single control matched only the local ten. |
+
+A [separate bound](https://github.com/jscul/knotlab/blob/main/research/SMALL-RETURNS-20261213-001/accounting/stress.md) allows one intervening cause through 24 names, or any size from the two-millionth family birth onward. At 26, even counting returns to ten for free leaves the twelve-name estimate at **1.00291817**. That rules out fixing this calculation by changing the two weights alone. It gives no evidence of survival.
+
+**Next step:** Research directions — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | A visit between losses | 3/3 — Barrier | 2/3 — Testable | Track every earlier loss still usable at a delayed ten → reusable bound or fully costed counterexample | Selected · deferred |
+| 2 | A single loss on 26 | 2/3 — Substantial | 2/3 — Testable | Keep the exact omission at the split into two eights → close the gap or locate the excess | Alternative · deferred |
+
+**STOP** on B449. I favor #1 because every surviving line must revisit some bounded size. The matched histories give a first test on one ten. #2 could extend the numerical bound while still missing repeated changes of cause.
+
+**Corrections:** None. An unrelated local skill edit failed one workspace check. The committed version passed.
+
+**Goals:** B449 complete. G5, G6, G16 and G17 advanced. B450 records #1.
+
+**Assumptions:** A590 distinguishes when a return is counted.
+
+**Scaffolds:** We supplied the repeating order and both drawings. Under [uniform legal pairs](https://github.com/jscul/knotlab/blob/main/research/FREE-CAUSE-20261212-001/turnover/pairs.md), every infinite causal line is already excluded almost surely.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 deferred. Neither counts earlier causes at a delayed visit.

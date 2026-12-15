@@ -1,0 +1,11 @@
+# Independent run estimates
+
+The experiment uses a 1 GiB address-space cap. The code derives the primitive law roster and physical histories from its own definitions. No producer or predecessor computation is imported.
+
+At width ten the first two steps of the rule missing weights 2, 4, 6 and 8 took 0.0015 seconds. Through three successful steps, the rules missing the positive nonconstant even weights at widths six, eight and ten took respectively 0.0064, 0.0093 and 0.0165 seconds. They reached 1, 1, 2 and 6 unnamed relations through these four levels. The widest task including those three pilots peaked below 23 MiB resident. The ten-name rule missing weights 0, 3, 7 and 10 stopped immediately in 0.0001 seconds.
+
+A rank-three state has at most four surviving cohorts and at most ten representative payments. A single projection at the next step increases the number of hidden assignments from 64 to 256. The number of retained weight tuples increases by at most a factor of nine at width ten. A rank-four state has at most five classes and at most 70 unordered multisets of four classes before checking their multiplicities. The measured rank-three pilot supports running all 43 laws through three in seconds. Before the fourth-rank run, use the complete lower-rank workload to refine the estimate and freeze the source digests.
+
+The complete three-payment pilot took 0.165 seconds and 23,888 KiB peak resident. The numbers of unnamed relations at ranks zero through three, summed over laws, were 43, 22, 36 and 78. Their unordered named-history totals were 43, 720, 71,820 and 12,606,732. The widest laws accounted for 47 of the 78 third-rank relations. The per-name profiles separated all different relations within each law and rank of this pilot.
+
+The next step has at most 780 candidate physical projections. A conservative extrapolation allows ten times as many objects, 36 times the projection work per candidate, and a factor two for larger exact-match orbits. This gives about two minutes under the cap; fewer distinct fourth-rank candidates can make the actual run shorter. Per-law streaming and bounded caches limit retained evidence in memory. The [code digests](freeze.sha256) were recorded after the controls and this pilot and before any rank-four output or comparison with the other implementation.

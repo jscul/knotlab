@@ -1,0 +1,123 @@
+{
+  "3_keep": {
+    "counts": {
+      "all_but_all_B": 24
+    },
+    "first_illegal_birth": {},
+    "examples_by_first_illegal_birth": {}
+  },
+  "3_late": {
+    "counts": {
+      "all_but_all_B": 24
+    },
+    "first_illegal_birth": {},
+    "examples_by_first_illegal_birth": {}
+  },
+  "3_early": {
+    "counts": {
+      "all_but_all_B": 24
+    },
+    "first_illegal_birth": {},
+    "examples_by_first_illegal_birth": {}
+  },
+  "4_early": {
+    "counts": {
+      "illegal_common_order": 240
+    },
+    "first_illegal_birth": {
+      "28": 24,
+      "24": 24,
+      "15": 192
+    },
+    "examples_by_first_illegal_birth": {
+      "28": {
+        "joins": [
+          [
+            13,
+            19
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            25,
+            31
+          ],
+          [
+            26,
+            32
+          ]
+        ],
+        "probe_join": 1,
+        "refused_pair": [
+          104,
+          159
+        ],
+        "history": "AABB"
+      },
+      "24": {
+        "joins": [
+          [
+            13,
+            19
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            25,
+            31
+          ],
+          [
+            26,
+            32
+          ]
+        ],
+        "probe_join": 3,
+        "refused_pair": [
+          92,
+          135
+        ],
+        "history": "BBAA"
+      },
+      "15": {
+        "joins": [
+          [
+            13,
+            19
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            20,
+            31
+          ],
+          [
+            26,
+            32
+          ]
+        ],
+        "probe_join": 1,
+        "refused_pair": [
+          20,
+          31
+        ],
+        "history": "AAAA"
+      }
+    }
+  },
+  "k3_omit_fourth_payment_inside_one_other_join": {
+    "AAA": true,
+    "AAB": true,
+    "ABA": true,
+    "ABB": true,
+    "BAA": true,
+    "BAB": true,
+    "BBA": true,
+    "BBB": true
+  }
+}

@@ -1,0 +1,13 @@
+# Can a cause stay alive on a part chosen as growth happens?
+
+[What the observer may choose](plan/descent.md) · [What the future reveals](plan/anonymous.md) · [Evidence](instrument.md) · [Decision](decision.md)
+
+Keep the [same eight-name law, drawing and comparisons](../PRICE-THE-SWITCH-20261215-001/context.md). A meeting is possible when two missing words differ at exactly the two names. Spending the pair issues six fresh names. A new word is missing when the six include both letters and both old fillings are missing at the required sum. The two payers had sum one plus the sum of the fresh six, modulo two. The original knot has all mixed even missing words on eight names.
+
+Every possible pair lies within a part where all pairs can meet. A part can divide. Separate parts never meet again. A uniform eligible name followed by a uniform legal partner gives a specified unordered pair in a part of size s probability 2/[N(s−1)] on a roster of N. Independent unit clocks on the first names give the same drawing and count all actual outside work.
+
+**Survival.** Start with a loss of a meeting between surviving names. Can it lead to infinitely many successive such losses? At each link change just the preceding payment to a different legal one in its part. Retain every later payment on its original names and issue slots, in the original order. The watched meeting must be possible on both histories just before the next loss and must survive only on the changed one. The stricter check also restores the source meeting. Missing inputs and refusals fail. Literal omission would erase the new inputs and is a different test.
+
+An observer keeps one child each time a part divides. The observer never influences the drawing. In the first test decide on the history so far. In the second, see any fixed number of subsequent payments in the entire dividing family before deciding. Identify the links later, using any rival for each. A rule may use independent randomness. The result is for each fixed rule. It leaves open a path selected from the complete record of all future divisions.
+
+**Information.** Start the second observation at a fixed rank n of unrestricted growth. One reader sees the current unordered part sizes. Another sees a later list of paid pairs. No opening names, order or groups need to be given to that second reader. A fresh name issued on the list can be recognized when it later pays. The measurements are the amount in bits shared by these two readings, and the extra amount shared with the complete unnamed opening once the sizes are known. Neither observation adds an input to growth.

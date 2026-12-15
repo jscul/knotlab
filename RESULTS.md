@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**979 current results** and 5 superseded ones, from 987 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**996 current results** and 5 superseded ones, from 988 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 540 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 557 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 987 epics with their closures
+- [Epics](#epics): all 988 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1274,6 +1274,57 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · The distribution of the very next loss needs increasing information beyond present group counts** (`WHICH-SEPARATION-20261214-001-D010`).
   Predicting the chance list for how many survivors lose meetings costs at least order log squared n divided by log log n bits of conditional entropy. This still holds for coordinate errors at most n to the power minus one half minus any fixed positive constant.
   [proof P001](proofs/WHICH-SEPARATION-20261214-001C/WHICH-SEPARATION-20261214-001C-P001_simultaneous/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A bounded exterior set lets one clear all entering causes** (`CHOOSE-A-PART-20261215-001-D001`).
+  Pay those exterior names before the next service and sweep the originals. A paid treatment of the new issued groups then rules out an infinite line in every daughter with uniform positive conditional probability.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001P/CHOOSE-A-PART-20261215-001P-P001_descent/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A clean large part provides a uniform obstruction** (`CHOOSE-A-PART-20261215-001-D002`).
+  At such an observation there is conditional probability at least one half that no previously reached loss reaches another one anywhere later in this part or its children.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001P/CHOOSE-A-PART-20261215-001P-P001_descent/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The time to a clean cut or phase exit has a logarithmic upper bound** (`CHOOSE-A-PART-20261215-001-D003`).
+  Over one window a flagged group can encounter a newly shortened triple with probability uniformly bounded below. This gives a mean clock time of order at most one plus log d without any assumption on the starting fraction of triples.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001C/CHOOSE-A-PART-20261215-001C-P001_competition/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · All competing large excursions admit one integrable time allowance** (`CHOOSE-A-PART-20261215-001-D004`).
+  Summing over every other retained child and the preparatory restarts bounds the time of any route by a common integrable variable. The logarithm of additions to the exterior list is uniformly integrable.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001P/CHOOSE-A-PART-20261215-001P-P001_descent/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The number of earlier extra payers still available contracts at small visits** (`CHOOSE-A-PART-20261215-001-D005`).
+  Before the next service at size b each old outside name survives with probability b divided by b plus two. With the full cost of later additions, the logarithm of one plus the exterior count has negative drift at large counts.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001P/CHOOSE-A-PART-20261215-001P-P001_descent/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · No fixed observed rule keeps one endless causal succession** (`CHOOSE-A-PART-20261215-001-D006`).
+  Even when every loss and rival on the retained descent may be chosen in hindsight, following one child using only observed history has zero probability of retaining an infinite line.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001P/CHOOSE-A-PART-20261215-001P-P001_descent/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Any fixed number of later family services is still insufficient** (`CHOOSE-A-PART-20261215-001-D007`).
+  The decision times increase along ancestry and a small choice still has at most K plus four times r names pending. Rechecking the clean condition through the decision gives extinction separately for every fixed observer and every finite r.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001P/CHOOSE-A-PART-20261215-001P-P001_descent/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Ten distinct extras control a repeated loss after the two-name return** (`CHOOSE-A-PART-20261215-001-D008`).
+  Ten alternatives save the later loss and nine save the source watch too. Their singleton extras give minimum sets of ten and nine for disabling the corresponding menus by extra use.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001V/CHOOSE-A-PART-20261215-001V-P001_checks/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A matched outside payment can end an explanation without a missing input** (`CHOOSE-A-PART-20261215-001-D009`).
+  A cross in the sibling part fixes the even section on the altered replay. Spending the extra name instead makes a later input unavailable.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001V/CHOOSE-A-PART-20261215-001V-P001_checks/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · An earlier change can bypass full local replacement** (`CHOOSE-A-PART-20261215-001-D010`).
+  Spending every original of the new six still admits the earlier comparison at a following loss. Even a second later loss can have the same explanation while the exterior waits.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001V/CHOOSE-A-PART-20261215-001V-P001_checks/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One persisting large part has a quantitative size estimate** (`CHOOSE-A-PART-20261215-001-D011`).
+  After division by rank to the power alpha, the error about its limit is almost surely at most a random constant times rank to the power minus alpha over two times log rank.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001S/CHOOSE-A-PART-20261215-001S-P001_information/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A free later list reveals growing information with no opening groups** (`CHOOSE-A-PART-20261215-001-D012`).
+  The mutual information is at least of order n to the power eta times log n for every fixed positive eta below alpha over two plus alpha. The argument prices the removal of the selected size indices.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001S/CHOOSE-A-PART-20261215-001S-P001_information/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The information carried by the sizes alone is sublinear** (`CHOOSE-A-PART-20261215-001-D013`).
+  With beta equal to alpha divided by one plus alpha the entropy is at most order n to the power beta times log n to the power one plus twice beta.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001S/CHOOSE-A-PART-20261215-001S-P001_information/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Later use of a first issue contains information beyond all opening part sizes** (`CHOOSE-A-PART-20261215-001-D014`).
+  Two reachable single-part histories have different odds that the second draw uses two of the first issue. The comparison works after erasing all opening names.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001S/CHOOSE-A-PART-20261215-001S-P001_information/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Freely supplied contrasts yield quantitative extra information** (`CHOOSE-A-PART-20261215-001-D015`).
+  The two-payment statistic alone yields at least order one over n squared in conditional information. A short clock interval for the first issue improves this to at least order one over n.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001V/CHOOSE-A-PART-20261215-001V-P001_checks/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The future observer can discard every old identity** (`CHOOSE-A-PART-20261215-001-D016`).
+  Every old input occurs at most once, so assigning separate placeholders preserves the certificate. Erasing all links between future outputs and their uses by independent permutations can leave zero information.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001V/CHOOSE-A-PART-20261215-001V-P001_checks/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The order of observation matters differently for survival and prediction** (`CHOOSE-A-PART-20261215-001-D017`).
+  Information grows without supplying any earlier grouping to the future. A rule selecting one part with bounded advance view cannot sustain a single cause even when its explanation is decided later.
+  [proof P001](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · A four-double after two singles loses no surviving old meeting** (`FIRST-USE-20261215-001-D001`).
   A common change of baseline preserves both witnessing missing words. Such a double can prepare a later loss but cannot serve as an intermediate loss itself.
   [proof P001](proofs/FIRST-USE-20261215-001C/FIRST-USE-20261215-001C-P001_partner/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
@@ -4061,6 +4112,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Does the first separation become necessary? (`TOUCH-THE-CHANGE-20261214-001`) | [closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/TOUCH-THE-CHANGE-20261214-001/) |
 | 2026-12-14 | Does free growth set up joint control by itself? (`UNAIDED-CONTROL-20261214-001`) | — | [folder](research/UNAIDED-CONTROL-20261214-001/) |
 | 2026-12-14 | Which separations can keep affecting later ones? (`WHICH-SEPARATION-20261214-001`) | [closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md) | [folder](research/WHICH-SEPARATION-20261214-001/) |
+| 2026-12-15 | Can a cause stay alive on a part chosen as growth happens? (`CHOOSE-A-PART-20261215-001`) | [closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHOOSE-A-PART-20261215-001/) |
 | 2026-12-15 | Can a first use of the six keep an earlier effect alive? (`FIRST-USE-20261215-001`) | [closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FIRST-USE-20261215-001/) |
 | 2026-12-15 | Can many releases produce many fresh causes? (`FRESH-RETURNS-20261215-001`) | [closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FRESH-RETURNS-20261215-001/) |
 | 2026-12-15 | Can an endless succession stay with one physical block? (`KEEP-THE-BLOCK-20261215-001`) | [closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-THE-BLOCK-20261215-001/) |

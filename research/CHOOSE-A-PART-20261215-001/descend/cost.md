@@ -1,0 +1,49 @@
+# Paying for all the intervening work at once
+
+[Question](../plan/descent.md) · [The local time estimate](../duration/proof.md)
+
+**Claim.** There is a finite even threshold \(K\) and a test on the observed past alone with the following property. Starting at a visit to a part of size less than \(K\), serve it once. Follow a succession by keeping one child each time, allowing arbitrary choices. Stop on the next visit below \(K\), or earlier at a certified obstruction. At a certified obstruction the conditional probability of any endless causal continuation through this part is bounded above by \(1-\delta\) for a fixed \(\delta>0\), even permitting all choices of subsequent daughters in hindsight. The elapsed time, measured on independent unit first-name clocks, is bounded by an integrable variable for the entire small starting family. Its law can be taken from a **finite list** independent of the pending comparisons and of the rule for choosing children. The same holds for the logarithm of the number of names born before stopping. The bound for this one excursion permits hindsight throughout it. The later use of this result will require a rule choosing children without knowing future draws.
+
+Do not stop at the first division as such. Only a small return or the stated test has the required significance. Keep every intervening service elsewhere on the real drawing.
+
+## Upper estimate for a whole family
+
+Give each eligible first name an independent unit clock, renewing while it survives. At a ring choose a uniform legal partner. The total rate at birth rank n is \(8+4n\). The holding times can be drawn independently of the sequential choices. Their sum diverges almost surely, for instance by their divergent means and summable variances. Every separate current part has its own independent future clocks and internal payments. Its future family includes every child after every division. A particular causal comparison can still be invalidated by a payment elsewhere. We ignore such extra invalidations only when bounding costs from above.
+
+Take \(K\) sufficiently large for the [large division estimate](../../RENEW-CAUSES-20261213-001/renewal/bounded.md), the [dominance and duration estimates](../duration/proof.md) and the [clean continuation test](../../RESTARTING-SIXES-20261214-001/purge/proof.md#what-the-clean-suffix-can-put-aside). After the first service keep **all** children of size at least \(K\). After their services similarly remove a child and its whole future from this account if its size is below \(K\). This accounts for every route until the next small visit. From each retained start continue by the largest child, resolving ties by any fixed past-based rule, and count every other retained child as a separate start.
+
+The large division estimate bounds the **expected sum of sizes of these starts**, including all later retained child starts, by a finite number. More precisely, use the estimate there *before* taking its almost sure consequence. For a fixed finite starting history and initial size \(b\), the expected sum of nonlargest retained sizes up to any finite physical horizon satisfies
+\[
+ E Y\le A+C_0\eta(K)(b+E Y),\qquad C_0\eta(K)<1/2,
+\]
+where A is finite. It is the actual tree of parts that is priced in that argument, independently of the earlier causal convention. Take increasing horizons. There are only finitely many children of the first service. An infinite number of small children is irrelevant because each leaves the account as soon as it is born. This is where we count a shared interval once and all the alternative continuations after it separately.
+
+## Cost along one largest-child succession
+
+Start such a succession at size b. Use the [preparation and restart estimate](../../RENEW-CAUSES-20261213-001/renewal/bounded.md#how-many-threshold-hits-can-be-newly-made), with the same fixed large K. Until an ordinary collection dominates or a size below K ends the succession, the expected number of preparatory local services is at most \(16b/\delta_0\), \(\delta_0=1/2000\). Each wait has mean at most \(1/K\). At a launch the size d, counted as zero if never launched, has mean at most \((1+64/\delta_0)b\). Its initial ordinary weight is \(w\ge d/4\), and there are at most \(w/16\) names outside. This estimate uses the actual law on a part, with no conditioning on successful growth.
+
+At launch mark **all** initially clean groups, including intact sixes and any unrestricted individual names, as potentially active. Follow the [flag rules](../duration/proof.md). Stop this attempt when it returns below K, fails dominance, or has no flag and no untracked name. In the last case require that it is still in the dominant regime. The [time estimate](../duration/proof.md) bounds its expected duration by \(C d\). At a failure of dominance allow a further preparatory stage starting from that very size. The expected restart size, zero on other outcomes, is at most \(C'(1+d)e^{-c d}\). Indeed at service j from launch the old bound on first dominance failure is \(C_1e^{-c_1(w+j)}\) and the acting size is at most \(d+4j\). An earlier flag stop can only omit some failures. Choose K large enough that the expected restart size, including the initial preparation, is at most \(b/2\). Summing the geometric series of conditional bounds gives a total expected time of at most a constant times b.
+
+On reaching zero with dominance, [the clean test](../clear/clean.md) gives the stated conditional obstruction. The actual earlier choices are retained in that test. A smaller child chosen earlier had its own separately priced start or a return below K. In estimating the sum it is harmless to run the price on starts that would already be excluded by an obstruction on an earlier succession. Each largest-child estimate is conditional at its own start. Thus summing over the actual starts and using the preceding bound gives finite expected **total** time. One selected route uses at most this time, even if it leaves the largest child repeatedly. Neither repeated use of a conditional bound nor summing over starts assumes independent causal links.
+
+## Why the upper estimates do not depend on a hidden earlier history
+
+There are only finitely many possible current parts with fewer than K names up to renaming, including their full missing relations. For each that occurs, fix one finite history exhibiting it, for this calculation only. Match its local names to the physical names at the visit. Perform the account on this representative, with the family payments transported from the actual tape. Descendants and all their permission parts agree under the same match. The formulas for the local rate and the new relation depend only on the current part and pair. The largest-child price is therefore the same as for that fixed representative. This argument supplies no extra input to the drawing.
+
+The obstruction is a statement about the **actual** history. At each dominant launch the initial flags treat every group already present as potentially carrying an older cause. A flag on such a group persists until the group departs or becomes untracked. If the stop occurs with no untracked names and no flags, all remaining ordinary groups there were issued on the actual tape after the launch. Whether their singles could be reached uses the [actual comparison check](../clear/clean.md). In particular an alternative that existed in the representative need not be a legal one on the actual earlier history. We use none of those alternatives to certify a causal link. The stopping calculation with the representative uses the internal draws as they occur, including the order of sibling services when relevant. It makes no selection on future success. This use of representatives removes any need for a uniform bound on the A term across unobserved longer pasts.
+
+Add the first wait, of mean at most \(1/2\). For each of the finitely many representatives let T be this wait plus the sum of all the times just bounded, calculated even on branches the observer does not take. The elapsed time to the next visit or obstruction is at most T. This includes every local wait through the time of departure to another child. The sum can include overlapping clock intervals. That overcount does not invalidate the upper bound.
+
+## Converting the bound to new names
+
+Let \(M(t)\) be the entire family size at elapsed time t from a small visit of size b, regardless of which part is selected. At size m it gains four at rate m. Consequently \(M(t)e^{-4t}\) is a nonnegative martingale, as follows also by integrating the expected increment, first stopping at finite levels. The stopped nonnegative process suffices for the bound
+\[
+            \Pr(\sup_{t\ge0} M(t)e^{-4t}>z)\le b/z .
+\]
+Each payment in this family issues six names. At elapsed time T at most \(3(M(T)-b)/2\) names have been issued. Thus the logarithm of one plus the number of new names that can have joined a selected descent or its exterior is at most
+\[
+  \log(1+3/2)+4T+\log^+\sup_{t\ge0}M(t)e^{-4t}.
+\]
+This random variable is integrable. No stopping-time assumption on T is needed for this last inequality. Include the b original names as well by adding \(\log(1+K)\). The finitely many laws of these integrable bounds give uniform integrability of the logarithm of the number added on a stopped excursion, conditional at **any** observed visit. A bound just on the mean of that logarithm would not by itself justify a vanishing tail allowance.
+
+This conclusion does not price all time before returning on a rule which can knowingly pass the obstruction without being charged. Without stopping there, one can wait on a growing part until it is very large and then take an available smaller daughter. Counting all the discarded names at that late turn need not have a bound independent of the waiting rule.

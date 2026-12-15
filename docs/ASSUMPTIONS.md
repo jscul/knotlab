@@ -667,6 +667,7 @@ evidence: results and their status come from the records each entry links.
 | [A609](#a609--following-the-last-use-of-a-six) | Following the last use of a six | scaffold | Assumed |
 | [A610](#a610--first-separate-opportunities-and-the-following-retirement) | First separate opportunities and the following retirement | scaffold | Assumed |
 | [A611](#a611--a-prepared-one-odd-guard-and-its-dependent-losses) | A prepared one-odd guard and its dependent losses | scaffold | Assumed |
+| [A612](#a612--reading-information-after-replacement) | Reading information after replacement | scaffold | Assumed |
 
 ## Entries
 
@@ -10805,6 +10806,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The mean below one applies to the three comparisons at the chosen start. The fourth-use theorem needs the tested pair to contain a separated survivor. Distinguishable probabilities need the given observation. The supplied orders prepare examples and never set a preference in the drawing.
 - **Challenge.** Allow a new cause before any return, or all changes at the later loss. Compare the whole law of the later part and the odds of the mark within a fixed part. Measure information in bits independently of how many answers can be distinguished.
 - **History.**
+  - 2026-12-14 · [How much of the past growth can keep](../research/ESCAPING-CAUSES-20261214-001/decision.md). On all changing causes, a descent to ever larger parts cannot support a line forever. One local replacement conveys less than 38 bits and the bound decreases with further replacements. A collection can communicate arbitrarily many bits at each fixed depth.
   - 2026-12-14 · [What can get past the last use](../research/AFTER-RESET-20261214-001/decision.md). Fourth single uses alone cannot continue indefinitely. A child with one internal double can evade the one-child restriction. A free succession of retirements repeatedly gives many distinguishable predictions.
 
 ### A611 · A prepared one-odd guard and its dependent losses
@@ -10817,3 +10819,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Grow the guard freely under a named weighting, count under uniform legal pairs, prepare deeper, or count a fourth generation.
 - **History.**
   - 2026-12-14 · [Is there a guard inside one part that lets depth accumulate?](../research/ONE-PART-GUARD-20261214-001/decision.md) Adopted; refereed (R1) with fixes for the unprepared guard.
+
+### A612 · Reading information after replacement
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep the eight-name law, a uniform eligible first name followed by a uniform legal partner and A608's legal change. Allow every switch of cause and count part sizes between losses. Separately, read either the whole new local marked part at retirement of one six, or mark the union of the last n issues and count living marks of a specified later generation at a fixed size once previous generations have gone. Two marks of equal generation give a new one on each of the six names they issue. Marks never affect the drawing.
+- **Why.** The first observation drops the old names and waiting times. The second asks what one count can communicate even when the growing system keeps no record of the ordering that supplied the message.
+- **Rests on it.** The size obstruction permits all legal changes even before use. The single and collective bounds concern their respective observations. The collective comparison uses chosen equal-price histories in one common unmarked state, one per mixture, and the preparation size may grow. Family recurrences use local service ranks, not consecutive global births.
+- **Challenge.** Require a fixed start for arbitrarily many generations. Drop all marks, allow elapsed rank, or take all preparation orders with their own multiplicities. For causation require the small visits at actual losses and keep the rival's use of old names.
+- **History.**
+  - 2026-12-14 · [How much of the past growth can keep](../research/ESCAPING-CAUSES-20261214-001/decision.md). Continuing causes require bounded visits. One pooled count distinguishes arbitrarily many messages after each fixed positive number of replacements.

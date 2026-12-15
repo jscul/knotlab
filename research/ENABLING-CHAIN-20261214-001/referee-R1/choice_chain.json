@@ -1,0 +1,1535 @@
+{
+ "method": "Conjoin the physical eight-name primitives, project each paid pair, and test both missing words. Independently check the two words of every recorded legal query against the full physical clauses.",
+ "primitive_allowed_weights": [
+  0,
+  1,
+  3,
+  5,
+  7,
+  8
+ ],
+ "prefix": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   4,
+   15
+  ],
+  [
+   16,
+   21
+  ],
+  [
+   22,
+   27
+  ],
+  [
+   28,
+   33
+  ],
+  [
+   34,
+   39
+  ],
+  [
+   40,
+   45
+  ],
+  [
+   5,
+   17
+  ],
+  [
+   23,
+   29
+  ],
+  [
+   35,
+   41
+  ]
+ ],
+ "private_choices_common_one_zero": [
+  [
+   51,
+   57,
+   6
+  ],
+  [
+   52,
+   63,
+   18
+  ],
+  [
+   53,
+   69,
+   24
+  ]
+ ],
+ "private_triples_before_choices": [
+  [
+   6,
+   7,
+   8
+  ],
+  [
+   18,
+   19,
+   20
+  ],
+  [
+   24,
+   25,
+   26
+  ]
+ ],
+ "rival_triples_before_choices": [
+  [
+   30,
+   31,
+   32
+  ],
+  [
+   36,
+   37,
+   38
+  ],
+  [
+   42,
+   43,
+   44
+  ]
+ ],
+ "gates": [
+  [
+   8,
+   10
+  ],
+  [
+   93,
+   20
+  ],
+  [
+   99,
+   26
+  ]
+ ],
+ "rivals": [
+  [
+   30,
+   31
+  ],
+  [
+   36,
+   37
+  ],
+  [
+   42,
+   43
+  ]
+ ],
+ "panel": "Three separate binary choices, equal weight per history. Both options checked legal at every actual private prefix.",
+ "matching": "After each private payment its swap aligns the full unpaid roster with the all-one history. All gate and rival labels are fixed by the private swaps. After a selected rival, two additional swaps can align the resulting roster with the all-gates history. They fix every later gate and rival.",
+ "certificate": "Mask bit n-1 is the value at physical name n. Flip the two queried physical names to get the second missing word.",
+ "original_base_comparison": "This construction uses different preparatory payments and one binary choice per input. The probes include surviving original names from the prepared triples. These are not the saved 64 histories or the restricted untouched-six rival pool.",
+ "readings_in_lexicographic_bit_order": [
+  [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "histories": [
+  {
+   "bits": [
+    0,
+    0,
+    0
+   ],
+   "private_payments": [
+    [
+     51,
+     6
+    ],
+    [
+     52,
+     18
+    ],
+    [
+     53,
+     24
+    ]
+   ],
+   "private_swaps_to_all_one": [
+    [
+     6,
+     57
+    ],
+    [
+     18,
+     63
+    ],
+    [
+     24,
+     69
+    ]
+   ],
+   "additional_swaps_aligning_post_payment_rosters": [
+    [
+     8,
+     30
+    ],
+    [
+     10,
+     31
+    ],
+    [
+     93,
+     36
+    ],
+    [
+     20,
+     37
+    ],
+    [
+     99,
+     42
+    ],
+    [
+     26,
+     43
+    ]
+   ],
+   "gates": [
+    {
+     "gate": {
+      "pair": [
+       8,
+       10
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       30,
+       31
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x98b2cb2caa0a81822041e40"
+     },
+     "paid": [
+      30,
+      31
+     ],
+     "issued": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       36,
+       37
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x1798b2cb2caa0aa3082041e40"
+     },
+     "after_previous_rival": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": null,
+     "pre_payment_names_checked_on_positive": null,
+     "paid": [
+      36,
+      37
+     ],
+     "issued": [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       42,
+       43
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0xa2898b2cb2caa0ac2081081e40"
+     },
+     "after_previous_rival": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": null,
+     "pre_payment_names_checked_on_positive": null,
+     "paid": [
+      42,
+      43
+     ],
+     "issued": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "bits": [
+    0,
+    0,
+    1
+   ],
+   "private_payments": [
+    [
+     51,
+     6
+    ],
+    [
+     52,
+     18
+    ],
+    [
+     53,
+     69
+    ]
+   ],
+   "private_swaps_to_all_one": [
+    [
+     6,
+     57
+    ],
+    [
+     18,
+     63
+    ]
+   ],
+   "additional_swaps_aligning_post_payment_rosters": [
+    [
+     8,
+     30
+    ],
+    [
+     10,
+     31
+    ],
+    [
+     93,
+     36
+    ],
+    [
+     20,
+     37
+    ],
+    [
+     99,
+     42
+    ],
+    [
+     26,
+     43
+    ]
+   ],
+   "gates": [
+    {
+     "gate": {
+      "pair": [
+       8,
+       10
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       30,
+       31
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x98b2c82caa0a81022881e40"
+     },
+     "paid": [
+      30,
+      31
+     ],
+     "issued": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       36,
+       37
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x598b2c82caa0aa3002841e40"
+     },
+     "after_previous_rival": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": null,
+     "pre_payment_names_checked_on_positive": null,
+     "paid": [
+      36,
+      37
+     ],
+     "issued": [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       42,
+       43
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x93598b2c82caa0aa2001881e40"
+     },
+     "after_previous_rival": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": null,
+     "pre_payment_names_checked_on_positive": null,
+     "paid": [
+      42,
+      43
+     ],
+     "issued": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "bits": [
+    0,
+    1,
+    0
+   ],
+   "private_payments": [
+    [
+     51,
+     6
+    ],
+    [
+     52,
+     63
+    ],
+    [
+     53,
+     24
+    ]
+   ],
+   "private_swaps_to_all_one": [
+    [
+     6,
+     57
+    ],
+    [
+     24,
+     69
+    ]
+   ],
+   "additional_swaps_aligning_post_payment_rosters": [
+    [
+     8,
+     30
+    ],
+    [
+     10,
+     31
+    ],
+    [
+     93,
+     36
+    ],
+    [
+     20,
+     37
+    ],
+    [
+     99,
+     42
+    ],
+    [
+     26,
+     43
+    ]
+   ],
+   "gates": [
+    {
+     "gate": {
+      "pair": [
+       8,
+       10
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       30,
+       31
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x98b2cb20aa0a818a20c1e40"
+     },
+     "paid": [
+      30,
+      31
+     ],
+     "issued": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       36,
+       37
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x2b98b2cb20aa0aa3001061e40"
+     },
+     "after_previous_rival": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": null,
+     "pre_payment_names_checked_on_positive": null,
+     "paid": [
+      36,
+      37
+     ],
+     "issued": [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       42,
+       43
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x9c598b2cb20aa0aa20010a1e40"
+     },
+     "after_previous_rival": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": null,
+     "pre_payment_names_checked_on_positive": null,
+     "paid": [
+      42,
+      43
+     ],
+     "issued": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "bits": [
+    0,
+    1,
+    1
+   ],
+   "private_payments": [
+    [
+     51,
+     6
+    ],
+    [
+     52,
+     63
+    ],
+    [
+     53,
+     69
+    ]
+   ],
+   "private_swaps_to_all_one": [
+    [
+     6,
+     57
+    ]
+   ],
+   "additional_swaps_aligning_post_payment_rosters": [
+    [
+     8,
+     30
+    ],
+    [
+     10,
+     31
+    ],
+    [
+     93,
+     36
+    ],
+    [
+     20,
+     37
+    ],
+    [
+     99,
+     42
+    ],
+    [
+     26,
+     43
+    ]
+   ],
+   "gates": [
+    {
+     "gate": {
+      "pair": [
+       8,
+       10
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       30,
+       31
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x98b2c820aa0a810220a1e40"
+     },
+     "paid": [
+      30,
+      31
+     ],
+     "issued": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       36,
+       37
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x1898b2c820aa0a82882061e40"
+     },
+     "after_previous_rival": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": null,
+     "pre_payment_names_checked_on_positive": null,
+     "paid": [
+      36,
+      37
+     ],
+     "issued": [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       42,
+       43
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x28398b2c820aa0ac2002061e40"
+     },
+     "after_previous_rival": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": null,
+     "pre_payment_names_checked_on_positive": null,
+     "paid": [
+      42,
+      43
+     ],
+     "issued": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "bits": [
+    1,
+    0,
+    0
+   ],
+   "private_payments": [
+    [
+     51,
+     57
+    ],
+    [
+     52,
+     18
+    ],
+    [
+     53,
+     24
+    ]
+   ],
+   "private_swaps_to_all_one": [
+    [
+     18,
+     63
+    ],
+    [
+     24,
+     69
+    ]
+   ],
+   "additional_swaps_aligning_post_payment_rosters": [
+    [
+     93,
+     36
+    ],
+    [
+     20,
+     37
+    ],
+    [
+     99,
+     42
+    ],
+    [
+     26,
+     43
+    ]
+   ],
+   "gates": [
+    {
+     "gate": {
+      "pair": [
+       8,
+       10
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x33324327a82c420620824a0"
+     },
+     "rival": {
+      "pair": [
+       30,
+       31
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x98b2cb2caa0a810a2080860"
+     },
+     "paid": [
+      8,
+      10
+     ],
+     "issued": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       36,
+       37
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x262cb2cb2caa0a80841081c20"
+     },
+     "after_previous_rival": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": null,
+     "pre_payment_names_checked_on_positive": null,
+     "paid": [
+      36,
+      37
+     ],
+     "issued": [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       42,
+       43
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x6262cb2cb2caa0ac2042041c20"
+     },
+     "after_previous_rival": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": null,
+     "pre_payment_names_checked_on_positive": null,
+     "paid": [
+      42,
+      43
+     ],
+     "issued": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "bits": [
+    1,
+    0,
+    1
+   ],
+   "private_payments": [
+    [
+     51,
+     57
+    ],
+    [
+     52,
+     18
+    ],
+    [
+     53,
+     69
+    ]
+   ],
+   "private_swaps_to_all_one": [
+    [
+     18,
+     63
+    ]
+   ],
+   "additional_swaps_aligning_post_payment_rosters": [
+    [
+     93,
+     36
+    ],
+    [
+     20,
+     37
+    ],
+    [
+     99,
+     42
+    ],
+    [
+     26,
+     43
+    ]
+   ],
+   "gates": [
+    {
+     "gate": {
+      "pair": [
+       8,
+       10
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0xfc3ac818a04c28a2080ca0"
+     },
+     "rival": {
+      "pair": [
+       30,
+       31
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x98b2c82caa0a81021882060"
+     },
+     "paid": [
+      8,
+      10
+     ],
+     "issued": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       36,
+       37
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x262cb2c82caa0a80842041c20"
+     },
+     "after_previous_rival": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": null,
+     "pre_payment_names_checked_on_positive": null,
+     "paid": [
+      36,
+      37
+     ],
+     "issued": [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       42,
+       43
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0xe62cb2c82caa0ac2042041c20"
+     },
+     "after_previous_rival": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": null,
+     "pre_payment_names_checked_on_positive": null,
+     "paid": [
+      42,
+      43
+     ],
+     "issued": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "bits": [
+    1,
+    1,
+    0
+   ],
+   "private_payments": [
+    [
+     51,
+     57
+    ],
+    [
+     52,
+     63
+    ],
+    [
+     53,
+     24
+    ]
+   ],
+   "private_swaps_to_all_one": [
+    [
+     24,
+     69
+    ]
+   ],
+   "additional_swaps_aligning_post_payment_rosters": [
+    [
+     99,
+     42
+    ],
+    [
+     26,
+     43
+    ]
+   ],
+   "gates": [
+    {
+     "gate": {
+      "pair": [
+       8,
+       10
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x9bc439112a3a820c10614a0"
+     },
+     "rival": {
+      "pair": [
+       30,
+       31
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x98b2cb20aa0a818a20c0860"
+     },
+     "paid": [
+      8,
+      10
+     ],
+     "issued": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x2153cb6588e636630620c0440"
+     },
+     "rival": {
+      "pair": [
+       36,
+       37
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x1e833cc5a481281062081c20"
+     },
+     "after_previous_rival": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": true,
+     "pre_payment_names_checked_on_positive": [
+      8,
+      10,
+      30,
+      31,
+      20
+     ],
+     "paid": [
+      93,
+      20
+     ],
+     "issued": [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "rival": {
+      "pair": [
+       42,
+       43
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x9882cb2cb20aa0a21041041c20"
+     },
+     "after_previous_rival": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": null,
+     "pre_payment_names_checked_on_positive": null,
+     "paid": [
+      42,
+      43
+     ],
+     "issued": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "bits": [
+    1,
+    1,
+    1
+   ],
+   "private_payments": [
+    [
+     51,
+     57
+    ],
+    [
+     52,
+     63
+    ],
+    [
+     53,
+     69
+    ]
+   ],
+   "private_swaps_to_all_one": [],
+   "additional_swaps_aligning_post_payment_rosters": [],
+   "gates": [
+    {
+     "gate": {
+      "pair": [
+       8,
+       10
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x9a5f5ed9243c828810224a0"
+     },
+     "rival": {
+      "pair": [
+       30,
+       31
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x98b2c820aa0a810220a0860"
+     },
+     "paid": [
+      8,
+      10
+     ],
+     "issued": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x272cb2c820aa0a810420a1c20"
+     },
+     "rival": {
+      "pair": [
+       36,
+       37
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x262cb2c820aa0a80842081c20"
+     },
+     "after_previous_rival": {
+      "pair": [
+       93,
+       20
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": true,
+     "pre_payment_names_checked_on_positive": [
+      8,
+      10,
+      30,
+      31,
+      20
+     ],
+     "paid": [
+      93,
+      20
+     ],
+     "issued": [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+     ]
+    },
+    {
+     "gate": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x9c82cb2c820aa0a81061021c20"
+     },
+     "rival": {
+      "pair": [
+       42,
+       43
+      ],
+      "both_unpaid": true,
+      "legal": true,
+      "missing_word_ones_mask": "0x9882cb2c820aa0a21042021c20"
+     },
+     "after_previous_rival": {
+      "pair": [
+       99,
+       26
+      ],
+      "both_unpaid": true,
+      "legal": false,
+      "missing_word_ones_mask": null
+     },
+     "same_pre_payment_part_on_positive": true,
+     "pre_payment_names_checked_on_positive": [
+      93,
+      20,
+      36,
+      37,
+      26
+     ],
+     "paid": [
+      99,
+      26
+     ],
+     "issued": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+     ]
+    }
+   ]
+  }
+ ],
+ "elapsed_seconds": 0.551181
+}

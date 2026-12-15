@@ -19,11 +19,16 @@ Engine: the referee's KEPT-CHANGES engine (`code/ref_engine.py`). Outputs in [re
 * **DEEPER-RULES seed 120.** H = (34, 335) is legal in 27 histories; its rival (339, 342) lay outside 334's part before
   the payment in all 27. The published "enabling product" is the same effect (corrected in that study's record).
 
-The advisor's reading (by hand, unverified): a payment never adds a meeting between two names unpaid in both arms except
-through the part into which the new six is issued. If so, a "genuine" enabling step of this kind cannot exist; the
-referee is checking that statement, and until it reports this is a sampled absence (40 of 1,402 rivals), not a proof.
+The advisor's reading (by hand): a payment never adds a meeting between two names unpaid in both arms except through the
+part into which the new six is issued. **The referee refuted it** ([report](referee-R1/report.md)). Its exact criterion:
+after a payment of (a, b) issuing U, a fresh u meets an old z exactly when, with the other old letters fixed, all four
+assignments of one parity on a, b, z are missing; so z must have met both payers before (a rival in another part always
+refuses), but a same-part rival need not allow it. Over all 1,402 rivals of this study's gate, no candidate passes with a
+same-part rival (exhaustive). In a separate preparation (eleven common payments, then three binary choices of legal
+payment) the referee built gates (8, 10), (93, 20), (99, 26), each using a name issued by the one before, reading b1,
+b1 and b2, b1 and b2 and b3, each refused when the preceding payment is forced to its rival, with same-part rivals
+([construction](referee-R1/choice_chain.py), [eight histories](referee-R1/choice_chain.json)).
 
 ## What was not run
 
-Step 3 (no genuine step 2 to build on); the 1,362 rivals outside the sample; the referee's literal check of the lemma
-(pending).
+Step 3 for this gate (no same-part step 2); other first gates; a fourth input on the referee's preparation.

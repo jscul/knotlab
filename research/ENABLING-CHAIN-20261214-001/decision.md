@@ -1,32 +1,34 @@
 # Can enabling births chain while each step brings in a new contribution?
 
-**No genuine enabling step was found, so there is no chain to extend.** Under the paying rule (a gate paid where legal, a
-rival elsewhere), 1,386 of 1,402 rivals give later pairs that look enabled by the gate's product and read a new
-gadget's contributions. But in every case checked, 40 sampled rivals and the depth study's published case, the rival's
-names lay in a different part from the queried name, so the pair met after the gate only because the gate's new six
-joined that part and the rival's did not. That is true of any birth whose rival lies elsewhere, not a product building
-on a product. The advisor argues by hand that it must always be so, which would make a genuine enabling step of this
-kind impossible; until the referee checks it, this is a sampled absence, not a proof. The depth study's enabling
-product is corrected.
+**Yes, on a referee-built preparation; not in this study's search.** The referee proved an exact criterion for when a
+payment lets a fresh name meet an old one, refuted the advisor's argument that "enabling" is always just where the new
+six lands, and built a matched preparation in which two successive enabling steps each read one more independent
+choice: the last birth is legal only when all three choices take the first option, and forcing the preceding payment
+to its rival removes it, with the rival in the same part. This study's own search found none for its fixed first gate:
+across all 1,402 eligible rivals no candidate passes with a rival in the queried name's part (the referee's exhaustive
+replay), so every candidate it found was explained by the rival lying in another part, as was the depth study's
+published case.
 
-[The question](context.md) · [Design](instrument.md) · [Results](results.md) · Referee report: pending
+[The question](context.md) · [Design](instrument.md) · [Results](results.md) · [Referee report](referee-R1/report.md)
 
-**Intuition.** A new six always sits with the pair that issued it. Comparing a gate with a rival from another part
-therefore always shows a difference at the new six's names, whatever else is true: it measures where the six went, not
-what it carries. A test of building on a product needs the rival in the same part. This is an intuition, not evidence.
+**Intuition.** A new six always sits with the pair that issued it, so a rival from another part always refuses its names
+(the referee's criterion: a fresh name meets an old one only if the old one met both payers before). A test of
+building on a product needs the rival in the same part, and with that control a product can still carry the next
+permission and read a new choice. This is an intuition, not evidence.
 
 ## Decision
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt · two enabling steps in a row | **Status:** Closed, null · referee pending | Every enabling candidate is the part its six is issued into |
-| Local direction · chains built by the paying rule | Exhausted on the evidence | The depth study's one enabling product is the same effect |
+| This attempt · two enabling steps in a row | **Status:** Null for this gate · refereed | No same-part candidate across all 1,402 rivals |
+| Local direction · chains built by the paying rule | Continue on other preparations | The referee's preparation gives two steps, each reading a new choice |
 | Broader exploration · organization without supplied choices | Next | The unaided question, from the record |
 | G5 and G18 | Obstruction learned | A supplied comparison measured where sixes are issued |
 
-**STOP** on chains of enabling births under the paying rule. Settled on the sample: every step-two candidate and the
-published case are explained by the rival's part. Open: the advisor's lemma that this holds always (referee). What would
-reopen it: a candidate with the rival in the queried name's part.
+**STOP** on this study's gate and pool. Settled: for the gate (7, 13) no candidate passes with a same-part rival (all
+1,402 rivals); in general a fresh name meets an old one only if the old one met both payers before (the referee's
+proof), and the advisor's stronger lemma is false. Open: whether the referee's chain continues to four inputs, and
+whether free growth ever makes such a chain.
 
 **Next step:** Research directions — #1 selected (the advisor's top-ranked)
 
@@ -50,8 +52,9 @@ omitted. I follow its ranking. My checks:
    legal pairs) is in that record's decision; it also notes that THREE-INPUTS' every-*k* result is the shared-sequence
    form of FREE-CAUSE `cost/proof.md`, prior work those decisions should cite.
 
-**Corrections:** One, Not a block: the depth study's "one product enables the next permission" is explained by the rival
-lying in another part ([log](../../docs/CORRECTIONS.md)).
+**Corrections:** Two, Not a block: the depth study's "one product enables the next permission" is explained by the rival
+lying in another part; and this decision's first headline ("no genuine enabling step... no chain to extend") held only
+for its own gate, since the referee built a genuine two-step chain ([log](../../docs/CORRECTIONS.md)).
 
 **Goals:** G5 and G18 checkpoint (obstruction learned); no goal change.
 

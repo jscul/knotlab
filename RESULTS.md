@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1095 current results** and 5 superseded ones, from 994 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1111 current results** and 5 superseded ones, from 995 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 656 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 672 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 994 epics with their closures
+- [Epics](#epics): all 995 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1781,6 +1781,54 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Two untouched returns have a strictly priced contribution** (`ONE-HIDDEN-SUM-20261214-001-D012`).
   The contribution to the expected number of reached fresh copies is approximately 2.99016 times ten to the power minus 13. It is only a lower bound, insufficient for the survival test.
   [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001V/ONE-HIDDEN-SUM-20261214-001V-P001_checks/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Actual sponsor for a first internal double** (`PAY-FOR-A-LOSS-20261215-001-D001`).
+  A working sponsor of the first later reached loss must cover the double. Its expected three-service double charge is at most 10/(s+8)+20/(s+12) at source size s.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001P/PAY-FOR-A-LOSS-20261215-001P-P001_earnings/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Physical exclusions between a first double and a loss** (`PAY-FOR-A-LOSS-20261215-001-D002`).
+  The verified lossless pairs bound the double charge. With one price per clean arrival the target threshold falls to fourteen, with a conflict remaining at twelve.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001V/PAY-FOR-A-LOSS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two active nominations at a real reached loss** (`PAY-FOR-A-LOSS-20261215-001-D003`).
+  Both of the latter payment’s candidates can give real later effects at 37 and 38. Their issues predate the opening loss.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001V/PAY-FOR-A-LOSS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Fourth payments priced by the other paying group** (`PAY-FOR-A-LOSS-20261215-001-D004`).
+  A new loss has separate prices for three, four, five or no remaining candidates’ names. A common contraction uses all four and a fifth price for the remaining losses.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001P/PAY-FOR-A-LOSS-20261215-001P-P001_earnings/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A rational check of every finite price** (`PAY-FOR-A-LOSS-20261215-001-D005`).
+  An independent fourth-price recursion using the same reviewed double bound agrees with every rounded maximum. The smallest rounded slack is 222 ten-millionths.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001V/PAY-FOR-A-LOSS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Extinction with three whole-family payments** (`PAY-FOR-A-LOSS-20261215-001-D006`).
+  The whole union of reached losses has an exponential upper tail when each link uses at most three subsequent services of the preceding family. Almost surely no infinite line eventually keeps to that limit.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001P/PAY-FOR-A-LOSS-20261215-001P-P001_earnings/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Arbitrary waits on the actual descent** (`PAY-FOR-A-LOSS-20261215-001-D007`).
+  The lower limit of average continuing reciprocal partner expense is at least log(48/25)/79 almost surely. Expense beyond 3/80 per link must still add up at least linearly.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001C/PAY-FOR-A-LOSS-20261215-001C-P001_waits/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The size needed at sparse expensive arrivals** (`PAY-FOR-A-LOSS-20261215-001-D008`).
+  One twentieth its length is bounded by a finite random allowance and 19 plus 6/5 the landing size per expensive link. A zero proportion of expensive links requires unbounded average landing size.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001C/PAY-FOR-A-LOSS-20261215-001C-P001_waits/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Prescribed infinite succession with every name spent** (`PAY-FOR-A-LOSS-20261215-001-D009`).
+  Every generation clears the previous names. The fraction of links above a fixed positive expense tends to zero in this prescription, which has probability zero under the stated drawing.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001C/PAY-FOR-A-LOSS-20261215-001C-P001_waits/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A unique earlier restoring loss can transmit a different condition** (`PAY-FOR-A-LOSS-20261215-001-D010`).
+  No other earlier loss saves the specified new watch. Two changes at that cross save the earlier or the later watch separately.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001C/PAY-FOR-A-LOSS-20261215-001C-P001_waits/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Which of two earlier losses caused the same final loss** (`PAY-FOR-A-LOSS-20261215-001-D011`).
+  The unique earlier loss with a working alternative can lie in either of two earlier intervals. The whole anonymous states agree before the use and the permission sizes agree after.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001S/PAY-FOR-A-LOSS-20261215-001S-P001_which/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Actual physical supply and timing counts** (`PAY-FOR-A-LOSS-20261215-001-D012`).
+  Linear numbers of matched uses in a large qualified part occur with probability bounded below. Conditional on a matched class, giving parent counts removes further individual identity information.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001S/PAY-FOR-A-LOSS-20261215-001S-P001_which/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Separate effects of the two actual payers** (`PAY-FOR-A-LOSS-20261215-001-D013`).
+  Changing the two payers separately gives all four loss patterns. The second watch can be saved by another primary even though the intermediate payment uses a fresh slot.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001V/PAY-FOR-A-LOSS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Information without disclosing matched sites** (`PAY-FOR-A-LOSS-20261215-001-D014`).
+  The age majority report gives at least order n^(alpha/(2+alpha)) bits with or without the earlier anonymous state and current sizes. This lower order survives complete spending.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001P/PAY-FOR-A-LOSS-20261215-001P-P001_earnings/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Pooling symmetric partners erases the age signs** (`PAY-FOR-A-LOSS-20261215-001-D015`).
+  Exchanging the earlier parent and transporting the last partner preserves the whole anonymous state. The later payment list gives no information about retained majority signs beyond their occupancy.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001P/PAY-FOR-A-LOSS-20261215-001P-P001_earnings/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Matched and transported physical alternatives** (`PAY-FOR-A-LOSS-20261215-001-D016`).
+  Physical rather than transported final payment creates the size signal. The observer’s convention affects the information credited to earlier time.
+  [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001V/PAY-FOR-A-LOSS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · Exact decision for finite size and service allowances** (`PAY-THE-FAMILY-20261215-001-D001`).
   Strict rational linear inequalities on accessible classes decide positive survival. There is a positive extinction word from every finite record.
   [proof P001](proofs/PAY-THE-FAMILY-20261215-001P/PAY-THE-FAMILY-20261215-001P-P001_retirement/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
@@ -4419,6 +4467,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Must every surviving cause spread? (`MANY-VISITS-20261215-001`) | [closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/MANY-VISITS-20261215-001/) |
 | 2026-12-15 | Can a gain within three payments pay for its own return? (`NEXT-THREE-20261215-001`) | [closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/NEXT-THREE-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
+| 2026-12-15 | Can a cause earn enough from work that really reaches a loss? (`PAY-FOR-A-LOSS-20261215-001`) | [closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PAY-FOR-A-LOSS-20261215-001/) |
 | 2026-12-15 | Can enough causes renew within a bounded part? (`PAY-THE-FAMILY-20261215-001`) | [closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PAY-THE-FAMILY-20261215-001/) |
 | 2026-12-15 | Which separated parts can pay for their own continuation? (`PRICE-THE-PARTS-20261215-001`) | [closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-PARTS-20261215-001/) |
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |

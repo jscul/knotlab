@@ -1,0 +1,7 @@
+# Scope of the arithmetic check
+
+Use the [prospective prices](fourth.md) on all even source sizes from six to 108 and bound the larger tail by the [all-size estimate](source.md). Test thresholds 14, 12, 10, 8 and the whole range. Compare first keeping the untouched known groups for the second double price, then keeping shortened known groups. Round every conditional mean upwards to a multiple of one ten-millionth. Try weights by monotone iteration with a margin of one ten-thousandth on each clean price up to 44 updates. Accept only a final direct verification of all strict inequalities, including the tail. Failure means this particular method needs further work. Identify the worst rows and distinguish them from actual sources. The cash amounts here are a way to bound growth analytically, never a weighting of the physical choices.
+
+A 22-name timing prefix took 0.06 seconds and 18 MiB for two iterations dominated by startup and an inadequate tail. Use a second pilot through 54 names, then limit a run to 80 seconds and 2 GiB. Split the gates as needed. If a revised method is tried preserve the result of this one.
+
+At 54 names the second pilot took 1.69 seconds and 76,388 KiB for twelve iterations. Quadratic size scaling gives about seven seconds at 108 per threshold with twelve iterations. Split into batches of at most three thresholds, so a batch at 44 would need roughly 75 seconds.

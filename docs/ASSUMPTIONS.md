@@ -709,6 +709,8 @@ evidence: results and their status come from the records each entry links.
 | [A651](#a651--exchanging-two-groups-of-mixed-words-and-watching-two-payments) | Exchanging two groups of mixed words and watching two payments | scaffold | Assumed |
 | [A652](#a652--which-changes-can-work-on-the-same-missing-word) | Which changes can work on the same missing word? | scaffold | Assumed |
 | [A653](#a653--counting-each-distinct-missing-word-once-when-measuring-exchange) | Counting each distinct missing word once when measuring exchange | scaffold | Assumed |
+| [A654](#a654--which-local-parity-rules-can-be-read-together) | Which local parity rules can be read together? | scaffold | Assumed |
+| [A655](#a655--price-a-common-later-record-without-a-hidden-rule-choice) | Price a common later record without a hidden rule choice | scaffold | Assumed |
 
 ## Entries
 
@@ -3320,6 +3322,7 @@ evidence: results and their status come from the records each entry links.
   A single temporary test pair can certify a true neighbor on a favorable reading. Under the connected growth rule the present bond distances cannot guarantee the first neighbor: even direct replacement admits continued ambiguity. [Proof and checks](../research/ONE-PROBE-ALIGNMENT-20261118-001/one_pair.md)
   A rule with 75 patterns compiled for the 35-junction target and its join order reads the current bond-distance table. Its instrument can replace both tests together. The construction is computed, with a symmetry argument for the last 27 joins. Individually moving one table-identified pair at a time can be blocked before the second join, even with perfect recall in the referee’s finite game. [Two live tests and referee](../research/TWO-PROBE-ALIGNMENT-20261118-001/two_pairs.md)
 - **History.**
+  - 2026-12-15 · [The same answers with different magnitudes](../research/BEYOND-EIGHT-20261215-001/limits.md). The qualitative reading recovers numerical effects across a family, but another symmetric rule hides a grouping after one payment. This tests the sufficiency of two particular relationships, without deciding that information is a form of distance.
   - 2026-12-15 · [Joint interference as a qualitative reading](../research/COMMON-SETTING-20261215-001/inverse.md). The relationships among changes on at most four names suffice under this law to recover every numerical exchange effect by equal counting, together with every disagreement count. This does not require interpreting the observations as a distance. The interpretation remains under challenge.
   - 2026-12-15 · [Ranking exchange effects](../research/ORDER-EXCHANGE-20261215-001/comparison.md). Even matching the order of all pair effects, with ties, in addition to the indexed counts, current offers and sizes, can leave different anonymous odds. Two exact numerical readings still recover the relation under this law. This distinguishes precise meanings of a relational reading. No change of status.
   - 2026-12-15 · [Pair disagreement counts on reached openings](../research/PAIR-FORECAST-20261215-001/inverse.md). Even the full named table, all sizes and all offers can leave different anonymous payment odds at nine. Ordinary counts on any fixed number of names can miss a forecast after complete replacement. An exchange probes what fits with the same surrounding answers. The interpretation remains under challenge.
@@ -11350,6 +11353,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Qualitative reconstruction](../research/COMMON-SETTING-20261215-001/inverse.md) for the eight-name law, assuming access to the stated answers. No claim that acquiring them is cheap. The [chosen histories](../research/COMMON-SETTING-20261215-001/trade/proof.md) are probes of the reading, never supplied labels.
 - **Challenge.** Keep only positive coexistence, require actual swaps of unequal letters, change the reference or change the signs of the rule. Test whether all possible three-name sections would suffice.
 - **History.**
+  - 2026-12-15 · [A single inverse for other laws](../research/BEYOND-EIGHT-20261215-001/inverse.md) keeps exactly these two unrestricted questions, with any reference. It extends to mixtures of rules. A fully eligible comparison outside the promise defeats the inference under a single renaming. No change of status.
   - 2026-12-15 · [Independent checks](../research/COMMON-SETTING-20261215-001/audit/inverse.md). All references work. One genuinely unequal pair per witness suffices. Requiring both disjoint pairs unequal spoils this method after two payments. The weaker positive questions fail at three even with counts. Translating a single letter of the seed defeats the unrestricted reversal inference outside the promised class.
 
 ### A653 · Counting each distinct missing word once when measuring exchange
@@ -11361,4 +11365,27 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Local counts](../research/COMMON-SETTING-20261215-001/counting.md) give the target exchange effect. No measure is needed to reconstruct the present relation. The [prior forecasts](../research/ORDER-EXCHANGE-20261215-001/comparison.md) concern payments, not sampled words.
 - **Challenge.** After one payment double the weight of words admitting any loss, or choose those words and their complement in the missing set with equal probabilities before sampling uniformly inside each. Check that the support and symmetries agree.
 - **History.**
+  - 2026-12-15 · [Two draws on one opening](../research/BEYOND-EIGHT-20261215-001/forecast.md) change the price of an anonymous observation while counting exactly the same words. No change of status.
   - 2026-12-15 · [Hand and literal controls](../research/COMMON-SETTING-20261215-001/audit/controls.md). The cardinality fraction is 1/32 for a cross exchange. The other two rules give loss probabilities 1/22 and 1/24. The set, every qualitative answer and the actual growth choices remain the same.
+
+### A654 · Which local parity rules can be read together?
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Use one common binary alphabet. At each constraint choose any even arity from four up and either allow the even words or allow the odd words and both constants. Compare connected finite systems with exposed single occurrences, hidden double occurrences at distinct constraints and a nonempty missing set. Give no law labels, counts or history to the observer.
+- **Why.** Whole-word parity treats the names alike. Admitting agreement at both constants preserves that symmetry and common letter reversal. Spending a name once accounts for two uses. The description makes no assumption about what is recoverable.
+- **Rests on it.** [The sign proof](../research/BEYOND-EIGHT-20261215-001/reduction/proof.md) and [common decoder](../research/BEYOND-EIGHT-20261215-001/inverse.md) use the family promise. Only the structural conditions they derive enter the inverse.
+- **Challenge.** Change arity, mix rules, allow pure odd words alone at the seed, or move the symmetric exceptions. Keep a single matching without independent flips.
+- **History.**
+  - 2026-12-15 · [Independent positive cases](../research/BEYOND-EIGHT-20261215-001/audit/general.md) include mixtures, different patterns at a common size and a held-out twelve-name seed. [Other symmetric rules](../research/BEYOND-EIGHT-20261215-001/limits.md) hide a sign or a group. Equal answers alone do not imply equal numbers outside this promise.
+
+### A655 · Price a common later record without a hidden rule choice
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Use the same future constraint schedule and draw for both compared openings, keeping every eligible competitor. Record only reuse of names issued within the observed record. Test which second payers are from the first issue and, in the three-payment comparison, whether both third payers come from the second issue. The chosen histories are tests of the reading, never supplied evidence about earlier identities.
+- **Why.** Reuse distinguishes anonymous records even when recognition of earlier names is impossible. A marked input alone can distinguish histories which have the same future under a free draw.
+- **Rests on it.** [The anonymous price comparison](../research/BEYOND-EIGHT-20261215-001/forecast.md) uses two different seeds followed by identical eight-name additions. Its numbers depend on the chosen event and weighting. The positive theorem couples all records with matching dynamics.
+- **Challenge.** Vary the next rule or draw explicitly, test two payments instead of three, and compare two histories of a single known repeated law at the same stage.
+- **History.**
+  - 2026-12-15 · [Direct checks](../research/BEYOND-EIGHT-20261215-001/checks/README.md) give 5/44 versus 5/176 across seeds and different prices on one opening under two draws. [Equal-rank checks](../research/BEYOND-EIGHT-20261215-001/cases/proof.md) found no distinct anonymous relation with the same answers inside any of 43 fixed laws through three payments.

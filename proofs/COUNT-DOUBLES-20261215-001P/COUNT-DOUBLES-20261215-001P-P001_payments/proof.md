@@ -1,0 +1,5 @@
+# What each return must pay
+
+**Statement.** For at most three whole-family services per single-change link, almost surely every sufficiently long line from a fixed loss has a positive fraction of its losses in parts of at most 26 names. The return records use at most 38 current and 44 total names. Shared anonymous information remains after granting exact large sizes and requiring complete replacement.
+
+[Rank accounting](../../../research/COUNT-DOUBLES-20261215-001/payments/count.md) · [Exponential estimate](../../../research/COUNT-DOUBLES-20261215-001/payments/proof.md) · [Separate prices](../../../research/COUNT-DOUBLES-20261215-001/payments/thirty.md) · [Partition prices](../../../research/COUNT-DOUBLES-20261215-001/replay/check.md) · [Frequency](../../../research/COUNT-DOUBLES-20261215-001/payments/frequency.md) · [Return range](../../../research/COUNT-DOUBLES-20261215-001/payments/range.md) · [Exact larger values and full spending](../../../research/COUNT-DOUBLES-20261215-001/payments/after.md)

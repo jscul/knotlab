@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1064 current results** and 5 superseded ones, from 992 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1079 current results** and 5 superseded ones, from 993 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 625 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 640 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 992 epics with their closures
+- [Epics](#epics): all 993 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1325,6 +1325,51 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · The order of observation matters differently for survival and prediction** (`CHOOSE-A-PART-20261215-001-D017`).
   Information grows without supplying any earlier grouping to the future. A rule selecting one part with bounded advance view cannot sustain a single cause even when its explanation is decided later.
   [proof P001](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Cost of simultaneous causal explanations** (`COUNT-DOUBLES-20261215-001-D001`).
+  Reached payments whose saved meetings do not require a newly released clean pair number at most s/2 minus one plus the number of first internal doubles. This holds on each prefix even when several sources reach the same payment.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001P/COUNT-DOUBLES-20261215-001P-P001_payments/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Exponential tail on large losses** (`COUNT-DOUBLES-20261215-001-D002`).
+  Taking only new targets of size at least 18R+2 gives an exponential tail on the explored payments. At three payments per link, size 28 suffices.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001P/COUNT-DOUBLES-20261215-001P-P001_payments/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Visits of positive frequency** (`COUNT-DOUBLES-20261215-001-D003`).
+  Almost surely a fixed positive fraction of the losses must act in parts of at most 26 names. This is necessary for survival.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001P/COUNT-DOUBLES-20261215-001P-P001_payments/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Effective range of return records** (`COUNT-DOUBLES-20261215-001-D004`).
+  At release the records use at most 38 current and 44 total names. An explicit exponential remainder controls mean estimates at every finite truncation but leaves their sign unresolved.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001P/COUNT-DOUBLES-20261215-001P-P001_payments/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Joint prices of doubles and fourth singles** (`COUNT-DOUBLES-20261215-001-D005`).
+  Using weights 1 and 11/8 the two upper ratios are at most 28168672306045/28788777742032 and 2305925/2336994. The same estimate does not pass at 26.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001V/COUNT-DOUBLES-20261215-001V-P001_checks/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Cost when no wait is fixed** (`COUNT-DOUBLES-20261215-001-D006`).
+  The sum of reciprocal partner counts in each whole-family wait has upper limit at least 0.08547030 almost surely. Counting only the chosen child would omit other preparations.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001V/COUNT-DOUBLES-20261215-001V-P001_checks/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Funding a sequence by two names of the same issue** (`COUNT-DOUBLES-20261215-001-D007`).
+  Every specified pair costs at most 1/(2M−3) in chance of ever paying there. At M at least ten the expected number through every generation of such internal payments is finite.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001C/COUNT-DOUBLES-20261215-001C-P001_funding/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Private return after individual names are replaced** (`COUNT-DOUBLES-20261215-001-D008`).
+  The expected number of the specified private returns with at least two separation names left is at most 19694221707875/20220764327936. With the initial two from one group even one separation name suffices for contraction.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001C/COUNT-DOUBLES-20261215-001C-P001_funding/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Physical reappearance after all original names are spent** (`COUNT-DOUBLES-20261215-001-D009`).
+  The exact fourteen-name type and payment from birth 35 recur infinitely often almost surely in its family. There is no requirement here that the old loss still be necessary.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001C/COUNT-DOUBLES-20261215-001C-P001_funding/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Pooled supplies can continue** (`COUNT-DOUBLES-20261215-001-D010`).
+  A finite preparation from the original sixteen has positive probability of giving infinitely many funded payments. They need not cause a loss.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001C/COUNT-DOUBLES-20261215-001C-P001_funding/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two descriptions of the common information at arbitrarily late ranks** (`COUNT-DOUBLES-20261215-001-D011`).
+  Their completed common information agrees almost surely. The ranked limiting sizes belong to it without a proof that they exhaust it.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001S/COUNT-DOUBLES-20261215-001S-P001_remote/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Information surviving an arbitrary observation gap** (`COUNT-DOUBLES-20261215-001-D012`).
+  A fixed list of order n to the power 0.30406 questions of the limiting sizes shares at least that order of information. A finite proxy uses 18 times the later population in actual payments.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001S/COUNT-DOUBLES-20261215-001S-P001_remote/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Exact large values cannot replace smaller readings** (`COUNT-DOUBLES-20261215-001-D013`).
+  Even granting these exact real numbers retains the same lower order of additional information in the tested intervals.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001P/COUNT-DOUBLES-20261215-001P-P001_payments/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Conditioning on complete spending** (`COUNT-DOUBLES-20261215-001-D014`).
+  Under a single conditional law enforcing those spending events, the new reports retain the same polynomial information lower bound beyond the preceding reports.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001P/COUNT-DOUBLES-20261215-001P-P001_payments/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A sterile loss and rich future readings** (`COUNT-DOUBLES-20261215-001-D015`).
+  That loss has no later direct effect under a single matched legal change. The polynomial information bound still applies at later openings of this same conditional process.
+  [proof P001](proofs/COUNT-DOUBLES-20261215-001S/COUNT-DOUBLES-20261215-001S-P001_remote/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · A four-double after two singles loses no surviving old meeting** (`FIRST-USE-20261215-001-D001`).
   A common change of baseline preserves both witnessing missing words. Such a double can prepare a later loss but cannot serve as an intermediate loss itself.
   [proof P001](proofs/FIRST-USE-20261215-001C/FIRST-USE-20261215-001C-P001_partner/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
@@ -4317,6 +4362,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Does free growth set up joint control by itself? (`UNAIDED-CONTROL-20261214-001`) | — | [folder](research/UNAIDED-CONTROL-20261214-001/) |
 | 2026-12-14 | Which separations can keep affecting later ones? (`WHICH-SEPARATION-20261214-001`) | [closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md) | [folder](research/WHICH-SEPARATION-20261214-001/) |
 | 2026-12-15 | Can a cause stay alive on a part chosen as growth happens? (`CHOOSE-A-PART-20261215-001`) | [closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHOOSE-A-PART-20261215-001/) |
+| 2026-12-15 | How often must a continuing cause return to small parts? (`COUNT-DOUBLES-20261215-001`) | [closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/COUNT-DOUBLES-20261215-001/) |
 | 2026-12-15 | Can a first use of the six keep an earlier effect alive? (`FIRST-USE-20261215-001`) | [closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FIRST-USE-20261215-001/) |
 | 2026-12-15 | Can many releases produce many fresh causes? (`FRESH-RETURNS-20261215-001`) | [closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FRESH-RETURNS-20261215-001/) |
 | 2026-12-15 | How many parts would a surviving cause need to keep open? (`KEEP-SEVERAL-20261215-001`) | [closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-SEVERAL-20261215-001/) |

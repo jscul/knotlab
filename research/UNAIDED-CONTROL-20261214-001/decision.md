@@ -67,7 +67,7 @@ control none survives ([log](../../docs/CORRECTIONS.md)).
 
 **Goals:** G5 and G17 checkpoint (obstruction learned); no goal change.
 
-**Assumptions:** A604 records the keeper test as this study's scaffold.
+**Assumptions:** A607 records the keeper test as this study's scaffold.
 
 **Scaffolds:** The two draws, the closure, the loss sample (three per dividing birth), the 40-birth window, minimal
 candidates, withholding with users, the matched-birth control and the seeds. The null is about these choices; a window

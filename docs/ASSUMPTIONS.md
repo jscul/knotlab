@@ -680,6 +680,7 @@ evidence: results and their status come from the records each entry links.
 | [A622](#a622--both-first-uses-and-the-information-in-one-free-history) | Both first uses and the information in one free history | scaffold | Assumed |
 | [A623](#a623--what-a-fixed-observation-can-recover) | What a fixed observation can recover | scaffold | Assumed |
 | [A624](#a624--what-counts-as-continuing-the-same-effect) | What counts as continuing the same effect | scaffold | Assumed |
+| [A625](#a625--when-the-observer-must-choose-a-part) | When the observer must choose a part | scaffold | Assumed |
 
 ## Entries
 
@@ -10985,4 +10986,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The failure to carry causal effects holds for this choice of payments. The price for changing preparations is local to the specified first uses. The information readout uses a matching of names and, for exact recovery of the counts, the opening permission groups.
 - **Challenge.** Follow a part using the actual past while allowing all candidate losses within it. Permit changes among several groups or wait for more private payments. Withhold the opening groups and measure what a free continuation can still reveal.
 - **History.**
+  - 2026-12-15 · [Can a cause stay alive on a part chosen as growth happens?](../research/CHOOSE-A-PART-20261215-001/decision.md). Even allowing all causal explanations within a chosen part and any fixed number of further family payments before choosing it, every fixed observer loses the line almost surely. With no opening groups a free tape still shares growing information with the earlier sizes.
   - 2026-12-15 · [Which changes of earlier preparation can actually continue?](../research/PRICE-THE-SWITCH-20261215-001/decision.md). An endless succession of divisions is easier than an endless succession of causes. The amount learned about the present goes beyond the current possible meetings.
+
+### A625 · When the observer must choose a part
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Under the unchanged eight-name rule and uniform eligible first name then uniform legal partner, keep the matched legal change of A608. Fix one rule for retaining one part per division, using all observed history with at most a fixed number of further payments in the dividing family before deciding. Allow every earlier link and later witness within the retained succession to be found in hindsight. Give a second observer the later paid pairs, linking each new slot to its subsequent use, with no naming shared with the opening observation.
+- **Why.** This separates the choice of what to keep watching from any preference given to growth. It tests whether a finite advance view can substitute for comparison of the complete future.
+- **Rests on it.** The single-part obstruction is for each fixed rule. The information bounds use unsteered growth and a particular length of observation. Exact measurement of the costs of checking old alternatives is separate.
+- **Challenge.** Follow several parts simultaneously, permit the time spent waiting to vary without a fixed bound, or choose the whole succession from its later consequences. Hold all the sizes fixed and test how much more the later uses reveal.
+- **History.**
+  - 2026-12-15 · [Can a cause stay alive on a part chosen as growth happens?](../research/CHOOSE-A-PART-20261215-001/decision.md). No such rule retains an indefinite line from one loss with positive probability. Across the many parts, the amount shared with a later observation grows.

@@ -674,6 +674,7 @@ evidence: results and their status come from the records each entry links.
 | [A616](#a616--asking-what-one-earlier-change-could-still-save) | Asking what one earlier change could still save | scaffold | Assumed |
 | [A617](#a617--counting-all-effects-of-a-fixed-cause) | Counting all effects of a fixed cause | scaffold | Assumed |
 | [A618](#a618--following-every-change-of-cause) | Following every change of cause | scaffold | Assumed |
+| [A619](#a619--repeating-through-a-newly-released-six) | Repeating through a newly released six | scaffold | Assumed |
 
 ## Entries
 
@@ -10907,4 +10908,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Read the record since the most recent payment of two names left after four single uses of a six. Keep all later work in the family for this test, using relative ranks. Compare the amount of information in the full record, particular counts and absolute birth ranks. For the price test choose large ordinary parts and prepared pairs whose next use can constrain the sum on six other names. Test full spending separately from keeping a six intact. These preparations do not steer later draws.
 - **Challenge.** Fix one alternative in advance for every target, require the same old watch saved at each source as well, or require every link to retire its whole issue before the next loss. Vary the history cutoff, count only fresh independent returns, shorten the stored record or change the weighting.
 - **History.**
+  - 2026-12-15 · [Making a fresh return and paying to repeat it](../research/FRESH-RETURNS-20261215-001/decision.md). Many fresh returns can coexist from one cause with no bypass of the intervening release. Three ways of going back from one such return die out even when allowed together with unrestricted timing.
   - 2026-12-15 · [How far an earlier cause can reach](../research/OLDER-CAUSES-20261215-001/decision.md). The combined reach of early causes thins even with arbitrary changes. In one supplied family a growing number of direct effects drops below one in mean on requiring prior full use. Neither conclusion proves extinction.
+
+### A619 · Repeating through a newly released six
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Under A608 and A618 with uniform eligible first name then uniform legal partner, count a specific return. In a separately mixed even six, two disjoint pairs of the originals pay and the resulting issues meet on the third local birth. Compare complete parts and pairs under one naming. Include every delay and physical alternative. A fresh return has both resulting parts still unused at the observation. Count simultaneous returns from a common earlier cause separately from repetition from a single fixed one.
+- **Why.** This loss is a known beginning for further actual effects. One can ask whether paying the preparation and returning to it gives more than one fresh copy in expectation.
+- **Rests on it.** The two-link test uses chosen histories and legal rivals, including the stricter demand that all outputs pay before the next link. Count every clean fourth single in a succession and three specified entrances to the same new beginning. For information, retain relative order and actual links among earlier losses, omitting absolute ranks, names and intervening work. Limit the number of tested releases after a double along each path separately.
+- **Challenge.** Follow the original part as well as the released one, include other ways of preparing the first three births, or let several kinds alternate. Compare fixed causal counts and other questions about future effects. A different weighting or literal omission would change the test.
+- **History.**
+  - 2026-12-15 · [Making a fresh return and paying to repeat it](../research/FRESH-RETURNS-20261215-001/decision.md). Many returns can coexist with a necessary release between each one and its earlier cause. The three tested ways of repeating die out. The broader problem remains open.

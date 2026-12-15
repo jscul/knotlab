@@ -658,6 +658,7 @@ evidence: results and their status come from the records each entry links.
 | [A600](#a600--matched-histories-as-the-test-of-whether-a-product-organizes-its-later-use) | Matched histories as the test of whether a product organizes its later use | scaffold | Assumed |
 | [A601](#a601--a-built-order-for-a-permission-that-needs-k-contributions) | A built order for a permission that needs k contributions | scaffold | Assumed |
 | [A602](#a602--a-loss-at-a-specified-draw-as-a-test-of-what-a-product-changes) | A loss at a specified draw as a test of what a product changes | scaffold | Assumed |
+| [A603](#a603--paying-a-jointly-allowed-birth-where-it-is-legal-a-fixed-rival-elsewhere) | Paying a jointly allowed birth where it is legal, a fixed rival elsewhere | scaffold | Assumed |
 
 ## Entries
 
@@ -10703,3 +10704,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Compare uniform legal pairs, require a second consecutive use that needs its predecessor, or match histories on finer group counts. Change the older comparison or require every older substitute to fail before claiming the new output is irreplaceable.
 - **History.**
   - 2026-12-14 · [Fixed-draw proof](../research/CHANGING-ODDS-20261214-001/continuation/proof.md). Three private choices matter together on draw two. At draw h, the substitution test reaches 2h−2 private choices for every h of at least two. Each horizon uses a new preparation.
+
+### A603 · Paying a jointly allowed birth where it is legal, a fixed rival elsewhere
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep the eight-name law. In a set of matched histories, a gate is a pair of names; paying it means each history pays the gate where it is legal and a fixed rival pair (legal there) where it is not, both issuing the same six names. The next gate is chosen by reading which pairs are a function of earlier gates' values (by hand, or by a seeded rule taking a pair that is a function of the newest gate and one other, with rivals paying two names of one gate-issued six). A level is read as caused by the one before only if changing that one payment changes it with the queried names unpaid in every history.
+- **Why.** On one shared sequence every rule is monotone; letting the paid birth differ by a supplied rule is the smallest change that lets a later permission read an earlier permission's value.
+- **Rests on it.** [Can a jointly allowed birth's products do it again?](../research/DEEPER-RULES-20261214-001/decision.md). The non-monotone level-two rule and the one enabling product exist under the law given this rule; which rule appears depends on the rival, and the law never pays a gate selectively by itself.
+- **Challenge.** Replace the rival by other legal births (the referee's controls already change the rule), pay nothing elsewhere and handle the shifted names, or find the same effects in freely grown histories under a named weighting.
+- **History.**
+  - 2026-12-14 · [Can a jointly allowed birth's products do it again?](../research/DEEPER-RULES-20261214-001/decision.md) Adopted; refereed (R1), confirmed with fixes.

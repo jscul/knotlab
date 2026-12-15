@@ -669,6 +669,7 @@ evidence: results and their status come from the records each entry links.
 | [A611](#a611--a-prepared-one-odd-guard-and-its-dependent-losses) | A prepared one-odd guard and its dependent losses | scaffold | Assumed |
 | [A612](#a612--reading-information-after-replacement) | Reading information after replacement | scaffold | Assumed |
 | [A613](#a613--counting-returns-and-reading-living-names) | Counting returns and reading living names | scaffold | Assumed |
+| [A614](#a614--following-actual-losses-and-reading-relative-chances) | Following actual losses and reading relative chances | scaffold | Assumed |
 
 ## Entries
 
@@ -10842,4 +10843,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The finite criterion charges all switches of cause and counts complete unused copies. Indefinite renewal of a marked population and recovery at equal numbers of returns or from the current marks are different claims. The preparation is fixed with depth but depends on the message set and error requested.
 - **Challenge.** Require the same rival to work for several links. Remove the marks, compare only current permissions or ask for a raw count. Separate a timing effect from a difference at equal numbers of returns.
 - **History.**
+  - 2026-12-14 · [What a single free history can keep](../research/ONE-COMMON-LOSS-20261214-001/decision.md). Even with no marks and no prepared beginning, current part sizes reveal relative service chances with arbitrarily many stable independent readings under the same drawing. A different test links actual changes of payments to one fixed future event.
   - 2026-12-14 · [What a return can renew](../research/RESTARTING-SIXES-20261214-001/decision.md). Positive survival of causes has a necessary and sufficient finite test. A six can renew its marked population without retaining an earlier cause.
+
+### A614 · Following actual losses and reading relative chances
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Use A608 and the uniform eligible first name followed by a uniform legal partner. In an ordinary part compare a triple meeting a four with a different triple meeting a six. Observe the same event at any later rank. Two old survivors lose exactly the same b other partners, b greater than two, no other old meeting is lost, and the next payment uses at least one of the b. Count all draws. Also observe current parts ranked by size, pairing successive ranks to ask which of each pair acts first.
+- **Why.** The alternatives have the same prices and leave the same part sizes. The later event needs two actual payments, requires no persistent name and includes the competition for both turns.
+- **Rests on it.** The reader supplies the event, thresholds for interpreting a chance as a bit, and which draws to compare. A separate message test prescribes histories with matched permissions. The free-history proofs do not direct a payment. Choosing a largest child at each division describes a succession to inspect. It never changes who acts.
+- **Challenge.** Require every successful replacement avoiding the earlier loss to prevent the next one. Ask for one fixed starting loss, or for distinguishable influences on the same history after matching the future opportunities to act. Change the weighting.
+- **History.**
+  - 2026-12-14 · [What a single free history can keep](../research/ONE-COMMON-LOSS-20261214-001/decision.md). Under this weighting every finite length of linked effects recurs on a single free history. A different payment without a loss can still give the next separation. Stable information in relative chances does not establish an infinite line from one change.

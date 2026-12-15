@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**800 current results** and 5 superseded ones, from 971 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**807 current results** and 5 superseded ones, from 972 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 361 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 368 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 971 epics with their closures
+- [Epics](#epics): all 972 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1027,6 +1027,27 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · The 568-name comparison agrees after a single renaming** (`CHANGING-ODDS-20261214-001-D004`).
   A single bijection takes the complete available logical relation to the other. Transporting all 126 subsequent payments reproduces the same answer at 266 in both directions when physical names travel with the matching.
   [proof P001](proofs/CHANGING-ODDS-20261214-001V/CHANGING-ODDS-20261214-001V-P001_transport/proof.md), [epic closure](proofs/CHANGING-ODDS-20261214-001Z/CHANGING-ODDS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A return through the continuing part after a payment between old and new** (`CROSSED-RETURN-20261214-001-D001`).
+  A sixteen-service return can repeat indefinitely on one prescribed history with two successive matched changes after each issue is spent. An alternative entrance can save the first watch without saving the next.
+  [proof P001](proofs/CROSSED-RETURN-20261214-001P/CROSSED-RETURN-20261214-001P-P001_relay/proof.md), [epic closure](proofs/CROSSED-RETURN-20261214-001Z/CROSSED-RETURN-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A cross of two mandatory triples that cannot affect any later meeting** (`CROSSED-RETURN-20261214-001-D002`).
+  Every legal change of this cross fails to save any subsequent loss on a matched physical tape, at every finite delay.
+  [proof P001](proofs/CROSSED-RETURN-20261214-001P/CROSSED-RETURN-20261214-001P-P001_relay/proof.md), [epic closure](proofs/CROSSED-RETURN-20261214-001Z/CROSSED-RETURN-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A single spent cause serving many different families** (`CROSSED-RETURN-20261214-001-D003`).
+  The same rival restores later watches in arbitrarily many disjoint families after all six original outputs are spent. Two such permissions need not be available together.
+  [proof P001](proofs/CROSSED-RETURN-20261214-001P/CROSSED-RETURN-20261214-001P-P001_relay/proof.md), [epic closure](proofs/CROSSED-RETURN-20261214-001Z/CROSSED-RETURN-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · The price of two successive comparisons with no loss-free bypass** (`CROSSED-RETURN-20261214-001-D004`).
+  The strongest comparison has weight 1280/5686681. With the third issue entirely spent before the next test, no case passes by service eight and a positive subset passes at nine.
+  [proof P001](proofs/CROSSED-RETURN-20261214-001C/CROSSED-RETURN-20261214-001C-P001_free/proof.md), [epic closure](proofs/CROSSED-RETURN-20261214-001Z/CROSSED-RETURN-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Four single uses prevent any earlier influence entering the next family** (`CROSSED-RETURN-20261214-001-D005`).
+  Redeeming the last two names gives an independently even six on every matched legal continuation. Its descendants cannot have a new loss requiring any payment from before redemption.
+  [proof P001](proofs/CROSSED-RETURN-20261214-001C/CROSSED-RETURN-20261214-001C-P001_free/proof.md), [epic closure](proofs/CROSSED-RETURN-20261214-001Z/CROSSED-RETURN-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Regeneration and forgetting on a single passive succession** (`CROSSED-RETURN-20261214-001-D006`).
+  The local distribution forgets its start geometrically while every finite number of distinguishable roles recurs almost surely on this same line. The average information in the mark given the unmarked part stays bounded.
+  [proof P001](proofs/CROSSED-RETURN-20261214-001S/CROSSED-RETURN-20261214-001S-P001_marked/proof.md), [epic closure](proofs/CROSSED-RETURN-20261214-001Z/CROSSED-RETURN-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A common prediction after physical renewal** (`CROSSED-RETURN-20261214-001-D007`).
+  Among 4176 marked-with-older uses the four minimum losses of meetings between two older names are 3450, 4402, 5226 and 5922. The opportunity for service agrees throughout.
+  [proof P001](proofs/CROSSED-RETURN-20261214-001V/CROSSED-RETURN-20261214-001V-P001_checks/proof.md), [epic closure](proofs/CROSSED-RETURN-20261214-001Z/CROSSED-RETURN-20261214-001Z-P001_synthesis/proof.md)
 - **2026-12-14 · An all-rank bound for genuine offers through eighteen and the 112 reached kinds** (`OFFERED-RETURNS-20261214-001-D001`).
   The union of the 112 kinds and every kind acting on at most eighteen admits a common expected price ratio of at most 99/100. Any infinite line must use other losses repeatedly in a bounded range beginning at twenty.
   [proof P001](proofs/OFFERED-RETURNS-20261214-001P/OFFERED-RETURNS-20261214-001P-P001_offers/proof.md), [epic closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md)
@@ -3499,6 +3520,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Can a change of cause at twenty keep a loss alive? (`AFTER-TWENTY-20261214-001`) | [closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-TWENTY-20261214-001/) |
 | 2026-12-14 | What can survive the use of its causes? (`AFTER-USE-20261214-001`) | [closure](proofs/AFTER-USE-20261214-001Z/AFTER-USE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-USE-20261214-001/) |
 | 2026-12-14 | Can growth change the odds of its later uses? (`CHANGING-ODDS-20261214-001`) | [closure](proofs/CHANGING-ODDS-20261214-001Z/CHANGING-ODDS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/CHANGING-ODDS-20261214-001/) |
+| 2026-12-14 | Can renewal follow a payment between old and new? (`CROSSED-RETURN-20261214-001`) | [closure](proofs/CROSSED-RETURN-20261214-001Z/CROSSED-RETURN-20261214-001Z-P001_synthesis/proof.md) | [folder](research/CROSSED-RETURN-20261214-001/) |
 | 2026-12-14 | What deepens inside one part? (`DEEP-PARTS-20261214-001`) | — | [folder](research/DEEP-PARTS-20261214-001/) |
 | 2026-12-14 | Can a jointly allowed birth's products do it again? (`DEEPER-RULES-20261214-001`) | — | [folder](research/DEEPER-RULES-20261214-001/) |
 | 2026-12-14 | Can enabling births chain while each step brings in a new contribution? (`ENABLING-CHAIN-20261214-001`) | — | [folder](research/ENABLING-CHAIN-20261214-001/) |

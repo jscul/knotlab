@@ -1,0 +1,11 @@
+# Observations and checks
+
+Use the [law, full weighting and causal tests](context.md) throughout. Proof and finite exact census have separate roles. No sampling extrapolation or selected order establishes a probability-one claim.
+
+1. [B461 and the first mixed opening](plan/links.md) · [Competing draws](plan/competition.md) · [Extended timing and spending](plan/extension.md). The first six services include both immediate and delayed earlier losses. Test the complete expenditure threshold at seven, eight and on named nine-service extensions. Keep the directly released pair distinct from the continuing sixteen.
+2. [Mark only one six](plan/marked.md) · [Complete turnover and free waits](plan/waits.md). Check opportunities, equal complete unmarked relations, surviving and older roles, and two different ways of spending the whole present. Count all eligible young and old starts within the declared bounds.
+3. [The actual last use](plan/passive.md) · [Distinct roles on the same succession](plan/roles.md) · [Information under the actual weighting](plan/information.md). Observe without changing a draw. The marked state, the local probability kernel, and an earlier intervention are different data. Test the obstruction on an entire family at arbitrary delay, including which later part it does and does not protect.
+
+Each step arose from the preceding test. The additional price bounds and passive observation are follow-ups, not original predictions. The passive observation and spent-slot restrictions are scaffolds. In the legal histories the gates are unchanged. Witnesses use the full names through any intervening work. In the bounded searches prices refer to the full paid menu, not the reduced list used for calculation.
+
+The [independent audit](review/audit.md), [competing service check](review/window.md), [repeated turnover and passive observation](review/retirement.md) and [information check](review/information.md) are separate from the derivations. Numerical checks used small pilots, process memory limits and time caps. See the individual calculation records for methods, denominators, scope and runs. An attempted physical calculation that hit its cap is replaced only where the subsequent checked run completed. No open long run is required for the results reported here.

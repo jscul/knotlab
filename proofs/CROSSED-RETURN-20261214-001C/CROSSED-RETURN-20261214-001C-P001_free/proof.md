@@ -1,0 +1,5 @@
+# When a succession is cut off
+
+**Statement.** Four single uses of an issue block all earlier single-payment influences from entering the family made by redeeming its last pair. Such barriers recur almost surely on one passively observed line. Further bounds exclude indefinite renewal through the mixed opening under stated timing or input conditions.
+
+The [family prices](../../../research/CROSSED-RETURN-20261214-001/free/check.md) cover all six first services from a newly independent even six on the mixed-second event. The [unbounded waiting estimate](../../../research/CROSSED-RETURN-20261214-001/free/returns.md) allows every continuation spending an old input to launch a fresh start after retirement. [The four-single proof](../../../research/CROSSED-RETURN-20261214-001/free/barrier.md) instead excludes any earlier matched influence on an entire family. The [conditional price](../../../research/CROSSED-RETURN-20261214-001/marked/passive.md) of this event is bounded below uniformly at two retirements. The latter argument concerns the observed succession. The former concerns competing starts that meet its expenditure restrictions.

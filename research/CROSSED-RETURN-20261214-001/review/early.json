@@ -1,0 +1,143 @@
+{
+  "U": {
+    "tree": {
+      "counts": {
+        "4": 7,
+        "5": 73,
+        "6": 1037
+      },
+      "fractions": {
+        "4": {
+          "total": "1"
+        },
+        "5": {
+          "total": "1",
+          "matched": "344/3135",
+          "loss": "344/3135",
+          "no_split": "344/3135"
+        },
+        "6": {
+          "total": "1",
+          "matched": "35016/312455",
+          "loss": "35056/312455",
+          "no_split": "35016/312455",
+          "matched_necessary": "32/62491",
+          "no_split_necessary": "32/62491"
+        },
+        "any": {
+          "total": "1",
+          "matched": "207904/937365",
+          "loss": "208024/937365",
+          "no_split": "207904/937365",
+          "matched_necessary": "32/62491",
+          "no_split_necessary": "32/62491"
+        }
+      }
+    },
+    "examples": {
+      "third_watch": [
+        13,
+        26
+      ],
+      "later_watch": [
+        19,
+        25
+      ],
+      "counts": {
+        "target_preserved; earlier_watch_spent": 2,
+        "target_preserved; earlier_watch_kept": 2,
+        "suffix_failed": 45,
+        "target_missing_before; earlier_watch_kept": 5,
+        "target_lost; earlier_watch_spent": 2,
+        "target_missing_before; earlier_watch_spent": 2
+      },
+      "first_example": {
+        "target_preserved; earlier_watch_spent": [
+          12,
+          13
+        ],
+        "target_preserved; earlier_watch_kept": [
+          12,
+          14
+        ],
+        "target_missing_before; earlier_watch_kept": [
+          16,
+          19
+        ],
+        "target_lost; earlier_watch_spent": [
+          16,
+          26
+        ],
+        "target_missing_before; earlier_watch_spent": [
+          19,
+          26
+        ]
+      }
+    }
+  },
+  "C": {
+    "tree": {
+      "counts": {
+        "4": 7,
+        "5": 73,
+        "6": 1099
+      },
+      "fractions": {
+        "4": {
+          "total": "1"
+        },
+        "5": {
+          "total": "1"
+        },
+        "6": {
+          "total": "1",
+          "loss": "51872/562419",
+          "matched": "26056/562419",
+          "strong_no_split": "400/187473",
+          "matched_necessary": "400/187473",
+          "no_split": "26056/562419",
+          "no_split_necessary": "400/187473"
+        },
+        "any": {
+          "total": "1",
+          "loss": "51872/562419",
+          "matched": "26056/562419",
+          "strong_no_split": "400/187473",
+          "matched_necessary": "400/187473",
+          "no_split": "26056/562419",
+          "no_split_necessary": "400/187473"
+        }
+      }
+    },
+    "examples": {
+      "third_watch": [
+        13,
+        16
+      ],
+      "later_watch": [
+        25,
+        33
+      ],
+      "counts": {
+        "target_preserved; earlier_watch_spent": 2,
+        "target_preserved; earlier_watch_kept": 3,
+        "suffix_failed": 51,
+        "target_missing_before; earlier_watch_kept": 2
+      },
+      "first_example": {
+        "target_preserved; earlier_watch_spent": [
+          12,
+          13
+        ],
+        "target_preserved; earlier_watch_kept": [
+          12,
+          14
+        ],
+        "target_missing_before; earlier_watch_kept": [
+          21,
+          25
+        ]
+      }
+    }
+  }
+}

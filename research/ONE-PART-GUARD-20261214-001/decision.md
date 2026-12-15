@@ -58,7 +58,7 @@ parts with many untouched sixes, but the mechanism needs a one-odd guard, and no
 
 **Goals:** G5 and G17 checkpoint (capability gained, obstruction learned); no goal change.
 
-**Assumptions:** A608 records the prepared guard and its draws as this study's scaffolds.
+**Assumptions:** A611 records the prepared guard and its draws as this study's scaffolds.
 
 **Scaffolds:** The hand-built guard (a sample in A347's sense, reachable from birth 35), the expansion order (both
 tried), the choice of X_n's groups, the family-restricted draw (exact for first names, the referee notes), the first-use

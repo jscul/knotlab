@@ -1,0 +1,39 @@
+# One fixed kind suffices for the finite survival test
+
+[Recurrence at small visits](returns.md) · [Two unused copies at a common rank](../../TWO-RETURNS-20261215-001/finite/check.md#two-fresh-returns-at-one-fixed-rank) · [Different-time acceptance](../../RESTARTING-SIXES-20261214-001/positive/proof.md#two-ways-of-counting-fresh-copies)
+
+Let \(J\) be the [fourteen-name loss](../../AFTER-THE-DOUBLE-20261215-001/returns/repeat.md) in question. Start just after one fixed occurrence of \(J\), with it as the only source. Give every pair in a part of \(s\) names probability \(2/[N(s-1)]\) in a population of \(N\). At a link require all six issued names of the source spent strictly before the target. A single legal alternative in the source's original part must restore a meeting actually lost at the target, with the same named inputs and chronological order throughout. It need not restore another watch at its own source. Each link tests the original actual history afresh.
+
+**Theorem.** The following conditions are equivalent.
+
+1. There is positive probability of an infinite such line from \(J\).
+2. Some positive integer \(n\) has \(m(n)>1\), where \(m(n)\) is the mean number of distinct later reached copies of \(J\) at rank \(n\) of that **entire** family, all of whose resulting parts are untouched since their payment.
+3. Some rule using only the prefix can accept more than one later reached \(J\) on average at their respective births, accepting only disjoint families. A finite observation bound suffices.
+
+The kind requires the complete relation and paying pair on the whole acting part under one renaming. Any number of intervening kinds can occur in the causal paths to counted copies. At each finite rank the calculation is finite and rational. This theorem does not locate a successful rank, give an upper bound on the rank needed or establish that any rank succeeds.
+
+## If the source survives, one can accept many returns
+
+Write \(p_*>0\) for its assumed survival probability. Apply [the recurrence result](returns.md) to every possible observed part family. On survival through one of them, reached copies of \(J\) occur arbitrarily late there almost surely. Each such copy is observed at its own birth. Conditional on the whole prefix at that birth, there is probability at least
+\[
+               p_*^2/3431569584192112855226109375
+\]
+of **two** separate continuing descents from this very payment in its family. Use the full twelve-service outcome linked above, then independent futures from the two unused copies. This is a lower bound conditional at each fresh birth. No independence among different attempts has been assumed.
+
+For each fixed observed part family take the event that at a later finite cut two different parts in it both contain infinite continuing descents from our original source. Its conditional probability at each of these reached copies is bounded below by that same positive constant. On the complement, the conditional probability must tend to zero. Thus every surviving part family eventually has two surviving descendants, almost surely. The countable statement permits applying this again to each of those parts. A line followed through any later finite cut is contained in one whole part there, since separate parts cannot rejoin and there are infinitely many later payments on the line. The number of continuing whole parts at the cut is therefore nondecreasing and tends to infinity on survival.
+
+After deterministic family rank \(r\), accept just the **first** later reached \(J\) in the descendants of each whole part then present. These different families are disjoint and no future knowledge is needed to recognize the first arrival. By recurrence this count tends to infinity on survival. Fatou's inequality gives unbounded means over \(r\), and a finite further rank suffices for an expectation above one by increasing truncations. This proves 1 implies 3. The count may include copies reached by bypassing other reached losses. Duplicated explanations do not give extra copies.
+
+## Why a fixed rank suffices
+
+Repeat the [different-time argument](../../RESTARTING-SIXES-20261214-001/positive/proof.md#two-ways-of-counting-fresh-copies). Full spending is checked on the finite prefixes that link a reached birth to its predecessors. It imposes nothing on the new comparison starting there. The holding times are independent of all ranked choices. Suppose 3 holds and take a sufficiently small \(\beta>0\) that the mean sum of \(e^{-\beta t}\) over accepted births at elapsed times \(t\) still exceeds one. Restart the rule on each acceptance using its own future family draws. Conditional expectation at each accepting birth gives powers of this mean for the expected total discount at successive generations. No conditioning on later siblings is required. Within a generation families are disjoint and generations count different payments. The expected discounted sum over all reached births of kind \(J\) would therefore be infinite.
+
+If \(m(n)\le1\) at every positive rank, the expected number of unused reached \(J\)'s at any fixed elapsed time is at most one, by mixing over ranks and allowing the unused source at rank zero. Its discounted time integral is at most \(1/\beta\) in expectation. Each birth contributes conditional mean \(e^{-\beta t}/(\beta+18)\) to this integral, since the eighteen names it leaves have total first-service rate eighteen. This contradicts the preceding conclusion. Hence 3 implies 2.
+
+For 2 implies 1 take the count at that rank. No counted copy has undergone any further payment in its family, so the counted families are disjoint and start independent copies of the same rank test. Each child is reached by a positive-length path from the parent. The bounded offspring count has generating polynomial \(g\) with \(g(1)=1\) and \(g'(1)>1\), hence \(g(z)<z\) somewhere in \((0,1)\). Iteration from zero bounds extinction strictly below one. The resulting infinite branch concatenates genuine links on one actual history.
+
+## Scope and further consequences
+
+* If any rank works then the same finite test can start from \(J\) with no need to specify a sequence of different kinds of loss. From every productive source there is then positive survival by the [finite route back](../reach/limits.md). If no rank works, survival from \(J\) is impossible, hence also from any source reachable from \(J\). A one-way path **to** \(J\) from a different source alone would not give that implication.
+* Conditional on survival from \(J\), almost surely an infinite succession exists on this history with bounded acting sizes and bounded family ranks between its losses. Indeed a fixed successful rank test itself has positive survival probability. Recurrence and the same conditional probability argument force a successful restart somewhere. Each repeated step lasts at most that many local services, includes every preparation, and the accepted child is unused in the meantime. The actual path entering that restart need only be finite. This conclusion does not restrict every line.
+* In fact the survival probability from \(J\) cannot be one. The [all-direct-return bound](../../AFTER-THE-DOUBLE-20261215-001/returns/repeat.md) by itself would not show this, because intervening kinds are allowed. Redeem its released pair and spend each of its ten other old survivors once, never spending its six outputs during that time. For example, in the sixteen pay one from each five three times. The two remaining pairs are then independently opposite. Redeem both. This is a finite legal family list at strictly positive price. No direct child is eligible yet. Every distinct original replacement spent at least one of the twelve old survivors and now fails on an actual input. No fully spent line can start on that event.

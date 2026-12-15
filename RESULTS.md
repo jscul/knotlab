@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1226 current results** and 5 superseded ones, from 1001 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1248 current results** and 5 superseded ones, from 1002 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 787 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 809 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1001 epics with their closures
+- [Epics](#epics): all 1002 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1382,6 +1382,72 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · A different effect when one side has less work left** (`AFTER-THREE-20261215-001-D016`).
   Disclosing a single common exterior contribution lets the exact price of a two-row event reveal unboundedly many conditional bits as the number of pairs increases. No such inference follows from one observed event.
   [proof P001](proofs/AFTER-THREE-20261215-001S/AFTER-THREE-20261215-001S-P001_timing/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Every productive loss can reach the same fourteen** (`CHANGE-THE-LOSS-20261215-001-D001`).
+  A finite route reaches the exact kind in at most two links. It may change the continuation and rival.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001P/CHANGE-THE-LOSS-20261215-001P-P001_reach/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A payment using a fresh six can furnish the second link** (`CHANGE-THE-LOSS-20261215-001-D002`).
+  The second transfer spends the entire intervening issue and uses a test on that six's remaining names.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001P/CHANGE-THE-LOSS-20261215-001P-P001_reach/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The exceptional terminal tests can be reordered** (`CHANGE-THE-LOSS-20261215-001-D003`).
+  Joining two issued names then adding older inputs one at a time gives a first failure with an intact six available.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001P/CHANGE-THE-LOSS-20261215-001P-P001_reach/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Endpoint reductions have different control strengths** (`CHANGE-THE-LOSS-20261215-001-D004`).
+  Some keep the named first rival and its watch. The general existence conclusion only requires that the rival save the later watch.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001P/CHANGE-THE-LOSS-20261215-001P-P001_reach/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One finite rank can decide positive survival in principle** (`CHANGE-THE-LOSS-20261215-001-D005`).
+  Positive survival is equivalent to mean fresh returns of the same kind exceeding one at some fixed family rank. No such rank has been exhibited.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001C/CHANGE-THE-LOSS-20261215-001C-P001_visits/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A family sustaining a line must repeatedly reach that kind** (`CHANGE-THE-LOSS-20261215-001-D006`).
+  Almost surely infinitely many reached occurrences of the fourteen arise inside each family supporting survival. They need not lie on a common line.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001C/CHANGE-THE-LOSS-20261215-001C-P001_visits/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Exterior work can delay the next comparison** (`CHANGE-THE-LOSS-20261215-001-D007`).
+  Charging inherited comparisons until eligibility or expiry and weighting by outstanding losses controls delayed entries.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001C/CHANGE-THE-LOSS-20261215-001C-P001_visits/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Visits after large excursions allow truncation** (`CHANGE-THE-LOSS-20261215-001-D008`).
+  A uniform moment of order three halves controls the tails before the later rank cutoff.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001C/CHANGE-THE-LOSS-20261215-001C-P001_visits/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Disjoint acceptances at different times suffice** (`CHANGE-THE-LOSS-20261215-001-D009`).
+  An observable rule with mean above one and finite horizon implies a successful same-rank test by discounting the unused lifetime of each copy.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001C/CHANGE-THE-LOSS-20261215-001C-P001_visits/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Survival would include a bounded succession** (`CHANGE-THE-LOSS-20261215-001-D010`).
+  A surviving finite-rank test would restart somewhere almost surely. The conclusion is existential about a line in that history.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001C/CHANGE-THE-LOSS-20261215-001C-P001_visits/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The fourteen cannot guarantee survival** (`CHANGE-THE-LOSS-20261215-001-D011`).
+  Every other source payment would miss an individual input. There is then no successor after full spending.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001C/CHANGE-THE-LOSS-20261215-001C-P001_visits/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Four old names alone cannot continually transmit at small sizes** (`CHANGE-THE-LOSS-20261215-001-D012`).
+  The mean is at most 0.995684 through twenty, allowing hindsight. The estimate at 22 exceeds one.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001C/CHANGE-THE-LOSS-20261215-001C-P001_visits/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Unequal forecasts persist after turnover** (`CHANGE-THE-LOSS-20261215-001-D013`).
+  The limiting mean sum of squares has respective leading coefficients five and nine in common units.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001S/CHANGE-THE-LOSS-20261215-001S-P001_signal/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A later free use can change the difference itself** (`CHANGE-THE-LOSS-20261215-001-D014`).
+  The change in the difference of the forecasts is nonzero to leading order. An earlier common eraser still has positive price.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001S/CHANGE-THE-LOSS-20261215-001S-P001_signal/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Unrestricted growth supplies fixed preparations** (`CHANGE-THE-LOSS-20261215-001-D015`).
+  Each fixed opening can occur in linearly many separate families with probability tending to one under the declared drawing.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001S/CHANGE-THE-LOSS-20261215-001S-P001_signal/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Forecast information grows even conditional on current permissions** (`CHANGE-THE-LOSS-20261215-001-D016`).
+  Conditional entropy is at least half log base two of n minus a constant and at most logarithmic. Equal-scale switches need not be individually readable.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001S/CHANGE-THE-LOSS-20261215-001S-P001_signal/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One observed sum can identify many settings on a supplied family** (`CHANGE-THE-LOSS-20261215-001-D017`).
+  Logarithmically many bits in the preparation size are recoverable at vanishing error. A global unknown exterior is outside this claim.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001S/CHANGE-THE-LOSS-20261215-001S-P001_signal/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two successive causal links can change kind** (`CHANGE-THE-LOSS-20261215-001-D018`).
+  The named changes save both own and later watches. An omission instead lacks inputs.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001V/CHANGE-THE-LOSS-20261215-001V-P001_audits/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Earlier single changes give no shortcut around the intervening cause** (`CHANGE-THE-LOSS-20261215-001-D019`).
+  18721 legal continuations lose all twenty final meetings, 7431 lack an input and 3031 have a refused payment.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001V/CHANGE-THE-LOSS-20261215-001V-P001_audits/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Swapping the two uses can change the two answers differently** (`CHANGE-THE-LOSS-20261215-001-D020`).
+  One saves just the source watch and one just the target watch. The two observed effects can separate.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001V/CHANGE-THE-LOSS-20261215-001V-P001_audits/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Same immediate permissions with different prices for later events** (`CHANGE-THE-LOSS-20261215-001-D021`).
+  The probabilities of the two-payment event differ by 11713/322640 including the exterior.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001V/CHANGE-THE-LOSS-20261215-001V-P001_audits/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two-copy route works with independent observation times** (`CHANGE-THE-LOSS-20261215-001-D022`).
+  Waiting across a division needs the real exterior services. Crediting a direct return while an output is pending would overcount fresh copies.
+  [proof P001](proofs/CHANGE-THE-LOSS-20261215-001V/CHANGE-THE-LOSS-20261215-001V-P001_audits/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · A bounded exterior set lets one clear all entering causes** (`CHOOSE-A-PART-20261215-001-D001`).
   Pay those exterior names before the next service and sweep the originals. A paid treatment of the new issued groups then rules out an infinite line in every daughter with uniform positive conditional probability.
   [proof P001](proofs/CHOOSE-A-PART-20261215-001P/CHOOSE-A-PART-20261215-001P-P001_descent/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
@@ -4804,6 +4870,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Which separations can keep affecting later ones? (`WHICH-SEPARATION-20261214-001`) | [closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md) | [folder](research/WHICH-SEPARATION-20261214-001/) |
 | 2026-12-15 | How many later returns can the first double in a five pay for? (`AFTER-THE-DOUBLE-20261215-001`) | [closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-THE-DOUBLE-20261215-001/) |
 | 2026-12-15 | Can the waits after three payments finance a continuing line? (`AFTER-THREE-20261215-001`) | [closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-THREE-20261215-001/) |
+| 2026-12-15 | Which losses can reach the same fourteen after full spending? (`CHANGE-THE-LOSS-20261215-001`) | [closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHANGE-THE-LOSS-20261215-001/) |
 | 2026-12-15 | Can a cause stay alive on a part chosen as growth happens? (`CHOOSE-A-PART-20261215-001`) | [closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHOOSE-A-PART-20261215-001/) |
 | 2026-12-15 | How often must a continuing cause return to small parts? (`COUNT-DOUBLES-20261215-001`) | [closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/COUNT-DOUBLES-20261215-001/) |
 | 2026-12-15 | Can a first use of the six keep an earlier effect alive? (`FIRST-USE-20261215-001`) | [closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FIRST-USE-20261215-001/) |

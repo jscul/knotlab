@@ -666,6 +666,7 @@ evidence: results and their status come from the records each entry links.
 | [A608](#a608--changing-a-cause-after-its-outputs-are-spent) | Changing a cause after its outputs are spent | scaffold | Assumed |
 | [A609](#a609--following-the-last-use-of-a-six) | Following the last use of a six | scaffold | Assumed |
 | [A610](#a610--first-separate-opportunities-and-the-following-retirement) | First separate opportunities and the following retirement | scaffold | Assumed |
+| [A611](#a611--a-prepared-one-odd-guard-and-its-dependent-losses) | A prepared one-odd guard and its dependent losses | scaffold | Assumed |
 
 ## Entries
 
@@ -10805,3 +10806,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Allow a new cause before any return, or all changes at the later loss. Compare the whole law of the later part and the odds of the mark within a fixed part. Measure information in bits independently of how many answers can be distinguished.
 - **History.**
   - 2026-12-14 · [What can get past the last use](../research/AFTER-RESET-20261214-001/decision.md). Fourth single uses alone cannot continue indefinitely. A child with one internal double can evade the one-child restriction. A free succession of retirements repeatedly gives many distinguishable predictions.
+
+### A611 · A prepared one-odd guard and its dependent losses
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep the eight-name law. From birth 35's opening in the record's physical tape, build n mixed sixes with exactly one odd by the record's seven-payment step (expanding oldest or newest first), optionally double the three pairs of every spectator six once or twice before the cross, cross the first names of two sixes (X_n), then draw 10n births by uniform name then partner within X_n's family. A later loss depends on X_n if its meeting survives with X_n alone withheld, until a name X_n issued is first used; generations repeat the test on each dependent loss.
+- **Why.** It is the review's spectator mechanism made physical, the one place in the record where one loss can have many dependent losses in one part.
+- **Rests on it.** [Is there a guard inside one part that lets depth accumulate?](../research/ONE-PART-GUARD-20261214-001/decision.md). The start is a sample under A347 (the record proves it reachable from birth 35); the fan-out and generation counts are about these choices; the referee notes the family-restricted draw is exact for first names.
+- **Challenge.** Grow the guard freely under a named weighting, count under uniform legal pairs, prepare deeper, or count a fourth generation.
+- **History.**
+  - 2026-12-14 · [Is there a guard inside one part that lets depth accumulate?](../research/ONE-PART-GUARD-20261214-001/decision.md) Adopted; refereed (R1) with fixes for the unprepared guard.

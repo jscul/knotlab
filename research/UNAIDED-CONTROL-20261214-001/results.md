@@ -85,6 +85,9 @@ dividing birth, candidates the minimal closures with an inside birth that narrow
   intersection of the two withheld sets alone returns the meeting, one cause counted twice; no loss has both keepers
   keeping the dividing birth with an intersection that does not return it. Matched births of the same age, withheld
   with their users, return the meeting in 0 to 26 of 40 draws (by event).
+* **Correction after publication:** in 13 of the 17 closures below, the withheld inside growth contained the losing
+  birth itself, which removes the loss rather than its cause; with the losing birth kept only four are keepers (seed 77,
+  seed 95, seed 80, seed 81; [SINGLE-KEEPER](../SINGLE-KEEPER-20261214-001/results.md)).
 * **Keepers like the control's** (no further birth withheld; [keeper_zero_user.json](results/keeper_zero_user.json)):
   24 under first names in 15 histories, spread over all windows (3, 7, 3, 11), with 2, 4, 9 or 26 inside births; never
   two at one loss. None under pairs.

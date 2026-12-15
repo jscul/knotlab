@@ -7,7 +7,9 @@ recurs almost surely in separate local trials under uniform first name then part
 answer. In the free histories, closures that narrow through their own growth keep appearing under first names, about
 3.8 per 1,000 births at every length after the first 400 (the referee's corrected census), and fall under uniform legal
 pairs (3.25 to 0.23 per 1,000). Single keepers occur under first names (24
-losses in 15 histories, at every length) and never under pairs. The two-keeper losses the census first counted (19)
+losses in 15 histories, at every length; corrected: in 13 of their 17 closures the withheld growth contained the losing
+birth itself, so only 4 keep the losing birth, see [SINGLE-KEEPER](../SINGLE-KEEPER-20261214-001/decision.md)) and never
+under pairs. The two-keeper losses the census first counted (19)
 all fail the control: in each, one keeper's withholding removes the dividing birth itself, or the two keepers' withheld
 births overlap and the overlap alone restores the meeting. Per history the bound is 0 of 100 per draw.
 
@@ -65,7 +67,8 @@ ranking. My checks:
 3. Its reason for ranking #1 above #2, that a closure sealed into its own part is served only by its own births and so
    is never priced out, is by hand; #1 tests it directly.
 
-**Corrections:** Two, Not a block: my progress note said joint control arises in free growth (3 and 16 losses); after the
+**Corrections:** Three, Not a block. After publication: 13 of the 17 single keepers held only because their withheld
+growth contained the losing birth (the next study). Before: my progress note said joint control arises in free growth (3 and 16 losses); after the
 control none survives. And the published narrowing rates undercounted narrowings that happen without a part dividing
 (corrected from the referee's census) ([log](../../docs/CORRECTIONS.md)).
 

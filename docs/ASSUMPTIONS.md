@@ -670,6 +670,7 @@ evidence: results and their status come from the records each entry links.
 | [A612](#a612--reading-information-after-replacement) | Reading information after replacement | scaffold | Assumed |
 | [A613](#a613--counting-returns-and-reading-living-names) | Counting returns and reading living names | scaffold | Assumed |
 | [A614](#a614--following-actual-losses-and-reading-relative-chances) | Following actual losses and reading relative chances | scaffold | Assumed |
+| [A615](#a615--testing-consecutive-causes-and-whole-predictions) | Testing consecutive causes and whole predictions | scaffold | Assumed |
 
 ## Entries
 
@@ -10855,4 +10856,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The reader supplies the event, thresholds for interpreting a chance as a bit, and which draws to compare. A separate message test prescribes histories with matched permissions. The free-history proofs do not direct a payment. Choosing a largest child at each division describes a succession to inspect. It never changes who acts.
 - **Challenge.** Require every successful replacement avoiding the earlier loss to prevent the next one. Ask for one fixed starting loss, or for distinguishable influences on the same history after matching the future opportunities to act. Change the weighting.
 - **History.**
+  - 2026-12-14 · [Consecutive causes and their limits](../research/WHICH-SEPARATION-20261214-001/decision.md). A change can have opposite signs for the same observation now and after a sufficiently long wait. Consecutive causes can outlast all their early comparisons.
   - 2026-12-14 · [What a single free history can keep](../research/ONE-COMMON-LOSS-20261214-001/decision.md). Under this weighting every finite length of linked effects recurs on a single free history. A different payment without a loss can still give the next separation. Stable information in relative chances does not establish an infinite line from one change.
+
+### A615 · Testing consecutive causes and whole predictions
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep A608 and draw an eligible first name uniformly, then a legal partner uniformly. For the strongest test each loss has a later effect through exactly one successful replacement. Spend its whole issue before the next test. No change before the source and no other actual loss between the two may save the later meeting. Test all 25 specified alternatives together and unrestricted single alternatives separately.
+- **Why.** A continuing line could keep moving forward as its older comparisons expire. Several simultaneous rescues of the same final meeting measure something else.
+- **Rests on it.** Take maxima over starts at sizes bounded by a fixed B. For information, give the reader the present permission groups and the partition by common issuing payment under a single renaming. Hide birth ranks and the full missing table from this reader. Predict the list of chances for how many old survivors lose any meeting next. Separately use A614's two-birth event. Prescribed histories and watches establish priced possibilities. The clearance order and alternative tests do not direct the free drawing.
+- **Challenge.** Include changes of the later preparation, allow the source size to grow, start from a fixed loss or require a continuation of a specified type. Test prediction at fixed resolution or allow a reader to learn from one actual observation. Change the weighting.
+- **History.**
+  - 2026-12-14 · [Consecutive causes and their limits](../research/WHICH-SEPARATION-20261214-001/decision.md). The longest tested succession at bounded sizes has logarithmic order. A requirement to preserve 25 alternatives dies out for the common loss. Prediction needs increasing information even with the stated groups given.

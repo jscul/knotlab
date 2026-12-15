@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**903 current results** and 5 superseded ones, from 982 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**917 current results** and 5 superseded ones, from 983 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 464 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 478 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 982 epics with their closures
+- [Epics](#epics): all 983 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1436,6 +1436,48 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · A private refusal can begin at the fourth service** (`PRICE-THE-SIX-20261215-001-D011`).
   The sharp conditional fractions at services four and five are 72/153 and 120/231 in the census. An opening probability alone does not pay for every return.
   [proof P001](proofs/PRICE-THE-SIX-20261215-001V/PRICE-THE-SIX-20261215-001V-P001_audit/proof.md), [epic closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Both parts charged after an intact release** (`REMAINING-PART-20261215-001-D001`).
+  If each clean continuation has an earlier use of its source issue, the expected total number of eligible steps is finite even with both parts included. No infinite line of these kinds survives.
+  [proof P001](proofs/REMAINING-PART-20261215-001P/REMAINING-PART-20261215-001P-P001_continuing/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Wholly untouched fourth-single handovers can recur in an extinct class** (`REMAINING-PART-20261215-001-D002`).
+  The maximum price ratio is 24005747/24024000, below 1999/2000. This allows repeated completed links that spend none of their source issue through the effect.
+  [proof P001](proofs/REMAINING-PART-20261215-001P/REMAINING-PART-20261215-001P-P001_continuing/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Survival with no timing condition must lose other triples** (`REMAINING-PART-20261215-001-D003`).
+  An infinite registered descent needs lower limiting mean departure cost at least (71/6)log(48/35) per step. A physical infinite route with finite total cost is impossible.
+  [proof P001](proofs/REMAINING-PART-20261215-001P/REMAINING-PART-20261215-001P-P001_continuing/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Any surviving family by these routes has fewer than order n to the power 0.06 effects** (`REMAINING-PART-20261215-001-D004`).
+  The reached count is little-o of rank to the power 3/50 almost surely and in expectation. The corresponding weighted series converges.
+  [proof P001](proofs/REMAINING-PART-20261215-001P/REMAINING-PART-20261215-001P-P001_continuing/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One legal wait accumulates an arbitrarily large separation cost** (`REMAINING-PART-20261215-001-D005`).
+  Repeated ten-service waits have an unbounded sum of departures before one restored loss. An eleven-service variant keeps an unbounded deficit after adjusting for the remaining size.
+  [proof P001](proofs/REMAINING-PART-20261215-001P/REMAINING-PART-20261215-001P-P001_continuing/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Every earlier release can affect every later release** (`REMAINING-PART-20261215-001-D006`).
+  The k releases have all k(k-1)/2 chronological direct links via separate legal changes saving source and target watches. Counting a new start for every explanation overcounts actual opportunities.
+  [proof P001](proofs/REMAINING-PART-20261215-001C/REMAINING-PART-20261215-001C-P001_price/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A waiting release can sponsor still newer preparations** (`REMAINING-PART-20261215-001-D007`).
+  The expected number of new registrations to charge during this wait is at most 3/128, including simultaneous releases. The outgoing price is below 0.285 with both parts counted.
+  [proof P001](proofs/REMAINING-PART-20261215-001C/REMAINING-PART-20261215-001C-P001_price/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Every possible clean causal tree in one present** (`REMAINING-PART-20261215-001-D008`).
+  At each fixed size one complete named prepayment relation and terminal pair realize every rooted tree with at most three earlier parents per node. Every source issue can be fully spent before its target.
+  [proof P001](proofs/REMAINING-PART-20261215-001S/REMAINING-PART-20261215-001S-P001_organization/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Detailed numerical profiles at every rank still hide which causes met** (`REMAINING-PART-20261215-001-D009`).
+  The organization retains k exactly fair bits after revealing every rank, depth, parent count and ancestor histogram by depth and number of parents. This statement conditions on the schedule.
+  [proof P001](proofs/REMAINING-PART-20261215-001S/REMAINING-PART-20261215-001S-P001_organization/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Hidden structure across actual payments without a prepared beginning** (`REMAINING-PART-20261215-001-D010`).
+  The list of unnamed explanations has order n bits of conditional entropy even giving the entire named present, actual future, each answer's earlier ranks and detailed numerical profiles.
+  [proof P001](proofs/REMAINING-PART-20261215-001S/REMAINING-PART-20261215-001S-P001_organization/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Largest recorded number of exchange choices grows in one history** (`REMAINING-PART-20261215-001-D011`).
+  The largest k through rank n grows as log n divided by 42 log log n almost surely for this observation. The starting cause can vary.
+  [proof P001](proofs/REMAINING-PART-20261215-001S/REMAINING-PART-20261215-001S-P001_organization/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · All later physical odds agree in a complete next-pair check** (`REMAINING-PART-20261215-001-D012`).
+  Exactly 468 next payments lose the watch, with combined probability 26/1817. Every one has a restoring earlier rival although the causal arrangements differ.
+  [proof P001](proofs/REMAINING-PART-20261215-001V/REMAINING-PART-20261215-001V-P001_audit/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Individual chronological histories can bias an unnamed tree** (`REMAINING-PART-20261215-001-D013`).
+  One earlier tree has three ranked assignments and the other one. In a separate 31-node comparison all eight compatible histories split equally across the two earlier trees.
+  [proof P001](proofs/REMAINING-PART-20261215-001V/REMAINING-PART-20261215-001V-P001_audit/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Matched exchanges hide more than the counts** (`REMAINING-PART-20261215-001-D014`).
+  One, two and three exchanges give two, four and eight distinct earlier trees at identical present states. The links persist through full expenditure, while omission removes an input.
+  [proof P001](proofs/REMAINING-PART-20261215-001V/REMAINING-PART-20261215-001V-P001_audit/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -3836,4 +3878,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can many releases produce many fresh causes? (`FRESH-RETURNS-20261215-001`) | [closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FRESH-RETURNS-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |
+| 2026-12-15 | Can the part left behind keep making new causes? (`REMAINING-PART-20261215-001`) | [closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/REMAINING-PART-20261215-001/) |
 

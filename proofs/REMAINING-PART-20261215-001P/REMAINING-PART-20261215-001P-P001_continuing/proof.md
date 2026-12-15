@@ -1,0 +1,5 @@
+# Which ways can both parts continue?
+
+**Statement.** Both parts at a release sustain only finite successions almost surely through the stated entrances with one prior use before each fourth, including the specified untimed exceptions. With no timing restriction the count reached is little-o of rank to the power 0.06 in mean and almost surely. Survival would require repeated loss of other waiting triples in the account, even with all competitors retained.
+
+[Rule](../../../research/REMAINING-PART-20261215-001/context.md) · [Both exits](../../../research/REMAINING-PART-20261215-001/price/proof.md) · [Untouched](../../../research/REMAINING-PART-20261215-001/price/untouched.md) · [Unrestricted timing](../../../research/REMAINING-PART-20261215-001/price/unrestricted.md) · [Departures](../../../research/REMAINING-PART-20261215-001/scale/drop.md) · [Slower than a power](../../../research/REMAINING-PART-20261215-001/scale/thin.md) · [Unbounded wait](../../../research/REMAINING-PART-20261215-001/scale/wait.md) · [Route comparison](../../../research/REMAINING-PART-20261215-001/price/routes.md)

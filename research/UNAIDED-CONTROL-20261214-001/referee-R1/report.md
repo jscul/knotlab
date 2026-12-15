@@ -1,4 +1,4 @@
-**Verdict — confirm the observed two-keeper losses and the planted controls. Correct the narrowing census and narrow the causal claim.** Under the study’s removal rule, unprescribed growth produced 3 two-keeper losses in 2 of 100 first-name histories and 16 in 7 of 100 uniform-pair histories. Both removals retained the birth that caused the loss for only 3 of those 19 pairs. In each of the three, a shared omission of just one or two earlier births restored the meeting. The result establishes dependence on either of two specified removals. Whether two independent earlier choices jointly determined these sampled refusals remains open. [All 19 positive pairs](counts_replay.json) · [Single-birth controls](matched_results.json) · [Uniform-pair follow-up](matched_retained_results.json)
+**Verdict — confirm the observed two-keeper losses and the planted controls. Correct the narrowing census and narrow the causal claim.** Under the study’s removal rule, unprescribed growth produced 3 two-keeper losses in 2 of 100 first-name histories and 16 in 7 of 100 uniform-pair histories. Both removals retained the birth that caused the loss for only 3 of those 19 pairs. In each of the three, a shared omission of just one or two earlier births restored the meeting. The revised decision correctly counts zero of the 19 under its stricter test. The original result establishes dependence on either of two specified removals. Whether two independent earlier choices jointly determined these sampled refusals remains open. [All 19 positive pairs](counts_replay.json) · [Single-birth controls](matched_results.json) · [Uniform-pair follow-up](matched_retained_results.json)
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
@@ -11,17 +11,18 @@
 
 | # | Direction | Payoff | Concreteness | First step → stop when | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Vary two earlier choices independently | 2/3 · Substantial | 2/3 · Testable | Seek four legal choice combinations preserving the queried names and the same later birth → evaluate that meeting in all four | Alternative · deferred |
+| 1 | Find the smallest sufficient earlier set at the two surviving single-keeper divisions | 2/3 · Substantial | 3/3 · Ready | Keep the losing birth and both queried names while testing smaller omissions → identify a sufficient earlier set or mark the comparison undefined | Alternative · deferred |
+| 2 | Vary two earlier choices independently | 2/3 · Substantial | 2/3 · Testable | Seek four legal choice combinations preserving the queried names and the same later birth → evaluate that meeting in all four | Alternative · deferred |
 
-This would distinguish two contributions to a common later decision from restoration by one shared omission. The open part is finding the four matched histories under a declared weighting.
+The first direction is the study’s preferred follow-up. The second would distinguish two contributions to a common later decision from restoration by one shared omission. The open part is finding the four matched histories under a declared weighting.
 
 **Corrections:** Narrowing. The division-only census misses qualifying narrowings. The two-engine receipt covers one pair per positive birth. The independent returns support a weaker causal reading than counting distinct choices.
 
-**Goals:** G5 Dynamics and G6 Growth of emergent information. This referee report changes no goal.
+**Goals:** G5 Dynamics, G6 Growth of emergent information and G17 on the weighting of meeting patterns. This referee report changes no goal.
 
 **Assumptions:** The conclusions use the eight-name law and the two declared draw weightings. Sensitivity to withholding a group of births is the study’s operational definition of a keeper.
 
-**Scaffolds:** Seeded draws, named tapes, a sample of losses, a 40-birth lookback and minimal candidates. The referee varied the narrowing detector, matched removal size and tested shared omissions.
+**Scaffolds:** Seeded draws, named tapes, a sample of losses, a 40-birth lookback and minimal candidates. The study records its keeper test as assumption A604. The referee varied the narrowing detector, matched removal size and tested shared omissions.
 
 ### What the planted tapes establish
 
@@ -68,6 +69,17 @@ Under the recorded detector, the latest positives were at births 273 and 799 res
 
 ### Which earlier births restore the meeting
 
+The literal replay passed at all four requested births. In each row below the queried names were present and met immediately before the full birth, survived and separated immediately after it, and met after each individual keeper removal. The birth numbers in the last column identify the two closures by when their sixes were issued.
+
+| Draw | Seed | Birth | Replayed loss pairs | Keeper origins |
+| --- | ---: | ---: | --- | --- |
+| First names | 36 | 81 | (239, 424), (423, 242) | 8, 2 |
+| First names | 60 | 273 | (355, 193) | 17, 33 |
+| Uniform pairs | 6 | 62 | (206, 343) | 5, 1 |
+| Uniform pairs | 3 | 67 | (193, 152) | 5, 13 |
+
+The four prefixes reproduced all 228 recorded loss draws, in order. A fifth literal replay covered both positive pairs at uniform-pair seed 54, birth 119. Across these five prefixes the literal solver checked 1,789 retained payments and 48 before-and-after readings, including the common omissions described below. It conjoined the primitive eight-name predicates and existentially forgot the paid names. The earlier referee engine supplied a variable ordering for efficiency. For seed 6 the literal solver also reproduced the readings with chronological ordering. A separate check against the original unprojected clauses confirmed 18 of 82 proposed missing words and reached its conflict cap for the other 64. The projected literal solver completed every selected comparison. [Four requested replays](replay_literal.json) · [Fifth replay](replay_retained_pairs_literal.json) · [Ordering check](replay_literal_birth_order.json)
+
 For all 19 recorded positives the independent incidence replay found both names present and meeting immediately before the division, both present and separated immediately afterward, and meeting again after either legal keeper removal. The study’s two-engine file checks one pair per `(draw, seed, birth)`. It covers all 14 positive dividing births and 14 of the 19 distinct positive pairs. Five additional pairs at the same births are absent. Its negative flag also conflates an illegal full replay with separation. The independent check asserts legality separately and covers all five additional pairs. [Two-engine receipt](../results/keeper_events_check.json) · [Independent replay of all 19](counts_replay.json)
 
 Across all 19 losses, neither removal kept the losing birth for 10 pairs, one kept it for 6, and both kept it for 3. The two omitted sets shared 4–179 births in every case. Withholding just their intersection was legal for all 19 and restored 14, including all three with the losing birth retained. The study’s 15–500 figure counts **additional users**. Including the directly withheld inside growth gives 16–501 total births. [Per-loss comparisons](counts_replay.json) · [Raw size audit](counts.json)
@@ -91,3 +103,15 @@ Pooling the matched comparisons gives **17 restorations in 31**, or **17 in 21**
 ### The eventual three-payment bound
 
 The earlier theorem under uniform legal pairs applies almost surely from a history-dependent stage onward. It counts earlier **single** payments whose omission restores one specified lost meeting while the remaining payments and the queried names stay available. Five and seven single omissions on prescribed finite tapes are compatible with that conclusion. Keeper removals may suppress later users and even the losing payment, so three supplies no upper bound on their number. The theorem’s examples with three individually necessary payments arbitrarily late likewise do not predict a late three-keeper event for this detector. [Bound and sharpness proof](../../FREE-CAUSE-20261212-001/turnover/price.md)
+
+### Reading the revised study decision
+
+The decision adopts a stricter test after the original count. Both removals must retain the division, withholding their shared births alone must fail to restore the meeting, and age-matched controls must restore it less often. **None of the 19 passes.** The first two conditions suffice to establish that null here. The authors’ age-matched comparison addresses a different question from the ±10% removal-size control above. Zero successes in 100 histories per weighting is an observed count. If histories are modeled as independent draws, the one-sided 95% binomial upper limit for the chance that this procedure detects at least one such loss in a 1,600-birth history is about 2.95%. That limit leaves unsampled pairs and other definitions outside its scope. [Revised decision](../decision.md) · [Authors’ reclassification](../results/keeper_reclassified.json) · [Independent check](counts_replay.json)
+
+The referee also kept the **actual tapes and sampled pairs fixed**, rescoring 40,972 distinct first-name probes and 21,565 uniform-pair probes with the complete narrowing detector. Under the reading that requires a genuine change from wide to narrow, all 3 and 16 original two-keeper pairs survive, none is added, and the maximum stays two. Under the reading that also counts a closure already narrow when issued, the counts are **1 and 16**. In first-name seed 36, the six issued at birth 46 was narrow at issue and later grew inside. As a recent nested candidate it excludes the larger keeper from birth 2 without itself restoring either loss at birth 81. The keeper from birth 8 remains. All fixed probes remained eligible under both readings. A fresh draw of losses with the corrected exclusions could follow a different random stream. [Wide-to-narrow check](window_all_transitions.json) · [Narrow-at-issue check](window_all.json)
+
+The revised decision separately reports keepers whose direct inside removals need **zero additional users** withheld. I confirmed its 24 first-name loss pairs at 17 dividing births in 15 histories, and zero uniform-pair losses. For **18 of the 24**, the directly withheld inside growth includes the losing birth. Omitting just that birth restores the meeting. The six remaining pairs come from two late divisions, three pairs each at seed 80 birth 839 and seed 81 birth 1,300. Omitting the whole group of 9 or 26 earlier inside births restores them while the losing birth remains legal. Of those inside births, respectively 2 and 8 admitted legal single omissions without extra users, and none restored a meeting. The decision’s “single keepers at every length” holds for counting one selected closure in each sampled band. Earlier growth alone with the same losing birth retained is established here only in the final band. The minimum restoring sets for those two divisions remain open. [Zero-extra-user replay](counts_zero.json)
+
+### Scope of the check
+
+Literal evaluation covered seven of the 19 original positive pairs, including every requested pair. Incidence replay covered all 19. Fixed-probe comparisons covered the original 100 histories per weighting through birth 1,600, and the narrowing census used all 200 histories per weighting. The intervention comparison drew on selected positive histories. A fresh sample under corrected eligibility, untested pairs at the original divisions, histories beyond birth 1,600, and a rate for independent joint control remain unmeasured. The restart and late-payment theorems were read from their existing proofs. This review used the earlier referee implementations and the authors’ records as inputs. [Arithmetic and link check](check_report.py)

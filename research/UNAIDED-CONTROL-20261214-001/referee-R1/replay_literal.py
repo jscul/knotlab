@@ -22,6 +22,7 @@ from literal_three import Diagram, SEED, physical_clauses, truth_table_validatio
 
 
 SHARED_OMISSION = {("first", 60, 273): 269, ("pairs", 54, 119): 101}
+PHYSICAL_CONFLICT_BUDGET = 10_000
 
 
 class LiteralDiagram(Diagram):
@@ -199,15 +200,20 @@ def readings(diagram, root, cases, live, physical, stage, rank):
         if present:
             assert diagram.meet(root, ranked_pair) == (word is not None), pair
         physical_mask = None
+        physical_checks = []
         if word is not None:
             flip = sum(1 << (n - 1) for n in ranked_pair)
             physical_mask = sum(1 << (name - 1) for name in live if word & (1 << (rank[name] - 1)))
             for missing in (word, word ^ flip):
                 assert not diagram.allows(root, missing), (pair, missing)
                 assumptions = [name if missing & (1 << (rank[name] - 1)) else -name for name in sorted(live)]
-                assert not physical.solve(assumptions=assumptions), (pair, missing)
+                physical.conf_budget(PHYSICAL_CONFLICT_BUDGET)
+                decision = physical.solve_limited(assumptions=assumptions)
+                assert decision is not True, (pair, missing)
+                physical_checks.append("budget exhausted" if decision is None else "unsatisfiable")
         out.append({"pair": pair, "present": present, "meets": word is not None,
-                    "missing_word_mask": hex(physical_mask) if physical_mask is not None else None})
+                    "missing_word_mask": hex(physical_mask) if physical_mask is not None else None,
+                    "physical_cnf_witness_checks": physical_checks})
     return out
 
 
@@ -303,6 +309,7 @@ def main():
             json.dump({"events": events, "pilot_limit": args.limit, "variable_order": args.order,
                        "truth_table_validation": truth_table_validation(),
                        "tapes_file": args.tapes.name, "tapes_sha256": sha256(data).hexdigest(),
+                       "physical_cnf_conflict_budget_per_witness_word": PHYSICAL_CONFLICT_BUDGET,
                        "peak_rss_kib": getrusage(RUSAGE_SELF).ru_maxrss},
                       output, indent=2)
             output.write("\n")

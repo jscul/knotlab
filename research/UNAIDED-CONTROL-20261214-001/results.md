@@ -45,6 +45,11 @@ counts are lower bounds and exceed it.
 | | 400–800 | 249.2 | 1.56 | 0 | 0.14 |
 | | 800–1,600 | 250.9 | 0.78 | 0 | 0.04 |
 
+**Corrected by the referee** ([report](referee-R1/report.md)): the census tested closures only at a birth that divides a
+part and missed closures that narrow when their last mixed member is paid without a division, 276 under first names and
+125 under pairs. Corrected rates of inside-growth narrowings (excluding the spent-parent type), per 1,000 births by
+window: first names 6.30, 4.18, 3.76, 3.79; pairs 3.25, 1.03, 0.45, 0.23. The table above is the first census.
+
 All narrowings together are level under both draws. Narrowings from growth inside a closure stay near 3 per 1,000 births
 under first names and fade to almost none under pairs; the spent-parent type falls under both. The first census's
 "joint departure" test is withdrawn: it could not see joint control (the advisor's check).
@@ -71,6 +76,9 @@ dividing birth, candidates the minimal closures with an inside birth that narrow
 * **Two-keeper losses as first counted**: 3 in 2 of 100 histories under first names, 16 in 7 under pairs, falling by
   window and never more than two; all 14 distinct events replay on both engines
   ([keeper_events_check.json](results/keeper_events_check.json)).
+* **The referee's replay** confirmed all 19 losses literally or by its own incidence engine (the study's two-engine file
+  covered one pair per birth, 14 of the 19), and the shared omissions: withholding only the intersection restores 14 of
+  19, including all three that keep the dividing birth (seed 60: birth 269 alone; seed 54: births 101 and 106).
 * **None survives the advisor's control** ([keeper_reclassified.json](results/keeper_reclassified.json),
   `code/reclassify.py`). Every keeper in these events withholds 15 to 500 further births. In 16 of the 19 losses one
   keeper's withheld set includes the dividing birth itself, so in the replay the loss simply never happens; in 14 the

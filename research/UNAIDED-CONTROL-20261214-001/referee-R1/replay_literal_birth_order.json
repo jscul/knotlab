@@ -1,0 +1,213 @@
+{
+  "events": [
+    {
+      "draw": "pairs",
+      "seed": 6,
+      "birth": 62,
+      "common_removal_root": null,
+      "replays": [
+        {
+          "omitted_births": [],
+          "births_checked": 62,
+          "before": [
+            {
+              "pair": [
+                206,
+                343
+              ],
+              "present": true,
+              "meets": true,
+              "missing_word_mask": "0x3082082082082082080482081082082082042041081082022082082080281081082081080442082009012080842080",
+              "physical_cnf_witness_checks": [
+                "budget exhausted",
+                "budget exhausted"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "pair": [
+                206,
+                343
+              ],
+              "present": true,
+              "meets": false,
+              "missing_word_mask": null,
+              "physical_cnf_witness_checks": []
+            }
+          ],
+          "diagram_nodes": 181379,
+          "peak_diagram_nodes_before_compaction": 181379,
+          "compactions": 0,
+          "reorderings": 0,
+          "seconds": 0.37641896097920835
+        },
+        {
+          "omitted_births": [
+            16,
+            17,
+            20,
+            22,
+            23,
+            24,
+            26,
+            28,
+            29,
+            32,
+            35,
+            37,
+            38,
+            39,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            54,
+            55,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "births_checked": 29,
+          "before": [
+            {
+              "pair": [
+                206,
+                343
+              ],
+              "present": true,
+              "meets": true,
+              "missing_word_mask": "0xc0002000000000000000002080000080081002020002002000002001080001082082082041012080842080",
+              "physical_cnf_witness_checks": [
+                "budget exhausted",
+                "budget exhausted"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "pair": [
+                206,
+                343
+              ],
+              "present": true,
+              "meets": true,
+              "missing_word_mask": "0xc0002000000000000000002080000080081002020002002000002001080001082082082041012080842080",
+              "physical_cnf_witness_checks": [
+                "budget exhausted",
+                "budget exhausted"
+              ]
+            }
+          ],
+          "diagram_nodes": 45990,
+          "peak_diagram_nodes_before_compaction": 45990,
+          "compactions": 0,
+          "reorderings": 0,
+          "seconds": 0.38930616807192564
+        },
+        {
+          "omitted_births": [
+            7,
+            8,
+            9,
+            13,
+            14,
+            18,
+            20,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            34,
+            35,
+            36,
+            38,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "births_checked": 22,
+          "before": [
+            {
+              "pair": [
+                206,
+                343
+              ],
+              "present": true,
+              "meets": true,
+              "missing_word_mask": "0xc0000000000000000000000002002000001002080000000001082002002081000082080000012080842080",
+              "physical_cnf_witness_checks": [
+                "budget exhausted",
+                "budget exhausted"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "pair": [
+                206,
+                343
+              ],
+              "present": true,
+              "meets": true,
+              "missing_word_mask": "0xc0000000000000000000000002002000001002080000000001082002002081000082080000012080842080",
+              "physical_cnf_witness_checks": [
+                "budget exhausted",
+                "unsatisfiable"
+              ]
+            }
+          ],
+          "diagram_nodes": 24657,
+          "peak_diagram_nodes_before_compaction": 24657,
+          "compactions": 0,
+          "reorderings": 0,
+          "seconds": 0.3480776671785861
+        }
+      ]
+    }
+  ],
+  "pilot_limit": null,
+  "variable_order": "birth",
+  "truth_table_validation": {
+    "physical_assignments": 16384,
+    "unpaid_words": 4096,
+    "missing_words": 1920,
+    "pairs": 66
+  },
+  "tapes_file": "replay_tapes.json",
+  "tapes_sha256": "6a814c8c6e29e183ed4bda3c99f71a898abc6079c77c4b10f6f80ef2f2f95a8c",
+  "physical_cnf_conflict_budget_per_witness_word": 10000,
+  "peak_rss_kib": 75532
+}

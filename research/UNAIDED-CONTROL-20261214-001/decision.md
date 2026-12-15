@@ -5,12 +5,13 @@ closures' growth once the test withholds growth the way the control does.** The 
 10⁻⁴³ (two contributions) and 10⁻⁶⁰ (three) as exact named orders, and the record's theorem says any such fixed order
 recurs almost surely in separate local trials under uniform first name then partner, so "never by proof" is not the
 answer. In the free histories, closures that narrow through their own growth keep appearing under first names, about
-3 per 1,000 births at every length, and fade under uniform legal pairs. Single keepers occur under first names (24
+3.8 per 1,000 births at every length after the first 400 (the referee's corrected census), and fall under uniform legal
+pairs (3.25 to 0.23 per 1,000). Single keepers occur under first names (24
 losses in 15 histories, at every length) and never under pairs. The two-keeper losses the census first counted (19)
 all fail the control: in each, one keeper's withholding removes the dividing birth itself, or the two keepers' withheld
 births overlap and the overlap alone restores the meeting. Per history the bound is 0 of 100 per draw.
 
-[The question](context.md) · [Design](instrument.md) · [All results](results.md) · Referee report: pending
+[The question](context.md) · [Design](instrument.md) · [All results](results.md) · [Referee report](referee-R1/report.md)
 
 ## What was found
 
@@ -18,8 +19,10 @@ births overlap and the overlap alone restores the meeting. Per history the bound
   the 23-birth three-contribution tape 10⁻⁶⁰·⁴ and 10⁻⁶⁰·³. Their refusals need at least 5 and 7 individually necessary
   earlier births, above FREE-CAUSE's bound of three that holds under uniform pairs from some stage on.
 * **Narrowings.** All narrowings together are level under both draws (about 185 and 250 per 1,000 births). Those that
-  come from growth inside a closure stay near 3 per 1,000 under first names and fall to almost none under pairs; the
-  draws share one local law and differ in how often a part is served (the advisor's reading).
+  come from growth inside a closure stay near 3.8 per 1,000 under first names and fall under pairs (3.25, 1.03, 0.45,
+  0.23 per 1,000 by window). My census missed narrowings that happen without a part dividing; the referee's corrected
+  census found 276 and 125 more and gives these rates. The draws share one local law and differ in how often a part is
+  served (the advisor's reading).
 * **Keepers.** The instrument passes its control (4 and 5 keepers on the built tapes). In free histories, keepers that
   withhold no further birth occur only under first names, one at a time. Withholding with users made apparent two-keeper
   losses out of shared descent.
@@ -33,7 +36,7 @@ kind of rare-event question that an exact price, not a sample, has to settle. Th
 
 | Scope | Verdict | Why |
 | --- | --- | --- |
-| This attempt · joint control in free growth | **Status:** Successful, null in the sample · referee pending | 0 of 100 histories per draw with two genuine keepers |
+| This attempt · joint control in free growth | **Status:** Successful, null in the sample · refereed with fixes | 0 of 100 histories per draw with two genuine keepers |
 | Local direction · counting keepers | Continue on single keepers | 24 single keepers under first names, with 2 to 26 inside births |
 | Broader exploration · organization without supplied choices | Searching | A closure's own growth is never priced out under first names |
 | G5 and G17 | Obstruction learned | Causes in free growth stayed one at a time in the sample |
@@ -62,8 +65,9 @@ ranking. My checks:
 3. Its reason for ranking #1 above #2, that a closure sealed into its own part is served only by its own births and so
    is never priced out, is by hand; #1 tests it directly.
 
-**Corrections:** One, Not a block: my progress note said joint control arises in free growth (3 and 16 losses); after the
-control none survives ([log](../../docs/CORRECTIONS.md)).
+**Corrections:** Two, Not a block: my progress note said joint control arises in free growth (3 and 16 losses); after the
+control none survives. And the published narrowing rates undercounted narrowings that happen without a part dividing
+(corrected from the referee's census) ([log](../../docs/CORRECTIONS.md)).
 
 **Goals:** G5 and G17 checkpoint (obstruction learned); no goal change.
 

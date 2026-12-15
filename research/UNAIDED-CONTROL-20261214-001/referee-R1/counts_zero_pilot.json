@@ -1,0 +1,70 @@
+{
+  "first": {
+    "tests": 24,
+    "seeds": 15,
+    "distinct_seed_origin": 17,
+    "distinct_seed_origin_birth": 17,
+    "distinct_seed_birth": 17,
+    "distinct_seed_birth_unordered_target": 24,
+    "distinct_seed_unordered_target": 24,
+    "distinct_origin_numbers_ignoring_seed": 17,
+    "bands": {
+      "200": {},
+      "400": {},
+      "800": {},
+      "1600": {
+        "omitted": 1
+      }
+    },
+    "verified_events": [
+      {
+        "seed": 45,
+        "birth": 1365,
+        "target": [
+          6888,
+          2326
+        ],
+        "origin": 387,
+        "first_recorded_narrow": 1365,
+        "inside_and_omitted_births": [
+          403,
+          1365
+        ],
+        "focal_birth_retained": false,
+        "recorded_total_keepers": 1,
+        "singleton_restored_with_focal_retained": []
+      }
+    ]
+  },
+  "pairs": {
+    "tests": 0,
+    "seeds": 0,
+    "distinct_seed_origin": 0,
+    "distinct_seed_origin_birth": 0,
+    "distinct_seed_birth": 0,
+    "distinct_seed_birth_unordered_target": 0,
+    "distinct_seed_unordered_target": 0,
+    "distinct_origin_numbers_ignoring_seed": 0,
+    "bands": {
+      "200": {},
+      "400": {},
+      "800": {},
+      "1600": {}
+    },
+    "verified_events": []
+  },
+  "pilot": true,
+  "input_sha256": {
+    "keeper_zero_user.json": "f642f5a1954941c844efd1afe654b1a05a701b69d43b5bbb7815173ff6cedae5",
+    "keeper_first_1_51_1600_L3_W40.json": "22326d8728d22e0ca1b0e0137956d0a40eb74309bbe26bbbf7dce028be103a84",
+    "keeper_first_51_101_1600_L3_W40.json": "d6e9f9ef3e842acc86f48353d7a546dd56052d7a12bc8a8ec8a373a40ad18ba9",
+    "keeper_pairs_1_51_1600_L3_W40.json": "b4ffa22881c9c9bd4f13d57fe8ab9e003c64ab3e8fd108676784c1b2d94c83b5",
+    "keeper_pairs_51_101_1600_L3_W40.json": "627dbf612d9bf5fb385a6c49205eb7128fa3bd18effa4631dc3afd97f5c81b66"
+  },
+  "referee_source_sha256": {
+    "narrowing_census.py": "a0edea114813aad947f039590e8829c463d7d04ffa49a92a5d2e58cf5d2a256c",
+    "replay_tapes.py": "56bf267670e0906e00a37648f0a4f80397dbc88a8ff5a6b296d260ac8931abad",
+    "window_check.py": "6c55d23ec581dc942e6c881c3d06964cb3bd4f122ced12e8f0d12d35c056c224"
+  },
+  "elapsed_seconds": 0.5764347549993545
+}

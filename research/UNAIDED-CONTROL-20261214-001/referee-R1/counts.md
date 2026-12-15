@@ -43,3 +43,18 @@ The earlier referee incidence engine checked the original eight-name law through
 The two inside birth sets are disjoint for every pair. Their full omissions always overlap, by 4 to 179 births. Omitting the shared births alone gives a legal replay in all 19 cases and restores 14 meetings. This includes all ten cases where the shared deletion contains the dividing birth. In the six cases where one withholding retained that birth, shared deletion restores one meeting. In all three cases where both withholdings retained the dividing birth, shared deletion also restores the meeting after the same dividing birth. This occurred once under first names at seed 60, birth 273, with 20 shared omissions, and for two distinct pairs under uniform legal pairs at seed 54, birth 119, with 14 shared omissions each. These observations leave open whether the two closures separately contribute through those shared later births.
 
 The longest prefix pilot took 11.36 seconds. The full replay with the shared-deletion check took 16.04 seconds on one CPU and used 61,284 KiB peak memory. The full 100-history keeper sampling was not rerun.
+
+## Zero additional users
+
+Reaggregation confirms 24 first-name losses with exactly one keeper that drops zero additional users. All 24 are different unordered targets. They occur at 17 dividing births with 17 distinct closures in 15 histories. Uniform legal pairs supplied zero tests of this kind with a positive outcome.
+
+| Births | Positive pairs | Dividing birth omitted | Dividing birth retained |
+| --- | ---: | ---: | ---: |
+| 1–200 | 3 | 3 | 0 |
+| 201–400 | 7 | 7 | 0 |
+| 401–800 | 3 | 3 | 0 |
+| 801–1,600 | 11 | 5 | 6 |
+
+The 18 omissions of the dividing birth remove the birth that separated the pair. Omitting that birth alone restores the meeting by definition because both names survive and the meeting was available immediately before it. The six retentions occur in two histories under uniform first names. For seed 80 at birth 839, dropping nine earlier inside births of the closure issued at birth 188 restores three sampled pairs. For seed 81 at birth 1300, dropping 26 earlier inside births of the closure issued at birth 148 restores three sampled pairs. Both restorations preserve every birth outside the closure's inside choices, including the dividing birth.
+
+Among the nine inside births, two can be withheld singly with a legal replay and zero extra omissions. Among the 26, eight can. None of these single omissions restores any of the six meetings. This rules out an individual inside birth under the fixed-tape, zero-extra-user test for these six pairs. The least restoring sets and possible cuts outside those closures remain open. Independent incidence readings confirm the legal original and withheld end states. The 15 seeded prefixes reproduced all their recorded sampled losses through the relevant births. The audit took 4.03 seconds on one CPU. [Audit code](counts_zero.py) · [Raw audit](counts_zero.json)

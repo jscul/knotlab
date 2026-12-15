@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**932 current results** and 5 superseded ones, from 984 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**946 current results** and 5 superseded ones, from 985 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 493 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 507 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 984 epics with their closures
+- [Epics](#epics): all 985 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1274,6 +1274,48 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · The distribution of the very next loss needs increasing information beyond present group counts** (`WHICH-SEPARATION-20261214-001-D010`).
   Predicting the chance list for how many survivors lose meetings costs at least order log squared n divided by log log n bits of conditional entropy. This still holds for coordinate errors at most n to the power minus one half minus any fixed positive constant.
   [proof P001](proofs/WHICH-SEPARATION-20261214-001C/WHICH-SEPARATION-20261214-001C-P001_simultaneous/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A four-double after two singles loses no surviving old meeting** (`FIRST-USE-20261215-001-D001`).
+  A common change of baseline preserves both witnessing missing words. Such a double can prepare a later loss but cannot serve as an intermediate loss itself.
+  [proof P001](proofs/FIRST-USE-20261215-001C/FIRST-USE-20261215-001C-P001_partner/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A later cause gets just one possible first crossing** (`FIRST-USE-20261215-001-D002`).
+  The payment saving a watched old member against a survivor must cross from the issue family to the exterior for the first time. The chance of any such target from one later cause is at most three quarters.
+  [proof P001](proofs/FIRST-USE-20261215-001C/FIRST-USE-20261215-001C-P001_partner/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Either timing of the source contracts among the first uses of U and fresh openings** (`FIRST-USE-20261215-001-D003`).
+  The two earlier paying groups and every waiting guard together give mean at most 5293/5460 direct first uses. Including two possible openings and their subsequent returns gives generation factor at most 5437/5460.
+  [proof P001](proofs/FIRST-USE-20261215-001C/FIRST-USE-20261215-001C-P001_partner/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The price of completely spent source issues can be summed over all later causes** (`FIRST-USE-20261215-001-D004`).
+  Even allowing all later issues and arbitrary later waits the chance of a first crossing saving the watched old meeting is at most 353/103488.
+  [proof P001](proofs/FIRST-USE-20261215-001C/FIRST-USE-20261215-001C-P001_partner/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two genuine children with no earlier shortcut on either** (`FIRST-USE-20261215-001-D005`).
+  Changing this use saves the two later fourths on the same history. None of 629 earlier rivals can bypass it for either, but ten bypass it for the third loss after redemption.
+  [proof P001](proofs/FIRST-USE-20261215-001V/FIRST-USE-20261215-001V-P001_audit/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A crossed issue and a privately used one have different prices** (`FIRST-USE-20261215-001-D006`).
+  The mass with a legal rival saving both the source and the watched older exterior meeting is 9/185 immediately, zero after an exterior cross and 30/451 after the private double.
+  [proof P001](proofs/FIRST-USE-20261215-001V/FIRST-USE-20261215-001V-P001_audit/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One intact guard pays for all later issues together** (`FIRST-USE-20261215-001-D007`).
+  Counting prospective first doubles together against expiry gives at most 75/1088 chance of any such exit at that guard. The sources may overlap and need no independent trials.
+  [proof P001](proofs/FIRST-USE-20261215-001P/FIRST-USE-20261215-001P-P001_first/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A fixed loss dies out through the combined returns with two private services** (`FIRST-USE-20261215-001-D008`).
+  A new balance counts singles between attached groups and pays simultaneous openings. The mean total number of reached losses is finite under uniform eligible name then uniform partner.
+  [proof P001](proofs/FIRST-USE-20261215-001P/FIRST-USE-20261215-001P-P001_first/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Repeated uses of a candidate's own four-double admit a separate bound** (`FIRST-USE-20261215-001-D009`).
+  At most eight smaller four touches before an own turn in each clean succession suffice for a strict bound, even allowing all sufficiently large sizes. A ninth small touch can exceed this estimate without giving a survival example.
+  [proof P001](proofs/FIRST-USE-20261215-001P/FIRST-USE-20261215-001P-P001_first/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The extra option disappears under the more restricted history** (`FIRST-USE-20261215-001-D010`).
+  The complete matched relations become identical almost surely on the more restricted drawing. Under the larger drawing either a birth is refused in the smaller history or equality occurs.
+  [proof P001](proofs/FIRST-USE-20261215-001S/FIRST-USE-20261215-001S-P001_erase/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A refused birth measures the exact difference of the two named tape laws** (`FIRST-USE-20261215-001-D011`).
+  On the larger drawing the probability of ever using a pair refused in the smaller is the total variation distance. It lies between 50.06 and 53.06 percent for the two fresh sixes and between 73.53 and 76.15 percent one stage earlier.
+  [proof P001](proofs/FIRST-USE-20261215-001S/FIRST-USE-20261215-001S-P001_erase/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One free history reveals linearly many prepared choices after full replacement** (`FIRST-USE-20261215-001-D012`).
+  More than 0.30k bits are recoverable in the information sense within as many births as the initial available count, after any fixed number of the symmetric turnovers. The earlier preparation and turnover order are supplied.
+  [proof P001](proofs/FIRST-USE-20261215-001S/FIRST-USE-20261215-001S-P001_erase/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · All remaining alternatives eventually predict the same present** (`FIRST-USE-20261215-001-D013`).
+  Almost surely each alternative is eventually refused or has the same complete relation. The earlier free payments can still distinguish their starting settings.
+  [proof P001](proofs/FIRST-USE-20261215-001S/FIRST-USE-20261215-001S-P001_erase/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The missing comparison concerns fast alternation** (`FIRST-USE-20261215-001-D014`).
+  Neither a late fully spent return nor a succession limited to first-U and fresh openings can alone sustain the specified line. Short or earlier-source transfers alternating with other causes remain outside a joint proof.
+  [proof P001](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · The intervening release is necessary** (`FRESH-RETURNS-20261215-001-D001`).
   Every path from the earlier cause to the fresh third loss on the represented histories goes through that release. The same rival of the release can save its own watch and the final one after all its outputs have paid.
   [proof P001](proofs/FRESH-RETURNS-20261215-001P/FRESH-RETURNS-20261215-001P-P001_copies/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
@@ -3920,6 +3962,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Does the first separation become necessary? (`TOUCH-THE-CHANGE-20261214-001`) | [closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/TOUCH-THE-CHANGE-20261214-001/) |
 | 2026-12-14 | Does free growth set up joint control by itself? (`UNAIDED-CONTROL-20261214-001`) | — | [folder](research/UNAIDED-CONTROL-20261214-001/) |
 | 2026-12-14 | Which separations can keep affecting later ones? (`WHICH-SEPARATION-20261214-001`) | [closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md) | [folder](research/WHICH-SEPARATION-20261214-001/) |
+| 2026-12-15 | Can a first use of the six keep an earlier effect alive? (`FIRST-USE-20261215-001`) | [closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FIRST-USE-20261215-001/) |
 | 2026-12-15 | Can many releases produce many fresh causes? (`FRESH-RETURNS-20261215-001`) | [closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FRESH-RETURNS-20261215-001/) |
 | 2026-12-15 | Can enough waiting triples leave to keep the line going? (`KEEP-TRIPLES-20261215-001`) | [closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-TRIPLES-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |

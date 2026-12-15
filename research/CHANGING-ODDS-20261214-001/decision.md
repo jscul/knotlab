@@ -56,3 +56,45 @@ At four contributions the stronger contrast is exactly $9/34700857555$, confirme
 **Scaffolds:** Chosen private histories, the eligible-name then partner weighting, the older six and the specified draw.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 tests deletion. ORDER-FREE-20261210-001#2 tests recovery of order. Neither tests a second consequential use.
+
+## Final report as sent
+
+2026-12-14 17:00 PST
+
+**Yes. Growth can change the odds of its own next use even when every currently permitted meeting stays the same.** We also proved that arbitrarily many separately grown choices can matter together. Whether one cause can keep renewing itself indefinitely remains open.
+
+**The clearest example** starts after seven births. All four histories offer the same 630 pairs. In AA, AB, BA and BB, respectively, **504, 489, 489 and 473** would separate two surviving names. One pair accounts for the entire joint effect. In AA, changing that payment to a legal rival leaves all 40 names able to meet either way, yet changes the chance of a new name losing an older partner on the next free draw by **five percentage points**. [Two-draw proof](https://github.com/jscul/knotlab/blob/main/research/CHANGING-ODDS-20261214-001/causes/proof.md)
+
+**Three contributions** gave eight histories with the same 72-name menu. Each choice mattered. The second-draw separation chance rose from **34.95% to 46.34%** across the settings. A small part of that change required all three together. [Eight settings](https://github.com/jscul/knotlab/blob/main/research/CHANGING-ODDS-20261214-001/series/proof.md)
+
+**The stronger test** kept the same partner and substituted an untouched older name. Sometimes only the new name caused a separation. At free draw \(h\ge2\), up to \(2h-2\) choices can jointly affect that outcome in these families. The joint effect was about a million times smaller for four choices than for two. Their count sufficed for prediction. [Proof](https://github.com/jscul/knotlab/blob/main/research/CHANGING-ODDS-20261214-001/continuation/proof.md) · [Independent review](https://github.com/jscul/knotlab/blob/main/research/CHANGING-ODDS-20261214-001/review/audit.md)
+
+We supplied the starting histories and comparisons. Every later draw counted, choosing an eligible name uniformly and then a legal partner uniformly. Longer tests used larger starts.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt — changing probabilities | **Status:** Successful | [All four 18-birth figures confirmed](https://github.com/jscul/knotlab/blob/main/research/CHANGING-ODDS-20261214-001/survey/check.md) |
+| Local direction — actual reuse | Continue | An older substitute can fail |
+| Broader exploration — remembered choices | Known alternatives | [Renaming all 568 names removes the difference at 266](https://github.com/jscul/knotlab/blob/main/research/CHANGING-ODDS-20261214-001/transport/check.md) |
+| G5 Dynamics and G18 Comparing growth laws | Capability gained | Joint dependence has no fixed ceiling here |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can the new result make the difference twice running? | 3/3 — Barrier | 2/3 — Testable | From 56 names, test three free draws → two linked uses or exhaustion | Selected · awaiting go-ahead |
+| 2 | Can equal counts hide different odds? | 2/3 — Substantial | 3/3 — Ready | Match group sizes in the saved prefixes → unequal odds or exhaustion | Alternative · deferred |
+
+I’d prioritize #1 because it tests whether the first use rebuilds its own conditions. #2 checks a simpler explanation using the 52 saved prefixes. Both are deferred as requested.
+
+**Corrections:** None. The earlier prediction result with fixed names stands.
+
+**Goals:** G5, G6, G17 and G18 advanced. B457 records #1.
+
+**Assumptions:** [A602](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a602--a-loss-at-a-specified-draw-as-a-test-of-what-a-product-changes) records the comparison. A599 and A600 were updated.
+
+**Scaffolds:** Chosen starts, weighting, observation draw and older substitute.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 tests deletion. ORDER-FREE-20261210-001#2 tests order recovery.
+
+[Published record](https://github.com/jscul/knotlab/blob/main/research/CHANGING-ODDS-20261214-001/decision.md) verified. A concurrent commit included the six tracking files. The tracker passed. An unrelated local policy edit failed one check, which passed on the committed files.

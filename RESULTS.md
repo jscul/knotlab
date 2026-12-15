@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**784 current results** and 5 superseded ones, from 964 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**788 current results** and 5 superseded ones, from 965 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 345 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 349 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 964 epics with their closures
+- [Epics](#epics): all 965 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1079,6 +1079,18 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · Two histories can agree outside the two groups whose treatment changed** (`RENEWED-USE-20261214-001-D004`).
   Retaining only the joint parity of the two altered groups gives the same projected missing predicate in both cases, with a fixed representative for each parity. Thus the later named payments can keep the same final loss without the first separation, though the complete menus differ.
   [proof P001](proofs/RENEWED-USE-20261214-001V/RENEWED-USE-20261214-001V-P001_review/proof.md), [epic closure](proofs/RENEWED-USE-20261214-001Z/RENEWED-USE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · An earlier separation can make one intervening payment 63 times as probable** (`TOUCH-THE-CHANGE-20261214-001-D001`).
+  All 936 linked classes admit a shortcut. The separated pair accounts for the increased probability of the named event on the original route.
+  [proof P001](proofs/TOUCH-THE-CHANGE-20261214-001P/TOUCH-THE-CHANGE-20261214-001P-P001_intervening/proof.md), [epic closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A different first payment can preserve the last loss through four intervening births** (`TOUCH-THE-CHANGE-20261214-001-D002`).
+  Evading the three-survivor proof requires spending at least nine original names. No single first alternative covers all 412 successful insertions in the 00 example.
+  [proof P001](proofs/TOUCH-THE-CHANGE-20261214-001P/TOUCH-THE-CHANGE-20261214-001P-P001_intervening/proof.md), [epic closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · The same meetings and group counts leave different separation chances** (`TOUCH-THE-CHANGE-20261214-001-D003`).
+  All 555 initial simultaneous matches are copies. In the wider bank the same preparation gives a pair with both groupings matched, equal numbers of missing words and next separation chances 583/976 and 607/976.
+  [proof P001](proofs/TOUCH-THE-CHANGE-20261214-001S/TOUCH-THE-CHANGE-20261214-001S-P001_inventory/proof.md), [epic closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · One matched meeting changes in opposite directions on two different payments** (`TOUCH-THE-CHANGE-20261214-001-D004`).
+  Of 1,892 possible payments, 298 separate old names only in one history and 346 only in the other. Paying 27 with 35 loses the watch only in the second history and paying 27 with 64 loses it only in the first.
+  [proof P001](proofs/TOUCH-THE-CHANGE-20261214-001V/TOUCH-THE-CHANGE-20261214-001V-P001_review/proof.md), [epic closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -3461,4 +3473,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Does the law ever make a second kind of relation? (`SECOND-KIND-20261214-001`) | — | [folder](research/SECOND-KIND-20261214-001/) |
 | 2026-12-14 | Can growth organize its own increasing complexity under the existing law? (`SELF-ORGANIZE-20261214-001`) | — | [folder](research/SELF-ORGANIZE-20261214-001/) |
 | 2026-12-14 | Can one later permission need three contributions? (`THREE-INPUTS-20261214-001`) | — | [folder](research/THREE-INPUTS-20261214-001/) |
+| 2026-12-14 | Does the first separation become necessary? (`TOUCH-THE-CHANGE-20261214-001`) | [closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/TOUCH-THE-CHANGE-20261214-001/) |
 

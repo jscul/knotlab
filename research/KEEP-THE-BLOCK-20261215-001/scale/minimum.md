@@ -1,0 +1,18 @@
+# What the shortest count means on the present
+
+Here count ones, not the length of a word. In **every** reachable complete missing table on N names the fewest ones in a word is exactly \(N/4\). In particular there are also words of weight \(3N/4\), and none with more ones. The first half follows by applying the [count lower bound](../futures/count.md) to the partition into singletons. For equality, take one continuation to the [tape certificate](clock.md). Its finite existence follows from the waiting argument, without choosing a new law. A viable tuple there admits the whole cube on the original inputs. Use one 1 in each of its \(N/4\) flexible pieces and zeros elsewhere. This is an original missing word. Complementation gives the upper end. The conclusion is deterministic. It uses existence of a completion, not the claim that every lawful continuation gets there.
+
+For a permission part P let \(w(P)\) be the fewest ones in its own missing table. Complete tables factor over permission parts, so the sum of these counts over all parts is \(N/4\). If P pays, its daughter parts therefore satisfy
+\[
+  \sum_D w(D)=w(P)+1,\qquad
+  \sum_D (|D|-4w(D))=|P|-4w(P).
+\]
+The other parts keep exactly their old tables. This last quantity is signed. For example an independent mixed even six has value \(-2\) and the part consisting of all odd words on six has value \(2\). It is no decreasing nonnegative charge by itself.
+
+Every legal pair has a witness involving at least one word with the minimum number of ones. Take such a word after paying that pair. If the new six have odd weight restore 00 at the payers. If they have even weight restore an opposite pair. In either case the new minimum is one larger than the old, so this reversal must lose exactly one 1. Hence the issue has weight one or two respectively, the chosen restoration is an old minimum and the other orientation is also missing. In the weight-one case that other word has two more ones than the minimum. In fact every legal pair also admits two opposite minimum witnesses and the minimum words suffice for every future. This takes a [separate argument](recover.md).
+
+## How far an earlier change can still act directly
+
+At any fixed finite cut mark all its N available names. From then on, observe the unrestricted paid pairs and slots. The certificate rules out *every* direct link tested by changing one payment at or before that cut to a legal rival **after** the certificate. For a proposed target strictly later than the certificate, compare the same surviving meeting and retained suffix. If an input is absent or a payment refused, this is no such link. Otherwise the two cuts have equal size. Match every common available input by identity and complete this to an arbitrary bijection of the other names. No unmatched initial name is needed on the common suffix or in the watched pair. Match fresh slots by identity. Both cuts are full reachable histories. Consequently at the certificate all their current predictions agree, and continue to agree, contradicting the required restoration.
+
+This also holds simultaneously at every finite cut by countability, including cuts chosen afterwards. One may start a new observation when each certificate arrives. Almost surely every sequence of direct effects continuing indefinitely must repeatedly use more recent causes. The argument does not require those effects to be among the [particular first uses](../attached/routes.md). It is about matched legal rivals. A literal omission changes the number of available names, and this argument does not impose the same stopping rule on it. Nor does this imply that successive indirect effects die out.

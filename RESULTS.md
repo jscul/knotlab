@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**946 current results** and 5 superseded ones, from 985 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**961 current results** and 5 superseded ones, from 986 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 507 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 522 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 985 epics with their closures
+- [Epics](#epics): all 986 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1361,6 +1361,51 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · No other cause of the named sources in the small replays** (`FRESH-RETURNS-20261215-001-D015`).
   Direct scanning finds exactly the listed earlier parents for the three same-watch examples. In all eight paired controls the new loss has one earlier parent in one order and none in the other.
   [proof P001](proofs/FRESH-RETURNS-20261215-001V/FRESH-RETURNS-20261215-001V-P001_audit/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Each fixed physical block supports only finitely many reached losses almost surely** (`KEEP-THE-BLOCK-20261215-001-D001`).
+  The unique part spanning the block, if it persists, grows past every finite size. The bounded-visit requirement and finite direct degree exclude infinitely many reached payments there.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001P/KEEP-THE-BLOCK-20261215-001P-P001_attached/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Every surviving path through both first uses must repeatedly depart** (`KEEP-THE-BLOCK-20261215-001-D002`).
+  An older R payment can be in another branch of the same part, or a separated opening can start afresh. A first use of U through either prescribed timing traverses the source block.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001P/KEEP-THE-BLOCK-20261215-001P-P001_attached/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The combined reached count divided by the three-eighths power of rank tends to zero** (`KEEP-THE-BLOCK-20261215-001-D003`).
+  The expected sum of rank weights N to the power minus three eighths over all reached payments is finite. This applies under full competition and still permits infinitely many terms.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001P/KEEP-THE-BLOCK-20261215-001P-P001_attached/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A large part at the first crossing limits quick changes** (`KEEP-THE-BLOCK-20261215-001-D004`).
+  The single-source upper chance is at most the smaller of three quarters and 5K/(g+6). Large stocks and large sizes at first use support only finitely many reached links in mean above the stated growing threshold.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001P/KEEP-THE-BLOCK-20261215-001P-P001_attached/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A same-branch departure cannot recur exclusively at large sizes** (`KEEP-THE-BLOCK-20261215-001-D005`).
+  Only finitely many such switches occur almost surely under the registered drawing. This threshold grows with the source.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001P/KEEP-THE-BLOCK-20261215-001P-P001_attached/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · All own exposures with both first uses have finite mean total reach** (`KEEP-THE-BLOCK-20261215-001-D006`).
+  A rational balance on attached groups passes at all stocks with a strict contraction at launch. The number of smaller four touches needs no limit.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001C/KEEP-THE-BLOCK-20261215-001C-P001_faster/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Any fixed number of additional intact switches still gives finite mean** (`KEEP-THE-BLOCK-20261215-001-D007`).
+  Unbounded switch counts remain outside the bound. Through d losses a surviving route would require at least logarithmically many such switches.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001C/KEEP-THE-BLOCK-20261215-001C-P001_faster/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A fixed additional formation charge fails on a reachable family** (`KEEP-THE-BLOCK-20261215-001-D008`).
+  The rate of preparing older guards approaches three while the balance surplus tends to zero. A positive fixed fee added for each preparation exceeds this surplus.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001C/KEEP-THE-BLOCK-20261215-001C-P001_faster/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Loss ten can reach eleven off its block and eleven causes fourteen** (`KEEP-THE-BLOCK-20261215-001-D009`).
+  The 36 within-branch R choices have mass 1/30 at this prepared cut. A bypass through the earlier payment fails on each tested later watch.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001V/KEEP-THE-BLOCK-20261215-001V-P001_controls/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The two local sixes have different total minima however long they spend separately** (`KEEP-THE-BLOCK-20261215-001-D010`).
+  The difference of two survives every equal-length local continuation. An identical whole exterior is impossible, even though both occur together in a 288-name control.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001V/KEEP-THE-BLOCK-20261215-001V-P001_controls/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The count of flexible original pieces certifies the present** (`KEEP-THE-BLOCK-20261215-001-D011`).
+  When precisely N/4 groups admit both original sums, all viable alternatives have identical current relations. A free continuation reaches this cut almost surely.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001S/KEEP-THE-BLOCK-20261215-001S-P001_futures/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The certificate wait has infinite mean in whole births** (`KEEP-THE-BLOCK-20261215-001-D012`).
+  After m payments the chance of still waiting is of order one over square root m. The mean in the rate clock is of logarithmic order in N.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001S/KEEP-THE-BLOCK-20261215-001S-P001_futures/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Every different complete relation has a finite distinguishing payment list** (`KEEP-THE-BLOCK-20261215-001-D013`).
+  Some legal list of at most 3N/2 payments is refused by the other relation. A matching test separately decides whether the two free laws have any overlap.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001S/KEEP-THE-BLOCK-20261215-001S-P001_futures/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Minimum missing words recover the whole table and every next permission** (`KEEP-THE-BLOCK-20261215-001-D014`).
+  The minimum number of ones is N/4 and every legal pair admits opposite minimum witnesses. Testing all independent single choices in even classes and then extending to odd sums in each recovers every missing word.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001S/KEEP-THE-BLOCK-20261215-001S-P001_futures/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Predictions can forget every old difference while causes still pass through later uses** (`KEEP-THE-BLOCK-20261215-001-D015`).
+  After the observable certificate no pre-cut rival can have a later direct effect. This is compatible with renewal through more recent actual effects, still unproved in general.
+  [proof P001](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · The attached triples stay available until they pay** (`KEEP-TRIPLES-20261215-001-D001`).
   A physical single attaches the shortened group exactly on a cross of branches at the candidate block. The attaching fraction can be arbitrarily small at a reachable cut.
   [proof P001](proofs/KEEP-TRIPLES-20261215-001P/KEEP-TRIPLES-20261215-001P-P001_retained/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
@@ -3964,6 +4009,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Which separations can keep affecting later ones? (`WHICH-SEPARATION-20261214-001`) | [closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md) | [folder](research/WHICH-SEPARATION-20261214-001/) |
 | 2026-12-15 | Can a first use of the six keep an earlier effect alive? (`FIRST-USE-20261215-001`) | [closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FIRST-USE-20261215-001/) |
 | 2026-12-15 | Can many releases produce many fresh causes? (`FRESH-RETURNS-20261215-001`) | [closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FRESH-RETURNS-20261215-001/) |
+| 2026-12-15 | Can an endless succession stay with one physical block? (`KEEP-THE-BLOCK-20261215-001`) | [closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-THE-BLOCK-20261215-001/) |
 | 2026-12-15 | Can enough waiting triples leave to keep the line going? (`KEEP-TRIPLES-20261215-001`) | [closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-TRIPLES-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |

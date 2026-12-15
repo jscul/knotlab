@@ -1,0 +1,13 @@
+# Evidence and limits
+
+[Control and law](context.md) · [Price plan](plan/attached.md) · [Information plan](plan/futures.md)
+
+| Question | Result | Check |
+|---|---|---|
+| Can a fixed cause go on using one physical block? | [Only finitely many reached losses can act in a part spanning it](attached/proof.md), even counting all paths. [What can leave it](attached/routes.md) | [Independent proof audit](price/block-review.md) and [actual departure with 945 rivals](replay/check.md) |
+| Can repeated uses that make their own preparations pay for themselves? | [Finite mean at all sizes](price/proof.md), including [any fixed number of additional activations](price/switches.md) | [40,068 exact rows and 25,704 past the cutoff](attached/review.md). [A family with many ready fours](price/fours.md) defeats a constant addition to this charge |
+| What is covered without a fixed limit? | [First use](scale/first.md), [full rank price](scale/ranks.md), [large parts](scale/where.md) and [same-branch cost](scale/departure.md) | [Independent arithmetic](replay/review.md) and [price audit](attached/review.md). Small parts with repeated switches remain |
+| What can an observer learn? | [Tape rule](futures/proof.md), [number of groups](futures/count.md), [waiting bounds](scale/clock.md), [free probabilities](futures/likelihood.md), [finite distinguishing test](futures/decision.md) | [Local contrast and complete exteriors](futures/ordinary.md), [literal and algebraic checks](paired/check.md) |
+| Do the words with fewest ones suffice? | [Part totals and earlier rivals](scale/minimum.md), [exact reconstruction](scale/recover.md) | [Independent reconstruction](paired/check.md#minimum-word-reconstruction-audit). This is a consequence of the reverse proof discovered during the test. No conjecture about storage cost enters the statement |
+
+The [first uses](../FIRST-USE-20261215-001/decision.md) supplied the repeated exposure and paired information comparisons. The earlier two-colour price and direct-degree arguments are cited where used. The plan posed a persistent difference on whole matched histories as an alternative. The local example actually has that difference. The count theorem excludes it on complete histories, and the exact reconstruction is a further proof result. Numerical checks are separate from the proofs. The small counters and timings are recorded with their replays, including the inconclusive finite compensation search. The searches and checks are separate from the free drawing. All replays fit under two GiB. The numerical fit proposed candidate prices only, and the verified result uses rational inequalities. No earlier proof, flagship paper or manuscript assets are changed by these checks.

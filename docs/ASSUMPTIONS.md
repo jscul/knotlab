@@ -681,6 +681,7 @@ evidence: results and their status come from the records each entry links.
 | [A623](#a623--what-a-fixed-observation-can-recover) | What a fixed observation can recover | scaffold | Assumed |
 | [A624](#a624--what-counts-as-continuing-the-same-effect) | What counts as continuing the same effect | scaffold | Assumed |
 | [A625](#a625--when-the-observer-must-choose-a-part) | When the observer must choose a part | scaffold | Assumed |
+| [A626](#a626--how-many-parts-the-observer-may-retain) | How many parts the observer may retain | scaffold | Assumed |
 
 ## Entries
 
@@ -10998,4 +10999,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The single-part obstruction is for each fixed rule. The information bounds use unsteered growth and a particular length of observation. Exact measurement of the costs of checking old alternatives is separate.
 - **Challenge.** Follow several parts simultaneously, permit the time spent waiting to vary without a fixed bound, or choose the whole succession from its later consequences. Hold all the sizes fixed and test how much more the later uses reveal.
 - **History.**
+  - 2026-12-15 · [How many parts would a surviving cause need to keep open?](../research/KEEP-SEVERAL-20261215-001/decision.md). No fixed finite number of retained parts suffices even allowing hindsight about all causes on the retained routes. The extra information beyond the entire multiset of sizes grows without bound.
   - 2026-12-15 · [Can a cause stay alive on a part chosen as growth happens?](../research/CHOOSE-A-PART-20261215-001/decision.md). No such rule retains an indefinite line from one loss with positive probability. Across the many parts, the amount shared with a later observation grows.
+
+### A626 · How many parts the observer may retain
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep A608 and the uniform eligible first name then uniform legal partner. The observer can use the entire past and independent randomness, and choose which parts to keep when a retained part divides. Once discarded a part and its descendants cannot be retrieved. Pick successive links afterwards in the retained parts. For the information test give the whole multiset of opening part sizes and recognize the later payments' own new names when used. The future list lasts N to the sixth power births after N available names.
+- **Why.** This prices alternative continuations apart from any preference in growth. Conditioning on every size tests what the sizes alone miss.
+- **Rests on it.** The negative result is for each such retention rule separately. The converse assumes positive survival in the whole history. Its fixed common time and service ceiling are private tests. The entropy lower bound compares observations on the same free history.
+- **Challenge.** Allow retrieval, ask for the minimum sufficient growing allowance or compare every route chosen from the whole future. Shorten the observation or condition also on the ordinary groups.
+- **History.**
+  - 2026-12-15 · [How many parts would a surviving cause need to keep open?](../research/KEEP-SEVERAL-20261215-001/decision.md). No fixed capacity suffices. If positive survival occurs, some allowance of order log log n suffices by birth n. The additional information grows without bound.

@@ -688,6 +688,7 @@ evidence: results and their status come from the records each entry links.
 | [A630](#a630--what-a-later-payment-and-a-later-report-must-retain) | What a later payment and a later report must retain | scaffold | Assumed |
 | [A631](#a631--what-counts-as-a-paid-return-and-a-common-future-question) | What counts as a paid return and a common future question | scaffold | Assumed |
 | [A632](#a632--which-waits-and-which-partners-count) | Which waits and which partners count | scaffold | Assumed |
+| [A633](#a633--what-the-first-three-turns-and-the-order-of-the-partners-supply) | What the first three turns and the order of the partners supply | scaffold | Assumed |
 
 ## Entries
 
@@ -11089,4 +11090,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Extinction uses the three-payment limit. The infinite order uses prescribed preparations and has probability zero. The information bound observes unrestricted growth, through the actual use, with a fixed partner convention. Neither the matching nor any calculating weight selects a birth.
 - **Challenge.** Charge only work beyond the first three payments. Count both partners, or every use of a single well-defined kind, and test the time signal after that change.
 - **History.**
+  - 2026-12-15 · [Can the waits after three payments finance a continuing line?](../research/AFTER-THREE-20261215-001/decision.md). After three free turns a positive average expense is still necessary in the continuing parts. Allowing both partners retains a timing signal when one group is made during the preparation.
   - 2026-12-15 · [Can a cause earn enough from work that really reaches a loss?](../research/PAY-FOR-A-LOSS-20261215-001/decision.md). Three payments per link give almost-sure extinction at all sizes. The timing report loses its signal when both partners count.
+
+### A633 · What the first three turns and the order of the partners supply
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep A608's single matched legal change with uniform eligible first name and uniform legal partner. Let each source have three payments across all its descendants before measuring further work in the parts where the line continues. In the observation of a later loss allow all eligible slots of both candidate groups and compare whether one group already existed or was newly issued.
+- **Why.** Waiting elsewhere can exaggerate the work at a continuing loss. An extra order can erase a difference when both candidates already existed.
+- **Rests on it.** The prices bound all eligible links, including those found in hindsight. The timing reports count selected actual uses, with positions and grouping supplied by the observation. No auxiliary budget or observation selects a physical payment.
+- **Challenge.** Bound the amount of exceptional preparation that growth itself supplies. Ask what the anonymous future shows if the observed payments have to identify their own groups.
+- **History.**
+  - 2026-12-15 · [Can the waits after three payments finance a continuing line?](../research/AFTER-THREE-20261215-001/decision.md). A positive remaining average is necessary even without charging work in other parts. The order of the candidate births matters even with both groups counted.

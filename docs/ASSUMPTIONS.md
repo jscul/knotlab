@@ -659,6 +659,7 @@ evidence: results and their status come from the records each entry links.
 | [A601](#a601--a-built-order-for-a-permission-that-needs-k-contributions) | A built order for a permission that needs k contributions | scaffold | Assumed |
 | [A602](#a602--a-loss-at-a-specified-draw-as-a-test-of-what-a-product-changes) | A loss at a specified draw as a test of what a product changes | scaffold | Assumed |
 | [A603](#a603--paying-a-jointly-allowed-birth-where-it-is-legal-a-fixed-rival-elsewhere) | Paying a jointly allowed birth where it is legal, a fixed rival elsewhere | scaffold | Assumed |
+| [A604](#a604--testing-two-successive-uses-with-the-same-older-comparison) | Testing two successive uses with the same older comparison | scaffold | Assumed |
 
 ## Entries
 
@@ -10703,6 +10704,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Growth changes the odds](../research/CHANGING-ODDS-20261214-001/decision.md). Preparation, the intervention settings, the two specified legal rivals, the choice of older comparison, the weighting, the horizon and the measurement are supplied. The observation leaves the actual drawing unrestricted. These are effects on a probability, with no claim of growing predictive memory or survival.
 - **Challenge.** Compare uniform legal pairs, require a second consecutive use that needs its predecessor, or match histories on finer group counts. Change the older comparison or require every older substitute to fail before claiming the new output is irreplaceable.
 - **History.**
+  - 2026-12-14 · [Does using a result make another with the same power?](../research/RENEWED-USE-20261214-001/decision.md). Using a new name against a legal older substitute can happen twice in succession. Changing the middle payment restores the later meeting in every success. A different first payment can also bypass the earlier separation. The last result and the older six can then be exchanged in every actual success.
   - 2026-12-14 · [Fixed-draw proof](../research/CHANGING-ODDS-20261214-001/continuation/proof.md). Three private choices matter together on draw two. At draw h, the substitution test reaches 2h−2 private choices for every h of at least two. Each horizon uses a new preparation.
 
 ### A603 · Paying a jointly allowed birth where it is legal, a fixed rival elsewhere
@@ -10715,3 +10717,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Replace the rival by other legal births (the referee's controls already change the rule), pay nothing elsewhere and handle the shifted names, or find the same effects in freely grown histories under a named weighting.
 - **History.**
   - 2026-12-14 · [Can a jointly allowed birth's products do it again?](../research/DEEPER-RULES-20261214-001/decision.md) Adopted; refereed (R1), confirmed with fixes.
+
+### A604 · Testing two successive uses with the same older comparison
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep A602’s eight-name law and draw an eligible name uniformly, then a legal partner uniformly. In the four 56-name preparations compare an actual use with an untouched six against the same partner. Require the first payment to keep its part together. Allow the first use to separate old names, then apply the same older comparison to the immediately following use of its result. The actual process may spend the comparison at any draw, scoring zero. Replay the actual third payment after changing the second, holding the old meeting and all later inputs fixed. Separately change the first payment to test whether the earlier loss is needed. Compare group sizes on the 52 saved stages by earlier issuer and by the mixed groups plus single names of the recorded representation.
+- **Why.** Spending a new name can coincide with an unrelated loss. A legal substitute tests what that name contributes. An earlier loss and the payment that caused it can have different consequences.
+- **Rests on it.** [Two successive uses](../research/RENEWED-USE-20261214-001/decision.md). Supplied choices include the preparations, reference six, matched alternatives, observation times, watched meetings and the two groupings. None determines the subsequent draws. The test concerns switching legal payments. Withholding a birth whose names are later spent would leave missing inputs.
+- **Challenge.** Allow intervening growth or a different older comparison. Test histories with no previously prepared second condition. Find a pair of distinct logical states with equal group counts before treating the counts as sufficient.
+- **History.**
+  - 2026-12-14 · [The two conditions](../research/RENEWED-USE-20261214-001/mechanism/proof.md). Two uses work in three settings. All 36 successful classes allow an earlier payment that avoids the first loss and keeps the later one. A third immediate advantage is impossible on those successors.

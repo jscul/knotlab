@@ -3,6 +3,10 @@
 Corrections are added here as new entries. Earlier versions stay in the git
 history. A withdrawn result keeps its files, with a notice explaining the gap.
 
+## 14 December 2026 · When a one-odd group arises
+
+The [guard study](research/ONE-PART-GUARD-20261214-001/decision.md) found no one-odd group of four or more sixes in its free sample of 320,000 births. Its opening generalization needs the [referee’s qualification](research/ONE-PART-GUARD-20261214-001/referee-R1/report.md#the-free-histories). Under a uniform eligible first name and uniform legal partner, each fixed finite preparation occurs almost surely on [separate starts](research/ESCAPING-CAUSES-20261214-001/sharp/occurrence.md). Those starts do not establish that one earlier loss can keep causing new losses. The measured counts stand.
+
 ## 14 December 2026 · What a closed family can tell the rest
 
 The [one-bit result](research/SECOND-KIND-20261214-001/decision.md) holds for one closed family. Its extension to any collection of whole births is withdrawn. [Four payments](research/PRODUCTIVE-CHOICES-20261214-001/continuation/whole.md) already give three distinct nonempty sets of missing completions. The original argument uses connected knots on each side.

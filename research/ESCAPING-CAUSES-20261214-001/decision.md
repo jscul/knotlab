@@ -36,7 +36,7 @@ An infinite succession would therefore have to revisit bounded sizes. The visits
 
 **GO.** The active question is now what reaches a smaller part. An older change and a new change can cover the same return with different expiration times. A cost that assumes only one of them could miss a renewal. For information, a first return to a separate six removes the old cause but may allow many later issues to keep revealing earlier events. Testing the same start across depths has more bearing on the goal than tightening the finite control alone.
 
-**Corrections:** [Narrowing](https://github.com/jscul/knotlab/blob/main/docs/CORRECTIONS.md#2026-12-14--a-guard-can-arise-freely-without-renewing-itself). The absence of a larger one-odd group in 320,000 sampled births was a finite observation. Each fixed finite size occurs almost surely on separate starts.
+**Corrections:** [Narrowing](https://github.com/jscul/knotlab/blob/main/HISTORY.md#14-december-2026--when-a-one-odd-group-arises). The absence of a larger one-odd group in 320,000 sampled births was a finite observation. Each fixed finite size occurs almost surely on separate starts.
 
 **Goals:** G5 Dynamics, G6 Growth of emergent information, G17 Typical and rare meeting patterns and G18 Comparing growth laws advanced. B463 closes. B464 takes up the small returns.
 

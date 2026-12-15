@@ -697,6 +697,7 @@ evidence: results and their status come from the records each entry links.
 | [A639](#a639--following-changes-of-kind-and-reading-one-forecast) | Following changes of kind and reading one forecast | scaffold | Assumed |
 | [A640](#a640--two-tests-for-choosing-a-rule-before-drawing) | Two tests for choosing a rule before drawing | scaffold | Assumed |
 | [A641](#a641--compare-memory-by-separating-two-living-siblings) | Compare memory by separating two living siblings | scaffold | Assumed |
+| [A642](#a642--which-changes-count-and-what-one-later-sum-reveals) | Which changes count and what one later sum reveals | scaffold | Assumed |
 
 ## Entries
 
@@ -11183,6 +11184,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The charged continuation includes every free draw, including draws outside the tested part. The observational clocks, threshold for small visits, comparisons and charges do not guide growth. Prescribed histories, selected rivals, conditional fair choices and the boundary and scales in the separate realization test are supplied. A forecast given the whole state is distinct from its one realized outcome.
 - **Challenge.** Require the same rival to save both meetings on every link. Try prices for all routes back to the fourteen. Remove the supplied family boundary and test what an observer can learn from one realized sum.
 - **History.**
+  - 2026-12-15 · [How can a fresh return to the fourteen get paid through other kinds?](../research/PRICE-A-CHANGE-20261215-001/decision.md). An equation connects all returns to unused ones and gives their common growth exponent. Current sizes explain all but a bounded amount of information in one exact realized sum.
   - 2026-12-15 · [Changing kinds](../research/CHANGE-THE-LOSS-20261215-001/decision.md). A positive survival probability at the fourteen would require, and follow from, a successful finite mean test there. Direct repetitions alone cannot suffice. The anonymous forecast can remember increasingly many choices from free growth.
 
 ### A640 · Two tests for choosing a rule before drawing
@@ -11206,3 +11208,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Remove current groups, keep only one-step size consequences at the opening, change the release threshold or shorten the gap. Look for zero information or a smaller order. The sibling rule is a replaceable comparison. A different release threshold or shorter interval need not retain the exponent.
 - **History.**
   - 2026-12-15 · [Comparison](../research/WHY-EIGHT-20261215-001/comparison.md). Partition-only controls give zero even with splitting. The sibling process matches the power lower bound with a different one-step law. The coarsening merges the two logical openings at rank two.
+
+### A642 · Which changes count and what one later sum reveals
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep A639, a uniform eligible first name and a uniform legal partner. Require all six outputs paid before a link, a later meeting saved by one legal replacement with subsequent payments on their original inputs, and a new comparison at each link. Count each physical return to the fourteen once, keeping a separate count of unused copies. Compare the information in one exact future sum of squared limiting part sizes against all current part sizes and against the separate later sizes.
+- **Why.** A middle loss can lead to several other losses after its outputs pay. Their expected number must pay for the preparation. A forecast and an observed value can carry very different information.
+- **Rests on it.** Choosing the common type, matching interventions, setting the observation and grouping histories to compare earlier choices are supplied. Named sequences and selected entrances are prescribed and priced. The clocks, dominant collections, upper counts and changes of measure are proof devices. Actual competitors remain in the drawing.
+- **Challenge.** Include more preparations and later partners. Require one rival to save a watch at both ends throughout. Compare several future sums, varying the powers and the number of sums. Try an actual later decision in place of an observation.
+- **History.**
+  - 2026-12-15 · [The price of a change](../research/PRICE-A-CHANGE-20261215-001/decision.md). Very large conditional gains have a cost before the middle payment. Current part sizes leave at most a bounded amount of information in one realized sum about the whole earlier history. Separate later sizes can carry far more.

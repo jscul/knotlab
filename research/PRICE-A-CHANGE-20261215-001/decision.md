@@ -27,7 +27,7 @@ The [forecast](../CHANGE-THE-LOSS-20261215-001/signal/supply.md) can distinguish
 
 **Goals:** G5, G6, G17 and G18 advanced.
 
-**Assumptions:** [A640](../../docs/ASSUMPTIONS.md#a640--which-changes-count-and-what-one-later-sum-reveals) records the return counts and information test.
+**Assumptions:** [A642](../../docs/ASSUMPTIONS.md#a642--which-changes-count-and-what-one-later-sum-reveals) records the return counts and information test.
 
 **Scaffolds:** Uniform eligible first name then uniform legal partner. The replay and rival choices are supplied. Free forecasts include all draws. A changed payment and a literal omission answer different questions.
 

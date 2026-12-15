@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**776 current results** and 5 superseded ones, from 961 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**780 current results** and 5 superseded ones, from 962 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 337 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 341 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 961 epics with their closures
+- [Epics](#epics): all 962 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -997,6 +997,18 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · A repeated release can make two direct copies and still fall short** (`AFTER-TWENTY-20261214-001-D006`).
   Two direct unused copies occur on one tape at rank 33, with mean below 0.193472 allowing every later kind. A separate proof bounds changes of cause among the tested releases and three families with arbitrarily many sixes.
   [proof P001](proofs/AFTER-TWENTY-20261214-001Q/AFTER-TWENTY-20261214-001Q-P001_repeat/proof.md), [epic closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · The same possible meetings can have different chances of being lost** (`CHANGING-ODDS-20261214-001-D001`).
+  The four counts are 504, 489, 489 and 473 out of 630. Two legal rivals leaving the same whole menu in one preparation give a five percentage point change in the chance of a fresh survivor losing a meeting with an older survivor.
+  [proof P001](proofs/CHANGING-ODDS-20261214-001P/CHANGING-ODDS-20261214-001P-P001_probability/proof.md), [epic closure](proofs/CHANGING-ODDS-20261214-001Z/CHANGING-ODDS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Any finite number of private choices can jointly affect a later probability** (`CHANGING-ODDS-20261214-001-D002`).
+  At draw h the sharp joint orders in this family are 2h for separating old survivors and 2h−1 when spending the last result. The order reaches 2h−2 even requiring an older legal substitute to spare every old meeting, with preparations increasing with h.
+  [proof P001](proofs/CHANGING-ODDS-20261214-001S/CHANGING-ODDS-20261214-001S-P001_dependence/proof.md), [epic closure](proofs/CHANGING-ODDS-20261214-001Z/CHANGING-ODDS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Private choices in permanently separate parts have only additive effects on one draw** (`CHANGING-ODDS-20261214-001-D003`).
+  For any fixed draw the service sequence can be coupled by size independently of private choices. Separation probabilities from different parts add even after divisions.
+  [proof P001](proofs/CHANGING-ODDS-20261214-001S/CHANGING-ODDS-20261214-001S-P001_dependence/proof.md), [epic closure](proofs/CHANGING-ODDS-20261214-001Z/CHANGING-ODDS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · The 568-name comparison agrees after a single renaming** (`CHANGING-ODDS-20261214-001-D004`).
+  A single bijection takes the complete available logical relation to the other. Transporting all 126 subsequent payments reproduces the same answer at 266 in both directions when physical names travel with the matching.
+  [proof P001](proofs/CHANGING-ODDS-20261214-001V/CHANGING-ODDS-20261214-001V-P001_transport/proof.md), [epic closure](proofs/CHANGING-ODDS-20261214-001Z/CHANGING-ODDS-20261214-001Z-P001_synthesis/proof.md)
 - **2026-12-14 · An all-rank bound for genuine offers through eighteen and the 112 reached kinds** (`OFFERED-RETURNS-20261214-001-D001`).
   The union of the 112 kinds and every kind acting on at most eighteen admits a common expected price ratio of at most 99/100. Any infinite line must use other losses repeatedly in a bounded range beginning at twenty.
   [proof P001](proofs/OFFERED-RETURNS-20261214-001P/OFFERED-RETURNS-20261214-001P-P001_offers/proof.md), [epic closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md)
@@ -3425,6 +3437,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-13 | Can a usable cause replenish the next one? (`RENEW-CAUSES-20261213-001`) | [closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/RENEW-CAUSES-20261213-001/) |
 | 2026-12-13 | Can one cause continue through small prepared parts? (`SMALL-RETURNS-20261213-001`) | [closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md) | [folder](research/SMALL-RETURNS-20261213-001/) |
 | 2026-12-14 | Can a change of cause at twenty keep a loss alive? (`AFTER-TWENTY-20261214-001`) | [closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-TWENTY-20261214-001/) |
+| 2026-12-14 | Can growth change the odds of its later uses? (`CHANGING-ODDS-20261214-001`) | [closure](proofs/CHANGING-ODDS-20261214-001Z/CHANGING-ODDS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/CHANGING-ODDS-20261214-001/) |
 | 2026-12-14 | What deepens inside one part? (`DEEP-PARTS-20261214-001`) | — | [folder](research/DEEP-PARTS-20261214-001/) |
 | 2026-12-14 | Does a condition grow when births keep landing inside it? (`GROW-INSIDE-20261214-001`) | — | [folder](research/GROW-INSIDE-20261214-001/) |
 | 2026-12-14 | Is a change kept or healed when everything built from its six is withheld too? (`KEPT-CHANGES-20261214-001`) | — | [folder](research/KEPT-CHANGES-20261214-001/) |

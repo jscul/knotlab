@@ -678,6 +678,7 @@ evidence: results and their status come from the records each entry links.
 | [A620](#a620--keeping-both-parts-after-a-release) | Keeping both parts after a release | scaffold | Assumed |
 | [A621](#a621--keeping-triples-and-testing-two-earlier-changes) | Keeping triples and testing two earlier changes | scaffold | Assumed |
 | [A622](#a622--both-first-uses-and-the-information-in-one-free-history) | Both first uses and the information in one free history | scaffold | Assumed |
+| [A623](#a623--what-a-fixed-observation-can-recover) | What a fixed observation can recover | scaffold | Assumed |
 
 ## Entries
 
@@ -10959,4 +10960,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The combined bound pays for later sources with two private payments before the new first use. A separate bound pays for all timings in a narrower family. The information lower bound uses named observations from prepared histories. Earlier replacements were prescribed. Every subsequent draw has the registered price.
 - **Challenge.** Include first uses with fewer prior payments and earlier sources in one account. Remove the name correspondence from the observation, or try other reachable preparations and another weighting.
 - **History.**
+  - 2026-12-15 · [Can an endless succession stay with one physical block?](../research/KEEP-THE-BLOCK-20261215-001/decision.md). Finitely many switches to previously prepared guards cannot suffice. On any whole roster later payments eventually settle the predictions of every still possible opening.
   - 2026-12-15 · [Can a first use of the six keep an earlier effect alive?](../research/FIRST-USE-20261215-001/decision.md). The specified returns die out even with two continuing groups. In the paired preparations, many answers can be used freely before the remaining predictions agree.
+
+### A623 · What a fixed observation can recover
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** For survival, use a uniform eligible name then a uniform legal partner under the eight-name law, the matched legal rival of A608 and the two first uses of A622. Follow a physical block through mergers. For prediction, start with a complete reachable pattern of N names. The observer matches the available names once and records every later payment and new slot. Supply no choice to the drawing.
+- **Why.** This lets one test how a real departure can go on and when growth removes the last predictive difference due to the past.
+- **Rests on it.** The fixed-block and switching bounds use the registered drawing. The finite observation rule uses the correspondence and every draw. Reconstruction from the words with N/4 ones uses only the whole current table at its minimum, regardless of weighting.
+- **Challenge.** Count actual activations that can matter in combination, including interrupted preparations. Restrict the observation to an unmarked future or to part of the system and test how much predictive information then remains.
+- **History.**
+  - 2026-12-15 · [Can an endless succession stay with one physical block?](../research/KEEP-THE-BLOCK-20261215-001/decision.md). One fixed block does not suffice. A free continuation eventually certifies the entire present. This does not settle successive indirect effects.

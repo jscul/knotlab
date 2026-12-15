@@ -698,6 +698,9 @@ evidence: results and their status come from the records each entry links.
 | [A640](#a640--two-tests-for-choosing-a-rule-before-drawing) | Two tests for choosing a rule before drawing | scaffold | Assumed |
 | [A641](#a641--compare-memory-by-separating-two-living-siblings) | Compare memory by separating two living siblings | scaffold | Assumed |
 | [A642](#a642--which-changes-count-and-what-one-later-sum-reveals) | Which changes count and what one later sum reveals | scaffold | Assumed |
+| [A643](#a643--single-hits-release-and-restart-as-a-shared-growth-rule) | Single hits, release and restart as a shared growth rule | scaffold | Assumed |
+| [A644](#a644--reset-controls-for-an-observable-response) | Reset controls for an observable response | scaffold | Assumed |
+| [A645](#a645--what-a-later-observer-may-read-about-a-first-difference) | What a later observer may read about a first difference | scaffold | Assumed |
 
 ## Entries
 
@@ -3309,6 +3312,7 @@ evidence: results and their status come from the records each entry links.
   A single temporary test pair can certify a true neighbor on a favorable reading. Under the connected growth rule the present bond distances cannot guarantee the first neighbor: even direct replacement admits continued ambiguity. [Proof and checks](../research/ONE-PROBE-ALIGNMENT-20261118-001/one_pair.md)
   A rule with 75 patterns compiled for the 35-junction target and its join order reads the current bond-distance table. Its instrument can replace both tests together. The construction is computed, with a symmetry argument for the last 27 joins. Individually moving one table-identified pair at a time can be blocked before the second join, even with perfect recall in the referee’s finite game. [Two live tests and referee](../research/TWO-PROBE-ALIGNMENT-20261118-001/two_pairs.md)
 - **History.**
+  - 2026-12-15 · [When memory begins](../research/RELATION-GROWTH-20261215-001/first.md). Every living pair has bond distance 7+4j at birth j in the logical law. The first two anonymous alternatives nevertheless give different odds on four subsequent payments and on two after turnover. A prepared example with equal disagreement tables changes the part sizes. Sufficiency of that richer reading on reached states given sizes is still open. Interpretation stays under challenge.
   - 2026-11-25 · [KNOTS-WITHIN-REACH-20261125-001](../research/KNOTS-WITHIN-REACH-20261125-001/decision.md) (computed, referee pending): at the growing end, under not-all-equal, how strongly a loose distinction of one member and one of another are related is graded, and with the members' loose counts held equal it still differs; but it does not keep the order of the members' witnessed steps, holder steps or arrival delay, from a stage of 7 knots up (9 or 10 knots with shared-place counts held equal too). Under parity two loose distinctions are tied or unrelated. So on the growing end the grading in the states is not a distance in the order sense. Status unchanged.
   - 2026-11-22 · At one named, positive-age, 31-distinction not-all-equal table, giving every current word equal weight determines seven funded births. The only two-birth rival fails a necessary equality on three distinctions. The theorem allows arbitrary admissible static predecessors and does not recover growth from all pair tables. The parity controls still admit ambiguities. [The uniform two-birth rival](../research/PAIR-READINGS-AND-SEVEN-FOUNDERS-20261122-001A/result.md)
   - 2026-11-20 · Given ordinary not-all-equal growth and recursive division among extensions, the selected explosive 31-name table forces fourteen loose names, six newest holdings and seven named, priced two-parent births over every reached rival. The full next roster, loose names and newest supports are mutually recoverable given the pairs at every positive age. Under uniform words the remaining rival needs a 29-name one-loose source with exactly 200,393,770 words. Under parity the same preparation has every pair at one half. [Pair study](../research/NEWEST-KNOTS-AND-LOCAL-JOINS-20261120-001A/results.md).
@@ -11207,6 +11211,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [The sibling bound](../research/WHY-EIGHT-20261215-001/asymptotic/proof.md) concerns this rule and observation. Full precision leading sizes occur only as extra information conditioned upon. The two-payment finite check cannot give the asymptotic result.
 - **Challenge.** Remove current groups, keep only one-step size consequences at the opening, change the release threshold or shorten the gap. Look for zero information or a smaller order. The sibling rule is a replaceable comparison. A different release threshold or shorter interval need not retain the exponent.
 - **History.**
+  - 2026-12-15 · [The common proof](../research/RELATION-GROWTH-20261215-001/theorem.md) also works if only a single hit releases the two. The complete-turnover contrast at ranks two and ten reverses sign under that change. The later observation laws differ. No change of status.
   - 2026-12-15 · [Comparison](../research/WHY-EIGHT-20261215-001/comparison.md). Partition-only controls give zero even with splitting. The sibling process matches the power lower bound with a different one-step law. The coarsening merges the two logical openings at rank two.
 
 ### A642 · Which changes count and what one later sum reveals
@@ -11219,3 +11224,36 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Include more preparations and later partners. Require one rival to save a watch at both ends throughout. Compare several future sums, varying the powers and the number of sums. Try an actual later decision in place of an observation.
 - **History.**
   - 2026-12-15 · [The price of a change](../research/PRICE-A-CHANGE-20261215-001/decision.md). Very large conditional gains have a cost before the middle payment. Current part sizes leave at most a bounded amount of information in one realized sum about the whole earlier history. Separate later sizes can carry far more.
+
+### A643 · Single hits, release and restart as a shared growth rule
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** In the [common experiment](../research/RELATION-GROWTH-20261215-001/design.md) keep the start, competing name and partner draws, turnover condition, opening sizes and single finite payment record of A641. Track groups of three to six. A single hit shortens, separates a remaining pair, and attaches the new six to the affected collection. Allow dropping groups from tracking on doubles. Require local interchange at equal covered total and the specified two small restart transitions. In the third rule only a single hit releases a remaining pair. A double leaving two keeps both as singletons in the same part.
+- **Why.** Chosen here to separate the effect of a common payment from the particular response to two members of the same group. One member has outside partners as its part grows. Its own group supplies at most five. Releasing the last pair allows it to pay again separately. None of these choices follows from the test for a knot.
+- **Rests on it.** [The sufficient class](../research/RELATION-GROWTH-20261215-001/models.md) has a common lower bound. Conditions are proved for three specified rules. They are assumptions for generalization. The tracking lists occur in the proof and in a reading of observed payments only.
+- **Challenge.** Compare separating two on either kind of hit with single hits only. Withhold release on a fraction of single hits and test whether the growth weight still distinguishes equal totals. A rule with release omitted throughout the third process keeps a single part, making the tape independent of its internal groups.
+- **History.**
+  - 2026-12-15 · [Proof](../research/RELATION-GROWTH-20261215-001/theorem.md) and [withheld comparison](../research/RELATION-GROWTH-20261215-001/replay/README.md). Both responses to a double give growing information at the same lower-bound power. The price of a finite event distinguishes them.
+
+### A644 · Reset controls for an observable response
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** For the [counterexamples](../research/RELATION-GROWTH-20261215-001/controls.md) separate a fresh six and use a fresh fair choice of a matched division into triples, or alternate growth and division in parts of sizes six, eight, ten and twelve. In the latter, resample equal groups in new small parts and use a surviving whole six to decide which names remain with the new issue. Use the common uniform first-name and uniform-partner prices except in the separate equal-pair test.
+- **Why.** Chosen here to give a common payment different consequences while controlling exactly which differences the next payments can carry. The first separates every fresh issue, the second sometimes keeps it with old survivors.
+- **Rests on it.** Exact loss in the first and asymptotic loss in the second concern these controls. A different choice can keep a signal. These are counterexamples to sufficiency of a response alone.
+- **Challenge.** Keep the groups and allow their continuing collection to grow. Check a short complete turnover as well as a long one. Compare equal pair prices with equal first-name prices on two tens.
+- **History.**
+  - 2026-12-15 · [Review](../research/RELATION-GROWTH-20261215-001/audit/controls.md). The second control retains a positive trace at its tested shortest cut. Its long-gap information tends to zero. Under equal pair prices the immediate two-payment contrast vanishes.
+
+### A645 · What a later observer may read about a first difference
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Separate an earlier choice after renaming from a prepared input. Compare bond size minus one on the living projection, disagreement counts and rates with a declared letter reference, a retained projection on twenty earlier names, and a payment record that never reveals their identities. Keep the reading fixed on both sides of a test. For controls only, choose ternary knots or two four-name relations and pay a fixed pair, choose eight-name parity checks and draw from every offer, or supply and copy a fair letter.
+- **Why.** [The first-memory study](../research/RELATION-GROWTH-20261215-001/memory-design.md) separates what a relationship permits, what a change can preserve and what a specified observation detects. Prepared contrasts isolate capacity. A reference allows copying to be read and can be challenged by recoding.
+- **Rests on it.** Timing and the positive amounts are specific to the stated observation. The retained projection is available to the analyst only. Equal disagreement counts in a preparation were tested without disclosing the differing sizes.
+- **Challenge.** Change from the later relation to payment slots, compare a pure parity continuation and complete turnover, fold rates under letter changes, and test equality of entire disagreement tables on reached states of equal part sizes.
+- **History.**
+  - 2026-12-15 · [Replays and proofs](../research/RELATION-GROWTH-20261215-001/first.md). The first actual choice is the second payment. A state reading sees it after one more. The shortest informative immediate tape there uses four. A prepared legal payment can erase a distinction between knots entirely.

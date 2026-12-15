@@ -662,6 +662,7 @@ evidence: results and their status come from the records each entry links.
 | [A604](#a604--testing-two-successive-uses-with-the-same-older-comparison) | Testing two successive uses with the same older comparison | scaffold | Assumed |
 | [A605](#a605--testing-whether-the-earlier-separation-is-needed-after-intervening-growth) | Testing whether the earlier separation is needed after intervening growth | scaffold | Assumed |
 | [A606](#a606--counting-earlier-causes-of-the-same-lost-meeting) | Counting earlier causes of the same lost meeting | scaffold | Assumed |
+| [A607](#a607--keepers-of-a-lost-meeting-in-a-free-history) | Keepers of a lost meeting in a free history | scaffold | Assumed |
 
 ## Entries
 
@@ -10754,3 +10755,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Change the weighting, remove the size bound, replace an earlier payer instead of omitting its birth, require its entire issue to be spent, or follow a single earlier loss instead of taking the largest count.
 - **History.**
   - 2026-12-14 · [How much history one loss needs](../research/PASS-THE-ODDS-20261214-001/decision.md). For each fixed B of at least 14 the largest count by birth n has order log n divided by log log n almost surely. The mechanism can pass a one-bit answer through repeated replacements. A specified endless repetition under this drawing has probability zero.
+
+### A607 · Keepers of a lost meeting in a free history
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep the eight-name law and draw births by uniform eligible first name then uniform legal partner, or by uniform legal pair. A closure is a six with every name born from births whose inputs both lie in it; it narrows when all its unpaid names lie in parts holding nothing else. At a birth that divides a part, sample three lost meetings; the candidate keepers are the minimal closures with an inside birth that narrowed in the last 40 births; a keeper is one whose inside growth, withheld, makes the meeting return. A loss shows joint control only if two separate keepers each keep the dividing birth when withheld and the overlap of their withheld births alone does not restore the meeting.
+- **Why.** It asks, without supplied choices, whether one lost meeting in a free history depends on several separately grown closures, as the built joint-control tapes do (their control gives 4 and 5 keepers).
+- **Rests on it.** [Does free growth set up joint control by itself?](../research/UNAIDED-CONTROL-20261214-001/decision.md). The null (0 of 100 histories per draw to 1,600 births) is about these choices.
+- **Challenge.** Lift the 40-birth window, sample every loss, run longer histories, withhold single inside births instead of whole growth, or price a two-keeper loss exactly instead of sampling.
+- **History.**
+  - 2026-12-14 · [Does free growth set up joint control by itself?](../research/UNAIDED-CONTROL-20261214-001/decision.md) Adopted; referee pending.

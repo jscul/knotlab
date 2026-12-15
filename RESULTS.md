@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**996 current results** and 5 superseded ones, from 988 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1011 current results** and 5 superseded ones, from 989 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 557 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 572 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 988 epics with their closures
+- [Epics](#epics): all 989 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1412,6 +1412,51 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · No other cause of the named sources in the small replays** (`FRESH-RETURNS-20261215-001-D015`).
   Direct scanning finds exactly the listed earlier parents for the three same-watch examples. In all eight paired controls the new loss has one earlier parent in one order and none in the other.
   [proof P001](proofs/FRESH-RETURNS-20261215-001V/FRESH-RETURNS-20261215-001V-P001_audit/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A clear period that later fails has a finite price** (`KEEP-SEVERAL-20261215-001-D001`).
+  Restarting the test on two untracked payers costs a summable amount including the wait and recovery. A finite failure has every fixed elapsed-time moment after weighting by its occurrence.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001P/KEEP-SEVERAL-20261215-001P-P001_width/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One integrable random time covers all risky branches** (`KEEP-SEVERAL-20261215-001-D002`).
+  Every potentially reached payment and every unprotected small departure before the next small services is covered by a common time of finite mean.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001P/KEEP-SEVERAL-20261215-001P-P001_width/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Earlier usable names remain bounded in probability** (`KEEP-SEVERAL-20261215-001-D003`).
+  The cost of a launch of age s contributing an earlier name is bounded by the tail of the duration at s/4 plus an exponentially decreasing term. The bound includes names now outside the observation.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001P/KEEP-SEVERAL-20261215-001P-P001_width/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Simultaneous clearance defeats every fixed part allowance** (`KEEP-SEVERAL-20261215-001-D004`).
+  With probability one no infinite succession from the fixed loss remains on those parts, even selecting links retrospectively. A rule may still see every other payment as it happens.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001P/KEEP-SEVERAL-20261215-001P-P001_width/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Some growing allowances still fail** (`KEEP-SEVERAL-20261215-001-D005`).
+  The finite-horizon maximum chance of retaining a possible source goes to zero for every fixed width. Successive finite maxima give one computable allowance increasing to infinity for which all observers still lose.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001P/KEEP-SEVERAL-20261215-001P-P001_width/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Exchanging a triple’s partner preserves every current size** (`KEEP-SEVERAL-20261215-001-D006`).
+  Using a slot of the four or the six leaves the same nine surviving slots up to one renaming. These alternatives have exactly equal prices through the observation and their future growth weights differ.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001S/KEEP-SEVERAL-20261215-001S-P001_information/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Large parts supply many fair choices** (`KEEP-SEVERAL-20261215-001-D007`).
+  A positive fraction of its names can contribute disjoint exchanges with probability bounded below. Conditional on the common past record up to exchanges the orientations are independent and fair.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001S/KEEP-SEVERAL-20261215-001S-P001_information/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The future reading has controlled error at each relevant opening** (`KEEP-SEVERAL-20261215-001-D008`).
+  The normalized size after N to the sixth power more births estimates the ordinary weight within a constant times the square root of s with any fixed positive error allowance. The bound is uniform on these openings.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001S/KEEP-SEVERAL-20261215-001S-P001_information/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Information beyond all opening sizes grows without bound** (`KEEP-SEVERAL-20261215-001-D009`).
+  After disclosing every current part size the information shared with just a certificate of final sizes or its failure tends to infinity. No growing-rank rate is asserted.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001S/KEEP-SEVERAL-20261215-001S-P001_information/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A common-time test can include the complete preparation** (`KEEP-SEVERAL-20261215-001-D010`).
+  One fixed generation gives more than one unused copy on average at some deterministic time even after imposing a finite cap on the whole family service count. This is conditional on finding a test.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001C/KEEP-SEVERAL-20261215-001C-P001_reproduction/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A doubly logarithmic number of observed parts would suffice** (`KEEP-SEVERAL-20261215-001-D011`).
+  Positive survival is equivalent to success with positive chance by some retention rule of order log log n parts by birth n. It pays for entry and all family competition.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001C/KEEP-SEVERAL-20261215-001C-P001_reproduction/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A smaller allowance fails for synchronized fresh replacements** (`KEEP-SEVERAL-20261215-001-D012`).
+  With fewer than logarithmic order in the round number the chance that every trial stays idle forces extinction. Different return procedures remain outside the exclusion.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001C/KEEP-SEVERAL-20261215-001C-P001_reproduction/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Equal present permissions conceal a large difference on the next draw** (`KEEP-SEVERAL-20261215-001-D013`).
+  The next probability of a surviving old separation is 69/350 against zero. The matched menus remain equal after either of two chosen later controls.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001V/KEEP-SEVERAL-20261215-001V-P001_checks/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Late opportunities must be priced from current observations** (`KEEP-SEVERAL-20261215-001-D014`).
+  The finite-failure bound controls the posterior probability of failure at a late cut. Joint clearance keeps old names inside other arms and does not assume their expiry independent of the clean condition.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001V/KEEP-SEVERAL-20261215-001V-P001_checks/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The information estimate needs no shared earlier name** (`KEEP-SEVERAL-20261215-001-D015`).
+  The report depends on the past only through the unnamed opening relation. Charging errors before conditioning on a rare sign is valid because the flag probabilities have a common positive lower limit.
+  [proof P001](proofs/KEEP-SEVERAL-20261215-001V/KEEP-SEVERAL-20261215-001V-P001_checks/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · Each fixed physical block supports only finitely many reached losses almost surely** (`KEEP-THE-BLOCK-20261215-001-D001`).
   The unique part spanning the block, if it persists, grows past every finite size. The bounded-visit requirement and finite direct degree exclude infinitely many reached payments there.
   [proof P001](proofs/KEEP-THE-BLOCK-20261215-001P/KEEP-THE-BLOCK-20261215-001P-P001_attached/proof.md), [epic closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md)
@@ -4115,6 +4160,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can a cause stay alive on a part chosen as growth happens? (`CHOOSE-A-PART-20261215-001`) | [closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHOOSE-A-PART-20261215-001/) |
 | 2026-12-15 | Can a first use of the six keep an earlier effect alive? (`FIRST-USE-20261215-001`) | [closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FIRST-USE-20261215-001/) |
 | 2026-12-15 | Can many releases produce many fresh causes? (`FRESH-RETURNS-20261215-001`) | [closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FRESH-RETURNS-20261215-001/) |
+| 2026-12-15 | How many parts would a surviving cause need to keep open? (`KEEP-SEVERAL-20261215-001`) | [closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-SEVERAL-20261215-001/) |
 | 2026-12-15 | Can an endless succession stay with one physical block? (`KEEP-THE-BLOCK-20261215-001`) | [closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-THE-BLOCK-20261215-001/) |
 | 2026-12-15 | Can enough waiting triples leave to keep the line going? (`KEEP-TRIPLES-20261215-001`) | [closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-TRIPLES-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |

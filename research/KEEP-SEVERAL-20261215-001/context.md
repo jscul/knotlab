@@ -1,0 +1,11 @@
+# How many parts would a surviving cause need to keep open?
+
+[Keep several parts](plan/width.md) · [What the future tells us](plan/extra.md) · [Evidence](instrument.md) · [Decision](decision.md)
+
+Keep the [law and the two observations](../CHOOSE-A-PART-20261215-001/context.md). The seed has eight names. Its missing words are all even words using both letters. A pair can meet when two missing words differ on just those two names. Pay the two and issue six new names. A word on survivors and the six is missing if the six use both letters and both earlier fillings are missing. The two spent letters must sum to one plus the sum of the six, modulo two. In a part all pairs can meet. Different parts never meet. Draw an eligible name uniformly and then a legal partner uniformly. In a part of size s with N available in all, each unordered pair has chance 2/[N(s−1)].
+
+A loss removes a possible meeting of two surviving names. To test a link change only the earlier payment to another legal one in that part, matching the issues by their slots. Keep all later payments with their actual names and order. The watched meeting must still be possible in both versions just before the later payment and remain possible only in the changed version afterwards. Missing inputs and refused payments fail. Saving the earlier meeting too would be a stronger requirement. Omitting that payment would remove its six issues entirely. The proof uses the legal alternative.
+
+Fix a loss in any finite history. An observer follows several whole parts, keeping children of retained parts and unable to recover a part once dropped. Even within this restriction any link along the retained successions can be discovered after the event. The observer cannot change an offer or its chance. General survival lets one search the whole infinite history for a line from this same loss.
+
+In a separate test, use free growth from the seed. At birth count n, the past observation is the whole current relation up to renaming. Give its complete list of part sizes, including repetitions, as a control. The later observation sees the next N to the sixth power payments, recognizing slots issued and used in its own record. It has no earlier name or partition to go by. How many further bits do the two observations share?

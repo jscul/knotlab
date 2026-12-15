@@ -1,0 +1,235 @@
+{
+  "preparation": [
+    {
+      "rank": 1,
+      "paid": [
+        1,
+        2
+      ],
+      "new": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "global_price": "1/28"
+    },
+    {
+      "rank": 2,
+      "paid": [
+        3,
+        9
+      ],
+      "new": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "global_price": "1/66"
+    },
+    {
+      "rank": 3,
+      "paid": [
+        4,
+        10
+      ],
+      "new": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "global_price": "1/120"
+    },
+    {
+      "rank": 4,
+      "paid": [
+        5,
+        15
+      ],
+      "new": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "global_price": "1/190"
+    }
+  ],
+  "seed_to_cut_price": "1/42134400",
+  "opening_groups": [
+    [
+      6,
+      7,
+      8
+    ],
+    [
+      11,
+      12,
+      13,
+      14
+    ],
+    [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ]
+  ],
+  "choices_touching_triple": [
+    {
+      "paid_representative": [
+        6,
+        7
+      ],
+      "multiplicity": 3,
+      "whole_draw_price": "1/92",
+      "post_sizes": [
+        6,
+        22
+      ]
+    },
+    {
+      "paid_representative": [
+        6,
+        11
+      ],
+      "multiplicity": 12,
+      "whole_draw_price": "1/23",
+      "post_sizes": [
+        2,
+        26
+      ]
+    },
+    {
+      "paid_representative": [
+        6,
+        16
+      ],
+      "multiplicity": 15,
+      "whole_draw_price": "5/92",
+      "post_sizes": [
+        2,
+        26
+      ]
+    },
+    {
+      "paid_representative": [
+        6,
+        21
+      ],
+      "multiplicity": 18,
+      "whole_draw_price": "3/46",
+      "post_sizes": [
+        2,
+        26
+      ]
+    },
+    {
+      "paid_representative": [
+        6,
+        27
+      ],
+      "multiplicity": 18,
+      "whole_draw_price": "3/46",
+      "post_sizes": [
+        2,
+        26
+      ]
+    }
+  ],
+  "sum_triple_touch_mass": "11/46",
+  "comparison_controls": {
+    "at_first_use": {
+      "Z_to_X_map": {
+        "11": 21
+      },
+      "same_menus": true,
+      "old_pair": [
+        7,
+        8
+      ],
+      "same_complete_relation": false
+    },
+    "second_on_X": {
+      "all_legal_second_pairs": 326,
+      "separating_old_second_pairs": 69,
+      "priced_mass": "1",
+      "chance_of_old_separation": "69/350"
+    },
+    "second_on_Z": {
+      "all_legal_second_pairs": 326,
+      "separating_old_second_pairs": 0,
+      "priced_mass": "1",
+      "chance_of_old_separation": "0"
+    },
+    "pair_redemption": {
+      "Z_to_X_map": {
+        "11": 21
+      },
+      "same_menus": true,
+      "old_pair": [
+        7,
+        8
+      ],
+      "same_complete_relation": false,
+      "paid": [
+        7,
+        8
+      ],
+      "whole_next_price_each": "1/14"
+    },
+    "other_common_stock_cross": {
+      "Z_to_X_map": {
+        "11": 21
+      },
+      "same_menus": true,
+      "old_pair": [
+        7,
+        8
+      ],
+      "same_complete_relation": false,
+      "paid": [
+        16,
+        27
+      ],
+      "whole_next_price_each": "1/350"
+    }
+  },
+  "brackets": {
+    "lambda_bracket": [
+      "43691/12500",
+      "34953/10000"
+    ],
+    "Z_minus_X_weight_bracket": [
+      "2516055942068957731/58278461461168899769",
+      "1310574058127598993/30353267550782743507"
+    ]
+  }
+}

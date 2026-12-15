@@ -50,3 +50,31 @@ The [largest comparison seen](marked/occurrence.md) by generation d grows at lea
 **Assumptions:** [A609](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a609--following-the-last-use-of-a-six) records the passive observation. A608 retains the separate legal-rival test.
 
 **Scaffolds:** Chosen starting histories, watches, service horizons and an observer following the last use. Every free draw uses a uniform eligible name and then a uniform legal partner. Neither the observer nor the prescribed comparisons enter the law.
+
+## Final report as sent
+
+2026-12-14 20:26 PST
+
+**The same freely growing line can repeatedly forget its causes and create rich new predictions.** I followed the payment spending the last member of each six. With probability one, that line repeatedly reaches a new family no earlier single change can affect. For every finite number of distinct predictive roles, it also visits that many again. Given the whole current part, the average additional information in the mark stays bounded.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| B461 · old meeting new | **Status:** Successful · checked | Two linked losses can repeat after full spending on a prescribed order. |
+| Following the last use | Earlier causes stop almost surely | Four single uses force the same independent start on every matched replay. |
+| All descendants | Open | A single changed payment can affect arbitrarily many separate families on chosen continuations. |
+| G5 Dynamics and G6 Growth of emergent information | Capability gained | In four matching presents the same free event had chances 24, 32, 40 or 48 over 2,685. |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Which losses can carry the cause outside the last-use line? | 3/3 — Barrier | 3/3 — Ready | Check a fourth single use, then the first separate younger sixes with a live rival → reusable bound or a priced escape | Selected · started |
+| 2 | Can the next issue alone reveal the previous role? | 3/3 — Barrier | 2/3 — Testable | Compare the new part after complete use without elapsed times → different laws or a proved matching for the comparison | Alternative · started |
+| 3 | What does a passive return forget? | 2/3 — Substantial | 2/3 — Testable | Compare waiting records with equal local states → an exact difference or a common law | Alternative · deferred |
+
+**GO.** I’m pricing the other descendants and testing what a new role can reveal after replacement. [Findings](https://github.com/jscul/knotlab/blob/main/research/CROSSED-RETURN-20261214-001/decision.md) · [Independent checks](https://github.com/jscul/knotlab/blob/main/research/CROSSED-RETURN-20261214-001/review/retirement.md)
+
+**Corrections:** None to prior reports.
+**Goals:** G5, G6, G17 and G18 advanced. The combined goal stays active.
+**Assumptions:** A609 records the observer. A608 records the legal-rival test.
+**Scaffolds:** The observer follows the last use. Growth draws a uniform eligible name, then a uniform legal partner. The separate branching example uses a prescribed order.

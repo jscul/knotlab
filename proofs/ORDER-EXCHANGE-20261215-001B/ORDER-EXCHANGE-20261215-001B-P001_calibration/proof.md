@@ -1,0 +1,13 @@
+# How much numerical information can the order recover?
+
+**Standard statement.** On all finite states of this binary relation process, the support of legal pairs is determined up to the status of the greatest transposition-loss level. Its status is fixed by one bit indicating whether the roster is in a single part. Even without the bit the support is determined whenever at most two levels occur. A loss level containing any nonzero pair sign correlation has a uniquely determined numerical value.
+
+**Nearest known result.** The [threshold theorem](../../../research/ORDER-EXCHANGE-20261215-001/../READ-THE-NEXT-SIX-20261212-001/exchange/threshold.md) uses the numerical comparison with one half. The [transfer identities](../../../research/ORDER-EXCHANGE-20261215-001/../TWO-COUNTS-20261212-001/transfer/proof.md) start with two quantitative tables. Here we give no marked zero, numerical fractions or part sizes to the primary reader.
+
+## Argument
+
+1. The minimum is zero by symmetry of the latest six or the seed. The raw counts give the total. Subtract each count from half the entire cube size to count unequal missing words. The known threshold says every refusal costs exactly half, strictly exceeding every legal cost. Thus if any pair is refused the entire last level is refused. All other pairs always qualify.
+2. The [two-level proof](../../../research/ORDER-EXCHANGE-20261215-001/calibration/proof.md#every-case-with-two-loss-levels) treats the zero-loss classes as candidate independent parts. A nonconstant-even interchangeable part forces an isolated site by equality in its strength bound. For the remaining odd-parity candidates the group of even flips fills complete parity sectors. The known total then decides whether there can be more than one sector. These arguments concern all histories satisfying the premise.
+3. [Numerical recovery and marked predictions](../../../research/ORDER-EXCHANGE-20261215-001/calibration/proof.md) use the nonzero correlations to locate and price the restrictive sites on each applicable comparison, with the isolated-pair case handled separately. A tie shares the value. When every level is known in this way, apply the exact inverse to recover the complete relation. The single greatest-level decision on its own says nothing about the other numerical losses.
+
+[Literal checks](../../../research/ORDER-EXCHANGE-20261215-001/calibration/results.json) · [Independent review](../../../research/ORDER-EXCHANGE-20261215-001/audit/read.md). The restrictions tested in the proof are sufficient. They do not decide every observation with three or more levels. The reached nine-payment test that passes the simple arithmetic filters is resolved by the finite census, and does not supply a rival with different permission.

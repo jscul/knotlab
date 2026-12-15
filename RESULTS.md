@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1320 current results** and 5 superseded ones, from 1008 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1324 current results** and 5 superseded ones, from 1009 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 881 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 885 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1008 epics with their closures
+- [Epics](#epics): all 1009 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2078,6 +2078,18 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Two untouched returns have a strictly priced contribution** (`ONE-HIDDEN-SUM-20261214-001-D012`).
   The contribution to the expected number of reached fresh copies is approximately 2.99016 times ten to the power minus 13. It is only a lower bound, insufficient for the survival test.
   [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001V/ONE-HIDDEN-SUM-20261214-001V-P001_checks/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Exchange ordering resolves the earlier disagreement-table failures** (`ORDER-EXCHANGE-20261215-001-D001`).
+  Every matching in this range preserves the full named relation. In particular the order separates all ten earlier size-matched pairs at nine.
+  [proof P001](proofs/ORDER-EXCHANGE-20261215-001A/ORDER-EXCHANGE-20261215-001A-P001_ordered_census/proof.md), [epic closure](proofs/ORDER-EXCHANGE-20261215-001Z/ORDER-EXCHANGE-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Only the greatest exchange level can have uncertain permission** (`ORDER-EXCHANGE-20261215-001-D002`).
+  One bit saying whether there is more than one part determines all current permissions, and it is unnecessary when there are at most two levels. Any level containing a pair with nonzero correlation has a recoverable numerical loss.
+  [proof P001](proofs/ORDER-EXCHANGE-20261215-001B/ORDER-EXCHANGE-20261215-001B-P001_calibration/proof.md), [epic closure](proofs/ORDER-EXCHANGE-20261215-001Z/ORDER-EXCHANGE-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Knowing which exchanges matter more can leave the next prediction undecided** (`ORDER-EXCHANGE-20261215-001-D003`).
+  All 1,880,830 counts, all comparisons and ties at 24 levels, every part size and all offers agree. A common action gives different next counts and the anonymous two-payment probabilities differ by about 0.00000104.
+  [proof P001](proofs/ORDER-EXCHANGE-20261215-001C/ORDER-EXCHANGE-20261215-001C-P001_structural_test/proof.md), [epic closure](proofs/ORDER-EXCHANGE-20261215-001Z/ORDER-EXCHANGE-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Exchange order suffices at any age if both openings have only small parts** (`ORDER-EXCHANGE-20261215-001-D004`).
+  Every such match recovers the entire named relation, regardless of the number of parts or payments. Giving all opening sizes makes this sufficient against arbitrary competitors when the true largest part has at most twenty names.
+  [proof P001](proofs/ORDER-EXCHANGE-20261215-001C/ORDER-EXCHANGE-20261215-001C-P001_structural_test/proof.md), [epic closure](proofs/ORDER-EXCHANGE-20261215-001Z/ORDER-EXCHANGE-20261215-001Z-P001_conclusions/proof.md)
 - **2026-12-15 · One pair count recovers its total but misses payments and future odds** (`PAIR-FORECAST-20261215-001-D001`).
   The table determines the allowed total at every rank. A marked update can fail after three payments and current permission after five, while an anonymous forecast first fails at nine even with identical prices and all opening sizes.
   [proof P001](proofs/PAIR-FORECAST-20261215-001A/PAIR-FORECAST-20261215-001A-P001_finite_inverse/proof.md), [epic closure](proofs/PAIR-FORECAST-20261215-001Z/PAIR-FORECAST-20261215-001Z-P001_conclusions/proof.md)
@@ -5099,6 +5111,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Must every surviving cause spread? (`MANY-VISITS-20261215-001`) | [closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/MANY-VISITS-20261215-001/) |
 | 2026-12-15 | Can a gain within three payments pay for its own return? (`NEXT-THREE-20261215-001`) | [closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/NEXT-THREE-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
+| 2026-12-15 | Do the order and ties of exchanges determine the future? (`ORDER-EXCHANGE-20261215-001`) | [closure](proofs/ORDER-EXCHANGE-20261215-001Z/ORDER-EXCHANGE-20261215-001Z-P001_conclusions/proof.md) | [folder](research/ORDER-EXCHANGE-20261215-001/) |
 | 2026-12-15 | Can pair disagreement counts alone predict future meetings? (`PAIR-FORECAST-20261215-001`) | [closure](proofs/PAIR-FORECAST-20261215-001Z/PAIR-FORECAST-20261215-001Z-P001_conclusions/proof.md) | [folder](research/PAIR-FORECAST-20261215-001/) |
 | 2026-12-15 | Can a cause earn enough from work that really reaches a loss? (`PAY-FOR-A-LOSS-20261215-001`) | [closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PAY-FOR-A-LOSS-20261215-001/) |
 | 2026-12-15 | Can enough causes renew within a bounded part? (`PAY-THE-FAMILY-20261215-001`) | [closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PAY-THE-FAMILY-20261215-001/) |

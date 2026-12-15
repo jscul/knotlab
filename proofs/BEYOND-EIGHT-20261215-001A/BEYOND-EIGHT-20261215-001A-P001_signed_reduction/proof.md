@@ -1,0 +1,10 @@
+# One qualitative decoder across laws
+
+**Proved under the stated structural promise.** Use exactly the indexed pair reversal questions of the [prospective design](../../../research/BEYOND-EIGHT-20261215-001/design.md). On the union of finite connected systems of even arities at least four, each constraint admits odd words and the two constants or admits even words only. Names occurring once are exposed and names occurring twice are hidden at distinct constraints. Assume at least one exposed name and at least one missing word. One matching of the questions determines the relation under that same matching. No arity or law labels are given.
+
+1. [Incidence proof](../../../research/BEYOND-EIGHT-20261215-001/reduction/proof.md). For an unsatisfied parity sum a constant exception can be tested at one member of the system. Derive the parity equations and forbidden rows, substitute fixed incidences and merge ordinary equations. This fixes the signs even in mixtures and isolates the unrestricted arity case.
+2. [Inverse and counting](../../../research/BEYOND-EIGHT-20261215-001/inverse.md). Single changes give the parts. Three directions detect restrictions, and the three divisions of four distinguish enough neighboring sites to recover the exact groups. The signs give the permitted rows. A local count of completions and common exteriors gives both d and C. If the promise is enlarged by all coordinatewise translations only the translation orbit follows in general.
+3. [Positive replays](../../../research/BEYOND-EIGHT-20261215-001/replay/README.md). Two distinct second payments at six and ten, the five-place restriction at ten and the held-out six-place restriction at twelve check the argument. They are finite controls. The two above implications prove the all-size result.
+4. [Independent review](../../../research/BEYOND-EIGHT-20261215-001/audit/general.md) checked the proof and the examples, including separate elimination for the numerical receipts.
+
+This extends the eight-name reconstruction without altering the observations or assuming the result in the local rules. It makes no assertion that all symmetric binary rules admit the same decoder.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**961 current results** and 5 superseded ones, from 986 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**979 current results** and 5 superseded ones, from 987 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 522 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 540 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 986 epics with their closures
+- [Epics](#epics): all 987 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1568,6 +1568,60 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · A private refusal can begin at the fourth service** (`PRICE-THE-SIX-20261215-001-D011`).
   The sharp conditional fractions at services four and five are 72/153 and 120/231 in the census. An opening probability alone does not pay for every return.
   [proof P001](proofs/PRICE-THE-SIX-20261215-001V/PRICE-THE-SIX-20261215-001V-P001_audit/proof.md), [epic closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Minimum words admit simultaneous exchanges** (`PRICE-THE-SWITCH-20261215-001-D001`).
+  Between any two such words one can match the extra ones in each. Exchange any subset under that matching and both words are still minimum.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001C/PRICE-THE-SWITCH-20261215-001C-P001_minimum/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One common set of even classes suffices for both payer orientations** (`PRICE-THE-SWITCH-20261215-001-D002`).
+  The common partition recovers the new minimum table from the old minima alone. Separate one-name exchanges do not suffice.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001C/PRICE-THE-SWITCH-20261215-001C-P001_minimum/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Counting ones and zeros recovers every missing word** (`PRICE-THE-SWITCH-20261215-001-D003`).
+  Apply parity and the minimum count in both letters at each node. The resulting local conditions are equivalent to the old reverse-history test.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001C/PRICE-THE-SWITCH-20261215-001C-P001_minimum/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A payment updates a linear description in linear work** (`PRICE-THE-SWITCH-20261215-001-D004`).
+  A path update and pruning determine the complete next relation. A special grouping of two odd branches is necessary when the other two odd branches were used.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001C/PRICE-THE-SWITCH-20261215-001C-P001_minimum/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Exactly two local cases initiate a separation of old survivors** (`PRICE-THE-SWITCH-20261215-001-D005`).
+  Three even branches at a node of quota two can trigger further separations. With four odd branches the two unused side branches separate together.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001C/PRICE-THE-SWITCH-20261215-001C-P001_minimum/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A new count of two has exactly four units to spend** (`PRICE-THE-SWITCH-20261215-001-D006`).
+  A traversal uses one, as does a forced deletion at that node. The number of live such counts plus the number of permission parts is always one quarter of the roster.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001C/PRICE-THE-SWITCH-20261215-001C-P001_minimum/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Following each new count gives an endless succession of divisions** (`PRICE-THE-SWITCH-20261215-001-D007`).
+  Each live count is traversed at rate at least two in the rank clock. Almost surely it retires at a later payment and a new count takes its place.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001C/PRICE-THE-SWITCH-20261215-001C-P001_minimum/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · No tail of this succession carries genuine links at every step** (`PRICE-THE-SWITCH-20261215-001-D008`).
+  At bounded visits a sequence of at most eleven local draws can leave only an opposed pair separating. No change of the issuing payment saves a loss there, so an endless line would have to leave this succession infinitely often.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001C/PRICE-THE-SWITCH-20261215-001C-P001_minimum/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The first crossing to an older waiting group has a uniform price** (`PRICE-THE-SWITCH-20261215-001-D009`).
+  Including all competing draws gives a probability at most 4459/9616 and a mean charge at most 49/50 for the two sides and one opening. Activations on other payments remain outside.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001P/PRICE-THE-SWITCH-20261215-001P-P001_switches/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A genuine first use has nonvanishing probability in a paid family** (`PRICE-THE-SWITCH-20261215-001-D010`).
+  The limit inferior is at least 9/38 even with a fixed outside name predating the source. The entry prices depend on the number of groups prepared.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001P/PRICE-THE-SWITCH-20261215-001P-P001_switches/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The full charge with one further comparison falls just below one in the large prepared family** (`PRICE-THE-SWITCH-20261215-001-D011`).
+  The limiting probability lies between 0.32060548 and 0.32074783. The conditional mean charge for one comparison together with both sides and an opening lies strictly between 0.997 and one.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001P/PRICE-THE-SWITCH-20261215-001P-P001_switches/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A large collection of preparations can pay also for one further comparison** (`PRICE-THE-SWITCH-20261215-001-D012`).
+  The first crossing chance is at most 0.3209 for a charge of three plus 258/2275, giving conditional mean below one. The threshold size is not explicit and the estimate for one collection omits unrelated activations.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001P/PRICE-THE-SWITCH-20261215-001P-P001_switches/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Three consequences of a single fast use can coexist** (`PRICE-THE-SWITCH-20261215-001-D013`).
+  One rival and a separate omission save three watched losses on the same tape. Two and four successive changes can spend prepared stock, with an exhaustive earlier bypass check on the two changes only.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001V/PRICE-THE-SWITCH-20261215-001V-P001_controls/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The update agrees with the literal law on every four-birth history** (`PRICE-THE-SWITCH-20261215-001-D014`).
+  The named permission parts and minimum tables agree on the small histories. The longer trace checks the minimum count and parts through forced removals.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001V/PRICE-THE-SWITCH-20261215-001V-P001_controls/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The complete named menu can miss order n bits in the minima** (`PRICE-THE-SWITCH-20261215-001-D015`).
+  Two independent sixes can trade subsequent histories at equal prices even after both sixes have been fully spent. A common later observation recovers their part minima given the named opening partition.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001S/PRICE-THE-SWITCH-20261215-001S-P001_information/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Even the unnamed count has growing conditional information** (`PRICE-THE-SWITCH-20261215-001-D016`).
+  Counting parts by size and minimum gives conditional entropy at least of order n to the power 1/40 times log n beyond the entire named menu. Its unconditional entropy is at most of order n to the power two thirds.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001S/PRICE-THE-SWITCH-20261215-001S-P001_information/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Unmarked recovery differs from supplying the permission groups** (`PRICE-THE-SWITCH-20261215-001-D017`).
+  With the groups given the later tape suffices almost surely. Without them even an infinite unmarked future can be compatible with different counts.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001S/PRICE-THE-SWITCH-20261215-001S-P001_information/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · An endless source of divisions and increasing information leave a separate causal requirement** (`PRICE-THE-SWITCH-20261215-001-D018`).
+  The divisions recur but no tail can carry successive causes by this rule. The growing information comes from many parts and does not establish survival from a single earlier loss.
+  [proof P001](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · Both parts charged after an intact release** (`REMAINING-PART-20261215-001-D001`).
   If each clean continuation has an earlier use of its source issue, the expected total number of eligible steps is finite even with both parts included. No infinite line of these kinds survives.
   [proof P001](proofs/REMAINING-PART-20261215-001P/REMAINING-PART-20261215-001P-P001_continuing/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
@@ -4013,5 +4067,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can enough waiting triples leave to keep the line going? (`KEEP-TRIPLES-20261215-001`) | [closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-TRIPLES-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |
+| 2026-12-15 | Which changes of earlier preparation can actually continue? (`PRICE-THE-SWITCH-20261215-001`) | [closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SWITCH-20261215-001/) |
 | 2026-12-15 | Can the part left behind keep making new causes? (`REMAINING-PART-20261215-001`) | [closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/REMAINING-PART-20261215-001/) |
 

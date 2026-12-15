@@ -1,0 +1,5 @@
+# Updating and losing a relationship
+
+**Statement.** The words with fewest ones have simultaneous exchange and update directly. A description with counts one and two takes linear work to update. Each issue leads almost surely to another division, but almost surely no tail of the resulting payments gives successive causal links.
+
+[Exchange](../../../research/PRICE-THE-SWITCH-20261215-001/exchange/proof.md) · [Splits](../../../research/PRICE-THE-SWITCH-20261215-001/exchange/split.md) · [Payment from the minimum](../../../research/PRICE-THE-SWITCH-20261215-001/update/direct.md) · [Compatible counts](../../../research/PRICE-THE-SWITCH-20261215-001/update/counts.md) · [Testing a word](../../../research/PRICE-THE-SWITCH-20261215-001/update/local.md) · [Changing the counts](../../../research/PRICE-THE-SWITCH-20261215-001/update/path.md) · [Life of one restriction](../../../research/PRICE-THE-SWITCH-20261215-001/exchange/sites.md) · [Successive divisions](../../../research/PRICE-THE-SWITCH-20261215-001/update/repeat.md)

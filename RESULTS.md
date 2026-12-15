@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**780 current results** and 5 superseded ones, from 963 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**784 current results** and 5 superseded ones, from 964 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 341 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 345 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 963 epics with their closures
+- [Epics](#epics): all 964 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1067,6 +1067,18 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · A first third use needs more than a change in the number of holders** (`PRODUCTIVE-CHOICES-20261214-001-D007`).
   With the usual exterior no third use is legal. A separate rule showing names held an odd number of times has four distinct nonempty readings and a later use at fixed outside settings.
   [proof P001](proofs/PRODUCTIVE-CHOICES-20261214-001V/PRODUCTIVE-CHOICES-20261214-001V-P001_third/proof.md), [epic closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A result can twice make a difference to the next draw** (`RENEWED-USE-20261214-001-D001`).
+  Three free draws give two successive uses beating the older substitute with probabilities 27/2519300, 513/110849200, 513/110849200 and zero. In every success changing the middle payment restores a specific meeting at the third draw.
+  [proof P001](proofs/RENEWED-USE-20261214-001P/RENEWED-USE-20261214-001P-P001_regeneration/proof.md), [epic closure](proofs/RENEWED-USE-20261214-001Z/RENEWED-USE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A pair can separate while growth prepares the next separation in a different way** (`RENEWED-USE-20261214-001-D002`).
+  Every successful class has a first-payment alternative that keeps the last loss while avoiding the preceding separation. In each actual success the final six and the older substitute are interchangeable, ruling out a third immediate advantage.
+  [proof P001](proofs/RENEWED-USE-20261214-001P/RENEWED-USE-20261214-001P-P001_regeneration/proof.md), [epic closure](proofs/RENEWED-USE-20261214-001Z/RENEWED-USE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · The equal group counts in the 52 saved stages match only full logical copies** (`RENEWED-USE-20261214-001-D003`).
+  Of 23 matches of available pairs, five differ in the next separation probability. All 13 matches that also agree on either group inventory are copies under one renaming, leaving no matched noncopy.
+  [proof P001](proofs/RENEWED-USE-20261214-001S/RENEWED-USE-20261214-001S-P001_counts/proof.md), [epic closure](proofs/RENEWED-USE-20261214-001Z/RENEWED-USE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Two histories can agree outside the two groups whose treatment changed** (`RENEWED-USE-20261214-001-D004`).
+  Retaining only the joint parity of the two altered groups gives the same projected missing predicate in both cases, with a fixed representative for each parity. Thus the later named payments can keep the same final loss without the first separation, though the complete menus differ.
+  [proof P001](proofs/RENEWED-USE-20261214-001V/RENEWED-USE-20261214-001V-P001_review/proof.md), [epic closure](proofs/RENEWED-USE-20261214-001Z/RENEWED-USE-20261214-001Z-P001_synthesis/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -3445,6 +3457,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Can one loss keep making new causes under unrestricted growth? (`OFFERED-RETURNS-20261214-001`) | [closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/OFFERED-RETURNS-20261214-001/) |
 | 2026-12-14 | Can a loss carry its cause through any number of further births? (`PAYING-TWENTY-TWO-20261214-001`) | [closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PAYING-TWENTY-TWO-20261214-001/) |
 | 2026-12-14 | Can a product help determine its own later use? (`PRODUCTIVE-CHOICES-20261214-001`) | [closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PRODUCTIVE-CHOICES-20261214-001/) |
+| 2026-12-14 | Can one use make the next use consequential? (`RENEWED-USE-20261214-001`) | [closure](proofs/RENEWED-USE-20261214-001Z/RENEWED-USE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/RENEWED-USE-20261214-001/) |
 | 2026-12-14 | Does the law ever make a second kind of relation? (`SECOND-KIND-20261214-001`) | — | [folder](research/SECOND-KIND-20261214-001/) |
 | 2026-12-14 | Can growth organize its own increasing complexity under the existing law? (`SELF-ORGANIZE-20261214-001`) | — | [folder](research/SELF-ORGANIZE-20261214-001/) |
 | 2026-12-14 | Can one later permission need three contributions? (`THREE-INPUTS-20261214-001`) | — | [folder](research/THREE-INPUTS-20261214-001/) |

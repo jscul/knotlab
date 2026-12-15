@@ -1,0 +1,5 @@
+# Independent verification and the route around the first split
+
+**Statement.** Independent physical replay confirms every successful class and weight. Projecting off the two changed groups while retaining their parity explains the common subsequent loss on a route avoiding the earlier separation.
+
+The [independent reconstruction](../../../research/RENEWED-USE-20261214-001/review/audit.md) and its [exact cases](../../../research/RENEWED-USE-20261214-001/review/physical.json) account for the serving size of each paid pair, including draws in already separate parts. Both the earlier-choice comparison and the replay after substituting the actual middle payment use physical identities. The [separate comparison of counts](../../../research/RENEWED-USE-20261214-001/review/counts.json) checks which pairs in the saved histories represent new evidence. The proof concerns the projected missing relation and the specified later inputs. It does not equate probabilities of all future draws after a change of first payment.

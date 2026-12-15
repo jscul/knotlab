@@ -677,6 +677,7 @@ evidence: results and their status come from the records each entry links.
 | [A619](#a619--repeating-through-a-newly-released-six) | Repeating through a newly released six | scaffold | Assumed |
 | [A620](#a620--keeping-both-parts-after-a-release) | Keeping both parts after a release | scaffold | Assumed |
 | [A621](#a621--keeping-triples-and-testing-two-earlier-changes) | Keeping triples and testing two earlier changes | scaffold | Assumed |
+| [A622](#a622--both-first-uses-and-the-information-in-one-free-history) | Both first uses and the information in one free history | scaffold | Assumed |
 
 ## Entries
 
@@ -10946,4 +10947,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The survival estimate is restricted to the stated types of links. The coding estimate omits global ranks and named rival lists. In the paired comparisons the preparations, choice of interventions and private replacement schedules are supplied. The resulting unrestricted next use is charged at its full draw weight.
 - **Challenge.** Change which side pays first, allow other transfers in the new six, or test common free continuations and how quickly they erase a distinction. Change the drawing or withhold a payment literally.
 - **History.**
+  - 2026-12-15 · [Can a first use of the six keep an earlier effect alive?](../research/FIRST-USE-20261215-001/decision.md). The new first use really can lead to two losses. The combined class dies out when its extra links have a later source with two prior private payments. Free use can reveal many answers before their predictions agree.
   - 2026-12-15 · [Can enough waiting triples leave to keep a cause going?](../research/KEEP-TRIPLES-20261215-001/decision.md). With both parts and all timings the specified returns die out. The ordered account of earlier causes has bounded mean cost at a free draw. The paired comparison can pass through full replacement.
+
+### A622 · Both first uses and the information in one free history
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep the eight-name law, uniform eligible first name then uniform legal partner, and the same surviving meeting under one legal earlier change as in A608. Allow either the old two or the new six to pay first after the four-double. In the separate information test transport the same physical choices between prepared settings, including the correspondence of the new slots, until refusal or equality. When counting bits use a supplied fair independent choice of each setting.
+- **Why.** A first use can leave two groups able to continue. The shared history can reveal something even if its surviving alternatives agree about the future.
+- **Rests on it.** The combined bound pays for later sources with two private payments before the new first use. A separate bound pays for all timings in a narrower family. The information lower bound uses named observations from prepared histories. Earlier replacements were prescribed. Every subsequent draw has the registered price.
+- **Challenge.** Include first uses with fewer prior payments and earlier sources in one account. Remove the name correspondence from the observation, or try other reachable preparations and another weighting.
+- **History.**
+  - 2026-12-15 · [Can a first use of the six keep an earlier effect alive?](../research/FIRST-USE-20261215-001/decision.md). The specified returns die out even with two continuing groups. In the paired preparations, many answers can be used freely before the remaining predictions agree.

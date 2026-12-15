@@ -25,7 +25,7 @@ The other question has changed. The [whole count](futures/count.md) explains why
 
 [Rule](context.md) · [Evidence and independent checks](instrument.md)
 
-**Corrections:** [Not a block](https://github.com/jscul/knotlab/blob/main/docs/CORRECTIONS.md#2026-12-15--what-the-later-payments-reveal). The count of fourteen in my update had no basis. The test counts groups of inputs.
+**Corrections:** [Not a block](https://github.com/jscul/knotlab/blob/main/research/KEEP-THE-BLOCK-20261215-001/decision.md#reported-count). The count of fourteen in my update had no basis. The test counts groups of inputs.
 
 **Goals:** G5, G6, G17 and G18 advanced. Indefinite survival from one loss remains open.
 
@@ -34,3 +34,7 @@ The other question has changed. The [whole count](futures/count.md) explains why
 **Scaffolds:** Uniform eligible name then uniform legal partner. The examples and rivals are chosen. The observer tracks names and every later payment without steering growth.
 
 **Basket:** The separate opening in KEEP-TRIPLES-20261215-001#3 and the no-name comparison in FIRST-USE-20261215-001#3 were open on entry. The latter is a lead for the information test. Broader unrelated directions remain deferred under the active objective.
+
+## Reported count
+
+The update to the investigator counted fourteen facts about the earlier history. There was no such quantity in the comparison. The observer counts groups of inputs that still admit both sums from the later payments alone. When that number reaches one quarter of the original available names, all surviving whole histories agree. See [the proof](futures/count.md).

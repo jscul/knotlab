@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1206 current results** and 5 superseded ones, from 1000 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1226 current results** and 5 superseded ones, from 1001 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 767 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 787 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1000 epics with their closures
+- [Epics](#epics): all 1001 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1274,6 +1274,66 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · The distribution of the very next loss needs increasing information beyond present group counts** (`WHICH-SEPARATION-20261214-001-D010`).
   Predicting the chance list for how many survivors lose meetings costs at least order log squared n divided by log log n bits of conditional entropy. This still holds for coordinate errors at most n to the power minus one half minus any fixed positive constant.
   [proof P001](proofs/WHICH-SEPARATION-20261214-001C/WHICH-SEPARATION-20261214-001C-P001_simultaneous/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · All direct returns to the same loss in a fourteen** (`AFTER-THE-DOUBLE-20261215-001-D001`).
+  The expected number is at most 68168442087/70000000000. Infinite repetition of this kind has probability zero even allowing hindsight.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001P/AFTER-THE-DOUBLE-20261215-001P-P001_returns/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Rates of departure from direct repetition** (`AFTER-THE-DOUBLE-20261215-001-D002`).
+  Other links must incur average logarithmic charge at least minus the natural logarithm of 0.984 in lower limit. In bounded parts their fraction has a positive lower limit.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001P/AFTER-THE-DOUBLE-20261215-001P-P001_returns/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Private pieces of a five after a successful change** (`AFTER-THE-DOUBLE-20261215-001-D003`).
+  One original five has exactly one odd private piece and no variable even private piece after appending the target and its restored meeting.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001P/AFTER-THE-DOUBLE-20261215-001P-P001_returns/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Exclusion of a return that joins different input pieces** (`AFTER-THE-DOUBLE-20261215-001-D004`).
+  The paying issues and watch must belong to one private piece of two or four originals already forced to sum one before the target.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001P/AFTER-THE-DOUBLE-20261215-001P-P001_returns/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Price of preparation in the issuing five** (`AFTER-THE-DOUBLE-20261215-001-D005`).
+  Both fives together cost at most 0.915193 direct returns. The calculation pays for the three remaining originals even when their last member has already paid.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001P/AFTER-THE-DOUBLE-20261215-001P-P001_returns/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A single original six with expiration** (`AFTER-THE-DOUBLE-20261215-001-D006`).
+  At most 0.36 repeated fourteen-name losses are expected. At the faster expiration rate of ten thirds the allowance falls to 0.20.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001P/AFTER-THE-DOUBLE-20261215-001P-P001_returns/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two factors sharing a total** (`AFTER-THE-DOUBLE-20261215-001-D007`).
+  The count costs at most 0.43 in expectation. Neither first fixation can itself score the specified kind.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001P/AFTER-THE-DOUBLE-20261215-001P-P001_returns/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Direct repetitions via a released pair** (`AFTER-THE-DOUBLE-20261215-001-D008`).
+  This route contributes at most 0.05864207385 direct copies of the same fourteen in expectation.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001P/AFTER-THE-DOUBLE-20261215-001P-P001_returns/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A rare extra division in the third payment** (`AFTER-THE-DOUBLE-20261215-001-D009`).
+  The chance of an incomplete menu after three services is 136/455. The count of old meetings lost misses the 8/455 that release only a fresh six.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001V/AFTER-THE-DOUBLE-20261215-001V-P001_audits/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Complete six-service replay** (`AFTER-THE-DOUBLE-20261215-001-D010`).
+  Each second use can lead to a return at six. All twenty survivor meetings are restored in every scored case.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001V/AFTER-THE-DOUBLE-20261215-001V-P001_audits/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Earlier used issue paying a new complete fourteen** (`AFTER-THE-DOUBLE-20261215-001-D011`).
+  The original issue can have made a double before other preparations let it supply a fourteen. Its exact service-six contribution from this opening is 64/1548547.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001V/AFTER-THE-DOUBLE-20261215-001V-P001_audits/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Physical comparison and earlier retirement** (`AFTER-THE-DOUBLE-20261215-001-D012`).
+  One changed payer saves both watched meetings even with every original issued name spent. A common payment makes the complete histories agree up to renaming for future growth.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001V/AFTER-THE-DOUBLE-20261215-001V-P001_audits/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Earlier payment and an unrestricted later loss** (`AFTER-THE-DOUBLE-20261215-001-D013`).
+  The same later payment loses a specified surviving meeting only on one side with probability tending to one. Immediate permissions after the source match up to renaming.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001S/AFTER-THE-DOUBLE-20261215-001S-P001_write/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A change held in the sizes of entirely fresh groups** (`AFTER-THE-DOUBLE-20261215-001-D014`).
+  With probability tending to one the two histories give different counts of large parts at every sufficiently late rank. Every given name is eventually used.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001S/AFTER-THE-DOUBLE-20261215-001S-P001_write/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Full spending and linked change of one payer** (`AFTER-THE-DOUBLE-20261215-001-D015`).
+  The price for the specified five further services in the global history is of order the inverse fifth power of the preparation size. Those services spend the entire issue before the watched split.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001S/AFTER-THE-DOUBLE-20261215-001S-P001_write/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Strict overlap after a fixed preparation** (`AFTER-THE-DOUBLE-20261215-001-D016`).
+  One identical legal next payment can make their entire future distributions agree under renaming. Remote observation alone cannot recover the decision perfectly at fixed size.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001S/AFTER-THE-DOUBLE-20261215-001S-P001_write/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Recovering a count on interchangeable sources** (`AFTER-THE-DOUBLE-20261215-001-D017`).
+  One anonymous threshold carries at least half the base-two logarithm of the number of sources less a constant in the prepared comparison.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001S/AFTER-THE-DOUBLE-20261215-001S-P001_write/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Reading individual earlier choices in current sizes** (`AFTER-THE-DOUBLE-20261215-001-D018`).
+  The whole size multiset recovers all m decisions simultaneously with error tending to zero through arbitrary subsequent replacement. This requires the supplied size differences.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001S/AFTER-THE-DOUBLE-20261215-001S-P001_write/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Simultaneous estimates on many ordinary parts** (`AFTER-THE-DOUBLE-20261215-001-D019`).
+  The mean-square allowance charges each exit once. No smallest marked weight is required to compare the large continuing sizes with the entire roster.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001C/AFTER-THE-DOUBLE-20261215-001C-P001_stock/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Free observation after finite series of clean replacements** (`AFTER-THE-DOUBLE-20261215-001-D020`).
+  The error for reading the count at every sufficiently late rank is at most a constant times the starting population times three quarters raised to h. The early transfers are prescribed or conditioned upon.
+  [proof P001](proofs/AFTER-THE-DOUBLE-20261215-001C/AFTER-THE-DOUBLE-20261215-001C-P001_stock/proof.md), [epic closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · All arbitrary waits after three whole-family payments** (`AFTER-THREE-20261215-001-D001`).
   Omitting the first three turns of every source from the expense, even the continuing-part reciprocal expense per link has almost sure lower limit at least 10^(-36) on surviving paths.
   [proof P001](proofs/AFTER-THREE-20261215-001P/AFTER-THREE-20261215-001P-P001_further/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
@@ -4742,6 +4802,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Does the first separation become necessary? (`TOUCH-THE-CHANGE-20261214-001`) | [closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/TOUCH-THE-CHANGE-20261214-001/) |
 | 2026-12-14 | Does free growth set up joint control by itself? (`UNAIDED-CONTROL-20261214-001`) | — | [folder](research/UNAIDED-CONTROL-20261214-001/) |
 | 2026-12-14 | Which separations can keep affecting later ones? (`WHICH-SEPARATION-20261214-001`) | [closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md) | [folder](research/WHICH-SEPARATION-20261214-001/) |
+| 2026-12-15 | How many later returns can the first double in a five pay for? (`AFTER-THE-DOUBLE-20261215-001`) | [closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-THE-DOUBLE-20261215-001/) |
 | 2026-12-15 | Can the waits after three payments finance a continuing line? (`AFTER-THREE-20261215-001`) | [closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-THREE-20261215-001/) |
 | 2026-12-15 | Can a cause stay alive on a part chosen as growth happens? (`CHOOSE-A-PART-20261215-001`) | [closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHOOSE-A-PART-20261215-001/) |
 | 2026-12-15 | How often must a continuing cause return to small parts? (`COUNT-DOUBLES-20261215-001`) | [closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/COUNT-DOUBLES-20261215-001/) |

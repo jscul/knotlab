@@ -1,0 +1,2526 @@
+{
+  "depth": 4,
+  "width_limit": 15,
+  "summary": {
+    "1:first": {
+      "classes": 1,
+      "mass": "1"
+    },
+    "2:old_double": {
+      "classes": 1,
+      "mass": "2/15"
+    },
+    "3:old_double": {
+      "classes": 6,
+      "mass": "2/15",
+      "earlier_issue_even_six_weighted_count": "16/455",
+      "earlier_issue_with_odd_witness_weighted_count": "16/455",
+      "J_draw_mass": "24/455",
+      "saved_J_mass": "24/455",
+      "fixed_first_watch_mass": "24/455"
+    },
+    "4:old_double": {
+      "classes": 45,
+      "mass": "2/15",
+      "earlier_issue_even_six_weighted_count": "472/69615",
+      "earlier_issue_with_odd_witness_weighted_count": "472/69615",
+      "new_issue_even_six_weighted_count": "8/1365",
+      "new_issue_with_odd_witness_weighted_count": "8/1365"
+    },
+    "2:cross": {
+      "classes": 1,
+      "mass": "8/15"
+    },
+    "3:cross": {
+      "classes": 6,
+      "mass": "8/15",
+      "new_issue_even_six_weighted_count": "8/455",
+      "new_issue_with_odd_witness_weighted_count": "8/455"
+    },
+    "4:cross": {
+      "classes": 50,
+      "mass": "8/15",
+      "new_issue_even_six_weighted_count": "1936/69615",
+      "new_issue_with_odd_witness_weighted_count": "1936/69615"
+    },
+    "2:issue_double": {
+      "classes": 1,
+      "mass": "1/3"
+    },
+    "3:issue_double": {
+      "classes": 6,
+      "mass": "1/3"
+    },
+    "4:issue_double": {
+      "classes": 60,
+      "mass": "1/3",
+      "earlier_issue_even_six_weighted_count": "40/13923",
+      "earlier_issue_with_odd_witness_weighted_count": "40/13923",
+      "new_issue_even_six_weighted_count": "40/13923",
+      "new_issue_with_odd_witness_weighted_count": "40/13923"
+    }
+  },
+  "examples": {
+    "old_double:4:earlier_issue_even_six_odd": {
+      "rows": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          9,
+          15
+        ]
+      ],
+      "one_class_weight": "8/23205",
+      "names": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "odd": true
+    },
+    "old_double:3:earlier_issue_even_six_odd": {
+      "rows": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "one_class_weight": "8/455",
+      "names": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "odd": true
+    },
+    "old_double:3:J": {
+      "rows": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          9,
+          15
+        ]
+      ],
+      "one_class_weight": "24/455",
+      "groups": [
+        [
+          5,
+          6
+        ],
+        [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      ],
+      "target": [
+        9,
+        15
+      ],
+      "restored_watches": [
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          5,
+          18
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          5,
+          20
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          6,
+          19
+        ],
+        [
+          6,
+          20
+        ]
+      ],
+      "odd_replay": "offered"
+    },
+    "old_double:4:new_issue_even_six_odd": {
+      "rows": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "one_class_weight": "8/1365",
+      "names": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "odd": true
+    },
+    "cross:3:new_issue_even_six_odd": {
+      "rows": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "one_class_weight": "8/455",
+      "names": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "odd": true
+    },
+    "cross:4:new_issue_even_six_odd": {
+      "rows": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "one_class_weight": "8/819",
+      "names": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "odd": true
+    },
+    "issue_double:4:earlier_issue_even_six_odd": {
+      "rows": [
+        [
+          1,
+          2
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          11
+        ]
+      ],
+      "one_class_weight": "16/13923",
+      "names": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "odd": true
+    },
+    "issue_double:4:new_issue_even_six_odd": {
+      "rows": [
+        [
+          1,
+          2
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "one_class_weight": "16/13923",
+      "names": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "odd": true
+    }
+  },
+  "seeded": [
+    {
+      "source": 9,
+      "target": 20,
+      "source_watch": [
+        43,
+        47
+      ],
+      "target_watch": [
+        109,
+        112
+      ],
+      "actual_types": [
+        [
+          [
+            43,
+            44
+          ],
+          [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ]
+        ],
+        [
+          [
+            109,
+            110
+          ],
+          [
+            111,
+            112,
+            113,
+            114,
+            115,
+            116
+          ],
+          [
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ]
+        ]
+      ],
+      "tape": [
+        {
+          "tag": "seed",
+          "rank": 1,
+          "pair": [
+            1,
+            2
+          ],
+          "issue": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "acting_part": 8,
+          "global_size": 8,
+          "price": "1/28",
+          "sizes_after": [
+            12
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "seed",
+          "rank": 2,
+          "pair": [
+            3,
+            9
+          ],
+          "issue": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "acting_part": 12,
+          "global_size": 12,
+          "price": "1/66",
+          "sizes_after": [
+            16
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "seed",
+          "rank": 3,
+          "pair": [
+            4,
+            10
+          ],
+          "issue": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "acting_part": 16,
+          "global_size": 16,
+          "price": "1/120",
+          "sizes_after": [
+            20
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "seed",
+          "rank": 4,
+          "pair": [
+            5,
+            11
+          ],
+          "issue": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "acting_part": 20,
+          "global_size": 20,
+          "price": "1/190",
+          "sizes_after": [
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "seed",
+          "rank": 5,
+          "pair": [
+            6,
+            12
+          ],
+          "issue": [
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "acting_part": 24,
+          "global_size": 24,
+          "price": "1/276",
+          "sizes_after": [
+            2,
+            2,
+            24
+          ],
+          "lost_meetings": 76
+        },
+        {
+          "tag": "seed",
+          "rank": 6,
+          "pair": [
+            7,
+            8
+          ],
+          "issue": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "acting_part": 2,
+          "global_size": 28,
+          "price": "1/14",
+          "sizes_after": [
+            2,
+            6,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "A",
+          "rank": 7,
+          "pair": [
+            39,
+            40
+          ],
+          "issue": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "acting_part": 6,
+          "global_size": 32,
+          "price": "1/80",
+          "sizes_after": [
+            2,
+            10,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "B",
+          "rank": 8,
+          "pair": [
+            41,
+            42
+          ],
+          "issue": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "acting_part": 10,
+          "global_size": 36,
+          "price": "1/162",
+          "sizes_after": [
+            2,
+            14,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "J",
+          "rank": 9,
+          "pair": [
+            45,
+            51
+          ],
+          "issue": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "acting_part": 14,
+          "global_size": 40,
+          "price": "1/260",
+          "sizes_after": [
+            2,
+            2,
+            16,
+            24
+          ],
+          "lost_meetings": 20
+        },
+        {
+          "tag": "shorten_B_first",
+          "rank": 10,
+          "pair": [
+            52,
+            57
+          ],
+          "issue": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "acting_part": 16,
+          "global_size": 44,
+          "price": "1/330",
+          "sizes_after": [
+            2,
+            2,
+            20,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "shorten_B_second",
+          "rank": 11,
+          "pair": [
+            53,
+            58
+          ],
+          "issue": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "acting_part": 20,
+          "global_size": 48,
+          "price": "1/456",
+          "sizes_after": [
+            2,
+            2,
+            24,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "finish_original_C",
+          "rank": 12,
+          "pair": [
+            59,
+            60
+          ],
+          "issue": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "acting_part": 24,
+          "global_size": 52,
+          "price": "1/598",
+          "sizes_after": [
+            2,
+            2,
+            24,
+            28
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "finish_original_C",
+          "rank": 13,
+          "pair": [
+            61,
+            62
+          ],
+          "issue": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "acting_part": 28,
+          "global_size": 56,
+          "price": "1/756",
+          "sizes_after": [
+            2,
+            2,
+            24,
+            32
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "release_F",
+          "rank": 14,
+          "pair": [
+            54,
+            55
+          ],
+          "issue": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ],
+          "acting_part": 32,
+          "global_size": 60,
+          "price": "1/930",
+          "sizes_after": [
+            2,
+            2,
+            6,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "first_double_F",
+          "rank": 15,
+          "pair": [
+            87,
+            88
+          ],
+          "issue": [
+            93,
+            94,
+            95,
+            96,
+            97,
+            98
+          ],
+          "acting_part": 6,
+          "global_size": 64,
+          "price": "1/160",
+          "sizes_after": [
+            2,
+            2,
+            10,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "second_cross_F",
+          "rank": 16,
+          "pair": [
+            89,
+            93
+          ],
+          "issue": [
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "acting_part": 10,
+          "global_size": 68,
+          "price": "1/306",
+          "sizes_after": [
+            2,
+            2,
+            14,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "release_after_cross",
+          "rank": 17,
+          "pair": [
+            90,
+            91
+          ],
+          "issue": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "acting_part": 14,
+          "global_size": 72,
+          "price": "1/468",
+          "sizes_after": [
+            2,
+            2,
+            6,
+            12,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "target_first_double",
+          "rank": 18,
+          "pair": [
+            105,
+            106
+          ],
+          "issue": [
+            111,
+            112,
+            113,
+            114,
+            115,
+            116
+          ],
+          "acting_part": 6,
+          "global_size": 76,
+          "price": "1/190",
+          "sizes_after": [
+            2,
+            2,
+            10,
+            12,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "target_second_double",
+          "rank": 19,
+          "pair": [
+            107,
+            108
+          ],
+          "issue": [
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "acting_part": 10,
+          "global_size": 80,
+          "price": "1/360",
+          "sizes_after": [
+            2,
+            2,
+            12,
+            14,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "target",
+          "rank": 20,
+          "pair": [
+            111,
+            117
+          ],
+          "issue": [
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "acting_part": 14,
+          "global_size": 84,
+          "price": "1/546",
+          "sizes_after": [
+            2,
+            2,
+            2,
+            12,
+            16,
+            24,
+            30
+          ],
+          "lost_meetings": 20
+        }
+      ],
+      "named_family_price": "1/110695793038455253394390625",
+      "named_global_price": "1/54140307390813845775974400000",
+      "family": [
+        [
+          10,
+          16,
+          18,
+          "1/135"
+        ],
+        [
+          11,
+          20,
+          22,
+          "1/209"
+        ],
+        [
+          12,
+          24,
+          26,
+          "1/299"
+        ],
+        [
+          13,
+          28,
+          30,
+          "1/405"
+        ],
+        [
+          14,
+          32,
+          34,
+          "1/527"
+        ],
+        [
+          15,
+          6,
+          38,
+          "1/95"
+        ],
+        [
+          16,
+          10,
+          42,
+          "1/189"
+        ],
+        [
+          17,
+          14,
+          46,
+          "1/299"
+        ],
+        [
+          18,
+          6,
+          50,
+          "1/125"
+        ],
+        [
+          19,
+          10,
+          54,
+          "1/243"
+        ],
+        [
+          20,
+          14,
+          58,
+          "1/377"
+        ]
+      ],
+      "spent_C_at": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "rivals": [
+        {
+          "rival": [
+            45,
+            50
+          ],
+          "source_watch": "offered",
+          "entry_full_odd_at_fixed_exterior": true,
+          "target_before": "offered",
+          "target_after": "offered",
+          "outcome": "restored"
+        },
+        {
+          "rival": [
+            46,
+            51
+          ],
+          "source_watch": "refused",
+          "entry_full_odd_at_fixed_exterior": false,
+          "target_before": "offered",
+          "target_after": "refused",
+          "outcome": "no restoration"
+        }
+      ],
+      "mode": "cross",
+      "F_rank": 14,
+      "F_names": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "U_rank": 17,
+      "U_names": [
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "physical_multiplicity": 3499200,
+      "F_family_local_sequence_mass": "64/845845",
+      "source_family_sequence_after_F": "64/1124411925"
+    },
+    {
+      "source": 9,
+      "target": 21,
+      "source_watch": [
+        43,
+        47
+      ],
+      "target_watch": [
+        115,
+        118
+      ],
+      "actual_types": [
+        [
+          [
+            43,
+            44
+          ],
+          [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ]
+        ],
+        [
+          [
+            115,
+            116
+          ],
+          [
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          [
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ]
+        ]
+      ],
+      "tape": [
+        {
+          "tag": "seed",
+          "rank": 1,
+          "pair": [
+            1,
+            2
+          ],
+          "issue": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "acting_part": 8,
+          "global_size": 8,
+          "price": "1/28",
+          "sizes_after": [
+            12
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "seed",
+          "rank": 2,
+          "pair": [
+            3,
+            9
+          ],
+          "issue": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "acting_part": 12,
+          "global_size": 12,
+          "price": "1/66",
+          "sizes_after": [
+            16
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "seed",
+          "rank": 3,
+          "pair": [
+            4,
+            10
+          ],
+          "issue": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "acting_part": 16,
+          "global_size": 16,
+          "price": "1/120",
+          "sizes_after": [
+            20
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "seed",
+          "rank": 4,
+          "pair": [
+            5,
+            11
+          ],
+          "issue": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "acting_part": 20,
+          "global_size": 20,
+          "price": "1/190",
+          "sizes_after": [
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "seed",
+          "rank": 5,
+          "pair": [
+            6,
+            12
+          ],
+          "issue": [
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "acting_part": 24,
+          "global_size": 24,
+          "price": "1/276",
+          "sizes_after": [
+            2,
+            2,
+            24
+          ],
+          "lost_meetings": 76
+        },
+        {
+          "tag": "seed",
+          "rank": 6,
+          "pair": [
+            7,
+            8
+          ],
+          "issue": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "acting_part": 2,
+          "global_size": 28,
+          "price": "1/14",
+          "sizes_after": [
+            2,
+            6,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "A",
+          "rank": 7,
+          "pair": [
+            39,
+            40
+          ],
+          "issue": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "acting_part": 6,
+          "global_size": 32,
+          "price": "1/80",
+          "sizes_after": [
+            2,
+            10,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "B",
+          "rank": 8,
+          "pair": [
+            41,
+            42
+          ],
+          "issue": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "acting_part": 10,
+          "global_size": 36,
+          "price": "1/162",
+          "sizes_after": [
+            2,
+            14,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "J",
+          "rank": 9,
+          "pair": [
+            45,
+            51
+          ],
+          "issue": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "acting_part": 14,
+          "global_size": 40,
+          "price": "1/260",
+          "sizes_after": [
+            2,
+            2,
+            16,
+            24
+          ],
+          "lost_meetings": 20
+        },
+        {
+          "tag": "shorten_B_first",
+          "rank": 10,
+          "pair": [
+            52,
+            57
+          ],
+          "issue": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "acting_part": 16,
+          "global_size": 44,
+          "price": "1/330",
+          "sizes_after": [
+            2,
+            2,
+            20,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "shorten_B_second",
+          "rank": 11,
+          "pair": [
+            53,
+            58
+          ],
+          "issue": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "acting_part": 20,
+          "global_size": 48,
+          "price": "1/456",
+          "sizes_after": [
+            2,
+            2,
+            24,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "finish_original_C",
+          "rank": 12,
+          "pair": [
+            59,
+            60
+          ],
+          "issue": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "acting_part": 24,
+          "global_size": 52,
+          "price": "1/598",
+          "sizes_after": [
+            2,
+            2,
+            24,
+            28
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "finish_original_C",
+          "rank": 13,
+          "pair": [
+            61,
+            62
+          ],
+          "issue": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "acting_part": 28,
+          "global_size": 56,
+          "price": "1/756",
+          "sizes_after": [
+            2,
+            2,
+            24,
+            32
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "release_F",
+          "rank": 14,
+          "pair": [
+            54,
+            55
+          ],
+          "issue": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ],
+          "acting_part": 32,
+          "global_size": 60,
+          "price": "1/930",
+          "sizes_after": [
+            2,
+            2,
+            6,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "first_double_F",
+          "rank": 15,
+          "pair": [
+            87,
+            88
+          ],
+          "issue": [
+            93,
+            94,
+            95,
+            96,
+            97,
+            98
+          ],
+          "acting_part": 6,
+          "global_size": 64,
+          "price": "1/160",
+          "sizes_after": [
+            2,
+            2,
+            10,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "second_double_in_issue",
+          "rank": 16,
+          "pair": [
+            93,
+            94
+          ],
+          "issue": [
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "acting_part": 10,
+          "global_size": 68,
+          "price": "1/306",
+          "sizes_after": [
+            2,
+            2,
+            14,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "cross_original_with_later_issue",
+          "rank": 17,
+          "pair": [
+            89,
+            99
+          ],
+          "issue": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "acting_part": 14,
+          "global_size": 72,
+          "price": "1/468",
+          "sizes_after": [
+            2,
+            2,
+            18,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "release_after_issue_double",
+          "rank": 18,
+          "pair": [
+            90,
+            91
+          ],
+          "issue": [
+            111,
+            112,
+            113,
+            114,
+            115,
+            116
+          ],
+          "acting_part": 18,
+          "global_size": 76,
+          "price": "1/646",
+          "sizes_after": [
+            2,
+            2,
+            6,
+            16,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "target_first_double",
+          "rank": 19,
+          "pair": [
+            111,
+            112
+          ],
+          "issue": [
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "acting_part": 6,
+          "global_size": 80,
+          "price": "1/200",
+          "sizes_after": [
+            2,
+            2,
+            10,
+            16,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "target_second_double",
+          "rank": 20,
+          "pair": [
+            113,
+            114
+          ],
+          "issue": [
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "acting_part": 10,
+          "global_size": 84,
+          "price": "1/378",
+          "sizes_after": [
+            2,
+            2,
+            14,
+            16,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "target",
+          "rank": 21,
+          "pair": [
+            117,
+            123
+          ],
+          "issue": [
+            129,
+            130,
+            131,
+            132,
+            133,
+            134
+          ],
+          "acting_part": 14,
+          "global_size": 88,
+          "price": "1/572",
+          "sizes_after": [
+            2,
+            2,
+            2,
+            16,
+            16,
+            24,
+            30
+          ],
+          "lost_meetings": 20
+        }
+      ],
+      "named_family_price": "1/58336682931265918538843859375",
+      "named_global_price": "1/40496949928328756640428851200000",
+      "family": [
+        [
+          10,
+          16,
+          18,
+          "1/135"
+        ],
+        [
+          11,
+          20,
+          22,
+          "1/209"
+        ],
+        [
+          12,
+          24,
+          26,
+          "1/299"
+        ],
+        [
+          13,
+          28,
+          30,
+          "1/405"
+        ],
+        [
+          14,
+          32,
+          34,
+          "1/527"
+        ],
+        [
+          15,
+          6,
+          38,
+          "1/95"
+        ],
+        [
+          16,
+          10,
+          42,
+          "1/189"
+        ],
+        [
+          17,
+          14,
+          46,
+          "1/299"
+        ],
+        [
+          18,
+          18,
+          50,
+          "1/425"
+        ],
+        [
+          19,
+          6,
+          54,
+          "1/135"
+        ],
+        [
+          20,
+          10,
+          58,
+          "1/261"
+        ],
+        [
+          21,
+          14,
+          62,
+          "1/403"
+        ]
+      ],
+      "spent_C_at": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "rivals": [
+        {
+          "rival": [
+            45,
+            50
+          ],
+          "source_watch": "offered",
+          "entry_full_odd_at_fixed_exterior": true,
+          "target_before": "offered",
+          "target_after": "offered",
+          "outcome": "restored"
+        },
+        {
+          "rival": [
+            46,
+            51
+          ],
+          "source_watch": "refused",
+          "entry_full_odd_at_fixed_exterior": false,
+          "target_before": "offered",
+          "target_after": "refused",
+          "outcome": "no restoration"
+        }
+      ],
+      "mode": "issue_double",
+      "F_rank": 14,
+      "F_names": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "U_rank": 18,
+      "U_names": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116
+      ],
+      "physical_multiplicity": 52488000,
+      "F_family_local_sequence_mass": "64/14379365",
+      "source_family_sequence_after_F": "64/39504338965"
+    },
+    {
+      "source": 9,
+      "target": 20,
+      "source_watch": [
+        43,
+        47
+      ],
+      "target_watch": [
+        103,
+        112
+      ],
+      "actual_types": [
+        [
+          [
+            43,
+            44
+          ],
+          [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ]
+        ],
+        [
+          [
+            103,
+            104
+          ],
+          [
+            111,
+            112,
+            113,
+            114,
+            115,
+            116
+          ],
+          [
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ]
+        ]
+      ],
+      "tape": [
+        {
+          "tag": "seed",
+          "rank": 1,
+          "pair": [
+            1,
+            2
+          ],
+          "issue": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "acting_part": 8,
+          "global_size": 8,
+          "price": "1/28",
+          "sizes_after": [
+            12
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "seed",
+          "rank": 2,
+          "pair": [
+            3,
+            9
+          ],
+          "issue": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "acting_part": 12,
+          "global_size": 12,
+          "price": "1/66",
+          "sizes_after": [
+            16
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "seed",
+          "rank": 3,
+          "pair": [
+            4,
+            10
+          ],
+          "issue": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "acting_part": 16,
+          "global_size": 16,
+          "price": "1/120",
+          "sizes_after": [
+            20
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "seed",
+          "rank": 4,
+          "pair": [
+            5,
+            11
+          ],
+          "issue": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "acting_part": 20,
+          "global_size": 20,
+          "price": "1/190",
+          "sizes_after": [
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "seed",
+          "rank": 5,
+          "pair": [
+            6,
+            12
+          ],
+          "issue": [
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "acting_part": 24,
+          "global_size": 24,
+          "price": "1/276",
+          "sizes_after": [
+            2,
+            2,
+            24
+          ],
+          "lost_meetings": 76
+        },
+        {
+          "tag": "seed",
+          "rank": 6,
+          "pair": [
+            7,
+            8
+          ],
+          "issue": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "acting_part": 2,
+          "global_size": 28,
+          "price": "1/14",
+          "sizes_after": [
+            2,
+            6,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "A",
+          "rank": 7,
+          "pair": [
+            39,
+            40
+          ],
+          "issue": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "acting_part": 6,
+          "global_size": 32,
+          "price": "1/80",
+          "sizes_after": [
+            2,
+            10,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "B",
+          "rank": 8,
+          "pair": [
+            41,
+            42
+          ],
+          "issue": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "acting_part": 10,
+          "global_size": 36,
+          "price": "1/162",
+          "sizes_after": [
+            2,
+            14,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "J",
+          "rank": 9,
+          "pair": [
+            45,
+            51
+          ],
+          "issue": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "acting_part": 14,
+          "global_size": 40,
+          "price": "1/260",
+          "sizes_after": [
+            2,
+            2,
+            16,
+            24
+          ],
+          "lost_meetings": 20
+        },
+        {
+          "tag": "shorten_B_first",
+          "rank": 10,
+          "pair": [
+            52,
+            57
+          ],
+          "issue": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "acting_part": 16,
+          "global_size": 44,
+          "price": "1/330",
+          "sizes_after": [
+            2,
+            2,
+            20,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "shorten_B_second",
+          "rank": 11,
+          "pair": [
+            53,
+            58
+          ],
+          "issue": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "acting_part": 20,
+          "global_size": 48,
+          "price": "1/456",
+          "sizes_after": [
+            2,
+            2,
+            24,
+            24
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "finish_original_C",
+          "rank": 12,
+          "pair": [
+            59,
+            60
+          ],
+          "issue": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "acting_part": 24,
+          "global_size": 52,
+          "price": "1/598",
+          "sizes_after": [
+            2,
+            2,
+            24,
+            28
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "finish_original_C",
+          "rank": 13,
+          "pair": [
+            61,
+            62
+          ],
+          "issue": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "acting_part": 28,
+          "global_size": 56,
+          "price": "1/756",
+          "sizes_after": [
+            2,
+            2,
+            24,
+            32
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "release_F",
+          "rank": 14,
+          "pair": [
+            54,
+            55
+          ],
+          "issue": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ],
+          "acting_part": 32,
+          "global_size": 60,
+          "price": "1/930",
+          "sizes_after": [
+            2,
+            2,
+            6,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "first_double_F",
+          "rank": 15,
+          "pair": [
+            87,
+            88
+          ],
+          "issue": [
+            93,
+            94,
+            95,
+            96,
+            97,
+            98
+          ],
+          "acting_part": 6,
+          "global_size": 64,
+          "price": "1/160",
+          "sizes_after": [
+            2,
+            2,
+            10,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "second_disjoint_double_F",
+          "rank": 16,
+          "pair": [
+            89,
+            90
+          ],
+          "issue": [
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "acting_part": 10,
+          "global_size": 68,
+          "price": "1/306",
+          "sizes_after": [
+            2,
+            2,
+            14,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "different_intermediate_loss",
+          "rank": 17,
+          "pair": [
+            91,
+            93
+          ],
+          "issue": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "acting_part": 14,
+          "global_size": 72,
+          "price": "1/468",
+          "sizes_after": [
+            2,
+            2,
+            6,
+            12,
+            24,
+            30
+          ],
+          "lost_meetings": 36
+        },
+        {
+          "tag": "target_first_double",
+          "rank": 18,
+          "pair": [
+            99,
+            100
+          ],
+          "issue": [
+            111,
+            112,
+            113,
+            114,
+            115,
+            116
+          ],
+          "acting_part": 6,
+          "global_size": 76,
+          "price": "1/190",
+          "sizes_after": [
+            2,
+            2,
+            10,
+            12,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "target_second_double",
+          "rank": 19,
+          "pair": [
+            101,
+            102
+          ],
+          "issue": [
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "acting_part": 10,
+          "global_size": 80,
+          "price": "1/360",
+          "sizes_after": [
+            2,
+            2,
+            12,
+            14,
+            24,
+            30
+          ],
+          "lost_meetings": 0
+        },
+        {
+          "tag": "target",
+          "rank": 20,
+          "pair": [
+            111,
+            117
+          ],
+          "issue": [
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "acting_part": 14,
+          "global_size": 84,
+          "price": "1/546",
+          "sizes_after": [
+            2,
+            2,
+            2,
+            12,
+            16,
+            24,
+            30
+          ],
+          "lost_meetings": 20
+        }
+      ],
+      "named_family_price": "1/110695793038455253394390625",
+      "named_global_price": "1/54140307390813845775974400000",
+      "family": [
+        [
+          10,
+          16,
+          18,
+          "1/135"
+        ],
+        [
+          11,
+          20,
+          22,
+          "1/209"
+        ],
+        [
+          12,
+          24,
+          26,
+          "1/299"
+        ],
+        [
+          13,
+          28,
+          30,
+          "1/405"
+        ],
+        [
+          14,
+          32,
+          34,
+          "1/527"
+        ],
+        [
+          15,
+          6,
+          38,
+          "1/95"
+        ],
+        [
+          16,
+          10,
+          42,
+          "1/189"
+        ],
+        [
+          17,
+          14,
+          46,
+          "1/299"
+        ],
+        [
+          18,
+          6,
+          50,
+          "1/125"
+        ],
+        [
+          19,
+          10,
+          54,
+          "1/243"
+        ],
+        [
+          20,
+          14,
+          58,
+          "1/377"
+        ]
+      ],
+      "spent_C_at": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "rivals": [
+        {
+          "rival": [
+            45,
+            50
+          ],
+          "source_watch": "offered",
+          "middle_watch_before": "offered",
+          "entry_full_odd_at_fixed_exterior": true,
+          "middle_watch_after": "offered",
+          "target_before": "offered",
+          "target_after": "offered",
+          "outcome": "restored"
+        },
+        {
+          "rival": [
+            46,
+            51
+          ],
+          "source_watch": "refused",
+          "middle_watch_before": "offered",
+          "entry_full_odd_at_fixed_exterior": false,
+          "middle_watch_after": "refused",
+          "target_before": "offered",
+          "target_after": "refused",
+          "outcome": "no restoration"
+        }
+      ],
+      "mode": "different_loss",
+      "F_rank": 14,
+      "F_names": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "U_rank": 17,
+      "U_names": [
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "physical_multiplicity": 6998400,
+      "F_family_local_sequence_mass": "128/845845",
+      "source_family_sequence_after_F": "128/1124411925"
+    }
+  ]
+}

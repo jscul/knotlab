@@ -27,6 +27,8 @@ The [information estimate](information/proof.md) uses an exponent of about 0.304
 
 **Scaffolds:** The uniform eligible first name then uniform legal partner drawing and the single legal replacement control. The two exterior groups are a chosen check. Neither the required growth on survival nor the information bound prescribes any future payments.
 
+**Basket:** Follow-up review of FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2. Neither prices the repeated renewal of a loss. Taken: B479, to test all earlier alternatives during bounded waits.
+
 ## Final report as sent
 
 2026-12-15 05:51 PST

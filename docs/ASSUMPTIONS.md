@@ -663,6 +663,7 @@ evidence: results and their status come from the records each entry links.
 | [A605](#a605--testing-whether-the-earlier-separation-is-needed-after-intervening-growth) | Testing whether the earlier separation is needed after intervening growth | scaffold | Assumed |
 | [A606](#a606--counting-earlier-causes-of-the-same-lost-meeting) | Counting earlier causes of the same lost meeting | scaffold | Assumed |
 | [A607](#a607--keepers-of-a-lost-meeting-in-a-free-history) | Keepers of a lost meeting in a free history | scaffold | Assumed |
+| [A608](#a608--changing-a-cause-after-its-outputs-are-spent) | Changing a cause after its outputs are spent | scaffold | Assumed |
 
 ## Entries
 
@@ -10754,6 +10755,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** We choose the finite preparations, watches, positions within new groups, legal rivals, terminal event, size bound and weighting. In a trial we count all competing draws in its entire family. We observe all actual families on the free history. No selection of a favorable payment enters the law. The auxiliary waiting times in the proof preserve the distribution of birth order.
 - **Challenge.** Change the weighting, remove the size bound, replace an earlier payer instead of omitting its birth, require its entire issue to be spent, or follow a single earlier loss instead of taking the largest count.
 - **History.**
+  - 2026-12-14 · [What survives the use of its causes?](../research/AFTER-USE-20261214-001/decision.md). When a payment’s six have all been used, withholding it leaves missing inputs. A rival from its own part can keep the uses legal. With distinct extra inputs for these rivals the maximum has the same order as under omission, even though the two comparisons apply to different histories.
   - 2026-12-14 · [How much history one loss needs](../research/PASS-THE-ODDS-20261214-001/decision.md). For each fixed B of at least 14 the largest count by birth n has order log n divided by log log n almost surely. The mechanism can pass a one-bit answer through repeated replacements. A specified endless repetition under this drawing has probability zero.
 
 ### A607 · Keepers of a lost meeting in a free history
@@ -10766,3 +10768,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Lift the 40-birth window, sample every loss, run longer histories, withhold single inside births instead of whole growth, or price a two-keeper loss exactly instead of sampling.
 - **History.**
   - 2026-12-14 · [Does free growth set up joint control by itself?](../research/UNAIDED-CONTROL-20261214-001/decision.md) Adopted; referee pending.
+
+### A608 · Changing a cause after its outputs are spent
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep A602 and A606's eight-name rule and draw an eligible distinction uniformly, then a legal partner uniformly. To test an earlier cause after using its six outputs, substitute one legal payment in its own part. Retain every later physical input and its order, matching issued names by birth and slot. Watch the same meeting of survivors through the final payment. For the sharper bound require distinct extra inputs for the rivals and count earlier parts of bounded size. Each earlier payment counts once.
+- **Why.** Withholding a payment whose outputs are used leaves required inputs missing. Replacing it can test how its effect differs from an actual alternative while preserving every subsequent use. Different rivals can answer different questions.
+- **Rests on it.** The named supplier choices, private settings, histories sharing one paid answer, watches and assignments of older substitutes are chosen. The two-draw observation requires no marked group after preparation. Its service condition separates opportunity from loss. The repeated histories supply the actions to look for. Free growth receives no selection of favorable actions. The probability calculations charge all competing draws. Auxiliary waiting times leave the order distribution unchanged.
+- **Challenge.** Try other rivals or insist on every legal rival. Change who may be used in preparing the four settings. Remove the requirement of different extra names, the bound on part size, the timing of the first two payments or the chosen drawing. Follow a single starting loss rather than taking the maximum over beginnings.
+- **History.**
+  - 2026-12-14 · [What survives the use of its causes?](../research/AFTER-USE-20261214-001/decision.md). Replacing either earlier payment can restore the same later meeting after all twelve outputs have been used. The nearer separation also has a shortcut. Four predictive chances can differ in the surroundings after the same answer. In a different construction one bit suffices at each renewal. Different extra inputs give the same order of maximum as A606. With arbitrary reuse an upper bound grows logarithmically.

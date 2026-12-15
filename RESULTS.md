@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**807 current results** and 5 superseded ones, from 972 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**814 current results** and 5 superseded ones, from 973 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 368 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 375 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 972 epics with their closures
+- [Epics](#epics): all 973 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -979,6 +979,27 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-13 · Erasing two possible causes in one outside payment** (`SMALL-RETURNS-20261213-001-D006`).
   The same later loss can need each of two earlier losses under separate single omissions. A payment outside the prepared ten can defeat both single omissions while preserving actual local permissions and the restoration on a joint omission.
   [proof P001](proofs/SMALL-RETURNS-20261213-001Q/SMALL-RETURNS-20261213-001Q-P001_omissions/proof.md), [epic closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md)
+- **2026-12-14 · Extinction for losses separating the final pair after four singles** (`AFTER-RESET-20261214-001-D001`).
+  Each physical loss has at most one later child of the same kind and these lines die out almost surely even without using the parent issue. If spent completely before each child, the probability of depth d is at most (5/12)^d.
+  [proof P001](proofs/AFTER-RESET-20261214-001P/AFTER-RESET-20261214-001P-P001_fourth/proof.md), [epic closure](proofs/AFTER-RESET-20261214-001Z/AFTER-RESET-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · One earlier double reopens branching** (`AFTER-RESET-20261214-001-D002`).
+  There are arbitrarily many separate genuine successors on chosen finite continuations. One physical 33-payment control restores two using the same rival.
+  [proof P001](proofs/AFTER-RESET-20261214-001P/AFTER-RESET-20261214-001P-P001_fourth/proof.md), [epic closure](proofs/AFTER-RESET-20261214-001Z/AFTER-RESET-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Names remaining able to meet outside after three doubles** (`AFTER-RESET-20261214-001-D003`).
+  At least six family members can still meet a free name. Six is attained on the specified physical comparison.
+  [proof P001](proofs/AFTER-RESET-20261214-001P/AFTER-RESET-20261214-001P-P001_fourth/proof.md), [epic closure](proofs/AFTER-RESET-20261214-001Z/AFTER-RESET-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · The price of the first separate younger sixes under three competing explanations** (`AFTER-RESET-20261214-001-D004`).
+  The mean number of disjoint first mixed even issues with odd admission under any of the three changes is below 0.988. All waits and simultaneous first arrivals are included.
+  [proof P001](proofs/AFTER-RESET-20261214-001C/AFTER-RESET-20261214-001C-P001_younger/proof.md), [epic closure](proofs/AFTER-RESET-20261214-001Z/AFTER-RESET-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Different odds of a whole retirement after the old mark disappears** (`AFTER-RESET-20261214-001-D005`).
+  The chance of a new independent mixed even six differs by more than 146 millionths under unrestricted draws. The score only examines the new local part.
+  [proof P001](proofs/AFTER-RESET-20261214-001S/AFTER-RESET-20261214-001S-P001_successor/proof.md), [epic closure](proofs/AFTER-RESET-20261214-001Z/AFTER-RESET-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Repeatedly different predictions of a mark-free later outcome** (`AFTER-RESET-20261214-001-D006`).
+  For every finite k a common unmarked local present with k different next retirement laws recurs infinitely often almost surely. At each generation from four onwards the actual role gives positive information about the new unmarked part.
+  [proof P001](proofs/AFTER-RESET-20261214-001S/AFTER-RESET-20261214-001S-P001_successor/proof.md), [epic closure](proofs/AFTER-RESET-20261214-001Z/AFTER-RESET-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Two early checks of the first disjoint opportunities** (`AFTER-RESET-20261214-001-D007`).
+  The mean early counts at services three and four are 24/455 and 1888/23205, including intact repeats at four. A separate certificate gives a strict full upper with only the first three services.
+  [proof P001](proofs/AFTER-RESET-20261214-001V/AFTER-RESET-20261214-001V-P001_checks/proof.md), [epic closure](proofs/AFTER-RESET-20261214-001Z/AFTER-RESET-20261214-001Z-P001_synthesis/proof.md)
 - **2026-12-14 · All changes of cause through twenty have a common decreasing bound** (`AFTER-TWENTY-20261214-001-D001`).
   Across all acting sizes through twenty, the earlier 112 kinds and nine further marks above twenty, expected next causal price is at most 999/1000 of the current price. Almost surely an endless line would need a positive fraction of its visits through some finite size M to be unlisted kinds on 22 to M names.
   [proof P001](proofs/AFTER-TWENTY-20261214-001P/AFTER-TWENTY-20261214-001P-P001_next/proof.md), [epic closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md)
@@ -3517,6 +3538,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-13 | What can growth forget while keeping its permitted future? (`REMEMBER-CAUSES-20261213-001`) | [closure](proofs/REMEMBER-CAUSES-20261213-001Z/REMEMBER-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/REMEMBER-CAUSES-20261213-001/) |
 | 2026-12-13 | Can a usable cause replenish the next one? (`RENEW-CAUSES-20261213-001`) | [closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/RENEW-CAUSES-20261213-001/) |
 | 2026-12-13 | Can one cause continue through small prepared parts? (`SMALL-RETURNS-20261213-001`) | [closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md) | [folder](research/SMALL-RETURNS-20261213-001/) |
+| 2026-12-14 | Which losses can carry an earlier influence past a replacement? (`AFTER-RESET-20261214-001`) | [closure](proofs/AFTER-RESET-20261214-001Z/AFTER-RESET-20261214-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-RESET-20261214-001/) |
 | 2026-12-14 | Can a change of cause at twenty keep a loss alive? (`AFTER-TWENTY-20261214-001`) | [closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-TWENTY-20261214-001/) |
 | 2026-12-14 | What can survive the use of its causes? (`AFTER-USE-20261214-001`) | [closure](proofs/AFTER-USE-20261214-001Z/AFTER-USE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-USE-20261214-001/) |
 | 2026-12-14 | Can growth change the odds of its later uses? (`CHANGING-ODDS-20261214-001`) | [closure](proofs/CHANGING-ODDS-20261214-001Z/CHANGING-ODDS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/CHANGING-ODDS-20261214-001/) |

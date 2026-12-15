@@ -676,6 +676,7 @@ evidence: results and their status come from the records each entry links.
 | [A618](#a618--following-every-change-of-cause) | Following every change of cause | scaffold | Assumed |
 | [A619](#a619--repeating-through-a-newly-released-six) | Repeating through a newly released six | scaffold | Assumed |
 | [A620](#a620--keeping-both-parts-after-a-release) | Keeping both parts after a release | scaffold | Assumed |
+| [A621](#a621--keeping-triples-and-testing-two-earlier-changes) | Keeping triples and testing two earlier changes | scaffold | Assumed |
 
 ## Entries
 
@@ -10933,4 +10934,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Vary the required use of the earlier issue before the next fourth single, including removing that requirement entirely. The unrestricted estimates still specify which types of loss may follow each other. For information, record which earlier losses led to a fourth through fourths, after spending all earlier outputs. Forget their names and order. Compare detailed numbers at the same earlier ranks separately from the whole pattern of links. Designated preparations and histories are used for exact comparisons. The free drawings retain every competitor.
 - **Challenge.** Pay for departures of other triples by the actual probability of losing them. Test different openings in the released six or changes of which watch counts. Replace two earlier payments together under a separate test. Change the weighting or use literal omissions.
 - **History.**
+  - 2026-12-15 · [Can enough waiting triples leave to keep a cause going?](../research/KEEP-TRIPLES-20261215-001/decision.md). Even with every timing and both parts, these ways of continuing die out. An endless line would have to use other ways infinitely often. Two changes together can carry a new effect through complete replacement.
   - 2026-12-15 · [What can continue in both parts after a release?](../research/REMAINING-PART-20261215-001/decision.md). Both sides together die out under the earlier-use condition. Even without that condition, the number reached must grow slowly on these routes. The whole named present can hide every admissible clean arrangement at one size.
+
+### A621 · Keeping triples and testing two earlier changes
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep the eight-name law, the uniform choice of an eligible first name and then of a legal partner, and the single legal replacement test of A608. For forward survival count each physical loss once on the two-sided routes of A620. Include every timing and every competing payment. For information price the earlier causes at one free payment by their relative order and direct links. Also test first uses of the other side of an intact guard. Separately vary two earlier payments to disjoint spares on the common physical lists.
+- **Why.** An earlier choice could be carried by a group yet leave no change in what the group can do next. Replacing two earlier payments together can reveal a difference that each alone misses.
+- **Rests on it.** The survival estimate is restricted to the stated types of links. The coding estimate omits global ranks and named rival lists. In the paired comparisons the preparations, choice of interventions and private replacement schedules are supplied. The resulting unrestricted next use is charged at its full draw weight.
+- **Challenge.** Change which side pays first, allow other transfers in the new six, or test common free continuations and how quickly they erase a distinction. Change the drawing or withhold a payment literally.
+- **History.**
+  - 2026-12-15 · [Can enough waiting triples leave to keep a cause going?](../research/KEEP-TRIPLES-20261215-001/decision.md). With both parts and all timings the specified returns die out. The ordered account of earlier causes has bounded mean cost at a free draw. The paired comparison can pass through full replacement.

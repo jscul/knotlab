@@ -1,0 +1,9 @@
+# Test centered power sums at slowly increasing degree
+
+[Question](../plan/questions.md) · [Earlier independent signs](../../COUNT-DOUBLES-20261215-001/remote/proof.md) · [Square-size forecast](../../PRICE-A-CHANGE-20261215-001/return/sizes.md)
+
+Use the matched sign histories from separately grown sixes at an earlier rank \(b\), with the same size list through the observation rank \(n\). First hold \(b\) fixed and let \(n\) grow. Match every current part to its largest limiting descendant, assigning size zero at \(n\) to the remaining future parts. Test whether the expected sum of absolute differences of the squared sizes has the same order as the scalar forecast error. The whole future relation is for checking this estimate.
+
+For one flagged sign, center a function of the squared size at the target's known current size and use a derivative supported in a short interval. Check the other descendants and current parts before approximating this derivative by a polynomial. Price the remaining terms using the sum of absolute errors, not the full magnitudes of the powers. The recognized sign must survive the actual conditional fluctuation bound and all competing sizes. The anonymous observation contains only the prescribed rounded powers. Midpoints, the target's size and the past class may be used in the conditional information proof.
+
+Then test a growing \(b\) by making the size gap, approximation error, coefficient cost and flag probability explicit. Compare a direct polynomial approximation with an approximation after the change \(x=M(1-\cos t)/2\) in the square-size variable. Verify a quantitative implication for the number of powers if the constants permit it. Use independently obtained error bounds for powers measured from a later finite stretch. Stop at a verified rate or the first estimate that prevents one. This is a symbolic test, with no random census.

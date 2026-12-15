@@ -1,0 +1,11 @@
+# Can a fixed total keep causing changes in large parts?
+
+[Decision](decision.md) · [Instrument](instrument.md) · [Starting point](../LATER-PARTNERS-20261215-001/triple/general.md)
+
+A loss is an actual payment after which two surviving names that could meet no longer can. To count an influence, change one payment and leave the later history alone. Can those same names still meet? The changed payment must be legal, and the two histories must allow the meeting just before the target. We require that all six names issued at the earlier payment have been spent before that target. This is about what the alternatives would allow. No one choosing an alternative steers the actual drawing.
+
+The earlier argument could cover every wait after a specific preparation. It also controlled late losses of one special kind after any preparation. It left an important way to keep acting. A previous payment can fix a total inside a newly separate part. That part can grow and later lose another meeting. The [redeemed pair](private/redeem.md) shows that the acting size has no upper limit even if the earlier cause is fixed. The [untouched six](exterior/proof.md) shows how the next loss can matter in a different group.
+
+The [size calculation](private/weighted.md) prices those effects and all other direct ones. Its scope is every fixed source. The [return calculation](private/boundary.md) buys all changes of kind **once** before the next loss of the specified fourteen-name kind. To settle whether effects can keep renewing themselves, we would need to control arbitrarily many changes. More than one fresh copy on average at a common rank would suffice for positive survival. Finiteness of the mean through two links leaves that question open.
+
+Separately, can a later portion of freely grown history tell us increasingly much about the earlier one? A fixed list of powers of [limiting sizes](../LATER-PARTNERS-20261215-001/powers/noise.md) carries only bounded additional information once we know all the earlier part sizes. Now a list growing arbitrarily slowly suffices for [unbounded additional information](finite/slow.md), and [finite later payments](finite/payments.md) suffice to measure it. Many independently growing parts contribute. This test never requires that one loss keep producing another.

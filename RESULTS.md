@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1298 current results** and 5 superseded ones, from 1006 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1317 current results** and 5 superseded ones, from 1007 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 859 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 878 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1006 epics with their closures
+- [Epics](#epics): all 1007 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1586,6 +1586,63 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · The missing comparison concerns fast alternation** (`FIRST-USE-20261215-001-D014`).
   Neither a late fully spent return nor a succession limited to first-U and fresh openings can alone sustain the specified line. Short or earlier-source transfers alternating with other causes remain outside a joint proof.
   [proof P001](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Price of all direct consequences** (`FORCED-TOTAL-20261215-001-D001`).
+  Their expected sum of paying sizes to the power 8/5 is finite even with a factor exp(t/2000) in rate-one initiation time. The estimate covers alternatives selected in hindsight.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001P/FORCED-TOTAL-20261215-001P-P001_private/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two usable outside inputs** (`FORCED-TOTAL-20261215-001-D002`).
+  The two proposals together need at least two usable names outside each represented piece. This gives a lower rate for merging pieces on all live large parts.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001P/FORCED-TOTAL-20261215-001P-P001_private/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Costs after division** (`FORCED-TOTAL-20261215-001-D003`).
+  One original piece can appear in at most one part with multiple represented pieces. A quadratic reserve on the number of represented pieces suffices across divisions.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001P/FORCED-TOTAL-20261215-001P-P001_private/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Size on fixing a factor** (`FORCED-TOTAL-20261215-001-D004`).
+  The mean size to the power 18/5 delivered at fixation is uniformly bounded. The estimate also pays the terminal loss at power 8/5 through every restart.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001P/FORCED-TOTAL-20261215-001P-P001_private/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Unbounded waits at a four-input opening** (`FORCED-TOTAL-20261215-001-D005`).
+  A size threshold and a separate estimate for remaining groups of four retain the cheaper original opening price at the increased reward.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001P/FORCED-TOTAL-20261215-001P-P001_private/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Unrestricted intermediate before the next fourteen** (`FORCED-TOTAL-20261215-001-D006`).
+  Their combined mean is finite and the contribution strictly after rank n tends to zero at an explicit rate. No subunit mean or bound uniform in path length follows.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001P/FORCED-TOTAL-20261215-001P-P001_private/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Unbounded intermediate size without a shortcut** (`FORCED-TOTAL-20261215-001-D007`).
+  Every intermediate size 14+4m is possible at positive finite weight. No single change before that intermediate can save the final watched meeting on the specified route.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001P/FORCED-TOTAL-20261215-001P-P001_private/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Filtering one earlier six** (`FORCED-TOTAL-20261215-001-D008`).
+  Thirty save the intermediate watch and 25 also save the original watch and none saves a terminal meeting.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001P/FORCED-TOTAL-20261215-001P-P001_private/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The short control spends inputs without transferring the second effect** (`FORCED-TOTAL-20261215-001-D009`).
+  Of the 90 middle replacements, 65 finish with every terminal meeting lost and 25 miss an input.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001P/FORCED-TOTAL-20261215-001P-P001_private/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A growing number of sums of powers** (`FORCED-TOTAL-20261215-001-D010`).
+  Any deterministically diverging budget allows unbounded additional information about the earlier relation. A logarithmic number of bits per sum suffices.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001S/FORCED-TOTAL-20261215-001S-P001_finite/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Matched square error** (`FORCED-TOTAL-20261215-001-D011`).
+  Expected total absolute displacement of the squares and the sum over all secondary squares are together of order at most n raised to minus half the growth exponent.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001S/FORCED-TOTAL-20261215-001S-P001_finite/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Finite anonymous payment record** (`FORCED-TOTAL-20261215-001-D012`).
+  A window of (8+4m) to the sixth power payments suffices to approximate any fixed powers to within inverse n with probability tending to one. No earlier marks enter the window.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001S/FORCED-TOTAL-20261215-001S-P001_finite/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Retrieving the displacement of one earlier size** (`FORCED-TOTAL-20261215-001-D013`).
+  Polynomial approximation of the derivative of an interval test bounds leakage by the matched square error. This yields a power lower bound in the number of used sums.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001S/FORCED-TOTAL-20261215-001S-P001_finite/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Transfer to an untouched six** (`FORCED-TOTAL-20261215-001-D014`).
+  Each changed representative preserves its own and the next named meeting. The six on which the last fourteen forms was not used by the middle payment.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001C/FORCED-TOTAL-20261215-001C-P001_exterior/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The timing of the surplus comparison** (`FORCED-TOTAL-20261215-001-D015`).
+  The shorter history allows the original rival to save the final meeting. Another comparison still works after the first exterior payment and fails after the remaining controls.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001C/FORCED-TOTAL-20261215-001C-P001_exterior/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · No shortcut through an earlier actual loss** (`FORCED-TOTAL-20261215-001-D016`).
+  No earlier loss restores the final meeting even with the spending condition waived. Three earlier loss-free rows have bypasses if unused issues are permitted.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001C/FORCED-TOTAL-20261215-001C-P001_exterior/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Finite precision and anonymous readout** (`FORCED-TOTAL-20261215-001-D017`).
+  The matched displacement and rounding bounds survive a complete charge for observation failure and conditional sign errors.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001V/FORCED-TOTAL-20261215-001V-P001_audit/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Physical controls on the two routes** (`FORCED-TOTAL-20261215-001-D018`).
+  Independent checks distinguish legal restorations from missing names, premature losses and refused payments.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001V/FORCED-TOTAL-20261215-001V-P001_audit/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A bound for a fixed number of links** (`FORCED-TOTAL-20261215-001-D019`).
+  The cost of another arbitrary change brings three further powers of the paying size into the estimate. The argument cannot be iterated at unchanged cost.
+  [proof P001](proofs/FORCED-TOTAL-20261215-001V/FORCED-TOTAL-20261215-001V-P001_audit/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · The intervening release is necessary** (`FRESH-RETURNS-20261215-001-D001`).
   Every path from the earlier cause to the fresh third loss on the represented histories goes through that release. The same rival of the release can save its own watch and the final one after all its outputs have paid.
   [proof P001](proofs/FRESH-RETURNS-20261215-001P/FRESH-RETURNS-20261215-001P-P001_copies/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
@@ -5024,6 +5081,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can a cause stay alive on a part chosen as growth happens? (`CHOOSE-A-PART-20261215-001`) | [closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHOOSE-A-PART-20261215-001/) |
 | 2026-12-15 | How often must a continuing cause return to small parts? (`COUNT-DOUBLES-20261215-001`) | [closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/COUNT-DOUBLES-20261215-001/) |
 | 2026-12-15 | Can a first use of the six keep an earlier effect alive? (`FIRST-USE-20261215-001`) | [closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FIRST-USE-20261215-001/) |
+| 2026-12-15 | Can a fixed total keep causing changes in large parts? (`FORCED-TOTAL-20261215-001`) | [closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FORCED-TOTAL-20261215-001/) |
 | 2026-12-15 | Can many releases produce many fresh causes? (`FRESH-RETURNS-20261215-001`) | [closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FRESH-RETURNS-20261215-001/) |
 | 2026-12-15 | How many parts would a surviving cause need to keep open? (`KEEP-SEVERAL-20261215-001`) | [closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-SEVERAL-20261215-001/) |
 | 2026-12-15 | Can an endless succession stay with one physical block? (`KEEP-THE-BLOCK-20261215-001`) | [closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-THE-BLOCK-20261215-001/) |

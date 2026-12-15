@@ -6,6 +6,8 @@
 
 Working paper 1.0 · 15 December 2026 · 12 pages
 
+[Version 1.0](https://doi.org/10.5281/zenodo.25248861) · [All versions](https://doi.org/10.5281/zenodo.25248860)
+
 [Read the paper](what_survives_complete_replacement.pdf) · [LaTeX source](what_survives_complete_replacement.tex) · [Run the example](replay.py) · [Citation](CITATION.cff)
 
 **If every distinction you saw has disappeared, what can you learn from

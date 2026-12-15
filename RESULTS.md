@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**788 current results** and 5 superseded ones, from 966 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**794 current results** and 5 superseded ones, from 967 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 349 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 355 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 966 epics with their closures
+- [Epics](#epics): all 967 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1024,6 +1024,24 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · A paid two-copy return with an unconditional mean below one** (`OFFERED-RETURNS-20261214-001-D005`).
   Two distinct reached copies can occur with every daughter unused, but the mean at that service count is below 0.388733. Increasing the number of sixes makes nearly every pair a matching proposal without providing a positive survival certificate.
   [proof P001](proofs/OFFERED-RETURNS-20261214-001Q/OFFERED-RETURNS-20261214-001Q-P001_witness/proof.md), [epic closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Largest number of earlier causes of one lost meeting under free growth** (`PASS-THE-ODDS-20261214-001-D001`).
+  Almost surely the largest number of individual causes of one loss through birth n, counting earlier payments in parts of size at most a fixed B of at least 14, has order log n divided by log log n. A single parity possibility can carry this dependence through repeated complete replacement of its six names.
+  [proof P001](proofs/PASS-THE-ODDS-20261214-001P/PASS-THE-ODDS-20261214-001P-P001_transfer/proof.md), [epic closure](proofs/PASS-THE-ODDS-20261214-001Z/PASS-THE-ODDS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · One parity possibility and complete replacement of its six names** (`PASS-THE-ODDS-20261214-001-D002`).
+  Omitting any earlier crossing restores the same later meeting after replacing all six carriers and leaving each crossing’s six unused. This route dies out almost surely.
+  [proof P001](proofs/PASS-THE-ODDS-20261214-001P/PASS-THE-ODDS-20261214-001P-P001_transfer/proof.md), [epic closure](proofs/PASS-THE-ODDS-20261214-001Z/PASS-THE-ODDS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Separation on a matched use of fresh results** (`PASS-THE-ODDS-20261214-001-D003`).
+  The chances differ even though the following six exchanges with the intact older six in all 114 strict classes. With the original condition retired, crossing two fresh results separates with conditional draw mass zero versus 2/3519.
+  [proof P001](proofs/PASS-THE-ODDS-20261214-001P/PASS-THE-ODDS-20261214-001P-P001_transfer/proof.md), [epic closure](proofs/PASS-THE-ODDS-20261214-001Z/PASS-THE-ODDS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · All openings before the five intervening payments** (`PASS-THE-ODDS-20261214-001-D004`).
+  All six successful openings out of 1,540 give the second separation. The older comparison saves the watch.
+  [proof P001](proofs/PASS-THE-ODDS-20261214-001S/PASS-THE-ODDS-20261214-001S-P001_alternatives/proof.md), [epic closure](proofs/PASS-THE-ODDS-20261214-001Z/PASS-THE-ODDS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A shared permission after replacing 76 old names** (`PASS-THE-ODDS-20261214-001-D005`).
+  After all 76 original names are replaced, one chosen meeting survives either single change but fails under both. Using it separates the private contributions from the exterior, which has the same future law in every successful setting.
+  [proof P001](proofs/PASS-THE-ODDS-20261214-001C/PASS-THE-ODDS-20261214-001C-P001_collective/proof.md), [epic closure](proofs/PASS-THE-ODDS-20261214-001Z/PASS-THE-ODDS-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A new loss after the shared permission is used** (`PASS-THE-ODDS-20261214-001-D006`).
+  Those 72 have probability 2/87 on the next global draw. A changed earlier payment can keep the same watched meeting, and an older name can also cause its loss.
+  [proof P001](proofs/PASS-THE-ODDS-20261214-001V/PASS-THE-ODDS-20261214-001V-P001_review/proof.md), [epic closure](proofs/PASS-THE-ODDS-20261214-001Z/PASS-THE-ODDS-20261214-001Z-P001_synthesis/proof.md)
 - **2026-12-14 · An endless line would need repeated exceptions above twenty-two** (`PAYING-TWENTY-TWO-20261214-001-D001`).
   The expected sum of prices of direct successors in this class is at most 999/1000 of the starting price. Almost surely an endless line must repeatedly use uncovered losses from 24 through some finite but unknown upper size.
   [proof P001](proofs/PAYING-TWENTY-TWO-20261214-001P/PAYING-TWENTY-TWO-20261214-001P-P001_general/proof.md), [epic closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md)
@@ -3468,6 +3486,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Does a condition grow when births keep landing inside it? (`GROW-INSIDE-20261214-001`) | — | [folder](research/GROW-INSIDE-20261214-001/) |
 | 2026-12-14 | Is a change kept or healed when everything built from its six is withheld too? (`KEPT-CHANGES-20261214-001`) | — | [folder](research/KEPT-CHANGES-20261214-001/) |
 | 2026-12-14 | Can one loss keep making new causes under unrestricted growth? (`OFFERED-RETURNS-20261214-001`) | [closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/OFFERED-RETURNS-20261214-001/) |
+| 2026-12-14 | Can growth pass on its influence over the odds? (`PASS-THE-ODDS-20261214-001`) | [closure](proofs/PASS-THE-ODDS-20261214-001Z/PASS-THE-ODDS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PASS-THE-ODDS-20261214-001/) |
 | 2026-12-14 | Can a loss carry its cause through any number of further births? (`PAYING-TWENTY-TWO-20261214-001`) | [closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PAYING-TWENTY-TWO-20261214-001/) |
 | 2026-12-14 | Can a product help determine its own later use? (`PRODUCTIVE-CHOICES-20261214-001`) | [closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PRODUCTIVE-CHOICES-20261214-001/) |
 | 2026-12-14 | Can one use make the next use consequential? (`RENEWED-USE-20261214-001`) | [closure](proofs/RENEWED-USE-20261214-001Z/RENEWED-USE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/RENEWED-USE-20261214-001/) |

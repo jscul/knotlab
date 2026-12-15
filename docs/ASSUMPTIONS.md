@@ -656,6 +656,7 @@ evidence: results and their status come from the records each entry links.
 | [A598](#a598--closed-sets-as-the-unit-of-a-kind-of-relation) | Closed sets as the unit of a kind of relation | scaffold | Under challenge |
 | [A599](#a599--what-a-product-decides-about-its-own-use) | What a product decides about its own use | scaffold | Assumed |
 | [A600](#a600--matched-histories-as-the-test-of-whether-a-product-organizes-its-later-use) | Matched histories as the test of whether a product organizes its later use | scaffold | Assumed |
+| [A601](#a601--a-built-order-for-a-permission-that-needs-k-contributions) | A built order for a permission that needs k contributions | scaffold | Assumed |
 
 ## Entries
 
@@ -10677,3 +10678,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Look for a joint effect weaker than a matching pattern: in the readings rather than in legality, in which sets of disjoint pairs are payable together, or in when factors withdraw. Vary the contributions by different numbers of births. Run the same test on a changed form of law with this one as control.
 - **History.**
   - 2026-12-14 · [Can growth organize its own increasing complexity under the existing law?](../research/SELF-ORGANIZE-20261214-001/decision.md) Adopted. Refereed (R1): the study's draft locality proofs refuted by witnesses; joint control shown on a chosen order; no matching pattern proved by the referee.
+
+### A601 · A built order for a permission that needs k contributions
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep the eight-name law. Issue k untouched sixes from the seed by paying (1, 2), (3, 4), (5, 6) and keeping 7 and 8 unpaid, expanding sixes oldest first (pay their first two pairs, keep their last two names) until there are k. Grow each two ways by two births inside it, (u1, u2) then (u3, u4) or (u1, u2) then (u3, v1), with names matched. Join the contributions' last two names in a cycle, narrow every join six but one by four births inside it, make three births inside the last, and test the pair of its last name with the first name of its second child, in all 2^k histories. Read "needs k contributions" as: no contribution can be dropped from a rule that answers correctly on all of them.
+- **Why.** It is the smallest generalization of the referee's two-contribution witness of the previous study, and it isolates the contributions' inside histories while every later birth and every unpaid name is shared.
+- **Rests on it.** [Can one later permission need three contributions?](../research/THREE-INPUTS-20261214-001/decision.md). The result for this family holds for every k (the referee's proof); the existence of such permissions is about the law, the tapes being legal orders. How often free growth makes them is not known.
+- **Challenge.** Find orders that free growth makes with a stated rate; vary the variation (three or more births inside), the joins and the narrowing; look for rules deeper than an "and" of two "or"s, or orders built on a paid jointly permitted birth.
+- **History.**
+  - 2026-12-14 · [Can one later permission need three contributions?](../research/THREE-INPUTS-20261214-001/decision.md) Adopted; refereed (R1), confirmed with fixes and proved for every k.

@@ -679,6 +679,7 @@ evidence: results and their status come from the records each entry links.
 | [A621](#a621--keeping-triples-and-testing-two-earlier-changes) | Keeping triples and testing two earlier changes | scaffold | Assumed |
 | [A622](#a622--both-first-uses-and-the-information-in-one-free-history) | Both first uses and the information in one free history | scaffold | Assumed |
 | [A623](#a623--what-a-fixed-observation-can-recover) | What a fixed observation can recover | scaffold | Assumed |
+| [A624](#a624--what-counts-as-continuing-the-same-effect) | What counts as continuing the same effect | scaffold | Assumed |
 
 ## Entries
 
@@ -10972,4 +10973,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The fixed-block and switching bounds use the registered drawing. The finite observation rule uses the correspondence and every draw. Reconstruction from the words with N/4 ones uses only the whole current table at its minimum, regardless of weighting.
 - **Challenge.** Count actual activations that can matter in combination, including interrupted preparations. Restrict the observation to an unmarked future or to part of the system and test how much predictive information then remains.
 - **History.**
+  - 2026-12-15 · [Which changes of earlier preparation can actually continue?](../research/PRICE-THE-SWITCH-20261215-001/decision.md). The words with fewest ones update directly. A free matched future reveals the minimum for each known part. With the opening groups withheld, exact recovery of the unnamed counts can fail.
   - 2026-12-15 · [Can an endless succession stay with one physical block?](../research/KEEP-THE-BLOCK-20261215-001/decision.md). One fixed block does not suffice. A free continuation eventually certifies the entire present. This does not settle successive indirect effects.
+
+### A624 · What counts as continuing the same effect
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep the eight-name law and uniform eligible first name then uniform legal partner. Use the matched legal rival of A608. In one test follow each issue to the payment exhausting its own count, then follow that payment's issue. In a second test start with every earlier intact waiting group on a common block and look for a first use by a later issue after at most one internal payment. For information, count parts by size and least number of ones in a missing word. Distinguish seeing current permission groups from observing only the later payments.
+- **Why.** An observer can follow divisions without asking growth to prefer one payment. The rival and the count test different claims about that succession.
+- **Rests on it.** The failure to carry causal effects holds for this choice of payments. The price for changing preparations is local to the specified first uses. The information readout uses a matching of names and, for exact recovery of the counts, the opening permission groups.
+- **Challenge.** Follow a part using the actual past while allowing all candidate losses within it. Permit changes among several groups or wait for more private payments. Withhold the opening groups and measure what a free continuation can still reveal.
+- **History.**
+  - 2026-12-15 · [Which changes of earlier preparation can actually continue?](../research/PRICE-THE-SWITCH-20261215-001/decision.md). An endless succession of divisions is easier than an endless succession of causes. The amount learned about the present goes beyond the current possible meetings.

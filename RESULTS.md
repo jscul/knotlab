@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1251 current results** and 5 superseded ones, from 1003 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1273 current results** and 5 superseded ones, from 1004 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 812 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 834 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1003 epics with their closures
+- [Epics](#epics): all 1004 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2057,6 +2057,72 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Older alternatives can all fail while twenty-one remain legal** (`PAY-THE-FAMILY-20261215-001-D018`).
   A single older payment leaves 21 legal comparisons and none save the later watch. On an equal-price control 16 do, and omission separately works on the adjacent links.
   [proof P001](proofs/PAY-THE-FAMILY-20261215-001V/PAY-THE-FAMILY-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Only one decrease can pay per five** (`PRICE-A-CHANGE-20261215-001-D001`).
+  Each old five can pay for one change when three flexible private pieces become two. Repeated internal effects require the same forced piece.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001P/PRICE-A-CHANGE-20261215-001P-P001_switch/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Price of these decreases** (`PRICE-A-CHANGE-20261215-001-D002`).
+  The mean number of such physical payments is at most 65881/93555. Without an earlier double on the responsible side the bill falls to 2869/8316.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001P/PRICE-A-CHANGE-20261215-001P-P001_switch/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A private payment can affect an outside meeting** (`PRICE-A-CHANGE-20261215-001-D003`).
+  A single rival at the source keeps both watches. The target uses only the private issue and its descendants, while the watch is entirely outside it.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001P/PRICE-A-CHANGE-20261215-001P-P001_switch/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Internal work left uncovered by the small price** (`PRICE-A-CHANGE-20261215-001-D004`).
+  Both the target and the saved watch must be internal when there is no count decrease. Their all-kind price is still above one.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001P/PRICE-A-CHANGE-20261215-001P-P001_switch/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Uncertainty persists even with the entire ranked history** (`PRICE-A-CHANGE-20261215-001-D005`).
+  The conditional differential entropy in nats is at least minus half the growth exponent times the natural logarithm of n up to a constant.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001S/PRICE-A-CHANGE-20261215-001S-P001_sum/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · An unselected supply of unequal large parts** (`PRICE-A-CHANGE-20261215-001-D006`).
+  The log of the first usable scale on success has bounded expectation. Independent fresh sixes handle exceptional observations.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001S/PRICE-A-CHANGE-20261215-001S-P001_sum/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Vanishing information about the fair switches** (`PRICE-A-CHANGE-20261215-001-D007`).
+  One realized sum carries vanishing information about the full vector for the fixed scale and the registered geometric list.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001S/PRICE-A-CHANGE-20261215-001S-P001_sum/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Threshold allowing spent returns** (`PRICE-A-CHANGE-20261215-001-D008`).
+  Exceeding the expected logarithmic allowance at one family rank is necessary and sufficient for positive survival. It has not been shown to occur.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001C/PRICE-A-CHANGE-20261215-001C-P001_return/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Sharp growth exponent from finite means** (`PRICE-A-CHANGE-20261215-001-D009`).
+  The threshold exponents have a common supremum determining the mean growth rate and the almost sure rate on survival.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001C/PRICE-A-CHANGE-20261215-001C-P001_return/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · All direct effects in the released pair** (`PRICE-A-CHANGE-20261215-001-D010`).
+  Together with the two fourth singles from the sixteen, the upper mean is 0.999049548120095 rounded up. It cannot be reused on a different kind.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001C/PRICE-A-CHANGE-20261215-001C-P001_return/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A large conditional count can cost little before preparation** (`PRICE-A-CHANGE-20261215-001-D011`).
+  The price for any direct return to the fourteen there is at most 0.1296 per ordered role. A simultaneous restoration is unnecessary.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001C/PRICE-A-CHANGE-20261215-001C-P001_return/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Current sizes give the right predictive scale** (`PRICE-A-CHANGE-20261215-001-D012`).
+  After scaling, mean absolute error from the present sum of squares has order n to the minus half of the size exponent. No function of the whole past can improve that order.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001C/PRICE-A-CHANGE-20261215-001C-P001_return/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Sharp information in a single exact number** (`PRICE-A-CHANGE-20261215-001-D013`).
+  Both share half the growth exponent times the base-two log of rank with the sum, up to a bounded error. Additional information about the past conditional on sizes stays bounded.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001C/PRICE-A-CHANGE-20261215-001C-P001_return/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Three unused reached copies from one beginning** (`PRICE-A-CHANGE-20261215-001-D014`).
+  The initial payment reaches one copy through the pair and two through the same later loss. The prescribed class contributes far less than one in expectation.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001V/PRICE-A-CHANGE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two later watches can be restored separately** (`PRICE-A-CHANGE-20261215-001-D015`).
+  One intermediate rival saves both meetings separately. No rival there permits paying both together.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001V/PRICE-A-CHANGE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · No shortcut on the checked returns** (`PRICE-A-CHANGE-20261215-001-D016`).
+  None saves any of the twenty terminal old meetings at either later return through the sixteen.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001V/PRICE-A-CHANGE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Conditional means can exceed any proposed constant** (`PRICE-A-CHANGE-20261215-001-D017`).
+  At a common observation the expected number of directly reached fresh copies is at least a fixed positive constant times k. The origin of this count changes with k.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001V/PRICE-A-CHANGE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · An independently checked two-leaf case** (`PRICE-A-CHANGE-20261215-001-D018`).
+  The same changed middle payment restores either watch when tested separately. Each becomes impossible after paying the other.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001V/PRICE-A-CHANGE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Continued exterior bound** (`PRICE-A-CHANGE-20261215-001-D019`).
+  The late charge is at most 0.0678125405 per spare. Independent positive categories reproduce the complete rank values.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001V/PRICE-A-CHANGE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Separate future sizes preserve additional information** (`PRICE-A-CHANGE-20261215-001-D020`).
+  The lower bound still grows as a positive power of the rank after subtracting the bounded information in the sum.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001V/PRICE-A-CHANGE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A repeatable exclusion through a change of kind** (`PRICE-A-CHANGE-20261215-001-D021`).
+  The combined expected number of returns is below 0.99855. Almost surely there is no endless line of repetitions in this class.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001C/PRICE-A-CHANGE-20261215-001C-P001_return/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Several newly made partners are included at full price** (`PRICE-A-CHANGE-20261215-001-D022`).
+  All issues of subsequent same-holder doubles and any six additional live names nominated before each draw are covered. Taking the union of different nominations in hindsight is outside the bound.
+  [proof P001](proofs/PRICE-A-CHANGE-20261215-001C/PRICE-A-CHANGE-20261215-001C-P001_return/proof.md), [epic closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · First internal doubles preserve every surviving old meeting** (`PRICE-THE-PARTS-20261215-001-D001`).
   A mixed even setting on the new issue preserves witnesses of all old surviving pairs. A double on a remaining triple also separates its new six.
   [proof P001](proofs/PRICE-THE-PARTS-20261215-001P/PRICE-THE-PARTS-20261215-001P-P001_arrivals/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
@@ -4892,6 +4958,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
 | 2026-12-15 | Can a cause earn enough from work that really reaches a loss? (`PAY-FOR-A-LOSS-20261215-001`) | [closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PAY-FOR-A-LOSS-20261215-001/) |
 | 2026-12-15 | Can enough causes renew within a bounded part? (`PAY-THE-FAMILY-20261215-001`) | [closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PAY-THE-FAMILY-20261215-001/) |
+| 2026-12-15 | How can a fresh return to the fourteen get paid through other kinds? (`PRICE-A-CHANGE-20261215-001`) | [closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-A-CHANGE-20261215-001/) |
 | 2026-12-15 | Which separated parts can pay for their own continuation? (`PRICE-THE-PARTS-20261215-001`) | [closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-PARTS-20261215-001/) |
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |
 | 2026-12-15 | How much earlier work can one run of growth actually use? (`PRICE-THE-STOCK-20261215-001`) | [closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-STOCK-20261215-001/) |

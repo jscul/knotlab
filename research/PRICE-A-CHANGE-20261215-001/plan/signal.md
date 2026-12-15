@@ -1,0 +1,9 @@
+# Can the free choices be read from a single future value?
+
+[Forecast](../../CHANGE-THE-LOSS-20261215-001/signal/supply.md) · [Prepared control](../../CHANGE-THE-LOSS-20261215-001/signal/scalar.md)
+
+Use the whole realized sum of squared limiting part sizes Y under the same free drawing as the forecast, keeping one common normalization. No marked output, no family boundary supplied as input to the reading. Condition on the rank, optionally current part sizes. Ask separately about all information from the ranked past and about the switches already shown to change the conditional forecast at substantially many places. Changes at a fixed scale in separate families are fair independent bits given their orbit. Include the ownership of this conditioning in every claim.
+
+* Seek a general information bound on this scalar at rank n using two independent even sixes and the uncertainty in their allocation. Bound the cost when they are unavailable. Check the proposed order log n bound against the separately prepared control.
+* Test whether the scalar even carries the known small changes. Include the future uncertainty of larger active parts. Two distinct derivatives could furnish smoothing, but cancellation is a real possibility. Try a second-order bound instead and use the variation of many bounded switches about their common mean. Do not convert small total variation to vanishing information without controlling the size of the secret or bounding entropy. Seek a theorem about the entire vector of freshly switched alternatives under one unrestricted draw. Expose what is conditioned on for any controls.
+* Stop at a proved reading, a rigorous restriction on decodability or a specific unresolved source of uncertainty. Keep the prepared signal, the forecast, a single observed sum and the vector of all future sizes distinct. Proof first and independent checks. No changes to the canonical law or publication files.

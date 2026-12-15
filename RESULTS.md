@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1159 current results** and 5 superseded ones, from 998 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1180 current results** and 5 superseded ones, from 999 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 720 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 741 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 998 epics with their closures
+- [Epics](#epics): all 999 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2153,6 +2153,69 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Matched exchanges hide more than the counts** (`REMAINING-PART-20261215-001-D014`).
   One, two and three exchanges give two, four and eight distinct earlier trees at identical present states. The links persist through full expenditure, while omission removes an input.
   [proof P001](proofs/REMAINING-PART-20261215-001V/REMAINING-PART-20261215-001V-P001_audit/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two successive losses recover together** (`SAVE-BOTH-20261215-001-D001`).
+  A different payable change saves the original watch exactly when it saves the corresponding watch at the next opening. This holds through arbitrarily many specified uses with all six outputs spent.
+  [proof P001](proofs/SAVE-BOTH-20261215-001C/SAVE-BOTH-20261215-001C-P001_watch/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Prior alternatives through the entire protected history** (`SAVE-BOTH-20261215-001-D002`).
+  No earlier single replacement through a given opening other than that opening itself can save the following watch. Intervening preparations can still matter.
+  [proof P001](proofs/SAVE-BOTH-20261215-001C/SAVE-BOTH-20261215-001C-P001_watch/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Legal alternatives at births 16 and 31** (`SAVE-BOTH-20261215-001-D003`).
+  At both links 292 alternatives save both watches and 203 neither, while 365 take required inputs. Of those saving both, 63 make another loss.
+  [proof P001](proofs/SAVE-BOTH-20261215-001V/SAVE-BOTH-20261215-001V-P001_audit/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Changing the third outer double** (`SAVE-BOTH-20261215-001-D004`).
+  An earlier lossless change saves both later watches without the second common payment. Adding that payment excludes all 90 through a missing input or refusal.
+  [proof P001](proofs/SAVE-BOTH-20261215-001V/SAVE-BOTH-20261215-001V-P001_audit/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Lifting after an ordinary encounter** (`SAVE-BOTH-20261215-001-D005`).
+  The encounter supplies all four assignments on two missing positions of the exterior predicate. Provided the other payer group shortens singly and the ordinary supply persists, at most one later loss can be affected after use.
+  [proof P001](proofs/SAVE-BOTH-20261215-001P/SAVE-BOTH-20261215-001P-P001_delays/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Uniform control through arbitrarily many waits** (`SAVE-BOTH-20261215-001-D006`).
+  The chance of any fork or survival through fully spent links is at most a constant times (1+U)/w. The same order holds when requiring just one prior use.
+  [proof P001](proofs/SAVE-BOTH-20261215-001P/SAVE-BOTH-20261215-001P-P001_delays/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Joint repayment of the final pair** (`SAVE-BOTH-20261215-001-D007`).
+  The large-part probabilities of paying all six strictly before the next loss are 5/168, 8/105 and 17/132. The last two use one joint payment.
+  [proof P001](proofs/SAVE-BOTH-20261215-001V/SAVE-BOTH-20261215-001V-P001_audit/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Successive effects at a sampled large loss** (`SAVE-BOTH-20261215-001-D008`).
+  The chance of at least one fully spent effect tends to 0.082903 rounded. Each further link multiplies the limiting tail by 0.077672 rounded.
+  [proof P001](proofs/SAVE-BOTH-20261215-001P/SAVE-BOTH-20261215-001P-P001_delays/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Sampling charge at large parts** (`SAVE-BOTH-20261215-001-D009`).
+  The joint tail at size x is of order x to the minus 4/lambda where lambda is the ordinary growth rate. The starting size has finite conditional mean given a fork and infinite mean given an effect.
+  [proof P001](proofs/SAVE-BOTH-20261215-001P/SAVE-BOTH-20261215-001P-P001_delays/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Any fixed number of separate direct effects** (`SAVE-BOTH-20261215-001-D010`).
+  A single double followed by bounded work on the released six supplies any fixed number of disjoint copies of the full fourteen-name loss. Their lower probability is of order inverse starting size.
+  [proof P001](proofs/SAVE-BOTH-20261215-001P/SAVE-BOTH-20261215-001P-P001_delays/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two-way entrance after full spending** (`SAVE-BOTH-20261215-001-D011`).
+  Positive survival after full spending is equivalent there to positive survival from the fixed fourteen-name loss. The equivalence does not decide its sign.
+  [proof P001](proofs/SAVE-BOTH-20261215-001P/SAVE-BOTH-20261215-001P-P001_delays/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Draws selecting a chain of earlier inputs** (`SAVE-BOTH-20261215-001-D012`).
+  The actual choices match the earlier opportunities without an advance assignment. There is a positive probability of linearly many complete chains at each fixed length in the stated large-part comparison.
+  [proof P001](proofs/SAVE-BOTH-20261215-001S/SAVE-BOTH-20261215-001S-P001_ages/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Exact anonymous information in a succession** (`SAVE-BOTH-20261215-001-D013`).
+  All remaining information about the effective age list is one noisy count. Its mutual information tends to half the base-two logarithm of 9/7 bits.
+  [proof P001](proofs/SAVE-BOTH-20261215-001S/SAVE-BOTH-20261215-001S-P001_ages/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Supplying the count of contrary choices** (`SAVE-BOTH-20261215-001-D014`).
+  An extra count of uses of the other candidate restores the whole effective age count. Its conditional entropy grows as half the logarithm of the length up to a constant.
+  [proof P001](proofs/SAVE-BOTH-20261215-001S/SAVE-BOTH-20261215-001S-P001_ages/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two physical uses sharing one loss** (`SAVE-BOTH-20261215-001-D015`).
+  The separate changes restore exactly the specified later watches. After selected common clearances four of the preparations give the same complete state by identity at 83.
+  [proof P001](proofs/SAVE-BOTH-20261215-001V/SAVE-BOTH-20261215-001V-P001_audit/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two equal-price candidates with distinguishable remainders** (`SAVE-BOTH-20261215-001-D016`).
+  The part sizes agree at every actual rank and the complete state reveals the binomial count of earlier effective inputs. Clearing the remaining restrictions erases this information.
+  [proof P001](proofs/SAVE-BOTH-20261215-001S/SAVE-BOTH-20261215-001S-P001_ages/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Free observation of the unused private restrictions** (`SAVE-BOTH-20261215-001-D017`).
+  The mean number of newly separate parts of the specified size on old names determines the remaining number of that private kind at known sizes. A realized draw is less informative.
+  [proof P001](proofs/SAVE-BOTH-20261215-001S/SAVE-BOTH-20261215-001S-P001_ages/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Same immediate old losses with different future consequences** (`SAVE-BOTH-20261215-001-D018`).
+  One can preserve the whole set of lost meetings on common survivors yet restore the following named watch. The control also works with a rival whose full anonymous table differs.
+  [proof P001](proofs/SAVE-BOTH-20261215-001C/SAVE-BOTH-20261215-001C-P001_watch/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Releasing and then spending the remaining restriction** (`SAVE-BOTH-20261215-001-D019`).
+  The remaining private size differs after the first detached pair pays and even after the two candidate remainders pay. Clearing the attached pair yields matching anonymous relations.
+  [proof P001](proofs/SAVE-BOTH-20261215-001V/SAVE-BOTH-20261215-001V-P001_audit/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two cycles at matched prices** (`SAVE-BOTH-20261215-001-D020`).
+  The remaining private restrictions at rank 94 recover the count after spending all candidates. Paying the final two raw pairs leaves the same anonymous state at rank 96 in all eight comparisons.
+  [proof P001](proofs/SAVE-BOTH-20261215-001V/SAVE-BOTH-20261215-001V-P001_audit/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One anonymous separation in the paired test** (`SAVE-BOTH-20261215-001-D021`).
+  At equal sizes and with 228 names the exact chances are zero and 23/1767. They differ after accounting for all competing payments.
+  [proof P001](proofs/SAVE-BOTH-20261215-001C/SAVE-BOTH-20261215-001C-P001_watch/proof.md), [epic closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · Sharp maximum after spending every issued six** (`SPEND-AND-RENEW-20261215-001-D001`).
   The maximum is asymptotic to log n divided by four times log log n, almost surely. The lower example also rules out earlier losses at its named watches.
   [proof P001](proofs/SPEND-AND-RENEW-20261215-001P/SPEND-AND-RENEW-20261215-001P-P001_throughput/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
@@ -4619,5 +4682,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | How much earlier work can one run of growth actually use? (`PRICE-THE-STOCK-20261215-001`) | [closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-STOCK-20261215-001/) |
 | 2026-12-15 | Which changes of earlier preparation can actually continue? (`PRICE-THE-SWITCH-20261215-001`) | [closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SWITCH-20261215-001/) |
 | 2026-12-15 | Can the part left behind keep making new causes? (`REMAINING-PART-20261215-001`) | [closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/REMAINING-PART-20261215-001/) |
+| 2026-12-15 | Can restoring the present meeting be exactly what restores the next one? (`SAVE-BOTH-20261215-001`) | [closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md) | [folder](research/SAVE-BOTH-20261215-001/) |
 | 2026-12-15 | How fast can causes regenerate after paying every name they made? (`SPEND-AND-RENEW-20261215-001`) | [closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md) | [folder](research/SPEND-AND-RENEW-20261215-001/) |
 

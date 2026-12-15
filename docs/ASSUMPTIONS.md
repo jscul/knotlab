@@ -683,6 +683,7 @@ evidence: results and their status come from the records each entry links.
 | [A625](#a625--when-the-observer-must-choose-a-part) | When the observer must choose a part | scaffold | Assumed |
 | [A626](#a626--how-many-parts-the-observer-may-retain) | How many parts the observer may retain | scaffold | Assumed |
 | [A627](#a627--what-must-be-unused-at-a-later-observation) | What must be unused at a later observation | scaffold | Assumed |
+| [A628](#a628--how-long-the-earlier-loss-can-wait) | How long the earlier loss can wait | scaffold | Assumed |
 
 ## Entries
 
@@ -11024,4 +11025,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The unused opportunities that will continue can be recognized in hindsight. No observation controls payment. The lower bound on shared bits allows a long later observation and does not assign the bits to one issue.
 - **Challenge.** Ask for detection before a payment, price all possible replacements in a finite part, shorten the later observation or give more about the present.
 - **History.**
+  - 2026-12-15 · [Can enough causes renew within a bounded part?](../research/PAY-THE-FAMILY-20261215-001/decision.md). Every fixed loss has a computable survival probability to any additive error. The information lower rate remains with 18N subsequent payments for N current names.
   - 2026-12-15 · [Must every surviving cause spread?](../research/MANY-VISITS-20261215-001/decision.md). Growth of simultaneous continuing copies is necessary on survival. The separate information lower bound goes beyond the entire multiset of sizes.
+
+### A628 · How long the earlier loss can wait
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Use A608 under uniform eligible first name then uniform legal partner. Count the gap to the next loss in all parts left by the earlier one, including all their later parts and the target payment itself. Cap the size just before every payment on the continuing descent, when a size cap is used. Test the anonymous later observation also through 18N payments for N opening names.
+- **Why.** This charges competing payments including the ones that might invalidate a rival. The separate short observation asks whether the future must settle every earlier uncertainty to retain information.
+- **Rests on it.** Two payments per link exclude a continuing cause under the drawing. Three permit indefinite prescribed repetition. A fixed finite size and gap have a finite test. The anonymous observation is sufficient for a proved rate, without a claim of optimality.
+- **Challenge.** Charge only the continuing part, let waits vary, require every link to exclude every earlier shortcut, or shorten the observation. Test whether the total renewal across all kinds can support itself.
+- **History.**
+  - 2026-12-15 · [Can enough causes renew within a bounded part?](../research/PAY-THE-FAMILY-20261215-001/decision.md). The larger gap permits a branching preparation from one beginning. The price of unrestricted survival is computable to any positive additive error in principle.

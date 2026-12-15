@@ -707,6 +707,8 @@ evidence: results and their status come from the records each entry links.
 | [A649](#a649--holding-triples-together-or-apart-at-earliest-replacement) | Holding triples together or apart at earliest replacement | scaffold | Assumed |
 | [A650](#a650--reading-which-exchanges-matter-more) | Reading which exchanges matter more | scaffold | Assumed |
 | [A651](#a651--exchanging-two-groups-of-mixed-words-and-watching-two-payments) | Exchanging two groups of mixed words and watching two payments | scaffold | Assumed |
+| [A652](#a652--which-changes-can-work-on-the-same-missing-word) | Which changes can work on the same missing word? | scaffold | Assumed |
+| [A653](#a653--counting-each-distinct-missing-word-once-when-measuring-exchange) | Counting each distinct missing word once when measuring exchange | scaffold | Assumed |
 
 ## Entries
 
@@ -3318,6 +3320,7 @@ evidence: results and their status come from the records each entry links.
   A single temporary test pair can certify a true neighbor on a favorable reading. Under the connected growth rule the present bond distances cannot guarantee the first neighbor: even direct replacement admits continued ambiguity. [Proof and checks](../research/ONE-PROBE-ALIGNMENT-20261118-001/one_pair.md)
   A rule with 75 patterns compiled for the 35-junction target and its join order reads the current bond-distance table. Its instrument can replace both tests together. The construction is computed, with a symmetry argument for the last 27 joins. Individually moving one table-identified pair at a time can be blocked before the second join, even with perfect recall in the referee’s finite game. [Two live tests and referee](../research/TWO-PROBE-ALIGNMENT-20261118-001/two_pairs.md)
 - **History.**
+  - 2026-12-15 · [Joint interference as a qualitative reading](../research/COMMON-SETTING-20261215-001/inverse.md). The relationships among changes on at most four names suffice under this law to recover every numerical exchange effect by equal counting, together with every disagreement count. This does not require interpreting the observations as a distance. The interpretation remains under challenge.
   - 2026-12-15 · [Ranking exchange effects](../research/ORDER-EXCHANGE-20261215-001/comparison.md). Even matching the order of all pair effects, with ties, in addition to the indexed counts, current offers and sizes, can leave different anonymous odds. Two exact numerical readings still recover the relation under this law. This distinguishes precise meanings of a relational reading. No change of status.
   - 2026-12-15 · [Pair disagreement counts on reached openings](../research/PAIR-FORECAST-20261215-001/inverse.md). Even the full named table, all sizes and all offers can leave different anonymous payment odds at nine. Ordinary counts on any fixed number of names can miss a forecast after complete replacement. An exchange probes what fits with the same surrounding answers. The interpretation remains under challenge.
   - 2026-12-15 · [When memory begins](../research/RELATION-GROWTH-20261215-001/first.md). Every living pair has bond distance 7+4j at birth j in the logical law. The first two anonymous alternatives nevertheless give different odds on four subsequent payments and on two after turnover. A prepared example with equal disagreement tables changes the part sizes. Sufficiency of that richer reading on reached states given sizes is still open. Interpretation stays under challenge.
@@ -11323,6 +11326,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Recovery through ten](../research/ORDER-EXCHANGE-20261215-001/census/README.md) and [the possible ambiguity at the greatest level](../research/ORDER-EXCHANGE-20261215-001/calibration/proof.md) concern this observation on reached openings.
 - **Challenge.** Remove the ranking, supply the exact effects, give only the number of parts or bound their sizes. Compare marked updates and unmarked forecasts separately.
 - **History.**
+  - 2026-12-15 · [The same matched rankings](../research/COMMON-SETTING-20261215-001/trade/proof.md) admit different joint changes. The broader qualitative test recovers the actual effects under equal word counting. No change of status.
   - 2026-12-15 · [Independent checks](../research/ORDER-EXCHANGE-20261215-001/audit/read.md). The ranking repairs the earlier count-only failures. Whether there is more than one part settles current permission. Exact effects suffice for reconstruction. The ranking also suffices at every age within the class where every part has at most 20 names.
 
 ### A651 · Exchanging two groups of mixed words and watching two payments
@@ -11334,4 +11338,27 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [The forecast difference](../research/ORDER-EXCHANGE-20261215-001/comparison.md) is immediate and concerns selected reachable openings. It supplies no estimate of how frequently they occur and makes no assertion after a replacement gap.
 - **Challenge.** Change the number of loose pairs, the payment and the reading. Check the case in which the payers themselves have the same numerical effect. Compare the marked consequence with the anonymous odds summed over all first payments.
 - **History.**
+  - 2026-12-15 · [Two genuine exchanges](../research/COMMON-SETTING-20261215-001/trade/prediction.md) distinguish the attachment in the chosen openings, including the subsequent check at 506. The earlier payment weighting stays unchanged. No change of status.
   - 2026-12-15 · [Literal review](../research/ORDER-EXCHANGE-20261215-001/audit/trade.md). With 19 extra pairs a comparison reverses. With 20 and 21 all ranks match and the immediate forecasts differ. At 20 the [second marked test](../research/ORDER-EXCHANGE-20261215-001/marked.json) matches even the payers’ exact effect and gives sizes 82 and 74.
+
+### A652 · Which changes can work on the same missing word?
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** On every pair ask whether reversing its two letters can keep a word missing. For two pairs ask whether one missing word stays missing on either reversal separately but becomes allowed on their combined reversal. A name used twice returns to its original value. Use one correspondence and give no multiplicities or witness identities. The proof may use any one living name in each part as a reference.
+- **Why.** Two letters are the fewest that can change within a fixed parity. Failure on one shared setting tests a joint restriction that any number of separate successes could miss.
+- **Rests on it.** [Qualitative reconstruction](../research/COMMON-SETTING-20261215-001/inverse.md) for the eight-name law, assuming access to the stated answers. No claim that acquiring them is cheap. The [chosen histories](../research/COMMON-SETTING-20261215-001/trade/proof.md) are probes of the reading, never supplied labels.
+- **Challenge.** Keep only positive coexistence, require actual swaps of unequal letters, change the reference or change the signs of the rule. Test whether all possible three-name sections would suffice.
+- **History.**
+  - 2026-12-15 · [Independent checks](../research/COMMON-SETTING-20261215-001/audit/inverse.md). All references work. One genuinely unequal pair per witness suffices. Requiring both disjoint pairs unequal spoils this method after two payments. The weaker positive questions fail at three even with counts. Translating a single letter of the seed defeats the unrestricted reversal inference outside the promised class.
+
+### A653 · Counting each distinct missing word once when measuring exchange
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** For the numerical fraction give each distinct missing word equal weight, independently of how many histories or hidden assignments could yield it. Separately keep the growth law’s uniform eligible name and uniform partner with every competitor present.
+- **Why.** The fraction of a finite set counts its members, which here are complete settings of living letters. An observed random word would require a separate sampling assumption.
+- **Rests on it.** [Local counts](../research/COMMON-SETTING-20261215-001/counting.md) give the target exchange effect. No measure is needed to reconstruct the present relation. The [prior forecasts](../research/ORDER-EXCHANGE-20261215-001/comparison.md) concern payments, not sampled words.
+- **Challenge.** After one payment double the weight of words admitting any loss, or choose those words and their complement in the missing set with equal probabilities before sampling uniformly inside each. Check that the support and symmetries agree.
+- **History.**
+  - 2026-12-15 · [Hand and literal controls](../research/COMMON-SETTING-20261215-001/audit/controls.md). The cardinality fraction is 1/32 for a cross exchange. The other two rules give loss probabilities 1/22 and 1/24. The set, every qualitative answer and the actual growth choices remain the same.

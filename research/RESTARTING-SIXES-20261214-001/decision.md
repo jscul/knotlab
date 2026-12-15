@@ -44,3 +44,40 @@ For any finite set of messages and any requested positive error, one [common pre
 **Scaffolds:** Chosen preparations, marks and return criteria. Free growth always draws a uniform eligible name, then a uniform legal partner.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 deferred. Neither tests continued causal dependence directly.
+
+## Final report as sent
+
+2026-12-14 21:55 PST
+
+**A population can keep renewing after its original cause disappears.** From one marked six, the chance of [endless return](https://github.com/jscul/knotlab/blob/main/research/RESTARTING-SIXES-20261214-001/supply/proof.md) exceeds 1 in 650 with two generations allowed per return. For an endless line of actual causes, we have [an exact test](https://github.com/jscul/knotlab/blob/main/research/RESTARTING-SIXES-20261214-001/positive/proof.md) and no qualifying example yet.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This round · one fixed loss | **Status:** Successful · reviewed | Positive survival has an exact finite test |
+| Local direction · competing returns | Continue | One changed birth can save two later meetings |
+| Broader exploration · surviving information | Known alternative | Four marks on living names suffice for lasting recovery |
+| G5 Dynamics and G6 Growth of emergent information | Capability gained | A population can renew after a cause disappears |
+
+One finite preparation per message size and accuracy lets [a reader](https://github.com/jscul/knotlab/blob/main/research/RESTARTING-SIXES-20261214-001/signal/proof.md) recover the message after every original name has gone. The marks belong to the observer. A [separate control](https://github.com/jscul/knotlab/blob/main/research/RESTARTING-SIXES-20261214-001/signal/count.md) still distinguishes messages at equal numbers of returns.
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can a surviving cause always reach the same loss? | 3/3 — Barrier | 3/3 — Ready | Try to release a six whose parity the rival can change → proof or first blocked return | Selected · started |
+| 2 | What remains without marks? | 3/3 — Barrier | 3/3 — Ready | Match current permissions and vary how groups are bound → lasting difference or obstruction | Alternative · started |
+| 3 | Does the present show the order? | 2/3 — Substantial | 3/3 — Ready | Test the earlier order example under renaming → recovery or a matched collision | Alternative · deferred |
+
+The first test could narrow the search to one kind of loss. The second asks whether current permissions alone can carry the message.
+
+**Corrections:** None to earlier claims.
+
+**Goals:** G5 Dynamics, G6 Growth of emergent information, G17 Typical and rare meeting patterns and G18 Comparing growth laws advanced. B464 closes.
+
+**Assumptions:** [A613](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a613--counting-returns-and-reading-living-names) records both observations.
+
+**Scaffolds:** Chosen preparations, marks and return criteria. Free growth always draws a uniform eligible name, then a uniform legal partner.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 deferred. Neither tests continued causal dependence directly.
+
+The scoped checks passed. An unrelated working edit fails the policy check, which passes on the committed files.

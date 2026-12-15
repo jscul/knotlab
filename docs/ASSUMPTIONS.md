@@ -671,6 +671,7 @@ evidence: results and their status come from the records each entry links.
 | [A613](#a613--counting-returns-and-reading-living-names) | Counting returns and reading living names | scaffold | Assumed |
 | [A614](#a614--following-actual-losses-and-reading-relative-chances) | Following actual losses and reading relative chances | scaffold | Assumed |
 | [A615](#a615--testing-consecutive-causes-and-whole-predictions) | Testing consecutive causes and whole predictions | scaffold | Assumed |
+| [A616](#a616--asking-what-one-earlier-change-could-still-save) | Asking what one earlier change could still save | scaffold | Assumed |
 
 ## Entries
 
@@ -10868,4 +10869,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Take maxima over starts at sizes bounded by a fixed B. For information, give the reader the present permission groups and the partition by common issuing payment under a single renaming. Hide birth ranks and the full missing table from this reader. Predict the list of chances for how many old survivors lose any meeting next. Separately use A614's two-birth event. Prescribed histories and watches establish priced possibilities. The clearance order and alternative tests do not direct the free drawing.
 - **Challenge.** Include changes of the later preparation, allow the source size to grow, start from a fixed loss or require a continuation of a specified type. Test prediction at fixed resolution or allow a reader to learn from one actual observation. Change the weighting.
 - **History.**
+  - 2026-12-15 · [What one change can still affect](../research/ONE-HIDDEN-SUM-20261214-001/decision.md). A full forecast at fixed precision settles to the same law. The effects of an earlier change can still vary at identical actual presents. Count direct consequences separately from introductions of subsequent causes.
   - 2026-12-14 · [Consecutive causes and their limits](../research/WHICH-SEPARATION-20261214-001/decision.md). The longest tested succession at bounded sizes has logarithmic order. A requirement to preserve 25 alternatives dies out for the common loss. Prediction needs increasing information even with the stated groups given.
+
+### A616 · Asking what one earlier change could still save
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep A608. Draw a uniform eligible name then a uniform legal partner under the eight-name law. For direct effects use one earlier legal alternative throughout each comparison, with the other physical names and order retained. Count once per actual payment, even if many watches qualify. Use the full odd section of a mixed six until a separate name next pays as an upper test. This grants that the rest of the comparison keeps working.
+- **Why.** The effect of changing one payment may outlast all six of its outputs. Direct effects of this change and later influences through other payments need separate prices.
+- **Rests on it.** For hidden answers, prepare a balanced assignment of two kinds of earlier payments using equally priced orders. Use the same matched continuation. Distinguish an answer to the comparison from ordinary observation, and physical matching from transport by origin. For predictions without comparisons, choose a first name uniformly at the next whole-system birth. The sample of two reached copies uses specified legal orders with their full draw weights.
+- **Challenge.** Retain the physical exterior on both histories, count all actual histories from the seed, or require a fresh effective change at each reuse. Change the available observations, matching or precision. Compare with drawing whole pairs uniformly.
+- **History.**
+  - 2026-12-15 · [What one change can still affect](../research/ONE-HIDDEN-SUM-20261214-001/decision.md). The single-six test suffices for a finite-mean bound if it can be closed. With a prepared start, free uses and comparison answers reveal increasingly many bits hidden from ordinary forecasts.

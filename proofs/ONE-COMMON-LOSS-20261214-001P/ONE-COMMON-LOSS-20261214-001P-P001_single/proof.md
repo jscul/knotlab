@@ -1,0 +1,7 @@
+# Repeated effects under complete turnover
+
+**Statement.** Under uniform eligible first name then uniform legal partner, almost surely one history has linked losses of every finite length. All six outputs are spent before each next test. The same legal replacement changes all sufficiently late odds of a fixed two-service observation. On each persistent largest-child succession the upper limiting proportion of successful starts is positive at each fixed length. In several general classes a surviving loss must also reach a common fixed loss J by A608.
+
+[Observation and uniform comparison](../../../research/ONE-COMMON-LOSS-20261214-001/renewal/odds.md) · [All draws and repeated trials](../../../research/ONE-COMMON-LOSS-20261214-001/renewal/chains.md) · [Estimates](../../../research/ONE-COMMON-LOSS-20261214-001/unmarked/estimates.md) · [Limit](../../../research/ONE-COMMON-LOSS-20261214-001/unmarked/free.md) · [Audit](../../../research/ONE-COMMON-LOSS-20261214-001/checks/renewal.md). Different rivals at the same payment can allow the same later loss without the earlier separation.
+
+[Tests for a payer in a mixed group](../../../research/ONE-COMMON-LOSS-20261214-001/transfer/proof.md) · [Newly separated parts](../../../research/ONE-COMMON-LOSS-20261214-001/transfer/exits.md) · [Three actual and three changed orders](../../../research/ONE-COMMON-LOSS-20261214-001/transfer/examples.md). Not every transfer saves a preselected watch at its source.

@@ -1,0 +1,5 @@
+# Information without marks
+
+**Statement.** Under the same drawing, on one unrestricted history the unmarked ordered part sizes normalized at the ordinary exponent converge in squared sum. Every finite initial list of limits has a joint density. Calibrated tests of present relative service probabilities give infinitely many independent fair limiting bits, each eventually stable. Separate preparations can also keep messages readable with matched sizes and group counts.
+
+[Square estimates](../../../research/ONE-COMMON-LOSS-20261214-001/unmarked/estimates.md) · [Matched paid preparations](../../../research/ONE-COMMON-LOSS-20261214-001/unmarked/paid.md) · [All parts at once](../../../research/ONE-COMMON-LOSS-20261214-001/unmarked/free.md) · [Unmarked readings](../../../research/ONE-COMMON-LOSS-20261214-001/unmarked/read.md) · [Independent derivation and all integer windows](../../../research/ONE-COMMON-LOSS-20261214-001/checks/losses.md). The tests selected by the observer do not prescribe births.

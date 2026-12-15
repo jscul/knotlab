@@ -1,0 +1,5 @@
+# Which other losses can the fixed loss cause?
+
+**Statement.** Every survival-positive loss in a part with just mandatory mixed groups, a total parity and free singletons communicates with J. Full mixed sixes with exactly one odd group give infinitely many mutually reachable kinds. Every potentially surviving full type sufficiently late on each largest-child succession also communicates with J.
+
+[Two entrances and the one-odd comparison](../../../research/ONE-COMMON-LOSS-20261214-001/reverse/proof.md) · [Arbitrary ordinary parts](../../../research/ONE-COMMON-LOSS-20261214-001/reverse/ordinary.md) · [Additional conditions](../../../research/ONE-COMMON-LOSS-20261214-001/reverse/guards.md) · [Transfer of a mean](../../../research/ONE-COMMON-LOSS-20261214-001/reverse/criterion.md) · [Classification in the other direction](../../../research/ONE-COMMON-LOSS-20261214-001/transfer/proof.md) · [Independent test](../../../research/ONE-COMMON-LOSS-20261214-001/checks/ordinary.md). A positive finite price for each direction gives no lower bound above one for the mean count of unused reached copies.

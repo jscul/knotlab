@@ -123,7 +123,7 @@ referee's witnesses show both are false under the law, though true in every samp
 
 **Goals:** G5 and G18 checkpoint (capability gained); no goal change.
 
-**Assumptions:** A598 put under challenge; A599 records the matched-history test as this study's scaffold.
+**Assumptions:** A598 put under challenge; A600 records the matched-history test as this study's scaffold.
 
 **Scaffolds:** The matched histories, the one-name variations B and C, the follow weighting, the prefix lengths, the
 40-birth horizon and skipping births not legal in every history. The sampled absence of joint control is about these

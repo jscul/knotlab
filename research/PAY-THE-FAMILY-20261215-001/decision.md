@@ -28,3 +28,34 @@
 **Scaffolds:** Uniform eligible first name then uniform legal partner. The single-change test and observation are chosen. The repeated histories are prescribed and priced. No preference selects a useful birth in either probability proof.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 address deletion and the order visible in one present. Neither tests renewal after paying for the full competing family. The selected calculation follows this line's first two possible gaps.
+
+## Final report as sent
+
+2026-12-15 06:25 PST
+
+**With at most two family payments per link, every line ends almost surely. Three allow branching in bounded parts.** In one prescribed history, 41 payments produced two unused copies of the same loss. In another, 69 produced three. Whether free growth can sustain this from one beginning remains open.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This round · [one continuing cause](https://github.com/jscul/knotlab/blob/main/research/PAY-THE-FAMILY-20261215-001/retire/older.md) | **Status:** Repetition verified | One older payment rules out a shortcut through any of 90 alternatives while both consecutive links work. An equally priced alternative leaves 16 shortcuts |
+| Local · [branching](https://github.com/jscul/knotlab/blob/main/research/PAY-THE-FAMILY-20261215-001/costs/repeat.md) | Proved under a prescribed order | The prepared parts alone average at most ⅔ of a payment in the next three family draws. Other parts still compete |
+| Broader · [survival probability](https://github.com/jscul/knotlab/blob/main/research/PAY-THE-FAMILY-20261215-001/audit/computable.md) | Computable to any additive error | A finite test accounts for every route within fixed limits. An interval containing zero can still leave extinction open |
+| Goals · [richer information](https://github.com/jscul/knotlab/blob/main/research/PAY-THE-FAMILY-20261215-001/early/linear.md) | Proved under free growth | With \(N\) names at birth \(n\), the next \(18N\) payments share at least \(c n^{0.30406}\) bits with the unnamed present for large \(n\), even given all part sizes |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can a gain within three payments pay for its own return? | 3/3 — Barrier | 3/3 — Ready | Include every first loss in each part, then price its successors → a reusable bound or an escape | Selected |
+| 2 | How short can the observation be? | 3/3 — Barrier | 2/3 — Testable | Pool indistinguishable short histories → a sharper lower limit or a counterexample | Alongside |
+| 3 | Can we bound the work of computing survival? | 2/3 — Substantial | 2/3 — Testable | Track the unobserved remainder → a practical error estimate or a costly example | Open |
+
+**Corrections:** None to prior findings. The scoped checks passed. An unrelated policy edit still fails a check that passes on committed files.
+
+**Goals:** G5, G6, G17 and G18 advanced. Both questions continue.
+
+**Assumptions:** [A628](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a628--how-long-the-earlier-loss-can-wait) records how we count waits.
+
+**Scaffolds:** Uniform eligible name then uniform legal partner. The branching histories were prescribed. The all-shortcuts check was on the single repeating line. The information bound uses free growth.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 ask about deletion and order. I’m prioritizing the cost of rebuilding a cause.

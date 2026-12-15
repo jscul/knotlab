@@ -32,3 +32,32 @@
 **Scaffolds:** Uniform eligible first name then uniform legal partner. The comparisons use chosen preparations. The free-growth bounds include all competing draws.
 
 **Basket:** ORDER-FREE-20261210-001#2 and FAMILY-SHAPE-20261210-001#1 remain deferred. The physical attachment test addresses the specific unpaid risk. The two-change comparison addresses a direct limit of the earlier one-change test.
+
+## Final report as sent
+
+2026-12-15 02:44 PST
+
+**The same present can hide every possible arrangement of earlier causes in the fourth-use test.** Those histories give exactly the same odds for each later payment. What differs is which earlier changes could have prevented its effect.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This round · [both parts after a release](https://github.com/jscul/knotlab/blob/main/research/REMAINING-PART-20261215-001/price/untouched.md) | **Status:** Proved extinction with a timing condition | Even when both parts keep working, the tested routes die out if the earlier six pays at least once by each next fourth use. Some links with no use can also recur |
+| Local · [all timings](https://github.com/jscul/knotlab/blob/main/research/REMAINING-PART-20261215-001/scale/thin.md) | Survival would have to be sparse | From one fixed start, the number of losses reached by these routes divided by \(n^{0.06}\) tends to zero almost surely. [One long wait](https://github.com/jscul/knotlab/blob/main/research/REMAINING-PART-20261215-001/scale/wait.md) defeats a simple limit on how much can leave |
+| Broader · [what the present forgets](https://github.com/jscul/knotlab/blob/main/research/REMAINING-PART-20261215-001/answers/trees.md) | Exact description | At a fixed number of losses, every tree with up to three earlier parents per loss fits one named present and one final pair. All earlier outputs can be spent |
+| Goals · [information in free growth](https://github.com/jscul/knotlab/blob/main/research/REMAINING-PART-20261215-001/scale/free.md) | G5, G6, G17, G18 advanced | Across the next \(n\) draws after birth \(n\), the hidden links still carry order \(n\) bits, even given the future, earlier ranks and detailed counts. These are many different causes |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can enough other triples leave to keep the line going? | 3/3 — Barrier | 3/3 — Ready | Count which triples must stay together → price the rest or show how they escape | Selected |
+| 2 | Can two changes reveal a difference one change misses? | 3/3 — Barrier | 3/3 — Ready | Replace two earlier payments separately and together → different odds after turnover or an obstruction | Alongside |
+| 3 | How much history survives repeated releases? | 2/3 — Substantial | 3/3 — Ready | Apply the new bound to the full record of causes → a finite mean information cost or a source of growth | Open |
+
+**Corrections:** None to earlier results.
+
+**Goals:** Survival from one fixed loss remains open.
+
+**Assumptions:** [A620](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a620--keeping-both-parts-after-a-release) specifies the routes and the information read.
+
+**Scaffolds:** Uniform eligible first name then uniform legal partner. The comparisons use chosen preparations. The free-growth bounds include all competing draws.

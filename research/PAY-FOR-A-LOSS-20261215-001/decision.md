@@ -30,3 +30,36 @@ With no deadline, the mean reciprocal partner count spent along the continuing p
 **Scaffolds:** Uniform eligible name then uniform legal partner. The three-payment deadline is a restriction on observed links. The infinite order is prescribed. The information result observes free growth under a chosen partner convention.
 
 **Basket:** ORDER-FREE-20261210-001#2 asks which earlier order the present shows. FAMILY-SHAPE-20261210-001#1 asks how many bits a division supplies. Both motivate counting either partner on equal terms.
+
+## Final report as sent
+
+2026-12-15 08:26 PST
+
+**Three payments per link are too few.** From any fixed loss, even choosing the line in hindsight, growth almost surely runs out of consequences if each next loss must come within three payments by the whole preceding family.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This round · [three payments](https://github.com/jscul/knotlab/blob/main/research/PAY-FOR-A-LOSS-20261215-001/earnings/three.md) | **Status:** Extinction proved | All sizes covered. The [exact check](https://github.com/jscul/knotlab/blob/main/research/PAY-FOR-A-LOSS-20261215-001/replay/weights.md) verifies 25,025 cases and the tail |
+| Local · [full replacement](https://github.com/jscul/knotlab/blob/main/research/PAY-FOR-A-LOSS-20261215-001/waits/repeat.md) | Possible by prescription | One infinite order spends every name. Its probability is zero. Two changes can separate the incoming and outgoing effects |
+| Broader · [arbitrary waits](https://github.com/jscul/knotlab/blob/main/research/PAY-FOR-A-LOSS-20261215-001/waits/descent.md) | Open | Waiting in separate parts cannot supply all the needed work. Long waits can still lead to large prepared parts |
+| Goals · [which loss mattered](https://github.com/jscul/knotlab/blob/main/research/PAY-FOR-A-LOSS-20261215-001/earnings/info.md) | Growing information, with a limit | A fixed partner comparison gives at least order \(n^{0.30406\ldots}\) bits about groups of earlier causes. [Pooling both partners](https://github.com/jscul/knotlab/blob/main/research/PAY-FOR-A-LOSS-20261215-001/earnings/pooled.md) erases the timing signal |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can the waits after three payments finance a continuing line? | 3/3 — Barrier | 3/3 — Ready | Give every cause three payments free → prove a further cumulative cost or find an escape | Selected |
+| 2 | Can timing survive counting both partners? | 3/3 — Barrier | 3/3 — Ready | Match all uses in a common class → information without selecting one partner or a symmetry obstruction | Alongside |
+| 3 | How much earlier work can enter with the next loss? | 3/3 — Barrier | 2/3 — Testable | Price parts where most groups are still mixed → a bound charging just the exceptions or a real obstruction | Alongside |
+
+**GO.** I’m testing what a longer wait has to supply and whether a time signal remains when both partners count. The information concerns the earlier cause of a later observed use. No later observer gets a list of the sites.
+
+**Corrections:** None to earlier results. The proof checks passed. A separate workspace rule check still fails on unrelated local edits and passes on the committed files.
+
+**Goals:** G5, G6, G17 and G18 advanced. Survival with arbitrary waits remains open.
+
+**Assumptions:** [A632](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a632--which-waits-and-which-partners-count) records the comparisons.
+
+**Scaffolds:** Uniform eligible first name then uniform legal partner. The deadline restricts the links we count. The infinite order is supplied. The information test observes free growth.
+
+**Basket:** Earlier order and division questions remain available.

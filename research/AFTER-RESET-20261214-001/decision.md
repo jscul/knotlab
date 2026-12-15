@@ -42,3 +42,29 @@ On [specified orders](panels/check.md) two former roles can give different succe
 **Assumptions:** [A610](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a610--first-separate-opportunities-and-the-following-retirement) records the first disjoint returns and the new observation after complete use.
 
 **Scaffolds:** Prepared histories, three selected changes, watched meetings and which issue to observe. All free results draw a uniform eligible name then a uniform legal partner.
+
+## Final report as sent
+
+2026-12-14 20:55 PST
+
+**Prediction survives a replacement. An unbroken cause is harder to sustain.** On one freely growing history, every finite number of different predictions of the next replacement recurs almost surely. One outcome need not tell those predictions apart.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| [B462 · switching causes](https://github.com/jscul/knotlab/blob/main/research/AFTER-RESET-20261214-001/decision.md) | **Status:** Successful · checked | Fourth single uses alone die out almost surely. One earlier double allows many successors |
+| [Three earlier changes together](https://github.com/jscul/knotlab/blob/main/research/AFTER-RESET-20261214-001/price/union.md) | Below 0.988 in expectation | Counts first separate opportunities on the prepared history, including all competition |
+| [What the next part reveals](https://github.com/jscul/knotlab/blob/main/research/AFTER-RESET-20261214-001/successor/guarded.md) | Positive information | The new part alone can change the prediction, even with the old mark absent from the score |
+| G5 and G6 | Continue | Switching cause before a return remains open |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can changing the cause keep a line alive as its part grows? | 3/3 — Barrier | 3/3 — Ready | Test losses after a double in a growing part → exclusion under legal rivals or a precise escape | Selected · started |
+| 2 | How many bits can one replacement transmit? | 3/3 — Barrier | 3/3 — Ready | Price a description at the first internal double → uniform bound or an unpriced part | Alternative · started |
+| 3 | Can a new role distinguish the past inside the same final part? | 2/3 — Substantial | 2/3 — Testable | Bound returning paths to a common end → distinct conditional laws or an identified unpaid class | Alternative · deferred |
+
+**Corrections:** None to a prior claim.
+**Goals:** G5, G6, G17 and G18 advanced. The combined goal remains active.
+**Assumptions:** A610 records the first separate opportunity and the retirement observation.
+**Scaffolds:** Chosen starting histories and comparisons. Free draws use a uniform eligible name then a uniform legal partner.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**917 current results** and 5 superseded ones, from 983 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**932 current results** and 5 superseded ones, from 984 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 478 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 493 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 983 epics with their closures
+- [Epics](#epics): all 984 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1319,6 +1319,51 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · No other cause of the named sources in the small replays** (`FRESH-RETURNS-20261215-001-D015`).
   Direct scanning finds exactly the listed earlier parents for the three same-watch examples. In all eight paired controls the new loss has one earlier parent in one order and none in the other.
   [proof P001](proofs/FRESH-RETURNS-20261215-001V/FRESH-RETURNS-20261215-001V-P001_audit/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The attached triples stay available until they pay** (`KEEP-TRIPLES-20261215-001-D001`).
+  A physical single attaches the shortened group exactly on a cross of branches at the candidate block. The attaching fraction can be arbitrarily small at a reachable cut.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001P/KEEP-TRIPLES-20261215-001P-P001_retained/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Every clean phase earns a common positive drift allowance** (`KEEP-TRIPLES-20261215-001-D002`).
+  Shortenings into attached groups supply one millionth per unit of first-name time. Any unpaid amount is confined to a branch with more than three fifths of the current names.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001P/KEEP-TRIPLES-20261215-001P-P001_retained/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The small side can pay for its own expansion** (`KEEP-TRIPLES-20261215-001-D003`).
+  The clipped logarithm of the sum of attached sizes less two pays the deficit. Launch cost is below 3.46 in units of a guard.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001P/KEEP-TRIPLES-20261215-001P-P001_retained/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Physical doubles pay for arbitrarily large imbalances** (`KEEP-TRIPLES-20261215-001-D004`).
+  Colour tests started at double uses cost less than two hundred-millionths per occupied part per unit time. Killing crosses pay once for all affected candidates on a large smaller side.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001P/KEEP-TRIPLES-20261215-001P-P001_retained/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · All timings and both parts give finite mean reach** (`KEEP-TRIPLES-20261215-001-D005`).
+  The unweighted mean total number of reached losses is finite. An endless line in the unrestricted test must leave this class infinitely often.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001P/KEEP-TRIPLES-20261215-001P-P001_retained/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two changes together can make the new six meet older names** (`KEEP-TRIPLES-20261215-001-D006`).
+  Only two changes feeding the same receiver expose an odd option at its unchanged redemption. Even the prepayment menus and the payer price can be matched on the two joint comparisons.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001S/KEEP-TRIPLES-20261215-001S-P001_together/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A four-payment transfer carries the option to every finite depth** (`KEEP-TRIPLES-20261215-001-D007`).
+  The next full-draw probability of using a part of size at least twenty can differ by arbitrarily close to one on these finite prepared histories. Following all these required roles forever has probability zero.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001S/KEEP-TRIPLES-20261215-001S-P001_together/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two new sixes can carry a joint answer through complete expenditure** (`KEEP-TRIPLES-20261215-001-D008`).
+  One comparison retains both effective parities of the first family and the other only even. A different single payment erases the distinction.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001S/KEEP-TRIPLES-20261215-001S-P001_together/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Paired earlier changes identify hidden attachments** (`KEEP-TRIPLES-20261215-001-D009`).
+  The table of which new issues can meet older names reconstructs all earlier attachments. Its rank-identified worst-case description needs order v log v bits at v losses.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001S/KEEP-TRIPLES-20261215-001S-P001_together/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Many historical answers can be read separately** (`KEEP-TRIPLES-20261215-001-D010`).
+  Paired interventions recover k freely variable replies even with individual ancestor counts given. The unaltered future has identical law.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001S/KEEP-TRIPLES-20261215-001S-P001_together/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Complete turnover preserves many prescribed answers in one next-draw probability** (`KEEP-TRIPLES-20261215-001-D011`).
+  With k varied answers, the probability that the first name falls in the largest part distinguishes all 2^k settings after complete expenditure. A common roster of order 2^k is sufficient and necessary for this particular score.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001S/KEEP-TRIPLES-20261215-001S-P001_together/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The ordered past of a free loss has bounded mean code length** (`KEEP-TRIPLES-20261215-001-D012`).
+  A positive excess moment controls the full count of causes and links. The bound applies to relative chronological order and physical roles, excluding global names and rival lists.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001C/KEEP-TRIPLES-20261215-001C-P001_amount/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Either outside first use can recur in the information estimate** (`KEEP-TRIPLES-20261215-001-D013`).
+  A birth-rank exponent of fifteen sixteenths still gives bounded mean cost of the ordered causes. It does not establish extinction of this larger class.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001C/KEEP-TRIPLES-20261215-001C-P001_amount/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Replays distinguish matched menus and later uses** (`KEEP-TRIPLES-20261215-001-D014`).
+  Among 284 globally eligible names the new six can pay with an older name with probability 684/16543 on one joint setting only. After full expenditure of the two carriers a new six can pay outside both descendant sets with probability 138/4187 versus zero.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001V/KEEP-TRIPLES-20261215-001V-P001_audit/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · All overlapping physical charges can be checked in one pool** (`KEEP-TRIPLES-20261215-001-D015`).
+  Counting a shared guard once requires scanning at the trigger even on a merge. A synthetic shortening alone does not buy the exits of another guard already spent.
+  [proof P001](proofs/KEEP-TRIPLES-20261215-001V/KEEP-TRIPLES-20261215-001V-P001_audit/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · Older causes reach a vanishing fraction even through changes** (`OLDER-CAUSES-20261215-001-D001`).
   Even considering all sources through m births and every later change of cause, the chance of reaching birth n+1 is at most C times ((m+2)/(n+2)) to power 2/1001. Every fixed cause reaches a vanishing fraction almost surely.
   [proof P001](proofs/OLDER-CAUSES-20261215-001P/OLDER-CAUSES-20261215-001P-P001_all/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
@@ -3876,6 +3921,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Does free growth set up joint control by itself? (`UNAIDED-CONTROL-20261214-001`) | — | [folder](research/UNAIDED-CONTROL-20261214-001/) |
 | 2026-12-14 | Which separations can keep affecting later ones? (`WHICH-SEPARATION-20261214-001`) | [closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md) | [folder](research/WHICH-SEPARATION-20261214-001/) |
 | 2026-12-15 | Can many releases produce many fresh causes? (`FRESH-RETURNS-20261215-001`) | [closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FRESH-RETURNS-20261215-001/) |
+| 2026-12-15 | Can enough waiting triples leave to keep the line going? (`KEEP-TRIPLES-20261215-001`) | [closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-TRIPLES-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |
 | 2026-12-15 | Can the part left behind keep making new causes? (`REMAINING-PART-20261215-001`) | [closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/REMAINING-PART-20261215-001/) |

@@ -1,0 +1,17 @@
+# Which claims the evidence supports
+
+[Law and comparisons](context.md) · [Earlier correction by timing](../REMAINING-PART-20261215-001/decision.md)
+
+| Question | Before the test | Derivation | Separate check |
+| --- | --- | --- | --- |
+| Can either part continue on the specified routes? | [Permanence and an imbalance](plan/released.md) | [Which triples stay](price/proof.md), [all phases](price/uniform.md), [few on one side](scale/weight.md), [many on both](scale/colours.md), [shared cost](scale/pool.md) | [Rates, competing activations and restarts](audit/pool.md) |
+| Can a pair of changes reveal what was prepared? | [One receiver or two](plan/past.md) | [Same terminal payment](answers/proof.md), [transmission](answers/transfer.md), [turnover](answers/turnover.md), [several answers](answers/questions.md) | [Literal and factored replays](replay/check.md), [general formulas](audit/answers.md) |
+| How much of the earlier work matters at a free payment? | [An ordered record](plan/history.md) | [Relative ranks and links](inventory/history.md), [first use of either side](inventory/two_touches.md) | [The larger class](audit/history.md), [independent cross-check](audit/pool.md) |
+
+Scope is the exact allowed-word update of the eight-name law with the registered draw. The [prior calculation](../REMAINING-PART-20261215-001/scale/drop.md) could charge other triples leaving only after discounting that loss. The alternative tested here counts the ones which can stay. It uses two-colour estimates on the remaining physical tree and pools the charges **only** over actual simultaneous candidates. These are ways of counting, never tests that growth must pass before drawing. The timing requirement has been removed in that class. The wider historical bound allows additional exits that the extinction proof does not price.
+
+The [record of the literal draws](replay/check.md#reproduction) includes the finite prices of the supplied paths and the competitor counts after each chosen preparation. The next event uses any partner in the stated class. Replaying the complete carrier expenditure with [the batch check](replay/batch.py) produced [the same bytes](replay/batch.json) in a second run. The check on [earlier answer tables](answers/check_questions.py) through eight losses covers 3,863 assignments at eight. Four of 510 reply classes at seven already contain two unnamed trees if the receiving loss must stay unchanged. The unrestricted-size proofs do not follow from those enumerations.
+
+Reviews changed the working accounting for the larger historical estimate. A shortening on its own cannot spend an unregistered guard and buy all that guard's exits. The proof requires an independent earlier activation there. A smaller launch price in the main estimate lets it cover every opposite-pair redemption at a fresh third loss without any ordering test. These changes preceded the result. The earlier timing result and the two separate control histories remain valid.
+
+The weighting and the observed families are choices. A legal replacement differs from an omission. The two restored names in the turnover comparison are available in the two jointly changed replays. They are missing on the unaltered histories, so this continuation cannot serve as a direct comparison on those original inputs. An exact probability that distinguishes many answers is not the result of observing a single draw.

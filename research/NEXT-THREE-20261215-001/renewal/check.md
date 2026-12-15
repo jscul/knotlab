@@ -1,0 +1,17 @@
+# Which of the upper comparisons depend on the actual inputs?
+
+I checked the following possible failures of the estimates.
+
+**The paid pair might be less special after renaming.** For the fourteen of birth 35 the two old names \(T\) and both mixed-six groups \(A,B\) have fixed total zero with both issues odd forbidden. The menu is complete. Among the 91 pairs only the 36 crosses from \(A\) to \(B\) give a pair and sixteen. The other 24 immediate losses leave a six and twelve, and the other 31 leave eighteen. These results are invariant under every automorphism of the prepayment relation since the update commutes with renaming. Within the 36 pairs permutations of the two issues suffice. Hence no relabelling can make another pair count for the 35 type. Even if one waits to identify the payment in hindsight, entering such a fourteen from a permitted earlier separation is decided before that payment's pair is drawn. Conditional on service the multiplier is exactly \(36/91\). See [full menu](../replay/check.md).
+
+**Any earlier double of the original groups might start a private preparation.** The initial groups have sizes 5, 5, 6. The first two permit at most two such payments apiece. For a third on the six, its very first use must pay two members together. Until that use, take one of the fives as its companion. Ignore work elsewhere. With a fresh companion of size \(h=5,6\), all pairs between and within the two groups have equal chances since their mixing and shared total give coflips. A companion's single use with outside replaces it by a new six for this comparison, keeping the combined-sum form by the two opposite old orientations. If the six pays a companion member, a third double has become impossible. Grant success on either internal double, even on the companion's. The ratio among these decisive draws is
+\[
+ \frac{15+\binom h2}{15+\binom h2+6h}=\frac5{11}
+\]
+at both sizes. Other single uses of the six only reduce the chance. Summing the conditional charges up to decision gives at most \(6+5/11=71/11\) expected potential starts. The original separate pair can only issue an already separate six. For the [private mechanism](../costs/private.md) the upper mean for returns of the same type is at most
+\[
+ (71/11)(5/13)(36/91)=12780/13013<1 .
+\]
+The use of a returning payment's inputs does not require its siblings to be inactive. However all its fourteen input names must have been there at the credited separation. This estimate leaves out subsequent rebuilding, newly funded starts and routes spending one inside and one outside input before release.
+
+**A high expected count on one family might imply high expected fresh copies.** In the [guard comparison](../audit/guards.md), a pair from two previously untouched guards pays an old two-name remainder with probability \(1-(6/8)^2=7/16\). On doubling in the associated six instead of the source, the sum of its four survivors plus the source issue is forced to one when that remainder becomes constant. Flipping a survivor and one issue slot preserves it, with mixed tails in both. All common payments before the target can be retained because their guards are disjoint. Thus the restored meeting can genuinely be counted. But the next such draw still acts in the continuing part of the previous one. Those two counted payments cannot both be fresh at any common later observation. The size-price contradiction is real and a survival inference from that contradiction would be false reasoning.

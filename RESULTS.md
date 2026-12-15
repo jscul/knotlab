@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1045 current results** and 5 superseded ones, from 991 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1064 current results** and 5 superseded ones, from 992 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 606 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 625 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 991 epics with their closures
+- [Epics](#epics): all 992 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1595,6 +1595,63 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Matching and size controls withstand independent review** (`MANY-VISITS-20261215-001-D016`).
   The sum over squared starting sizes allows the endpoint rate without an extra logarithmic penalty. The disclosure and conditional count estimates hold.
   [proof P001](proofs/MANY-VISITS-20261215-001V/MANY-VISITS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Prepared next-generation uniform bound** (`NEXT-THREE-20261215-001-D001`).
+  The second generation of first losses through three whole-family services averages less than 13/25 and tends to 131966784/813195383. The counting test inserts intermediate physical losses.
+  [proof P001](proofs/NEXT-THREE-20261215-001P/NEXT-THREE-20261215-001P-P001_prices/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Almost full branching through any fixed depth** (`NEXT-THREE-20261215-001-D002`).
+  With probability as close to one as specified all opportunities can be productive, with every final payment still unused at a single deterministic rank. This holds even when an endless line has probability zero.
+  [proof P001](proofs/NEXT-THREE-20261215-001P/NEXT-THREE-20261215-001P-P001_prices/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A large simultaneous return count of one final kind** (`NEXT-THREE-20261215-001-D003`).
+  A variant achieves in mean at least 36/91 minus any positive error times the maximum count at any fixed depth. It starts the favorable interval at a different kind.
+  [proof P001](proofs/NEXT-THREE-20261215-001P/NEXT-THREE-20261215-001P-P001_prices/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The power required to read polynomial information is one** (`NEXT-THREE-20261215-001-D004`).
+  Every fixed power below one of the opening population yields only logarithmic shared information. Even N divided by the fortieth power of log N misses the rate attained with 18N payments.
+  [proof P001](proofs/NEXT-THREE-20261215-001P/NEXT-THREE-20261215-001P-P001_prices/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The upper bound also covers all earlier choices** (`NEXT-THREE-20261215-001-D005`).
+  The short-history upper bound holds for the full physical past with or without revealing part sizes. Keeping rejected proposals and blanks allows a uniform interleaving.
+  [proof P001](proofs/NEXT-THREE-20261215-001P/NEXT-THREE-20261215-001P-P001_prices/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Local tests in large permission parts** (`NEXT-THREE-20261215-001-D006`).
+  Private lists of logarithmic size with one further parity constraint suffice. While many untouched lists remain the total is unnecessary for deciding partners.
+  [proof P001](proofs/NEXT-THREE-20261215-001S/NEXT-THREE-20261215-001S-P001_horizon/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Sharp scale for one controlled difference** (`NEXT-THREE-20261215-001-D007`).
+  The two-thirds power of the size is necessary and sufficient for fixed distinguishing advantage. Consistency requires the ratio of the horizon to that power to diverge.
+  [proof P001](proofs/NEXT-THREE-20261215-001S/NEXT-THREE-20261215-001S-P001_horizon/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Independent threshold before removing hidden row labels** (`NEXT-THREE-20261215-001-D008`).
+  Aggregating service counts and pricing pairs of later-issued payers rules out every fixed exponent below 0.77867389 up to the stated rounding. The stronger proof hides family assignments even for long tapes.
+  [proof P001](proofs/NEXT-THREE-20261215-001S/NEXT-THREE-20261215-001S-P001_horizon/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A single comparison can support all the fresh child tests** (`NEXT-THREE-20261215-001-D009`).
+  Every cross of two different children releases the others independently. One replacement of that cross supplies the full changed section to each spectator separately.
+  [proof P001](proofs/NEXT-THREE-20261215-001C/NEXT-THREE-20261215-001C-P001_uniform/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Finite entrance from a single fixed starting loss** (`NEXT-THREE-20261215-001-D010`).
+  One private job per interval reaches the large prepared starts by genuine links. Its prescribed price more than offsets the conditional gain.
+  [proof P001](proofs/NEXT-THREE-20261215-001C/NEXT-THREE-20261215-001C-P001_uniform/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · No scalar size price for physical first losses** (`NEXT-THREE-20261215-001-D011`).
+  Repeated size inequalities would make the price bounded on all large even sizes. Nested preparations require unbounded prices if size fourteen has positive price.
+  [proof P001](proofs/NEXT-THREE-20261215-001C/NEXT-THREE-20261215-001C-P001_uniform/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Unrelated old losses can absorb almost all the count** (`NEXT-THREE-20261215-001-D012`).
+  Physical loss within two has probability one minus O of inverse size squared. A genuine direct target within any fixed allowance of at least three has probability of order inverse size cubed.
+  [proof P001](proofs/NEXT-THREE-20261215-001C/NEXT-THREE-20261215-001C-P001_uniform/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · All private releases from one newly issued six** (`NEXT-THREE-20261215-001-D013`).
+  An additive count across detached parts bounds expected fourteen-name payments by 5/13. The bound covers unscheduled preparation and all competition.
+  [proof P001](proofs/NEXT-THREE-20261215-001C/NEXT-THREE-20261215-001C-P001_uniform/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Counting every genuine target also defeats a size price** (`NEXT-THREE-20261215-001-D014`).
+  Each price must cover at least 0.81 times the next larger even size price plus 0.34 times the previous one. Iterating contradicts any finite nonnegative size price positive at fourteen.
+  [proof P001](proofs/NEXT-THREE-20261215-001V/NEXT-THREE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Three-payment replay of both immediate divisions** (`NEXT-THREE-20261215-001-D015`).
+  The exact physical chances are 51872/562419 and 77816/1165593. Every loss is at the third service.
+  [proof P001](proofs/NEXT-THREE-20261215-001V/NEXT-THREE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Genuine restoration changes only one of the two prices** (`NEXT-THREE-20261215-001-D016`).
+  Strong restoration keeps the first price unchanged and reduces the second to 25280/388531. The missing weight 8/4719 has no successful alternative among all ninety.
+  [proof P001](proofs/NEXT-THREE-20261215-001V/NEXT-THREE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Many independent choices can become invisible in aggregate** (`NEXT-THREE-20261215-001-D017`).
+  The unmarked count has vanishing information at every sublinear horizon while the indexed measurement can resolve many constituents. The two histories differ on a free two-service event by 878/424125.
+  [proof P001](proofs/NEXT-THREE-20261215-001V/NEXT-THREE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Restoring true order through blank rows** (`NEXT-THREE-20261215-001-D018`).
+  The recorded rejected queries allow a uniform interleaving. Two tapes each with one blank give probability 1/6 for a particular order that becomes 1/2 if blanks are erased early.
+  [proof P001](proofs/NEXT-THREE-20261215-001V/NEXT-THREE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Every double of an initial group can be included in a private-return bound** (`NEXT-THREE-20261215-001-D019`).
+  With all waiting and all competing draws, the expected count of returns of the starting kind through private preparations whose inputs are already there at release is at most 12780/13013. This route dies out almost surely.
+  [proof P001](proofs/NEXT-THREE-20261215-001P/NEXT-THREE-20261215-001P-P001_prices/proof.md), [epic closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · Older causes reach a vanishing fraction even through changes** (`OLDER-CAUSES-20261215-001-D001`).
   Even considering all sources through m births and every later change of cause, the chance of reaching birth n+1 is at most C times ((m+2)/(n+2)) to power 2/1001. Every fixed cause reaches a vanishing fraction almost surely.
   [proof P001](proofs/OLDER-CAUSES-20261215-001P/OLDER-CAUSES-20261215-001P-P001_all/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
@@ -4266,6 +4323,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can an endless succession stay with one physical block? (`KEEP-THE-BLOCK-20261215-001`) | [closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-THE-BLOCK-20261215-001/) |
 | 2026-12-15 | Can enough waiting triples leave to keep the line going? (`KEEP-TRIPLES-20261215-001`) | [closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-TRIPLES-20261215-001/) |
 | 2026-12-15 | Must every surviving cause spread? (`MANY-VISITS-20261215-001`) | [closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/MANY-VISITS-20261215-001/) |
+| 2026-12-15 | Can a gain within three payments pay for its own return? (`NEXT-THREE-20261215-001`) | [closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/NEXT-THREE-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
 | 2026-12-15 | Can enough causes renew within a bounded part? (`PAY-THE-FAMILY-20261215-001`) | [closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PAY-THE-FAMILY-20261215-001/) |
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |

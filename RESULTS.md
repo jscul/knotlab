@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**849 current results** and 5 superseded ones, from 978 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**861 current results** and 5 superseded ones, from 979 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 410 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 422 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 978 epics with their closures
+- [Epics](#epics): all 979 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1274,6 +1274,42 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · The distribution of the very next loss needs increasing information beyond present group counts** (`WHICH-SEPARATION-20261214-001-D010`).
   Predicting the chance list for how many survivors lose meetings costs at least order log squared n divided by log log n bits of conditional entropy. This still holds for coordinate errors at most n to the power minus one half minus any fixed positive constant.
   [proof P001](proofs/WHICH-SEPARATION-20261214-001C/WHICH-SEPARATION-20261214-001C-P001_simultaneous/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A single change has a common bound on its exceptional consequences** (`ONE-HIDDEN-SUM-20261214-001-D001`).
+  At most r−1 actual services combine old input pieces or first restrict a piece to zero. All later direct effects outside this count require two disjoint proposals within the same piece, each leaving the old sum open and jointly forcing the excluded zero.
+  [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001P/ONE-HIDDEN-SUM-20261214-001P-P001_after/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Repeated large pieces pass on less than their starting size in expectation** (`ONE-HIDDEN-SUM-20261214-001-D002`).
+  The mean total size charged at first disappearance of the adjustable groups in pieces of four or more old inputs is at most 15v/16. Two-input work needs a separate charge.
+  [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001P/ONE-HIDDEN-SUM-20261214-001P-P001_after/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A finite mean on an independent six would give a general bound** (`ONE-HIDDEN-SUM-20261214-001-D003`).
+  The mean number of direct effects of one fixed change from a cut of size v is at most (16+4T6)v, where T6 compares a separate mixed even six with its odd section before one independent exterior name pays. Finiteness of T6 is unproved.
+  [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001P/ONE-HIDDEN-SUM-20261214-001P-P001_after/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Work done ahead of a loss can be charged on a first internal use** (`ONE-HIDDEN-SUM-20261214-001-D004`).
+  The expected sum of registrations through two inputs and first exposures through four is at most 141781/142272 when exposed names are charged a tenth. This cannot be reapplied to all subsequent losses for free.
+  [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001P/ONE-HIDDEN-SUM-20261214-001P-P001_after/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One alternative can conceal any balanced set of comparison answers** (`ONE-HIDDEN-SUM-20261214-001-D005`).
+  All central subsets are possible sets of later restored uses with one identical present by physical names. The number of answers grows linearly in bits while the ordinary future law is identical.
+  [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001S/ONE-HIDDEN-SUM-20261214-001S-P001_same/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One anonymous probability can distinguish the subsets at quadratic cost** (`ONE-HIDDEN-SUM-20261214-001-D006`).
+  Quadratic total size in the number of binary decisions suffices and is necessary within the specified separate-family construction. Uniform legal pairs instead have only a quadratic number of possible next-pair probabilities in the roster size.
+  [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001S/ONE-HIDDEN-SUM-20261214-001S-P001_same/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · An unrestricted continuation asks many different causal questions** (`ONE-HIDDEN-SUM-20261214-001-D007`).
+  With the continuation given, the actual rescue answers carry order n conditional bits, one comparison probability order log n and the probabilities by size order log squared n. The ordinary continuation alone carries none of the prepared assignment.
+  [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001C/ONE-HIDDEN-SUM-20261214-001C-P001_limit/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Whole next-birth forecasts settle almost surely** (`ONE-HIDDEN-SUM-20261214-001-D008`).
+  The weighted list of types tends to one deterministic distribution in total variation. The next loss distribution settles even though fine enough forecasts recover the exact largest current size.
+  [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001C/ONE-HIDDEN-SUM-20261214-001C-P001_limit/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The limiting number of affected old names has a power tail** (`ONE-HIDDEN-SUM-20261214-001-D009`).
+  The probability of more than x old survivors losing some meeting is asymptotic to a positive constant times x to the power 1−1/α, with α approximately 0.8738223. The same power applies to the size selected by first name.
+  [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001C/ONE-HIDDEN-SUM-20261214-001C-P001_limit/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One positive survival chance would give a positive limiting fraction of starts** (`ONE-HIDDEN-SUM-20261214-001-D010`).
+  If any reachable earlier loss has a positive chance to found an endless succession, almost surely a positive fraction of actual births do, and otherwise none does. Positive frequencies for each finite length do not decide this.
+  [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001C/ONE-HIDDEN-SUM-20261214-001C-P001_limit/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A full use can spend all its outputs and leave two hidden answers** (`ONE-HIDDEN-SUM-20261214-001-D011`).
+  All four have the same whole actual tables and a total next probability of 36/871 for a saved loss at the specified fourteen-name type at the measured cut. Different pairs of the four uses are saved.
+  [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001V/ONE-HIDDEN-SUM-20261214-001V-P001_checks/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two untouched returns have a strictly priced contribution** (`ONE-HIDDEN-SUM-20261214-001-D012`).
+  The contribution to the expected number of reached fresh copies is approximately 2.99016 times ten to the power minus 13. It is only a lower bound, insufficient for the survival test.
+  [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001V/ONE-HIDDEN-SUM-20261214-001V-P001_checks/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -3657,6 +3693,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Does the history a narrowing needs grow along a free history? (`NEEDED-HISTORY-20261214-001`) | — | [folder](research/NEEDED-HISTORY-20261214-001/) |
 | 2026-12-14 | Can one loss keep making new causes under unrestricted growth? (`OFFERED-RETURNS-20261214-001`) | [closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/OFFERED-RETURNS-20261214-001/) |
 | 2026-12-14 | Does one kind of loss suffice? (`ONE-COMMON-LOSS-20261214-001`) | [closure](proofs/ONE-COMMON-LOSS-20261214-001Z/ONE-COMMON-LOSS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/ONE-COMMON-LOSS-20261214-001/) |
+| 2026-12-14 | Can one hidden sum keep causing losses? (`ONE-HIDDEN-SUM-20261214-001`) | [closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md) | [folder](research/ONE-HIDDEN-SUM-20261214-001/) |
 | 2026-12-14 | Is there a guard inside one part that lets depth accumulate? (`ONE-PART-GUARD-20261214-001`) | — | [folder](research/ONE-PART-GUARD-20261214-001/) |
 | 2026-12-14 | Can growth pass on its influence over the odds? (`PASS-THE-ODDS-20261214-001`) | [closure](proofs/PASS-THE-ODDS-20261214-001Z/PASS-THE-ODDS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PASS-THE-ODDS-20261214-001/) |
 | 2026-12-14 | Can a loss carry its cause through any number of further births? (`PAYING-TWENTY-TWO-20261214-001`) | [closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PAYING-TWENTY-TWO-20261214-001/) |

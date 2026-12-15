@@ -1,0 +1,7 @@
+# Many questions of one alternative
+
+Keep [the law and single legal comparison](../../WHICH-SEPARATION-20261214-001/context.md). Start at J. Keep one and the same changed pair. Use a release of several mixed even sixes where one of them can have odd parity at a time on that change. Choose which older pairs are redeemed in which order. Compare the complete actual relation under one matching, with all named histories from one knot and every alternative compared to its own original order.
+
+Try two of each kind first. Ask whether changing only this order can realize every subset of the new issues of a given size as answers to identical questions about a future loss. On the comparison keep every actual service in all other families. Include complementary controls. Distinguish which issues permit a rescue, how many do after a common suffix, and whether the answer depends on a supplied matching of labels or a retained mark. Summarize the loss of information by memory needed to answer the resulting questions given the full actual relation. Compare identical actual predictions without the substitution.
+
+First aim for a repeatable rule or an exact interference. Then test varying the count under renaming with a common fixed second use and a use that erases the answer. In replays record prices, available names, both watches, and separate exterior choices in different questions. No claim about spontaneous selection from the matched examples. Same short-run safeguards as [the principal test](causes.md).

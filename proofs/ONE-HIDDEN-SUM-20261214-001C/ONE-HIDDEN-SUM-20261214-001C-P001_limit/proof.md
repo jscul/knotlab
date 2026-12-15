@@ -1,0 +1,5 @@
+# Ordinary growth and one comparison
+
+**Statement.** From the seed the next acting type converges almost surely in distribution conditional on the present, in total variation to one deterministic list. The limiting new loss has a power tail. A positive chance of survival anywhere would give a positive proportion of starts with infinite lines. Given a common free continuation after a balanced preparation, the comparison scores carry order n bits, a comparison probability order log n and its list by size order log squared n.
+
+[Distribution](../../../research/ONE-HIDDEN-SUM-20261214-001/free/limit.md) · [Actual futures](../../../research/ONE-HIDDEN-SUM-20261214-001/free/frequency.md) · [Large losses](../../../research/ONE-HIDDEN-SUM-20261214-001/free/tail.md) · [Predicting size](../../../research/ONE-HIDDEN-SUM-20261214-001/free/precision.md) · [Common histories](../../../research/ONE-HIDDEN-SUM-20261214-001/free/questions.md). The same physical continuation and an unlabelled marginal distribution give different information.

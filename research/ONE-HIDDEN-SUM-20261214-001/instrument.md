@@ -1,0 +1,12 @@
+# What was counted
+
+Use the same [law and definitions](context.md). The study concerns possibilities in the missing relation and loss of a meeting between two surviving old names. It makes no new knot classification. Each numbered test has its own controls.
+
+1. [All direct comparisons](plan/causes.md). An earlier change must work with the same later physical inputs in their actual order. Start with the [one-sum reduction](general/decision.md) and challenge a [freely mixed group](general/group.md). Charge an [independent six](inside/six.md), [its exposed descendants](inside/four.md), [two and four inputs together](inside/joint.md), [both kinds of four](inside/all_four.md), [restarted comparisons](inside/epoch.md), [two factors](inside/two_factors.md) and [the remaining bound](general/clearance.md). [Initial challenge](checks/causes.md) · [Prices](checks/inside.md) · [Sharper drift](checks/follow.md) · [Arbitrary cuts](checks/epoch.md) · [Repeated phases](checks/factors.md). The unrestricted physical competition stays in the calculation even when the comparison is enlarged.
+2. [Identical actual tables](plan/answers.md). Keep the [same earlier choice](answers/proof.md), compare the [next odds](answers/odds.md) and test [the cost in separate families](answers/quadratic.md). [Review](checks/answers.md) · [Named orders](physical/check.md) · [After all six pay](spent/check.md). For the [free continuation](plan/free-questions.md) count [three different observations](free/questions.md) with [their information controls](checks/follow.md).
+3. [Ordinary forecasts](plan/limit.md). Prove a [limit for the next part](free/limit.md), then [frequencies with overlapping futures](free/frequency.md), [large losses](free/tail.md) and [predicting the largest size](free/precision.md). [Independent convergence estimates](checks/limit.md) · [Tail check](checks/tail.md).
+4. [Two unused copies on one history](twins/check.md). The [independent calculation](checks/twins.md) counts only the classes identified in that test. Neither a conditional success nor a registered opportunity is a freely reached new copy.
+
+All computational checks replay finite histories, with their exact weight or an explicit lower price. See the individual check records for their programs and ledgers. The six-issue order test on four new issues and the return counts have separate starting points. Proved limits use the full stochastic law. The empirical prices of arbitrary continuations are not inferred from selected histories.
+
+[Scope and result](decision.md)

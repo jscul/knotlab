@@ -1,0 +1,45 @@
+# After the old inputs stop combining
+
+Consider **all** actual losses reached by a direct comparison at one fixed source. A payment counts only once, even if several watches and changes work. At the source take r to be the number of available names of its whole actual family just after its payment. Do not remove the names absent in a particular comparison. Follow the actual payments of that family.
+
+**Claim.** At most \(r-1\) payments can be exceptions to the following description. At every other successful payment there is an independent collection of actual parts. Its past inputs have a single forced sum, one. In a successful comparison sum zero is possible there, with all other parts at a suitable fixed word. The actual payment and the proposal it prevents both draw internally from this collection. Each leaves both sums free before imposing the old restrictions. Together they force zero. These are individual tests on the actual history, without a choice of which link to follow.
+
+[Plan](../plan/causes.md) · [What a link means](../context.md) · [Finite decision and proof](../../WHICH-SEPARATION-20261214-001/continued/decision.md)
+
+## The exceptions
+
+Trace a piece by the payments connected through issued and spent names after the source. It contains its original inputs and its still available slots. Include unused originals as singletons. For the moment leave out the old missing table on the r names. Call a terminal word good if, when undoing the payments, every issue remains mixed in **all** backward fillings. The possible original fillings at a good word are exactly the full class of one sum modulo two. The possible sums on good words are either both sums or zero alone, the latter only for an even input count. This is the [free-input identity](../../CROSSED-RETURN-20261214-001/relay/twotriples.md#a-parity-fact-for-a-finite-sequence-of-payments). The actual prefix is viable, so these sets are nonempty.
+
+At most \(r-1\) actual payments combine two pieces. Any internal service can only remove possibilities for its input sum. It has to reverse to good words with that sum before it. Each nonsingleton piece begins at one of those combinations and can undergo at most one first restriction to zero before it combines again. A singleton has no internal service. Adding these two bounds would give twice what is needed. Count instead the pieces admitting both sums. A combination can only join two of these. At a good terminal word reverse the new payment in its two orientations. Each input piece can vary its one participating slot with all its other letters fixed, hence admits both sums. Their slots can be chosen independently in the free test, so the new mixed issue can take either parity. The merged piece still admits both sums. Thus either kind of exceptional payment decreases the count by exactly one. If the count were zero, the actual backward fillings would include the all-zero entrance, contradicting the mixed six at the source. The count starts at r and stays positive. This gives the combined bound on exceptions. It uses the actual list alone and is the same for all earlier changes. One calculation on the actual entrance table now gives the viable sum vectors. Keep exactly those vectors whose entire joint class is missing and whose individual sums are admitted.
+
+## The remaining payments
+
+Write g for an actual payment outside the exceptions and h for a pair of other live names that it separates. With the old restrictions out, g leaves both the input partition and all permitted sums unchanged. We assume an earlier alternative saves h. It can therefore pay the augmented list including both g and h. A good terminal word for that list exists. The unchanged physical list also has a good word when only h is added, since h was possible actually. Actual viability fails when both are added.
+
+Suppose h joins two pieces. Just before adding h each piece meeting it has a slot admitting both letters with all its other slots fixed, by reversing h at a good word. This is also true after adding g first, from the good joint word. In either case both sums are available on the merger. Indeed the two independently variable slots allow either sum for the new issue while retaining both old orientations. All other sums are unchanged. Thus the augmented lists with h alone and with both proposals have identical tests on the actual entrance, impossible. If h is internal to a different piece than g their tests also agree.
+
+So h is internal to the very piece of g. The joint list has to restrict its entrance sum to zero, with both sums available before that restriction. If g alone or h alone already required zero the joint test would add no condition. **Every** actual viable sum vector must give this piece sum one. Conversely at the changed entrance a joint witness gives a viable vector with this piece at zero. A changed entrance missing a required payer cannot supply this witness.
+
+## Independence at precisely this point
+
+With sum one forced on the actual side, the actual missing relation factors into **all** the piece's good words with that input sum and the remaining relation. Replacing its word by any other good such word tests exactly the same class at the source. There is no meeting with any external name, since changing a single available slot in the piece changes its input sum. Thus it runs independently, possibly already in several separate parts. A payment within it cannot make any meeting outside it legal. All subsequent work in it can be sampled locally. Even if sum one ceases to have any good continuation under some hypothetical word of payments, that word cannot occur actually.
+
+For the purpose of pricing a wait this independence must be recognized **before** the desired loss. At each service the presence of sum one forced on a still unrestricted piece is a fact of the present prefix. Take the first such time in its life, including its creation. All actual extensions keep that piece independent and its input sum forced to one, since every viable new word reverses to a viable earlier word and no combined payment with outside is possible. It cannot be restricted to zero either. Distinct first occurrences therefore concern disjoint sets of the original inputs. There are at most \(\lfloor r/2\rfloor\) such nonsingleton pieces overall.
+
+The changed entrance need not factor. Ignoring all subsequent outside constraints can enlarge its opportunities. Test a **local** loss by asking if its watch survives for a good word of sum zero on that same physical history. A common earlier change allowing only sum one would give a witness on the actual side too. Even an outside payment on the changed history cannot create a previously absent local witness, by undoing it. Only actual families are being sampled independently here.
+
+## Paying for a later comparison
+
+At its first independent occurrence let the piece have v current slots. For any viable rival at the source at least one extra original from the actual roster was spent by the rival. If that name was spent in the common work the rival already fails. Otherwise it is outside this piece, all of whose original inputs have paid. Its next actual use has constant conditional rate two and is independent of the local tape and clock. The local time to the jth service is the sum of independent exponential variables of rates \(v+4i\), \(0\le i<j\), independent of the choices. Thus the chance that this particular comparison has not failed for **this reason** by that service is
+\[
+ h_v(j)=\prod_{i=0}^{j-1}\frac{v+4i}{v+4i+2}=\Theta_v(j^{-1/2}).
+\]
+The power follows by summing logarithms. If there are a distinct extra names that could be used in the explanations, the union bound is \(\min(1,a h_v(j))\), not a product. No independence between those names is assumed. Additional spending, loss of the old exterior section or a refused intermediate payment can end a comparison sooner.
+
+Let \(A_v(j)\) denote the conditional expected number of local losses passing the sum-zero test through the first j services, from **this full entrance**, omitting the exterior. Put \(A_v(0)=0\). Counting all possible uses even at arbitrary waits, the conditional expected count from here is at most
+\[
+ \sum_{j\ge1} \min(1,a h_v(j))\,[A_v(j)-A_v(j-1)] .
+\]
+One can further exclude losses incapable of any subsequent link by the finite decision theorem. Then count only those in both quantities. In either version the series is finite if \(\sum_{d\ge0}2^{-d/2}A_v(2^d)\) is finite, by grouping successive powers of two. This calculation alone does not give a uniform estimate over entry size v or a contraction. The earlier cost of obtaining the piece is separate.
+
+A fixed source has finitely many actual direct successors almost surely by expiry of its finitely many comparisons. This elementary assertion does not imply a finite mean. The question for the estimate is how many of the internal tests succeed before exterior expiry, and what productive kinds they can produce.

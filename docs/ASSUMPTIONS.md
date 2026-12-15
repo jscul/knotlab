@@ -690,6 +690,7 @@ evidence: results and their status come from the records each entry links.
 | [A632](#a632--which-waits-and-which-partners-count) | Which waits and which partners count | scaffold | Assumed |
 | [A633](#a633--what-the-first-three-turns-and-the-order-of-the-partners-supply) | What the first three turns and the order of the partners supply | scaffold | Assumed |
 | [A634](#a634--which-earlier-work-and-which-uses-count) | Which earlier work and which uses count | scaffold | Assumed |
+| [A635](#a635--full-spending-and-the-next-watched-meeting) | Full spending and the next watched meeting | scaffold | Assumed |
 
 ## Entries
 
@@ -11115,4 +11116,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The upper prices include every starting loss. The fastest example permits older changes to nonloss preparations. A separate construction prices spending all earlier outputs. The timing observations are selected from free histories and include eligibility conditions and windows. No price or observation chooses a physical pair.
 - **Challenge.** Require every name of each earlier loss to have paid before it can affect a later one. Check what happens to the speed and to the dependence on prepared earlier conditions. Require a second effect caused by the very use that disclosed the first.
 - **History.**
+  - 2026-12-15 · [How fast can causes regenerate after paying every name they made?](../research/SPEND-AND-RENEW-20261215-001/decision.md). Spending every issued name changes the coefficient for the longest line in the last half from one to one quarter. A fresh issue can help prepare the next four. The fastest example can separate losing its present meeting from preparing the next loss.
   - 2026-12-15 · [How much earlier work can one run of growth actually use?](../research/PRICE-THE-STOCK-20261215-001/decision.md). In a fixed fraction of a history the fastest successions and largest necessary inherited count have matching leading terms. Actual timing can affect anonymous odds after matching the distribution of part sizes.
+
+### A635 · Full spending and the next watched meeting
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Under the eight-name law draw a uniform eligible name then a uniform legal partner. Require all six issued names used strictly before the next target, counting services in the whole family. Change one earlier payment legally and preserve every other physical payment up to the target and the same two watched survivors.
+- **Why.** Continuing after complete spending requires an effect beyond the names just made. One payment may do two different things.
+- **Rests on it.** Maxima can change origin. The timing windows, watched meetings, helper classes and anonymous reports are supplied. The prescribed returns establish legality and prices.
+- **Challenge.** Require saving the earlier watch to agree with saving the later one on every viable alternative. Allow a rival losing another meeting. Test changes of preparations. With many sources, spend the remaining groups which distinguish them.
+- **History.**
+  - 2026-12-15 · [Paying every name](../research/SPEND-AND-RENEW-20261215-001/decision.md). Short links and ordinary fourth uses together cannot continue freely forever. The fastest payment has separable effects. A delayed payment can exclude an older loss shortcut.

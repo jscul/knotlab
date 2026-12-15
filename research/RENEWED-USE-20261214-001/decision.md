@@ -71,3 +71,49 @@ At the 52 saved stages we compared the chance of separating old survivors on the
 **Scaffolds:** Four chosen openings, the comparison six, watched meetings, two ways of counting groups and the uniform eligible name then partner weighting.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 concerns repeated deletion. ORDER-FREE-20261210-001#2 concerns recovering order. The changed payment directly tests the new use.
+
+## Final report as sent
+
+2026-12-14 17:29 PST
+
+**Yes, for two successive uses. The later loss depended on the middle payment, but the earlier separation could be bypassed.**
+
+In one [replay from the seed](https://github.com/jscul/knotlab/blob/main/research/RENEWED-USE-20261214-001/replay/check.md), spending a new name made 37 lose the chance to meet 29. Spending the result of that payment made 19 lose 29. An older substitute with the same partner prevented each loss.
+
+Changing the middle payment saved the final meeting. But changing the first payment instead avoided the first loss and still produced the second. **All 36 classes of successful histories had this shortcut.** The middle payment activated a second condition that was already partly prepared. [Why it works](https://github.com/jscul/knotlab/blob/main/research/RENEWED-USE-20261214-001/mechanism/proof.md)
+
+From the four chosen 56-name starts, the [exact chances of both uses](https://github.com/jscul/knotlab/blob/main/research/RENEWED-USE-20261214-001/census/check.md) were **27/2,519,300** for 00, **513/110,849,200** each for 01 and 10, and **zero** for 11. Each digit describes how one contribution grew. We counted every competing draw, choosing an eligible name uniformly and then a legal partner uniformly.
+
+After every success, the latest six names were interchangeable with the older six. **A third immediate use cannot pass this test.** That remains true while intervening growth leaves both sixes untouched. Whether one cause can continue indefinitely by another route remains open.
+
+[Across 52 saved stages](https://github.com/jscul/knotlab/blob/main/research/RENEWED-USE-20261214-001/counts/check.md), 23 comparisons matched all current permissions and five had different odds. We then matched part sizes and the numbers of names remaining from each birth. We also checked the sizes of mixed groups and individual names. Either test left the same **13 matches**, all copies under renaming. No distinct matched patterns remained to test whether those counts suffice.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt — successive uses | **Status:** Successful | Two uses verified |
+| Local direction — immediate renewal | Exhausted here | The result loses its advantage |
+| Broader exploration — equal counts | Unresolved | Only copies matched |
+| G5 Dynamics and G18 Comparing growth laws | Capability gained | Payment and loss have different effects |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can the first separation itself matter later? | 3/3 — Barrier | 2/3 — Testable | Add one free draw before the last use in the 36 cases → a needed separation or exhaustion | Selected · awaiting go-ahead |
+| 2 | Can equal group counts hide different odds in distinct patterns? | 2/3 — Substantial | 3/3 — Ready | Match the new two-draw states → a difference or exhaustion | Alternative · deferred |
+
+I’d choose #1 because the two histories differ in the groups involved in the first separation. One extra payment there could make that difference matter. #2 can use the newly saved histories. I stopped before either follow-up.
+
+**Corrections:** None.
+
+**Goals:** G5, G17 and G18 advanced. B457 closed. B458 records #1.
+
+**Assumptions:** [A604](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a604--testing-two-successive-uses-with-the-same-older-comparison) extends the A602 comparison to successive uses.
+
+**Scaffolds:** Chosen starts, older comparison, watched meetings, grouping conventions and weighting.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 on deletion and ORDER-FREE-20261210-001#2 on recovering order leave this causal question open.
+
+[Published record](https://github.com/jscul/knotlab/blob/main/research/RENEWED-USE-20261214-001/decision.md) · [Independent review](https://github.com/jscul/knotlab/blob/main/research/RENEWED-USE-20261214-001/review/audit.md)
+
+All 27 research files matched the published copies. The committed policy passed. An unrelated local policy edit still fails one check.

@@ -1,0 +1,11 @@
+# Must every surviving cause spread?
+
+[All visits](plan/visits.md) · [Information beyond every current size](plan/rates.md) · [Review and evidence](instrument.md) · [Decision](decision.md)
+
+Keep the [same eight-name law](../KEEP-SEVERAL-20261215-001/context.md). At the one-knot seed the missing words are the even words using both letters. Two names can meet if two missing words differ on precisely those two. A payment consumes those names and issues a fresh six. A new word is missing when that six has both letters and both earlier fillings are missing under the sum test. The two spent letters must sum to one plus the sum of the six modulo two. Draw an eligible name uniformly and then a legal partner uniformly. An unordered pair in a part of size s has price 2/[N(s−1)] for N names in all. Work elsewhere keeps its full price.
+
+**The cause.** Fix one loss of a meeting between surviving names. Change its payment to another legal pair in its own part. Keep every other actual payment and issue slot in order, on the same inputs. A later loss needs the earlier payment for this comparison if the watch is offered on both histories just before the later payment and remains possible afterwards only on the changed history. Every link gets its own comparison. Failed replays and missing names cannot save a meeting. Restoring the earlier watch too is stronger. Omitting a payment entirely is a different control.
+
+**The question.** Count distinct reached losses only once. They may have many explanations. Can a single earlier loss lead to an infinite series of such losses without also giving rise to many separate continuing causes? Search this history afterwards with access to every part. No one selects a useful future payment. An ordered test of what an observer can retain as growth happens is a different question.
+
+**The information.** Grow freely from the seed to birth n. Compare the complete unnamed state with a list of later payments, allowing the latter to recognize the slots it issues and spends. Give both observers every opening part size, with repetitions. They share no opening names. Ask about the amount of further information in common, measured in bits. Neither the question nor its answer assumes an endless causal line.

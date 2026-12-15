@@ -1,0 +1,53 @@
+# How many outside families can end one short transfer?
+
+**Standard statement.** Use the original uniform-first-name, uniform-partner growth at an observed cut. A bounded whole target family and \(d\) disjoint bounded exterior families run on independent local clocks. If in each exterior a specified word of at most \(a\) services permanently removes every section needed by a target test, its chance of lasting to the target's \(j\)-th service is \(O(d^{-j/a})\). Reusing the same competitors against other targets costs no independence assumption in this upper bound. Conversely, if all but \(K\) protected exterior names admit their complete actual factor with one local test, a length-\(\ell\) short transfer has a positive uniform price for bounded \(K,\ell\). Many such targets can succeed with probability approaching one even when they share the same protected names.
+
+The closest earlier comparison conditioned on the entire exterior of *one* visit and gave a short-word price relative to passage there. Here the hypotheses on exterior competition are explicit and can apply separately to different tests. The first-service branching result uses a different argument to cover all surviving lines. [Single-visit comparison](../../RESTARTING-SIXES-20261214-001/positive/proof.md#shortening-the-first-transfer-after-a-bounded-visit) · [All-visits argument](review.md)
+
+## Competition before the target's \(j\)-th service
+
+Condition on an entrance stopping time and the full history there. A target \(B\) has \(b\) names and its service count includes **all** its subsequent daughters. Choose a test and its exterior competitors using this prefix. For each competitor assume that the specified legal word consists of its first \(a_i\le a\) whole-family payments, starts from size at most \(u\), and, once completed, makes this test unavailable on the frozen target for every interleaving with other exterior work. This is a requirement on actual matched inputs and the full set of rival sections that could support the proposed transfer. Losing one watch or one chosen assignment only prices that narrower test. Later recovery from an alternative not covered by the word needs a different charge.
+
+The named local pairs in each word have a common lower probability \(p=\prod_{i=0}^{a-1}\binom{u+4i}{2}^{-1}\). For \(0<t\le1\) their chance of completion by \(t\) is at least \(c t^a\), where \(c=p(1-e^{-2/a})^a\). Require each holding time at most \(t/a\), using local rate at least two. For \(a_i<a\) deleting unused factors improves the estimate. Take \(a\ge1\), as a competitor already blocking a test ends the race at once. With \(d\) disjoint competitors the probability that no such sufficient obstruction has occurred by \(t\) is at most \(e^{-cdt^a}\). A word missed on its first attempted local prefix receives no second trial in this bound.
+
+The independent target's \(j\)-th time \(\sigma_j\), \(j\ge1\), has density at most \(A_j t^{j-1}/(j-1)!\), with \(A_j=\prod_{i=0}^{j-1}(b+4i)\), by convolution of the exponential densities. Integrate the preceding bound to time 1, then bound the probability that all competitors missed by time 1. The resulting upper bound is
+\[
+ \Pr(\text{test still possible at }\sigma_j\mid\text{entry})
+ \ \le\ e^{-cd}+\frac{A_j}{j!}\,
+                  \frac{\Gamma(1+j/a)}{(cd)^{j/a}} .
+\]
+The Gamma factor is just the integral \(\int_0^\infty e^{-x}x^{j/a}\,dx\). This argument uses independence of the **actual family tapes**, even when the rival relation couples their letters. To price all possible explanations for a transfer one may give each viable test its own bound and sum, or prove that every competitor excludes the entire superposed list.
+
+For \(m\) bounded targets with a bounded number of tests each and \(d\ge m^\gamma\) per test, the probability of any such test surviving \(j\) services is \(O(m^{1-\gamma j/a})\) for fixed \(a,b,j,\gamma>0\). This tends to zero when \(j>a/\gamma\). The same competitors can protect against any number of targets, and the target of one row can act as a competitor in a different row. Only independence *within* each price was used. With differing lengths \(a_i\) keep \(\exp(-\sum_i c_i t^{a_i})\) inside the integral for a finer bound.
+
+The power of \(d\) is sharp for the clock race itself. For example let every competitor's \(a\)-th service trigger, and give every family a fixed starting size. Its completion probability at small \(t\) is \(ct^a+O(t^{a+1})\) for some \(c>0\), by multiplying its \(a\) holding rates in the convolution. Taking \(t=d^{-1/a}\) gives a probability bounded away from zero that all \(d\) remain silent, while the target has chance bounded below by a constant times \(d^{-j/a}\) of having taken \(j\) services. With disjoint copies of this entire race the borderline \(m\,d^{-j/a}\asymp1\) need not vanish. These examples certify the clock powers. Claiming those completions remove all possible sections in a particular physical relation requires the separate replay premise.
+
+## Overlap and changing entrances
+
+More generally, several proposed killing words may use overlapping *sets* of independent actual exterior families. For a particular time \(t\), let \(A_i(t)\) be a sufficient killing event using only the tapes of its indicated families, with conditional probability at least \(c_i t^{a_i}\). Choose weights \(w_i\ge0\) so their sum at each base family is at most one. Then
+\[
+        \Pr(\text{no kill by }t)\le
+        \prod_{i:w_i>0}\Pr(A_i(t)^c)^{w_i}
+        \le\exp\!\left[-\sum_i w_i c_i t^{a_i}\right].
+\]
+To verify the first inequality, take the product of the failure indicators to their positive powers \(w_i\). Integrate one independent record at a time, applying Hölder to the factors using it, with a remaining constant factor of one when the weights total less than one. Replace each integrated factor by its conditional mean to the same power and continue. The result is the displayed product of marginal probabilities. Thus \(\sum_i w_i\) replaces \(d\) for uniform costs. Counting the same one decisive future service \(d\) times has effective weight at most one. A direct product bound also follows if each event's lower probability holds after revealing the full previously exposed opponent records.
+
+For later entrances use each price conditionally on **its own** stopping time. A bound for at most \(m\) prospectively announced tests may be summed by conditioning at each announcement, even if the targets have common ancestors or the observing rule sees other trials in progress. More generally sum the expected predictable per-entry bounds. Conditioning on an eventual number of entrances, or choosing the \(d\) families after seeing which words they followed, can bias all those prices. If a requisite competitor becomes ready later, restart on the new observable cut with all still-sufficient words and with the number of target services still needed. A target which already completed its test must be charged before that restart.
+
+## A sufficient exterior condition for a positive transfer
+
+At a bounded visit suppose one matched earlier rival of a reached loss has a subtable \(T\) supporting an actual short transfer to a member of the fixed positive list. Choose at most \(K\) actual names \(P\) outside the target. Require that every actual exterior tape avoiding \(P\) preserves a **single** section containing \(T\), with its mask and restored names accounted for. One sufficient finite check is as follows. Include in \(P\) all missing actual exterior names. Fix common surviving letters of \(P\) and restored letters on the rival. In that section require the product of \(T\) and the projection of the *entire actual exterior relation* onto the remaining common exterior names to be included in the rival. Indeed take any terminal actual exterior word after a tape avoiding \(P\). Every one of its backward completions lies in that projection. Combine all of them with the same frozen rival letters and every word of \(T\). The two-completion test then gives a single surviving terminal section. When the protected objects are entire idle actual factors one may fix one allowed state on them and carry the full product on the other factors. Requiring only one witness for each orientation with unrelated restored letters does not give this conclusion.
+
+If the shortest word has length \(\ell\) and local ranked probability at least \(p\), its real probability before any member of \(P\) pays is at least
+\[
+      p\,\prod_{i=0}^{\ell-1}\frac{b+4i}{b+4i+2K}.
+\]
+The first use of any protected name has conditional rate at most \(2K\) even in large outside parts, so its survival through \(t\) is at least \(e^{-2Kt}\). This outside event is independent of the target's own actual draws and waiting times. Integrate at the local completion time. If protecting whole outside factors of total size \(K\), their first service has rate \(K\). The fresh growth chance can now be paid at the first genuine short arrival. Thus repeated observable entries with such bounded protection suffice for growth on their recurring event, by convergence of its posterior. In a sibling construction, an odd section for one leaf can contain the *full actual even factors* on all the other leaves. Arbitrary actual subsequent work within those siblings alone then has no force against that section. Any earlier exterior used to admit the odd entrance must still be covered. [One-odd example](../../ONE-HIDDEN-SUM-20261214-001/answers/proof.md)
+
+At a common stopping cut suppose \(m\) distinct bounded whole target parts have these short words of lengths at most \(\ell\). Write \(p_i(t)\) for the local chance of finishing the selected word in target \(i\) by \(t\le1\), and \(M(t)=\sum_i p_i(t)\ge c m t^\ell\). The count of local completions is a sum of independent indicators with variance at most \(M(t)\). A completion can be spoiled if any of its own \(K_i\) protected exterior names pays by \(t\). The expected number so spoiled is at most \(\sum_i p_i(t)\min(1,2K_i t)\), since each target process is independent of its own exterior. A guard can be shared by many tests and can be in another target's family. Chebyshev on the local count and Markov on the spoiled count give
+\[
+ \Pr(\text{no genuine short arrival by }t)
+ \le \frac4{M(t)}
+    +\frac{2\sum_i p_i(t)\min(1,2K_i t)}{M(t)} .
+\]
+For \(K_i\le K\) and \(K=o(m^{1/\ell})\) choose \(t=[m\max(1,K)]^{-1/(\ell+1)}\). The bound tends to zero. The same proof applies to any certified upper bound on each test's spoil probability depending only on its exterior. It establishes a simultaneous lower result without independence of the actual causal explanations.

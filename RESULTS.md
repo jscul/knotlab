@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1011 current results** and 5 superseded ones, from 989 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1027 current results** and 5 superseded ones, from 990 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 572 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 588 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 989 epics with their closures
+- [Epics](#epics): all 990 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1547,6 +1547,54 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · All overlapping physical charges can be checked in one pool** (`KEEP-TRIPLES-20261215-001-D015`).
   Counting a shared guard once requires scanning at the trigger even on a merge. A synthetic shortening alone does not buy the exits of another guard already spent.
   [proof P001](proofs/KEEP-TRIPLES-20261215-001V/KEEP-TRIPLES-20261215-001V-P001_audit/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A common deadline controls all usable earlier rivals** (`MANY-VISITS-20261215-001-D001`).
+  The chance of a short return to a positive type has a uniform power lower bound in the chance any useful section lasts to the first service.
+  [proof P001](proofs/MANY-VISITS-20261215-001P/MANY-VISITS-20261215-001P-P001_visits/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Bounded expected count of unprotected first small visits** (`MANY-VISITS-20261215-001-D002`).
+  Charging untracked departing names as well as elapsed time bounds the mean count uniformly, without requiring independent successes.
+  [proof P001](proofs/MANY-VISITS-20261215-001P/MANY-VISITS-20261215-001P-P001_visits/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A uniform positive chance at short visits covers almost every surviving history** (`MANY-VISITS-20261215-001-D003`).
+  On the complement of the target event the late admissible visits become subcritical. The event holds almost surely on survival.
+  [proof P001](proofs/MANY-VISITS-20261215-001P/MANY-VISITS-20261215-001P-P001_visits/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Every late rank would have many fresh continuing causes** (`MANY-VISITS-20261215-001-D004`).
+  Almost surely only finitely many losses are reached or one type has at least rank to a common positive power simultaneous unused copies each with an infinite continuation.
+  [proof P001](proofs/MANY-VISITS-20261215-001P/MANY-VISITS-20261215-001P-P001_visits/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A survivor would have uncountably many lines** (`MANY-VISITS-20261215-001-D005`).
+  Each continuing loss has descendants in two separate families that themselves continue, almost surely. Iteration gives distinct infinite lines.
+  [proof P001](proofs/MANY-VISITS-20261215-001P/MANY-VISITS-20261215-001P-P001_visits/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Some continuing line would remain within fixed finite bounds** (`MANY-VISITS-20261215-001-D006`).
+  Eventually a line would need only bounded acting sizes and bounded family payment gaps. The bounds are existential, not numerical.
+  [proof P001](proofs/MANY-VISITS-20261215-001P/MANY-VISITS-20261215-001P-P001_visits/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The last alternative can require jointly spending arbitrarily many other preparations** (`MANY-VISITS-20261215-001-D007`).
+  After t complete exterior preparations exactly 15 times m minus 15 times t replacements preserve the specified comparison. After all m no later route from that cause into the prepared eighteen can succeed.
+  [proof P001](proofs/MANY-VISITS-20261215-001P/MANY-VISITS-20261215-001P-P001_visits/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Total expected squared sizes of new smaller parts grow at most linearly** (`MANY-VISITS-20261215-001-D008`).
+  A charge to the earlier physical supplies pays for every departure except the continuing largest child.
+  [proof P001](proofs/MANY-VISITS-20261215-001P/MANY-VISITS-20261215-001P-P001_visits/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Shared information beyond the full opening size list has a power lower bound** (`MANY-VISITS-20261215-001-D009`).
+  At least a constant times n raised to alpha divided by the sum of two and alpha bits are shared. The exponent exceeds 0.30406.
+  [proof P001](proofs/MANY-VISITS-20261215-001S/MANY-VISITS-20261215-001S-P001_rates/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The same rate survives shortening the later observation** (`MANY-VISITS-20261215-001-D010`).
+  A sufficiently large constant times N to the fifth power later uses suffices with the same observations. No necessity of that duration follows.
+  [proof P001](proofs/MANY-VISITS-20261215-001S/MANY-VISITS-20261215-001S-P001_rates/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Entropy of the opening sizes has a separate upper bound** (`MANY-VISITS-20261215-001-D011`).
+  The entropy is at most order n to the power alpha divided by one plus alpha. This is not an upper bound on additional information.
+  [proof P001](proofs/MANY-VISITS-20261215-001S/MANY-VISITS-20261215-001S-P001_rates/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Whole-family competitors can be charged without assuming independence of targets** (`MANY-VISITS-20261215-001-D012`).
+  The probability of retaining the target through j payments is at most order d to the power negative j over a.
+  [proof P001](proofs/MANY-VISITS-20261215-001C/MANY-VISITS-20261215-001C-P001_competition/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A bounded protected set suffices for short transfers** (`MANY-VISITS-20261215-001-D013`).
+  Under the stated protection the price of a fixed short test is uniformly positive. Several tests can share the same protected names.
+  [proof P001](proofs/MANY-VISITS-20261215-001C/MANY-VISITS-20261215-001C-P001_competition/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two-turn complete replay distinguishes replacement from omission** (`MANY-VISITS-20261215-001-D014`).
+  A newer replacement lasts through 12275 of 22800 two-turn histories. Omission saves the comparison on 920.
+  [proof P001](proofs/MANY-VISITS-20261215-001V/MANY-VISITS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Independent exterior subsets reproduce the collective obstruction** (`MANY-VISITS-20261215-001-D015`).
+  The strongest test has 30 possible replacements with two untouched sixes, 15 after either and zero after both.
+  [proof P001](proofs/MANY-VISITS-20261215-001V/MANY-VISITS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Matching and size controls withstand independent review** (`MANY-VISITS-20261215-001-D016`).
+  The sum over squared starting sizes allows the endpoint rate without an extra logarithmic penalty. The disclosure and conditional count estimates hold.
+  [proof P001](proofs/MANY-VISITS-20261215-001V/MANY-VISITS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · Older causes reach a vanishing fraction even through changes** (`OLDER-CAUSES-20261215-001-D001`).
   Even considering all sources through m births and every later change of cause, the chance of reaching birth n+1 is at most C times ((m+2)/(n+2)) to power 2/1001. Every fixed cause reaches a vanishing fraction almost surely.
   [proof P001](proofs/OLDER-CAUSES-20261215-001P/OLDER-CAUSES-20261215-001P-P001_all/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
@@ -4163,6 +4211,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | How many parts would a surviving cause need to keep open? (`KEEP-SEVERAL-20261215-001`) | [closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-SEVERAL-20261215-001/) |
 | 2026-12-15 | Can an endless succession stay with one physical block? (`KEEP-THE-BLOCK-20261215-001`) | [closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-THE-BLOCK-20261215-001/) |
 | 2026-12-15 | Can enough waiting triples leave to keep the line going? (`KEEP-TRIPLES-20261215-001`) | [closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-TRIPLES-20261215-001/) |
+| 2026-12-15 | Must every surviving cause spread? (`MANY-VISITS-20261215-001`) | [closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/MANY-VISITS-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |
 | 2026-12-15 | Which changes of earlier preparation can actually continue? (`PRICE-THE-SWITCH-20261215-001`) | [closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SWITCH-20261215-001/) |

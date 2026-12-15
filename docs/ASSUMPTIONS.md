@@ -705,6 +705,8 @@ evidence: results and their status come from the records each entry links.
 | [A647](#a647--two-links-and-an-anonymous-later-observation) | Two links and an anonymous later observation | scaffold | Assumed |
 | [A648](#a648--reading-all-disagreements-under-one-renaming) | Reading all disagreements under one renaming | scaffold | Assumed |
 | [A649](#a649--holding-triples-together-or-apart-at-earliest-replacement) | Holding triples together or apart at earliest replacement | scaffold | Assumed |
+| [A650](#a650--reading-which-exchanges-matter-more) | Reading which exchanges matter more | scaffold | Assumed |
+| [A651](#a651--exchanging-two-groups-of-mixed-words-and-watching-two-payments) | Exchanging two groups of mixed words and watching two payments | scaffold | Assumed |
 
 ## Entries
 
@@ -3316,6 +3318,7 @@ evidence: results and their status come from the records each entry links.
   A single temporary test pair can certify a true neighbor on a favorable reading. Under the connected growth rule the present bond distances cannot guarantee the first neighbor: even direct replacement admits continued ambiguity. [Proof and checks](../research/ONE-PROBE-ALIGNMENT-20261118-001/one_pair.md)
   A rule with 75 patterns compiled for the 35-junction target and its join order reads the current bond-distance table. Its instrument can replace both tests together. The construction is computed, with a symmetry argument for the last 27 joins. Individually moving one table-identified pair at a time can be blocked before the second join, even with perfect recall in the referee’s finite game. [Two live tests and referee](../research/TWO-PROBE-ALIGNMENT-20261118-001/two_pairs.md)
 - **History.**
+  - 2026-12-15 · [Ranking exchange effects](../research/ORDER-EXCHANGE-20261215-001/comparison.md). Even matching the order of all pair effects, with ties, in addition to the indexed counts, current offers and sizes, can leave different anonymous odds. Two exact numerical readings still recover the relation under this law. This distinguishes precise meanings of a relational reading. No change of status.
   - 2026-12-15 · [Pair disagreement counts on reached openings](../research/PAIR-FORECAST-20261215-001/inverse.md). Even the full named table, all sizes and all offers can leave different anonymous payment odds at nine. Ordinary counts on any fixed number of names can miss a forecast after complete replacement. An exchange probes what fits with the same surrounding answers. The interpretation remains under challenge.
   - 2026-12-15 · [When memory begins](../research/RELATION-GROWTH-20261215-001/first.md). Every living pair has bond distance 7+4j at birth j in the logical law. The first two anonymous alternatives nevertheless give different odds on four subsequent payments and on two after turnover. A prepared example with equal disagreement tables changes the part sizes. Sufficiency of that richer reading on reached states given sizes is still open. Interpretation stays under challenge.
   - 2026-11-25 · [KNOTS-WITHIN-REACH-20261125-001](../research/KNOTS-WITHIN-REACH-20261125-001/decision.md) (computed, referee pending): at the growing end, under not-all-equal, how strongly a loose distinction of one member and one of another are related is graded, and with the members' loose counts held equal it still differs; but it does not keep the order of the members' witnessed steps, holder steps or arrival delay, from a stage of 7 knots up (9 or 10 knots with shared-place counts held equal too). Under parity two loose distinctions are tied or unrelated. So on the growing end the grading in the states is not a distance in the order sense. Status unchanged.
@@ -11297,6 +11300,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The [three first failures](../research/PAIR-FORECAST-20261215-001/inverse.md) concern this reading and the given law. All ordinary two-place frequencies and the total follow from the table.
 - **Challenge.** Add current offers or the yes/no answer to whether swapping two values ever changes membership. Compare ordinary counts on more names with the separate exact exchange fractions. Try their order and ties.
 - **History.**
+  - 2026-12-15 · [One matching for counts and exchange order](../research/ORDER-EXCHANGE-20261215-001/census/README.md) repairs all the earlier symmetries and all ten equal-size-list comparisons through nine. At 483 payments the [same reading fails](../research/ORDER-EXCHANGE-20261215-001/comparison.md) even with all sizes and every current offer. No change of status.
   - 2026-12-15 · [Replays](../research/PAIR-FORECAST-20261215-001/audit/maps.md). Offers and zero flags can agree while anonymous odds differ. Every fixed order of ordinary counts fails on some reached openings. Exact exchange losses in addition to counts suffice by the earlier inverse.
 
 ### A649 · Holding triples together or apart at earliest replacement
@@ -11309,3 +11313,25 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Try unequal parts of six and eight, equal parts of eight and ten, compare selection with the joint event and separate the immediate from the later prediction. Weight all histories at a later cut where replacement is probable.
 - **History.**
   - 2026-12-15 · [Independent calculation](../research/PAIR-FORECAST-20261215-001/audit/turnover.md). Six and eight give a conditional tie even for the entire future. The equal-size family changes the sign of the contrast after replacement. The cuts used for the exact examples have very small probabilities.
+
+### A650 · Reading which exchanges matter more
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep each pair’s allowed disagreement count. Give the order, including ties, of the fractions of missing words made allowed by exchanging that pair alone. Compare even pairs with no name in common. Require one renaming for both readings. Add neither a marked zero nor the allowed total. Test the list of part sizes separately.
+- **Why.** A ranking is available whenever effects can be compared but their magnitudes are unknown. It keeps every comparison without fitting a threshold.
+- **Rests on it.** [Recovery through ten](../research/ORDER-EXCHANGE-20261215-001/census/README.md) and [the possible ambiguity at the greatest level](../research/ORDER-EXCHANGE-20261215-001/calibration/proof.md) concern this observation on reached openings.
+- **Challenge.** Remove the ranking, supply the exact effects, give only the number of parts or bound their sizes. Compare marked updates and unmarked forecasts separately.
+- **History.**
+  - 2026-12-15 · [Independent checks](../research/ORDER-EXCHANGE-20261215-001/audit/read.md). The ranking repairs the earlier count-only failures. Whether there is more than one part settles current permission. Exact effects suffice for reconstruction. The ranking also suffices at every age within the class where every part has at most 20 names.
+
+### A651 · Exchanging two groups of mixed words and watching two payments
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Choose histories from the unprepared eight in which four mixed triples and four mixed fives trade places in the requirements on missing words. Compare corresponding payments. Separately, in an anonymous record ask whether both names spent at the second payment were issued at the first. Keep every legal competitor and choose uniformly first an eligible name and then its partner.
+- **Why.** Both groups supply equal numbers at either parity. Their responses to a change differ. The observation tests how much competition the new names encounter without any earlier labels or a supplied forecast.
+- **Rests on it.** [The forecast difference](../research/ORDER-EXCHANGE-20261215-001/comparison.md) is immediate and concerns selected reachable openings. It supplies no estimate of how frequently they occur and makes no assertion after a replacement gap.
+- **Challenge.** Change the number of loose pairs, the payment and the reading. Check the case in which the payers themselves have the same numerical effect. Compare the marked consequence with the anonymous odds summed over all first payments.
+- **History.**
+  - 2026-12-15 · [Literal review](../research/ORDER-EXCHANGE-20261215-001/audit/trade.md). With 19 extra pairs a comparison reverses. With 20 and 21 all ranks match and the immediate forecasts differ. At 20 the [second marked test](../research/ORDER-EXCHANGE-20261215-001/marked.json) matches even the payers’ exact effect and gives sizes 82 and 74.

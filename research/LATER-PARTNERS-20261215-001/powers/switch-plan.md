@@ -1,0 +1,9 @@
+# Check whether several realized powers recover the earlier fair choices
+
+[Earlier square-sum comparison](../../PRICE-A-CHANGE-20261215-001/sum/washout.md) · [Current power-vector density](noise.md) · [Physical switch classes](../../CHANGE-THE-LOSS-20261215-001/signal/supply.md#how-much-the-exact-forecast-remembers-beyond-the-permission-sizes)
+
+Use exactly the earlier matched classes of ranked prefixes with disjoint dormant cells and independent fair orientations conditional on the class. Each source issue has already been spent. Use the single realized vector of powers, with the same normalization and all outside work. Start with the fixed stock scale and repeat the argument for the prepared list of geometric scales if its size bound suffices. The observer gets the class and the anonymous future observation. The cut, candidate selection and switches have no favored roles in the actual draws.
+
+Compare the joint law of the orientation counts and the true future vector to a coupled vector replacing each switched local contribution by its conditional mean over the orientation. Use the same actual later allocation for both. Test a translation bound in total variation using the separated beta pairs on a central rectangle, with their actual remaining outside mass charged. If that bound fails, identify the first issue with invertibility, density variation or local moments. If it succeeds, pass through the finite count alphabet to mutual information.
+
+Check how much of the result survives an increasing list of exact powers or the full unmarked size list. Use exchangeability within each fixed scale for the full-list control. Distinguish a bound on individual orientations from a bound on their total counts. Any statement for increasing dimension must account for how constants depend on the number of powers or state the resulting scope. This is a symbolic proof and hand-checkable control. No simulation is needed.

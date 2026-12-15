@@ -1,0 +1,5 @@
+# Independent checks at three expiration rates
+
+Re-derive the general-cut count, the effect of suppressing every payment of one original name, and the two exponential weights on each actual event. Test the phase boundary, the first-touch bounds before an original four forms, and the two- and four-input entrance assumptions. Recalculate the private-six bill independently by enumerating pairs of group *indices* (including distinct indices of the same size). Keep the two loose-original stages, the terminal single- and multi-group allowances, and the compulsory last-double charge at the infinite host-size endpoint.
+
+Use the published pilot boundary of eight ordinary touches and six loose-original touches at rate (7/5) first. Then check 44 ordinary touches and 30 loose-original touches at (7/5), (6/5), and two. Compare the resulting six bills with the study's own exact verifier for all three rates, including its post-registration phase inequalities. Each check has a two-minute and 1 GiB cap. Charge the masks at each finite depth's boundary for all later services. No simulation or optimization of the constants.

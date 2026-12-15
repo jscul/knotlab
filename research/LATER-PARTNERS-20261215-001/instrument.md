@@ -1,0 +1,16 @@
+# What was fixed before the tests
+
+[Question](context.md) · [Earlier law and controls](../PRICE-A-CHANGE-20261215-001/instrument.md)
+
+Each permitted birth pays a pair, spends its inputs and issues six fresh names. On missing words the six must mix and both reverse completions of the paid pair at the prescribed sum must be missing. Use the unchanged eight-name law and give each unordered pair in a part of size s probability 2/[N(s−1)] in a population of size N. No priority is given to a useful pair. For a link, change the earlier payment once within its actual part, matching all other inputs and issued slots in order. Require all six outputs spent before the next loss and the same meeting offered immediately before both targets. Losing an input or encountering a refusal earlier cannot save the watch. Requiring a further rescue at the source is a stronger control. A literal omission cannot supply the six new names. This is a test on existing growth, with no new knot criterion.
+
+## Tests and their independent checks
+
+* [First opening](plan/returns.md) and [common cost](plan/charge.md). Check [physical replays](triple/physical-replay.md) against the [independent audit](audit/rivals.md). No price is inferred from the existence of a replay. [Direct accounts](audit/direct.md) and [independent check](audit/clock.md) cover the other route into the total.
+* [Changing the expiration](discount/design.md). [Proof](discount/proof.md), [calculation](discount/check.py), [independent recurrence and sharper direct price](audit/discount.md). The [earlier arithmetic plan](audit/direct-plan.md) and [separate limits](audit/discount-plan.md) name the cutoffs. Every omitted later suffix is given an upper charge.
+* [Price of all later partners](triple/bill.md). [Second polynomial calculation](audit/price.md). [Removing the preparation for a tail bound](plan/general.md), [opportunity proof](audit/three.md) and [independent review](audit/general.md). The late bound is analytic. Its proposed finite approximation was not run.
+* [One through many sums](plan/powers.md), [earlier fair choices](powers/switch-plan.md) and [growing information](plan/many.md). [Supply](audit/supply.md), [information check](audit/information.md) and [second polynomial proof](audit/polynomial.md). The observations are computed on one true future. They are not independent future draws and do not report the conditional prediction. Exact powers and rounded readings have distinct statements.
+
+The predesign challenges, recorded in the advisor log, asked about a fourth old spare, coinciding sizes and the test on the old center pair. The subsequent challenges addressed later preparations and increasing the number of powers. The fourth spare fails. A competing payment does provide a charge. The actual information proof uses a polynomial sign test with rounding, without assuming stable recovery of all the individual sizes. A suggested separate exterior example is left for a new test.
+
+Independent checks here mean separately authored reviews and calculations within the same investigation. Runs used memory and time caps, with timing and commands in the linked records. These are proofs with finite arithmetic and example checks, without a sampling study, external replication or a machine-checked proof of the analytic arguments.

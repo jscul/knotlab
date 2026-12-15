@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1276 current results** and 5 superseded ones, from 1005 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1298 current results** and 5 superseded ones, from 1006 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 837 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 859 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1005 epics with their closures
+- [Epics](#epics): all 1006 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1766,6 +1766,72 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · All overlapping physical charges can be checked in one pool** (`KEEP-TRIPLES-20261215-001-D015`).
   Counting a shared guard once requires scanning at the trigger even on a merge. A synthetic shortening alone does not buy the exits of another guard already spent.
   [proof P001](proofs/KEEP-TRIPLES-20261215-001V/KEEP-TRIPLES-20261215-001V-P001_audit/proof.md), [epic closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Common expense across different rival choices** (`LATER-PARTNERS-20261215-001-D001`).
+  Record a decrease of the common unrestricted pieces once across all changes. The charge for those decreases is at most 25(s+4)/42.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001P/LATER-PARTNERS-20261215-001P-P001_discount/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · An upper bound growing more slowly than the square** (`LATER-PARTNERS-20261215-001-D002`).
+  A rate 6/5 internal price and interpolation with a clock suppressing one old input give a uniform constant times the 8/5 power of paying size. Rate 7/5 gives a tighter price at moderate sizes.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001P/LATER-PARTNERS-20261215-001P-P001_discount/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Early preparations in a three-input piece** (`LATER-PARTNERS-20261215-001-D003`).
+  The six price is at most 1/5 at rate two and at most one at rate 7/5. Prepayment of a second private pair needs prospective charging.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001P/LATER-PARTNERS-20261215-001P-P001_discount/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A return after every other opening name paid** (`LATER-PARTNERS-20261215-001-D004`).
+  Births 9, 30 and 42 give two links after all 29 other opening competitors and the extra pair paid. Changing the first payment alone fails to restore the last meeting.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001C/LATER-PARTNERS-20261215-001C-P001_triple/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Many new partners for the same lost meeting** (`LATER-PARTNERS-20261215-001-D005`).
+  An unbounded number of fresh issues supply valid partners even with the same saved watch. The conditional fraction of all partners at the specified use can approach one half.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001C/LATER-PARTNERS-20261215-001C-P001_triple/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The untouched fourth name is unnecessary** (`LATER-PARTNERS-20261215-001-D006`).
+  A rival on the shortened side can spend a surviving triple name. Before its destination a competing cross would end this comparison.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001C/LATER-PARTNERS-20261215-001C-P001_triple/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Six sufficient ways to pay for the wait** (`LATER-PARTNERS-20261215-001-D007`).
+  Every destination restored by the comparison spending both center names can also be restored on the shortened side. The competing-draw estimate includes all later partners.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001C/LATER-PARTNERS-20261215-001C-P001_triple/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Contraction with all later partners** (`LATER-PARTNERS-20261215-001-D008`).
+  At most 0.380091 expected returns per fourteen. These routes cannot support an endless line under the registered drawing.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001C/LATER-PARTNERS-20261215-001C-P001_triple/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A vanishing contribution from very late changes** (`LATER-PARTNERS-20261215-001-D009`).
+  The tail of all directly returned fourteens via those changes is bounded by a constant times the minus one fortieth power of the rank.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001C/LATER-PARTNERS-20261215-001C-P001_triple/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A finite approximation to a wider lifetime mean** (`LATER-PARTNERS-20261215-001-D010`).
+  Finite rational sums suffice for any required absolute accuracy but the cutoffs are too large for a practical decision. Other intermediate losses remain outside the account.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001C/LATER-PARTNERS-20261215-001C-P001_triple/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Several observations with the same rate of prediction** (`LATER-PARTNERS-20261215-001-D011`).
+  After normalization the mean absolute error using current sizes alone is bounded by a constant times the rank to the power minus half the ordinary growth exponent.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001S/LATER-PARTNERS-20261215-001S-P001_powers/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Information in a fixed number of powers** (`LATER-PARTNERS-20261215-001-D012`).
+  The joint information about the past has leading term d times half the ordinary exponent times the base-two logarithm of the rank. Given present sizes only a bounded number of bits remain.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001S/LATER-PARTNERS-20261215-001S-P001_powers/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A growing number of powers** (`LATER-PARTNERS-20261215-001-D013`).
+  The conditional information upper bound is a constant times the fourth power of d above the proved rank threshold. The leading term for total information is sharp for d growing more slowly than the cube root of log rank.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001S/LATER-PARTNERS-20261215-001S-P001_powers/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Many earlier choices visible in one common observation** (`LATER-PARTNERS-20261215-001-D014`).
+  A sufficiently large multiple of log rank up to rank to the power 0.30406 permits a lower bound linear in the number of powers on information beyond present sizes.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001S/LATER-PARTNERS-20261215-001S-P001_powers/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Finite precision in the growing comparison** (`LATER-PARTNERS-20261215-001-D015`).
+  A fixed multiple of log rank bits per sum suffices for growing information beyond the present sizes, including the integer part and overflow.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001S/LATER-PARTNERS-20261215-001S-P001_powers/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Earlier fair orientations disappear from short lists** (`LATER-PARTNERS-20261215-001-D016`).
+  Information in the list about those choices tends to zero when its length grows more slowly than the square root of log rank. The full list can see at most counts within each exchangeable class.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001S/LATER-PARTNERS-20261215-001S-P001_powers/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The direct charge from the fourteen** (`LATER-PARTNERS-20261215-001-D017`).
+  The expected number of distinct direct returns is at most 0.290290 after charging the first private services and the unused original name.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001V/LATER-PARTNERS-20261215-001V-P001_audit/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Price of the first use** (`LATER-PARTNERS-20261215-001-D018`).
+  A second expansion by finite differences checks all 56 coefficients and all 19 provisional updates independently.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001V/LATER-PARTNERS-20261215-001V-P001_audit/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Third decrease in a shared paying part** (`LATER-PARTNERS-20261215-001-D019`).
+  The instantaneous rate of a decrease or end of the test is at least six minus eight divided by the number of possible partners. An exceptional opposite pair cannot pay for that loss.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001V/LATER-PARTNERS-20261215-001V-P001_audit/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Supply of separated sizes** (`LATER-PARTNERS-20261215-001-D020`).
+  Each window contains linearly many separate parts in the early rank, with failure below any inverse power for sufficiently large ranks.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001V/LATER-PARTNERS-20261215-001V-P001_audit/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · An independent check of the many-power comparison** (`LATER-PARTNERS-20261215-001-D021`).
+  The extra information is at least a constant times the square root of log rank divided by the square of log log rank.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001V/LATER-PARTNERS-20261215-001V-P001_audit/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Alternative opening and distinct old meeting** (`LATER-PARTNERS-20261215-001-D022`).
+  The measured center restorations are all covered by same-side changes. The new histories still reach the same last loss under every legal earlier change compatible with the later payments and watch.
+  [proof P001](proofs/LATER-PARTNERS-20261215-001V/LATER-PARTNERS-20261215-001V-P001_audit/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · A common deadline controls all usable earlier rivals** (`MANY-VISITS-20261215-001-D001`).
   The chance of a short return to a positive type has a uniform power lower bound in the chance any useful section lasts to the first service.
   [proof P001](proofs/MANY-VISITS-20261215-001P/MANY-VISITS-20261215-001P-P001_visits/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
@@ -4962,6 +5028,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | How many parts would a surviving cause need to keep open? (`KEEP-SEVERAL-20261215-001`) | [closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-SEVERAL-20261215-001/) |
 | 2026-12-15 | Can an endless succession stay with one physical block? (`KEEP-THE-BLOCK-20261215-001`) | [closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-THE-BLOCK-20261215-001/) |
 | 2026-12-15 | Can enough waiting triples leave to keep the line going? (`KEEP-TRIPLES-20261215-001`) | [closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-TRIPLES-20261215-001/) |
+| 2026-12-15 | Can returns through later partners pay for an endless succession? (`LATER-PARTNERS-20261215-001`) | [closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/LATER-PARTNERS-20261215-001/) |
 | 2026-12-15 | Must every surviving cause spread? (`MANY-VISITS-20261215-001`) | [closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/MANY-VISITS-20261215-001/) |
 | 2026-12-15 | Can a gain within three payments pay for its own return? (`NEXT-THREE-20261215-001`) | [closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/NEXT-THREE-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |

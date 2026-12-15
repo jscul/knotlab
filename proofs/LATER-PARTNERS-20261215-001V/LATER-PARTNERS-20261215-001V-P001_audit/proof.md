@@ -1,0 +1,5 @@
+# Independent checks and sharper charges
+
+**Statement.** Independent checks uphold the physical changes of payer, prices for general sources and direct returns, higher moment estimates, precision and information bounds.
+
+[Direct repetitions](../../../research/LATER-PARTNERS-20261215-001/audit/direct.md) · [Rate checks](../../../research/LATER-PARTNERS-20261215-001/audit/discount.md) · [Clock](../../../research/LATER-PARTNERS-20261215-001/audit/clock.md) · [Waiting](../../../research/LATER-PARTNERS-20261215-001/audit/price.md) · [Changing payers](../../../research/LATER-PARTNERS-20261215-001/audit/rivals.md) · [Three remaining](../../../research/LATER-PARTNERS-20261215-001/audit/three.md) · [Long waits](../../../research/LATER-PARTNERS-20261215-001/audit/general.md) · [Unequal sizes](../../../research/LATER-PARTNERS-20261215-001/audit/supply.md) · [Fixed lists](../../../research/LATER-PARTNERS-20261215-001/audit/information.md) · [Growing lists](../../../research/LATER-PARTNERS-20261215-001/audit/polynomial.md)

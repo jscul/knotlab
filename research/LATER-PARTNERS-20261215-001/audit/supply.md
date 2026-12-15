@@ -1,0 +1,55 @@
+# Many separated size choices at one observed rank
+
+[Several future powers](../plan/powers.md) · [Earlier two-bank supply](../../PRICE-A-CHANGE-20261215-001/sum/moments.md#two-naturally-supplied-banks-at-a-later-cut) · [Ready-six and finite-history supply](../../WHICH-SEPARATION-20261214-001/free/supply.md)
+
+Use the unrestricted drawing from one knot, with a uniform eligible first name and then a uniform legal partner. Let \(\alpha=0.87382\ldots\) be the ordinary growth exponent. Fix finitely many distinct positive constants \(r_1,\ldots,r_b\), and any fixed relative width around each, taking the windows disjoint. For sufficiently large \(m\le n^{1/4}\), except with probability \(O_D((m+2)^{-D})\) for **every fixed** \(D>0\), there are at least \(c m\) distinct current parts in each of the size windows centered at
+\[
+                       r_k\bigl((n-m)/(m+2)\bigr)^\alpha .
+\]
+Each selected part belongs to a different whole family at rank \(m\), including across windows, and has an ordinary tracked weight at least \(\kappa\) times its size at rank \(n\). The constants may depend on the finite list and widths. A list of such parts, or disjoint tuples containing one per window, is selectable from the ranked past through \(n\). Taking \(m=\lfloor n^\epsilon\rfloor\) for fixed \(0<\epsilon\le1/4\) gives \(O(n^{-A})\) for every fixed \(A\), by choosing \(D\) accordingly.
+
+## High moments of present part sizes
+
+Use the wider register of [the prior size estimate](../../MANY-MAKERS-WIDTH-20261211-001/rates.md#all-complete-menus-together). Its weight \(V\) in a part of size \(v\) satisfies \(v/10\le V\le v/4\). For the chosen part the child weights except newly released opposite pairs sum to \(V+\Delta\), where \(|\Delta|\le C\) and \(\mathbb E(\Delta\mid\text{chosen part, past})\le(\lambda V+C)/v\), with \(\lambda=4\alpha\). At most two newly released pairs cost a bounded amount in each fixed moment.
+
+For an integer \(p\ge2\) put \(F_p=\sum V^p\). The sum of the powers of the children other than those pairs is at most \((V+\Delta)^p\). Taylor expansion with bounded \(\Delta\) gives an upper remainder \(C_p(1+V^{p-2})\) over the linear term for all \(V\ge0,\ V+\Delta\ge0\). The chance of choosing a part of size \(v\) is \(v/N\), where \(N=4(j+2)\) at rank \(j\). Using \(v\le10V\), the conditional recursion is
+\[
+ \mathbb E(F_p(j+1)\mid\mathcal F_j)
+ \le (1+p\lambda/N)F_p(j)+C_p\bigl(1+F_{p-1}(j)/N\bigr).
+\]
+The homogeneous product is comparable to \((j+2)^{p\alpha}\) for each fixed \(p\). For \(p=2\), the input \(F_1\le N/4\) is deterministic and the normalized errors sum since \(2\alpha>1\). Inducting, the contribution from \(F_{p-1}/N\) has normalized summand \(O_p((j+2)^{-1-\alpha})\). Hence
+\[
+            \mathbb E\sum_{\text{parts at }j} v^p\le C_p(j+2)^{p\alpha}.
+\]
+For any fixed \(\alpha<\beta<1\), the probability that the largest part exceeds \((j+2)^\beta\) is at most \(C_p(j+2)^{-p(\beta-\alpha)}\). Increasing the fixed integer \(p\) gives any prescribed polynomial failure rate. No moment uniform in \(p\) is needed.
+
+## Strengthening the ready-word supply at a single rank
+
+Let \(\ell=\lfloor m/2\rfloor\). Condition on the observed prefix at rank \(\ell\), with current sizes \(v_i\). Reuse the [short auxiliary-clock preparation](../../WHICH-SEPARATION-20261214-001/free/supply.md#a-fixed-amount-of-auxiliary-time) for any one fixed legal whole-family word from a ready six. Conditional on the cut, the counts \(C_i\) of disjoint completed occurrences in the different initial whole families are independent. Each counted occurrence is held from its completion through the fixed time \(T_2=1/2\), with all completions by \(T_1=1/8\). The inherited per-family proof gives \(\mathbb E C_i\ge c_0 v_i\) and \(\mathbb EC_i^2\le C_0(v_i^2+v_i)\), with uniform constants for the fixed word. It proves these expectations without assuming independence of candidate issues **inside** one initial family.
+
+Clip each \(C_i\) to \(L v_i\) for fixed large \(L\). The lost expectation is at most \(\mathbb E C_i^2/(L v_i)\le 2C_0 v_i/L\), using \(v_i\ge2\). The clipped count therefore still has mean at least \(c_0 v_i/2\). For independent nonnegative variables \(X_i\le L v_i\), use \(e^{-tX_i}\le1-tX_i+t^2X_i^2/2\) and multiply expectations. Optimizing \(t\) shows that the probability their sum is below \(c_0\sum_i v_i/4\) is bounded by
+\[
+    \exp\!\left[-c\,\frac{(\sum_i v_i)^2}{\sum_i v_i^2}\right]
+        \le \exp\!\left[-c\,\frac{\sum_i v_i}{\max_i v_i}\right].
+\]
+This is \(\exp[-c(m+2)^{1-\beta}]\) on the observed good cut with \(\max_i v_i\le(\ell+2)^\beta\).
+
+The auxiliary time from \(\ell\) to \(m\) is the sum of independent holdings of rates \(4(j+2)\) for \(\ell\le j<m\). Its mean is \((\log 2)/4+O(1/m)\), strictly between \(T_1,T_2\) for large \(m\). For a fixed small \(\eta>0\), the centered log moment generating function at either sign of \(\eta m\) is bounded by \(C\eta^2m\), by summing the squared ratios of that argument to the rates. The chance of missing the time bracket is therefore \(\exp(-c'm)\) up to a constant. This estimate and the count estimate may be combined by a union bound. The bracket makes all counted occurrences present at the actual rank \(m\). Discard the clocks and choose from the witnessed ordinary registers in the prefix. For any fixed finite preparation from the ready six, this gives a linear number of disjoint occurrences at rank \(m\) with failure \(O_D((m+2)^{-D})\). The empty preparation gives the same bound for a linear number of reserves.
+
+## Prescribed size windows at rank \(n\)
+
+Choose a single fixed finite preparation that supplies a sufficiently large ordinary stock in one part, as in [the local bank argument](../../PRICE-A-CHANGE-20261215-001/sum/moments.md#a-local-lower-bound-from-a-currently-large-ordinary-collection). Its chosen part has a fixed size \(s_0\). Use the preceding supply estimate and select a linear number of its disjoint occurrences at rank \(m\).
+
+From the selected part, follow its ordinary collection with its actual local choices, counting every service in its whole descendant family. The [ordinary growth theorem](../../MANY-MAKERS-WIDTH-20261211-001/growth/proof.md#drift-at-a-surviving-launch) gives a positive chance of a persistent stock, with size divided by \((j+s_0/4)^\alpha\) tending to a finite positive limit and ordinary weight divided by size tending to \(1/d>0\). For any desired fixed accuracy \(\delta>0\), some deterministic interval centered at \(u>0\) of relative width \(\delta/2\) has positive probability for this limit on persistence. This follows by a countable cover of the positive real line. By convergence, for some deterministic \(j_0\) there is a fixed positive probability that the size ratio stays in \(u[1-\delta,1+\delta]\) and the weight is at least \(\kappa\) times size at every \(j\ge j_0\). These events are independent across the selected families conditional on the rank-\(m\) cut.
+
+The [whole-family allocation](../../ONE-COMMON-LOSS-20261214-001/unmarked/free.md#why-a-finite-list-of-limiting-values-has-a-joint-density) represents the service shares by independent gamma numerators of shape \(s_i/4\) for all parts at \(m\), divided by their sum. They are independent of the internal ranked histories. A candidate numerator has the common shape \(s_0/4\), and the denominator is gamma of shape \(m+2\), within any fixed relative accuracy of \(m+2\) with error \(O(e^{-c m})\).
+
+For each \(k\) use a small fixed gamma interval about \((r_k/u)^{1/\alpha}\). Each interval has positive probability. For each candidate, the gamma interval and the local persistence test just described are independent. Conditional on the good supply at \(m\), exponential concentration gives a positive linear number of jointly successful candidates in each interval. Denominator concentration does not have to be independent of these counts. Conditional on the gamma data, the actual service count \(J_i\) of candidate \(i\) from \(m\) to \(n\) has a binomial marginal of mean \((n-m)G_i/\sum_\nu G_\nu\). A union of relative binomial deviation bounds over the candidates in the fixed gamma intervals costs \(O(m e^{-c n/m})\). Counts across families are allowed to be dependent. On these events \(J_i\ge j_0\) for large \(m\), and \((J_i+s_0/4)^\alpha\) differs by the chosen relative tolerance from \(((n-m)G_i/(m+2))^\alpha\). By choosing the accuracies in the local and gamma tests sufficiently fine, the selected parts lie inside the stated size windows.
+
+The persistence test through all local ranks is only a probability lower bound for existence. At rank \(n\) the actual selection tests the current size and tracked weight, counting a single current part per candidate family, using only its own past and the rank-\(m\) record. It need not know its gamma numerator, the future limit or whether its stock will ever exit. The proof preserves all the actual earlier deposits and draws in the represented families. The conditional argument after rank \(m\) costs \(O(e^{-cm}+m e^{-c n/m})\) in addition to the supply failure and hence fits the claimed uniform bound.
+
+## Using a disjoint selection for several powers
+
+For a fixed number of pairs, choose the needed main and smaller size windows in advance, then form disjoint tuples systematically from the available lists. The smaller partners may be a separately fixed factor smaller than the main parts. Reusing equal target centers requires only taking several disjoint portions of the list for one window. One may also set a fixed number of selections aside, retaining linear counts.
+
+Conditional on the cut at \(n\), local limits and fresh gamma variables can be generated independently across its constituent parts. For any fixed set of powers \(p\ge2\), the [uniform lower bound for a tracked bank and upper square-sum bound](../../PRICE-A-CHANGE-20261215-001/sum/moments.md#a-local-lower-bound-from-a-currently-large-ordinary-collection) imply a nondegenerate local scale \(s^{p(1-\alpha)}\) simultaneously for these power sums, with failure \(O(1/s)\). The lower bound uses the one large continuing size. The upper bound is \(\sum_j L_j^p\le(\sum_j L_j^2)^{p/2}\) for nonnegative sizes \(L_j\). For the allocation in any one pair, its gamma total and its internal beta proportion are independent. Thus local limits and both the combined and total gamma masses may be used to find a good tuple without disclosing the pair's internal proportions. Across disjoint tuples, the local limits and unnormalized paired totals are independent conditional on the cut. If the later entropy comparison needs a reserve of alternative good tuples, the chance all fail their own local coefficient or unnormalized total tests is at most the product of their individual bounds. A separate error covers the common global gamma denominator. This counting and selection concerns proof information. It supplies a stock of candidate allocations and does not establish a lower bound on the relevant Jacobian when the chosen powers are combined.

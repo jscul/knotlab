@@ -1,0 +1,7 @@
+# Can looking at several powers recover the hidden past?
+
+[One sum](../../PRICE-A-CHANGE-20261215-001/sum/entropy.md) · [Separate measurements](../../PRICE-A-CHANGE-20261215-001/checks/noise-review.md)
+
+On the same free law from one seed compare the entire past at rank \(n\) with one later anonymous observation, the sums of powers of all limiting sizes. Begin with powers two and three together and then any fixed number of successive powers. Keep the unordered sizes at rank \(n\) as the simpler control. Test the conjecture that the additional information is bounded uniformly in \(n\), with one constant per fixed list. Price local fluctuations and all random assignments of family services. Require enough independent uncertainty after conditioning on the past. Check near-equal scales and the effect of exceptional histories. Do not read off mutual information from dimension alone. Seek general proofs, or isolate the first failing pair of powers and what prevents the scalar estimate from extending. Keep the exact limiting observation, a computed forecast, and a list of growing length separate. Look for a matching information rate if the upper bound holds. No rounding or externally chosen useful family as an input to the observation.
+
+The advisor identified near-singular allocation splits before this test in the [last round](../../PRICE-A-CHANGE-20261215-001/plan/partner.md). Separate scales before applying the entropy bound.

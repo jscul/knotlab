@@ -30,3 +30,34 @@ The [anonymous observation](finite/payments.md) can start at any deterministic l
 **Scaffolds:** A uniform eligible name followed by a uniform legal partner. We chose replay histories, rivals and what to measure. The bounds retain all competing draws.
 
 **Basket:** The obstruction to repeating the same estimate takes priority over extra examples. No successor was opened.
+
+## Final report as sent
+
+2026-12-15 13:30 PST
+
+**From one fixed loss, the expected number of returns within two causal links is finite.** That includes every preparation, delay and competing draw. Survival through an unrestricted number of changes remains open.
+
+| Scope | Verdict | Evidence |
+| --- | --- | --- |
+| [Two links](https://github.com/jscul/knotlab/blob/main/research/FORCED-TOTAL-20261215-001/private/boundary.md) | **Status:** Proved | We count each return to the same fourteen-name pattern once. Any kind of loss can come in between. The contribution of very late returns tends to zero |
+| [Does the middle loss matter?](https://github.com/jscul/knotlab/blob/main/research/FORCED-TOTAL-20261215-001/private/redeem.md) | Yes | In the 9 → 16 → 28 history, changing 16 saves the final meeting. None of the 90 changes at 9 does. Both sets of six have been spent |
+| [Indefinite renewal](https://github.com/jscul/knotlab/blob/main/research/FORCED-TOTAL-20261215-001/private/weighted.md) | Open | To cover effects weighted by size to the power 8/5, this estimate charges the starting size to the power 23/5. That leaves three extra powers of size at the next step |
+| [Information](https://github.com/jscul/knotlab/blob/main/research/FORCED-TOTAL-20261215-001/finite/slow.md) | Proved separately | A finite record of later payments reveals growing information beyond current sizes. Even a list of rounded sums growing arbitrarily slowly suffices. Many parts can contribute |
+
+**Next step:** Research directions — No next action selected
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Test whether the same bound can cover each generation | 3/3 — Barrier | 2/3 — Testable | Try a third link without raising the required power of size → a bound usable again or a family that breaks it | Deferred |
+
+**STOP.** The [independent checks](https://github.com/jscul/knotlab/blob/main/research/FORCED-TOTAL-20261215-001/instrument.md) support the two-link bound. It can be much larger than one. We haven’t proved a decrease across arbitrary changes of kind or certified more than one [fresh return on average](https://github.com/jscul/knotlab/blob/main/research/CHANGE-THE-LOSS-20261215-001/visits/certificate.md) at any fixed rank. The third link is where the estimate first needs to change.
+
+**Corrections:** None to earlier results. The policy check passed on committed files. An unrelated edit in the shared checkout still fails it.
+
+**Goals:** G5, G6, G17 and G18 advanced.
+
+**Assumptions:** [A647](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a647--two-links-and-an-anonymous-later-observation) records the comparisons and observation.
+
+**Scaffolds:** A uniform eligible name followed by a uniform legal partner. We chose replay histories, rivals and what to measure. The bounds retain all competing draws.
+
+**Basket:** No successor opened.

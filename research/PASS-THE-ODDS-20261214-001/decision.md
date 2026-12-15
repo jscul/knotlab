@@ -56,3 +56,42 @@ The first test would remove the six unused outputs per cause that the bound depe
 **Scaffolds:** Chosen watches, rivals, size bound and weighting. Growth draws an eligible name uniformly, then a legal partner uniformly.
 
 **Basket:** B459 taken. FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 address deletion and order recovery.
+
+## Final report as sent
+
+2026-12-14 18:36 PST
+
+**One later loss can depend on arbitrarily many earlier choices, even when the answer passed along is just one bit.** We haven’t shown that one cause can keep the process going forever.
+
+Start from one knot and draw an eligible name uniformly, then a legal partner uniformly. By birth \(n\), the largest number of earlier payments individually needed for one lost meeting grows almost surely on the order of **\(\log n/\log\log n\)**. Count payments made in parts of at most \(B\) names, for any fixed \(B\ge14\). [Proof](https://github.com/jscul/knotlab/blob/main/research/PASS-THE-ODDS-20261214-001/free/proof.md) · [Independent review](https://github.com/jscul/knotlab/blob/main/research/PASS-THE-ODDS-20261214-001/review/renewal.md)
+
+In the repeating example, a separation leaves a pair that pays for six fresh names. They carry the restriction forward after all six previous carriers are spent. The six issued by the separation itself stay unused, so we can omit any one earlier separation and restore the same later meeting. The longest examples can have different beginnings.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| [Matched 64-name starts](https://github.com/jscul/knotlab/blob/main/research/PASS-THE-ODDS-20261214-001/census/check.md) | Advantage over the older six ends after one use | In all 114 qualifying cases the next six can trade places with the older comparison. |
+| [Renewed influence](https://github.com/jscul/knotlab/blob/main/research/PASS-THE-ODDS-20261214-001/switch/proof.md) | **Status:** Successful | From matched preparations, the chance the next draw joins the two fresh groups **and** separates survivors is **9/91 versus zero**. The payment is legal in both. |
+| [Five intervening payments](https://github.com/jscul/knotlab/blob/main/research/PASS-THE-ODDS-20261214-001/five/check.md) | Earlier separation required here | Only 6 of 1,540 openings give the final loss. All six also produce the earlier separation. |
+| [Collective dependence](https://github.com/jscul/knotlab/blob/main/research/PASS-THE-ODDS-20261214-001/collective/proof.md) | Survived replacement of 76 names | Either contribution sufficed. After the pair paid, the remaining outside relationships could no longer distinguish which contribution enabled it. |
+| G5 Dynamics · G6 Growth of emergent information | Indefinite renewal open | This particular repeating sequence dies out almost surely. |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can two causes still matter after both outputs are spent? | 3/3 — Barrier | 3/3 — Ready | Use one older substitute in two separate replays → verify the third loss or find the first failed control | Selected · awaiting go-ahead |
+| 2 | Can one paid answer retain four predictive states? | 3/3 — Barrier | 2/3 — Testable | Compare two fresh-use events on four matched histories → four exact probability rows | Alternative · deferred |
+
+I’d choose #1 because spending those outputs breaks the omission test. The [two-group history](https://github.com/jscul/knotlab/blob/main/research/COMPETING-RETURNS-20261213-001/rhythms/proof.md) gives us specific payments for trying a shared rival instead. #2 could reveal more than one bit, but free draws may erase the differences.
+
+**Corrections:** None.
+
+**Goals:** G5, G6, G17 and G18 advanced. B459 closed. B460 records #1.
+
+**Assumptions:** [A606](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a606--counting-earlier-causes-of-the-same-lost-meeting) records the comparison.
+
+**Scaffolds:** We chose the comparisons, preparations, size bound and weighting. No preference steered the free draws.
+
+**Basket:** B459 taken. FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 address deletion and order recovery.
+
+[Published record](https://github.com/jscul/knotlab/blob/main/research/PASS-THE-ODDS-20261214-001/decision.md) verified. The committed policy passed. An unrelated local policy edit still fails one workspace check.

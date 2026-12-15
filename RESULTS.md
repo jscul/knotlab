@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**814 current results** and 5 superseded ones, from 974 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**821 current results** and 5 superseded ones, from 975 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 375 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 382 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 974 epics with their closures
+- [Epics](#epics): all 975 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1069,6 +1069,27 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · A common prediction after physical renewal** (`CROSSED-RETURN-20261214-001-D007`).
   Among 4176 marked-with-older uses the four minimum losses of meetings between two older names are 3450, 4402, 5226 and 5922. The opportunity for service agrees throughout.
   [proof P001](proofs/CROSSED-RETURN-20261214-001V/CROSSED-RETURN-20261214-001V-P001_checks/proof.md), [epic closure](proofs/CROSSED-RETURN-20261214-001Z/CROSSED-RETURN-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A continuing succession of causal losses would have to return to bounded sizes** (`ESCAPING-CAUSES-20261214-001-D001`).
+  Almost surely there is no infinite causal line along a descent whose acting parts tend to infinity. The bounded visits may occur between the losses.
+  [proof P001](proofs/ESCAPING-CAUSES-20261214-001P/ESCAPING-CAUSES-20261214-001P-P001_escape/proof.md), [epic closure](proofs/ESCAPING-CAUSES-20261214-001Z/ESCAPING-CAUSES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A pending double can transmit an outside loss** (`ESCAPING-CAUSES-20261214-001-D002`).
+  The earlier loss pays neither original group involved in a later release. Its rival double nevertheless saves a watched meeting on a survivor and an earlier issue.
+  [proof P001](proofs/ESCAPING-CAUSES-20261214-001P/ESCAPING-CAUSES-20261214-001P-P001_escape/proof.md), [epic closure](proofs/ESCAPING-CAUSES-20261214-001Z/ESCAPING-CAUSES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · An information bound independent of the size of the old part** (`ESCAPING-CAUSES-20261214-001-D003`).
+  The uniform mean information bound of 60.5 bits holds for every prior. It decreases geometrically in successive uses.
+  [proof P001](proofs/ESCAPING-CAUSES-20261214-001S/ESCAPING-CAUSES-20261214-001S-P001_bits/proof.md), [epic closure](proofs/ESCAPING-CAUSES-20261214-001Z/ESCAPING-CAUSES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A shorter description for the first payment using two originals** (`ESCAPING-CAUSES-20261214-001-D004`).
+  A prefix description gives strictly less than 38 bits for one whole retirement. Elapsed global counts would allow unbounded information across starting sizes.
+  [proof P001](proofs/ESCAPING-CAUSES-20261214-001V/ESCAPING-CAUSES-20261214-001V-P001_checks/proof.md), [epic closure](proofs/ESCAPING-CAUSES-20261214-001Z/ESCAPING-CAUSES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · How much the last issue reveals in five matched roles** (`ESCAPING-CAUSES-20261214-001-D005`).
+  The certified upper bound on information after replacement is 0.664 bit for every prior on those roles. The general one-bit question remains open.
+  [proof P001](proofs/ESCAPING-CAUSES-20261214-001C/ESCAPING-CAUSES-20261214-001C-P001_sharp/proof.md), [epic closure](proofs/ESCAPING-CAUSES-20261214-001Z/ESCAPING-CAUSES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Different chances of finding another original still able to meet a tagged name** (`ESCAPING-CAUSES-20261214-001-D006`).
+  The probability of eventually isolating the tag with an original mate differs by more than 0.006. Each resulting pair gives an independent mixed even six.
+  [proof P001](proofs/ESCAPING-CAUSES-20261214-001C/ESCAPING-CAUSES-20261214-001C-P001_sharp/proof.md), [epic closure](proofs/ESCAPING-CAUSES-20261214-001Z/ESCAPING-CAUSES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · An unbounded amount of information in one count after repeated replacement** (`ESCAPING-CAUSES-20261214-001-D007`).
+  When two same-generation marks issue the next six, one count after earlier marks are gone distinguishes arbitrarily many messages with arbitrarily small error. The preparation size may grow with depth and accuracy.
+  [proof P001](proofs/ESCAPING-CAUSES-20261214-001C/ESCAPING-CAUSES-20261214-001C-P001_sharp/proof.md), [epic closure](proofs/ESCAPING-CAUSES-20261214-001Z/ESCAPING-CAUSES-20261214-001Z-P001_synthesis/proof.md)
 - **2026-12-14 · An all-rank bound for genuine offers through eighteen and the 112 reached kinds** (`OFFERED-RETURNS-20261214-001-D001`).
   The union of the 112 kinds and every kind acting on at most eighteen admits a common expected price ratio of at most 99/100. Any infinite line must use other losses repeatedly in a bounded range beginning at twenty.
   [proof P001](proofs/OFFERED-RETURNS-20261214-001P/OFFERED-RETURNS-20261214-001P-P001_offers/proof.md), [epic closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md)
@@ -3546,6 +3567,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | What deepens inside one part? (`DEEP-PARTS-20261214-001`) | — | [folder](research/DEEP-PARTS-20261214-001/) |
 | 2026-12-14 | Can a jointly allowed birth's products do it again? (`DEEPER-RULES-20261214-001`) | — | [folder](research/DEEPER-RULES-20261214-001/) |
 | 2026-12-14 | Can enabling births chain while each step brings in a new contribution? (`ENABLING-CHAIN-20261214-001`) | — | [folder](research/ENABLING-CHAIN-20261214-001/) |
+| 2026-12-14 | Can a succession of causes outgrow all bounded parts? (`ESCAPING-CAUSES-20261214-001`) | [closure](proofs/ESCAPING-CAUSES-20261214-001Z/ESCAPING-CAUSES-20261214-001Z-P001_synthesis/proof.md) | [folder](research/ESCAPING-CAUSES-20261214-001/) |
 | 2026-12-14 | Does a condition grow when births keep landing inside it? (`GROW-INSIDE-20261214-001`) | — | [folder](research/GROW-INSIDE-20261214-001/) |
 | 2026-12-14 | Is a change kept or healed when everything built from its six is withheld too? (`KEPT-CHANGES-20261214-001`) | — | [folder](research/KEPT-CHANGES-20261214-001/) |
 | 2026-12-14 | Does the history a narrowing needs grow along a free history? (`NEEDED-HISTORY-20261214-001`) | — | [folder](research/NEEDED-HISTORY-20261214-001/) |

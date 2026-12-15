@@ -701,6 +701,7 @@ evidence: results and their status come from the records each entry links.
 | [A643](#a643--single-hits-release-and-restart-as-a-shared-growth-rule) | Single hits, release and restart as a shared growth rule | scaffold | Assumed |
 | [A644](#a644--reset-controls-for-an-observable-response) | Reset controls for an observable response | scaffold | Assumed |
 | [A645](#a645--what-a-later-observer-may-read-about-a-first-difference) | What a later observer may read about a first difference | scaffold | Assumed |
+| [A646](#a646--later-partners-and-observations-of-several-sums) | Later partners and observations of several sums | scaffold | Assumed |
 
 ## Entries
 
@@ -11223,6 +11224,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Choosing the common type, matching interventions, setting the observation and grouping histories to compare earlier choices are supplied. Named sequences and selected entrances are prescribed and priced. The clocks, dominant collections, upper counts and changes of measure are proof devices. Actual competitors remain in the drawing.
 - **Challenge.** Include more preparations and later partners. Require one rival to save a watch at both ends throughout. Compare several future sums, varying the powers and the number of sums. Try an actual later decision in place of an observation.
 - **History.**
+  - 2026-12-15 · [Can returns through later partners pay for an endless succession?](../research/LATER-PARTNERS-20261215-001/decision.md). Every later partner now fits the bound after the four opening payments. With current sizes given, growing lists of rounded sums reveal increasingly much about earlier choices.
   - 2026-12-15 · [The price of a change](../research/PRICE-A-CHANGE-20261215-001/decision.md). Very large conditional gains have a cost before the middle payment. Current part sizes leave at most a bounded amount of information in one realized sum about the whole earlier history. Separate later sizes can carry far more.
 
 ### A643 · Single hits, release and restart as a shared growth rule
@@ -11257,3 +11259,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Change from the later relation to payment slots, compare a pure parity continuation and complete turnover, fold rates under letter changes, and test equality of entire disagreement tables on reached states of equal part sizes.
 - **History.**
   - 2026-12-15 · [Replays and proofs](../research/RELATION-GROWTH-20261215-001/first.md). The first actual choice is the second payment. A state reading sees it after one more. The shortest informative immediate tape there uses four. A prepared legal payment can erase a distinction between knots entirely.
+
+### A646 · Later partners and observations of several sums
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep A642 and the uniform eligible name then uniform legal partner drawing. Start with a whole fourteen paying across the sixes. Include all direct returns. In one test keep the first four local payments on the sixteen and then let any later partner meet the remaining triple. In the other include any preparation that reduces three flexible pieces to two at the intermediate loss. Test each link after spending all six issues, by changing a payment to a legal alternative with all subsequent names held fixed. Separately read sums of powers of the limiting sizes of parts from one freely growing beginning, with the list fixed or growing. Give current sizes separately to test for additional information.
+- **Why.** An unlimited choice of later partner could pay for the losses through that preparation. One sum could hide information that several reveal.
+- **Rests on it.** The type, preparations, rival tests, pieces counted, observations and precision are chosen. A weighting determines the mean and information. The observer cannot choose a birth. The restrictions on a counted succession leave all competition in the drawing.
+- **Challenge.** Allow intermediate losses inside a piece with its total already fixed, or additional intervening kinds of losses. Read only a finite sequence of later payments. Try fewer sums or coarser rounding.
+- **History.**
+  - 2026-12-15 · [Later partners](../research/LATER-PARTNERS-20261215-001/decision.md). Direct returns plus the four-payment preparation with unrestricted waits and partners give an expected count below 0.381. Enough rounded sums reveal unbounded information beyond current sizes.

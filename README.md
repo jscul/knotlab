@@ -41,6 +41,7 @@ version history, separate from the archive of the whole repository.
 <!-- papers -->
 | Paper | Manuscript | Cite | Reproduce |
 | --- | --- | --- | --- |
+| [One Bit, Many Causes — How much of the past can one lost meeting need?](notes/one-bit-many-causes/one_bit_many_causes.pdf) | 14 December 2026 · v1.0 | Pending | [Source and checks](notes/one-bit-many-causes/) |
 | [When One Loss Causes Two — Spontaneous branching at every finite depth in a growing Boolean relation](notes/when-one-loss-causes-two/when_one_loss_causes_two.pdf) | 13 December 2026 · v1.0 | [This PDF](https://doi.org/10.5281/zenodo.25174592) · [All versions](https://doi.org/10.5281/zenodo.25174591) | [Source and checks](notes/when-one-loss-causes-two/) |
 | [What the Present Remembers — Exact prediction and lost causes in a growing logic](notes/what-the-present-remembers/what_the_present_remembers.pdf) | 13 December 2026 · v1.1 | [This PDF](https://doi.org/10.5281/zenodo.25177118) · [All versions](https://doi.org/10.5281/zenodo.25166464) | [Source and checks](notes/what-the-present-remembers/) |
 | [The pinwheel tilings have no undecorated local rules](notes/pinwheel-local-rules/pinwheel_local_rules.pdf) | 8 November 2026 | [This PDF](https://doi.org/10.5281/zenodo.25166475) · [All versions](https://doi.org/10.5281/zenodo.25166474) | [Source and checks](notes/pinwheel-local-rules/) |
@@ -80,6 +81,7 @@ python3 -m unittest tests.test_records tests.test_curation  # the record is comp
 cd lean && python3 check.py && cd ..
 
 # the notes
+(cd notes/one-bit-many-causes && python3 replay.py)                  # standard library
 (cd notes/when-one-loss-causes-two && python3 replay.py)              # standard library
 (cd notes/what-the-present-remembers && python3 replay.py)             # standard library
 (cd notes/tseitin-nullstellensatz-degree && python3 replay.py)        # standard library

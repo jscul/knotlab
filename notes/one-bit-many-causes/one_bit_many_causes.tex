@@ -1,0 +1,541 @@
+\documentclass[11pt,letterpaper]{article}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\usepackage[margin=1in,headheight=15pt,headsep=18pt,footskip=34pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,microtype,fancyhdr,xcolor}
+\usepackage{libertine}
+\usepackage[scale=.94]{sourcesanspro}
+\usepackage{inconsolata}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D36}
+\definecolor{teal}{HTML}{086455}
+\definecolor{muted}{HTML}{465D65}
+\definecolor{wash}{HTML}{ECF5F1}
+\hypersetup{colorlinks=true,allcolors=teal,pdftitle={One Bit, Many Causes},
+ pdfsubject={How much of the past can one lost meeting need?},
+ pdfauthor={John Cullen},pdfkeywords={Prespatial Labs, Boolean relations, random growth, sensitivity, counterfactual dependence}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{.3pt}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{teal}PRESPATIAL LABS}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}One Bit, Many Causes}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Working paper 1.0\quad / \quad 14 December 2026}
+\fancyfoot[R]{\footnotesize\sffamily\color{muted}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\renewcommand{\arraystretch}{1.1}
+\newcommand{\heading}[3]{\newpage\pdfbookmark[1]{#3}{sec#1}%
+ {\sffamily\bfseries\color{teal}\small #1 \enspace / \enspace #2\par}
+ {\sffamily\bfseries\color{ink}\LARGE #3\par}\smallskip}
+\newcommand{\sub}[1]{\par\medskip{\sffamily\bfseries\large\color{teal}#1}\par}
+\newcommand{\aside}[1]{\par\medskip\begingroup\setlength{\fboxsep}{10pt}%
+ \noindent\colorbox{wash}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par}
+\newcommand{\paper}{https://github.com/jscul/knotlab/tree/main/notes/one-bit-many-causes}
+\newcommand{\replay}{https://github.com/jscul/knotlab/blob/main/notes/one-bit-many-causes/replay.py}
+\newcommand{\base}{https://github.com/jscul/knotlab/blob/1cfe4e6356937cd43c585847f97db370e4ddf5af}
+\newcommand{\source}[2]{\href{\base/research/#1}{#2}}
+\newcommand{\record}[2]{\source{PASS-THE-ODDS-20261214-001/#1}{#2}}
+\newcommand{\makers}[2]{\source{EIGHT-MAKERS-20261211-001/#1}{#2}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\ev}{E_6}
+\newcommand{\yes}{\textcolor{teal}{\bfseries Yes}}
+\begin{document}
+\color{ink}
+\thispagestyle{empty}\pdfbookmark[0]{One Bit, Many Causes}{cover}
+{\sffamily\small\bfseries\color{teal}PRESPATIAL LABS\hfill WORKING PAPER 1.0}
+\par\vspace{10pt}\hrule\vspace{18pt}
+{\sffamily\bfseries\fontsize{34}{38}\selectfont One Bit, Many Causes\par}
+{\sffamily\Large How much of the past can one lost meeting need?\par}
+\vspace{10pt}
+{\sffamily\Large\bfseries John Cullen}\quad
+{\sffamily\color{muted}Prespatial Labs\quad / \quad 14 December 2026}
+
+\vspace{11pt}
+\textbf{Abstract.} Two names can lose the ability to meet while both remain
+available. How many earlier choices did that loss need? Leave out one birth
+at a time. Count it only if every later birth through the loss still works
+on the same inputs and the very same meeting is saved.
+
+We start with eight binary distinctions and grow by one rule. Each birth
+chooses a first name uniformly, then one of its legal partners uniformly.
+Count earlier births made in parts of at most $B$ names, for any fixed
+$B\ge14$. With probability one, the largest count through birth $n$ grows
+on the order of $\log n/\log\log n$. In the examples giving the lower bound,
+one bit predicts the loss through repeated replacement of all six names
+that carry the test.
+
+\sub{The same question, four times}
+At birth 21, names 117 and 123 meet. Neither 115 nor 119 takes part.
+Can 115 and 119 still meet? Keep birth 21 and change only the row indicated.
+
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+& All later births & \multicolumn{2}{c}{Can 115 and 119 meet?}\\
+\cmidrule(l){3-4}
+Earlier birth left out & still legal? & Before 21 & After 21\\
+\midrule
+None & Yes & Yes & \textbf{No}\\
+9 \quad $(45,51)$  & Yes & Yes & \yes\\
+13 \enspace $(69,75)$ & Yes & Yes & \yes\\
+17 \enspace $(93,99)$ & Yes & Yes & \yes\\
+\bottomrule
+\end{tabular}
+\end{center}
+All three births matter separately. To predict the last column, it suffices
+to ask whether any of those three births was left out. The surprising part
+is that growth itself passes on the answer. Look at six new names in each
+missing word of the whole. Does any such word have an odd number of ones
+on those six? The answer survives even after all six are replaced.
+
+\aside{\textbf{Two different limits.} Almost surely the count exceeds every
+finite bound in one history. Yet every fixed birth eventually ceases to
+qualify under this test. The six names issued at that birth will be used.}
+
+\vfill
+{\small\color{muted}John Cullen framed the question and directed the research.
+AI systems performed most proof work and internal review. OpenAI's Codex
+prepared the manuscript and standalone replay. External expert review,
+independent replication and formal verification remain open.\par}
+
+\heading{01}{THE LAW}{What it means for a meeting to disappear}
+
+A \emph{name} identifies a binary distinction. A \emph{word} assigns a letter,
+0 or 1, to every available name. A relation gives the allowed words. Call the
+relation a \emph{knot} if some word is allowed, some word is missing, and
+forgetting any one name leaves all words on the others possible.
+Forgetting retains a word when at least one completion is allowed.
+
+Start with a knot on eight names. It allows both constant words and every
+word with an odd number of ones. At a \emph{birth}, choose two available
+names, attach another copy of this rule on those two and six fresh names,
+then forget both inputs. We say the two inputs \emph{pay} for the birth.
+They can \emph{meet} if the resulting relation is again a knot. At a loss,
+a pair of surviving names could meet just before a birth and cannot meet
+just after it. Spending one of them would disqualify the example.
+
+\sub{Calculating the legal choices}
+Write $H$ for the set of missing words. Let $p(U)$ be the parity of the
+number of ones in $U$ and $M(U)$ mean that both letters occur. All sums
+of parities are modulo two. Initially $H$ consists of words of weights
+2, 4 and 6. Suppose all its words have the same parity $h$.
+
+Fix the remaining old letters and six fresh letters $U$. A constant $U$
+admits three settings of the old pair. At most two can be missing at the
+old stage. A mixed $U$ admits the two settings of parity $1+p(U)$.
+The resulting word is therefore missing precisely when
+\[
+ M(U)\quad\text{and both old completions of parity }1+p(U)
+       \text{ belong to }H. \tag{1}
+\]
+Its parity is $h+1$. This proves the parity assertion by induction.
+Forgetting any name leaves all words possible, since two words differing
+in one letter cannot both be missing. All zeros remain allowed.
+
+Thus a payment is legal exactly when two old missing words differ on the
+chosen names alone. Either parity is available on a mixed fresh six, so
+any such witness works in (1). This is the \makers{proof/identities.md}{two-completion test}.
+
+\sub{What is drawn uniformly}
+We use the earlier \source{MANY-MAKERS-WIDTH-20261211-001/growth/proof.md}{theorem on legal partners}.
+The missing words factor as a product on disjoint \emph{parts} of size at
+least two. This means we can choose one missing word from each part
+independently and combine them to obtain a missing word of the whole.
+The allowed words need not factor that way.
+Within a part every pair can meet. Across parts none can.
+Equation (1) updates only the acting part. It may divide, and its descendants
+can never rejoin another part that was already separate.
+
+Every available name is eligible. With $N=8+4t$ names after $t$ births,
+choose the first uniformly, then choose uniformly among its partners.
+A particular unordered pair in a part of size $s$ has probability
+\[
+ \frac{2}{N(s-1)}. \tag{2}
+\]
+Both orders are possible. Pairs in different-sized parts have different
+probabilities. The law and this weighting are supplied.
+
+\heading{02}{THE MEASUREMENT}{One loss, many separate comparisons}
+
+At a birth $f$, choose one meeting $a$ of surviving names that disappears.
+For each earlier birth $e$, leave out just $e$. Keep its inputs available
+and omit its six outputs. Retain all other births through $f$, in order, on
+their actual inputs. Match fresh names by the original birth and position
+within its six. Every retained birth must be legal. Count $e$ if the same
+meeting $a$ is possible after the replay of $f$.
+
+Let $s_e$ be the size of the acting part immediately before $e$ on the
+actual history. Write $K_n(B)$ for the largest number of such earlier
+births with $s_e\le B$ for a single $(f,a)$ through birth $n$. The empty
+maximum is zero. There is no restriction on the sizes at $f$ or at other
+intervening births. Each counted birth has its own replay.
+
+\aside{\textbf{Theorem.} For each fixed integer $B\ge14$, with probability one
+under (2), for all sufficiently large $n$,
+\[
+ c\,\frac{\log n}{\log\log n}\ \le\ K_n(B)\
+ \le\ (1+o(1))\,\frac{\log n}{\log\log n}
+ \tag{3}
+\]
+for a deterministic $c>0$. The leading constant is unresolved. The lower
+bound uses births of size exactly 14, each itself a loss. Replacing any
+one by a specified legal alternative also saves the final meeting.}
+
+\sub{A complete history behind the first page}
+Number the original names 1 through 8. Birth $i$ issues $6i+3$ through
+$6i+8$. The first six pairs, in order, are
+\[
+ (1,2),\ (3,9),\ (4,10),\ (5,11),\ (6,12),\ (7,8).
+\]
+Among the 32 names now available, 39 through 44 form a separate part.
+Its missing words have weight two or four. Denote this mixed even
+six by $\ev$. The \href{\replay}{replay} verifies the full product with the exterior.
+Each row below gives four more payments in order.
+
+\begin{center}
+\begin{tabular}{@{}rlllll@{}}
+\toprule
+Births & First & Second & Third & Fourth & Lost at third\\
+\midrule
+7--10  & 39,40 & 41,42 & 45,51 & 43,44 & 43,47\\
+11--14 & 63,64 & 65,66 & 69,75 & 67,68 & 67,71\\
+15--18 & 87,88 & 89,90 & 93,99 & 91,92 & 91,95\\
+19--22 & 111,112 & 113,114 & 117,123 & 115,116 & 115,119\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Birth 9 issues 57 through 62. None is used again in this history.
+Birth 10 issues 63 through 68. All six are spent in the next row.
+This distinction explains how the old test can be replaced in full while
+omitting birth 9 still leaves every later input in place.
+
+The next two pages derive the comparison for any number of rows.
+Pages 6--8 prove the two bounds for free draws, allowing the observer to
+choose the example after seeing the history.
+
+\heading{03}{THE FOUR BIRTHS}{A bit that survives replacement}
+
+Let $S$ be a six whose missing words, together with the remaining letters
+$e$, have the form
+\[
+                    M(S)\,F(p(S),e). \tag{4}
+\]
+Juxtaposition means that both conditions hold. At any fixed $e$ with a
+missing completion, only one parity $q$ can work, since the total missing
+parity is fixed. Different exterior words can support different $q$.
+The bit we track asks whether \emph{any} exterior supports odd $S$:
+\[
+                  b=\mathbf{1}\{\exists e\ F(1,e)\}.
+\]
+A separate $\ev$ starts at $b=0$. The bit concerns a possibility among
+missing words. There is no sampled assignment of letters.
+
+\sub{First and second births}
+Pay the first two members of $S$ for a new six $U$, then the next two for
+another six $V$. Let $T$ be the last two members of $S$. Write
+$t=p(T)$, $u=p(U)$ and $v=p(V)$. By (1) the new missing condition is
+\[
+ M(U)M(V)\,[t=1\ \lor\ u=0\ \lor\ v=0]\,F(t+u+v,e). \tag{5}
+\]
+Indeed the two old pairs have parities $1+u$ and $1+v$. Every required
+completion of $S$ is mixed if $T$ or either old pair has opposite letters.
+Otherwise one required completion is constant. We can take $t=1$ and
+fit $u+v$ to either incoming parity, proving that the two steps are legal.
+
+Watch $T_1$ and $U_3$. With $v=0$ choose $t+u$ to fit $q$, keeping the
+other letters of $U$ mixed. Flipping both watched letters preserves (5).
+The meeting is therefore possible.
+
+\sub{Third birth}
+Pay $U_1$ with $V_1$. Call this choice a cross. Write $U',V'$ for the
+remaining fives, $W$ for the fresh six, and
+$m=p(U')+p(V')+p(W)$. Both completions must mix $U$ and $V$, so both
+fives must already be mixed. Since $u+v=1+m$, we obtain
+\[
+ M(U')M(V')M(W)\,[t=1\ \lor\ m=0]\,F(1+t+m,e). \tag{6}
+\]
+For $t=0$ the two completions have to avoid $(u,v)=(1,1)$. They do
+exactly when $u+v=1$. For $t=1$ we can always choose $m$ to fit $q$.
+Thus the cross is legal.
+
+If $b=0$, (6) forces $t=1$ and $m=0$. The two members of $T$ form a
+separate opposite pair. The watched meeting disappears. If $b=1$, fix
+an exterior with $q=1$. Start with $t=m=0$ and keep the unwatched letters
+of $U'$ mixed. Flipping both watched letters gives $t=m=1$ at that same
+exterior. The meeting survives.
+
+\heading{04}{THE COMPARISON}{Which earlier choice mattered?}
+
+For a legal alternative at the third birth, pay $U_1$ with $U_2$.
+Write $A$ for the four left in $U$, $w=p(W)$ for the new parity, and
+$a=p(A)+w$. The old $u$ equals $1+a$ in both completions. Formula (5)
+becomes
+\[
+ M(V)M(W)[M(A)\lor w=0]\,[t=1\lor a=1\lor v=0]\,F(1+t+a+v,e).
+\]
+A mixed $A$ and $v=0$ allow both flips of the watch together, by keeping
+the other three letters of $A$ mixed and choosing $w$ for $q$. This proves
+legality and saves the meeting. Paying $V_1,V_2$ also saves it. In the
+exchanged formula take the corresponding $a=1$ and flip $T_1,U_3$.
+
+\sub{Fourth birth}
+Spend $T$ for a fresh six $X$, on the same names in every comparison.
+All conditions read $T$ through $t$ alone, so insert $t=1+x$ with
+$x=p(X)$, and require $M(X)$. The other mixing conditions stay in force.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Third birth & Remaining condition & When is $x=1$ possible?\\
+\midrule
+$U_1,V_1$ & $[x=0\lor m=0]F(x+m,e)$ & Only for $q=1$\\
+$U_1,U_2$ & $[x=0\lor a=1\lor v=0]F(x+a+v,e)$ & Either $q$, take $v=0$\\
+Omitted & $[x=0\lor u=0\lor v=0]F(1+x+u+v,e)$ & Either $q$, take $u=0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every row admits $x=0$ for either supported $q$, so the fourth birth
+is legal. For $x=1$ take $m=0$ in the first row, $a=1+q$ with $A$
+mixed in the second, and $v=q$ in the third. The result again has
+form (4), with all other survivors included in the new exterior.
+
+\aside{A cross preserves $b$. Either alternative, or leaving the third
+birth out, sets $b$ to one. Starting at zero, a later cross removes the
+watched meeting exactly when every earlier third birth was a cross.}
+
+\sub{Why the test can run again}
+On the actual sequence of crosses $x=m=0$, so $X$ is a separate $\ev$.
+In the next round spend only $X$ and its new descendants. Every earlier
+$W$ is left unused. Consequently each single omission keeps all later
+inputs, and the one-bit rule proves the claim at \emph{every} later
+listed loss by induction. The replacements use actual legal pairs.
+
+For a quantitative check, compare births 9 and 13 on page 3. Replace
+$(45,51)$ at birth 9 by $(45,46)$. Just before birth 13 both histories
+have 56 names and 36 possible crosses between the two new sixes. Their
+part sizes are 14 and 30. By (2) the next-draw chances of a cross are
+$9/91$ and $9/203$. In the first history each cross loses a corresponding
+meeting with an unspent member of $U$. In the second every such meeting
+survives. The earlier choice changes what a cross does when it occurs.
+
+\heading{05}{THE UPPER BOUND}{Why each additional cause costs more}
+
+A \emph{family} contains every descendant of a part, including all pieces
+that later separate. Suppose $k$ earlier births each qualify at the same
+loss $f$. Mark them in chronological order. Two restrictions follow.
+
+\textbf{Nesting.} For each mark, the acting part at $f$ descends from
+the part just before the mark. In the replay omitting that mark, every
+family already separate from its part evolves identically, by (1).
+A newly lost meeting belongs to the acting part at $f$, so a change
+elsewhere cannot restore it. Two disjoint families cannot both contain
+that part. The next mark must therefore lie in the preceding family.
+
+\textbf{Unused outputs.} All $6k$ outputs of the marked births stay
+unused through $f$. The first payment spending any one would lack an
+input in the replay omitting its birth.
+
+\sub{Count possible prefixes before choosing a loss}
+Consider \emph{all} chronological prefixes of $j$ marks obeying these
+two restrictions so far, each in a part of size at most $B$. At the
+latest mark, start counting the size $m$ of its whole family, initially
+at most $B+4$. Stop on the first use of any of the $6j$ outputs, including
+those outside this family. Put $Z=m/(6j-4)$ until then and zero thereafter.
+
+At a live step with $N$ names, let $p$ be the conditional chance of a
+payment in the family that avoids stopping and $d$ the chance of stopping.
+The first name alone gives $p\le m/N$ and $d\ge6j/N$. A safe payment
+in the family increases $m$ by four. Let $I$ indicate such a payment. Then
+\[
+ \E[\Delta Z+I\mid\text{past}]
+   =p\left(1+\frac{4}{6j-4}\right)-d\frac{m}{6j-4}
+   =\frac{6jp-md}{6j-4}\le0.
+\]
+Sum first to a finite horizon. Since $Z\ge0$, increasing that horizon
+bounds the expected number of possible next marks by $(B+4)/(6j-4)$.
+
+There are at most $n$ first marks. Sum this conditional bound over the
+observable prefixes at each length, counting overlapping possibilities
+separately. A loss with at least $k$ qualifying births needs at least
+one such prefix. The first moment bound therefore gives
+\[
+ \Prob\{K_n(B)\ge k\}\ \le\
+ n\prod_{j=1}^{k-1}\frac{B+4}{6j-4}. \tag{7}
+\]
+We need no extra factor for when the loss occurs or which pair is watched.
+
+The logarithm on the right is $\log n-k\log k+O_B(k)$. For $n=2^i$
+and $k=\lceil(1+\epsilon)\log n/\log\log n\rceil$ with $\epsilon>0$,
+this is $(-\epsilon+o(1))\log n$. Hence (7) is summable in $i$.
+Almost surely only finitely many exceedances occur. Interpolate
+by monotonicity between successive powers of two, then let positive
+rational $\epsilon$ decrease to zero. This proves the upper bound in (3).
+
+\heading{06}{THE LOWER BOUND}{What one complete example costs}
+
+Start with a newly separate $\ev$. Ask for $k$ full rows of the table
+on page 3 followed by the first three births of one further row. In each
+row use the first, second and third choices of the actual example, with
+the same positions in the newly issued groups. Mark the first $k$ crosses.
+Each restores the same last meeting when omitted.
+
+\sub{Why 14 suffices}
+The acting parts in one complete row have sizes $6,10,14,2$.
+After the first birth the four survivors $R$ and $U$ have missing condition
+\[
+            M(U)[M(R)\lor u=0]\,[p(R)+u=1].
+\]
+Any two names can flip together. Keep two untouched letters in each group
+opposite to ensure mixing, and fit the parity with the remaining letters.
+After the second birth, (5) gives all pairs in $U,V$ by taking $t=1$
+and keeping both groups mixed. Both names of $T$ can flip together.
+For a pair from $T$ and $U$ use $v=0$, and exchange groups for $T$ and $V$.
+The cross then separates $T$ as a part of size two by (6).
+The last payment creates the next separate $\ev$.
+
+\sub{The entire family must be counted}
+Require exactly these $4k+3$ payments as the next draws \emph{within the
+original family}. This includes draws in all pieces that separate along
+the way. A piece that separates in the actual sequence might still be
+attached in a replay. Work in any family already separate at entry may
+intervene freely, since it remains separate in every comparison.
+
+After $i$ local payments this family has $6+4i$ names. Conditional on
+a payment in this family, its first name is uniform among them. Each
+specified pair has at most 13 partners per endpoint and two ways to be
+chosen. Thus for some constant $C$ and $k\ge2$ the probability of the
+specified local sequence satisfies
+\[
+ P_k\ \ge\ \prod_{i=0}^{4k+2}\frac{2}{13(6+4i)}
+       \ \ge\ \exp(-4k\log k-Ck). \tag{8}
+\]
+The second inequality follows by bounding each $6+4i$ by $16k+14$.
+Every competing draw in the family is charged in this estimate.
+
+\aside{\textbf{A price for one sequence.} At the first four local payments
+the exact probability for the specified positions is
+\[
+ \frac{2}{6\cdot5}\,\frac{2}{10\cdot9}\,\frac{2}{14\cdot13}\,
+ \frac{2}{18\cdot1}=\frac{1}{552825}.
+\]
+At the fourth draw the two remaining names can meet only each other.
+All eighteen names still compete to be chosen first.}
+
+Both (7) and (8) involve a cost exponential in $k\log k$. A supply of
+trials growing as a positive power of $n$ would thus put $k$ on the scale
+in (3). We now establish such a supply, allowing for how long a trial takes.
+
+\heading{07}{THE LOWER BOUND}{How one history supplies enough trials}
+
+Give each name an independent rate-one exponential clock for the first
+choice and draw its partner as before. The minimum of $N$ waits has tail
+$e^{-Nt}$, independently of the uniform winner. By memorylessness separate
+families can run independently. Their waiting times are independent of
+their internal choices because each local birth adds four names. This
+auxiliary time only represents the order law.
+
+The time $\tau_n$ of global birth $n$ satisfies
+\[
+ \E\tau_n=\sum_{i=0}^{n-1}\frac{1}{8+4i}
+ =\tfrac14\log n+O(1),\qquad
+ \operatorname{Var}(\tau_n)=\sum_{i=0}^{n-1}\frac{1}{(8+4i)^2}=O(1).
+\]
+At $n=2^j$ the probability of a deviation exceeding $\epsilon j$ is
+summable by Chebyshev's inequality. Monotonicity gives
+$\tau_n=(\tfrac14+o(1))\log n$ almost surely.
+
+\sub{Reserving independent trials}
+We use the earlier \makers{names/proof.md}{production theorem}. From the
+seed or a separate $\ev$, a continuing part releases infinitely many
+separate opposite pairs almost surely. They can be registered in order
+by observing just the continuing family, without consulting the futures
+of the released pairs. Each pair eventually pays for a separate $\ev$.
+
+From one such six, the first three registered pairs all pay in finite time
+almost surely. Choose a fixed $T$ so this happens within time $T$ with
+probability $p>1/2$. On success use the first two children in registration
+order to repeat the procedure and reserve the third for (8). Otherwise
+designate none. The designation uses only the continuing part and the
+pairs' first waits. It ignores everything after each child's issue, even
+if that child has already acted. Each generation-$j$ reserve starts
+within $jT$ of the initial six. No draw is interrupted.
+
+The independent offspring counts are zero or two, with mean $\mu=2p>1$.
+For $1<\rho<\mu$, given $z$ parents the probability of fewer than $\rho z$
+children is at most $1/[z(\mu-\rho)^2]$ by the variance bound. The first
+$\ell$ generations can all double with positive probability. Choose $\ell$
+so $\sum_{i\ge0}[2^\ell\rho^i(\mu-\rho)^2]^{-1}<1$. Bounding successive
+first failures shows positive probability of at least $\rho^j$ children
+eventually, with at least $\rho^j/2$ reserves in generation $j$. Infinitely
+many independent starts from the seed give a successful start almost surely.
+
+\sub{Converting back to births}
+Put $k_j=\lfloor\eta j/\log j\rfloor$ for large $j$, with $0<4\eta<\log\rho$.
+The mean time for $4k_j+3$ local draws is $O(\log(k_j+2))$, so completion
+within time $j$ has probability at least $1/2$, independently of the choices.
+Conditional on designations, reserve futures are independent. By (8) the
+chance all those reserves fail when at least $\rho^j/2$ are available is at most
+\[
+ \exp\!\left(-\tfrac14\rho^j\exp(-4k_j\log k_j-Ck_j)\right).
+\]
+This is summable since $k_j\log k_j=(\eta+o(1))j$.
+Apply the argument to each of the countably many starts.
+Almost surely every sufficiently late generation of a successful start gives
+a loss with $k_j$ causes by time $t_0+j(T+1)$, for finite start time $t_0$.
+Taking $j=\lfloor\log n/[8(T+1)]\rfloor$ proves the lower bound in (3).
+\hfill$\square$
+
+\heading{08}{INTERPRETATION AND CHECKS}{What can keep going?}
+
+The number of earlier choices needed for one answer can grow without
+bound even when that answer can be predicted with one bit. In our
+specified comparisons write $r_i=0$ for a cross and $r_i=1$ for the
+alternative in $U$. A final cross removes its watched meeting exactly if
+\[
+                        r_1\lor r_2\lor\cdots\lor r_k=0 .
+\]
+At the all-zero input, changing any one choice changes the answer. This is
+the literature's \href{https://theoryofcomputing.org/articles/gs004/}{Boolean sensitivity}
+(Hatami, Kulkarni and Pankratov). Here the choices are themselves legal
+births. We show how the rule realizes this function, why literal omission
+also works, and how large a count one freely drawn history exhibits.
+
+\sub{Why every given omission expires}
+Until any of the six outputs of a particular birth is spent, the chance
+of spending one at the next draw is at least $6/(8+4t)$ after $t$ births.
+Starting at any fixed birth $e$, the chance of avoiding that use through
+birth $n$ is at most
+\[
+          \prod_{t=e}^{n-1}\left(1-\frac{6}{8+4t}\right)
+                      \ \longrightarrow\ 0 .
+\]
+Once a later birth needs an absent input, literal omission fails the test.
+There are only countably many starting births, so this happens to each
+of them almost surely. The maximum in (3) can keep increasing because
+the beginnings of the examples can change.
+
+\aside{\textbf{Beyond this theorem.} A legal replacement can issue the same
+six names as the original birth. Try replacing each of two earlier births
+separately, after both sets of outputs have been spent in the actual history.
+Can each change still save the same meeting? Can such dependence renew
+itself indefinitely? The omission bound does not cover these tests.}
+
+\sub{Reproduction and scope}
+Run \href{\replay}{\texttt{python3 replay.py}} with Python 3.9 or later.
+The script tries all four payer assignments and forgets them, checking
+each relation. It verifies $3^4=81$ four-round histories, the three
+omissions on page 1 and all 36 crosses in both comparisons on page 5.
+The asymptotic bounds follow from the proofs, beyond the finite checks.
+
+{\small
+\textbf{Sources.} The linked \record{switch/proof.md}{four-birth calculation},
+\record{free/proof.md}{probability proof} and \record{review/renewal.md}{internal review}
+give the derivations and their scope. The \href{\base/docs/ASSUMPTIONS.md\#a606--counting-earlier-causes-of-the-same-lost-meeting}{choice of intervention}
+is open to challenge. For the summability argument see R. Durrett,
+\href{https://sites.math.duke.edu/~rtd/PTE/PTE5_011119.pdf}{\emph{Probability:
+Theory and Examples}}, 5th ed., Theorem 2.3.1. The companion paper
+\href{https://doi.org/10.5281/zenodo.25174592}{\emph{When One Loss Causes Two}}
+asks how many later losses one cause can enable. This paper reverses
+that question. \href{\paper}{Manuscript, code and citation files}.\par}
+\end{document}

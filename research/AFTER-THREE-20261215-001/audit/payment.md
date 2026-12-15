@@ -1,0 +1,35 @@
+# Paying for a long link after the three free family services
+
+I find that the [physical account](../further/price.md) and the [selection estimate](../further/selection.md) prove the positive lower bound from each fixed actual loss under uniform eligible name then uniform legal partner. The source's first three turns include all its daughters. After those turns the stated expense includes only the paying parts ancestral to its actual target. In both stages the matched comparison still includes every physical payment and the same later watch.
+
+## Earliest evidence and the hidden budget
+
+For a finite prefix of the auxiliary observation keep the physical ancestry of **all admissions** for counting. A retained first double \(D\) at four to six original slots loses no old meeting. Its first later admitted loss \(f\) in those descendants has a genuinely successful sponsor \(i\) before \(D\). An intervening source in those descendants contradicts first occurrence, and a source already outside cannot change their factor. In the single-descent version every part ancestral to \(f\) after \(i\)'s third family service is then on \(i\)'s sampled descent. This works when two sources could rescue different watches at \(f\), and when a younger source could not rescue either watch.
+
+If \(D\) is in one of those first three services, let \(c\) be its acting size. Before the first subsequent service after turn three in its descendants, those descendants have at most \(c+12\) names. The double and at most two other free turns added four each. A sponsor carrying \(f\) beyond turn three must therefore have drawn budget \(U_i\ge1/(c+11)\). This statement prices the first such **service**, rather than the size at the eventual loss. In the whole-family version, prior sister services can reduce the available budget. In the single-descent version a sponsor that chose another part cannot carry this \(f\).
+
+Until the end of turn three \(U_i\) is hidden. Conditional on the current part, that turn's expected extra double charge is at most
+
+$$
+\min\{1,5/(c-1)\}\,(c+11)/q\le17/q
+$$
+
+for even \(c\ge4\), and is zero at two. The maximum is attained in this estimate at six. Thus \(51/q\) over three turns suffices, and the stated \(75/q\) also works. Charging these possible doubles at budget revelation preserves the earlier account at cuts before that revelation. There a double needed for a reached loss already has its original three-turn evidence. This permits more than one double at the same target without a probability conditioned on eventual success.
+
+Every late actual \(A\) that depends on a late sponsor must be paid from one of its physical nominations. A late first double needs only one credit, from any affordable sponsor covering the payment, even when its true need is seen later. The two kinds of paying pair are disjoint. Give one unit if the union of the events occurs, using the enlarged physical tests. With \(k\) sponsoring budgets still able to pay \(x=1/(c-1)\) on the revealed part, this indicator's conditional probability is at most \(17kx\). Each of those budgets actually pays \(x\) even when the pair achieves nothing. Thus the sum of the conditional probabilities at any cut is at most \(17\sum_i U_i\). There is no bound on \(k\) and none is needed.
+
+## The three probability estimates
+
+Use the actual conditional expectation of each early account, including its eventual extra credit at the third service. A reveal of a new source is handled separately from the changes of older accounts. Condition first on whether **any** early family was hit. For each early family that can change, the conditional law given it was hit is its ordinary whole-family draw. This proves zero drift on averaging over the member part. Centering by the original expectation *after* revealing which member part paid would generally fail. Hidden budgets of sources still within their three early turns are independent of this hit. All early families meeting at a payment are nested, and there are at most three. The early martingale increments thus have absolute value at most \(21\) and vanish on a missed early service.
+
+Stop by \(d\) admissions. At most \(3(d+1)\) early hits occur. The stopped martingale estimate gives, for an excursion of \(10^{-5}d\), exponent tending to \(10^{-10}/2646>3.77\cdot10^{-14}\) per admission. For the late indicators use their ordinary conditional exponential bound on the revealed part, then average. Drawing independent budgets in order of admission gives an *unconditional* tail \((2/e)^{d+1}\) for the sum of the first \(d+1\) exceeding \(2(d+1)/q\), even though reaching \(d\) may depend on their early values. On the complementary event the indicator exponent for \(5\cdot10^{-6}d\) tends to at least \(5\cdot10^{-6}-34(e-1)/10^8>4.4\cdot10^{-6}\) per admission. The different filtrations for the early and late estimates are harmless since the three events are bounded separately.
+
+The old uniform slack per new source is \(222/10^7\), which exceeds \(2\cdot10^{-5}+75/10^8\). The rank inequality and these three estimates consequently give \(\Pr(N\ge d)\le3e^{-10^{-14}d}\) for sufficiently large \(d\) at fixed entry. This controls the whole auxiliary union, including overlap and switches of sponsor.
+
+## Paying once for the particular descents
+
+Preassign the independent source randomness by physical rank. Conditional on an arbitrary full actual history, following a selected long link costs at most \(4H_i+\log((s_i+16)/y_i)\) in negative log selection probability, with \(y_i\) its target's prepayment size. This is the telescoping product of daughter shares. Covering its services costs \(qH_i\) separately. Two different links on one path have different source ranks; additional successful admissions do not change those draws or reset the budgets.
+
+Between successive long links let \(k_i\) short links intervene. The next long source size is at most \(y_i+12k_i\). Its denominator and the preceding numerator therefore cost at most \(\sqrt{(12k_i+16)/y_i}\), using \(\log(1+x)\le\sqrt{x}\). The preceding long link charged the payment in size \(y_i\). Since \(\sum_i(k_i+1)\le d\), Cauchy–Schwarz bounds the sum by \(4\sqrt{dH}\). The two unpaired endpoints cost at most \(\log((s_0+12d+16)/2)\). In particular the proof never assigns a positive price just for each short split or assumes the smallest daughter has a substantial share.
+
+Select the first qualifying finite witness by a fixed enumeration of the actual tape. On \(H\le ad\) the physical event is bounded by a polynomial in \(d\) times \(\exp(d[(q+4)a+4\sqrt a-10^{-14}])\). This is summable for the stated \(a=10^{-36}\); the same constants would allow \(10^{-30}\). The separate estimate that charges the entire late family also supports its stated \(10^{-23}\). Arbitrarily long waiting in other parts still enters each causal test, including a refusal or a missing actual input. The theorem supplies a necessary expense on surviving histories and gives no probability of survival with unrestricted delays.

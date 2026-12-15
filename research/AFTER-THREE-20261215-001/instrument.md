@@ -1,0 +1,9 @@
+# How the claims were checked
+
+[Design](plan/main.md) · [Timing](plan/timing.md) · [Growing supply](plan/four.md) · [Law and causal comparison](context.md)
+
+**Every wait.** The [budget proof](further/price.md) allows late sponsors to overlap. [Joining the prices](further/selection.md) uses actual daughter sizes along any selected line. [Independent check](audit/payment.md) · [Physical tests and exact prices](replay/check.md) · [Charges in the whole family](replay/charge.md). The pilot and full test each took under two seconds.
+
+**Preparation.** [Structural description](entry/rank.md) · [Initial bound](entry/blocks.md) · [Carrying unused restrictions](entry/reserve.md) · [Final price](entry/price.md) · [Prepared examples](entry/controls.md). [Independent rank check](audit/entry.md) · [Time and expense estimates](audit/descent.md). Keep the charge for the actual entrance separate from the price of reaching the entrance from one knot.
+
+**All partners.** [Common preparations](timing/proof.md) · [The additional double](timing/all.md) · [Unequal remaining work](timing/stock.md) · [Pooling many equal preparations](timing/information.md). [Two earlier causes](further/four.md) · [Free draws at large sizes](further/amount.md). [Independent timing check](audit/timing.md) · [Physical replays and run costs](controls/check.md). An independent exact check of the four coefficient rows, multiplying by the ratio of the rank prices and counting the first eight positions of a shuffle, finds the same earlier probabilities. Taking differences at four gives positive coefficients up to degrees ten and eleven for the two tail tests, then zero, and upper sums below 0.01350 and 0.000822 bits respectively. This check took 0.01 s under a 512 MiB cap. All computation used short capped runs. The comparisons use actual charges for success and failure. A conditional timing contrast and the amount of information in an anonymous later report answer different questions.

@@ -1,0 +1,9 @@
+# Can the waits after three payments finance a continuing line?
+
+[Results](decision.md) · [Leading question](plan/main.md) · [All partners](plan/timing.md) · [Two effective earlier causes](plan/four.md) · [Checks](instrument.md)
+
+Use the [same eight-name law](../PAY-FOR-A-LOSS-20261215-001/context.md) from one knot. Two available names can meet when two missing words differ just there. Use a legal pair, spend both names and issue six. In a new missing word the six must contain both letters and the earlier word must have been missing under both fillings of the spent pair of parity opposite to that of the six. Every pair in a permission part can meet. Different parts cannot meet again. Choose one eligible name uniformly, then a legal partner uniformly. For a specified pair in a part of size \(s\) this gives \(2/[N(s-1)]\) at total population \(N\).
+
+A loss removes a meeting between two survivors. To test a link replace the earlier loss payment with a different legal pair in its part. Replay all later payments with the same physical inputs, order and fresh slots. A specified later meeting must be possible immediately before its loss in both histories and saved only in the changed one. Any intervening refusal, destroyed input or premature loss fails the test. Different links can have different rivals. Check rescue of the earlier meeting separately. An omission removes the fresh slots too. Neither test implies that the whole future depends on a particular earlier refusal.
+
+The [earlier result](../PAY-FOR-A-LOSS-20261215-001/earnings/three.md) excludes an endless line within three family payments per link. Now allow **all** delays and give the first three payments free. The separate [partner comparison](../PAY-FOR-A-LOSS-20261215-001/earnings/pooled.md) found exact cancellation for interchangeable partners. Now test whether free growth itself can leave unequal opportunities to play the earlier role.

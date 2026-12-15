@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1111 current results** and 5 superseded ones, from 995 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1127 current results** and 5 superseded ones, from 996 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 672 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 688 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 995 epics with their closures
+- [Epics](#epics): all 996 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1274,6 +1274,54 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · The distribution of the very next loss needs increasing information beyond present group counts** (`WHICH-SEPARATION-20261214-001-D010`).
   Predicting the chance list for how many survivors lose meetings costs at least order log squared n divided by log log n bits of conditional entropy. This still holds for coordinate errors at most n to the power minus one half minus any fixed positive constant.
   [proof P001](proofs/WHICH-SEPARATION-20261214-001C/WHICH-SEPARATION-20261214-001C-P001_simultaneous/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · All arbitrary waits after three whole-family payments** (`AFTER-THREE-20261215-001-D001`).
+  Omitting the first three turns of every source from the expense, even the continuing-part reciprocal expense per link has almost sure lower limit at least 10^(-36) on surviving paths.
+  [proof P001](proofs/AFTER-THREE-20261215-001P/AFTER-THREE-20261215-001P-P001_further/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Price of first doubles that only become useful later** (`AFTER-THREE-20261215-001-D002`).
+  Charging a double at size c when the hidden budget covers 1/(c+11) captures the delayed uses of all three early payments.
+  [proof P001](proofs/AFTER-THREE-20261215-001P/AFTER-THREE-20261215-001P-P001_further/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Delayed physical payment on a newly issued name** (`AFTER-THREE-20261215-001-D003`).
+  The named intervening doubles and target cost 1/183968167680. Arbitrary sister work can leave only 1/41 of further expense on the actual descent.
+  [proof P001](proofs/AFTER-THREE-20261215-001V/AFTER-THREE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Five later credits in a paid repeating construction** (`AFTER-THREE-20261215-001-D004`).
+  Dropping all delayed credits would require seven exceptional arrivals to cost at most six. The undropped account includes five genuine delayed first doubles.
+  [proof P001](proofs/AFTER-THREE-20261215-001V/AFTER-THREE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Cost of a part described by mixed groups at shared sums** (`AFTER-THREE-20261215-001-D005`).
+  An entry price of m+b-1 suffices. One unrestricted parity shared by mixed groups costs zero regardless of size.
+  [proof P001](proofs/AFTER-THREE-20261215-001C/AFTER-THREE-20261215-001C-P001_entry/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Conservation under a physical division** (`AFTER-THREE-20261215-001-D006`).
+  The increase in part count plus the remaining total price is covered by the entrance charge, terminal single uses and first doubles. No duplicated charge is needed for a shared old table.
+  [proof P001](proofs/AFTER-THREE-20261215-001C/AFTER-THREE-20261215-001C-P001_entry/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Time, continuing-part expense and newly inherited charge on the same step** (`AFTER-THREE-20261215-001-D007`).
+  A joint conditional exponential estimate on the true continuing ancestry with a quadratic source price controls all three quantities, including large daughter sizes.
+  [proof P001](proofs/AFTER-THREE-20261215-001V/AFTER-THREE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Sparse delays have to be large at the same sources** (`AFTER-THREE-20261215-001-D008`).
+  If each link beyond the third either starts at bounded size or waits boundedly many family payments, delayed links on an endless line must have positive lower frequency almost surely.
+  [proof P001](proofs/AFTER-THREE-20261215-001C/AFTER-THREE-20261215-001C-P001_entry/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Arbitrarily large parts with different minimum entry charges** (`AFTER-THREE-20261215-001-D009`).
+  The first has bounded exceptional charge. The second requires charge proportional to size even when ordinary groups can be chosen by relation alone.
+  [proof P001](proofs/AFTER-THREE-20261215-001C/AFTER-THREE-20261215-001C-P001_entry/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Which payment counts as earlier after equal preparations** (`AFTER-THREE-20261215-001-D010`).
+  Allowing all five-payment preparations that meet the physical test gives chance 16297648511/33007410052 that the part containing a four supplied the earlier loss. With unequal remaining work it is 19/26.
+  [proof P001](proofs/AFTER-THREE-20261215-001S/AFTER-THREE-20261215-001S-P001_timing/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Limited information from anonymous repetition at equal openings** (`AFTER-THREE-20261215-001-D011`).
+  The timing correlation falls as the reciprocal of the initial number of groups. In the anonymous matched product experiment the age lists give below 0.014 bits even across all sizes and repetitions, below 0.00083 after the stated retirement.
+  [proof P001](proofs/AFTER-THREE-20261215-001S/AFTER-THREE-20261215-001S-P001_timing/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A matched physical and restoring comparison on every offered partner** (`AFTER-THREE-20261215-001-D012`).
+  At the specified common rival 327 replay legally and 70596 watched meetings are restored. Carrying all partners through one correspondence preserves the anonymous event.
+  [proof P001](proofs/AFTER-THREE-20261215-001V/AFTER-THREE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Which earlier loss mattered alongside a later cause** (`AFTER-THREE-20261215-001-D013`).
+  Only the selected earlier primary and the subsequent selecting loss can each change the same watched final meeting. The selecting loss itself can still separate its triple when the earlier payment changes.
+  [proof P001](proofs/AFTER-THREE-20261215-001P/AFTER-THREE-20261215-001P-P001_further/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A candidate born between the primaries removes one possible order** (`AFTER-THREE-20261215-001-D014`).
+  Three fives occur with conditional chances 12/37 and 3/13. A fourth order makes both chances 2/7 when the assignments are pooled.
+  [proof P001](proofs/AFTER-THREE-20261215-001V/AFTER-THREE-20261215-001V-P001_checks/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Anonymous reports of group timing after unrestricted growth** (`AFTER-THREE-20261215-001-D015`).
+  The reports give at least order n^(alpha/(2+alpha)) aggregate bits even with the earlier physical history and current sizes supplied in the second comparison. The future register can start after any deterministic delay.
+  [proof P001](proofs/AFTER-THREE-20261215-001P/AFTER-THREE-20261215-001P-P001_further/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A different effect when one side has less work left** (`AFTER-THREE-20261215-001-D016`).
+  Disclosing a single common exterior contribution lets the exact price of a two-row event reveal unboundedly many conditional bits as the number of pairs increases. No such inference follows from one observed event.
+  [proof P001](proofs/AFTER-THREE-20261215-001S/AFTER-THREE-20261215-001S-P001_timing/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · A bounded exterior set lets one clear all entering causes** (`CHOOSE-A-PART-20261215-001-D001`).
   Pay those exterior names before the next service and sweep the originals. A paid treatment of the new issued groups then rules out an infinite line in every daughter with uniform positive conditional probability.
   [proof P001](proofs/CHOOSE-A-PART-20261215-001P/CHOOSE-A-PART-20261215-001P-P001_descent/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
@@ -4457,6 +4505,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Does the first separation become necessary? (`TOUCH-THE-CHANGE-20261214-001`) | [closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/TOUCH-THE-CHANGE-20261214-001/) |
 | 2026-12-14 | Does free growth set up joint control by itself? (`UNAIDED-CONTROL-20261214-001`) | — | [folder](research/UNAIDED-CONTROL-20261214-001/) |
 | 2026-12-14 | Which separations can keep affecting later ones? (`WHICH-SEPARATION-20261214-001`) | [closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md) | [folder](research/WHICH-SEPARATION-20261214-001/) |
+| 2026-12-15 | Can the waits after three payments finance a continuing line? (`AFTER-THREE-20261215-001`) | [closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-THREE-20261215-001/) |
 | 2026-12-15 | Can a cause stay alive on a part chosen as growth happens? (`CHOOSE-A-PART-20261215-001`) | [closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHOOSE-A-PART-20261215-001/) |
 | 2026-12-15 | How often must a continuing cause return to small parts? (`COUNT-DOUBLES-20261215-001`) | [closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/COUNT-DOUBLES-20261215-001/) |
 | 2026-12-15 | Can a first use of the six keep an earlier effect alive? (`FIRST-USE-20261215-001`) | [closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FIRST-USE-20261215-001/) |

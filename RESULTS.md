@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**872 current results** and 5 superseded ones, from 980 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**888 current results** and 5 superseded ones, from 981 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 433 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 449 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 980 epics with their closures
+- [Epics](#epics): all 981 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1274,6 +1274,54 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · The distribution of the very next loss needs increasing information beyond present group counts** (`WHICH-SEPARATION-20261214-001-D010`).
   Predicting the chance list for how many survivors lose meetings costs at least order log squared n divided by log log n bits of conditional entropy. This still holds for coordinate errors at most n to the power minus one half minus any fixed positive constant.
   [proof P001](proofs/WHICH-SEPARATION-20261214-001C/WHICH-SEPARATION-20261214-001C-P001_simultaneous/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Older causes reach a vanishing fraction even through changes** (`OLDER-CAUSES-20261215-001-D001`).
+  Even considering all sources through m births and every later change of cause, the chance of reaching birth n+1 is at most C times ((m+2)/(n+2)) to power 2/1001. Every fixed cause reaches a vanishing fraction almost surely.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001P/OLDER-CAUSES-20261215-001P-P001_all/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The exclusion leaves a growing population** (`OLDER-CAUSES-20261215-001-D002`).
+  A uniform discount of 8/1001 in auxiliary time controls the first moment. The remaining names still grow at least exponentially at rate three in mean so their number alone does not test extinction.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001P/OLDER-CAUSES-20261215-001P-P001_all/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A positive survival test forces growth at a power** (`OLDER-CAUSES-20261215-001-D003`).
+  If positive types exist, some one positive exponent works with positive probability from every such type. Growth at least that fast holds almost surely upon visiting reached positive causes of bounded paying size infinitely often.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001P/OLDER-CAUSES-20261215-001P-P001_all/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The older causes together have less hidden information** (`OLDER-CAUSES-20261215-001-D004`).
+  The list hides less than linear information for m of smaller order than n. A fixed positive fraction of n as cutoff gives linear entropy.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001P/OLDER-CAUSES-20261215-001P-P001_all/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Numerical counts are cheaper than source ranks** (`OLDER-CAUSES-20261215-001-D005`).
+  The count has bounded entropy uniformly in rank. The earliest direct global source rank can retain order log n bits even given the present and actual future.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001P/OLDER-CAUSES-20261215-001P-P001_all/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A finite local record suffices to recover all earlier causes** (`OLDER-CAUSES-20261215-001-D006`).
+  Earlier changes cannot cross that redemption even through later causes. Keep all sister work since then because it can consume a rival input.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001S/OLDER-CAUSES-20261215-001S-P001_past/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The sufficient record has a limiting distribution** (`OLDER-CAUSES-20261215-001-D007`).
+  Both the conditional law given the full history and observed frequencies tend to a deterministic law in total variation almost surely. The limiting mean length and entropy are infinite.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001S/OLDER-CAUSES-20261215-001S-P001_past/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A small early fraction can still hide unbounded information** (`OLDER-CAUSES-20261215-001-D008`).
+  For the first n to power u births with u above 9/11 and below one, a pooled construction keeps unbounded information. It allows the tested source to spend every output.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001S/OLDER-CAUSES-20261215-001S-P001_past/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The price of a fourth single has a sharp exponent** (`OLDER-CAUSES-20261215-001-D009`).
+  Its expectation is bounded uniformly up to but excluding 6 divided by the ordinary growth rate. The bound fails at and above that power even after full spending.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001C/OLDER-CAUSES-20261215-001C-P001_switch/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One advance alternative keeps the square finite** (`OLDER-CAUSES-20261215-001-D010`).
+  The same uniform estimate holds below 8 divided by the ordinary growth rate. In particular any fixed finite start has finite expected sum of squared sizes even when the rival can vary.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001C/OLDER-CAUSES-20261215-001C-P001_switch/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One prior double allows many distinct releases** (`OLDER-CAUSES-20261215-001-D011`).
+  An earlier loss with its own outputs idle can have order s direct effects in expectation at the first payment of each prepared pair with an outsider. The earlier alternative depends on the target.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001C/OLDER-CAUSES-20261215-001C-P001_switch/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Spending all six sharply reduces this supply** (`OLDER-CAUSES-20261215-001-D012`).
+  The expected number over every later draw and any outside partner has order one over s squared. The required first three private payments cost order one over s cubed across the whole stock.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001C/OLDER-CAUSES-20261215-001C-P001_switch/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The two ways to release a pair behave differently** (`OLDER-CAUSES-20261215-001-D013`).
+  No replacement saves the tested loss after the four singles and redemption, including 747 completing replays. Forty alternatives save the comparison loss on the second route.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001V/OLDER-CAUSES-20261215-001V-P001_audit/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Full spending and the first outside use give different results** (`OLDER-CAUSES-20261215-001-D014`).
+  Fifteen rivals save some meeting after three private doubles. None does on the tape starting with a single outside use.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001V/OLDER-CAUSES-20261215-001V-P001_audit/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Slow survival would require arbitrarily weak positive returns** (`OLDER-CAUSES-20261215-001-D015`).
+  For every cutoff such a possibility requires reachable supercritical copies with high paying sizes on the connecting paths, with probabilities of surviving by these repeated copies arbitrarily near zero. The argument does not exclude small parts visited between paying losses.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001V/OLDER-CAUSES-20261215-001V-P001_audit/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A reversed watch has at most one chance** (`OLDER-CAUSES-20261215-001-D016`).
+  Only the first crossing of the source descendants to an outside input can qualify. After all six names have paid, this alternative succeeds with probability of order one over s cubed.
+  [proof P001](proofs/OLDER-CAUSES-20261215-001C/OLDER-CAUSES-20261215-001C-P001_switch/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · A single change has a common bound on its exceptional consequences** (`ONE-HIDDEN-SUM-20261214-001-D001`).
   At most r−1 actual services combine old input pieces or first restrict a piece to zero. All later direct effects outside this count require two disjoint proposals within the same piece, each leaving the old sum open and jointly forcing the excluded zero.
   [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001P/ONE-HIDDEN-SUM-20261214-001P-P001_after/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
@@ -3740,5 +3788,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Does the first separation become necessary? (`TOUCH-THE-CHANGE-20261214-001`) | [closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/TOUCH-THE-CHANGE-20261214-001/) |
 | 2026-12-14 | Does free growth set up joint control by itself? (`UNAIDED-CONTROL-20261214-001`) | — | [folder](research/UNAIDED-CONTROL-20261214-001/) |
 | 2026-12-14 | Which separations can keep affecting later ones? (`WHICH-SEPARATION-20261214-001`) | [closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md) | [folder](research/WHICH-SEPARATION-20261214-001/) |
+| 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |
 

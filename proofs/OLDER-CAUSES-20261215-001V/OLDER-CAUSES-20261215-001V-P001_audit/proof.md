@@ -1,0 +1,5 @@
+# Turnover and independent checks
+
+**Statement.** Independent replays and checks verify the exclusion, size and information estimates. Fifteen of 2555 earlier alternatives still save a later meeting on one full-spending tape. Survival without the common power growth would require arbitrarily weak positive returns at arbitrarily high paying sizes.
+
+[Named alternatives](../../../research/OLDER-CAUSES-20261215-001/replay/check.md) · [Growth](../../../research/OLDER-CAUSES-20261215-001/replay/bound.md) · [History](../../../research/OLDER-CAUSES-20261215-001/replay/information.md) · [Slow survival](../../../research/OLDER-CAUSES-20261215-001/challenge/survival.md) · [Fourth singles](../../../research/OLDER-CAUSES-20261215-001/survival/check-switch.md) · [Prepared releases](../../../research/OLDER-CAUSES-20261215-001/survival/check-guard.md) · [Examples](../../../research/OLDER-CAUSES-20261215-001/menus/check.md) · [Whole issue](../../../research/OLDER-CAUSES-20261215-001/menus/retired_guard.md)

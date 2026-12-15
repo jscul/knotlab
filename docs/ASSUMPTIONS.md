@@ -693,6 +693,7 @@ evidence: results and their status come from the records each entry links.
 | [A635](#a635--full-spending-and-the-next-watched-meeting) | Full spending and the next watched meeting | scaffold | Assumed |
 | [A636](#a636--which-meetings-have-to-agree-after-a-change) | Which meetings have to agree after a change | scaffold | Assumed |
 | [A637](#a637--two-returns-and-a-complete-replacement) | Two returns and a complete replacement | scaffold | Assumed |
+| [A638](#a638--returning-to-one-kind-and-reading-later-sizes) | Returning to one kind and reading later sizes | scaffold | Assumed |
 
 ## Entries
 
@@ -11154,4 +11155,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The unchanged drawing chooses one eligible name uniformly and a legal partner uniformly. We supply the starting comparisons. Further replacement tests either read only the last relation or require specified intermediate relations too. The time used to price competing payments is an accounting device.
 - **Challenge.** Include changes of kind between returns. After transfer leave every later draw unrestricted and ask whether the count remains recoverable. Compare against the same competing groups without specifying the transfer.
 - **History.**
+  - 2026-12-15 · [How many later returns can the first double in a five pay for?](../research/AFTER-THE-DOUBLE-20261215-001/decision.md). Every attempt through both parts is now covered for direct returns to this kind. Complete replacement of the names need not erase a prior effect when all subsequent draws are unrestricted.
   - 2026-12-15 · [Two returns](../research/TWO-RETURNS-20261215-001/decision.md). Returns through the released pair alone die out. One change can rescue two unused copies in a prescribed history. After two complete replacements an anonymous test still distinguishes earlier alternatives.
+
+### A638 · Returning to one kind and reading later sizes
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep the eight-name rule, A608's matched rival and the full spending in A635. For the first comparison require each loss to have the entire fourteen-name prepayment relation and the matched cross between its two intact issues. A direct link can wait through other losses. For the second compare two equal-price payments at supplied groups, with the earlier issue either unconstrained or fully spent in a specified block. Read counts of large parts in the entire later state. Supply different size bands only for the separate test of reading the individual choices.
+- **Why.** Identical incoming relations allow a price to be applied again even when a line is chosen afterwards. An unlabelled count can survive the spending of every earlier name.
+- **Rests on it.** Uniform eligible name then uniform legal partner. The expiration clocks are upper estimates for this weighting. No clock changes the births. Conditional information uses a stated fair choice among equal-price starts. The early spending, preparation size, global rank and observation bands are supplied. A shot at losing a particular meeting and its actual loss are distinct.
+- **Challenge.** Change the kind of loss between successive links. Replace the prepared sources by choices that actually occur in an unrestricted run from one knot and ask what remains readable without identifying their families.
+- **History.**
+  - 2026-12-15 · [After the first double](../research/AFTER-THE-DOUBLE-20261215-001/decision.md). Even with every retry the fixed kind cannot sustain its own succession after turnover. Prepared causes can make a continuing difference to the sizes left on fresh names. The observation admits erasure at any finite preparation.

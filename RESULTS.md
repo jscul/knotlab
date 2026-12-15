@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**794 current results** and 5 superseded ones, from 968 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**800 current results** and 5 superseded ones, from 969 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 355 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 361 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 968 epics with their closures
+- [Epics](#epics): all 969 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -997,6 +997,24 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · A repeated release can make two direct copies and still fall short** (`AFTER-TWENTY-20261214-001-D006`).
   Two direct unused copies occur on one tape at rank 33, with mean below 0.193472 allowing every later kind. A separate proof bounds changes of cause among the tested releases and three families with arbitrarily many sixes.
   [proof P001](proofs/AFTER-TWENTY-20261214-001Q/AFTER-TWENTY-20261214-001Q-P001_repeat/proof.md), [epic closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Two effective payments after all twelve issued names have been spent** (`AFTER-USE-20261214-001-D001`).
+  Changing either earlier payment separately can save the same meeting at a third loss after all twelve issued names have been spent. This comparison repeats on a prescribed history.
+  [proof P001](proofs/AFTER-USE-20261214-001P/AFTER-USE-20261214-001P-P001_rivals/proof.md), [epic closure](proofs/AFTER-USE-20261214-001Z/AFTER-USE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · All competing one-pair replacements at the two supplier payments** (`AFTER-USE-20261214-001-D002`).
+  Of the alternatives retaining the final new loss, none of 27 at the first payment and 22 of 31 at the second avoid all separation on that changed payment.
+  [proof P001](proofs/AFTER-USE-20261214-001P/AFTER-USE-20261214-001P-P001_rivals/proof.md), [epic closure](proofs/AFTER-USE-20261214-001Z/AFTER-USE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Four distinguishable futures after the answer has been spent** (`AFTER-USE-20261214-001-D003`).
+  The complete relations match under renaming at the paid answer. Five payments spend that answer and leave four chances for the same event, while a different fourth payment merges two cases.
+  [proof P001](proofs/AFTER-USE-20261214-001S/AFTER-USE-20261214-001S-P001_answers/proof.md), [epic closure](proofs/AFTER-USE-20261214-001Z/AFTER-USE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A fresh collective comparison after a paid collective choice** (`AFTER-USE-20261214-001-D004`).
+  After an actual first payment the next double change permits its own payment exactly if the first setting included an A. A matched earlier rival restores the otherwise refused offer, and one bit suffices for repeated uses.
+  [proof P001](proofs/AFTER-USE-20261214-001C/AFTER-USE-20261214-001C-P001_together/proof.md), [epic closure](proofs/AFTER-USE-20261214-001Z/AFTER-USE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Maximum after spending the six names issued at every counted payment** (`AFTER-USE-20261214-001-D005`).
+  Almost surely the maximum number affecting one common loss by birth n has order log n divided by log log n. With no bound on reuse of the extra names the upper bound is logarithmic.
+  [proof P001](proofs/AFTER-USE-20261214-001C/AFTER-USE-20261214-001C-P001_together/proof.md), [epic closure](proofs/AFTER-USE-20261214-001Z/AFTER-USE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Independent replays of the repeated choices through full spending** (`AFTER-USE-20261214-001-D006`).
+  Each earlier replacement saves the later watched meetings after spending its own issue. Literal omission on those tapes would remove an input.
+  [proof P001](proofs/AFTER-USE-20261214-001V/AFTER-USE-20261214-001V-P001_review/proof.md), [epic closure](proofs/AFTER-USE-20261214-001Z/AFTER-USE-20261214-001Z-P001_synthesis/proof.md)
 - **2026-12-14 · The same possible meetings can have different chances of being lost** (`CHANGING-ODDS-20261214-001-D001`).
   The four counts are 504, 489, 489 and 473 out of 630. Two legal rivals leaving the same whole menu in one preparation give a five percentage point change in the chance of a fresh survivor losing a meeting with an older survivor.
   [proof P001](proofs/CHANGING-ODDS-20261214-001P/CHANGING-ODDS-20261214-001P-P001_probability/proof.md), [epic closure](proofs/CHANGING-ODDS-20261214-001Z/CHANGING-ODDS-20261214-001Z-P001_synthesis/proof.md)
@@ -3479,6 +3497,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-13 | Can a usable cause replenish the next one? (`RENEW-CAUSES-20261213-001`) | [closure](proofs/RENEW-CAUSES-20261213-001Z/RENEW-CAUSES-20261213-001Z-P001_decision/proof.md) | [folder](research/RENEW-CAUSES-20261213-001/) |
 | 2026-12-13 | Can one cause continue through small prepared parts? (`SMALL-RETURNS-20261213-001`) | [closure](proofs/SMALL-RETURNS-20261213-001Z/SMALL-RETURNS-20261213-001Z-P001_decision/proof.md) | [folder](research/SMALL-RETURNS-20261213-001/) |
 | 2026-12-14 | Can a change of cause at twenty keep a loss alive? (`AFTER-TWENTY-20261214-001`) | [closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-TWENTY-20261214-001/) |
+| 2026-12-14 | What can survive the use of its causes? (`AFTER-USE-20261214-001`) | [closure](proofs/AFTER-USE-20261214-001Z/AFTER-USE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-USE-20261214-001/) |
 | 2026-12-14 | Can growth change the odds of its later uses? (`CHANGING-ODDS-20261214-001`) | [closure](proofs/CHANGING-ODDS-20261214-001Z/CHANGING-ODDS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/CHANGING-ODDS-20261214-001/) |
 | 2026-12-14 | What deepens inside one part? (`DEEP-PARTS-20261214-001`) | — | [folder](research/DEEP-PARTS-20261214-001/) |
 | 2026-12-14 | Can a jointly allowed birth's products do it again? (`DEEPER-RULES-20261214-001`) | — | [folder](research/DEEPER-RULES-20261214-001/) |

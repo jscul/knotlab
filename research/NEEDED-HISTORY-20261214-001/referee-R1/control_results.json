@@ -1,0 +1,2801 @@
+{
+  "controls_sha256": "b86148cea72859469ac75ab12a5247b18b56e81a66b0c291eed3cfd30b412699",
+  "pilot": null,
+  "all_sizes": false,
+  "cases": [
+    {
+      "seed": 80,
+      "closure": 188,
+      "target": 839,
+      "tape_sha256": "fe7799671457ff8a85d7a0a03e383add37ab03228e581392b55d8bc1ddd1d1e5",
+      "first_transition": [
+        839,
+        true
+      ],
+      "original_unpaid": [
+        1134,
+        1135,
+        1142,
+        1521,
+        1522,
+        1523,
+        1526,
+        1948,
+        1949,
+        2187,
+        2188,
+        2189,
+        2190,
+        2191,
+        3345,
+        3347,
+        3348,
+        3349,
+        3350,
+        3579,
+        3580,
+        3582,
+        3583,
+        4431,
+        4432,
+        4433,
+        4434,
+        4435,
+        4436,
+        4773,
+        4774,
+        4776,
+        4777,
+        4778,
+        5019,
+        5020,
+        5021,
+        5022,
+        5023,
+        5024
+      ],
+      "inside": [
+        189,
+        253,
+        324,
+        364,
+        557,
+        596,
+        738,
+        795,
+        836
+      ],
+      "original_outward": 2,
+      "sampled_pairs": [
+        [
+          1134,
+          860
+        ],
+        [
+          1134,
+          855
+        ],
+        [
+          1357,
+          1135
+        ]
+      ],
+      "required_by_target": [],
+      "inside_issuers": {
+        "189": [],
+        "253": [
+          189
+        ],
+        "324": [
+          189,
+          253
+        ],
+        "364": [
+          324
+        ],
+        "557": [
+          324
+        ],
+        "596": [
+          189
+        ],
+        "738": [
+          557,
+          596
+        ],
+        "795": [
+          253,
+          364
+        ],
+        "836": [
+          596,
+          795
+        ]
+      },
+      "admissible_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 2,
+        "4": 3,
+        "5": 4,
+        "6": 4
+      },
+      "replay_counts": {
+        "0": {
+          "tested": 1,
+          "not_narrow": 1
+        },
+        "1": {
+          "tested": 1,
+          "not_narrow": 1
+        },
+        "2": {
+          "tested": 2,
+          "not_narrow": 2
+        },
+        "3": {
+          "tested": 2,
+          "not_narrow": 2
+        },
+        "4": {
+          "tested": 3,
+          "not_narrow": 3
+        },
+        "5": {
+          "tested": 4,
+          "not_narrow": 4
+        },
+        "6": {
+          "tested": 4,
+          "not_narrow": 3,
+          "narrow": 1,
+          "all_three_absent": 1,
+          "narrow_with_all_three_absent": 1
+        }
+      },
+      "full": {
+        "kept": [
+          189,
+          253,
+          324,
+          364,
+          557,
+          596,
+          738,
+          795,
+          836
+        ],
+        "legal": true,
+        "narrow": true,
+        "unpaid_count": 40,
+        "mixed_pair": null,
+        "skipped_outside_count": 0,
+        "target_executed": true,
+        "sampled_pairs_present": [
+          true,
+          true,
+          true
+        ],
+        "sampled_pairs_meet": [
+          false,
+          false,
+          false
+        ]
+      },
+      "reported_kept": [
+        189,
+        253,
+        324,
+        557,
+        596,
+        738
+      ],
+      "accepted": [
+        [
+          189,
+          253,
+          324,
+          557,
+          596,
+          738
+        ]
+      ],
+      "rows": [
+        {
+          "kept": [],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 4,
+          "mixed_pair": [
+            1131,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 8,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 12,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            596
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 12,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253,
+            324
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 16,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253,
+            596
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 16,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253,
+            324,
+            364
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 20,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253,
+            324,
+            557
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 20,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253,
+            324,
+            596
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 20,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253,
+            324,
+            364,
+            557
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253,
+            324,
+            364,
+            596
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253,
+            324,
+            364,
+            795
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253,
+            324,
+            557,
+            596
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253,
+            324,
+            364,
+            557,
+            596
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253,
+            324,
+            364,
+            557,
+            795
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253,
+            324,
+            364,
+            596,
+            795
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            1134,
+            855
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            189,
+            253,
+            324,
+            557,
+            596,
+            738
+          ],
+          "legal": true,
+          "narrow": true,
+          "unpaid_count": 28,
+          "mixed_pair": null,
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            false,
+            false,
+            false
+          ]
+        }
+      ],
+      "seconds": 1.705,
+      "peak_rss_kib": 24004
+    },
+    {
+      "seed": 81,
+      "closure": 148,
+      "target": 1300,
+      "tape_sha256": "18c45682c69e62f91a8f711bc5101869d63b9dce5d563c39d01a9d98474e38aa",
+      "first_transition": [
+        1300,
+        true
+      ],
+      "original_unpaid": [
+        891,
+        896,
+        899,
+        1647,
+        1649,
+        2003,
+        2005,
+        2092,
+        2094,
+        2373,
+        2374,
+        2376,
+        2377,
+        2478,
+        2479,
+        2480,
+        2769,
+        2770,
+        2771,
+        2772,
+        2773,
+        2774,
+        2775,
+        2776,
+        2777,
+        2780,
+        3033,
+        3034,
+        3035,
+        3037,
+        3051,
+        3052,
+        3053,
+        3054,
+        3055,
+        3056,
+        3651,
+        3653,
+        3654,
+        3655,
+        3699,
+        3700,
+        3701,
+        3703,
+        3704,
+        3759,
+        3761,
+        3763,
+        4168,
+        4169,
+        4170,
+        4172,
+        4251,
+        4252,
+        4253,
+        4254,
+        4255,
+        4256,
+        4257,
+        4258,
+        4259,
+        4260,
+        4261,
+        4262,
+        4311,
+        4313,
+        4314,
+        4315,
+        4316,
+        4852,
+        4853,
+        4854,
+        4855,
+        4856,
+        5559,
+        5560,
+        5561,
+        5562,
+        5563,
+        5564,
+        5733,
+        5734,
+        5735,
+        5737,
+        5738,
+        5865,
+        5866,
+        5867,
+        5869,
+        5870,
+        6117,
+        6118,
+        6119,
+        6120,
+        6121,
+        6122,
+        7035,
+        7036,
+        7037,
+        7038,
+        7039,
+        7040,
+        7251,
+        7252,
+        7253,
+        7254,
+        7255,
+        7256
+      ],
+      "inside": [
+        149,
+        160,
+        274,
+        333,
+        347,
+        348,
+        395,
+        412,
+        461,
+        462,
+        505,
+        508,
+        608,
+        616,
+        626,
+        694,
+        708,
+        709,
+        718,
+        808,
+        926,
+        955,
+        977,
+        1019,
+        1172,
+        1208
+      ],
+      "original_outward": 2,
+      "sampled_pairs": [
+        [
+          7556,
+          896
+        ],
+        [
+          3898,
+          891
+        ],
+        [
+          6699,
+          891
+        ]
+      ],
+      "required_by_target": [],
+      "inside_issuers": {
+        "149": [],
+        "160": [
+          149
+        ],
+        "274": [
+          149
+        ],
+        "333": [
+          160,
+          274
+        ],
+        "347": [
+          160
+        ],
+        "348": [
+          149,
+          347
+        ],
+        "395": [
+          274,
+          333
+        ],
+        "412": [
+          347,
+          348
+        ],
+        "461": [
+          274,
+          333
+        ],
+        "462": [
+          160,
+          274
+        ],
+        "505": [
+          348,
+          412
+        ],
+        "508": [
+          333,
+          395
+        ],
+        "608": [
+          347,
+          505
+        ],
+        "616": [
+          348,
+          412
+        ],
+        "626": [
+          347,
+          412
+        ],
+        "694": [
+          347
+        ],
+        "708": [
+          348,
+          608
+        ],
+        "709": [
+          160
+        ],
+        "718": [
+          333,
+          626
+        ],
+        "808": [
+          505,
+          626
+        ],
+        "926": [
+          616,
+          718
+        ],
+        "955": [
+          608,
+          808
+        ],
+        "977": [
+          395,
+          462
+        ],
+        "1019": [
+          462,
+          977
+        ],
+        "1172": [
+          626,
+          955
+        ],
+        "1208": [
+          694
+        ]
+      },
+      "admissible_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 7,
+        "5": 15,
+        "6": 29
+      },
+      "replay_counts": {
+        "0": {
+          "tested": 1,
+          "not_narrow": 1
+        },
+        "1": {
+          "tested": 1,
+          "not_narrow": 1
+        },
+        "2": {
+          "tested": 2,
+          "not_narrow": 2
+        },
+        "3": {
+          "tested": 3,
+          "not_narrow": 3
+        },
+        "4": {
+          "tested": 7,
+          "not_narrow": 7
+        },
+        "5": {
+          "tested": 15,
+          "not_narrow": 15
+        },
+        "6": {
+          "tested": 29,
+          "narrow": 2,
+          "all_three_absent": 2,
+          "narrow_with_all_three_absent": 2,
+          "not_narrow": 27
+        }
+      },
+      "full": {
+        "kept": [
+          149,
+          160,
+          274,
+          333,
+          347,
+          348,
+          395,
+          412,
+          461,
+          462,
+          505,
+          508,
+          608,
+          616,
+          626,
+          694,
+          708,
+          709,
+          718,
+          808,
+          926,
+          955,
+          977,
+          1019,
+          1172,
+          1208
+        ],
+        "legal": true,
+        "narrow": true,
+        "unpaid_count": 108,
+        "mixed_pair": null,
+        "skipped_outside_count": 0,
+        "target_executed": true,
+        "sampled_pairs_present": [
+          true,
+          true,
+          true
+        ],
+        "sampled_pairs_meet": [
+          false,
+          false,
+          false
+        ]
+      },
+      "reported_kept": [
+        149,
+        160,
+        274,
+        347,
+        348,
+        462
+      ],
+      "accepted": [
+        [
+          149,
+          160,
+          274,
+          333,
+          347,
+          348
+        ],
+        [
+          149,
+          160,
+          274,
+          347,
+          348,
+          462
+        ]
+      ],
+      "rows": [
+        {
+          "kept": [],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 4,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 8,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 12,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            274
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 12,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 16,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 16,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 16,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 20,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            347
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 20,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            462
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 20,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 20,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            348
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 20,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            694
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 20,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 20,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            347
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            395
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            461
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            462
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            347,
+            348
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            347,
+            462
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            347,
+            694
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            347,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            462,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            348,
+            412
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            348,
+            694
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            348,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            694,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            694,
+            1208
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 24,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            347,
+            348
+          ],
+          "legal": true,
+          "narrow": true,
+          "unpaid_count": 28,
+          "mixed_pair": null,
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            347,
+            395
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            347,
+            461
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            347,
+            462
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            347,
+            694
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            347,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            395,
+            461
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            395,
+            462
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            395,
+            508
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            395,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            461,
+            462
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            461,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            333,
+            462,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            347,
+            348,
+            412
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            347,
+            348,
+            462
+          ],
+          "legal": true,
+          "narrow": true,
+          "unpaid_count": 28,
+          "mixed_pair": null,
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            347,
+            348,
+            694
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            347,
+            348,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            347,
+            462,
+            694
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            347,
+            462,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            347,
+            694,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            274,
+            347,
+            694,
+            1208
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            348,
+            412,
+            505
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            348,
+            412,
+            616
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            348,
+            412,
+            626
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            348,
+            412,
+            694
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            348,
+            412,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            348,
+            694,
+            709
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            348,
+            694,
+            1208
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "kept": [
+            149,
+            160,
+            347,
+            694,
+            709,
+            1208
+          ],
+          "legal": true,
+          "narrow": false,
+          "unpaid_count": 28,
+          "mixed_pair": [
+            891,
+            3675
+          ],
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [
+            true,
+            true,
+            true
+          ],
+          "sampled_pairs_meet": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "seconds": 9.99,
+      "peak_rss_kib": 27016
+    },
+    {
+      "seed": 80,
+      "closure": 189,
+      "target": 738,
+      "tape_sha256": "fe7799671457ff8a85d7a0a03e383add37ab03228e581392b55d8bc1ddd1d1e5",
+      "first_transition": [
+        738,
+        true
+      ],
+      "original_unpaid": [
+        1142,
+        1521,
+        1522,
+        1523,
+        1525,
+        1526,
+        1948,
+        1949,
+        2187,
+        2188,
+        2189,
+        2190,
+        2191,
+        2192,
+        3345,
+        3347,
+        3348,
+        3349,
+        3350,
+        3579,
+        3580,
+        3582,
+        3583,
+        3584,
+        4431,
+        4432,
+        4433,
+        4434,
+        4435,
+        4436
+      ],
+      "inside": [
+        253,
+        324,
+        364,
+        557,
+        596,
+        738
+      ],
+      "original_outward": 0,
+      "sampled_pairs": [],
+      "required_by_target": [
+        253,
+        324,
+        557,
+        596,
+        738
+      ],
+      "inside_issuers": {
+        "253": [],
+        "324": [
+          253
+        ],
+        "364": [
+          324
+        ],
+        "557": [
+          324
+        ],
+        "596": [],
+        "738": [
+          557,
+          596
+        ]
+      },
+      "admissible_counts": {
+        "5": 1
+      },
+      "replay_counts": {
+        "5": {
+          "tested": 1,
+          "narrow": 1
+        }
+      },
+      "full": {
+        "kept": [
+          253,
+          324,
+          364,
+          557,
+          596,
+          738
+        ],
+        "legal": true,
+        "narrow": true,
+        "unpaid_count": 30,
+        "mixed_pair": null,
+        "skipped_outside_count": 0,
+        "target_executed": true,
+        "sampled_pairs_present": [],
+        "sampled_pairs_meet": []
+      },
+      "reported_kept": [
+        253,
+        324,
+        557,
+        596,
+        738
+      ],
+      "accepted": [
+        [
+          253,
+          324,
+          557,
+          596,
+          738
+        ]
+      ],
+      "rows": [
+        {
+          "kept": [
+            253,
+            324,
+            557,
+            596,
+            738
+          ],
+          "legal": true,
+          "narrow": true,
+          "unpaid_count": 26,
+          "mixed_pair": null,
+          "skipped_outside_count": 0,
+          "target_executed": true,
+          "sampled_pairs_present": [],
+          "sampled_pairs_meet": []
+        }
+      ],
+      "seconds": 0.222,
+      "peak_rss_kib": 27016
+    }
+  ]
+}

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**800 current results** and 5 superseded ones, from 970 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**800 current results** and 5 superseded ones, from 971 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 970 epics with their closures
+- [Epics](#epics): all 971 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -3504,6 +3504,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Can enabling births chain while each step brings in a new contribution? (`ENABLING-CHAIN-20261214-001`) | — | [folder](research/ENABLING-CHAIN-20261214-001/) |
 | 2026-12-14 | Does a condition grow when births keep landing inside it? (`GROW-INSIDE-20261214-001`) | — | [folder](research/GROW-INSIDE-20261214-001/) |
 | 2026-12-14 | Is a change kept or healed when everything built from its six is withheld too? (`KEPT-CHANGES-20261214-001`) | — | [folder](research/KEPT-CHANGES-20261214-001/) |
+| 2026-12-14 | Does the history a narrowing needs grow along a free history? (`NEEDED-HISTORY-20261214-001`) | — | [folder](research/NEEDED-HISTORY-20261214-001/) |
 | 2026-12-14 | Can one loss keep making new causes under unrestricted growth? (`OFFERED-RETURNS-20261214-001`) | [closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/OFFERED-RETURNS-20261214-001/) |
 | 2026-12-14 | Can growth pass on its influence over the odds? (`PASS-THE-ODDS-20261214-001`) | [closure](proofs/PASS-THE-ODDS-20261214-001Z/PASS-THE-ODDS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PASS-THE-ODDS-20261214-001/) |
 | 2026-12-14 | Can a loss carry its cause through any number of further births? (`PAYING-TWENTY-TWO-20261214-001`) | [closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PAYING-TWENTY-TWO-20261214-001/) |

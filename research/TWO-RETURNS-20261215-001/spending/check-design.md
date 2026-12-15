@@ -1,0 +1,5 @@
+# Finite arithmetic checks
+
+Count perfect matchings of the private sizes 39 and 43 plus the one raw name to be paired privately. Count the cases giving a pure part, and a size-78 impure part from 39. Use the inclusion–exclusion count of matchings between different original groups after choosing all internal pairs, and independently check it by removing one distinguishable slot at a time from a largest color class. First time sizes four through six, then both private stocks. Use a 2 GiB address-space cap and a 30-second cutoff. The count concerns old physical matchings, before ordering or outside competition. Named full drawing prices require the separate order sum. The physical replays belong to the independent controls. The arbitrary-size result rests on the proof.
+
+The 12-case pilot took 0.01 s at 11,992 KiB. There are 1,152 internal-count vectors across the two full stocks, or 96 pilot counts, with shared subproblems in the larger recurrence. Budget under ten seconds for this arithmetic check, retaining the 30-second stop.

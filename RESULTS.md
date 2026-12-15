@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1180 current results** and 5 superseded ones, from 999 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1206 current results** and 5 superseded ones, from 1000 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 741 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 767 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 999 epics with their closures
+- [Epics](#epics): all 1000 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2267,6 +2267,84 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Every delay after the three-by-four payments** (`SPEND-AND-RENEW-20261215-001-D017`).
   The probability of m further such links is at most (1/10)^m. With four singles and final pair use it is at most (1/14)^m.
   [proof P001](proofs/SPEND-AND-RENEW-20261215-001S/SPEND-AND-RENEW-20261215-001S-P001_age/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · All direct effects through the released pair** (`TWO-RETURNS-20261215-001-D001`).
+  The mean number of direct effects supplied through the two-name family is at most 0.8209890339. This includes the first effect of every other kind and later direct effects even after one already occurred.
+  [proof P001](proofs/TWO-RETURNS-20261215-001P/TWO-RETURNS-20261215-001P-P001_pair/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A convergent price for a six at the faster expiration rate** (`TWO-RETURNS-20261215-001-D002`).
+  At expiration rate ten thirds the expected count of rescued losses is at most fourteen fifths. The estimate counts every part and all waits.
+  [proof P001](proofs/TWO-RETURNS-20261215-001P/TWO-RETURNS-20261215-001P-P001_pair/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Credit for spending while another comparison remains available** (`TWO-RETURNS-20261215-001-D003`).
+  At any fixed time the probability of a live comparison and complete spending is at most 0.0781894318 times the exponential survival factor at rate ten thirds. The count includes an unrestricted tail beyond rank 64.
+  [proof P001](proofs/TWO-RETURNS-20261215-001P/TWO-RETURNS-20261215-001P-P001_pair/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A rank-weighted price through the released pair** (`TWO-RETURNS-20261215-001-D004`).
+  The sum of the two-fifths powers of the ranks has finite expectation. So does the count raised to seven fifths.
+  [proof P001](proofs/TWO-RETURNS-20261215-001P/TWO-RETURNS-20261215-001P-P001_pair/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A four-name part with the slowest instantaneous expiration** (`TWO-RETURNS-20261215-001-D005`).
+  Five of six meetings kill the alternative, attaining rate ten thirds. This four-name part can occur only once on the same comparison.
+  [proof P001](proofs/TWO-RETURNS-20261215-001V/TWO-RETURNS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Independent calculation of the surviving comparison** (`TWO-RETURNS-20261215-001-D006`).
+  The category and correction calculations agree on every early rank and the uniform later allowance.
+  [proof P001](proofs/TWO-RETURNS-20261215-001V/TWO-RETURNS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Earliest fully spent pair return** (`TWO-RETURNS-20261215-001-D007`).
+  The earliest return through the pair is at service seven with probability 64/5510393889.
+  [proof P001](proofs/TWO-RETURNS-20261215-001V/TWO-RETURNS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A paid full-spending return through the sixteen** (`TWO-RETURNS-20261215-001-D008`).
+  These orders return to the complete fourteen-name loss with total probability 25600/247521383099991. Other routes may contribute.
+  [proof P001](proofs/TWO-RETURNS-20261215-001V/TWO-RETURNS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two untouched returns at the same family rank** (`TWO-RETURNS-20261215-001-D009`).
+  The single rival saves the later meeting in each of the two daughter families on the same replay. This is one positive outcome and leaves the mean undetermined.
+  [proof P001](proofs/TWO-RETURNS-20261215-001V/TWO-RETURNS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One internal payment in an original five** (`TWO-RETURNS-20261215-001-D010`).
+  A qualifying return requires two members of at least one original five to pay together before it reaches the separate pair. A fourth single of another kind need not satisfy this.
+  [proof P001](proofs/TWO-RETURNS-20261215-001C/TWO-RETURNS-20261215-001C-P001_main/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A payment involving just one released original** (`TWO-RETURNS-20261215-001-D011`).
+  None can restore a later lost meeting in the sixteen at any delay.
+  [proof P001](proofs/TWO-RETURNS-20261215-001C/TWO-RETURNS-20261215-001C-P001_main/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Transfer onto all new names** (`TWO-RETURNS-20261215-001-D012`).
+  A pure part of thirteen mixed sixes can appear after all opening names pay only for the larger private stock. A part of that size alone can occur for either one.
+  [proof P001](proofs/TWO-RETURNS-20261215-001S/TWO-RETURNS-20261215-001S-P001_spending/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Matching every resulting part size** (`TWO-RETURNS-20261215-001-D013`).
+  Complete seed replays give identical part sizes including 78. One part of 78 contains an extra restriction that cannot be removed by renaming.
+  [proof P001](proofs/TWO-RETURNS-20261215-001V/TWO-RETURNS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A distinguishing event after two replacements** (`TWO-RETURNS-20261215-001-D014`).
+  A pure 26 accompanied by a larger pure part is possible only on the long side. Without the larger part the common bank can imitate this observation.
+  [proof P001](proofs/TWO-RETURNS-20261215-001S/TWO-RETURNS-20261215-001S-P001_spending/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Transferring a growing count** (`TWO-RETURNS-20261215-001-D015`).
+  The fresh relation retains the count of effective earlier choices with half the base-two logarithm of their number in bits up to a bounded error.
+  [proof P001](proofs/TWO-RETURNS-20261215-001S/TWO-RETURNS-20261215-001S-P001_spending/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Every prescribed length of complete turnover** (`TWO-RETURNS-20261215-001-D016`).
+  The count can still be recovered from the last fresh state alone. There is one infinite legal order, but the chance of infinitely many consecutive earliest replacements is zero.
+  [proof P001](proofs/TWO-RETURNS-20261215-001S/TWO-RETURNS-20261215-001S-P001_spending/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Counting possible fresh outcomes** (`TWO-RETURNS-20261215-001-D017`).
+  Two independent finite formulas for matching counts agree. Different payment orders on a single matching need not have equal probabilities.
+  [proof P001](proofs/TWO-RETURNS-20261215-001S/TWO-RETURNS-20261215-001S-P001_spending/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A small replacement that can restart** (`TWO-RETURNS-20261215-001-D018`).
+  Of 34 checked patterns seven can pay a whole replacement. A verified choice renews this three-six relation while a new pure four can grow to a pure eight.
+  [proof P001](proofs/TWO-RETURNS-20261215-001V/TWO-RETURNS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Price of the required double over all waits** (`TWO-RETURNS-20261215-001-D019`).
+  The probability at least one five gives such a double is at most 0.43956258. The number of first doubles is at most 0.65157682 in expectation.
+  [proof P001](proofs/TWO-RETURNS-20261215-001C/TWO-RETURNS-20261215-001C-P001_main/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Prospective one-opportunity bound on both parts** (`TWO-RETURNS-20261215-001-D020`).
+  The expected count is below 0.995. Paths chosen retrospectively within each such policy die out almost surely.
+  [proof P001](proofs/TWO-RETURNS-20261215-001P/TWO-RETURNS-20261215-001P-P001_pair/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Direct return paths allowing repeated divisions** (`TWO-RETURNS-20261215-001-D021`).
+  The expected count is below 0.856. This procedure dies out even when arbitrarily many copies are possible on prescribed lists.
+  [proof P001](proofs/TWO-RETURNS-20261215-001P/TWO-RETURNS-20261215-001P-P001_pair/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Necessary contribution of the sixteen on any long path** (`TWO-RETURNS-20261215-001-D022`).
+  Almost surely every sufficiently long path uses the sixteen on more than one link in eighty. This counts every retry and allows arbitrary delays.
+  [proof P001](proofs/TWO-RETURNS-20261215-001P/TWO-RETURNS-20261215-001P-P001_pair/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The probability of any direct copy** (`TWO-RETURNS-20261215-001-D023`).
+  The chance is below 55 percent after accounting for the earliest pair openings and the original double. A rule committing to the next copy at its birth cannot continue forever almost surely.
+  [proof P001](proofs/TWO-RETURNS-20261215-001V/TWO-RETURNS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Repeated payments after two disjoint private doubles** (`TWO-RETURNS-20261215-001-D024`).
+  At most 24/313 returns per opening are expected. The total through these routes and every direct pair return is below 0.921.
+  [proof P001](proofs/TWO-RETURNS-20261215-001C/TWO-RETURNS-20261215-001C-P001_main/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · An earlier single between a double and a new opening** (`TWO-RETURNS-20261215-001-D025`).
+  A private second payment using only one of the original six can lead to a restored copy. This evades the condition on two disjoint private doubles.
+  [proof P001](proofs/TWO-RETURNS-20261215-001C/TWO-RETURNS-20261215-001C-P001_main/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two untouched issues in the complete fourteen** (`TWO-RETURNS-20261215-001-D026`).
+  Only two of 4501 descriptions match the required missing-word count. Both require two full sixes, and a fixed pair of such intact sixes gives at most one opportunity for this return.
+  [proof P001](proofs/TWO-RETURNS-20261215-001C/TWO-RETURNS-20261215-001C-P001_main/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -4684,4 +4762,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can the part left behind keep making new causes? (`REMAINING-PART-20261215-001`) | [closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/REMAINING-PART-20261215-001/) |
 | 2026-12-15 | Can restoring the present meeting be exactly what restores the next one? (`SAVE-BOTH-20261215-001`) | [closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md) | [folder](research/SAVE-BOTH-20261215-001/) |
 | 2026-12-15 | How fast can causes regenerate after paying every name they made? (`SPEND-AND-RENEW-20261215-001`) | [closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md) | [folder](research/SPEND-AND-RENEW-20261215-001/) |
+| 2026-12-15 | How many independent returns to the same loss can its two parts supply? (`TWO-RETURNS-20261215-001`) | [closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/TWO-RETURNS-20261215-001/) |
 

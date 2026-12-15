@@ -1,0 +1,7 @@
+# What if the unused restrictions also pay?
+
+[Count and controls](../../SAVE-BOTH-20261215-001/ages/guards.md) · [Erasure check](../../SAVE-BOTH-20261215-001/controls/guard.md)
+
+Use a matched private preparation at one or more sites. In the first comparison allow every way the opening names can be spent at the earliest complete turnover. The score is zero if any fresh name pays before then. Include each payment's price among *all* draws, including changes of part size, and all orders that can lead to the observation. Test whether there is a new separate part of thirteen mixed sixes with just a total parity, read on fresh names alone. Compare with equal-size parts of different relation. Check that the exterior did not supply the answer. If useful include a larger common bank or a count on all resulting parts, with its role specified before checking it. Transport complete relations under renaming. Include identical opportunities, the twin payment erasure and reversing the primary order. No given age assignment can itself serve as a measurement.
+
+Seek a provable distinction or an exact obstruction on this family. If successful, ask whether more than one bit can be read without consulting the old names, and whether the signal can be sent on again after another whole replacement. Distinguish the amount present in a qualified family from prices and average information under the ordinary unrestricted drawing. Keep any controlled payments separate from observation. The law, weights, evidence and checks are those of [the main study](main.md).

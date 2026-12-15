@@ -1,0 +1,581 @@
+\documentclass[11pt,letterpaper]{article}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\usepackage[margin=1in,headheight=15pt,headsep=18pt,footskip=34pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,microtype,fancyhdr,xcolor,graphicx}
+\usepackage{libertine}
+\usepackage[scale=.94]{sourcesanspro}
+\usepackage{inconsolata}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D36}
+\definecolor{teal}{HTML}{086455}
+\definecolor{muted}{HTML}{465D65}
+\definecolor{wash}{HTML}{ECF5F1}
+\hypersetup{colorlinks=true,allcolors=teal,pdftitle={From Possibility to Magnitude},
+ pdfsubject={Recovering a growing Boolean relation from yes-or-no tests},
+ pdfauthor={John Cullen},pdfkeywords={Prespatial Labs, Boolean relations, reconstruction, qualitative observations, counting}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{.3pt}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{teal}PRESPATIAL LABS}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}From Possibility to Magnitude}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Working paper 1.0\quad / \quad 15 December 2026}
+\fancyfoot[R]{\footnotesize\sffamily\color{muted}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\renewcommand{\arraystretch}{1.1}
+\newcommand{\heading}[3]{\newpage\pdfbookmark[1]{#3}{sec#1}%
+ {\sffamily\bfseries\color{teal}\small #1 \enspace / \enspace #2\par}
+ {\sffamily\bfseries\color{ink}\LARGE #3\par}\smallskip}
+\newcommand{\sub}[1]{\par\medskip{\sffamily\bfseries\large\color{teal}#1}\par}
+\newcommand{\aside}[1]{\par\medskip\begingroup\setlength{\fboxsep}{10pt}%
+ \noindent\colorbox{wash}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par}
+\newcommand{\paper}{https://github.com/jscul/knotlab/tree/main/notes/from-possibility-to-magnitude}
+\newcommand{\replay}{https://github.com/jscul/knotlab/blob/main/notes/from-possibility-to-magnitude/replay.py}
+\newcommand{\base}{https://github.com/jscul/knotlab/blob/300a5c233889c72b6da5312a7f28c29ef1abbc8b}
+\newcommand{\source}[2]{\href{\base/research/#1}{#2}}
+\newcommand{\record}[2]{\source{COMMON-SETTING-20261215-001/#1}{#2}}
+\newcommand{\odd}{\operatorname{par}}
+\begin{document}
+\color{ink}
+\thispagestyle{empty}\pdfbookmark[0]{From Possibility to Magnitude}{cover}
+{\sffamily\small\bfseries\color{teal}PRESPATIAL LABS\hfill WORKING PAPER 1.0}
+\par\vspace{10pt}\hrule\vspace{18pt}
+{\sffamily\bfseries\fontsize{34}{37}\selectfont From Possibility to Magnitude\par}
+{\sffamily\Large Recovering a growing Boolean relation from yes-or-no tests\par}
+\vspace{8pt}
+{\sffamily\Large\bfseries John Cullen}\quad
+{\sffamily\color{muted}Prespatial Labs\quad / \quad 15 December 2026}
+
+\vspace{11pt}
+\textbf{Abstract.} Suppose an observer can tell which changes can work together,
+but has never been told how often any change works. Can the observer deduce
+the exact fraction of missing words affected by an exchange?
+
+We prove a reconstruction theorem for every finite stage of one growth law.
+The decisive question asks whether two changes can each preserve the
+\emph{same impossibility} and together make it possible. The pattern of these
+answers, together with the answers for single changes, determines every
+allowed and missing word. It recovers the exact counts for each pair and
+determines how the relation will change under any legal next choice.
+
+\medskip
+\includegraphics[width=\linewidth]{four-trials.pdf}
+
+{\small\color{muted}\textbf{One witness.} Change $p$ exchanges the first letters of
+the two groups. Change $q$ exchanges the second letters. Either alone leaves
+the word missing. Together they leave the first group all zero, which makes
+the word allowed. The observer receives a single \emph{yes} for this test.
+The witness and the grouping are shown here to explain the answer.\par}
+
+\aside{\textbf{The number hidden in the example.} Ask these questions across
+all twelve names. From the answers alone and the known rule, the observer
+can deduce that exchanging the first two letters of the first group
+loses no missing words, while exchange $p$ loses exactly 60 of 1,920.
+Where did the fraction $1/32$ come from?}
+
+\vfill
+\hrule\smallskip
+{\small\textbf{Scope.} The known law supplies structural restrictions.
+Counting each distinct word once gives a fraction. Sampling words with
+other weights can give different probabilities for the same relation.
+\par}
+{\footnotesize\color{muted}AI-assisted working paper. The underlying argument received
+an independent internal review. External review and formal verification remain open.
+Evidence and reproducible checks appear on page~10.\par}
+
+\heading{01}{QUESTION}{What can the observer ask?}
+
+A distinction takes one of two letters, $0$ or $1$. A \emph{word} gives one letter
+to each currently available distinction, called a name below. Write $H$ for
+the missing words, those that have no allowed completion. A name keeps its
+identity across questions. Nothing marks its age, its origin or its companions.
+
+\sub{The law}
+Start with eight names. Allow all words with an odd number of ones and both
+constant words. This is a knot in the finite sense used here. Some words are
+allowed, some are missing, and forgetting any one name leaves every assignment
+to the others possible. Indeed, one of its two fillings has odd parity.
+
+A meeting takes two available names and six fresh ones, imposes the same
+eight-name rule on them, then hides the two old names. A word survives if
+\emph{some} filling of the hidden names satisfies both requirements. A meeting
+is legal when the new relation remains a knot.
+
+Let $z$ be the surviving old letters, $U$ the new six and $\odd$ the sum of
+letters modulo two. Write $H'$ for the new missing set. Then
+\[
+ (z,U)\in H' \quad\Longleftrightarrow\quad
+ \begin{cases}
+ U\text{ contains both letters, and}\\
+ (z,a,b)\in H\text{ for both fillings with }a+b=1+\odd(U)\pmod 2.
+ \end{cases}
+\]
+For mixed $U$ those are exactly the two fillings the new rule permits.
+For constant $U$ it permits three. The initial missing set has fixed parity,
+so at most two fillings can be missing. The formula flips that fixed parity
+at every step. Consequently no two missing words differ in just one letter,
+and the all-zero word remains allowed. Legality reduces to $H'\ne\varnothing$.
+
+\sub{Two questions with yes-or-no answers}
+Write $x+p$ for reversing \emph{both} letters of an unordered pair $p$.
+This exchanges $01$ and $10$ and also exchanges $00$ and $11$.
+For distinct pairs $p,q$ ask
+\[
+\begin{aligned}
+ S(p)&=[\,\exists x:\ x,x+p\in H\,],\\
+ I(p,q)&=[\,\exists x:\ x,x+p,x+q\in H,\quad x+p+q\notin H\,].
+\end{aligned}
+\]
+A repeated letter position changes twice and returns to its starting value.
+All trials in one question use the same $x$. Different questions may have
+different witnesses. The observer receives neither witnesses nor counts.
+
+\aside{\textbf{Reconstruction theorem.} At every finite stage reached by this law,
+the roster and these answers determine $H$ exactly. One matching of names
+preserving all answers preserves the whole relation under that same matching.
+The proof on pages 4--7 uses a structural result from earlier work.}
+
+\heading{02}{EXAMPLE}{Where the number comes from}
+
+After one meeting twelve names remain. Divide them for the moment into
+the six old survivors and the six just issued. The preceding update gives
+a particularly simple description of $H$.
+
+\aside{\textbf{A word is missing precisely when both sixes contain both letters
+and their parities are opposite.}}
+
+The new six must mix. The old six must have the parity of the hidden pair
+for both old completions to be even. An odd old six already mixes. For an
+even old six the two hidden fillings are $00$ and $11$, so a constant old
+six would make one completion allowed. This proves the description.
+
+\sub{Count a single exchange}
+Each six has 32 odd words and 30 even mixed words. There are
+$2\cdot32\cdot30=1{,}920$ missing words. Exchanging letters within one
+six keeps every one of them missing.
+
+Now exchange a specified letter in one six with a specified letter in the
+other. On unequal letters both parities change, so they remain opposite.
+The only way out of $H$ is to leave a six constant. This happens precisely
+when an odd six loses its sole minority letter to the opposite letter of
+the even six. Choose which six is odd, choose that lone letter's value,
+then fill the even six with the required opposite letter at the specified
+place. By complementation, exactly half its 30 rows qualify. Thus
+\[
+ \frac{\text{missing words made possible}}{\text{missing words}}
+ =\frac{2\cdot 2\cdot15}{1{,}920}=\frac1{32}.
+\]
+
+\sub{A count and a sampling choice}
+Among the missing words, $2\cdot12\cdot30=720$ have a six with exactly
+one minority letter. Call this set $L$. All 60 losses occur in $L$.
+Even without a grouping, $L$ can be recognized by asking of each word
+whether \emph{any} exchange makes it possible.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Weighting of missing words & Weight of $L$ & Chance of loss\\
+\midrule
+One vote per distinct word & $3/8$ & $1/32$\\
+Two votes per word in $L$, one elsewhere & $6/11$ & $1/22$\\
+Choose either class equally, then a uniform word in it & $1/2$ & $1/24$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+All three choices respect permutations preserving the relation and
+complementation of either six. All give the same qualitative answers.
+The fraction of distinct missing words lost is fixed. A probability for
+a sampled word also needs a weighting. How growth chooses its next pair
+is a further, separate question.
+
+\heading{03}{STRUCTURE}{What the law supplies}
+
+The observer in the example could count once the two sixes were identified.
+How could that grouping be discovered? At later stages even the number
+and kinds of groups are unknown. We first state the structural result that
+makes the inverse problem tractable.
+
+\sub{The inherited representation}
+The \source{TWO-COUNTS-20261212-001/reduced/proof.md}{reduction for every finite stage},
+its \source{TWO-COUNTS-20261212-001/reduced/normal.md}{normalization} and the
+\source{OLD-MEETS-NEW-20261212-001/general/proof.md}{rules for signs and parities}
+give the following description. These results are inputs to the present proof.
+The factorization describes the \emph{missing} words. Each part can be filled
+independently of all other parts.
+
+A part of size two requires opposite letters. Each larger part has a finite
+tree representation with its names as leaves. Each site has at least three
+incident places. A place receives one bit from a leaf or from a link to
+another site. A setting belongs to the part if the bits can be filled so
+that every site accepts its row. The complete list of tables is short.
+
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\quad}c@{\qquad}l@{\extracolsep{\fill}}l@{}}
+\toprule
+Site & Admitted rows &\\
+\midrule
+$P$ & All rows of a specified parity &\\
+$Q$ & Exactly one zero &\\
+$T$ & Four places, all even rows except $0000$ &\\
+$C$ & All even rows except the zero row and a specified mask $c$ &\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Call $Q,T,C$ restrictive. The mask at $C$ has ones precisely at the places
+with an odd number of leaves beyond them, at least four such places.
+At $Q$ and $T$ all these numbers are even. No two $P$ sites are adjacent,
+and no two $Q$ sites are adjacent. A link between restrictive sites has
+opposite bits at its two ends. All remaining links carry equal bits.
+At $P$ the target parity is the number of adjacent restrictive sites
+minus one, modulo two.
+
+\sub{Why this representation is useful}
+A branch admits both values of its bit, and fixing its leaves determines
+that bit uniquely. Once a site's row is chosen, fillings on its incident
+branches are independent. In the example, each of two $C$ sites has
+six leaves and a link. The link bit at each end equals the parity of its
+six letters. The link requires these two parities to differ.
+
+\aside{\textbf{What remains to prove.} The observer knows the list of permitted
+tables and the rules above. The observer has no tree, partition, internal
+bits or history. We must recover a description of the actual named
+relation from the answers alone.}
+
+\heading{04}{PROOF}{Two names find parts. Three find restrictions.}
+
+\sub{A reversal follows a unique route}
+Every table fixes the parity of its row. Compare two fillings with exactly
+two leaf letters changed. Summing the parity differences on either side
+of any link cancels the internal contributions. A link bit changes precisely
+when its side contains one changed leaf. Thus in a part precisely the route
+between the two names changes. A pair meeting two parts cannot succeed,
+since each part separately fixes its total parity.
+
+Conversely, at each site on a route we can reverse the two route places
+while keeping all other places fixed. At $P$ take any admitted row. At
+$Q$ put its zero at one route place. At $T$ or $C$ of degree $m$, exclude
+the forbidden rows and the rows that would reverse into them. At most four
+of the $2^{m-1}\geq 8$ even rows are lost.
+
+Either orientation of a successful reversal can serve as the start. Hence
+we can prescribe the initial bit at one end of each step, respect the link
+sign and continue. Fill unused branches once. This proves a useful stronger
+fact for later trials. A branch can transmit the required reversal to a
+chosen leaf from either prescribed initial bit, with every other leaf fixed.
+
+\aside{\textbf{First inference.} $S(ij)=1$ exactly when $i,j$ belong to the same
+part. The single answers give the full partition. They also give the legal
+meetings, since two missing fillings of the same parity differ at both
+hidden places and a mixed new six can realize either parity.}
+
+\sub{The test on three names}
+Inside a part choose three distinct names $a,b,r$. Their routes meet at
+one site $v$. Then
+\[
+        I(ar,br)=1 \quad\Longleftrightarrow\quad v\text{ is restrictive}.
+\]
+Away from $v$ the joint trial repeats either the starting row or a row already
+tested by one change. At $v$ the four trials cover the four patterns of one
+parity on the three selected places. At $P$ the last cannot fail.
+
+At $Q$ set the unused places to one. The three selected bits must then
+contain exactly one zero. At $T$ or $C$ set unused places to zero. The
+mask at $C$ has at least four ones and cannot intervene. In each case
+the surviving patterns are $011,101,110$. Give $r$ the zero initially.
+Each separate reversal moves that zero. Combining them makes $000$.
+The transmission argument supplies one common filling on the branches
+for all three admitted trials. Thus the failure is witnessed on a single word.
+The fourth trial cannot be rescued by new hidden bits, since parity forces
+the bits from the leaves.
+
+\aside{\textbf{Why the common word matters.} If the two changes could
+start from different words, each might use a different zero. The test
+requires that one zero be able to serve either change. The impossibility
+of serving both then reveals the shared restriction.}
+
+\heading{05}{PROOF}{Four names recover a division}
+
+Take four names within one part. Ask $I$ on all three pairings. Write
+$ij\mid kr$ when $I(ij,kr)$ is the \emph{only} zero. This convention
+uses no inferred division when all three answers agree or when two vanish.
+
+\aside{\textbf{Two facts suffice.} A reported pairing has routes sharing no site.
+Whenever the four names branch at two adjacent sites, their separated
+pairing is reported. More distant sites may give no report.}
+
+\sub{A reported division is sound}
+If the four routes meet at a single branching site, every pairing gives
+the same answer. At $P$ the joint row always works. At $Q$ one zero cannot
+belong to both disjoint pairs as the separate changes require. At $T$ or
+$C$ start with ones in the four chosen places and zeros elsewhere. Each
+single change leaves two ones and the joint change reaches zero.
+There is one exception. If the four ones are exactly $c$, the joint change
+interchanges the two excluded rows and preserves the entire $C$ table.
+These arguments work for all pairings. External branches see at most one
+change and cannot cause a new failure.
+
+Otherwise the four names branch at two different sites. The pairing
+confined to the two separate sides always gives zero. Its routes have no
+site in common, so every row after both changes already occurred in one
+of the separate successes. Thus only that pairing can give a unique zero.
+
+\sub{Adjacent branching sites always give the report}
+For either crossing pairing, each single change toggles the joining bit
+and one outward bit at each end. Together they leave the joining bit fixed
+and toggle both outward bits. At least one end is restrictive. Pick $Q$
+if present, otherwise either restrictive end. Give it joining bit zero and
+both marked outward bits one. Fill all its other places with ones at $Q$
+and zeros otherwise. Both separate changes work. The joint change fails.
+
+At the other end, $Q$ is excluded by our choice and the ban on adjacent
+$Q$ sites. If it is $P$, complete any starting row of the required parity
+and joining bit. Otherwise it is $T$ or $C$ and its joining bit is one.
+Set both marked outward bits to zero and put one additional one in an
+unused place. Such a place exists because the degree is at least four.
+The starting row and both individual trials have exactly two ones, so
+all three work. The branch argument on page 5 realizes the trials together.
+Each crossing pairing therefore gives one, as required.
+
+{\small\color{muted}This second construction uses the opposite signs on a
+link between restrictive sites. The \record{audit/inverse.md}{independent internal review}
+gave this short choice of a row at the other end.\par}
+
+\sub{Try it on the cover}
+Call the first two names of one six $a,b$ and of the other $c,d$.
+The cover shows the middle test below. Interchanging $c,d$ gives the
+last witness. Changes confined to different sixes cannot interfere.
+\begin{center}\small
+\begin{tabular*}{.88\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+Pairs tested & $ab,cd$ & $ac,bd$ & $ad,bc$\\
+\midrule
+Can the two successes fail together? & No & Yes & Yes\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\heading{06}{PROOF}{Recovering the whole relation}
+
+\sub{Choose any reference name}
+Work in a part of size $m>2$. Pick any name $r$ there. Begin with the set
+$U$ of its other names. At each stage make a temporary link between $i,j$
+in $U$ whenever some third $k$ in $U$ gives $ij\mid kr$. Take the connected
+groups under these links, counting each isolated name as a group. Repeat
+inside each nonsingleton group, always using the same $r$.
+
+\sub{Why the groups are exact}
+For the proof only, look at the true site $v$ next to $r$ and call its
+branches away from $r$ its children. At later stages let $v$ be the
+corresponding site in the group under examination.
+
+If $i,j$ are in different children, their route visits $v$, as does the
+route from any $k$ in $U$ to $r$. The first fact on page 6 rules out a
+temporary link. Conversely, suppose one child begins at an internal site
+$w$. Choose $i,j$ in two different children of $w$ and take $k$ from
+another child of $v$. Both choices exist because site degrees are at least
+three. The adjacent branching sites $v,w$ ensure $ij\mid kr$. All names
+below $w$ are connected, even two from the same child of $w$ by way of a
+name from a different child. Single names stay isolated.
+
+Induction gives the exact grouping at each stage. A site with many
+branches is recovered as such. No extra ordering of its branches is needed.
+
+\sub{Read the table at every recovered site}
+Take $r$ and one name from each of two children. The three-name test
+separates $P$ from the other types. At a restrictive site any odd branch
+size identifies $C$, and all odd branches together give its mask. With
+only even sizes, the site is $Q$ unless it has four places and the
+four-direction test gives interference. In that case it is $T$. Include
+$r$ as one of those four directions.
+
+The signs and targets now follow from page 4. A two-name part already
+had its unique table. Combining parts recovers the entire named $H$.
+Any choice of $r$ recovers this same relation. Carrying it across a
+matching proves the theorem even for symmetries of the answers.
+\hfill$\square$
+
+\sub{Recover the two sixes without labels}
+Choose any one of the twelve names as $r$. The other eleven separate
+into five isolated names and one connected group of six. Each pair in
+that group links by using any of the five as $k$. Adding $r$ to the five
+singletons gives the other six. Repeating inside the group of six leaves
+six singletons. The recovered description is exactly the one used on page 3.
+
+\aside{\textbf{Observation cost.} For $N$ names ask $\binom N2$ single questions.
+Per part at most $3\binom{m-1}3$ disjoint questions and
+$\binom{m-1}2$ overlapping ones suffice. The answers occupy $O(N^3)$
+bits. A direct recursive scan takes $O(N^4)$ elementary tests. These
+bounds exclude the cost of obtaining the existential answers.}
+
+\heading{07}{CONSEQUENCES}{Counts and future choices}
+
+For a pair $i,j$ let $H_{ab}$ consist of the assignments to the other
+$N-2$ names that give a missing word with $a,b$ placed at $i,j$. Write
+\[
+ Z=|H|,\qquad K=|H_{01}|+|H_{10}|,\qquad J=|H_{01}\cap H_{10}|.
+\]
+Two numerical measurements follow. Let $C_{ij}$ count \emph{allowed}
+words with unequal letters. Let $d_{ij}$ be the fraction of \emph{missing}
+words made possible by a literal exchange of the two letters. Then
+\[
+ \boxed{\quad C_{ij}=2^{N-1}-K\,,\qquad d_{ij}=\frac{K-2J}{Z}\quad}.
+\]
+Of the $2^{N-1}$ unequal assignments, $K$ are missing. Each exterior
+in the intersection contributes twice to $K$ but loses neither word.
+Equal letters stay put. This explains the subtraction of $2J$.
+
+\begin{center}\small
+\begin{tabular*}{.93\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+First meeting, $Z=1{,}920$ & $K$ & $J$ & $C_{ij}$ & $d_{ij}$\\
+\midrule
+Two names in one six & 992 & 496 & 1,056 & 0\\
+One name from each six & 960 & 450 & 1,088 & $1/32$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+For the first $K$, each parity admits 16 rows disagreeing at two chosen
+places, giving $16(30+32)$. For the second, each parity is balanced at
+one chosen place, so half the missing words disagree.
+
+\sub{Counting without listing the words}
+Use a site as the root of each representation. For each of the two possible
+bits sent toward a parent, sum over the site's admitted rows with that bit.
+For each row multiply the counts from the children for the required bits.
+Reverse the index on an opposing link. A free leaf sends $(1,1)$ and a
+fixed leaf sends a one only for its prescribed letter. Sum at the root.
+Count a two-name part directly and multiply independent part totals.
+
+This computes $Z$ and, by fixing $01$ and $10$ in turn, $K$. For $J$ fix
+$01$ and, at each site on the route from $i$ to $j$, keep a row only if
+reversing its two route places also gives an admitted row. This checks
+$10$ on the same exterior. For a two-name part both orientations work.
+Across parts $J=0$ by parity. Branch independence justifies each product.
+Uniqueness of link bits prevents duplicate counting in the sums.
+
+Sites $T,C$ have bounded degree in this law. At $P$ keep running totals
+for even and odd parity. At $Q$ try each possible location of the zero.
+With linearly many sites, even direct products cost at most $O(N^2)$
+arithmetic operations per pair on integers of $O(N)$ bits.
+
+\sub{What will be possible next?}
+The update on page 2 now gives the entire answer after any specified legal
+meeting. Repeat with the same correspondence on survivors and a common
+matching of each fresh six. All legal continuations correspond.
+
+If growth chooses an eligible first name uniformly and then a legal partner
+uniformly, every name is eligible and an unordered pair in a part of size $s$
+has probability $2/[N(s-1)]$. This gives the law of future choices with
+all competitors present. The answers do not predict the draw itself.
+
+\heading{08}{CONTROLS}{What weaker observations miss}
+
+\sub{The relative order of the effects}
+Two \source{ORDER-EXCHANGE-20261215-001/comparison.md}{constructions at 483 meetings} agreed on pair
+disagreement counts and on the ranking of exchange effects, including ties.
+For one matched exchange the effects were about $34.7144\%$ and $35.8097\%$.
+How can a yes-or-no question distinguish what an entire ranking misses?
+
+In one construction two changes can each move the sole zero of the same
+$Q$ requirement. Their joint change breaks it. In the other, they act on
+separate requirements and work together whenever both work separately.
+The \record{trade/proof.md}{predicted distinction} also held in a
+\record{trade/prediction.md}{check specified in advance at 506 meetings}.
+The earlier numerical difference was known when that prediction was made.
+
+\sub{Can we just ask what succeeds together?}
+Give names consecutive numbers as they appear. Use $(1,2)$, $(3,4)$ and
+$(9,10)$ in order. Of the twenty names left, exchange the two intact groups
+$15$--$20$ and $21$--$26$ as groups, keeping the other eight names fixed.
+
+This one permutation preserves the disagreement counts, whether each
+genuine exchange can succeed or fail, whether two can succeed separately
+from the same word, and whether two disjoint ones can also succeed together.
+Yet the \record{small/README.md}{exact comparison} gives
+\[
+    d_{5,15}=\frac{37}{744}, \qquad d_{5,21}=\frac{19}{248}.
+\]
+The missing information is exposed by the exchanges $(5,15)$ and $(11,21)$.
+They cannot work separately from the same word and fail together.
+Their images can. For $(5,21)$ and $(11,15)$ take the word whose only
+ones are at $5,12,15,16,22$. Each swap alone keeps it missing. Together
+they make the first four constant while the six $15$--$20$ has odd parity,
+which makes the word allowed. This is a failure to recover a marked
+measurement in a single relation. It does not distinguish two anonymous
+growth records.
+
+\sub{Remove the promise on the law}
+Translate the original missing set by reversing one designated bit in every
+word. Translation commutes with all reversals, so every unrestricted $S$
+and $I$ answer agrees. In the original set every literal exchange preserves
+membership. In the translated set the two exceptions to odd parity are
+a singleton and its complement. Exchanging the designated bit with another
+moves both exceptions, losing two of the 126 missing words. The effect
+changes from zero to $1/63$.
+
+\aside{\textbf{Limit.} The translated set lies outside the reached class. Even the
+complete table of these unrestricted questions cannot recover exchange
+effects for arbitrary Boolean relations. The law fixes conventions that
+these questions alone cannot see.}
+
+\heading{09}{INTERPRETATION}{What has been derived?}
+
+The observer starts with no measured magnitudes. What matters is which
+changes can compete for the same permission. In one case the two changes
+draw on a single requirement that each can satisfy independently. In
+another, their requirements are separate. Finding where this distinction
+occurs recovers the conditions that the words must meet. Counting their
+distinct completions then supplies the numbers.
+
+\sub{The price of the observation}
+A question changes at most four names. Its answer concerns the existence
+of an entire word with a specified pattern of successes and failure.
+Ordinary projections on four names reveal nothing here, since every
+proper projection of allowed words is free. The proof gives no method
+for a growing system to obtain these answers from its own local actions.
+It does not establish a physical distance or a uniquely necessary law.
+
+A \record{swap/proof.md}{sharper result} lets $S$ require unequal letters
+and $I$ require at least one initially unequal pair. With an overlap, both
+may initially be unequal. The joint test still reverses each pair with
+cancellation. Requiring \emph{both} disjoint moves to be genuine exchanges
+breaks this grouping argument. Whether a different argument works remains open.
+
+\sub{A question beyond eight}
+Which other growth laws let a joint failure identify a shared requirement?
+One test is to vary the number of fresh names and ask whether the same
+two questions still recover the relation at every stage. A proof must say
+which features of the new law the observer knows. The translated seed
+shows why that qualification matters.
+
+\sub{Evidence and methods}
+The \record{decision.md}{research record} links the
+\record{inverse.md}{all-stage argument}, the \record{counting.md}{counting proof},
+the \record{audit/inverse.md}{independent internal review} and
+\record{audit/controls.md}{checks of the counterexamples}.
+The \source{EIGHT-MAKERS-20261211-001/proof/identities.md}{forward identity}
+and the three structural results linked on page 4 are earlier work.
+The contribution here is to obtain sufficient, reliable comparisons from
+joint failures and recover the local tables and exact counts from them.
+
+{\small The recursive grouping uses an idea from A.\,V. Aho, Y. Sagiv,
+T.\,G. Szymanski and J.\,D. Ullman,
+\href{https://doi.org/10.1137/0210030}{\emph{Inferring a Tree from Lowest Common Ancestors
+with an Application to the Optimization of Relational Expressions}}
+(1981). For the counting method see F.\,R. Kschischang, B.\,J. Frey and
+H.-A. Loeliger, \href{https://doi.org/10.1109/18.910572}{\emph{Factor Graphs and the
+Sum-Product Algorithm}} (2001).\par}
+
+\aside{\small\textbf{Reproduce the example.} The \href{\paper}{KnotLab edition}
+includes source and a \href{\replay}{standalone Python replay}. Run
+\texttt{python3 replay.py}. It recovers the first grouping using every
+reference in turn, verifies all 4,096 words and all 66 pairs, and checks
+the translated seed. These finite tests illustrate the proof.}
+
+{\footnotesize\color{muted}\textbf{Authorship and review.} John Cullen framed the question
+and directed the research. AI systems performed most proof work and internal review.
+OpenAI's Codex prepared the manuscript, illustration and standalone replay.
+External expert review, independent replication and formal verification remain open.\par}
+\end{document}

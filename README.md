@@ -41,6 +41,7 @@ version history, separate from the archive of the whole repository.
 <!-- papers -->
 | Paper | Manuscript | Cite | Reproduce |
 | --- | --- | --- | --- |
+| [From Possibility to Magnitude — Recovering a growing Boolean relation from yes-or-no tests](notes/from-possibility-to-magnitude/from_possibility_to_magnitude.pdf) | 15 December 2026 · v1.0 | Pending | [Source and checks](notes/from-possibility-to-magnitude/) |
 | [What Survives Complete Replacement?](notes/what-survives-complete-replacement/what_survives_complete_replacement.pdf) | 15 December 2026 · v1.0 | [This PDF](https://doi.org/10.5281/zenodo.25248861) · [All versions](https://doi.org/10.5281/zenodo.25248860) | [Source and checks](notes/what-survives-complete-replacement/) |
 | [One Bit, Many Causes — How much of the past can one lost meeting need?](notes/one-bit-many-causes/one_bit_many_causes.pdf) | 14 December 2026 · v1.0 | [This PDF](https://doi.org/10.5281/zenodo.25220155) · [All versions](https://doi.org/10.5281/zenodo.25220154) | [Source and checks](notes/one-bit-many-causes/) |
 | [When One Loss Causes Two — Spontaneous branching at every finite depth in a growing Boolean relation](notes/when-one-loss-causes-two/when_one_loss_causes_two.pdf) | 13 December 2026 · v1.0 | [This PDF](https://doi.org/10.5281/zenodo.25174592) · [All versions](https://doi.org/10.5281/zenodo.25174591) | [Source and checks](notes/when-one-loss-causes-two/) |
@@ -82,6 +83,7 @@ python3 -m unittest tests.test_records tests.test_curation  # the record is comp
 cd lean && python3 check.py && cd ..
 
 # the notes
+(cd notes/from-possibility-to-magnitude && python3 replay.py)         # standard library
 (cd notes/what-survives-complete-replacement && python3 replay.py)     # standard library
 (cd notes/one-bit-many-causes && python3 replay.py)                  # standard library
 (cd notes/when-one-loss-causes-two && python3 replay.py)              # standard library

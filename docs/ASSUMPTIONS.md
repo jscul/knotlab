@@ -694,6 +694,7 @@ evidence: results and their status come from the records each entry links.
 | [A636](#a636--which-meetings-have-to-agree-after-a-change) | Which meetings have to agree after a change | scaffold | Assumed |
 | [A637](#a637--two-returns-and-a-complete-replacement) | Two returns and a complete replacement | scaffold | Assumed |
 | [A638](#a638--returning-to-one-kind-and-reading-later-sizes) | Returning to one kind and reading later sizes | scaffold | Assumed |
+| [A639](#a639--following-changes-of-kind-and-reading-one-forecast) | Following changes of kind and reading one forecast | scaffold | Assumed |
 
 ## Entries
 
@@ -11167,4 +11168,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Uniform eligible name then uniform legal partner. The expiration clocks are upper estimates for this weighting. No clock changes the births. Conditional information uses a stated fair choice among equal-price starts. The early spending, preparation size, global rank and observation bands are supplied. A shot at losing a particular meeting and its actual loss are distinct.
 - **Challenge.** Change the kind of loss between successive links. Replace the prepared sources by choices that actually occur in an unrestricted run from one knot and ask what remains readable without identifying their families.
 - **History.**
+  - 2026-12-15 · [Which losses can reach the same fourteen after full spending?](../research/CHANGE-THE-LOSS-20261215-001/decision.md). Allowing changes of kind gives a necessary as well as sufficient finite test for survival from the fourteen. Free growth supplies many settings that affect a common forecast.
   - 2026-12-15 · [After the first double](../research/AFTER-THE-DOUBLE-20261215-001/decision.md). Even with every retry the fixed kind cannot sustain its own succession after turnover. Prepared causes can make a continuing difference to the sizes left on fresh names. The observation admits erasure at any finite preparation.
+
+### A639 · Following changes of kind and reading one forecast
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep A608, A635 and A638's full retirement, uniform eligible first name then uniform legal partner, and comparisons on the same physical inputs. At a link require one changed payment to save a later meeting. Test saving the source meeting separately. Allow a different kind of loss at each step. For recurrence count each physically reached payment once. At a return to the fourteen require the complete prepayment relation and pair, with every resulting part unused when counting fresh copies.
+- **Why.** A changing kind can bypass the exclusion of direct repetitions. A full matching of kinds permits the next trial without a remembered instruction. The mean of the sum of squared limiting sizes is one forecast on the whole history. It gives a common future question for two choices with the same present menus.
+- **Rests on it.** The charged continuation includes every free draw, including draws outside the tested part. The observational clocks, threshold for small visits, comparisons and charges do not guide growth. Prescribed histories, selected rivals, conditional fair choices and the boundary and scales in the separate realization test are supplied. A forecast given the whole state is distinct from its one realized outcome.
+- **Challenge.** Require the same rival to save both meetings on every link. Try prices for all routes back to the fourteen. Remove the supplied family boundary and test what an observer can learn from one realized sum.
+- **History.**
+  - 2026-12-15 · [Changing kinds](../research/CHANGE-THE-LOSS-20261215-001/decision.md). A positive survival probability at the fourteen would require, and follow from, a successful finite mean test there. Direct repetitions alone cannot suffice. The anonymous forecast can remember increasingly many choices from free growth.

@@ -684,6 +684,7 @@ evidence: results and their status come from the records each entry links.
 | [A626](#a626--how-many-parts-the-observer-may-retain) | How many parts the observer may retain | scaffold | Assumed |
 | [A627](#a627--what-must-be-unused-at-a-later-observation) | What must be unused at a later observation | scaffold | Assumed |
 | [A628](#a628--how-long-the-earlier-loss-can-wait) | How long the earlier loss can wait | scaffold | Assumed |
+| [A629](#a629--which-later-payments-count-as-another-opportunity) | Which later payments count as another opportunity | scaffold | Assumed |
 
 ## Entries
 
@@ -11037,4 +11038,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Two payments per link exclude a continuing cause under the drawing. Three permit indefinite prescribed repetition. A fixed finite size and gap have a finite test. The anonymous observation is sufficient for a proved rate, without a claim of optimality.
 - **Challenge.** Charge only the continuing part, let waits vary, require every link to exclude every earlier shortcut, or shorten the observation. Test whether the total renewal across all kinds can support itself.
 - **History.**
+  - 2026-12-15 · [Can a gain within three payments pay for its own return?](../research/NEXT-THREE-20261215-001/decision.md). No fixed number of generations gives a common contraction by counting losses alone. For the anonymous observation, every fixed smaller power than one gives only logarithmically many bits.
   - 2026-12-15 · [Can enough causes renew within a bounded part?](../research/PAY-THE-FAMILY-20261215-001/decision.md). The larger gap permits a branching preparation from one beginning. The price of unrestricted survival is computable to any positive additive error in principle.
+
+### A629 · Which later payments count as another opportunity
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Retain A608 and the family clock of A628. For a generous comparison insert every first physical loss on each descent within three family services. Separately count every direct effect of a single legal change, even several successive effects in the same part. For the information test read only the order of later payments and the identities shared within that later list.
+- **Why.** The first test keeps routes that switch cause. The second asks how much the same earlier relationship can do. Neither count alone measures the number of independent fresh copies. Hiding earlier names lets the future disclose information by what it does.
+- **Rests on it.** The prepared returns, the failures of prices based only on size and the bounds on information in short observations. The nested starts and controlled matched alternatives are chosen. The estimates on information from one knot average all histories. Dummy places preserve the original drawing.
+- **Challenge.** Charge actual preparation once across all competing explanations. Ask which discoveries are separate restarts and vary the observation length or supply the earlier names.
+- **History.**
+  - 2026-12-15 · [Can a gain within three payments pay for its own return?](../research/NEXT-THREE-20261215-001/decision.md). Counting a finite number of generations alone can overstate regeneration. The observation length needed for the known power of shared information is linear up to logarithmic factors.

@@ -675,6 +675,7 @@ evidence: results and their status come from the records each entry links.
 | [A617](#a617--counting-all-effects-of-a-fixed-cause) | Counting all effects of a fixed cause | scaffold | Assumed |
 | [A618](#a618--following-every-change-of-cause) | Following every change of cause | scaffold | Assumed |
 | [A619](#a619--repeating-through-a-newly-released-six) | Repeating through a newly released six | scaffold | Assumed |
+| [A620](#a620--keeping-both-parts-after-a-release) | Keeping both parts after a release | scaffold | Assumed |
 
 ## Entries
 
@@ -10920,4 +10921,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The two-link test uses chosen histories and legal rivals, including the stricter demand that all outputs pay before the next link. Count every clean fourth single in a succession and three specified entrances to the same new beginning. For information, retain relative order and actual links among earlier losses, omitting absolute ranks, names and intervening work. Limit the number of tested releases after a double along each path separately.
 - **Challenge.** Follow the original part as well as the released one, include other ways of preparing the first three births, or let several kinds alternate. Compare fixed causal counts and other questions about future effects. A different weighting or literal omission would change the test.
 - **History.**
+  - 2026-12-15 · [What can continue in both parts after a release?](../research/REMAINING-PART-20261215-001/decision.md). Retaining both sides at every release still gives extinction if the earlier issue has one use before each next clean fourth. With all timings any surviving family in this class must be sparse. At fixed counts one present can conceal arbitrarily many arrangements of the causes.
   - 2026-12-15 · [Making a fresh return and paying to repeat it](../research/FRESH-RETURNS-20261215-001/decision.md). Many returns can coexist with a necessary release between each one and its earlier cause. The three tested ways of repeating die out. The broader problem remains open.
+
+### A620 · Keeping both parts after a release
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Apply A608 and A619 to the same eight-name law. Give every eligible first distinction equal weight, then every permitted partner equal weight. At a fourth single use of one issued six, test a meeting using the pair it separates. Also keep the earlier guarded releases, their remaining parts, both initial fives, and the three stated ways of reaching the next fresh cross. Count a preparation once when it can first be used. Distinguish physical links from the steps paying for them.
+- **Why.** A released group can continue separately while the other payer is preparing a further change. Counting only one side could miss reproduction. Counting one release several times because several earlier payments can restore it could manufacture reproduction.
+- **Rests on it.** Vary the required use of the earlier issue before the next fourth single, including removing that requirement entirely. The unrestricted estimates still specify which types of loss may follow each other. For information, record which earlier losses led to a fourth through fourths, after spending all earlier outputs. Forget their names and order. Compare detailed numbers at the same earlier ranks separately from the whole pattern of links. Designated preparations and histories are used for exact comparisons. The free drawings retain every competitor.
+- **Challenge.** Pay for departures of other triples by the actual probability of losing them. Test different openings in the released six or changes of which watch counts. Replace two earlier payments together under a separate test. Change the weighting or use literal omissions.
+- **History.**
+  - 2026-12-15 · [What can continue in both parts after a release?](../research/REMAINING-PART-20261215-001/decision.md). Both sides together die out under the earlier-use condition. Even without that condition, the number reached must grow slowly on these routes. The whole named present can hide every admissible clean arrangement at one size.

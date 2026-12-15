@@ -4,7 +4,9 @@
 
 ## Question and comparison
 
-The owner selected the [deferred test of disagreement counts](../RELATION-GROWTH-20261215-001/decision.md). [Prior work](preregistration.md) · [Design before calculation](design.md) · [Terminal synthesis](../../proofs/PAIR-FORECAST-20261215-001Z/PAIR-FORECAST-20261215-001Z-P001_conclusions/proof.md)
+The owner selected the [deferred test of disagreement counts](../RELATION-GROWTH-20261215-001/decision.md). [Prior work](preregistration.md) · [Lesson 2.4 on information](https://github.com/jscul/knotlab/blob/main/INTUITIONS.md#24-distance-is-the-only-form-of-information) · [Design before calculation](design.md) · [Terminal synthesis](../../proofs/PAIR-FORECAST-20261215-001Z/PAIR-FORECAST-20261215-001Z-P001_conclusions/proof.md)
+
+The frozen prior-work note uses the workspace path to the lesson. The link above goes directly to its published location.
 
 For every living pair i,j count the allowed words in which their letters differ. Keep the entire indexed table C. Only a single consistent renaming of the living distinctions is allowed. We keep the original binary convention. One cannot freely move individual entries, flip selected letters or discard which pairs share a name. We test C alone and then C with the sorted list B of **all** part sizes. A part is a set of names able to meet one another and no others. Two size lists can tell us the abstract grouping up to renaming without identifying which entries of C belong together. When a payment is marked, carry it under the proposed renaming. When asking for a prediction from an unmarked opening, any genuine relation isomorphism will couple the entire anonymous future.
 
@@ -48,7 +50,7 @@ The design consultation suggested regrouping hidden by parity. The closing advic
 
 ## Final report as sent
 
-2026-12-15 21:44:55 UTC
+2026-12-15 21:46:12 UTC
 
 **No.** Even when every pair’s disagreement count agrees under one renaming and all part sizes are known, future possibilities can differ. Your relational intuition survives in a precise sense. **What matters is which answers can fit together while the rest stay fixed.** Counting how often two answers differ can lose that fact.
 
@@ -61,17 +63,17 @@ The design consultation suggested regrouping hidden by parity. The closing advic
 
 **The first failures come at different stages.**
 
-- **After three meetings**, two legal payments look identical under a symmetry of the table. The next tables have different largest counts, 5,397,728 and 5,576,288. No new renaming can match them.
+- **After three meetings**, swapping two groups of six preserves the table and every current offer. It exchanges two legal payments. The next tables have different largest counts, 5,397,728 and 5,576,288. No new renaming can match them.
 - **After five**, name 8 may meet 27 but cannot meet 33, although swapping their groups preserves the whole table.
 - **After nine**, two genuinely different openings match all 946 pair counts. Every pair may meet at the same price in both. Yet the chance that the second observed meeting uses two names issued by the first is **1.44568% versus 1.45146%**. The observer needs only those two payments.
 
 The exact search covered all 11,629,094,400 named five-meeting histories by symmetry and extended the anonymous comparison through nine. Through eight, matching tables determine the whole anonymous future. The earlier failures concern a particular correspondence.
 
-**After complete replacement**, the grouping of two triples still mattered. In one history both triples belonged to the same part. In the other they belonged to separate parts. Starting with 304 living names, the two histories gave **0.182863% versus 0.182954%** for the same observation. Under the original draw with every competitor, spending all 304 names in the minimum 152 meetings had probabilities about \(6.86\times10^{-165}\) and \(6.71\times10^{-165}\). A separate control changed the replacement odds yet left the entire conditional future identical. These are selected histories. The earliest opening for this effect is between nine and 74 meetings. Its frequency in freely growing samples remains open.
+**After complete replacement**, the grouping of two triples still mattered. In one history both triples belonged to the same part. In the other they belonged to separate parts. At the 304-name opening after 74 meetings, the conditional chances were **0.182863% versus 0.182954%** for the same observation. Under the original draw, uniform first name then uniform eligible partner, spending all 304 names in the minimum 152 meetings had probabilities about \(6.86\times10^{-165}\) and \(6.71\times10^{-165}\). A separate control changed the replacement odds yet left the entire conditional future identical. These are selected histories. The earliest opening for a difference after replacement is between nine and 74 meetings. Its frequency in freely growing samples remains open.
 
 The construction extends to any fixed number of names. Even counting every way of filling that many places can miss a forecast, because an unexamined group can still satisfy the required parity.
 
-**What to add.** The table already gives the allowed total, so percentages add nothing. One extra bit separates the nine-meeting example. Does any swap make more than 27.5% of disallowed words allowed? I chose that threshold after seeing the examples. The exact fraction for each pair suffices in general by the earlier reconstruction proof. The smallest general addition is unknown.
+**What to add.** The table already gives the allowed total, so percentages add nothing. A swap tests two letters while keeping every other letter fixed. One extra bit separates the nine-meeting example. Does any swap make more than 27.5% of disallowed words allowed? I chose that threshold after seeing the examples. Adding the exact fraction for each pair suffices in general by the [earlier reconstruction proof](https://github.com/jscul/knotlab/blob/main/research/OLD-MEETS-NEW-20261212-001/general/proof.md). The smallest general addition is unknown.
 
 **Next step:** Continue — selected: #1. **STOP** at the requested decisive result. Both tests are deferred.
 
@@ -86,7 +88,7 @@ The first could simplify the measurement. Knowing which swaps lose nothing faile
 
 **Goals:** G1, G5, G6 and G16 advanced. No inference about physical space or indefinite survival follows.
 
-**Assumptions:** A97 remains under challenge. A645 was retested. A648 and A649 record the readings and replacement test.
+**Assumptions:** [A97’s claim that distance is the only form of information](https://github.com/jscul/knotlab/blob/main/INTUITIONS.md#24-distance-is-the-only-form-of-information) remains under challenge. A645 was retested. A648 and A649 record the readings and replacement test.
 
 **Scaffolds:** The histories, observation and earliest cut were chosen. The start, law, weighting and observer access stayed fixed.
 

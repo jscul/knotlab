@@ -660,6 +660,7 @@ evidence: results and their status come from the records each entry links.
 | [A602](#a602--a-loss-at-a-specified-draw-as-a-test-of-what-a-product-changes) | A loss at a specified draw as a test of what a product changes | scaffold | Assumed |
 | [A603](#a603--paying-a-jointly-allowed-birth-where-it-is-legal-a-fixed-rival-elsewhere) | Paying a jointly allowed birth where it is legal, a fixed rival elsewhere | scaffold | Assumed |
 | [A604](#a604--testing-two-successive-uses-with-the-same-older-comparison) | Testing two successive uses with the same older comparison | scaffold | Assumed |
+| [A605](#a605--testing-whether-the-earlier-separation-is-needed-after-intervening-growth) | Testing whether the earlier separation is needed after intervening growth | scaffold | Assumed |
 
 ## Entries
 
@@ -10727,4 +10728,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Two successive uses](../research/RENEWED-USE-20261214-001/decision.md). Supplied choices include the preparations, reference six, matched alternatives, observation times, watched meetings and the two groupings. None determines the subsequent draws. The test concerns switching legal payments. Withholding a birth whose names are later spent would leave missing inputs.
 - **Challenge.** Allow intervening growth or a different older comparison. Test histories with no previously prepared second condition. Find a pair of distinct logical states with equal group counts before treating the counts as sufficient.
 - **History.**
+  - 2026-12-14 · [Does the last loss need the first separation?](../research/TOUCH-THE-CHANGE-20261214-001/decision.md). An intervening payment can be 63 times as probable because two names separated. In all 936 successful cases a different opening keeps the last loss and the two older comparisons without that separation. The argument covers up to four intervening payments on these classes.
   - 2026-12-14 · [The two conditions](../research/RENEWED-USE-20261214-001/mechanism/proof.md). Two uses work in three settings. All 36 successful classes allow an earlier payment that avoids the first loss and keeps the later one. A third immediate advantage is impossible on those successors.
+
+### A605 · Testing whether the earlier separation is needed after intervening growth
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep A604’s 36 classes, fixed meeting and later proposal. Insert an unrestricted payment before the last use, drawing an eligible name uniformly and then a legal partner uniformly. A different first payment may avoid the separation if the later inputs and order, surviving watch, last loss and older comparisons still work. In the group comparison match all present meetings, each issuing group and each group in the mixed-word description under one renaming. Compare the chance of any old separation at the next draw.
+- **Why.** The question is whether a particular final loss needs an earlier separation. The alternative is a test of what could have happened, chosen separately after each history is seen.
+- **Rests on it.** We supply the preparations, comparisons and final proposals. The test does not require one fixed alternative to cover all future events. The grouping comes from two particular descriptions. No selection of helpful births enters the drawing.
+- **Challenge.** Fix the first alternative in advance, change the watch, spend more of the three groups, vary the weighting or keep track of which groups share a condition.
+- **History.**
+  - 2026-12-14 · [The extra payment](../research/TOUCH-THE-CHANGE-20261214-001/decision.md). For each of 936 successes the earlier separation can be avoided. No single first alternative covers all the successful interventions in the named 00 history. Two histories with equal group counts and present permissions differ in next separation chance by 3/122.

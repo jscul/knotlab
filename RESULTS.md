@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1142 current results** and 5 superseded ones, from 997 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1159 current results** and 5 superseded ones, from 998 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 703 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 720 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 997 epics with their closures
+- [Epics](#epics): all 998 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2153,6 +2153,57 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Matched exchanges hide more than the counts** (`REMAINING-PART-20261215-001-D014`).
   One, two and three exchanges give two, four and eight distinct earlier trees at identical present states. The links persist through full expenditure, while omission removes an input.
   [proof P001](proofs/REMAINING-PART-20261215-001V/REMAINING-PART-20261215-001V-P001_audit/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Sharp maximum after spending every issued six** (`SPEND-AND-RENEW-20261215-001-D001`).
+  The maximum is asymptotic to log n divided by four times log log n, almost surely. The lower example also rules out earlier losses at its named watches.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001P/SPEND-AND-RENEW-20261215-001P-P001_throughput/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One payment advancing two prices** (`SPEND-AND-RENEW-20261215-001-D002`).
+  A first internal double that also spends a member of the last issue has at most fifteen possible pairs. Work elsewhere can also advance the spending, at most twelve over total population in probability.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001P/SPEND-AND-RENEW-20261215-001P-P001_throughput/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Short repeated loss with spent issue** (`SPEND-AND-RENEW-20261215-001-D003`).
+  Three disjoint doubles and one cross consume one parity restriction and prepare another. They repeat from a fixed finite start in a prescribed order.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001C/SPEND-AND-RENEW-20261215-001C-P001_repeat/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Distinguishing the loss from the preparation** (`SPEND-AND-RENEW-20261215-001-D004`).
+  Replacing one payer at the source can keep this loss and save the next one. Replacing the other can save this meeting while still losing the next one.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001C/SPEND-AND-RENEW-20261215-001C-P001_repeat/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Repeated return to a bounded part** (`SPEND-AND-RENEW-20261215-001-D005`).
+  With two extra loss-free draws the period takes 4L+12 payments for L+1 links. The direct ten-service variant can use an outside payment to block the earlier loss shortcut.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001C/SPEND-AND-RENEW-20261215-001C-P001_repeat/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Single-change alternatives before restart** (`SPEND-AND-RENEW-20261215-001-D006`).
+  Without either extra payment 360 alternatives save the restart watch. Each payment alone leaves 10 or 289 and together they leave none.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001V/SPEND-AND-RENEW-20261215-001V-P001_audit/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Retiring older outputs and checking prepayment causes** (`SPEND-AND-RENEW-20261215-001-D007`).
+  All checked source issues pay before their next targets. At the guarded restart a different payment at the lossless preparation 16 still saves the watch.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001V/SPEND-AND-RENEW-20261215-001V-P001_audit/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Whole-family count after replacing the issue** (`SPEND-AND-RENEW-20261215-001-D008`).
+  Three comparison marks bound the probability that the entire six is spent. Through eleven the expected number of candidate turns is at most 32558648/37182145.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001P/SPEND-AND-RENEW-20261215-001P-P001_throughput/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Physical first turns of all spending routes** (`SPEND-AND-RENEW-20261215-001-D009`).
+  The expected number of opportunities is less than 0.931. Every infinite fully spent path would have lower limiting mean family wait greater than 8.6 almost surely.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001V/SPEND-AND-RENEW-20261215-001V-P001_audit/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Different opening sizes and arbitrary waits** (`SPEND-AND-RENEW-20261215-001-D010`).
+  The mean of whole-family wait divided by family size at issue has lower limit at least log(343/16)/78. Charging only the logarithm of the growth ratio also gives a positive lower bound.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001P/SPEND-AND-RENEW-20261215-001P-P001_throughput/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Full spending in competition with a nominated roster** (`SPEND-AND-RENEW-20261215-001-D011`).
+  The respective upper prices are 1/10, 6/35 and 5/21. Two simultaneous nominees fit only at larger openings.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001P/SPEND-AND-RENEW-20261215-001P-P001_throughput/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Combined short and unlimited fourth-use routes** (`SPEND-AND-RENEW-20261215-001-D012`).
+  The expected number of direct successes is less than 233/250. Exceptional long links of other kinds would have to contribute positive average logarithmic charge.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001P/SPEND-AND-RENEW-20261215-001P-P001_throughput/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Conditional three-row anonymous price** (`SPEND-AND-RENEW-20261215-001-D013`).
+  The first two anonymous draws agree. A common test requiring use of each previous issue gives a signed difference of -18/8778057185755 on the third.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001S/SPEND-AND-RENEW-20261215-001S-P001_age/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Replacing the groups of four used in later losses** (`SPEND-AND-RENEW-20261215-001-D014`).
+  The number of fours is conserved even as their members leave. With extra repayments all original ordinary names can be spent, leaving two raw names.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001S/SPEND-AND-RENEW-20261215-001S-P001_age/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two further actual losses after a matched use** (`SPEND-AND-RENEW-20261215-001-D015`).
+  Rivals for 41 and 48 save their own and immediately following watches and the earlier loss cannot restore the final one. Both five- and six-name helpers work.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001V/SPEND-AND-RENEW-20261215-001V-P001_audit/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Checking where earlier timing remained readable** (`SPEND-AND-RENEW-20261215-001-D016`).
+  The previous growing age signal persists alongside these links. Clearing the two leftover groups reweights cases to 2:1:2 and yields the same anonymous future within a matched class.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001P/SPEND-AND-RENEW-20261215-001P-P001_throughput/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Every delay after the three-by-four payments** (`SPEND-AND-RENEW-20261215-001-D017`).
+  The probability of m further such links is at most (1/10)^m. With four singles and final pair use it is at most (1/14)^m.
+  [proof P001](proofs/SPEND-AND-RENEW-20261215-001S/SPEND-AND-RENEW-20261215-001S-P001_age/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -4568,4 +4619,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | How much earlier work can one run of growth actually use? (`PRICE-THE-STOCK-20261215-001`) | [closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-STOCK-20261215-001/) |
 | 2026-12-15 | Which changes of earlier preparation can actually continue? (`PRICE-THE-SWITCH-20261215-001`) | [closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SWITCH-20261215-001/) |
 | 2026-12-15 | Can the part left behind keep making new causes? (`REMAINING-PART-20261215-001`) | [closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/REMAINING-PART-20261215-001/) |
+| 2026-12-15 | How fast can causes regenerate after paying every name they made? (`SPEND-AND-RENEW-20261215-001`) | [closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md) | [folder](research/SPEND-AND-RENEW-20261215-001/) |
 

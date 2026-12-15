@@ -1,0 +1,17 @@
+# B486. What survives when every six is used up?
+
+[Earlier price](../../PRICE-THE-STOCK-20261215-001/speed/sharp.md) · [Sharpness without spending](../../PRICE-THE-STOCK-20261215-001/speed/stock.md) · [Full-spending control](../../PRICE-THE-STOCK-20261215-001/speed/lower.md)
+
+Keep the eight-name law with one initial knot. Draw a uniform eligible name then a uniform legal partner. Count a link from an actual loss to a later one only if changing just the former to another legal pair in its own part can keep a meeting of the later survivors. It must be possible immediately before the later payment on both routes and afterwards only on the changed one. Keep order and every other physical slot including all later uses of the same issue. Missing or refused inputs fail. Where possible also check the first watch and an earlier bypass on the very same rivals. Keep omission distinct.
+
+Require **all six** issued by each source spent strictly before the next loss linked to it. Charge activity on every actual daughter, including separated parts outside the continuing ancestry. Pay each individual pair at \(2/[N(s-1)]\) among all \(N\) in a part of size \(s\). All affordable histories used to check a construction start with a specified seed replay. Count a payment once regardless of alternative changes. Never use the scores to favor a pair.
+
+## Maximum, then survival
+
+Compare the longest actual line in any fixed final fraction of a single freely drawn history of \(n\) births with \(\log n/\log\log n\). Three payments or more have to hit the six and another must cause the loss. Test for a leading coefficient \(1/4\). Charge simultaneously the progress of spending each individual issue and every loss that can carry its influence. Challenge first doubles that both raise a stock of past restrictions and pay for their own hit, and spending that happens off the continuing descent. Count all possible ancestry switches. Stop with matching upper and lower prices or isolate the exact case one cannot cover.
+
+On the other side take an actual mixed six, pay its three disjoint doubles and look for a loss that simultaneously uses the previous preparation and makes the next. Test the candidate joining an earlier prepared pair of issues and one member of a later triple of issues. Test specifically whether the newly separated six allows a restart by two more triples of doubles and one cross while the previous loss's own issue is being spent. Check at both parity settings, on the alternating comparison, including whether changing the earlier loss can bypass the intervening one. Stop on a legal repeat with full price, or obstruction to the proposed restart and the best variant.
+
+From a **fixed** origin test all whole-family intervals of length four or less first, not just the word attaining a lower bound. Then try to remove this numerical cutoff. Measure all opportunities after full spending by the conditional law of draws touching the six. Look for an extinction bound allowing variable waits and retrospective switching, including service outside the descent. If incomplete identify the unpaid class and an explicit test. Do not extend an estimate for one fixed word to all histories.
+
+Use timed pilots before finite checks with an address limit of 2 GiB. Register before runs projected over ten minutes, cut to a declared prefix before running if over about an hour. Independent review for proofs and decisive named comparisons.

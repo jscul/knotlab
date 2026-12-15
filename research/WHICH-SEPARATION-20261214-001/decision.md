@@ -48,3 +48,34 @@ Even given all present meetings and how the remaining names group by their issui
 **Scaffolds:** The weighting, matched change, watches and accuracy of the forecast. The short histories are chosen. The probability and length bounds include every draw.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 remain deferred. Neither prices repeated influence from a single earlier loss.
+
+## Final report as sent
+
+2026-12-14 23:36 PST
+
+**Growth can replace every output of a cause and keep passing its effect forward.** By birth \(n\), the longest such succession grows like \(\log n\) almost surely, for any fixed bound of at least 14 names on the parts paying the losses. The starting loss can change.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This round · [one link](https://github.com/jscul/knotlab/blob/main/research/WHICH-SEPARATION-20261214-001/continued/decision.md) | **Status:** Proved and reviewed | With \(r\) names, \(6r-5\) further births suffice to reproduce any nonempty set of earlier changes saving a later meeting |
+| Local · [two fresh returns](https://github.com/jscul/knotlab/blob/main/research/WHICH-SEPARATION-20261214-001/decision_test/check.md) | Possible together | One change saves either meeting separately. Paying either saved meeting prevents the other |
+| Broader · [survival from one start](https://github.com/jscul/knotlab/blob/main/research/WHICH-SEPARATION-20261214-001/continued/many.md) | Open | Requiring 25 specific changes gives extinction. One can suffice in the [long successions](https://github.com/jscul/knotlab/blob/main/research/WHICH-SEPARATION-20261214-001/continued/consecutive.md) |
+| Goals · [information](https://github.com/jscul/knotlab/blob/main/research/WHICH-SEPARATION-20261214-001/free/count.md) | Growing prediction cost | Even given meetings and issuing groups, the whole next-loss forecast needs at least order \(\log^2 n/\log\log n\) bits at accuracy \(n^{-1/2-\delta}\) for fixed \(\delta>0\) |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can one hidden parity keep causing losses? | 3/3 — Barrier | 3/3 — Ready | Charge both fresh returns and competing draws → a repeatable bound or a paid route escaping it | Selected |
+| 2 | How much survives at lower precision? | 3/3 — Barrier | 3/3 — Ready | Count histories from each independent six → a common prediction at fixed accuracy or surviving variation | Alongside |
+| 3 | How many different effects can one alternative leave? | 2/3 — Substantial | 3/3 — Ready | Change the order of identical payments → a growing set of different rescue answers or an obstruction | Alongside |
+
+**Corrections:** None to earlier results.
+
+**Goals:** G5, G6, G17 and G18 advanced. I’m continuing with the price of repeated effects and the information that survives.
+
+**Assumptions:** [A615](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a615--testing-consecutive-causes-and-whole-predictions) records the comparisons.
+
+**Scaffolds:** Uniform eligible name then uniform legal partner. The short replays are chosen. The length and prediction bounds include all draws.
+
+The scoped checks passed. One larger comparison timed out. An unrelated working edit still fails a policy check that passes on the committed files.

@@ -689,6 +689,7 @@ evidence: results and their status come from the records each entry links.
 | [A631](#a631--what-counts-as-a-paid-return-and-a-common-future-question) | What counts as a paid return and a common future question | scaffold | Assumed |
 | [A632](#a632--which-waits-and-which-partners-count) | Which waits and which partners count | scaffold | Assumed |
 | [A633](#a633--what-the-first-three-turns-and-the-order-of-the-partners-supply) | What the first three turns and the order of the partners supply | scaffold | Assumed |
+| [A634](#a634--which-earlier-work-and-which-uses-count) | Which earlier work and which uses count | scaffold | Assumed |
 
 ## Entries
 
@@ -11102,4 +11103,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The prices bound all eligible links, including those found in hindsight. The timing reports count selected actual uses, with positions and grouping supplied by the observation. No auxiliary budget or observation selects a physical payment.
 - **Challenge.** Bound the amount of exceptional preparation that growth itself supplies. Ask what the anonymous future shows if the observed payments have to identify their own groups.
 - **History.**
+  - 2026-12-15 · [How much earlier work can one run of growth actually use?](../research/PRICE-THE-STOCK-20261215-001/decision.md). At an actual payment, preparation has bounded factorial moments below power one. The maximum needed at any one part and the length of the fastest line in a fixed fraction of the history each have leading coefficient one in units of log n over log log n. Actual uses can identify candidate groups themselves.
   - 2026-12-15 · [Can the waits after three payments finance a continuing line?](../research/AFTER-THREE-20261215-001/decision.md). A positive remaining average is necessary even without charging work in other parts. The order of the candidate births matters even with both groups counted.
+
+### A634 · Which earlier work and which uses count
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep A608's single matched legal change with uniform eligible name then uniform legal partner. Compare maximum length across all origins up to a rank, in a fixed final fraction, and under a fixed allowance for reciprocal partner counts. Count nonaffine tables left by internal payments, with the seed included while nonaffine. To read the timing of earlier causes count actual roles from the payments, including both eligible groups and all permitted partner slots in the stated comparison.
+- **Why.** A large chosen preparation can support many losses. The drawing also pays for reaching that preparation. The names a payment uses can identify its own comparison groups.
+- **Rests on it.** The upper prices include every starting loss. The fastest example permits older changes to nonloss preparations. A separate construction prices spending all earlier outputs. The timing observations are selected from free histories and include eligibility conditions and windows. No price or observation chooses a physical pair.
+- **Challenge.** Require every name of each earlier loss to have paid before it can affect a later one. Check what happens to the speed and to the dependence on prepared earlier conditions. Require a second effect caused by the very use that disclosed the first.
+- **History.**
+  - 2026-12-15 · [How much earlier work can one run of growth actually use?](../research/PRICE-THE-STOCK-20261215-001/decision.md). In a fixed fraction of a history the fastest successions and largest necessary inherited count have matching leading terms. Actual timing can affect anonymous odds after matching the distribution of part sizes.

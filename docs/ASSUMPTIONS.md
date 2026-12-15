@@ -661,6 +661,7 @@ evidence: results and their status come from the records each entry links.
 | [A603](#a603--paying-a-jointly-allowed-birth-where-it-is-legal-a-fixed-rival-elsewhere) | Paying a jointly allowed birth where it is legal, a fixed rival elsewhere | scaffold | Assumed |
 | [A604](#a604--testing-two-successive-uses-with-the-same-older-comparison) | Testing two successive uses with the same older comparison | scaffold | Assumed |
 | [A605](#a605--testing-whether-the-earlier-separation-is-needed-after-intervening-growth) | Testing whether the earlier separation is needed after intervening growth | scaffold | Assumed |
+| [A606](#a606--counting-earlier-causes-of-the-same-lost-meeting) | Counting earlier causes of the same lost meeting | scaffold | Assumed |
 
 ## Entries
 
@@ -10740,4 +10741,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** We supply the preparations, comparisons and final proposals. The test does not require one fixed alternative to cover all future events. The grouping comes from two particular descriptions. No selection of helpful births enters the drawing.
 - **Challenge.** Fix the first alternative in advance, change the watch, spend more of the three groups, vary the weighting or keep track of which groups share a condition.
 - **History.**
+  - 2026-12-14 · [Can growth pass on its influence over the odds?](../research/PASS-THE-ODDS-20261214-001/decision.md). The five specified intervening payments spend nine original names. Of all 1,540 opening payments six lead to the same new final loss. All six give the earlier separation. This settles the first uncovered example for that fixed continuation.
   - 2026-12-14 · [The extra payment](../research/TOUCH-THE-CHANGE-20261214-001/decision.md). For each of 936 successes the earlier separation can be avoided. No single first alternative covers all the successful interventions in the named 00 history. Two histories with equal group counts and present permissions differ in next separation chance by 3/122.
+
+### A606 · Counting earlier causes of the same lost meeting
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep the eight-name law. As in A602, A604 and A605, choose an eligible name uniformly and then a legal partner uniformly. Count each earlier payment once if leaving it out restores the same surviving meeting at the tested loss, with all other payments legal on the same names in the same order. Bound the size of a counted payment’s whole part just before it pays by a fixed B. Take the largest such count through a given birth. Also compare named alternative payments separately. A different payment can leave later inputs available when omission cannot.
+- **Why.** Replacing six names can leave a new group with the same ability to cause a separation. A count of the earlier choices a single answer needs tests whether that history can keep growing. A large count can coexist with a one-bit answer.
+- **Rests on it.** We choose the finite preparations, watches, positions within new groups, legal rivals, terminal event, size bound and weighting. In a trial we count all competing draws in its entire family. We observe all actual families on the free history. No selection of a favorable payment enters the law. The auxiliary waiting times in the proof preserve the distribution of birth order.
+- **Challenge.** Change the weighting, remove the size bound, replace an earlier payer instead of omitting its birth, require its entire issue to be spent, or follow a single earlier loss instead of taking the largest count.
+- **History.**
+  - 2026-12-14 · [How much history one loss needs](../research/PASS-THE-ODDS-20261214-001/decision.md). For each fixed B of at least 14 the largest count by birth n has order log n divided by log log n almost surely. The mechanism can pass a one-bit answer through repeated replacements. A specified endless repetition under this drawing has probability zero.

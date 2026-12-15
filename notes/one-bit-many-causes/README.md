@@ -6,6 +6,8 @@
 
 Working paper 1.0 · 14 December 2026 · 9 pages
 
+[Version 1.0](https://doi.org/10.5281/zenodo.25220155) · [All versions](https://doi.org/10.5281/zenodo.25220154)
+
 [Read the paper](one_bit_many_causes.pdf) · [LaTeX source](one_bit_many_causes.tex) · [Run the example](replay.py) · [Citation](CITATION.cff)
 
 **One bit can predict an answer that depends on arbitrarily many earlier choices.**

@@ -34,3 +34,32 @@ The [two free laws](answers/proof.md#exact-separation-of-the-two-free-laws) have
 **Scaffolds:** Uniform eligible name then uniform legal partner. We supplied the preparations, earlier replacements, fair prior and names to observe. Every later draw in the information test was free.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 remain deferred. This round follows the explicit continuing objective. The separate opening in KEEP-TRIPLES-20261215-001#3 remains open.
+
+## Final report as sent
+
+2026-12-15 03:40 PST
+
+**One loss really can cause two more.** In one history, changing the payment at birth 9 saved both meetings later lost at 12 and 15. None of the 629 alternatives at birth 8 saved either.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This round · [two successors](https://github.com/jscul/knotlab/blob/main/research/FIRST-USE-20261215-001/replay/check.md) | **Status:** Verified | The same rival works for both. A separate third loss has ten earlier shortcuts |
+| Local · [one fixed start](https://github.com/jscul/knotlab/blob/main/research/FIRST-USE-20261215-001/scale/pool.md) | Extinction in the enlarged class | Keep the earlier returns. When the new six pays first, add causes born after the double with at least two payments on their own descendants before that use. Their combined reach has finite mean |
+| Broader · [the faster cases](https://github.com/jscul/knotlab/blob/main/research/FIRST-USE-20261215-001/partner/price.md) | Open in combination | The first uses and their fresh openings alone die out even with short waits. They could still alternate with other causes |
+| Goals · [what one free history reveals](https://github.com/jscul/knotlab/blob/main/research/FIRST-USE-20261215-001/answers/many.md) | More than **0.30 bits per prepared choice** | Even after complete replacement, actual payments can reveal many earlier choices. Eventually all settings still possible give the same predictions in this family |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can a quick use keep both groups going? | 3/3 — Barrier | 3/3 — Ready | Count competition before either group pays → a repeated bound or an unpaid route | Selected |
+| 2 | Does every surviving explanation eventually agree? | 3/3 — Barrier | 3/3 — Ready | Follow the original inputs on a free history → a proof or a persistent difference with its price | Alongside |
+| 3 | How much can we learn without names? | 2/3 — Substantial | 2/3 — Testable | Hide the starting correspondence → a lower bound or an example lost to renaming | Open |
+
+**Corrections:** None to earlier results. The positive example falls outside the combined extinction proof.
+
+**Goals:** G5, G6, G17 and G18 advanced. Survival under unrestricted growth remains open.
+
+**Assumptions:** [A622](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a622--both-first-uses-and-the-information-in-one-free-history) records the two comparisons.
+
+**Scaffolds:** Uniform eligible name then uniform legal partner. We supplied the preparations, earlier replacements, fair prior and names to observe. Every later draw in the information test was free.

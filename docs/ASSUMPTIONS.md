@@ -685,6 +685,7 @@ evidence: results and their status come from the records each entry links.
 | [A627](#a627--what-must-be-unused-at-a-later-observation) | What must be unused at a later observation | scaffold | Assumed |
 | [A628](#a628--how-long-the-earlier-loss-can-wait) | How long the earlier loss can wait | scaffold | Assumed |
 | [A629](#a629--which-later-payments-count-as-another-opportunity) | Which later payments count as another opportunity | scaffold | Assumed |
+| [A630](#a630--what-a-later-payment-and-a-later-report-must-retain) | What a later payment and a later report must retain | scaffold | Assumed |
 
 ## Entries
 
@@ -11050,4 +11051,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The prepared returns, the failures of prices based only on size and the bounds on information in short observations. The nested starts and controlled matched alternatives are chosen. The estimates on information from one knot average all histories. Dummy places preserve the original drawing.
 - **Challenge.** Charge actual preparation once across all competing explanations. Ask which discoveries are separate restarts and vary the observation length or supply the earlier names.
 - **History.**
+  - 2026-12-15 · [How often must a continuing cause return to small parts?](../research/COUNT-DOUBLES-20261215-001/decision.md). Charging the physical preparation once across all eligible changes gives an explicit range of returns. The information bound survives every unobserved gap.
   - 2026-12-15 · [Can a gain within three payments pay for its own return?](../research/NEXT-THREE-20261215-001/decision.md). Counting a finite number of generations alone can overstate regeneration. The observation length needed for the known power of shared information is linear up to logarithmic factors.
+
+### A630 · What a later payment and a later report must retain
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Retain the A608 single legal alternative and A629 whole-family comparison, with uniform eligible first name then uniform legal partner. Charge each reached physical payment once across competing causes. For the first timing test allow three family payments per link. In a separate test sum the reciprocal partner counts across all family services. For information ask about occupancy of fixed size intervals, with no name matches back to the opening.
+- **Why.** One preparation can support several plausible explanations of the same payment. The interval questions can still be asked long after every earlier name has paid.
+- **Rests on it.** The range of return records, the accumulated cost and the information in later anonymous payments. A separate funding test chooses an opening at the type from birth 35, pays for the private work and varies which original names must remain. Its positive example for payments from different issues supplies a finite preparation. The information theorem and the necessary costs use unrestricted growth.
+- **Challenge.** Remove timing restrictions. Require a qualifying successor of a new loss when two different issues supply a payment. Change individual earlier losses in the same history and test whether a common future report distinguishes them.
+- **History.**
+  - 2026-12-15 · [How often must a continuing cause return to small parts?](../research/COUNT-DOUBLES-20261215-001/decision.md). A line with the three-payment wait must return repeatedly to parts of at most 26 names. Rich anonymous information outlasts every earlier name.

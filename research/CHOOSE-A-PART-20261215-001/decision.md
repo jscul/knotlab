@@ -32,3 +32,32 @@
 **Scaffolds:** Uniform eligible name then uniform legal partner. Only the controls use prescribed replays. The information proof uses a long free continuation and recognizes its own fresh names.
 
 **Basket:** The earlier small-group switching price in PRICE-THE-SWITCH-20261215-001#3 is a control for pricing several alternatives. The remaining earlier opening in KEEP-TRIPLES-20261215-001#3 is deferred. The new information question asks for growth after holding the present sizes fixed.
+
+## Final report as sent
+
+2026-12-15 05:09 PST
+
+**No fixed rule for following one part keeps a cause alive forever.** The observer can see any fixed number of later payments across the dividing family before choosing. Even with that advantage, the chance is zero. A line selected from the entire future of all parts remains open.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This round · [one continuing part](https://github.com/jscul/knotlab/blob/main/research/CHOOSE-A-PART-20261215-001/descend/forecast.md) | **Status:** Proved extinction | The observer may decide afterward which losses and rivals count along the chosen succession |
+| Local · [spending all six](https://github.com/jscul/knotlab/blob/main/research/CHOOSE-A-PART-20261215-001/replay/check.md) | An old effect can outlast them | Ten different outside names can support a replay. A later payment elsewhere can erase the effect |
+| Broader · [information without names](https://github.com/jscul/knotlab/blob/main/research/CHOOSE-A-PART-20261215-001/information/proof.md) | Proved growth | At birth count n, the part sizes and later payments share at least order n⁰·³ log n bits. The later observer gets no opening groups |
+| Goals · [beyond sizes](https://github.com/jscul/knotlab/blob/main/research/CHOOSE-A-PART-20261215-001/controls/extra.md) | Positive, growth open | Even at equal sizes the odds of reusing two fresh names differ. The lower bound for this extra information decreases with n |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | How many parts must stay under observation? | 3/3 — Barrier | 3/3 — Ready | Keep two alternatives and price simultaneous returns → a bound or a reduction for every path | Selected |
+| 2 | Does information beyond sizes grow? | 3/3 — Barrier | 2/3 — Testable | Count many fresh uses while holding sizes fixed → a stronger bound or an obstruction | Alongside |
+| 3 | How much can a variable wait buy? | 2/3 — Substantial | 2/3 — Testable | Wait separately for each child → a time bound or a counterexample | Open |
+
+**Corrections:** None to earlier results.
+
+**Goals:** G5, G6, G17 and G18 advanced. The difference between choosing one part and retaining several is now essential to the question.
+
+**Assumptions:** [A625](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a625--when-the-observer-must-choose-a-part) specifies the observer’s advance information.
+
+**Scaffolds:** Uniform eligible name then uniform legal partner. Only the controls use prescribed replays. The information proof uses a long free continuation and recognizes its own fresh names.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1027 current results** and 5 superseded ones, from 990 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1045 current results** and 5 superseded ones, from 991 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 588 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 606 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 990 epics with their closures
+- [Epics](#epics): all 991 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1679,6 +1679,60 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Two untouched returns have a strictly priced contribution** (`ONE-HIDDEN-SUM-20261214-001-D012`).
   The contribution to the expected number of reached fresh copies is approximately 2.99016 times ten to the power minus 13. It is only a lower bound, insufficient for the survival test.
   [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001V/ONE-HIDDEN-SUM-20261214-001V-P001_checks/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Exact decision for finite size and service allowances** (`PAY-THE-FAMILY-20261215-001-D001`).
+  Strict rational linear inequalities on accessible classes decide positive survival. There is a positive extinction word from every finite record.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001P/PAY-THE-FAMILY-20261215-001P-P001_retirement/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The same gap suffices after bounding sizes** (`PAY-THE-FAMILY-20261215-001-D002`).
+  Returning to small parts then waiting R whole-family services yields a finite-type test with finite mean counts. Almost surely on survival a size-bounded line exists at that same R.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001P/PAY-THE-FAMILY-20261215-001P-P001_retirement/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Three payments give a minimal bounded repeat** (`PAY-THE-FAMILY-20261215-001-D003`).
+  The full input relation and loss recur at acting size fourteen. The price for this class of returns within three whole-family services is 16/5577.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001P/PAY-THE-FAMILY-20261215-001P-P001_retirement/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One old name can end every earlier shortcut** (`PAY-THE-FAMILY-20261215-001-D004`).
+  Precisely 11 of 66 sibling payments preclude every earlier direct alternative. With further older work allowed a sufficient cutoff and a repeat together cost 131/195195.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001P/PAY-THE-FAMILY-20261215-001P-P001_retirement/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The entire older twelve can be spent before the second later loss** (`PAY-THE-FAMILY-20261215-001-D005`).
+  A sufficient event with complete spending and both genuine links has conditional price 1024/34853241347925.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001P/PAY-THE-FAMILY-20261215-001P-P001_retirement/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two and three fresh copies agree on every input word** (`PAY-THE-FAMILY-20261215-001-D006`).
+  All fifteen and 25 links pass respectively, including source and target watches. Every terminal fourteen has the same 5640 missing words under the specified mapping.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001P/PAY-THE-FAMILY-20261215-001P-P001_retirement/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A linear future carries additional information at the previous rate** (`PAY-THE-FAMILY-20261215-001-D007`).
+  With N present names at birth n, 18N later payments share at least c times n to the power 0.30406 bits with the present given all part sizes, for large n.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001S/PAY-THE-FAMILY-20261215-001S-P001_early/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Large groups are readable without starting labels** (`PAY-THE-FAMILY-20261215-001-D008`).
+  Tracking only later issues gives a collection within one real part. Weighted internal uses estimate a harmonic mean of its size to square-root error in probability.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001S/PAY-THE-FAMILY-20261215-001S-P001_early/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A local certificate also suffices** (`PAY-THE-FAMILY-20261215-001-D009`).
+  The same information rate follows from an independent route with horizon of order n to the power one plus eight times the information exponent.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001S/PAY-THE-FAMILY-20261215-001S-P001_early/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two services per link cannot sustain a line** (`PAY-THE-FAMILY-20261215-001-D010`).
+  Almost surely along any infinite line the number of local services through its jth loss minus twice j tends to infinity.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001C/PAY-THE-FAMILY-20261215-001C-P001_losses/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A gain at the first payment interval does not suffice** (`PAY-THE-FAMILY-20261215-001-D011`).
+  The expected count of fresh reached losses at two whole-family turns is at least 2688/2665. At this gap all endless lines die out almost surely.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001C/PAY-THE-FAMILY-20261215-001C-P001_losses/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Repeated rapid division would be necessary** (`PAY-THE-FAMILY-20261215-001-D012`).
+  Infinitely many divisions would have two separate daughters giving reached losses within the same R payments, almost surely on survival.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001C/PAY-THE-FAMILY-20261215-001C-P001_losses/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A fixed loss type can reproduce any finite number of copies** (`PAY-THE-FAMILY-20261215-001-D013`).
+  The order uses 28m minus 15 family services and returns m unused copies. The intermediate preparation depends on m and the maximum gap is the larger of m and three.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001C/PAY-THE-FAMILY-20261215-001C-P001_losses/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Preparing copies leaves many competitors** (`PAY-THE-FAMILY-20261215-001-D014`).
+  The prepared families receive exactly 42m divided by 68m minus 10 services in expectation, at most two thirds. Other continuations outside this collection remain open.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001C/PAY-THE-FAMILY-20261215-001C-P001_losses/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Unrestricted survival probabilities have effective additive approximations** (`PAY-THE-FAMILY-20261215-001-D015`).
+  An algorithm gives rational bounds within the requested error and finite allowances capturing that accuracy. No practical runtime or test for exact zero follows.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001V/PAY-THE-FAMILY-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Very short future observations can distinguish without retaining growing information** (`PAY-THE-FAMILY-20261215-001-D016`).
+  Two payments distinguish the example with a probability difference of 439/243600. For a horizon little-o of the square root of N over log N the shared information vanishes.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001V/PAY-THE-FAMILY-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Sibling competition changes eligibility for a link** (`PAY-THE-FAMILY-20261215-001-D017`).
+  No old meeting is lost in either short menu. Four extra services in a sibling move a legal link from gap ten to fourteen.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001V/PAY-THE-FAMILY-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Older alternatives can all fail while twenty-one remain legal** (`PAY-THE-FAMILY-20261215-001-D018`).
+  A single older payment leaves 21 legal comparisons and none save the later watch. On an equal-price control 16 do, and omission separately works on the adjacent links.
+  [proof P001](proofs/PAY-THE-FAMILY-20261215-001V/PAY-THE-FAMILY-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · The first crossing admits a finite allowance** (`PRICE-THE-SIX-20261215-001-D001`).
   The allowance is 300 in an induction with 200 for a mixed even six and 120 per original for a free entrance test. Private work before fixing and repeated crossings count.
   [proof P001](proofs/PRICE-THE-SIX-20261215-001P/PRICE-THE-SIX-20261215-001P-P001_first/proof.md), [epic closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md)
@@ -4213,6 +4267,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can enough waiting triples leave to keep the line going? (`KEEP-TRIPLES-20261215-001`) | [closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-TRIPLES-20261215-001/) |
 | 2026-12-15 | Must every surviving cause spread? (`MANY-VISITS-20261215-001`) | [closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/MANY-VISITS-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
+| 2026-12-15 | Can enough causes renew within a bounded part? (`PAY-THE-FAMILY-20261215-001`) | [closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PAY-THE-FAMILY-20261215-001/) |
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |
 | 2026-12-15 | Which changes of earlier preparation can actually continue? (`PRICE-THE-SWITCH-20261215-001`) | [closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SWITCH-20261215-001/) |
 | 2026-12-15 | Can the part left behind keep making new causes? (`REMAINING-PART-20261215-001`) | [closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/REMAINING-PART-20261215-001/) |

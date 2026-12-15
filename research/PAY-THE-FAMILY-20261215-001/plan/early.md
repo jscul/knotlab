@@ -1,0 +1,7 @@
+# Which information can be read sooner?
+
+Use [the previous information observation](../../MANY-VISITS-20261215-001/information/proof.md). A single freely grown history from the one eight-name knot. Uniform eligible first name then uniform legal partner. Given all opening permission-part sizes at rank n, compare the complete anonymous relation with only a later list of payments and their issues. No correspondence between opening and later names, only within the later list. Price competing mistaken matches, all failed observations and the cost of preparing each difference.
+
+The previous lower bound of order n raised to α/(2+α) used a sufficiently large constant times N to the fifth power later payments for N=8+4n available names. Seek the same rate with fewer, or a different proved diverging rate within a constant times N later births. Start with paying for complete recovery only on selected opening parts and account for all other apparent competitors. Challenge recovery by testing what remains ambiguous even with the actual whole future. Also test direct evidence in later paid components if helpful. Conditioning used in a proof must not require the observer to know extra matching or settings. Separate what the two reports share, how to extract it, and any one marked issue carrying it.
+
+Stop on a shorter proved bound, genuine obstacle or counterexample for the method. Check timing and conditioning independently. No claim that any later payments are chosen for growth.

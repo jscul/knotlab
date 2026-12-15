@@ -673,6 +673,7 @@ evidence: results and their status come from the records each entry links.
 | [A615](#a615--testing-consecutive-causes-and-whole-predictions) | Testing consecutive causes and whole predictions | scaffold | Assumed |
 | [A616](#a616--asking-what-one-earlier-change-could-still-save) | Asking what one earlier change could still save | scaffold | Assumed |
 | [A617](#a617--counting-all-effects-of-a-fixed-cause) | Counting all effects of a fixed cause | scaffold | Assumed |
+| [A618](#a618--following-every-change-of-cause) | Following every change of cause | scaffold | Assumed |
 
 ## Entries
 
@@ -10894,4 +10895,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The finite mean and late-effect bounds use a uniform eligible first name followed by a uniform legal partner. The amount hidden depends on the questions asked. A list of identifying ranks retains more than a count.
 - **Challenge.** Change the weighting, require one rival specified before observing the later payments, withhold the original birth without its issue, give part of the earlier order or restrict to causes before a much earlier rank.
 - **History.**
+  - 2026-12-15 · [How far an earlier cause can reach](../research/OLDER-CAUSES-20261215-001/decision.md). Even changing cause at every link, all sources through m together reach a vanishing fraction at n if m is of smaller order. One guarded release can occur many times in a prepared start, but requiring full use of the first six greatly reduces this supply.
   - 2026-12-15 · [What a single cause can do](../research/PRICE-THE-SIX-20261215-001/decision.md). A fixed source has a finite mean number of direct effects. From one knot the binary comparison answers across all earlier losses conceal linearly many bits even given all actual future payments.
+
+### A618 · Following every change of cause
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep A608 and A617, the eight-name law, a uniform eligible first name then a uniform legal partner. Reach a later payment if some succession of genuine single-change effects reaches it. Test one rival per link, on the same physical history with the same other pairs and order. Different targets may have different earlier alternatives. Count the target once. Compare all sources through a chosen earlier rank with a single source.
+- **Why.** A particular comparison expires. Its consequence might have acquired the power to change what comes afterward.
+- **Rests on it.** Read the record since the most recent payment of two names left after four single uses of a six. Keep all later work in the family for this test, using relative ranks. Compare the amount of information in the full record, particular counts and absolute birth ranks. For the price test choose large ordinary parts and prepared pairs whose next use can constrain the sum on six other names. Test full spending separately from keeping a six intact. These preparations do not steer later draws.
+- **Challenge.** Fix one alternative in advance for every target, require the same old watch saved at each source as well, or require every link to retire its whole issue before the next loss. Vary the history cutoff, count only fresh independent returns, shorten the stored record or change the weighting.
+- **History.**
+  - 2026-12-15 · [How far an earlier cause can reach](../research/OLDER-CAUSES-20261215-001/decision.md). The combined reach of early causes thins even with arbitrary changes. In one supplied family a growing number of direct effects drops below one in mean on requiring prior full use. Neither conclusion proves extinction.

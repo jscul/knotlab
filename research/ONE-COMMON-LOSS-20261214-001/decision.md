@@ -54,3 +54,34 @@ Take a separate mixed even six. Pay two disjoint pairs and then cross the groups
 **Scaffolds:** The drawing, legal rival, inspected succession and calibrated observer. Only the separate message and transfer examples prescribe payments.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 deferred. Neither asks whether one loss can cause indefinitely many further losses.
+
+## Final report as sent
+
+2026-12-14 22:31 PST
+
+**One free history contains linked runs of every finite length.** At each step, changing one payment to an equally priced rival saves the next watched meeting after all six outputs are spent. The same change affects [the odds of one later event](https://github.com/jscul/knotlab/blob/main/research/ONE-COMMON-LOSS-20261214-001/renewal/odds.md) arbitrarily far ahead. Those odds shrink toward zero.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This round · [linked use](https://github.com/jscul/knotlab/blob/main/research/ONE-COMMON-LOSS-20261214-001/renewal/chains.md) | **Status:** Successful · reviewed | Only the preceding actual loss can save the next watch. Another loss-free choice at that moment still gives the next loss |
+| Local direction · [one common test](https://github.com/jscul/knotlab/blob/main/research/ONE-COMMON-LOSS-20261214-001/reverse/criterion.md) | Continue | It covers ordinary parts and several additional restrictions |
+| Broader · endless causation | Open | Each fixed start dies on the growing succession. A line could revisit small parts |
+| Goals · [information](https://github.com/jscul/knotlab/blob/main/research/ONE-COMMON-LOSS-20261214-001/unmarked/read.md) | Capability gained | Relative chances alone give arbitrarily many stable independent readings without marks |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can any surviving loss evade the common test? | 3/3 — Barrier | 3/3 — Ready | Follow the parity forced at a division → a transfer in both directions or the first exception | Selected |
+| 2 | How many separate choices change the same later odds? | 3/3 — Barrier | 3/3 — Ready | Price new independent sixes across the whole history → unbounded distinguishable effects or a bound | Alongside |
+| 3 | Does any way of avoiding the loss still give the next one? | 2/3 — Substantial | 3/3 — Ready | Change the other payer at a division → a loss that is necessary or a general bypass | Deferred |
+
+**Corrections:** None to earlier claims.
+
+**Goals:** G5, G6, G17 and G18 advanced. B465 closes with a partial reduction.
+
+**Assumptions:** [A614](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a614--following-actual-losses-and-reading-relative-chances) records the tests.
+
+**Scaffolds:** Uniform eligible name then uniform legal partner. We choose comparisons and calibrate the reader. No choice steers the free history.
+
+The scoped checks passed. An unrelated working edit still fails a policy check that passes on the committed files.

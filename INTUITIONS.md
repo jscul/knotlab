@@ -17,7 +17,7 @@ interpretation, not a result, and it is under test. Lesson 2.4 states it in
 the guide's words, once the knot it speaks of has been defined, and shows how
 the later lessons on distance and dimension hang from it.
 
-The page is written as a textbook, to be read in order. Its thirteen chapters are
+The page is written as a textbook, to be read in order. Its fourteen chapters are
 divided into lessons, and each lesson builds on the ones before it. Each
 chapter opens with a lesson numbered 0, its introduction: an index of the
 chapter's lessons, a line or two on each, and under it the chapter's
@@ -153,6 +153,11 @@ PYTHONPATH=tools python3 -m knotlab demo
   - [13.3 Reading one distinction as the answer](#133-reading-one-distinction-as-the-answer)
   - [13.4 Is this logic itself?](#134-is-this-logic-itself)
   - [13.5 What the pairs remember](#135-what-the-pairs-remember)
+- [Chapter 14. What can growth discover about itself?](#chapter-14-what-can-growth-discover-about-itself)
+  - [14.0 Introduction](#140-introduction)
+  - [14.1 When two changes work separately](#141-when-two-changes-work-separately)
+  - [14.2 Which meeting leaves another possible?](#142-which-meeting-leaves-another-possible)
+  - [14.3 What would count as discovery?](#143-what-would-count-as-discovery)
 - [Glossary](#glossary)
 
 ## Chapter 1. Bits and rules
@@ -6929,6 +6934,170 @@ those with an odd number. Every pair gives the same two fractions in both
 cases, zero and one half, yet the two lists are disjoint. Even where the
 fractions recover the whole present, they leave open which past occurred
 and which permitted birth will happen next.
+
+## Chapter 14. What can growth discover about itself?
+
+### 14.0 Introduction
+
+**The lessons.**
+
+- [14.1 When two changes work separately](#141-when-two-changes-work-separately) tries two changes on the same missing word. Together they can make the word possible.
+- [14.2 Which meeting leaves another possible?](#142-which-meeting-leaves-another-possible) lets you choose between meetings that look alike by both tests. One choice ends growth.
+- [14.3 What would count as discovery?](#143-what-would-count-as-discovery) asks what growth would have to do for itself, from making a distinction to using it again after its first carriers are gone.
+
+**The intuition.** Perhaps the ability to distinguish possibilities is itself
+something that can emerge. In the last chapter we asked what *we* could tell
+by looking at the pattern. Suppose we walk away. What could the next knot
+do with the same information?
+
+### 14.1 When two changes work separately
+
+**Put the counts away.** In [lesson 13.5](#135-what-the-pairs-remember) we
+counted how often exchanging two letters rescued a missing word. Imagine
+losing every count. We are allowed to ask questions with just two answers,
+yes and no. How much can we get back?
+
+**Two questions.** To reverse a pair, change each of its two letters,
+`0` to `1` or `1` to `0`. Even `00` changes, to `11`. Exchanging
+the letters of `00` would have left them alone.
+
+1. For one pair, is there a missing word that stays missing when we reverse the pair?
+2. For two different pairs, is there **one missing word** that stays missing under either reversal alone, but becomes possible when we do both?
+
+If the pairs share a name, doing both changes its letter twice. For the
+second question, trying the first change on one word and the second on
+another tells us too little. We need them to work separately on the same word.
+
+**Try one word.** Return to the two sixes of lesson 13.5. A word is missing
+when both sixes contain both letters and one has an even number of ones
+while the other has an odd number. Try reversing names 1 and 7, then try
+2 and 8, each time starting afresh.
+
+| Change | Word | What the two sixes require |
+| --- | --- | --- |
+| Neither | `110000 001110` | Missing. One needs the two forgotten letters to differ, the other needs them alike. |
+| 1 and 7 | `010000 101110` | Missing. The requirements have traded places. |
+| 2 and 8 | `100000 011110` | Missing for the same reason. |
+| Both pairs | `000000 111110` | Possible. The forgotten letters can be `00`. |
+
+In the last row, the first knot can have all zeros and the second has
+five ones. This one word settles the second question for these two pairs.
+How many words would you have to rule out to be sure the answer was no?
+
+**What we get back.** Ask the first question for every pair and the second
+for every two pairs, keeping the names straight throughout. For the growth
+law of lesson 13.5, at every finite stage the answers determine the whole
+list of missing words. From that list we can get back the counts. For
+instance, exchanging 1 and 7 rescues 60 of the 1,920 missing words.
+
+The [proof for a family of rules](research/BEYOND-EIGHT-20261215-001/inverse.md)
+even lets the knots have different even numbers of names. Each allows
+either the words with an even number of ones, or those with an odd number
+plus the two words with all letters alike. The proof has conditions on
+how the knots share names and requires at least one missing word. We have
+traded counting for many questions about whole words. Who asks them?
+
+### 14.2 Which meeting leaves another possible?
+
+**Change the rule.** Keep the manner of growing. Start with one knot on
+eight names. At each birth use two available names and six fresh ones.
+Forget the two used letters, allowing a word if some setting of those two
+letters works on both sides. Keep the birth only if what remains passes
+the [knot test](#chapter-2-the-knot-test). This time, every eight-name knot
+forbids exactly the words with **0, 2, 6 or 8 ones**.
+
+**Hide the two sixes.** After one birth, make a missing word as follows.
+Give the first six one letter throughout. Give the second six either
+letter throughout. Then reverse just one of the twelve letters. For
+example, `100000 111111` has its exception at name 1. The four choices
+of the two starting letters and twelve places for the exception give all
+48 missing words.
+
+Reversing a pair can move the exception from one name to another. Every
+pair can do that. Two different pairs can each move the very same
+exception only if they share its name. When we do both, the shared letter
+changes twice and the two other letters change once each. We have three
+exceptions. The word is possible. So the answers tell us which pairs share
+a name. They tell us nothing about which six a name belonged to.
+
+**Choose a meeting.** All 66 pairs may meet. Pick one. Its two names are
+spent, six arrive and sixteen are now available. How many pairs may meet
+next?
+
+| Your choice | Choices of that kind | Missing words afterwards | Pairs that may meet next |
+| --- | ---: | ---: | ---: |
+| Two from the same six | 30 | 8 | 0 |
+| One from each six | 36 | 28 | 15 |
+
+**Why growth stops.** In the first case, the four names left from one
+six, the other six and the fresh six must each be all alike within their
+group for a word to be missing. No reversal of just two letters can keep
+that true. In the second case, an exception can still move among the
+fresh six. Any two of those six can meet.
+
+The [calculation](research/BEYOND-EIGHT-20261215-001/limits.md) and the
+[rule for testing a meeting](research/BEYOND-EIGHT-20261215-001/forecast.md)
+give both rows. The same two questions that recovered everything in the
+last lesson now miss a difference between stopping and going on. We chose
+the pair. What would it take for growth to make use of that difference?
+
+### 14.3 What would count as discovery?
+
+**The question.** Can the distinction between what is possible and
+impossible give rise to a system that progressively discovers, preserves
+and transforms its own possibilities?
+
+Start with one knot. Keep one law throughout. Can the relationships that
+grow develop their own means of distinguishing, remembering and acting
+upon the possibilities they create? Here “discover” has a test we can
+try. Something growth makes must tell two cases apart, and what can
+happen next must depend on it. We can ask this without assuming anyone
+is aware of the difference.
+
+**Recognition.** Growth makes a distinction that reveals a relationship
+among other distinctions. Try hiding the names we used to tell the two
+sixes apart. Can we point to a distinction growth made whose two answers
+still tell us which case holds? Our success at reconstructing the sixes
+in a calculation leaves this open.
+
+**Use.** That distinction determines whether a subsequent birth is
+possible. Keep the two names for that birth available in both histories.
+Give the earlier choice a legal alternative. Does changing the answer
+change whether those same two names may meet? If one of them has simply
+been spent, we have lost the chance to ask.
+
+**Memory.** Its effect survives the replacement of everything that
+originally carried it. Spend the last of those names and ask the same
+question of what comes next in both histories. In [one calculation](research/RELATION-GROWTH-20261215-001/first.md),
+with the first name drawn uniformly and then its partner drawn uniformly
+from those allowed, an earlier choice still changes the chance of a later
+meeting after replacement. One detectable difference leaves open how
+much more can be remembered.
+
+**Combination.** Two independently established relationships produce a
+new distinction that requires both. Try changing each in turn while
+keeping the other fixed. If either change can make a difference, ask
+how those two came to meet. In [one construction](research/COMBINE-CHOICES-20261212-001/decision.md)
+we supplied a preference that brought the choices together. What could
+growth itself supply in its place?
+
+**Recursion.** The result of one combination helps bring about the next.
+Could that continue indefinitely, with increasingly rich relationships,
+without a supplied schedule, external calculation or prepared sequence
+of inputs? A way to repeat one answer forever would settle the question
+of duration alone. A different start for every length would still leave us
+looking for one beginning from which the process can keep going.
+
+**Try the five tests.** A reader can look at two histories and tell them
+apart even when nothing that happens later depends on the difference.
+For each example, ask what has already been given to the reader. What
+would have to be present in the growing pattern for the next step to
+depend on it?
+
+**What remains open.** These are five questions. We do not yet have one
+history that answers all five. A first goal is quite small. Find a
+distinction made in the course of growth, and a later pair whose
+permission to meet turns on the answer that distinction carries.
 
 ## Glossary
 

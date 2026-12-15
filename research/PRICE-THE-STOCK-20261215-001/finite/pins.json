@@ -1,0 +1,7481 @@
+{
+  "fixed": {
+    "triple_double": {
+      "seed": null,
+      "transitions": {
+        "('same holder', 0, -1, '-1/4')": 1,
+        "('cross holder', 0, -1, '-1/4')": 4,
+        "('cross holder', 0, -2, '-5/4')": 1,
+        "('same holder', 0, 0, '0')": 2,
+        "('same holder', 0, 3, '3/2')": 1,
+        "('cross holder', 0, 0, '0')": 2
+      },
+      "max_two_live_ports_stock": 0,
+      "max_historical_arity_stock": 6,
+      "max_historical_count": 1,
+      "max_historical_mark_weight": "9/4",
+      "minimum_two_port_hit_slack": null,
+      "minimum_historical_hit_slack": 1,
+      "examples": {
+        "initial_eight": {
+          "rank": 0,
+          "holder": 0,
+          "detail": {
+            "loose": 8,
+            "live_incidence": 0,
+            "arity": 8,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 126
+          },
+          "pin_count_and_values": {}
+        },
+        "one_pin": {
+          "rank": 5,
+          "holder": 0,
+          "detail": {
+            "loose": 2,
+            "live_incidence": 0,
+            "arity": 2,
+            "owner": 1,
+            "nonaffine": false,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 0,
+            "supported": 2
+          },
+          "pin_count_and_values": {
+            "1": 2
+          }
+        },
+        "old_double_now_ordinary": {
+          "rank": 7,
+          "holder": 6,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 1,
+            "arity": 5,
+            "owner": 2,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 14
+          },
+          "pin_count_and_values": {
+            "1": 3,
+            "0": 1
+          }
+        },
+        "one_loose_one_live_incidence": {
+          "rank": 11,
+          "holder": 7,
+          "detail": {
+            "loose": 1,
+            "live_incidence": 1,
+            "arity": 2,
+            "owner": 3,
+            "nonaffine": false,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 0,
+            "supported": 2
+          },
+          "pin_count_and_values": {
+            "1": 4,
+            "0": 2
+          }
+        },
+        "ordinary_triple_after_double": {
+          "rank": 11,
+          "holder": 7,
+          "detail": {
+            "loose": 1,
+            "live_incidence": 1,
+            "arity": 2,
+            "owner": 3,
+            "nonaffine": false,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 0,
+            "supported": 2
+          },
+          "pin_count_and_values": {
+            "1": 4,
+            "0": 2
+          }
+        }
+      },
+      "tape": [
+        {
+          "rank": 1,
+          "pair": [
+            1,
+            2
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 1,
+          "historical_mark_weight": "2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            12
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 2,
+          "pair": [
+            3,
+            9
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 1,
+          "historical_mark_weight": "7/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            16
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 3,
+          "pair": [
+            4,
+            10
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            20
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 4,
+          "pair": [
+            5,
+            11
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 5,
+          "pair": [
+            6,
+            12
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            24
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 6,
+          "pair": [
+            7,
+            8
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            6,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 7,
+          "pair": [
+            39,
+            40
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            10,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 8,
+          "pair": [
+            41,
+            45
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            14,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 9,
+          "pair": [
+            46,
+            51
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            18,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 10,
+          "pair": [
+            47,
+            52
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            22,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 11,
+          "pair": [
+            48,
+            49
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 6,
+          "physical_parts": [
+            2,
+            6,
+            20,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        }
+      ]
+    },
+    "first_double_of_ordinary_six": {
+      "seed": null,
+      "transitions": {
+        "('same holder', 0, -1, '-1/4')": 1,
+        "('cross holder', 0, -1, '-1/4')": 4,
+        "('cross holder', 0, -2, '-5/4')": 1,
+        "('same holder', 0, 0, '0')": 1,
+        "('same holder', 0, 3, '3/2')": 1,
+        "('cross holder', 0, 0, '0')": 2,
+        "('same holder', 4, 4, '7/4')": 1
+      },
+      "max_two_live_ports_stock": 4,
+      "max_historical_arity_stock": 6,
+      "max_historical_count": 2,
+      "max_historical_mark_weight": "3",
+      "minimum_two_port_hit_slack": 6,
+      "minimum_historical_hit_slack": 1,
+      "examples": {
+        "initial_eight": {
+          "rank": 0,
+          "holder": 0,
+          "detail": {
+            "loose": 8,
+            "live_incidence": 0,
+            "arity": 8,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 126
+          },
+          "pin_count_and_values": {}
+        },
+        "one_pin": {
+          "rank": 5,
+          "holder": 0,
+          "detail": {
+            "loose": 2,
+            "live_incidence": 0,
+            "arity": 2,
+            "owner": 1,
+            "nonaffine": false,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 0,
+            "supported": 2
+          },
+          "pin_count_and_values": {
+            "1": 2
+          }
+        },
+        "old_double_now_ordinary": {
+          "rank": 7,
+          "holder": 6,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 1,
+            "arity": 5,
+            "owner": 2,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 14
+          },
+          "pin_count_and_values": {
+            "1": 3,
+            "0": 1
+          }
+        },
+        "same_holder_positive": {
+          "rank": 11,
+          "holder": 10,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 2,
+            "arity": 6,
+            "owner": 2,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 4,
+            "marked": 1,
+            "supported": 30
+          },
+          "pin_count_and_values": {
+            "1": 3,
+            "0": 1
+          }
+        }
+      },
+      "tape": [
+        {
+          "rank": 1,
+          "pair": [
+            1,
+            2
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 1,
+          "historical_mark_weight": "2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            12
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 2,
+          "pair": [
+            3,
+            9
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 1,
+          "historical_mark_weight": "7/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            16
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 3,
+          "pair": [
+            4,
+            10
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            20
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 4,
+          "pair": [
+            5,
+            11
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 5,
+          "pair": [
+            6,
+            12
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            24
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 6,
+          "pair": [
+            7,
+            8
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            6,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 7,
+          "pair": [
+            39,
+            40
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            10,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 8,
+          "pair": [
+            41,
+            45
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            14,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 9,
+          "pair": [
+            46,
+            51
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            18,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 10,
+          "pair": [
+            47,
+            52
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            22,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 11,
+          "pair": [
+            63,
+            64
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            26
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        }
+      ]
+    },
+    "zero_loose_holder": {
+      "seed": null,
+      "transitions": {
+        "('same holder', 0, -1, '-1/4')": 1,
+        "('cross holder', 0, -1, '-1/4')": 3,
+        "('cross holder', 0, -2, '-5/4')": 1,
+        "('same holder', 0, 0, '0')": 1,
+        "('same holder', 0, 3, '3/2')": 1,
+        "('same holder', 2, -1, '-1/4')": 1,
+        "('same holder', -1, -1, '-1/4')": 1,
+        "('cross holder', -1, -1, '-1')": 1
+      },
+      "max_two_live_ports_stock": 2,
+      "max_historical_arity_stock": 6,
+      "max_historical_count": 1,
+      "max_historical_mark_weight": "9/4",
+      "minimum_two_port_hit_slack": 6,
+      "minimum_historical_hit_slack": 1,
+      "examples": {
+        "initial_eight": {
+          "rank": 0,
+          "holder": 0,
+          "detail": {
+            "loose": 8,
+            "live_incidence": 0,
+            "arity": 8,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 126
+          },
+          "pin_count_and_values": {}
+        },
+        "one_pin": {
+          "rank": 5,
+          "holder": 0,
+          "detail": {
+            "loose": 2,
+            "live_incidence": 0,
+            "arity": 2,
+            "owner": 1,
+            "nonaffine": false,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 0,
+            "supported": 2
+          },
+          "pin_count_and_values": {
+            "1": 2
+          }
+        },
+        "old_double_now_ordinary": {
+          "rank": 7,
+          "holder": 6,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 1,
+            "arity": 5,
+            "owner": 2,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 14
+          },
+          "pin_count_and_values": {
+            "1": 3,
+            "0": 1
+          }
+        },
+        "same_holder_positive": {
+          "rank": 8,
+          "holder": 6,
+          "detail": {
+            "loose": 2,
+            "live_incidence": 2,
+            "arity": 4,
+            "owner": 2,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 2,
+            "marked": 1,
+            "supported": 6
+          },
+          "pin_count_and_values": {
+            "1": 3,
+            "0": 1
+          }
+        },
+        "zero_loose_arity_three": {
+          "rank": 9,
+          "holder": 6,
+          "detail": {
+            "loose": 0,
+            "live_incidence": 3,
+            "arity": 3,
+            "owner": 2,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 1,
+            "marked": 1,
+            "supported": 3
+          },
+          "pin_count_and_values": {
+            "1": 3,
+            "0": 1
+          }
+        },
+        "exception_spent": {
+          "rank": 9,
+          "holder": 6,
+          "detail": {
+            "loose": 0,
+            "live_incidence": 3,
+            "arity": 3,
+            "owner": 2,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 1,
+            "marked": 1,
+            "supported": 3
+          },
+          "pin_count_and_values": {
+            "1": 3,
+            "0": 1
+          }
+        }
+      },
+      "tape": [
+        {
+          "rank": 1,
+          "pair": [
+            1,
+            2
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 1,
+          "historical_mark_weight": "2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            12
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 2,
+          "pair": [
+            3,
+            9
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 1,
+          "historical_mark_weight": "7/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            16
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 3,
+          "pair": [
+            4,
+            10
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            20
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 4,
+          "pair": [
+            5,
+            11
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 5,
+          "pair": [
+            6,
+            12
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            24
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 6,
+          "pair": [
+            7,
+            8
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            6,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 7,
+          "pair": [
+            39,
+            40
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            10,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 8,
+          "pair": [
+            41,
+            42
+          ],
+          "two_live_ports_stock": 2,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            14,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 9,
+          "pair": [
+            43,
+            44
+          ],
+          "two_live_ports_stock": 1,
+          "historical_arity_stock": 1,
+          "historical_count": 1,
+          "historical_mark_weight": "1",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            18,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 10,
+          "pair": [
+            45,
+            51
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            6,
+            16,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        }
+      ]
+    },
+    "four_guard_batches_chain": {
+      "seed": null,
+      "transitions": {
+        "('same holder', 0, -1, '-1/4')": 1,
+        "('cross holder', 0, -1, '-1/4')": 4,
+        "('cross holder', 0, -2, '-5/4')": 2,
+        "('same holder', 0, 0, '0')": 1,
+        "('same holder', 0, 3, '3/2')": 1,
+        "('cross holder', 0, 0, '0')": 10,
+        "('same holder', 2, 2, '5/4')": 8,
+        "('cross holder', -4, -4, '-5/2')": 4
+      },
+      "max_two_live_ports_stock": 16,
+      "max_historical_arity_stock": 18,
+      "max_historical_count": 9,
+      "max_historical_mark_weight": "45/4",
+      "minimum_two_port_hit_slack": 6,
+      "minimum_historical_hit_slack": 1,
+      "examples": {
+        "initial_eight": {
+          "rank": 0,
+          "holder": 0,
+          "detail": {
+            "loose": 8,
+            "live_incidence": 0,
+            "arity": 8,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 126
+          },
+          "pin_count_and_values": {}
+        },
+        "one_pin": {
+          "rank": 5,
+          "holder": 0,
+          "detail": {
+            "loose": 2,
+            "live_incidence": 0,
+            "arity": 2,
+            "owner": 1,
+            "nonaffine": false,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 0,
+            "supported": 2
+          },
+          "pin_count_and_values": {
+            "1": 2
+          }
+        },
+        "old_double_now_ordinary": {
+          "rank": 7,
+          "holder": 6,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 1,
+            "arity": 5,
+            "owner": 2,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 14
+          },
+          "pin_count_and_values": {
+            "1": 3,
+            "0": 1
+          }
+        },
+        "same_holder_positive": {
+          "rank": 13,
+          "holder": 9,
+          "detail": {
+            "loose": 2,
+            "live_incidence": 2,
+            "arity": 4,
+            "owner": 2,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 2,
+            "marked": 1,
+            "supported": 6
+          },
+          "pin_count_and_values": {
+            "1": 3,
+            "0": 1
+          }
+        },
+        "one_loose_one_live_incidence": {
+          "rank": 28,
+          "holder": 9,
+          "detail": {
+            "loose": 1,
+            "live_incidence": 1,
+            "arity": 2,
+            "owner": 5,
+            "nonaffine": false,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 0,
+            "supported": 2
+          },
+          "pin_count_and_values": {
+            "1": 6,
+            "0": 3
+          }
+        },
+        "exception_spent": {
+          "rank": 28,
+          "holder": 9,
+          "detail": {
+            "loose": 1,
+            "live_incidence": 1,
+            "arity": 2,
+            "owner": 5,
+            "nonaffine": false,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 0,
+            "supported": 2
+          },
+          "pin_count_and_values": {
+            "1": 6,
+            "0": 3
+          }
+        }
+      },
+      "tape": [
+        {
+          "rank": 1,
+          "pair": [
+            1,
+            2
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 1,
+          "historical_mark_weight": "2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            12
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 2,
+          "pair": [
+            3,
+            9
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 1,
+          "historical_mark_weight": "7/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            16
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 3,
+          "pair": [
+            4,
+            10
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            20
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 4,
+          "pair": [
+            5,
+            11
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 5,
+          "pair": [
+            6,
+            12
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            24
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 6,
+          "pair": [
+            7,
+            8
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            6,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 7,
+          "pair": [
+            39,
+            40
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            10,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 8,
+          "pair": [
+            41,
+            45
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            14,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 9,
+          "pair": [
+            46,
+            51
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            18,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 10,
+          "pair": [
+            47,
+            52
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            22,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 11,
+          "pair": [
+            57,
+            63
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            26
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 12,
+          "pair": [
+            58,
+            64
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            30
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 13,
+          "pair": [
+            59,
+            60
+          ],
+          "two_live_ports_stock": 2,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            34
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 14,
+          "pair": [
+            65,
+            66
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 6,
+          "historical_count": 3,
+          "historical_mark_weight": "15/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            38
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 15,
+          "pair": [
+            69,
+            75
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 6,
+          "historical_count": 3,
+          "historical_mark_weight": "15/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            42
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 16,
+          "pair": [
+            70,
+            76
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 6,
+          "historical_count": 3,
+          "historical_mark_weight": "15/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            46
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 17,
+          "pair": [
+            71,
+            72
+          ],
+          "two_live_ports_stock": 6,
+          "historical_arity_stock": 8,
+          "historical_count": 4,
+          "historical_mark_weight": "5",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            50
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 18,
+          "pair": [
+            77,
+            78
+          ],
+          "two_live_ports_stock": 8,
+          "historical_arity_stock": 10,
+          "historical_count": 5,
+          "historical_mark_weight": "25/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            54
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 19,
+          "pair": [
+            93,
+            99
+          ],
+          "two_live_ports_stock": 8,
+          "historical_arity_stock": 10,
+          "historical_count": 5,
+          "historical_mark_weight": "25/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            58
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 20,
+          "pair": [
+            94,
+            100
+          ],
+          "two_live_ports_stock": 8,
+          "historical_arity_stock": 10,
+          "historical_count": 5,
+          "historical_mark_weight": "25/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            62
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 21,
+          "pair": [
+            95,
+            96
+          ],
+          "two_live_ports_stock": 10,
+          "historical_arity_stock": 12,
+          "historical_count": 6,
+          "historical_mark_weight": "15/2",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            66
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 22,
+          "pair": [
+            101,
+            102
+          ],
+          "two_live_ports_stock": 12,
+          "historical_arity_stock": 14,
+          "historical_count": 7,
+          "historical_mark_weight": "35/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            70
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 23,
+          "pair": [
+            117,
+            123
+          ],
+          "two_live_ports_stock": 12,
+          "historical_arity_stock": 14,
+          "historical_count": 7,
+          "historical_mark_weight": "35/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            74
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 24,
+          "pair": [
+            118,
+            124
+          ],
+          "two_live_ports_stock": 12,
+          "historical_arity_stock": 14,
+          "historical_count": 7,
+          "historical_mark_weight": "35/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            78
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 25,
+          "pair": [
+            119,
+            120
+          ],
+          "two_live_ports_stock": 14,
+          "historical_arity_stock": 16,
+          "historical_count": 8,
+          "historical_mark_weight": "10",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            82
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 26,
+          "pair": [
+            125,
+            126
+          ],
+          "two_live_ports_stock": 16,
+          "historical_arity_stock": 18,
+          "historical_count": 9,
+          "historical_mark_weight": "45/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            86
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 27,
+          "pair": [
+            42,
+            141
+          ],
+          "two_live_ports_stock": 16,
+          "historical_arity_stock": 16,
+          "historical_count": 8,
+          "historical_mark_weight": "10",
+          "pinned_incidences": 5,
+          "physical_parts": [
+            2,
+            2,
+            24,
+            88
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 28,
+          "pair": [
+            61,
+            67
+          ],
+          "two_live_ports_stock": 12,
+          "historical_arity_stock": 12,
+          "historical_count": 6,
+          "historical_mark_weight": "15/2",
+          "pinned_incidences": 9,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            24,
+            80
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 29,
+          "pair": [
+            73,
+            79
+          ],
+          "two_live_ports_stock": 8,
+          "historical_arity_stock": 8,
+          "historical_count": 4,
+          "historical_mark_weight": "5",
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            6,
+            6,
+            24,
+            72
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 30,
+          "pair": [
+            97,
+            103
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 17,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            24,
+            64
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 31,
+          "pair": [
+            121,
+            127
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 21,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            24,
+            56
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        }
+      ]
+    },
+    "four_guard_batches_release": {
+      "seed": null,
+      "transitions": {
+        "('same holder', 0, -1, '-1/4')": 1,
+        "('cross holder', 0, -1, '-1/4')": 4,
+        "('cross holder', 0, -2, '-5/4')": 1,
+        "('same holder', 0, 0, '0')": 1,
+        "('same holder', 0, 3, '3/2')": 1,
+        "('cross holder', 0, 0, '0')": 10,
+        "('same holder', 2, 2, '5/4')": 8,
+        "('cross holder', -2, -2, '-5/4')": 8
+      },
+      "max_two_live_ports_stock": 16,
+      "max_historical_arity_stock": 18,
+      "max_historical_count": 9,
+      "max_historical_mark_weight": "45/4",
+      "minimum_two_port_hit_slack": 6,
+      "minimum_historical_hit_slack": 1,
+      "examples": {
+        "initial_eight": {
+          "rank": 0,
+          "holder": 0,
+          "detail": {
+            "loose": 8,
+            "live_incidence": 0,
+            "arity": 8,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 126
+          },
+          "pin_count_and_values": {}
+        },
+        "one_pin": {
+          "rank": 5,
+          "holder": 0,
+          "detail": {
+            "loose": 2,
+            "live_incidence": 0,
+            "arity": 2,
+            "owner": 1,
+            "nonaffine": false,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 0,
+            "supported": 2
+          },
+          "pin_count_and_values": {
+            "1": 2
+          }
+        },
+        "old_double_now_ordinary": {
+          "rank": 7,
+          "holder": 6,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 1,
+            "arity": 5,
+            "owner": 2,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 14
+          },
+          "pin_count_and_values": {
+            "1": 3,
+            "0": 1
+          }
+        },
+        "same_holder_positive": {
+          "rank": 13,
+          "holder": 9,
+          "detail": {
+            "loose": 2,
+            "live_incidence": 2,
+            "arity": 4,
+            "owner": 2,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 2,
+            "marked": 1,
+            "supported": 6
+          },
+          "pin_count_and_values": {
+            "1": 3,
+            "0": 1
+          }
+        },
+        "one_loose_one_live_incidence": {
+          "rank": 27,
+          "holder": 9,
+          "detail": {
+            "loose": 1,
+            "live_incidence": 1,
+            "arity": 2,
+            "owner": 3,
+            "nonaffine": false,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 0,
+            "supported": 2
+          },
+          "pin_count_and_values": {
+            "1": 4,
+            "0": 2
+          }
+        },
+        "exception_spent": {
+          "rank": 27,
+          "holder": 9,
+          "detail": {
+            "loose": 1,
+            "live_incidence": 1,
+            "arity": 2,
+            "owner": 3,
+            "nonaffine": false,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 0,
+            "supported": 2
+          },
+          "pin_count_and_values": {
+            "1": 4,
+            "0": 2
+          }
+        }
+      },
+      "tape": [
+        {
+          "rank": 1,
+          "pair": [
+            1,
+            2
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 1,
+          "historical_mark_weight": "2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            12
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 2,
+          "pair": [
+            3,
+            9
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 1,
+          "historical_mark_weight": "7/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            16
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 3,
+          "pair": [
+            4,
+            10
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            20
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 4,
+          "pair": [
+            5,
+            11
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 5,
+          "pair": [
+            6,
+            12
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            24
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 6,
+          "pair": [
+            7,
+            8
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            6,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 7,
+          "pair": [
+            39,
+            40
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            10,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 8,
+          "pair": [
+            41,
+            45
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            14,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 9,
+          "pair": [
+            46,
+            51
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            18,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 10,
+          "pair": [
+            47,
+            52
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            22,
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 11,
+          "pair": [
+            57,
+            63
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            26
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 12,
+          "pair": [
+            58,
+            64
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            30
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 13,
+          "pair": [
+            59,
+            60
+          ],
+          "two_live_ports_stock": 2,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            34
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 14,
+          "pair": [
+            65,
+            66
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 6,
+          "historical_count": 3,
+          "historical_mark_weight": "15/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            38
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 15,
+          "pair": [
+            69,
+            75
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 6,
+          "historical_count": 3,
+          "historical_mark_weight": "15/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            42
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 16,
+          "pair": [
+            70,
+            76
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 6,
+          "historical_count": 3,
+          "historical_mark_weight": "15/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            46
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 17,
+          "pair": [
+            71,
+            72
+          ],
+          "two_live_ports_stock": 6,
+          "historical_arity_stock": 8,
+          "historical_count": 4,
+          "historical_mark_weight": "5",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            50
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 18,
+          "pair": [
+            77,
+            78
+          ],
+          "two_live_ports_stock": 8,
+          "historical_arity_stock": 10,
+          "historical_count": 5,
+          "historical_mark_weight": "25/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            54
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 19,
+          "pair": [
+            93,
+            99
+          ],
+          "two_live_ports_stock": 8,
+          "historical_arity_stock": 10,
+          "historical_count": 5,
+          "historical_mark_weight": "25/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            58
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 20,
+          "pair": [
+            94,
+            100
+          ],
+          "two_live_ports_stock": 8,
+          "historical_arity_stock": 10,
+          "historical_count": 5,
+          "historical_mark_weight": "25/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            62
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 21,
+          "pair": [
+            95,
+            96
+          ],
+          "two_live_ports_stock": 10,
+          "historical_arity_stock": 12,
+          "historical_count": 6,
+          "historical_mark_weight": "15/2",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            66
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 22,
+          "pair": [
+            101,
+            102
+          ],
+          "two_live_ports_stock": 12,
+          "historical_arity_stock": 14,
+          "historical_count": 7,
+          "historical_mark_weight": "35/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            70
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 23,
+          "pair": [
+            117,
+            123
+          ],
+          "two_live_ports_stock": 12,
+          "historical_arity_stock": 14,
+          "historical_count": 7,
+          "historical_mark_weight": "35/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            74
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 24,
+          "pair": [
+            118,
+            124
+          ],
+          "two_live_ports_stock": 12,
+          "historical_arity_stock": 14,
+          "historical_count": 7,
+          "historical_mark_weight": "35/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            78
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 25,
+          "pair": [
+            119,
+            120
+          ],
+          "two_live_ports_stock": 14,
+          "historical_arity_stock": 16,
+          "historical_count": 8,
+          "historical_mark_weight": "10",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            82
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 26,
+          "pair": [
+            125,
+            126
+          ],
+          "two_live_ports_stock": 16,
+          "historical_arity_stock": 18,
+          "historical_count": 9,
+          "historical_mark_weight": "45/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            24,
+            86
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 27,
+          "pair": [
+            61,
+            141
+          ],
+          "two_live_ports_stock": 14,
+          "historical_arity_stock": 16,
+          "historical_count": 8,
+          "historical_mark_weight": "10",
+          "pinned_incidences": 6,
+          "physical_parts": [
+            2,
+            6,
+            24,
+            84
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 28,
+          "pair": [
+            67,
+            165
+          ],
+          "two_live_ports_stock": 12,
+          "historical_arity_stock": 14,
+          "historical_count": 7,
+          "historical_mark_weight": "35/4",
+          "pinned_incidences": 8,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            24,
+            82
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 29,
+          "pair": [
+            73,
+            171
+          ],
+          "two_live_ports_stock": 10,
+          "historical_arity_stock": 12,
+          "historical_count": 6,
+          "historical_mark_weight": "15/2",
+          "pinned_incidences": 10,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            24,
+            80
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 30,
+          "pair": [
+            79,
+            177
+          ],
+          "two_live_ports_stock": 8,
+          "historical_arity_stock": 10,
+          "historical_count": 5,
+          "historical_mark_weight": "25/4",
+          "pinned_incidences": 12,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            24,
+            78
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 31,
+          "pair": [
+            97,
+            183
+          ],
+          "two_live_ports_stock": 6,
+          "historical_arity_stock": 8,
+          "historical_count": 4,
+          "historical_mark_weight": "5",
+          "pinned_incidences": 14,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            24,
+            76
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 32,
+          "pair": [
+            103,
+            189
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 6,
+          "historical_count": 3,
+          "historical_mark_weight": "15/4",
+          "pinned_incidences": 16,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            24,
+            74
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 33,
+          "pair": [
+            121,
+            195
+          ],
+          "two_live_ports_stock": 2,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 18,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            24,
+            72
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 34,
+          "pair": [
+            127,
+            201
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 20,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            24,
+            70
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        }
+      ]
+    }
+  },
+  "free_draws": [
+    {
+      "seed": 19,
+      "transitions": {
+        "('same holder', 0, -1, '-1/4')": 1,
+        "('cross holder', 0, -1, '-1/4')": 3,
+        "('same holder', 3, 3, '3/2')": 1,
+        "('cross holder', -3, -1, '-1/4')": 2,
+        "('cross holder', 0, 0, '0')": 21,
+        "('same holder', 4, 4, '7/4')": 2,
+        "('cross holder', -1, -3, '-3/2')": 1,
+        "('cross holder', 0, -2, '-5/4')": 2,
+        "('same holder', 0, 0, '0')": 1,
+        "('same holder', 0, 3, '3/2')": 1,
+        "('cross holder', -4, -2, '-1/2')": 1
+      },
+      "max_two_live_ports_stock": 4,
+      "max_historical_arity_stock": 8,
+      "max_historical_count": 3,
+      "max_historical_mark_weight": "17/4",
+      "minimum_two_port_hit_slack": 4,
+      "minimum_historical_hit_slack": 1,
+      "examples": {
+        "initial_eight": {
+          "rank": 0,
+          "holder": 0,
+          "detail": {
+            "loose": 8,
+            "live_incidence": 0,
+            "arity": 8,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 126
+          },
+          "pin_count_and_values": {}
+        },
+        "same_holder_positive": {
+          "rank": 3,
+          "holder": 1,
+          "detail": {
+            "loose": 3,
+            "live_incidence": 2,
+            "arity": 5,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 3,
+            "marked": 1,
+            "supported": 14
+          },
+          "pin_count_and_values": {}
+        },
+        "old_double_now_ordinary": {
+          "rank": 4,
+          "holder": 1,
+          "detail": {
+            "loose": 3,
+            "live_incidence": 1,
+            "arity": 4,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 6
+          },
+          "pin_count_and_values": {}
+        },
+        "exception_spent": {
+          "rank": 4,
+          "holder": 1,
+          "detail": {
+            "loose": 3,
+            "live_incidence": 1,
+            "arity": 4,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 6
+          },
+          "pin_count_and_values": {}
+        },
+        "one_pin": {
+          "rank": 8,
+          "holder": 0,
+          "detail": {
+            "loose": 3,
+            "live_incidence": 1,
+            "arity": 4,
+            "owner": 1,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 6
+          },
+          "pin_count_and_values": {
+            "1": 1
+          }
+        }
+      },
+      "tape": [
+        {
+          "rank": 1,
+          "pair": [
+            1,
+            8
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 1,
+          "historical_mark_weight": "2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            12
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 2,
+          "pair": [
+            11,
+            3
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 1,
+          "historical_mark_weight": "7/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            16
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 3,
+          "pair": [
+            10,
+            12
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 7,
+          "historical_count": 2,
+          "historical_mark_weight": "13/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            20
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 4,
+          "pair": [
+            18,
+            24
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 5,
+          "pair": [
+            16,
+            28
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            28
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 6,
+          "pair": [
+            7,
+            31
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            32
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 7,
+          "pair": [
+            27,
+            6
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            36
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 8,
+          "pair": [
+            30,
+            42
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            38
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 9,
+          "pair": [
+            36,
+            35
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 8,
+          "historical_count": 3,
+          "historical_mark_weight": "17/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            42
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 10,
+          "pair": [
+            15,
+            41
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 8,
+          "historical_count": 3,
+          "historical_mark_weight": "17/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            46
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 11,
+          "pair": [
+            38,
+            4
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            48
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 12,
+          "pair": [
+            59,
+            67
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            52
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 13,
+          "pair": [
+            26,
+            19
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            54
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 14,
+          "pair": [
+            85,
+            43
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            58
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 15,
+          "pair": [
+            34,
+            69
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            60
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 16,
+          "pair": [
+            89,
+            60
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            64
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 17,
+          "pair": [
+            23,
+            93
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            68
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 18,
+          "pair": [
+            33,
+            37
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 6,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            6,
+            68
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 19,
+          "pair": [
+            9,
+            49
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            6,
+            70
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 20,
+          "pair": [
+            113,
+            115
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            10,
+            70
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 21,
+          "pair": [
+            87,
+            104
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            10,
+            74
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 22,
+          "pair": [
+            127,
+            123
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 7,
+          "historical_count": 2,
+          "historical_mark_weight": "13/4",
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            14,
+            74
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 23,
+          "pair": [
+            116,
+            136
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            18,
+            74
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 24,
+          "pair": [
+            52,
+            101
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            18,
+            78
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 25,
+          "pair": [
+            64,
+            133
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            18,
+            82
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 26,
+          "pair": [
+            120,
+            54
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            18,
+            86
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 27,
+          "pair": [
+            155,
+            73
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            18,
+            90
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 28,
+          "pair": [
+            92,
+            71
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            18,
+            94
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 29,
+          "pair": [
+            48,
+            62
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            18,
+            98
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 30,
+          "pair": [
+            138,
+            145
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            22,
+            98
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 31,
+          "pair": [
+            65,
+            156
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            22,
+            102
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 32,
+          "pair": [
+            180,
+            21
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 8,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            22,
+            104
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 33,
+          "pair": [
+            181,
+            149
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 8,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            22,
+            108
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 34,
+          "pair": [
+            75,
+            158
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 8,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            22,
+            112
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 35,
+          "pair": [
+            191,
+            207
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 8,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            22,
+            116
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 36,
+          "pair": [
+            198,
+            153
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 9,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            22,
+            118
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "transitions": {
+        "('same holder', 0, -1, '-1/4')": 1,
+        "('same holder', 4, 4, '7/4')": 4,
+        "('cross holder', -1, -2, '-1/2')": 1,
+        "('cross holder', -3, -1, '-1/4')": 3,
+        "('cross holder', 0, 0, '0')": 20,
+        "('same holder', 3, -1, '-1/4')": 1,
+        "('cross holder', 0, -2, '-5/4')": 2,
+        "('cross holder', -4, -1, '-1/4')": 1,
+        "('cross holder', -1, -1, '-1/4')": 2,
+        "('cross holder', 0, -1, '-1/4')": 1
+      },
+      "max_two_live_ports_stock": 7,
+      "max_historical_arity_stock": 12,
+      "max_historical_count": 4,
+      "max_historical_mark_weight": "6",
+      "minimum_two_port_hit_slack": 6,
+      "minimum_historical_hit_slack": 1,
+      "examples": {
+        "initial_eight": {
+          "rank": 0,
+          "holder": 0,
+          "detail": {
+            "loose": 8,
+            "live_incidence": 0,
+            "arity": 8,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 126
+          },
+          "pin_count_and_values": {}
+        },
+        "same_holder_positive": {
+          "rank": 2,
+          "holder": 1,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 2,
+            "arity": 6,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 4,
+            "marked": 1,
+            "supported": 30
+          },
+          "pin_count_and_values": {}
+        },
+        "exception_spent": {
+          "rank": 3,
+          "holder": 1,
+          "detail": {
+            "loose": 3,
+            "live_incidence": 2,
+            "arity": 5,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 3,
+            "marked": 1,
+            "supported": 14
+          },
+          "pin_count_and_values": {}
+        },
+        "old_double_now_ordinary": {
+          "rank": 4,
+          "holder": 1,
+          "detail": {
+            "loose": 3,
+            "live_incidence": 1,
+            "arity": 4,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 6
+          },
+          "pin_count_and_values": {}
+        },
+        "one_pin": {
+          "rank": 9,
+          "holder": 0,
+          "detail": {
+            "loose": 3,
+            "live_incidence": 1,
+            "arity": 4,
+            "owner": 1,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 6
+          },
+          "pin_count_and_values": {
+            "1": 1
+          }
+        }
+      },
+      "tape": [
+        {
+          "rank": 1,
+          "pair": [
+            2,
+            4
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 1,
+          "historical_mark_weight": "2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            12
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 2,
+          "pair": [
+            12,
+            13
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 9,
+          "historical_count": 2,
+          "historical_mark_weight": "15/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            16
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 3,
+          "pair": [
+            14,
+            3
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 7,
+          "historical_count": 2,
+          "historical_mark_weight": "13/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            20
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 4,
+          "pair": [
+            23,
+            18
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 5,
+          "pair": [
+            20,
+            22
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            28
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 6,
+          "pair": [
+            1,
+            6
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            32
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 7,
+          "pair": [
+            15,
+            41
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            36
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 8,
+          "pair": [
+            43,
+            28
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            40
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 9,
+          "pair": [
+            37,
+            11
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            42
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 10,
+          "pair": [
+            50,
+            40
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            46
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 11,
+          "pair": [
+            59,
+            57
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            50
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 12,
+          "pair": [
+            46,
+            72
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            54
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 13,
+          "pair": [
+            27,
+            53
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            58
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 14,
+          "pair": [
+            25,
+            34
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            62
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 15,
+          "pair": [
+            84,
+            81
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 9,
+          "historical_count": 3,
+          "historical_mark_weight": "9/2",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            66
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 16,
+          "pair": [
+            82,
+            52
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 8,
+          "historical_count": 3,
+          "historical_mark_weight": "17/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            70
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 17,
+          "pair": [
+            102,
+            89
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 8,
+          "historical_count": 3,
+          "historical_mark_weight": "17/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            74
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 18,
+          "pair": [
+            67,
+            66
+          ],
+          "two_live_ports_stock": 7,
+          "historical_arity_stock": 12,
+          "historical_count": 4,
+          "historical_mark_weight": "6",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            78
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 19,
+          "pair": [
+            101,
+            58
+          ],
+          "two_live_ports_stock": 7,
+          "historical_arity_stock": 11,
+          "historical_count": 4,
+          "historical_mark_weight": "23/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            82
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 20,
+          "pair": [
+            88,
+            100
+          ],
+          "two_live_ports_stock": 7,
+          "historical_arity_stock": 11,
+          "historical_count": 4,
+          "historical_mark_weight": "23/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            86
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 21,
+          "pair": [
+            107,
+            42
+          ],
+          "two_live_ports_stock": 7,
+          "historical_arity_stock": 11,
+          "historical_count": 4,
+          "historical_mark_weight": "23/4",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            88
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 22,
+          "pair": [
+            73,
+            77
+          ],
+          "two_live_ports_stock": 7,
+          "historical_arity_stock": 11,
+          "historical_count": 4,
+          "historical_mark_weight": "23/4",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            92
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 23,
+          "pair": [
+            120,
+            140
+          ],
+          "two_live_ports_stock": 7,
+          "historical_arity_stock": 11,
+          "historical_count": 4,
+          "historical_mark_weight": "23/4",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            96
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 24,
+          "pair": [
+            128,
+            109
+          ],
+          "two_live_ports_stock": 7,
+          "historical_arity_stock": 11,
+          "historical_count": 4,
+          "historical_mark_weight": "23/4",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            100
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 25,
+          "pair": [
+            91,
+            132
+          ],
+          "two_live_ports_stock": 7,
+          "historical_arity_stock": 11,
+          "historical_count": 4,
+          "historical_mark_weight": "23/4",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            104
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 26,
+          "pair": [
+            150,
+            32
+          ],
+          "two_live_ports_stock": 7,
+          "historical_arity_stock": 11,
+          "historical_count": 4,
+          "historical_mark_weight": "23/4",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            108
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 27,
+          "pair": [
+            145,
+            94
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 10,
+          "historical_count": 4,
+          "historical_mark_weight": "11/2",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            112
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 28,
+          "pair": [
+            164,
+            47
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 10,
+          "historical_count": 4,
+          "historical_mark_weight": "11/2",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            116
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 29,
+          "pair": [
+            68,
+            51
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 9,
+          "historical_count": 4,
+          "historical_mark_weight": "21/4",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            120
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 30,
+          "pair": [
+            144,
+            93
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 9,
+          "historical_count": 4,
+          "historical_mark_weight": "21/4",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            124
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 31,
+          "pair": [
+            38,
+            130
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 9,
+          "historical_count": 4,
+          "historical_mark_weight": "21/4",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            128
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 32,
+          "pair": [
+            163,
+            56
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 9,
+          "historical_count": 4,
+          "historical_mark_weight": "21/4",
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            130
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 33,
+          "pair": [
+            171,
+            181
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 9,
+          "historical_count": 4,
+          "historical_mark_weight": "21/4",
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            134
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 34,
+          "pair": [
+            186,
+            137
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 9,
+          "historical_count": 4,
+          "historical_mark_weight": "21/4",
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            138
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 35,
+          "pair": [
+            83,
+            153
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 7,
+          "historical_count": 3,
+          "historical_mark_weight": "4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            140
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 36,
+          "pair": [
+            106,
+            142
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 7,
+          "historical_count": 3,
+          "historical_mark_weight": "4",
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            144
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "transitions": {
+        "('same holder', 0, -1, '-1/4')": 1,
+        "('same holder', 4, 4, '7/4')": 1,
+        "('cross holder', -4, -2, '-1/2')": 1,
+        "('cross holder', 0, 0, '0')": 26,
+        "('cross holder', 0, -1, '-1/4')": 1,
+        "('cross holder', 0, -2, '-1/2')": 1,
+        "('cross holder', 0, -2, '-5/4')": 2,
+        "('same holder', 0, 0, '0')": 3
+      },
+      "max_two_live_ports_stock": 4,
+      "max_historical_arity_stock": 9,
+      "max_historical_count": 2,
+      "max_historical_mark_weight": "15/4",
+      "minimum_two_port_hit_slack": 6,
+      "minimum_historical_hit_slack": 1,
+      "examples": {
+        "initial_eight": {
+          "rank": 0,
+          "holder": 0,
+          "detail": {
+            "loose": 8,
+            "live_incidence": 0,
+            "arity": 8,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 126
+          },
+          "pin_count_and_values": {}
+        },
+        "same_holder_positive": {
+          "rank": 2,
+          "holder": 1,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 2,
+            "arity": 6,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 4,
+            "marked": 1,
+            "supported": 30
+          },
+          "pin_count_and_values": {}
+        },
+        "old_double_now_ordinary": {
+          "rank": 3,
+          "holder": 1,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 1,
+            "arity": 5,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 14
+          },
+          "pin_count_and_values": {}
+        },
+        "exception_spent": {
+          "rank": 3,
+          "holder": 1,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 1,
+            "arity": 5,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 14
+          },
+          "pin_count_and_values": {}
+        },
+        "one_pin": {
+          "rank": 11,
+          "holder": 0,
+          "detail": {
+            "loose": 3,
+            "live_incidence": 1,
+            "arity": 4,
+            "owner": 1,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 6
+          },
+          "pin_count_and_values": {
+            "1": 1
+          }
+        }
+      },
+      "tape": [
+        {
+          "rank": 1,
+          "pair": [
+            2,
+            6
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 1,
+          "historical_mark_weight": "2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            12
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 2,
+          "pair": [
+            13,
+            14
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 9,
+          "historical_count": 2,
+          "historical_mark_weight": "15/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            16
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 3,
+          "pair": [
+            3,
+            16
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 7,
+          "historical_count": 2,
+          "historical_mark_weight": "13/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            20
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 4,
+          "pair": [
+            18,
+            22
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 7,
+          "historical_count": 2,
+          "historical_mark_weight": "13/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 5,
+          "pair": [
+            25,
+            7
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            28
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 6,
+          "pair": [
+            32,
+            24
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            32
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 7,
+          "pair": [
+            30,
+            43
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            36
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 8,
+          "pair": [
+            38,
+            42
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            40
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 9,
+          "pair": [
+            45,
+            17
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            44
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 10,
+          "pair": [
+            8,
+            11
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            48
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 11,
+          "pair": [
+            47,
+            10
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            50
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 12,
+          "pair": [
+            57,
+            39
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            54
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 13,
+          "pair": [
+            46,
+            69
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            58
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 14,
+          "pair": [
+            72,
+            54
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            62
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 15,
+          "pair": [
+            75,
+            70
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            66
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 16,
+          "pair": [
+            12,
+            9
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 3,
+          "physical_parts": [
+            6,
+            66
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 17,
+          "pair": [
+            97,
+            86
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 3,
+          "physical_parts": [
+            6,
+            70
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 18,
+          "pair": [
+            26,
+            4
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 5,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            70
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 19,
+          "pair": [
+            1,
+            5
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            70
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 20,
+          "pair": [
+            31,
+            64
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            74
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 21,
+          "pair": [
+            21,
+            23
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 9,
+          "physical_parts": [
+            6,
+            6,
+            6,
+            74
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 22,
+          "pair": [
+            87,
+            123
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 9,
+          "physical_parts": [
+            6,
+            6,
+            6,
+            78
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 23,
+          "pair": [
+            55,
+            20
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 10,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            80
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 24,
+          "pair": [
+            140,
+            28
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 11,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            6,
+            82
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 25,
+          "pair": [
+            67,
+            90
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 11,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            6,
+            86
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 26,
+          "pair": [
+            139,
+            78
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 11,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            6,
+            90
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 27,
+          "pair": [
+            115,
+            159
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 11,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            6,
+            94
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 28,
+          "pair": [
+            84,
+            156
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 11,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            6,
+            98
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 29,
+          "pair": [
+            34,
+            91
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 11,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            6,
+            102
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 30,
+          "pair": [
+            81,
+            173
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 11,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            6,
+            106
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 31,
+          "pair": [
+            106,
+            142
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 11,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            6,
+            110
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 32,
+          "pair": [
+            85,
+            77
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 12,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            6,
+            6,
+            6,
+            112
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 33,
+          "pair": [
+            127,
+            168
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 12,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            6,
+            6,
+            6,
+            116
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 34,
+          "pair": [
+            49,
+            144
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            6,
+            6,
+            6,
+            118
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 35,
+          "pair": [
+            183,
+            60
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            6,
+            6,
+            6,
+            122
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 36,
+          "pair": [
+            213,
+            179
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            6,
+            6,
+            6,
+            126
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        }
+      ]
+    },
+    {
+      "seed": 41,
+      "transitions": {
+        "('same holder', 0, -1, '-1/4')": 1,
+        "('same holder', 4, -1, '-1/4')": 1,
+        "('cross holder', -4, -1, '-1/4')": 1,
+        "('cross holder', 0, 0, '0')": 26,
+        "('same holder', 4, 4, '7/4')": 1,
+        "('cross holder', -1, -2, '-1/2')": 1,
+        "('cross holder', 0, -2, '-5/4')": 2,
+        "('cross holder', -3, -1, '-1/4')": 1,
+        "('same holder', 0, 0, '0')": 2
+      },
+      "max_two_live_ports_stock": 4,
+      "max_historical_arity_stock": 7,
+      "max_historical_count": 2,
+      "max_historical_mark_weight": "13/4",
+      "minimum_two_port_hit_slack": 6,
+      "minimum_historical_hit_slack": 1,
+      "examples": {
+        "initial_eight": {
+          "rank": 0,
+          "holder": 0,
+          "detail": {
+            "loose": 8,
+            "live_incidence": 0,
+            "arity": 8,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 126
+          },
+          "pin_count_and_values": {}
+        },
+        "same_holder_positive": {
+          "rank": 2,
+          "holder": 0,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 2,
+            "arity": 6,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 4,
+            "marked": 1,
+            "supported": 30
+          },
+          "pin_count_and_values": {}
+        },
+        "exception_spent": {
+          "rank": 3,
+          "holder": 0,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 1,
+            "arity": 5,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 14
+          },
+          "pin_count_and_values": {}
+        },
+        "one_pin": {
+          "rank": 8,
+          "holder": 0,
+          "detail": {
+            "loose": 2,
+            "live_incidence": 0,
+            "arity": 2,
+            "owner": 0,
+            "nonaffine": false,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 0,
+            "supported": 2
+          },
+          "pin_count_and_values": {
+            "1": 1
+          }
+        },
+        "old_double_now_ordinary": {
+          "rank": 10,
+          "holder": 5,
+          "detail": {
+            "loose": 3,
+            "live_incidence": 1,
+            "arity": 4,
+            "owner": 1,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 6
+          },
+          "pin_count_and_values": {
+            "1": 1
+          }
+        }
+      },
+      "tape": [
+        {
+          "rank": 1,
+          "pair": [
+            7,
+            3
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 1,
+          "historical_mark_weight": "2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            12
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 2,
+          "pair": [
+            5,
+            4
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 4,
+          "historical_count": 1,
+          "historical_mark_weight": "7/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            16
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 3,
+          "pair": [
+            17,
+            14
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            20
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 4,
+          "pair": [
+            15,
+            25
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 5,
+          "pair": [
+            13,
+            21
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            28
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 6,
+          "pair": [
+            38,
+            34
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 7,
+          "historical_count": 2,
+          "historical_mark_weight": "13/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            32
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 7,
+          "pair": [
+            1,
+            37
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            36
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 8,
+          "pair": [
+            27,
+            6
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            38
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 9,
+          "pair": [
+            45,
+            23
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            42
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 10,
+          "pair": [
+            20,
+            41
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            46
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 11,
+          "pair": [
+            24,
+            36
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            46
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 12,
+          "pair": [
+            64,
+            74
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            50
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 13,
+          "pair": [
+            62,
+            68
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            54
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 14,
+          "pair": [
+            10,
+            29
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            58
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 15,
+          "pair": [
+            12,
+            59
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            60
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 16,
+          "pair": [
+            65,
+            93
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            64
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 17,
+          "pair": [
+            53,
+            30
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            68
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 18,
+          "pair": [
+            80,
+            104
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            72
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 19,
+          "pair": [
+            42,
+            19
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 5,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            74
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 20,
+          "pair": [
+            43,
+            52
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 5,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            78
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 21,
+          "pair": [
+            48,
+            70
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 5,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            82
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 22,
+          "pair": [
+            22,
+            26
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            6,
+            82
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 23,
+          "pair": [
+            83,
+            78
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            6,
+            86
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 24,
+          "pair": [
+            126,
+            39
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 8,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            88
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 25,
+          "pair": [
+            125,
+            133
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 8,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            92
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 26,
+          "pair": [
+            60,
+            114
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 8,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            96
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 27,
+          "pair": [
+            154,
+            51
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 8,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            100
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 28,
+          "pair": [
+            86,
+            112
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 8,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            104
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 29,
+          "pair": [
+            55,
+            66
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 10,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            104
+          ],
+          "ordinary_terminal_singles": 2,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 30,
+          "pair": [
+            143,
+            71
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 10,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            108
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 31,
+          "pair": [
+            165,
+            32
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 11,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            110
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 32,
+          "pair": [
+            189,
+            123
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 11,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            114
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 33,
+          "pair": [
+            115,
+            49
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 11,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            118
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 34,
+          "pair": [
+            67,
+            63
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            6,
+            118
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 35,
+          "pair": [
+            61,
+            145
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 14,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            6,
+            120
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 36,
+          "pair": [
+            172,
+            142
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 14,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            6,
+            124
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        }
+      ]
+    },
+    {
+      "seed": 53,
+      "transitions": {
+        "('same holder', 0, -1, '-1/4')": 1,
+        "('same holder', 4, 4, '7/4')": 2,
+        "('cross holder', -8, -3, '-3/4')": 1,
+        "('cross holder', 0, -2, '-1/2')": 1,
+        "('cross holder', 0, 0, '0')": 20,
+        "('same holder', 2, -1, '-1/4')": 1,
+        "('cross holder', 0, -1, '-1/4')": 1,
+        "('cross holder', 0, -2, '-5/4')": 2,
+        "('cross holder', -2, -2, '-5/4')": 1,
+        "('same holder', 3, 3, '3/2')": 1,
+        "('cross holder', -3, -1, '-1/4')": 1,
+        "('same holder', 0, 0, '0')": 4
+      },
+      "max_two_live_ports_stock": 8,
+      "max_historical_arity_stock": 13,
+      "max_historical_count": 3,
+      "max_historical_mark_weight": "11/2",
+      "minimum_two_port_hit_slack": 6,
+      "minimum_historical_hit_slack": 1,
+      "examples": {
+        "initial_eight": {
+          "rank": 0,
+          "holder": 0,
+          "detail": {
+            "loose": 8,
+            "live_incidence": 0,
+            "arity": 8,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 126
+          },
+          "pin_count_and_values": {}
+        },
+        "same_holder_positive": {
+          "rank": 2,
+          "holder": 1,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 2,
+            "arity": 6,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 4,
+            "marked": 1,
+            "supported": 30
+          },
+          "pin_count_and_values": {}
+        },
+        "old_double_now_ordinary": {
+          "rank": 4,
+          "holder": 1,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 1,
+            "arity": 5,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 14
+          },
+          "pin_count_and_values": {}
+        },
+        "exception_spent": {
+          "rank": 4,
+          "holder": 1,
+          "detail": {
+            "loose": 4,
+            "live_incidence": 1,
+            "arity": 5,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 14
+          },
+          "pin_count_and_values": {}
+        },
+        "one_pin": {
+          "rank": 9,
+          "holder": 0,
+          "detail": {
+            "loose": 3,
+            "live_incidence": 1,
+            "arity": 4,
+            "owner": 1,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 6
+          },
+          "pin_count_and_values": {
+            "1": 1
+          }
+        }
+      },
+      "tape": [
+        {
+          "rank": 1,
+          "pair": [
+            4,
+            5
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 1,
+          "historical_mark_weight": "2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            12
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 2,
+          "pair": [
+            11,
+            10
+          ],
+          "two_live_ports_stock": 4,
+          "historical_arity_stock": 9,
+          "historical_count": 2,
+          "historical_mark_weight": "15/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            16
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 3,
+          "pair": [
+            16,
+            17
+          ],
+          "two_live_ports_stock": 8,
+          "historical_arity_stock": 13,
+          "historical_count": 3,
+          "historical_mark_weight": "11/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            20
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 4,
+          "pair": [
+            21,
+            1
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 10,
+          "historical_count": 3,
+          "historical_mark_weight": "19/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 5,
+          "pair": [
+            3,
+            12
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 8,
+          "historical_count": 3,
+          "historical_mark_weight": "17/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            28
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 6,
+          "pair": [
+            22,
+            35
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 8,
+          "historical_count": 3,
+          "historical_mark_weight": "17/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            32
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 7,
+          "pair": [
+            18,
+            19
+          ],
+          "two_live_ports_stock": 2,
+          "historical_arity_stock": 7,
+          "historical_count": 3,
+          "historical_mark_weight": "4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            36
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 8,
+          "pair": [
+            8,
+            25
+          ],
+          "two_live_ports_stock": 2,
+          "historical_arity_stock": 6,
+          "historical_count": 3,
+          "historical_mark_weight": "15/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            40
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 9,
+          "pair": [
+            9,
+            41
+          ],
+          "two_live_ports_stock": 2,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            42
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 10,
+          "pair": [
+            31,
+            50
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            44
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 11,
+          "pair": [
+            29,
+            38
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            48
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 12,
+          "pair": [
+            24,
+            32
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            50
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 13,
+          "pair": [
+            46,
+            64
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            54
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 14,
+          "pair": [
+            75,
+            74
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            58
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 15,
+          "pair": [
+            67,
+            65
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 5,
+          "historical_count": 2,
+          "historical_mark_weight": "11/4",
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            62
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 16,
+          "pair": [
+            82,
+            98
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            66
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 17,
+          "pair": [
+            23,
+            26
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 5,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            66
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 18,
+          "pair": [
+            63,
+            51
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 6,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            6,
+            68
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 19,
+          "pair": [
+            34,
+            95
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 6,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            6,
+            72
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 20,
+          "pair": [
+            86,
+            102
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 6,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            6,
+            76
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 21,
+          "pair": [
+            61,
+            53
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 6,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            6,
+            80
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 22,
+          "pair": [
+            20,
+            15
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 8,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            80
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 23,
+          "pair": [
+            127,
+            116
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 8,
+          "physical_parts": [
+            2,
+            2,
+            6,
+            6,
+            84
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 24,
+          "pair": [
+            66,
+            68
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 10,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            84
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 25,
+          "pair": [
+            123,
+            71
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 10,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            88
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 26,
+          "pair": [
+            48,
+            40
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 10,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            92
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 27,
+          "pair": [
+            14,
+            13
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 12,
+          "physical_parts": [
+            6,
+            6,
+            6,
+            6,
+            92
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 28,
+          "pair": [
+            160,
+            33
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            94
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 29,
+          "pair": [
+            154,
+            124
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            98
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 30,
+          "pair": [
+            176,
+            111
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            102
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 31,
+          "pair": [
+            141,
+            83
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            106
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 32,
+          "pair": [
+            115,
+            42
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            110
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 33,
+          "pair": [
+            162,
+            119
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            114
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 34,
+          "pair": [
+            88,
+            199
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            118
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 35,
+          "pair": [
+            103,
+            76
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            122
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 36,
+          "pair": [
+            208,
+            100
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 13,
+          "physical_parts": [
+            2,
+            6,
+            6,
+            6,
+            6,
+            126
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        }
+      ]
+    },
+    {
+      "seed": 61,
+      "transitions": {
+        "('same holder', 0, -1, '-1/4')": 1,
+        "('cross holder', 0, -1, '-1/4')": 3,
+        "('cross holder', 0, 0, '0')": 27,
+        "('cross holder', 0, -2, '-5/4')": 1,
+        "('same holder', 0, 0, '0')": 1,
+        "('same holder', 3, 3, '3/2')": 2,
+        "('cross holder', -6, -2, '-1/2')": 1
+      },
+      "max_two_live_ports_stock": 6,
+      "max_historical_arity_stock": 6,
+      "max_historical_count": 2,
+      "max_historical_mark_weight": "3",
+      "minimum_two_port_hit_slack": 6,
+      "minimum_historical_hit_slack": 1,
+      "examples": {
+        "initial_eight": {
+          "rank": 0,
+          "holder": 0,
+          "detail": {
+            "loose": 8,
+            "live_incidence": 0,
+            "arity": 8,
+            "owner": 0,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 126
+          },
+          "pin_count_and_values": {}
+        },
+        "one_pin": {
+          "rank": 6,
+          "holder": 0,
+          "detail": {
+            "loose": 2,
+            "live_incidence": 0,
+            "arity": 2,
+            "owner": 0,
+            "nonaffine": false,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 0,
+            "supported": 2
+          },
+          "pin_count_and_values": {
+            "1": 1
+          }
+        },
+        "same_holder_positive": {
+          "rank": 29,
+          "holder": 18,
+          "detail": {
+            "loose": 3,
+            "live_incidence": 2,
+            "arity": 5,
+            "owner": 7,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 3,
+            "marked": 1,
+            "supported": 14
+          },
+          "pin_count_and_values": {
+            "1": 8,
+            "0": 1
+          }
+        },
+        "old_double_now_ordinary": {
+          "rank": 36,
+          "holder": 18,
+          "detail": {
+            "loose": 3,
+            "live_incidence": 1,
+            "arity": 4,
+            "owner": 8,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 6
+          },
+          "pin_count_and_values": {
+            "1": 9,
+            "0": 1
+          }
+        },
+        "exception_spent": {
+          "rank": 36,
+          "holder": 18,
+          "detail": {
+            "loose": 3,
+            "live_incidence": 1,
+            "arity": 4,
+            "owner": 8,
+            "nonaffine": true,
+            "previously_doubled": true,
+            "z": 0,
+            "marked": 1,
+            "supported": 6
+          },
+          "pin_count_and_values": {
+            "1": 9,
+            "0": 1
+          }
+        }
+      },
+      "tape": [
+        {
+          "rank": 1,
+          "pair": [
+            8,
+            2
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 5,
+          "historical_count": 1,
+          "historical_mark_weight": "2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            12
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 2,
+          "pair": [
+            11,
+            5
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 1,
+          "historical_mark_weight": "7/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            16
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 3,
+          "pair": [
+            15,
+            7
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            20
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 4,
+          "pair": [
+            17,
+            1
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            24
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 5,
+          "pair": [
+            24,
+            20
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 2,
+          "historical_count": 1,
+          "historical_mark_weight": "5/4",
+          "pinned_incidences": 0,
+          "physical_parts": [
+            28
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 6,
+          "pair": [
+            21,
+            6
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            30
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 7,
+          "pair": [
+            38,
+            29
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            34
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 8,
+          "pair": [
+            35,
+            25
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            38
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 9,
+          "pair": [
+            37,
+            9
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 1,
+          "physical_parts": [
+            2,
+            42
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 10,
+          "pair": [
+            51,
+            18
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            44
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 11,
+          "pair": [
+            61,
+            32
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            48
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 12,
+          "pair": [
+            42,
+            12
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            52
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 13,
+          "pair": [
+            50,
+            31
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 2,
+          "physical_parts": [
+            2,
+            2,
+            56
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 14,
+          "pair": [
+            23,
+            78
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            58
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 15,
+          "pair": [
+            80,
+            49
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            62
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 16,
+          "pair": [
+            66,
+            85
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            66
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 17,
+          "pair": [
+            73,
+            96
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            70
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 18,
+          "pair": [
+            70,
+            88
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            74
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 19,
+          "pair": [
+            47,
+            71
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            78
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 20,
+          "pair": [
+            91,
+            98
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 3,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            82
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 21,
+          "pair": [
+            58,
+            48
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 4,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            84
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 22,
+          "pair": [
+            53,
+            34
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 5,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            86
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 23,
+          "pair": [
+            114,
+            102
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 5,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            90
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 24,
+          "pair": [
+            107,
+            13
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 6,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            92
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 25,
+          "pair": [
+            118,
+            109
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 6,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            96
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 26,
+          "pair": [
+            30,
+            97
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 7,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            98
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 27,
+          "pair": [
+            3,
+            4
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 9,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            98
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 28,
+          "pair": [
+            59,
+            64
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 0,
+          "historical_count": 0,
+          "historical_mark_weight": 0,
+          "pinned_incidences": 9,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            102
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 29,
+          "pair": [
+            115,
+            111
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 9,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            106
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 30,
+          "pair": [
+            150,
+            56
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 9,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            110
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 31,
+          "pair": [
+            161,
+            87
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 9,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            114
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 32,
+          "pair": [
+            74,
+            154
+          ],
+          "two_live_ports_stock": 3,
+          "historical_arity_stock": 3,
+          "historical_count": 1,
+          "historical_mark_weight": "3/2",
+          "pinned_incidences": 10,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            116
+          ],
+          "ordinary_terminal_singles": 1,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 33,
+          "pair": [
+            153,
+            157
+          ],
+          "two_live_ports_stock": 6,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 10,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            120
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 1
+        },
+        {
+          "rank": 34,
+          "pair": [
+            145,
+            44
+          ],
+          "two_live_ports_stock": 6,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 10,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            124
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 35,
+          "pair": [
+            193,
+            105
+          ],
+          "two_live_ports_stock": 6,
+          "historical_arity_stock": 6,
+          "historical_count": 2,
+          "historical_mark_weight": "3",
+          "pinned_incidences": 10,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            128
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        },
+        {
+          "rank": 36,
+          "pair": [
+            178,
+            206
+          ],
+          "two_live_ports_stock": 0,
+          "historical_arity_stock": 4,
+          "historical_count": 2,
+          "historical_mark_weight": "5/2",
+          "pinned_incidences": 10,
+          "physical_parts": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            6,
+            132
+          ],
+          "ordinary_terminal_singles": 0,
+          "ordinary_first_double": 0
+        }
+      ]
+    }
+  ]
+}

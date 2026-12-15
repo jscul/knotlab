@@ -1,0 +1,9 @@
+# What is counted
+
+[Price and coverage](plan/main.md) · [Timing of earlier causes](plan/age.md) · [Physical clock checks](finite/limits.md) · [Independent comparison design](controls/design.md)
+
+The unchanged eight-name law starts at one knot. Every possible first name has the same chance and every legal partner of that name has the same conditional chance. A part is a maximal group of mutually meeting names. Each payment with two specific names in a part of size \(s\) has chance \(2/[N(s-1)]\) out of \(N\) eligible names. No order filter alters this law. Auxiliary time and omitted terms of the price are devices of proof. The comparison history changes just one legal pair in the same part, with the same issued slots. An intervening refusal, missing input or missing prepayment watch gives no success. This is the A608 legal change, separate from omission.
+
+Lengths count links. The maximum is over actual payments and includes paths discovered in hindsight. The upper estimate uses [all appearances](speed/upper.md) and the [price of the prepared part](inherited/moment.md) at a draw. The lower comparison pays for a class of [legal preparations](speed/stock.md) and separately [requires complete spending](speed/lower.md). The [tests on named slots](finite/check.md) check which earlier changes really work.
+
+Age comparisons ask whether the actual loss that can change a later loss occurred earlier than another such candidate. A drawn payment can itself determine which one counts. Compare [all partners on a common opening](parent/proof.md), [different ordering conditions](parent/ages.md) and [a growing collection of qualified cases](speed/ages.md). The reports keep the event, timing and disclosures explicit. [Replays](controls/check.md) · [Proof audits](audit/speed.md) · [Scope of timing](audit/ages.md)

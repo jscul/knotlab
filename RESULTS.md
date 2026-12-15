@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1127 current results** and 5 superseded ones, from 996 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1142 current results** and 5 superseded ones, from 997 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 688 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 703 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 996 epics with their closures
+- [Epics](#epics): all 997 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2012,6 +2012,51 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · A private refusal can begin at the fourth service** (`PRICE-THE-SIX-20261215-001-D011`).
   The sharp conditional fractions at services four and five are 72/153 and 120/231 in the census. An opening probability alone does not pay for every return.
   [proof P001](proofs/PRICE-THE-SIX-20261215-001V/PRICE-THE-SIX-20261215-001V-P001_audit/proof.md), [epic closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Physical charge at every payment** (`PRICE-THE-STOCK-20261215-001-D001`).
+  The count K of previously doubled nonaffine restrictions including the seed while nonaffine has bounded moments of (K!)^gamma for every fixed gamma less than one.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001C/PRICE-THE-STOCK-20261215-001C-P001_inherited/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Frequency of reaching such a restriction** (`PRICE-THE-STOCK-20261215-001-D002`).
+  With probability at least Z/(s-1) the sum over the daughters drops by at least one. Additions are at most four and occur with chance at most 5/(s-1).
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001C/PRICE-THE-STOCK-20261215-001C-P001_inherited/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Limited historical price across a real division** (`PRICE-THE-STOCK-20261215-001-D003`).
+  The pin budget held also on reaching a marked table with zero loose names and when one earlier marked holder again had just one live incidence.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001V/PRICE-THE-STOCK-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Measured maximum necessary charge** (`PRICE-THE-STOCK-20261215-001-D004`).
+  The minimum inherited price, maximized over parts, and the largest historical K are both asymptotic to log n over log log n almost surely. The corresponding maximum arity charge has coefficient four.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001P/PRICE-THE-STOCK-20261215-001P-P001_speed/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Sharp maximum number of causal links independent of size** (`PRICE-THE-STOCK-20261215-001-D005`).
+  The almost sure maximum is asymptotic to log n divided by log log n. The lower construction attains the coefficient under both restrictions together.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001P/PRICE-THE-STOCK-20261215-001P-P001_speed/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Chosen older work under the full draw** (`PRICE-THE-STOCK-20261215-001-D006`).
+  Allowing all preparation choices in the counted classes costs exp(-k log k-O(k)). The prepared short series of k-1 links excludes bypass by older losses for the named watch.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001P/PRICE-THE-STOCK-20261215-001P-P001_speed/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Which earlier change saves a final watched meeting** (`PRICE-THE-STOCK-20261215-001-D007`).
+  Ten of 2,849 changes at 26 restored both watches. None of 3,277 changes to earlier losses saved this last watch, but an earlier enabling nonloss can.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001V/PRICE-THE-STOCK-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · No size cutoff even with arbitrary delays** (`PRICE-THE-STOCK-20261215-001-D008`).
+  The longest succession through n is of order log n almost surely. Full spending and excluding earlier loss shortcuts suffice for the same order even together.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001P/PRICE-THE-STOCK-20261215-001P-P001_speed/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Reading the time of an actual cause through the payments** (`PRICE-THE-STOCK-20261215-001-D009`).
+  A helper of initial size five gives order at least n^0.30406 in total bits with both primary issues spent. A size six helper gives vanishing information for the corresponding centered signs given occupancy.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001P/PRICE-THE-STOCK-20261215-001P-P001_speed/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A single menu of competing actual causes** (`PRICE-THE-STOCK-20261215-001-D010`).
+  Each side is the only parent with probability 81/944 and both work with probability 9/1888. The distribution of sizes conditional on each sole parent agrees.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001S/PRICE-THE-STOCK-20261215-001S-P001_parent/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A difference after equal-size uses** (`PRICE-THE-STOCK-20261215-001-D011`).
+  The difference is -2866657/15303293986266. It remains nonzero after complete spending of both primary issues in the comparison at size 88.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001S/PRICE-THE-STOCK-20261215-001S-P001_parent/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Shuffling the earlier losses** (`PRICE-THE-STOCK-20261215-001-D012`).
+  When both primary issues stay whole up to the retirement phase the age gap is zero. Allowing earlier touches while still retiring each issue can reverse the sign relative to the shorter preparation.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001S/PRICE-THE-STOCK-20261215-001S-P001_parent/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Older eligibility control for the timing effect** (`PRICE-THE-STOCK-20261215-001-D013`).
+  The occupied entries themselves can be informative even when the centered signs carry vanishing future information conditionally on those entries.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001V/PRICE-THE-STOCK-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Dependent use of the newly issued six** (`PRICE-THE-STOCK-20261215-001-D014`).
+  The respective chances are 526/952389 and 530/952389. The choosing payment has a legal substitute saving both watches and the earlier primary cannot directly save the last watch.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001S/PRICE-THE-STOCK-20261215-001S-P001_parent/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · An anonymous payment event across consecutive issues** (`PRICE-THE-STOCK-20261215-001-D015`).
+  The difference is -5/6268941861. A simultaneous causal claim about both of those last two payments is unnecessary and the double is lossless.
+  [proof P001](proofs/PRICE-THE-STOCK-20261215-001V/PRICE-THE-STOCK-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · Minimum words admit simultaneous exchanges** (`PRICE-THE-SWITCH-20261215-001-D001`).
   Between any two such words one can match the extra ones in each. Exchange any subset under that matching and both words are still minimum.
   [proof P001](proofs/PRICE-THE-SWITCH-20261215-001C/PRICE-THE-SWITCH-20261215-001C-P001_minimum/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
@@ -4520,6 +4565,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can enough causes renew within a bounded part? (`PAY-THE-FAMILY-20261215-001`) | [closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PAY-THE-FAMILY-20261215-001/) |
 | 2026-12-15 | Which separated parts can pay for their own continuation? (`PRICE-THE-PARTS-20261215-001`) | [closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-PARTS-20261215-001/) |
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |
+| 2026-12-15 | How much earlier work can one run of growth actually use? (`PRICE-THE-STOCK-20261215-001`) | [closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-STOCK-20261215-001/) |
 | 2026-12-15 | Which changes of earlier preparation can actually continue? (`PRICE-THE-SWITCH-20261215-001`) | [closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SWITCH-20261215-001/) |
 | 2026-12-15 | Can the part left behind keep making new causes? (`REMAINING-PART-20261215-001`) | [closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/REMAINING-PART-20261215-001/) |
 

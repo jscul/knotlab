@@ -1,0 +1,1515 @@
+{
+  "g2": {
+    "as specified": [
+      {
+        "payments": 0,
+        "queries": {}
+      },
+      {
+        "payments": 1,
+        "queries": {
+          "(20, 219)": {
+            "legal_for": [
+              "01",
+              "11"
+            ],
+            "status_counts": {
+              "legal": 12,
+              "live apart": 4
+            }
+          },
+          "(26, 219)": {
+            "legal_for": [
+              "00",
+              "01",
+              "11"
+            ],
+            "status_counts": {
+              "legal": 13,
+              "live apart": 3
+            }
+          }
+        }
+      },
+      {
+        "payments": 2,
+        "queries": {
+          "(20, 219)": {
+            "legal_for": [
+              "01"
+            ],
+            "status_counts": {
+              "live apart": 13,
+              "legal": 3
+            }
+          },
+          "(26, 219)": {
+            "legal_for": [
+              "00",
+              "01"
+            ],
+            "status_counts": {
+              "live apart": 12,
+              "legal": 4
+            }
+          }
+        },
+        "reads_using_an_immediately_issued_name": {
+          "counts": {
+            "all_pairs_with_a_new_name": 651,
+            "variable": 72
+          },
+          "examples": {}
+        }
+      }
+    ]
+  },
+  "g3": {
+    "as specified": [
+      {
+        "payments": 0,
+        "queries": {
+          "(36, 37)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 64
+            }
+          }
+        }
+      },
+      {
+        "payments": 1,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "live apart": 16
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 52,
+              "live apart": 12
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 64
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 52,
+              "live apart": 12
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 64
+            }
+          }
+        }
+      },
+      {
+        "payments": 2,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 52,
+              "legal": 12
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 36,
+              "legal": 12,
+              "spent": 16
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 64
+            }
+          }
+        }
+      },
+      {
+        "payments": 3,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 52,
+              "legal": 12
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 27,
+              "legal": 9,
+              "spent": 28
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          },
+          "(339, 36)": {
+            "legal_for": [
+              "010"
+            ],
+            "status_counts": {
+              "live apart": 45,
+              "spent": 16,
+              "legal": 3
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "001",
+              "011",
+              "101",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(327, 339)": {
+            "legal_for": [
+              "000",
+              "010",
+              "100",
+              "110"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          }
+        },
+        "reads_using_an_immediately_issued_name": {
+          "counts": {
+            "all_pairs_with_a_new_name": 975,
+            "variable": 114,
+            "newest_and_one_other": 54,
+            "newest_and_one_other_always_live": 54
+          },
+          "examples": {
+            "newest_and_one_other": [
+              8,
+              339
+            ],
+            "newest_and_one_other_always_live": [
+              8,
+              339
+            ]
+          }
+        }
+      },
+      {
+        "payments": 4,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [],
+            "status_counts": {
+              "live apart": 52,
+              "spent": 12
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 27,
+              "legal": 9,
+              "spent": 28
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          },
+          "(339, 36)": {
+            "legal_for": [
+              "010"
+            ],
+            "status_counts": {
+              "live apart": 45,
+              "spent": 16,
+              "legal": 3
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "001",
+              "101",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 39,
+              "spent": 25
+            }
+          },
+          "(327, 339)": {
+            "legal_for": [
+              "000",
+              "100",
+              "110"
+            ],
+            "status_counts": {
+              "live apart": 39,
+              "spent": 12,
+              "legal": 13
+            }
+          },
+          "(20, 345)": {
+            "legal_for": [
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 36,
+              "spent": 12,
+              "live apart": 16
+            }
+          }
+        },
+        "reads_using_an_immediately_issued_name": {
+          "counts": {
+            "all_pairs_with_a_new_name": 1011,
+            "variable": 120,
+            "newest_and_one_other": 12
+          },
+          "examples": {
+            "newest_and_one_other": [
+              20,
+              345
+            ]
+          }
+        }
+      },
+      {
+        "payments": 5,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [],
+            "status_counts": {
+              "live apart": 52,
+              "spent": 12
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [],
+            "status_counts": {
+              "live apart": 27,
+              "spent": 37
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "010",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 39,
+              "spent": 25
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010"
+            ],
+            "status_counts": {
+              "live apart": 57,
+              "legal": 7
+            }
+          },
+          "(339, 36)": {
+            "legal_for": [
+              "010"
+            ],
+            "status_counts": {
+              "live apart": 36,
+              "spent": 25,
+              "legal": 3
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "001",
+              "101",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 39,
+              "spent": 25
+            }
+          },
+          "(327, 339)": {
+            "legal_for": [
+              "000",
+              "100",
+              "110"
+            ],
+            "status_counts": {
+              "live apart": 39,
+              "spent": 12,
+              "legal": 13
+            }
+          },
+          "(20, 345)": {
+            "legal_for": [
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 36,
+              "spent": 12,
+              "live apart": 16
+            }
+          },
+          "(36, 351)": {
+            "legal_for": [
+              "010",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 39,
+              "spent": 25
+            }
+          }
+        },
+        "reads_using_an_immediately_issued_name": {
+          "counts": {
+            "all_pairs_with_a_new_name": 1047,
+            "variable": 138,
+            "newest_and_one_other": 12
+          },
+          "examples": {
+            "newest_and_one_other": [
+              36,
+              351
+            ]
+          }
+        }
+      }
+    ],
+    "always pay rival for gate 4": [
+      {
+        "payments": 0,
+        "queries": {
+          "(36, 37)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 64
+            }
+          }
+        }
+      },
+      {
+        "payments": 1,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "live apart": 16
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 52,
+              "live apart": 12
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 64
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 52,
+              "live apart": 12
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 64
+            }
+          }
+        }
+      },
+      {
+        "payments": 2,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 52,
+              "legal": 12
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 36,
+              "legal": 12,
+              "spent": 16
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 64
+            }
+          }
+        }
+      },
+      {
+        "payments": 3,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 52,
+              "legal": 12
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 27,
+              "legal": 9,
+              "spent": 28
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          },
+          "(339, 36)": {
+            "legal_for": [
+              "010"
+            ],
+            "status_counts": {
+              "live apart": 45,
+              "spent": 16,
+              "legal": 3
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "001",
+              "011",
+              "101",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(327, 339)": {
+            "legal_for": [
+              "000",
+              "010",
+              "100",
+              "110"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          }
+        }
+      },
+      {
+        "payments": 4,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 52,
+              "legal": 12
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 27,
+              "legal": 9,
+              "spent": 28
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          },
+          "(339, 36)": {
+            "legal_for": [
+              "010"
+            ],
+            "status_counts": {
+              "live apart": 45,
+              "spent": 16,
+              "legal": 3
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "001",
+              "011",
+              "101",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(327, 339)": {
+            "legal_for": [
+              "000",
+              "010",
+              "100",
+              "110"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          },
+          "(20, 345)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "live apart": 16
+            }
+          }
+        },
+        "selective_vs_always_rival": {
+          "counts": {
+            "any": 48,
+            "uses_just_issued_name": 12
+          },
+          "examples": {
+            "any": {
+              "pair": [
+                20,
+                36
+              ],
+              "histories_changed": 12,
+              "actual": {
+                "legal": 36,
+                "spent": 28
+              },
+              "always_rival": {
+                "legal": 48,
+                "spent": 16
+              }
+            },
+            "uses_just_issued_name": {
+              "pair": [
+                20,
+                345
+              ],
+              "histories_changed": 12,
+              "actual": {
+                "legal": 36,
+                "spent": 12,
+                "live apart": 16
+              },
+              "always_rival": {
+                "legal": 48,
+                "live apart": 16
+              }
+            }
+          }
+        }
+      },
+      {
+        "payments": 5,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 52,
+              "legal": 12
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [],
+            "status_counts": {
+              "live apart": 27,
+              "spent": 37
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "010",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 39,
+              "spent": 25
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          },
+          "(339, 36)": {
+            "legal_for": [
+              "010"
+            ],
+            "status_counts": {
+              "live apart": 36,
+              "spent": 25,
+              "legal": 3
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "001",
+              "101",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 39,
+              "spent": 25
+            }
+          },
+          "(327, 339)": {
+            "legal_for": [
+              "000",
+              "010",
+              "100",
+              "110"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          },
+          "(20, 345)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "live apart": 16
+            }
+          },
+          "(36, 351)": {
+            "legal_for": [
+              "010",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 39,
+              "spent": 25
+            }
+          }
+        }
+      }
+    ],
+    "always pay rival for gate 5": [
+      {
+        "payments": 0,
+        "queries": {
+          "(36, 37)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 64
+            }
+          }
+        }
+      },
+      {
+        "payments": 1,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "live apart": 16
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 52,
+              "live apart": 12
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 64
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 52,
+              "live apart": 12
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 64
+            }
+          }
+        }
+      },
+      {
+        "payments": 2,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 52,
+              "legal": 12
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 36,
+              "legal": 12,
+              "spent": 16
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 64
+            }
+          }
+        }
+      },
+      {
+        "payments": 3,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 52,
+              "legal": 12
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 27,
+              "legal": 9,
+              "spent": 28
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          },
+          "(339, 36)": {
+            "legal_for": [
+              "010"
+            ],
+            "status_counts": {
+              "live apart": 45,
+              "spent": 16,
+              "legal": 3
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "001",
+              "011",
+              "101",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(327, 339)": {
+            "legal_for": [
+              "000",
+              "010",
+              "100",
+              "110"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          }
+        }
+      },
+      {
+        "payments": 4,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [],
+            "status_counts": {
+              "live apart": 52,
+              "spent": 12
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 27,
+              "legal": 9,
+              "spent": 28
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          },
+          "(339, 36)": {
+            "legal_for": [
+              "010"
+            ],
+            "status_counts": {
+              "live apart": 45,
+              "spent": 16,
+              "legal": 3
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "001",
+              "101",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 39,
+              "spent": 25
+            }
+          },
+          "(327, 339)": {
+            "legal_for": [
+              "000",
+              "100",
+              "110"
+            ],
+            "status_counts": {
+              "live apart": 39,
+              "spent": 12,
+              "legal": 13
+            }
+          },
+          "(20, 345)": {
+            "legal_for": [
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 36,
+              "spent": 12,
+              "live apart": 16
+            }
+          }
+        }
+      },
+      {
+        "payments": 5,
+        "queries": {
+          "(20, 327)": {
+            "legal_for": [],
+            "status_counts": {
+              "live apart": 52,
+              "spent": 12
+            }
+          },
+          "(328, 36)": {
+            "legal_for": [
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 27,
+              "legal": 9,
+              "spent": 28
+            }
+          },
+          "(36, 37)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          },
+          "(330, 38)": {
+            "legal_for": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "status_counts": {
+              "live apart": 48,
+              "legal": 16
+            }
+          },
+          "(339, 36)": {
+            "legal_for": [
+              "010"
+            ],
+            "status_counts": {
+              "live apart": 45,
+              "spent": 16,
+              "legal": 3
+            }
+          },
+          "(327, 328)": {
+            "legal_for": [
+              "001",
+              "101",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 39,
+              "spent": 25
+            }
+          },
+          "(327, 339)": {
+            "legal_for": [
+              "000",
+              "100",
+              "110"
+            ],
+            "status_counts": {
+              "live apart": 39,
+              "spent": 12,
+              "legal": 13
+            }
+          },
+          "(20, 345)": {
+            "legal_for": [
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 36,
+              "spent": 12,
+              "live apart": 16
+            }
+          },
+          "(36, 351)": {
+            "legal_for": [
+              "010",
+              "011",
+              "110",
+              "111"
+            ],
+            "status_counts": {
+              "legal": 48,
+              "spent": 16
+            }
+          }
+        },
+        "selective_vs_always_rival": {
+          "counts": {
+            "any": 49,
+            "uses_just_issued_name": 12,
+            "both_unpaid_in_all_histories_under_both_policies": 3
+          },
+          "examples": {
+            "any": {
+              "pair": [
+                36,
+                37
+              ],
+              "histories_changed": 9,
+              "actual": {
+                "legal": 39,
+                "spent": 25
+              },
+              "always_rival": {
+                "legal": 48,
+                "spent": 16
+              }
+            },
+            "uses_just_issued_name": {
+              "pair": [
+                36,
+                351
+              ],
+              "histories_changed": 9,
+              "actual": {
+                "legal": 39,
+                "spent": 25
+              },
+              "always_rival": {
+                "legal": 48,
+                "spent": 16
+              }
+            },
+            "both_unpaid_in_all_histories_under_both_policies": {
+              "pair": [
+                38,
+                330
+              ],
+              "histories_changed": 9,
+              "actual": {
+                "live apart": 57,
+                "legal": 7
+              },
+              "always_rival": {
+                "live apart": 48,
+                "legal": 16
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,539 @@
+{
+  "two_gadgets": [
+    {
+      "wide_gadgets": [
+        0,
+        0
+      ],
+      "payments": [
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          25
+        ]
+      ],
+      "gates_and_rivals": [
+        {
+          "queried_names": [
+            7,
+            13
+          ],
+          "gate_witness": null,
+          "rival_witness": {
+            "outside_word_in_listed_order": "010101000011",
+            "gadget_interior_parities": [
+              0,
+              0
+            ],
+            "fresh_mixed_sixes": {}
+          },
+          "outside_order": [
+            7,
+            8,
+            13,
+            14,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "queried_names": [
+            19,
+            21
+          ],
+          "gate_witness": null,
+          "rival_witness": {
+            "outside_word_in_listed_order": "0101010001",
+            "gadget_interior_parities": [
+              0,
+              0
+            ],
+            "fresh_mixed_sixes": {
+              "219": "011000"
+            }
+          },
+          "outside_order": [
+            7,
+            8,
+            13,
+            14,
+            19,
+            20,
+            21,
+            24,
+            25,
+            26
+          ]
+        }
+      ],
+      "after_both_payments": {
+        "outside_order": [
+          7,
+          8,
+          13,
+          14,
+          19,
+          20,
+          21,
+          26
+        ],
+        "missing_assignments_to_listed_letters_and_parities": 48,
+        "possible_parity_on_8_14_and_219_through_224": [
+          0,
+          1
+        ],
+        "possible_parity_on_219_through_224_alone": [
+          0,
+          1
+        ],
+        "probe_witnesses": {
+          "(20, 219)": null,
+          "(26, 219)": {
+            "outside_word_in_listed_order": "01010100",
+            "gadget_interior_parities": [
+              0,
+              0
+            ],
+            "fresh_mixed_sixes": {
+              "219": "011000",
+              "225": "011000"
+            }
+          }
+        }
+      },
+      "after_paying_the_first_rival_in_every_history": {
+        "second_gate_legal": false,
+        "probe_20_219": false,
+        "probe_26_219": true
+      }
+    },
+    {
+      "wide_gadgets": [
+        0,
+        1
+      ],
+      "payments": [
+        [
+          22,
+          23
+        ],
+        [
+          19,
+          21
+        ]
+      ],
+      "gates_and_rivals": [
+        {
+          "queried_names": [
+            7,
+            13
+          ],
+          "gate_witness": null,
+          "rival_witness": {
+            "outside_word_in_listed_order": "010101000011",
+            "gadget_interior_parities": [
+              0,
+              0
+            ],
+            "fresh_mixed_sixes": {}
+          },
+          "outside_order": [
+            7,
+            8,
+            13,
+            14,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "queried_names": [
+            19,
+            21
+          ],
+          "gate_witness": {
+            "outside_word_in_listed_order": "0101000001",
+            "gadget_interior_parities": [
+              0,
+              1
+            ],
+            "fresh_mixed_sixes": {
+              "219": "011000"
+            }
+          },
+          "rival_witness": {
+            "outside_word_in_listed_order": "0101010001",
+            "gadget_interior_parities": [
+              0,
+              0
+            ],
+            "fresh_mixed_sixes": {
+              "219": "011000"
+            }
+          },
+          "outside_order": [
+            7,
+            8,
+            13,
+            14,
+            19,
+            20,
+            21,
+            24,
+            25,
+            26
+          ]
+        }
+      ],
+      "after_both_payments": {
+        "outside_order": [
+          7,
+          8,
+          13,
+          14,
+          20,
+          24,
+          25,
+          26
+        ],
+        "missing_assignments_to_listed_letters_and_parities": 112,
+        "possible_parity_on_8_14_and_219_through_224": [
+          0,
+          1
+        ],
+        "possible_parity_on_219_through_224_alone": [
+          0,
+          1
+        ],
+        "probe_witnesses": {
+          "(20, 219)": {
+            "outside_word_in_listed_order": "01010001",
+            "gadget_interior_parities": [
+              0,
+              1
+            ],
+            "fresh_mixed_sixes": {
+              "219": "011000",
+              "225": "011001"
+            }
+          },
+          "(26, 219)": {
+            "outside_word_in_listed_order": "01010000",
+            "gadget_interior_parities": [
+              0,
+              1
+            ],
+            "fresh_mixed_sixes": {
+              "219": "011000",
+              "225": "011000"
+            }
+          }
+        }
+      },
+      "after_paying_the_first_rival_in_every_history": {
+        "second_gate_legal": true,
+        "probe_20_219": true,
+        "probe_26_219": true
+      }
+    },
+    {
+      "wide_gadgets": [
+        1,
+        0
+      ],
+      "payments": [
+        [
+          7,
+          13
+        ],
+        [
+          24,
+          25
+        ]
+      ],
+      "gates_and_rivals": [
+        {
+          "queried_names": [
+            7,
+            13
+          ],
+          "gate_witness": {
+            "outside_word_in_listed_order": "000101000011",
+            "gadget_interior_parities": [
+              1,
+              0
+            ],
+            "fresh_mixed_sixes": {}
+          },
+          "rival_witness": {
+            "outside_word_in_listed_order": "010101000011",
+            "gadget_interior_parities": [
+              0,
+              0
+            ],
+            "fresh_mixed_sixes": {}
+          },
+          "outside_order": [
+            7,
+            8,
+            13,
+            14,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "queried_names": [
+            19,
+            21
+          ],
+          "gate_witness": null,
+          "rival_witness": {
+            "outside_word_in_listed_order": "0001000011",
+            "gadget_interior_parities": [
+              1,
+              0
+            ],
+            "fresh_mixed_sixes": {
+              "219": "011000"
+            }
+          },
+          "outside_order": [
+            8,
+            14,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        }
+      ],
+      "after_both_payments": {
+        "outside_order": [
+          8,
+          14,
+          19,
+          20,
+          21,
+          22,
+          23,
+          26
+        ],
+        "missing_assignments_to_listed_letters_and_parities": 112,
+        "possible_parity_on_8_14_and_219_through_224": [
+          0
+        ],
+        "possible_parity_on_219_through_224_alone": [
+          0,
+          1
+        ],
+        "probe_witnesses": {
+          "(20, 219)": null,
+          "(26, 219)": null
+        }
+      },
+      "after_paying_the_first_rival_in_every_history": {
+        "second_gate_legal": false,
+        "probe_20_219": false,
+        "probe_26_219": true
+      }
+    },
+    {
+      "wide_gadgets": [
+        1,
+        1
+      ],
+      "payments": [
+        [
+          7,
+          13
+        ],
+        [
+          19,
+          21
+        ]
+      ],
+      "gates_and_rivals": [
+        {
+          "queried_names": [
+            7,
+            13
+          ],
+          "gate_witness": {
+            "outside_word_in_listed_order": "000101000011",
+            "gadget_interior_parities": [
+              1,
+              0
+            ],
+            "fresh_mixed_sixes": {}
+          },
+          "rival_witness": {
+            "outside_word_in_listed_order": "010101000011",
+            "gadget_interior_parities": [
+              0,
+              0
+            ],
+            "fresh_mixed_sixes": {}
+          },
+          "outside_order": [
+            7,
+            8,
+            13,
+            14,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "queried_names": [
+            19,
+            21
+          ],
+          "gate_witness": {
+            "outside_word_in_listed_order": "0000000011",
+            "gadget_interior_parities": [
+              1,
+              1
+            ],
+            "fresh_mixed_sixes": {
+              "219": "011000"
+            }
+          },
+          "rival_witness": {
+            "outside_word_in_listed_order": "0001000011",
+            "gadget_interior_parities": [
+              1,
+              0
+            ],
+            "fresh_mixed_sixes": {
+              "219": "011000"
+            }
+          },
+          "outside_order": [
+            8,
+            14,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        }
+      ],
+      "after_both_payments": {
+        "outside_order": [
+          8,
+          14,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "missing_assignments_to_listed_letters_and_parities": 240,
+        "possible_parity_on_8_14_and_219_through_224": [
+          0
+        ],
+        "possible_parity_on_219_through_224_alone": [
+          0,
+          1
+        ],
+        "probe_witnesses": {
+          "(20, 219)": null,
+          "(26, 219)": null
+        }
+      },
+      "after_paying_the_first_rival_in_every_history": {
+        "second_gate_legal": true,
+        "probe_20_219": true,
+        "probe_26_219": true
+      }
+    }
+  ],
+  "matched_private_words": {
+    "B_words": 1860,
+    "A_words": 2820,
+    "B_words_outside_A": 0
+  },
+  "private_parities_after_actual_payments": {
+    "ABAA": {
+      "physical_names_of_first_private_word": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "first_private_parities": [
+        0
+      ],
+      "second_private_parities": [
+        1
+      ]
+    },
+    "BAAA": {
+      "physical_names_of_first_private_word": [
+        30,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "first_private_parities": [
+        1
+      ],
+      "second_private_parities": [
+        0
+      ]
+    }
+  }
+}

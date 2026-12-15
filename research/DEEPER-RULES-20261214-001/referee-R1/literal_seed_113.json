@@ -1,0 +1,1430 @@
+{
+  "seed": 113,
+  "sources_sha256": {
+    "auto_ref_inside_live1_101_121_8.json": "2b5778dd73fddde6f13612109b4a8999ee4d0a31560b1203c572026c52bafce8",
+    "gadgets_base_3.json": "6bced224ff9ec529f89117cdf4b142095de9c87cec08da63a2bae4ffa395cfac",
+    "literal_before_q.json": "6f767cebb18bf968de493f7339f8e25b53b7052bf8d8506858b2485189d5ff1a"
+  },
+  "payments_and_queries": [
+    {
+      "probe": [
+        7,
+        13
+      ],
+      "rival": [
+        35,
+        37
+      ],
+      "issued": 327
+    },
+    {
+      "probe": [
+        19,
+        33
+      ],
+      "rival": [
+        328,
+        331
+      ],
+      "issued": 333
+    },
+    {
+      "probe": [
+        25,
+        31
+      ],
+      "rival": [
+        333,
+        334
+      ],
+      "issued": 339
+    },
+    {
+      "probe": [
+        339,
+        20
+      ],
+      "rival": [
+        329,
+        332
+      ],
+      "issued": 345
+    },
+    {
+      "probe": [
+        14,
+        345
+      ],
+      "rival": [
+        347,
+        349
+      ],
+      "issued": 351
+    }
+  ],
+  "control": "Replace just the preceding payment with its recorded rival.",
+  "witness_encoding": "Bit i-1 represents physical name i. Flip both query names for the other missing word.",
+  "coverage": {
+    "settings_checked": 8,
+    "total_gate_settings": 8,
+    "total_contribution_histories": 64
+  },
+  "outcomes": [
+    {
+      "pair": [
+        339,
+        20
+      ],
+      "ordinary_legal": 2,
+      "forced_legal": 4,
+      "changed_settings": [
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "both_names_unpaid_in_both_branches": 8
+    },
+    {
+      "pair": [
+        14,
+        345
+      ],
+      "ordinary_legal": 3,
+      "forced_legal": 4,
+      "changed_settings": [
+        [
+          true,
+          true,
+          false
+        ]
+      ],
+      "both_names_unpaid_in_both_branches": 8
+    }
+  ],
+  "elapsed_seconds": 49.39960740087554,
+  "peak_rss_kib": 1194116,
+  "histories": [
+    {
+      "index": 63,
+      "ways": "BBBBBB",
+      "level_one_gate_bits": [
+        false,
+        false,
+        false
+      ],
+      "base_births_checked_in_each_branch": 53,
+      "ordinary_gate_payments": [
+        {
+          "pair": [
+            35,
+            37
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x3082083082083082083082083082083082080000000003083083083083083080000000003082082080",
+          "physical_payers": [
+            35,
+            37
+          ],
+          "issued_first_name": 327
+        },
+        {
+          "pair": [
+            328,
+            331
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc3082083082083082083082083082083082080000000003083083083083083080000000002082082080",
+          "physical_payers": [
+            328,
+            331
+          ],
+          "issued_first_name": 333
+        },
+        {
+          "pair": [
+            333,
+            334
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x3083082083082083082083082083082083082080000000003083083083083083080000000002082082080",
+          "physical_payers": [
+            333,
+            334
+          ],
+          "issued_first_name": 339
+        },
+        {
+          "pair": [
+            329,
+            332
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc2083082083082083082083082083082083082080000000003083083083083083080000000002082082080",
+          "physical_payers": [
+            329,
+            332
+          ],
+          "issued_first_name": 345
+        }
+      ],
+      "readings": [
+        {
+          "pair": [
+            339,
+            20
+          ],
+          "cut": 3,
+          "ordinary": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "preceding_gate": {
+            "pair": [
+              25,
+              31
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced_payment": {
+            "pair": [
+              333,
+              334
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x3083082083082083082083082083082083082080000000003083083083083083080000000002082082080",
+            "physical_payers": [
+              333,
+              334
+            ],
+            "issued_first_name": 339
+          },
+          "changed": false
+        },
+        {
+          "pair": [
+            14,
+            345
+          ],
+          "cut": 4,
+          "ordinary": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "preceding_gate": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced_payment": {
+            "pair": [
+              329,
+              332
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc2083082083082083082083082083082083082080000000003083083083083083080000000002082082080",
+            "physical_payers": [
+              329,
+              332
+            ],
+            "issued_first_name": 345
+          },
+          "changed": false
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "ways": "BBBBAA",
+      "level_one_gate_bits": [
+        false,
+        false,
+        true
+      ],
+      "base_births_checked_in_each_branch": 53,
+      "ordinary_gate_payments": [
+        {
+          "pair": [
+            35,
+            37
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30820830820830820830820830820830820800000000030c3083083083083080000000003080082080",
+          "physical_payers": [
+            35,
+            37
+          ],
+          "issued_first_name": 327
+        },
+        {
+          "pair": [
+            328,
+            331
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc30820830820830820830820830820830820800000000030c3083083083083080000000002080082080",
+          "physical_payers": [
+            328,
+            331
+          ],
+          "issued_first_name": 333
+        },
+        {
+          "pair": [
+            25,
+            31
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30830820830820830820830820830820830820800000000030c3083083083083080000000002080082080",
+          "physical_payers": [
+            25,
+            31
+          ],
+          "issued_first_name": 339
+        },
+        {
+          "pair": [
+            329,
+            332
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc30830820830820830820830820830820830820800000000030c3083083083083080000000002000082080",
+          "physical_payers": [
+            329,
+            332
+          ],
+          "issued_first_name": 345
+        }
+      ],
+      "readings": [
+        {
+          "pair": [
+            339,
+            20
+          ],
+          "cut": 3,
+          "ordinary": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "preceding_gate": {
+            "pair": [
+              25,
+              31
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30830820830820830820830820830820830820800000000030c3083083083083080000000002080082080"
+          },
+          "forced": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced_payment": {
+            "pair": [
+              333,
+              334
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30830820830820830820830820830820830820800000000030c3083083083083080000000002080082080",
+            "physical_payers": [
+              333,
+              334
+            ],
+            "issued_first_name": 339
+          },
+          "changed": false
+        },
+        {
+          "pair": [
+            14,
+            345
+          ],
+          "cut": 4,
+          "ordinary": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "preceding_gate": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced_payment": {
+            "pair": [
+              329,
+              332
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc30830820830820830820830820830820830820800000000030c3083083083083080000000002000082080",
+            "physical_payers": [
+              329,
+              332
+            ],
+            "issued_first_name": 345
+          },
+          "changed": false
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "ways": "BBAABB",
+      "level_one_gate_bits": [
+        false,
+        true,
+        false
+      ],
+      "base_births_checked_in_each_branch": 53,
+      "ordinary_gate_payments": [
+        {
+          "pair": [
+            35,
+            37
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30820830820830820830820830820830820800000000030830830c3083083080000000003082082000",
+          "physical_payers": [
+            35,
+            37
+          ],
+          "issued_first_name": 327
+        },
+        {
+          "pair": [
+            19,
+            33
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc30820830820830820830820830820830820800000000030830830c3083083080000000002082002080",
+          "physical_payers": [
+            19,
+            33
+          ],
+          "issued_first_name": 333
+        },
+        {
+          "pair": [
+            333,
+            334
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30c30820830820830820830820830820830820800000000030830830c3083083080000000000082002080",
+          "physical_payers": [
+            333,
+            334
+          ],
+          "issued_first_name": 339
+        },
+        {
+          "pair": [
+            339,
+            20
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc20c30820830820830820830820830820830820800000000030830830c3083083080000000000082002080",
+          "physical_payers": [
+            339,
+            20
+          ],
+          "issued_first_name": 345
+        }
+      ],
+      "readings": [
+        {
+          "pair": [
+            339,
+            20
+          ],
+          "cut": 3,
+          "ordinary": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc20c30820830820830820830820830820830820800000000030830830c3083083080000000000082002080"
+          },
+          "preceding_gate": {
+            "pair": [
+              25,
+              31
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc20c30820830820830820830820830820830820800000000030830830c3083083080000000000082002080"
+          },
+          "forced_payment": {
+            "pair": [
+              333,
+              334
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30c30820830820830820830820830820830820800000000030830830c3083083080000000000082002080",
+            "physical_payers": [
+              333,
+              334
+            ],
+            "issued_first_name": 339
+          },
+          "changed": false
+        },
+        {
+          "pair": [
+            14,
+            345
+          ],
+          "cut": 4,
+          "ordinary": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "preceding_gate": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc20c30820830820830820830820830820830820800000000030830830c3083083080000000000082002080"
+          },
+          "forced": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced_payment": {
+            "pair": [
+              329,
+              332
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc20c30820830820830820830820830820830820800000000030830830c3083083080000000000082002080",
+            "physical_payers": [
+              329,
+              332
+            ],
+            "issued_first_name": 345
+          },
+          "changed": false
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "ways": "BBAAAA",
+      "level_one_gate_bits": [
+        false,
+        true,
+        true
+      ],
+      "base_births_checked_in_each_branch": 53,
+      "ordinary_gate_payments": [
+        {
+          "pair": [
+            35,
+            37
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30820830820830820830820830820830820800000000030c30830c3083083080000000003080082000",
+          "physical_payers": [
+            35,
+            37
+          ],
+          "issued_first_name": 327
+        },
+        {
+          "pair": [
+            19,
+            33
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc30820830820830820830820830820830820800000000030c30830c3083083080000000002080002080",
+          "physical_payers": [
+            19,
+            33
+          ],
+          "issued_first_name": 333
+        },
+        {
+          "pair": [
+            25,
+            31
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30c30820830820830820830820830820830820800000000030c30830c3083083080000000000080002080",
+          "physical_payers": [
+            25,
+            31
+          ],
+          "issued_first_name": 339
+        },
+        {
+          "pair": [
+            329,
+            332
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc30c30820830820830820830820830820830820800000000030c30830c3083083080000000000000002080",
+          "physical_payers": [
+            329,
+            332
+          ],
+          "issued_first_name": 345
+        }
+      ],
+      "readings": [
+        {
+          "pair": [
+            339,
+            20
+          ],
+          "cut": 3,
+          "ordinary": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "preceding_gate": {
+            "pair": [
+              25,
+              31
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30c30820830820830820830820830820830820800000000030c30830c3083083080000000000080002080"
+          },
+          "forced": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc20c30820830820830820830820830820830820800000000030c30830c3083083080000000000080002080"
+          },
+          "forced_payment": {
+            "pair": [
+              333,
+              334
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30c30820830820830820830820830820830820800000000030c30830c3083083080000000000080002080",
+            "physical_payers": [
+              333,
+              334
+            ],
+            "issued_first_name": 339
+          },
+          "changed": true
+        },
+        {
+          "pair": [
+            14,
+            345
+          ],
+          "cut": 4,
+          "ordinary": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "preceding_gate": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced_payment": {
+            "pair": [
+              329,
+              332
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc30c30820830820830820830820830820830820800000000030c30830c3083083080000000000000002080",
+            "physical_payers": [
+              329,
+              332
+            ],
+            "issued_first_name": 345
+          },
+          "changed": false
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "ways": "AABBBB",
+      "level_one_gate_bits": [
+        true,
+        false,
+        false
+      ],
+      "base_births_checked_in_each_branch": 53,
+      "ordinary_gate_payments": [
+        {
+          "pair": [
+            7,
+            13
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30820830820830820830820830820830820800000000030830830830830c3080000000003082082000",
+          "physical_payers": [
+            7,
+            13
+          ],
+          "issued_first_name": 327
+        },
+        {
+          "pair": [
+            328,
+            331
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc30820830820830820830820830820830820800000000030830830830830c3080000000003082080000",
+          "physical_payers": [
+            328,
+            331
+          ],
+          "issued_first_name": 333
+        },
+        {
+          "pair": [
+            333,
+            334
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30830820830820830820830820830820830820800000000030830830830830c3080000000003082080000",
+          "physical_payers": [
+            333,
+            334
+          ],
+          "issued_first_name": 339
+        },
+        {
+          "pair": [
+            329,
+            332
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc20830820830820830820830820830820830820800000000030830830830830c3080000000003082080000",
+          "physical_payers": [
+            329,
+            332
+          ],
+          "issued_first_name": 345
+        }
+      ],
+      "readings": [
+        {
+          "pair": [
+            339,
+            20
+          ],
+          "cut": 3,
+          "ordinary": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "preceding_gate": {
+            "pair": [
+              25,
+              31
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced_payment": {
+            "pair": [
+              333,
+              334
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30830820830820830820830820830820830820800000000030830830830830c3080000000003082080000",
+            "physical_payers": [
+              333,
+              334
+            ],
+            "issued_first_name": 339
+          },
+          "changed": false
+        },
+        {
+          "pair": [
+            14,
+            345
+          ],
+          "cut": 4,
+          "ordinary": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30c20030820830820830820830820830820830820800000000030830830830830c3080000000003082080000"
+          },
+          "preceding_gate": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30c20030820830820830820830820830820830820800000000030830830830830c3080000000003082080000"
+          },
+          "forced_payment": {
+            "pair": [
+              329,
+              332
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc20830820830820830820830820830820830820800000000030830830830830c3080000000003082080000",
+            "physical_payers": [
+              329,
+              332
+            ],
+            "issued_first_name": 345
+          },
+          "changed": false
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "ways": "AABBAA",
+      "level_one_gate_bits": [
+        true,
+        false,
+        true
+      ],
+      "base_births_checked_in_each_branch": 53,
+      "ordinary_gate_payments": [
+        {
+          "pair": [
+            7,
+            13
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30820830820830820830820830820830820800000000030c30830830830c3080000000003080082000",
+          "physical_payers": [
+            7,
+            13
+          ],
+          "issued_first_name": 327
+        },
+        {
+          "pair": [
+            328,
+            331
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc30820830820830820830820830820830820800000000030c30830830830c3080000000003080080000",
+          "physical_payers": [
+            328,
+            331
+          ],
+          "issued_first_name": 333
+        },
+        {
+          "pair": [
+            25,
+            31
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30830820830820830820830820830820830820800000000030c30830830830c3080000000003080080000",
+          "physical_payers": [
+            25,
+            31
+          ],
+          "issued_first_name": 339
+        },
+        {
+          "pair": [
+            329,
+            332
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc30830820830820830820830820830820830820800000000030c30830830830c3080000000003000080000",
+          "physical_payers": [
+            329,
+            332
+          ],
+          "issued_first_name": 345
+        }
+      ],
+      "readings": [
+        {
+          "pair": [
+            339,
+            20
+          ],
+          "cut": 3,
+          "ordinary": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "preceding_gate": {
+            "pair": [
+              25,
+              31
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30830820830820830820830820830820830820800000000030c30830830830c3080000000003080080000"
+          },
+          "forced": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced_payment": {
+            "pair": [
+              333,
+              334
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30830820830820830820830820830820830820800000000030c30830830830c3080000000003080080000",
+            "physical_payers": [
+              333,
+              334
+            ],
+            "issued_first_name": 339
+          },
+          "changed": false
+        },
+        {
+          "pair": [
+            14,
+            345
+          ],
+          "cut": 4,
+          "ordinary": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30c30030820830820830820830820830820830820800000000030c30830830830c3080000000003000080000"
+          },
+          "preceding_gate": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30c30030820830820830820830820830820830820800000000030c30830830830c3080000000003000080000"
+          },
+          "forced_payment": {
+            "pair": [
+              329,
+              332
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc30830820830820830820830820830820830820800000000030c30830830830c3080000000003000080000",
+            "physical_payers": [
+              329,
+              332
+            ],
+            "issued_first_name": 345
+          },
+          "changed": false
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "ways": "AAAABB",
+      "level_one_gate_bits": [
+        true,
+        true,
+        false
+      ],
+      "base_births_checked_in_each_branch": 53,
+      "ordinary_gate_payments": [
+        {
+          "pair": [
+            7,
+            13
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30820830820830820830820830820830820800000000030830830c30830c3080000000003082080000",
+          "physical_payers": [
+            7,
+            13
+          ],
+          "issued_first_name": 327
+        },
+        {
+          "pair": [
+            19,
+            33
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc30820830820830820830820830820830820800000000030830830c30830c3080000000003082000000",
+          "physical_payers": [
+            19,
+            33
+          ],
+          "issued_first_name": 333
+        },
+        {
+          "pair": [
+            333,
+            334
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30c30820830820830820830820830820830820800000000030830830c30830c3080000000002082000000",
+          "physical_payers": [
+            333,
+            334
+          ],
+          "issued_first_name": 339
+        },
+        {
+          "pair": [
+            339,
+            20
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc20c30820830820830820830820830820830820800000000030830830c30830c3080000000002082000000",
+          "physical_payers": [
+            339,
+            20
+          ],
+          "issued_first_name": 345
+        }
+      ],
+      "readings": [
+        {
+          "pair": [
+            339,
+            20
+          ],
+          "cut": 3,
+          "ordinary": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc20c30820830820830820830820830820830820800000000030830830c30830c3080000000002082000000"
+          },
+          "preceding_gate": {
+            "pair": [
+              25,
+              31
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc20c30820830820830820830820830820830820800000000030830830c30830c3080000000002082000000"
+          },
+          "forced_payment": {
+            "pair": [
+              333,
+              334
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30c30820830820830820830820830820830820800000000030830830c30830c3080000000002082000000",
+            "physical_payers": [
+              333,
+              334
+            ],
+            "issued_first_name": 339
+          },
+          "changed": false
+        },
+        {
+          "pair": [
+            14,
+            345
+          ],
+          "cut": 4,
+          "ordinary": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "preceding_gate": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc20c30820830820830820830820830820830820800000000030830830c30830c3080000000002082000000"
+          },
+          "forced": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30c20430820830820830820830820830820830820800000000030830830c30830c3080000000002082000000"
+          },
+          "forced_payment": {
+            "pair": [
+              329,
+              332
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc20c30820830820830820830820830820830820800000000030830830c30830c3080000000002082000000",
+            "physical_payers": [
+              329,
+              332
+            ],
+            "issued_first_name": 345
+          },
+          "changed": true
+        }
+      ]
+    },
+    {
+      "index": 0,
+      "ways": "AAAAAA",
+      "level_one_gate_bits": [
+        true,
+        true,
+        true
+      ],
+      "base_births_checked_in_each_branch": 53,
+      "ordinary_gate_payments": [
+        {
+          "pair": [
+            7,
+            13
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30820830820830820830820830820830820800000000030c30830c30830c3080000000003080080000",
+          "physical_payers": [
+            7,
+            13
+          ],
+          "issued_first_name": 327
+        },
+        {
+          "pair": [
+            19,
+            33
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc30820830820830820830820830820830820800000000030c30830c30830c3080000000003080000000",
+          "physical_payers": [
+            19,
+            33
+          ],
+          "issued_first_name": 333
+        },
+        {
+          "pair": [
+            25,
+            31
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0x30c30820830820830820830820830820830820800000000030c30830c30830c3080000000002080000000",
+          "physical_payers": [
+            25,
+            31
+          ],
+          "issued_first_name": 339
+        },
+        {
+          "pair": [
+            329,
+            332
+          ],
+          "absent": [],
+          "legal": true,
+          "physical_missing_word_ones_mask": "0xc30c30820830820830820830820830820830820800000000030c30830c30830c3080000000002000000000",
+          "physical_payers": [
+            329,
+            332
+          ],
+          "issued_first_name": 345
+        }
+      ],
+      "readings": [
+        {
+          "pair": [
+            339,
+            20
+          ],
+          "cut": 3,
+          "ordinary": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "preceding_gate": {
+            "pair": [
+              25,
+              31
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30c30820830820830820830820830820830820800000000030c30830c30830c3080000000002080000000"
+          },
+          "forced": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc20c30820830820830820830820830820830820800000000030c30830c30830c3080000000002080000000"
+          },
+          "forced_payment": {
+            "pair": [
+              333,
+              334
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30c30820830820830820830820830820830820800000000030c30830c30830c3080000000002080000000",
+            "physical_payers": [
+              333,
+              334
+            ],
+            "issued_first_name": 339
+          },
+          "changed": true
+        },
+        {
+          "pair": [
+            14,
+            345
+          ],
+          "cut": 4,
+          "ordinary": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30c30430820830820830820830820830820830820800000000030c30830c30830c3080000000002000000000"
+          },
+          "preceding_gate": {
+            "pair": [
+              339,
+              20
+            ],
+            "absent": [],
+            "legal": false
+          },
+          "forced": {
+            "pair": [
+              14,
+              345
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0x30c30430820830820830820830820830820830820800000000030c30830c30830c3080000000002000000000"
+          },
+          "forced_payment": {
+            "pair": [
+              329,
+              332
+            ],
+            "absent": [],
+            "legal": true,
+            "physical_missing_word_ones_mask": "0xc30c30820830820830820830820830820830820800000000030c30830c30830c3080000000002000000000",
+            "physical_payers": [
+              329,
+              332
+            ],
+            "issued_first_name": 345
+          },
+          "changed": false
+        }
+      ]
+    }
+  ]
+}

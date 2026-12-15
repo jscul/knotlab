@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**780 current results** and 5 superseded ones, from 962 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**780 current results** and 5 superseded ones, from 963 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 962 epics with their closures
+- [Epics](#epics): all 963 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -3439,6 +3439,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Can a change of cause at twenty keep a loss alive? (`AFTER-TWENTY-20261214-001`) | [closure](proofs/AFTER-TWENTY-20261214-001Z/AFTER-TWENTY-20261214-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-TWENTY-20261214-001/) |
 | 2026-12-14 | Can growth change the odds of its later uses? (`CHANGING-ODDS-20261214-001`) | [closure](proofs/CHANGING-ODDS-20261214-001Z/CHANGING-ODDS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/CHANGING-ODDS-20261214-001/) |
 | 2026-12-14 | What deepens inside one part? (`DEEP-PARTS-20261214-001`) | — | [folder](research/DEEP-PARTS-20261214-001/) |
+| 2026-12-14 | Can a jointly allowed birth's products do it again? (`DEEPER-RULES-20261214-001`) | — | [folder](research/DEEPER-RULES-20261214-001/) |
 | 2026-12-14 | Does a condition grow when births keep landing inside it? (`GROW-INSIDE-20261214-001`) | — | [folder](research/GROW-INSIDE-20261214-001/) |
 | 2026-12-14 | Is a change kept or healed when everything built from its six is withheld too? (`KEPT-CHANGES-20261214-001`) | — | [folder](research/KEPT-CHANGES-20261214-001/) |
 | 2026-12-14 | Can one loss keep making new causes under unrestricted growth? (`OFFERED-RETURNS-20261214-001`) | [closure](proofs/OFFERED-RETURNS-20261214-001Z/OFFERED-RETURNS-20261214-001Z-P001_synthesis/proof.md) | [folder](research/OFFERED-RETURNS-20261214-001/) |

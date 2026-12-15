@@ -1,0 +1,524 @@
+{
+  "status_symbols": "+ legal, - both live but cannot meet, . one or both already paid",
+  "history_mask": "bit j of mask is 1 for B at contribution j (starting at j=0)",
+  "pilot": false,
+  "g2": {
+    "ordered_history_masks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "stages": [
+      {
+        "probe": [
+          7,
+          13
+        ],
+        "counts": {
+          "legal": 12,
+          "live apart": 4
+        },
+        "outcomes": "+++-+++-+++-+++-"
+      },
+      {
+        "probe": [
+          19,
+          21
+        ],
+        "counts": {
+          "legal": 12,
+          "live apart": 4
+        },
+        "outcomes": "++++++++++++----"
+      }
+    ],
+    "reads": {
+      "final (20, 219)": {
+        "counts": {
+          "live apart": 13,
+          "legal": 3
+        },
+        "outcomes": "---+---+---+----"
+      },
+      "final (26, 219)": {
+        "counts": {
+          "live apart": 12,
+          "legal": 4
+        },
+        "outcomes": "---+---+---+---+"
+      }
+    },
+    "final_census_outside_contributions": {
+      "counts": {
+        "pairs_in_union": 6216,
+        "variable_pairs_omitted_by_reference_roster": 18
+      },
+      "physical_names_in_union": 112,
+      "names_always_live": 104,
+      "omission_examples": [
+        [
+          7,
+          8
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          19,
+          20
+        ]
+      ],
+      "examples_distinguishing_equal_level_one": [],
+      "variable_readings_on_always_live_pairs": {
+        "0011": {
+          "count": 13,
+          "first_pair": [
+            8,
+            14
+          ]
+        },
+        "0101": {
+          "count": 7,
+          "first_pair": [
+            20,
+            26
+          ]
+        },
+        "0100": {
+          "count": 6,
+          "first_pair": [
+            20,
+            219
+          ]
+        },
+        "1100": {
+          "count": 42,
+          "first_pair": [
+            26,
+            219
+          ]
+        }
+      },
+      "control_pair_including_private_names": {
+        "pair": [
+          51,
+          63
+        ],
+        "raw_masks": [
+          0,
+          1
+        ],
+        "statuses": [
+          "legal",
+          "live apart"
+        ]
+      },
+      "table_order": "lexicographic (G1,G2[,G3]), 0 before 1"
+    }
+  },
+  "intervention_reads_in_order": [
+    [
+      20,
+      219
+    ],
+    [
+      26,
+      219
+    ]
+  ],
+  "interventions": [
+    {
+      "mode": "selective",
+      "first_rival": [
+        22,
+        23
+      ],
+      "reads_by_G1G2": {
+        "11": [
+          "live apart",
+          "live apart"
+        ],
+        "01": [
+          "legal",
+          "legal"
+        ],
+        "10": [
+          "live apart",
+          "live apart"
+        ],
+        "00": [
+          "live apart",
+          "legal"
+        ]
+      }
+    },
+    {
+      "mode": "selective",
+      "first_rival": [
+        124,
+        125
+      ],
+      "reads_by_G1G2": {
+        "11": [
+          "live apart",
+          "live apart"
+        ],
+        "01": [
+          "live apart",
+          "live apart"
+        ],
+        "10": [
+          "live apart",
+          "live apart"
+        ],
+        "00": [
+          "live apart",
+          "live apart"
+        ]
+      }
+    },
+    {
+      "mode": "always first rival",
+      "first_rival": [
+        22,
+        23
+      ],
+      "reads_by_G1G2": {
+        "11": [
+          "legal",
+          "legal"
+        ],
+        "01": [
+          "legal",
+          "legal"
+        ],
+        "10": [
+          "live apart",
+          "legal"
+        ],
+        "00": [
+          "live apart",
+          "legal"
+        ]
+      }
+    },
+    {
+      "mode": "always both rivals",
+      "first_rival": [
+        22,
+        23
+      ],
+      "reads_by_G1G2": {
+        "11": [
+          "legal",
+          "legal"
+        ],
+        "01": [
+          "legal",
+          "legal"
+        ],
+        "10": [
+          "live apart",
+          "legal"
+        ],
+        "00": [
+          "live apart",
+          "legal"
+        ]
+      }
+    }
+  ],
+  "g3": {
+    "ordered_history_masks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "stages": [
+      {
+        "probe": [
+          7,
+          13
+        ],
+        "counts": {
+          "legal": 48,
+          "live apart": 16
+        },
+        "outcomes": "+++-+++-+++-+++-+++-+++-+++-+++-+++-+++-+++-+++-+++-+++-+++-+++-"
+      },
+      {
+        "probe": [
+          19,
+          33
+        ],
+        "counts": {
+          "legal": 48,
+          "live apart": 16
+        },
+        "outcomes": "++++++++++++----++++++++++++----++++++++++++----++++++++++++----"
+      },
+      {
+        "probe": [
+          25,
+          31
+        ],
+        "counts": {
+          "legal": 48,
+          "live apart": 16
+        },
+        "outcomes": "++++++++++++++++++++++++++++++++++++++++++++++++----------------"
+      },
+      {
+        "probe": [
+          20,
+          327
+        ],
+        "counts": {
+          "live apart": 52,
+          "legal": 12
+        },
+        "outcomes": "---+---+---+-------+---+---+-------+---+---+-------+---+---+----"
+      },
+      {
+        "probe": [
+          328,
+          36
+        ],
+        "counts": {
+          "live apart": 27,
+          "legal": 9,
+          "spent": 28
+        },
+        "outcomes": "---+---+---+....---+---+---+....---+---+---+...................."
+      }
+    ],
+    "reads": {
+      "after Q (328, 36)": {
+        "counts": {
+          "live apart": 27,
+          "legal": 9,
+          "spent": 28
+        },
+        "outcomes": "---+---+---+....---+---+---+....---+---+---+...................."
+      },
+      "after Q (339, 36)": {
+        "counts": {
+          "live apart": 45,
+          "spent": 16,
+          "legal": 3
+        },
+        "outcomes": "------------....------------....------------....---+---+---+...."
+      },
+      "after Q (327, 328)": {
+        "counts": {
+          "legal": 39,
+          "spent": 25
+        },
+        "outcomes": "+++.+++.+++.+++++++.+++.+++.+++++++.+++.+++.++++................"
+      },
+      "after Q (327, 339)": {
+        "counts": {
+          "live apart": 39,
+          "spent": 12,
+          "legal": 13
+        },
+        "outcomes": "---.---.---.-------.---.---.-------.---.---.----+++.+++.+++.++++"
+      },
+      "final (36, 37)": {
+        "counts": {
+          "legal": 39,
+          "spent": 25
+        },
+        "outcomes": "+++.+++.+++.....+++.+++.+++.....+++.+++.+++.....++++++++++++...."
+      },
+      "final (330, 38)": {
+        "counts": {
+          "live apart": 57,
+          "legal": 7
+        },
+        "outcomes": "---------------+---------------+---------------+---+---+---+---+"
+      }
+    },
+    "final_census_outside_contributions": {
+      "counts": {
+        "pairs_in_union": 15753,
+        "variable_pairs_omitted_by_reference_roster": 130
+      },
+      "physical_names_in_union": 178,
+      "names_always_live": 160,
+      "omission_examples": [
+        [
+          7,
+          8
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          19,
+          20
+        ]
+      ],
+      "examples_distinguishing_equal_level_one": [],
+      "variable_readings_on_always_live_pairs": {
+        "00001111": {
+          "count": 7,
+          "first_pair": [
+            8,
+            14
+          ]
+        },
+        "00001010": {
+          "count": 12,
+          "first_pair": [
+            8,
+            339
+          ]
+        },
+        "01010101": {
+          "count": 13,
+          "first_pair": [
+            26,
+            32
+          ]
+        },
+        "11100000": {
+          "count": 3,
+          "first_pair": [
+            38,
+            330
+          ]
+        },
+        "11101111": {
+          "count": 14,
+          "first_pair": [
+            38,
+            333
+          ]
+        },
+        "10100000": {
+          "count": 90,
+          "first_pair": [
+            38,
+            339
+          ]
+        },
+        "11110000": {
+          "count": 42,
+          "first_pair": [
+            330,
+            333
+          ]
+        },
+        "10101010": {
+          "count": 18,
+          "first_pair": [
+            330,
+            339
+          ]
+        }
+      },
+      "control_pair_including_private_names": {
+        "pair": [
+          75,
+          87
+        ],
+        "raw_masks": [
+          0,
+          1
+        ],
+        "statuses": [
+          "legal",
+          "live apart"
+        ]
+      },
+      "table_order": "lexicographic (G1,G2[,G3]), 0 before 1"
+    }
+  },
+  "elapsed_seconds": 1.243,
+  "sources_sha256": {
+    "DEEPER-RULES-20261214-001/referee-R1/fixed_incidence.py": "5500f7bfb603a740f9166faea3949c386b64128a07f4c6e4fd43514b5b3ebc95",
+    "THREE-INPUTS-20261214-001/referee-R1/exact_replay.py": "3cc41a864e24cfda3a5cad73db940a60109d7950f7d2d632f829bf1e2e85955d",
+    "SELF-ORGANIZE-20261214-001/referee-R1/sample_engine.py": "82ddec2744435695b5456d3c87e4d213897069f0d6f977632bb2592071415237",
+    "DEEPER-RULES-20261214-001/results/gadgets_base_2.json": "259eebe60f1af8f449b20932a136821dcdb0dad9a1c1c970395ccba44ce66dbe",
+    "DEEPER-RULES-20261214-001/results/gadgets_base_3.json": "6bced224ff9ec529f89117cdf4b142095de9c87cec08da63a2bae4ffa395cfac",
+    "DEEPER-RULES-20261214-001/results/levels_ref_g2_g2_two_gates_live0.json": "fc8606c157b397776922b80a57bd9082c5f616f656eea26ee97b50a39bf55040",
+    "DEEPER-RULES-20261214-001/results/levels_ref_g3_g3_four_levels_live0.json": "6ccd861732295d9042db3e5b7d144df33e533652366d471c419d752632bdd88c"
+  }
+}

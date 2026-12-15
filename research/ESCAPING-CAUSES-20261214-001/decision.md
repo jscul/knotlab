@@ -43,3 +43,34 @@ An infinite succession would therefore have to revisit bounded sizes. The visits
 **Assumptions:** [A612](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a612--reading-information-after-replacement) defines the observations.
 
 **Scaffolds:** Prepared histories, marks and observation size. Every free birth uses a uniform eligible name then a uniform legal partner.
+
+## Final report as sent
+
+2026-12-14 21:26 PST
+
+**One count can carry many bits after the original names are gone.** For each fixed number of replacements, [the proof](https://github.com/jscul/knotlab/blob/main/research/ESCAPING-CAUSES-20261214-001/sharp/cohort.md) lets us make the error as small as we choose by enlarging the starting group. An observer follows descent. Growth receives no marks.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This round · a continuing cause | **Status:** Successful · reviewed | [Every lasting line would need bounded visits](https://github.com/jscul/knotlab/blob/main/research/ESCAPING-CAUSES-20261214-001/gap/proof.md), possibly between losses |
+| Local direction · ever larger parts | Stop | Earlier influences eventually clear on every such descent |
+| Broader exploration · lasting information | Continue | One retirement conveys [less than 38 bits](https://github.com/jscul/knotlab/blob/main/research/ESCAPING-CAUSES-20261214-001/cost/check.md), below 0.661 bit in [five matched cases](https://github.com/jscul/knotlab/blob/main/research/ESCAPING-CAUSES-20261214-001/cost/census.md) |
+| G5, G6, G17 and G18 | Capability gained | An event can reveal an earlier choice while erasing its effect on permission |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can a cause change before a small return? | 3/3 — Barrier | 3/3 — Ready | Price both changes at a released pair and the continuing sixteen → reusable bound or an unpriced return | Selected · started |
+| 2 | Can one fixed preparation keep its information? | 3/3 — Barrier | 3/3 — Ready | Count first separate sixes born from two marked names → lasting difference or loss of the signal | Alternative · started |
+| 3 | Does any single retirement exceed one bit? | 2/3 — Substantial | 2/3 — Testable | Bound the six-role comparison including the older group → one-bit verdict or explicit residual cost | Alternative · deferred |
+
+**Corrections:** [Narrowing](https://github.com/jscul/knotlab/blob/main/HISTORY.md#14-december-2026--when-a-one-odd-group-arises). The absence of a larger one-odd group in 320,000 sampled births was a finite observation. Each fixed finite size occurs almost surely on separate starts.
+
+**Goals:** G5 Dynamics, G6 Growth of emergent information, G17 Typical and rare meeting patterns and G18 Comparing growth laws advanced. B463 closes. B464 takes up the small returns.
+
+**Assumptions:** [A612](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a612--reading-information-after-replacement) defines the observations.
+
+**Scaffolds:** Prepared histories, marks and observation size. Every free birth uses a uniform eligible name then a uniform legal partner.
+
+The scoped checks passed. An unrelated working edit still fails the repository policy check. The same check passes on committed files.

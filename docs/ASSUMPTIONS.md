@@ -664,6 +664,7 @@ evidence: results and their status come from the records each entry links.
 | [A606](#a606--counting-earlier-causes-of-the-same-lost-meeting) | Counting earlier causes of the same lost meeting | scaffold | Assumed |
 | [A607](#a607--keepers-of-a-lost-meeting-in-a-free-history) | Keepers of a lost meeting in a free history | scaffold | Assumed |
 | [A608](#a608--changing-a-cause-after-its-outputs-are-spent) | Changing a cause after its outputs are spent | scaffold | Assumed |
+| [A609](#a609--following-the-last-use-of-a-six) | Following the last use of a six | scaffold | Assumed |
 
 ## Entries
 
@@ -10778,4 +10779,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The named supplier choices, private settings, histories sharing one paid answer, watches and assignments of older substitutes are chosen. The two-draw observation requires no marked group after preparation. Its service condition separates opportunity from loss. The repeated histories supply the actions to look for. Free growth receives no selection of favorable actions. The probability calculations charge all competing draws. Auxiliary waiting times leave the order distribution unchanged.
 - **Challenge.** Try other rivals or insist on every legal rival. Change who may be used in preparing the four settings. Remove the requirement of different extra names, the bound on part size, the timing of the first two payments or the chosen drawing. Follow a single starting loss rather than taking the maximum over beginnings.
 - **History.**
+  - 2026-12-14 · [What the last use can carry](../research/CROSSED-RETURN-20261214-001/decision.md). With every later payer fixed, changing one payment can restore a meeting after its whole six has been used. When an issued six is first used singly four times, no change before the last pair pays can affect a loss in the family that pair creates. Following a different descendant can give a different answer.
   - 2026-12-14 · [What survives the use of its causes?](../research/AFTER-USE-20261214-001/decision.md). Replacing either earlier payment can restore the same later meeting after all twelve outputs have been used. The nearer separation also has a shortcut. Four predictive chances can differ in the surroundings after the same answer. In a different construction one bit suffices at each renewal. Different extra inputs give the same order of maximum as A606. With arbitrary reuse an upper bound grows logarithmically.
+
+### A609 · Following the last use of a six
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep A602 and A608. Observe one newly issued six. When the last one or two of its names pays, follow the six from that actual payment. Compare the complete current part and the mark up to one renaming at equal numbers of replacements. Draw an eligible first name uniformly and then a legal partner uniformly throughout. Count every competing payment. A comparison of causal effects changes one earlier payment in its own part, keeping the actual later inputs and order.
+- **Why.** The last use asks about complete spending without choosing a favorable child after the fact. A continuing physical succession need not preserve causal influence. The observation can count how many older meetings a free use loses and how many survivors its new issue can meet.
+- **Rests on it.** The loss of local predictive memory and the recurrence of many distinguishable roles use this observation. The trial histories, thresholds on service counts, and the comparison restricted to new starts from old survivors are separate choices. The four-single obstruction itself holds path by path for any legal continuation. Marking the newest issue is information given to the test, never to the drawing.
+- **Challenge.** Follow all other actual descendants after a division. Compare a different use, elapsed waiting times, the whole growing system, or a score on a successor that does not consult the previous mark. Change the weighting or the rival test. Check whether already prepared younger names allow indefinite influence across the other parts.
+- **History.**
+  - 2026-12-14 · [What the last use can carry](../research/CROSSED-RETURN-20261214-001/decision.md). The line forgets its initial local role and repeatedly blocks every earlier single change. The very same line also regains arbitrarily many distinguishable roles. Neither result settles survival via a different descendant.

@@ -686,6 +686,7 @@ evidence: results and their status come from the records each entry links.
 | [A628](#a628--how-long-the-earlier-loss-can-wait) | How long the earlier loss can wait | scaffold | Assumed |
 | [A629](#a629--which-later-payments-count-as-another-opportunity) | Which later payments count as another opportunity | scaffold | Assumed |
 | [A630](#a630--what-a-later-payment-and-a-later-report-must-retain) | What a later payment and a later report must retain | scaffold | Assumed |
+| [A631](#a631--what-counts-as-a-paid-return-and-a-common-future-question) | What counts as a paid return and a common future question | scaffold | Assumed |
 
 ## Entries
 
@@ -11063,4 +11064,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The range of return records, the accumulated cost and the information in later anonymous payments. A separate funding test chooses an opening at the type from birth 35, pays for the private work and varies which original names must remain. Its positive example for payments from different issues supplies a finite preparation. The information theorem and the necessary costs use unrestricted growth.
 - **Challenge.** Remove timing restrictions. Require a qualifying successor of a new loss when two different issues supply a payment. Change individual earlier losses in the same history and test whether a common future report distinguishes them.
 - **History.**
+  - 2026-12-15 · [Which separated parts can pay for their own continuation?](../research/PRICE-THE-PARTS-20261215-001/decision.md). Pricing only divisions with a later use gives an eighteen-name return range. Individual legal changes distinguish anonymous odds even after spending all six names issued.
   - 2026-12-15 · [How often must a continuing cause return to small parts?](../research/COUNT-DOUBLES-20261215-001/decision.md). A line with the three-payment wait must return repeatedly to parts of at most 26 names. Rich anonymous information outlasts every earlier name.
+
+### A631 · What counts as a paid return and a common future question
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep the A608 single legal change, A630 clocks, uniform eligible first name then uniform legal partner. Price a division by the work that can still reach a loss in time. In the separate influence test, allow simultaneous individual changes with the current permission partition matched. Ask whether two successive payments use the same fresh names, or ask about the eventual sizes. A given question is the same for all the histories being compared.
+- **Why.** Having something left to use differs from actually using it. Different odds need not supply the same amount of information when observed once.
+- **Rests on it.** The bound on small returns requires at most three family payments per link. The reciprocal cost bound permits all waits. Two actual returns use a supplied opening and paid order. They allow an older shortcut and retain some exterior names. The anonymous information tests use free growth, with the observation chosen by us.
+- **Challenge.** Require a later loss saved by the earlier change itself in each charged preparation. Ask which payer, rather than just how many, the future can distinguish after a further use. Test the amount of information learned without disclosing the changes.
+- **History.**
+  - 2026-12-15 · [Which separated parts can pay for their own continuation?](../research/PRICE-THE-PARTS-20261215-001/decision.md). At three family payments, growth must return often to eighteen names or fewer. Many individual losses leave different odds on one question after use.

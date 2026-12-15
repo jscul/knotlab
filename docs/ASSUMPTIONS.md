@@ -687,6 +687,7 @@ evidence: results and their status come from the records each entry links.
 | [A629](#a629--which-later-payments-count-as-another-opportunity) | Which later payments count as another opportunity | scaffold | Assumed |
 | [A630](#a630--what-a-later-payment-and-a-later-report-must-retain) | What a later payment and a later report must retain | scaffold | Assumed |
 | [A631](#a631--what-counts-as-a-paid-return-and-a-common-future-question) | What counts as a paid return and a common future question | scaffold | Assumed |
+| [A632](#a632--which-waits-and-which-partners-count) | Which waits and which partners count | scaffold | Assumed |
 
 ## Entries
 
@@ -11076,4 +11077,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The bound on small returns requires at most three family payments per link. The reciprocal cost bound permits all waits. Two actual returns use a supplied opening and paid order. They allow an older shortcut and retain some exterior names. The anonymous information tests use free growth, with the observation chosen by us.
 - **Challenge.** Require a later loss saved by the earlier change itself in each charged preparation. Ask which payer, rather than just how many, the future can distinguish after a further use. Test the amount of information learned without disclosing the changes.
 - **History.**
+  - 2026-12-15 · [Can a cause earn enough from work that really reaches a loss?](../research/PAY-FOR-A-LOSS-20261215-001/decision.md). The whole union of losses ends at three turns per link, almost surely. The anonymous future distinguishes the timing of actual earlier causes under a particular partner comparison. Pooling both partners removes that timing signal.
   - 2026-12-15 · [Which separated parts can pay for their own continuation?](../research/PRICE-THE-PARTS-20261215-001/decision.md). At three family payments, growth must return often to eighteen names or fewer. Many individual losses leave different odds on one question after use.
+
+### A632 · Which waits and which partners count
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep A608's matched legal change in the same part and draw an eligible distinction uniformly then a legal partner uniformly. Test three payments across the whole family of a cause. For arbitrary waits separately measure the work in continuing parts. On a common later use compare when the effective earlier loss occurred, first counting one physical partner and then either interchangeable partner.
+- **Why.** A loss elsewhere in the family competes for a draw. Waiting in those parts can make a continuing line look expensive even if little happens where it continues. A choice of what to observe can make a past difference visible.
+- **Rests on it.** Extinction uses the three-payment limit. The infinite order uses prescribed preparations and has probability zero. The information bound observes unrestricted growth, through the actual use, with a fixed partner convention. Neither the matching nor any calculating weight selects a birth.
+- **Challenge.** Charge only work beyond the first three payments. Count both partners, or every use of a single well-defined kind, and test the time signal after that change.
+- **History.**
+  - 2026-12-15 · [Can a cause earn enough from work that really reaches a loss?](../research/PAY-FOR-A-LOSS-20261215-001/decision.md). Three payments per link give almost-sure extinction at all sizes. The timing report loses its signal when both partners count.

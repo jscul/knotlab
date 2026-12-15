@@ -7,8 +7,8 @@ unpaid name. The construction was checked on two engines for *k* = 3 to 12 (4,09
 from the eight-place primitive by the referee for *k* = 3 to 6, and proved by the referee for every *k*. It costs five
 births per contribution. The rule stays monotone, as the previous study proved it must, and it carries one bit. A
 deeper monotone rule also occurs: with four contributions a birth is legal exactly when (the first or the second is on
-the first way) and (the third or the fourth is), each contribution decisive at 3 of the 8 settings of the others (two
-engines; the referee's literal replay of it is pending). Random
+the first way) and (the third or the fourth is), each contribution decisive at 3 of the 8 settings of the others, and the
+referee found a birth legal only when three contributions all took the first way (both replayed literally). Random
 common births never produced joint control in 349 trials; the constructions reach it by making every other block of the
 part allow one parity only.
 
@@ -31,14 +31,19 @@ part allow one parity only.
   narrowing birth of another join makes the probe legal everywhere. The rival check: in the all-first-way history,
   taking the probe rather than a legal rival removes a later pair, including one on a freshly issued name.
 * **Not shown.** How often free growth makes joint control (the random search found none, but it shows only that the
-  precondition, every other group narrowed, was not met under that weighting); a rule other than "or" and "and of two
-  ors" on a common sequence; organization that deepens by paying the jointly permitted birth and building on it.
+  precondition, every other group narrowed, was not met under that weighting); a majority on a common sequence (none in
+  the referee's 434,186 tests on one tape); organization that deepens by paying the jointly permitted birth and building
+  on it.
 
 **Intuition.** A permission held open by several independent histories stays open while any one of its keepers holds
 on; the law can make the number of keepers as large as you like, but each keeper can only let go. In
 the literature's terms the rules are monotone Boolean functions of the contributions, built here as an "or" of any
 width and an "and" of two "or"s; a [monotone formula's](https://en.wikipedia.org/wiki/Circuit_complexity#Monotone_circuits)
 depth is the next measure of organization to test. This is an intuition, not evidence.
+
+**Update after the second referee check (R2).** Both of the advisor's tapes pass literal replay, and the referee built a
+third: a birth legal only when three contributions all took the first way, an "and" of three. So a shared sequence of
+births reads more than an "and" of two "or"s; a majority is still open.
 
 ## Decision
 

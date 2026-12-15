@@ -86,21 +86,24 @@ all eight. Competing births are controlled as births taken, not as menus. In the
 than the legal rival (68, 130) removes the later pair (27, 131) and the pair (27, 147) on a freshly issued name: taking
 the jointly permitted birth has a further consequence ([rivals.json](referee-R1/rivals.json)).
 
-## Stronger forms: an "and" of two "or"s (the advisor's predictions)
+## Stronger forms: an "and" of two "or"s, and an "and" of three
 
 The advisor predicted two further tapes before they were run; `code/witnesses2.py` ran them on both engines
-([law3](results/witnesses2_law3.json), [independent](results/witnesses2_ref.json)); the referee's literal replay of them
-is pending (R2).
+([law3](results/witnesses2_law3.json), [independent](results/witnesses2_ref.json)), and the referee replayed both
+literally from the eight-place primitive (R2, [report](referee-R2/report.md)): all 640 positive checks pass.
 
 | Tape | Histories | Probe legal in | Pattern | Prediction |
 | --- | --- | --- | --- | --- |
-| Two contributions grown inside the six of (1, 2), untouched sixes left in the part; probe (13, 3) | 4 | 3 | refused only at BB | as predicted |
-| Four contributions, two inside the six of (1, 2) and two inside the six of (3, 4), the six of (5, 6) untouched; probe (13, 19) | 16 | 9 | legal exactly when (first or second is A) and (third or fourth is A) | as predicted |
+| Two contributions grown inside the six of (1, 2), untouched sixes left in the part; probe (13, 3) | 4 | 3 | refused only at BB | as predicted; literal |
+| Four contributions, two inside the six of (1, 2) and two inside the six of (3, 4), the six of (5, 6) untouched; probe (13, 19) | 16 | 9 | legal exactly when (first or second is A) and (third or fourth is A) | as predicted; literal |
+| The referee's: three stages, each a six paying a varied contribution, a contribution held at B and the next stage's six; six joins narrowed; probe (3, 75) | 8 | 1 | legal only at AAA | the referee's own (R2) |
 
-The first shows that "every other block of the part narrow" is not needed: the probe's pair can sit in a six whose own
-children are the contributions. The second is a deeper monotone rule: each contribution is decisive at 3 of the 8
-settings of the others, not at one. The advisor conjectures that on a common sequence every pair reads at most such an
-"and" of two "or"s (no majority, no three-fold "and"); that is untested.
+The first shows that "every other block of the part narrow" is not needed. The second is a deeper monotone rule: each
+contribution is decisive at 3 of the 8 settings of the others. The referee's parity proof: each parent six's two kept
+names can flip alone only if one of its two contributions allows both parities, so a probe flipping one name at each of
+two parents needs both. The third refutes the advisor's conjecture that a common sequence reads at most an "and" of two
+"or"s: an "and" of three single contributions occurs. A majority of three did not occur at any of the 31 cuts the
+referee checked along that tape (434,186 pair tests); whether a common sequence can make one is open.
 
 ## What was not run
 

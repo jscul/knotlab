@@ -1,0 +1,5222 @@
+{
+  "complete_replay": true,
+  "sources_sha256": {
+    "research/THREE-INPUTS-20261214-001/results/witnesses2_ref.json": "d470a71d8f581d3e84e78c19ace700d9bfbef0092ac86d7b4cbb259d5a9b5a69",
+    "research/THREE-INPUTS-20261214-001/results/witnesses2_law3.json": "d470a71d8f581d3e84e78c19ace700d9bfbef0092ac86d7b4cbb259d5a9b5a69",
+    "research/THREE-INPUTS-20261214-001/instrument.md": "580bae2065dc0857e38784b81dee5e8d11ba82180bb39985a1d433dd4370c03d",
+    "research/THREE-INPUTS-20261214-001/referee-R1/literal_three.py": "a2e68aacc9a3e4ef91e8437a9d87e3c239fc8d7c5666d79d1951ed43aaa6e24f",
+    "research/SELF-ORGANIZE-20261214-001/referee-R1/literal_histories.py": "81ac00f940b970d320c315e20b1ad4164a6ffa1c5765ac956a1399d0572b5496",
+    "research/THREE-INPUTS-20261214-001/referee-R2/literal_replay.py": "aae56f74132f0603d788149145707969e0ac9082f7364e1f22f012921c00fa3c"
+  },
+  "primitive": {
+    "seed_physical_names": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "allowed_weights": [
+      0,
+      1,
+      3,
+      5,
+      7,
+      8
+    ]
+  },
+  "query": "A missing word and its exact two-distinction flip both have no paid-name filling.",
+  "query_checks": "Projected BDD SAT query and direct BDD pair traversal. On a positive query, both words were verified missing by direct BDD evaluation and by UNSAT under their respective live-name assumptions in the full physical primitive CNF.",
+  "witness_encoding": "Bit n-1 of each hexadecimal mask is the value at physical or roster name n. For a witness use the physical roster before the payment or probe, with its other live names set to zero. The second word toggles the queried pair. A null probe witness records refusal.",
+  "ordering": "Each join's names follow the later of its two contribution groups in the BDD. Payments and witnesses use the original physical names.",
+  "truth_table_validation": {
+    "physical_assignments": 16384,
+    "unpaid_words": 4096,
+    "missing_words": 1920,
+    "pairs": 66
+  },
+  "cases": [
+    {
+      "name": "two_inside_one_six",
+      "contribution_sixes": [
+        [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ]
+      ],
+      "probe": [
+        13,
+        3
+      ],
+      "stage_lengths": {
+        "prelude": 3,
+        "private": 4,
+        "common": 10
+      },
+      "baseline": {
+        "roster_masks": [
+          "0x3ffc",
+          "0xffcfc",
+          "0x3fff0fc",
+          "0xffff30fc",
+          "0x3ffffc30fc",
+          "0xfffffcc30fc",
+          "0x3ffffff0c30fc",
+          "0xfffffffe0830fc",
+          "0x3ffffffffc0030fc",
+          "0xffff3fffffc0030fc",
+          "0x3ffffc3fffffc0030fc",
+          "0xffffbf83fffffc0030fc",
+          "0x3fffefbf03fffffc0030fc",
+          "0xfffffefbc03fffffc0030fc",
+          "0x3ffffffefb003fffffc0030fc",
+          "0xffffbfffefa003fffffc0030fc",
+          "0x3fffefbfffef8003fffffc0030fc"
+        ],
+        "contribution_closures_before_common": [
+          [
+            19,
+            20,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          [
+            25,
+            26,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ]
+        ]
+      },
+      "counts": {
+        "prelude_payments": 12,
+        "matched_prefix_rosters": 68,
+        "private_payments": 16,
+        "matched_contribution_closures": 8,
+        "common_payments": 40,
+        "final_probes": 4,
+        "physical_cnf_missing_word_checks": 142
+      },
+      "histories": [
+        {
+          "history": "AA",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x247c"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x9d07c"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x16ad07c"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x3972107c"
+            },
+            {
+              "pair": [
+                21,
+                22
+              ],
+              "two_missing_words_first_ones_mask": "0x3b4ae4307c"
+            },
+            {
+              "pair": [
+                23,
+                24
+              ],
+              "two_missing_words_first_ones_mask": "0x997dac0107c"
+            },
+            {
+              "pair": [
+                19,
+                25
+              ],
+              "two_missing_words_first_ones_mask": "0x2653544042090"
+            },
+            {
+              "pair": [
+                20,
+                26
+              ],
+              "two_missing_words_first_ones_mask": "0xcf9954a200207c"
+            },
+            {
+              "pair": [
+                51,
+                52
+              ],
+              "two_missing_words_first_ones_mask": "0x3882ea8a90002054"
+            },
+            {
+              "pair": [
+                53,
+                54
+              ],
+              "two_missing_words_first_ones_mask": "0x24330b318180010cc"
+            },
+            {
+              "pair": [
+                55,
+                63
+              ],
+              "two_missing_words_first_ones_mask": "0x9c70c123ddf8001048"
+            },
+            {
+              "pair": [
+                56,
+                69
+              ],
+              "two_missing_words_first_ones_mask": "0x1af3810254ab9c00000c"
+            },
+            {
+              "pair": [
+                57,
+                58
+              ],
+              "two_missing_words_first_ones_mask": "0x3a2dc72303e3e47c002090"
+            },
+            {
+              "pair": [
+                59,
+                60
+              ],
+              "two_missing_words_first_ones_mask": "0xfb4274d18037e70a40030e4"
+            },
+            {
+              "pair": [
+                61,
+                87
+              ],
+              "two_missing_words_first_ones_mask": "0x2246ce28d20024b3c64002014"
+            },
+            {
+              "pair": [
+                62,
+                93
+              ],
+              "two_missing_words_first_ones_mask": "0x48eba76ac5a003ec1810001048"
+            }
+          ],
+          "physical_to_baseline_swaps": [],
+          "probe_legal": true,
+          "probe_two_missing_words_first_ones_mask": "0xf2625a7da090000fd8310000078",
+          "diagram_nodes_created": 22197,
+          "elapsed_seconds": 0.11507303616963327
+        },
+        {
+          "history": "AB",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x247c"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x9d07c"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x16ad07c"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x3972107c"
+            },
+            {
+              "pair": [
+                21,
+                22
+              ],
+              "two_missing_words_first_ones_mask": "0x3b4ae4307c"
+            },
+            {
+              "pair": [
+                23,
+                39
+              ],
+              "two_missing_words_first_ones_mask": "0x9d7da40107c"
+            },
+            {
+              "pair": [
+                19,
+                25
+              ],
+              "two_missing_words_first_ones_mask": "0x3e211f08c207c"
+            },
+            {
+              "pair": [
+                20,
+                26
+              ],
+              "two_missing_words_first_ones_mask": "0xaf9397220810c4"
+            },
+            {
+              "pair": [
+                51,
+                52
+              ],
+              "two_missing_words_first_ones_mask": "0xc4e192f48803060"
+            },
+            {
+              "pair": [
+                53,
+                54
+              ],
+              "two_missing_words_first_ones_mask": "0xd3d23c51b44801020"
+            },
+            {
+              "pair": [
+                55,
+                63
+              ],
+              "two_missing_words_first_ones_mask": "0x2654643ba2448001060"
+            },
+            {
+              "pair": [
+                56,
+                69
+              ],
+              "two_missing_words_first_ones_mask": "0xa6af0702769d70001084"
+            },
+            {
+              "pair": [
+                57,
+                58
+              ],
+              "two_missing_words_first_ones_mask": "0x114d2d9b004f13600030b8"
+            },
+            {
+              "pair": [
+                59,
+                60
+              ],
+              "two_missing_words_first_ones_mask": "0x68b42d9002e99774002020"
+            },
+            {
+              "pair": [
+                61,
+                87
+              ],
+              "two_missing_words_first_ones_mask": "0x17a4853632003b6b0c480207c"
+            },
+            {
+              "pair": [
+                62,
+                93
+              ],
+              "two_missing_words_first_ones_mask": "0x14c19028ac0002f0b6b88030f0"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              24,
+              39
+            ]
+          ],
+          "probe_legal": true,
+          "probe_two_missing_words_first_ones_mask": "0x17482a1629818000941150000078",
+          "diagram_nodes_created": 22444,
+          "elapsed_seconds": 0.09844960481859744
+        },
+        {
+          "history": "BA",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x247c"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x9d07c"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x16ad07c"
+            },
+            {
+              "pair": [
+                17,
+                27
+              ],
+              "two_missing_words_first_ones_mask": "0x357d107c"
+            },
+            {
+              "pair": [
+                21,
+                22
+              ],
+              "two_missing_words_first_ones_mask": "0x2d9a0a10e4"
+            },
+            {
+              "pair": [
+                23,
+                24
+              ],
+              "two_missing_words_first_ones_mask": "0x87080c20018"
+            },
+            {
+              "pair": [
+                19,
+                25
+              ],
+              "two_missing_words_first_ones_mask": "0xa7f292061068"
+            },
+            {
+              "pair": [
+                20,
+                26
+              ],
+              "two_missing_words_first_ones_mask": "0x9df5d2b80a1030"
+            },
+            {
+              "pair": [
+                51,
+                52
+              ],
+              "two_missing_words_first_ones_mask": "0x3b35b392d00020e4"
+            },
+            {
+              "pair": [
+                53,
+                54
+              ],
+              "two_missing_words_first_ones_mask": "0x19131edc6180200ac"
+            },
+            {
+              "pair": [
+                55,
+                63
+              ],
+              "two_missing_words_first_ones_mask": "0x2e73080777c18021024"
+            },
+            {
+              "pair": [
+                56,
+                69
+              ],
+              "two_missing_words_first_ones_mask": "0xb5392e81e3d7a80020f0"
+            },
+            {
+              "pair": [
+                57,
+                58
+              ],
+              "two_missing_words_first_ones_mask": "0x37394a9300fc02100220e0"
+            },
+            {
+              "pair": [
+                59,
+                60
+              ],
+              "two_missing_words_first_ones_mask": "0xa3bfaab94021417800020d8"
+            },
+            {
+              "pair": [
+                61,
+                87
+              ],
+              "two_missing_words_first_ones_mask": "0x1084dbae880017e7d600000b8"
+            },
+            {
+              "pair": [
+                62,
+                93
+              ],
+              "two_missing_words_first_ones_mask": "0xcee411c180a000c25cd8000078"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              18,
+              27
+            ]
+          ],
+          "probe_legal": true,
+          "probe_two_missing_words_first_ones_mask": "0x262c878f8c280003326d88020078",
+          "diagram_nodes_created": 21869,
+          "elapsed_seconds": 0.10223164409399033
+        },
+        {
+          "history": "BB",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x247c"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x9d07c"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x16ad07c"
+            },
+            {
+              "pair": [
+                17,
+                27
+              ],
+              "two_missing_words_first_ones_mask": "0x357d107c"
+            },
+            {
+              "pair": [
+                21,
+                22
+              ],
+              "two_missing_words_first_ones_mask": "0x2d9a0a10e4"
+            },
+            {
+              "pair": [
+                23,
+                39
+              ],
+              "two_missing_words_first_ones_mask": "0x28ab10620a8"
+            },
+            {
+              "pair": [
+                19,
+                25
+              ],
+              "two_missing_words_first_ones_mask": "0x2791e93881024"
+            },
+            {
+              "pair": [
+                20,
+                26
+              ],
+              "two_missing_words_first_ones_mask": "0x88599340022008"
+            },
+            {
+              "pair": [
+                51,
+                52
+              ],
+              "two_missing_words_first_ones_mask": "0x2a94939958022074"
+            },
+            {
+              "pair": [
+                53,
+                54
+              ],
+              "two_missing_words_first_ones_mask": "0xe9652e48f28822090"
+            },
+            {
+              "pair": [
+                55,
+                63
+              ],
+              "two_missing_words_first_ones_mask": "0x1727b00e33d500020f8"
+            },
+            {
+              "pair": [
+                56,
+                69
+              ],
+              "two_missing_words_first_ones_mask": "0xef1aa08240817800103c"
+            },
+            {
+              "pair": [
+                57,
+                58
+              ],
+              "two_missing_words_first_ones_mask": "0x395240880136bcc0822088"
+            },
+            {
+              "pair": [
+                59,
+                60
+              ],
+              "two_missing_words_first_ones_mask": "0x5c28a2600004e88580220d4"
+            },
+            {
+              "pair": [
+                61,
+                87
+              ],
+              "two_missing_words_first_ones_mask": "0xb404496e2002e624a0821078"
+            },
+            {
+              "pair": [
+                62,
+                93
+              ],
+              "two_missing_words_first_ones_mask": "0x7adbb53cda000163820021030"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              18,
+              27
+            ],
+            [
+              24,
+              39
+            ]
+          ],
+          "probe_legal": false,
+          "probe_two_missing_words_first_ones_mask": null,
+          "diagram_nodes_created": 22108,
+          "elapsed_seconds": 0.10907500213943422
+        }
+      ],
+      "legal_histories": [
+        "AA",
+        "AB",
+        "BA"
+      ],
+      "refused_histories": [
+        "BB"
+      ],
+      "pattern_in_A_then_B_order": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "decisiveness": [
+        {
+          "input_one_based": 1,
+          "settings_checked": 2,
+          "decisive_settings": [
+            {
+              "other_inputs": "B",
+              "A": true,
+              "B": false
+            }
+          ]
+        },
+        {
+          "input_one_based": 2,
+          "settings_checked": 2,
+          "decisive_settings": [
+            {
+              "other_inputs": "B",
+              "A": true,
+              "B": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "four_as_two_pairs",
+      "contribution_sixes": [
+        [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      ],
+      "probe": [
+        13,
+        19
+      ],
+      "stage_lengths": {
+        "prelude": 7,
+        "private": 8,
+        "common": 20
+      },
+      "baseline": {
+        "roster_masks": [
+          "0x3ffc",
+          "0xffff0",
+          "0x3ffffc0",
+          "0xfffffcc0",
+          "0x3ffffff0c0",
+          "0xfffffff30c0",
+          "0x3fffffffc30c0",
+          "0xfffffff3fc30c0",
+          "0x3fffffffc3fc30c0",
+          "0xffffffffcc3fc30c0",
+          "0x3fffffffff0c3fc30c0",
+          "0xffffffffff30c3fc30c0",
+          "0x3ffffffffffc30c3fc30c0",
+          "0xfffffffffffcc30c3fc30c0",
+          "0x3ffffffffffff0c30c3fc30c0",
+          "0xffffffffffffff0c2083fc30c0",
+          "0x3fffffffffffffff0c0003fc30c0",
+          "0xffffffffffffffffe080003fc30c0",
+          "0x3fffffffffffffffffc000003fc30c0",
+          "0xfffffff3fffffffffffc000003fc30c0",
+          "0x3fffffffc3fffffffffffc000003fc30c0",
+          "0xffffbffff83fffffffffffc000003fc30c0",
+          "0x3fffefbffff03fffffffffffc000003fc30c0",
+          "0xfffffefbfffc03fffffffffffc000003fc30c0",
+          "0x3ffffffefbfff003fffffffffffc000003fc30c0",
+          "0xffffbfffefbffe003fffffffffffc000003fc30c0",
+          "0x3fffefbfffefbffc003fffffffffffc000003fc30c0",
+          "0xfffffefbfffefbff0003fffffffffffc000003fc30c0",
+          "0x3ffffffefbfffefbfc0003fffffffffffc000003fc30c0",
+          "0xffffbfffefbfffefbf80003fffffffffffc000003fc30c0",
+          "0x3fffefbfffefbfffefbf00003fffffffffffc000003fc30c0",
+          "0xfffffefbfffefbfffefbc00003fffffffffffc000003fc30c0",
+          "0x3ffffffefbfffefbfffefb000003fffffffffffc000003fc30c0",
+          "0xffffbfffefbfffefbfffefa000003fffffffffffc000003fc30c0",
+          "0x3fffefbfffefbfffefbfffef8000003fffffffffffc000003fc30c0"
+        ],
+        "contribution_closures_before_common": [
+          [
+            31,
+            32,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          [
+            37,
+            38,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          [
+            43,
+            44,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          [
+            49,
+            50,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98
+          ]
+        ]
+      },
+      "counts": {
+        "prelude_payments": 112,
+        "matched_prefix_rosters": 560,
+        "private_payments": 128,
+        "matched_contribution_closures": 64,
+        "common_payments": 320,
+        "final_probes": 16,
+        "physical_cnf_missing_word_checks": 1138
+      },
+      "histories": [
+        {
+          "history": "AAAA",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                30
+              ],
+              "two_missing_words_first_ones_mask": "0xe17b7b42d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x24c229f3c3600080"
+            },
+            {
+              "pair": [
+                35,
+                36
+              ],
+              "two_missing_words_first_ones_mask": "0x78669e72081e41000"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x7af1bfbe3080541040"
+            },
+            {
+              "pair": [
+                41,
+                42
+              ],
+              "two_missing_words_first_ones_mask": "0xe4e3d9496f00c1742040"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x216513e338583043503000"
+            },
+            {
+              "pair": [
+                47,
+                48
+              ],
+              "two_missing_words_first_ones_mask": "0xde77a2c84c0442000c410c0"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0x209eafae87c6e0410c2880000"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0xce644f7cd8b72a002080c41080"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0x23b1e1c38023f6cf080003801040"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0x997cd53062511478a000000882040"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x36e95053b9dc52342d4000002881080"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0x24f641c3c6c6b14662f0000000442040"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x24b9634781dc09d863b550000003582000"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0xbf1588d63818d03c5bdf10c0000014c1080"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x25dea48fdd201e57c4b004cc0000001781080"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0xd860ca38730000925262ed12f8000001042040"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x3a9e7ed0e043d00027616ba7e4b8000001e81040"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0x7cc08163ac0b98002e8edb04d713c000002182040"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x33e7cb2e39a59928003a1bc6140d4e4000000a41000"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0xe9df88727b7c3abf000366aa0e7a1b5c000003141040"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x80e2cf27ad5449b9c00017b5da4c69ea0000001d80040"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0x9abd2fefc736f0c7120000112a8116924c4000000581040"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x240d019d63009a65eab500002f15893666a3c000002282040"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0x405ae0c2e0e23a80ca81000001ef58eb96ef6c000000342080"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x292d41f01837fc5207d0510000012d098620450c000001f02040"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0x1f7b0321e1bd75c832302ca00000025355cfd4c34000003702040"
+            }
+          ],
+          "physical_to_baseline_swaps": [],
+          "probe_legal": true,
+          "probe_two_missing_words_first_ones_mask": "0x126c833e48a18fcb0b8d128e0000000a827b7011bcc000001141080",
+          "diagram_nodes_created": 144259,
+          "elapsed_seconds": 1.7055359999649227
+        },
+        {
+          "history": "AAAB",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                30
+              ],
+              "two_missing_words_first_ones_mask": "0xe17b7b42d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x24c229f3c3600080"
+            },
+            {
+              "pair": [
+                35,
+                36
+              ],
+              "two_missing_words_first_ones_mask": "0x78669e72081e41000"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x7af1bfbe3080541040"
+            },
+            {
+              "pair": [
+                41,
+                42
+              ],
+              "two_missing_words_first_ones_mask": "0xe4e3d9496f00c1742040"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x216513e338583043503000"
+            },
+            {
+              "pair": [
+                47,
+                87
+              ],
+              "two_missing_words_first_ones_mask": "0x6977c6f6ff0c430011c2000"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0x16286503ab32c8c00c0381040"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0xdbc9988906299d8c0082d02080"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0x284ef517ccaa047b080000641080"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0x74387842ee5d55788800001442000"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x11d86f4f6241db0de78800001542080"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0x7660cb10d0881a8c86c0800002d820c0"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x3b6a21f1428db3782f21cc800003b81080"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0x7b91afcb10380b3b9bb3924800001e41040"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x3bf9883e2b703ea1b488921c0000001c42040"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0xcdd124f3c8e800d989e9484244800000c81000"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x3e85efb2c8fa4000bf2b29883d3c000002182040"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0xeaef2631e302800003b2aeb252e84000003383040"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x104509bc9f8e827c00350a240cb7084000002e82080"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0x1979e07af84cc01f00014d201859b184000000681080"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x2caf1f7c42e3e43ab0000119ad65babb30000001b01080"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0x6c9ea7a7018e26e184000021e39f0fd06dc000001d02040"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0xedf08304f060893c49800003130278417bb4000003782080"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0xfae50261c36cc228aeb3400003410fae03f974800001d02000"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x3e9f680ce98cd2b302aaf3000001d80358f1b940000001941080"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0xdb63a261a7aefaacb4ae21a000000373b79e828500000012810c0"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              48,
+              87
+            ]
+          ],
+          "probe_legal": true,
+          "probe_two_missing_words_first_ones_mask": "0x3d0a4ca62c87b7e82e069bcc00000001d835141434c0000016c2040",
+          "diagram_nodes_created": 144506,
+          "elapsed_seconds": 1.2610798920504749
+        },
+        {
+          "history": "AABA",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                30
+              ],
+              "two_missing_words_first_ones_mask": "0xe17b7b42d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x24c229f3c3600080"
+            },
+            {
+              "pair": [
+                35,
+                36
+              ],
+              "two_missing_words_first_ones_mask": "0x78669e72081e41000"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x7af1bfbe3080541040"
+            },
+            {
+              "pair": [
+                41,
+                75
+              ],
+              "two_missing_words_first_ones_mask": "0xdc518c76eb00014c2040"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x2f622139c0b800c16410c0"
+            },
+            {
+              "pair": [
+                47,
+                48
+              ],
+              "two_missing_words_first_ones_mask": "0xe9ef17cd55cc400806430c0"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0xe49652a6f2b90210c0741080"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0x36797a6ab3d5330a2001d82040"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0x3ef37ae6a8533acf0e0000c83080"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0x2fc11b4f3ba18b9b6020002b430c0"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x54e6258b8f1b339c5c020003e82040"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0x253f23532bafc99c24580200006c1040"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0xc24d3a781cd83e19c26d8000002a41080"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0x1705398d203225608f7b7e8020000b81040"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x23382282b9803ba08e2c618d40200005c1040"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0x51e3faabc38c0170dc3a85d930020003c41000"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x173d910c5ab26000e5e84a6af078020002c42080"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0x918516c2ea2da8000ff057a99e9e8020000541040"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x3acec19b516c25f8001ddc85827afd4020000941040"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0xe245d6f3ebcc98a4000060e883cf04a0000001a41080"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x3e1d595ec8bfaa3124000266de786054c4020001581040"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0x69fc19f92e103b0ab0000021bf2401eaab8020002341080"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x309f462d74c0a4542a8700001d32a7bdf1be0000002d02080"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0xc6f7b45bb91eebeb208b400001e5dfe2f0ed8c020002a41040"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x5de5eb4cb0afa98f0a63b000001f5d7c1e1fe5c020001281080"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0xce028ad46e10088eae33c42000002ce9722291fac000002c81080"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              42,
+              75
+            ]
+          ],
+          "probe_legal": true,
+          "probe_two_missing_words_first_ones_mask": "0x322c8ba67a288f14ea2a412b000000279c1d97105c0000001543040",
+          "diagram_nodes_created": 143922,
+          "elapsed_seconds": 1.3105622760485858
+        },
+        {
+          "history": "AABB",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                30
+              ],
+              "two_missing_words_first_ones_mask": "0xe17b7b42d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x24c229f3c3600080"
+            },
+            {
+              "pair": [
+                35,
+                36
+              ],
+              "two_missing_words_first_ones_mask": "0x78669e72081e41000"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x7af1bfbe3080541040"
+            },
+            {
+              "pair": [
+                41,
+                75
+              ],
+              "two_missing_words_first_ones_mask": "0xdc518c76eb00014c2040"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x2f622139c0b800c16410c0"
+            },
+            {
+              "pair": [
+                47,
+                87
+              ],
+              "two_missing_words_first_ones_mask": "0xa8be275f0b58c30027c3080"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0xf2b77050ce610c3042ec2040"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0xeaf1990bd337c20a0081302040"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0xb5c81157ab51dc6080001d820c0"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0xea197ae8e1bd85758880000f43040"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x6ddf1f33be409802a0020003d41040"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0x8310f9188ba21530730800003e41080"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x392d95c100f63be0e63e0c820000e82040"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0x683a1714982b321797bb93c820003383040"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x3ce6c9330f40373a153cec10c820001d42040"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0x7b98b2a0f12400aa2309808d3c820003e41080"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x28e5cec6b0543000b485f33ea8140200021c0040"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0x9e4581bfc0a9a60010e9688cbc6c0000002641040"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x3083ce9ca0ed3c4c0009111f186165c020000381040"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0x8304862313e293e50001a70e394a71c0820000a02080"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x31da715a8ab04e5aec000037913aedd3f08000009820c0"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0x3f6989bc87369347be80000b6a4a1bd2808820002742040"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x2c3a0c219a06895e618f000020abb809ee4f0820003e02080"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0xf94d98383520f04204d9400002771e8832647c0200001c2040"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x3014c20243ce469ada368200000276bce8bebadc020000541040"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0x1d9e2c04a58c596d1c0f882000003428fb18de2f0000001942040"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              42,
+              75
+            ],
+            [
+              48,
+              87
+            ]
+          ],
+          "probe_legal": false,
+          "probe_two_missing_words_first_ones_mask": null,
+          "diagram_nodes_created": 143680,
+          "elapsed_seconds": 1.368038565851748
+        },
+        {
+          "history": "ABAA",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                30
+              ],
+              "two_missing_words_first_ones_mask": "0xe17b7b42d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x24c229f3c3600080"
+            },
+            {
+              "pair": [
+                35,
+                63
+              ],
+              "two_missing_words_first_ones_mask": "0x7c669e72881e41000"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x11805651cc0c2742080"
+            },
+            {
+              "pair": [
+                41,
+                42
+              ],
+              "two_missing_words_first_ones_mask": "0xafe981c2ed3843583080"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x4bb9805404408c1fc2080"
+            },
+            {
+              "pair": [
+                47,
+                48
+              ],
+              "two_missing_words_first_ones_mask": "0xf0b2af5ba09c438030010c0"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0xcba13b980f4f0c18830c10c0"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0xab91045fc3d9e002081d41040"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0x1e5c753c06590117080001401040"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0x60c4c4b68c6f71da0000801341040"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x308fc298de164af3be8000803442040"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0x89cdbe111a34241ca830000803041040"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x21d0397300ca97f2a938d4000002b80080"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0xae9bec540055a9cd188fac000801141040"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x1ba1abb5a0d027cea9c86bd5c000802541080"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0x56d67239482c00f0fcecaa8c10000001b82080"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0xc0fa7e45269f0006457ed8d36d0000003c40080"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0xc2cd941188be260022bf087d31b84000003340080"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x3b0ce5ab860a2e7c00390e35c3236d4000000c40040"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0x39228c982360c1340003bcd7448b83740000020810c0"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x2248ce487ac6e853380001779b3b66921c000000382080"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0x550a72583826566278000099691b3c22f8000802a42040"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x3c2d03abf08a2cf6ab9f000007e6c17a20fe8000000a80080"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0x78fe8e49ecd82373eca9400001b4fe5d2e91e0000801d41080"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x3e0c152427e36db279ac80000014efa4171bcec000801b42080"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0xabc7900c6ba8542586faa3a000003ac1880f42248000000342080"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              36,
+              63
+            ]
+          ],
+          "probe_legal": true,
+          "probe_two_missing_words_first_ones_mask": "0x1881e5088381b1a721a9fb8180000027b149cc8bc6c000802fc1080",
+          "diagram_nodes_created": 142579,
+          "elapsed_seconds": 1.1701875980943441
+        },
+        {
+          "history": "ABAB",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                30
+              ],
+              "two_missing_words_first_ones_mask": "0xe17b7b42d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x24c229f3c3600080"
+            },
+            {
+              "pair": [
+                35,
+                63
+              ],
+              "two_missing_words_first_ones_mask": "0x7c669e72881e41000"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x11805651cc0c2742080"
+            },
+            {
+              "pair": [
+                41,
+                42
+              ],
+              "two_missing_words_first_ones_mask": "0xafe981c2ed3843583080"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x4bb9805404408c1fc2080"
+            },
+            {
+              "pair": [
+                47,
+                87
+              ],
+              "two_missing_words_first_ones_mask": "0x7306e26036b002802482000"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0x3c11649f18f58841881b80040"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0xe5710a9446b81a8c0801341080"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0xea8311dcbdd3c84080800483040"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0x347dd7312f7320f9e800000cc3080"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x9e27bb452bd65514c0000001f41080"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0x97edbb10d182d4551bb4000803202080"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x1d1b042d40bdba69d73160000002a820c0"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0x3a122be1c004d03b6362978800002281080"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x1d460c2591800fd17094f3a9c000802f41040"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0x3f7fb2906b04015d829f089de0000801c810c0"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x1d1382066b35c000821bab1bb278800001842040"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0x769c37666191d600108311bdabd14800801b81080"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x73085bd1785af4c000af32a3150f7c800003c42040"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0xf370faa01078312f000101b3cca311b8000801d81000"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x3b4b831e608f5af18c0000d5967947a87c800800d42080"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0x5ecf2628eb262c893b8000145b922563cac000002e80080"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x2875238721030362028c000003db50b829050800003842080"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0x67b81aa2552e4be20eb840000124acda722048800000c41040"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x6b23df419461ac3abde310000010b08f2e6179c800800300080"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0xec4b0fcc2786f56236ec4e2000003e81d73838fd4800803982000"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              36,
+              63
+            ],
+            [
+              48,
+              87
+            ]
+          ],
+          "probe_legal": true,
+          "probe_two_missing_words_first_ones_mask": "0x15058d3984231e8109901e6e80000018a143e9b3618800800183080",
+          "diagram_nodes_created": 142826,
+          "elapsed_seconds": 1.2854926760774106
+        },
+        {
+          "history": "ABBA",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                30
+              ],
+              "two_missing_words_first_ones_mask": "0xe17b7b42d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x24c229f3c3600080"
+            },
+            {
+              "pair": [
+                35,
+                63
+              ],
+              "two_missing_words_first_ones_mask": "0x7c669e72881e41000"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x11805651cc0c2742080"
+            },
+            {
+              "pair": [
+                41,
+                75
+              ],
+              "two_missing_words_first_ones_mask": "0x5957a56c352881c42080"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x89837bbe94a38c29c1080"
+            },
+            {
+              "pair": [
+                47,
+                48
+              ],
+              "two_missing_words_first_ones_mask": "0x2b2a869842a0c28c3c42040"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0x12e4fb92507c00438c27c2040"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0xf9746dbb5690280a0002301040"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0x3e26dd3af2edbd0c0c0800dc1080"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0xaf0bba6c899d81ee80a0002941000"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x38d615850ebc2f8870c020003080080"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0xba78035099fca3969c9c020002f82040"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x1f19abb700dae44227b930000801f820c0"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0xc64b3da102b425f1753730000800a80040"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x1eba872d88a0123fd5bda9438020800140080"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0x22269ea0b27803a5012304ab18020800a820c0"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x20388414d0f710030ad7c0f51c6c020801b82040"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0x2d5aa3cdc99c12000c77cbb3a8fbc020003241040"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0xf05488da2ec12f4000fb5592b0a2b8000003e42080"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0x70a94cc2310e2948000103f80aa92bc0020001080040"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x2dda2346f21358c108000161779b37ac78020802d81040"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0xdf65bc0984b84321b100000844150e4a110000002e42040"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x309ae4998fc70c3226810000030f863a9305c000803600040"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0x56d48a9877fa803960d04000014bbc78578ff0020803b02040"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x5ae461093828cbaef9a410000033ca83a60981c000800341040"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0xe61311ca41b2f082311ce18000002232a082e06c0020800900080"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              36,
+              63
+            ],
+            [
+              42,
+              75
+            ]
+          ],
+          "probe_legal": true,
+          "probe_two_missing_words_first_ones_mask": "0x16f0a1adc1a7a882670b520d0000000f3fba3b72e30000803483080",
+          "diagram_nodes_created": 142242,
+          "elapsed_seconds": 1.1140903499908745
+        },
+        {
+          "history": "ABBB",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                30
+              ],
+              "two_missing_words_first_ones_mask": "0xe17b7b42d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x24c229f3c3600080"
+            },
+            {
+              "pair": [
+                35,
+                63
+              ],
+              "two_missing_words_first_ones_mask": "0x7c669e72881e41000"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x11805651cc0c2742080"
+            },
+            {
+              "pair": [
+                41,
+                75
+              ],
+              "two_missing_words_first_ones_mask": "0x5957a56c352881c42080"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x89837bbe94a38c29c1080"
+            },
+            {
+              "pair": [
+                47,
+                87
+              ],
+              "two_missing_words_first_ones_mask": "0x8c2681b842a8c28c3c42040"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0x2ba364238b371082042a82080"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0xf5cda028728128800082a40080"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0x3cf047a1c3009f63080001b42080"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0xe7786693ce344acc0000000d02040"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x2289029c2ab09b61374000803a410c0"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0xdc58eae39d9deb2c2a24820002682040"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x127d1bb9830a0da30e1f14800000542080"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0x643437a970340a5902585bc800802842000"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x17d6e98fe530101b08b6798c8020800382080"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0xc8e601347a4028d3bbbe71d4c000802c42080"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x2ee52b0a933ba0008397633e05748200003810c0"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0x405e30c1a8b0180024432b31f34e8020000f82040"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x20632a83f84d02c000216a85916920c0000038c1040"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0x320896d17110d3bb00023d022a9a2d04800000142040"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x2e467f3832daa853280003c1074a573c18000802081080"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0x253e2fc2e781902cb10000036afdb23a274000801b40080"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x3d152f0abce3819d0c8700001622062fea2e4800000242080"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0x3244281be636781920e1c00000733ef1e521f0000800480040"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x1814ca3833e29cc91684c8000002ba256058114c800001e810c0"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0xf7ae85eb69b8858625a20ca00000303be809e8604020802e42040"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              36,
+              63
+            ],
+            [
+              42,
+              75
+            ],
+            [
+              48,
+              87
+            ]
+          ],
+          "probe_legal": false,
+          "probe_two_missing_words_first_ones_mask": null,
+          "diagram_nodes_created": 142119,
+          "elapsed_seconds": 1.4765605938155204
+        },
+        {
+          "history": "BAAA",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                51
+              ],
+              "two_missing_words_first_ones_mask": "0xe57b7b62d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x8397717e35430c0"
+            },
+            {
+              "pair": [
+                35,
+                36
+              ],
+              "two_missing_words_first_ones_mask": "0x77b9a6060605830c0"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x9e27f08890e2d81040"
+            },
+            {
+              "pair": [
+                41,
+                42
+              ],
+              "two_missing_words_first_ones_mask": "0xa703f8917b10a1642080"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x36c945173b5c00614c2000"
+            },
+            {
+              "pair": [
+                47,
+                48
+              ],
+              "two_missing_words_first_ones_mask": "0x3dfd725432ac010a0a82040"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0x3190460a48df00c0081742040"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0x2862413c5b4a43040001882040"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0x180a74877ae106e2040002281080"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0xf12acf9b2f0ff9cd2000021881040"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x19d5b379d21ba83038000000982040"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0x6e069940a1ea2671c408000020543040"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x378c7de08075e915829270000001e80040"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0xee5d077068117a227df3478000003b42040"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x348827347fd0261b7a39642a0000003c41080"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0xde40b62b6f1c00f4684f2e4658000000fc1080"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x23b87846482200011dcfc3d15a18000003c02040"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0x8e3390e8e08a820033a6e8b6e52a80000009810c0"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x2ecf8194e827b7e4000f1755334e6b8000002782000"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0x872d85acca243ed000213b61e4c0b88000000a810c0"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x2b78482abb0cca73900003338b4b13fed0000020a41040"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0xb115a4f087a4f8ea8b00001b4a92ad808b8000001a81080"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x1d1b6e23c9c788acc4a2000037f366a70d5a0000002a02080"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0xbdad6e48fe84a15c9cea4000005a2e739f8f80000003c82080"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x2c83d42820934631d7468100000029c1886a8b70000023c81040"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0x854afe08bacf94410d1cba000001d63db54dfe880000022820c0"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              30,
+              51
+            ]
+          ],
+          "probe_legal": true,
+          "probe_two_missing_words_first_ones_mask": "0x18856b9bb2080245463ef8e880000035495af0e6248000022781040",
+          "diagram_nodes_created": 142025,
+          "elapsed_seconds": 1.4439374499488622
+        },
+        {
+          "history": "BAAB",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                51
+              ],
+              "two_missing_words_first_ones_mask": "0xe57b7b62d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x8397717e35430c0"
+            },
+            {
+              "pair": [
+                35,
+                36
+              ],
+              "two_missing_words_first_ones_mask": "0x77b9a6060605830c0"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x9e27f08890e2d81040"
+            },
+            {
+              "pair": [
+                41,
+                42
+              ],
+              "two_missing_words_first_ones_mask": "0xa703f8917b10a1642080"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x36c945173b5c00614c2000"
+            },
+            {
+              "pair": [
+                47,
+                87
+              ],
+              "two_missing_words_first_ones_mask": "0x37e5e69d080c810a1242080"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0x7635212b57790010c07410c0"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0x207db9f87d82ba080080dc0080"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0x373cc7118f9a27730c0001741080"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0x519e35994c2e979300800214c1080"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x3b2ff41412add6fbd0800020e42040"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0x4687cc53798fb8c2d748800022c42040"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0xceb675042e93c16348d50800000442080"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0xe3d08446782b433c34db6a0000020a83080"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x1744abbf8d03d9b1c02f0798800021242080"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0x9d790ac817b803e20ccd818fc8800000c41040"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x26c72c48919dd0028c9fc3eebc08000000c41040"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0xce12a6ef279e44000cea442ba1db0800001883080"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x87e061f1a6e3dc8001f40bd6e165f0800000c43080"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0xa192f680b7c4c3c40003d72f19443ae8800023041080"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x25be0dfc83cbde88b4000067b74b644eb0800023a80080"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0x156bab596e351b073c80003233a42ef0f60000020f00040"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x3b4a2a3e0caf090a42bb00003e182f28e0778000002141040"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0x14ee3a99d320339a52508000031eadb3247ed8000002982040"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x3675204883929473360288000003ac05487281b8800000f42040"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0xf020ecea7020448913849a000000fe8fab126198800002882040"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              30,
+              51
+            ],
+            [
+              48,
+              87
+            ]
+          ],
+          "probe_legal": true,
+          "probe_two_missing_words_first_ones_mask": "0x33ee4f0f4508ba7c6bbec52800000018112d9b6e8b8000023240080",
+          "diagram_nodes_created": 142272,
+          "elapsed_seconds": 1.3301710411906242
+        },
+        {
+          "history": "BABA",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                51
+              ],
+              "two_missing_words_first_ones_mask": "0xe57b7b62d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x8397717e35430c0"
+            },
+            {
+              "pair": [
+                35,
+                36
+              ],
+              "two_missing_words_first_ones_mask": "0x77b9a6060605830c0"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x9e27f08890e2d81040"
+            },
+            {
+              "pair": [
+                41,
+                75
+              ],
+              "two_missing_words_first_ones_mask": "0xa303f8d9791063642000"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x37cb12c3b2aa10804c2080"
+            },
+            {
+              "pair": [
+                47,
+                48
+              ],
+              "two_missing_words_first_ones_mask": "0xa4a914517790c0062ac0080"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0x3307da1b1591041083c42000"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0x18962d91ec9e880800a3ac2040"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0x2d28f17d728a01080600224820c0"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0x2e7871d4fa2948c62020021a81080"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x69e1d46bbbe9ee2388000003902040"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0xe1b59472ad41e8954c48000020a400c0"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x71709cb030cfc517f6688020001d820c0"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0x96409165f02e36dd9184110020020443040"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x3ce12c083d103cbb571fa2178000023c83080"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0x3d958ccb7a6c02462be0c168c0000021802080"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x1ccdf50b8e2b002111bf1b1e0d80200021c1080"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0x36acbc822c030a002e32093893450000002282040"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x103d249cd8a7be040024790eb0641b0000021541040"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0xeee460eb21dee3a100034e8da0f04cc0000021942040"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0xf916e74d200e2c2700002b38fb2204dc8000022882040"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0xda0d8242208e6e6aa68000360db41e642c8000021e01040"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x11a10531f34aac8ea61a0000141be8b36d138000002181080"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0x9b9e1e189dbc13608a2b400002f32f82beae18020023983040"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0xad9cf3482fb609bdcf871000002ee9cca12e1e80200221c2080"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0x8db118d6498cf3ad17f4eb00000034d6d385848580000217420c0"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              30,
+              51
+            ],
+            [
+              42,
+              75
+            ]
+          ],
+          "probe_legal": true,
+          "probe_two_missing_words_first_ones_mask": "0x6c6ec037a2c9bdd6b3c528100000018cc2d2d6e308020022f80080",
+          "diagram_nodes_created": 141688,
+          "elapsed_seconds": 1.1405165621545166
+        },
+        {
+          "history": "BABB",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                51
+              ],
+              "two_missing_words_first_ones_mask": "0xe57b7b62d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x8397717e35430c0"
+            },
+            {
+              "pair": [
+                35,
+                36
+              ],
+              "two_missing_words_first_ones_mask": "0x77b9a6060605830c0"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x9e27f08890e2d81040"
+            },
+            {
+              "pair": [
+                41,
+                75
+              ],
+              "two_missing_words_first_ones_mask": "0xa303f8d9791063642000"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x37cb12c3b2aa10804c2080"
+            },
+            {
+              "pair": [
+                47,
+                87
+              ],
+              "two_missing_words_first_ones_mask": "0xf30cbbb635a4420e3e01040"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0x15a8ad3a76f518230216c1080"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0x72ff07c30807d1880020601040"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0xba2d098b930e742020000cc10c0"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0xf2f0e8da83032b982820001142040"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x36ca333972133825d100200031c1080"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0x2d929371152021f46708820003902040"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x2d37e221012a0f6191b780820020742040"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0xc84ad18b819f138141b040020000281080"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x2a96adb08410092865919bcd0800003082040"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0xf5efa830935c02b620f09c8d30800001041080"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x277fe2bc1b081001b4bd439a4af0820021343040"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0xf6ba097d8ebe7e003e18229773258000020381040"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x139bc40a3d619a94002f10f2987fde8820000341040"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0xd3060463d9ecd03b0001420f73919ad8000000c00080"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x227906d82a0476db5c0001121f58510808020023c41040"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0x90953d73a1180de83d0000035bcbb3bc388020020a82080"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x1dd0a3aab2e0321ef3000003e7ad48a0cf680200012c0080"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0x86548c539d821b10443000000325b493381708800003342040"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x3a09248ad3c3702a5dca3a0000003b12dbd7b4c0020002a81080"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0x21422e5ec61beacea5b2030000001693e0b516538020021d43080"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              30,
+              51
+            ],
+            [
+              42,
+              75
+            ],
+            [
+              48,
+              87
+            ]
+          ],
+          "probe_legal": false,
+          "probe_two_missing_words_first_ones_mask": null,
+          "diagram_nodes_created": 141475,
+          "elapsed_seconds": 1.0629051770083606
+        },
+        {
+          "history": "BBAA",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                51
+              ],
+              "two_missing_words_first_ones_mask": "0xe57b7b62d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x8397717e35430c0"
+            },
+            {
+              "pair": [
+                35,
+                63
+              ],
+              "two_missing_words_first_ones_mask": "0x37bbadce881f40040"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x23f2713eac841740080"
+            },
+            {
+              "pair": [
+                41,
+                42
+              ],
+              "two_missing_words_first_ones_mask": "0xb9fc1182200843e42080"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x391a323bf0c40822d42040"
+            },
+            {
+              "pair": [
+                47,
+                48
+              ],
+              "two_missing_words_first_ones_mask": "0x5f77bbd15710020637820c0"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0xf6ced17a03780828e1f810c0"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0x3d29c13d6b8ec3042081581080"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0x37537ac5ade093300000031c2040"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0x3b0c398cfae3134ba080802402080"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x362e9834e90c16ab90000823343040"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0xcd439af2f90a2e3caf20000821e420c0"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x308c5399c0d2af93249720000001342080"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0x583eadd5a82beddd716a128000821c42080"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x3cf89101790118eefa1c17300008215810c0"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0x71c3a298158401c25f8a673eb8000801242040"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x383b67f8c818100176f787dd17080008024420c0"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0xba6232e0cd3b180013252dcd229800008209410c0"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x4372912c8ea8f74001eb9c9df0ba080008012c2080"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0x3563e4635a185bbe0002b348cc90bbe0000022d81080"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x1190b33242d23cc304000076e4c33a3758000823c42080"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0x42a80f6b051c4d2208800021e6f9d7494880008228810c0"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x2ca5e3b9988cadd7083b00000ffabe8fd2090000000f81000"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0x2185dcebbf529836202b8000021344f3ee0d20000823c82080"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x26e01f60898e06c3dd60d2000003c7db91a1b3f0000022c42080"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0xd0f80ebd813dab28bee72200000032e98aea33710000021c42040"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              30,
+              51
+            ],
+            [
+              36,
+              63
+            ]
+          ],
+          "probe_legal": false,
+          "probe_two_missing_words_first_ones_mask": null,
+          "diagram_nodes_created": 135541,
+          "elapsed_seconds": 1.1166614980902523
+        },
+        {
+          "history": "BBAB",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                51
+              ],
+              "two_missing_words_first_ones_mask": "0xe57b7b62d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x8397717e35430c0"
+            },
+            {
+              "pair": [
+                35,
+                63
+              ],
+              "two_missing_words_first_ones_mask": "0x37bbadce881f40040"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x23f2713eac841740080"
+            },
+            {
+              "pair": [
+                41,
+                42
+              ],
+              "two_missing_words_first_ones_mask": "0xb9fc1182200843e42080"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x391a323bf0c40822d42040"
+            },
+            {
+              "pair": [
+                47,
+                87
+              ],
+              "two_missing_words_first_ones_mask": "0x66eafabbb0b800823a02080"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0x2a3a2977aa56b081882a41080"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0xf4c50b3c15a7138c2802581080"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0x8a831a70727921b0c0021981040"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0x3d06dd22a7ad838aa080022543040"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x1be764c7d16487f3340800002f42080"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0x4283b080a0aac190a270000800f82040"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x145307cd4020909313ace0800821102040"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0x67091c21180e9ad3af40d30800802641080"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x3d6de28dcf10219be92ac88e0000820482040"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0x8eafa0c24c880291910d4aaa70000021182040"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x34bb93582968300258b1b9083b48000802241080"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0x130e8327008e3e0027cadf9b50290000801642040"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x23a50d9a75ca9518002f581cd4c3010800801081080"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0xcabf28cb1d9ec38b00003f0f9412ab40800003a42040"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x185f4930a1507aa9e40001fd35418d3818800002941080"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0xa9f094f7a9011b2b29800010e0f41c91978800003a42080"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x3e294dbb060c17d82536000021c15616a2b78800022642040"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0x412344abae5cd8f3cab18000012b30790623a8000020c81040"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0xccc674cc9b954da74c6530000022d1148f8bea0000801e42040"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0x46d9b1a4ad0a078aa32262a000002feb5eb9e1448000023d82040"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              30,
+              51
+            ],
+            [
+              36,
+              63
+            ],
+            [
+              48,
+              87
+            ]
+          ],
+          "probe_legal": false,
+          "probe_two_missing_words_first_ones_mask": null,
+          "diagram_nodes_created": 135788,
+          "elapsed_seconds": 1.3310951450839639
+        },
+        {
+          "history": "BBBA",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                51
+              ],
+              "two_missing_words_first_ones_mask": "0xe57b7b62d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x8397717e35430c0"
+            },
+            {
+              "pair": [
+                35,
+                63
+              ],
+              "two_missing_words_first_ones_mask": "0x37bbadce881f40040"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x23f2713eac841740080"
+            },
+            {
+              "pair": [
+                41,
+                75
+              ],
+              "two_missing_words_first_ones_mask": "0x3165b81b180882ec1000"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x3978222779462080402040"
+            },
+            {
+              "pair": [
+                47,
+                48
+              ],
+              "two_missing_words_first_ones_mask": "0x63720783b694608a1dc10c0"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0x2e7fd799227780030a0342080"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0xb0b87383cd3789002002cc2080"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0x27b1ccc9118a0caa040801183080"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0x3f091e1c81b548532080821d02080"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0x1a878eab0aa59620888020800903080"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0xbfe7cfa0f8c70a8304b0020822241080"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x22b5b39e012456b341b808020021441040"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0xd0d29fb2b01e41742f6ba58000802041040"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x157c38cd7901d47b1be49880000000ec2040"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0x416582eae0d00052bed01f0e60020001d420c0"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x3e298f5c38d67000fbc879b93010000801e81040"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0xc9f612c284012800053febb9f3670000801882040"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x19a16e0ee82a9e040018f434b2183a0020023341000"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0x83cf9eeb46e8c26e00037ac9f3b13880020820982080"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0xf3aff6c31d3f6b054000140c228108f40000803cc1080"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0x90778c4821817aa82780000aef132f78910000002e820c0"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x2782068c6c8bad3027a70000309a5c3860210000021b82000"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0xa56e1cea00eae078849a000001ec2dc917be98000823002040"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x1bb0582493ef3018b59cbb0000016d41e886ae20000802741040"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0x827e3adae9a9ed2ab49ca780000024470f23e04e0020822541040"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              30,
+              51
+            ],
+            [
+              36,
+              63
+            ],
+            [
+              42,
+              75
+            ]
+          ],
+          "probe_legal": false,
+          "probe_two_missing_words_first_ones_mask": null,
+          "diagram_nodes_created": 135204,
+          "elapsed_seconds": 0.9805965919513255
+        },
+        {
+          "history": "BBBB",
+          "payments_in_order": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "two_missing_words_first_ones_mask": "0x3c"
+            },
+            {
+              "pair": [
+                3,
+                4
+              ],
+              "two_missing_words_first_ones_mask": "0x2770"
+            },
+            {
+              "pair": [
+                5,
+                6
+              ],
+              "two_missing_words_first_ones_mask": "0x9d4c0"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "two_missing_words_first_ones_mask": "0x30ddc40"
+            },
+            {
+              "pair": [
+                11,
+                12
+              ],
+              "two_missing_words_first_ones_mask": "0x6eab4400"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "two_missing_words_first_ones_mask": "0x337a0e0040"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "two_missing_words_first_ones_mask": "0x6dc0dc23040"
+            },
+            {
+              "pair": [
+                27,
+                28
+              ],
+              "two_missing_words_first_ones_mask": "0x27288232c1040"
+            },
+            {
+              "pair": [
+                29,
+                51
+              ],
+              "two_missing_words_first_ones_mask": "0xe57b7b62d42080"
+            },
+            {
+              "pair": [
+                33,
+                34
+              ],
+              "two_missing_words_first_ones_mask": "0x8397717e35430c0"
+            },
+            {
+              "pair": [
+                35,
+                63
+              ],
+              "two_missing_words_first_ones_mask": "0x37bbadce881f40040"
+            },
+            {
+              "pair": [
+                39,
+                40
+              ],
+              "two_missing_words_first_ones_mask": "0x23f2713eac841740080"
+            },
+            {
+              "pair": [
+                41,
+                75
+              ],
+              "two_missing_words_first_ones_mask": "0x3165b81b180882ec1000"
+            },
+            {
+              "pair": [
+                45,
+                46
+              ],
+              "two_missing_words_first_ones_mask": "0x3978222779462080402040"
+            },
+            {
+              "pair": [
+                47,
+                87
+              ],
+              "two_missing_words_first_ones_mask": "0xc6c0c5a82bce30c3481040"
+            },
+            {
+              "pair": [
+                31,
+                37
+              ],
+              "two_missing_words_first_ones_mask": "0x3dd952bb83b63081861f410c0"
+            },
+            {
+              "pair": [
+                32,
+                38
+              ],
+              "two_missing_words_first_ones_mask": "0x3d83977b9e06718e2000542080"
+            },
+            {
+              "pair": [
+                43,
+                49
+              ],
+              "two_missing_words_first_ones_mask": "0x37716999d1a83ee1860822841080"
+            },
+            {
+              "pair": [
+                44,
+                50
+              ],
+              "two_missing_words_first_ones_mask": "0x951c54b14198930800a0800880040"
+            },
+            {
+              "pair": [
+                99,
+                100
+              ],
+              "two_missing_words_first_ones_mask": "0xb6e3ec3f0123d5be58820822c41040"
+            },
+            {
+              "pair": [
+                101,
+                102
+              ],
+              "two_missing_words_first_ones_mask": "0x1c33fd20222d20640990800023042080"
+            },
+            {
+              "pair": [
+                103,
+                123
+              ],
+              "two_missing_words_first_ones_mask": "0x90995dbc2e18c90d10fb8820823201080"
+            },
+            {
+              "pair": [
+                104,
+                129
+              ],
+              "two_missing_words_first_ones_mask": "0xec3c26e9382351bc0cb8d58020821941040"
+            },
+            {
+              "pair": [
+                105,
+                106
+              ],
+              "two_missing_words_first_ones_mask": "0x1a32ee87d8803a727390e9b38000000742040"
+            },
+            {
+              "pair": [
+                107,
+                108
+              ],
+              "two_missing_words_first_ones_mask": "0x4bde2c785e44009d9208d23970800802e42000"
+            },
+            {
+              "pair": [
+                109,
+                147
+              ],
+              "two_missing_words_first_ones_mask": "0x32425ccc14b30003c26cb3d2470820000542080"
+            },
+            {
+              "pair": [
+                110,
+                153
+              ],
+              "two_missing_words_first_ones_mask": "0x1f19ba6165116e0018396f273bd98000023641080"
+            },
+            {
+              "pair": [
+                111,
+                112
+              ],
+              "two_missing_words_first_ones_mask": "0x8388eaabde4335c002d53a986e3e58800022841040"
+            },
+            {
+              "pair": [
+                113,
+                114
+              ],
+              "two_missing_words_first_ones_mask": "0xe7647892e05229fe00029183211d86a8000800181080"
+            },
+            {
+              "pair": [
+                115,
+                171
+              ],
+              "two_missing_words_first_ones_mask": "0x2a3bba50ba560808f80000f830f360bdf0020000481080"
+            },
+            {
+              "pair": [
+                116,
+                177
+              ],
+              "two_missing_words_first_ones_mask": "0x599a9df1030ec8288d800016cbe0937ab98820002181040"
+            },
+            {
+              "pair": [
+                117,
+                118
+              ],
+              "two_missing_words_first_ones_mask": "0x8a34996dfc8018aa213000003dab10c30148800803342040"
+            },
+            {
+              "pair": [
+                119,
+                120
+              ],
+              "two_missing_words_first_ones_mask": "0x66bf080af227256f01a00000016107ab496f0000802d81080"
+            },
+            {
+              "pair": [
+                121,
+                195
+              ],
+              "two_missing_words_first_ones_mask": "0x105fbe32f0b3dec318189800000207010bc1b7c8820823681080"
+            },
+            {
+              "pair": [
+                122,
+                201
+              ],
+              "two_missing_words_first_ones_mask": "0x6fd4366b2d0aef6dabaf818000002260abb0e0338820003981080"
+            }
+          ],
+          "physical_to_baseline_swaps": [
+            [
+              30,
+              51
+            ],
+            [
+              36,
+              63
+            ],
+            [
+              42,
+              75
+            ],
+            [
+              48,
+              87
+            ]
+          ],
+          "probe_legal": false,
+          "probe_two_missing_words_first_ones_mask": null,
+          "diagram_nodes_created": 135160,
+          "elapsed_seconds": 0.9405802839901298
+        }
+      ],
+      "legal_histories": [
+        "AAAA",
+        "AAAB",
+        "AABA",
+        "ABAA",
+        "ABAB",
+        "ABBA",
+        "BAAA",
+        "BAAB",
+        "BABA"
+      ],
+      "refused_histories": [
+        "AABB",
+        "ABBB",
+        "BABB",
+        "BBAA",
+        "BBAB",
+        "BBBA",
+        "BBBB"
+      ],
+      "pattern_in_A_then_B_order": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decisiveness": [
+        {
+          "input_one_based": 1,
+          "settings_checked": 8,
+          "decisive_settings": [
+            {
+              "other_inputs": "BAA",
+              "A": true,
+              "B": false
+            },
+            {
+              "other_inputs": "BAB",
+              "A": true,
+              "B": false
+            },
+            {
+              "other_inputs": "BBA",
+              "A": true,
+              "B": false
+            }
+          ]
+        },
+        {
+          "input_one_based": 2,
+          "settings_checked": 8,
+          "decisive_settings": [
+            {
+              "other_inputs": "BAA",
+              "A": true,
+              "B": false
+            },
+            {
+              "other_inputs": "BAB",
+              "A": true,
+              "B": false
+            },
+            {
+              "other_inputs": "BBA",
+              "A": true,
+              "B": false
+            }
+          ]
+        },
+        {
+          "input_one_based": 3,
+          "settings_checked": 8,
+          "decisive_settings": [
+            {
+              "other_inputs": "AAB",
+              "A": true,
+              "B": false
+            },
+            {
+              "other_inputs": "ABB",
+              "A": true,
+              "B": false
+            },
+            {
+              "other_inputs": "BAB",
+              "A": true,
+              "B": false
+            }
+          ]
+        },
+        {
+          "input_one_based": 4,
+          "settings_checked": 8,
+          "decisive_settings": [
+            {
+              "other_inputs": "AAB",
+              "A": true,
+              "B": false
+            },
+            {
+              "other_inputs": "ABB",
+              "A": true,
+              "B": false
+            },
+            {
+              "other_inputs": "BAB",
+              "A": true,
+              "B": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 20.522494615986943
+}

@@ -657,6 +657,7 @@ evidence: results and their status come from the records each entry links.
 | [A599](#a599--what-a-product-decides-about-its-own-use) | What a product decides about its own use | scaffold | Assumed |
 | [A600](#a600--matched-histories-as-the-test-of-whether-a-product-organizes-its-later-use) | Matched histories as the test of whether a product organizes its later use | scaffold | Assumed |
 | [A601](#a601--a-built-order-for-a-permission-that-needs-k-contributions) | A built order for a permission that needs k contributions | scaffold | Assumed |
+| [A602](#a602--a-loss-at-a-specified-draw-as-a-test-of-what-a-product-changes) | A loss at a specified draw as a test of what a product changes | scaffold | Assumed |
 
 ## Entries
 
@@ -10666,6 +10667,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Can a result help decide its own next use?](../research/PRODUCTIVE-CHOICES-20261214-001/decision.md). The names, roles, fixed-word probes, opening histories, repeated uses and drawing identify a class of observations. The observation does not change the next draw. The two visibility choices are separate model tests. The ordinary proof of at most two nonempty readings holds in every order when each side is connected.
 - **Challenge.** Allow the reporting groups to be used beforehand or assembled from several issuing births. Test what can still be recognized from the current permissions alone. Compare the upper bound under a different weighting before attributing it to the growth law.
 - **History.**
+  - 2026-12-14 · [Can growth change the odds of its next separation?](../research/CHANGING-ODDS-20261214-001/decision.md). A single renaming of all 568 available names at birth 140 matches the entire logical state. Matching all later payments in either direction removes the difference at 266. The named prediction test keeps the original physical inputs and retains its bound.
   - 2026-12-14 · [A paid combination and its cost](../research/PRODUCTIVE-CHOICES-20261214-001/decision.md). Each fixed finite example recurs in separate trials almost surely. The specified ways of continuing it from a single start end almost surely. Survival by another means remains open.
 
 ### A600 · Matched histories as the test of whether a product organizes its later use
@@ -10677,6 +10679,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Can growth organize its own increasing complexity under the existing law?](../research/SELF-ORGANIZE-20261214-001/decision.md). In these samples (about 1,550 sets of four, two engines and the referee's) no pair outside a varied contribution changed and no joint control occurred; that absence is about these choices, and the 40-birth horizon and the skipping rule were not varied. Joint control itself exists under the law on chosen legal orders, and the proof that it is never a matching pattern holds for every order. The test is a measurement and is not expected to be replaced by the model.
 - **Challenge.** Look for a joint effect weaker than a matching pattern: in the readings rather than in legality, in which sets of disjoint pairs are payable together, or in when factors withdraw. Vary the contributions by different numbers of births. Run the same test on a changed form of law with this one as control.
 - **History.**
+  - 2026-12-14 · [Can growth change the odds of its next separation?](../research/CHANGING-ODDS-20261214-001/decision.md). A fixed draw tests a different question from agreement on one named offer. After seven births all four preparations have the same 630 permissions but different separation chances. A mixed effect also occurs for the probability of spending a fresh name and separating old survivors. The earlier exclusion of a matching pattern on the specified proposals stands.
   - 2026-12-14 · [Can growth organize its own increasing complexity under the existing law?](../research/SELF-ORGANIZE-20261214-001/decision.md) Adopted. Refereed (R1): the study's draft locality proofs refuted by witnesses; joint control shown on a chosen order; no matching pattern proved by the referee.
 
 ### A601 · A built order for a permission that needs k contributions
@@ -10689,3 +10692,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Find orders that free growth makes with a stated rate; vary the variation (three or more births inside), the joins and the narrowing; look for rules deeper than an "and" of two "or"s, or orders built on a paid jointly permitted birth.
 - **History.**
   - 2026-12-14 · [Can one later permission need three contributions?](../research/THREE-INPUTS-20261214-001/decision.md) Adopted; refereed (R1), confirmed with fixes and proved for every k.
+
+### A602 · A loss at a specified draw as a test of what a product changes
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep the eight-name law. Prepare matched, separately grown alternatives from one seed. Then draw an eligible name uniformly and a legal partner uniformly. Count a draw once if two surviving names lose a possible meeting. Require actual use of the preceding six in the stronger test. For the older comparison keep one untouched six in view. Require the preceding payment to leave its part whole, the new payer to separate old survivors and its older substitute with the same partner to leave the serving part’s old survivors together. If the comparison is unavailable, give that draw zero and retain its full weight. Measure joint influence by a mixed difference of the probabilities.
+- **Why.** A fixed draw gives additive probabilities across separate parts. A cumulative chance of some loss by a deadline can already mix unrelated contributions. The older comparison checks what this issued name adds to the observed use.
+- **Rests on it.** [Growth changes the odds](../research/CHANGING-ODDS-20261214-001/decision.md). Preparation, the intervention settings, the two specified legal rivals, the choice of older comparison, the weighting, the horizon and the measurement are supplied. The observation leaves the actual drawing unrestricted. These are effects on a probability, with no claim of growing predictive memory or survival.
+- **Challenge.** Compare uniform legal pairs, require a second consecutive use that needs its predecessor, or match histories on finer group counts. Change the older comparison or require every older substitute to fail before claiming the new output is irreplaceable.
+- **History.**
+  - 2026-12-14 · [Fixed-draw proof](../research/CHANGING-ODDS-20261214-001/continuation/proof.md). Three private choices matter together on draw two. At draw h, the substitution test reaches 2h−2 private choices for every h of at least two. Each horizon uses a new preparation.

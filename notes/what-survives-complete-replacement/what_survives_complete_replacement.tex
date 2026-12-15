@@ -1,0 +1,645 @@
+\documentclass[11pt,letterpaper]{article}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\usepackage[margin=1in,headheight=15pt,headsep=18pt,footskip=34pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,microtype,fancyhdr,xcolor,graphicx}
+\usepackage{libertine}
+\usepackage[scale=.94]{sourcesanspro}
+\usepackage{inconsolata}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D36}
+\definecolor{teal}{HTML}{086455}
+\definecolor{muted}{HTML}{465D65}
+\definecolor{wash}{HTML}{ECF5F1}
+\hypersetup{colorlinks=true,allcolors=teal,pdftitle={What Survives Complete Replacement?},
+ pdfsubject={Shared information after all earlier distinctions have been spent},
+ pdfauthor={John Cullen},pdfkeywords={Prespatial Labs, random growth, Boolean relations, mutual information, complete replacement}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{.3pt}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{teal}PRESPATIAL LABS}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}What Survives Complete Replacement?}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Working paper 1.0\quad / \quad 15 December 2026}
+\fancyfoot[R]{\footnotesize\sffamily\color{muted}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\renewcommand{\arraystretch}{1.1}
+\newcommand{\heading}[3]{\newpage\pdfbookmark[1]{#3}{sec#1}%
+ {\sffamily\bfseries\color{teal}\small #1 \enspace / \enspace #2\par}
+ {\sffamily\bfseries\color{ink}\LARGE #3\par}\smallskip}
+\newcommand{\sub}[1]{\par\medskip{\sffamily\bfseries\large\color{teal}#1}\par}
+\newcommand{\aside}[1]{\par\medskip\begingroup\setlength{\fboxsep}{10pt}%
+ \noindent\colorbox{wash}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par}
+\newcommand{\paper}{https://github.com/jscul/knotlab/tree/main/notes/what-survives-complete-replacement}
+\newcommand{\replay}{https://github.com/jscul/knotlab/blob/main/notes/what-survives-complete-replacement/replay.py}
+\newcommand{\base}{https://github.com/jscul/knotlab/blob/083e782e8a25338ef854b3b62caca7c5afeab4fd}
+\newcommand{\source}[2]{\href{\base/research/#1}{#2}}
+\newcommand{\record}[2]{\source{COUNT-DOUBLES-20261215-001/#1}{#2}}
+\newcommand{\family}[2]{\source{PAY-THE-FAMILY-20261215-001/#1}{#2}}
+\newcommand{\growth}[1]{\source{MANY-MAKERS-WIDTH-20261211-001/growth/proof.md}{#1}}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\E}{\mathbb E}
+\newcommand{\tr}{^{\mathsf T}}
+\newcommand{\hh}{\mathcal H}
+\newcommand{\zz}{\widehat V_{n,m}}
+\begin{document}
+\color{ink}
+\thispagestyle{empty}\pdfbookmark[0]{What Survives Complete Replacement?}{cover}
+{\sffamily\small\bfseries\color{teal}PRESPATIAL LABS\hfill WORKING PAPER 1.0}
+\par\vspace{10pt}\hrule\vspace{18pt}
+{\sffamily\bfseries\fontsize{35}{36}\selectfont What Survives\\Complete Replacement?\par}
+{\sffamily\Large How later choices reveal an earlier pattern in random growth\par}
+\vspace{10pt}
+{\sffamily\Large\bfseries John Cullen}\quad
+{\sffamily\color{muted}Prespatial Labs\quad / \quad 15 December 2026}
+
+\vspace{10pt}
+\textbf{Abstract.} Take a record of everything a growing system allows.
+Stop watching. Come back after it has used up every distinction in that
+record. If you see only the new choices it makes, how much can you
+learn about the pattern you left behind?
+
+We answer for one random law on Boolean relations, starting from a
+single knot. Each birth spends two distinctions and issues six. We show
+that the information shared by the earlier relation and a finite later
+record grows without bound. This remains true after giving away the
+sizes of all the earlier parts, erasing the intervening history and
+removing every correspondence of names across the gap.
+
+\par\medskip\includegraphics[width=\linewidth]{observation.pdf}\par
+{\small\color{muted}Two readings of one history. In the example at right, the observer
+sees that the second birth uses outputs 2 and 5 of the first. Question marks
+stand for inputs from before observation began.\par}
+
+\sub{How much survives?}
+At birth $n$, the earlier pattern shares at least $c n^{0.30406\ldots}$
+bits with a later record, for all sufficiently large $n$ and a fixed $c>0$.
+The record can begin arbitrarily late. Its length is at most eighteen
+times the number of distinctions available when recording resumes.
+We give a separate bound conditional on complete replacement.
+
+\aside{\textbf{The distinction that matters.} The information belongs to a
+whole growing pattern. A particular early loss of a possibility can have
+no direct successor under our comparison, even though the information
+bound still holds.}
+
+\vfill
+{\small\color{muted}John Cullen framed the question and directed the research.
+AI systems performed most proof work and internal review. OpenAI's Codex
+prepared the manuscript, illustration and standalone replay. External expert
+review, independent replication and formal verification remain open.\par}
+
+\fontsize{11.8}{15.4}\selectfont
+\heading{01}{THE GROWTH LAW}{Two distinctions pay for six new ones}
+
+A name identifies a binary distinction. A word assigns a letter, 0 or 1,
+to each name in a stated order. A Boolean relation lists the allowed
+words. Call the others \emph{missing}. Forgetting a name retains a word on
+the others if at least one choice for the forgotten letter was allowed.
+A \emph{knot} allows some words, excludes some, and leaves every word
+possible whenever any one name is forgotten.
+
+Start with eight names. Allow the two constant words and every word
+with an odd number of ones. Its missing words have weights 2, 4 and 6.
+This is a knot. Two names can \emph{meet} when attaching a second copy
+of this rule on those two and six fresh names, then forgetting the two
+inputs, gives another knot. Doing so is one birth. The two inputs are
+spent permanently. After $j$ births the roster has $N_j=8+4j$ names.
+
+\sub{A test in terms of the missing words}
+Let $H$ be the current missing set, $p$ parity, and $U$ the six fresh
+letters. Write $z$ for a setting of the surviving old names. Then
+\[
+ (z,U)\in H_{\rm new}
+ \quad\Longleftrightarrow\quad
+ \begin{cases}
+ U\text{ contains both letters, and}\\
+ (z,x,y)\in H\text{ for both pairs with }x+y=1+p(U)\pmod 2.
+ \end{cases}                                                     \tag{1}
+\]
+Indeed, initially all missing words have one parity. A constant $U$ admits
+three settings of the two inputs in the attached rule. At most two of
+these can be missing in the old relation. A mixed $U$ admits just the
+two settings in (1). The new missing words thus have a common parity
+opposite to the old one. This proves the invariant by induction.
+
+The all-zero word stays allowed. A one-letter flip cannot take a missing
+word to another missing word. Consequently a birth is legal precisely
+when (1) has a witness, or equivalently when two old missing words differ
+on just the proposed pair. See the
+\source{EIGHT-MAKERS-20261211-001/proof/identities.md}{two-completion proof}.
+
+\sub{All competing choices count}
+The \growth{partner theorem} partitions the roster into parts of size
+at least two. Within a part every pair can meet. Across parts none can.
+The missing set factors over the parts. A birth only updates its own part,
+which can divide. Separate parts never rejoin.
+
+Choose a first name uniformly, then a legal partner uniformly. An
+unordered pair in a part of size $s$ has probability $2/[N_j(s-1)]$.
+This weighting and the eight-name rule are assumptions throughout.
+Every part, including one that neither observer recognizes, competes.
+
+\aside{\textbf{A check on the weighting.} In a part of size $s$, each
+name belongs to $s-1$ possible pairs. Its chance of being used next
+is therefore $2/N_j$, whatever the size of its part. This will let us
+bound the time to complete replacement.}
+
+\heading{02}{A SMALL EXAMPLE}{What two births can reveal}
+
+Imagine seeing only the births after a break in the record. Watch the
+first birth issue six names. Does the second birth spend two of those
+six? Call this event $D$. You can answer it without recognizing any
+name that was present before you began watching.
+
+Label the seed 1 through 8 and issue names in order from 9. Here are two
+equally probable beginnings. Both leave one part of 24 names. In either,
+all $\binom{24}{2}=276$ pairs can meet.
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& Birth 1 & Birth 2 & Birth 3 & Birth 4\\
+\midrule
+A & $(1,2)$ & $(3,9)$ & $(4,10)$ & $(5,11)$\\
+B & $(1,2)$ & $(3,9)$ & $(4,15)$ & $(10,21)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+What differs? Group the names still available according to the birth
+that issued them, keeping seed survivors together. In these two examples,
+(1) says that a word is missing exactly when it has even total parity
+and every group contains both letters. A has groups of sizes
+$(3,3,6,6,6)$. B has $(4,4,5,5,6)$.
+
+\sub{Count the fifth birth, then predict the sixth}
+For each fifth pair, let $s$ be the size of the part containing the new
+six after the birth. With 28 names now available, the fifteen possible
+internal pairs of that six give $\Prob(D\mid s)=30/[28(s-1)]$.
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& $s=6$ & $s=24$ & $s=26$ & $s=28$ & $\Prob(D)$\\
+\midrule
+A & 6 & 9 & 108 & 153 & $4993/111090\ \approx 4.49\%$\\
+B & 0 & 0 & 0 & 276 & $5/126\ \approx 3.97\%$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For instance, spending one member of each triple in A leaves two
+opposite pairs separate from the other 24 names. This accounts for
+$3\cdot3=9$ entries. Spending two from one triple separates the new six.
+The \href{\replay}{standalone replay} computes every entry directly from
+the rule, using permutation symmetry within a group.
+
+\aside{\textbf{What the example shows.} The pair lists and part sizes agree.
+The two complete relations differ. One observed answer can give a little
+evidence about which relation was present. We still need to show that
+evidence accumulates under free growth and survives a gap in observation.}
+
+\heading{03}{THE STATEMENT}{Forget the names and skip the middle}
+
+At deterministic birth count $n$, let $S_n$ be the complete relation up
+to a simultaneous renaming of its distinctions. Let $B_n$ be the unordered
+list of all its part sizes, with repetitions. Giving away $B_n$ removes
+the easiest explanation for a memory effect. Parts of different sizes
+already have different chances of being used.
+
+At a deterministic $m\ge n$, put $M=N_m$. Let $F_m$ record the next $18M$
+births. Each record gives the two payers and the six outputs. An input
+present before recording gets a fresh placeholder when spent. Within
+this record one can recognize an output when it is later used.
+There is no key linking the two observations. Neither the earlier
+partition nor the missing words are given to the later observer.
+
+\sub{What we mean by information}
+For discrete observations $X,Y$ and given data $B$, write
+\[
+ I(X;Y\mid B)=H(Y\mid B)-H(Y\mid X,B).
+\]
+Here $H$ is Shannon entropy in bits. The difference measures how much
+knowing $X$ reduces uncertainty about $Y$ on average once $B$ is known.
+All probabilities come from the single random history of Section 1.
+
+\sub{Theorem \enspace / \enspace Information through replacement}
+Let $\lambda$ be the positive root of
+$\lambda^4+30\lambda^3+272\lambda^2+288\lambda-5760=0$.
+Set $\alpha=\lambda/4=0.87382233\ldots$ and
+$\theta=\alpha/(2+\alpha)=0.30406275\ldots$.
+For constants $c,C>0$, all sufficiently large $n$ and every $m\ge n$,
+there is a report $\zz$ computed from $F_m$ and the ranks alone,
+using at most $C n^\theta$ yes/no answers, such that
+\[
+       I(S_n;F_m\mid B_n)\ \ge\ I(S_n;\zz\mid B_n)
+                             \ \ge\ c n^\theta.                    \tag{2}
+\]
+Let $E_{n,m}$ mean that every name present at $n$ has been spent by $m$.
+If $m/(n+2)^3\to\infty$, then, for a constant $c'>0$ and large $n$,
+\[
+       I(S_n;\zz\mid B_n,E_{n,m}=1)\ \ge\ c'n^\theta.             \tag{3}
+\]
+The second formula uses the law conditional on replacement. The reader
+need not detect when it has happened. In particular $m=(n+2)^4$ works.
+
+\aside{The gap may be arbitrarily long. The later observation also gets
+longer as the roster grows. The exponent is a lower bound. We make no
+claim that it is optimal, or that any fixed short record suffices.}
+
+\heading{04}{PROOF \enspace / \enspace THE SIGNAL}{Equal sizes can hide different futures}
+
+We give the proof in terms of the growth, allocation and concentration
+estimates linked below. Those estimates are prior results in the research
+record. We specify where each enters. The key observation is that a
+change preserving the number of names can change the rate at which
+their part grows.
+
+\sub{A switch that costs the same either way}
+In a large part, track groups of three through six names that must be
+mixed in every missing word. The remaining constraint sees these
+groups together through their total parity. Write $X=(X_3,X_4,X_5,X_6)\tr$
+for the counts. Suppose a member of a triple meets a member of a four
+or a six. The triple leaves an opposite pair. Whichever partner pays,
+the same fresh six is added. Among the two candidate groups, the two
+outcomes are
+\[
+            (3,6)\quad\hbox{or}\quad (4,5).
+\]
+Both outcomes have nine names. Switching to the second adds
+$\Delta=(-1,1,1,-1)\tr$ to $X$. The ordinary size weight
+$\ell=(3,4,5,6)\tr$ gives $\ell\tr\Delta=0$.
+
+The \growth{growth calculation} gives the leading expected change of
+$X$ at birth $j+1$ as $DX/N_j$, with a bounded correction per untracked
+name and a constant, all divided by $N_j$, where
+\[
+ D=\begin{pmatrix}
+ -6&8&0&0\\0&-8&10&0\\0&0&-10&12\\3&4&5&-6
+ \end{pmatrix}.
+\]
+A cross uses two different groups. For instance, a hit on a four
+creates a triple, while a hit on a triple leaves an opposite pair and
+removes that triple from the count. Since each name pays with probability
+$2/N_j$, these give the first row $(-6,8,0,0)$. A cross also adds a
+six. The correction includes two uses from the same group. The positive left eigenvector $a\tr D=\lambda a\tr$,
+normalized by $a_6=1$, obeys $(\lambda+2r)a_r=r(1+2a_{r-1})$,
+$a_2=0$. Thus $a\tr\Delta>0.04$. This difference affects later sizes.
+
+\sub{Finding such switches in the actual drawing}
+Take $b=\lfloor\kappa n^\theta\rfloor$ for a small fixed $\kappa>0$.
+A part at $b$ and everything issued in it or its descendants form a
+family. The \source{MANY-VISITS-20261215-001/information/proof.md}{supply estimate}
+gives $\lfloor e b\rfloor$ separate six-name families with probability
+tending to one, for a fixed $e>0$. Each gives an opportunity to observe
+many switches before $n$. All failures stay in the probability law. The sixes
+are identified by inspecting growth, without prescribing its choices.
+
+\heading{05}{PROOF \enspace / \enspace THE SCALE}{How a small difference becomes legible}
+
+In each family the \source{KEEP-SEVERAL-20261215-001/information/switch.md}{switch argument}
+uses disjoint four-six pairs in its leading part. Only one designated
+payer of such a pair acts, with a triple. The other nine names remain
+unused through $n$. The two choices have identical draw probabilities.
+They preserve every later payment through $n$ and all part sizes at $n$.
+Consequently, in an equivalence class of histories under these exchanges,
+the choices are independent fair bits.
+
+Put $L_j=(j+2)/(b+2)$ and $w=L_n^{-\alpha/2}$. For each of the
+$\lfloor e b\rfloor$ indices, with probability bounded below, the class
+has a part of size $s_i\asymp L_n^\alpha$ at $n$, at most $s_i^{1/4}$
+untracked names and $M_i\asymp s_i$ switches. We call this a good index.
+All these tests are fixed by the class. For a good index,
+\[
+ X_i=X_{i,*}+\Delta(K_i-M_i/2),\qquad
+               K_i\sim{\rm Binomial}(M_i,1/2),                     \tag{4}
+\]
+where the midpoint $X_{i,*}$ is known given the class. None of this
+information is supplied to the observer doing the measurement.
+
+\sub{First consider an unlimited future}
+Order part sizes after $j$ births, divide by $(j+2)^\alpha$ and pad with
+zeros. The \source{ONE-COMMON-LOSS-20261214-001/unmarked/free.md}{size limit theorem}
+gives a strictly decreasing sequence of positive limiting values
+$\Lambda_1,\Lambda_2,\ldots$ almost surely. The
+\record{remote/tail.md}{suffix result} makes it readable from any infinite
+later record. Work in units $Z_j=(b+2)^\alpha\Lambda_j$.
+The \record{remote/precision.md}{conditional precision estimate} places
+the target value within $O(w)$ of
+\[
+ (b+2)^\alpha d\,c_n a\tr X_i,\qquad
+ c_n=\Gamma(n+2)/\Gamma(n+2+\alpha),
+\]
+with arbitrarily high fixed confidence, where $d>0$ converts the leading
+weight to size. Indeed the unscaled error is of order $c_n\sqrt{s_i}$.
+
+Flag a good index if $u\sqrt{M_i}\le |K_i-M_i/2|\le2u\sqrt{M_i}$.
+Choose the fixed $u$ large enough to dominate the noise. Conditional
+on the class and flags, the signs at flagged indices remain independent
+fair bits. A fixed positive fraction are flagged \emph{in expectation},
+by the binomial limit. The fraction can be very small.
+
+\aside{\textbf{Why look at a sign?} Imagine two families that each made
+the same number of choices between a four and a six. One chose more
+sixes than half. The other chose fewer. Their sizes can agree now.
+The difference in the four group counts gives a reason for their
+later sizes to differ. A sign records just which way the choices went.}
+
+\heading{06}{PROOF \enspace / \enspace NO NAME MATCHES}{How to recognize a shift without a label}
+
+The scaled midpoint $z_i^*$ uses $X_{i,*}$ in the preceding prediction.
+It lies in a fixed compact interval of positive values. At a flagged
+index the target lies on the correct side of its midpoint at a separation
+between $c_*w$ and $C_*w$, except for the charged errors. Indeed
+$a\tr\Delta>0.04$ and $(b+2)^\alpha c_n\sqrt{M_i}\asymp w$.
+Choose the precision constants first. Then choose $u$ so the
+conditional error for a flagged target is at most $1/32$ before
+accounting for other families.
+
+Divide a fixed interval containing all these midpoints with room to
+spare into equal cells of width at most $\xi w$, using the minimum
+number of cells and $0<\xi<c_*/4$. Record one bit per cell. Does any
+scaled size lie in it? This defines $V_n$. The list is fixed in advance.
+Only the proof uses the midpoints to read a sign from the side of the
+nearest occupied cell center. Another value can spoil this reading only
+by coming within $O(w)$ of the target. The task is to bound that chance without
+assuming we can recognize the family that produced any later value.
+
+\sub{Paying for every possible competitor}
+The \record{remote/proof.md}{matching estimate} uses the following
+allocation property. At $b$, each family gains four names whenever
+chosen, with chance proportional to its current size. Its limiting
+share is $G_i/T$, where the $G_i$ are independent gamma variables of
+shape (starting size)$/4$ and unit scale, $T=\sum G_i$. Within-family
+draws are independent of these shares. The leading target in our units
+is $U_iG_i^\alpha((b+2)/T)^\alpha$, where $U_i>0$ is its local limit.
+
+The next value in its own family is strictly smaller almost surely.
+Above any fixed positive cutoff the expected number of competitors is
+$O(b)$ by the \source{MANY-VISITS-20261215-001/information/size-entropy.md}{size-count bound}.
+For any fixed error allowance, it suffices to consider the largest
+$R=O(b)$ external values. Remove the common factor $((b+2)/T)^\alpha$.
+Condition on the other families and the local target history. The
+remaining $G_i$ has shape $3/2$. On compact positive ranges the density
+is bounded and the derivative of $U_i g^\alpha$ is bounded below.
+The chance of an external match costs $O(Rw)$ plus the chosen errors.
+
+Compact restrictions and misses are charged under the original drawing.
+We never condition a density on a successful match. Having fixed the
+positive flag probability, make the other errors small relative to it,
+then take $\kappa$ small. The balance is
+\[
+ bw\asymp b^{1+\alpha/2} n^{-\alpha/2},
+ \qquad \theta(1+\alpha/2)=\alpha/2.                               \tag{5}
+\]
+This explains the power in the theorem. Increasing $b$ gives more
+opportunities but less room to distinguish their contributions.
+At this exponent $bw$ stays of order $\kappa^{1+\alpha/2}$, while the
+number of questions, of order $1/w$, grows at the same power as $b$.
+
+\heading{07}{PROOF \enspace / \enspace FINITE OBSERVATION}{How to read sizes from actual choices}
+
+The later observer sees payments only. Begin at $m$ with no registered
+names. A \family{early/bundles.md}{register} tracks disjoint collections
+of groups of three to six names each. Start a new collection on a fresh
+six when neither input is registered. When one is registered, shorten
+its group and add the new six to its collection. When two different
+groups pay, shorten both, combine their collections and add the six.
+Drop two-name remainders. When two members of one group pay, remove
+that group and start a separate collection on the new six.
+
+By (1), each collection remains inside a single true part. A single
+use forces a mixed remainder. Two inputs from separate collections
+leave a condition on their combined parity. A double in one group can
+leave an additional dependence on its former members, which is why
+the register drops that group.
+
+\sub{A measurement that includes every draw}
+Write $t(r)=\sum_{j=m}^{r-1}1/N_j$. Let $r_1,r_2$ be the first ranks
+where $t$ reaches $1$ and $17/16$, respectively. These fit because
+$t(m+18M)\ge\log(73)/4>17/16$, with natural log here.
+At $r_1$ follow each collection separately. In its own count, a cross
+touching it adds the six and shortens its participating groups as
+before. A double inside a group drops the group without adding the six.
+Ignore other collections. Stop if the count falls below half its
+initial value $g_0$ or below two.
+
+At a step with $g_j$ tracked names all in a part of size $s_j$, the
+chance of two tracked payers is $g_j(g_j-1)/[N_j(s_j-1)]$.
+With $h=t(r_2)-t(r_1)$ put
+\[
+ D_{\rm obs}=\sum_{j=r_1}^{r_2-1}
+ \frac{\mathbf1\{\text{both inputs at birth }j+1\text{ are tracked}\}}{g_j(g_j-1)},
+ \qquad
+ \hh(f)=\frac{h}{\sum_{j=r_1}^{r_2-1}1/(N_j f_j)} .
+\]
+Discard stopped and zero-score observations. The score minus its
+accumulated conditional mean, stopped as above, has variance
+$O(h/g_0^3)$ by summing conditional second moments.
+For a collection of order $s$ with part size comparable to $s$,
+$h/D_{\rm obs}$ therefore estimates $\hh(s_j-1)$ to error
+$O_{\Prob}(\sqrt s)$. For example, at each active step the second moment of the increment
+is $1/[N_j(s_j-1)g_j(g_j-1)]$. Until the stop, $s_j\ge g_j\ge g_0/2$.
+Summing gives the variance bound. The concentration bound is applied
+before restricting to those sizes. No clock or part label is read.
+
+\heading{08}{PROOF \enspace / \enspace A FINITE REPORT}{The same questions after any gap}
+
+Keep successful measurements with $g_0\ge\eta L_m^\alpha$ for a
+sufficiently small fixed $\eta>0$. Put $G_m=\hh(((j+2)/(m+2))^\alpha)$.
+Ask which of the cells of Section 6 contain one or more values
+\[
+                   \frac{h/D_{\rm obs}}{G_m L_m^\alpha}.
+\]
+This is $\zz$. We detail the inputs to the
+\record{remote/window.md}{finite-window estimate}, since convergence
+at fixed $n$ alone would give no uniform statement in (2).
+
+\sub{Precision for the target}
+Write $Q_{n,j}=\prod_{r=n}^{j-1}(I+D/N_r)$ and
+$P_{n,j}=\prod_{r=n}^{j-1}(1+\lambda/N_r)$.
+The \record{remote/precision.md}{propagation bound} puts the size
+curve within $O_{\Prob}(P_{n,m}\sqrt{s_i})$ of $\ell\tr Q_{n,j}X_i$
+through observation. For $t(j)\ge1$, $\ell\tr Q_{n,j}\Delta/P_{n,m}$
+is uniformly positive and bounded on the measurement interval.
+The \family{early/bundles.md}{collection estimate} supplies a collection
+of size comparable to the target with high probability. A common
+upward shift of $x$ in a positive curve increases its harmonic mean
+by at least $x$, by Cauchy--Schwarz. Thus with the midpoint
+$\hh(\ell\tr Q_{n,j}X_{i,*})/(G_m L_m^\alpha)$, the same signed
+separation of order $w$ holds. Use common constants for both readings.
+
+\sub{What other families could imitate}
+For other families the \family{early/linear-matching.md}{three-rank allocation bound}
+replaces the continuous comparison of Section 6. Put $L=(m-b)/(b+2)$.
+Before conditioning on the three totals at $m,r_1,r_2$, the target
+family's count $J$ through $m$ has a negative binomial law of shape
+$3/2$ with largest atom $O(1/L)$. Split competitors into two sets,
+leaving the other as a reserve each time. Conditioning costs a bounded
+factor for a target and one set, outside a vanishing error.
+
+In unscaled units the target is within $O_{\Prob}(L^{\alpha/2})$
+of a positive multiple of $(J+2)^\alpha$ on compact ranges. There
+the derivative is at least $c L^{\alpha-1}$. Each rival therefore
+costs $O(w+1/L)$ for a match within $O(w L_m^\alpha)$, since an interval
+of this width covers $O(1+wL)$ possible counts. For an outside family we only used the value
+of its report. It need not estimate its own size accurately.
+There are
+$O(b)$ relevant probes at high confidence and $b/L=O(b^2/n)=o(1)$.
+Within-family separation follows from the distinct limits. As in (5)
+we can make the mistake probability below $1/8$ per flagged sign.
+The \record{controls/finite.md}{finite measurement check} keeps these
+collision costs marginal. The observer never receives the earlier
+switches, flags or allocation of names to families.
+
+\heading{09}{PROOF \enspace / \enspace COMPLETE REPLACEMENT}{How much is left when every name is gone?}
+
+Write $Y$ for either $V_n$ or $\zz$. Let $C_0$ disclose the earlier
+history class and the flags. Let $A$ record the sign at each flagged
+index and zero elsewhere. Given $C_0$, its entropy equals the expected
+number of flags. Conditional on $S_n$, the law of $Y$ is independent
+of all this earlier detail. The drawing depends only on the current
+relation, and the report uses no correspondence to its earlier names.
+
+Since $B_n$ is determined by the class, the chain rule and the binary
+error bound give
+\[
+ \begin{aligned}
+ I(S_n;Y\mid B_n)&\ge I(S_n;Y\mid C_0) \ge I(A;Y\mid C_0)\\
+ &\ge [1-h_2(1/8)]\,\E[\#\text{ flags}]\ \ge\ c n^\theta .
+ \end{aligned}
+\]
+Here $h_2(p)=-p\log_2 p-(1-p)\log_2(1-p)$. For the third inequality,
+describe each flagged sign by the guess and its error bit. Apply
+subadditivity and concavity of $h_2$ to the per-index errors. Simultaneous
+success on all signs is unnecessary. The report length is
+$O(1/w)=O(n^\theta)$ by (5). This proves (2). The disclosed class
+made it possible to prove the bound without giving it to the reader.
+
+\sub{A bound on incomplete replacement}
+While present, any one old name has chance $2/N_j$ to pay next, as
+either first or second payer. Write $E=E_{n,m}$. The union bound gives
+\[
+ \Prob(E^c)\le N_n\prod_{j=n}^{m-1}\left(1-\frac{1}{2(j+2)}\right)
+       \le \frac{4(n+2)^{3/2}}{\sqrt{m+2}}.                        \tag{6}
+\]
+No independence between old names is assumed. Use the chain rule
+on $I(S_n;Y,E\mid B_n)$ in both orders. Since $E$ costs at most one bit,
+\[
+ \Prob(E) I(S_n;Y\mid B_n,E=1)
+ \ge I(S_n;Y\mid B_n)-1-\Prob(E^c)\log_2|\operatorname{range}(Y)|.
+\]
+Under the condition in (3), the last term is $o(n^\theta)$. This proves
+(3). The same reasoning works for the limiting report.\hfill$\square$
+
+\aside{\textbf{Why count the answers?} A small chance of incomplete
+replacement might carry a large amount of information if answers had
+unlimited precision. The finite report bounds exactly how much it
+could contribute.}
+
+\heading{10}{INTERPRETATION}{Two observers can forget different things}
+
+The first observer can forget the names and keep the relation. The
+second can miss that relation, the correspondence of names and every
+birth across a long gap. They can still agree on more and more
+information. There is a further test in which \emph{neither} observer
+sees the earlier relation.
+
+\sub{Two separated records of the same growth}
+Fix $n$ and the resulting finite list of interval questions. As
+$m\to\infty$, the finite report $\zz$ converges in probability to $V_n$.
+Indeed, only finitely many limiting sizes can exceed any fixed positive
+threshold. Their ranks stabilize and their values almost surely miss
+the finitely many endpoints. The
+\record{remote/window.md}{fixed-list consistency proof} controls
+smaller parts and estimates each relevant size from the payments.
+
+Let $Y_1,Y_2$ be the reports from two disjoint later intervals, each
+with its own naming. Both approach $V_n$ as the earlier interval moves
+out. Since $V_n$ has a fixed finite alphabet, the two conditional
+entropies below vanish. The chain rule gives
+\[
+ I(Y_1;Y_2)\ge H(V_n)-H(V_n\mid Y_1)-H(V_n\mid Y_2).
+\]
+By Section 9, $H(V_n)\ge c n^\theta$. First choose $n$ to make this
+as large as desired, then take both intervals sufficiently late. Thus
+the information shared by the two full records diverges. This argument
+gives no rate in the later observation ranks. Two independently grown
+futures from the same starting state need not have the same limits.
+
+\aside{\textbf{How long must one watch?} For $M=8+4m$ and fixed
+$0<\delta<1$, only $O_\delta(\log M)$ bits are available from
+$\lfloor M^\delta\rfloor$ births by the
+\source{NEXT-THREE-20261215-001/renewal/observation.md}{short-record bound}
+and data processing. For $m$ polynomial in $n$ this falls short of (2).
+The factor 18 is a sufficient budget, with no optimality claim.}
+
+\sub{A cause that goes no further}
+Spend a seed pair, then make four successive meetings between the
+remaining six seed names and the six issued by that first birth. Just
+before the fourth such meeting each group has three members. The
+payment separates two opposite pairs. The
+\source{CROSSED-RETURN-20261214-001/relay/twotriples.md}{two-triple proof}
+shows that changing this payment to another legal pair in its part
+cannot rescue any later lost meeting while all later inputs are fixed.
+
+Yet this finite beginning has positive probability, and the
+\record{remote/proof.md}{information argument} still holds conditional
+on it. The later supply estimates apply after any such fixed beginning,
+with constants allowed to change. The information belongs to the
+developing pattern. Whether one starting loss can sustain a succession
+of necessary causes forever under free growth remains open.
+
+\heading{11}{SOURCES AND CHECKS}{How to check the argument}
+
+\sub{An exact finite replay}
+Run \href{\replay}{\texttt{python3 replay.py}} with Python 3.9 or later.
+It needs only the standard library. For each beginning on page 3 it
+represents a word by the counts of ones in the surviving groups.
+Permutations within one group preserve every constraint. The replay
+tries all four assignments to the payers, checks every pair up to that
+symmetry and sums the actual draw probabilities. It also brackets
+the growth exponent and checks the weight difference, observation
+budget and one instance of (6).
+
+\sub{Proof dependencies}
+Links below point to a fixed public revision. The arguments on pages
+5--10 use the estimates in these records. The replay checks the finite
+example and arithmetic. The large-rank results require the proofs.
+
+\begin{itemize}\setlength{\itemsep}{4pt}\setlength{\parskip}{0pt}
+\item \textbf{Law and example.}
+\source{EIGHT-MAKERS-20261211-001/proof/identities.md}{Allowed words and the update},
+\growth{the partner and growth theorems}, and
+\source{CHOOSE-A-PART-20261215-001/controls/extra.md}{the two 24-name openings}.
+\item \textbf{The source of the signal.}
+\source{MANY-VISITS-20261215-001/information/proof.md}{Supply and equal-weight switches},
+\source{ONE-COMMON-LOSS-20261214-001/unmarked/free.md}{limiting sizes},
+\record{remote/precision.md}{response through the gap} and
+\record{remote/proof.md}{the matching and information proof}.
+\item \textbf{What is observed.}
+\family{early/bundles.md}{Recognizable groups},
+\family{early/linear-matching.md}{family allocations},
+\record{remote/window.md}{finite records},
+\record{remote/tail.md}{infinite records} and
+\record{payments/after.md}{conditioning on complete replacement}.
+The \href{\base/docs/ASSUMPTIONS.md\#a630--what-a-later-payment-and-a-later-report-must-retain}{observation rule}
+is open to challenge.
+\item \textbf{Checks within the project.}
+\record{controls/precision.md}{Precision},
+\record{controls/finite.md}{finite measurement},
+\record{controls/tail.md}{later observations} and
+\record{controls/after.md}{full replacement}. These are mathematical checks
+by other AI sessions within the project.
+\end{itemize}
+
+\sub{Relation to earlier work}
+Crutchfield and Feldman relate the literature's \emph{excess entropy}
+to the information shared by past and future in a stationary process
+(\href{https://csc.ucdavis.edu/~cmg/papers/ruro.pdf}{\emph{Chaos} 13, 2003,
+Proposition 8}). Here the roster grows at every birth. We give a
+quantitative lower bound for two separated observations under that
+growth law, even when the earlier names have all been spent.
+For entropy identities see Cover and Thomas,
+\href{https://onlinelibrary.wiley.com/doi/book/10.1002/0471200611}{\emph{Elements of Information Theory}, Chapter 2}.
+
+\smallskip
+{\small\color{muted}\href{\paper}{Paper, source, checks and citation files}
+\quad / \quad \href{https://prespatial.org/papers}{Prespatial Labs working papers}\par}
+\end{document}

@@ -6,6 +6,8 @@
 
 Working paper 1.0 · 15 December 2026 · 10 pages
 
+[Version 1.0](https://doi.org/10.5281/zenodo.25259174) · [All versions](https://doi.org/10.5281/zenodo.25259173)
+
 [Read the paper](from_possibility_to_magnitude.pdf) · [LaTeX source](from_possibility_to_magnitude.tex) · [Run the example](replay.py) · [Citation](CITATION.cff)
 
 **Can we deduce how often a change works if all we know is which changes can work together?**

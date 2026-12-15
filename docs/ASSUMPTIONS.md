@@ -703,6 +703,8 @@ evidence: results and their status come from the records each entry links.
 | [A645](#a645--what-a-later-observer-may-read-about-a-first-difference) | What a later observer may read about a first difference | scaffold | Assumed |
 | [A646](#a646--later-partners-and-observations-of-several-sums) | Later partners and observations of several sums | scaffold | Assumed |
 | [A647](#a647--two-links-and-an-anonymous-later-observation) | Two links and an anonymous later observation | scaffold | Assumed |
+| [A648](#a648--reading-all-disagreements-under-one-renaming) | Reading all disagreements under one renaming | scaffold | Assumed |
+| [A649](#a649--holding-triples-together-or-apart-at-earliest-replacement) | Holding triples together or apart at earliest replacement | scaffold | Assumed |
 
 ## Entries
 
@@ -3314,6 +3316,7 @@ evidence: results and their status come from the records each entry links.
   A single temporary test pair can certify a true neighbor on a favorable reading. Under the connected growth rule the present bond distances cannot guarantee the first neighbor: even direct replacement admits continued ambiguity. [Proof and checks](../research/ONE-PROBE-ALIGNMENT-20261118-001/one_pair.md)
   A rule with 75 patterns compiled for the 35-junction target and its join order reads the current bond-distance table. Its instrument can replace both tests together. The construction is computed, with a symmetry argument for the last 27 joins. Individually moving one table-identified pair at a time can be blocked before the second join, even with perfect recall in the referee’s finite game. [Two live tests and referee](../research/TWO-PROBE-ALIGNMENT-20261118-001/two_pairs.md)
 - **History.**
+  - 2026-12-15 · [Pair disagreement counts on reached openings](../research/PAIR-FORECAST-20261215-001/inverse.md). Even the full named table, all sizes and all offers can leave different anonymous payment odds at nine. Ordinary counts on any fixed number of names can miss a forecast after complete replacement. An exchange probes what fits with the same surrounding answers. The interpretation remains under challenge.
   - 2026-12-15 · [When memory begins](../research/RELATION-GROWTH-20261215-001/first.md). Every living pair has bond distance 7+4j at birth j in the logical law. The first two anonymous alternatives nevertheless give different odds on four subsequent payments and on two after turnover. A prepared example with equal disagreement tables changes the part sizes. Sufficiency of that richer reading on reached states given sizes is still open. Interpretation stays under challenge.
   - 2026-11-25 · [KNOTS-WITHIN-REACH-20261125-001](../research/KNOTS-WITHIN-REACH-20261125-001/decision.md) (computed, referee pending): at the growing end, under not-all-equal, how strongly a loose distinction of one member and one of another are related is graded, and with the members' loose counts held equal it still differs; but it does not keep the order of the members' witnessed steps, holder steps or arrival delay, from a stage of 7 knots up (9 or 10 knots with shared-place counts held equal too). Under parity two loose distinctions are tied or unrelated. So on the growing end the grading in the states is not a distance in the order sense. Status unchanged.
   - 2026-11-22 · At one named, positive-age, 31-distinction not-all-equal table, giving every current word equal weight determines seven funded births. The only two-birth rival fails a necessary equality on three distinctions. The theorem allows arbitrary admissible static predecessors and does not recover growth from all pair tables. The parity controls still admit ambiguities. [The uniform two-birth rival](../research/PAIR-READINGS-AND-SEVEN-FOUNDERS-20261122-001A/result.md)
@@ -11259,6 +11262,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Timing and the positive amounts are specific to the stated observation. The retained projection is available to the analyst only. Equal disagreement counts in a preparation were tested without disclosing the differing sizes.
 - **Challenge.** Change from the later relation to payment slots, compare a pure parity continuation and complete turnover, fold rates under letter changes, and test equality of entire disagreement tables on reached states of equal part sizes.
 - **History.**
+  - 2026-12-15 · [The requested equal-size test](../research/PAIR-FORECAST-20261215-001/limits.md) gives different anonymous odds on a single tape before and after replacement for chosen reached openings, even after every disagreement count is matched under one renaming. The weaker prepared comparisons are retained. No change of status.
   - 2026-12-15 · [Replays and proofs](../research/RELATION-GROWTH-20261215-001/first.md). The first actual choice is the second payment. A state reading sees it after one more. The shortest informative immediate tape there uses four. A prepared legal payment can erase a distinction between knots entirely.
 
 ### A646 · Later partners and observations of several sums
@@ -11283,3 +11287,25 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Control arbitrarily many changes on the way to a return, or give a fresh return count strictly above one in expectation with all competition included. Distinguish a record in separate parts from information carried forward by one enduring cause.
 - **History.**
   - 2026-12-15 · [After the total is fixed](../research/FORCED-TOTAL-20261215-001/decision.md). The expected number of returns through at most one intervening loss is finite from every fixed beginning. An arbitrarily slowly growing number of rounded sums from a finite later record suffices for growing information beyond the earlier sizes.
+
+### A648 · Reading all disagreements under one renaming
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** At a reached opening count allowed words disagreeing on each living pair. Match all entries by one renaming in the given binary convention. Separately give the sorted sizes of every part. For a marked action transport the payment under the same map. For the anonymous test allow every matching.
+- **Why.** Chosen here to test a precise reading of A97. This keeps shared names and counts without giving the observer a reference history, extra exchange loss or even the total.
+- **Rests on it.** The [three first failures](../research/PAIR-FORECAST-20261215-001/inverse.md) concern this reading and the given law. All ordinary two-place frequencies and the total follow from the table.
+- **Challenge.** Add current offers or the yes/no answer to whether swapping two values ever changes membership. Compare ordinary counts on more names with the separate exact exchange fractions. Try their order and ties.
+- **History.**
+  - 2026-12-15 · [Replays](../research/PAIR-FORECAST-20261215-001/audit/maps.md). Offers and zero flags can agree while anonymous odds differ. Every fixed order of ordinary counts fails on some reached openings. Exact exchange losses in addition to counts suffice by the earlier inverse.
+
+### A649 · Holding triples together or apart at earliest replacement
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Choose positive-probability histories reached from one seed. Compare two mixed triples together and separated in the missing words, with the same remaining parts. Ask whether the second observed meeting spends two of the six names issued by the first. Compare immediately and after all opening names have paid in the fewest possible payments. Keep the original uniform first name and uniform eligible partner, with all competitors.
+- **Why.** This is a small observable requiring no identity from the past. The shortest gap forces every intervening payment to spend two opening names, so both its price and the prediction after it can be calculated without changing the draw.
+- **Rests on it.** [The conditional counterexample](../research/PAIR-FORECAST-20261215-001/prices/proof.md) concerns selected, reachable alternatives at a finite cut. The observer gets a tape. Forecasts and construction histories are for the proof only.
+- **Challenge.** Try unequal parts of six and eight, equal parts of eight and ten, compare selection with the joint event and separate the immediate from the later prediction. Weight all histories at a later cut where replacement is probable.
+- **History.**
+  - 2026-12-15 · [Independent calculation](../research/PAIR-FORECAST-20261215-001/audit/turnover.md). Six and eight give a conditional tie even for the entire future. The equal-size family changes the sign of the contrast after replacement. The cuts used for the exact examples have very small probabilities.

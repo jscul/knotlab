@@ -692,6 +692,7 @@ evidence: results and their status come from the records each entry links.
 | [A634](#a634--which-earlier-work-and-which-uses-count) | Which earlier work and which uses count | scaffold | Assumed |
 | [A635](#a635--full-spending-and-the-next-watched-meeting) | Full spending and the next watched meeting | scaffold | Assumed |
 | [A636](#a636--which-meetings-have-to-agree-after-a-change) | Which meetings have to agree after a change | scaffold | Assumed |
+| [A637](#a637--two-returns-and-a-complete-replacement) | Two returns and a complete replacement | scaffold | Assumed |
 
 ## Entries
 
@@ -11141,4 +11142,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** We supply the watches and protective payments in the repeat. Information comparisons use observed roles and windows, or distinct private preparations and paid uses, and fix what the reader knows. The hazard calculation uses no such prescribed preparation.
 - **Challenge.** Permit another intervening payment. Count all returns to the same relation. Spend both chosen and unchosen contributions, and ask what is still readable without their order.
 - **History.**
+  - 2026-12-15 · [How many independent returns to the same loss can its two parts supply?](../research/TWO-RETURNS-20261215-001/decision.md). Even the earliest replacement of all 228 names can transfer a prior choice to fresh names. Two such complete replacements work with an anonymous final check and no requirement on intermediate relations.
   - 2026-12-15 · [Saving two successive meetings](../research/SAVE-BOTH-20261215-001/decision.md). The agreement repeats with specified payments. A richer prepared count survives payment of the released pairs and disappears on clearing the remaining attached pairs. The chance of branching above a large size falls inversely with the size threshold.
+
+### A637 · Two returns and a complete replacement
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** From the loss in a whole fourteen-name part compare the pair it releases and the sixteen that remain. Retain A608's matched legal changes and A635's spending rule. Compare returns to the same whole prepayment part and pair up to one renaming. Count all direct effects through the pair separately. For information take the earliest replacement of every current name and score any use of a new name before then as failure.
+- **Why.** A common rank admits every order of using the old names, without choosing which new names should report earlier work.
+- **Rests on it.** The unchanged drawing chooses one eligible name uniformly and a legal partner uniformly. We supply the starting comparisons. Further replacement tests either read only the last relation or require specified intermediate relations too. The time used to price competing payments is an accounting device.
+- **Challenge.** Include changes of kind between returns. After transfer leave every later draw unrestricted and ask whether the count remains recoverable. Compare against the same competing groups without specifying the transfer.
+- **History.**
+  - 2026-12-15 · [Two returns](../research/TWO-RETURNS-20261215-001/decision.md). Returns through the released pair alone die out. One change can rescue two unused copies in a prescribed history. After two complete replacements an anonymous test still distinguishes earlier alternatives.

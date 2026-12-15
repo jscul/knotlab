@@ -91,7 +91,9 @@ contributions would need new gadgets and more histories (the four-gadget base fa
 * **The automatic levels are mostly not caused by the payment before them.** Over 107 added readings (the "inside"
   arm, seeds 101–120), changing only the preceding payment to its rival changed the reading somewhere in 74, with both
   names unpaid in 32; 28 used a name from the preceding payment's six.
-* **One product of a jointly allowed birth enables the next permission.** Seed 120: H = (34, 335) is paid in the 27
+* **One product of a jointly allowed birth enables the next permission** (corrected after publication: in all 27
+  histories the rival lay outside 334's part before the payment, so the six joined the gate's part instead; the advisor's
+  check, `../ENABLING-CHAIN-20261214-001/code/artifact_check.py`). Seed 120: H = (34, 335) is paid in the 27
   histories where all three level-one gates hold and issues 351 there; (334, 351), both names unpaid, is legal in all 27,
   and paying H's rival there refuses it in all 27 (literal check on the all-A history). Across 195 saved readings, 13 of
   the 66 that use the immediately preceding six are legal somewhere because the gate itself issued that name, 6 of them

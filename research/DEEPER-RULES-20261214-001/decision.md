@@ -1,11 +1,12 @@
 # Can a jointly allowed birth's products do it again?
 
-**Once, not yet twice.** Pay a jointly allowed birth where it is legal and a fixed rival where it is not, so matched
+**Once, not yet twice; and the once is only where a six is issued.** Pay a jointly allowed birth where it is legal and a fixed rival where it is not, so matched
 histories differ in one birth. Then a later birth can be legal exactly when one level-one permission holds and another
 does not, each reading two separately grown contributions. No shared sequence of births gives such a rule, because it
 is not monotone. The law enforces it, given which birth was paid, but which rule appears depends on the rival chosen.
-A product of a jointly allowed birth can also enable the next permission: in one run the six issued by such a birth
-makes a later pair legal in all 27 histories where it was paid, and the rival refuses it in all 27. **A third level
+In one run the six issued by such a birth makes a later pair legal in all 27 histories where it was paid, and the rival
+refuses it there; but the rival lay in another part in all 27, so this is only where the six was issued (see the
+correction below), not a product building on a product. **A third level
 does not follow from the same recipe unchanged.** An automatic rule applying the recipe built what looked like up to
 eight levels. The referee showed most of these readings were not caused by the payment before them, and no run had two
 products in a row that each enabled the next permission. Every reading recombines the same three level-one values.
@@ -28,7 +29,9 @@ Composing paid results to any finite depth by a construction is already in the r
   32. Read with names unpaid in every history, the same rule built one further level in 12 of 20 seeds and five at most.
 * **Products doing it again.** Of 195 saved readings, 13 are legal somewhere because the previous gate itself issued one
   of their names, and 6 lose that under the rival (seed 120 is the clean case). None of the runs has two such readings
-  in a row.
+  in a row. **Correction (the advisor's check, after publication):** in seed 120 the rival (339, 342) was outside 334's
+  part in all 27 histories before the payment, so the six simply joined the gate's part instead of the rival's; the
+  next study found the same for every candidate it sampled ([ENABLING-CHAIN](../ENABLING-CHAIN-20261214-001/decision.md)).
 * **Prior work.** PRODUCTIVE-CHOICES (another line's study) composes paid results ("either input may itself be the paid
   result of this procedure") and reaches *L* pivotal inputs in 38*L* − 36 births. What this study adds: level-one inputs
   that are themselves joint, a fixed rival, and the finding that the rival and the reading rule decide most of what
@@ -79,7 +82,8 @@ cuts" is #3. The referee proposed #1 in the sharper form given here, which I ado
 Where we differ: the advisor ranks the chain of cuts above the new-contribution direction and puts its re-reading first;
 I put the referee's enabling-product chain first because it is the exact open step of the owner's question.
 
-**Corrections:** One, Not a block: my progress note said the automatic recipe went six more levels on 6 of 8 seeds, each
+**Corrections:** Two, Not a block. After publication: the one enabling product is explained by the rival lying in
+another part. Before: my progress note said the automatic recipe went six more levels on 6 of 8 seeds, each
 gate reading the previous one; the counts are right for that rule, but most readings were not caused by the previous
 payment, and read with names unpaid everywhere the chain stops after one to five levels
 ([log](../../docs/CORRECTIONS.md)). The referee's fixes (the reading rule, the tie rule, R's timing) were taken in.

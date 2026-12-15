@@ -30,6 +30,10 @@ part allow one parity only.
   not; issuing four contributions from all four seed births fails (a region of the seed separates); leaving out one
   narrowing birth of another join makes the probe legal everywhere. The rival check: in the all-first-way history,
   taking the probe rather than a legal rival removes a later pair, including one on a freshly issued name.
+* **Prior work.** FREE-CAUSE ([cost/proof.md](../FREE-CAUSE-20261212-001/cost/proof.md)) already gives, for every
+  *k*, a loss that occurs only when all *k* earlier decisions take one value, with the paid responses differing. What
+  this study adds is the same along one shared sequence of births, where every later birth and unpaid name is matched
+  (the advisor's pointer, after publication).
 * **Not shown.** How often free growth makes joint control (the random search found none, but it shows only that the
   precondition, every other group narrowed, was not met under that weighting); a majority on a common sequence (none in
   the referee's 434,186 tests on one tape); organization that deepens by paying the jointly permitted birth and building

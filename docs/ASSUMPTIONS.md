@@ -672,6 +672,7 @@ evidence: results and their status come from the records each entry links.
 | [A614](#a614--following-actual-losses-and-reading-relative-chances) | Following actual losses and reading relative chances | scaffold | Assumed |
 | [A615](#a615--testing-consecutive-causes-and-whole-predictions) | Testing consecutive causes and whole predictions | scaffold | Assumed |
 | [A616](#a616--asking-what-one-earlier-change-could-still-save) | Asking what one earlier change could still save | scaffold | Assumed |
+| [A617](#a617--counting-all-effects-of-a-fixed-cause) | Counting all effects of a fixed cause | scaffold | Assumed |
 
 ## Entries
 
@@ -10881,4 +10882,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** For hidden answers, prepare a balanced assignment of two kinds of earlier payments using equally priced orders. Use the same matched continuation. Distinguish an answer to the comparison from ordinary observation, and physical matching from transport by origin. For predictions without comparisons, choose a first name uniformly at the next whole-system birth. The sample of two reached copies uses specified legal orders with their full draw weights.
 - **Challenge.** Retain the physical exterior on both histories, count all actual histories from the seed, or require a fresh effective change at each reuse. Change the available observations, matching or precision. Compare with drawing whole pairs uniformly.
 - **History.**
+  - 2026-12-15 · [What a single cause can do](../research/PRICE-THE-SIX-20261215-001/decision.md). The independent six now has a finite price, even for late effects. Unrestricted growth from one knot conceals linearly many comparison answers without any chosen preparation.
   - 2026-12-15 · [What one change can still affect](../research/ONE-HIDDEN-SUM-20261214-001/decision.md). The single-six test suffices for a finite-mean bound if it can be closed. With a prepared start, free uses and comparison answers reveal increasingly many bits hidden from ordinary forecasts.
+
+### A617 · Counting all effects of a fixed cause
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep the law on eight names and A608. At any loss consider all other legal payments in its own part. Hold every other payment, physical input and output slot fixed. Count a later payment once if changing just the source saves some meeting of old survivors that this later payment actually loses. Also test full spending and saving a source meeting. For each later birth after the nth, ask whether some such source through n exists. Reveal the named actual relation at n and all later actual payments, withholding the earlier order.
+- **Why.** One earlier loss could matter long after all six names it issued have paid. Changing causes could sustain a line much longer than any of its contributors.
+- **Rests on it.** The finite mean and late-effect bounds use a uniform eligible first name followed by a uniform legal partner. The amount hidden depends on the questions asked. A list of identifying ranks retains more than a count.
+- **Challenge.** Change the weighting, require one rival specified before observing the later payments, withhold the original birth without its issue, give part of the earlier order or restrict to causes before a much earlier rank.
+- **History.**
+  - 2026-12-15 · [What a single cause can do](../research/PRICE-THE-SIX-20261215-001/decision.md). A fixed source has a finite mean number of direct effects. From one knot the binary comparison answers across all earlier losses conceal linearly many bits even given all actual future payments.

@@ -1,0 +1,20 @@
+# At what point is there memory?
+
+Owner's added questions within the active comparison. The first two openings, their sizes, the early two-payment test, the rank-ten replacement contrast and the two paper examples are known. New calculations below are checks and proof controls. The [earlier design](design.md) remains fixed. Keep the growth and observation assumptions there whenever testing the logical law.
+
+## Prior work in the program
+
+`python3 -B scripts/track.py objects "bond distance disagreement tables after erasure same pair future predictive information" --until 2026-12-15 --exclude RELATION-GROWTH-20261215-001`
+
+`DISTANCE-INFO-20261117-001` is a corrected static census. Use its [corrected record](../DISTANCE-INFO-20261117-001/distance_info.md) and [review](../DISTANCE-INFO-20261117-001/referee-R1/report.md), particularly the warning against counting a two-place tie as a bond. `DISTANCE-ORDER-20261117-001` proves recovery in a restricted three-place class. `MEET-DIST-20261118-001` compares information about arrangements. `UNIQUE-TABLE-20261119-001` compares other legal arrangements with the same table. The new question concerns the joint law with one later observation under a fixed update and after complete replacement. Read lesson 2.4, A97, and the glossary's size **minus one** convention. Neither minimal contact-distance nor a pair count will mean the whole relation.
+
+**Standard statement.** Determine whether a statistic derived from the minimum cardinality of a nontrivially constrained projection containing each pair is sufficient for prediction of a later anonymous record in a finite-state growth process at each rank. Test other statistics, and separate static dependence, capacity to distinguish two input distributions and mutual information for realized alternatives.
+
+**Nearest known result.** Known with a local delta. The elementary sufficiency criterion is equality of conditional observation laws on each class with the same statistic. The [earlier finite replay](../WHY-EIGHT-20261215-001/replay/README.md) gives a starting comparison, including conditioning on complete replacement. A new use of those results requires identifying the exact variables read and checking each candidate statistic. No literature priority claim.
+
+## Tests before the new enumeration
+
+* Take the state after forgetting all spent inputs. Test all pair bond distances, counts of allowed states in which each pair disagrees and the corresponding fractions. Compare the two rank-two openings and the rank-four A and B of the replacement paper under a simultaneous renaming, checking actual agreement before inferring equality. Compute the distribution of the sorted pair disagreement counts after one further payment from rank two. Keep this distinct from observing a payment tape. Compare the immediate two-payment diagnostic to that same diagnostic after replacement.
+* Separate the full conjunction before forgetting from the living projection. Test whether the earlier list of numerical pair distances on physical names can still differ under pure parity when no subsequent anonymous payment tape can see the difference.
+* As **prepared controls only**, try two genuine ternary knots that differ by an excluded word which adds no complete two-input section. Test whether the same legal change loses the difference entirely and whether changing the section can transmit a difference instead. Also test copying through equality, and a pair of parity systems with equal pair disagreement tables but different eligible-pair sets under one fixed attaching rule. Test K1–K3 with the canonical command wherever applicable, plus negative and recoding controls. These tests do not give the fixed seed a random identity.
+* Compare the first possible detectable memory under the fixed law with the logical capacity of a prepared state. A pair of histories counts as a memory witness only if both have positive conditional probability and their observation laws differ. A static bond or a difference in forecasts with no observation model is insufficient. No assertion of physical time or of survival of one particular cause.

@@ -1,0 +1,7 @@
+# Earliest opening distinguishable by the immediate two-payment test
+
+The planned comparison has already measured the rank-three state after each possible rank-two payment. Those state readings differ. The published two-payment tape probabilities agree at rank two and differ for two reached rank-four states. This leaves only rank three to decide the earliest opening for the immediate tape. The following exact check was chosen after seeing the state readings and before checking these tape prices.
+
+For all twelve rank-three representatives, take every class of next pair under permutations of the living names from the same issue. Charge each class its full multiplicity. Find the size of the part containing that payment's new six by asking which other names can meet one of them. Repeat the same admissibility test on the known splitting cross in the rank-four example as a failing control for an always-single-part answer. Stop when the rank-three conditional distributions of the next six's part size are known. Average their two-payment probabilities over the rank-two priors only for the distinct question about waiting one extra payment.
+
+Pilot one representative fourth payment, then price at most 120 such payments. Checking against eight hidden letters uses 256 fillings at rank four. The splitting control uses ten hidden letters and 1,024 fillings. Use the same 512 MiB memory cap as the opening check.

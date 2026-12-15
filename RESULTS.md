@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1273 current results** and 5 superseded ones, from 1004 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1276 current results** and 5 superseded ones, from 1005 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 834 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 837 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1004 epics with their closures
+- [Epics](#epics): all 1005 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2303,6 +2303,15 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · An endless source of divisions and increasing information leave a separate causal requirement** (`PRICE-THE-SWITCH-20261215-001-D018`).
   The divisions recur but no tail can carry successive causes by this rule. The growing information comes from many parts and does not establish survival from a single earlier loss.
   [proof P001](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md), [epic closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A change in possible meetings can leave no information after replacement** (`RELATION-GROWTH-20261215-001-D001`).
+  One internal relation changes the next part sizes but leaves zero conditional information. Another changes even the odds on the immediate tape, yet its information tends to zero when m/(n+2)^3 tends to infinity.
+  [proof P001](proofs/RELATION-GROWTH-20261215-001A/RELATION-GROWTH-20261215-001A-P001_washout/proof.md), [epic closure](proofs/RELATION-GROWTH-20261215-001Z/RELATION-GROWTH-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Local responses to single hits suffice for growing information in three growth laws** (`RELATION-GROWTH-20261215-001-D002`).
+  For m/(n+2)^3 tending to infinity, one anonymous tape after complete turnover gives a power lower bound beyond all opening sizes. The conditions hold in the logical rule and two distinct stochastic sibling rules.
+  [proof P001](proofs/RELATION-GROWTH-20261215-001B/RELATION-GROWTH-20261215-001B-P001_shared/proof.md), [epic closure](proofs/RELATION-GROWTH-20261215-001Z/RELATION-GROWTH-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · All living bond distances can agree despite a detectable earlier choice** (`RELATION-GROWTH-20261215-001-D003`).
+  Every living pair at rank j has bond distance 7+4j. The second payment produces the first anonymous alternatives, distinguishable by four further anonymous payments and also by two after the shortest complete turnover.
+  [proof P001](proofs/RELATION-GROWTH-20261215-001C/RELATION-GROWTH-20261215-001C-P001_first_memory/proof.md), [epic closure](proofs/RELATION-GROWTH-20261215-001Z/RELATION-GROWTH-20261215-001Z-P001_conclusions/proof.md)
 - **2026-12-15 · Both parts charged after an intact release** (`REMAINING-PART-20261215-001-D001`).
   If each clean continuation has an earlier use of its source issue, the expected total number of eligible steps is finite even with both parts included. No infinite line of these kinds survives.
   [proof P001](proofs/REMAINING-PART-20261215-001P/REMAINING-PART-20261215-001P-P001_continuing/proof.md), [epic closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md)
@@ -4963,6 +4972,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |
 | 2026-12-15 | How much earlier work can one run of growth actually use? (`PRICE-THE-STOCK-20261215-001`) | [closure](proofs/PRICE-THE-STOCK-20261215-001Z/PRICE-THE-STOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-STOCK-20261215-001/) |
 | 2026-12-15 | Which changes of earlier preparation can actually continue? (`PRICE-THE-SWITCH-20261215-001`) | [closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SWITCH-20261215-001/) |
+| 2026-12-15 | When do changes in possible meetings leave information after replacement? (`RELATION-GROWTH-20261215-001`) | [closure](proofs/RELATION-GROWTH-20261215-001Z/RELATION-GROWTH-20261215-001Z-P001_conclusions/proof.md) | [folder](research/RELATION-GROWTH-20261215-001/) |
 | 2026-12-15 | Can the part left behind keep making new causes? (`REMAINING-PART-20261215-001`) | [closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/REMAINING-PART-20261215-001/) |
 | 2026-12-15 | Can restoring the present meeting be exactly what restores the next one? (`SAVE-BOTH-20261215-001`) | [closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md) | [folder](research/SAVE-BOTH-20261215-001/) |
 | 2026-12-15 | How fast can causes regenerate after paying every name they made? (`SPEND-AND-RENEW-20261215-001`) | [closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md) | [folder](research/SPEND-AND-RENEW-20261215-001/) |

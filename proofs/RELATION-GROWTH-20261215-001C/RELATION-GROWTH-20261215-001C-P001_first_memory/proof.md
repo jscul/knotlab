@@ -1,0 +1,11 @@
+# First emergence and the first trace
+
+**Standard statement.** For specified finite channels compare an earlier state, its pair statistics and conditional distributions of one later reading. A trace requires a nonconstant alternative and dependence after all disclosures.
+
+**Nearest known result.** The [corrected static census](../../../research/DISTANCE-INFO-20261117-001/distance_info.md) and [restricted recovery proof](../../../research/DISTANCE-ORDER-20261117-001/) address static reconstruction. The [turnover calculation](../../../research/WHY-EIGHT-20261215-001/replay/README.md) prices a finite case. The claim here concerns a specified reading under a specified change.
+
+The [proof and controls](../../../research/RELATION-GROWTH-20261215-001/first.md) separate constraint, capacity and a realized trace. K1–K3 alone supplies no distribution of earlier alternatives. The fixed seed and first anonymous successor are unique. The second payment has two distinguishable effects. Under the given uniform name and partner weights, the [living projections and prices](../../../research/RELATION-GROWTH-20261215-001/distance/openings.md) show a positive trace in a later relation and, separately, under complete replacement in the tape. All living bond distances at rank j equal \(7+4j\). Richer pair disagreement counts do distinguish these particular reached alternatives.
+
+The shortest immediate informative payment records at openings two, three and four have lengths four, three and two respectively. The four-payment witness was suggested during review and [replayed separately](../../../research/RELATION-GROWTH-20261215-001/distance/shortest.json). The [canonical checks](../../../research/RELATION-GROWTH-20261215-001/examples.json) support the prepared controls. [Independent review](../../../research/RELATION-GROWTH-20261215-001/audit/distance.md) confirms the finite results.
+
+**Limit.** A difference in numerical bond distances can disappear while an observable effect remains. It can also persist in a specified earlier projection yet be invisible to every subsequent anonymous payment. The stronger example with equal disagreement counts uses prepared inputs with different part sizes. No conclusion about sufficiency of those counts across all reached openings given sizes, or about the owner's broader interpretation of distance, follows from it.

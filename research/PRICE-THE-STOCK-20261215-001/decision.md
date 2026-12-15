@@ -28,3 +28,38 @@
 **Scaffolds:** Uniform eligible first name then uniform legal partner and single legal rivals. We choose the watches, intervals and qualified reports. The growth draws are free. The prescribed words establish prices and lower bounds.
 
 **Basket:** ORDER-FREE-20261210-001#2 asks about readable order. FAMILY-SHAPE-20261210-001#1 asks about a division and its outputs. The next test requires actual spending.
+
+## Final report as sent
+
+2026-12-15 09:25 PST
+
+**The longest line of losses grows at a known rate.** In the last half of a run of \(n\) births, it approaches \(\log n/\log\log n\) in ratio, almost surely. Changing one loss at a time can restore a meeting lost at the very next link.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This round · [fastest line](https://github.com/jscul/knotlab/blob/main/research/PRICE-THE-STOCK-20261215-001/speed/sharp.md) | **Status:** Proved | All starting losses and competing draws count, with no limit on part size |
+| Local · [earlier preparation](https://github.com/jscul/knotlab/blob/main/research/PRICE-THE-STOCK-20261215-001/speed/stock.md) | Sharp price | The fastest example uses one previously prepared restriction per link. It keeps earlier outputs |
+| Broader · [full spending](https://github.com/jscul/knotlab/blob/main/research/PRICE-THE-STOCK-20261215-001/speed/lower.md) | Same order | Even spending all six works at this order. The best coefficient and survival from one fixed loss remain open |
+| Goals · [information about causes](https://github.com/jscul/knotlab/blob/main/research/PRICE-THE-STOCK-20261215-001/speed/ages.md) | Growing aggregate | Anonymous draws reveal at least order \(n^{0.30406\ldots}\) bits about earlier timing across many uses. The payments identify the groups |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | How fast can causes regenerate after paying every name they made? | 3/3 — Barrier | 3/3 — Ready | Price spending and overlap → sharp rate or a sharing mechanism that defeats it | Selected |
+| 2 | Can the shortest full replacements keep going from one loss? | 3/3 — Barrier | 3/3 — Ready | Follow the three doubles and next loss → a return with full price or a proved obstruction | Alongside |
+| 3 | Can the new loss itself renew the timing effect? | 3/3 — Barrier | 2/3 — Testable | Spend the reporting issue and test its own next effect → a linked contrast or a cancellation with its cause | Alongside |
+
+After both earlier groups are spent, the chances of [a second dependent loss](https://github.com/jscul/knotlab/blob/main/research/PRICE-THE-STOCK-20261215-001/parent/proof.md) differ by \(4/952389\) between two matched uses, even at equal part sizes.
+
+**GO.** I’m testing a four-payment return that spends all six and could rebuild the conditions for the next loss. Through \(n\) births the maximum has order \(\log n\). That maximum can move between starting losses, so continuation from one loss is open.
+
+**Corrections:** None to earlier results. The workspace policy check fails on unrelated edits and passes on the committed files.
+
+**Goals:** G5, G6, G17 and G18 advanced.
+
+**Assumptions:** [A634](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a634--which-earlier-work-and-which-uses-count) records what we count.
+
+**Scaffolds:** Uniform eligible name then uniform legal partner, matched legal changes, chosen watches and times. No favored payments.
+
+**Basket:** The order and division questions informed both tests.

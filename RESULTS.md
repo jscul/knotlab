@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**821 current results** and 5 superseded ones, from 975 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**829 current results** and 5 superseded ones, from 976 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 382 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 390 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 975 epics with their closures
+- [Epics](#epics): all 976 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1178,6 +1178,30 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · Two histories can agree outside the two groups whose treatment changed** (`RENEWED-USE-20261214-001-D004`).
   Retaining only the joint parity of the two altered groups gives the same projected missing predicate in both cases, with a fixed representative for each parity. Thus the later named payments can keep the same final loss without the first separation, though the complete menus differ.
   [proof P001](proofs/RENEWED-USE-20261214-001V/RENEWED-USE-20261214-001V-P001_review/proof.md), [epic closure](proofs/RENEWED-USE-20261214-001Z/RENEWED-USE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A finite positive witness is necessary for a continuing succession of single legal changes** (`RESTARTING-SIXES-20261214-001-D001`).
+  Positive survival from one loss holds exactly if some reachable type makes more than one fresh reached copy of itself in mean at some finite family rank. There is no effective upper limit on the search from this proof.
+  [proof P001](proofs/RESTARTING-SIXES-20261214-001P/RESTARTING-SIXES-20261214-001P-P001_transfer/proof.md), [epic closure](proofs/RESTARTING-SIXES-20261214-001Z/RESTARTING-SIXES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A trigger can cause two later losses after its six names are gone** (`RESTARTING-SIXES-20261214-001-D002`).
+  One newer change saves both watches even when the earlier alternatives do not. Two classes giving a first return in the sixteen have combined probability 5/5244 at its first three services.
+  [proof P001](proofs/RESTARTING-SIXES-20261214-001P/RESTARTING-SIXES-20261214-001P-P001_transfer/proof.md), [epic closure](proofs/RESTARTING-SIXES-20261214-001Z/RESTARTING-SIXES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Unbounded first-return multiplicity and a restricted cost below one** (`RESTARTING-SIXES-20261214-001-D003`).
+  Mean at most 4064/4095 with the specified opening and horizon. A repeated pair of prepaid tens gives unbounded possible first-return counts but contracts in mean on that preparation.
+  [proof P001](proofs/RESTARTING-SIXES-20261214-001P/RESTARTING-SIXES-20261214-001P-P001_transfer/proof.md), [epic closure](proofs/RESTARTING-SIXES-20261214-001Z/RESTARTING-SIXES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A population of marked independent sixes can renew forever from one root** (`RESTARTING-SIXES-20261214-001-D004`).
+  Mean at least 26970352/26801775 and probability of marked survival above 1/650. Without the generation bound the number of disjoint returned families grows unboundedly almost surely.
+  [proof P001](proofs/RESTARTING-SIXES-20261214-001S/RESTARTING-SIXES-20261214-001S-P001_renewal/proof.md), [epic closure](proofs/RESTARTING-SIXES-20261214-001Z/RESTARTING-SIXES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Each finite cutoff permits failure at every later rank from one root** (`RESTARTING-SIXES-20261214-001-D005`).
+  A finite paid order of 1+3D(D+1)/2 family services excludes any future accepted return at that cutoff. The order does not refute almost-sure unbounded returns without cutoff.
+  [proof P001](proofs/RESTARTING-SIXES-20261214-001S/RESTARTING-SIXES-20261214-001S-P001_renewal/proof.md), [epic closure](proofs/RESTARTING-SIXES-20261214-001Z/RESTARTING-SIXES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Arbitrarily large messages on present marked names from a fixed preparation** (`RESTARTING-SIXES-20261214-001-D006`).
+  The present score discriminates the prepared messages with the chosen error simultaneously at every rank after the first host service. No unmarked difference remains in this comparison.
+  [proof P001](proofs/RESTARTING-SIXES-20261214-001C/RESTARTING-SIXES-20261214-001C-P001_signal/proof.md), [epic closure](proofs/RESTARTING-SIXES-20261214-001Z/RESTARTING-SIXES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Information at matching counts of returns** (`RESTARTING-SIXES-20261214-001-D007`).
+  Counting the descendants of an attached six and of an ordinary one distinguishes arbitrarily many messages even at equal return indices. The fast-release comparison alone can be a shift in timing.
+  [proof P001](proofs/RESTARTING-SIXES-20261214-001C/RESTARTING-SIXES-20261214-001C-P001_signal/proof.md), [epic closure](proofs/RESTARTING-SIXES-20261214-001Z/RESTARTING-SIXES-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Two simultaneous first returns directly from the attached mark in a ten** (`RESTARTING-SIXES-20261214-001-D008`).
+  Price for one named route is 1/1305300642225332878125. Twelve of the 28 last pairs avoiding both issues qualify, with no earlier registration.
+  [proof P001](proofs/RESTARTING-SIXES-20261214-001V/RESTARTING-SIXES-20261214-001V-P001_review/proof.md), [epic closure](proofs/RESTARTING-SIXES-20261214-001Z/RESTARTING-SIXES-20261214-001Z-P001_synthesis/proof.md)
 - **2026-12-14 · An earlier separation can make one intervening payment 63 times as probable** (`TOUCH-THE-CHANGE-20261214-001-D001`).
   All 936 linked classes admit a shortcut. The separated pair accounts for the increased probability of the named event on the original route.
   [proof P001](proofs/TOUCH-THE-CHANGE-20261214-001P/TOUCH-THE-CHANGE-20261214-001P-P001_intervening/proof.md), [epic closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md)
@@ -3577,6 +3601,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Can a loss carry its cause through any number of further births? (`PAYING-TWENTY-TWO-20261214-001`) | [closure](proofs/PAYING-TWENTY-TWO-20261214-001Z/PAYING-TWENTY-TWO-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PAYING-TWENTY-TWO-20261214-001/) |
 | 2026-12-14 | Can a product help determine its own later use? (`PRODUCTIVE-CHOICES-20261214-001`) | [closure](proofs/PRODUCTIVE-CHOICES-20261214-001Z/PRODUCTIVE-CHOICES-20261214-001Z-P001_synthesis/proof.md) | [folder](research/PRODUCTIVE-CHOICES-20261214-001/) |
 | 2026-12-14 | Can one use make the next use consequential? (`RENEWED-USE-20261214-001`) | [closure](proofs/RENEWED-USE-20261214-001Z/RENEWED-USE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/RENEWED-USE-20261214-001/) |
+| 2026-12-14 | What can a returning six sustain? (`RESTARTING-SIXES-20261214-001`) | [closure](proofs/RESTARTING-SIXES-20261214-001Z/RESTARTING-SIXES-20261214-001Z-P001_synthesis/proof.md) | [folder](research/RESTARTING-SIXES-20261214-001/) |
 | 2026-12-14 | Does the law ever make a second kind of relation? (`SECOND-KIND-20261214-001`) | — | [folder](research/SECOND-KIND-20261214-001/) |
 | 2026-12-14 | Can growth organize its own increasing complexity under the existing law? (`SELF-ORGANIZE-20261214-001`) | — | [folder](research/SELF-ORGANIZE-20261214-001/) |
 | 2026-12-14 | Is a single keeper one birth or several births jointly? (`SINGLE-KEEPER-20261214-001`) | — | [folder](research/SINGLE-KEEPER-20261214-001/) |

@@ -702,6 +702,7 @@ evidence: results and their status come from the records each entry links.
 | [A644](#a644--reset-controls-for-an-observable-response) | Reset controls for an observable response | scaffold | Assumed |
 | [A645](#a645--what-a-later-observer-may-read-about-a-first-difference) | What a later observer may read about a first difference | scaffold | Assumed |
 | [A646](#a646--later-partners-and-observations-of-several-sums) | Later partners and observations of several sums | scaffold | Assumed |
+| [A647](#a647--two-links-and-an-anonymous-later-observation) | Two links and an anonymous later observation | scaffold | Assumed |
 
 ## Entries
 
@@ -11269,4 +11270,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The type, preparations, rival tests, pieces counted, observations and precision are chosen. A weighting determines the mean and information. The observer cannot choose a birth. The restrictions on a counted succession leave all competition in the drawing.
 - **Challenge.** Allow intermediate losses inside a piece with its total already fixed, or additional intervening kinds of losses. Read only a finite sequence of later payments. Try fewer sums or coarser rounding.
 - **History.**
+  - 2026-12-15 · [Can a fixed total keep causing changes in large parts?](../research/FORCED-TOTAL-20261215-001/decision.md). The size-weighted account now includes all intermediate kinds through one intervening loss. Finite anonymous payments provide growing information for any diverging number of available sums.
   - 2026-12-15 · [Later partners](../research/LATER-PARTNERS-20261215-001/decision.md). Direct returns plus the four-payment preparation with unrestricted waits and partners give an expected count below 0.381. Enough rounded sums reveal unbounded information beyond current sizes.
+
+### A647 · Two links and an anonymous later observation
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Keep A646 and the uniform eligible name then legal partner drawing. Start from one loss. Allow every kind of intermediate loss between that loss and a return to the specified fourteen. For each link change just one matched payment, keep every later input and output slot, require the loss of an available meeting on the actual history alone, and spend all six outputs before the target. Accept one explanation per physical destination. Separately, use a deterministic anonymous stretch of later paid pairs with within-stretch correspondence and a growing budget of rounded sums of powers. Give the earlier part sizes when evaluating the extra information.
+- **Why.** Preparation may make a large intermediate loss productive. A family of such opportunities can have many names. A finite observation tests whether their history can be read without having to see the entire future.
+- **Rests on it.** The payment weights, tests, target, observation times and measurement precision are chosen. The increased price for large losses, temporary suppression of a missing name, and comparison classes in the information proof are tools for bounding the original drawing. Neither an earlier class nor a chosen next input is supplied to growth.
+- **Challenge.** Control arbitrarily many changes on the way to a return, or give a fresh return count strictly above one in expectation with all competition included. Distinguish a record in separate parts from information carried forward by one enduring cause.
+- **History.**
+  - 2026-12-15 · [After the total is fixed](../research/FORCED-TOTAL-20261215-001/decision.md). The expected number of returns through at most one intervening loss is finite from every fixed beginning. An arbitrarily slowly growing number of rounded sums from a finite later record suffices for growing information beyond the earlier sizes.

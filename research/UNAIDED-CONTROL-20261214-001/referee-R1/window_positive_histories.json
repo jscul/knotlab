@@ -1,0 +1,1914 @@
+{
+  "mode": "positive-histories",
+  "comparison": "fixed archived probes, corrected eligibility and keeper window",
+  "window": 40,
+  "archive_sha256": {
+    "keeper_first_1_51_1600_L3_W40.json": "22326d8728d22e0ca1b0e0137956d0a40eb74309bbe26bbbf7dce028be103a84",
+    "keeper_first_51_101_1600_L3_W40.json": "d6e9f9ef3e842acc86f48353d7a546dd56052d7a12bc8a8ec8a373a40ad18ba9",
+    "keeper_pairs_1_51_1600_L3_W40.json": "b4ffa22881c9c9bd4f13d57fe8ab9e003c64ab3e8fd108676784c1b2d94c83b5",
+    "keeper_pairs_51_101_1600_L3_W40.json": "627dbf612d9bf5fb385a6c49205eb7128fa3bd18effa4631dc3afd97f5c81b66"
+  },
+  "summary": {
+    "first": {
+      "200": {
+        "births": 400,
+        "divisions": 79,
+        "divisions_with_fixed_probes": 63,
+        "fixed_ordered_rows": 161,
+        "fixed_unordered_probes": 161,
+        "old_max": 2,
+        "old_two_plus": 2,
+        "changed_candidate_set_probes": 130,
+        "eligible_unordered_probes": 161,
+        "corrected_max": 1,
+        "corrected_two_plus": 0,
+        "new_two_plus": 0,
+        "old_two_plus_now_below_two": 2,
+        "keeper_count_changed": 2,
+        "keeper_identity_changed": 2,
+        "withholdings_replayed": 64
+      },
+      "400": {
+        "births": 400,
+        "divisions": 73,
+        "divisions_with_fixed_probes": 58,
+        "fixed_ordered_rows": 114,
+        "fixed_unordered_probes": 114,
+        "old_max": 2,
+        "old_two_plus": 1,
+        "changed_candidate_set_probes": 59,
+        "eligible_unordered_probes": 114,
+        "corrected_max": 2,
+        "corrected_two_plus": 1,
+        "new_two_plus": 0,
+        "old_two_plus_now_below_two": 0,
+        "keeper_count_changed": 0,
+        "keeper_identity_changed": 0,
+        "withholdings_replayed": 16
+      },
+      "800": {
+        "births": 800,
+        "divisions": 167,
+        "divisions_with_fixed_probes": 83,
+        "fixed_ordered_rows": 179,
+        "fixed_unordered_probes": 178,
+        "old_max": 0,
+        "old_two_plus": 0,
+        "changed_candidate_set_probes": 109,
+        "eligible_unordered_probes": 178,
+        "corrected_max": 0,
+        "corrected_two_plus": 0,
+        "new_two_plus": 0,
+        "old_two_plus_now_below_two": 0,
+        "keeper_count_changed": 0,
+        "keeper_identity_changed": 0,
+        "withholdings_replayed": 15,
+        "reverse_duplicates": 1
+      },
+      "1600": {
+        "births": 1600,
+        "divisions": 323,
+        "divisions_with_fixed_probes": 154,
+        "fixed_ordered_rows": 320,
+        "fixed_unordered_probes": 320,
+        "old_max": 1,
+        "old_two_plus": 0,
+        "changed_candidate_set_probes": 135,
+        "eligible_unordered_probes": 320,
+        "corrected_max": 1,
+        "corrected_two_plus": 0,
+        "new_two_plus": 0,
+        "old_two_plus_now_below_two": 0,
+        "keeper_count_changed": 0,
+        "keeper_identity_changed": 0,
+        "withholdings_replayed": 20
+      }
+    },
+    "pairs": {
+      "200": {
+        "births": 1400,
+        "divisions": 332,
+        "divisions_with_fixed_probes": 292,
+        "fixed_ordered_rows": 722,
+        "fixed_unordered_probes": 721,
+        "old_max": 2,
+        "old_two_plus": 12,
+        "changed_candidate_set_probes": 0,
+        "eligible_unordered_probes": 721,
+        "corrected_max": 2,
+        "corrected_two_plus": 12,
+        "new_two_plus": 0,
+        "old_two_plus_now_below_two": 0,
+        "keeper_count_changed": 0,
+        "keeper_identity_changed": 0,
+        "withholdings_replayed": 19,
+        "reverse_duplicates": 1
+      },
+      "400": {
+        "births": 1400,
+        "divisions": 322,
+        "divisions_with_fixed_probes": 180,
+        "fixed_ordered_rows": 266,
+        "fixed_unordered_probes": 266,
+        "old_max": 2,
+        "old_two_plus": 3,
+        "changed_candidate_set_probes": 0,
+        "eligible_unordered_probes": 266,
+        "corrected_max": 2,
+        "corrected_two_plus": 3,
+        "new_two_plus": 0,
+        "old_two_plus_now_below_two": 0,
+        "keeper_count_changed": 0,
+        "keeper_identity_changed": 0,
+        "withholdings_replayed": 4
+      },
+      "800": {
+        "births": 2800,
+        "divisions": 681,
+        "divisions_with_fixed_probes": 224,
+        "fixed_ordered_rows": 282,
+        "fixed_unordered_probes": 282,
+        "old_max": 2,
+        "old_two_plus": 1,
+        "changed_candidate_set_probes": 10,
+        "eligible_unordered_probes": 282,
+        "corrected_max": 2,
+        "corrected_two_plus": 1,
+        "new_two_plus": 0,
+        "old_two_plus_now_below_two": 0,
+        "keeper_count_changed": 0,
+        "keeper_identity_changed": 0,
+        "withholdings_replayed": 11
+      },
+      "1600": {
+        "births": 5600,
+        "divisions": 1346,
+        "divisions_with_fixed_probes": 247,
+        "fixed_ordered_rows": 273,
+        "fixed_unordered_probes": 273,
+        "old_max": 1,
+        "old_two_plus": 0,
+        "changed_candidate_set_probes": 3,
+        "eligible_unordered_probes": 273,
+        "corrected_max": 1,
+        "corrected_two_plus": 0,
+        "new_two_plus": 0,
+        "old_two_plus_now_below_two": 0,
+        "keeper_count_changed": 0,
+        "keeper_identity_changed": 0,
+        "withholdings_replayed": 2
+      }
+    }
+  },
+  "peak_rss_kib": 111724,
+  "histories": [
+    {
+      "draw": "first",
+      "seed": 36,
+      "stop": 1600,
+      "first_narrowings": {
+        "old": 333,
+        "corrected": 418,
+        "missed_or_late": 116,
+        "missed": 85
+      },
+      "by_birth_upper_bound": {
+        "200": {
+          "births": 200,
+          "divisions": 44,
+          "divisions_with_fixed_probes": 36,
+          "fixed_ordered_rows": 93,
+          "fixed_unordered_probes": 93,
+          "old_max": 2,
+          "old_two_plus": 2,
+          "changed_candidate_set_probes": 74,
+          "eligible_unordered_probes": 93,
+          "corrected_max": 1,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 2,
+          "keeper_count_changed": 2,
+          "keeper_identity_changed": 2,
+          "withholdings_replayed": 32
+        },
+        "400": {
+          "births": 200,
+          "divisions": 30,
+          "divisions_with_fixed_probes": 26,
+          "fixed_ordered_rows": 48,
+          "fixed_unordered_probes": 48,
+          "old_max": 1,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 14,
+          "eligible_unordered_probes": 48,
+          "corrected_max": 1,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 1
+        },
+        "800": {
+          "births": 400,
+          "divisions": 87,
+          "divisions_with_fixed_probes": 36,
+          "fixed_ordered_rows": 74,
+          "fixed_unordered_probes": 74,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 51,
+          "eligible_unordered_probes": 74,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 14
+        },
+        "1600": {
+          "births": 800,
+          "divisions": 161,
+          "divisions_with_fixed_probes": 73,
+          "fixed_ordered_rows": 158,
+          "fixed_unordered_probes": 158,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 93,
+          "eligible_unordered_probes": 158,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 13
+        }
+      },
+      "notable_probes": [
+        {
+          "birth": 81,
+          "pair": [
+            239,
+            424
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            2,
+            8,
+            38
+          ],
+          "corrected_candidates": [
+            8,
+            38,
+            46
+          ],
+          "old_narrowing_births": {
+            "2": 67,
+            "8": 66,
+            "38": 79
+          },
+          "corrected_narrowing_births": {
+            "2": 67,
+            "8": 66,
+            "38": 79,
+            "46": 46
+          },
+          "old_keepers": [
+            2,
+            8
+          ],
+          "corrected_keepers": [
+            8
+          ],
+          "withholdings_replayed": {
+            "2": {
+              "effect": "keeper",
+              "omitted_births": 59,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "8": {
+              "effect": "keeper",
+              "omitted_births": 46,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "38": {
+              "effect": "not a keeper",
+              "omitted_births": 7,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            },
+            "46": {
+              "effect": "not a keeper",
+              "omitted_births": 1,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        },
+        {
+          "birth": 81,
+          "pair": [
+            423,
+            242
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            2,
+            8,
+            38
+          ],
+          "corrected_candidates": [
+            8,
+            38,
+            46
+          ],
+          "old_narrowing_births": {
+            "2": 67,
+            "8": 66,
+            "38": 79
+          },
+          "corrected_narrowing_births": {
+            "2": 67,
+            "8": 66,
+            "38": 79,
+            "46": 46
+          },
+          "old_keepers": [
+            2,
+            8
+          ],
+          "corrected_keepers": [
+            8
+          ],
+          "withholdings_replayed": {
+            "2": {
+              "effect": "keeper",
+              "omitted_births": 59,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "8": {
+              "effect": "keeper",
+              "omitted_births": 46,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "38": {
+              "effect": "not a keeper",
+              "omitted_births": 7,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            },
+            "46": {
+              "effect": "not a keeper",
+              "omitted_births": 1,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 0.5928113178815693,
+      "scoring_seconds": 0.264185857726261
+    },
+    {
+      "draw": "first",
+      "seed": 60,
+      "stop": 1600,
+      "first_narrowings": {
+        "old": 335,
+        "corrected": 418,
+        "missed_or_late": 109,
+        "missed": 83
+      },
+      "by_birth_upper_bound": {
+        "200": {
+          "births": 200,
+          "divisions": 35,
+          "divisions_with_fixed_probes": 27,
+          "fixed_ordered_rows": 68,
+          "fixed_unordered_probes": 68,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 56,
+          "eligible_unordered_probes": 68,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 32
+        },
+        "400": {
+          "births": 200,
+          "divisions": 43,
+          "divisions_with_fixed_probes": 32,
+          "fixed_ordered_rows": 66,
+          "fixed_unordered_probes": 66,
+          "old_max": 2,
+          "old_two_plus": 1,
+          "changed_candidate_set_probes": 45,
+          "eligible_unordered_probes": 66,
+          "corrected_max": 2,
+          "corrected_two_plus": 1,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 15
+        },
+        "800": {
+          "births": 400,
+          "divisions": 80,
+          "divisions_with_fixed_probes": 47,
+          "fixed_ordered_rows": 105,
+          "fixed_unordered_probes": 104,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 58,
+          "eligible_unordered_probes": 104,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "reverse_duplicates": 1,
+          "withholdings_replayed": 1
+        },
+        "1600": {
+          "births": 800,
+          "divisions": 162,
+          "divisions_with_fixed_probes": 81,
+          "fixed_ordered_rows": 162,
+          "fixed_unordered_probes": 162,
+          "old_max": 1,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 42,
+          "eligible_unordered_probes": 162,
+          "corrected_max": 1,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 7
+        }
+      },
+      "notable_probes": [
+        {
+          "birth": 273,
+          "pair": [
+            355,
+            193
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            17,
+            33,
+            99
+          ],
+          "corrected_candidates": [
+            2,
+            17,
+            33
+          ],
+          "old_narrowing_births": {
+            "2": 236,
+            "17": 257,
+            "33": 261,
+            "99": 240
+          },
+          "corrected_narrowing_births": {
+            "2": 236,
+            "17": 257,
+            "33": 261,
+            "99": 99
+          },
+          "old_keepers": [
+            17,
+            33
+          ],
+          "corrected_keepers": [
+            17,
+            33
+          ],
+          "withholdings_replayed": {
+            "2": {
+              "effect": "not a keeper",
+              "omitted_births": 227,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "17": {
+              "effect": "keeper",
+              "omitted_births": 74,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            },
+            "33": {
+              "effect": "keeper",
+              "omitted_births": 32,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            },
+            "99": {
+              "effect": "not a keeper",
+              "omitted_births": 5,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 0.4817594140768051,
+      "scoring_seconds": 0.16615739278495312
+    },
+    {
+      "draw": "pairs",
+      "seed": 3,
+      "stop": 1600,
+      "first_narrowings": {
+        "old": 394,
+        "corrected": 395,
+        "missed_or_late": 1,
+        "missed": 1
+      },
+      "by_birth_upper_bound": {
+        "200": {
+          "births": 200,
+          "divisions": 46,
+          "divisions_with_fixed_probes": 40,
+          "fixed_ordered_rows": 100,
+          "fixed_unordered_probes": 100,
+          "old_max": 2,
+          "old_two_plus": 2,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 100,
+          "corrected_max": 2,
+          "corrected_two_plus": 2,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 4
+        },
+        "400": {
+          "births": 200,
+          "divisions": 47,
+          "divisions_with_fixed_probes": 25,
+          "fixed_ordered_rows": 38,
+          "fixed_unordered_probes": 38,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 38,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        },
+        "800": {
+          "births": 400,
+          "divisions": 95,
+          "divisions_with_fixed_probes": 34,
+          "fixed_ordered_rows": 42,
+          "fixed_unordered_probes": 42,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 5,
+          "eligible_unordered_probes": 42,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 5
+        },
+        "1600": {
+          "births": 800,
+          "divisions": 193,
+          "divisions_with_fixed_probes": 37,
+          "fixed_ordered_rows": 40,
+          "fixed_unordered_probes": 40,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 40,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        }
+      },
+      "notable_probes": [
+        {
+          "birth": 67,
+          "pair": [
+            193,
+            152
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            5,
+            13
+          ],
+          "corrected_candidates": [
+            5,
+            13
+          ],
+          "old_narrowing_births": {
+            "5": 43,
+            "13": 57
+          },
+          "corrected_narrowing_births": {
+            "5": 43,
+            "13": 57
+          },
+          "old_keepers": [
+            5,
+            13
+          ],
+          "corrected_keepers": [
+            5,
+            13
+          ],
+          "withholdings_replayed": {
+            "5": {
+              "effect": "keeper",
+              "omitted_births": 45,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "13": {
+              "effect": "keeper",
+              "omitted_births": 32,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            }
+          }
+        },
+        {
+          "birth": 72,
+          "pair": [
+            152,
+            125
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            5,
+            13
+          ],
+          "corrected_candidates": [
+            5,
+            13
+          ],
+          "old_narrowing_births": {
+            "5": 43,
+            "13": 57
+          },
+          "corrected_narrowing_births": {
+            "5": 43,
+            "13": 57
+          },
+          "old_keepers": [
+            5,
+            13
+          ],
+          "corrected_keepers": [
+            5,
+            13
+          ],
+          "withholdings_replayed": {
+            "5": {
+              "effect": "keeper",
+              "omitted_births": 50,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "13": {
+              "effect": "keeper",
+              "omitted_births": 37,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 0.7065330329351127,
+      "scoring_seconds": 0.11554185580462217
+    },
+    {
+      "draw": "pairs",
+      "seed": 6,
+      "stop": 1600,
+      "first_narrowings": {
+        "old": 406,
+        "corrected": 406,
+        "missed_or_late": 0,
+        "missed": 0
+      },
+      "by_birth_upper_bound": {
+        "200": {
+          "births": 200,
+          "divisions": 48,
+          "divisions_with_fixed_probes": 42,
+          "fixed_ordered_rows": 103,
+          "fixed_unordered_probes": 103,
+          "old_max": 2,
+          "old_two_plus": 1,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 103,
+          "corrected_max": 2,
+          "corrected_two_plus": 1,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 2
+        },
+        "400": {
+          "births": 200,
+          "divisions": 46,
+          "divisions_with_fixed_probes": 26,
+          "fixed_ordered_rows": 41,
+          "fixed_unordered_probes": 41,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 41,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        },
+        "800": {
+          "births": 400,
+          "divisions": 104,
+          "divisions_with_fixed_probes": 25,
+          "fixed_ordered_rows": 31,
+          "fixed_unordered_probes": 31,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 31,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        },
+        "1600": {
+          "births": 800,
+          "divisions": 189,
+          "divisions_with_fixed_probes": 32,
+          "fixed_ordered_rows": 37,
+          "fixed_unordered_probes": 37,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 37,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        }
+      },
+      "notable_probes": [
+        {
+          "birth": 62,
+          "pair": [
+            206,
+            343
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            1,
+            5
+          ],
+          "corrected_candidates": [
+            1,
+            5
+          ],
+          "old_narrowing_births": {
+            "1": 56,
+            "5": 32
+          },
+          "corrected_narrowing_births": {
+            "1": 56,
+            "5": 32
+          },
+          "old_keepers": [
+            1,
+            5
+          ],
+          "corrected_keepers": [
+            1,
+            5
+          ],
+          "withholdings_replayed": {
+            "1": {
+              "effect": "keeper",
+              "omitted_births": 40,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "5": {
+              "effect": "keeper",
+              "omitted_births": 33,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 0.6128604870755225,
+      "scoring_seconds": 0.00552545371465385
+    },
+    {
+      "draw": "pairs",
+      "seed": 8,
+      "stop": 1600,
+      "first_narrowings": {
+        "old": 415,
+        "corrected": 415,
+        "missed_or_late": 0,
+        "missed": 0
+      },
+      "by_birth_upper_bound": {
+        "200": {
+          "births": 200,
+          "divisions": 40,
+          "divisions_with_fixed_probes": 33,
+          "fixed_ordered_rows": 85,
+          "fixed_unordered_probes": 85,
+          "old_max": 2,
+          "old_two_plus": 2,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 85,
+          "corrected_max": 2,
+          "corrected_two_plus": 2,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 4
+        },
+        "400": {
+          "births": 200,
+          "divisions": 48,
+          "divisions_with_fixed_probes": 29,
+          "fixed_ordered_rows": 39,
+          "fixed_unordered_probes": 39,
+          "old_max": 2,
+          "old_two_plus": 1,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 39,
+          "corrected_max": 2,
+          "corrected_two_plus": 1,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 2
+        },
+        "800": {
+          "births": 400,
+          "divisions": 95,
+          "divisions_with_fixed_probes": 35,
+          "fixed_ordered_rows": 42,
+          "fixed_unordered_probes": 42,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 42,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        },
+        "1600": {
+          "births": 800,
+          "divisions": 207,
+          "divisions_with_fixed_probes": 33,
+          "fixed_ordered_rows": 35,
+          "fixed_unordered_probes": 35,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 35,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        }
+      },
+      "notable_probes": [
+        {
+          "birth": 107,
+          "pair": [
+            176,
+            623
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            18,
+            34
+          ],
+          "corrected_candidates": [
+            18,
+            34
+          ],
+          "old_narrowing_births": {
+            "18": 84,
+            "34": 102
+          },
+          "corrected_narrowing_births": {
+            "18": 84,
+            "34": 102
+          },
+          "old_keepers": [
+            18,
+            34
+          ],
+          "corrected_keepers": [
+            18,
+            34
+          ],
+          "withholdings_replayed": {
+            "18": {
+              "effect": "keeper",
+              "omitted_births": 16,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "34": {
+              "effect": "keeper",
+              "omitted_births": 24,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        },
+        {
+          "birth": 116,
+          "pair": [
+            395,
+            407
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            18,
+            34
+          ],
+          "corrected_candidates": [
+            18,
+            34
+          ],
+          "old_narrowing_births": {
+            "18": 84,
+            "34": 102
+          },
+          "corrected_narrowing_births": {
+            "18": 84,
+            "34": 102
+          },
+          "old_keepers": [
+            18,
+            34
+          ],
+          "corrected_keepers": [
+            18,
+            34
+          ],
+          "withholdings_replayed": {
+            "18": {
+              "effect": "keeper",
+              "omitted_births": 18,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "34": {
+              "effect": "keeper",
+              "omitted_births": 24,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        },
+        {
+          "birth": 255,
+          "pair": [
+            753,
+            268
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            11,
+            48
+          ],
+          "corrected_candidates": [
+            11,
+            48
+          ],
+          "old_narrowing_births": {
+            "11": 255,
+            "48": 254
+          },
+          "corrected_narrowing_births": {
+            "11": 255,
+            "48": 254
+          },
+          "old_keepers": [
+            11,
+            48
+          ],
+          "corrected_keepers": [
+            11,
+            48
+          ],
+          "withholdings_replayed": {
+            "11": {
+              "effect": "keeper",
+              "omitted_births": 45,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "48": {
+              "effect": "keeper",
+              "omitted_births": 70,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 0.6129355579614639,
+      "scoring_seconds": 0.029246637830510736
+    },
+    {
+      "draw": "pairs",
+      "seed": 19,
+      "stop": 1600,
+      "first_narrowings": {
+        "old": 403,
+        "corrected": 405,
+        "missed_or_late": 2,
+        "missed": 2
+      },
+      "by_birth_upper_bound": {
+        "200": {
+          "births": 200,
+          "divisions": 49,
+          "divisions_with_fixed_probes": 41,
+          "fixed_ordered_rows": 100,
+          "fixed_unordered_probes": 100,
+          "old_max": 1,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 100,
+          "corrected_max": 1,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        },
+        "400": {
+          "births": 200,
+          "divisions": 44,
+          "divisions_with_fixed_probes": 22,
+          "fixed_ordered_rows": 30,
+          "fixed_unordered_probes": 30,
+          "old_max": 2,
+          "old_two_plus": 2,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 30,
+          "corrected_max": 2,
+          "corrected_two_plus": 2,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 2
+        },
+        "800": {
+          "births": 400,
+          "divisions": 102,
+          "divisions_with_fixed_probes": 33,
+          "fixed_ordered_rows": 43,
+          "fixed_unordered_probes": 43,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 43,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        },
+        "1600": {
+          "births": 800,
+          "divisions": 189,
+          "divisions_with_fixed_probes": 35,
+          "fixed_ordered_rows": 40,
+          "fixed_unordered_probes": 40,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 3,
+          "eligible_unordered_probes": 40,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 2
+        }
+      },
+      "notable_probes": [
+        {
+          "birth": 204,
+          "pair": [
+            146,
+            446
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            36,
+            52
+          ],
+          "corrected_candidates": [
+            36,
+            52
+          ],
+          "old_narrowing_births": {
+            "36": 168,
+            "52": 180
+          },
+          "corrected_narrowing_births": {
+            "36": 168,
+            "52": 180
+          },
+          "old_keepers": [
+            36,
+            52
+          ],
+          "corrected_keepers": [
+            36,
+            52
+          ],
+          "withholdings_replayed": {
+            "36": {
+              "effect": "keeper",
+              "omitted_births": 48,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "52": {
+              "effect": "keeper",
+              "omitted_births": 34,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            }
+          }
+        },
+        {
+          "birth": 204,
+          "pair": [
+            141,
+            962
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            36,
+            52
+          ],
+          "corrected_candidates": [
+            36,
+            52
+          ],
+          "old_narrowing_births": {
+            "36": 168,
+            "52": 180
+          },
+          "corrected_narrowing_births": {
+            "36": 168,
+            "52": 180
+          },
+          "old_keepers": [
+            36,
+            52
+          ],
+          "corrected_keepers": [
+            36,
+            52
+          ],
+          "withholdings_replayed": {
+            "36": {
+              "effect": "keeper",
+              "omitted_births": 48,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "52": {
+              "effect": "keeper",
+              "omitted_births": 34,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 0.7143475350458175,
+      "scoring_seconds": 0.145246701547876
+    },
+    {
+      "draw": "pairs",
+      "seed": 42,
+      "stop": 1600,
+      "first_narrowings": {
+        "old": 413,
+        "corrected": 414,
+        "missed_or_late": 1,
+        "missed": 1
+      },
+      "by_birth_upper_bound": {
+        "200": {
+          "births": 200,
+          "divisions": 46,
+          "divisions_with_fixed_probes": 41,
+          "fixed_ordered_rows": 104,
+          "fixed_unordered_probes": 104,
+          "old_max": 2,
+          "old_two_plus": 3,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 104,
+          "corrected_max": 2,
+          "corrected_two_plus": 3,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 5
+        },
+        "400": {
+          "births": 200,
+          "divisions": 49,
+          "divisions_with_fixed_probes": 27,
+          "fixed_ordered_rows": 44,
+          "fixed_unordered_probes": 44,
+          "old_max": 1,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 44,
+          "corrected_max": 1,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        },
+        "800": {
+          "births": 400,
+          "divisions": 91,
+          "divisions_with_fixed_probes": 28,
+          "fixed_ordered_rows": 34,
+          "fixed_unordered_probes": 34,
+          "old_max": 1,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 34,
+          "corrected_max": 1,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        },
+        "1600": {
+          "births": 800,
+          "divisions": 203,
+          "divisions_with_fixed_probes": 38,
+          "fixed_ordered_rows": 39,
+          "fixed_unordered_probes": 39,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 39,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        }
+      },
+      "notable_probes": [
+        {
+          "birth": 171,
+          "pair": [
+            200,
+            813
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            32,
+            35,
+            44
+          ],
+          "corrected_candidates": [
+            32,
+            35,
+            44
+          ],
+          "old_narrowing_births": {
+            "32": 171,
+            "35": 165,
+            "44": 134
+          },
+          "corrected_narrowing_births": {
+            "32": 171,
+            "35": 165,
+            "44": 134
+          },
+          "old_keepers": [
+            32,
+            35
+          ],
+          "corrected_keepers": [
+            32,
+            35
+          ],
+          "withholdings_replayed": {
+            "32": {
+              "effect": "keeper",
+              "omitted_births": 25,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            },
+            "35": {
+              "effect": "keeper",
+              "omitted_births": 26,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "44": {
+              "effect": "not a keeper",
+              "omitted_births": 54,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        },
+        {
+          "birth": 171,
+          "pair": [
+            594,
+            196
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            32,
+            35,
+            44
+          ],
+          "corrected_candidates": [
+            32,
+            35,
+            44
+          ],
+          "old_narrowing_births": {
+            "32": 171,
+            "35": 165,
+            "44": 134
+          },
+          "corrected_narrowing_births": {
+            "32": 171,
+            "35": 165,
+            "44": 134
+          },
+          "old_keepers": [
+            32,
+            35
+          ],
+          "corrected_keepers": [
+            32,
+            35
+          ],
+          "withholdings_replayed": {
+            "32": {
+              "effect": "keeper",
+              "omitted_births": 25,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            },
+            "35": {
+              "effect": "keeper",
+              "omitted_births": 26,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "44": {
+              "effect": "not a keeper",
+              "omitted_births": 54,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        },
+        {
+          "birth": 184,
+          "pair": [
+            252,
+            446
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            32,
+            35
+          ],
+          "corrected_candidates": [
+            32,
+            35
+          ],
+          "old_narrowing_births": {
+            "32": 171,
+            "35": 165
+          },
+          "corrected_narrowing_births": {
+            "32": 171,
+            "35": 165
+          },
+          "old_keepers": [
+            32,
+            35
+          ],
+          "corrected_keepers": [
+            32,
+            35
+          ],
+          "withholdings_replayed": {
+            "32": {
+              "effect": "keeper",
+              "omitted_births": 28,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "35": {
+              "effect": "keeper",
+              "omitted_births": 30,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 0.6124994929414243,
+      "scoring_seconds": 0.02661107201129198
+    },
+    {
+      "draw": "pairs",
+      "seed": 54,
+      "stop": 1600,
+      "first_narrowings": {
+        "old": 403,
+        "corrected": 403,
+        "missed_or_late": 0,
+        "missed": 0
+      },
+      "by_birth_upper_bound": {
+        "200": {
+          "births": 200,
+          "divisions": 55,
+          "divisions_with_fixed_probes": 50,
+          "fixed_ordered_rows": 116,
+          "fixed_unordered_probes": 115,
+          "old_max": 2,
+          "old_two_plus": 4,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 115,
+          "corrected_max": 2,
+          "corrected_two_plus": 4,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "reverse_duplicates": 1,
+          "withholdings_replayed": 4
+        },
+        "400": {
+          "births": 200,
+          "divisions": 38,
+          "divisions_with_fixed_probes": 22,
+          "fixed_ordered_rows": 33,
+          "fixed_unordered_probes": 33,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 33,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        },
+        "800": {
+          "births": 400,
+          "divisions": 94,
+          "divisions_with_fixed_probes": 33,
+          "fixed_ordered_rows": 43,
+          "fixed_unordered_probes": 43,
+          "old_max": 1,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 43,
+          "corrected_max": 1,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        },
+        "1600": {
+          "births": 800,
+          "divisions": 189,
+          "divisions_with_fixed_probes": 39,
+          "fixed_ordered_rows": 46,
+          "fixed_unordered_probes": 46,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 46,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        }
+      },
+      "notable_probes": [
+        {
+          "birth": 117,
+          "pair": [
+            201,
+            266
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            17,
+            24
+          ],
+          "corrected_candidates": [
+            17,
+            24
+          ],
+          "old_narrowing_births": {
+            "17": 109,
+            "24": 93
+          },
+          "corrected_narrowing_births": {
+            "17": 109,
+            "24": 93
+          },
+          "old_keepers": [
+            17,
+            24
+          ],
+          "corrected_keepers": [
+            17,
+            24
+          ],
+          "withholdings_replayed": {
+            "17": {
+              "effect": "keeper",
+              "omitted_births": 25,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "24": {
+              "effect": "keeper",
+              "omitted_births": 20,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            }
+          }
+        },
+        {
+          "birth": 117,
+          "pair": [
+            266,
+            244
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            17,
+            24
+          ],
+          "corrected_candidates": [
+            17,
+            24
+          ],
+          "old_narrowing_births": {
+            "17": 109,
+            "24": 93
+          },
+          "corrected_narrowing_births": {
+            "17": 109,
+            "24": 93
+          },
+          "old_keepers": [
+            17,
+            24
+          ],
+          "corrected_keepers": [
+            17,
+            24
+          ],
+          "withholdings_replayed": {
+            "17": {
+              "effect": "keeper",
+              "omitted_births": 25,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "24": {
+              "effect": "keeper",
+              "omitted_births": 20,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            }
+          }
+        },
+        {
+          "birth": 119,
+          "pair": [
+            483,
+            94
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            17,
+            24
+          ],
+          "corrected_candidates": [
+            17,
+            24
+          ],
+          "old_narrowing_births": {
+            "17": 109,
+            "24": 93
+          },
+          "corrected_narrowing_births": {
+            "17": 109,
+            "24": 93
+          },
+          "old_keepers": [
+            17,
+            24
+          ],
+          "corrected_keepers": [
+            17,
+            24
+          ],
+          "withholdings_replayed": {
+            "17": {
+              "effect": "keeper",
+              "omitted_births": 25,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            },
+            "24": {
+              "effect": "keeper",
+              "omitted_births": 20,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        },
+        {
+          "birth": 119,
+          "pair": [
+            508,
+            95
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            17,
+            24
+          ],
+          "corrected_candidates": [
+            17,
+            24
+          ],
+          "old_narrowing_births": {
+            "17": 109,
+            "24": 93
+          },
+          "corrected_narrowing_births": {
+            "17": 109,
+            "24": 93
+          },
+          "old_keepers": [
+            17,
+            24
+          ],
+          "corrected_keepers": [
+            17,
+            24
+          ],
+          "withholdings_replayed": {
+            "17": {
+              "effect": "keeper",
+              "omitted_births": 25,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            },
+            "24": {
+              "effect": "keeper",
+              "omitted_births": 20,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 0.5960819639731199,
+      "scoring_seconds": 0.01713507529348135
+    },
+    {
+      "draw": "pairs",
+      "seed": 94,
+      "stop": 1600,
+      "first_narrowings": {
+        "old": 393,
+        "corrected": 395,
+        "missed_or_late": 2,
+        "missed": 2
+      },
+      "by_birth_upper_bound": {
+        "200": {
+          "births": 200,
+          "divisions": 48,
+          "divisions_with_fixed_probes": 45,
+          "fixed_ordered_rows": 114,
+          "fixed_unordered_probes": 114,
+          "old_max": 1,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 114,
+          "corrected_max": 1,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        },
+        "400": {
+          "births": 200,
+          "divisions": 50,
+          "divisions_with_fixed_probes": 29,
+          "fixed_ordered_rows": 41,
+          "fixed_unordered_probes": 41,
+          "old_max": 0,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 41,
+          "corrected_max": 0,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        },
+        "800": {
+          "births": 400,
+          "divisions": 100,
+          "divisions_with_fixed_probes": 36,
+          "fixed_ordered_rows": 47,
+          "fixed_unordered_probes": 47,
+          "old_max": 2,
+          "old_two_plus": 1,
+          "changed_candidate_set_probes": 5,
+          "eligible_unordered_probes": 47,
+          "corrected_max": 2,
+          "corrected_two_plus": 1,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0,
+          "withholdings_replayed": 6
+        },
+        "1600": {
+          "births": 800,
+          "divisions": 176,
+          "divisions_with_fixed_probes": 33,
+          "fixed_ordered_rows": 36,
+          "fixed_unordered_probes": 36,
+          "old_max": 1,
+          "old_two_plus": 0,
+          "changed_candidate_set_probes": 0,
+          "eligible_unordered_probes": 36,
+          "corrected_max": 1,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 0,
+          "keeper_count_changed": 0,
+          "keeper_identity_changed": 0
+        }
+      },
+      "notable_probes": [
+        {
+          "birth": 799,
+          "pair": [
+            2712,
+            1859
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            26,
+            69
+          ],
+          "corrected_candidates": [
+            26,
+            69
+          ],
+          "old_narrowing_births": {
+            "26": 797,
+            "69": 797
+          },
+          "corrected_narrowing_births": {
+            "26": 797,
+            "69": 797
+          },
+          "old_keepers": [
+            26,
+            69
+          ],
+          "corrected_keepers": [
+            26,
+            69
+          ],
+          "withholdings_replayed": {
+            "26": {
+              "effect": "keeper",
+              "omitted_births": 501,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "69": {
+              "effect": "keeper",
+              "omitted_births": 212,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 0.6986575110349804,
+      "scoring_seconds": 0.12106028152629733
+    }
+  ]
+}

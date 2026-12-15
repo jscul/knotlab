@@ -1,0 +1,659 @@
+{
+  "method": "Independent reaggregation of saved rows; no growth or withholding replay.",
+  "census": {
+    "first": [
+      {
+        "birth_band": [
+          0,
+          200
+        ],
+        "births": 40000,
+        "counts": {
+          "no inside birth": 6958,
+          "spent parent (1,6,4)": 226,
+          "local, part<64": 22,
+          "local, part>=64": 186
+        },
+        "per_1000_births": {
+          "no inside birth": 173.95,
+          "spent parent (1,6,4)": 5.65,
+          "local, part<64": 0.55,
+          "local, part>=64": 4.65
+        },
+        "per_1000_births_inside_excluding_spent_parent": 5.2,
+        "new_origins_immediately_narrow": 84
+      },
+      {
+        "birth_band": [
+          200,
+          400
+        ],
+        "births": 40000,
+        "counts": {
+          "no inside birth": 7330,
+          "spent parent (1,6,4)": 158,
+          "local, part<64": 45,
+          "local, part>=64": 95
+        },
+        "per_1000_births": {
+          "no inside birth": 183.25,
+          "spent parent (1,6,4)": 3.95,
+          "local, part<64": 1.125,
+          "local, part>=64": 2.375
+        },
+        "per_1000_births_inside_excluding_spent_parent": 3.5,
+        "new_origins_immediately_narrow": 75
+      },
+      {
+        "birth_band": [
+          400,
+          800
+        ],
+        "births": 80000,
+        "counts": {
+          "no inside birth": 14903,
+          "spent parent (1,6,4)": 194,
+          "local, part<64": 80,
+          "local, part>=64": 140
+        },
+        "per_1000_births": {
+          "no inside birth": 186.2875,
+          "spent parent (1,6,4)": 2.425,
+          "local, part<64": 1.0,
+          "local, part>=64": 1.75
+        },
+        "per_1000_births_inside_excluding_spent_parent": 2.75,
+        "new_origins_immediately_narrow": 145
+      },
+      {
+        "birth_band": [
+          800,
+          1600
+        ],
+        "births": 160000,
+        "counts": {
+          "no inside birth": 29419,
+          "spent parent (1,6,4)": 382,
+          "local, part<64": 191,
+          "local, part>=64": 291
+        },
+        "per_1000_births": {
+          "no inside birth": 183.86875,
+          "spent parent (1,6,4)": 2.3875,
+          "local, part<64": 1.19375,
+          "local, part>=64": 1.81875
+        },
+        "per_1000_births_inside_excluding_spent_parent": 3.0125,
+        "new_origins_immediately_narrow": 274
+      }
+    ],
+    "pairs": [
+      {
+        "birth_band": [
+          0,
+          200
+        ],
+        "births": 40000,
+        "counts": {
+          "no inside birth": 9076,
+          "spent parent (1,6,4)": 316,
+          "local, part<64": 8,
+          "local, part>=64": 67
+        },
+        "per_1000_births": {
+          "no inside birth": 226.9,
+          "spent parent (1,6,4)": 7.9,
+          "local, part<64": 0.2,
+          "local, part>=64": 1.675
+        },
+        "per_1000_births_inside_excluding_spent_parent": 1.875,
+        "new_origins_immediately_narrow": 51
+      },
+      {
+        "birth_band": [
+          200,
+          400
+        ],
+        "births": 40000,
+        "counts": {
+          "no inside birth": 9886,
+          "spent parent (1,6,4)": 136,
+          "local, part<64": 0,
+          "local, part>=64": 25
+        },
+        "per_1000_births": {
+          "no inside birth": 247.15,
+          "spent parent (1,6,4)": 3.4,
+          "local, part<64": 0.0,
+          "local, part>=64": 0.625
+        },
+        "per_1000_births_inside_excluding_spent_parent": 0.625,
+        "new_origins_immediately_narrow": 5
+      },
+      {
+        "birth_band": [
+          400,
+          800
+        ],
+        "births": 80000,
+        "counts": {
+          "no inside birth": 19939,
+          "spent parent (1,6,4)": 125,
+          "local, part<64": 0,
+          "local, part>=64": 11
+        },
+        "per_1000_births": {
+          "no inside birth": 249.2375,
+          "spent parent (1,6,4)": 1.5625,
+          "local, part<64": 0.0,
+          "local, part>=64": 0.1375
+        },
+        "per_1000_births_inside_excluding_spent_parent": 0.1375,
+        "new_origins_immediately_narrow": 12
+      },
+      {
+        "birth_band": [
+          800,
+          1600
+        ],
+        "births": 160000,
+        "counts": {
+          "no inside birth": 40144,
+          "spent parent (1,6,4)": 125,
+          "local, part<64": 0,
+          "local, part>=64": 7
+        },
+        "per_1000_births": {
+          "no inside birth": 250.9,
+          "spent parent (1,6,4)": 0.78125,
+          "local, part<64": 0.0,
+          "local, part>=64": 0.04375
+        },
+        "per_1000_births_inside_excluding_spent_parent": 0.04375,
+        "new_origins_immediately_narrow": 12
+      }
+    ]
+  },
+  "keeper": {
+    "first": {
+      "bands": [
+        {
+          "birth_band": [
+            0,
+            200
+          ],
+          "all_births_in_logs": 20000,
+          "births_with_one_two_or_three_records": {
+            "1": 487,
+            "2": 526,
+            "3": 2415
+          },
+          "recorded": 8784,
+          "recorded_with_candidate": 6628,
+          "recorded_k": {
+            "0": 8555,
+            "1": 227,
+            "2": 2
+          },
+          "recorded_k2_per_1000": 0.22768670309653916,
+          "recorded_k2_per_1000_with_candidate": 0.30175015087507545,
+          "unique_unordered": 8754,
+          "unique_unordered_k": {
+            "0": 8526,
+            "1": 226,
+            "2": 2
+          },
+          "unique_unordered_k2_per_1000": 0.2284669865204478,
+          "unique_unordered_with_candidate": 6611,
+          "unique_unordered_k2_per_1000_with_candidate": 0.3025260928755105
+        },
+        {
+          "birth_band": [
+            200,
+            400
+          ],
+          "all_births_in_logs": 20000,
+          "births_with_one_two_or_three_records": {
+            "1": 970,
+            "2": 614,
+            "3": 1238
+          },
+          "recorded": 5912,
+          "recorded_with_candidate": 4059,
+          "recorded_k": {
+            "0": 5798,
+            "1": 113,
+            "2": 1
+          },
+          "recorded_k2_per_1000": 0.16914749661705006,
+          "recorded_k2_per_1000_with_candidate": 0.2463661000246366,
+          "unique_unordered": 5905,
+          "unique_unordered_k": {
+            "0": 5791,
+            "1": 113,
+            "2": 1
+          },
+          "unique_unordered_k2_per_1000": 0.1693480101608806,
+          "unique_unordered_with_candidate": 4052,
+          "unique_unordered_k2_per_1000_with_candidate": 0.24679170779861798
+        },
+        {
+          "birth_band": [
+            400,
+            800
+          ],
+          "all_births_in_logs": 40000,
+          "births_with_one_two_or_three_records": {
+            "1": 1765,
+            "2": 726,
+            "3": 2026
+          },
+          "recorded": 9295,
+          "recorded_with_candidate": 6220,
+          "recorded_k": {
+            "0": 9228,
+            "1": 67
+          },
+          "recorded_k2_per_1000": 0.0,
+          "recorded_k2_per_1000_with_candidate": 0.0,
+          "unique_unordered": 9272,
+          "unique_unordered_k": {
+            "0": 9205,
+            "1": 67
+          },
+          "unique_unordered_k2_per_1000": 0.0,
+          "unique_unordered_with_candidate": 6203,
+          "unique_unordered_k2_per_1000_with_candidate": 0.0
+        },
+        {
+          "birth_band": [
+            800,
+            1600
+          ],
+          "all_births_in_logs": 80000,
+          "births_with_one_two_or_three_records": {
+            "1": 2760,
+            "2": 871,
+            "3": 4196
+          },
+          "recorded": 17090,
+          "recorded_with_candidate": 10815,
+          "recorded_k": {
+            "0": 16984,
+            "1": 106
+          },
+          "recorded_k2_per_1000": 0.0,
+          "recorded_k2_per_1000_with_candidate": 0.0,
+          "unique_unordered": 17041,
+          "unique_unordered_k": {
+            "0": 16935,
+            "1": 106
+          },
+          "unique_unordered_k2_per_1000": 0.0,
+          "unique_unordered_with_candidate": 10782,
+          "unique_unordered_k2_per_1000_with_candidate": 0.0
+        }
+      ],
+      "histories_from_logs": 100,
+      "positive_ordered_by_seed": {
+        "36": 2,
+        "60": 1
+      },
+      "positive_unordered_by_seed": {
+        "36": 2,
+        "60": 1
+      },
+      "positive_births_by_seed": {
+        "36": 1,
+        "60": 1
+      },
+      "max_k": 2,
+      "max_candidates": 6,
+      "last_positive_birth": 273,
+      "candidate_outcomes": {
+        "not a keeper": 46561,
+        "keeper": 519
+      },
+      "min_and_max_dropped_user_births": [
+        31,
+        68
+      ],
+      "min_and_max_total_dropped_births": [
+        32,
+        74
+      ],
+      "exact_replayed_positives": 2,
+      "missing_ordered_positives": [
+        [
+          36,
+          81,
+          423,
+          242
+        ]
+      ],
+      "missing_unordered_positives": [
+        {
+          "seed_birth_pair": [
+            36,
+            81,
+            242,
+            423
+          ],
+          "keepers": [
+            {
+              "closure": 8,
+              "outcome": "keeper",
+              "dropped_users": 45,
+              "inside_births": 1
+            },
+            {
+              "closure": 2,
+              "outcome": "keeper",
+              "dropped_users": 56,
+              "inside_births": 3
+            }
+          ]
+        }
+      ]
+    },
+    "pairs": {
+      "bands": [
+        {
+          "birth_band": [
+            0,
+            200
+          ],
+          "all_births_in_logs": 20000,
+          "births_with_one_two_or_three_records": {
+            "1": 868,
+            "2": 837,
+            "3": 2343
+          },
+          "recorded": 9571,
+          "recorded_with_candidate": 3261,
+          "recorded_k": {
+            "0": 9216,
+            "1": 343,
+            "2": 12
+          },
+          "recorded_k2_per_1000": 1.2537874830216278,
+          "recorded_k2_per_1000_with_candidate": 3.6798528058877644,
+          "unique_unordered": 9552,
+          "unique_unordered_k": {
+            "0": 9197,
+            "1": 343,
+            "2": 12
+          },
+          "unique_unordered_k2_per_1000": 1.256281407035176,
+          "unique_unordered_with_candidate": 3258,
+          "unique_unordered_k2_per_1000_with_candidate": 3.6832412523020257
+        },
+        {
+          "birth_band": [
+            200,
+            400
+          ],
+          "all_births_in_logs": 20000,
+          "births_with_one_two_or_three_records": {
+            "1": 1685,
+            "2": 745,
+            "3": 260
+          },
+          "recorded": 3955,
+          "recorded_with_candidate": 675,
+          "recorded_k": {
+            "0": 3834,
+            "1": 118,
+            "2": 3
+          },
+          "recorded_k2_per_1000": 0.7585335018963337,
+          "recorded_k2_per_1000_with_candidate": 4.444444444444445,
+          "unique_unordered": 3955,
+          "unique_unordered_k": {
+            "0": 3834,
+            "1": 118,
+            "2": 3
+          },
+          "unique_unordered_k2_per_1000": 0.7585335018963337,
+          "unique_unordered_with_candidate": 675,
+          "unique_unordered_k2_per_1000_with_candidate": 4.444444444444445
+        },
+        {
+          "birth_band": [
+            400,
+            800
+          ],
+          "all_births_in_logs": 40000,
+          "births_with_one_two_or_three_records": {
+            "1": 2581,
+            "2": 538,
+            "3": 125
+          },
+          "recorded": 4032,
+          "recorded_with_candidate": 209,
+          "recorded_k": {
+            "0": 3999,
+            "1": 32,
+            "2": 1
+          },
+          "recorded_k2_per_1000": 0.24801587301587302,
+          "recorded_k2_per_1000_with_candidate": 4.784688995215311,
+          "unique_unordered": 4032,
+          "unique_unordered_k": {
+            "0": 3999,
+            "1": 32,
+            "2": 1
+          },
+          "unique_unordered_k2_per_1000": 0.24801587301587302,
+          "unique_unordered_with_candidate": 209,
+          "unique_unordered_k2_per_1000_with_candidate": 4.784688995215311
+        },
+        {
+          "birth_band": [
+            800,
+            1600
+          ],
+          "all_births_in_logs": 80000,
+          "births_with_one_two_or_three_records": {
+            "1": 3156,
+            "2": 378,
+            "3": 38
+          },
+          "recorded": 4026,
+          "recorded_with_candidate": 160,
+          "recorded_k": {
+            "0": 4012,
+            "1": 14
+          },
+          "recorded_k2_per_1000": 0.0,
+          "recorded_k2_per_1000_with_candidate": 0.0,
+          "unique_unordered": 4026,
+          "unique_unordered_k": {
+            "0": 4012,
+            "1": 14
+          },
+          "unique_unordered_k2_per_1000": 0.0,
+          "unique_unordered_with_candidate": 160,
+          "unique_unordered_k2_per_1000_with_candidate": 0.0
+        }
+      ],
+      "histories_from_logs": 100,
+      "positive_ordered_by_seed": {
+        "3": 2,
+        "6": 1,
+        "8": 3,
+        "19": 2,
+        "42": 3,
+        "54": 4,
+        "94": 1
+      },
+      "positive_unordered_by_seed": {
+        "3": 2,
+        "6": 1,
+        "8": 3,
+        "19": 2,
+        "42": 3,
+        "54": 4,
+        "94": 1
+      },
+      "positive_births_by_seed": {
+        "3": 2,
+        "6": 1,
+        "8": 3,
+        "19": 1,
+        "42": 2,
+        "54": 2,
+        "94": 1
+      },
+      "max_k": 2,
+      "max_candidates": 4,
+      "last_positive_birth": 799,
+      "candidate_outcomes": {
+        "keeper": 539,
+        "not a keeper": 4374
+      },
+      "min_and_max_dropped_user_births": [
+        15,
+        500
+      ],
+      "min_and_max_total_dropped_births": [
+        16,
+        501
+      ],
+      "exact_replayed_positives": 12,
+      "missing_ordered_positives": [
+        [
+          19,
+          204,
+          141,
+          962
+        ],
+        [
+          42,
+          171,
+          594,
+          196
+        ],
+        [
+          54,
+          117,
+          266,
+          244
+        ],
+        [
+          54,
+          119,
+          508,
+          95
+        ]
+      ],
+      "missing_unordered_positives": [
+        {
+          "seed_birth_pair": [
+            19,
+            204,
+            141,
+            962
+          ],
+          "keepers": [
+            {
+              "closure": 36,
+              "outcome": "keeper",
+              "dropped_users": 47,
+              "inside_births": 1
+            },
+            {
+              "closure": 52,
+              "outcome": "keeper",
+              "dropped_users": 33,
+              "inside_births": 1
+            }
+          ]
+        },
+        {
+          "seed_birth_pair": [
+            42,
+            171,
+            196,
+            594
+          ],
+          "keepers": [
+            {
+              "closure": 35,
+              "outcome": "keeper",
+              "dropped_users": 25,
+              "inside_births": 1
+            },
+            {
+              "closure": 32,
+              "outcome": "keeper",
+              "dropped_users": 24,
+              "inside_births": 1
+            }
+          ]
+        },
+        {
+          "seed_birth_pair": [
+            54,
+            117,
+            244,
+            266
+          ],
+          "keepers": [
+            {
+              "closure": 24,
+              "outcome": "keeper",
+              "dropped_users": 19,
+              "inside_births": 1
+            },
+            {
+              "closure": 17,
+              "outcome": "keeper",
+              "dropped_users": 24,
+              "inside_births": 1
+            }
+          ]
+        },
+        {
+          "seed_birth_pair": [
+            54,
+            119,
+            95,
+            508
+          ],
+          "keepers": [
+            {
+              "closure": 24,
+              "outcome": "keeper",
+              "dropped_users": 19,
+              "inside_births": 1
+            },
+            {
+              "closure": 17,
+              "outcome": "keeper",
+              "dropped_users": 24,
+              "inside_births": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "input_sha256": {
+    "census_types.json": "6f41bf800aaa8a8736d9b8deedc395c3fb65825eea29c16af1c792635f06e6d5",
+    "keeper_summary.json": "842fdfbb244ac384b59ac3b77218db99ff62e875a0d23ea367b6c7e4ce8d255b",
+    "keeper_events_check.json": "b1467a388971280e834b3995b835ed3af7cdd13f92f3c021a9f74540e1001da8",
+    "census_first_1_201_1600.json": "403f54f19e6f5f52bb5fa91b2d9cc52f3ef4134f1cbd7212d812d2490bf27898",
+    "census_first.out": "502836a9a6f5b0d18063f81228bb90803d7c55c211080e4ce90fba71765cc52f",
+    "census_pairs_1_201_1600.json": "71277ab86920bb01d29e46766be2bb3035aa7e9d24dbe0ff2cf2156aba4da871",
+    "census_pairs.out": "95121976fa427c76fff37b4ae54a80a17b77e8ed51b3fe4272531c0b4aa8b09a",
+    "keeper_first_1_51_1600_L3_W40.json": "22326d8728d22e0ca1b0e0137956d0a40eb74309bbe26bbbf7dce028be103a84",
+    "keeper_first_1.out": "3d27d3ad92d937d7345a2232c769b636638eadbb51b104fdab3c93aa181370f6",
+    "keeper_first_51_101_1600_L3_W40.json": "d6e9f9ef3e842acc86f48353d7a546dd56052d7a12bc8a8ec8a373a40ad18ba9",
+    "keeper_first_51.out": "83093be8ebca6f3784412afce26ecc2f5bbe5e135935f440a6c7eabdce130d6d",
+    "keeper_pairs_1_51_1600_L3_W40.json": "b4ffa22881c9c9bd4f13d57fe8ab9e003c64ab3e8fd108676784c1b2d94c83b5",
+    "keeper_pairs_1.out": "6b8a86bbf8fe603bb5dc1182c3b7e6b6a7624364d0f605728e0cf367a0c9d45b",
+    "keeper_pairs_51_101_1600_L3_W40.json": "627dbf612d9bf5fb385a6c49205eb7128fa3bd18effa4631dc3afd97f5c81b66",
+    "keeper_pairs_51.out": "0ca1d9bd0eacb1d8479813eb9352402fa333a640e0866d93cedc6c7db0865ce1"
+  }
+}

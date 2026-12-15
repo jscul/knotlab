@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**794 current results** and 5 superseded ones, from 967 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**794 current results** and 5 superseded ones, from 968 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 967 epics with their closures
+- [Epics](#epics): all 968 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -3494,4 +3494,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Can growth organize its own increasing complexity under the existing law? (`SELF-ORGANIZE-20261214-001`) | — | [folder](research/SELF-ORGANIZE-20261214-001/) |
 | 2026-12-14 | Can one later permission need three contributions? (`THREE-INPUTS-20261214-001`) | — | [folder](research/THREE-INPUTS-20261214-001/) |
 | 2026-12-14 | Does the first separation become necessary? (`TOUCH-THE-CHANGE-20261214-001`) | [closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/TOUCH-THE-CHANGE-20261214-001/) |
+| 2026-12-14 | Does free growth set up joint control by itself? (`UNAIDED-CONTROL-20261214-001`) | — | [folder](research/UNAIDED-CONTROL-20261214-001/) |
 

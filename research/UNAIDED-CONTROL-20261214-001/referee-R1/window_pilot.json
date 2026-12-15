@@ -1,0 +1,260 @@
+{
+  "mode": "literal",
+  "comparison": "fixed archived probes, corrected eligibility and keeper window",
+  "window": 40,
+  "archive_sha256": {
+    "keeper_first_1_51_1600_L3_W40.json": "22326d8728d22e0ca1b0e0137956d0a40eb74309bbe26bbbf7dce028be103a84",
+    "keeper_first_51_101_1600_L3_W40.json": "d6e9f9ef3e842acc86f48353d7a546dd56052d7a12bc8a8ec8a373a40ad18ba9",
+    "keeper_pairs_1_51_1600_L3_W40.json": "b4ffa22881c9c9bd4f13d57fe8ab9e003c64ab3e8fd108676784c1b2d94c83b5",
+    "keeper_pairs_51_101_1600_L3_W40.json": "627dbf612d9bf5fb385a6c49205eb7128fa3bd18effa4631dc3afd97f5c81b66"
+  },
+  "summary": {
+    "first": {
+      "200": {
+        "births": 81,
+        "full_predicate_births_checked": 81,
+        "divisions": 16,
+        "divisions_with_fixed_probes": 16,
+        "fixed_ordered_rows": 45,
+        "fixed_unordered_probes": 45,
+        "old_max": 2,
+        "old_two_plus": 2,
+        "changed_candidate_set_probes": 30,
+        "eligible_unordered_probes": 45,
+        "corrected_max": 1,
+        "corrected_two_plus": 0,
+        "new_two_plus": 0,
+        "old_two_plus_now_below_two": 2,
+        "keeper_count_changed": 2,
+        "keeper_identity_changed": 2,
+        "withholdings_replayed": 19,
+        "incidence_withholdings_checked": 4
+      }
+    },
+    "pairs": {}
+  },
+  "peak_rss_kib": 77492,
+  "histories": [
+    {
+      "draw": "first",
+      "seed": 36,
+      "stop": 81,
+      "first_narrowings": {
+        "old": 17,
+        "corrected": 21,
+        "missed_or_late": 4,
+        "missed": 4
+      },
+      "by_birth_upper_bound": {
+        "200": {
+          "births": 81,
+          "full_predicate_births_checked": 81,
+          "divisions": 16,
+          "divisions_with_fixed_probes": 16,
+          "fixed_ordered_rows": 45,
+          "fixed_unordered_probes": 45,
+          "old_max": 2,
+          "old_two_plus": 2,
+          "changed_candidate_set_probes": 30,
+          "eligible_unordered_probes": 45,
+          "corrected_max": 1,
+          "corrected_two_plus": 0,
+          "new_two_plus": 0,
+          "old_two_plus_now_below_two": 2,
+          "keeper_count_changed": 2,
+          "keeper_identity_changed": 2,
+          "withholdings_replayed": 19,
+          "incidence_withholdings_checked": 4
+        }
+      },
+      "notable_probes": [
+        {
+          "birth": 81,
+          "pair": [
+            239,
+            424
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            2,
+            8,
+            38
+          ],
+          "corrected_candidates": [
+            8,
+            38,
+            46
+          ],
+          "old_narrowing_births": {
+            "2": 67,
+            "8": 66,
+            "38": 79
+          },
+          "corrected_narrowing_births": {
+            "2": 67,
+            "8": 66,
+            "38": 79,
+            "46": 46
+          },
+          "old_keepers": [
+            2,
+            8
+          ],
+          "corrected_keepers": [
+            8
+          ],
+          "withholdings_replayed": {
+            "2": {
+              "effect": "keeper",
+              "omitted_births": 59,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "8": {
+              "effect": "keeper",
+              "omitted_births": 46,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "38": {
+              "effect": "not a keeper",
+              "omitted_births": 7,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            },
+            "46": {
+              "effect": "not a keeper",
+              "omitted_births": 1,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        },
+        {
+          "birth": 81,
+          "pair": [
+            423,
+            242
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            2,
+            8,
+            38
+          ],
+          "corrected_candidates": [
+            8,
+            38,
+            46
+          ],
+          "old_narrowing_births": {
+            "2": 67,
+            "8": 66,
+            "38": 79
+          },
+          "corrected_narrowing_births": {
+            "2": 67,
+            "8": 66,
+            "38": 79,
+            "46": 46
+          },
+          "old_keepers": [
+            2,
+            8
+          ],
+          "corrected_keepers": [
+            8
+          ],
+          "withholdings_replayed": {
+            "2": {
+              "effect": "keeper",
+              "omitted_births": 59,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "8": {
+              "effect": "keeper",
+              "omitted_births": 46,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "38": {
+              "effect": "not a keeper",
+              "omitted_births": 7,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            },
+            "46": {
+              "effect": "not a keeper",
+              "omitted_births": 1,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        },
+        {
+          "birth": 81,
+          "pair": [
+            242,
+            276
+          ],
+          "eligible": true,
+          "eligible_exclusions": [],
+          "old_candidates": [
+            2,
+            8,
+            38
+          ],
+          "corrected_candidates": [
+            8,
+            38,
+            46
+          ],
+          "old_narrowing_births": {
+            "2": 67,
+            "8": 66,
+            "38": 79
+          },
+          "corrected_narrowing_births": {
+            "2": 67,
+            "8": 66,
+            "38": 79,
+            "46": 46
+          },
+          "old_keepers": [],
+          "corrected_keepers": [],
+          "withholdings_replayed": {
+            "2": {
+              "effect": "not a keeper",
+              "omitted_births": 59,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "8": {
+              "effect": "not a keeper",
+              "omitted_births": 46,
+              "dividing_birth_omitted": true,
+              "first_illegal_birth": null
+            },
+            "38": {
+              "effect": "not a keeper",
+              "omitted_births": 7,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            },
+            "46": {
+              "effect": "not a keeper",
+              "omitted_births": 1,
+              "dividing_birth_omitted": false,
+              "first_illegal_birth": null
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 0.028434552950784564,
+      "scoring_seconds": 0.020164574962109327
+    }
+  ]
+}

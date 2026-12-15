@@ -668,6 +668,7 @@ evidence: results and their status come from the records each entry links.
 | [A610](#a610--first-separate-opportunities-and-the-following-retirement) | First separate opportunities and the following retirement | scaffold | Assumed |
 | [A611](#a611--a-prepared-one-odd-guard-and-its-dependent-losses) | A prepared one-odd guard and its dependent losses | scaffold | Assumed |
 | [A612](#a612--reading-information-after-replacement) | Reading information after replacement | scaffold | Assumed |
+| [A613](#a613--counting-returns-and-reading-living-names) | Counting returns and reading living names | scaffold | Assumed |
 
 ## Entries
 
@@ -10829,4 +10830,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The size obstruction permits all legal changes even before use. The single and collective bounds concern their respective observations. The collective comparison uses chosen equal-price histories in one common unmarked state, one per mixture, and the preparation size may grow. Family recurrences use local service ranks, not consecutive global births.
 - **Challenge.** Require a fixed start for arbitrarily many generations. Drop all marks, allow elapsed rank, or take all preparation orders with their own multiplicities. For causation require the small visits at actual losses and keep the rival's use of old names.
 - **History.**
+  - 2026-12-14 · [What a return can renew](../research/RESTARTING-SIXES-20261214-001/decision.md). For a message of fixed size and accuracy, one preparation now suffices at every later draw after the first host service. Use four marks per living name and the whole current relation. Without marks these preparations have identical futures in law.
   - 2026-12-14 · [How much of the past growth can keep](../research/ESCAPING-CAUSES-20261214-001/decision.md). Continuing causes require bounded visits. One pooled count distinguishes arbitrarily many messages after each fixed positive number of replacements.
+
+### A613 · Counting returns and reading living names
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep A608 and the uniform eligible first name followed by a uniform legal partner. Measure survival of causal effects from one fixed loss by counting a reached payment once, using a separate legal rival to test each link. Separately mark the last n issues in one of several equal-price preparations. Two payers marked with the same generation give their six the next generation. Count a first independent intact mixed even six, restarting the family there. A second observer uses only blank, 0, 1 and 2, resets a whole independent mixed even six all marked 1 or all marked 2 to 0, and reads the expected discounted number of first returns from the names still present. Marks never enter a payment rule.
+- **Why.** This distinguishes the effect of replacing an earlier cause from being able to tell, after all names have changed, how an observed population began.
+- **Rests on it.** The finite criterion charges all switches of cause and counts complete unused copies. Indefinite renewal of a marked population and recovery at equal numbers of returns or from the current marks are different claims. The preparation is fixed with depth but depends on the message set and error requested.
+- **Challenge.** Require the same rival to work for several links. Remove the marks, compare only current permissions or ask for a raw count. Separate a timing effect from a difference at equal numbers of returns.
+- **History.**
+  - 2026-12-14 · [What a return can renew](../research/RESTARTING-SIXES-20261214-001/decision.md). Positive survival of causes has a necessary and sufficient finite test. A six can renew its marked population without retaining an earlier cause.

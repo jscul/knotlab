@@ -682,6 +682,7 @@ evidence: results and their status come from the records each entry links.
 | [A624](#a624--what-counts-as-continuing-the-same-effect) | What counts as continuing the same effect | scaffold | Assumed |
 | [A625](#a625--when-the-observer-must-choose-a-part) | When the observer must choose a part | scaffold | Assumed |
 | [A626](#a626--how-many-parts-the-observer-may-retain) | How many parts the observer may retain | scaffold | Assumed |
+| [A627](#a627--what-must-be-unused-at-a-later-observation) | What must be unused at a later observation | scaffold | Assumed |
 
 ## Entries
 
@@ -11011,4 +11012,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The negative result is for each such retention rule separately. The converse assumes positive survival in the whole history. Its fixed common time and service ceiling are private tests. The entropy lower bound compares observations on the same free history.
 - **Challenge.** Allow retrieval, ask for the minimum sufficient growing allowance or compare every route chosen from the whole future. Shorten the observation or condition also on the ordinary groups.
 - **History.**
+  - 2026-12-15 · [Must every surviving cause spread?](../research/MANY-VISITS-20261215-001/decision.md). On almost every surviving history an observer with hindsight can find a line of bounded parts and gaps. Many unused copies of one kind would have to be continuing simultaneously. The information beyond earlier sizes grows at least as a positive power of the birth count.
   - 2026-12-15 · [How many parts would a surviving cause need to keep open?](../research/KEEP-SEVERAL-20261215-001/decision.md). No fixed capacity suffices. If positive survival occurs, some allowance of order log log n suffices by birth n. The additional information grows without bound.
+
+### A627 · What must be unused at a later observation
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Use A608 with uniform eligible first name then uniform legal partner. Count each reached loss once. At observation require no payment anywhere in its resulting parts and require an infinite line from that loss on this same history. Identify the kind by the entire relation within the acting part and the paid pair up to one renaming. For information compare the anonymous present with later payments, recognizing their own issues when used and supplying all opening part sizes.
+- **Why.** Keeping many unused opportunities separates many consequences present together from a succession of finite successes with different origins. The future test gives no match to the earlier names.
+- **Rests on it.** The unused opportunities that will continue can be recognized in hindsight. No observation controls payment. The lower bound on shared bits allows a long later observation and does not assign the bits to one issue.
+- **Challenge.** Ask for detection before a payment, price all possible replacements in a finite part, shorten the later observation or give more about the present.
+- **History.**
+  - 2026-12-15 · [Must every surviving cause spread?](../research/MANY-VISITS-20261215-001/decision.md). Growth of simultaneous continuing copies is necessary on survival. The separate information lower bound goes beyond the entire multiset of sizes.

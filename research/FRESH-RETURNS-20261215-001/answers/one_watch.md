@@ -1,0 +1,38 @@
+# Many earlier losses can restore the same later meeting
+
+For every \(k\), changing any one of \(k\) actual earlier losses to the same fixed physical pair restores the same named meeting at a later release \(f\). That change also saves its source watch. Every source issue has been entirely spent strictly before \(f\), on the actual and changed tape. None of these \(k\) losses has an earlier cause of its own. Other causes of \(f\) are possible. [Freely drawn upper moments](guards.md)
+
+Use the [46-name common ordinary part](switch.md) with an actual physical triple \(G\) whose previous singles lost no meeting, and four intact sixes \(S,S',L,H\). Cross \(S_1,S'_1\), then \(S_2,S'_2\), then double \(S_3,S_4\) for \(U\). Its residual \(R=(S_5,S_6)\) and \(U\) carry the guard \(M(U)[p(U)=0\text{ or }S_5\ne S_6]\). Leave this guard untouched. Write \(e_1=(G_1,L_1)\) for the first actual source and \(Y_1\) for its new six. It puts aside the opposite pair \(G_2,G_3\) and thereby loses \(G_2,L_2\). All other groups in the paying part, apart from the displayed guard, remain ordinary at the common total. \(Y_1\) has just the mixed-six requirement and its parity enters that total.
+
+### Grow the next source inside the preceding issue
+
+Starting at \(Y_i\), make three disjoint doubles of its original six for \(A,B,C\). Write \(a,b,c\) for their parities. All three sixes mix, their sums cannot all be odd, and the original sum is \(q=p(Y_i)=1+a+b+c\). In the two backward orientations an even receipt ensures an opposite original pair. Three odd receipts would require a constant original six among the completions. Next cross \(A_1,B_1\) for \(D\). Both simultaneous choices of the two old payer bits are required. When \(c=0\) both pass the old restriction. When \(c=1\) they both pass precisely when \(a\ne b\), equivalently \(q=1\). Thus the exact interior is now
+\[
+  M(A^-)M(B^-)M(C)M(D)\,[c=0\text{ or }q=1],
+  \qquad q=p(A^-)+p(B^-)+p(C)+p(D),
+\]
+where the two shortened groups have five names each. Any older exterior predicate on \(q\) remains. Now make three singles of \(D\) by \(D_1,A_2\), \(D_2,B_2\), \(D_3,A_3\), using the original slot indices of \(A,B\). Finally
+\[
+                    e_{i+1}=(D_4,B_3)\quad\hbox{issues }Y_{i+1}.
+\]
+These are eight payments within \(Y_i\)'s private family. Immediately before the last, \(D\) has three originals and \(B\) has four. Its fourth single puts aside \(D_5,D_6\) and loses \(D_5,B_4\). The newly issued \(Y_{i+1}\) once again has its own mandatory mixing condition with any outside dependence through its sum.
+
+At each of these last four crosses the paid groups enter the full table as \(M(I)M(J)F(p(I)+p(J),o)\). After a cross the shortened groups and new six all mix, and \(F\) takes one plus their total. For shortened groups of size at least three, every earlier meeting between old survivors persists. Keep opposite companions for one watched member, or make two watched members in the same group opposite. The new six fits the initial sum and stays fixed through the flip. A shortening to two preserves every old meeting except those from that pair to outside. Thus the first three \(D\) singles are loss free. Only its residual pair separates at \(e_{i+1}\), so the [physical predecessor necessity](../../AFTER-RESET-20261214-001/fourth/proof.md#locate-every-possible-earlier-cause) excludes all earlier causes. The same holds for \(e_1\) on \(G\).
+
+After \(k-1\) private rounds double the three disjoint pairs of \(Y_k\) for \(A_k,B_k,C_k\). Fix \(z=A_{k,1}\) and pay \(f=(S_5,H_1)\). This forces \(U\) separately even. Before \(f\), \(U_1,z\) could meet by setting \(S_5,S_6\) opposite, every \(C\) mixed even and the other surviving groups mixed. At even \(C\) each round allows either effective sum \(q\), equal to its current descendants' parity plus its number of private payments. Keep opposite companions for the two watched letters and toggle them together. A spare fits the top total. The opposite orientations of a double's old payers certify each double in these sections. Each cross has the required single-payer flips.
+
+### One legal rival pair and one terminal watch for all sources
+
+Replace just \(e_i\) by \((U_2,U_3)\) on the same issue slots. With \(R\) opposite and older \(C\)'s even, both possible payers and the actual payers can each flip with a common ordinary spare. This is a legal same-part rival. It leaves the source's triple and other paying group unshortened, so \(G_2,L_2\) if \(i=1\), or \(D_5,B_4\) otherwise, still flip together there. Keep opposite companions in each group and the four unspent \(U\) letters mixed.
+
+Call those four \(U'\), including \(U_1\). In the changed table the effective original \(U\) sum after its double is \(1+p(U')+p(Y_i)\). Until \(f\) all subsequent services are wholly inside \(Y_i\)'s descendants. Each of its later effective parities is therefore fixed at each given terminal word by summing those descendants and the known number of private payments. At \(f\) choose an old \(S_5\) orientation equal to \(S_6\), requiring
+\[
+                           p(U')+p(Y_i)=1 .
+\]
+The same equality suffices for both \(S_5\) orientations. Fix \(U'\) mixed and all private \(C\)'s even, fitting the older total with untouched ordinary spares. The restored original payers are never required later. Just before \(f\) its two payers can flip together with old \(U\) even. These choices give viable terminal words, whose backward completions certify the preceding matched payments.
+
+Flip \(U_1\) in \(U'\) and \(z\) in \(A_k\), keeping opposite companions in both. All later preparations after the changed \(e_i\) used only its physical descendants, so \(z\) toggles \(p(Y_i)\) exactly once. This balances the change of \(p(U')\) in the displayed equality while every private \(C\) stays even. The same flip worked before \(f\) with \(R\) opposite. This gives the same named watch for all \(k\) single changes. On each test fixing the effective sum of the spent \(Y_i\) would prevent this very flip at \(f\). Its actual downstream use is necessary for this restoration.
+
+For example in the [local numbering](switch.md), the guard preparation uses \((43,49),(44,50),(45,46)\). The guard issue starts at 79. For \(k=2\), take \(e_1=(10,55)\), the three internal doubles of slots \(85,\ldots,90\), then \((91,97),(109,92),(110,98),(111,93)\) and \(e_2=(112,99)\). Double the three disjoint pairs of \(133,\ldots,138\). The final \(f=(47,61)\) loses \(79,139\). Either \(e_1\) or \(e_2\) can instead pay \(80,81\) with the source watches \(11,56\) and \(113,100\), respectively.
+
+The whole preparation from one even six, including \(f\), has \(t=8k+10\) family services. Prescribing all these physical pairs and counting every competing family draw gives probability at least \(\prod_{j=0}^{t-1}\binom{6+4j}{2}^{-1}>0\). In particular for each finite \(k\) the ordinary limiting next-birth law assigns positive mass to a release of a single six with at least \(k\) actual earlier causes of this very meeting. Use the positive-density even sixes, the first \(t-1\) payments before the observation, and the freely drawn final \(f\) as in [the switch estimate](switch.md#how-often-a-fresh-draw-can-read-the-hidden-bit). The corresponding actual endpoint property has positive limiting empirical frequency by the last-reset record theorem, so each finite count occurs infinitely often almost surely, simultaneously over integers \(k\). The probabilities can decrease with \(k\). This construction realizes unbounded incoming dependence at separate finite observations and asserts no continuing line from one fixed earlier source.

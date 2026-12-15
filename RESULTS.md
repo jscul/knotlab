@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**888 current results** and 5 superseded ones, from 981 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**903 current results** and 5 superseded ones, from 982 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 449 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 464 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 981 epics with their closures
+- [Epics](#epics): all 982 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1274,6 +1274,51 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · The distribution of the very next loss needs increasing information beyond present group counts** (`WHICH-SEPARATION-20261214-001-D010`).
   Predicting the chance list for how many survivors lose meetings costs at least order log squared n divided by log log n bits of conditional entropy. This still holds for coordinate errors at most n to the power minus one half minus any fixed positive constant.
   [proof P001](proofs/WHICH-SEPARATION-20261214-001C/WHICH-SEPARATION-20261214-001C-P001_simultaneous/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The intervening release is necessary** (`FRESH-RETURNS-20261215-001-D001`).
+  Every path from the earlier cause to the fresh third loss on the represented histories goes through that release. The same rival of the release can save its own watch and the final one after all its outputs have paid.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001P/FRESH-RETURNS-20261215-001P-P001_copies/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Many unused genuine returns can coexist** (`FRESH-RETURNS-20261215-001-D002`).
+  The mean count is of order s when the original six is idle. When all six outputs must be spent before the intervening step the mean falls to order one over s squared, with order s copies together on an event of order one over s cubed.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001P/FRESH-RETURNS-20261215-001P-P001_copies/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The maximum number of fresh copies grows on one history** (`FRESH-RETURNS-20261215-001-D003`).
+  The largest such set presently available at rank n is asymptotic to log n divided by log log n almost surely. The maximizing earlier loss can change.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001P/FRESH-RETURNS-20261215-001P-P001_copies/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Unrestricted timing gives a finite preparation budget** (`FRESH-RETURNS-20261215-001-D004`).
+  The expected auxiliary duration is below 61. The expected number of eligible doubles in the followed part while waiting is below 96, with no cap on sizes or switches.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001P/FRESH-RETURNS-20261215-001P-P001_copies/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One fresh return cannot pay for repeated returns in this class** (`FRESH-RETURNS-20261215-001-D005`).
+  Over all waits the expected first-return count is at most 276/385, allowing decisions recognized in hindsight. The bound applies at every next generation.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001P/FRESH-RETURNS-20261215-001P-P001_copies/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Three competing routes together die out** (`FRESH-RETURNS-20261215-001-D006`).
+  The total expected first-return count is at most 37792/45045 and the chance of repeating this way indefinitely is zero. At a fixed family rank the expected number still fresh is at most 8/273.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001P/FRESH-RETURNS-20261215-001P-P001_copies/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The actual earlier causes carry bounded mean information** (`FRESH-RETURNS-20261215-001-D007`).
+  The unfinished path count contracts in mean at factor three fifths against global rank growth. The full relative record has bounded entropy uniformly in rank.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001S/FRESH-RETURNS-20261215-001S-P001_answers/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A bounded number of releases preserves the information bound** (`FRESH-RETURNS-20261215-001-D008`).
+  Arbitrarily long runs of fourth singles between releases are allowed. A positive excess moment pays for the ordered list of earlier losses and links.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001S/FRESH-RETURNS-20261215-001S-P001_answers/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Information about causes stays hidden after full spending** (`FRESH-RETURNS-20261215-001-D009`).
+  A later loss has a genuine parent in one history and none in the other. The conditional information in this record stays bounded above and away from zero given the named state and all later actual payments.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001S/FRESH-RETURNS-20261215-001S-P001_answers/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One restored meeting can have arbitrarily many different earlier causes** (`FRESH-RETURNS-20261215-001-D010`).
+  Every fixed finite number of earlier losses with no parents can share one named later refusal. Under the free drawing each finite demand occurs infinitely often almost surely.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001S/FRESH-RETURNS-20261215-001S-P001_answers/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Stock of intact preparations in a freely grown part** (`FRESH-RETURNS-20261215-001-D011`).
+  The maximum number together grows as log n divided by log log n almost surely. The same order and leading constant hold at a genuine earlier loss with any fixed positive ratio of spare ordinary sixes.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001C/FRESH-RETURNS-20261215-001C-P001_stock/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A freely drawn payer sees a much smaller stock** (`FRESH-RETURNS-20261215-001-D012`).
+  The mean is at most one and the probability of at least r intact preparations is at most two to the power one minus r divided by r factorial. The leading logarithmic tail is sharp in the limiting distribution.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001C/FRESH-RETURNS-20261215-001C-P001_stock/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · An exhausted shortcut test** (`FRESH-RETURNS-20261215-001-D013`).
+  None of 10220 alternatives at the earlier loss saves any of the twenty terminal meetings. A legal change at the intervening release does so in every panel.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001V/FRESH-RETURNS-20261215-001V-P001_audit/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The watches still work on fully retired issues** (`FRESH-RETURNS-20261215-001-D014`).
+  One rival of birth 17 saves the old watch at birth 23. A rival of 23 separately restores a watched meeting at 31, with all 5640 missing words matched for the actual final kind.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001V/FRESH-RETURNS-20261215-001V-P001_audit/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · No other cause of the named sources in the small replays** (`FRESH-RETURNS-20261215-001-D015`).
+  Direct scanning finds exactly the listed earlier parents for the three same-watch examples. In all eight paired controls the new loss has one earlier parent in one order and none in the other.
+  [proof P001](proofs/FRESH-RETURNS-20261215-001V/FRESH-RETURNS-20261215-001V-P001_audit/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · Older causes reach a vanishing fraction even through changes** (`OLDER-CAUSES-20261215-001-D001`).
   Even considering all sources through m births and every later change of cause, the chance of reaching birth n+1 is at most C times ((m+2)/(n+2)) to power 2/1001. Every fixed cause reaches a vanishing fraction almost surely.
   [proof P001](proofs/OLDER-CAUSES-20261215-001P/OLDER-CAUSES-20261215-001P-P001_all/proof.md), [epic closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md)
@@ -3788,6 +3833,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Does the first separation become necessary? (`TOUCH-THE-CHANGE-20261214-001`) | [closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/TOUCH-THE-CHANGE-20261214-001/) |
 | 2026-12-14 | Does free growth set up joint control by itself? (`UNAIDED-CONTROL-20261214-001`) | — | [folder](research/UNAIDED-CONTROL-20261214-001/) |
 | 2026-12-14 | Which separations can keep affecting later ones? (`WHICH-SEPARATION-20261214-001`) | [closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md) | [folder](research/WHICH-SEPARATION-20261214-001/) |
+| 2026-12-15 | Can many releases produce many fresh causes? (`FRESH-RETURNS-20261215-001`) | [closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FRESH-RETURNS-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |
 

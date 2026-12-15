@@ -1,0 +1,13 @@
+# Can a finite test decide all direct successors?
+
+Keep A608 and the arbitrary-length [partition test](mixed.md). Work on any fixed finite source and rival. Take the common available names including its six issued slots. Partition them by all common preparations before a later payment g. Its watched meeting h has two other inputs. Require each alone to be possible actually, both together on the change, and both together impossible actually. This tests an actual loss. It does not choose that payment under the free weighting.
+
+If one proposal acts entirely within a class, try the one-parity condition for a fresh receipt. If both connect distinct classes, test which input sums are possible when adding each proposal and when adding both. Require a physical realization of each passing test without assuming an arbitrary wiring or shared payer. Check the case of two proposals on the same two classes and the case of one class touched twice. Include the option of requiring all members of a given common set, in particular all six outputs, spent strictly before g. Seek a finite complete criterion and a uniform length bound. Separate deciding possibility from pricing an event or returning to a specified later type.
+
+Challenge with the guarded tests, a verified strong link on the spent tape and free classes on two, three and four pieces, using algebra and independent finite replays. Time a pilot before physical enumerations. Keep to 2 GiB and short runs. Stop at proof with independent check or a specific failed implication.
+
+## Keeping the response to every earlier change
+
+For a fixed actual prefix put **all** of its live names in the partition. Ask if one short continuation preserves the actual subset of earlier alternative payments rescuing the target. Keep mandatory spending. Remember exactly which original names enter the payment list **including** the final watch, allowing a name missing only on an alternative to be ignored when it is an unused singleton. If the augmented partition is identical to the one for a single proposal, test whether just one parity set can have changed. Check the one-rival history. Separate a surviving set of responses from remembering the original outcomes or weights.
+
+The physical parity check suggested a second auxiliary issue may pass at the same entrance as the redemption. Test the two in both orders, watching for additional causes and for a difference between simultaneous support in one word and separate witnesses for two losses in one history. Keep the rival, all inputs and the whole draw prices. Finite examples only in this comparison.

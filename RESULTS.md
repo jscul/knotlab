@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**839 current results** and 5 superseded ones, from 977 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**849 current results** and 5 superseded ones, from 978 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 400 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 410 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 977 epics with their closures
+- [Epics](#epics): all 978 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1244,6 +1244,36 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-14 · One matched meeting changes in opposite directions on two different payments** (`TOUCH-THE-CHANGE-20261214-001-D004`).
   Of 1,892 possible payments, 298 separate old names only in one history and 346 only in the other. Paying 27 with 35 loses the watch only in the second history and paying 27 with 64 loses it only in the first.
   [proof P001](proofs/TOUCH-THE-CHANGE-20261214-001V/TOUCH-THE-CHANGE-20261214-001V-P001_review/proof.md), [epic closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A finite test decides whether an earlier change can save any later meeting** (`WHICH-SEPARATION-20261214-001-D001`).
+  Whenever possible there is a witness with at most 6r−5 more payments for r common inputs. Using the whole actual roster instead, the same bound preserves any realizable nonempty set of earlier changes saving the later watch, but may change the kind of loss.
+  [proof P001](proofs/WHICH-SEPARATION-20261214-001P/WHICH-SEPARATION-20261214-001P-P001_released/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Long successions need no surviving earlier shortcut** (`WHICH-SEPARATION-20261214-001-D002`).
+  Almost surely the longest succession through rank n has order log n even with each issue spent and exactly one saving replacement at its immediate predecessor. No change earlier than that predecessor saves the later meeting, although later preparations can.
+  [proof P001](proofs/WHICH-SEPARATION-20261214-001P/WHICH-SEPARATION-20261214-001P-P001_released/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Requiring a particular collection of changes to succeed together gives extinction** (`WHICH-SEPARATION-20261214-001-D003`).
+  Even with choices of the roles made afterwards, the mean number of next payments is at most 88/91. This does not apply to one successful change.
+  [proof P001](proofs/WHICH-SEPARATION-20261214-001P/WHICH-SEPARATION-20261214-001P-P001_released/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · A family of separations either reaches J or cannot affect another loss** (`WHICH-SEPARATION-20261214-001-D004`).
+  Each particular replacement either restores no later loss or can restore one at J. On a twelve-name test only eight of 65 replacements ever work.
+  [proof P001](proofs/WHICH-SEPARATION-20261214-001P/WHICH-SEPARATION-20261214-001P-P001_released/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · The earlier cause can also be placed before some more complicated losses** (`WHICH-SEPARATION-20261214-001-D005`).
+  There are sufficient tests of causal reach from J with different preparations, including examples on 8, 24 and 32 names. They do not cover every full recurring type.
+  [proof P001](proofs/WHICH-SEPARATION-20261214-001S/WHICH-SEPARATION-20261214-001S-P001_back/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Two fresh copies after all six outputs are consumed** (`WHICH-SEPARATION-20261214-001-D006`).
+  The same change restores each later meeting separately. The two restored meetings cannot both be paid on the comparison, and a different intervening loss can also influence the second family.
+  [proof P001](proofs/WHICH-SEPARATION-20261214-001V/WHICH-SEPARATION-20261214-001V-P001_checks/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Two different kinds can act in turn** (`WHICH-SEPARATION-20261214-001-D007`).
+  An eighteen-name source and a different eighteen-name payment each restore the next watch under a change at the preceding loss. An alternative preparation after that loss can matter too.
+  [proof P001](proofs/WHICH-SEPARATION-20261214-001V/WHICH-SEPARATION-20261214-001V-P001_checks/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Unrestricted growth supplies a positive proportion of unused independent sixes** (`WHICH-SEPARATION-20261214-001-D008`).
+  Each fixed legal finite family history from such a six occurs in positive lower proportion. The lower bound can decrease with length.
+  [proof P001](proofs/WHICH-SEPARATION-20261214-001C/WHICH-SEPARATION-20261214-001C-P001_simultaneous/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · Separate choices can change one common prediction with opposite signs now and later** (`WHICH-SEPARATION-20261214-001-D009`).
+  Equal-price changes with equal part sizes can raise this event's immediate chance but lower its chance at every sufficiently late rank. Distinct late coefficients can encode any fixed finite number of choices.
+  [proof P001](proofs/WHICH-SEPARATION-20261214-001C/WHICH-SEPARATION-20261214-001C-P001_simultaneous/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-14 · The distribution of the very next loss needs increasing information beyond present group counts** (`WHICH-SEPARATION-20261214-001-D010`).
+  Predicting the chance list for how many survivors lose meetings costs at least order log squared n divided by log log n bits of conditional entropy. This still holds for coordinate errors at most n to the power minus one half minus any fixed positive constant.
+  [proof P001](proofs/WHICH-SEPARATION-20261214-001C/WHICH-SEPARATION-20261214-001C-P001_simultaneous/proof.md), [epic closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -3639,4 +3669,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Can one later permission need three contributions? (`THREE-INPUTS-20261214-001`) | — | [folder](research/THREE-INPUTS-20261214-001/) |
 | 2026-12-14 | Does the first separation become necessary? (`TOUCH-THE-CHANGE-20261214-001`) | [closure](proofs/TOUCH-THE-CHANGE-20261214-001Z/TOUCH-THE-CHANGE-20261214-001Z-P001_synthesis/proof.md) | [folder](research/TOUCH-THE-CHANGE-20261214-001/) |
 | 2026-12-14 | Does free growth set up joint control by itself? (`UNAIDED-CONTROL-20261214-001`) | — | [folder](research/UNAIDED-CONTROL-20261214-001/) |
+| 2026-12-14 | Which separations can keep affecting later ones? (`WHICH-SEPARATION-20261214-001`) | [closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md) | [folder](research/WHICH-SEPARATION-20261214-001/) |
 

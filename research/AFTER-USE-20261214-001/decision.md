@@ -48,3 +48,38 @@ One actual freely drawn history supplies finite examples of unbounded lengths. T
 **Scaffolds:** Chosen preparations, watches, rivals and size bounds. Draw an eligible name uniformly, then a legal partner uniformly.
 
 **Basket:** B460 taken. The other candidates on fixing patterns and recovering order ask different questions.
+
+## Final report as sent
+
+2026-12-14 19:31 PST
+
+**A choice can still matter after everything it produced has been used.** We also found a way to renew that influence on fresh names. The order is prescribed. Survival from one fixed loss under free growth remains open.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| [Two earlier causes](https://github.com/jscul/knotlab/blob/main/research/AFTER-USE-20261214-001/rivals/check.md) | **Status:** Verified | After all twelve outputs were spent, changing either payment saved the same later meeting. Omission left inputs missing. Yet 22 alternatives bypassed the second separation and still caused the third. |
+| [Information](https://github.com/jscul/knotlab/blob/main/research/AFTER-USE-20261214-001/unmarked/check.md) | Four futures | All four histories matched under renaming at the paid answer. Five chosen payments spent it and left four different odds for the same fresh use. The surrounding groups explain the difference. Another last use merged two cases. |
+| [Collective renewal](https://github.com/jscul/knotlab/blob/main/research/AFTER-USE-20261214-001/collective/proof.md) | Repeatable | Either contribution can change alone. Changing both blocks payment. On success, the released pair starts a fresh test with two new contributions. One bit carries forward. |
+| [Free growth](https://github.com/jscul/knotlab/blob/main/research/AFTER-USE-20261214-001/free/proof.md) | Growing dependence | With bounded earlier parts and distinct extra inputs for rivals, the maximum number of earlier causes of one loss grows like log n / log log n almost surely. The beginnings can differ. |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can a payment between old and new start another causal return? | 3/3 — Barrier | 3/3 — Ready | Check two linked losses and price the first six payments in the family → verified return or exact gap | Selected · awaiting go-ahead |
+| 2 | Can one new six distinguish four futures on its own? | 3/3 — Barrier | 2/3 — Testable | Mark only the newest six → four different chances or exhaustion of the matched histories | Alternative · deferred |
+| 3 | Can three causes of one loss use the same substitute? | 2/3 — Substantial | 2/3 — Testable | Test three spent issues with one spare in bounded parts → witness or first blocked return | Alternative · deferred |
+
+**STOP** at this report. I recommend **#1** because the repeated opening needs 6 of 45 second payments and dies out almost surely. The old–new option accounts for 24 of 45. Whether it renews the cause is untested. #2 tests where information lives. #3 tests the limit on reusing a substitute.
+
+**Corrections:** None.
+
+**Goals:** G5 Dynamics, G6 Growth of emergent information, G17 Typical and rare meeting patterns and G18 Comparing growth laws advanced. All three tickets closed. B461 records #1.
+
+**Assumptions:** [A608](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a608--changing-a-cause-after-its-outputs-are-spent) records the rival test.
+
+**Scaffolds:** Chosen preparations, watches, rivals and size bounds. Free draws chose an eligible name uniformly, then a legal partner uniformly.
+
+**Basket:** B460 taken. FIX-PATTERNS-20261210-001#1 and ORDER-FREE-20261210-001#2 address deletion and order recovery.
+
+[Published record](https://github.com/jscul/knotlab/blob/main/research/AFTER-USE-20261214-001/decision.md) and [independent checks](https://github.com/jscul/knotlab/blob/main/research/AFTER-USE-20261214-001/review/audit.md) verified. The paper was untouched. Committed policy checks pass. One unrelated local policy edit fails a workspace check.

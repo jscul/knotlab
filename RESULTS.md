@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1317 current results** and 5 superseded ones, from 1007 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1320 current results** and 5 superseded ones, from 1008 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 878 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 881 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1007 epics with their closures
+- [Epics](#epics): all 1008 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2078,6 +2078,15 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Two untouched returns have a strictly priced contribution** (`ONE-HIDDEN-SUM-20261214-001-D012`).
   The contribution to the expected number of reached fresh copies is approximately 2.99016 times ten to the power minus 13. It is only a lower bound, insufficient for the survival test.
   [proof P001](proofs/ONE-HIDDEN-SUM-20261214-001V/ONE-HIDDEN-SUM-20261214-001V-P001_checks/proof.md), [epic closure](proofs/ONE-HIDDEN-SUM-20261214-001Z/ONE-HIDDEN-SUM-20261214-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One pair count recovers its total but misses payments and future odds** (`PAIR-FORECAST-20261215-001-D001`).
+  The table determines the allowed total at every rank. A marked update can fail after three payments and current permission after five, while an anonymous forecast first fails at nine even with identical prices and all opening sizes.
+  [proof P001](proofs/PAIR-FORECAST-20261215-001A/PAIR-FORECAST-20261215-001A-P001_finite_inverse/proof.md), [epic closure](proofs/PAIR-FORECAST-20261215-001Z/PAIR-FORECAST-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · No fixed order of ordinary assignment counts determines who may meet** (`PAIR-FORECAST-20261215-001-D002`).
+  For any fixed order there are two histories matching every assignment count up to that order. No matching carries both the full pair counts and every offer.
+  [proof P001](proofs/PAIR-FORECAST-20261215-001B/PAIR-FORECAST-20261215-001B-P001_hidden_grouping/proof.md), [epic closure](proofs/PAIR-FORECAST-20261215-001Z/PAIR-FORECAST-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · The same small counts can predict different payments after complete replacement** (`PAIR-FORECAST-20261215-001-D003`).
+  The chance that the second observed pair comes entirely from the first issue differs even after conditioning on replacement, for every even special size from eight up. A separate six and eight control changes the chance of replacement while leaving the entire conditional law equal.
+  [proof P001](proofs/PAIR-FORECAST-20261215-001C/PAIR-FORECAST-20261215-001C-P001_anonymous_law/proof.md), [epic closure](proofs/PAIR-FORECAST-20261215-001Z/PAIR-FORECAST-20261215-001Z-P001_conclusions/proof.md)
 - **2026-12-15 · Actual sponsor for a first internal double** (`PAY-FOR-A-LOSS-20261215-001-D001`).
   A working sponsor of the first later reached loss must cover the double. Its expected three-service double charge is at most 10/(s+8)+20/(s+12) at source size s.
   [proof P001](proofs/PAY-FOR-A-LOSS-20261215-001P/PAY-FOR-A-LOSS-20261215-001P-P001_earnings/proof.md), [epic closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md)
@@ -5090,6 +5099,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Must every surviving cause spread? (`MANY-VISITS-20261215-001`) | [closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/MANY-VISITS-20261215-001/) |
 | 2026-12-15 | Can a gain within three payments pay for its own return? (`NEXT-THREE-20261215-001`) | [closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/NEXT-THREE-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
+| 2026-12-15 | Can pair disagreement counts alone predict future meetings? (`PAIR-FORECAST-20261215-001`) | [closure](proofs/PAIR-FORECAST-20261215-001Z/PAIR-FORECAST-20261215-001Z-P001_conclusions/proof.md) | [folder](research/PAIR-FORECAST-20261215-001/) |
 | 2026-12-15 | Can a cause earn enough from work that really reaches a loss? (`PAY-FOR-A-LOSS-20261215-001`) | [closure](proofs/PAY-FOR-A-LOSS-20261215-001Z/PAY-FOR-A-LOSS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PAY-FOR-A-LOSS-20261215-001/) |
 | 2026-12-15 | Can enough causes renew within a bounded part? (`PAY-THE-FAMILY-20261215-001`) | [closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PAY-THE-FAMILY-20261215-001/) |
 | 2026-12-15 | How can a fresh return to the fourteen get paid through other kinds? (`PRICE-A-CHANGE-20261215-001`) | [closure](proofs/PRICE-A-CHANGE-20261215-001Z/PRICE-A-CHANGE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-A-CHANGE-20261215-001/) |

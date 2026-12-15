@@ -1,0 +1,13 @@
+# Matching every small assignment need not match the offers
+
+**Standard statement.** For each k there exist positive-probability histories from the single seed, of equal length with identical unordered lists of all current part sizes, whose extension counts coincide for every partial assignment on at most k living positions under a single bijection. No simultaneous bijection carries both the disagreement table and current permissions.
+
+**Nearest known result.** Parity is a familiar way to conceal a joint restriction from small marginal distributions. [Prior comparisons](../../../research/PAIR-FORECAST-20261215-001/preregistration.md) do not establish reachability, equality at given sizes or the consequences for growth.
+
+## Proof
+
+Take even \(s\ge \max(8,k+5)\). Apply the [construction, including the five-payment parity test](../../../research/PAIR-FORECAST-20261215-001/build/proof.md). Its stepwise proof from the single seed gives two whole parts of size s at rank \(10s-6\) with exactly the common remaining factors specified there. For the missing words, one opening places two mixed triples together, the other places them in separate parts. Total parity in each changing part is one plus its number of triples modulo two. All remaining letters there are free subject to that parity. Every prefix has a legal witness. The original draw gives each chosen pair positive weight. [Histories at eight](../../../research/PAIR-FORECAST-20261215-001/build/eight-eight.json) · [Earlier six and eight comparison](../../../research/PAIR-FORECAST-20261215-001/build/six-eight.json)
+
+The [count and permission argument](../../../research/PAIR-FORECAST-20261215-001/limits.md#matched-openings) proves simultaneous agreement through order \(s-5\) by an untouched parity choice in each part. The distribution across parts of pairs disagreeing in two thirds of missing words differs as a multiset. Each changing part admits all its internal meetings by the direct two-letter flip test. Separate fixed parities exclude meetings between parts. Common factors cannot cancel a difference of multisets. This rules out every joint matching. A signed sum on \(s-4\) letters distinguishes the examples even without a fixed map, giving the exact threshold for this family of ordinary readings.
+
+The [independent review](../../../research/PAIR-FORECAST-20261215-001/audit/maps.md) checks both the general argument and literal histories at 64, 74 and 94 meetings. The increase in measurement order concerns ordinary restrictions of words. An exchange test holding all other letters fixed is a different measurement. Prediction of a future tape is proved separately in C.

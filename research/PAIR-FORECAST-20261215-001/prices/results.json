@@ -1,0 +1,162 @@
+{
+  "factors": {
+    "free6_odd": {
+      "initial_names": 6,
+      "missing_words": 32,
+      "immediate_score": "2/3",
+      "states_by_depth": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "completion_weight": "16/13",
+      "interleaving_factor": "8/39",
+      "mean_terminal_score": "6/7"
+    },
+    "one_triple6_even": {
+      "initial_names": 6,
+      "missing_words": 24,
+      "immediate_score": "466/525",
+      "states_by_depth": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "completion_weight": "256/35",
+      "interleaving_factor": "128/105",
+      "mean_terminal_score": "22/15"
+    },
+    "free8_even": {
+      "initial_names": 8,
+      "missing_words": 128,
+      "immediate_score": "8/11",
+      "states_by_depth": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "completion_weight": "384/209",
+      "interleaving_factor": "16/209",
+      "mean_terminal_score": "8/9"
+    },
+    "free8_odd": {
+      "initial_names": 8,
+      "missing_words": 128,
+      "immediate_score": "8/11",
+      "states_by_depth": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "completion_weight": "384/209",
+      "interleaving_factor": "16/209",
+      "mean_terminal_score": "8/9"
+    },
+    "one_triple8_even": {
+      "initial_names": 8,
+      "missing_words": 96,
+      "immediate_score": "1048/1155",
+      "states_by_depth": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "completion_weight": "10880/1001",
+      "interleaving_factor": "1360/3003",
+      "mean_terminal_score": "32/21"
+    },
+    "one_triple8_odd": {
+      "initial_names": 8,
+      "missing_words": 96,
+      "immediate_score": "1048/1155",
+      "states_by_depth": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "completion_weight": "10880/1001",
+      "interleaving_factor": "1360/3003",
+      "mean_terminal_score": "32/21"
+    },
+    "two_triples8_even": {
+      "initial_names": 8,
+      "missing_words": 72,
+      "immediate_score": "9032/8085",
+      "states_by_depth": [
+        1,
+        6,
+        10,
+        6,
+        6
+      ],
+      "completion_weight": "177152/2695",
+      "interleaving_factor": "22144/8085",
+      "mean_terminal_score": "32/15"
+    },
+    "two_triples8_odd": {
+      "initial_names": 8,
+      "missing_words": 72,
+      "immediate_score": "9032/8085",
+      "states_by_depth": [
+        1,
+        6,
+        10,
+        6,
+        6
+      ],
+      "completion_weight": "177152/2695",
+      "interleaving_factor": "22144/8085",
+      "mean_terminal_score": "32/15"
+    }
+  },
+  "comparisons": {
+    "six_plus_eight": {
+      "by_opening": {
+        "A": {
+          "immediate_special_score": "14422/8085",
+          "special_interleaving_factor": "177152/315315",
+          "mean_terminal_special_score": "314/105"
+        },
+        "B": {
+          "immediate_special_score": "10366/5775",
+          "special_interleaving_factor": "34816/63063",
+          "mean_terminal_special_score": "314/105"
+        }
+      },
+      "A_minus_B": {
+        "immediate_special_score": "-452/40425",
+        "special_interleaving_factor": "1024/105105",
+        "mean_terminal_special_score": "0"
+      }
+    },
+    "eight_plus_eight": {
+      "by_opening": {
+        "A": {
+          "immediate_special_score": "14912/8085",
+          "special_interleaving_factor": "354304/1689765",
+          "mean_terminal_special_score": "136/45"
+        },
+        "B": {
+          "immediate_special_score": "2096/1155",
+          "special_interleaving_factor": "1849600/9018009",
+          "mean_terminal_special_score": "64/21"
+        }
+      },
+      "A_minus_B": {
+        "immediate_special_score": "16/539",
+        "special_interleaving_factor": "3920128/856710855",
+        "mean_terminal_special_score": "-8/315"
+      }
+    }
+  }
+}

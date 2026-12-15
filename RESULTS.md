@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1079 current results** and 5 superseded ones, from 993 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1095 current results** and 5 superseded ones, from 994 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 640 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 656 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 993 epics with their closures
+- [Epics](#epics): all 994 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1835,6 +1835,54 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Older alternatives can all fail while twenty-one remain legal** (`PAY-THE-FAMILY-20261215-001-D018`).
   A single older payment leaves 21 legal comparisons and none save the later watch. On an equal-price control 16 do, and omission separately works on the adjacent links.
   [proof P001](proofs/PAY-THE-FAMILY-20261215-001V/PAY-THE-FAMILY-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · First internal doubles preserve every surviving old meeting** (`PRICE-THE-PARTS-20261215-001-D001`).
+  A mixed even setting on the new issue preserves witnesses of all old surviving pairs. A double on a remaining triple also separates its new six.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001P/PRICE-THE-PARTS-20261215-001P-P001_arrivals/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Rank counting on retained ancestry** (`PRICE-THE-PARTS-20261215-001-D002`).
+  A first double credited by the part count needs a later reached descendant within a covering interval. Extra daughter parts reduce the credit needed by later losses.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001P/PRICE-THE-PARTS-20261215-001P-P001_arrivals/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · The exact first loss of a whole six** (`PRICE-THE-PARTS-20261215-001-D003`).
+  The chance at the third payment is 128/455 for a mixed even six and zero for a mixed odd one. In a family of V names the physical first loss contribution from m such untouched even sixes is 3072m divided by 13V(V+4)(V+8).
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001V/PRICE-THE-PARTS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · An already prepared source giving more than one expected successor** (`PRICE-THE-PARTS-20261215-001-D004`).
+  The first three whole-family payments supply 759795136/482298375 expected qualifying first uses of arms. The count does not reproduce the source.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001V/PRICE-THE-PARTS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two independent three-turn certificates** (`PRICE-THE-PARTS-20261215-001-D005`).
+  The joint calculation at exceptional weight 41/30 has cost ratio at most 249/250. The separate calculation using the shared second turn gives a ratio below 999/1000.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001V/PRICE-THE-PARTS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Small visits at positive lower frequency** (`PRICE-THE-PARTS-20261215-001-D006`).
+  Almost surely every sufficiently long path has at least a fixed positive fraction of its losses in acting parts with at most eighteen names. A return record uses at most thirty current and thirty-six total names.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001P/PRICE-THE-PARTS-20261215-001P-P001_arrivals/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A cost lower bound with no deadline** (`PRICE-THE-PARTS-20261215-001-D007`).
+  The excess above any per-link allowance strictly below 0.08547030 grows at least linearly in length, almost surely uniformly over hindsight paths.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001P/PRICE-THE-PARTS-20261215-001P-P001_arrivals/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Cost after a large preparation** (`PRICE-THE-PARTS-20261215-001-D008`).
+  The sum with a sufficiently large exponential discount in total excess has expectation at most linear in starting size. A fixed exponential reward per admission requires an exponential price in starting size.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001C/PRICE-THE-PARTS-20261215-001C-P001_unequal/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two actual copies after a whole release has been spent** (`PRICE-THE-PARTS-20261215-001-D009`).
+  A single change to the intermediate payment can save either of two later watches with actual work in the other part retained. There is an older shortcut and only one shared parity choice.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001C/PRICE-THE-PARTS-20261215-001C-P001_unequal/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Extinction of the specified two-return procedure** (`PRICE-THE-PARTS-20261215-001-D010`).
+  At most 768/5005 expected returns per copy, even granting the parked attempt on a failed main preparation. Other procedures remain open.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001C/PRICE-THE-PARTS-20261215-001C-P001_unequal/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Growing lists of separately changeable actual losses** (`PRICE-THE-PARTS-20261215-001-D011`).
+  A positive power of rank divided by its logarithm many losses have compatible legal changes. Each can have its six issues spent while retaining a later same-name rescue.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001S/PRICE-THE-PARTS-20261215-001S-P001_influence/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Exact probabilities distinguished by two payments** (`PRICE-THE-PARTS-20261215-001-D012`).
+  The chances that the second pair uses two outputs of the first are all different. The conditional entropy of that prediction beyond all part sizes grows at least as a positive power divided by a logarithm.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001S/PRICE-THE-PARTS-20261215-001S-P001_influence/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Information in one present prediction versus one observation** (`PRICE-THE-PARTS-20261215-001-D013`).
+  Observing the fresh-pair event itself gives at most 6/(N+4) bits. At fixed resolution the normalized limiting prediction for the separation event has order log N conditional bits.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001S/PRICE-THE-PARTS-20261215-001S-P001_influence/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One joint question without later interaction** (`PRICE-THE-PARTS-20261215-001-D014`).
+  One common event of the limiting size total gives nonzero mixed differences of every order. Separate parts never need to meet again for this observation.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001P/PRICE-THE-PARTS-20261215-001P-P001_arrivals/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One exact scalar cannot replace the size list** (`PRICE-THE-PARTS-20261215-001-D015`).
+  The sum of squared limiting sizes gives at most twice log base two of N plus a constant bits. On the natural prior the ranked list still supplies at least order N to the power 0.30406 beyond that total and current sizes.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001P/PRICE-THE-PARTS-20261215-001P-P001_arrivals/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Vanishing information for small changes in one total** (`PRICE-THE-PARTS-20261215-001-D016`).
+  Uniformly over priors on these matched settings, one exact squared size total conveys a vanishing number of bits even though the event probabilities can distinguish every setting in the geometric comparison.
+  [proof P001](proofs/PRICE-THE-PARTS-20261215-001V/PRICE-THE-PARTS-20261215-001V-P001_checks/proof.md), [epic closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md)
 - **2026-12-15 · The first crossing admits a finite allowance** (`PRICE-THE-SIX-20261215-001-D001`).
   The allowance is 300 in an induction with 200 for a mixed even six and 120 per original for a free entrance test. Private work before fixing and repeated crossings count.
   [proof P001](proofs/PRICE-THE-SIX-20261215-001P/PRICE-THE-SIX-20261215-001P-P001_first/proof.md), [epic closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md)
@@ -4372,6 +4420,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can a gain within three payments pay for its own return? (`NEXT-THREE-20261215-001`) | [closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/NEXT-THREE-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |
 | 2026-12-15 | Can enough causes renew within a bounded part? (`PAY-THE-FAMILY-20261215-001`) | [closure](proofs/PAY-THE-FAMILY-20261215-001Z/PAY-THE-FAMILY-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PAY-THE-FAMILY-20261215-001/) |
+| 2026-12-15 | Which separated parts can pay for their own continuation? (`PRICE-THE-PARTS-20261215-001`) | [closure](proofs/PRICE-THE-PARTS-20261215-001Z/PRICE-THE-PARTS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-PARTS-20261215-001/) |
 | 2026-12-15 | How much can one mixed six do before its comparison expires? (`PRICE-THE-SIX-20261215-001`) | [closure](proofs/PRICE-THE-SIX-20261215-001Z/PRICE-THE-SIX-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SIX-20261215-001/) |
 | 2026-12-15 | Which changes of earlier preparation can actually continue? (`PRICE-THE-SWITCH-20261215-001`) | [closure](proofs/PRICE-THE-SWITCH-20261215-001Z/PRICE-THE-SWITCH-20261215-001Z-P001_synthesis/proof.md) | [folder](research/PRICE-THE-SWITCH-20261215-001/) |
 | 2026-12-15 | Can the part left behind keep making new causes? (`REMAINING-PART-20261215-001`) | [closure](proofs/REMAINING-PART-20261215-001Z/REMAINING-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/REMAINING-PART-20261215-001/) |

@@ -691,6 +691,7 @@ evidence: results and their status come from the records each entry links.
 | [A633](#a633--what-the-first-three-turns-and-the-order-of-the-partners-supply) | What the first three turns and the order of the partners supply | scaffold | Assumed |
 | [A634](#a634--which-earlier-work-and-which-uses-count) | Which earlier work and which uses count | scaffold | Assumed |
 | [A635](#a635--full-spending-and-the-next-watched-meeting) | Full spending and the next watched meeting | scaffold | Assumed |
+| [A636](#a636--which-meetings-have-to-agree-after-a-change) | Which meetings have to agree after a change | scaffold | Assumed |
 
 ## Entries
 
@@ -11128,4 +11129,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** Maxima can change origin. The timing windows, watched meetings, helper classes and anonymous reports are supplied. The prescribed returns establish legality and prices.
 - **Challenge.** Require saving the earlier watch to agree with saving the later one on every viable alternative. Allow a rival losing another meeting. Test changes of preparations. With many sources, spend the remaining groups which distinguish them.
 - **History.**
+  - 2026-12-15 · [Can restoring the present meeting be exactly what restores the next one?](../research/SAVE-BOTH-20261215-001/decision.md). A prescribed repeat can make saving the earlier watch equivalent to saving the next at every legally matched rival. In the free drawing a large loss can produce any fixed number of separate consequences for the same order of cost as two.
   - 2026-12-15 · [Paying every name](../research/SPEND-AND-RENEW-20261215-001/decision.md). Short links and ordinary fourth uses together cannot continue freely forever. The fastest payment has separable effects. A delayed payment can exclude an older loss shortcut.
+
+### A636 · Which meetings have to agree after a change
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Use the unchanged eight-name law, uniform eligible name then uniform legal partner, with A608's legal change and A635's full spending. Compare whether the first and next watched meetings survive together on every rival that can pay the same physical continuation. Count alternatives taking required inputs separately. To count branching allow any direct successes in hindsight. For the large-size comparison sample the next draw at a late rank conditional on a loss above a fixed size, then increase that size.
+- **Why.** A payment can do two things. An earlier saving common to all viable changes tests a closer connection than one chosen rival can show.
+- **Rests on it.** We supply the watches and protective payments in the repeat. Information comparisons use observed roles and windows, or distinct private preparations and paid uses, and fix what the reader knows. The hazard calculation uses no such prescribed preparation.
+- **Challenge.** Permit another intervening payment. Count all returns to the same relation. Spend both chosen and unchosen contributions, and ask what is still readable without their order.
+- **History.**
+  - 2026-12-15 · [Saving two successive meetings](../research/SAVE-BOTH-20261215-001/decision.md). The agreement repeats with specified payments. A richer prepared count survives payment of the released pairs and disappears on clearing the remaining attached pairs. The chance of branching above a large size falls inversely with the size threshold.

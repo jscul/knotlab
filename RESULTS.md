@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1248 current results** and 5 superseded ones, from 1002 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1251 current results** and 5 superseded ones, from 1003 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 809 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 812 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1002 epics with their closures
+- [Epics](#epics): all 1003 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2471,6 +2471,15 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Two untouched issues in the complete fourteen** (`TWO-RETURNS-20261215-001-D026`).
   Only two of 4501 descriptions match the required missing-word count. Both require two full sixes, and a fixed pair of such intact sixes gives at most one opportunity for this return.
   [proof P001](proofs/TWO-RETURNS-20261215-001C/TWO-RETURNS-20261215-001C-P001_main/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Eight is the first symmetric rule with two separately growing sets of partners** (`WHY-EIGHT-20261215-001-D001`).
+  Eight is least for two separated factors of missing words to admit arbitrarily many mutually eligible names each along one legal order. At eight only odd words and the two constants suffice.
+  [proof P001](proofs/WHY-EIGHT-20261215-001A/WHY-EIGHT-20261215-001A-P001_recovery/proof.md), [epic closure](proofs/WHY-EIGHT-20261215-001Z/WHY-EIGHT-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Six names suffice when inputs and outputs have distinct roles** (`WHY-EIGHT-20261215-001-D002`).
+  The same payment operation releases two factors that can both grow unbounded sets of partners on one legal history. The primitive has 28 missing words against 30 for the symmetric six.
+  [proof P001](proofs/WHY-EIGHT-20261215-001A/WHY-EIGHT-20261215-001A-P001_recovery/proof.md), [epic closure](proofs/WHY-EIGHT-20261215-001Z/WHY-EIGHT-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Living sibling groups reproduce growing predictive information after replacement** (`WHY-EIGHT-20261215-001-D003`).
+  For deterministic m/(n+2)^3 tending to infinity the anonymous tape of 18(8+4m) later payments matches the power lower bound of logical growth for information about the opening, including additional leading-limit disclosures. An exchangeable rule on the partition alone gives zero.
+  [proof P001](proofs/WHY-EIGHT-20261215-001B/WHY-EIGHT-20261215-001B-P001_siblings/proof.md), [epic closure](proofs/WHY-EIGHT-20261215-001Z/WHY-EIGHT-20261215-001Z-P001_conclusions/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -4891,4 +4900,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can restoring the present meeting be exactly what restores the next one? (`SAVE-BOTH-20261215-001`) | [closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md) | [folder](research/SAVE-BOTH-20261215-001/) |
 | 2026-12-15 | How fast can causes regenerate after paying every name they made? (`SPEND-AND-RENEW-20261215-001`) | [closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md) | [folder](research/SPEND-AND-RENEW-20261215-001/) |
 | 2026-12-15 | How many independent returns to the same loss can its two parts supply? (`TWO-RETURNS-20261215-001`) | [closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/TWO-RETURNS-20261215-001/) |
+| 2026-12-15 | Which choices give eight names and memory after replacement? (`WHY-EIGHT-20261215-001`) | [closure](proofs/WHY-EIGHT-20261215-001Z/WHY-EIGHT-20261215-001Z-P001_conclusions/proof.md) | [folder](research/WHY-EIGHT-20261215-001/) |
 

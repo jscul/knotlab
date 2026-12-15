@@ -62,3 +62,45 @@ The chance of separating old survivors on the next unrestricted draw is **583/97
 **Scaffolds:** Chosen starts, watched meetings, older substitutes, group counts and drawing weights. Each history may have its own alternative.
 
 **Basket:** FIX-PATTERNS-20261210-001#1 on deletion and ORDER-FREE-20261210-001#2 on birth order leave the need for a prior loss open.
+
+## Final report as sent
+
+2026-12-14 17:55 PST
+
+**The earlier separation changed the odds. Every tested later loss was still possible without it.**
+
+In one [matched comparison](https://github.com/jscul/knotlab/blob/main/research/TOUCH-THE-CHANGE-20261214-001/replay/check.md), growth left 37 and 38 with only each other as partners. Their chance of paying together rose from **1 in 2,016 to 1 in 32**. After the first two births, the chance of the same checked final loss rose from **99.77 to 110.83 per million**. That one payment accounted for the increase. All other payments together favored the alternative.
+
+Across [36 starting classes](https://github.com/jscul/knotlab/blob/main/research/TOUCH-THE-CHANGE-20261214-001/census/check.md), 936 cases passed the controls. In every case a different first payment avoided the earlier separation while keeping the intervening draw, final proposal and watched loss. **Which alternative works can depend on what happens later.** No single opening covered all 412 successes in the named example.
+
+[The proof](https://github.com/jscul/knotlab/blob/main/research/TOUCH-THE-CHANGE-20261214-001/mechanism/proof.md) covers up to **four intervening births**, and longer histories if one of three groups keeps three original names. Only one intervening birth was counted.
+
+**Equal counts can hide different odds.** All 555 matches in the first bank were copies. In the wider bank of 230 first-use classes, [two histories](https://github.com/jscul/knotlab/blob/main/research/TOUCH-THE-CHANGE-20261214-001/counts/check.md) matched every current meeting, both groupings and even the number of missing words. Different groups shared a restriction. The next separation chances were **583/976 and 607/976**, a gap of **3/122**.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This attempt | **Status:** Successful | [Independent checks](https://github.com/jscul/knotlab/blob/main/research/TOUCH-THE-CHANGE-20261214-001/review/audit.md) reproduced both results |
+| Needing the earlier separation | Excluded through four intervening births here | Every qualifying history has a shortcut |
+| Predicting the next separation | Counts insufficient | The same payments can have opposite effects |
+| Indefinite causation | Open | The starts were prepared and the comparisons finite |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Can the earlier separation become necessary? | 3/3 — Barrier | 3/3 — Ready | Spend nine original names in five payments → find a shortcut or classify all 1,540 openings | Selected · awaiting go-ahead |
+| 2 | Which groups must a predictor keep together? | 2/3 — Substantial | 2/3 — Testable | Match the groups sharing a condition in the 230 classes → different odds or exhaustion | Alternative · deferred |
+
+The advisor ranked #1 first. Five births are the first that can spend the nine names needed to escape the proof. #2 could improve prediction, but distinct matches may disappear. I stopped before either test.
+
+**Corrections:** None.
+
+**Goals:** G5, G6, G17 and G18 advanced. B458 closed. B459 records #1.
+
+**Assumptions:** [A605](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a605--testing-whether-the-earlier-separation-is-needed-after-intervening-growth) extends A604 to intervening growth.
+
+**Scaffolds:** Chosen starts, watches and older substitutes. Growth drew an eligible name uniformly, then a legal partner uniformly.
+
+**Basket:** FIX-PATTERNS-20261210-001#1 on deletion and ORDER-FREE-20261210-001#2 on birth order leave the need for a prior loss open.
+
+[Published record](https://github.com/jscul/knotlab/blob/main/research/TOUCH-THE-CHANGE-20261214-001/decision.md) verified. The committed policy passed. An unrelated local policy edit still fails one workspace check.

@@ -695,6 +695,8 @@ evidence: results and their status come from the records each entry links.
 | [A637](#a637--two-returns-and-a-complete-replacement) | Two returns and a complete replacement | scaffold | Assumed |
 | [A638](#a638--returning-to-one-kind-and-reading-later-sizes) | Returning to one kind and reading later sizes | scaffold | Assumed |
 | [A639](#a639--following-changes-of-kind-and-reading-one-forecast) | Following changes of kind and reading one forecast | scaffold | Assumed |
+| [A640](#a640--two-tests-for-choosing-a-rule-before-drawing) | Two tests for choosing a rule before drawing | scaffold | Assumed |
+| [A641](#a641--compare-memory-by-separating-two-living-siblings) | Compare memory by separating two living siblings | scaffold | Assumed |
 
 ## Entries
 
@@ -4243,6 +4245,7 @@ evidence: results and their status come from the records each entry links.
   collapsing into it or turning out to be the same law in disguise (G18); the first branch is supported, not proved, if rival
   laws stay distinct on the same knots. As the owner notes, a derivation may be hard to test.
 - **History.**
+  - 2026-12-15 · [Which choices give eight?](../research/WHY-EIGHT-20261215-001/decision.md) The present fixes offers once the joining and forgetting rule is given. A free relation, several inequivalent symmetric knots and the six-name rule with different roles leave the interpretation open. The anonymous memory bound also has a nonlogical explanation. No change of status.
   - 2026-11-20 · The bounded and whole-holdings paid rules preserve the same full histories on every tree source and the two named recurring sources, but give a funded 18-fresh common child versus permanent separation on one edited preparation. These inputs do not determine the supplied participation policy. [Join study](../research/NEWEST-KNOTS-AND-LOCAL-JOINS-20261120-001B/results.md).
   - 2026-11-20 · The two named word weightings fix the complete next birth roster on one wider reached example given ordinary growth. The same holdings admit a separately supplied paid join. The extension property and both recurring sources survive this change, and the marked ruler fails to decide arrival under both choices. [Pair readings](../research/LOOSE-NAMES-AND-SPENT-JOINS-20261120-001A/results.md). [Paid join](../research/LOOSE-NAMES-AND-SPENT-JOINS-20261120-001B/results.md).
   - 2026-11-20 · With ordinary growth, marked distances of two holders do not determine their arrival. Both supplied alternatives fit a narrower funded all-live tree reading but fail on equal marked state data at two versus infinitely many parent steps. The full named not-all-equal relation gives each rule’s witnessed partition in the prior reconstruction class, conditional on the supplied rule. This gives a criterion for a law, and leaves its logical derivation open. [Comparison of rules](../research/STATE-DISTANCE-AND-REACHED-GROWTH-20261120-001A/rival_joins.md).
@@ -11181,3 +11184,25 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Require the same rival to save both meetings on every link. Try prices for all routes back to the fourteen. Remove the supplied family boundary and test what an observer can learn from one realized sum.
 - **History.**
   - 2026-12-15 · [Changing kinds](../research/CHANGE-THE-LOSS-20261215-001/decision.md). A positive survival probability at the fourteen would require, and follow from, a successful finite mean test there. Direct repetitions alone cannot suffice. The anonymous forecast can remember increasingly many choices from free growth.
+
+### A640 · Two tests for choosing a rule before drawing
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Separately value (i) recovering one missing letter at as many equally counted settings of the rest as possible, with some choice left, and (ii) the least rule that lets two separated parts each acquire arbitrarily many mutually eligible names along one order. For (ii) use a single binary start, repeated identical tables, interchangeable places, common letter reversal, two inputs spent and hidden, all other places fresh, positive growth and acceptance exactly on K1–K3. A separated part is a factor of the missing words. No weighting of meetings enters.
+- **Why.** The independent foundations comparison asked how inference could coexist with choice, and whether one law could provide widening opportunities twice. Neither aim prescribes any particular forbidden word. The local two-issue test on an actually released pair came from the comparison.
+- **Rests on it.** The recovery optimum and arity minimum of [the law comparison](../research/WHY-EIGHT-20261215-001/arity/proof.md) are conditional on their respective aims. No unconditional prediction of an arity follows.
+- **Challenge.** Concentrate weight on one setting, drop the growth aim, vary the number shared, distinguish roles or require every order. A change in the winner limits the selection claim. These test choices are expected to be replaceable. The existential minimum would fall to a smaller example satisfying all the same premises.
+- **History.**
+  - 2026-12-15 · [Design](../research/WHY-EIGHT-20261215-001/preregistration.md). Concentrated weighting changes the recovery winner. Pure parity keeps every pair. With different roles six succeeds. The shorter test on a released pair separates the rivals through eight. The nine-name prediction was held out.
+
+### A641 · Compare memory by separating two living siblings
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** For the [replacement comparison](../research/WHY-EIGHT-20261215-001/design.md) keep eight at the start, two payments, six issued together, uniform first name then uniform partner, all competitors, anonymous openings and 18(8+4m) later births. Disclose every opening part size and condition on replacement. Use deterministic gaps with m/(n+2)³ tending to infinity. The alternative separates exactly two surviving members of a hit group from the same issue. The simpler control keeps only the partition.
+- **Why.** A last pair can still act together. Keeping that much living group structure tests whether the observed lower bound needs any Boolean rule. Matching the price of each opportunity given the parts leaves their realized distributions free to differ.
+- **Rests on it.** [The sibling bound](../research/WHY-EIGHT-20261215-001/asymptotic/proof.md) concerns this rule and observation. Full precision leading sizes occur only as extra information conditioned upon. The two-payment finite check cannot give the asymptotic result.
+- **Challenge.** Remove current groups, keep only one-step size consequences at the opening, change the release threshold or shorten the gap. Look for zero information or a smaller order. The sibling rule is a replaceable comparison. A different release threshold or shorter interval need not retain the exponent.
+- **History.**
+  - 2026-12-15 · [Comparison](../research/WHY-EIGHT-20261215-001/comparison.md). Partition-only controls give zero even with splitting. The sibling process matches the power lower bound with a different one-step law. The coarsening merges the two logical openings at rank two.

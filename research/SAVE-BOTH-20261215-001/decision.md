@@ -30,3 +30,36 @@ In the [ordinary comparison](ages/information.md) the entire anonymous future su
 **Scaffolds:** Uniform eligible name then uniform legal partner. We supply the watches, protective payments and paired preparations. The large-part odds use unrestricted growth.
 
 **Basket:** FIX-PATTERNS-20261210-001#1, ORDER-FREE-20261210-001#2 and FAMILY-SHAPE-20261210-001#1 informed the comparisons of alternatives, order and family size.
+
+## Final report as sent
+
+2026-12-15 10:27 PST
+
+**Growth can renew a loss after spending all six names it issued.** I found a repeat from one start where every usable change that saves one watched meeting also saves the next, and conversely. We still prescribe the payments in that repeat.
+
+| Scope | Verdict | Why |
+| --- | --- | --- |
+| This round · [successive losses](https://github.com/jscul/knotlab/blob/main/research/SAVE-BOTH-20261215-001/watch/proof.md) | **Status:** Proved and replayed | In each of [two successive tests](https://github.com/jscul/knotlab/blob/main/research/SAVE-BOTH-20261215-001/finite/check.md), 292 alternatives saved both meetings, 203 saved neither and 365 took a required input |
+| Local · [free growth](https://github.com/jscul/knotlab/blob/main/research/SAVE-BOTH-20261215-001/delays/limit.md) | Limiting chances proved | At a loss sampled in a large part, about 8.29% have a successor after all six pay. Each further link multiplies the limiting chance by about 7.77% |
+| Broader · [one fixed loss](https://github.com/jscul/knotlab/blob/main/research/SAVE-BOTH-20261215-001/delays/lower.md) | Open | [Branching](https://github.com/jscul/knotlab/blob/main/research/SAVE-BOTH-20261215-001/delays/tail.md) costs order \(1/x\) above size \(x\), even for any fixed number of separate direct effects. Small parts can still matter |
+| Goals · [how much survives](https://github.com/jscul/knotlab/blob/main/research/SAVE-BOTH-20261215-001/ages/guards.md) | A growing count | At matched part sizes, remaining restrictions reveal how many earlier choices mattered. [Paying those restrictions](https://github.com/jscul/knotlab/blob/main/research/SAVE-BOTH-20261215-001/controls/guard.md) erased the count in the matched test |
+
+**Next step:** Continue — selected: #1
+
+| # | Direction | Payoff | Concreteness | First step → stop when | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | How many independent returns to the same loss can its two parts supply? | 3/3 — Barrier | 3/3 — Ready | Price entry through the released pair → bound all waits or find what escapes | Selected |
+| 2 | Can the count move to fresh names? | 3/3 — Barrier | 3/3 — Ready | Use a remaining restriction before clearing it → distinguish matched fresh futures or prove erasure | Alongside |
+| 3 | What remains possible through the other sixteen? | 3/3 — Barrier | 2/3 — Testable | Follow changes on the larger part → find renewed effects or prove which routes lose them | Alongside |
+
+**GO.** I’m pricing both routes from one fixed fourteen-name loss and testing whether fresh names can take over the count. The percentages use late draws first, then increasingly large parts. They leave survival from one fixed loss open.
+
+**Corrections:** None to earlier results. An unrelated workspace policy check still fails and passes against committed files.
+
+**Goals:** G5, G6, G17 and G18 advanced.
+
+**Assumptions:** [A636](https://github.com/jscul/knotlab/blob/main/docs/ASSUMPTIONS.md#a636--which-meetings-have-to-agree-after-a-change) records which meetings and alternatives to compare.
+
+**Scaffolds:** Uniform eligible name then uniform legal partner. We supply the watches, protective payments and paired preparations. The large-part odds use unrestricted growth.
+
+**Basket:** Prior tests of order and family size informed these comparisons.

@@ -665,6 +665,7 @@ evidence: results and their status come from the records each entry links.
 | [A607](#a607--keepers-of-a-lost-meeting-in-a-free-history) | Keepers of a lost meeting in a free history | scaffold | Assumed |
 | [A608](#a608--changing-a-cause-after-its-outputs-are-spent) | Changing a cause after its outputs are spent | scaffold | Assumed |
 | [A609](#a609--following-the-last-use-of-a-six) | Following the last use of a six | scaffold | Assumed |
+| [A610](#a610--first-separate-opportunities-and-the-following-retirement) | First separate opportunities and the following retirement | scaffold | Assumed |
 
 ## Entries
 
@@ -10791,4 +10792,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The loss of local predictive memory and the recurrence of many distinguishable roles use this observation. The trial histories, thresholds on service counts, and the comparison restricted to new starts from old survivors are separate choices. The four-single obstruction itself holds path by path for any legal continuation. Marking the newest issue is information given to the test, never to the drawing.
 - **Challenge.** Follow all other actual descendants after a division. Compare a different use, elapsed waiting times, the whole growing system, or a score on a successor that does not consult the previous mark. Change the weighting or the rival test. Check whether already prepared younger names allow indefinite influence across the other parts.
 - **History.**
+  - 2026-12-14 · [What can get past the last use](../research/AFTER-RESET-20261214-001/decision.md). With the old mark removed from the score, the new part alone still gives different probabilities for every fixed finite number of previous roles. One free succession revisits them all almost surely. A succession of fourth single uses dies out under the rival test. One previous internal double can allow several successors.
   - 2026-12-14 · [What the last use can carry](../research/CROSSED-RETURN-20261214-001/decision.md). The line forgets its initial local role and repeatedly blocks every earlier single change. The very same line also regains arbitrarily many distinguishable roles. Neither result settles survival via a different descendant.
+
+### A610 · First separate opportunities and the following retirement
+
+**Assumed** · 2026-12-14 · scaffold
+
+- **Statement.** Keep A608 and A609. Draw an eligible first name uniformly and then a uniform legal partner. At a fourth single use watch the final two names lose an outside meeting. Separately, from the specified younger six, count the first disjoint whole issues of six released independently even on the actual history with some odd reading after a legal change. Admit the two surviving earlier changes with no separation and one specified later change. For prediction follow the payment of the last name of the old six and score only the new marked part, or just its unmarked relation.
+- **Why.** One change can affect several parts. A common first count allows all delays and avoids counting a single return more than once. Ignoring the old mark in the later score asks whether a difference is still readable after use.
+- **Rests on it.** The mean below one applies to the three comparisons at the chosen start. The fourth-use theorem needs the tested pair to contain a separated survivor. Distinguishable probabilities need the given observation. The supplied orders prepare examples and never set a preference in the drawing.
+- **Challenge.** Allow a new cause before any return, or all changes at the later loss. Compare the whole law of the later part and the odds of the mark within a fixed part. Measure information in bits independently of how many answers can be distinguished.
+- **History.**
+  - 2026-12-14 · [What can get past the last use](../research/AFTER-RESET-20261214-001/decision.md). Fourth single uses alone cannot continue indefinitely. A child with one internal double can evade the one-child restriction. A free succession of retirements repeatedly gives many distinguishable predictions.

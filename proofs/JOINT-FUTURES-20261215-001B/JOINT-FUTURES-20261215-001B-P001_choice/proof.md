@@ -1,0 +1,9 @@
+# A named change between copying and clearing first works at seven
+
+**Standard statement.** In the odd-or-constant eight-name law start from a single intact issue and use internal descendants only. Require complete turnover, the same output parents, common legality at both entrances, identical names at every payment except one changed partner before the last, and a positive last response exactly when the earlier response and the copying choice are both positive. Seven payments are necessary and sufficient, not counting a subsequent four-payment use.
+
+**Nearest known result.** The [four-payment bound](../../../research/FAMILY-RESTRICTION-20261215-001/output.md) left open all greater lengths. A [different operation](../../../research/ANCESTRAL-USE-20261215-001/operation.md) allows a positive response regardless of the entrance on one branch. These two operations together provide examples of each individual internal map allowed by the [transmission theorem](../../../research/JOINT-FUTURES-20261215-001/transmission.md). No infinite implementation follows.
+
+**Argument.** [Direct calculation](../../../research/JOINT-FUTURES-20261215-001/seven.md) for all 96 changes of the proposed control and for the successful example. [Exhaustion through seven and actual subsequent payment](../../../research/JOINT-FUTURES-20261215-001/choice.md). Through five, there are too few fresh payers to prevent mixing of the surviving names of every intermediate issue. Six requires a finite check. Seven admits 120 matched pairs of origin sequences. The chosen partner need not reflect the old answer. The negative response of the latest six can coexist with a copy elsewhere in the family.
+
+**Validation.** [Independent elimination and prices](../../../research/JOINT-FUTURES-20261215-001/replay/README.md) · [Referee](../../../research/JOINT-FUTURES-20261215-001/review/output.md). The bound is for this matching requirement alone.

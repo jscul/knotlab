@@ -1,0 +1,88 @@
+{
+ "unbal": {
+  "weight4": {
+   "h": 4,
+   "prices": [
+    "1/28",
+    "1/25",
+    "1/18"
+   ],
+   "product": "1/12600"
+  },
+  "lower": {
+   "h": 2,
+   "prices": [
+    "1/28",
+    "1/45",
+    "0",
+    "refused at this step"
+   ]
+  }
+ },
+ "arith": {
+  "N0": 120,
+  "h": 30,
+  "exterior": 114,
+  "local": 94,
+  "N0_gt_b": true,
+  "stay_inside_forever_lower_bound": 6.613771579678504e-05,
+  "first_factors": [
+   120,
+   126,
+   140,
+   170,
+   232,
+   358
+  ],
+  "N_over_2_minus_h": 30,
+  "population_example": {
+   "one_issue_of_six": 8,
+   "two_issues_of_four": 8,
+   "h": [
+    2,
+    3
+   ]
+  }
+ },
+ "isolated": {
+  "first": {
+   "missing": 16,
+   "K1": true,
+   "K3": true,
+   "K2_full_one_letter_erasures": true,
+   "h": 1,
+   "eligible": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "offers": 6
+  },
+  "second": {
+   "missing": 32,
+   "K1": true,
+   "K3": true,
+   "K2_full_one_letter_erasures": true,
+   "h": 1,
+   "eligible": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "offers": 6
+  },
+  "same_minimum_words": true,
+  "minimum_words": 4,
+  "same_offers_and_prices": true
+ },
+ "nested": {
+  "contained": true,
+  "records": 10,
+  "records_refused_by_looser": 0,
+  "h_strict": 4,
+  "h_loose": 2,
+  "note": "class-symmetric records of the stricter seed; containment checked at each"
+ }
+}

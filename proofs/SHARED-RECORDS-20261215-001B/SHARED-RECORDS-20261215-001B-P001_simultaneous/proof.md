@@ -1,0 +1,9 @@
+# Many associations at once and their actual payments
+
+**Standard statement.** Under the unchanged draw from one original eight, compare peak numbers of simultaneous associations with how many wait at deterministic ranks and whether the same part uses two of them together repeatedly.
+
+**Nearest known result.** The [earlier recurrence](../../../research/HIDDEN-PARITY-20261215-001/recurrence.md) concerned one double at a time and supplied the summability of two untracked payers in the continuing part. The [late history](../../../research/ESCAPING-CAUSES-20261214-001/late/proof.md) describes possible releases. The new comparison needs many pending associations and a single freely occurring record which uses them separately.
+
+**Proof.** [Free occurrence with full competition](../../../research/SHARED-RECORDS-20261215-001/simultaneous.md). Almost surely in one continuing part, for every fixed k, infinitely often one record rules out all nontrivial combinations of k matched swaps. Use batches of already living sixes. On a short interval of growth, the chance of losing half of any one batch is exponentially small in its size. Each required kind of draw has conditional price at least a constant divided by global rank while the supply holds. Bounds including failed launches and all competitors give recurrence without any payer appointments.
+
+**Validation.** [Independent review](../../../research/SHARED-RECORDS-20261215-001/review/output.md). A predictor who knows in advance which old groups passed the ordered event also knows the assignment. The comparison withholds this. Pending counts at a fixed rank have bounded mean for a fixed stopped launch. A direct payment between two such untracked older groups in one continuing part occurs only finitely often almost surely. The recurring trials therefore do not prove repeated joint use or transmission of an earlier answer.

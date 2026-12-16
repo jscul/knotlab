@@ -728,6 +728,8 @@ evidence: results and their status come from the records each entry links.
 | [A670](#a670--test-one-continuing-line-by-the-first-use-of-each-issue) | Test one continuing line by the first use of each issue | scaffold | Assumed |
 | [A671](#a671--compare-whole-missing-classes-and-keep-every-later-birth-recognizable) | Compare whole missing classes and keep every later birth recognizable | scaffold | Assumed |
 | [A672](#a672--follow-the-two-groups-from-an-actual-double) | Follow the two groups from an actual double | scaffold | Assumed |
+| [A673](#a673--compare-possible-prefixes-with-probability-on-a-whole-record) | Compare possible prefixes with probability on a whole record | scaffold | Assumed |
+| [A674](#a674--vary-the-matching-of-several-earlier-doubles-at-a-common-present-cut) | Vary the matching of several earlier doubles at a common present cut | scaffold | Assumed |
 
 ## Entries
 
@@ -11607,6 +11609,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Detection against all hidden groupings](../research/LOST-ORIGINS-20261215-001/pool.md). The isolated inputs and the preparation are supplied. Neither the law nor a payer is given the observer’s record.
 - **Challenge.** Count only reset-old payers at each draw, discard the oldest birth marks repeatedly, or change the preparation to allow interleaving.
 - **History.**
+  - 2026-12-16 · [Loss of initial marks](../research/SHARED-RECORDS-20261215-001/controls.md) can make mutually singular laws identical. A single consistent matching suffices for the two decision tests.
   - 2026-12-15 · [An observation on twenty pooled names](../research/HIDDEN-PARITY-20261215-001/prices.md) can exclude all placements at a different specified reset. It need never occur.
   - 2026-12-15 · [Some finite counts](../research/LOST-ORIGINS-20261215-001/prices.md) certify the odd input. A whole infinite count record still has positive probability on both sides.
 
@@ -11631,6 +11634,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Hidden parity](../research/HIDDEN-PARITY-20261215-001/hidden.md). The coupling proves a claim about the two laws. It does not presume independent draws would agree by chance.
 - **Challenge.** Use two initial names, remove the two constants, pool old origins again, or change the starting relations and the prior.
 - **History.**
+  - 2026-12-16 · [A finite criterion](../research/SHARED-RECORDS-20261215-001/overlap.md) works for arbitrary binary inputs with the projection condition. It separates possible prefixes from overlap of the whole probability laws.
   - 2026-12-15 · A two-place tie reverses the conclusion after its only possible payment. The [finite test](../research/HIDDEN-PARITY-20261215-001/prices.md) on twenty names survives one pooling.
 
 ### A672 · Follow the two groups from an actual double
@@ -11642,4 +11646,27 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [The two responses](../research/HIDDEN-PARITY-20261215-001/orders.md) and [their recurrence](../research/HIDDEN-PARITY-20261215-001/recurrence.md). The finite controls compare chosen histories in both orders under the same weighting.
 - **Challenge.** Keep just surviving counts and double flags, or give ordinary sibling growth the old-to-new association and compare again.
 - **History.**
+  - 2026-12-16 · [Several associations](../research/SHARED-RECORDS-20261215-001/matching.md) can be present at equal current menus and used in separate matched trials on one record.
   - 2026-12-15 · [Reversing the order](../research/HIDDEN-PARITY-20261215-001/comparison.md) changes a later offer at identical survivor counts. Both first substitutes failed. The separately declared repair tests the association.
+
+### A673 · Compare possible prefixes with probability on a whole record
+
+**Assumed** · 2026-12-16 · scaffold
+
+- **Statement.** Supply two binary missing relations on the same finite roster. Observe the payer origins at each step and any stop, using distinct initial names in one test and one initial source in another. Use only a fixed matching for the whole record.
+- **Why.** A rival may permit every observation made at every finite stage, yet give probability zero to a property of the infinite record. The two tests distinguish those claims.
+- **Rests on it.** [The criteria](../research/SHARED-RECORDS-20261215-001/overlap.md) assume the original additions, one-letter projection condition and prescribed uniform draw. Neither the table of all available choices nor future probabilities are in the observation.
+- **Challenge.** Keep only a later tally, erase origin information repeatedly, change the draw, or restrict both openings to entire relations reached from one eight.
+- **History.**
+  - 2026-12-16 · [Three pairs](../research/SHARED-RECORDS-20261215-001/controls.md) separate the two claims in both directions. Pooling the initial names removes that distinction.
+
+### A674 · Vary the matching of several earlier doubles at a common present cut
+
+**Assumed** · 2026-12-16 · scaffold
+
+- **Statement.** The comparison supplies current living groups indexed by birth, their sizes, ages, first double flags and present offers. It withholds the assignment of each selected double to its issue. Compare future payer origins and the same named alternatives consistently across histories.
+- **Why.** This asks which earlier relationships are still needed to predict future uses at equal present prices. No roles or marks are given to the growth law.
+- **Rests on it.** [Matching and prediction](../research/SHARED-RECORDS-20261215-001/matching.md) and [actual use](../research/SHARED-RECORDS-20261215-001/simultaneous.md). A counting argument for a predictor with this access is not a count of unnamed structures.
+- **Challenge.** Erase all old birth ranks, reveal the original assignments, spend one member of each output or ask whether one joint payment can recur in the same part.
+- **History.**
+  - 2026-12-16 · [Four doubles](../research/SHARED-RECORDS-20261215-001/prices.md) give 24 distinct sets of predictions. Discharging the four associations leaves the same full relation.

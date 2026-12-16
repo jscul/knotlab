@@ -1,0 +1,958 @@
+{
+ "(4, 1)": {
+  "before": {
+   "h": 1,
+   "minimum": 4,
+   "offers": 6,
+   "pairs": 6,
+   "size": 4,
+   "total": 8
+  },
+  "canonical": {
+   "binding": true,
+   "coexistence": true,
+   "invisible_in_parts": true,
+   "is_knot": true,
+   "variables": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  "changes": {
+   "4": {
+    "first": {
+     "h": 2,
+     "minimum": 14,
+     "offers": 15,
+     "pairs": 15,
+     "size": 6,
+     "test": {
+      "cover": 7,
+      "live": 252,
+      "lock_tables": 579,
+      "partitions": 203,
+      "unique": 40
+     },
+     "total": 28
+    },
+    "second": [
+     {
+      "h": 3,
+      "minimum": 96,
+      "offers": 45,
+      "pairs": 45,
+      "size": 10,
+      "total": 432
+     },
+     {
+      "h": 3,
+      "minimum": 81,
+      "offers": 45,
+      "pairs": 45,
+      "size": 10,
+      "total": 372
+     },
+     {
+      "h": 3,
+      "minimum": 84,
+      "offers": 45,
+      "pairs": 45,
+      "size": 10,
+      "total": 368
+     }
+    ]
+   },
+   "6": {
+    "first": {
+     "h": 2,
+     "minimum": 27,
+     "offers": 28,
+     "pairs": 28,
+     "size": 8,
+     "test": {
+      "cover": 31,
+      "live": 10607,
+      "lock_tables": 16139,
+      "partitions": 4140,
+      "unique": 1051
+     },
+     "total": 124
+    },
+    "second": [
+     {
+      "h": 3,
+      "minimum": 96,
+      "offers": 45,
+      "pairs": 45,
+      "size": 10,
+      "total": 432
+     },
+     {
+      "h": 3,
+      "minimum": 90,
+      "offers": 45,
+      "pairs": 45,
+      "size": 10,
+      "total": 420
+     },
+     {
+      "h": 3,
+      "minimum": 92,
+      "offers": 45,
+      "pairs": 45,
+      "size": 10,
+      "total": 416
+     }
+    ]
+   }
+  },
+  "test": {
+   "cover": 1,
+   "live": 27,
+   "lock_tables": 31,
+   "partitions": 15,
+   "unique": 7
+  }
+ },
+ "(4, 2)": {
+  "before": {
+   "h": 2,
+   "minimum": 6,
+   "offers": 6,
+   "pairs": 6,
+   "size": 4,
+   "total": 6
+  },
+  "canonical": {
+   "binding": true,
+   "coexistence": true,
+   "invisible_in_parts": true,
+   "is_knot": true,
+   "variables": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  "changes": {
+   "4": {
+    "first": {
+     "h": 3,
+     "minimum": 12,
+     "offers": 7,
+     "pairs": 15,
+     "size": 6,
+     "test": {
+      "cover": 3,
+      "live": 20,
+      "lock_tables": 579,
+      "partitions": 203,
+      "unique": 3
+     },
+     "total": 12
+    },
+    "second": [
+     {
+      "h": 4,
+      "minimum": 90,
+      "offers": 21,
+      "pairs": 45,
+      "size": 10,
+      "total": 180
+     },
+     "refusal",
+     {
+      "h": 4,
+      "minimum": 60,
+      "offers": 17,
+      "pairs": 45,
+      "size": 10,
+      "total": 120
+     }
+    ]
+   },
+   "6": {
+    "first": {
+     "h": 3,
+     "minimum": 30,
+     "offers": 16,
+     "pairs": 28,
+     "size": 8,
+     "test": {
+      "cover": 15,
+      "live": 672,
+      "lock_tables": 16139,
+      "partitions": 4140,
+      "unique": 60
+     },
+     "total": 60
+    },
+    "second": [
+     {
+      "h": 4,
+      "minimum": 90,
+      "offers": 21,
+      "pairs": 45,
+      "size": 10,
+      "total": 180
+     },
+     "refusal",
+     {
+      "h": 4,
+      "minimum": 96,
+      "offers": 29,
+      "pairs": 45,
+      "size": 10,
+      "total": 192
+     }
+    ]
+   }
+  },
+  "test": {
+   "cover": 3,
+   "live": 10,
+   "lock_tables": 31,
+   "partitions": 15,
+   "unique": 3
+  }
+ },
+ "(6, 1)": {
+  "before": {
+   "h": 1,
+   "minimum": 6,
+   "offers": 15,
+   "pairs": 15,
+   "size": 6,
+   "total": 32
+  },
+  "canonical": {
+   "binding": true,
+   "coexistence": true,
+   "invisible_in_parts": true,
+   "is_knot": true,
+   "variables": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ]
+  },
+  "changes": {
+   "4": {
+    "first": {
+     "h": 2,
+     "minimum": 22,
+     "offers": 28,
+     "pairs": 28,
+     "size": 8,
+     "test": {
+      "cover": 7,
+      "live": 5549,
+      "lock_tables": 16139,
+      "partitions": 4140,
+      "unique": 451
+     },
+     "total": 112
+    },
+    "second": [
+     {
+      "h": 3,
+      "minimum": 144,
+      "offers": 66,
+      "pairs": 66,
+      "size": 12,
+      "total": 1736
+     },
+     {
+      "h": 3,
+      "minimum": 117,
+      "offers": 66,
+      "pairs": 66,
+      "size": 12,
+      "total": 1488
+     },
+     {
+      "h": 3,
+      "minimum": 138,
+      "offers": 66,
+      "pairs": 66,
+      "size": 12,
+      "total": 1472
+     }
+    ]
+   },
+   "6": {
+    "first": {
+     "h": 2,
+     "minimum": 39,
+     "offers": 45,
+     "pairs": 45,
+     "size": 10,
+     "total": 496
+    },
+    "second": [
+     {
+      "h": 3,
+      "minimum": 144,
+      "offers": 66,
+      "pairs": 66,
+      "size": 12,
+      "total": 1736
+     },
+     {
+      "h": 3,
+      "minimum": 130,
+      "offers": 66,
+      "pairs": 66,
+      "size": 12,
+      "total": 1680
+     },
+     {
+      "h": 3,
+      "minimum": 136,
+      "offers": 66,
+      "pairs": 66,
+      "size": 12,
+      "total": 1664
+     }
+    ]
+   }
+  },
+  "test": {
+   "cover": 1,
+   "live": 548,
+   "lock_tables": 579,
+   "partitions": 203,
+   "unique": 76
+  }
+ },
+ "(6, 2)": {
+  "before": {
+   "h": 2,
+   "minimum": 15,
+   "offers": 15,
+   "pairs": 15,
+   "size": 6,
+   "total": 30
+  },
+  "canonical": {
+   "binding": true,
+   "coexistence": true,
+   "invisible_in_parts": true,
+   "is_knot": true,
+   "variables": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ]
+  },
+  "changes": {
+   "4": {
+    "first": {
+     "h": 3,
+     "minimum": 48,
+     "offers": 28,
+     "pairs": 28,
+     "size": 8,
+     "test": {
+      "cover": 42,
+      "live": 2344,
+      "lock_tables": 16139,
+      "partitions": 4140,
+      "unique": 222
+     },
+     "total": 96
+    },
+    "second": [
+     {
+      "h": 4,
+      "minimum": 282,
+      "offers": 66,
+      "pairs": 66,
+      "size": 12,
+      "total": 1224
+     },
+     {
+      "h": 4,
+      "minimum": 243,
+      "offers": 66,
+      "pairs": 66,
+      "size": 12,
+      "total": 1116
+     },
+     {
+      "h": 4,
+      "minimum": 282,
+      "offers": 66,
+      "pairs": 66,
+      "size": 12,
+      "total": 1224
+     }
+    ]
+   },
+   "6": {
+    "first": {
+     "h": 3,
+     "minimum": 96,
+     "offers": 45,
+     "pairs": 45,
+     "size": 10,
+     "total": 432
+    },
+    "second": [
+     {
+      "h": 4,
+      "minimum": 282,
+      "offers": 66,
+      "pairs": 66,
+      "size": 12,
+      "total": 1224
+     },
+     {
+      "h": 4,
+      "minimum": 270,
+      "offers": 66,
+      "pairs": 66,
+      "size": 12,
+      "total": 1260
+     },
+     {
+      "h": 4,
+      "minimum": 324,
+      "offers": 66,
+      "pairs": 66,
+      "size": 12,
+      "total": 1440
+     }
+    ]
+   }
+  },
+  "test": {
+   "cover": 15,
+   "live": 336,
+   "lock_tables": 579,
+   "partitions": 203,
+   "unique": 60
+  }
+ },
+ "(6, 3)": {
+  "before": {
+   "h": 3,
+   "minimum": 20,
+   "offers": 15,
+   "pairs": 15,
+   "size": 6,
+   "total": 20
+  },
+  "canonical": {
+   "binding": true,
+   "coexistence": true,
+   "invisible_in_parts": true,
+   "is_knot": true,
+   "variables": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ]
+  },
+  "changes": {
+   "4": {
+    "first": {
+     "h": 4,
+     "minimum": 36,
+     "offers": 12,
+     "pairs": 28,
+     "size": 8,
+     "test": {
+      "cover": 9,
+      "live": 100,
+      "lock_tables": 16139,
+      "partitions": 4140,
+      "unique": 9
+     },
+     "total": 36
+    },
+    "second": [
+     {
+      "h": 5,
+      "minimum": 180,
+      "offers": 22,
+      "pairs": 66,
+      "size": 12,
+      "total": 360
+     },
+     "refusal",
+     {
+      "h": 5,
+      "minimum": 180,
+      "offers": 22,
+      "pairs": 66,
+      "size": 12,
+      "total": 360
+     }
+    ]
+   },
+   "6": {
+    "first": {
+     "h": 4,
+     "minimum": 90,
+     "offers": 21,
+     "pairs": 45,
+     "size": 10,
+     "total": 180
+    },
+    "second": [
+     {
+      "h": 5,
+      "minimum": 180,
+      "offers": 22,
+      "pairs": 66,
+      "size": 12,
+      "total": 360
+     },
+     "refusal",
+     {
+      "h": 5,
+      "minimum": 288,
+      "offers": 34,
+      "pairs": 66,
+      "size": 12,
+      "total": 576
+     }
+    ]
+   }
+  },
+  "test": {
+   "cover": 15,
+   "live": 76,
+   "lock_tables": 579,
+   "partitions": 203,
+   "unique": 15
+  }
+ },
+ "(8, 1)": {
+  "before": {
+   "h": 1,
+   "minimum": 8,
+   "offers": 28,
+   "pairs": 28,
+   "size": 8,
+   "total": 128
+  },
+  "canonical": {
+   "binding": true,
+   "coexistence": true,
+   "invisible_in_parts": true,
+   "is_knot": true,
+   "variables": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ]
+  },
+  "changes": {
+   "4": {
+    "first": {
+     "h": 2,
+     "minimum": 30,
+     "offers": 45,
+     "pairs": 45,
+     "size": 10,
+     "total": 448
+    },
+    "second": [
+     {
+      "h": 3,
+      "minimum": 192,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 6944
+     },
+     {
+      "h": 3,
+      "minimum": 153,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 5952
+     },
+     {
+      "h": 3,
+      "minimum": 192,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 5888
+     }
+    ]
+   },
+   "6": {
+    "first": {
+     "h": 2,
+     "minimum": 51,
+     "offers": 66,
+     "pairs": 66,
+     "size": 12,
+     "total": 1984
+    },
+    "second": [
+     {
+      "h": 3,
+      "minimum": 192,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 6944
+     },
+     {
+      "h": 3,
+      "minimum": 170,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 6720
+     },
+     {
+      "h": 3,
+      "minimum": 180,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 6656
+     }
+    ]
+   }
+  },
+  "test": {
+   "cover": 1,
+   "live": 15760,
+   "lock_tables": 16139,
+   "partitions": 4140,
+   "unique": 1177
+  }
+ },
+ "(8, 2)": {
+  "before": {
+   "h": 2,
+   "minimum": 28,
+   "offers": 28,
+   "pairs": 28,
+   "size": 8,
+   "total": 126
+  },
+  "canonical": {
+   "binding": true,
+   "coexistence": true,
+   "invisible_in_parts": true,
+   "is_knot": true,
+   "variables": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ]
+  },
+  "changes": {
+   "4": {
+    "first": {
+     "h": 3,
+     "minimum": 96,
+     "offers": 45,
+     "pairs": 45,
+     "size": 10,
+     "total": 432
+    },
+    "second": [
+     {
+      "h": 4,
+      "minimum": 618,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 6432
+     },
+     {
+      "h": 4,
+      "minimum": 495,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 5580
+     },
+     {
+      "h": 4,
+      "minimum": 585,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 5640
+     }
+    ]
+   },
+   "6": {
+    "first": {
+     "h": 3,
+     "minimum": 180,
+     "offers": 66,
+     "pairs": 66,
+     "size": 12,
+     "total": 1920
+    },
+    "second": [
+     {
+      "h": 4,
+      "minimum": 618,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 6432
+     },
+     {
+      "h": 4,
+      "minimum": 550,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 6300
+     },
+     {
+      "h": 4,
+      "minimum": 618,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 6432
+     }
+    ]
+   }
+  },
+  "test": {
+   "cover": 63,
+   "live": 12083,
+   "lock_tables": 16139,
+   "partitions": 4140,
+   "unique": 1323
+  }
+ },
+ "(8, 3)": {
+  "before": {
+   "h": 3,
+   "minimum": 56,
+   "offers": 28,
+   "pairs": 28,
+   "size": 8,
+   "total": 112
+  },
+  "canonical": {
+   "binding": true,
+   "coexistence": true,
+   "invisible_in_parts": true,
+   "is_knot": true,
+   "variables": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ]
+  },
+  "changes": {
+   "4": {
+    "first": {
+     "h": 4,
+     "minimum": 170,
+     "offers": 45,
+     "pairs": 45,
+     "size": 10,
+     "total": 340
+    },
+    "second": [
+     {
+      "h": 5,
+      "minimum": 936,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 4032
+     },
+     {
+      "h": 5,
+      "minimum": 810,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 3720
+     },
+     {
+      "h": 5,
+      "minimum": 990,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 4280
+     }
+    ]
+   },
+   "6": {
+    "first": {
+     "h": 4,
+     "minimum": 345,
+     "offers": 66,
+     "pairs": 66,
+     "size": 12,
+     "total": 1540
+    },
+    "second": [
+     {
+      "h": 5,
+      "minimum": 936,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 4032
+     },
+     {
+      "h": 5,
+      "minimum": 900,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 4200
+     },
+     {
+      "h": 5,
+      "minimum": 1160,
+      "offers": 91,
+      "pairs": 91,
+      "size": 14,
+      "total": 5120
+     }
+    ]
+   }
+  },
+  "test": {
+   "cover": 210,
+   "live": 5048,
+   "lock_tables": 16139,
+   "partitions": 4140,
+   "unique": 630
+  }
+ },
+ "(8, 4)": {
+  "before": {
+   "h": 4,
+   "minimum": 70,
+   "offers": 28,
+   "pairs": 28,
+   "size": 8,
+   "total": 70
+  },
+  "canonical": {
+   "binding": true,
+   "coexistence": true,
+   "invisible_in_parts": true,
+   "is_knot": true,
+   "variables": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ]
+  },
+  "changes": {
+   "4": {
+    "first": {
+     "h": 5,
+     "minimum": 120,
+     "offers": 21,
+     "pairs": 45,
+     "size": 10,
+     "total": 120
+    },
+    "second": [
+     {
+      "h": 6,
+      "minimum": 540,
+      "offers": 27,
+      "pairs": 91,
+      "size": 14,
+      "total": 1080
+     },
+     "refusal",
+     {
+      "h": 6,
+      "minimum": 600,
+      "offers": 31,
+      "pairs": 91,
+      "size": 14,
+      "total": 1200
+     }
+    ]
+   },
+   "6": {
+    "first": {
+     "h": 5,
+     "minimum": 300,
+     "offers": 30,
+     "pairs": 66,
+     "size": 12,
+     "total": 600
+    },
+    "second": [
+     {
+      "h": 6,
+      "minimum": 540,
+      "offers": 27,
+      "pairs": 91,
+      "size": 14,
+      "total": 1080
+     },
+     "refusal",
+     {
+      "h": 6,
+      "minimum": 960,
+      "offers": 43,
+      "pairs": 91,
+      "size": 14,
+      "total": 1920
+     }
+    ]
+   }
+  },
+  "test": {
+   "cover": 105,
+   "live": 764,
+   "lock_tables": 16139,
+   "partitions": 4140,
+   "unique": 105
+  }
+ }
+}

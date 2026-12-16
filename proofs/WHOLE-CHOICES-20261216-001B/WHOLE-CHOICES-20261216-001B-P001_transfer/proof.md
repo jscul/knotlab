@@ -1,0 +1,9 @@
+# Why the matched three-issue transfer cannot work
+
+**Standard statement.** In original growth from an eight, require the receiving part to consist of exactly one to three whole issues, all untouched. Match each receiving payment and its two earlier birth origins. Can the two full restrictions on that part differ, permitting different future internal payments?
+
+**Nearest known result.** [Classification and paid observation](../../../research/WHOLE-CHOICES-20261216-001/receivers.md) exhibit both joint restrictions on three issues and show that the even-total alternative excludes a receiving pair from one birth. The possibility of varying earlier connections at the same parents still requires a converse.
+
+**Proof.** [Counting shared names at the earlier holder](../../../research/WHOLE-CHOICES-20261216-001/transfer.md). In the one-odd case there are three separate active directions at an older rule. Each takes at least two of its eight places, with an even number in each direction. At least two take exactly two. At most one leads back to the earlier connected history. The first payment in a remaining two-place direction uses two names of that one earlier rule. The block there has only those two holders, so that payment is itself the intact receiver. This forces a same-birth pair. Its presence or absence decides the whole three-issue relation. One and two already have unique restrictions.
+
+**Validation.** [Independent review](../../../research/WHOLE-CHOICES-20261216-001/review/output.md). The obstruction tolerates arbitrary other work, different exterior compensation and variation in the earlier attachments. It does not extend by this argument to a larger released part, other names in the part or receivers that have partly paid. Current menu equality without the parent match is a weaker test.

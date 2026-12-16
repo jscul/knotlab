@@ -1,0 +1,89 @@
+{
+ "alone even": {
+  "direct": false,
+  "prefix_legal": true,
+  "trial_legal": false,
+  "cross": {
+   "legal": true,
+   "D_odd": false,
+   "C_odd": true
+  },
+  "within": {
+   "legal": true,
+   "D_odd": true,
+   "C_odd": true
+  }
+ },
+ "alone odd": {
+  "direct": true,
+  "prefix_legal": true,
+  "trial_legal": true,
+  "cross": {
+   "legal": true,
+   "D_odd": true,
+   "C_odd": true
+  },
+  "within": {
+   "legal": true,
+   "D_odd": true,
+   "C_odd": true
+  }
+ },
+ "tie with a pair": {
+  "direct": true,
+  "prefix_legal": true,
+  "trial_legal": true,
+  "exterior_after": [
+   1
+  ],
+  "exterior_with_odd_before": [
+   1
+  ],
+  "cross": {
+   "legal": true,
+   "D_odd": true,
+   "C_odd": true
+  },
+  "within": {
+   "legal": true,
+   "D_odd": true,
+   "C_odd": true
+  }
+ },
+ "constant exterior": {
+  "direct": true,
+  "prefix_legal": true,
+  "trial_legal": true,
+  "exterior_after": [
+   3
+  ],
+  "exterior_with_odd_before": [
+   3
+  ],
+  "cross": {
+   "legal": true,
+   "D_odd": true,
+   "C_odd": true
+  },
+  "within": {
+   "legal": true,
+   "D_odd": true,
+   "C_odd": true
+  }
+ },
+ "constant exterior, even only": {
+  "direct": false,
+  "prefix_legal": true,
+  "trial_legal": false,
+  "cross": {
+   "legal": true,
+   "D_odd": false,
+   "C_odd": true
+  },
+  "within": {
+   "legal": true,
+   "D_odd": true,
+   "C_odd": true
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+  "attack_plan_frozen_before_results": true,
+  "attacks": [
+    {
+      "category": "scope_and_authority",
+      "claim_at_risk": "The old result could leak into the new level.",
+      "contract_change_required": false,
+      "evidence_paths": [
+        "../contract.json",
+        "../../../../artifacts/SAME-LAW-ODDS-20261215-001B/SAME-LAW-ODDS-20261215-001B-E001_four_meetings/run/promotion.json",
+        "../../../SAME-LAW-ODDS-20261215-001B/SAME-LAW-ODDS-20261215-001B-E001_four_meetings/contract.json",
+        "../../../../research/COUNT-DEPENDENCE-20261215-001/design.md",
+        "../../../../research/SAME-LAW-ODDS-20261215-001/design.md"
+      ],
+      "id": "R0.1",
+      "method": "Record the post-hoc total and selected law explicitly. The new rank is the only test, with four as the final old level. Checked prior acceptance.",
+      "required_action": "",
+      "severity": "high",
+      "status": "pass"
+    },
+    {
+      "category": "information_leakage",
+      "claim_at_risk": "Separate maps or old names could mask a genuine tie.",
+      "contract_change_required": false,
+      "evidence_paths": [
+        "../../../../research/BEYOND-EIGHT-20261215-001/cases/cross_check.py",
+        "../../../../research/SAME-LAW-ODDS-20261215-001/certificate/method.md"
+      ],
+      "id": "R0.2",
+      "method": "The inherited matching method combines all answers, discards origin labels and finds the classes from those answers alone.",
+      "required_action": "",
+      "severity": "high",
+      "status": "pass"
+    },
+    {
+      "category": "split_integrity",
+      "claim_at_risk": "Expansion of a subset of parents could suppress a target.",
+      "contract_change_required": false,
+      "evidence_paths": [
+        "../../../../artifacts/SAME-LAW-ODDS-20261215-001B/SAME-LAW-ODDS-20261215-001B-E001_four_meetings/run/levels.jsonl",
+        "../fifth.py"
+      ],
+      "id": "R0.3",
+      "method": "Regenerate and check all old cells and the total history checksum. No merging without equality of the entire relation.",
+      "required_action": "",
+      "severity": "high",
+      "status": "pass"
+    },
+    {
+      "category": "comparator_fairness",
+      "claim_at_risk": "Forced choices or omitted competitors would contaminate forecasts.",
+      "contract_change_required": false,
+      "evidence_paths": [
+        "../../../SAME-LAW-ODDS-20261215-001B/SAME-LAW-ODDS-20261215-001B-E001_four_meetings/compare.py",
+        "../../../../research/COUNT-DEPENDENCE-20261215-001/design.md",
+        "../../../../research/SAME-LAW-ODDS-20261215-001/design.md",
+        "../../../../research/SAME-LAW-ODDS-20261215-001/pricing/price.py"
+      ],
+      "id": "R0.4",
+      "method": "Compare only eligible targets with the two established symmetric draw prices summed. Preserve all issue origins and stopped records.",
+      "required_action": "",
+      "severity": "high",
+      "status": "pass"
+    },
+    {
+      "category": "artifact_and_checker",
+      "claim_at_risk": "A tie in the sum may be mistaken for the desired failure.",
+      "contract_change_required": false,
+      "evidence_paths": [
+        "../fifth.py",
+        "../../../../research/COUNT-DEPENDENCE-20261215-001/design.md",
+        "../../../../research/SAME-LAW-ODDS-20261215-001/design.md"
+      ],
+      "id": "R0.5",
+      "method": "The protocol includes both components, all indexed answers and controlled replay of any ties before drawing conclusions.",
+      "required_action": "",
+      "severity": "high",
+      "status": "pass"
+    }
+  ],
+  "experiment_id": "COUNT-DEPENDENCE-20261215-001A-E001",
+  "gate": "contract_freeze",
+  "input_digests": [
+    {
+      "path": "../contract.json",
+      "sha256": "11b12bdee3b968ebdd634b59010b776387301b1c9242cae507077719596acba3"
+    },
+    {
+      "path": "../identity.json",
+      "sha256": "ba6630113cc588aaa24cfcde550a657716f0d2e0a9a2ed0102daa431cfca34f6"
+    },
+    {
+      "path": "../../../../artifacts/SAME-LAW-ODDS-20261215-001B/SAME-LAW-ODDS-20261215-001B-E001_four_meetings/run/levels.jsonl",
+      "sha256": "3cb717d9250bd6a931bfbe7d56819d01b39bfaa07c01350ff61d46f4d41bb15f"
+    },
+    {
+      "path": "../../../../artifacts/SAME-LAW-ODDS-20261215-001B/SAME-LAW-ODDS-20261215-001B-E001_four_meetings/run/promotion.json",
+      "sha256": "d5939d43c1ada6d5e226a10e83be0ee4555a446c5fecdd67c8f95a22a3db541e"
+    },
+    {
+      "path": "../../../../artifacts/SAME-LAW-ODDS-20261215-001B/SAME-LAW-ODDS-20261215-001B-E001_four_meetings/run/result.json",
+      "sha256": "776f25c5ac9ea2a953e40bc30639ee1744828f8ccde3cba31339960b72264186"
+    },
+    {
+      "path": "../fifth.py",
+      "sha256": "96f345a752dc8f9c2f2f22c0b2fdc8c6de29fa2f004fcc282979dc9092e1f969"
+    },
+    {
+      "path": "../../../SAME-LAW-ODDS-20261215-001B/SAME-LAW-ODDS-20261215-001B-E001_four_meetings/census.py",
+      "sha256": "12819945849df5e30a1f13bf7a946d18593d9bb463127ebb2d54b09a9874569b"
+    },
+    {
+      "path": "../../../SAME-LAW-ODDS-20261215-001B/SAME-LAW-ODDS-20261215-001B-E001_four_meetings/compare.py",
+      "sha256": "d3905a759c0f5c807ece7c6a307552e453e71f23e01d5fd92802bc9023b7bd2e"
+    },
+    {
+      "path": "../../../SAME-LAW-ODDS-20261215-001B/SAME-LAW-ODDS-20261215-001B-E001_four_meetings/contract.json",
+      "sha256": "0a8919bc8c235fc9fd045f6db5d9ac6240a5677b62a5bd4241ffd68597028c76"
+    },
+    {
+      "path": "../../../../proofs/BEYOND-EIGHT-20261215-001B/BEYOND-EIGHT-20261215-001B-P001_limits/manifest.json",
+      "sha256": "988e09ea9dc5ee3959c7976094492bae3bbad3428d541cccd0e99d5ac2bf4676"
+    },
+    {
+      "path": "../../../../proofs/BEYOND-EIGHT-20261215-001Z/BEYOND-EIGHT-20261215-001Z-P001_conclusions/manifest.json",
+      "sha256": "2841c9ac09ac7e028dbb70d372ab2afd2b33c984e00faa8e5cb82ebb0e30b6ce"
+    },
+    {
+      "path": "../../../../proofs/SAME-LAW-ODDS-20261215-001A/SAME-LAW-ODDS-20261215-001A-P001_anonymous_certificate/manifest.json",
+      "sha256": "5b8ed003fa204796dbcd57e34131f9466eba2e6929702b0a8b465363139dc40e"
+    },
+    {
+      "path": "../../../../proofs/SAME-LAW-ODDS-20261215-001A/SAME-LAW-ODDS-20261215-001A-P001_anonymous_certificate/result.json",
+      "sha256": "498b952c664533714dac10c5bb63a67ac3f90895502c38458cf30ecc78e44e5b"
+    },
+    {
+      "path": "../../../../proofs/SAME-LAW-ODDS-20261215-001Z/SAME-LAW-ODDS-20261215-001Z-P001_conclusions/manifest.json",
+      "sha256": "e8348853f6fea95035cdda2e99dcae7e70a8c80b734c6ed8acb1fe1021ab72ff"
+    },
+    {
+      "path": "../../../../proofs/SAME-LAW-ODDS-20261215-001Z/SAME-LAW-ODDS-20261215-001Z-P001_conclusions/result.json",
+      "sha256": "d63abc4d32a2e70570323058cdeb512860618f1343dc5761efa912ac6b409648"
+    },
+    {
+      "path": "../../../../research/BEYOND-EIGHT-20261215-001/cases/cross.json",
+      "sha256": "7e5354d27e49a996ddd26bbb7b3dfeffe45784559f85bcd39c2410e5efb654e1"
+    },
+    {
+      "path": "../../../../research/BEYOND-EIGHT-20261215-001/cases/cross_check.py",
+      "sha256": "a34752abe0d0680bcbb70b8fe019b08c68f2bdbe920a8ff0710dd79a06df138c"
+    },
+    {
+      "path": "../../../../research/BEYOND-EIGHT-20261215-001/cases/proof.md",
+      "sha256": "3583efe23e8b8d1f1761ae7b7197690bd744a1a7dee3fd5086b7037769a717ee"
+    },
+    {
+      "path": "../../../../research/BEYOND-EIGHT-20261215-001/cases/search.py",
+      "sha256": "badaa08de958c522de3c3c5667e0d4fce559d84252169d1079ed175561a9f9c1"
+    },
+    {
+      "path": "../../../../research/BEYOND-EIGHT-20261215-001/checks/canonical.json",
+      "sha256": "34087bf6f5d4b9ec48f79b833fda1712390417a0e437d00b0a0b74d52cbcad13"
+    },
+    {
+      "path": "../../../../research/BEYOND-EIGHT-20261215-001/forecast.md",
+      "sha256": "c8f273ae506e02babe86f4e60fd35d1f5f192efa5bc6b5c01108d9e4822b4778"
+    },
+    {
+      "path": "../../../../research/COUNT-DEPENDENCE-20261215-001/design.md",
+      "sha256": "f80fecbc310db42fd194f02f3d6af71851ff19ad869cfae49a2e788c8910e0f8"
+    },
+    {
+      "path": "../../../../research/COUNT-DEPENDENCE-20261215-001/preregistration.md",
+      "sha256": "24577947ce17e80740187a52aa2fdacb25324122fa304fcb6fcce1a8d785a4f5"
+    },
+    {
+      "path": "../../../../research/SAME-LAW-ODDS-20261215-001/certificate/method.md",
+      "sha256": "e05d3aa52979ac828b02736f1261f09d17fa19407da9bd6551ae6bcd834788bd"
+    },
+    {
+      "path": "../../../../research/SAME-LAW-ODDS-20261215-001/design.md",
+      "sha256": "6e385b3875e51a20ebbeb888e61f4b59c4802a6608912b848129cfe0905221eb"
+    },
+    {
+      "path": "../../../../research/SAME-LAW-ODDS-20261215-001/preregistration.md",
+      "sha256": "a95a6dbd67c53d231cf18198a11c635a472a528e120b20ada6970d45389d155c"
+    },
+    {
+      "path": "../../../../research/SAME-LAW-ODDS-20261215-001/pricing/controls.py",
+      "sha256": "1104524effc72720fe8989185c3fd007e61c4d44abcc894758071c0a074d902e"
+    },
+    {
+      "path": "../../../../research/SAME-LAW-ODDS-20261215-001/pricing/price.py",
+      "sha256": "2ff968a8b3a18043af4bef1b14bf075c7546d5177c435dd600a3137e46eb0dc5"
+    }
+  ],
+  "nonclaims": [
+    "No guarantee at higher ranks or other laws.",
+    "Review within one task, without external replication."
+  ],
+  "required_actions": [],
+  "reviewer_independence": "same_task",
+  "schema_version": 1,
+  "tier": "R0",
+  "verdict": "PASS"
+}

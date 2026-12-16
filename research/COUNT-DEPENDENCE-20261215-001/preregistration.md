@@ -1,0 +1,17 @@
+# When do counts of dependent impossibilities stop distinguishing patterns?
+
+**Standard statement.** Starting with a symmetric binary relation, join identical copies on two current variables, existentially remove those variables and require a nonempty complement after each join. For that complement count unordered pairs of two-bit flips that can each preserve membership at the same assignment while their product takes it out. Test separation up to coordinate permutation for the fifth iterate of one ten-variable rule. For an eight-variable rule seek reachable products with identical counts but inequivalent indexed predicates by balancing three local factors of equal construction cost.
+
+**Nearest result and delta.** In the [finite comparison through four](../SAME-LAW-ODDS-20261215-001/results.md) this count separated every pair at the same law and stage. It was found after inspection. Its proposed fifth-stage test uses just the ten-variable rule forbidding weights 1, 3, 7 and 9. The [eight-variable inverse](../COMMON-SETTING-20261215-001/inverse.md) uses all indexed answers. It does not settle whether one number suffices. The [decision suggesting both questions](../SAME-LAW-ODDS-20261215-001/decision.md) gives the elementary identity (c−a)b = (c−b)a + (b−a)c. This identity alone cannot produce even one part. The intended mathematical contribution is actual attainability from one eight-name start, additivity in the presence of all possible tests, and inequivalence at equal cost, or the precise failed requirement. No priority claim. No additional theorem from outside the repository is required.
+
+## Prior work in the program
+
+~~~sh
+python3 -B scripts/track.py objects "joint failure total qualitative simultaneous pair reversal fixed law fifth stage anonymous" --until 2026-12-15 --exclude COUNT-DEPENDENCE-20261215-001
+python3 -B scripts/track.py objects "released six independent parts repeated split one seed additive totals" --until 2026-12-15 --exclude COUNT-DEPENDENCE-20261215-001
+~~~
+
+- `BEYOND-EIGHT-20261215-001` compared unnamed patterns through three. `COMMON-SETTING-20261215-001` established the two-question reading for the original eight-name rule. `SAME-LAW-ODDS-20261215-001` supplies the four-stage catalogue and the exact forecast protocol.
+- `PARITY-MIX-20261112-001` concerns different constraint mixtures. `SPEND-AND-RENEW-20261215-001` concerns returns to a part and `PAIR-FORECAST-20261215-001` concerns numerical disagreements. These search hits do not establish reachability of a balanced product. The present proof will derive the preparation directly.
+
+**Scientific boundary.** The two questions are the ones in the [prior design](../SAME-LAW-ODDS-20261215-001/design.md). A missing word is an assignment to living names with no satisfying hidden letters. A reversal changes both letters, even if equal. Take each unordered pair p of distinct living names once. S(p) asks whether some missing word remains missing on reversing p. For two different such pairs p and q, I(p,q) asks whether the same missing word remains missing upon either reversal separately but becomes allowed upon both. Repeated names cancel. Count the yes answers, never the number of witnessing words. One renaming must match both entire indexed arrays. This reader can compute a total. G19 asks what a distinction produced in growth itself reveals and what subsequent permission it controls. No such computation is presumed.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1332 current results** and 5 superseded ones, from 1012 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1334 current results** and 5 superseded ones, from 1013 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 893 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 895 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1012 epics with their closures
+- [Epics](#epics): all 1013 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1520,6 +1520,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Equal counting fixes exchange fractions while symmetric sampling remains a choice** (`COMMON-SETTING-20261215-001-D004`).
   Counting a shared exterior just once recovers both numerical tables. On the same 1,920 missing words the cross exchange has fraction 1/32 and two other symmetric full-support measures give sampling probabilities 1/22 and 1/24.
   [proof P001](proofs/COMMON-SETTING-20261215-001B/COMMON-SETTING-20261215-001B-P001_qualitative_inverse/proof.md), [epic closure](proofs/COMMON-SETTING-20261215-001Z/COMMON-SETTING-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Twenty patterns, twenty different totals at five meetings** (`COUNT-DEPENDENCE-20261215-001-D001`).
+  The preregistered sum of joint failures on a common missing word separated all 190 comparisons of distinct unnamed relations. No pair qualified for the forecast test.
+  [experiment E001](artifacts/COUNT-DEPENDENCE-20261215-001A/COUNT-DEPENDENCE-20261215-001A-E001_fifth/run/promotion.json), [epic closure](proofs/COUNT-DEPENDENCE-20261215-001Z/COUNT-DEPENDENCE-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · The same total and present offers can hide different patterns of dependence** (`COUNT-DEPENDENCE-20261215-001-D002`).
+  Two legal histories have identical totals of 2,778,813 joint failures and matching present offers, but counts of overlapping failures differ by 2,286. No renaming matches their full answers or their relations.
+  [proof P001](proofs/COUNT-DEPENDENCE-20261215-001B/COUNT-DEPENDENCE-20261215-001B-P001_balance/proof.md), [epic closure](proofs/COUNT-DEPENDENCE-20261215-001Z/COUNT-DEPENDENCE-20261215-001Z-P001_conclusions/proof.md)
 - **2026-12-15 · Cost of simultaneous causal explanations** (`COUNT-DOUBLES-20261215-001-D001`).
   Reached payments whose saved meetings do not require a newly released clean pair number at most s/2 minus one plus the number of first internal doubles. This holds on each prefix even when several sources reach the same payment.
   [proof P001](proofs/COUNT-DOUBLES-20261215-001P/COUNT-DOUBLES-20261215-001P-P001_payments/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
@@ -5126,6 +5132,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Which losses can reach the same fourteen after full spending? (`CHANGE-THE-LOSS-20261215-001`) | [closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHANGE-THE-LOSS-20261215-001/) |
 | 2026-12-15 | Can a cause stay alive on a part chosen as growth happens? (`CHOOSE-A-PART-20261215-001`) | [closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHOOSE-A-PART-20261215-001/) |
 | 2026-12-15 | Do compatible changes determine the size of an exchange effect? (`COMMON-SETTING-20261215-001`) | [closure](proofs/COMMON-SETTING-20261215-001Z/COMMON-SETTING-20261215-001Z-P001_conclusions/proof.md) | [folder](research/COMMON-SETTING-20261215-001/) |
+| 2026-12-15 | Do counts of dependent impossibilities distinguish growth? (`COUNT-DEPENDENCE-20261215-001`) | [closure](proofs/COUNT-DEPENDENCE-20261215-001Z/COUNT-DEPENDENCE-20261215-001Z-P001_conclusions/proof.md) | [folder](research/COUNT-DEPENDENCE-20261215-001/) |
 | 2026-12-15 | How often must a continuing cause return to small parts? (`COUNT-DOUBLES-20261215-001`) | [closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/COUNT-DOUBLES-20261215-001/) |
 | 2026-12-15 | Can a first use of the six keep an earlier effect alive? (`FIRST-USE-20261215-001`) | [closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FIRST-USE-20261215-001/) |
 | 2026-12-15 | Can a fixed total keep causing changes in large parts? (`FORCED-TOTAL-20261215-001`) | [closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FORCED-TOTAL-20261215-001/) |

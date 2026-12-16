@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1342 current results** and 5 superseded ones, from 1017 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1344 current results** and 5 superseded ones, from 1018 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 903 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 905 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1017 epics with their closures
+- [Epics](#epics): all 1018 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1508,6 +1508,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · The order of observation matters differently for survival and prediction** (`CHOOSE-A-PART-20261215-001-D017`).
   Information grows without supplying any earlier grouping to the future. A rule selecting one part with bounded advance view cannot sustain a single cause even when its explanation is decided later.
   [proof P001](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md), [epic closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two separately readable responses can decide a single payment** (`COMBINE-AGAIN-20261215-001-D001`).
+  Each group answers its own choice and a common setting permits the trial exactly on two positive responses. Equal companion counts still permit opposite outcomes when the same four earlier names are paired differently.
+  [proof P001](proofs/COMBINE-AGAIN-20261215-001A/COMBINE-AGAIN-20261215-001A-P001_separate/proof.md), [epic closure](proofs/COMBINE-AGAIN-20261215-001Z/COMBINE-AGAIN-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · One further combination survives loss of an individual distinction** (`COMBINE-AGAIN-20261215-001-D002`).
+  All three choices can change the permission of the identical living pair. A substitute removes the distinction from one individual response but preserves the permission pattern through the whole family restriction.
+  [proof P001](proofs/COMBINE-AGAIN-20261215-001B/COMBINE-AGAIN-20261215-001B-P001_reuse/proof.md), [epic closure](proofs/COMBINE-AGAIN-20261215-001Z/COMBINE-AGAIN-20261215-001Z-P001_conclusions/proof.md)
 - **2026-12-15 · Successful swaps can hide how many words another swap changes** (`COMMON-SETTING-20261215-001-D001`).
   One renaming preserves all individual possibility and loss flags and all positive common and joint tests. The marked exchange changes 37/744 versus 19/248 of missing words.
   [proof P001](proofs/COMMON-SETTING-20261215-001A/COMMON-SETTING-20261215-001A-P001_common_witnesses/proof.md), [epic closure](proofs/COMMON-SETTING-20261215-001Z/COMMON-SETTING-20261215-001Z-P001_conclusions/proof.md)
@@ -5155,6 +5161,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Which laws admit one qualitative reconstruction of exchange effects? (`BEYOND-EIGHT-20261215-001`) | [closure](proofs/BEYOND-EIGHT-20261215-001Z/BEYOND-EIGHT-20261215-001Z-P001_conclusions/proof.md) | [folder](research/BEYOND-EIGHT-20261215-001/) |
 | 2026-12-15 | Which losses can reach the same fourteen after full spending? (`CHANGE-THE-LOSS-20261215-001`) | [closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHANGE-THE-LOSS-20261215-001/) |
 | 2026-12-15 | Can a cause stay alive on a part chosen as growth happens? (`CHOOSE-A-PART-20261215-001`) | [closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHOOSE-A-PART-20261215-001/) |
+| 2026-12-15 | Can two answers meet and can their result be used again? (`COMBINE-AGAIN-20261215-001`) | [closure](proofs/COMBINE-AGAIN-20261215-001Z/COMBINE-AGAIN-20261215-001Z-P001_conclusions/proof.md) | [folder](research/COMBINE-AGAIN-20261215-001/) |
 | 2026-12-15 | Do compatible changes determine the size of an exchange effect? (`COMMON-SETTING-20261215-001`) | [closure](proofs/COMMON-SETTING-20261215-001Z/COMMON-SETTING-20261215-001Z-P001_conclusions/proof.md) | [folder](research/COMMON-SETTING-20261215-001/) |
 | 2026-12-15 | Do counts of dependent impossibilities distinguish growth? (`COUNT-DEPENDENCE-20261215-001`) | [closure](proofs/COUNT-DEPENDENCE-20261215-001Z/COUNT-DEPENDENCE-20261215-001Z-P001_conclusions/proof.md) | [folder](research/COUNT-DEPENDENCE-20261215-001/) |
 | 2026-12-15 | How often must a continuing cause return to small parts? (`COUNT-DOUBLES-20261215-001`) | [closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/COUNT-DOUBLES-20261215-001/) |

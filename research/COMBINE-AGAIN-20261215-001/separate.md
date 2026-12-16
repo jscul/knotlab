@@ -1,0 +1,22 @@
+# What can the two issues do together?
+
+**Result.** Both independently variable responses are necessary, and on the specified preparations they suffice. A common setting of all the other letters explains why. See the [proof with explicit settings](answers.md), [fixed roles](design.md) and [pricing method](method.md).
+
+Three specified payments from one knot give the opening of 20 with probability 1/221760. In each of the two fours keep a pair to pay later. X uses 15 with 5 or 22, Y uses 21 with 11 or 16. C spends a companion of the target pair. O instead spends a spare from the other six. Only C is interchangeable with the reference receiver at the time. The two receiver payments give U and V. A yes for an issue means it can have an odd number of ones in a missing word. On a separate copy this is exactly the condition for completing the four prescribed payments of its solo test. Every issue also has even support. No test payment is used to prepare the actual trial.
+
+| X,Y | U | V | Preparation to 36 from 20 | All legal pairs at 36 | Partners of 39 and 45 | Chance of next U,V payment |
+|---|---|---|---:|---:|---|---:|
+| CC | no | no | 1/7928928000 | 306 | 5, 5 | 0 |
+| CO | no | yes | 1/7928928000 | 450 | 5, 29 | 0 |
+| OC | yes | no | 1/9831870720 | 450 | 29, 5 | 0 |
+| OO | yes | yes | 1/9831870720 | 630 | 35, 35 | 2/35 |
+| Within the two fours | yes | yes | 1/9831870720 | 630 | 35, 35 | 2/35 |
+| Across the two fours | no | no | 1/11746560 | 306 | 5, 5 | 0 |
+
+Each preparation specifies all four unordered pairs from 20, for **one** order of the first two. Repeating in reverse order gives the same numbers. Role names refer to the same producers under reordering. Neither independent variation nor the symmetries give four equiprobable histories. At 36 every name is eligible. When permitted, (39,45) itself costs 1/630. For one named OO order the probability from the seed through this literal trial is 1/1373598860046336000, or 1/38155523890176000 with any of the 36 slots at the trial. On separate copies, a positive solo sequence observed by origins costs 1/42585224 when just one issue passes, and 1/80920840 when both pass. On a negative copy the first three meetings work and the last is refused with both names alive.
+
+**Simpler explanations.** In the main table the companion sum alone predicts the final answer. Only four remaining companions suffice there. In the last two rows spend the same four names, leaving zero companions each time. Paying (5,6) and (11,12) together within their respective groups can enforce opposite old values in each. Paying (5,11) and (6,12) across them requires mixing among the survivors themselves. That changes what can be missing at one setting, even though the old survivors are identical. The order of the two payments is immaterial to this argument. These controls change the earlier payer roles. They refute a general explanation by residual companion counts, without distinguishing every other possible predictor, such as the sizes of present competing parts.
+
+**How far the answers explain it.** A cross between U and V reverses each parity. It cannot get around one issue being even only. For success the two parity pairs can be even-even and odd-odd, or even-odd and odd-even. In either case all other living letters stay fixed. In the finite table the two yes answers always have a common witness. There is no pair of registered histories with the same responses and opposite trial permissions. Differences in older restrictions remain in the full relation and can control whether the witnesses agree. Nothing requires growth to read two assigned bits, identify our earlier roles or select these particular payments.
+
+**Check.** [Primary calculation](separate.py) · [Whole-word prices](separate.json) · [Independent replay](replay/README.md) · [Comparison](check_a.py) · [Referee](review/separate.md). Run `python3 -B research/COMBINE-AGAIN-20261215-001/check_a.py` to compare 160 priced positions including separate copies on ten paths. The primary file also covers the two reordered controls. Its slot count includes all candidates, the independent count only offered ones. The independent control receipt gives both references for each payer. To compare the changed partners with fixed payers 5 and 12, use the second entry for reference 7 in the first payment and the **first** for 13 in the second. The additional marked comparison of unchanged 12 against 13 is a different question.

@@ -1,0 +1,43 @@
+registered paths (first differing payment, linked / unlinked; None = never):
+   seed_control [4, 4, None]
+   ('0123', 'joint') [None, 20, None]
+   ('0123', 'instead') [None, 20, None]
+   ('0123', 'instead_then_joint') [None, 20, None]
+   ('1023', 'joint') refused by the law
+   ('1023', 'instead') [None, 20, None]
+   ('1023', 'instead_then_joint') refused by the law
+   ('0132', 'joint') refused by the law
+   ('0132', 'instead') [None, 20, None]
+   ('0132', 'instead_then_joint') refused by the law
+   ('1032', 'joint') refused by the law
+   ('1032', 'instead') [None, 20, None]
+   ('1032', 'instead_then_joint') refused by the law
+   ('0321', 'joint') [None, 20, None]
+   ('0321', 'instead') [None, 20, None]
+   ('0321', 'instead_then_joint') [None, 20, None]
+13.9s
+exhaustive from the original eight:
+  depth 1: 1 histories; first divergence linked: None; unlinked: None; seed-linked: None
+  depth 2: 3 histories; first divergence linked: None; unlinked: None; seed-linked: None
+  depth 3: 18 histories; first divergence linked: (3, [(1, 2), (3, 4), (5, 6)]); unlinked: (3, [(1, 2), (3, 4), (5, 6)]); seed-linked: (3, [(1, 2), (3, 4), (5, 6)])
+  linked: depth 3, history [(1, 2), (3, 4), (5, 6)]
+     ordinary parts sizes [2, 18]  law parts sizes [20]
+     ordinary [(7, 8), (9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26)]
+     law      [(7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26)]
+  unlinked: depth 3, history [(1, 2), (3, 4), (5, 6)]
+     ordinary parts sizes [2, 18]  law parts sizes [20]
+     ordinary [(7, 8), (9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26)]
+     law      [(7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26)]
+  seed-linked: depth 3, history [(1, 2), (3, 4), (5, 6)]
+     ordinary parts sizes [2, 18]  law parts sizes [20]
+     ordinary [(7, 8), (9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26)]
+     law      [(7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26)]
+13.9s
+free draws (100 runs, 40 payments, seed 11) linked: diverged in 63 runs; first-divergence payments: min 3, median 7
+free draws (100 runs, 40 payments, seed 11) unlinked: diverged in 66 runs; first-divergence payments: min 3, median 7
+free draws (100 runs, 40 payments, seed 11) seed-linked: diverged in 63 runs; first-divergence payments: min 3, median 7
+  earliest linked divergence history: [(1, 2), (3, 4), (5, 6)]
+  linked: runs never diverging within 40: 37
+  earliest seed-linked divergence history: [(1, 2), (3, 4), (5, 6)]
+  seed-linked: runs never diverging within 40: 37
+168.0s

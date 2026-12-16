@@ -11700,6 +11700,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Matched assignments](../research/ISSUE-SIZE-20261216-001/outputs.md) supply fixed roles for comparison. [Repetition](../research/ISSUE-SIZE-20261216-001/renewal.md) counts actual events. The ordinary comparison is given living groups, links and explicit splitting rules.
 - **Challenge.** Remove designation of the groups waiting for a double, require survival of two different answers in the outputs, forbid retries, or count only the fresh issue of the joint itself.
 - **History.**
+  - 2026-12-16 · An independent referee found that the ordinary comparison gives the same parts as the law only on the registered construction. From the original eight it first gives different parts at the third payment, and under the free draw within 40 payments in 63 of 100 sampled histories ([decision record](../research/ISSUE-SIZE-20261216-001/decision.md#after-the-referee)).
   - 2026-12-16 · [Untouched receivers](../research/WHOLE-CHOICES-20261216-001/receivers.md) can admit different joint restrictions. Keeping the actual parent origins is a stronger requirement than matching menus.
   - 2026-12-16 · Joint products renew the capability. The first-touch condition alone limits direct reproduction with one designated trial per product.
 

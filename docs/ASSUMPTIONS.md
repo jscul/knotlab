@@ -722,6 +722,7 @@ evidence: results and their status come from the records each entry links.
 | [A664](#a664--compare-one-family-at-a-fixed-earlier-setting-and-vary-which-issue-carries-the-restriction) | Compare one family at a fixed earlier setting and vary which issue carries the restriction | scaffold | Assumed |
 | [A665](#a665--mark-an-exact-set-of-ancestors-and-feed-the-last-issue-to-the-next-repetition) | Mark an exact set of ancestors and feed the last issue to the next repetition | scaffold | Assumed |
 | [A666](#a666--compare-all-literal-future-payments-under-one-matching-and-protect-a-single-output) | Compare all literal future payments under one matching and protect a single output | scaffold | Assumed |
+| [A667](#a667--distinguish-the-offers-at-one-free-choice-from-completion-of-a-chosen-use) | Distinguish the offers at one free choice from completion of a chosen use | scaffold | Assumed |
 
 ## Entries
 
@@ -11461,6 +11462,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The [access minimum](../research/GROWN-PERMISSION-20261215-001/access.md) of four and the [internal comparison](../research/GROWN-PERMISSION-20261215-001/recognition.md). The law supplies every permission. The study supplies the history, role and subsequent payments.
 - **Challenge.** Move the reserved pair to the other six, permit outside payments, give the reader fixed exterior letters, or remove the chosen order and measure free draws.
 - **History.**
+  - 2026-12-15 · [Binary two-payer rules](../research/BINARY-CHOICES-20261215-001/binary.md) need no fixed number eight for a description by simultaneous tests. The particular table determines which of those tests work.
   - 2026-12-15 · [An operational characterization](../research/JOINT-FUTURES-20261215-001/products.md) holds for any fixed even number of fresh names from four up under the odd-or-constant table. Both smaller sizes tested can fail.
   - 2026-12-15 · [The exact converse](../research/ANCESTRAL-USE-20261215-001/converse.md) needs an adjacent pair of viable fresh words, which follows under full permutation symmetry for a rule that can start from itself. The local law remains supplied.
   - 2026-12-15 · [A binary inheritance condition](../research/FAMILY-RESTRICTION-20261215-001/inheritance.md) keeps a restriction in effect through all descendants without assuming that one individual issue is necessary.
@@ -11519,6 +11521,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Two separate responses](../research/COMBINE-AGAIN-20261215-001/separate.md) and [a third input](../research/COMBINE-AGAIN-20261215-001/reuse.md). The prepared roles, order and issue origins belong to the comparison. Growth has no extra preference.
 - **Challenge.** Require a later permission to change with the individual response while the total parity of the entire family is preserved in the trial, or remove the choice of receiving groups and of order. Distinguish a new output available in every case from a payment possible on one case alone.
 - **History.**
+  - 2026-12-15 · [A free choice after transfer](../research/BINARY-CHOICES-20261215-001/local.md) gives the same later internal outcome on every choice shared by both entrances. What changed at this step was the menu.
   - 2026-12-15 · [The order on all internal sequences](../research/JOINT-FUTURES-20261215-001/transmission.md) gives a precise interpretation of odd support on an intact issue. Other family members can act and invalidate that reading.
   - 2026-12-15 · [The same output](../research/ANCESTRAL-USE-20261215-001/operation.md) supplies another input at fixed earlier exterior. Internal companions stay fixed while checking each later payment.
   - 2026-12-15 · [The internal comparison](../research/FAMILY-RESTRICTION-20261215-001/internal.md) moves the restriction while matching the third issue’s other partners. [Four payments](../research/FAMILY-RESTRICTION-20261215-001/output.md) fail to suppress a positive entrance.
@@ -11558,4 +11561,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Operational equivalence](../research/JOINT-FUTURES-20261215-001/products.md), [internal maps](../research/JOINT-FUTURES-20261215-001/transmission.md) and [matched comparison](../research/JOINT-FUTURES-20261215-001/choice.md). Growth does not receive a list of questions. Choosing which sequence to observe is still ours.
 - **Challenge.** Drop labels or pool records by origins. Permit outside payments while the issue waits or retain a family of issues. Test other rules or a different number of fresh letters.
 - **History.**
+  - 2026-12-15 · [The general description](../research/BINARY-CHOICES-20261215-001/controls.md) allows free, even or odd signs. Some laws never use a required sign.
   - 2026-12-15 · A prepared comparison differs even on a freely observed origin record. Another discrepancy disappears on removing the chosen naming. At two and three fresh names different implications fail. Actions on another issue can erase an individual answer before the proposed trial.
+
+### A667 · Distinguish the offers at one free choice from completion of a chosen use
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** For any fixed binary law with two shared names and at least two fresh ones ask about possible finite sequences under one matching. For the original law compare all fifth choices after the specified transfer. Mark internal choices by whether a fixed continuation could succeed at odd entrance. Separately ask if it does succeed on each actual history.
+- **Why.** A common list of marked choices prevents crediting the draw for a later permission that changes on its own. The reference list is ours.
+- **Rests on it.** [Exact general test](../research/BINARY-CHOICES-20261215-001/binary.md), [internal cases](../research/BINARY-CHOICES-20261215-001/transfer.md) and [all competing draws](../research/BINARY-CHOICES-20261215-001/pooling.md). The free draw sees only actual offers.
+- **Challenge.** Vary the rule. Use only the choices successful at both entrances. Price all options, restrict to the same competitors and then remove the prescribed future use. A comparison given the current menu already reproduces the next draw.
+- **History.**
+  - 2026-12-15 · Direct projections checked 35 local behaviors at two fresh names. For the eight-name comparison 61 choices inside the family can lead to the same successful use on either entrance. The others need separate accounting under the stated weighting.

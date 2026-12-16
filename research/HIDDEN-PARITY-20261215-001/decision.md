@@ -66,7 +66,7 @@ Three simple rules fail the recurrence test. An ordinary rule given the associat
 | 1 | When does the infinite record tell the starts apart? | 3/3 — Barrier | 3/3 — Ready | Test two pairs → criteria for possible records and shared probability or a failed implication | Selected |
 | 2 | Can one part use arbitrarily many associations at once? | 3/3 — Barrier | 2/3 — Testable | Reverse several doubles → repeated use of every fixed number of swaps or a failed control | Alongside |
 
-**Corrections:** [Which payment first exposes the missing parity](https://github.com/jscul/knotlab/blob/main/docs/CORRECTIONS.md#2026-12-15--which-payment-first-exposes-the-missing-parity) · Not a block. I reported sixteen. The first refusal is at **fifteen**. Two separate controls used a payer restricted to its last sibling. The record keeps those failures and the repair.
+**Corrections:** [Which payment first exposes the missing parity](https://github.com/jscul/knotlab/blob/main/research/HIDDEN-PARITY-20261215-001/prices.md) · Not a block. I reported sixteen. The first refusal is at **fifteen**. Two separate controls used a payer restricted to its last sibling. The record keeps those failures and the repair.
 
 **Goals:** G19 remains active. B535 and B536 closed. B537 and B538 continue the investigation.
 

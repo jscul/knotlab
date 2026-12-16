@@ -726,6 +726,8 @@ evidence: results and their status come from the records each entry links.
 | [A668](#a668--test-the-first-freely-occurring-joint-payment-of-two-families) | Test the first freely occurring joint payment of two families | scaffold | Assumed |
 | [A669](#a669--pool-all-old-names-once-and-distinguish-later-births) | Pool all old names once and distinguish later births | scaffold | Assumed |
 | [A670](#a670--test-one-continuing-line-by-the-first-use-of-each-issue) | Test one continuing line by the first use of each issue | scaffold | Assumed |
+| [A671](#a671--compare-whole-missing-classes-and-keep-every-later-birth-recognizable) | Compare whole missing classes and keep every later birth recognizable | scaffold | Assumed |
+| [A672](#a672--follow-the-two-groups-from-an-actual-double) | Follow the two groups from an actual double | scaffold | Assumed |
 
 ## Entries
 
@@ -11565,6 +11567,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Operational equivalence](../research/JOINT-FUTURES-20261215-001/products.md), [internal maps](../research/JOINT-FUTURES-20261215-001/transmission.md) and [matched comparison](../research/JOINT-FUTURES-20261215-001/choice.md). Growth does not receive a list of questions. Choosing which sequence to observe is still ours.
 - **Challenge.** Drop labels or pool records by origins. Permit outside payments while the issue waits or retain a family of issues. Test other rules or a different number of fresh letters.
 - **History.**
+  - 2026-12-15 · [Keeping both complete classes](../research/HIDDEN-PARITY-20261215-001/hidden.md) permits permanent agreement of actual menus with an available separating continuation at every protected cut.
   - 2026-12-15 · [Even if the old names are pooled](../research/LOST-ORIGINS-20261215-001/pool.md) at one specified turnover cut, new birth origins suffice for almost-sure exposure. Tallying old payers alone can leave an infinite common record.
   - 2026-12-15 · [Unrestricted continuations](../research/FREE-EXPOSURE-20261215-001/exposure.md) drawn from the pure odd entrance expose the even rival almost surely, whereas some other supplied relations can become identical forever on the first payment.
   - 2026-12-15 · [The general description](../research/BINARY-CHOICES-20261215-001/controls.md) allows free, even or odd signs. Some laws never use a required sign.
@@ -11604,6 +11607,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Detection against all hidden groupings](../research/LOST-ORIGINS-20261215-001/pool.md). The isolated inputs and the preparation are supplied. Neither the law nor a payer is given the observer’s record.
 - **Challenge.** Count only reset-old payers at each draw, discard the oldest birth marks repeatedly, or change the preparation to allow interleaving.
 - **History.**
+  - 2026-12-15 · [An observation on twenty pooled names](../research/HIDDEN-PARITY-20261215-001/prices.md) can exclude all placements at a different specified reset. It need never occur.
   - 2026-12-15 · [Some finite counts](../research/LOST-ORIGINS-20261215-001/prices.md) certify the odd input. A whole infinite count record still has positive probability on both sides.
 
 ### A670 · Test one continuing line by the first use of each issue
@@ -11615,4 +11619,27 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [A continuing line](../research/LOST-ORIGINS-20261215-001/line.md) and [paid consequences](../research/LOST-ORIGINS-20261215-001/siblings.md). These are events on the history. A reader cannot certify an uninterrupted future by looking at a finite prefix.
 - **Challenge.** Start with just the very first birth or require internal turnover before each joint payment. Apply the same reading to ordinary growth with and without separation by sibling count.
 - **History.**
+  - 2026-12-15 · [A payment using two siblings](../research/HIDDEN-PARITY-20261215-001/orders.md) ends a first-single trial but can initiate a different comparison. Both subsequent responses recur in one continuing part.
   - 2026-12-15 · Starting at the first birth can fail even when some later trial will continue. Requiring full internal retirement before each next joint payment fails almost surely.
+
+### A671 · Compare whole missing classes and keep every later birth recognizable
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Supply either whole parity class on an even roster. Keep each later group of six as an origin in the record. Compare the two histories by matching payments and using a common random choice while the menus agree. Give each entrance weight one half only for the error bound.
+- **Why.** This restores the two constants to the earlier comparison and separates erasure of a difference from a distinction the actual draws never disclose.
+- **Rests on it.** [Hidden parity](../research/HIDDEN-PARITY-20261215-001/hidden.md). The coupling proves a claim about the two laws. It does not presume independent draws would agree by chance.
+- **Challenge.** Use two initial names, remove the two constants, pool old origins again, or change the starting relations and the prior.
+- **History.**
+  - 2026-12-15 · A two-place tie reverses the conclusion after its only possible payment. The [finite test](../research/HIDDEN-PARITY-20261215-001/prices.md) on twenty names survives one pooling.
+
+### A672 · Follow the two groups from an actual double
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** In the record of all payer origins, follow every first double in a new six. Score the order in which its remaining members and its intact issue pay singly outside, and the next touch of the separated group. For frequency estimates use initiating tracked doubles in a continuing part.
+- **Why.** This connects an actual payment to a later changed permission without choosing the next payer. The reader still knows the payer origins, and the proof can identify a continuing part in retrospect.
+- **Rests on it.** [The two responses](../research/HIDDEN-PARITY-20261215-001/orders.md) and [their recurrence](../research/HIDDEN-PARITY-20261215-001/recurrence.md). The finite controls compare chosen histories in both orders under the same weighting.
+- **Challenge.** Keep just surviving counts and double flags, or give ordinary sibling growth the old-to-new association and compare again.
+- **History.**
+  - 2026-12-15 · [Reversing the order](../research/HIDDEN-PARITY-20261215-001/comparison.md) changes a later offer at identical survivor counts. Both first substitutes failed. The separately declared repair tests the association.

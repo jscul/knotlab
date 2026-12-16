@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1355 current results** and 5 superseded ones, from 1021 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1359 current results** and 5 superseded ones, from 1022 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 916 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 920 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1021 epics with their closures
+- [Epics](#epics): all 1022 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1403,6 +1403,18 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Two seeds answering every qualitative question alike give different anonymous odds** (`BEYOND-EIGHT-20261215-001-D003`).
   The event that neither second payer comes from the first issue and both third payers come from the second costs 5/44 versus 5/176. This uses different seeds and the same later rule.
   [proof P001](proofs/BEYOND-EIGHT-20261215-001B/BEYOND-EIGHT-20261215-001B-P001_limits/proof.md), [epic closure](proofs/BEYOND-EIGHT-20261215-001Z/BEYOND-EIGHT-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Arbitrary binary two-payer laws admit a complete description by parity tests** (`BINARY-CHOICES-20261215-001-D001`).
+  All possible finite named sequences correspond to simultaneous questions on complete parity classes at one common exterior. The rule determines which signs, sizes and combinations can be tested.
+  [proof P001](proofs/BINARY-CHOICES-20261215-001F/BINARY-CHOICES-20261215-001F-P001_binary/proof.md), [epic closure](proofs/BINARY-CHOICES-20261215-001Z/BINARY-CHOICES-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Implementation is decidable with a linear witness bound** (`BINARY-CHOICES-20261215-001-D002`).
+  Finite certified progressions and points decide every group type and size. If possibilities differ under one matching, a sequence of length at most CN distinguishes them for a computable C depending only on the local rule.
+  [proof P001](proofs/BINARY-CHOICES-20261215-001F/BINARY-CHOICES-20261215-001F-P001_binary/proof.md), [epic closure](proofs/BINARY-CHOICES-20261215-001Z/BINARY-CHOICES-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · The transferred restriction changes available internal choices** (`BINARY-CHOICES-20261215-001-D003`).
+  Both entrances agree on later feasibility for all 135 shared internal choices. Another 96 choices become available on the positive alternative, of which 60 can finish.
+  [proof P001](proofs/BINARY-CHOICES-20261215-001A/BINARY-CHOICES-20261215-001A-P001_transfer/proof.md), [epic closure](proofs/BINARY-CHOICES-20261215-001Z/BINARY-CHOICES-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · A free choice after transfer can gain offers and lose chance of possible use** (`BINARY-CHOICES-20261215-001-D004`).
+  The chance of choosing a pair permitting that use drops by 32/1155 despite the additional offers. A simple count explains this given the menu, while a process keeping permanent parts fails on subsequent permissions.
+  [proof P001](proofs/BINARY-CHOICES-20261215-001B/BINARY-CHOICES-20261215-001B-P001_pooling/proof.md), [epic closure](proofs/BINARY-CHOICES-20261215-001Z/BINARY-CHOICES-20261215-001Z-P001_conclusions/proof.md)
 - **2026-12-15 · Every productive loss can reach the same fourteen** (`CHANGE-THE-LOSS-20261215-001-D001`).
   A finite route reaches the exact kind in at most two links. It may change the continuation and rival.
   [proof P001](proofs/CHANGE-THE-LOSS-20261215-001P/CHANGE-THE-LOSS-20261215-001P-P001_reach/proof.md), [epic closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md)
@@ -5193,6 +5205,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can the waits after three payments finance a continuing line? (`AFTER-THREE-20261215-001`) | [closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-THREE-20261215-001/) |
 | 2026-12-15 | When can earlier possibilities combine and feed a result back? (`ANCESTRAL-USE-20261215-001`) | [closure](proofs/ANCESTRAL-USE-20261215-001Z/ANCESTRAL-USE-20261215-001Z-P001_conclusions/proof.md) | [folder](research/ANCESTRAL-USE-20261215-001/) |
 | 2026-12-15 | Which laws admit one qualitative reconstruction of exchange effects? (`BEYOND-EIGHT-20261215-001`) | [closure](proofs/BEYOND-EIGHT-20261215-001Z/BEYOND-EIGHT-20261215-001Z-P001_conclusions/proof.md) | [folder](research/BEYOND-EIGHT-20261215-001/) |
+| 2026-12-15 | Which joint possibilities can any binary law test, and does an inherited response affect a free choice? (`BINARY-CHOICES-20261215-001`) | [closure](proofs/BINARY-CHOICES-20261215-001Z/BINARY-CHOICES-20261215-001Z-P001_conclusions/proof.md) | [folder](research/BINARY-CHOICES-20261215-001/) |
 | 2026-12-15 | Which losses can reach the same fourteen after full spending? (`CHANGE-THE-LOSS-20261215-001`) | [closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHANGE-THE-LOSS-20261215-001/) |
 | 2026-12-15 | Can a cause stay alive on a part chosen as growth happens? (`CHOOSE-A-PART-20261215-001`) | [closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHOOSE-A-PART-20261215-001/) |
 | 2026-12-15 | Can two answers meet and can their result be used again? (`COMBINE-AGAIN-20261215-001`) | [closure](proofs/COMBINE-AGAIN-20261215-001Z/COMBINE-AGAIN-20261215-001Z-P001_conclusions/proof.md) | [folder](research/COMBINE-AGAIN-20261215-001/) |

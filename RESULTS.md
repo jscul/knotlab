@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1375 current results** and 5 superseded ones, from 1026 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1379 current results** and 5 superseded ones, from 1027 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 936 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 940 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1026 epics with their closures
+- [Epics](#epics): all 1027 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2840,6 +2840,18 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Living sibling groups reproduce growing predictive information after replacement** (`WHY-EIGHT-20261215-001-D003`).
   For deterministic m/(n+2)^3 tending to infinity the anonymous tape of 18(8+4m) later payments matches the power lower bound of logical growth for information about the opening, including additional leading-limit disclosures. An exchangeable rule on the partition alone gives zero.
   [proof P001](proofs/WHY-EIGHT-20261215-001B/WHY-EIGHT-20261215-001B-P001_siblings/proof.md), [epic closure](proofs/WHY-EIGHT-20261215-001Z/WHY-EIGHT-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-16 · Four new names expose a difference that six or more can hide** (`ISSUE-SIZE-20261216-001-D001`).
+  Four fresh names force exposure of odd under an even draw almost surely. Larger even issues admit both finite exposure and positive probability of common infinite records.
+  [proof P001](proofs/ISSUE-SIZE-20261216-001F/ISSUE-SIZE-20261216-001F-P001_four/proof.md), [epic closure](proofs/ISSUE-SIZE-20261216-001Z/ISSUE-SIZE-20261216-001Z-P001_conclusions/proof.md)
+- **2026-12-16 · General partition test across even issue sizes** (`ISSUE-SIZE-20261216-001-D002`).
+  At four fresh outputs require odd sum on all free even groups, and at any larger even number on free pairs only. The other partition requirements are unchanged.
+  [proof P001](proofs/ISSUE-SIZE-20261216-001F/ISSUE-SIZE-20261216-001F-P001_four/proof.md), [epic closure](proofs/ISSUE-SIZE-20261216-001Z/ISSUE-SIZE-20261216-001Z-P001_conclusions/proof.md)
+- **2026-12-16 · Any finite number of paired joint uses in a single family after turnover** (`ISSUE-SIZE-20261216-001-D003`).
+  From one eight every r is possible in one family of such a six. The r joint uses separate 2r older sixes while the former assignments can be erased.
+  [proof P001](proofs/ISSUE-SIZE-20261216-001A/ISSUE-SIZE-20261216-001A-P001_outputs/proof.md), [epic closure](proofs/ISSUE-SIZE-20261216-001Z/ISSUE-SIZE-20261216-001Z-P001_conclusions/proof.md)
+- **2026-12-16 · Renewal of every finite size with a direct trial obstruction** (`ISSUE-SIZE-20261216-001-D004`).
+  Every finite size recurs through those released groups with probability one. One direct designated trial per output contracts the expected successful weight by a factor at most 10/23.
+  [proof P001](proofs/ISSUE-SIZE-20261216-001B/ISSUE-SIZE-20261216-001B-P001_renewal/proof.md), [epic closure](proofs/ISSUE-SIZE-20261216-001Z/ISSUE-SIZE-20261216-001Z-P001_conclusions/proof.md)
 - **2026-12-16 · Separate finite criteria for compatibility and shared probability** (`SHARED-RECORDS-20261215-001-D001`).
   A partition and choices of even locks decide continuing compatibility. Applying the conditions to both tables together decides probability overlap.
   [proof P001](proofs/SHARED-RECORDS-20261215-001F/SHARED-RECORDS-20261215-001F-P001_overlap/proof.md), [epic closure](proofs/SHARED-RECORDS-20261215-001Z/SHARED-RECORDS-20261215-001Z-P001_conclusions/proof.md)
@@ -5296,4 +5308,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can two earlier choices control one later permission? (`TWO-CHOICES-20261215-001`) | [closure](proofs/TWO-CHOICES-20261215-001Z/TWO-CHOICES-20261215-001Z-P001_conclusions/proof.md) | [folder](research/TWO-CHOICES-20261215-001/) |
 | 2026-12-15 | How many independent returns to the same loss can its two parts supply? (`TWO-RETURNS-20261215-001`) | [closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/TWO-RETURNS-20261215-001/) |
 | 2026-12-15 | Which choices give eight names and memory after replacement? (`WHY-EIGHT-20261215-001`) | [closure](proofs/WHY-EIGHT-20261215-001Z/WHY-EIGHT-20261215-001Z-P001_conclusions/proof.md) | [folder](research/WHY-EIGHT-20261215-001/) |
+| 2026-12-16 | What changes with the issue size and can joint payments renew the capability? (`ISSUE-SIZE-20261216-001`) | [closure](proofs/ISSUE-SIZE-20261216-001Z/ISSUE-SIZE-20261216-001Z-P001_conclusions/proof.md) | [folder](research/ISSUE-SIZE-20261216-001/) |
 

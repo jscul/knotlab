@@ -1,0 +1,141 @@
+cut 0 states 1
+transition-types 3
+reach 1/1
+prior-stop 0/1
+first-stop 0/1
+X0-old-R0to0 0/1
+X0-old-R0to1 0/1
+X0-old-R1to0 0/1
+X0-old-R1to1 5/22
+X0-mixed 6/11
+X0-two-fresh 5/22
+X0-second-stop 0/1
+X1-old-R0to0 0/1
+X1-old-R0to1 0/1
+X1-old-R1to0 0/1
+X1-old-R1to1 0/1
+X1-mixed 0/1
+X1-two-fresh 0/1
+X1-second-stop 0/1
+cut 1 states 1
+transition-types 18
+reach 1/1
+prior-stop 0/1
+first-stop 0/1
+X0-old-R0to0 0/1
+X0-old-R0to1 0/1
+X0-old-R1to0 0/1
+X0-old-R1to1 15/88
+X0-mixed 5/22
+X0-two-fresh 5/88
+X0-second-stop 0/1
+X1-old-R0to0 0/1
+X1-old-R0to1 0/1
+X1-old-R1to0 0/1
+X1-old-R1to1 9/44
+X1-mixed 3/11
+X1-two-fresh 3/44
+X1-second-stop 0/1
+cut 2 states 3
+transition-types 180
+reach 1/1
+prior-stop 0/1
+first-stop 0/1
+X0-old-R0to0 0/1
+X0-old-R0to1 0/1
+X0-old-R1to0 0/1
+X0-old-R1to1 1183/8360
+X0-mixed 273/2090
+X0-two-fresh 39/1672
+X0-second-stop 0/1
+X1-old-R0to0 0/1
+X1-old-R0to1 0/1
+X1-old-R1to0 0/1
+X1-old-R1to1 2821/8360
+X1-mixed 651/2090
+X1-two-fresh 93/1672
+X1-second-stop 0/1
+cut 3 states 16
+witness 1,2 3,4 5,9 | 6,15 7,8 | rivals 6,10 6,21 10,11 10,21 16,17 21,22
+four-old-equal-q-exterior-counts 20 20 20 20
+literal-after-equal 0 opposite 1
+transition-types 2378
+reach 1/1
+prior-stop 0/1
+first-stop 0/1
+X0-old-R0to0 0/1
+X0-old-R0to1 0/1
+X0-old-R1to0 0/1
+X0-old-R1to1 4947/40480
+X0-mixed 873/10120
+X0-two-fresh 97/8096
+X0-second-stop 0/1
+X1-old-R0to0 0/1
+X1-old-R0to1 0/1
+X1-old-R1to0 83/24035
+X1-old-R1to1 329711/769120
+X1-mixed 3087/10120
+X1-two-fresh 343/8096
+X1-second-stop 0/1
+X1-loss-rival-mask-15 83/24035
+cut 4 states 123
+witness 1,2 3,4 5,9 6,10 | 7,11 12,13 | rivals 7,8 8,15 8,21 8,27 11,14 15,16 15,21 15,27 21,22 21,27 27,28
+four-old-equal-q-exterior-counts 86 86 86 86
+literal-after-equal 0 opposite 1
+transition-types 35643
+reach 1/1
+prior-stop 0/1
+first-stop 0/1
+X0-old-R0to0 890/2119887
+X0-old-R0to1 0/1
+X0-old-R1to0 0/1
+X0-old-R1to1 73316651/678363840
+X0-mixed 14793/244720
+X0-two-fresh 81933/10767680
+X0-second-stop 0/1
+X1-old-R0to0 110921/15142050
+X1-old-R0to1 0/1
+X1-old-R1to0 266597/52997175
+X1-old-R1to1 421971351749/858130257600
+X1-mixed 12262874263/42906512880
+X1-two-fresh 5758048633/171626051520
+X1-second-stop 0/1
+X1-loss-rival-mask-15 266597/52997175
+cut 5 states 1192
+witness 1,2 3,4 5,6 7,9 8,10 | 11,15 12,13 | rivals 11,14 16,17 16,21 16,27 16,33 21,22 21,27 21,33 27,28 27,33 33,34
+four-old-equal-q-exterior-counts 196 196 196 196
+literal-after-equal 0 opposite 1
+transition-types 574104
+reach 1/1
+prior-stop 0/1
+first-stop 0/1
+X0-old-R0to0 57566065687/35066322799200
+X0-old-R0to1 0/1
+X0-old-R1to0 0/1
+X0-old-R1to1 6666505257127/62522945049600
+X0-mixed 179742393986501/3908726114684160
+X0-two-fresh 190174965849947/26058174097894400
+X0-second-stop 0/1
+X1-old-R0to0 47031855593/2922193566600
+X1-old-R0to1 0/1
+X1-old-R1to0 26759537603/5793566375520
+X1-old-R1to1 372803776280606701/703570700643148800
+X1-mixed 45961984639424383/175892675160787200
+X1-two-fresh 747359902200319/28142828025725952
+X1-second-stop 0/1
+X1-loss-rival-mask-15 26759537603/5793566375520
+control inherited
+named-prefix 1/11629094400
+X 0 old-R 0 after-R 0 after-opposite 1
+named-first 1/14
+named-second 1/16
+four-old-equal-q-exterior-counts 0 0 0 0
+literal-after-equal 0 opposite 1
+control positive-at-40
+named-prefix 1/234442543104000
+X 1 old-R 1 after-R 0 after-opposite 1
+named-first 1/180
+named-second 1/286
+registered-rival 52,53 retains-R
+four-old-equal-q-exterior-counts 1248 1248 1248 1248
+literal-after-equal 0 opposite 1

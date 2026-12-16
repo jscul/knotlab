@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1338 current results** and 5 superseded ones, from 1015 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1340 current results** and 5 superseded ones, from 1016 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 899 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 901 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1015 epics with their closures
+- [Epics](#epics): all 1016 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1727,6 +1727,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · A distinction carried by six new names changes what a later pair can do** (`GROWN-PERMISSION-20261215-001-D002`).
   Whether 00 and 11 can both be missing at one old setting changes a later permission on the same living names through odd support on the issue. Such an internal test must use at least four original names of the six and four suffice.
   [proof P001](proofs/GROWN-PERMISSION-20261215-001B/GROWN-PERMISSION-20261215-001B-P001_recognition/proof.md), [epic closure](proofs/GROWN-PERMISSION-20261215-001Z/GROWN-PERMISSION-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · A completed record can require two old pairs to work together** (`JOINT-PAYMENT-20261215-001-D001`).
+  A four-payment test on each issue succeeds jointly exactly with all four earlier equal orientations missing at one setting. On the matched openings each test alone costs 3/62808200, while completing both costs zero versus 9/3120634963846400.
+  [proof P001](proofs/JOINT-PAYMENT-20261215-001A/JOINT-PAYMENT-20261215-001A-P001_joint/proof.md), [epic closure](proofs/JOINT-PAYMENT-20261215-001Z/JOINT-PAYMENT-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Interchangeable payers cannot newly remove equal support on a surviving pair** (`JOINT-PAYMENT-20261215-001-D002`).
+  A newly caused loss certifies a change under exchange. Loss occurs after three through five prior meetings with every such instance admitting a disjoint same-part rival, whereas inherited absence cannot certify change.
+  [proof P001](proofs/JOINT-PAYMENT-20261215-001B/JOINT-PAYMENT-20261215-001B-P001_loss/proof.md), [epic closure](proofs/JOINT-PAYMENT-20261215-001Z/JOINT-PAYMENT-20261215-001Z-P001_conclusions/proof.md)
 - **2026-12-15 · A clear period that later fails has a finite price** (`KEEP-SEVERAL-20261215-001-D001`).
   Restarting the test on two untracked payers costs a summable amount including the wait and recovery. A finite failure has every fixed elapsed-time moment after weighting by its occurrence.
   [proof P001](proofs/KEEP-SEVERAL-20261215-001P/KEEP-SEVERAL-20261215-001P-P001_width/proof.md), [epic closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md)
@@ -5151,6 +5157,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Which choices can growth supply for itself? (`FREE-PERMISSION-20261215-001`) | [closure](proofs/FREE-PERMISSION-20261215-001Z/FREE-PERMISSION-20261215-001Z-P001_conclusions/proof.md) | [folder](research/FREE-PERMISSION-20261215-001/) |
 | 2026-12-15 | Can many releases produce many fresh causes? (`FRESH-RETURNS-20261215-001`) | [closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FRESH-RETURNS-20261215-001/) |
 | 2026-12-15 | Can growth use a distinction it has made? (`GROWN-PERMISSION-20261215-001`) | [closure](proofs/GROWN-PERMISSION-20261215-001Z/GROWN-PERMISSION-20261215-001Z-P001_conclusions/proof.md) | [folder](research/GROWN-PERMISSION-20261215-001/) |
+| 2026-12-15 | Can a completed payment reveal joint compatibility? (`JOINT-PAYMENT-20261215-001`) | [closure](proofs/JOINT-PAYMENT-20261215-001Z/JOINT-PAYMENT-20261215-001Z-P001_conclusions/proof.md) | [folder](research/JOINT-PAYMENT-20261215-001/) |
 | 2026-12-15 | How many parts would a surviving cause need to keep open? (`KEEP-SEVERAL-20261215-001`) | [closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-SEVERAL-20261215-001/) |
 | 2026-12-15 | Can an endless succession stay with one physical block? (`KEEP-THE-BLOCK-20261215-001`) | [closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-THE-BLOCK-20261215-001/) |
 | 2026-12-15 | Can enough waiting triples leave to keep the line going? (`KEEP-TRIPLES-20261215-001`) | [closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-TRIPLES-20261215-001/) |

@@ -730,6 +730,8 @@ evidence: results and their status come from the records each entry links.
 | [A672](#a672--follow-the-two-groups-from-an-actual-double) | Follow the two groups from an actual double | scaffold | Assumed |
 | [A673](#a673--compare-possible-prefixes-with-probability-on-a-whole-record) | Compare possible prefixes with probability on a whole record | scaffold | Assumed |
 | [A674](#a674--vary-the-matching-of-several-earlier-doubles-at-a-common-present-cut) | Vary the matching of several earlier doubles at a common present cut | scaffold | Assumed |
+| [A675](#a675--change-the-number-of-new-names-at-each-payment) | Change the number of new names at each payment | scaffold | Assumed |
+| [A676](#a676--count-renewed-joint-uses-through-the-parts-they-separate) | Count renewed joint uses through the parts they separate | scaffold | Assumed |
 
 ## Entries
 
@@ -11634,6 +11636,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Hidden parity](../research/HIDDEN-PARITY-20261215-001/hidden.md). The coupling proves a claim about the two laws. It does not presume independent draws would agree by chance.
 - **Challenge.** Use two initial names, remove the two constants, pool old origins again, or change the starting relations and the prior.
 - **History.**
+  - 2026-12-16 · [Changing the issue size](../research/ISSUE-SIZE-20261216-001/four.md) removes the possibility of hiding the two whole parity classes under the four-output rule.
   - 2026-12-16 · [A finite criterion](../research/SHARED-RECORDS-20261215-001/overlap.md) works for arbitrary binary inputs with the projection condition. It separates possible prefixes from overlap of the whole probability laws.
   - 2026-12-15 · A two-place tie reverses the conclusion after its only possible payment. The [finite test](../research/HIDDEN-PARITY-20261215-001/prices.md) on twenty names survives one pooling.
 
@@ -11658,6 +11661,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [The criteria](../research/SHARED-RECORDS-20261215-001/overlap.md) assume the original additions, one-letter projection condition and prescribed uniform draw. Neither the table of all available choices nor future probabilities are in the observation.
 - **Challenge.** Keep only a later tally, erase origin information repeatedly, change the draw, or restrict both openings to entire relations reached from one eight.
 - **History.**
+  - 2026-12-16 · [The partition criterion](../research/ISSUE-SIZE-20261216-001/four.md) changes on every unrestricted even group larger than a pair when four replace the usual six.
   - 2026-12-16 · [Three pairs](../research/SHARED-RECORDS-20261215-001/controls.md) separate the two claims in both directions. Pooling the initial names removes that distinction.
 
 ### A674 · Vary the matching of several earlier doubles at a common present cut
@@ -11669,4 +11673,27 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Matching and prediction](../research/SHARED-RECORDS-20261215-001/matching.md) and [actual use](../research/SHARED-RECORDS-20261215-001/simultaneous.md). A counting argument for a predictor with this access is not a count of unnamed structures.
 - **Challenge.** Erase all old birth ranks, reveal the original assignments, spend one member of each output or ask whether one joint payment can recur in the same part.
 - **History.**
+  - 2026-12-16 · [A joint use](../research/ISSUE-SIZE-20261216-001/prices.md) can free two older groups while erasing their former assignment.
   - 2026-12-16 · [Four doubles](../research/SHARED-RECORDS-20261215-001/prices.md) give 24 distinct sets of predictions. Discharging the four associations leaves the same full relation.
+
+### A675 · Change the number of new names at each payment
+
+**Assumed** · 2026-12-16 · scaffold
+
+- **Statement.** Hold fixed the admission of odd words and both constants, two payers and the draw. Within one comparison issue a fixed even number q of new names, q at least four. Supply different initial missing tables on the same names with no single-letter differences inside either table.
+- **Why.** Even size keeps complement symmetry of the addition. Four is the first such size for which each new group admits mixed words of both parities. The initial differences need not be reachable whole openings.
+- **Rests on it.** [The four-output theorem](../research/ISSUE-SIZE-20261216-001/four.md) and [record comparison](../research/ISSUE-SIZE-20261216-001/controls.md). Different issue sizes change population growth. Probabilities are matched within each size only.
+- **Challenge.** Require one common start under the same addition law, change the two exceptional words, alter competition or use different observations.
+- **History.**
+  - 2026-12-16 · The difference between four and six persists on larger even supplied openings. The criterion for six carries over to all larger even issues.
+
+### A676 · Count renewed joint uses through the parts they separate
+
+**Assumed** · 2026-12-16 · scaffold
+
+- **Statement.** Follow the two sixes separated by a payment that requires two associations. Count later uses in their own families under free growth. Test direct designated trials separately from recurrence through all releases.
+- **Why.** A joint use can create additional independent opportunities while erasing which earlier group was associated with which issue. The distinction matters for any proposed continuing calculation.
+- **Rests on it.** [Matched assignments](../research/ISSUE-SIZE-20261216-001/outputs.md) supply fixed roles for comparison. [Repetition](../research/ISSUE-SIZE-20261216-001/renewal.md) counts actual events. The ordinary comparison is given living groups, links and explicit splitting rules.
+- **Challenge.** Remove designation of the groups waiting for a double, require survival of two different answers in the outputs, forbid retries, or count only the fresh issue of the joint itself.
+- **History.**
+  - 2026-12-16 · Joint products renew the capability. The first-touch condition alone limits direct reproduction with one designated trial per product.

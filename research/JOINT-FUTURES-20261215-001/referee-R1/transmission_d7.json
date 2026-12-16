@@ -1,0 +1,143 @@
+{
+ "entrance_questions": [
+  {
+   "q": 4,
+   "families": 15,
+   "questions": 31,
+   "yes_even": 10,
+   "yes_odd": 27,
+   "only_odd": 17,
+   "even_not_odd": 0,
+   "strengthened_checked_even": 12,
+   "strengthened_checked_odd": 19,
+   "strengthening_failures": 0
+  },
+  {
+   "q": 6,
+   "families": 203,
+   "questions": 579,
+   "yes_even": 336,
+   "yes_odd": 548,
+   "only_odd": 212,
+   "even_not_odd": 0,
+   "strengthened_checked_even": 435,
+   "strengthened_checked_odd": 511,
+   "strengthening_failures": 0
+  },
+  {
+   "q": 8,
+   "families": 4140,
+   "questions": 16139,
+   "yes_even": 12083,
+   "yes_odd": 15760,
+   "only_odd": 3677,
+   "even_not_odd": 0,
+   "strengthened_checked_even": 17290,
+   "strengthened_checked_odd": 18467,
+   "strengthening_failures": 0
+  }
+ ],
+ "readers": {
+  "q6:[(1, 2), (3, 4), (5, 7), (6, 13)]": {
+   "even": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "odd": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "q4:[(1, 2), (5, 3)]": {
+   "even": [
+    true,
+    false
+   ],
+   "odd": [
+    true,
+    true
+   ]
+  },
+  "q6:[(1, 2), (7, 3), (13, 4), (19, 5)]": {
+   "even": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "odd": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "q8:[(1, 2), (9, 3), (17, 4), (25, 5), (33, 6), (41, 7)]": {
+   "even": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "odd": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "q4_after_first_payment_missing_even": 12,
+  "q4_after_first_payment_missing_odd": 28
+ },
+ "internal": [
+  {
+   "q": 4,
+   "depth": 7,
+   "sequences": 99753,
+   "legal_even": 1742,
+   "legal_odd": 49807,
+   "even_not_odd": 0,
+   "maps": {
+    "(False, True)": 1742
+   },
+   "refused_even_legal_odd": 48065,
+   "projection_missing_mixed_even": 0,
+   "projection_sets": {
+    "6": 19548,
+    "14": 32001
+   },
+   "inversions": 0,
+   "seconds": 4.4
+  },
+  {
+   "q": 6,
+   "depth": 7,
+   "sequences": 1233524,
+   "legal_even": 657099,
+   "legal_odd": 1158311,
+   "even_not_odd": 0,
+   "maps": {
+    "(True, True)": 619863,
+    "(False, False)": 17070,
+    "(False, True)": 20166
+   },
+   "refused_even_legal_odd": 501212,
+   "projection_missing_mixed_even": 0,
+   "projection_sets": {
+    "30": 61970,
+    "62": 1753440
+   },
+   "inversions": 0,
+   "seconds": 234.1
+  }
+ ],
+ "seconds": 239.2
+}

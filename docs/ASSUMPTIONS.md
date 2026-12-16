@@ -721,6 +721,7 @@ evidence: results and their status come from the records each entry links.
 | [A663](#a663--compare-the-individual-response-with-a-payment-that-uses-one-of-its-names) | Compare the individual response with a payment that uses one of its names | scaffold | Assumed |
 | [A664](#a664--compare-one-family-at-a-fixed-earlier-setting-and-vary-which-issue-carries-the-restriction) | Compare one family at a fixed earlier setting and vary which issue carries the restriction | scaffold | Assumed |
 | [A665](#a665--mark-an-exact-set-of-ancestors-and-feed-the-last-issue-to-the-next-repetition) | Mark an exact set of ancestors and feed the last issue to the next repetition | scaffold | Assumed |
+| [A666](#a666--compare-all-literal-future-payments-under-one-matching-and-protect-a-single-output) | Compare all literal future payments under one matching and protect a single output | scaffold | Assumed |
 
 ## Entries
 
@@ -11460,6 +11461,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The [access minimum](../research/GROWN-PERMISSION-20261215-001/access.md) of four and the [internal comparison](../research/GROWN-PERMISSION-20261215-001/recognition.md). The law supplies every permission. The study supplies the history, role and subsequent payments.
 - **Challenge.** Move the reserved pair to the other six, permit outside payments, give the reader fixed exterior letters, or remove the chosen order and measure free draws.
 - **History.**
+  - 2026-12-15 · [An operational characterization](../research/JOINT-FUTURES-20261215-001/products.md) holds for any fixed even number of fresh names from four up under the odd-or-constant table. Both smaller sizes tested can fail.
   - 2026-12-15 · [The exact converse](../research/ANCESTRAL-USE-20261215-001/converse.md) needs an adjacent pair of viable fresh words, which follows under full permutation symmetry for a rule that can start from itself. The local law remains supplied.
   - 2026-12-15 · [A binary inheritance condition](../research/FAMILY-RESTRICTION-20261215-001/inheritance.md) keeps a restriction in effect through all descendants without assuming that one individual issue is necessary.
   - 2026-12-15 · [One further use](../research/COMBINE-AGAIN-20261215-001/transfer.md) spends every original P name and tests the result with a third input. Changing the transfer preserves the final offer table even when the same final six no longer distinguishes the earlier choices.
@@ -11517,6 +11519,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Two separate responses](../research/COMBINE-AGAIN-20261215-001/separate.md) and [a third input](../research/COMBINE-AGAIN-20261215-001/reuse.md). The prepared roles, order and issue origins belong to the comparison. Growth has no extra preference.
 - **Challenge.** Require a later permission to change with the individual response while the total parity of the entire family is preserved in the trial, or remove the choice of receiving groups and of order. Distinguish a new output available in every case from a payment possible on one case alone.
 - **History.**
+  - 2026-12-15 · [The order on all internal sequences](../research/JOINT-FUTURES-20261215-001/transmission.md) gives a precise interpretation of odd support on an intact issue. Other family members can act and invalidate that reading.
   - 2026-12-15 · [The same output](../research/ANCESTRAL-USE-20261215-001/operation.md) supplies another input at fixed earlier exterior. Internal companions stay fixed while checking each later payment.
   - 2026-12-15 · [The internal comparison](../research/FAMILY-RESTRICTION-20261215-001/internal.md) moves the restriction while matching the third issue’s other partners. [Four payments](../research/FAMILY-RESTRICTION-20261215-001/output.md) fail to suppress a positive entrance.
   - 2026-12-15 · Reversed order and permuted all trial slots. Changed the pairing of the same old companions. Changing the earlier fourth payment removes the first dependence. Changing the transfer instead moves the individual response but preserves the external trial answers. The [whole family restriction](../research/COMBINE-AGAIN-20261215-001/transfer.md) remains a sufficient explanation. No claim about unscheduled reuse.
@@ -11530,6 +11533,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Comparison](../research/FAMILY-RESTRICTION-20261215-001/competition.md), [internal trial](../research/FAMILY-RESTRICTION-20261215-001/internal.md) and [output bound](../research/FAMILY-RESTRICTION-20261215-001/output.md). The general [ancestral condition](../research/FAMILY-RESTRICTION-20261215-001/inheritance.md) needs none of the selected histories.
 - **Challenge.** Remove the supplied menu or compare a process that can itself split a part. Remove marked roles and ask how growth chooses between the two issues. Allow other responses or more payments.
 - **History.**
+  - 2026-12-15 · [Simultaneous products](../research/JOINT-FUTURES-20261215-001/controls.md) distinguish classes that separate questions miss, without selecting the actual letters.
   - 2026-12-15 · [A different common output](../research/ANCESTRAL-USE-20261215-001/operation.md) repeats on both alternatives. The earlier even-only requirement was stronger than repeatability. [One continuing round sequence](../research/ANCESTRAL-USE-20261215-001/renewal.md) needs additional order control.
   - 2026-12-15 · Without a handed menu the simpler process never splits. Swapping the transfer swaps the marked permission, but also exchanges the anonymous groups. The output exclusion includes partial replacement and allows either parity on entrance in separate tests. No internal selection of roles is claimed.
 
@@ -11542,4 +11546,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Sharp cost](../research/ANCESTRAL-USE-20261215-001/converse.md), [free occurrences](../research/ANCESTRAL-USE-20261215-001/occurrence.md), [actual later permission](../research/ANCESTRAL-USE-20261215-001/prices.md) and [the repeat test](../research/ANCESTRAL-USE-20261215-001/renewal.md). Role selection and recognition of a specified record are ours.
 - **Challenge.** Require the same fixed inputs to be individually pivotal. Replace the designated sequence by any compatible continuation on the whole family. Distinguish a present degree or a price after completion from relative probabilities at the actual choice.
 - **History.**
+  - 2026-12-15 · [A general bound](../research/JOINT-FUTURES-20261215-001/transmission.md) excludes inversion on a single intact output irrespective of the number of internal payments.
   - 2026-12-15 · Both one surviving original and full turnover before trial attain the same minimum for six ancestors. Ordinary growth gives unboundedly many ancestors too. Changing the entrance, reversing the order of the two partner choices and including outside draws separate a repeatable response from a continuing organization.
+
+### A666 · Compare all literal future payments under one matching and protect a single output
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Compare the same named payment sequences under a single present matching and corresponding fresh slots. A qualitative test asks whether entire parity classes on disjoint groups can vary independently together at a fixed exterior, optionally requiring even parity on even-sized groups. For a separate comparison use only internal descendants of one six, and require identical output parents after complete turnover.
+- **Why.** If each question is realized by one finite sequence and every proposed sequence has such a question, there is an operational reason to use the reading. A fixed output avoids reporting a failure by choosing a different receiver afterwards.
+- **Rests on it.** [Operational equivalence](../research/JOINT-FUTURES-20261215-001/products.md), [internal maps](../research/JOINT-FUTURES-20261215-001/transmission.md) and [matched comparison](../research/JOINT-FUTURES-20261215-001/choice.md). Growth does not receive a list of questions. Choosing which sequence to observe is still ours.
+- **Challenge.** Drop labels or pool records by origins. Permit outside payments while the issue waits or retain a family of issues. Test other rules or a different number of fresh letters.
+- **History.**
+  - 2026-12-15 · A prepared comparison differs even on a freely observed origin record. Another discrepancy disappears on removing the chosen naming. At two and three fresh names different implications fail. Actions on another issue can erase an individual answer before the proposed trial.

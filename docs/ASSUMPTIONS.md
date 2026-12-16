@@ -719,6 +719,7 @@ evidence: results and their status come from the records each entry links.
 | [A661](#a661--check-what-the-second-pair-could-do-before-the-first-payment) | Check what the second pair could do before the first payment | scaffold | Assumed |
 | [A662](#a662--vary-two-partners-against-receivers-chosen-at-one-opening) | Vary two partners against receivers chosen at one opening | scaffold | Assumed |
 | [A663](#a663--compare-the-individual-response-with-a-payment-that-uses-one-of-its-names) | Compare the individual response with a payment that uses one of its names | scaffold | Assumed |
+| [A664](#a664--compare-one-family-at-a-fixed-earlier-setting-and-vary-which-issue-carries-the-restriction) | Compare one family at a fixed earlier setting and vary which issue carries the restriction | scaffold | Assumed |
 
 ## Entries
 
@@ -11442,6 +11443,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The [finite recognition and use interpretation](../research/GROWN-PERMISSION-20261215-001/recognition.md). The identities about possible meetings hold even under a stricter reading that would decline to call this recognition.
 - **Challenge.** Require a single assigned bit to report the difference, or require growth to select its own test. Try to change internal permission at the same response, or hold every old setting identical.
 - **History.**
+  - 2026-12-15 · [Separate responses](../research/FAMILY-RESTRICTION-20261215-001/internal.md) survive three more preparations and the individual restriction becomes necessary for the internal choice at a common word.
   - 2026-12-15 · [Both issues can report different earlier choices](../research/COMBINE-AGAIN-20261215-001/answers.md). Only their joint payment among the immediate pair types needs both responses on the chosen preparations. A richer reader can predict it from the competing menu.
   - 2026-12-15 · [Two earlier choices](../research/TWO-CHOICES-20261215-001/variation.md) affect one later permission. The present companion count accounts for it. No separate carrier for each exchange answer is needed.
   - 2026-12-15 · [A completed payment](../research/JOINT-PAYMENT-20261215-001/criterion.md) requires two compatible responses. Independently varying two earlier inputs was not tested.
@@ -11457,6 +11459,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The [access minimum](../research/GROWN-PERMISSION-20261215-001/access.md) of four and the [internal comparison](../research/GROWN-PERMISSION-20261215-001/recognition.md). The law supplies every permission. The study supplies the history, role and subsequent payments.
 - **Challenge.** Move the reserved pair to the other six, permit outside payments, give the reader fixed exterior letters, or remove the chosen order and measure free draws.
 - **History.**
+  - 2026-12-15 · [A binary inheritance condition](../research/FAMILY-RESTRICTION-20261215-001/inheritance.md) keeps a restriction in effect through all descendants without assuming that one individual issue is necessary.
   - 2026-12-15 · [One further use](../research/COMBINE-AGAIN-20261215-001/transfer.md) spends every original P name and tests the result with a third input. Changing the transfer preserves the final offer table even when the same final six no longer distinguishes the earlier choices.
   - 2026-12-15 · [The eight later payments](../research/TWO-CHOICES-20261215-001/choices.md) use only the two receiving issues and their descendants. Withholding or changing one payment restores the failed permission. Neither earlier choice has to pay again through its own issue.
   - 2026-12-15 · [The delayed and substitute controls](../research/JOINT-PAYMENT-20261215-001/joint.md) change the last payment of the first test with the second candidates still available. In the free study the starting knot is unprepared.
@@ -11472,6 +11475,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The [free continuation comparison](../research/FREE-PERMISSION-20261215-001/routes.md) and the interpretation of a zero in the record. The permission law has no such input.
 - **Challenge.** Begin one payment later with all living origins pooled. Compare an older issue and allow older payments to erase the difference. Seek a use that growth selects without an appointed receiver or opening.
 - **History.**
+  - 2026-12-15 · [Identical menus](../research/FAMILY-RESTRICTION-20261215-001/competition.md) give equal origin prices through all eight draws in the OO preparation. A permanent partition can still fail at the next payment.
   - 2026-12-15 · [The specified sequences](../research/COMBINE-AGAIN-20261215-001/reuse.md) distinguish one named trial, 36 choices of names from two births and preparation to the observed opening. Origins before observation are supplied.
   - 2026-12-15 · [Two tests from 36 names](../research/TWO-CHOICES-20261215-001/choices.md) use two births observed in order. Permuting slots within births preserves the tested prices. The reported birth order is supplied.
   - 2026-12-15 · [Two observed births](../research/JOINT-PAYMENT-20261215-001/joint.md). We price the two four-meeting tests in order after AA and BB with both issues identified. Pooling those twelve names preserves the support result. Letting older names into the pool supplies a rival record. Growth itself needs no tag.
@@ -11497,6 +11501,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The [four-way example](../research/TWO-CHOICES-20261215-001/variation.md) and [named prices](../research/TWO-CHOICES-20261215-001/choices.md). The structural three-filling implication does not need this opening.
 - **Challenge.** Remove the assigned choices, or hold the surviving companion count fixed while varying both relationships. Require an actual continuation to use something each earlier choice produced. No such renewal is assumed.
 - **History.**
+  - 2026-12-15 · [Keeping both changes inside](../research/FAMILY-RESTRICTION-20261215-001/inside.md) preserves family parity and lets the location of a constraint change the trial.
   - 2026-12-15 · [One receiver in each four](../research/COMBINE-AGAIN-20261215-001/separate.md) gives two separately variable responses. Changing how the same four names are spent gives opposite responses with identical companion counts. Earlier choices and test roles are still supplied.
   - 2026-12-15 · Reversing the two choices in growth order and varying which receiver is compared preserve the result. A reference in the other six reverses the truth labels. Opening the partner choices to all unused names in the two sixes changes conditional independence. [Checks](../research/TWO-CHOICES-20261215-001/review/choices.md). The mechanism leaves the choice of this trial to the reader.
 
@@ -11509,4 +11514,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Two separate responses](../research/COMBINE-AGAIN-20261215-001/separate.md) and [a third input](../research/COMBINE-AGAIN-20261215-001/reuse.md). The prepared roles, order and issue origins belong to the comparison. Growth has no extra preference.
 - **Challenge.** Require a later permission to change with the individual response while the total parity of the entire family is preserved in the trial, or remove the choice of receiving groups and of order. Distinguish a new output available in every case from a payment possible on one case alone.
 - **History.**
+  - 2026-12-15 · [The internal comparison](../research/FAMILY-RESTRICTION-20261215-001/internal.md) moves the restriction while matching the third issue’s other partners. [Four payments](../research/FAMILY-RESTRICTION-20261215-001/output.md) fail to suppress a positive entrance.
   - 2026-12-15 · Reversed order and permuted all trial slots. Changed the pairing of the same old companions. Changing the earlier fourth payment removes the first dependence. Changing the transfer instead moves the individual response but preserves the external trial answers. The [whole family restriction](../research/COMBINE-AGAIN-20261215-001/transfer.md) remains a sufficient explanation. No claim about unscheduled reuse.
+
+### A664 · Compare one family at a fixed earlier setting and vary which issue carries the restriction
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Mark the issue and descendants to test. Fix the remaining earlier letters together when checking a paired reversal. Match an ordinary process by handing it the current menu as complete parts. Hold meeting origins and two transfers fixed when comparing a further payment inside the family. For a common output require an intact final six at either entrance after at most four internal payments.
+- **Why.** An outside payment changes the total parity of a family. Moving both trial names inside removes that explanation. The fixed exterior prevents a different earlier setting from supplying each answer. Giving both processes the present offers makes it harder to separate them.
+- **Rests on it.** [Comparison](../research/FAMILY-RESTRICTION-20261215-001/competition.md), [internal trial](../research/FAMILY-RESTRICTION-20261215-001/internal.md) and [output bound](../research/FAMILY-RESTRICTION-20261215-001/output.md). The general [ancestral condition](../research/FAMILY-RESTRICTION-20261215-001/inheritance.md) needs none of the selected histories.
+- **Challenge.** Remove the supplied menu or compare a process that can itself split a part. Remove marked roles and ask how growth chooses between the two issues. Allow other responses or more payments.
+- **History.**
+  - 2026-12-15 · Without a handed menu the simpler process never splits. Swapping the transfer swaps the marked permission, but also exchanges the anonymous groups. The output exclusion includes partial replacement and allows either parity on entrance in separate tests. No internal selection of roles is claimed.

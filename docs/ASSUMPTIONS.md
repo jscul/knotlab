@@ -723,6 +723,7 @@ evidence: results and their status come from the records each entry links.
 | [A665](#a665--mark-an-exact-set-of-ancestors-and-feed-the-last-issue-to-the-next-repetition) | Mark an exact set of ancestors and feed the last issue to the next repetition | scaffold | Assumed |
 | [A666](#a666--compare-all-literal-future-payments-under-one-matching-and-protect-a-single-output) | Compare all literal future payments under one matching and protect a single output | scaffold | Assumed |
 | [A667](#a667--distinguish-the-offers-at-one-free-choice-from-completion-of-a-chosen-use) | Distinguish the offers at one free choice from completion of a chosen use | scaffold | Assumed |
+| [A668](#a668--test-the-first-freely-occurring-joint-payment-of-two-families) | Test the first freely occurring joint payment of two families | scaffold | Assumed |
 
 ## Entries
 
@@ -11521,6 +11522,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Two separate responses](../research/COMBINE-AGAIN-20261215-001/separate.md) and [a third input](../research/COMBINE-AGAIN-20261215-001/reuse.md). The prepared roles, order and issue origins belong to the comparison. Growth has no extra preference.
 - **Challenge.** Require a later permission to change with the individual response while the total parity of the entire family is preserved in the trial, or remove the choice of receiving groups and of order. Distinguish a new output available in every case from a payment possible on one case alone.
 - **History.**
+  - 2026-12-15 · [A first joint payment](../research/FREE-EXPOSURE-20261215-001/first.md) supplies both possible entrance parities. Losing one before the payment can prevent that use.
   - 2026-12-15 · [A free choice after transfer](../research/BINARY-CHOICES-20261215-001/local.md) gives the same later internal outcome on every choice shared by both entrances. What changed at this step was the menu.
   - 2026-12-15 · [The order on all internal sequences](../research/JOINT-FUTURES-20261215-001/transmission.md) gives a precise interpretation of odd support on an intact issue. Other family members can act and invalidate that reading.
   - 2026-12-15 · [The same output](../research/ANCESTRAL-USE-20261215-001/operation.md) supplies another input at fixed earlier exterior. Internal companions stay fixed while checking each later payment.
@@ -11561,6 +11563,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Operational equivalence](../research/JOINT-FUTURES-20261215-001/products.md), [internal maps](../research/JOINT-FUTURES-20261215-001/transmission.md) and [matched comparison](../research/JOINT-FUTURES-20261215-001/choice.md). Growth does not receive a list of questions. Choosing which sequence to observe is still ours.
 - **Challenge.** Drop labels or pool records by origins. Permit outside payments while the issue waits or retain a family of issues. Test other rules or a different number of fresh letters.
 - **History.**
+  - 2026-12-15 · [Unrestricted continuations](../research/FREE-EXPOSURE-20261215-001/exposure.md) drawn from the pure odd entrance expose the even rival almost surely, whereas some other supplied relations can become identical forever on the first payment.
   - 2026-12-15 · [The general description](../research/BINARY-CHOICES-20261215-001/controls.md) allows free, even or odd signs. Some laws never use a required sign.
   - 2026-12-15 · A prepared comparison differs even on a freely observed origin record. Another discrepancy disappears on removing the chosen naming. At two and three fresh names different implications fail. Actions on another issue can erase an individual answer before the proposed trial.
 
@@ -11573,4 +11576,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Exact general test](../research/BINARY-CHOICES-20261215-001/binary.md), [internal cases](../research/BINARY-CHOICES-20261215-001/transfer.md) and [all competing draws](../research/BINARY-CHOICES-20261215-001/pooling.md). The free draw sees only actual offers.
 - **Challenge.** Vary the rule. Use only the choices successful at both entrances. Price all options, restrict to the same competitors and then remove the prescribed future use. A comparison given the current menu already reproduces the next draw.
 - **History.**
+  - 2026-12-15 · [Two uses](../research/FREE-EXPOSURE-20261215-001/reuse.md) can be followed without selecting further roles or the meetings between them. We still identify the first issue and keep birth origins.
   - 2026-12-15 · Direct projections checked 35 local behaviors at two fresh names. For the eight-name comparison 61 choices inside the family can lead to the same successful use on either entrance. The others need separate accounting under the stated weighting.
+
+### A668 · Test the first freely occurring joint payment of two families
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Observe paying origins from a supplied cut. Compare a draw with the same history replayed on the rival. Separately identify one intact six. Observe the first time descendants of that issue and the remaining names pay together. Take the actual six they issue as the next one to follow.
+- **Why.** This removes the schedule after the cut. The second use follows a real product of the first, without specifying its particular payers.
+- **Rests on it.** [Observation after turnover](../research/FREE-EXPOSURE-20261215-001/exposure.md), [what one joint payment supplies](../research/FREE-EXPOSURE-20261215-001/first.md) and [two uses and losses](../research/FREE-EXPOSURE-20261215-001/reuse.md). A reader can keep track of names which the law never marks for special treatment.
+- **Challenge.** Pool all known origins at replacement. Change the rule for following an issue or require it to be fully spent before each joint use. Compare with permanently fixed parts and ask whether a joint payment alone distinguishes anything.
+- **History.**
+  - 2026-12-15 · An actual separating payment can lose its evidential force when origins are pooled. Present offers and opportunities of the newly made issue require separate checks.

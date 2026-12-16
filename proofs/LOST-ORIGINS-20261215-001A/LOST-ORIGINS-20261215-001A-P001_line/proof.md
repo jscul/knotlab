@@ -1,0 +1,9 @@
+# One continuing line chosen by the actual payments
+
+**Standard statement.** From one eight, observe the first use of an actual new six. Follow the six made by that very payment if one of the marked names and one outside name pay. End the trial if two of the marked names pay first. Test whether any one of the starting births continues this way forever, using uniform eligible first name then uniform legal partner throughout.
+
+**Nearest known result.** [Earlier continued production](../../../research/EIGHT-MAKERS-20261211-001/names/proof.md) gives a growing collection with indefinitely many separations. [Two free uses](../../../research/FREE-EXPOSURE-20261215-001/reuse.md) can succeed even with time for internal replacement. Here every successive payment must use the single issue made by its predecessor at the first time any of its members is spent.
+
+**Proof.** [A continuing line](../../../research/LOST-ORIGINS-20261215-001/line.md). Almost surely at least one birth succeeds. The first birth has probability strictly between zero and one. On a continuing collection the conditional probabilities of double payments in the marked six sum to a finite amount. Those of encounters with groups of three and four each have infinite sum after the last restart. The living-sibling model and even a single permanent part admit the same repetition. If the six must instead be spent completely within its family before each subsequent joint meeting, the chance of infinite repetition is zero.
+
+**Validation.** [Independent review](../../../research/LOST-ORIGINS-20261215-001/review/internal.md). Looking back to identify a successful starting birth uses a countable family of trials. No draw is conditioned on continuation. This line need not preserve information about a particular earlier alternative.

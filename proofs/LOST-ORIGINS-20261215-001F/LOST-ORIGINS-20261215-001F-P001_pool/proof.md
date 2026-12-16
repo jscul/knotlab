@@ -1,0 +1,9 @@
+# Excluding every hidden placement at once
+
+**Standard statement.** Start with 2r binary names at an all-odd missing entrance or a mixed-even missing entrance, r at least two. First pay all of them in r consecutive original pairs under the eight-name law. Give the reader one common source for all 6r old names and just the two payer birth origins at each subsequent unrestricted payment. A finite paid record almost surely distinguishes the odd entrance against the rival.
+
+**Nearest known result.** [Earlier observation](../../../research/FREE-EXPOSURE-20261215-001/exposure.md) retained the birth origins across the reset. The same proof would not directly handle a rival reassigning which names came from which of the original groups.
+
+**Proof.** [General argument](../../../research/LOST-ORIGINS-20261215-001/pool.md). Each surviving rival needs at least r+2 privately variable contributions. Use that count with the drawing side's own grouping to show that some contribution crosses the division of the current permission parts. A merger then costs at least 2/N in total for N live names. At most 5r−1 mergers or final exposures are needed, a sharp bound. A single free parity class fits the rival exactly through size 4(r−1). Keeping only old payer counts can sometimes witness failure but can also leave an entire infinite record possible on both sides.
+
+**Validation.** [Exact prices and sizes](../../../research/LOST-ORIGINS-20261215-001/prices.md) · [Backward replay](../../../research/LOST-ORIGINS-20261215-001/replay/README.md) · [Independent scientific review](../../../research/LOST-ORIGINS-20261215-001/review/foundation.md). Later origins are a sufficient reading. The theorem is conditional on the all-doubles preparation. No claim of minimal observer memory or of a naturally prepared alternative.

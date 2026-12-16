@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1363 current results** and 5 superseded ones, from 1023 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1367 current results** and 5 superseded ones, from 1024 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 924 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 928 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1023 epics with their closures
+- [Epics](#epics): all 1024 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1997,6 +1997,18 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Alternative opening and distinct old meeting** (`LATER-PARTNERS-20261215-001-D022`).
   The measured center restorations are all covered by same-side changes. The new histories still reach the same last loss under every legal earlier change compatible with the later payments and watch.
   [proof P001](proofs/LATER-PARTNERS-20261215-001V/LATER-PARTNERS-20261215-001V-P001_audit/proof.md), [epic closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · One paid record almost surely excludes all former placements** (`LOST-ORIGINS-20261215-001-D001`).
+  From odd a finite observation rules out every rival assignment almost surely. The bound of 5r minus one counted events is sharp.
+  [proof P001](proofs/LOST-ORIGINS-20261215-001F/LOST-ORIGINS-20261215-001F-P001_pool/proof.md), [epic closure](proofs/LOST-ORIGINS-20261215-001Z/LOST-ORIGINS-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · The largest possible single class after pooling has a sharp bound** (`LOST-ORIGINS-20261215-001-D002`).
+  At most 4(r−1) reset names fit a whole parity class. The old payer tally by itself can still certify one input or can leave an infinite common record.
+  [proof P001](proofs/LOST-ORIGINS-20261215-001F/LOST-ORIGINS-20261215-001F-P001_pool/proof.md), [epic closure](proofs/LOST-ORIGINS-20261215-001Z/LOST-ORIGINS-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · One sequence of unassigned first payments can continue forever** (`LOST-ORIGINS-20261215-001-D003`).
+  Almost surely some birth starts an uninterrupted line, although the first birth can fail. Requiring complete retirement before every next joint payment gives probability zero.
+  [proof P001](proofs/LOST-ORIGINS-20261215-001A/LOST-ORIGINS-20261215-001A-P001_line/proof.md), [epic closure](proofs/LOST-ORIGINS-20261215-001Z/LOST-ORIGINS-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Repeated obligations on a single line can also occur with ordinary sibling separation** (`LOST-ORIGINS-20261215-001-D004`).
+  The two living siblings must pay together repeatedly under both the logical and ordinary sibling rules. A process keeping every pair available gives this event probability zero.
+  [proof P001](proofs/LOST-ORIGINS-20261215-001B/LOST-ORIGINS-20261215-001B-P001_siblings/proof.md), [epic closure](proofs/LOST-ORIGINS-20261215-001Z/LOST-ORIGINS-20261215-001Z-P001_conclusions/proof.md)
 - **2026-12-15 · A common deadline controls all usable earlier rivals** (`MANY-VISITS-20261215-001-D001`).
   The chance of a short return to a positive type has a uniform power lower bound in the chance any useful section lasts to the first service.
   [proof P001](proofs/MANY-VISITS-20261215-001P/MANY-VISITS-20261215-001P-P001_visits/proof.md), [epic closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md)
@@ -5237,6 +5249,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can an endless succession stay with one physical block? (`KEEP-THE-BLOCK-20261215-001`) | [closure](proofs/KEEP-THE-BLOCK-20261215-001Z/KEEP-THE-BLOCK-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-THE-BLOCK-20261215-001/) |
 | 2026-12-15 | Can enough waiting triples leave to keep the line going? (`KEEP-TRIPLES-20261215-001`) | [closure](proofs/KEEP-TRIPLES-20261215-001Z/KEEP-TRIPLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-TRIPLES-20261215-001/) |
 | 2026-12-15 | Can returns through later partners pay for an endless succession? (`LATER-PARTNERS-20261215-001`) | [closure](proofs/LATER-PARTNERS-20261215-001Z/LATER-PARTNERS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/LATER-PARTNERS-20261215-001/) |
+| 2026-12-15 | What does growth reveal after forgetting origins, and what can one line repeatedly do? (`LOST-ORIGINS-20261215-001`) | [closure](proofs/LOST-ORIGINS-20261215-001Z/LOST-ORIGINS-20261215-001Z-P001_conclusions/proof.md) | [folder](research/LOST-ORIGINS-20261215-001/) |
 | 2026-12-15 | Must every surviving cause spread? (`MANY-VISITS-20261215-001`) | [closure](proofs/MANY-VISITS-20261215-001Z/MANY-VISITS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/MANY-VISITS-20261215-001/) |
 | 2026-12-15 | Can a gain within three payments pay for its own return? (`NEXT-THREE-20261215-001`) | [closure](proofs/NEXT-THREE-20261215-001Z/NEXT-THREE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/NEXT-THREE-20261215-001/) |
 | 2026-12-15 | Can earlier causes keep influencing growth through later ones? (`OLDER-CAUSES-20261215-001`) | [closure](proofs/OLDER-CAUSES-20261215-001Z/OLDER-CAUSES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/OLDER-CAUSES-20261215-001/) |

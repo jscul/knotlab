@@ -716,6 +716,7 @@ evidence: results and their status come from the records each entry links.
 | [A658](#a658--test-recognition-by-a-distinction-in-what-a-group-permits) | Test recognition by a distinction in what a group permits | reading | Assumed |
 | [A659](#a659--restrict-the-later-comparison-to-names-issued-by-one-payment-and-their-descendants) | Restrict the later comparison to names issued by one payment and their descendants | scaffold | Assumed |
 | [A660](#a660--see-the-birth-of-the-six-before-reading-the-later-payments) | See the birth of the six before reading the later payments | scaffold | Assumed |
+| [A661](#a661--check-what-the-second-pair-could-do-before-the-first-payment) | Check what the second pair could do before the first payment | scaffold | Assumed |
 
 ## Entries
 
@@ -11439,6 +11440,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The [finite recognition and use interpretation](../research/GROWN-PERMISSION-20261215-001/recognition.md). The identities about possible meetings hold even under a stricter reading that would decline to call this recognition.
 - **Challenge.** Require a single assigned bit to report the difference, or require growth to select its own test. Try to change internal permission at the same response, or hold every old setting identical.
 - **History.**
+  - 2026-12-15 · [A completed payment](../research/JOINT-PAYMENT-20261215-001/criterion.md) requires two compatible responses. Independently varying two earlier inputs was not tested.
   - 2026-12-15 · [Both first pairs free](../research/FREE-PERMISSION-20261215-001/certificate.md). At this opening even-only support has no false positives for a change under exchange. Growth uses an available parity through its ordinary relation. It receives no exchange statistic.
   - 2026-12-15 · [Same parents](../research/GROWN-PERMISSION-20261215-001/review/recognition.md) give both answers. Every arrangement of the six assigned letters has an allowed completion. At a common supported complete exterior the parity response agrees. The information is relational.
 
@@ -11451,6 +11453,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The [access minimum](../research/GROWN-PERMISSION-20261215-001/access.md) of four and the [internal comparison](../research/GROWN-PERMISSION-20261215-001/recognition.md). The law supplies every permission. The study supplies the history, role and subsequent payments.
 - **Challenge.** Move the reserved pair to the other six, permit outside payments, give the reader fixed exterior letters, or remove the chosen order and measure free draws.
 - **History.**
+  - 2026-12-15 · [The delayed and substitute controls](../research/JOINT-PAYMENT-20261215-001/joint.md) change the last payment of the first test with the second candidates still available. In the free study the starting knot is unprepared.
   - 2026-12-15 · [The two tests](../research/FREE-PERMISSION-20261215-001/decision.md) separately lift the reserved pairs and the prescribed later order. The opening and comparison still matter. Starting after five instead of eight meetings allows a false certificate.
   - 2026-12-15 · [Direct checks](../research/GROWN-PERMISSION-20261215-001/replay/README.md) change the role, rename slots, and admit an outside payment sequence. The earlier symmetry ceases to predict the result in the other role. Exterior use can distinguish histories that initially give the same internal answer.
 
@@ -11463,4 +11466,16 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The [free continuation comparison](../research/FREE-PERMISSION-20261215-001/routes.md) and the interpretation of a zero in the record. The permission law has no such input.
 - **Challenge.** Begin one payment later with all living origins pooled. Compare an older issue and allow older payments to erase the difference. Seek a use that growth selects without an appointed receiver or opening.
 - **History.**
+  - 2026-12-15 · [Two observed births](../research/JOINT-PAYMENT-20261215-001/joint.md). We price the two four-meeting tests in order after AA and BB with both issues identified. Pooling those twelve names preserves the support result. Letting older names into the pool supplies a rival record. Growth itself needs no tag.
   - 2026-12-15 · [Free comparisons](../research/FREE-PERMISSION-20261215-001/decision.md) test the role of the opening, order, rival and observation. When the observer begins later, an older six can reproduce the record on the rival. The refusal on the actual matched pair is unchanged.
+
+### A661 · Check what the second pair could do before the first payment
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** For two free payments at a specified stage, allow the comparison to identify the second pair among the earlier living names when both were already present. The reader asks whether both equal fillings of this pair occurred among missing words at one common setting before the first payment and again after it. A new payer has no such before-test.
+- **Why.** The absence of an option after a payment may be inherited. The comparison must distinguish a new loss from that case.
+- **Rests on it.** The [new-loss certificate](../research/JOINT-PAYMENT-20261215-001/loss.md) and its six exact rates. No reading is supplied to the law. A pair already spent or refused is not an observed second payment.
+- **Challenge.** Hide the earlier support test and retain only what is observable after payment. Look for an actual record grown without a reader that rules out inherited absence.
+- **History.**
+  - 2026-12-15 · [The controls](../research/JOINT-PAYMENT-20261215-001/orientations.md) exhibit false certification when the earlier reading is dropped. It remains open how far growth can supply the comparison by itself.

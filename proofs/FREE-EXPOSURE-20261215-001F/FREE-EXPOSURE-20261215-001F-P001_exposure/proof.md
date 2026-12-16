@@ -1,0 +1,9 @@
+# A distinguishing payment under entirely free draws
+
+**Standard statement.** Start on an even m≥4 binary names, with all odd words missing, against the matched relation with just the mixed even words missing. Use the original two-payer eight-name additions. At any common history a free continuation from the odd start almost surely pays a pair the matched rival cannot pay. This includes common histories through turnover. In a different prepared comparison the two histories agree forever with positive probability even though some possible continuations differ.
+
+**Nearest known result.** [Earlier finite separation](../../../research/DIFFERENCE-AFTER-20261212-001/limits/proof.md) constructed an extension. [Earlier free draws](../../../research/FIRST-USE-20261215-001/answers/proof.md) used a merger rate in a different comparison that permits coalescence. Here the rival at the pure entrance is excluded almost surely. No choice of future inputs or waiting for a specified sequence is required.
+
+**Proof.** [Merger argument](../../../research/FREE-EXPOSURE-20261215-001/exposure.md) · [Control calculations](../../../research/FREE-EXPOSURE-20261215-001/controls.md). A common history leaves at least two original contributions with variable parities. The odd entrance permits an actual payment between different contributions at conditional chance at least 2/N at population N. Their number decreases and the conditional lower bounds sum to infinity. The supplied control instead gives exact probabilities 1/3 of agreement forever and 2/3 of eventual exposure from the larger missing list.
+
+**Validation.** [Independent review](../../../research/FREE-EXPOSURE-20261215-001/review/foundation.md). The observer can retain birth origins on the pure comparison. Pooling existing origins at turnover need not preserve a particular certificate. The pure preparations are distinct from the use of an issue in a larger population.

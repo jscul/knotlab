@@ -1,0 +1,847 @@
+{
+ "erasure": {
+  "canonical": [
+   {
+    "binding": true,
+    "coexistence": true,
+    "invisible_in_parts": true,
+    "is_knot": true,
+    "variables": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e",
+     "f"
+    ]
+   },
+   {
+    "binding": true,
+    "coexistence": true,
+    "invisible_in_parts": true,
+    "is_knot": true,
+    "variables": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e",
+     "f"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "first": {
+     "eligible": 6,
+     "pair": [
+      1,
+      2
+     ],
+     "pairs": 3,
+     "probability": "1/3"
+    },
+    "identical": false,
+    "test": [
+     {
+      "eligible": 8,
+      "pair": [
+       3,
+       4
+      ],
+      "pairs": 16,
+      "probability": "1/4"
+     },
+     {
+      "eligible": 6,
+      "pair": [
+       3,
+       4
+      ],
+      "pairs": 15,
+      "probability": "0"
+     }
+    ]
+   },
+   {
+    "first": {
+     "eligible": 6,
+     "pair": [
+      3,
+      4
+     ],
+     "pairs": 3,
+     "probability": "1/3"
+    },
+    "identical": false,
+    "test": [
+     {
+      "eligible": 8,
+      "pair": [
+       1,
+       2
+      ],
+      "pairs": 16,
+      "probability": "1/4"
+     },
+     {
+      "eligible": 6,
+      "pair": [
+       1,
+       2
+      ],
+      "pairs": 15,
+      "probability": "0"
+     }
+    ]
+   },
+   {
+    "first": {
+     "eligible": 6,
+     "pair": [
+      5,
+      6
+     ],
+     "pairs": 3,
+     "probability": "1/3"
+    },
+    "identical": true
+   }
+  ]
+ },
+ "pure": {
+  "4": {
+   "canonical": [
+    {
+     "binding": true,
+     "coexistence": true,
+     "invisible_in_parts": true,
+     "is_knot": true,
+     "variables": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "binding": true,
+     "coexistence": true,
+     "invisible_in_parts": true,
+     "is_knot": true,
+     "variables": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ]
+    }
+   ],
+   "even": {
+    "connect": {
+     "did_finish": false,
+     "steps": [
+      {
+       "eligible": 4,
+       "pair": [
+        1,
+        2
+       ],
+       "pairs": 6,
+       "probability": "1/6"
+      },
+      {
+       "eligible": 8,
+       "pair": [
+        3,
+        4
+       ],
+       "pairs": 16,
+       "probability": "1/4"
+      },
+      {
+       "eligible": 12,
+       "pair": [
+        5,
+        11
+       ],
+       "pairs": 30,
+       "probability": "0"
+      }
+     ]
+    },
+    "origin_price": "1/4",
+    "parallel": {
+     "did_finish": false,
+     "steps": [
+      {
+       "eligible": 4,
+       "pair": [
+        1,
+        2
+       ],
+       "pairs": 6,
+       "probability": "1/6"
+      },
+      {
+       "eligible": 8,
+       "pair": [
+        3,
+        4
+       ],
+       "pairs": 16,
+       "probability": "1/4"
+      },
+      {
+       "eligible": 12,
+       "pair": [
+        5,
+        11
+       ],
+       "pairs": 30,
+       "probability": "0"
+      }
+     ]
+    },
+    "parts": [
+     6,
+     6
+    ]
+   },
+   "odd": {
+    "connect": {
+     "did_finish": true,
+     "steps": [
+      {
+       "eligible": 4,
+       "pair": [
+        1,
+        2
+       ],
+       "pairs": 6,
+       "probability": "1/6"
+      },
+      {
+       "eligible": 8,
+       "pair": [
+        3,
+        4
+       ],
+       "pairs": 28,
+       "probability": "1/28"
+      },
+      {
+       "eligible": 12,
+       "pair": [
+        5,
+        11
+       ],
+       "pairs": 66,
+       "probability": "1/66"
+      }
+     ]
+    },
+    "origin_price": "1/28",
+    "parallel": {
+     "did_finish": true,
+     "steps": [
+      {
+       "eligible": 4,
+       "pair": [
+        1,
+        2
+       ],
+       "pairs": 6,
+       "probability": "1/6"
+      },
+      {
+       "eligible": 8,
+       "pair": [
+        3,
+        4
+       ],
+       "pairs": 28,
+       "probability": "1/28"
+      },
+      {
+       "eligible": 12,
+       "pair": [
+        5,
+        11
+       ],
+       "pairs": 66,
+       "probability": "1/66"
+      }
+     ]
+    },
+    "parts": [
+     12
+    ]
+   }
+  },
+  "6": {
+   "canonical": [
+    {
+     "binding": true,
+     "coexistence": true,
+     "invisible_in_parts": true,
+     "is_knot": true,
+     "variables": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ]
+    },
+    {
+     "binding": true,
+     "coexistence": true,
+     "invisible_in_parts": true,
+     "is_knot": true,
+     "variables": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+     ]
+    }
+   ],
+   "even": {
+    "connect": {
+     "did_finish": false,
+     "steps": [
+      {
+       "eligible": 6,
+       "pair": [
+        1,
+        2
+       ],
+       "pairs": 15,
+       "probability": "1/15"
+      },
+      {
+       "eligible": 10,
+       "pair": [
+        3,
+        4
+       ],
+       "pairs": 45,
+       "probability": "1/45"
+      },
+      {
+       "eligible": 14,
+       "pair": [
+        5,
+        6
+       ],
+       "pairs": 91,
+       "probability": "1/91"
+      },
+      {
+       "eligible": 18,
+       "pair": [
+        7,
+        13
+       ],
+       "pairs": 153,
+       "probability": "1/153"
+      },
+      {
+       "eligible": 22,
+       "pair": [
+        8,
+        19
+       ],
+       "pairs": 135,
+       "probability": "0"
+      }
+     ]
+    },
+    "origin_price": "2/1365",
+    "parallel": {
+     "did_finish": true,
+     "steps": [
+      {
+       "eligible": 6,
+       "pair": [
+        1,
+        2
+       ],
+       "pairs": 15,
+       "probability": "1/15"
+      },
+      {
+       "eligible": 10,
+       "pair": [
+        3,
+        4
+       ],
+       "pairs": 45,
+       "probability": "1/45"
+      },
+      {
+       "eligible": 14,
+       "pair": [
+        5,
+        6
+       ],
+       "pairs": 91,
+       "probability": "1/91"
+      },
+      {
+       "eligible": 18,
+       "pair": [
+        7,
+        13
+       ],
+       "pairs": 153,
+       "probability": "1/153"
+      },
+      {
+       "eligible": 22,
+       "pair": [
+        8,
+        14
+       ],
+       "pairs": 135,
+       "probability": "1/165"
+      }
+     ]
+    },
+    "parts": [
+     18
+    ]
+   },
+   "odd": {
+    "connect": {
+     "did_finish": true,
+     "steps": [
+      {
+       "eligible": 6,
+       "pair": [
+        1,
+        2
+       ],
+       "pairs": 15,
+       "probability": "1/15"
+      },
+      {
+       "eligible": 10,
+       "pair": [
+        3,
+        4
+       ],
+       "pairs": 45,
+       "probability": "1/45"
+      },
+      {
+       "eligible": 14,
+       "pair": [
+        5,
+        6
+       ],
+       "pairs": 91,
+       "probability": "1/91"
+      },
+      {
+       "eligible": 18,
+       "pair": [
+        7,
+        13
+       ],
+       "pairs": 153,
+       "probability": "1/153"
+      },
+      {
+       "eligible": 22,
+       "pair": [
+        8,
+        19
+       ],
+       "pairs": 231,
+       "probability": "1/231"
+      }
+     ]
+    },
+    "origin_price": "2/1365",
+    "parallel": {
+     "did_finish": true,
+     "steps": [
+      {
+       "eligible": 6,
+       "pair": [
+        1,
+        2
+       ],
+       "pairs": 15,
+       "probability": "1/15"
+      },
+      {
+       "eligible": 10,
+       "pair": [
+        3,
+        4
+       ],
+       "pairs": 45,
+       "probability": "1/45"
+      },
+      {
+       "eligible": 14,
+       "pair": [
+        5,
+        6
+       ],
+       "pairs": 91,
+       "probability": "1/91"
+      },
+      {
+       "eligible": 18,
+       "pair": [
+        7,
+        13
+       ],
+       "pairs": 153,
+       "probability": "1/153"
+      },
+      {
+       "eligible": 22,
+       "pair": [
+        8,
+        14
+       ],
+       "pairs": 231,
+       "probability": "1/231"
+      }
+     ]
+    },
+    "parts": [
+     18
+    ]
+   }
+  },
+  "8": {
+   "canonical": [
+    {
+     "binding": true,
+     "coexistence": true,
+     "invisible_in_parts": true,
+     "is_knot": true,
+     "variables": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+     ]
+    },
+    {
+     "binding": true,
+     "coexistence": true,
+     "invisible_in_parts": true,
+     "is_knot": true,
+     "variables": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h"
+     ]
+    }
+   ],
+   "even": {
+    "connect": {
+     "did_finish": false,
+     "steps": [
+      {
+       "eligible": 8,
+       "pair": [
+        1,
+        2
+       ],
+       "pairs": 28,
+       "probability": "1/28"
+      },
+      {
+       "eligible": 12,
+       "pair": [
+        3,
+        4
+       ],
+       "pairs": 66,
+       "probability": "1/66"
+      },
+      {
+       "eligible": 16,
+       "pair": [
+        5,
+        6
+       ],
+       "pairs": 120,
+       "probability": "1/120"
+      },
+      {
+       "eligible": 20,
+       "pair": [
+        7,
+        8
+       ],
+       "pairs": 190,
+       "probability": "1/190"
+      },
+      {
+       "eligible": 24,
+       "pair": [
+        9,
+        15
+       ],
+       "pairs": 276,
+       "probability": "1/276"
+      },
+      {
+       "eligible": 28,
+       "pair": [
+        10,
+        21
+       ],
+       "pairs": 378,
+       "probability": "1/378"
+      },
+      {
+       "eligible": 32,
+       "pair": [
+        11,
+        27
+       ],
+       "pairs": 340,
+       "probability": "0"
+      }
+     ]
+    },
+    "origin_price": "1/16720",
+    "parallel": {
+     "did_finish": true,
+     "steps": [
+      {
+       "eligible": 8,
+       "pair": [
+        1,
+        2
+       ],
+       "pairs": 28,
+       "probability": "1/28"
+      },
+      {
+       "eligible": 12,
+       "pair": [
+        3,
+        4
+       ],
+       "pairs": 66,
+       "probability": "1/66"
+      },
+      {
+       "eligible": 16,
+       "pair": [
+        5,
+        6
+       ],
+       "pairs": 120,
+       "probability": "1/120"
+      },
+      {
+       "eligible": 20,
+       "pair": [
+        7,
+        8
+       ],
+       "pairs": 190,
+       "probability": "1/190"
+      },
+      {
+       "eligible": 24,
+       "pair": [
+        9,
+        15
+       ],
+       "pairs": 276,
+       "probability": "1/276"
+      },
+      {
+       "eligible": 28,
+       "pair": [
+        10,
+        16
+       ],
+       "pairs": 378,
+       "probability": "1/378"
+      },
+      {
+       "eligible": 32,
+       "pair": [
+        11,
+        17
+       ],
+       "pairs": 496,
+       "probability": "1/496"
+      }
+     ]
+    },
+    "parts": [
+     24
+    ]
+   },
+   "odd": {
+    "connect": {
+     "did_finish": true,
+     "steps": [
+      {
+       "eligible": 8,
+       "pair": [
+        1,
+        2
+       ],
+       "pairs": 28,
+       "probability": "1/28"
+      },
+      {
+       "eligible": 12,
+       "pair": [
+        3,
+        4
+       ],
+       "pairs": 66,
+       "probability": "1/66"
+      },
+      {
+       "eligible": 16,
+       "pair": [
+        5,
+        6
+       ],
+       "pairs": 120,
+       "probability": "1/120"
+      },
+      {
+       "eligible": 20,
+       "pair": [
+        7,
+        8
+       ],
+       "pairs": 190,
+       "probability": "1/190"
+      },
+      {
+       "eligible": 24,
+       "pair": [
+        9,
+        15
+       ],
+       "pairs": 276,
+       "probability": "1/276"
+      },
+      {
+       "eligible": 28,
+       "pair": [
+        10,
+        21
+       ],
+       "pairs": 378,
+       "probability": "1/378"
+      },
+      {
+       "eligible": 32,
+       "pair": [
+        11,
+        27
+       ],
+       "pairs": 496,
+       "probability": "1/496"
+      }
+     ]
+    },
+    "origin_price": "1/16720",
+    "parallel": {
+     "did_finish": true,
+     "steps": [
+      {
+       "eligible": 8,
+       "pair": [
+        1,
+        2
+       ],
+       "pairs": 28,
+       "probability": "1/28"
+      },
+      {
+       "eligible": 12,
+       "pair": [
+        3,
+        4
+       ],
+       "pairs": 66,
+       "probability": "1/66"
+      },
+      {
+       "eligible": 16,
+       "pair": [
+        5,
+        6
+       ],
+       "pairs": 120,
+       "probability": "1/120"
+      },
+      {
+       "eligible": 20,
+       "pair": [
+        7,
+        8
+       ],
+       "pairs": 190,
+       "probability": "1/190"
+      },
+      {
+       "eligible": 24,
+       "pair": [
+        9,
+        15
+       ],
+       "pairs": 276,
+       "probability": "1/276"
+      },
+      {
+       "eligible": 28,
+       "pair": [
+        10,
+        16
+       ],
+       "pairs": 378,
+       "probability": "1/378"
+      },
+      {
+       "eligible": 32,
+       "pair": [
+        11,
+        17
+       ],
+       "pairs": 496,
+       "probability": "1/496"
+      }
+     ]
+    },
+    "parts": [
+     24
+    ]
+   }
+  }
+ }
+}

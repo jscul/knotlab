@@ -713,6 +713,8 @@ evidence: results and their status come from the records each entry links.
 | [A655](#a655--price-a-common-later-record-without-a-hidden-rule-choice) | Price a common later record without a hidden rule choice | scaffold | Assumed |
 | [A656](#a656--look-up-a-present-pattern-within-a-known-law-and-stage) | Look up a present pattern within a known law and stage | scaffold | Assumed |
 | [A657](#a657--compare-equal-numbers-of-independently-released-parts) | Compare equal numbers of independently released parts | scaffold | Assumed |
+| [A658](#a658--test-recognition-by-a-distinction-in-what-a-group-permits) | Test recognition by a distinction in what a group permits | reading | Assumed |
+| [A659](#a659--restrict-the-later-comparison-to-names-issued-by-one-payment-and-their-descendants) | Restrict the later comparison to names issued by one payment and their descendants | scaffold | Assumed |
 
 ## Entries
 
@@ -10440,6 +10442,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** All six orders pass. Four lose both sets of 36 meetings in the first preparation and two keep them. Five outside births can erase the difference after any common internal history there. A pair of choices can exclude each other without sharing a name.
 - **Challenge.** Leave one of those two choices unmade, then determine whether the other could make a further such choice possible. Separately let growth choose among all legal pairs and test whether the difference disappears. None of the counts of ordered pairings gives a frequency under a random draw.
 - **History.**
+  - 2026-12-15 · [Same parents, different support](../research/GROWN-PERMISSION-20261215-001/recognition.md) changes the rivalry before those parents pay. An outside choice with both test names still available can erase the difference.
   - 2026-12-12 · [Can one choice make the next two births exclude each other?](../research/CHOICE-FROM-CHOICE-20261212-001/decision.md). Followed the group left intact after either first decision. Two later offers exclude each other only when the selected decision is taken. With that decision withheld both are possible and the postponed birth is then refused.
   - 2026-12-12 · [Can other births change the same group?](../research/FIXED-PARENTS-20261212-001/decision.md). The internal four births are supplied. The erasure and competing choices are deductions from the same lists.
 
@@ -11357,6 +11360,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Qualitative reconstruction](../research/COMMON-SETTING-20261215-001/inverse.md) for the eight-name law, assuming access to the stated answers. No claim that acquiring them is cheap. The [chosen histories](../research/COMMON-SETTING-20261215-001/trade/proof.md) are probes of the reading, never supplied labels.
 - **Challenge.** Keep only positive coexistence, require actual swaps of unequal letters, change the reference or change the signs of the rule. Test whether all possible three-name sections would suffice.
 - **History.**
+  - 2026-12-15 · [The earlier joint-failure answer](../research/GROWN-PERMISSION-20261215-001/recognition.md) predicts the entrance response in one role. It fails as an unconditional explanation when the new issue is made by two other parents.
   - 2026-12-15 · [The indexed common-setting test](../research/COUNT-DEPENDENCE-20261215-001/decision.md) distinguishes two growths that agree on every single reversal and on the total number of positive joint answers. Counting only overlaps suffices for this example.
   - 2026-12-15 · [A coarser reading](../research/SAME-LAW-ODDS-20261215-001/results.md) counts only the true answers for two changes. It sufficed within each of 43 known laws through four payments for anonymous prediction. This post-run result gives no matching for a chosen input.
   - 2026-12-15 · [A single inverse for other laws](../research/BEYOND-EIGHT-20261215-001/inverse.md) keeps exactly these two unrestricted questions, with any reference. It extends to mixtures of rules. A fully eligible comparison outside the promise defeats the inference under a single renaming. No change of status.
@@ -11394,6 +11398,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [The anonymous price comparison](../research/BEYOND-EIGHT-20261215-001/forecast.md) uses two different seeds followed by identical eight-name additions. Its numbers depend on the chosen event and weighting. The positive theorem couples all records with matching dynamics.
 - **Challenge.** Vary the next rule or draw explicitly, test two payments instead of three, and compare two histories of a single known repeated law at the same stage.
 - **History.**
+  - 2026-12-15 · [Two payments](../research/GROWN-PERMISSION-20261215-001/odds.md) suffice to separate the equal-total histories. All five kinds of part compete in each price. Uniform pairs changes the probabilities.
   - 2026-12-15 · [No rival pair](../research/COUNT-DEPENDENCE-20261215-001/review/fifth.md) qualified for pricing at the fifth meeting. The two chosen eight-name histories have equal next pair prices under a common matching. Later payment records there remain unpriced.
   - 2026-12-15 · [One fixed law at a time](../research/SAME-LAW-ODDS-20261215-001/results.md) gave no pair to price through four. [The record proof](../research/SAME-LAW-ODDS-20261215-001/certificate/method.md) checks the effect of adding fresh issue numbers. Stops and changed weighting were tested on controls.
   - 2026-12-15 · [Direct checks](../research/BEYOND-EIGHT-20261215-001/checks/README.md) give 5/44 versus 5/176 across seeds and different prices on one opening under two draws. [Equal-rank checks](../research/BEYOND-EIGHT-20261215-001/cases/proof.md) found no distinct anonymous relation with the same answers inside any of 43 fixed laws through three payments.
@@ -11407,6 +11412,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [The finite exclusion](../research/SAME-LAW-ODDS-20261215-001/results.md) and the single total found after the run require this catalogue. Anonymous prediction from it also uses the fixed continuation and draw of A655. A table of probabilities needs a weighting even where a qualitative reading suffices to identify the pattern.
 - **Challenge.** Remove the law or stage, ask about a selected input, or compare the full reading and its reductions on new openings. A tie of the total alone would challenge only that reduction.
 - **History.**
+  - 2026-12-15 · [Matching the current offers and combined count](../research/GROWN-PERMISSION-20261215-001/odds.md) is insufficient even for a two-payment forecast at a fixed law and rank. The finite earlier catalogue and indexed reconstruction stand.
   - 2026-12-15 · [The held-out fifth stage](../research/COUNT-DEPENDENCE-20261215-001/independent/proof.md) separates all 20 patterns of one ten-name law by total. Eleven fourth-stage totals recur at five. Even with law and stage known the shortcut fails for two [longer eight-name histories](../research/COUNT-DEPENDENCE-20261215-001/balance/proof.md). The earlier finite result stands.
   - 2026-12-15 · [All 215 cells](../research/SAME-LAW-ODDS-20261215-001/results.md) retain the empty stages. Counting only overlapping or only disjoint positive answers each fails on some comparisons. [Controls](../research/SAME-LAW-ODDS-20261215-001/pricing/README.md) change seed, draw and observation length. The positive result is bounded by the specified openings.
 
@@ -11419,4 +11425,27 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** The [construction](../research/COUNT-DEPENDENCE-20261215-001/balance/proof.md) supplies a reachable pair with equal totals and different overlap counts. The preparation and the reader's calculation establish neither frequency under a free draw nor a distinction grown to record or use the count.
 - **Challenge.** Alter the release order, keep the entire common remainder and try to match both subtotals. To test prediction, compare the same freely drawn payment record with full competition. For internal use, require an issued distinction and a legal rival leaving the later payers available.
 - **History.**
+  - 2026-12-15 · [Four named tapes](../research/GROWN-PERMISSION-20261215-001/pricing/README.md) for the two orders of release were replayed. The common remainder contributes to both prices and cancels only in their difference.
   - 2026-12-15 · [Two orders of splitting](../research/COUNT-DEPENDENCE-20261215-001/review/assembly.md) give the same construction at 1,244 payments. The [independent replay](../research/COUNT-DEPENDENCE-20261215-001/review/parts.md) checks the original law, which supplies the releases without a change of rule.
+
+### A658 · Test recognition by a distinction in what a group permits
+
+**Assumed** · 2026-12-15 · reading
+
+- **Statement.** For the first comparison of recognition and use, allow a generated group to carry two possible responses as a property of its constraint. Require a relationship on earlier names fixed independently of the final answer, two legal histories with the same intermediate parents, and a different permission on the same still available later names. Require the intervening response alone to suffice for the internal test across different earlier settings.
+- **Why.** The law acts on complete possibilities. No value is drawn for a missing word. This question can test an effect of a collective restriction without supplying a device for reading a statistic.
+- **Rests on it.** The [finite recognition and use interpretation](../research/GROWN-PERMISSION-20261215-001/recognition.md). The identities about possible meetings hold even under a stricter reading that would decline to call this recognition.
+- **Challenge.** Require a single assigned bit to report the difference, or require growth to select its own test. Try to change internal permission at the same response, or hold every old setting identical.
+- **History.**
+  - 2026-12-15 · [Same parents](../research/GROWN-PERMISSION-20261215-001/review/recognition.md) give both answers. Every arrangement of the six assigned letters has an allowed completion. At a common supported complete exterior the parity response agrees. The information is relational.
+
+### A659 · Restrict the later comparison to names issued by one payment and their descendants
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Start with the tested release from the eight-name law. Reserve two names in the older four. Compare earlier payments avoiding those names, spend the same reserved pair, then use only the new six and their descendants in the chosen continuation. Retain every earlier exterior name in the permission check. Leave all unused letters unpinned. Count original names participating in the whole test including the last attempted payment.
+- **Why.** This rules out a later payment that reaches directly into the earlier difference. It also tests whether one assigned letter could stand in for a collective restriction.
+- **Rests on it.** The [access minimum](../research/GROWN-PERMISSION-20261215-001/access.md) of four and the [internal comparison](../research/GROWN-PERMISSION-20261215-001/recognition.md). The law supplies every permission. The study supplies the history, role and subsequent payments.
+- **Challenge.** Move the reserved pair to the other six, permit outside payments, give the reader fixed exterior letters, or remove the chosen order and measure free draws.
+- **History.**
+  - 2026-12-15 · [Direct checks](../research/GROWN-PERMISSION-20261215-001/replay/README.md) change the role, rename slots, and admit an outside payment sequence. The earlier symmetry ceases to predict the result in the other role. Exterior use can distinguish histories that initially give the same internal answer.

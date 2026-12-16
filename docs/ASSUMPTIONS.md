@@ -732,6 +732,8 @@ evidence: results and their status come from the records each entry links.
 | [A674](#a674--vary-the-matching-of-several-earlier-doubles-at-a-common-present-cut) | Vary the matching of several earlier doubles at a common present cut | scaffold | Assumed |
 | [A675](#a675--change-the-number-of-new-names-at-each-payment) | Change the number of new names at each payment | scaffold | Assumed |
 | [A676](#a676--count-renewed-joint-uses-through-the-parts-they-separate) | Count renewed joint uses through the parts they separate | scaffold | Assumed |
+| [A677](#a677--compare-whole-histories-at-one-minimum) | Compare whole histories at one minimum | scaffold | Assumed |
+| [A678](#a678--match-the-actual-parents-of-an-entire-released-group) | Match the actual parents of an entire released group | scaffold | Assumed |
 
 ## Entries
 
@@ -11661,6 +11663,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [The criteria](../research/SHARED-RECORDS-20261215-001/overlap.md) assume the original additions, one-letter projection condition and prescribed uniform draw. Neither the table of all available choices nor future probabilities are in the observation.
 - **Challenge.** Keep only a later tally, erase origin information repeatedly, change the draw, or restrict both openings to entire relations reached from one eight.
 - **History.**
+  - 2026-12-16 · [Whole growth](../research/WHOLE-CHOICES-20261216-001/counts.md) forces the same current table on every still-possible rival at the same count when service is sufficient.
   - 2026-12-16 · [The partition criterion](../research/ISSUE-SIZE-20261216-001/four.md) changes on every unrestricted even group larger than a pair when four replace the usual six.
   - 2026-12-16 · [Three pairs](../research/SHARED-RECORDS-20261215-001/controls.md) separate the two claims in both directions. Pooling the initial names removes that distinction.
 
@@ -11685,6 +11688,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [The four-output theorem](../research/ISSUE-SIZE-20261216-001/four.md) and [record comparison](../research/ISSUE-SIZE-20261216-001/controls.md). Different issue sizes change population growth. Probabilities are matched within each size only.
 - **Challenge.** Require one common start under the same addition law, change the two exceptional words, alter competition or use different observations.
 - **History.**
+  - 2026-12-16 · [Different announced issue sizes](../research/WHOLE-CHOICES-20261216-001/counts.md) also work for the stopping rule, with a divergent reciprocal population sum.
   - 2026-12-16 · The difference between four and six persists on larger even supplied openings. The criterion for six carries over to all larger even issues.
 
 ### A676 · Count renewed joint uses through the parts they separate
@@ -11696,4 +11700,27 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Matched assignments](../research/ISSUE-SIZE-20261216-001/outputs.md) supply fixed roles for comparison. [Repetition](../research/ISSUE-SIZE-20261216-001/renewal.md) counts actual events. The ordinary comparison is given living groups, links and explicit splitting rules.
 - **Challenge.** Remove designation of the groups waiting for a double, require survival of two different answers in the outputs, forbid retries, or count only the fresh issue of the joint itself.
 - **History.**
+  - 2026-12-16 · [Untouched receivers](../research/WHOLE-CHOICES-20261216-001/receivers.md) can admit different joint restrictions. Keeping the actual parent origins is a stronger requirement than matching menus.
   - 2026-12-16 · Joint products renew the capability. The first-touch condition alone limits direct reproduction with one designated trial per product.
+
+### A677 · Compare whole histories at one minimum
+
+**Assumed** · 2026-12-16 · scaffold
+
+- **Statement.** Initially the missing words have at least k of each letter and parity k, on an even number of names. The reader compares whole histories with known h equal to k plus the number of earlier payments. Subsequent even issue sizes of at least four are announced in advance. Keep the payer origins, with either distinct opening names or one common pool.
+- **Why.** The seed treats the two letters symmetrically and specifies how many of each are needed. The count tests whether earlier preparations still matter after growth has produced the present.
+- **Rests on it.** [The count and inverse](../research/WHOLE-CHOICES-20261216-001/counts.md) use the original two-payer addition family. For almost-sure termination the draw and divergent sum of reciprocal populations matter.
+- **Challenge.** Withhold h, use a different starting relation or let the population grow fast enough that earlier names may never pay.
+- **History.**
+  - 2026-12-16 · [Finite checks](../research/WHOLE-CHOICES-20261216-001/controls.md) include exact balance and both orders of two different issue sizes. Unmatched minima and insufficient service have separate obstructions.
+
+### A678 · Match the actual parents of an entire released group
+
+**Assumed** · 2026-12-16 · scaffold
+
+- **Statement.** Ask what a complete separate part of one to three untouched issues can carry. Require the same payer pairs and birth origins for transfer. Use two consecutive four-payment tests on the living receivers and read the supplying origins.
+- **Why.** A different choice of preexisting part can change a later payment without changing what the original parents supplied.
+- **Rests on it.** [The two reader controls](../research/WHOLE-CHOICES-20261216-001/prices.md) keep every legal competitor. The three issues exhaust one part. Receiving growth has no old birth marks as extra inputs.
+- **Challenge.** Keep only some members of earlier issues, allow other names in the receiving part or vary its number of issues. Check whether dropping the match on old births alone permits transfer.
+- **History.**
+  - 2026-12-16 · [Two contrasting restrictions](../research/WHOLE-CHOICES-20261216-001/receivers.md) on three issues have identical menus until the first read is complete. Their earlier origins differ on the known example.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1347 current results** and 5 superseded ones, from 1019 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1351 current results** and 5 superseded ones, from 1020 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 908 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 912 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1019 epics with their closures
+- [Epics](#epics): all 1020 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1382,6 +1382,18 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · A different effect when one side has less work left** (`AFTER-THREE-20261215-001-D016`).
   Disclosing a single common exterior contribution lets the exact price of a two-row event reveal unboundedly many conditional bits as the number of pairs increases. No such inference follows from one observed event.
   [proof P001](proofs/AFTER-THREE-20261215-001S/AFTER-THREE-20261215-001S-P001_timing/proof.md), [epic closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Exactly the specified ancestors can contribute at a sharp cost** (`ANCESTRAL-USE-20261215-001-D001`).
+  For at least three ancestors, one complete earlier class and two neighboring usable fresh settings suffice and are required, subject to arity. The minimum preparatory cost is two fewer than the number of ancestors.
+  [proof P001](proofs/ANCESTRAL-USE-20261215-001F/ANCESTRAL-USE-20261215-001F-P001_combination/proof.md), [epic closure](proofs/ANCESTRAL-USE-20261215-001Z/ANCESTRAL-USE-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Large ancestry in unrestricted growth** (`ANCESTRAL-USE-20261215-001-D002`).
+  Every finite ancestor count from two on occurs infinitely often almost surely at moving cuts under the original law and in a single complete growing part. The number does not certify an interaction among restrictions.
+  [proof P001](proofs/ANCESTRAL-USE-20261215-001F/ANCESTRAL-USE-20261215-001F-P001_combination/proof.md), [epic closure](proofs/ANCESTRAL-USE-20261215-001Z/ANCESTRAL-USE-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · A common output feeds disjunction through full replacement** (`ANCESTRAL-USE-20261215-001-D003`).
+  The last issue admits an odd word when the entrance did or any within-group choice occurred. The two named choices tie before requiring the common completion, whose odds can then differ by a factor of 17.
+  [proof P001](proofs/ANCESTRAL-USE-20261215-001A/ANCESTRAL-USE-20261215-001A-P001_disjunction/proof.md), [epic closure](proofs/ANCESTRAL-USE-20261215-001Z/ANCESTRAL-USE-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Each finite repetition can occur while a linked sequence ends** (`ANCESTRAL-USE-20261215-001-D004`).
+  Every finite version occurs almost surely in separated trials. The chance from one given start of completing k uninterrupted uses is at most (2/15)^k under uniform eligible name then uniform partner.
+  [proof P001](proofs/ANCESTRAL-USE-20261215-001B/ANCESTRAL-USE-20261215-001B-P001_renewal/proof.md), [epic closure](proofs/ANCESTRAL-USE-20261215-001Z/ANCESTRAL-USE-20261215-001Z-P001_conclusions/proof.md)
 - **2026-12-15 · One qualitative reconstruction covers mixtures of local rules at every even arity from four up** (`BEYOND-EIGHT-20261215-001-D001`).
   Knowing which pair reversals can work and which two can work separately but fail together on a common missing word determines the entire named relation. No law label is needed, and counting each word once gives the exchange fractions and disagreement counts.
   [proof P001](proofs/BEYOND-EIGHT-20261215-001A/BEYOND-EIGHT-20261215-001A-P001_signed_reduction/proof.md), [epic closure](proofs/BEYOND-EIGHT-20261215-001Z/BEYOND-EIGHT-20261215-001Z-P001_conclusions/proof.md)
@@ -5167,6 +5179,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-14 | Which separations can keep affecting later ones? (`WHICH-SEPARATION-20261214-001`) | [closure](proofs/WHICH-SEPARATION-20261214-001Z/WHICH-SEPARATION-20261214-001Z-P001_synthesis/proof.md) | [folder](research/WHICH-SEPARATION-20261214-001/) |
 | 2026-12-15 | How many later returns can the first double in a five pay for? (`AFTER-THE-DOUBLE-20261215-001`) | [closure](proofs/AFTER-THE-DOUBLE-20261215-001Z/AFTER-THE-DOUBLE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-THE-DOUBLE-20261215-001/) |
 | 2026-12-15 | Can the waits after three payments finance a continuing line? (`AFTER-THREE-20261215-001`) | [closure](proofs/AFTER-THREE-20261215-001Z/AFTER-THREE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/AFTER-THREE-20261215-001/) |
+| 2026-12-15 | When can earlier possibilities combine and feed a result back? (`ANCESTRAL-USE-20261215-001`) | [closure](proofs/ANCESTRAL-USE-20261215-001Z/ANCESTRAL-USE-20261215-001Z-P001_conclusions/proof.md) | [folder](research/ANCESTRAL-USE-20261215-001/) |
 | 2026-12-15 | Which laws admit one qualitative reconstruction of exchange effects? (`BEYOND-EIGHT-20261215-001`) | [closure](proofs/BEYOND-EIGHT-20261215-001Z/BEYOND-EIGHT-20261215-001Z-P001_conclusions/proof.md) | [folder](research/BEYOND-EIGHT-20261215-001/) |
 | 2026-12-15 | Which losses can reach the same fourteen after full spending? (`CHANGE-THE-LOSS-20261215-001`) | [closure](proofs/CHANGE-THE-LOSS-20261215-001Z/CHANGE-THE-LOSS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHANGE-THE-LOSS-20261215-001/) |
 | 2026-12-15 | Can a cause stay alive on a part chosen as growth happens? (`CHOOSE-A-PART-20261215-001`) | [closure](proofs/CHOOSE-A-PART-20261215-001Z/CHOOSE-A-PART-20261215-001Z-P001_synthesis/proof.md) | [folder](research/CHOOSE-A-PART-20261215-001/) |

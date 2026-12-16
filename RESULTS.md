@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1340 current results** and 5 superseded ones, from 1016 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1342 current results** and 5 superseded ones, from 1017 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 901 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 903 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1016 epics with their closures
+- [Epics](#epics): all 1017 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2660,6 +2660,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · Every delay after the three-by-four payments** (`SPEND-AND-RENEW-20261215-001-D017`).
   The probability of m further such links is at most (1/10)^m. With four singles and final pair use it is at most (1/14)^m.
   [proof P001](proofs/SPEND-AND-RENEW-20261215-001S/SPEND-AND-RENEW-20261215-001S-P001_age/proof.md), [epic closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two separately variable relationships control the same later permission** (`TWO-CHOICES-20261215-001-D001`).
+  Changing either earlier relationship can affect one final meeting, which is possible exactly when both partners came from the other six. The count of companions explains it, and the ordered continuation then costs 9/114032334868291840.
+  [proof P001](proofs/TWO-CHOICES-20261215-001A/TWO-CHOICES-20261215-001A-P001_choices/proof.md), [epic closure](proofs/TWO-CHOICES-20261215-001Z/TWO-CHOICES-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · When triple compatibility implies full compatibility** (`TWO-CHOICES-20261215-001-D002`).
+  Every triple can work while all four fail. With this strict separation and both receiving meetings legal, exactly one individual continuation test succeeds at any finite reached opening.
+  [proof P001](proofs/TWO-CHOICES-20261215-001B/TWO-CHOICES-20261215-001B-P001_triples/proof.md), [epic closure](proofs/TWO-CHOICES-20261215-001Z/TWO-CHOICES-20261215-001Z-P001_conclusions/proof.md)
 - **2026-12-15 · All direct effects through the released pair** (`TWO-RETURNS-20261215-001-D001`).
   The mean number of direct effects supplied through the two-name family is at most 0.8209890339. This includes the first effect of every other kind and later direct effects even after one already occurred.
   [proof P001](proofs/TWO-RETURNS-20261215-001P/TWO-RETURNS-20261215-001P-P001_pair/proof.md), [epic closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md)
@@ -5179,6 +5185,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can one fixed growing law hide different anonymous odds at four meetings? (`SAME-LAW-ODDS-20261215-001`) | [closure](proofs/SAME-LAW-ODDS-20261215-001Z/SAME-LAW-ODDS-20261215-001Z-P001_conclusions/proof.md) | [folder](research/SAME-LAW-ODDS-20261215-001/) |
 | 2026-12-15 | Can restoring the present meeting be exactly what restores the next one? (`SAVE-BOTH-20261215-001`) | [closure](proofs/SAVE-BOTH-20261215-001Z/SAVE-BOTH-20261215-001Z-P001_synthesis/proof.md) | [folder](research/SAVE-BOTH-20261215-001/) |
 | 2026-12-15 | How fast can causes regenerate after paying every name they made? (`SPEND-AND-RENEW-20261215-001`) | [closure](proofs/SPEND-AND-RENEW-20261215-001Z/SPEND-AND-RENEW-20261215-001Z-P001_synthesis/proof.md) | [folder](research/SPEND-AND-RENEW-20261215-001/) |
+| 2026-12-15 | Can two earlier choices control one later permission? (`TWO-CHOICES-20261215-001`) | [closure](proofs/TWO-CHOICES-20261215-001Z/TWO-CHOICES-20261215-001Z-P001_conclusions/proof.md) | [folder](research/TWO-CHOICES-20261215-001/) |
 | 2026-12-15 | How many independent returns to the same loss can its two parts supply? (`TWO-RETURNS-20261215-001`) | [closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/TWO-RETURNS-20261215-001/) |
 | 2026-12-15 | Which choices give eight names and memory after replacement? (`WHY-EIGHT-20261215-001`) | [closure](proofs/WHY-EIGHT-20261215-001Z/WHY-EIGHT-20261215-001Z-P001_conclusions/proof.md) | [folder](research/WHY-EIGHT-20261215-001/) |
 

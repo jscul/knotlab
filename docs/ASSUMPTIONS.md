@@ -724,6 +724,8 @@ evidence: results and their status come from the records each entry links.
 | [A666](#a666--compare-all-literal-future-payments-under-one-matching-and-protect-a-single-output) | Compare all literal future payments under one matching and protect a single output | scaffold | Assumed |
 | [A667](#a667--distinguish-the-offers-at-one-free-choice-from-completion-of-a-chosen-use) | Distinguish the offers at one free choice from completion of a chosen use | scaffold | Assumed |
 | [A668](#a668--test-the-first-freely-occurring-joint-payment-of-two-families) | Test the first freely occurring joint payment of two families | scaffold | Assumed |
+| [A669](#a669--pool-all-old-names-once-and-distinguish-later-births) | Pool all old names once and distinguish later births | scaffold | Assumed |
+| [A670](#a670--test-one-continuing-line-by-the-first-use-of-each-issue) | Test one continuing line by the first use of each issue | scaffold | Assumed |
 
 ## Entries
 
@@ -11563,6 +11565,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Operational equivalence](../research/JOINT-FUTURES-20261215-001/products.md), [internal maps](../research/JOINT-FUTURES-20261215-001/transmission.md) and [matched comparison](../research/JOINT-FUTURES-20261215-001/choice.md). Growth does not receive a list of questions. Choosing which sequence to observe is still ours.
 - **Challenge.** Drop labels or pool records by origins. Permit outside payments while the issue waits or retain a family of issues. Test other rules or a different number of fresh letters.
 - **History.**
+  - 2026-12-15 · [Even if the old names are pooled](../research/LOST-ORIGINS-20261215-001/pool.md) at one specified turnover cut, new birth origins suffice for almost-sure exposure. Tallying old payers alone can leave an infinite common record.
   - 2026-12-15 · [Unrestricted continuations](../research/FREE-EXPOSURE-20261215-001/exposure.md) drawn from the pure odd entrance expose the even rival almost surely, whereas some other supplied relations can become identical forever on the first payment.
   - 2026-12-15 · [The general description](../research/BINARY-CHOICES-20261215-001/controls.md) allows free, even or odd signs. Some laws never use a required sign.
   - 2026-12-15 · A prepared comparison differs even on a freely observed origin record. Another discrepancy disappears on removing the chosen naming. At two and three fresh names different implications fail. Actions on another issue can erase an individual answer before the proposed trial.
@@ -11576,6 +11579,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Exact general test](../research/BINARY-CHOICES-20261215-001/binary.md), [internal cases](../research/BINARY-CHOICES-20261215-001/transfer.md) and [all competing draws](../research/BINARY-CHOICES-20261215-001/pooling.md). The free draw sees only actual offers.
 - **Challenge.** Vary the rule. Use only the choices successful at both entrances. Price all options, restrict to the same competitors and then remove the prescribed future use. A comparison given the current menu already reproduces the next draw.
 - **History.**
+  - 2026-12-15 · [One sequence of actual first uses](../research/LOST-ORIGINS-20261215-001/line.md) can continue indefinitely without reference names fixed in advance. A designated first issue can also fail.
   - 2026-12-15 · [Two uses](../research/FREE-EXPOSURE-20261215-001/reuse.md) can be followed without selecting further roles or the meetings between them. We still identify the first issue and keep birth origins.
   - 2026-12-15 · Direct projections checked 35 local behaviors at two fresh names. For the eight-name comparison 61 choices inside the family can lead to the same successful use on either entrance. The others need separate accounting under the stated weighting.
 
@@ -11588,4 +11592,27 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Observation after turnover](../research/FREE-EXPOSURE-20261215-001/exposure.md), [what one joint payment supplies](../research/FREE-EXPOSURE-20261215-001/first.md) and [two uses and losses](../research/FREE-EXPOSURE-20261215-001/reuse.md). A reader can keep track of names which the law never marks for special treatment.
 - **Challenge.** Pool all known origins at replacement. Change the rule for following an issue or require it to be fully spent before each joint use. Compare with permanently fixed parts and ask whether a joint payment alone distinguishes anything.
 - **History.**
+  - 2026-12-15 · [The first-touch reading](../research/LOST-ORIGINS-20261215-001/line.md) gives a continuing line almost surely. Requiring the issue to retire before every joint payment instead gives probability zero.
   - 2026-12-15 · An actual separating payment can lose its evidential force when origins are pooled. Present offers and opportunities of the newly made issue require separate checks.
+
+### A669 · Pool all old names once and distinguish later births
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** After spending an original set in consecutive pairs, keep only one source for all the names now living. Then observe the two origins of each actual payment, giving each new issue one distinct source.
+- **Why.** A reader may arrive without the earlier record and still recognize the six names each new payment introduces.
+- **Rests on it.** [Detection against all hidden groupings](../research/LOST-ORIGINS-20261215-001/pool.md). The isolated inputs and the preparation are supplied. Neither the law nor a payer is given the observer’s record.
+- **Challenge.** Count only reset-old payers at each draw, discard the oldest birth marks repeatedly, or change the preparation to allow interleaving.
+- **History.**
+  - 2026-12-15 · [Some finite counts](../research/LOST-ORIGINS-20261215-001/prices.md) certify the odd input. A whole infinite count record still has positive probability on both sides.
+
+### A670 · Test one continuing line by the first use of each issue
+
+**Assumed** · 2026-12-15 · scaffold
+
+- **Statement.** Test each actual birth in the observed history. At a first single use, follow the six it actually issues. A double ends this trial. Also observe what happens to the other payer’s remaining siblings at their next use.
+- **Why.** A later payment is determined by the actual history, with no choice among descendants or assignment of the next partner.
+- **Rests on it.** [A continuing line](../research/LOST-ORIGINS-20261215-001/line.md) and [paid consequences](../research/LOST-ORIGINS-20261215-001/siblings.md). These are events on the history. A reader cannot certify an uninterrupted future by looking at a finite prefix.
+- **Challenge.** Start with just the very first birth or require internal turnover before each joint payment. Apply the same reading to ordinary growth with and without separation by sibling count.
+- **History.**
+  - 2026-12-15 · Starting at the first birth can fail even when some later trial will continue. Requiring full internal retirement before each next joint payment fails almost surely.

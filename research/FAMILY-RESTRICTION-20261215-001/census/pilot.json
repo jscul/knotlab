@@ -1,0 +1,254 @@
+{
+  "controls": {
+    "ordinary": {
+      "tape": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    },
+    "substitute": {
+      "tape": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          13
+        ]
+      ],
+      "weights": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  "cuts": [
+    {
+      "depth": 1,
+      "paths": {
+        "named": {
+          "some_entrance": 15,
+          "even_entrance": 15,
+          "odd_entrance": 15,
+          "both_entrances": 15,
+          "replacement": 0,
+          "copy": 0,
+          "suppression": 0,
+          "even_output_at_odd_entrance": 0
+        },
+        "grouped": {
+          "some_entrance": 1,
+          "even_entrance": 1,
+          "odd_entrance": 1,
+          "both_entrances": 1,
+          "replacement": 0,
+          "copy": 0,
+          "suppression": 0,
+          "even_output_at_odd_entrance": 0
+        },
+        "final_both_entrances": {
+          "mixed/mixed": 15
+        },
+        "final_at_odd_entrance": {
+          "mixed": 15
+        }
+      },
+      "comparisons": {
+        "named": {
+          "all": 0,
+          "complete_replacement": 0,
+          "copy_vs_suppression": 0,
+          "unequal_readouts": 0,
+          "unequal_and_replaced": 0
+        },
+        "grouped": {
+          "all": 0,
+          "complete_replacement": 0,
+          "copy_vs_suppression": 0,
+          "unequal_readouts": 0,
+          "unequal_and_replaced": 0
+        },
+        "by_fork": [],
+        "unequal_readouts": {},
+        "complete": true,
+        "near_miss": null
+      }
+    },
+    {
+      "depth": 2,
+      "paths": {
+        "named": {
+          "some_entrance": 675,
+          "even_entrance": 675,
+          "odd_entrance": 675,
+          "both_entrances": 675,
+          "replacement": 0,
+          "copy": 0,
+          "suppression": 0,
+          "even_output_at_odd_entrance": 0
+        },
+        "grouped": {
+          "some_entrance": 3,
+          "even_entrance": 3,
+          "odd_entrance": 3,
+          "both_entrances": 3,
+          "replacement": 0,
+          "copy": 0,
+          "suppression": 0,
+          "even_output_at_odd_entrance": 0
+        },
+        "final_both_entrances": {
+          "mixed/mixed": 675
+        },
+        "final_at_odd_entrance": {
+          "mixed": 675
+        }
+      },
+      "comparisons": {
+        "named": {
+          "all": 4320,
+          "changed_partner_old": 4320,
+          "complete_replacement": 0,
+          "copy_vs_suppression": 0,
+          "unequal_readouts": 0,
+          "unequal_and_replaced": 0
+        },
+        "grouped": {
+          "all": 3,
+          "changed_partner_old": 3,
+          "complete_replacement": 0,
+          "copy_vs_suppression": 0,
+          "unequal_readouts": 0,
+          "unequal_and_replaced": 0
+        },
+        "by_fork": [
+          {
+            "all": 4320,
+            "changed_partner_old": 4320
+          }
+        ],
+        "unequal_readouts": {},
+        "complete": true,
+        "near_miss": null
+      }
+    },
+    {
+      "depth": 3,
+      "paths": {
+        "named": {
+          "some_entrance": 61425,
+          "even_entrance": 61425,
+          "odd_entrance": 61425,
+          "both_entrances": 61425,
+          "replacement": 90,
+          "copy": 1080,
+          "suppression": 0,
+          "even_output_at_odd_entrance": 0
+        },
+        "grouped": {
+          "some_entrance": 18,
+          "even_entrance": 18,
+          "odd_entrance": 18,
+          "both_entrances": 18,
+          "replacement": 1,
+          "copy": 1,
+          "suppression": 0,
+          "even_output_at_odd_entrance": 0
+        },
+        "final_both_entrances": {
+          "even/mixed": 1080,
+          "mixed/mixed": 60345
+        },
+        "final_at_odd_entrance": {
+          "mixed": 61425
+        }
+      },
+      "comparisons": {
+        "named": {
+          "all": 1179360,
+          "changed_partner_old": 898560,
+          "replacement_on_at_least_one": 2160,
+          "unequal_readouts": 12960,
+          "complete_replacement": 0,
+          "copy_vs_suppression": 0,
+          "unequal_and_replaced": 0
+        },
+        "grouped": {
+          "all": 64,
+          "changed_partner_old": 52,
+          "replacement_on_at_least_one": 2,
+          "unequal_readouts": 4,
+          "complete_replacement": 0,
+          "copy_vs_suppression": 0,
+          "unequal_and_replaced": 0
+        },
+        "by_fork": [
+          {
+            "all": 336960,
+            "changed_partner_old": 336960
+          },
+          {
+            "all": 842400,
+            "changed_partner_old": 561600,
+            "replacement_on_at_least_one": 2160,
+            "unequal_readouts": 12960
+          }
+        ],
+        "unequal_readouts": {
+          "mixed/mixed\u2192even/mixed": 6480,
+          "even/mixed\u2192mixed/mixed": 6480
+        },
+        "complete": true,
+        "near_miss": null
+      }
+    }
+  ]
+}

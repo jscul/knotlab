@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1344 current results** and 5 superseded ones, from 1018 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1347 current results** and 5 superseded ones, from 1019 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 905 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 908 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1018 epics with their closures
+- [Epics](#epics): all 1019 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1577,6 +1577,15 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · A sterile loss and rich future readings** (`COUNT-DOUBLES-20261215-001-D015`).
   That loss has no later direct effect under a single matched legal change. The polynomial information bound still applies at later openings of this same conditional process.
   [proof P001](proofs/COUNT-DOUBLES-20261215-001S/COUNT-DOUBLES-20261215-001S-P001_remote/proof.md), [epic closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · A later paired change requires a complete earlier parity class** (`FAMILY-RESTRICTION-20261215-001-D001`).
+  At every compatible backward filling, every even change on the ancestors together preserves the missing word at fixed remaining letters. The filling need not be unique.
+  [proof P001](proofs/FAMILY-RESTRICTION-20261215-001F/FAMILY-RESTRICTION-20261215-001F-P001_retention/proof.md), [epic closure](proofs/FAMILY-RESTRICTION-20261215-001Z/FAMILY-RESTRICTION-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · An internal payment can require one particular restriction** (`FAMILY-RESTRICTION-20261215-001-D002`).
+  Moving a restriction between two groups exchanges which marked pair can pay at a common word. Anonymous relabeling can exchange the groups.
+  [proof P001](proofs/FAMILY-RESTRICTION-20261215-001A/FAMILY-RESTRICTION-20261215-001A-P001_internal/proof.md), [epic closure](proofs/FAMILY-RESTRICTION-20261215-001Z/FAMILY-RESTRICTION-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Four internal payments cannot force a negative issue at odd entrance** (`FAMILY-RESTRICTION-20261215-001-D003`).
+  For odd entrance every internal history of one to four payments admits all mixed words on the final six. The unequal comparisons after complete replacement instead copy or allow both answers.
+  [proof P001](proofs/FAMILY-RESTRICTION-20261215-001B/FAMILY-RESTRICTION-20261215-001B-P001_output/proof.md), [epic closure](proofs/FAMILY-RESTRICTION-20261215-001Z/FAMILY-RESTRICTION-20261215-001Z-P001_conclusions/proof.md)
 - **2026-12-15 · A four-double after two singles loses no surviving old meeting** (`FIRST-USE-20261215-001-D001`).
   A common change of baseline preserves both witnessing missing words. Such a double can prepare a later loss but cannot serve as an intermediate loss itself.
   [proof P001](proofs/FIRST-USE-20261215-001C/FIRST-USE-20261215-001C-P001_partner/proof.md), [epic closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md)
@@ -5165,6 +5174,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Do compatible changes determine the size of an exchange effect? (`COMMON-SETTING-20261215-001`) | [closure](proofs/COMMON-SETTING-20261215-001Z/COMMON-SETTING-20261215-001Z-P001_conclusions/proof.md) | [folder](research/COMMON-SETTING-20261215-001/) |
 | 2026-12-15 | Do counts of dependent impossibilities distinguish growth? (`COUNT-DEPENDENCE-20261215-001`) | [closure](proofs/COUNT-DEPENDENCE-20261215-001Z/COUNT-DEPENDENCE-20261215-001Z-P001_conclusions/proof.md) | [folder](research/COUNT-DEPENDENCE-20261215-001/) |
 | 2026-12-15 | How often must a continuing cause return to small parts? (`COUNT-DOUBLES-20261215-001`) | [closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/COUNT-DOUBLES-20261215-001/) |
+| 2026-12-15 | What can a family retain and use through replacement? (`FAMILY-RESTRICTION-20261215-001`) | [closure](proofs/FAMILY-RESTRICTION-20261215-001Z/FAMILY-RESTRICTION-20261215-001Z-P001_conclusions/proof.md) | [folder](research/FAMILY-RESTRICTION-20261215-001/) |
 | 2026-12-15 | Can a first use of the six keep an earlier effect alive? (`FIRST-USE-20261215-001`) | [closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FIRST-USE-20261215-001/) |
 | 2026-12-15 | Can a fixed total keep causing changes in large parts? (`FORCED-TOTAL-20261215-001`) | [closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FORCED-TOTAL-20261215-001/) |
 | 2026-12-15 | Which choices can growth supply for itself? (`FREE-PERMISSION-20261215-001`) | [closure](proofs/FREE-PERMISSION-20261215-001Z/FREE-PERMISSION-20261215-001Z-P001_conclusions/proof.md) | [folder](research/FREE-PERMISSION-20261215-001/) |

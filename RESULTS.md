@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1336 current results** and 5 superseded ones, from 1014 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1338 current results** and 5 superseded ones, from 1015 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 897 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 899 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1014 epics with their closures
+- [Epics](#epics): all 1015 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1670,6 +1670,12 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · A bound for a fixed number of links** (`FORCED-TOTAL-20261215-001-D019`).
   The cost of another arbitrary change brings three further powers of the paying size into the estimate. The argument cannot be iterated at unchanged cost.
   [proof P001](proofs/FORCED-TOTAL-20261215-001V/FORCED-TOTAL-20261215-001V-P001_audit/proof.md), [epic closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md)
+- **2026-12-15 · Two free meetings can certify that an earlier exchange changes the relation** (`FREE-PERMISSION-20261215-001-D001`).
+  Even-only support on the second issue implies a change under exchange of the first payers with no false certificates in 143568 histories. Its probability is 1/715 at this opening.
+  [proof P001](proofs/FREE-PERMISSION-20261215-001A/FREE-PERMISSION-20261215-001A-P001_certificate/proof.md), [epic closure](proofs/FREE-PERMISSION-20261215-001Z/FREE-PERMISSION-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · A freely occurring record of four internal payments can reveal a change in permission** (`FREE-PERMISSION-20261215-001-D002`).
+  The four-payment record costs 3/62808200 with both parities and zero on the even-only rival. Four internal payments are necessary for a refusal on a common prefix, and a pooled older origin removes the zero.
+  [proof P001](proofs/FREE-PERMISSION-20261215-001B/FREE-PERMISSION-20261215-001B-P001_routes/proof.md), [epic closure](proofs/FREE-PERMISSION-20261215-001Z/FREE-PERMISSION-20261215-001Z-P001_conclusions/proof.md)
 - **2026-12-15 · The intervening release is necessary** (`FRESH-RETURNS-20261215-001-D001`).
   Every path from the earlier cause to the fresh third loss on the represented histories goes through that release. The same rival of the release can save its own watch and the final one after all its outputs have paid.
   [proof P001](proofs/FRESH-RETURNS-20261215-001P/FRESH-RETURNS-20261215-001P-P001_copies/proof.md), [epic closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md)
@@ -5142,6 +5148,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | How often must a continuing cause return to small parts? (`COUNT-DOUBLES-20261215-001`) | [closure](proofs/COUNT-DOUBLES-20261215-001Z/COUNT-DOUBLES-20261215-001Z-P001_synthesis/proof.md) | [folder](research/COUNT-DOUBLES-20261215-001/) |
 | 2026-12-15 | Can a first use of the six keep an earlier effect alive? (`FIRST-USE-20261215-001`) | [closure](proofs/FIRST-USE-20261215-001Z/FIRST-USE-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FIRST-USE-20261215-001/) |
 | 2026-12-15 | Can a fixed total keep causing changes in large parts? (`FORCED-TOTAL-20261215-001`) | [closure](proofs/FORCED-TOTAL-20261215-001Z/FORCED-TOTAL-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FORCED-TOTAL-20261215-001/) |
+| 2026-12-15 | Which choices can growth supply for itself? (`FREE-PERMISSION-20261215-001`) | [closure](proofs/FREE-PERMISSION-20261215-001Z/FREE-PERMISSION-20261215-001Z-P001_conclusions/proof.md) | [folder](research/FREE-PERMISSION-20261215-001/) |
 | 2026-12-15 | Can many releases produce many fresh causes? (`FRESH-RETURNS-20261215-001`) | [closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FRESH-RETURNS-20261215-001/) |
 | 2026-12-15 | Can growth use a distinction it has made? (`GROWN-PERMISSION-20261215-001`) | [closure](proofs/GROWN-PERMISSION-20261215-001Z/GROWN-PERMISSION-20261215-001Z-P001_conclusions/proof.md) | [folder](research/GROWN-PERMISSION-20261215-001/) |
 | 2026-12-15 | How many parts would a surviving cause need to keep open? (`KEEP-SEVERAL-20261215-001`) | [closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-SEVERAL-20261215-001/) |

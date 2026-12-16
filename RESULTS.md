@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1367 current results** and 5 superseded ones, from 1024 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1371 current results** and 5 superseded ones, from 1025 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 928 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 932 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1024 epics with their closures
+- [Epics](#epics): all 1025 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -1778,6 +1778,18 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-15 · A distinction carried by six new names changes what a later pair can do** (`GROWN-PERMISSION-20261215-001-D002`).
   Whether 00 and 11 can both be missing at one old setting changes a later permission on the same living names through odd support on the issue. Such an internal test must use at least four original names of the six and four suffice.
   [proof P001](proofs/GROWN-PERMISSION-20261215-001B/GROWN-PERMISSION-20261215-001B-P001_recognition/proof.md), [epic closure](proofs/GROWN-PERMISSION-20261215-001Z/GROWN-PERMISSION-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · A possible distinction can remain permanently unobserved** (`HIDDEN-PARITY-20261215-001-D001`).
+  There is positive common mass of identical payments and prices forever through turnover. A separating continuation remains possible at every finite prefix of the protected history.
+  [proof P001](proofs/HIDDEN-PARITY-20261215-001F/HIDDEN-PARITY-20261215-001F-P001_hidden/proof.md), [epic closure](proofs/HIDDEN-PARITY-20261215-001Z/HIDDEN-PARITY-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · A paid difference at fifteen steps survives pooling** (`HIDDEN-PARITY-20261215-001-D002`).
+  Of one prescribed continuation the first fourteen steps are possible on both entrances. Fifteen require the even entrance under every placement.
+  [proof P001](proofs/HIDDEN-PARITY-20261215-001F/HIDDEN-PARITY-20261215-001F-P001_hidden/proof.md), [epic closure](proofs/HIDDEN-PARITY-20261215-001Z/HIDDEN-PARITY-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · The link between two groups changes a later permission** (`HIDDEN-PARITY-20261215-001-D003`).
+  The same pair is refused in one order and available in the other. A paid control using both linked issues removes the full difference.
+  [proof P001](proofs/HIDDEN-PARITY-20261215-001A/HIDDEN-PARITY-20261215-001A-P001_orders/proof.md), [epic closure](proofs/HIDDEN-PARITY-20261215-001Z/HIDDEN-PARITY-20261215-001Z-P001_conclusions/proof.md)
+- **2026-12-15 · Reciprocal compulsory responses in one freely growing part** (`HIDDEN-PARITY-20261215-001-D004`).
+  The two responding orders have limiting shares one thirtieth and one tenth. Their public recurrence with the obligatory responses separates three ordinary controls.
+  [proof P001](proofs/HIDDEN-PARITY-20261215-001B/HIDDEN-PARITY-20261215-001B-P001_recurrence/proof.md), [epic closure](proofs/HIDDEN-PARITY-20261215-001Z/HIDDEN-PARITY-20261215-001Z-P001_conclusions/proof.md)
 - **2026-12-15 · Simultaneous compatibility exactly describes named possible histories** (`JOINT-FUTURES-20261215-001-D001`).
   One present question per possible finite payment sequence or universal impossibility, and every question has a fixed test of length at most (q−1)N−q+2. Inclusion and equality hold in both directions.
   [proof P001](proofs/JOINT-FUTURES-20261215-001F/JOINT-FUTURES-20261215-001F-P001_products/proof.md), [epic closure](proofs/JOINT-FUTURES-20261215-001Z/JOINT-FUTURES-20261215-001Z-P001_conclusions/proof.md)
@@ -5243,6 +5255,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Which choices can growth supply for itself? (`FREE-PERMISSION-20261215-001`) | [closure](proofs/FREE-PERMISSION-20261215-001Z/FREE-PERMISSION-20261215-001Z-P001_conclusions/proof.md) | [folder](research/FREE-PERMISSION-20261215-001/) |
 | 2026-12-15 | Can many releases produce many fresh causes? (`FRESH-RETURNS-20261215-001`) | [closure](proofs/FRESH-RETURNS-20261215-001Z/FRESH-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/FRESH-RETURNS-20261215-001/) |
 | 2026-12-15 | Can growth use a distinction it has made? (`GROWN-PERMISSION-20261215-001`) | [closure](proofs/GROWN-PERMISSION-20261215-001Z/GROWN-PERMISSION-20261215-001Z-P001_conclusions/proof.md) | [folder](research/GROWN-PERMISSION-20261215-001/) |
+| 2026-12-15 | When does growth conceal a real difference or use one restriction in either order? (`HIDDEN-PARITY-20261215-001`) | [closure](proofs/HIDDEN-PARITY-20261215-001Z/HIDDEN-PARITY-20261215-001Z-P001_conclusions/proof.md) | [folder](research/HIDDEN-PARITY-20261215-001/) |
 | 2026-12-15 | Which simultaneous possibilities decide the whole future of payments? (`JOINT-FUTURES-20261215-001`) | [closure](proofs/JOINT-FUTURES-20261215-001Z/JOINT-FUTURES-20261215-001Z-P001_conclusions/proof.md) | [folder](research/JOINT-FUTURES-20261215-001/) |
 | 2026-12-15 | Can a completed payment reveal joint compatibility? (`JOINT-PAYMENT-20261215-001`) | [closure](proofs/JOINT-PAYMENT-20261215-001Z/JOINT-PAYMENT-20261215-001Z-P001_conclusions/proof.md) | [folder](research/JOINT-PAYMENT-20261215-001/) |
 | 2026-12-15 | How many parts would a surviving cause need to keep open? (`KEEP-SEVERAL-20261215-001`) | [closure](proofs/KEEP-SEVERAL-20261215-001Z/KEEP-SEVERAL-20261215-001Z-P001_synthesis/proof.md) | [folder](research/KEEP-SEVERAL-20261215-001/) |

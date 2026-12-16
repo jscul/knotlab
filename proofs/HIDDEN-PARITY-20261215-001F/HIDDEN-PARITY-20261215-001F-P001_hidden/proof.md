@@ -1,0 +1,9 @@
+# An available test need never be paid
+
+**Standard statement.** Supply either entire missing parity class on four names. Keep the original eight-name continuation and the actual draw throughout. At one common cut all starting names have been replaced. A finite continuation distinguishes the entrances, but a coupling of the free histories has positive probability to give identical payments, offers and prices forever with all names eventually replaced.
+
+**Nearest known result.** A [different comparison](../../../research/FREE-EXPOSURE-20261215-001/exposure.md) has almost-sure detection when one class excludes the two constants. [Coalescence](../../../research/FREE-EXPOSURE-20261215-001/controls.md) could also hide a difference by making the relations identical. Neither proves the claim in this comparison.
+
+**Proof.** [Concealment with an available alternative](../../../research/HIDDEN-PARITY-20261215-001/hidden.md). Three or more mixed groups let a group unused by a pair absorb the required total. A finite climb has positive chance to keep at least three such groups forever. On that event a different legal sequence from every finite cut would still distinguish the entrances. The class test at the twenty-name cut tolerates complete pooling there, with all later origins reported. Repeated pooling is not claimed. The construction works from every even number of names at least four. For two the only payment gives the earlier almost-sure exposure case.
+
+**Validation.** [Payments and canonical checks](../../../research/HIDDEN-PARITY-20261215-001/prices.md) · [Independent review](../../../research/HIDDEN-PARITY-20261215-001/review/foundation.md). The lower bound concerns common mass of the two laws. It implies positive error even with access to all actual decisions. It grants no knowledge of the exact law of future decisions.

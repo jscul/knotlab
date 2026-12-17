@@ -734,6 +734,10 @@ evidence: results and their status come from the records each entry links.
 | [A676](#a676--count-renewed-joint-uses-through-the-parts-they-separate) | Count renewed joint uses through the parts they separate | scaffold | Assumed |
 | [A677](#a677--compare-whole-histories-at-one-minimum) | Compare whole histories at one minimum | scaffold | Assumed |
 | [A678](#a678--match-the-actual-parents-of-an-entire-released-group) | Match the actual parents of an entire released group | scaffold | Assumed |
+| [A679](#a679--read-separations-from-the-missing-table-at-rank-two) | Read separations from the missing table at rank two | scaffold | Assumed |
+| [A680](#a680--six-of-seven-divisions-of-four-groups-as-the-mark-of-a-plane) | Six of seven divisions of four groups as the mark of a plane | reading | Assumed |
+| [A681](#a681--survey-every-state-of-three-payments-one-per-choice-of-issuing-rules) | Survey every state of three payments, one per choice of issuing rules | scaffold | Assumed |
+| [A682](#a682--one-supplied-matrix-per-local-table-for-the-free-fermion-form) | One supplied matrix per local table for the free-fermion form | scaffold | Assumed |
 
 ## Entries
 
@@ -11727,3 +11731,48 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Keep only some members of earlier issues, allow other names in the receiving part or vary its number of issues. Check whether dropping the match on old births alone permits transfer.
 - **History.**
   - 2026-12-16 · [Two contrasting restrictions](../research/WHOLE-CHOICES-20261216-001/receivers.md) on three issues have identical menus until the first read is complete. Their earlier origins differ on the known example.
+
+### A679 · Read separations from the missing table at rank two
+
+**Assumed** · 2026-12-17 · scaffold
+
+- **Statement.** A separation of a state is a division of its living names into two sides, and one bit passes across it when the table of missing words, rows on one side and columns on the other, has rank at most two over the rationals. Only the missing table is read; counts of witnesses and the history are not.
+- **Why.** Adopted on 2026-12-17 to test the link reply's reading of extended distance as the price of sharing an answer (the number of one-bit separations between two names). The advisor asked for rank over the rationals rather than distinct rows, since row classes differ by side from three up.
+- **Rests on it.** [Four groups](../research/SHARING-LINKS-20261217-001/fourgroups.md): only tree links and the groupings of a block's parity table pass one bit, and four names never get exactly two pairings, through 20 names.
+- **Challenge.** Count separations by more than one bit with a weight per bit (the literature's Crofton measure weights every line), read witness counts instead of the bare table, or read divisions of a history rather than of one state. Thresholds three and four were also run and gave no four names with two pairings either.
+- **History.**
+  - 2026-12-17 · The independent referee found that rank is not invariant under complement: the allowed table carries the same information yet gives no separations beyond single names at rank two, and witness counts give rank at least 6 at the pairings of a block against at least 3 at links. The conclusion "a tree with complete parity junctions, not a plane" is about this reading ([report](../research/SHARING-LINKS-20261217-001/referee-R1/report.md)).
+  - 2026-12-17 · Adopted for SHARING-LINKS-20261217-001; distinct rows at most two give the same lists at 16 names.
+
+### A680 · Six of seven divisions of four groups as the mark of a plane
+
+**Assumed** · 2026-12-17 · reading
+
+- **Statement.** A family of separations looks like the lines of a plane only if some four names are divided in exactly six of the seven possible ways, that is, with exactly two of the three pairings. One pairing or none is the mark of a branching structure, all three of a complete junction.
+- **Why.** Taken from the literature on 2026-12-17 at the advisor's suggestion: lines divide four points of a plane in general position in exactly six of the seven ways (Radon's theorem). Mere crossing of two separations was the link reply's first test, but a complete junction already gives crossings.
+- **Rests on it.** [Four groups](../research/SHARING-LINKS-20261217-001/fourgroups.md) reads its "no state gives six of seven" as "no plane at one bit".
+- **Challenge.** A plane is not the only shape with crossings compatible with one cyclic order: test circular split systems (the literature's split networks) on more names, or ask for a cyclic order directly; a positive at any threshold would overturn the negative reading.
+- **History.**
+  - 2026-12-17 · Adopted for SHARING-LINKS-20261217-001.
+
+### A681 · Survey every state of three payments, one per choice of issuing rules
+
+**Assumed** · 2026-12-17 · scaffold
+
+- **Statement.** The four-groups survey takes one state for each sequence of choices of the issuing rules of the two spent names (the two smallest living names of each chosen rule), up to three payments, plus the eight free draws of the link reply's bench, and reduces each state's divisions to their counts per issuing rule.
+- **Why.** A rule of the law is symmetric in its places and does not see which of its names is which, so names issued by one rule are interchangeable; each table was checked invariant under every exchange of two such names before the reduction was used, and the unreduced survey of all 32,767 divisions agrees at 16 names. Existence and exhaustion claims need no weighting.
+- **Rests on it.** [Four groups](../research/SHARING-LINKS-20261217-001/fourgroups.md) (18 states at 20 names and 8 draws).
+- **Challenge.** Four or more payments (24 names and up), where the advisor expects the first one-zero site; histories of the full growth draw; states of the long 80-payment history read by sampled divisions.
+- **History.**
+  - 2026-12-17 · Adopted for SHARING-LINKS-20261217-001; no payment in these histories was refused.
+
+### A682 · One supplied matrix per local table for the free-fermion form
+
+**Assumed** · 2026-12-17 · scaffold
+
+- **Statement.** The free-fermion form of a missing table is built from a chosen missing word, one supplied skew matrix per local table of the block-and-rule tree (random entries with one zero or one solved entry per excluded row), an order of gluing, and a field (the rationals; two large primes for the long history).
+- **Why.** The theorem is about existence: any choices that give each local table its support give a matrix whose Pfaffian pattern is the whole table. The choices are a way to exhibit it, not part of the law, and nothing in the law reads the matrix.
+- **Rests on it.** [Free-fermion form](../research/SHARING-LINKS-20261217-001/freefermion.md) and its computed checks.
+- **Challenge.** A different base word, other random entries or another prime must give the same pattern; a referee's own construction or a search without the tree would confirm that the pattern does not depend on the scaffold. The model is not expected to replace this scaffold: the matrix is a description of the table, not a mechanism of the law.
+- **History.**
+  - 2026-12-17 · Adopted for SHARING-LINKS-20261217-001; controls with the same zero entries and fresh values, and with a base word that is not missing, fail as they should.

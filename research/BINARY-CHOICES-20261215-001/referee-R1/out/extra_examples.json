@@ -1,0 +1,280 @@
+{
+ "offsets_agree": {
+  "even_first_pair_true_on_starts": 418,
+  "starts": 742,
+  "fresh_word_missing_somewhere": {
+   "0000": true,
+   "1100": true,
+   "0011": true,
+   "1111": true,
+   "0010": true,
+   "1110": true
+  }
+ },
+ "offsets_conflict": {
+  "even_first_pair_true_on_starts": 0,
+  "starts": 742,
+  "fresh_word_missing_somewhere": {
+   "0000": true,
+   "1100": true,
+   "0011": true,
+   "1111": true,
+   "0010": true,
+   "1110": true
+  }
+ },
+ "review_three_payment_example": {
+  "even pair 000,110": [
+   2,
+   8,
+   28,
+   84
+  ],
+  "odd pair 010,100": [
+   2,
+   6,
+   12,
+   0
+  ]
+ },
+ "q3_original_profile": [
+  -1,
+  0,
+  0,
+  1,
+  0,
+  1,
+  1,
+  0
+ ],
+ "q3_even_pair_with_cap2": {
+  "0": [],
+  "1": [],
+  "2": [
+   2
+  ]
+ },
+ "q3_attained_cap12": {
+  "0": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "1": [],
+  "2": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ "q3_min_payments": {
+  "0:2": 3,
+  "0:3": 5,
+  "0:4": 7,
+  "0:5": 9,
+  "0:6": 11,
+  "2:2": 1,
+  "2:3": 2,
+  "2:4": 3,
+  "2:5": 4,
+  "2:6": 5
+ },
+ "q3_sequence": [
+  [
+   1,
+   2
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   6,
+   7
+  ]
+ ],
+ "q3_pullback_chain_from_end": [
+  [
+   [
+    [
+     6,
+     7
+    ],
+    2
+   ]
+  ],
+  [
+   [
+    [
+     4,
+     5,
+     6
+    ],
+    2
+   ]
+  ],
+  [
+   [
+    [
+     1,
+     2
+    ],
+    0
+   ]
+  ]
+ ],
+ "q3_sequence_equals_even_pair_on_3name_starts": true,
+ "q3_even_pair_true_on": 8,
+ "q3_even_pair_realisations_upto3": {
+  "count": 9,
+  "min_largest_intermediate": 3,
+  "examples": [
+   {
+    "seq": [
+     [
+      1,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      6,
+      7
+     ]
+    ],
+    "largest_intermediate": 3
+   },
+   {
+    "seq": [
+     [
+      1,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      6,
+      8
+     ]
+    ],
+    "largest_intermediate": 3
+   },
+   {
+    "seq": [
+     [
+      1,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      6,
+      9
+     ]
+    ],
+    "largest_intermediate": 3
+   }
+  ]
+ },
+ "separation": {
+  "orig4 N=3": {
+   "starts": 34,
+   "language_classes": 12,
+   "separated_pairs": 484,
+   "max_least_payments": 3,
+   "histogram": {
+    "1": 432,
+    "2": 16,
+    "3": 36
+   }
+  },
+  "orig4 N=4": {
+   "starts": 742,
+   "language_classes": 211,
+   "separated_pairs": 271527,
+   "max_least_payments": 6,
+   "histogram": {
+    "1": 243640,
+    "2": 22672,
+    "3": 5054,
+    "4": 160,
+    "6": 1
+   }
+  },
+  "orig6 N=4": {
+   "starts": 742,
+   "language_classes": 211,
+   "separated_pairs": 271527,
+   "max_least_payments": 10,
+   "histogram": {
+    "1": 243640,
+    "2": 22672,
+    "3": 32,
+    "5": 5022,
+    "6": 160,
+    "10": 1
+   }
+  },
+  "odd4 N=4": {
+   "starts": 742,
+   "language_classes": 44,
+   "separated_pairs": 266344,
+   "max_least_payments": 3,
+   "histogram": {
+    "1": 243640,
+    "2": 22672,
+    "3": 32
+   }
+  },
+  "asym4 N=4": {
+   "starts": 742,
+   "language_classes": 285,
+   "separated_pairs": 271895,
+   "max_least_payments": 6,
+   "histogram": {
+    "1": 243640,
+    "2": 22672,
+    "3": 5054,
+    "4": 160,
+    "5": 80,
+    "6": 289
+   }
+  },
+  "orig3 N=4": {
+   "starts": 742,
+   "language_classes": 279,
+   "separated_pairs": 271607,
+   "max_least_payments": 6,
+   "histogram": {
+    "1": 243640,
+    "2": 22672,
+    "3": 5054,
+    "4": 160,
+    "5": 80,
+    "6": 1
+   }
+  }
+ }
+}

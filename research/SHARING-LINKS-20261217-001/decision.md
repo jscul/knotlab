@@ -147,3 +147,5 @@ Posted to John in the project thread, 2026-12-17 21:41 UTC:
 > **Goals:** checkpoint for G1 (obstruction learned) and G19 (exchange for all missing words).
 > **Assumptions:** A679 to A682 added (reading missing words at one bit, six of seven as the mark of a plane, the states surveyed, the supplied matrices).
 > **Scaffolds:** reading missing words changes the four-groups result when it is swapped, so that result is about this reading. The free-fermion pattern survives every choice of matrix. The ring reading depends on that choice.
+>
+> The first step of #1 has already run (JUNCTION-ORDER-20261217-001). With the proof's own matrix, all five four-knot blocks at 20 names become rings, exactly as the advisor predicted: two of the three pairings drop to one bit in the matrix. The pairing left out is fixed by the order in which the code lists the knots, which in one state differs from the history's own ring. So far the order comes from the construction, not from the law. Witness counts are next.

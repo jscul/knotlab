@@ -738,6 +738,8 @@ evidence: results and their status come from the records each entry links.
 | [A680](#a680--six-of-seven-divisions-of-four-groups-as-the-mark-of-a-plane) | Six of seven divisions of four groups as the mark of a plane | reading | Assumed |
 | [A681](#a681--survey-every-state-of-three-payments-one-per-choice-of-issuing-rules) | Survey every state of three payments, one per choice of issuing rules | scaffold | Assumed |
 | [A682](#a682--one-supplied-matrix-per-local-table-for-the-free-fermion-form) | One supplied matrix per local table for the free-fermion form | scaffold | Assumed |
+| [A683](#a683--read-a-junctions-order-from-the-historys-ring) | Read a junction's order from the history's ring | reading | Assumed |
+| [A684](#a684--witness-counts-as-the-laws-own-data) | Witness counts as the law's own data | reading | Assumed |
 
 ## Entries
 
@@ -11775,4 +11777,27 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Free-fermion form](../research/SHARING-LINKS-20261217-001/freefermion.md) and its computed checks.
 - **Challenge.** A different base word, other random entries or another prime must give the same pattern; a referee's own construction or a search without the tree would confirm that the pattern does not depend on the scaffold. The model is not expected to replace this scaffold: the matrix is a description of the table, not a mechanism of the law.
 - **History.**
+  - 2026-12-17 · The order in which a block's places are listed is part of this scaffold: with the all-ones matrix at a block of four or five rules, the divisions at block rank one are exactly the intervals of the listing order, in every block through 24 names, so the matrix's ring is about the listing unless the order is read from the history (A683; [the order a junction carries](../research/JUNCTION-ORDER-20261217-001/order.md)). The Pfaffian pattern itself does not change.
   - 2026-12-17 · Adopted for SHARING-LINKS-20261217-001; controls with the same zero entries and fresh values, and with a base word that is not missing, fail as they should.
+
+### A683 · Read a junction's order from the history's ring
+
+**Assumed** · 2026-12-17 · reading
+
+- **Statement.** The cyclic order a junction of four knots carries (the parity table where the branches of the four rules of one block meet) is read from the history: the one cyclic order of the four rules along the spent names that join them. The free-fermion matrix is then listed in that order, so that its ring (the pairing it leaves at two bits) is the history's.
+- **Why.** Adopted on 2026-12-17 after the order of listing was shown to set the matrix's ring in every block, and the missing table was shown unable to give the ring (two histories with rings on different pairings share one table). The referee proved that every block of four carries exactly one such ring: a block of k rules has 2(k − 1) links and its two earliest rules are joined twice, so all six adjacencies never occur.
+- **Rests on it.** [The order a junction carries](../research/JUNCTION-ORDER-20261217-001/order.md): "a ring grows out of a junction once an order is given, and at a junction of four knots the history gives it".
+- **Challenge.** The law reads neither this order nor witness counts: find a reading the law performs (a payment whose permission depends on the ring) or a law whose table keeps the ring. At junctions of five the history gives one ring, two or none, so the reading fails there in general.
+- **History.**
+  - 2026-12-17 · Adopted for JUNCTION-ORDER-20261217-001; upheld by its independent referee through 28 names.
+
+### A684 · Witness counts as the law's own data
+
+**Assumed** · 2026-12-17 · reading
+
+- **Statement.** The number of settings of the spent names that satisfy every rule, for each allowed word, is read as data of the law (the multiplicities of the relation the history built), and the rank of its table across a division as what that data shares across it.
+- **Why.** Adopted on 2026-12-17 to look for an order at a junction in something the code does not supply. The missing table is the support of these counts; the counts keep which rules are linked and with what multiplicity, the support only how many links each rule has. The advisor noted the law never reads them.
+- **Rests on it.** [The order a junction carries](../research/JUNCTION-ORDER-20261217-001/order.md), result 4: the witness rank across a pairing follows an exact four-state rule on the rule multigraph and puts the ring's pairing highest or lowest according to where the doubled link lies.
+- **Challenge.** Show that some growth step of the law depends on a witness count (it would make the counts the law's own), or replace the counts by a quantity a payment reads.
+- **History.**
+  - 2026-12-17 · Adopted for JUNCTION-ORDER-20261217-001.

@@ -5,8 +5,9 @@ the four, a ring along the spent names that join them (proved by the referee). T
 turns such a junction into a ring, but the ring it makes is whatever order its places are listed in; listing them in the
 history's order makes the two agree, and then the one pairing that costs a second bit is the one whose sides interleave
 around the history's ring: the sign as the cost of reordering, at a junction. The missing table cannot give the ring
-(histories with rings on different pairings share one table), and since the law's legality, prices and next table are
-functions of the missing table alone, no later payment can ever read it. Witness counts, which the law does not read,
+(histories with rings on different pairings share one table), and since the law's legality, the chance of each named
+pair and the next table are functions of the missing table alone, no later payment can ever read it (narrowed after the
+closing advice; see below). Witness counts, which the law does not read,
 do: by an exact rule, the ring's pairing has the highest witness rank when the doubled link lies on the ring and the lowest
 when it is the chord. At junctions of five knots the history gives one ring, two, or none.
 
@@ -60,6 +61,17 @@ sizes but cannot give the ring; an exact four-state rule replaces "witness count
 order" holds at blocks of four. The advisor's closing checks were folded in too: the value tables' second bit is the
 reordering sign; "two rules joined to every other" holds in two of the four ringless blocks of five; the law cannot read the
 ring.
+
+## After the closing advice (narrowing)
+
+`order.md` (a bound source of the closed proof family, so left unchanged) says "the law's legality, prices and next table
+are functions of the missing table alone". The advisor, standing in for Fable 5.2 at its usage limit, pointed out that
+`step` in `COMBINE-AGAIN-20261215-001/words.py` also reads `issue()`, which payment issued each name, to count the slots
+of a pair of issues and the chance of a pair of origins. Checked: legality (`menu`), the chance of each named pair,
+(1/a + 1/b)/n, and the next table (`pay`) use only the table; the chance aggregated over the names of two issues uses the
+issue labels. The claim holds as "legality, the chance of each named pair and the next table", and the conclusion stands:
+the growth draw, an eligible name and then a legal partner, reads only the table, so no later payment can separate a ring
+from a chord. Logged in `docs/CORRECTIONS.md` as a Narrowing.
 
 ## Final report as sent
 

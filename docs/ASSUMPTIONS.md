@@ -757,6 +757,7 @@ evidence: results and their status come from the records each entry links.
 | [A699](#a699--copy-each-intact-issue-by-the-four-payment-copy-with-its-third-payment-across) | Copy each intact issue by the four-payment copy with its third payment across | scaffold | Assumed |
 | [A700](#a700--read-the-first-receivers-output-before-one-free-draw) | Read the first receiver's output before one free draw | scaffold | Assumed |
 | [A701](#a701--enter-the-turnover-test-through-a-gate-and-readings-registered-before-it-ran) | Enter the turnover test through a gate and readings registered before it ran | scaffold | Assumed |
+| [A702](#a702--charge-each-birth-to-the-first-holder-of-its-first-name-the-charge-rule) | Charge each birth to the first holder of its first name (the charge rule) | scaffold | Assumed |
 
 ## Entries
 
@@ -12054,3 +12055,14 @@ evidence: results and their status come from the records each entry links.
 - **History.**
   - 2026-12-18 · FOUR-RECEIVERS-20261216-001 closed ([decision](../research/FOUR-RECEIVERS-20261216-001/decision.md)).
   - 2026-12-16 · Adopted before the run.
+
+### A702 · Charge each birth to the first holder of its first name (the charge rule)
+
+**Assumed** · 2026-12-18 · scaffold
+
+- **Statement.** For the height bound, each birth is charged to one earlier knot that held one of its two names (in the frozen form, the first holder of the first name drawn), and that knot and the newborn stay one holder step apart for good; the charge tree's depth bounds every knot's holder steps from the seed.
+- **Why.** Adopted for HEIGHT-BOUND-20261218-001 from BOND-WIDTH-20261211-001's height argument; the charge is a counting device, and any rule that keeps the charge share bounded gives Lemma H.
+- **Rests on it.** [The height bound](../research/HEIGHT-BOUND-20261218-001/finding.md): its charge constants arm by arm, and the uniform pair draw's escape.
+- **Challenge.** A rule that keeps the charge bounded where this one does not: on the uniform pair draw two rules chosen after the data and the exact best rule (the referee's max-flow) still rise, slowly. A potential other than Lemma H's might close that draw. The model is not expected to keep this scaffold: it is a device of the proof.
+- **History.**
+  - 2026-12-18 · Adopted for HEIGHT-BOUND-20261218-001; upheld by its independent referee.

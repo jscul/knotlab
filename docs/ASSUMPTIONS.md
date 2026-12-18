@@ -751,6 +751,7 @@ evidence: results and their status come from the records each entry links.
 | [A693](#a693--read-growths-use-of-joins-by-the-share-of-births-at-one-or-two-steps-the-short-measure) | Read growth's use of joins by the share of births at one or two steps (the short measure) | scaffold | Assumed |
 | [A694](#a694--the-laws-menu-kept-unchanged-when-a-third-holder-is-allowed-l1) | The law's menu kept unchanged when a third holder is allowed (L1) | scaffold | Assumed |
 | [A695](#a695--hank-data-with-three-holders-the-coarse-and-the-fine-reading) | Hank data with three holders: the coarse and the fine reading | reading | Assumed |
+| [A696](#a696--let-two-names-meet-through-a-third-names-flip-three-name-flips) | Let two names meet through a third name's flip (three-name flips) | scaffold | Assumed |
 
 ## Entries
 
@@ -11934,3 +11935,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** A still finer reading could leave no separating group; the separation's size depends on the reading, and its existence survives both.
 - **History.**
   - 2026-12-18 · Recorded at the referee's request for OBSTRUCTION-PAPER-20261218-001.
+
+### A696 · Let two names meet through a third name's flip (three-name flips)
+
+**Assumed** · 2026-12-18 · scaffold
+
+- **Statement.** Under the odd rule with a third holder, two available names x and y may meet when their syndromes are nonzero and different and some other available name z has the syndrome s(x) + s(y): flipping x, y and z keeps the table of missing words and no smaller flip inside the three does. Used alone (F only when it is empty) or together with the flip menu (A689).
+- **Why.** Adopted for THREE-FLIP-20261218-001, the advisor's top direction at FLIP-MENU's close: the flip menu grows only doubled links, and in its referee's probe a menu adding three-name flips closed short cycles more often than a blind draw.
+- **Rests on it.** [Three-name flips grow logarithmically](../research/THREE-FLIP-20261218-001/finding.md): steps apart add about one per doubling to 25,600 births, so four or fewer directions are excluded at these sizes; ends undecided.
+- **Challenge.** Dropping the minimality gives a near-blind menu with one group; flips of every size make names meet within one connected part of the syndrome matroid (the advisor's standard fact, unchecked). The model is not expected to keep this scaffold.
+- **History.**
+  - 2026-12-18 · Adopted for THREE-FLIP-20261218-001; its frozen verdict upheld by the independent referee.

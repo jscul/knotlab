@@ -745,6 +745,8 @@ evidence: results and their status come from the records each entry links.
 | [A687](#a687--read-the-rough-weaves-selvage-as-a-walk-with-a-drift-set-by-its-length-alone) | Read the rough weave's selvage as a walk with a drift set by its length alone | scaffold | Under challenge |
 | [A688](#a688--call-a-maximal-cycle-group-of-knots-a-hank) | Call a maximal cycle group of knots a hank | reading | Assumed |
 | [A689](#a689--let-two-names-meet-when-flipping-both-keeps-the-table-the-flip-menu) | Let two names meet when flipping both keeps the table (the flip menu) | scaffold | Assumed |
+| [A690](#a690--a-name-stays-available-until-a-third-knot-takes-it) | A name stays available until a third knot takes it | scaffold | Assumed |
+| [A691](#a691--the-odd-rule-in-place-of-the-laws-rule-for-the-flip-menu) | The odd rule in place of the law's rule for the flip menu | scaffold | Assumed |
 
 ## Entries
 
@@ -11862,3 +11864,25 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** The result is about this scaffold, not the law: under the law's rule W0 the flip menu is empty from the seed. Flips of three names are the next reading of the same kind: in the referee's probe a menu adding them beats the blind draw on 16 of 16 tapes. The model is not expected to keep this scaffold; a law that grows joins would have to make its own menu.
 - **History.**
   - 2026-12-18 · Adopted for FLIP-MENU-20261218-001; its stop upheld by the independent referee.
+
+### A690 · A name stays available until a third knot takes it
+
+**Assumed** · 2026-12-18 · scaffold
+
+- **Statement.** In a variant of the eight-name law a name stays available while one or two knots hold it and is spent when a third knot takes it (the cap of three holders); the law itself spends a name at its second holder.
+- **Why.** Adopted on 2026-12-18 for THIRD-KNOT-20261218-001, since with two holders per name no rule passing the knot test lets the table read inside a hank (ODD-EXCEPTIONS-20261211-001), and kept for FLIP-MENU-20261218-001.
+- **Rests on it.** [A name taken by a third knot](../research/THIRD-KNOT-20261218-001/decision.md): the table reads joins inside a hank, but the law's menu soon allows every pair; [the flip menu](../research/FLIP-MENU-20261218-001/finding.md): growth only doubles links.
+- **Challenge.** Both results were tested under a cap of four (the same) and the flip menu's lemma under caps of three to six by its referee; at a cap of two the flip menu allows every pair. A law whose cap is read from the structure rather than written would replace this scaffold.
+- **History.**
+  - 2026-12-18 · Recorded at FLIP-MENU-20261218-001's close; THIRD-KNOT-20261218-001 used it without an entry.
+
+### A691 · The odd rule in place of the law's rule for the flip menu
+
+**Assumed** · 2026-12-18 · scaffold
+
+- **Statement.** For the flip-menu study each knot allows the odd counts of ones on its eight names ({1, 3, 5, 7}, a parity relation that passes the knot test) instead of the law's rule W0 = {0, 1, 3, 5, 7, 8}.
+- **Why.** Adopted on 2026-12-18 for FLIP-MENU-20261218-001: under W0 the flip menu is empty at every state through four births, the seed included, because flipping two seed names takes the allowed all-zero word to a missing one.
+- **Rests on it.** [The flip menu](../research/FLIP-MENU-20261218-001/finding.md): Lemmas F1 and F2.
+- **Challenge.** The independent referee proved that of the 88 count rules on eight names that pass the knot test only the odd and even rules give a nonempty flip menu at the seed, and the even rule gives the odd rule's menu on every state tested; rules that are not count rules on eight names (knots of another size, rules that tell names apart) are untested.
+- **History.**
+  - 2026-12-18 · Adopted for FLIP-MENU-20261218-001; widened by its referee to every count rule on eight names.

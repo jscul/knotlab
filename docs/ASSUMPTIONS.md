@@ -752,6 +752,7 @@ evidence: results and their status come from the records each entry links.
 | [A694](#a694--the-laws-menu-kept-unchanged-when-a-third-holder-is-allowed-l1) | The law's menu kept unchanged when a third holder is allowed (L1) | scaffold | Assumed |
 | [A695](#a695--hank-data-with-three-holders-the-coarse-and-the-fine-reading) | Hank data with three holders: the coarse and the fine reading | reading | Assumed |
 | [A696](#a696--let-two-names-meet-through-a-third-names-flip-three-name-flips) | Let two names meet through a third name's flip (three-name flips) | scaffold | Assumed |
+| [A697](#a697--read-the-shape-of-growth-by-the-slope-of-its-increments-and-by-its-ends) | Read the shape of growth by the slope of its increments and by its ends | scaffold | Assumed |
 
 ## Entries
 
@@ -11946,3 +11947,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Dropping the minimality gives a near-blind menu with one group; flips of every size make names meet within one connected part of the syndrome matroid (the advisor's standard fact, unchecked). The model is not expected to keep this scaffold.
 - **History.**
   - 2026-12-18 · Adopted for THREE-FLIP-20261218-001; its frozen verdict upheld by the independent referee.
+
+### A697 · Read the shape of growth by the slope of its increments and by its ends
+
+**Assumed** · 2026-12-18 · scaffold
+
+- **Statement.** A growth is read as having a fixed number D of directions when the increments of mean steps apart between knots per doubling of size rise about 2^(1/D)-fold (slope β = 1/D of their logarithms; the frozen line 0.095), and as tree-like when they are flat and two or more large groups remain once the knots within two or three steps of the seed are removed; Eden growth on the literature's drawn grids is the calibration.
+- **Why.** Adopted for THREE-FLIP-20261218-001 with the advisor before the freeze: at reachable sizes only this trend separates four directions from a logarithm.
+- **Rests on it.** [Three-name flips](../research/THREE-FLIP-20261218-001/finding.md) and its verdict.
+- **Challenge.** The referee found the calibration holds only to D = 4: Eden growth on Z^6 to Z^8 also reads flat at these sizes, so the reading excludes D ≤ 4 (D ≤ 5 over eight doublings), not more. Ball ratios, return probabilities or spectral readings might reach further at the same sizes.
+- **History.**
+  - 2026-12-18 · Adopted for THREE-FLIP-20261218-001; its reach narrowed by the independent referee.

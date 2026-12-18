@@ -1,0 +1,752 @@
+{
+ "comparison": {
+  "T0-T1": {
+   "containment": "T1 inside T0",
+   "difference": [
+    85,
+    86,
+    89,
+    90,
+    101,
+    102,
+    105,
+    106,
+    149,
+    150,
+    153,
+    154,
+    165,
+    166,
+    169,
+    170
+   ],
+   "difference_words": 16,
+   "same_least_words": true,
+   "same_offers": true,
+   "same_table": false
+  },
+  "T0_minus_T1_is_all_pairs_odd": true,
+  "T2-T3": {
+   "containment": "T2 inside T3",
+   "difference": [
+    15,
+    23,
+    27,
+    29,
+    30,
+    39,
+    43,
+    45,
+    46,
+    51,
+    53,
+    54,
+    57,
+    58,
+    60,
+    71,
+    75,
+    77,
+    78,
+    83,
+    92,
+    99,
+    108,
+    113,
+    114,
+    116,
+    120,
+    135,
+    139,
+    141,
+    142,
+    147,
+    156,
+    163,
+    172,
+    177,
+    178,
+    180,
+    184,
+    195,
+    197,
+    198,
+    201,
+    202,
+    204,
+    209,
+    210,
+    212,
+    216,
+    225,
+    226,
+    228,
+    232,
+    240
+   ],
+   "difference_words": 54,
+   "same_least_words": true,
+   "same_offers": true,
+   "same_table": false
+  },
+  "decoder_on_T1_equals_T0": true,
+  "decoder_on_T2_equals_T3": true
+ },
+ "control": {
+  "T2": {
+   "price": "1/201600",
+   "rows": [
+    {
+     "eligible": 8,
+     "least_weight_before": 2,
+     "offers": 28,
+     "pair": [
+      1,
+      2
+     ],
+     "partners": [
+      7,
+      7
+     ],
+     "price": "1/28"
+    },
+    {
+     "eligible": 12,
+     "least_weight_before": 3,
+     "offers": 30,
+     "pair": [
+      3,
+      4
+     ],
+     "partners": [
+      5,
+      5
+     ],
+     "price": "1/30"
+    },
+    {
+     "eligible": 16,
+     "least_weight_before": 4,
+     "offers": 36,
+     "pair": [
+      5,
+      6
+     ],
+     "partners": [
+      3,
+      3
+     ],
+     "price": "1/24"
+    },
+    {
+     "eligible": 20,
+     "least_weight_before": 7,
+     "offers": 46,
+     "pair": [
+      7,
+      8
+     ],
+     "partners": [
+      1,
+      1
+     ],
+     "price": "1/10"
+    }
+   ]
+  },
+  "T2_final_least": [
+   8,
+   50625
+  ],
+  "T2_final_offers": 60,
+  "T2_final_offers_all_inside_one_six": true,
+  "T2_four_doubles_any_order": "1/8400",
+  "T2_inside_T3": true,
+  "T2_is_four_separate_mixed_even_sixes": true,
+  "T2_misses_that_product": true,
+  "T2_viable_pair_tuples": [
+   "1111"
+  ],
+  "T3": {
+   "price": "1/42134400",
+   "rows": [
+    {
+     "eligible": 8,
+     "least_weight_before": 2,
+     "offers": 28,
+     "pair": [
+      1,
+      2
+     ],
+     "partners": [
+      7,
+      7
+     ],
+     "price": "1/28"
+    },
+    {
+     "eligible": 12,
+     "least_weight_before": 3,
+     "offers": 66,
+     "pair": [
+      3,
+      4
+     ],
+     "partners": [
+      11,
+      11
+     ],
+     "price": "1/66"
+    },
+    {
+     "eligible": 16,
+     "least_weight_before": 4,
+     "offers": 120,
+     "pair": [
+      5,
+      6
+     ],
+     "partners": [
+      15,
+      15
+     ],
+     "price": "1/120"
+    },
+    {
+     "eligible": 20,
+     "least_weight_before": 5,
+     "offers": 190,
+     "pair": [
+      7,
+      8
+     ],
+     "partners": [
+      19,
+      19
+     ],
+     "price": "1/190"
+    }
+   ]
+  },
+  "T3_contains_two_opposite_two_equal_product": true,
+  "T3_final_cross_offers": 216,
+  "T3_final_least": [
+   6,
+   48600
+  ],
+  "T3_final_offers": 276,
+  "T3_is_union_over_its_seven_viable_tuples": true,
+  "T3_viable_pair_tuples": [
+   "0011",
+   "0101",
+   "0110",
+   "1001",
+   "1010",
+   "1100",
+   "1111"
+  ],
+  "flexible": 4,
+  "least_weight_after_each_double": {
+   "T2": [
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "T3": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "pieces": {
+   "(1, 2)": [
+    true,
+    true
+   ],
+   "(3, 4)": [
+    true,
+    true
+   ],
+   "(5, 6)": [
+    true,
+    true
+   ],
+   "(7, 8)": [
+    true,
+    true
+   ]
+  },
+  "tables_differ": true
+ },
+ "cut_one": {
+  "q=4 first [1, 2]": {
+   "T0": {
+    "least_weight": 3,
+    "least_words": 84,
+    "missing": 384,
+    "offers": 45
+   },
+   "T1": {
+    "least_weight": 3,
+    "least_words": 84,
+    "missing": 336,
+    "offers": 45
+   },
+   "same_least_words": true,
+   "same_offers": true,
+   "same_table": false
+  },
+  "q=4 first [1, 3]": {
+   "T0": {
+    "least_weight": 3,
+    "least_words": 72,
+    "missing": 336,
+    "offers": 45
+   },
+   "T1": {
+    "least_weight": 3,
+    "least_words": 56,
+    "missing": 224,
+    "offers": 21
+   },
+   "same_least_words": false,
+   "same_offers": false,
+   "same_table": false
+  },
+  "q=6 first [1, 2]": {
+   "T0": {
+    "least_weight": 3,
+    "least_words": 162,
+    "missing": 1728,
+    "offers": 66
+   },
+   "T1": {
+    "least_weight": 3,
+    "least_words": 162,
+    "missing": 1488,
+    "offers": 66
+   },
+   "same_least_words": true,
+   "same_offers": true,
+   "same_table": false
+  },
+  "q=6 first [1, 3]": {
+   "T0": {
+    "least_weight": 3,
+    "least_words": 132,
+    "missing": 1488,
+    "offers": 66
+   },
+   "T1": {
+    "least_weight": 3,
+    "least_words": 108,
+    "missing": 992,
+    "offers": 34
+   },
+   "same_least_words": false,
+   "same_offers": false,
+   "same_table": false
+  },
+  "q=8 first [1, 2]": {
+   "T0": {
+    "least_weight": 3,
+    "least_words": 264,
+    "missing": 7104,
+    "offers": 91
+   },
+   "T1": {
+    "least_weight": 3,
+    "least_words": 264,
+    "missing": 6096,
+    "offers": 91
+   },
+   "same_least_words": true,
+   "same_offers": true,
+   "same_table": false
+  },
+  "q=8 first [1, 3]": {
+   "T0": {
+    "least_weight": 3,
+    "least_words": 208,
+    "missing": 6096,
+    "offers": 91
+   },
+   "T1": {
+    "least_weight": 3,
+    "least_words": 176,
+    "missing": 4064,
+    "offers": 51
+   },
+   "same_least_words": false,
+   "same_offers": false,
+   "same_table": false
+  }
+ },
+ "discriminator": {
+  "T0": {
+   "chance": "5/22",
+   "first_draws": 28,
+   "kinds": {
+    "('between pairs', 12, 66, (11, 11, 11, 11, 11, 11), '5/22')": 24,
+    "('within a pair', 12, 66, (11, 11, 11, 11, 11, 11), '5/22')": 4
+   },
+   "stops": 0
+  },
+  "T1": {
+   "chance": "365/1078",
+   "first_draws": 28,
+   "kinds": {
+    "('between pairs', 12, 34, (7, 7, 7, 7, 7, 7), '5/14')": 24,
+    "('within a pair', 12, 66, (11, 11, 11, 11, 11, 11), '5/22')": 4
+   },
+   "stops": 0
+  },
+  "differ": true
+ },
+ "erasure": {
+  "flexible": 6,
+  "pieces": {
+   "(1, 2)": [
+    true,
+    false
+   ],
+   "(3,)": [
+    true,
+    true
+   ],
+   "(4,)": [
+    true,
+    true
+   ],
+   "(5,)": [
+    true,
+    true
+   ],
+   "(6,)": [
+    true,
+    true
+   ],
+   "(7,)": [
+    true,
+    true
+   ],
+   "(8,)": [
+    true,
+    true
+   ]
+  },
+  "price_T0": "1/11629094400",
+  "price_T1": "1/11629094400",
+  "record": [
+   [
+    1,
+    2
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    11,
+    12
+   ],
+   [
+    13,
+    15
+   ],
+   [
+    14,
+    21
+   ]
+  ],
+  "steps": [
+   {
+    "T1_inside_T0": true,
+    "eligible": 8,
+    "least_after_T0": [
+     3,
+     162
+    ],
+    "least_after_T1": [
+     3,
+     162
+    ],
+    "living_after": 12,
+    "missing_after_T0": 1728,
+    "missing_after_T1": 1488,
+    "offers": 28,
+    "pair": [
+     1,
+     2
+    ],
+    "price_T0": "1/28",
+    "price_T1": "1/28",
+    "same_menu_before": true,
+    "same_table_after": false
+   },
+   {
+    "T1_inside_T0": true,
+    "eligible": 12,
+    "least_after_T0": [
+     4,
+     1044
+    ],
+    "least_after_T1": [
+     4,
+     1044
+    ],
+    "living_after": 16,
+    "missing_after_T0": 25728,
+    "missing_after_T1": 22272,
+    "offers": 66,
+    "pair": [
+     9,
+     10
+    ],
+    "price_T0": "1/66",
+    "price_T1": "1/66",
+    "same_menu_before": true,
+    "same_table_after": false
+   },
+   {
+    "T1_inside_T0": true,
+    "eligible": 16,
+    "least_after_T0": [
+     5,
+     6534
+    ],
+    "least_after_T1": [
+     5,
+     6534
+    ],
+    "living_after": 20,
+    "missing_after_T0": 364992,
+    "missing_after_T1": 319872,
+    "offers": 120,
+    "pair": [
+     11,
+     12
+    ],
+    "price_T0": "1/120",
+    "price_T1": "1/120",
+    "same_menu_before": true,
+    "same_table_after": false
+   },
+   {
+    "T1_inside_T0": true,
+    "eligible": 20,
+    "least_after_T0": [
+     6,
+     32130
+    ],
+    "least_after_T1": [
+     6,
+     32130
+    ],
+    "living_after": 24,
+    "missing_after_T0": 4553280,
+    "missing_after_T1": 4106880,
+    "offers": 190,
+    "pair": [
+     13,
+     15
+    ],
+    "price_T0": "1/190",
+    "price_T1": "1/190",
+    "same_menu_before": true,
+    "same_table_after": false
+   },
+   {
+    "T1_inside_T0": true,
+    "eligible": 24,
+    "least_after_T0": [
+     7,
+     97200
+    ],
+    "least_after_T1": [
+     7,
+     97200
+    ],
+    "living_after": 28,
+    "missing_after_T0": 41515200,
+    "missing_after_T1": 41515200,
+    "offers": 276,
+    "pair": [
+     14,
+     21
+    ],
+    "price_T0": "1/276",
+    "price_T1": "1/276",
+    "same_menu_before": true,
+    "same_table_after": true
+   }
+  ]
+ },
+ "seeds": {
+  "T0": {
+   "L_dimension": 4,
+   "L_generated_by_weight_two_and_all_ones": true,
+   "all_missing_even": true,
+   "canonical": {
+    "binding": true,
+    "coexistence": true,
+    "invisible_in_parts": true,
+    "is_knot": true
+   },
+   "complement_closed": true,
+   "decoder_rebuilds": true,
+   "decoder_size": 112,
+   "full_one_letter_erasure": true,
+   "in_class": true,
+   "least_weight": 2,
+   "least_words": 24,
+   "missing": 112,
+   "offers": 28
+  },
+  "T1": {
+   "L_dimension": 5,
+   "L_generated_by_weight_two_and_all_ones": false,
+   "all_missing_even": true,
+   "canonical": {
+    "binding": true,
+    "coexistence": true,
+    "invisible_in_parts": true,
+    "is_knot": true
+   },
+   "complement_closed": true,
+   "decoder_rebuilds": false,
+   "decoder_size": 112,
+   "full_one_letter_erasure": true,
+   "in_class": true,
+   "least_weight": 2,
+   "least_words": 24,
+   "missing": 96,
+   "offers": 28
+  },
+  "T2": {
+   "L_dimension": null,
+   "L_generated_by_weight_two_and_all_ones": null,
+   "all_missing_even": true,
+   "canonical": {
+    "binding": true,
+    "coexistence": true,
+    "invisible_in_parts": true,
+    "is_knot": true
+   },
+   "complement_closed": true,
+   "decoder_rebuilds": false,
+   "decoder_size": 126,
+   "full_one_letter_erasure": true,
+   "in_class": false,
+   "least_weight": 2,
+   "least_words": 28,
+   "missing": 72,
+   "offers": 28
+  },
+  "T3": {
+   "L_dimension": 1,
+   "L_generated_by_weight_two_and_all_ones": true,
+   "all_missing_even": true,
+   "canonical": {
+    "binding": true,
+    "coexistence": true,
+    "invisible_in_parts": true,
+    "is_knot": true
+   },
+   "complement_closed": true,
+   "decoder_rebuilds": true,
+   "decoder_size": 126,
+   "full_one_letter_erasure": true,
+   "in_class": true,
+   "least_weight": 2,
+   "least_words": 28,
+   "missing": 126,
+   "offers": 28
+  }
+ },
+ "separation": {
+  "T0": {
+   "after_cross_missing": 1488,
+   "after_cross_odd_count_of_first_two_pairs": [
+    1,
+    2
+   ],
+   "price": "1/1848",
+   "rows": [
+    {
+     "eligible": 8,
+     "least_weight_before": 2,
+     "offers": 28,
+     "pair": [
+      5,
+      7
+     ],
+     "partners": [
+      7,
+      7
+     ],
+     "price": "1/28"
+    },
+    {
+     "eligible": 12,
+     "least_weight_before": 3,
+     "offers": 66,
+     "pair": [
+      1,
+      6
+     ],
+     "partners": [
+      11,
+      11
+     ],
+     "price": "1/66"
+    }
+   ]
+  },
+  "T1": {
+   "after_cross_missing": 992,
+   "after_cross_odd_count_of_first_two_pairs": [
+    1
+   ],
+   "price": "0",
+   "refused_at": [
+    1,
+    6
+   ],
+   "rows": [
+    {
+     "eligible": 8,
+     "least_weight_before": 2,
+     "offers": 28,
+     "pair": [
+      5,
+      7
+     ],
+     "partners": [
+      7,
+      7
+     ],
+     "price": "1/28"
+    },
+    {
+     "eligible": 12,
+     "least_weight_before": 3,
+     "offers": 34,
+     "pair": [
+      1,
+      6
+     ],
+     "partners": [
+      3,
+      7
+     ],
+     "price": "0"
+    }
+   ]
+  }
+ }
+}

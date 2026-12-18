@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1383 current results** and 5 superseded ones, from 1039 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1383 current results** and 5 superseded ones, from 1040 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1039 epics with their closures
+- [Epics](#epics): all 1040 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -5320,6 +5320,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-15 | Can two earlier choices control one later permission? (`TWO-CHOICES-20261215-001`) | [closure](proofs/TWO-CHOICES-20261215-001Z/TWO-CHOICES-20261215-001Z-P001_conclusions/proof.md) | [folder](research/TWO-CHOICES-20261215-001/) |
 | 2026-12-15 | How many independent returns to the same loss can its two parts supply? (`TWO-RETURNS-20261215-001`) | [closure](proofs/TWO-RETURNS-20261215-001Z/TWO-RETURNS-20261215-001Z-P001_synthesis/proof.md) | [folder](research/TWO-RETURNS-20261215-001/) |
 | 2026-12-15 | Which choices give eight names and memory after replacement? (`WHY-EIGHT-20261215-001`) | [closure](proofs/WHY-EIGHT-20261215-001Z/WHY-EIGHT-20261215-001Z-P001_conclusions/proof.md) | [folder](research/WHY-EIGHT-20261215-001/) |
+| 2026-12-16 | Which agreements need only two restrictions, and can four issues transfer a variable answer? (`FOUR-RECEIVERS-20261216-001`) | [closure](proofs/FOUR-RECEIVERS-20261216-001Z/FOUR-RECEIVERS-20261216-001Z-P001_conclusions/proof.md) | [folder](research/FOUR-RECEIVERS-20261216-001/) |
 | 2026-12-16 | What changes with the issue size and can joint payments renew the capability? (`ISSUE-SIZE-20261216-001`) | [closure](proofs/ISSUE-SIZE-20261216-001Z/ISSUE-SIZE-20261216-001Z-P001_conclusions/proof.md) | [folder](research/ISSUE-SIZE-20261216-001/) |
 | 2026-12-16 | Can different whole histories keep their difference, and can the same receivers carry different answers? (`WHOLE-CHOICES-20261216-001`) | [closure](proofs/WHOLE-CHOICES-20261216-001Z/WHOLE-CHOICES-20261216-001Z-P001_conclusions/proof.md) | [folder](research/WHOLE-CHOICES-20261216-001/) |
 | 2026-12-17 | Does the history pick the order a junction of knots carries? (`JUNCTION-ORDER-20261217-001`) | — | [folder](research/JUNCTION-ORDER-20261217-001/) |

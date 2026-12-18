@@ -1,0 +1,245 @@
+{
+ "one-issue tables": {
+  "across, source sign 0": {
+   "names": 22,
+   "missing": 837000,
+   "groups": {
+    "rest of A": 5,
+    "rest of B": 5,
+    "C": 6,
+    "D": 6
+   },
+   "every group mixed": true,
+   "exactly every mixed word of the listed parity vectors": true,
+   "parity vectors, groups in the order listed": [
+    "0000",
+    "0110",
+    "1010",
+    "1100"
+   ],
+   "total parity over the 22 names": [
+    0
+   ],
+   "(companions' total, output sign)": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "across, source sign 1": {
+   "names": 22,
+   "missing": 1729800,
+   "groups": {
+    "rest of A": 5,
+    "rest of B": 5,
+    "C": 6,
+    "D": 6
+   },
+   "every group mixed": true,
+   "exactly every mixed word of the listed parity vectors": true,
+   "parity vectors, groups in the order listed": [
+    "0001",
+    "0010",
+    "0100",
+    "0111",
+    "1000",
+    "1011",
+    "1101",
+    "1110"
+   ],
+   "total parity over the 22 names": [
+    1
+   ],
+   "(companions' total, output sign)": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  "within, source sign 0": {
+   "names": 22,
+   "missing": 1275840,
+   "groups": {
+    "rest of A": 4,
+    "B": 6,
+    "C": 6,
+    "D": 6
+   },
+   "every group mixed": false,
+   "exactly every mixed word of the listed parity vectors": false,
+   "parity vectors, groups in the order listed": [
+    "0000",
+    "0011",
+    "0110",
+    "1001",
+    "1010",
+    "1100"
+   ],
+   "total parity over the 22 names": [
+    0
+   ],
+   "(companions' total, output sign)": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "within, source sign 1": {
+   "names": 22,
+   "missing": 1783488,
+   "groups": {
+    "rest of A": 4,
+    "B": 6,
+    "C": 6,
+    "D": 6
+   },
+   "every group mixed": false,
+   "exactly every mixed word of the listed parity vectors": false,
+   "parity vectors, groups in the order listed": [
+    "0001",
+    "0010",
+    "0100",
+    "0111",
+    "1000",
+    "1011",
+    "1101",
+    "1110"
+   ],
+   "total parity over the 22 names": [
+    1
+   ],
+   "(companions' total, output sign)": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  }
+ },
+ "composition with the six collected lists (first history)": {
+  "collected lists (u,p,q,r)": [
+   "0000",
+   "0011",
+   "0101",
+   "0110",
+   "1001",
+   "1010"
+  ],
+  "parity vectors of the 16 groups": 5376,
+  "pairs (companions' totals, output signs)": 21,
+  "output sign lists over all companion settings": [
+   "0000",
+   "0001",
+   "0010",
+   "0011",
+   "0100",
+   "0101",
+   "0110",
+   "1000",
+   "1001",
+   "1010"
+  ],
+  "they are exactly the lists below a collected list": true,
+  "companions' total lists": [
+   "0000",
+   "0001",
+   "0010",
+   "0011",
+   "0100",
+   "0101",
+   "0110",
+   "1000",
+   "1001",
+   "1010"
+  ],
+  "companions' totals equal the output lists as a set": true,
+  "totals over each issue's 22 descendants": [
+   "0000",
+   "0011",
+   "0101",
+   "0110",
+   "1001",
+   "1010"
+  ],
+  "totals are the collected six": true,
+  "most output lists at one setting of the companions' totals": 6,
+  "one total parity at each setting": true,
+  "at all-even companions the outputs show the collected six": true,
+  "minimal sets of outputs never odd together": [
+   "PQR",
+   "UQR",
+   "UP"
+  ],
+  "sets of outputs that sequential odd readers can all read odd": [
+   "none",
+   "R",
+   "Q",
+   "QR",
+   "P",
+   "PR",
+   "PQ",
+   "U",
+   "UR",
+   "UQ"
+  ],
+  "weight vectors on the four outputs (each weight 1 to 5)": 292,
+  "distinct sets of companions' totals left by an output list": 5
+ },
+ "controls of prediction 6, by composition": {
+  "within choice in the copy of U": {
+   "output sign lists": 14,
+   "outputs of U and P odd together": true,
+   "three outputs odd together": true,
+   "totals are still the collected six": true
+  },
+  "within choice in the copy of P": {
+   "output sign lists": 14,
+   "outputs of U and P odd together": true,
+   "three outputs odd together": true,
+   "totals are still the collected six": true
+  },
+  "within choice in the copy of Q": {
+   "output sign lists": 12,
+   "outputs of U and P odd together": false,
+   "three outputs odd together": true,
+   "totals are still the collected six": true
+  },
+  "within choice in the copy of R": {
+   "output sign lists": 12,
+   "outputs of U and P odd together": false,
+   "three outputs odd together": true,
+   "totals are still the collected six": true
+  }
+ },
+ "second replacement, by composition": {
+  "triples (first companions' totals, second companions' totals, second outputs)": 46,
+  "second outputs' sign lists": [
+   "0000",
+   "0001",
+   "0010",
+   "0011",
+   "0100",
+   "0101",
+   "0110",
+   "1000",
+   "1001",
+   "1010"
+  ],
+  "same ten lists": true
+ }
+}

@@ -1,0 +1,690 @@
+[
+ {
+  "order": [
+   "V1",
+   "V2",
+   "ST1",
+   "ST2",
+   "ST3",
+   "ST4"
+  ],
+  "pairing": [
+   [
+    "V1",
+    "V2"
+   ],
+   [
+    "ST1",
+    "ST2"
+   ],
+   [
+    "ST3",
+    "ST4"
+   ]
+  ],
+  "receivers": [
+   "U",
+   "V1+V2",
+   "ST1+ST2",
+   "ST3+ST4"
+  ],
+  "criterion_unlinked": [
+   "V1+V2"
+  ],
+  "payments": 80,
+  "receiver_parts": [
+   {
+    "receivers": [
+     "U",
+     "V1+V2",
+     "ST1+ST2",
+     "ST3+ST4"
+    ],
+    "size": 24,
+    "sign_lists": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0
+     ]
+    ],
+    "other_groups": []
+   }
+  ],
+  "never_odd_with_U": [
+   "V1+V2"
+  ],
+  "name": "history 1"
+ },
+ {
+  "order": [
+   "ST1",
+   "ST2",
+   "V1",
+   "V2",
+   "ST3",
+   "ST4"
+  ],
+  "pairing": [
+   [
+    "ST1",
+    "ST2"
+   ],
+   [
+    "V1",
+    "V2"
+   ],
+   [
+    "ST3",
+    "ST4"
+   ]
+  ],
+  "receivers": [
+   "U",
+   "ST1+ST2",
+   "V1+V2",
+   "ST3+ST4"
+  ],
+  "criterion_unlinked": [
+   "V1+V2"
+  ],
+  "payments": 80,
+  "receiver_parts": [
+   {
+    "receivers": [
+     "U",
+     "ST1+ST2",
+     "V1+V2",
+     "ST3+ST4"
+    ],
+    "size": 24,
+    "sign_lists": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0
+     ]
+    ],
+    "other_groups": []
+   }
+  ],
+  "never_odd_with_U": [
+   "V1+V2"
+  ],
+  "name": "history 2"
+ },
+ {
+  "order": [
+   "ST1",
+   "ST2",
+   "ST3",
+   "ST4",
+   "V1",
+   "V2"
+  ],
+  "pairing": [
+   [
+    "ST1",
+    "ST2"
+   ],
+   [
+    "ST3",
+    "ST4"
+   ],
+   [
+    "V1",
+    "V2"
+   ]
+  ],
+  "receivers": [
+   "U",
+   "ST1+ST2",
+   "ST3+ST4",
+   "V1+V2"
+  ],
+  "criterion_unlinked": [
+   "V1+V2"
+  ],
+  "payments": 80,
+  "receiver_parts": [
+   {
+    "receivers": [
+     "U",
+     "ST1+ST2",
+     "ST3+ST4",
+     "V1+V2"
+    ],
+    "size": 24,
+    "sign_lists": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0
+     ]
+    ],
+    "other_groups": []
+   }
+  ],
+  "never_odd_with_U": [
+   "V1+V2"
+  ],
+  "name": "V pair last"
+ },
+ {
+  "order": [
+   "V1",
+   "V2",
+   "ST1",
+   "ST2",
+   "ST3",
+   "ST4"
+  ],
+  "pairing": [
+   [
+    "V1",
+    "ST1"
+   ],
+   [
+    "V2",
+    "ST2"
+   ],
+   [
+    "ST3",
+    "ST4"
+   ]
+  ],
+  "receivers": [
+   "U",
+   "V1+ST1",
+   "V2+ST2",
+   "ST3+ST4"
+  ],
+  "criterion_unlinked": [],
+  "payments": 80,
+  "receiver_parts": [
+   {
+    "receivers": [
+     "U"
+    ],
+    "size": 6,
+    "sign_lists": [
+     [
+      0
+     ]
+    ],
+    "other_groups": []
+   },
+   {
+    "receivers": [
+     "V1+ST1",
+     "V2+ST2",
+     "ST3+ST4"
+    ],
+    "size": 18,
+    "sign_lists": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0
+     ]
+    ],
+    "other_groups": []
+   }
+  ],
+  "name": "V doubles split across pairs"
+ },
+ {
+  "order": [
+   "V1",
+   "ST1",
+   "V2",
+   "ST2",
+   "ST3",
+   "ST4"
+  ],
+  "pairing": [
+   [
+    "V1",
+    "ST1"
+   ],
+   [
+    "V2",
+    "ST2"
+   ],
+   [
+    "ST3",
+    "ST4"
+   ]
+  ],
+  "receivers": [
+   "U",
+   "V1+ST1",
+   "V2+ST2",
+   "ST3+ST4"
+  ],
+  "criterion_unlinked": [],
+  "payments": 80,
+  "receiver_parts": [
+   {
+    "receivers": [
+     "U"
+    ],
+    "size": 6,
+    "sign_lists": [
+     [
+      0
+     ]
+    ],
+    "other_groups": []
+   },
+   {
+    "receivers": [
+     "V1+ST1",
+     "V2+ST2",
+     "ST3+ST4"
+    ],
+    "size": 18,
+    "sign_lists": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0
+     ]
+    ],
+    "other_groups": []
+   }
+  ],
+  "name": "V doubles split between the first two pairs (authors' order)"
+ },
+ {
+  "name": "two receivers from V's doubled lineage (authors' fifth)",
+  "receivers": [
+   "U",
+   "P(C,D)",
+   "Q(A,B 3rd)",
+   "R(A,B 6th)"
+  ],
+  "criterion_unlinked": [
+   "P(C,D)"
+  ],
+  "payments": 80,
+  "receiver_parts": [
+   {
+    "receivers": [
+     "U",
+     "P(C,D)",
+     "Q(A,B 3rd)",
+     "R(A,B 6th)"
+    ],
+    "size": 24,
+    "sign_lists": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0
+     ]
+    ],
+    "other_groups": []
+   }
+  ],
+  "never_odd_with_U": [
+   "P(C,D)"
+  ]
+ },
+ {
+  "name": "sixth (own): each V double feeds its own receiver, tests by five",
+  "receivers": [
+   "U",
+   "P(A only)",
+   "Q(B only)",
+   "R(C,D)"
+  ],
+  "criterion_unlinked": [
+   "P(A only)",
+   "Q(B only)",
+   "R(C,D)"
+  ],
+  "payments": 90,
+  "receiver_parts": [
+   {
+    "receivers": [
+     "U"
+    ],
+    "size": 6,
+    "sign_lists": [
+     [
+      0
+     ]
+    ],
+    "other_groups": []
+   },
+   {
+    "receivers": [
+     "P(A only)"
+    ],
+    "size": 6,
+    "sign_lists": [
+     [
+      0
+     ]
+    ],
+    "other_groups": []
+   },
+   {
+    "receivers": [
+     "Q(B only)"
+    ],
+    "size": 6,
+    "sign_lists": [
+     [
+      0
+     ]
+    ],
+    "other_groups": []
+   },
+   {
+    "receivers": [
+     "R(C,D)"
+    ],
+    "size": 6,
+    "sign_lists": [
+     [
+      0
+     ]
+    ],
+    "other_groups": []
+   }
+  ]
+ },
+ {
+  "name": "sixth (own): each V double feeds its own receiver, tests by four",
+  "receivers": [
+   "U",
+   "P(A only)",
+   "Q(B only)",
+   "R(C,D)"
+  ],
+  "criterion_unlinked": [
+   "P(A only)",
+   "Q(B only)",
+   "R(C,D)"
+  ],
+  "payments": 86,
+  "receiver_parts": [
+   {
+    "receivers": [
+     "U"
+    ],
+    "size": 6,
+    "sign_lists": [
+     [
+      0
+     ]
+    ],
+    "other_groups": []
+   },
+   {
+    "receivers": [
+     "P(A only)"
+    ],
+    "size": 6,
+    "sign_lists": [
+     [
+      0
+     ]
+    ],
+    "other_groups": []
+   },
+   {
+    "receivers": [
+     "Q(B only)"
+    ],
+    "size": 6,
+    "sign_lists": [
+     [
+      0
+     ]
+    ],
+    "other_groups": []
+   },
+   {
+    "receivers": [
+     "R(C,D)"
+    ],
+    "size": 6,
+    "sign_lists": [
+     [
+      0
+     ]
+    ],
+    "other_groups": []
+   }
+  ]
+ },
+ {
+  "name": "eighth (own): U, P, Q all doubles of V; R from the S,T lineage",
+  "receivers": [
+   "U",
+   "P(v1,v2)",
+   "Q(v3,v4)",
+   "R(C,D)"
+  ],
+  "criterion_unlinked": [
+   "P(v1,v2)",
+   "Q(v3,v4)",
+   "R(C,D)"
+  ],
+  "payments": 64,
+  "receiver_parts": [
+   {
+    "receivers": [
+     "U",
+     "P(v1,v2)",
+     "Q(v3,v4)",
+     "R(C,D)"
+    ],
+    "size": 24,
+    "sign_lists": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0
+     ]
+    ],
+    "other_groups": []
+   }
+  ],
+  "never_odd_with_U": []
+ }
+]

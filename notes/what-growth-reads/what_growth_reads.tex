@@ -1,0 +1,1102 @@
+\documentclass[11pt,letterpaper]{article}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\usepackage[margin=1in,headheight=15pt,headsep=18pt,footskip=34pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,microtype,fancyhdr,xcolor,enumitem}
+\usepackage{libertine}
+\usepackage[scale=.94]{sourcesanspro}
+\usepackage{inconsolata}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D36}
+\definecolor{teal}{HTML}{086455}
+\definecolor{muted}{HTML}{465D65}
+\hypersetup{colorlinks=true,allcolors=teal,pdftitle={What Growth Reads of Its History},
+ pdfsubject={Missing tables, menus, and the joins growth cannot use},
+ pdfauthor={John Cullen},pdfkeywords={Prespatial Labs, logical knot, missing table, hank, parity check, flip menu}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{.3pt}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{teal}PRESPATIAL LABS}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}What Growth Reads of Its History}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Working paper 1.0\quad / \quad 18 December 2026}
+\fancyfoot[R]{\footnotesize\sffamily\color{muted}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\heading}[2]{{\sffamily\bfseries\color{teal}\small #1\par}
+ {\sffamily\bfseries\color{ink}\LARGE #2\par}\smallskip}
+\newcommand{\sub}[1]{\par\medskip{\sffamily\bfseries\large\color{teal}#1}\par}
+\newcommand{\base}{https://github.com/jscul/knotlab/blob/0c8d79ddcc83b6876779a35fd903ce895738a05c/research}
+\newcommand{\source}[2]{\href{\base/#1}{#2}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\Pf}{\operatorname{Pf}}
+\newcommand{\X}{\mathbin{\oplus}}
+\newcommand{\qedsym}{\hfill$\square$}
+\newcommand{\claim}[1]{\textbf{#1}\ }
+\newcommand{\computed}{\textbf{Computed (replay).}\ }
+\begin{document}
+\color{ink}
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}PRESPATIAL LABS\hfill WORKING PAPER 1.0}
+\par\vspace{8pt}\hrule\vspace{12pt}
+{\sffamily\bfseries\fontsize{31}{35}\selectfont What Growth Reads of Its History\par}
+{\sffamily\Large Missing tables, menus, and the joins growth cannot use\par}
+\vspace{10pt}
+{\sffamily\Large\bfseries John Cullen}\quad
+{\sffamily\color{muted}Prespatial Labs\quad / \quad 18 December 2026}
+
+\vspace{6pt}
+{\small\textbf{Abstract.} A Boolean growth law makes one knot at each birth. The knot takes two
+available names and six fresh ones, and allows a word on its eight places when its number of
+ones is odd or its letters are all alike. Growth reads only the table of missing words: which
+pairs of names may meet, and with what chance. When each spent name has two holders, the table is
+at most a function of the history's labelled hank tree, for every rule that passes the knot test,
+so growth never reads which knots of a hank are joined. When a name stays available until a third
+knot takes it, the table tells joins inside a hank apart, but in a history the law's menu fills
+once two knots keep all their names, and growth then follows the blind process. The flip menu,
+where two names meet when flipping both keeps the table, reads joins under the odd rule but from
+the seed grows only doubled links; under every other count rule on eight places it is empty from
+the seed. Joint-state counts weigh every pair within $33/32$ of every other; missing-word counts
+spread by up to 1.6 early but lie within a factor $1+2.2\cdot10^{-7}$ at the samples' states after
+100 births. Flips of three names close short cycles, but their holder steps grow like a logarithm
+to 25,600 births. A bound on depth in the charge tree reaches beyond the sizes run: as the size
+grows, almost surely and in holder steps, no fixed number of directions forms under the menus
+tried. This is proved for four arms (the flip menu, the blind process, the law's menu under the odd
+rule, and pairs weighted by joint states over all pairs, legal or not), holds under a measured condition (a full knot) for the law's menu under
+$W_0$, and rests on a measured count of names with a partner for flips of three names, cap four and
+the menus without minimality; the uniform draw over allowed pairs is open for the method. Nothing
+is settled at a fixed size, and bond distance is not compared.\par}
+
+\sub{The question behind the paper}
+The program asks whether a law can grow space by reading its own meetings (its goal G1,
+\emph{space from a law}). Under the eight-name law the next birth depends on the present only
+through the table of missing words, so the question is what of the history such growth can see,
+and whether any menu read from the table grows something like a space. This paper puts together, with proofs, a refereed note on two
+holders per name and four refereed studies: one changed the holder cap, one the menu, one grew a
+menu of three-name flips, and one bounded holder steps as the size grows. Capitalised labels name
+study records (last page).
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}llll@{}}
+\toprule
+Menu or weighting & The table keeps & What growth does & \S \\
+\midrule
+Two holders, any knot rule & At most the labelled hank tree & Nothing inside a hank & 2--3 \\
+Three holders, the law's menu & Joins inside a hank & Complete menu: blind growth & 4--5 \\
+Pairs weighted by joint states & (joins, two holders) & Every pair within $33/32$ & 3 \\
+Pairs weighted by missing words & (joins, three holders) & 1.6 early; $1+2.2\cdot10^{-7}$ at 100 & 5 \\
+The flip menu, odd or even rule & Joins inside a hank & Only doubled links & 6 \\
+The flip menu, other count rules & --- & Empty from the seed & 6 \\
+Flips of three names & --- & Logarithmic to 25,600 births & 7 \\
+Menus tried, as size grows & --- & No fixed number of directions$^*$ & 7 \\
+\bottomrule
+\end{tabular}\\[1pt]
+${}^*$In holder steps, almost surely (Corollary 7.3): four arms proved, the rest on measured counts;
+the uniform pair draw open.
+\end{center}
+
+\vfill
+\hrule\smallskip
+{\footnotesize\sffamily\color{muted}
+\textbf{Authorship and review.} John Cullen framed the question and directed the program; AI systems did
+the proof work, computation and internal review in the cited studies; Claude Code (Anthropic) drafted this synthesis
+and its replay and proved Lemma 5.7. Sections 2 and 3 were upheld as a separate note; sections 4 to 7 rest on four
+studies, each upheld by its own AI referee. An AI referee upheld the first draft before its section 7 was filled in,
+and another read this draft's changed text (fixes needed, applied; re-read by the referee); section 7's account of three-name flips, added
+between the two, is refereed only as THREE-FLIP's record. External replication, human review and formal verification
+remain open. Source and replay: \code{notes/what-growth-reads} in knotlab.\par}
+
+\newpage
+\heading{01\quad THE LAW AND ITS MENUS}{Names, holders, tables and menus}\label{p:law}
+A \emph{name} identifies a binary distinction, and a \emph{word} gives a letter, 0 or 1, to each
+available name. A \emph{rule} is a set $W\subseteq\{0,\ldots,8\}$ of allowed counts of ones on a
+knot's eight places. The \emph{seed} is one knot on names $1,\ldots,8$. Birth $k$ takes two
+available names $x,y$, makes the fresh names $6k+3,\ldots,6k+8$, and places a new knot with the
+same rule on $x$, $y$ and the six fresh names, so each knot's places hold different names. The
+knots that hold a name are its \emph{holders}. A name is \emph{available} while it has fewer
+holders than the \emph{cap} and \emph{spent} once it has as many. At cap two, the law, every spent
+name is held by the knot that made it and the knot that took it. At cap three, the variant of
+\source{THIRD-KNOT-20261218-001/finding.md}{THIRD-KNOT} (a scaffold, assumption A690), a name stays
+available until a third knot takes it. The \emph{allowed} words are those that extend to an
+assignment of the spent names under which every knot's count lies in $W$. The \emph{table} $H$ is
+the set of the others, the \emph{missing} words.
+
+The law's rule is $W_0=\{0,1,3,5,7,8\}$: odd, or all letters alike. The \emph{odd rule} is
+$O=\{1,3,5,7\}$ and the \emph{even rule} $E=\{0,2,4,6,8\}$. A rule fixed by counts (a \emph{count
+rule}) passes the knot test K1--K3 on its own eight places exactly when it allows some but not all
+counts and meets $\{m,m+1\}$ for every $m$; 88 of the 510 such rules do. Such a rule has
+\emph{K2}: any assignment of all its places but one extends to an allowed row, so no two missing
+rows differ in one letter.
+
+\textbf{Menus and processes.} Two available names \emph{may meet} (legality L1) when two missing
+words differ exactly at those two names; the \emph{menu} is the set of pairs that may meet.
+Legality L2 asks instead that the birth on the pair leave a nonempty table. The \emph{named process}
+picks a name uniformly among those with a partner and then a partner uniformly among its
+partners; its weighting gives a pair the chance $(1/a+1/b)/n$, with $a,b$ the partners of its
+names and $n$ the names with a partner (the records call it the named draw). The \emph{blind
+process} picks a name uniformly among all available names and a partner uniformly among the
+others; it never reads the table. On a complete menu the two processes have one weighting, and
+with the same random calls they pick the same pair. In the records each sample of growth is a run
+of 100 births from the seed, driven by one of sixteen numbered random streams; the samples are
+numbered 1 to 16 with them.
+
+\textbf{Holder steps.} The \emph{knot graph} joins two knots when they share a name with two or
+more holders; one move in it is a \emph{holder step} (glossary). For a birth on $x,y$, let $d$ be
+the least number of holder steps from a holder of $x$ to a holder of $y$, before the birth; $d=0$
+when they share a holder. The birth then closes a cycle of $d+2$ knots. In THIRD-KNOT's words it
+is \emph{short} when $d$ is 1 or 2, \emph{linked} when $d=1$, and a \emph{doubled link} when
+$d=0$, since the new knot then shares two names with one knot. A sample's \emph{short share} is
+the share of its births that are short. THIRD-KNOT froze these measures and the test used
+throughout: a menu passes when the short share of its process is above the blind process's on at
+least 13 of the 16 samples.
+
+\textbf{What growth reads.} Under every rule and cap the menu, the chance of each named pair and
+the next table are functions of the table, the pair, the rule and, at cap three, how many holders
+the two names have (THIRD-KNOT's engine, \code{variant.py}). So a feature of the history that the
+table and the holder counts do not determine is a feature growth cannot read. Sections 2 and 3 ask
+which features the table determines with two holders, sections 4 and 5 with three, section 6
+changes the menu itself, and section 7 tries flips of three names and bounds holder steps as the
+size grows.
+
+\vspace{6pt}
+\heading{02\quad TWO HOLDERS}{Local tables}\label{p:local}
+This section and the next keep the content of the refereed note LAW-NOTE-20261218-001, with its
+referee's fixes and the corrections logged against it; its proofs are shortened where later
+sections do not need them.
+
+\claim{Lemma 2.1 (filling).} Take a connected system of knots in which each spent name lies in
+two different knots, and let every knot's rule have K2. Then any assignment of all available
+names but one, the free name, extends to the whole system. So no two missing words differ in one
+letter.
+
+\emph{Proof.} Root a spanning tree of the knots at the knot of the free name and fix the spent
+names outside the tree. From the leaves inward each knot sets the spent name to its parent by K2;
+the root uses the free name.\qedsym
+
+\claim{Lemma 2.2 (meeting).} Under the law a pair may meet exactly when the birth on it leaves a
+nonempty table: L1 and L2 agree.
+
+\emph{Proof.} A new word with $w$ ones among the fresh six is missing exactly when every
+assignment $(a,b)$ of the spent pair with $w+a+b\in W_0$ is missing at the other letters $z$. For
+$1\le w\le5$ these are the two assignments with $a\X b=1\X w$. For $w\in\{0,6\}$ there are three,
+two of which differ in one letter, so by Lemma 2.1 they are never all missing. So the next table
+is nonempty exactly when $(z,00),(z,11)$ or $(z,01),(z,10)$ are both missing for some $z$, which is
+L1.\qedsym
+
+\textbf{Hanks.} With two holders the \emph{knot multigraph} has the knots as members, each spent
+name joining its two holders (the literature's multigraph, with the spent names as its edges). A
+\emph{hank} is a largest set of spent names any two of which lie on one cycle of knots; a spent
+name on no cycle is a hank alone (glossary; the literature's block, or biconnected component;
+assumption A688). A knot lies in a hank when it holds one of its names. Knots and hanks, joined
+when the knot lies in the hank, form the \emph{incidence tree}. For an incidence $(v,B)$ write
+$m_{vB}$ for the number of $v$'s places whose names lie in $B$, and $D(v,B)$ for the component
+that $B$ leads into when $v$ is removed. For a word $x$ write $x_v$ for its letters at $v$'s
+available names and $|\cdot|$ for a number of ones modulo two.
+
+\claim{Lemma 2.3 (one exception).} In a connected system with two holders per spent name, let
+every knot $v$ allow every row of one parity $t_v$, together with a set $X_v$ of exceptions of
+the other parity, and put $q_v=t_v+|x_v|$. If $\sum_vq_v=0$ the word $x$ is allowed. If
+$\sum_vq_v=1$ it is allowed exactly when some knot $v$ has an exception $e\in X_v$ that agrees
+with $x$ at $v$'s available names and has $|e_{vB}|=\sum_{w\in D(v,B)}q_w$ for every hank
+$B\ni v$, where $e_{vB}$ is $e$ on $v$'s places in $B$.
+
+\emph{Proof.} Summing all rows counts each spent name twice, so the exceptional knots of a
+satisfying assignment number $\sum_vq_v$ modulo two. If no knot is exceptional, the spent names
+need parity $q_v$ at each knot, which a connected multigraph meets exactly when the targets sum to
+zero. For sufficiency in the second case, let $v$ take $e$; each component $D(v,B)$ meets $v$ only
+through the names of $B$, and its knots can all take rows of their own parity exactly when the
+displayed condition holds. For necessity take the odd set $S$ of exceptional knots of a
+satisfying assignment, the least subtree of a spanning tree containing $S$, and $v\in S$ at an end
+of it. Then $S\setminus\{v\}$ lies in one component of the rest and is even there, and summing the
+parity equations inside each $D(v,B)$ gives the condition.\qedsym
+
+\claim{Theorem 2.4 (local tables).} Under the law, $x\in H$ exactly when there are bits $y_{vB}$,
+one per incidence, such that at each knot $v$ the row $(x_v,y_v)$ is even and is neither the
+zero row nor $\mu_v$, the row with a one at each available name and $m_{vB}\bmod 2$ at each
+incidence, and at each hank $\sum_{v\in B}y_{vB}=|B|-1$ (the \emph{hank table}), with $|B|$ its
+number of knots. The bits are then unique: $y_{vB}=\sum_{w\in D(v,B)}q_w$.
+
+\emph{Proof.} Here $t_v=1$ and the exceptions are the two constant rows. By Lemma 2.3, $x$ is
+missing exactly when $\sum q=1$ and no knot $v$ and letter $b$ have $x_v$ constant $b$ and
+$\sum_{D(v,B)}q=b\,m_{vB}$ for all $B\ni v$. Define $y$ by the displayed sums. The components
+$D(v,B)$ partition the other knots, so on $\sum q=1$ the row $(x_v,y_v)$ is even; removing $B$
+from the incidence tree leaves one part per $v\in B$, which gives the hank equation; and the
+tests of Lemma 2.3 read $(x_v,y_v)=0$ for $b=0$ and $\mu_v$ for $b=1$. Conversely the equations
+have one more member than unknowns on the incidence tree, are solved uniquely from its leaves, and
+their sum forces $\sum q=1$.\qedsym
+
+Lemma 2.1 is the first step of ODD-EXCEPTIONS-20261211-001's ``Necessity''
+(\source{ODD-EXCEPTIONS-20261211-001/messages/proof.md}{proof},
+\source{ODD-EXCEPTIONS-20261211-001/audit/review.md}{audit}), and Lemma 2.3 in this generality is
+its section ``Parity with arbitrary exceptions''. Theorem 2.4 is the first section of
+\source{BEYOND-EIGHT-20261215-001/reduction/proof.md}{BEYOND-EIGHT's reduction}, re-derived by
+\source{MENU-TREE-20261218-001/referee-R1/report.md}{MENU-TREE's referee}. \computed In all 55,555
+histories through six births the local tables have exactly as many solutions as the law has
+missing words, and they agree word for word on 200,960 words at 12 and 16 names.
+
+\claim{Theorem 2.5 (free fermions; cited).} For every law state with a nonempty table there are a
+rational skew matrix $A$ indexed by the available names and a missing word $w_0$ with
+$w\in H\iff\Pf(A[w\X w_0])\ne0$ for every word $w$. So every nonempty table is the pattern of
+nonzero amplitudes of one fermionic Gaussian state (the literature's free-fermion state; Bravyi,
+2005), and an even delta-matroid (Bouchet, 1988).
+
+\emph{Proof} (outline; in full as Theorem 2 and Lemma 3 of the note LAW-NOTE-20261218-001, upheld
+by \source{LAW-NOTE-20261218-001/referee-R1/report.md}{its referee}, from
+\source{SHARING-LINKS-20261217-001/freefermion.md}{SHARING-LINKS}, upheld by its own). Twist every
+local table of Theorem 2.4 by the row of one missing word, represent each twisted table by a skew
+matrix (every even set; every even set but at most two, by a principal pivot), and glue the
+matrices along the incidence tree by Schur complements; on a tree no two terms of a Pfaffian can
+cancel. \computed the exact support for all 67 kinds of local table on at most eight places; the
+glued pattern equals the table on every word of 23 states through three births.
+
+Nothing in the law reads the matrix. Being representable is more than being an even
+delta-matroid: the bases of the Fano matroid (the literature's) form one that no rational skew
+matrix represents.
+
+\vspace{8pt}
+\heading{03\quad TWO HOLDERS}{No knot rule reads inside a hank}\label{p:hanks}
+The \emph{labelled hank tree} of a state is its incidence tree together with a label on every
+place of every knot: the available name it holds, or the hank that holds its spent name. Two
+states have the same labelled hank tree when they have the same knots, the same hanks as sets of
+knots and the same label at every place. For count rules the labels reduce to each knot's
+available names and the counts $m_{vB}$.
+
+\claim{Theorem 3.1 (every knot rule; ODD-EXCEPTIONS).} In a connected system where each spent name
+lies in two different knots and every rule has K2, a word $x$ is missing exactly when there are
+bits $y_{vB}$, one per incidence, such that (a) at each knot $v$ no allowed row agrees with $x$ at
+$v$'s available names and has parity $y_{vB}$ on $v$'s places in $B$ for every $B\ni v$, and (b)
+at each hank $\sum_{v\in B}y_{vB}=|B|-1$. So the table is a function of the labelled hank tree.
+
+\emph{Proof} (ODD-EXCEPTIONS, ``The two tests''). Let $x$ be missing and fix $(v,B)$, with $I$ the
+places of $v$ in $B$. Let $\mathcal D$ be the assignments of $I$ that extend into $D(v,B)$. Fix
+assignments of the other components of the system without $v$; they exist by Lemma 2.1, since
+the names they share with $v$ are free. Let $\mathcal A$ be the assignments of $I$ then allowed at
+$v$. Both sets meet every pair of assignments of $I$ that differ in one place, $\mathcal D$ by
+Lemma 2.1 and $\mathcal A$ by K2. They are disjoint, since a common member would complete $x$. Two
+disjoint sets that meet every such pair are the two parity classes. Let $y_{vB}$ be the parity of
+$\mathcal D$; it depends only on $D(v,B)$, and $\mathcal A$ is the other class whatever was fixed
+elsewhere. The components are disjoint, so every row at $v$ with parity $y_{vB}$ on each group
+extends into all of them at once, and none can be allowed at $v$: this is (a). For (b), fill the
+components of each $v\in B$ that do not lead into $B$; at each $v$ the places in $B$ are then
+allowed exactly with parity $1+y_{vB}$, and the names of $B$ meet these targets exactly when
+$\sum_{v\in B}(1+y_{vB})=0$, which would complete $x$. Conversely, if bits satisfy (a) and (b) and
+an assignment allowed $x$, each knot has an incidence where the assignment's parity differs from
+$y$, and by (b) each hank has an odd number of agreements, at least one. That needs as many
+incidences as knots plus hanks, one more than the incidence tree has.\qedsym
+
+A rule with K2 is the literature's co-independent delta-matroid (Feder, 2001; Kazda, Kolmogorov
+and Rol\'{\i}nek, 2019), and systems in which each name lies in two such constraints are tractable
+(Feder). Theorem 3.1 adds the form of the certificate: it reads only the labelled hank tree.
+
+\claim{Corollary 3.2 (what growth reads).} Under the law, and under the same growth with any knot
+rule in place of $W_0$, two histories with the same labelled hank tree have the same menu, the
+same chance for every named pair and, after the same further births, the same tables.
+
+\emph{Proof.} In the law's engine (\source{COMBINE-AGAIN-20261215-001/words.py}{\code{words.py}})
+the menu, the named chance and the next table are functions of the table and the rule; the chance
+summed over the names of two issuing knots also reads which knot issued each name, which is a
+label.\qedsym
+
+\textbf{Exact scope.} Theorem 3.1 needs a connected system, each spent name in two different
+knots, and K2 at every knot. It holds at any number of places, for rules that are not count rules
+and for rules on ordered places: the order reaches the table only through which places of a knot
+lie in which hank. It is an upper bound; the law reads less (Proposition 3.3). \computed through
+five births, 544 groups of histories (2,079 histories) share a labelled hank tree name for name,
+and under each of the 88 knot rules every group has one table. On 3,665 random systems with random
+K2 rules that are not count rules the two tests decide the table, and 2,184 re-pairings inside
+hanks leave it unchanged; with rules that may fail K2, 335 of 1,645 re-pairings change it.
+
+\textbf{The ring of a hank.} JUNCTION-ORDER-20261217-001's referee proved that a hank of $k$
+knots made by the law holds $2(k-1)$ spent names, so the knots of a hank of four are joined in
+exactly one cyclic order, its \emph{ring} (glossary). The histories $(1,2),(3,4),(9,15)$ and
+$(1,2),(3,9),(4,15)$ share a labelled hank tree and so have one table, name for name; the first
+hank is a ring, the second a ring with a chord (the literature's word; here one more spent name,
+between two knots not next to each other on the ring), and their rings fall on different pairings
+of the four knots (replay). By Theorem 3.1 no knot rule's table gives the ring.
+
+\claim{Proposition 3.3 (two odd hanks).} Let $v$ be a law knot with no available name, and let
+exactly two of its hanks, $B_1$ and $B_2$, hold an odd number of its places. Then $v$'s local
+table reads $y_{vB_1}$ and $y_{vB_2}$ only through their sum. A rule that keeps only one of the
+two constant exceptions reads more than their sum.
+
+\emph{Proof.} The rows are even, and $\mu_v$ has ones exactly at $B_1$ and $B_2$. If every other
+bit is zero, evenness forces $y_{vB_1}=y_{vB_2}$ and the row is $0$ or $\mu_v$, both excluded;
+otherwise it is neither. With the all-zero exception alone (the rule $\{0,1,3,5,7\}$) only the zero
+row is excluded, so the table allows $y_{vB_1}=y_{vB_2}=1$ and not $0$; the all-ones exception
+alone ($\{1,3,5,7,8\}$) allows $0$ and not $1$.\qedsym
+
+\computed (KEEP-LINKS-20261218-001's first referee found the example.) History $A$ spends
+$(1,2),(3,4),(5,6),(7,9),(8,15)$ and $B$ spends $(1,2),(3,4),(5,6),(7,15),(8,9)$; the seed is spent
+in both, with 3, 3 and 2 of its places in its hanks, and every other knot lies in one hank with the
+same names and count in both. By Proposition 3.3 the two tables are equal: 51,894,000 missing
+words. Exactly six of the 88 knot rules, the parity rules changed at one end of the counts, give
+$A$ and $B$ different tables. In their own growth under KEEP-LINKS's process (16 samples of 100
+births each), $\{0,1,3,5,7\}$ and $\{0,2,4,6,7\}$ end with 2 and 0 knots whose every name is spent,
+over all 16 samples, against the law's 98: they seldom make the knots where they keep more.
+
+\claim{Theorem 3.4 (the menu by propagation; MENU-TREE).} Under the law a pair may meet exactly
+when, in the state the birth on it would make, no knot's local table is empty and propagation of
+forced bits through the knot and hank tables reaches no contradiction.
+
+Here a knot's table is read on its incidence bits alone, its letters forgotten. A table
+\emph{forces} a bit when all its rows that agree with the bits already forced share one value
+there; a hank's parity forces its last free bit; \emph{propagation} repeats this until nothing new
+is forced, and a table with no agreeing row is a \emph{contradiction}. With $l$ available names and
+$g$ hanks: $l=2$ with one hank forces its bit to 1, and with $g\ge2$ hanks, all even, forces the
+last bit to 1 once the others are forced to 0; $l=1$ with an odd and an even hank forces the even
+bit to 1; $l=0$ with two even hanks forces both bits to 1, and with three hanks of which two are odd
+forces the even bit to 1; $l=0$ with three even hanks (rows $011,101,110$) forces nothing alone,
+but a received 0 forces two 1s and two received 0s are a contradiction. The tables with $l\le1$ and
+one hank, and with $l=0$ and two odd hanks, are empty. Knots with $l\ge3$, and all other knots with
+$l+g\ge4$, force nothing alone.
+
+\emph{Proof.} By Lemma 2.2 and Theorem 2.4 the pair may meet exactly when the next state's local
+tables have a common solution. Each letter lies in one knot table, so forgetting letters keeps
+solvability; each incidence bit lies in one knot table and one hank table, and these tables,
+joined by shared bits, form the incidence tree (the literature's Berge-acyclic system). Call a
+value of a bit \emph{supported} when each of its two tables has a row using it whose other bits
+keep supported values. Choose a supported row at one table and move outward: each new table meets
+the rows already chosen in a single bit, whose value has a supported row there. With two values per
+bit, keeping only supported values is the propagation, and it fails exactly when some table loses
+all its rows.\qedsym
+
+\computed through six births, 1,492,433 candidate pairs (one per pair of knots), 1,353,280 of
+which may meet; propagation agrees on every pair. In a 13-birth history the pair $(19,81)$ may
+not meet with no knot table empty; propagation finds the contradiction at the seed in its third
+round. ODD-EXCEPTIONS already decides any proposed birth by messages on the same tree;
+\source{MENU-TREE-20261218-001/menu.md}{MENU-TREE} adds the form (Freuder, 1982; Beeri, Fagin, Maier
+and Yannakakis, 1983).
+
+\textbf{Joint states.} Counting each allowed joint state once, a value for every name, available
+or spent, that satisfies every knot (glossary), does see joins: in the seven 20-name histories with
+a hank of four knots, two available names made by knots that share a spent name agree in at least
+1,074 more joint states than they differ, and names made by knots that share none in at most 82
+(LINK-COUNT-20261217-001, a record not yet public; replayed). But a weighting of pairs by joint
+states is nearly uniform at any cap:
+
+\claim{Proposition 3.5 (joint-state weights).} Under $W_0$ at any cap, a birth on $x,y$ gives each
+allowed joint state $32+[x=y]$ completions on the six fresh names. So if $Z$ allowed joint states
+exist, the birth on any pair leaves between $32Z$ and $33Z$, and any two pairs' counts differ by a
+factor at most $33/32$.
+
+\emph{Proof.} With $w$ ones among the fresh six the new knot's count is $w+x+y$. For $x=y=0$ it is
+allowed for $w\in\{0,1,3,5\}$: $1+6+20+6=33$ words; for $x=y=1$, for $w\in\{1,3,5,6\}$: 33; for
+$x\ne y$, for $w\in\{0,2,4,6\}$: $1+15+15+1=32$.\qedsym
+
+In the ring history above any two pairs' counts after their births differ by a factor at most
+$1+7.17\cdot10^{-6}$ (replay), so such a weighting would need an amplification set by hand.
+
+\newpage
+\heading{04\quad THREE HOLDERS}{The table reads joins}\label{p:third}
+The obstruction of section 3 has three hypotheses: K2 (Theorem 3.1), a next step that reads only
+the table (Corollary 3.2), and two holders per spent name, the restriction Feder (2001) studied as
+fanout. THIRD-KNOT took the third exit: a name stays available until a third knot takes it, and
+everything else of the law is kept (cap three; the table is still the projection of all rules).
+THIRD-HOLDER-20261123-001 (referee pending when written), asking what a structure needs to hide an
+excess score above a correlation bound, found that ordinary growth never takes a shared name again
+and that one birth taking a name already held twice is the move it lacks for that purpose.
+\source{PRODUCTIVE-CHOICES-20261214-001/third/proof.md}{PRODUCTIVE-CHOICES} (``A third holder under
+two exterior readings'') let a spent, hidden name be taken a third time, which makes the projected
+relation allow every word; the variant here keeps the name visible until its third holder, so the
+two results do not conflict. Two missing words already differ in one letter after the first birth,
+so the conclusion of Lemma 2.1 fails, and L1 and L2 can come apart.
+
+\claim{Proposition 4.1 (the two legalities).} Under $W_0$ at cap three, consider a birth on $x,y$.
+If it spends both names, L1 and L2 agree. If it spends one, L2 holds exactly when the table is
+nonempty. If it spends neither, L2 always holds. So L2 allows every pair L1 allows.
+
+\emph{Proof.} Let $w$ be the number of ones among the fresh six and $z$ the other letters. If both
+names are spent, the new word is missing exactly when every $(a,b)$ with $w+a+b\in W_0$ has
+$(z,a,b)$ missing. For $1\le w\le5$ these $(a,b)$ are $\{00,11\}$ or $\{01,10\}$; for $w=0$ they are
+$00,01,10$ and for $w=6$ they are $01,10,11$, and each of these contains $01,10$. So the new table is
+nonempty exactly when some $z$ has $(z,00),(z,11)$ or $(z,01),(z,10)$ both missing, which is L1. If
+only $y$ is spent, for each letter $a$ of $x$ the allowed letters $b$ of $y$ are one or two, and $w$
+can be chosen (with $w+a+b\in\{3,5\}$) to allow exactly the letter $b$ of any missing $(z,a,b)$, so
+the new table is nonempty exactly when the old one is. If neither is spent, $w=2$ and $x=y=0$ break
+the new knot whatever the other letters are.\qedsym
+
+\textbf{Hank data with three holders} (a scaffold of THIRD-KNOT). The glossary's hank is defined
+for two holders. Here we use the \emph{hanks of the incidence graph}: the blocks of the graph whose
+members are the knots and the spent names, each spent name joined to its holders (the literature's
+blocks of a hypergraph's incidence graph), counting only blocks that hold a spent name. THIRD-KNOT's
+\emph{coarse hank data}: the block--cut tree of that graph, with each knot fixed and spent names and
+hanks anonymous; at each knot of each hank, how many of its places lie there; and every available
+name with its holders. With two holders it carries the labelled hank tree, up to re-encoding a
+spent name on no cycle as two blocks. Its referee's \emph{fine hank data} adds, at each spent name
+that separates the incidence graph (a \emph{cut name}, after the glossary's cut knot), its holders.
+Neither says which knots inside one hank are joined.
+
+\claim{Separation (computed).} Under $W_0$ at cap three the table tells apart histories with equal
+hank data, coarse or fine.
+\begin{itemize}[leftmargin=1.25em,itemsep=1pt]
+\item \computed Through four births there are 2,112 histories, one per legal pair of holder
+classes on the lowest names (1, 1, 6, 81 and 2,023 at zero to four births). At four births 79
+groups with equal coarse data hold two or more histories (196 histories), and in all 79 every
+member has a different table, name for name; 3 of them also differ in their menus. With fine data,
+5 groups hold two or more (21 histories), and all 5 separate the same way. Every state after the
+first birth has two missing words that differ in one letter.
+\item \emph{Not replayed.} At five births, over all 81 three-birth subtrees, the referee found
+5,144 of 5,144 groups separating with coarse data and 748 of 748 with fine data.
+\item \computed The smallest systems (not histories): three knots each holding the same three
+spent names, against three knots with three spent names each held by two of them and a fourth held
+by all three, each knot with five names of its own. Both are one hank with three places of each
+knot in it; the first misses 22,950 words, the second none.
+\item \computed $(1,2),(3,4),(5,1),(3,5)$ against $(1,2),(3,4),(5,3),(1,5)$ have equal coarse data,
+not equal fine data, and miss 391,835,672 words each with different tables: the table reads which
+knot of the hank each cut name reaches.
+\item \computed Inside one hank: $(1,2),(3,4),(1,3),(2,4)$ against $(1,2),(3,1),(4,2),(3,4)$. In
+both, four spent names, each held three times, make one hank with four places of the seed and two
+of each other knot, and the available names and their holders are equal. The born knots that share
+a spent name are $\{1,3\},\{1,4\},\{2,3\},\{2,4\}$ in one and $\{1,2\},\{1,3\},\{2,4\},\{3,4\}$ in
+the other. They miss 190,576,656 words each, with different tables. Theorem 3.1 forbids exactly
+this under two holders.
+\end{itemize}
+The referee's narrowing stands: most of THIRD-KNOT's headline count shows where a cut name lands,
+and only a few groups (5 at four births) show joins inside one hank.
+
+\vspace{8pt}
+\heading{05\quad THREE HOLDERS}{The menu fills}\label{p:fill}
+A \emph{check} is a set of knots that holds every spent name an even number of times (the
+literature's parity check of the holder incidence); $c$ is the number of independent checks, the
+number of knots less the rank of the knot-by-spent-name incidence over the two-element field. A
+knot is \emph{full} when all eight of its names are available. An \emph{own name} of a knot is an
+available name it alone holds (what the glossary calls loose, in growth by the joining rule), and
+$o_v$ is knot $v$'s number of them. A knot is \emph{rich} when $o_v\ge5$.
+
+\claim{Lemma 5.1 (holder counts).} In a history at cap three with $K$ knots, $S$ spent names and
+$T$ available names held twice, $T+2S=2(K-1)$. With $\rho$ the rank of the spent names' holder
+sets, $c=1+T/2+(S-\rho)$. So $c\ge1+T/2$, and $c\ge2$ exactly when some available name has two
+holders or the spent names' holder sets are dependent.
+
+\emph{Proof.} Every name starts with one holder, and each birth adds one holder to each of two
+distinct available names, so $\sum(\text{holders}-1)=2(K-1)$; a name held twice adds one and a
+spent name two. Then $c=K-\rho=(K-S)+(S-\rho)$, and $K-S=1+T/2$; $T$ is even.\qedsym
+
+So a state with one check has no name held twice, and any birth from it makes $T=2$ and $c\ge2$.
+(This is section C1 of THIRD-KNOT's \source{THIRD-KNOT-20261218-001/advisor_close_answer.md}{closing
+advice}; it withdrew a proposed growth that would keep one check.) At 100 births, $c\ge 1+T/2=101-S$.
+
+\claim{Lemma 5.2 (full knots; THIRD-KNOT's Lemma A, stated for histories).} In a history under
+$W_0$ at any cap of three or more, a pair of available names may meet when some full knot holds
+both of them or neither. If two full knots exist, every pair may meet.
+
+\emph{Proof.} A full knot whose letters have an even count other than 0 and 8 is broken whatever
+the spent names are, so the word is missing. If a full knot $K_0$ holds neither $x$ nor $y$, a word
+that breaks $K_0$ and the word with $x$ and $y$ flipped are both missing; if $K_0$ holds both, put
+four ones at $K_0$ with $x=1$, $y=0$ and flip. Otherwise each of two full knots $K_1,K_2$ holds
+exactly one of $x,y$. In a history the later of two knots holds six fresh names the earlier cannot
+hold, so they share at most two names, and each keeps at least five names that the other does not
+hold and that are neither $x$ nor $y$. Set every name both hold, other than $x,y$, to 0. If both
+hold the same one, $z$, set $z=0$, two ones among $K_1$'s unshared names and three among $K_2$'s:
+$K_1$ has count 2 and is broken; after the flip $K_1$ has 3 and $K_2$ has 4, broken. If $K_1$ holds
+$x$ and $K_2$ holds $y$, set both to 0 with the same two and three ones: before the flip $K_1$ is
+broken, after it $K_2$ has count 4. Either way both words are missing.\qedsym
+
+The first clause needs no history, and the second needs only that the two full knots share at most
+four names. Two full knots on the same eight names, outside any history, leave the pair $(1,9)$
+unable to meet in a four-knot system, with 16 of its 45 pairs illegal (THIRD-KNOT's referee;
+replayed).
+
+\claim{Lemma 5.3 (checks on rich knots; THIRD-KNOT's Lemma B).} In any system under $W_0$ in which
+each knot's places hold different names, with any number of holders per name, if the checks made only of rich knots include two independent
+ones, every pair of available names may meet.
+
+\emph{Proof.} Let $\lambda$ be a nonzero check of rich knots. A completion that gives each knot of
+$\lambda$ a row that is not constant gives it an odd row, and summing those rows over $\lambda$
+counts each spent name an even number of times. So any completion of a word $u$ with no constant
+row on $\lambda$ has $f_\lambda(u)=|\lambda|$ modulo two, where $f_\lambda(u)$ counts, over the
+available names, the ones held by an odd number of knots of $\lambda$. At each knot of $\lambda$
+choose three own names other than $x$ and $y$; set one to 0 and one to 1, so that its row is not
+constant, and at one knot use the third to make $f_\lambda(u)\ne|\lambda|$. Then $u$ is missing. If
+$\lambda$ holds $x$ and $y$ an even number of times in all, flipping both changes neither
+$f_\lambda$ nor the letters that keep the rows non-constant, so $u$ with $x,y$ flipped is missing
+too. That number of times is linear in $\lambda$, so of $\lambda_1,\lambda_2,\lambda_1+\lambda_2$
+one is even.\qedsym
+
+Lemma 5.3's mechanism, odd rows summed over a set of knots that holds each spent name evenly, is
+the parity sum of Lemma 2.3; its pinning step, two letters of a knot kept different to force an odd
+row and one more free letter to break the total, appears earlier as PRODUCTIVE-CHOICES's ``mixed
+tails'' (section 4). Under the odd rule, where no row is constant, the whole account is a
+theorem:
+
+\claim{Proposition 5.4 (the odd rule).} Under $O$, in a history at any cap, the allowed words are
+one coset of a subspace (the literature's linear subspace over the two-element field) of
+codimension $c$. So L1 allows every pair when $c\ge2$; when $c=1$ it
+allows $x,y$ exactly when the one check holds $x$ and $y$ equally often modulo two.
+
+\emph{Proof.} A word is allowed exactly when the odd equations, one per knot, can be met by the
+spent names, that is (over the two-element field) when $f_\lambda(u)=|\lambda|$ for every check
+$\lambda$. In a nonempty set of knots the latest-born holds its fresh names (the seed's eight
+names, if it is the seed) alone within the set, so a nonzero check $\lambda$, which holds each
+spent name evenly, has all its latest knot's fresh names available, and $f_\lambda\ne0$. So the $c$
+equations are independent and consistent. When $c\ge2$ the coset and its translate by $e_x+e_y$
+cover at most half the words, so some $u$ has $u$ and $u+e_x+e_y$ both missing. When $c=1$ the
+missing words are the other coset, which contains $u$ and $u+e_x+e_y$ exactly when
+$f_\lambda(e_x+e_y)=0$.\qedsym
+
+Outside histories this fails: two knots on the same eight names, all available, have two checks
+with equal $f$. \computed Under $W_0$, on all 2,112 histories through four births: $T+2S=2(K-1)$
+at every one; the condition of Lemma 5.2 holds at 958 and that of Lemma 5.3 at 1,781, never with an
+incomplete menu; at the 2,099 histories with $c\ge2$ the menu is complete, and at the 13 with $c=1$
+the parity rule of Proposition 5.4 decides all 4,314 pairs. This account is computed, not proved,
+under $W_0$, and it fails outside histories: a four-knot system with two checks has 56 of its 105
+pairs illegal (replayed), and the referee found 9 one-check systems off the parity rule (not
+replayed). A knot whose places are nearly all spent can take a constant row, and then the checks no
+longer bind.
+
+\claim{Corollary 5.5 (blind growth).} Wherever the condition of Lemma 5.2 or 5.3 holds, every
+process that reads only the menu and treats names alike has the blind process's weighting, and the
+named process picks the same pair as the blind one with the same random calls. At cap three, by
+Proposition 4.1, the same holds for L2.
+
+\computed (THIRD-KNOT's sixteen samples, replayed pair for pair.) Of the 1,600 states, 1,565 have
+two full knots and 34 more meet Lemma 5.3. The other one, sample 9 after three births, has one
+check and 90 illegal pairs of 253; there the named process makes a linked birth with chance 0.552
+against the blind process's 0.783, and the sample goes its own way. The other 15 samples pick the
+blind process's pair at every birth. No sample's short share or linked share is above the blind
+process's: 0 of 16 (means 0.405 against 0.407, and 0.132 against 0.134). At cap four all 1,600
+states are certified and all 16 samples are the blind ones. At 100 births the samples have 36 to
+49 spent names, so $c\ge52$, and 19 to 42 full knots.
+
+\sub{Weighting pairs by counts}
+A process that reads more than the menu could still read the table. The natural count weighs a
+pair by the number of pairs of missing words that differ exactly there. THIRD-KNOT's referee found
+that it does read the joins at small states (on the two pairs of histories above it differs for 8
+of 26 and 4 of 15 pairs of holder classes), with a spread of up to 1.6 within one state. It cannot
+spread much where few words are allowed:
+
+\claim{Proposition 5.6 (count weights; section C2 of THIRD-KNOT's closing advice, proved).} At any
+state, under any rule and cap, let $a$ be the share of words that are allowed and suppose
+$a<1/2$. Then for every pair $x\ne y$ the number of unordered pairs of missing words that differ
+exactly at $x,y$ lies between $2^{L-1}(1-2a)$ and $2^{L-1}(1-a)$, with $L$ the available names; so
+any two pairs' numbers differ by a factor at most $(1-a)/(1-2a)=1+a/(1-2a)$.
+
+\emph{Proof.} Let $A=a2^L$ count the allowed words and $A_e$ those still allowed when $x$ and $y$
+are flipped, $0\le A_e\le A$. Words $u$ with $u$ and $u+e_x+e_y$ both missing number
+$2^L-2A+A_e$, and each unordered pair is counted twice: $2^{L-1}-A+A_e/2$.\qedsym
+
+The lower bound alone gives more: when $a<1/2$ every pair has a pair of missing words differing
+exactly there, so the menu L1 is complete. The count bound and the filling of the menu are one fact
+read twice, and Lemma 5.7 below certifies a complete menu wherever it gives $a<1/2$.
+
+It never applies at cap two, where $a\ge1/2$ at every state (by Lemma 2.3, every word with
+$\sum q=0$ is allowed), nor at the seed. Section C2 estimated $a\approx2^{-c}$. On histories under
+$W_0$ that is a lower bound, since the words whose odd system is solvable form a coset of
+codimension $c$ (the proof of Proposition 5.4); it is not an upper bound: at both pairs of
+histories above $c=2$, and $a$ is 0.270 and 0.290. What bounds $a$ from above is the number of
+checks on knots that a word can keep from taking a constant row:
+
+\claim{Lemma 5.7 (few allowed words; new).} Take any system in which each knot's places hold
+different names, with any number of holders per name. Let $R$ be a set of knots with $o_v\ge2$ for
+each $v\in R$, each allowing only odd rows and the two constant rows, or fewer ($W_0$, $O$,
+$\{0,1,3,5,7\}$, $\{1,3,5,7,8\}$); knots outside $R$ may have any rule. With $r(R)$ the number of
+independent checks made only of knots in $R$,
+\[
+ a\ \le\ 2^{-r(R)}\prod_{v\in R}\bigl(1+2^{2-o_v}\bigr).
+\]
+
+\emph{Proof.} At each $v\in R$ fix one own name $p_v$, its parity name; the other $o_v-1$ own names
+are its pinning names. For a uniform word $u$ let $N(u)\subseteq R$ be the knots whose pinning
+names do not all carry one letter. If $u$ is allowed, a completion gives every knot of $N(u)$ a row
+that is not constant, hence odd, so as in Lemma 5.3 $f_\lambda(u)=|\lambda|$ for every check
+$\lambda\subseteq N(u)$. Dropping one knot lowers the number of independent checks by at most one,
+so $N(u)$ carries at least $m=r(R)-|R\setminus N(u)|$ of them. In $f_\lambda$ the letter of $p_v$
+appears exactly when $v\in\lambda$, since $p_v$ is held by $v$ alone and only once, so these
+equations are independent in the parity letters. Given all other letters, which fix $N(u)$, the
+parity letters are uniform and independent, and the equations hold with chance at most
+$2^{-\max(m,0)}\le2^{-m}$. Own names of different knots are different names, so the events
+$v\notin N(u)$ are independent, each of chance $2^{2-o_v}$, and
+$a\le2^{-r(R)}\,\mathbb E\,2^{|R\setminus N(u)|}=2^{-r(R)}\prod_{v\in R}(1+2^{2-o_v})$.\qedsym
+
+\computed The bound, minimised over $R=\{v:o_v\ge t\}$ for $t=3,\ldots,8$, holds at all 2,112
+histories through four births, with equality at the seed, where $a=130/256=(1+2^{-6})/2$, and,
+minimised over every $R$, on 2,000 random systems of two to five knots that are not histories. At
+the two pairs of histories above, Proposition 5.6 gives 1.588 and 1.691 against the spreads 1.5491
+and 1.5974 that THIRD-KNOT's referee recorded
+(\source{THIRD-KNOT-20261218-001/referee-R1/out/press.txt}{\code{press.txt}}, lines 3 and 4;
+replayed). At the end of every one of the sixteen samples $a\le2^{-22.15}$, so there every pair's
+count weight lies within a factor $1+2.2\cdot10^{-7}$ of every other's. Joint-state counts lie
+within $33/32$ at every state (Proposition 3.5). No process weighted by counts was grown, and it
+need not reach these states: a growth that takes one name held twice and one held once at every
+birth keeps $c$ unchanged, and at $c=2$ the allowed share is at least $1/4$, where Proposition 5.6
+gives no factor below 1.5. So weighting by missing-word counts is bounded at the samples' states but not shown to grow
+as blind growth does; joint-state counts used as weights over all pairs of available names, legal or not, meet the
+hypothesis of section 7's bound at every state (Proposition 7.4).
+
+\vspace{8pt}
+\heading{06\quad THE FLIP MENU}{It reads joins and grows only doubled links}\label{p:flip}
+FLIP-MENU-20261218-001 changed the menu. The law's menu asks whether some missing words differ at
+the pair; its update is a ``for all'' on the table. The \emph{flip menu} $F$ (a scaffold,
+assumption A689) lets available $x\ne y$ meet when flipping the letters of $x$ and $y$ in every
+word maps the table onto itself and flipping $x$ alone does not. The nearest prior record is
+\source{READ-THE-NEXT-SIX-20261212-001/decision.md}{READ-THE-NEXT-SIX}: at cap two, disjoint
+proposed births can happen together exactly when some missing word stays missing under every
+combination of their pair flips, an existence test again. The flip menu asks instead whether a
+double flip is a symmetry of the whole table.
+
+\claim{Proposition 6.1 (the seed; FLIP-MENU's referee).} For a count rule on eight places, the flip
+menu at the seed is nonempty exactly when the rule is $O$ or $E$. Among the 88 knot rules, the
+other 86 give an empty flip menu, so their growth under it never starts.
+
+\emph{Proof.} At the seed the table is a function of the count $m$ of ones. Flipping two names
+keeps it exactly when $[m\in W]=[m+2\in W]$ for $m=0,\ldots,6$, and flipping one exactly when
+$[m\in W]=[m+1\in W]$ for $m=0,\ldots,7$. So the flip menu is nonempty exactly when $W$ repeats
+with period two and is not constant.\qedsym
+
+Under the odd and even rules, fix a basis $\lambda_1,\ldots,\lambda_c$ of the checks, let $e(v)$ be
+knot $v$'s vector of memberships and let the \emph{syndrome} of a name be $s(x)=\sum e(v)$ over its
+holders (the literature's syndrome).
+
+\claim{Lemma 6.2 (FLIP-MENU's F1).} Under $O$, at a state whose odd system is consistent, flipping
+a set $Z$ of available names keeps the table exactly when $\sum_{z\in Z}s(z)=0$. So $x,y$ may meet
+under $F$ exactly when $s(x)=s(y)\ne0$. Under $E$ the same holds at every state, so on histories,
+where $O$ is consistent (Proposition 5.4), $F$ is the same under both rules.
+
+\emph{Proof.} By the proof of Proposition 5.4 the allowed words are one coset of
+$D=\{u:f_{\lambda_i}(u)=0\text{ for all }i\}$, and $f_{\lambda_i}$ has coefficient $s(x)_i$ at $x$.
+A flip is a bijection of the words, so it keeps the table exactly when it keeps the coset, that is
+when the word with ones on $Z$ lies in $D$. Take $Z=\{x,y\}$ and $Z=\{x\}$. Under $E$ the allowed
+words are $D$ itself.\qedsym
+
+\claim{Theorem 6.3 (only doubled links; FLIP-MENU's F2).} Under $O$ (and so under $E$, by Lemma 6.2,
+since $F$ is the same on histories), at any cap of three or more,
+at every state grown from the seed by births legal under $F$, every pair legal under $F$ shares a
+holder. So every birth is a doubled link ($d=0$), whatever process runs on $F$.
+
+\emph{Proof.} We keep two invariants. (I1) Every knot has $e(v)\ne0$, and no two knots have the
+same $e(v)$. (I2) Every available name with two or more holders has a nonzero syndrome and exactly
+one other available name with the same syndrome; the two have the same holders (on these histories
+they are a \emph{taken pair}, the two names one birth took), and their syndrome is no knot's
+$e(v)$. Under I1 and I2 a one-holder name of $v$ has syndrome $e(v)$, which no other knot's
+one-holder names have and no name with more holders has, and no available name has syndrome 0; so
+the classes of equal syndrome are the own names of one knot and the taken pairs, and every legal
+pair shares a holder. The seed has I1 and I2, with $c=1$. Three facts carry the step.
+\emph{(a) A birth that spends no name} adds the check $\{k\}$, since the new knot $k$ holds no spent
+name; the old checks extend by $\lambda_k=0$, so every old vector and every syndrome of a name not
+taken keeps its value, with a new coordinate 0, and $e(k)=f$ is the new coordinate.
+\emph{(b) A birth that spends a taken pair} $x,y$ with holders $P$ adds two equal incidence columns,
+each with a one at $k$, so the rank rises by one and $c$ is unchanged; each old check extends
+uniquely by $\lambda_k=|\lambda\cap P|$, so again no syndrome of a name not taken changes, and
+$e(k)=s(x)$. \emph{(c) No other birth is legal}, by the classes above.
+Now check the invariants. A birth on two own names of $v$ spends neither at cap three or more; by
+(a) the fresh names have syndrome $f$, alone, and $x,y$ have holders $\{v,k\}$ and syndrome
+$e(v)+f$, which is nonzero, differs from $f$ since $e(v)\ne0$, is no knot's vector, and is carried
+by no other name, since only names held by $k$ have last coordinate 1. The old pairs keep their
+syndromes, which have last coordinate 0, so I2 holds for them too. A birth on a taken pair that
+stays available (cap four or more) is the same with $P\cup\{k\}$ and syndrome $s(x)+f$. A birth
+that spends a taken pair gives $e(k)=s(x)$ by (b), nonzero and no knot's vector by I2, so I1 holds;
+only $x$ and $y$ carried $s(x)$, so $k$'s fresh names form a class of their own, and the other
+pairs' syndromes differ from $e(k)$.\qedsym
+
+\claim{Corollary 6.4.} On the flip menu's own histories from the seed under $O$ (and so under $E$): (i) $F$ is
+exactly ``two available names with the same holders'', a menu that reads nothing of the table
+beyond the holders; (ii) $c=K-S/2$; (iii) every hank of the incidence graph holds two spent names
+and exactly as many knots as the cap, and the knots and hanks form a forest (the literature's
+word: a graph with no cycle), so the largest hank at 100 births holds 3 of the 101 knots at cap
+three; (iv) the menu is never empty. At cap two under $O$ there is one check and $F$ allows every
+pair: the blind process's weighting.
+
+\emph{Proof.} (i) Names with equal holders have equal syndromes, which are nonzero by I1 and I2,
+and by Theorem 6.3 legal pairs are own names of one knot or a taken pair. (ii) $c$ rises by one at
+each birth that spends nothing and stays put otherwise; $K-1$ counts births and $S/2$ the spending
+ones. (iii) (FLIP-MENU's referee.) At cap three a spent name is one of a pair that knot $a$ took as
+two own names of $v$ and knot $b$ later spent, held by $\{v,a,b\}$; at a larger cap it is held by
+$v$, the knots that took the pair while it stayed available, and the knot that spent it, as many
+knots as the cap. Each such set with its two names is biconnected. A knot is a later member of at
+most one set, since its birth took one pair. In a cycle through sets and knots, the latest knot on
+it is the first member of one of its two sets, whose other members are later and one of them is on
+the cycle, a contradiction; so the sets and knots form a forest. A cycle of the incidence graph
+through names of two different sets would give a closed walk through sets and knots with no
+immediate reversal, which a forest has none of; so each hank lies within one set, and the sets are
+the hanks. (iv) The newest knot has six own names.\qedsym
+
+\computed On THIRD-KNOT's 2,112 histories (grown under $W_0$ and L1, read under $O$), $F$ equals
+the syndrome rule on all 922,413 name pairs. It allows 163,650; of these, 26,680 at $d=1$ and
+18,634 at $d=2$ lie at 1,649 of the states. It reads the joins: it separates all 79 groups with
+equal coarse data and all 5 with equal fine data, and tells apart 194 of their 197 and 45 of their
+48 pairs of histories; the other 3 pairs, the same with both data, have equal odd tables and
+different $W_0$ tables. In the inside-one-hank pair of section 4, $F$ pairs the own names of born
+knots 1 with 2 and 3 with 4 in one history, 1 with 4 and 2 with 3 in the other, all at $d=2$, with
+$2^{28}-2^{26}$ missing words under $O$. Under $W_0$ the flip menu is empty at all 2,112 histories.
+But $F$ reaches none of these joins itself: its own histories through six births number 5,744 at
+cap three and 7,445 at cap four, the flip menu equals the syndrome rule at every one through four
+births, and none has a legal pair at $d\ge1$; I1, I2 and Corollary 6.4 hold at every one. On the
+sixteen samples at caps three and four every birth is at $d=0$, so the short share is 0 against
+the blind process's 0.33 to 0.47 (cap three) and 0.36 to 0.56 (cap four): 0 of 16. At 100 births
+$c$ is 77 to 85 at cap three.
+
+\claim{Sketch 6.5 (other starts; FLIP-MENU's F3, a sketch).} From any start under $O$, growth under
+$F$ makes at most $|X_0|+\lfloor(M_0+6|X_0|)/2\rfloor$ births at $d\ge1$, where $X_0$ is the start's
+available names with two or more holders and nonzero syndrome and $M_0$ counts its one-holder
+names whose syndrome class holds a name with different holders. The argument uses facts (a) and
+(b) above and one more case, a birth that spends one name of $X_0$ together with a one-holder name:
+only a birth that takes a name of $X_0$ can add names to a class with mixed holders, and $X_0$ never
+grows. FLIP-MENU's referee completed the cases at cap three and found no gap; the bound held start
+for start on all 2,023 four-birth states grown as starts (not replayed). These starts cannot be
+reached under $F$, so they are not samples of its growth (assumption A347).
+
+\textbf{Remark 6.6 (an intuition, not evidence).} Under $O$ two names have equal syndromes exactly
+when their holder sets are equal in the quotient of the knots by the spent names' holder sets (the
+literature's cokernel of the incidence matrix); FLIP-MENU tested this on 985,806 cases (not
+replayed). A menu that pairs only names already equal in that quotient never joins two classes:
+a birth on two own names adds a free generator, and a birth spending a taken pair adds a relation
+whose newest knot is in no other. This is the mechanism of Theorem 6.3.
+
+\vspace{6pt}
+\heading{07\quad FLIPS OF THREE NAMES, AND THE SIZE GROWING}{Logarithmic growth, and no fixed number of directions as the size grows}\label{p:open}
+By Lemma 6.2, under $O$ flipping $x,y,z$ together keeps the table exactly when
+$s(x)+s(y)+s(z)=0$. The menu $F_3$ (a scaffold; FLIP-MENU's referee's $T$) lets $x$ and $y$ meet
+when $s(x)$ and $s(y)$ are nonzero and different and some other available name $z$ has
+$s(z)=s(x)+s(y)$, so that no smaller flip inside the three keeps the table. $F_3$ alone is empty at
+the seed, where every name has the same syndrome. FLIP-MENU's referee probed ``$F$ or $F_3$'' on
+16 samples of 100 births; its short share was above the blind process's on all 16 (background
+only; replayed). \source{THREE-FLIP-20261218-001/decision.md}{THREE-FLIP-20261218-001} (refereed, no Block) then grew, under the
+named process at cap three, the arm ``$F$ or $F_3$'' (FT) and the arm $F_3$ alone, with $F$ only
+when $F_3$ is empty (TF), 16 samples each to 25,600 births, with $F$ and the blind process as
+calibrations and Eden growth on the literature's drawn grids $\mathbb Z^2$ to $\mathbb Z^5$ as
+controls. Its frozen design asked whether the growth settles into a fixed number $D$ of directions,
+step balls growing like the $D$-th power of the holder steps.
+
+\claim{Lemma 7.1 (the quotient; THREE-FLIP's T1).} Under any menu and cap, let a birth take $x,y$
+with syndrome classes $a,b$ in the quotient $Q$ of the knots by the spent names' holder sets. If it
+spends neither name, $Q$ gains the new knot as a free generator, $c$ rises by one and no classes
+merge. If it spends exactly one, or both with $a=b$, $c$ is unchanged and no classes merge. If it
+spends both with $a\ne b$, $c$ falls by one, every two occupied classes $u$ and $u+a+b$ merge, and
+the class $a+b$ becomes 0. So under ``$F$ or $F_3$'', and under $F_3$ alone, only an $F_3$ birth
+that spends both names merges classes, and it closes its witness's class.
+
+\emph{Proof.} The new knot $k$ is a generator that no earlier relation involves, and the birth adds
+only the relations of the names it spends, $a+e_k$ for $x$ and $b+e_k$ for $y$; every name it does
+not take keeps its holders. With no relation, $Q$ gains $e_k$ freely. One relation only expresses
+$e_k$ as $a$. Two relations express $e_k$ and add $a+b$, which is already 0 when $a=b$; otherwise
+$Q$ is divided by $a+b$. An $F$ birth has $a=b$, an $F_3$ birth $a\ne b$.\qedsym
+
+\textbf{Computed, refereed} (THREE-FLIP and its referee; not replayed at these sizes). Lemma 7.1 held
+at every birth of every sample, with 0 violations in 1,638,400 births of the main arms, and the
+referee's own engine regrew all 64 main samples exactly.
+\begin{itemize}[leftmargin=1.25em,itemsep=1pt]
+\item \emph{Holder steps grow like a logarithm.} The mean number of holder steps between knots adds
+0.95 to 1.03 per doubling of size from 100 to 25,600 births under FT and 0.85 to 0.90 under TF
+(means over the samples). A fixed number $D$ of directions makes the increments grow, their logarithm by about
+$1/D$ per doubling; THREE-FLIP's frozen slope $\beta$ of the logarithm of the increments, over the
+five doublings to 6,400 births, is below its line $0.095$ on 14 of 16 FT and 16 of 16 TF samples,
+and over all eight doublings to 25,600 on 16 of 16 in both; the pooled $\beta$ is 0.021 (interval
+$-0.007$ to 0.049) and 0.010 ($-0.007$ to 0.029). The frozen rule reads both arms flat.
+\item \emph{What that excludes, as the referee calibrated it.} Eden growth on $\mathbb Z^2$,
+$\mathbb Z^3$ and $\mathbb Z^4$ reads rising on 16 of 16 samples (pooled $\beta$ 0.50, 0.33, 0.24),
+but on $\mathbb Z^5$ it reads flat on 9 of 16 at 6,400 births, and in the referee's controls on
+$\mathbb Z^6$ to $\mathbb Z^8$ it reads flat or falling to 25,600. So the data exclude $D\le4$ in
+the frozen window and $D\le5$ over all eight doublings: fourth-power growth, G1's first benchmark,
+is excluded at these sizes, but six or more directions cannot be told from a logarithm at them.
+The bound below reaches beyond these sizes.
+\item \emph{Ends undecided.} The frozen rule for several ends, two or more large groups once the
+seed's 2-ball and 3-ball are removed and persisting to 25,600, is met on 12 of 16 FT samples and 6
+of 16 TF samples, where 13 were needed. Several ends would have excluded every fixed $D$ without the
+increments; with the ends undecided, the obstruction to a fixed $D$ rests, at the sizes reached, on
+the increments alone, and so on their reach; as the size grows it rests on Lemma 7.2 and the count of
+names with a partner measured after Proposition 7.5. The frozen verdict reads ``no $D\le4$ at these sizes ($D\le5$ over all eight
+doublings); ends undecided''.
+\item \emph{Births at all ages.} The older half of the knots supplies 0.48 (FT) and 0.50 (TF) of the
+taken names in every window, counting the oldest holder of a name held twice (0.41 to 0.43 when
+the newest holder, or an own name's one holder, is counted, the referee); holder steps to the seed grow by about 0.5 per doubling. The short
+share is above the blind process's on 16 of 16 samples in both arms: three-name flips do close short
+cycles.
+\item \emph{Scaffolds.} Cap four and a draw weighted by witnesses give several ends on 16 of 16; a
+uniform draw over allowed pairs leans toward one group; dropping $F_3$'s minimality turns it into a
+near-blind menu. ``No $D\le4$'' holds in every arm.
+\end{itemize}
+\computed Lemma 7.1 at every birth of 32
+samples of 100 births (16 per arm, with this replay's own random calls): $c$ rose, stayed or fell
+exactly as predicted, and classes merged exactly at the 115 $F_3$ births that spent both names.
+
+
+\sub{As the size grows: a bound on holder steps}
+The increments above exclude four or fewer directions at the sizes reached (five or fewer over all eight doublings),
+and no more. One argument reaches beyond them, as the size grows without bound and almost surely.
+BOND-WIDTH-20261211-001 proved exponential bond balls and a covering radius that grows like a logarithm for laws with
+two holders whose knots, of six or eight places, allow odd counts and the two constant words (the law's rule $W_0$
+and its six-place analogue), under the named process and under uniform legal pairs; it bounded their holder steps by
+charging each birth to one earlier knot (\source{BOND-WIDTH-20261211-001/balls/proof.md}{\code{balls/proof.md}},
+``Standard statement'' and ``Paying for the height of a prefix''). Exponential balls make the mean number of holder
+steps grow like the logarithm of size.
+\source{HEIGHT-BOUND-20261218-001/decision.md}{HEIGHT-BOUND-20261218-001} (refereed with no Block) states it for every menu and process of this paper
+and checks its one hypothesis arm by arm. It settles nothing at a fixed size, since its constants are random, and it
+speaks of holder steps only: bond distance at three holders is not compared.
+
+Charge birth $n+1$ to a knot $\pi_{n+1}$ that held one of its two names before the birth, by any rule that depends on
+the history, the pair drawn and independent randomness. Here $\pi_{n+1}$ is the first holder of the first name; for a
+process that draws a pair, it is the first holder of a uniformly random end. Knot $n+1$ and $\pi_{n+1}$ then hold a
+common name in every later state, so they stay one holder step apart. Set $h(0)=0$ and $h(n+1)=h(\pi_{n+1})+1$, the
+depth in the charge tree, and let $h^*_n=\max_{v\le n}h(v)$ be the largest depth (the literature's height of a tree).
+Let $p_n(v)$ be the chance, given the first $n$ births and their charges ($\mathcal F_n$), that birth $n+1$ is
+charged to $v$, and $C_n=(n+1)\max_vp_n(v)$.
+Every knot $v$ is within $h(v)$ holder steps of the seed.
+
+\claim{Lemma 7.2 (a bound on depth in the charge tree).} Take any menu, process and cap, and fix $\theta>1$. Let
+$S_n=\sum_{v\le n}\theta^{h(v)}$ and $R_n=(n+1)\sum_vp_n(v)\theta^{h(v)}/S_n$, so that $R_n\le C_n\le n+1$. Then
+$Z_n=S_n/\prod_{j<n}(1+\theta R_j/(j+1))$ is a nonnegative martingale with $Z_0=1$, and almost surely, for every $n$,
+\[
+ h^*_n\ \le\ \log_\theta \sup_m Z_m\ +\ \frac{\theta}{\ln\theta}\sum_{j<n}\frac{R_j}{j+1}.
+\]
+If $C_j\le C$ from some birth on, then almost surely $h^*_n\le eC\ln n+K$, with $K$ a random constant, and each birth at
+which the bound fails adds at most $\ln(1+e)$ to $K$. If $\sum_{j<n}C_j/(j+1)$ grows more slowly than every power of
+$n$, so does $h^*_n$.
+
+\emph{Proof.} Birth $n+1$ adds $\theta^{h(\pi_{n+1})+1}$ to $S$, so
+$\mathbb E[S_{n+1}\mid\mathcal F_n]=S_n(1+\theta R_n/(n+1))$. The normalizer up to $j=n$ is known after $n$ births, so
+$Z_n$ is a martingale; it is integrable because $h(v)\le v$. A nonnegative martingale converges almost surely, so its
+supremum is finite. Then $\theta^{h^*_n}\le S_n$ and $\ln(1+u)\le u$, and $\theta=e$ minimizes
+$\theta/\ln\theta$.\qedsym
+
+This normalized form is the literature's standard device for the largest depth of random trees (Devroye, 1987). At
+$C=1$, uniform attachment, it gives $e\ln n$, the asymptotic largest depth of the literature's random recursive tree
+(Pittel, 1994); for larger $C$ the constant $eC$
+is only an upper bound. Compared with BOND-WIDTH's version, which used a stopping time, Markov's inequality and a
+discount for exceptional births, the hypothesis may hold only from a random birth on or fail at a few births.
+
+\claim{Corollary 7.3 (no fixed number of directions, as the size grows).} On the event that $h^*_n$ grows more slowly
+than every power of $n$, for every knot $u$ and every $D$ and $A$, more than $Ar^D$ knots lie within $r$ holder steps of
+$u$, for all large $r$. With bounded $C$ the count grows exponentially in $r$, up to a random factor.
+
+\emph{Proof.} The first $n+1$ knots lie within $h(u)+h^*_n$ holder steps of $u$, and later knots only shorten holder
+steps. So a bound $Ar^D$ for arbitrarily large $r$ would force $h^*_n\ge(n/A)^{1/D}-h(u)$ along a sequence of
+$n$.\qedsym
+
+A knot has at most $8(\kappa-1)$ neighbours at cap $\kappa$, so with bounded charge the largest number of holder steps
+from the seed is of the order of $\ln n$. A fixed number of directions needs the opposite: by Lemma 7.2,
+$\sum_{j<n}R_j/(j+1)$ must grow like a power of $n$, so the charge must favour the deepest knots. Eden growth on the
+literature's drawn grids is one way to do so, with its births on a front (the literature's word) of a vanishing share
+of sites (an intuition, not a consequence of the lemma). Charged to the site each new site was reached from, it has
+$C_n$ rising (HEIGHT-BOUND; not replayed) with exponents
+$0.47$, $0.29$, $0.18$, $0.11$, $0.07$ and $0.03$ (for $\mathbb Z^D$, $D=2,3,4,5,6,8$) between 400 and 25{,}600 sites.
+Unlike the increments, this rise still shows on $\mathbb Z^8$.
+
+\claim{Proposition 7.4 (the charge, process by process).} At cap $\kappa$ the spent names number at most $2n/(\kappa-1)$,
+so there are $L\ge8+6n-2n/(\kappa-1)$ available names ($L\ge5n+8$ at cap three). Each knot is the first holder of at most
+eight of them. Let $N_p$ be the names with a partner.
+\begin{itemize}[leftmargin=1.25em,itemsep=1pt]
+\item The named process and the process weighted by witnesses (its first stage is the same): $C_n\le8(n+1)/N_p$.
+\item The blind process: $C_n\le8(n+1)/L<8/5$ at cap three.
+\item Weights within a factor $\rho$ over all pairs of available names, legal or not, charged at a uniformly random
+end: $C_n\le8\rho(n+1)/L$. Such a process ignores the menu, as the blind process does (HEIGHT-BOUND's Proposition C
+(d)). Joint-state counts have $\rho=33/32$ at every state (Proposition 3.5), including pairs the law refuses; restricted
+to the pairs the law allows, the same bound is proved only where the menu is complete. Missing-word counts have
+$\rho=(1-a)/(1-2a)$ wherever the allowed share $a$ is below $1/2$ (Proposition 5.6, with Lemma 5.7 bounding $a$).
+\item The uniform draw over the $M$ allowed pairs, charged at a uniformly random end, has
+$p_n(v)=\sum_x\deg x/(2M)$, summed over the available names $x$ first held by $v$. No count of names bounds it.
+\end{itemize}
+
+\claim{Proposition 7.5 (names with a partner).}
+(i) On the flip menu's own histories under $O$, at any cap of three or more, $N_p=L$.
+(ii) Under ``$F$ or $F_3$'', $N_p\ge3n+7-Z_n$, with $Z_n$ the available names of syndrome 0. Yet for arbitrarily
+large $n$ there is a legal history of $n$ births, under ``$F$ or $F_3$'' and under $F_3$ with $F$ where $F_3$ is empty (TF), that ends
+with $Z_n=5n-10$ and $N_p=18$.
+(iii) Under the law's menu with the odd rule, at any cap, $N_p\ge L-2$.
+(iv) Under the law's menu with $W_0$, at any cap of three or more, $N_p=L$ at every state with a full knot and $L\ge10$.
+
+\emph{Proof.} (i) By the invariants I1 and I2 of Theorem 6.3, a legal pair is two own names of one knot or a taken
+pair. So every knot keeps an even number of own names, and every available name has a partner.
+(ii) Two own names of one knot have the same holders, hence the same syndrome, and they meet under $F$ unless that
+syndrome is 0. There are at least $4n+8$ own names (six made and at most two taken per birth), and at most $n+1$ knots
+have exactly one. The histories were found by the advisor and checked with THREE-FLIP's engine, and independently by
+the referee, at up to 2{,}005 births. Each runs as follows: one birth under $F$; flips of three names that move one name
+held twice around three classes; a flip that closes one class and merges the other two; then one birth under $F$ and
+two flips that close the merged class. Both births under $F$ fall where $F_3$ is empty. Each moving birth spends the
+name held twice and moves its partner, keeping three classes, so the construction runs for every number $R\ge3$ of
+moving births and ends a legal history of $n=R+5$ births (HEIGHT-BOUND's referee rebuilt it at $R$ up to 1{,}000).
+(iii) Proposition 5.4: with two or more checks the menu is complete; with one, the names fall into two parts within
+which every pair may meet.
+(iv) The first clause of Lemma 5.2, which needs no history: the full knot's eight names meet one another, and so do the
+other $L-8\ge2$.\qedsym
+
+\computed At small sizes: on 16 blind samples and 16 samples of the flip menu's own growth, 100 births each at caps
+three and four, the counts of Proposition 7.4 hold at every state and every available name of the flip menu's samples
+has a partner; on 16 samples of ``$F$ or $F_3$'', $N_p\ge3n+7-Z_n$ at every state; at all 2,112 of THIRD-KNOT's
+histories through four births, $N_p\ge L-2$ under the odd rule, and $N_p=L$ under $W_0$ at the 1,500 with a full knot and $L\ge10$.
+
+So the hypothesis of Lemma 7.2 holds with $C<2$, at every state and every cap of three or more, for the flip menu,
+the blind process, the law's menu under the odd rule and joint-state weights over all pairs. Under the law's rule it
+holds wherever a
+full knot exists, and for missing-word weights
+wherever $a<1/2$. For flips of three names, by (ii), it rests on the process's weighting and cannot be read from the
+menu.
+
+\textbf{Computed} (HEIGHT-BOUND and its referee, on THREE-FLIP's samples replayed through two independent engines; not
+replayed by \code{replay.py}). The constants are read at 13 checkpoints per sample, not at every birth.
+\begin{itemize}[leftmargin=1.25em,itemsep=1pt]
+\item \emph{Names with a partner.} On 16 samples per arm, $N_p/n$ is 5.50 (FT) and 5.46 (TF) at 25{,}600 births, and
+5.0 to 5.9 on every scaffold to 6{,}400. Its exponent from 400 births on (16-sample mean) is within $0.002$ of 1 on FT, TF
+and cap four. $C_n$ is at most 1.42 on every arm that picks a name first. Under the draw weighted by witnesses $N_p$
+is nearly linear with a slow measured decline: on FTw its exponent is $0.994$ $[0.992,0.997]$ (16-sample mean $\pm$ two
+standard errors), the names of syndrome 0 grow from $0.20n$ to $0.29n$ between 200 and 6{,}400 births, and its $C_n$
+creeps from 1.12 to 1.14; on TFw the exponent is $0.996$ $[0.990,1.003]$ and the names of syndrome 0 grow from $0.27n$
+to $0.34n$.
+\item \emph{The law's own samples.} THIRD-KNOT's sixteen samples of the law's menu under $W_0$, continued exactly from
+100 to 25{,}600 births, have two full knots at every state from birth 16 on (the referee repeated this with its own
+random calls). There $C_n\le1.08$. Missing-word weights were not grown; on the blind samples, which stand in for them,
+Lemma 5.7 gives $a\le2^{-7367}$ at 25{,}600 births.
+\item \emph{The uniform draw over allowed pairs escapes the bounded form of the hypothesis, under every charge rule.} Charged at a
+uniformly random end, its $C_n$ grows like $n^{0.38}$ on both arms to 25{,}600 births. The least $C_n$ that any charge
+rule can reach, which the referee computed exactly by max-flow, still rises on all 32 samples: from 1.58 to 2.44
+(FTpair) and from 1.42 to 2.29 (TFpair) between 400 and 25{,}600 births, with exponents $0.096$ $[0.079,0.114]$ and
+$0.115$ $[0.102,0.128]$. So under every charge rule $C_n$ still rises to 25{,}600 births, though the rise is slow
+enough to be a logarithm, which the last clause of
+Lemma 7.2 would still cover, and then Corollary 7.3 applies. The knot carrying the largest charge was born late; at 1{,}600 and 6{,}400 births the class of its names holds
+7 to 25 names first held by 2 to 9 knots, mostly born after $0.8n$. This draw is the record's equal-slot weighting
+over allowed pairs (A454; the challenge of A692).
+\item \emph{But the pair draw shows no concentration of births.} $R_n$, Lemma 7.2's own weaker quantity, stays between
+0.53 and 1.27 for $\theta$ from 1.5 to 8 (the referee). Its largest depth in the charge tree (20.8 on FTpair and 20.6
+on TFpair at 25{,}600) is below the other arms' 22.2 to 23.5, and its largest holder steps from the seed (12.9 and 10.6) lie within the range of the other arms (8.0 under the
+blind process, 16.4 under FT). Half of its first-name chance lies on 20 to 25\% of the names at every size measured.
+\item \emph{The direct check.} The largest depth in the charge tree is $2.0\ln n$ to $2.3\ln n$ at the last size on
+every arm (medians over the samples), below $eC\ln n$ where $C$ is bounded. The largest number of holder steps from the
+seed adds a roughly constant amount per doubling, between 0.1 and 2.3 depending on the arm.
+\end{itemize}
+So, as the size grows without bound and almost surely, in holder steps, growth admits no fixed number of
+directions (the literature's dimension) under the flip menu, the blind process, the law's menu under the odd
+rule and joint-state weights over all pairs, where this is proved. The same holds under the law's rule wherever a full knot exists,
+which its samples show from birth 16 on. Under flips of three names (FT, TF) and cap four it holds provided the measured
+linear $N_p$ continues; under the draw weighted by witnesses, provided its slow decline stays slower than every power.
+Missing-word weights were not grown. The uniform draw over allowed pairs is open for the method: under every charge
+rule its $C_n$ still rises to 25{,}600 births, yet its $R_n$, depth, holder steps and spread of chance read as on the other arms, so nothing
+measured shows its births concentrating, and it is no lead toward a fixed number of directions. Nothing here is settled
+at a fixed size, and bond distance at three holders is not compared.
+
+\vspace{6pt}
+\heading{08\quad WHAT IT MEANS FOR G1}{What one statement covers, and its scope}\label{p:g1}
+For laws of this kind, where each birth places one knot on two available names and fresh ones and
+growth reads its table, every menu tested reads nothing inside a hank, grows what blind growth
+grows, grows only doubled links, or grows logarithmically. With two holders per spent name the
+table is a function of the labelled hank tree under every knot rule (Theorem 3.1), so no menu or
+weighting read from it, by existence, by counts of missing words or by any other function, sees
+which knots of a hank are joined. With three holders the table sees those joins, but the law's
+existence menu at cap three, and at four, is complete wherever two full knots or two independent
+checks on rich knots exist (Lemmas 5.2 and 5.3), which is every state but one of the sixteen
+samples. On its own histories from the seed, the flip menu under the odd and even rules lets only
+names with the same holders meet (Theorem 6.3, at every cap of three or more; tested at caps three
+to six through seven births by FLIP-MENU's referee); on the law's histories it does pair names of
+different knots, but it never makes such histories. Under every other count rule on eight places it
+is empty from the seed (Proposition 6.1). Flips of three names close short cycles, but their holder
+steps add about one per doubling to 25,600 births, which excludes four or fewer directions at the
+sizes reached (section 7). Joint-state counts weigh every pair
+within $33/32$ of every other at every state (Proposition 3.5); missing-word counts spread by up to
+1.6 at the four-birth states computed but lie within a factor $1+2.2\cdot10^{-7}$ at the end of the
+sixteen samples (Proposition 5.6 and Lemma 5.7). No process weighted by counts was run, so the
+missing-word weighting is bounded at the samples' states but not shown to grow as blind growth does.
+
+As the size grows, one statement covers the family (Lemma 7.2 and Corollary 7.3): no fixed number of
+directions forms, almost surely, in holder steps. It is proved for four arms: the flip menu
+alone, the blind process, the law's menu under the odd rule, and pairs weighted by joint states over all pairs of
+available names, legal or not (on the law's menu alone, only where it is complete). It holds under
+a measured condition for the law's menu under $W_0$, a full knot, present from birth 16 on its
+samples. It rests on a measured count of names with a partner for flips of three names (FT and TF),
+cap four and the menus without minimality, and on a count measured nearly linear for the draw
+weighted by witnesses. Missing-word weights were never grown. The uniform draw over allowed pairs,
+the record's equal-slot weighting (A454), is open for the method: under every charge rule its
+constant still rises to 25,600 births, though nothing measured shows its births concentrating. Nothing is settled at a fixed size,
+and bond distance is not compared.
+
+The referees set the scope, and it stays narrow. At the sizes reached, flips of three names exclude
+$D\le4$ in the frozen window and $D\le5$ over all eight doublings, and their ends question is open;
+beyond those sizes the exclusion rests on the count of names with a partner measured after
+Proposition 7.5 (A703), which no argument from the menu alone can prove, since a legal history can leave 18 names with a partner. Lemma 5.2 needs histories, and the menu account under $W_0$ is computed
+through four births, not proved; it fails outside histories. The growth results are about the named
+process on samples from the seed, and the count bounds about the states those samples reach. Rules
+that are not count rules on eight places, knots of other sizes, and next steps that read more than
+the table and the holder counts are untested. The scaffolds are the cap of three holders (four
+tested), L1 as legality (L2 tested), the flip menu, the odd rule, the named process, the short
+measure, the hank data with three holders, the three-name menu and the measure of growth by its
+increments and ends (assumptions A689 to A697), and the charge rule (A702); the bound's premises
+are A703 (the count under three-name flips) and A704 (the law's samples keep a full knot).
+
+Lemma 7.2 says what would be needed: a fixed number of directions requires
+$\sum_{j<n}R_j/(j+1)$ to grow like a power of $n$, so the charge must favour the deepest knots, as
+in a law whose births gather on its newest knots. None of these menus does that: it is proved for four
+arms, and for the rest measured at the sizes reached. A next step that reads something the table
+forgets is no way around the lemma, which holds for every process; it would have to make the charge
+favour the deepest knots, and joint-state counts used as weights over all pairs do not (Proposition 7.4). Neither
+is in hand. The classes of the quotient (Remark 6.6) do not
+decide it: blind growth merges them freely, and three-name flips merge them (Lemma 7.1) yet grow
+logarithmically. For G1 this is an obstruction learned for the menus tested, as the size grows and
+in holder steps, not a theorem about every law. We claim nothing about physics.
+
+\vspace{8pt}
+\heading{09\quad SCOPE AND SOURCES}{How to check the results}
+The folder holds the source, \code{replay.py} and \code{variant.py} (THIRD-KNOT's engine, copied,
+with the rule as a parameter). They need Python 3.10 or later and only the standard library. Run
+the replay without \code{-O}, since its tests are assertions.
+\begin{center}
+\code{python3 replay.py}\quad 10 to 20 minutes\qquad
+\code{python3 replay.py -{}-quick}\quad 1 to 2 minutes
+\end{center}
+Every number marked \emph{computed (replay)} is asserted by the script. Numbers credited to a
+record and marked ``not replayed'' are that record's. Sections 2 and 3 use the law's engine
+\code{words.py} with the rule as a parameter; sections 4 to 7 use \code{variant.py} for tables and
+linear algebra over the two-element field for parity checks and syndromes. The samples reproduce
+THIRD-KNOT's and FLIP-MENU's pair for pair, and the probe reproduces the referee's numbers.
+
+\par\noindent\begin{minipage}{\textwidth}
+\sub{The records}
+{\small
+\begin{tabular}{@{}ll@{}}
+ODD-EXCEPTIONS-20261211-001 & a parity certificate for every missing word (two holders) \\
+BEYOND-EIGHT-20261215-001 & the local tables \\
+SHARING-LINKS-20261217-001 & the free-fermion form \\
+KEEP-LINKS-20261218-001 & a scan of the count rules, and their growth \\
+JUNCTION-ORDER-20261217-001 & the ring of a hank \\
+MENU-TREE-20261218-001 & the menu by propagation \\
+LINK-COUNT-20261217-001 & the counts of joint states (not yet public) \\
+LAW-NOTE-20261218-001 & the refereed note behind sections 2 and 3 \\
+THIRD-HOLDER-20261123-001 & what a third holder gives; the move ordinary growth lacks \\
+PRODUCTIVE-CHOICES-20261214-001 & a spent name taken a third time \\
+READ-THE-NEXT-SIX-20261212-001 & joint births tested by existence \\
+THIRD-KNOT-20261218-001 & three holders: the table reads joins, the menu fills \\
+FLIP-MENU-20261218-001 & the flip menu \\
+THREE-FLIP-20261218-001 & flips of three names (refereed) \\
+BOND-WIDTH-20261211-001 & exponential bond balls, a logarithmic covering radius \\
+HEIGHT-BOUND-20261218-001 & a bound on holder steps as the size grows (refereed) \\
+COMBINE-AGAIN-20261215-001 & the law's engine \\
+\end{tabular}\par}
+\end{minipage}
+
+\par\noindent\begin{minipage}{\textwidth}
+\sub{Status of each statement}
+{\small
+\begin{tabular}{@{}p{0.33\textwidth}p{0.62\textwidth}@{}}
+\toprule
+Statement & Status \\
+\midrule
+Lemmas 2.1, 2.3; Theorem 3.1 & ODD-EXCEPTIONS, reviewed in its audit; proofs here; upheld in LAW-NOTE \\
+Lemma 2.2; Corollary 3.2 & From \code{words.py}; upheld in LAW-NOTE \\
+Theorem 2.4 & BEYOND-EIGHT, re-derived by MENU-TREE's referee; upheld in LAW-NOTE \\
+Theorem 2.5 & Cited: LAW-NOTE and SHARING-LINKS, each upheld by its referee \\
+Proposition 3.3 & New in LAW-NOTE, upheld by its referee \\
+Theorem 3.4 & MENU-TREE, upheld by its referee and LAW-NOTE's \\
+Proposition 3.5 & Proved here; the identity was in LAW-NOTE's section 06 \\
+Proposition 4.1 & THIRD-KNOT's referee, by hand; proved here \\
+Lemmas 5.2, 5.3 & THIRD-KNOT (A and B), upheld by its referee; 5.2 restricted to histories \\
+Lemma 5.1; Proposition 5.4 & Proved here: 5.1 from THIRD-KNOT's closing advice (C1), 5.4 from its item 4 \\
+Proposition 5.6 & Closing advice C2, proved here and checked against the referee's \code{press.txt} \\
+Lemma 5.7 & New here; upheld by the first draft's referee \\
+Proposition 6.1 & FLIP-MENU's referee \\
+Lemma 6.2; Theorem 6.3; Corollary 6.4 & FLIP-MENU (F1, F2), upheld by its referee, who proved 6.4 (iii); I2 widened here to nonzero syndromes \\
+Sketch 6.5 & FLIP-MENU's F3, a sketch; cases completed by its referee at cap three \\
+Remark 6.6 & Intuition \\
+Lemma 7.1 & THREE-FLIP's T1, proved there and here, 0 violations; upheld by its referee \\
+Section 7's growth results & THREE-FLIP, computed, upheld by its referee (no Block); not replayed at these sizes \\
+Lemma 7.2; Corollary 7.3 & HEIGHT-BOUND (Lemma H), BOND-WIDTH's argument in normalized form; upheld by its referee \\
+Propositions 7.4, 7.5 & HEIGHT-BOUND (C and N), upheld by its referee; checked by the replay at small sizes, except (ii)'s 18-name history \\
+Section 7's charge measurements & HEIGHT-BOUND and its referee (174 of 174 values); not replayed at these sizes \\
+\bottomrule
+\end{tabular}\par}
+\end{minipage}
+
+\vfill
+{\small\sffamily\color{muted}
+\textbf{References.} A.~Bouchet, Representability of $\Delta$-matroids, Colloq.\ Math.\ Soc.\
+J\'anos Bolyai 52 (1988). S.~Bravyi, Lagrangian representation for fermionic linear optics,
+Quantum Inf.\ Comput.\ 5 (2005). E.~C.~Freuder, A sufficient condition for backtrack-free search,
+J.\ ACM 29 (1982). L.~Devroye, Branching processes in the analysis of the heights of trees, Acta Inform.\ 24
+(1987). B.~Pittel, Note on the heights of random recursive trees and random $m$-ary search trees, Random Structures
+Algorithms 5 (1994). C.~Beeri, R.~Fagin, D.~Maier and M.~Yannakakis, On the desirability of acyclic
+database schemes, J.\ ACM 30 (1983). T.~Feder, Fanout limitations on constraint systems, Theoret.\
+Comput.\ Sci.\ 255 (2001). A.~Kazda, V.~Kolmogorov and M.~Rol\'{\i}nek, Even delta-matroids and
+the complexity of planar Boolean CSPs, ACM Trans.\ Algorithms 15 (2019), Definition 61.\par}
+\end{document}

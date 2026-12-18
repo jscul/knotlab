@@ -762,6 +762,7 @@ evidence: results and their status come from the records each entry links.
 | [A704](#a704--the-laws-own-samples-keep-a-full-knot-as-they-grow) | The law's own samples keep a full knot as they grow | premise | Assumed |
 | [A705](#a705--spend-every-name-alive-at-the-choice-by-one-written-rule) | Spend every name alive at the choice by one written rule | scaffold | Assumed |
 | [A706](#a706--read-two-drawn-choices-as-combining-when-a-paid-reading-each-leaves-is-refused-after-both-weak-or-a-list-is-removed-only-by-both-strong) | Read two drawn choices as combining when a paid reading each leaves is refused after both (weak), or a list is removed only by both (strong) | reading | Assumed |
+| [A707](#a707--read-the-memory-is-not-fixed-as-some-further-legal-route-makes-the-two-tables-renamings) | Read "the memory is not fixed" as "some further legal route makes the two tables renamings" | reading | Assumed |
 
 ## Entries
 
@@ -12115,3 +12116,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** READ-THE-NEXT-SIX-20261212-001's joint-permission criterion covers the weak form; a reading on the table up to renaming, or a combination that changes a later chance under a named weighting, would be other readings.
 - **History.**
   - 2026-12-18 · Adopted for DRAWN-COMBINE-20261218-001; upheld by its independent referee.
+
+### A707 · Read "the memory is not fixed" as "some further legal route makes the two tables renamings"
+
+**Assumed** · 2026-12-18 · reading
+
+- **Statement.** Two states of two branches are joinable when some further sequence of legal payments carries them to tables that are renamings of each other; a drawn choice's memory is "fixed" only when no such route exists.
+- **Why.** Adopted for MEMORY-LIFETIME-20261218-001's stop; its referee noted the routes found have chances of about 6 × 10⁻¹⁴ to 3 × 10⁻⁶ and that pairs within one branch join as readily.
+- **Rests on it.** [The memory of a drawn choice does not last under free draws](../research/MEMORY-LIFETIME-20261218-001/decision.md).
+- **Challenge.** Read memory in law instead: whether the two branches' laws of the table up to renaming stay apart after every carrier is spent (the parts' shares differ, an urn effect, so far bookkeeping); a study comparing outcomes with equal part sizes would decide it.
+- **History.**
+  - 2026-12-18 · Adopted for MEMORY-LIFETIME-20261218-001; narrowed by its referee to reachability.

@@ -758,6 +758,8 @@ evidence: results and their status come from the records each entry links.
 | [A700](#a700--read-the-first-receivers-output-before-one-free-draw) | Read the first receiver's output before one free draw | scaffold | Assumed |
 | [A701](#a701--enter-the-turnover-test-through-a-gate-and-readings-registered-before-it-ran) | Enter the turnover test through a gate and readings registered before it ran | scaffold | Assumed |
 | [A702](#a702--charge-each-birth-to-the-first-holder-of-its-first-name-the-charge-rule) | Charge each birth to the first holder of its first name (the charge rule) | scaffold | Assumed |
+| [A703](#a703--names-that-can-start-a-birth-stay-linear-in-the-births-under-three-name-flips) | Names that can start a birth stay linear in the births under three-name flips | premise | Assumed |
+| [A704](#a704--the-laws-own-samples-keep-a-full-knot-as-they-grow) | The law's own samples keep a full knot as they grow | premise | Assumed |
 
 ## Entries
 
@@ -12066,3 +12068,25 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** A rule that keeps the charge bounded where this one does not: on the uniform pair draw two rules chosen after the data and the exact best rule (the referee's max-flow) still rise, slowly. A potential other than Lemma H's might close that draw. The model is not expected to keep this scaffold: it is a device of the proof.
 - **History.**
   - 2026-12-18 · Adopted for HEIGHT-BOUND-20261218-001; upheld by its independent referee.
+
+### A703 · Names that can start a birth stay linear in the births under three-name flips
+
+**Assumed** · 2026-12-18 · premise
+
+- **Statement.** Under three-name flips (with or without the flip menu), cap four and the menus without minimality, at the named draw, the number N_p of available names with a partner stays at least a fixed multiple of the number of births as size grows.
+- **Why.** Measured: N_p/n stays at 5.0 to 5.9 with exponent within 0.002 of 1 to 25,600 births on the main arms (0.006 on the scaffolds); a margin of about 2.9n over the names closed. No proof from the menu alone exists: a legal history keeps only 18 names with a partner after any number of births.
+- **Rests on it.** The closure of those arms as size grows in [the height bound](../research/HEIGHT-BOUND-20261218-001/finding.md).
+- **Challenge.** A measured fall at larger sizes; the witness draws already decline slowly (exponent 0.994). A proof needs a bound on the largest class's two-holder names, an urn-type question.
+- **History.**
+  - 2026-12-18 · Recorded at HEIGHT-BOUND-20261218-001's close.
+
+### A704 · The law's own samples keep a full knot as they grow
+
+**Assumed** · 2026-12-18 · premise
+
+- **Statement.** Under the law's rule W0 with a third holder, the law's menu has a knot with all its names available at every state from early births on, so every available name has a partner and the charge bound holds.
+- **Why.** On THIRD-KNOT's 16 samples, extended exactly to 25,600 births, every state from birth 16 on has two full knots (repeated by the referee with its own random calls).
+- **Rests on it.** The closure of the law's menu under W0 as size grows in [the height bound](../research/HEIGHT-BOUND-20261218-001/finding.md).
+- **Challenge.** A reachable state without a full knot after the first births, or a proof that one always remains.
+- **History.**
+  - 2026-12-18 · Recorded at HEIGHT-BOUND-20261218-001's close.

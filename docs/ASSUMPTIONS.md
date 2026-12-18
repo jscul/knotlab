@@ -754,6 +754,9 @@ evidence: results and their status come from the records each entry links.
 | [A696](#a696--let-two-names-meet-through-a-third-names-flip-three-name-flips) | Let two names meet through a third name's flip (three-name flips) | scaffold | Assumed |
 | [A697](#a697--read-the-shape-of-growth-by-the-slope-of-its-increments-and-by-its-ends) | Read the shape of growth by the slope of its increments and by its ends | scaffold | Assumed |
 | [A698](#a698--prepare-four-intact-receivers-by-a-supplied-schedule-in-two-orders-matched-by-birth-rank) | Prepare four intact receivers by a supplied schedule in two orders, matched by birth rank | scaffold | Assumed |
+| [A699](#a699--copy-each-intact-issue-by-the-four-payment-copy-with-its-third-payment-across) | Copy each intact issue by the four-payment copy with its third payment across | scaffold | Assumed |
+| [A700](#a700--read-the-first-receivers-output-before-one-free-draw) | Read the first receiver's output before one free draw | scaffold | Assumed |
+| [A701](#a701--enter-the-turnover-test-through-a-gate-and-readings-registered-before-it-ran) | Enter the turnover test through a gate and readings registered before it ran | scaffold | Assumed |
 
 ## Entries
 
@@ -11983,3 +11986,67 @@ evidence: results and their status come from the records each entry links.
     since the 405 exchanged pairs of payments are independent and commute. The two registered orders have one chance under the
     frozen weighting; other placements of V's doubles have 37/33 or 37/29 times it.
   - 2026-12-16 · Adopted at the freeze.
+
+### A699 · Copy each intact issue by the four-payment copy with its third payment across
+
+**Assumed** · 2026-12-16 · scaffold
+
+- **Statement.** Copy each of U, P, Q, R in that order, as follows. Double the issue on its first two names and on its next two.
+  Pay the first names of the two new issues together (the across choice). Pay the issue's last two names. The fourth birth is
+  the output. The other third payment, a payment inside the first new issue (the within choice), is a control.
+- **Why.** Frozen in the turnover test of FOUR-RECEIVERS-20261216-001, from the
+  [copy record](../research/ANCESTRAL-USE-20261215-001/operation.md), so that all 24 receiving names are spent before any
+  reading.
+- **Rests on it.** Every statement of [turnover](../research/FOUR-RECEIVERS-20261216-001/turnover.md) about the outputs: the ten
+  lists, "U and P never odd together" on the outputs, the refusal of U then P, and the second replacement. Also the
+  [free draw's](../research/FOUR-RECEIVERS-20261216-001/draw.md) 43/5.
+- **Challenge.** The within choice in each copy in turn was run. After it, in U's or P's copy, U and P can be odd together; in
+  U's, Q's or R's copy U, Q and R can be odd together. The totals over each issue's descendants keep the six lists in every
+  case. Untried: other internal schedules, and a copy onto two issues (the coordinator's scratch bench, not a study). The
+  future: a copy chosen by growth, not supplied.
+- **History.**
+  - 2026-12-18 · FOUR-RECEIVERS-20261216-001 closed ([decision](../research/FOUR-RECEIVERS-20261216-001/decision.md)). The
+    outputs' restriction is about the copy; the descendants' totals are about the law (Lemma 3, Theorem 5, independent check).
+  - 2026-12-16 · Adopted at the freeze.
+
+### A700 · Read the first receiver's output before one free draw
+
+**Assumed** · 2026-12-16 · scaffold
+
+- **Statement.** After the copy, read U's output odd by the four-payment reader, by prescription. Then draw one payment under the
+  frozen weighting. It designates X when both its names lie in X's output, for X among P, Q, R, and the common prescription then
+  finishes the reader on the designated output. A second reading draws at the collected cut, before any reading.
+- **Why.** Registered before the run in the revision of the turnover test's entrance note, as the reading of "the first free
+  payment within a whole cut".
+- **Rests on it.** [Free draw](../research/FOUR-RECEIVERS-20261216-001/draw.md): P's output is designated with 1/68, against
+  5/2924 for Q's or R's.
+- **Challenge.** With no reading, each output is designated with 5/5684 (independent check). Reading P's output instead sets U's
+  output apart in the same parts (computed; the draw after it was not run). A weighting uniform over legal pairs keeps the three
+  designations equal (argued, not run). The future: let the reading itself be drawn.
+- **History.**
+  - 2026-12-18 · FOUR-RECEIVERS-20261216-001 closed ([decision](../research/FOUR-RECEIVERS-20261216-001/decision.md)). At the
+    collected cut the draw is blind (15/3772 each).
+  - 2026-12-16 · Adopted before the run.
+
+### A701 · Enter the turnover test through a gate and readings registered before it ran
+
+**Assumed** · 2026-12-16 · scaffold
+
+- **Statement.**
+  - Start the turnover only if the first test's independent check upholds the six lists.
+  - Report one history and run the second as a check of the code.
+  - Read "the outputs allow a list" over all settings of the other names.
+  - Where the revision of the entrance note, written before any payment, differs from its first layer, take the revision.
+  - Read "by counting" as the ordinary rule given the actual parts, and "by the surviving companions" as whether they alone
+    decide the refusal.
+  - Read "a path that avoids these output groups" as one payment between companions of two issues.
+- **Why.** Set by the coordinator after the first test found that the two registered histories are one set of payments in two
+  orders, and after the advisor's answer on the entrance note.
+- **Rests on it.** Every verdict of [turnover](../research/FOUR-RECEIVERS-20261216-001/turnover.md) and
+  [free draw](../research/FOUR-RECEIVERS-20261216-001/draw.md).
+- **Challenge.** The other readings considered are listed in turnover's "The alternative explanations the frozen test names",
+  and none changes a verdict there. The second history was run as a renaming check, and every compared number agrees with P and
+  Q exchanged. The independent check narrowed four sentences of the revision (C2 to C5).
+- **History.**
+  - 2026-12-18 · FOUR-RECEIVERS-20261216-001 closed ([decision](../research/FOUR-RECEIVERS-20261216-001/decision.md)).
+  - 2026-12-16 · Adopted before the run.

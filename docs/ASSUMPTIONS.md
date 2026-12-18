@@ -747,6 +747,7 @@ evidence: results and their status come from the records each entry links.
 | [A689](#a689--let-two-names-meet-when-flipping-both-keeps-the-table-the-flip-menu) | Let two names meet when flipping both keeps the table (the flip menu) | scaffold | Assumed |
 | [A690](#a690--a-name-stays-available-until-a-third-knot-takes-it) | A name stays available until a third knot takes it | scaffold | Assumed |
 | [A691](#a691--the-odd-rule-in-place-of-the-laws-rule-for-the-flip-menu) | The odd rule in place of the law's rule for the flip menu | scaffold | Assumed |
+| [A692](#a692--draw-a-name-with-a-partner-then-a-partner-the-named-draw) | Draw a name with a partner, then a partner (the named draw) | scaffold | Assumed |
 
 ## Entries
 
@@ -11886,3 +11887,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** The independent referee proved that of the 88 count rules on eight names that pass the knot test only the odd and even rules give a nonempty flip menu at the seed, and the even rule gives the odd rule's menu on every state tested; rules that are not count rules on eight names (knots of another size, rules that tell names apart) are untested.
 - **History.**
   - 2026-12-18 · Adopted for FLIP-MENU-20261218-001; widened by its referee to every count rule on eight names.
+
+### A692 · Draw a name with a partner, then a partner (the named draw)
+
+**Assumed** · 2026-12-18 · scaffold
+
+- **Statement.** Growth under a menu picks its next birth by drawing one name uniformly among the available names that have at least one partner on the menu, then a partner uniformly among that name's partners; the blind draw does the same with every pair of available names allowed.
+- **Why.** Adopted for THIRD-KNOT-20261218-001 and kept for FLIP-MENU-20261218-001 and THREE-FLIP-20261218-001 as the plainest draw that reads only the menu and needs no weight; nothing chooses beyond the menu and two uniform picks.
+- **Rests on it.** The growth arms of [the third holder](../research/THIRD-KNOT-20261218-001/finding.md) (named equals blind once the menu is complete), [the flip menu](../research/FLIP-MENU-20261218-001/finding.md) (any draw on that menu gives the same result, proved) and the three-name flips study.
+- **Challenge.** Draw a pair uniformly among allowed pairs instead (THREE-FLIP's pair draw: no fixed number of directions on 12 of 16 tapes, one short of its line, and one large group), or weight pairs by a count of the table (bounded, not run; see the correction of 2026-12-18). The model is expected to replace this scaffold if a law supplies its own order of births.
+- **History.**
+  - 2026-12-18 · Recorded at the referee's request for OBSTRUCTION-PAPER-20261218-001; used since THIRD-KNOT without an entry.

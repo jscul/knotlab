@@ -760,6 +760,7 @@ evidence: results and their status come from the records each entry links.
 | [A702](#a702--charge-each-birth-to-the-first-holder-of-its-first-name-the-charge-rule) | Charge each birth to the first holder of its first name (the charge rule) | scaffold | Assumed |
 | [A703](#a703--names-that-can-start-a-birth-stay-linear-in-the-births-under-three-name-flips) | Names that can start a birth stay linear in the births under three-name flips | premise | Assumed |
 | [A704](#a704--the-laws-own-samples-keep-a-full-knot-as-they-grow) | The law's own samples keep a full knot as they grow | premise | Assumed |
+| [A705](#a705--spend-every-name-alive-at-the-choice-by-one-written-rule) | Spend every name alive at the choice by one written rule | scaffold | Assumed |
 
 ## Entries
 
@@ -12090,3 +12091,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** A reachable state without a full knot after the first births, or a proof that one always remains.
 - **History.**
   - 2026-12-18 · Recorded at HEIGHT-BOUND-20261218-001's close.
+
+### A705 · Spend every name alive at the choice by one written rule
+
+**Assumed** · 2026-12-18 · scaffold
+
+- **Statement.** After a drawn payment at the state just after the four-issue transfer, spend all names alive in that part at the choice by one written rule: the across copy of each output, then doubles inside every other group, in a stated order; then read the newest outputs with the four-payment reader.
+- **Why.** Adopted for DRAWN-CHOICE-20261218-001 to ask whether a drawn choice survives complete replacement; the rule is chosen to carry the relation that holds the difference.
+- **Rests on it.** [A choice the law draws outlasts every name that took part in it](../research/DRAWN-CHOICE-20261218-001/decision.md).
+- **Challenge.** With the within copy in the spending the paid verdicts match (prices still differ); the spending order changes nothing; the rule's price differs by a factor of 7,090 between the branches; one further drawn payment of an erasing class makes the branches renamings. Free continuations under the frozen weighting would replace the rule (the next study).
+- **History.**
+  - 2026-12-18 · Adopted for DRAWN-CHOICE-20261218-001; upheld by its independent referee.

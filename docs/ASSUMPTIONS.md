@@ -748,6 +748,9 @@ evidence: results and their status come from the records each entry links.
 | [A690](#a690--a-name-stays-available-until-a-third-knot-takes-it) | A name stays available until a third knot takes it | scaffold | Assumed |
 | [A691](#a691--the-odd-rule-in-place-of-the-laws-rule-for-the-flip-menu) | The odd rule in place of the law's rule for the flip menu | scaffold | Assumed |
 | [A692](#a692--draw-a-name-with-a-partner-then-a-partner-the-named-draw) | Draw a name with a partner, then a partner (the named draw) | scaffold | Assumed |
+| [A693](#a693--read-growths-use-of-joins-by-the-share-of-births-at-one-or-two-steps-the-short-measure) | Read growth's use of joins by the share of births at one or two steps (the short measure) | scaffold | Assumed |
+| [A694](#a694--the-laws-menu-kept-unchanged-when-a-third-holder-is-allowed-l1) | The law's menu kept unchanged when a third holder is allowed (L1) | scaffold | Assumed |
+| [A695](#a695--hank-data-with-three-holders-the-coarse-and-the-fine-reading) | Hank data with three holders: the coarse and the fine reading | reading | Assumed |
 
 ## Entries
 
@@ -11898,3 +11901,36 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Draw a pair uniformly among allowed pairs instead (THREE-FLIP's pair draw: no fixed number of directions on 12 of 16 tapes, one short of its line, and one large group), or weight pairs by a count of the table (bounded, not run; see the correction of 2026-12-18). The model is expected to replace this scaffold if a law supplies its own order of births.
 - **History.**
   - 2026-12-18 · Recorded at the referee's request for OBSTRUCTION-PAPER-20261218-001; used since THIRD-KNOT without an entry.
+
+### A693 · Read growth's use of joins by the share of births at one or two steps (the short measure)
+
+**Assumed** · 2026-12-18 · scaffold
+
+- **Statement.** Whether growth makes use of the joins it reads is measured by the share of births whose two names have holders one or two steps apart in the graph of knots sharing a name with two or more holders ("short", d = 1 or 2), compared tape by tape with the blind draw on 16 tapes, 13 of 16 being the line.
+- **Why.** Adopted for THIRD-KNOT-20261218-001 and kept for FLIP-MENU-20261218-001: a law that grows something like a space should close short cycles more often than a blind draw does.
+- **Rests on it.** The stop tests of [the third holder](../research/THIRD-KNOT-20261218-001/finding.md) and [the flip menu](../research/FLIP-MENU-20261218-001/finding.md).
+- **Challenge.** It is not a test of space: the referee's probe of three-name flips passes it on 16 of 16 tapes while their steps apart grow like a logarithm of size (THREE-FLIP-20261218-001). A study of shape needs the growth of steps apart or ball ratios as well, as THREE-FLIP froze.
+- **History.**
+  - 2026-12-18 · Recorded at the referee's request for OBSTRUCTION-PAPER-20261218-001; used since THIRD-KNOT without an entry.
+
+### A694 · The law's menu kept unchanged when a third holder is allowed (L1)
+
+**Assumed** · 2026-12-18 · scaffold
+
+- **Statement.** With a name kept available until a third knot takes it, two available names may meet when the law's own menu test allows them (L1: some setting of the other available names leaves both words of one exchange pair missing), unchanged from the law at two holders, rather than when the next table is nonempty (L2).
+- **Why.** Adopted for THIRD-KNOT-20261218-001 as the least change: only the holder cap is varied.
+- **Rests on it.** [A name taken by a third knot](../research/THIRD-KNOT-20261218-001/finding.md): the menu soon allows every pair (Lemmas A and B), so growth is blind.
+- **Challenge.** L2 was run too and is complete at all 1,600 grown states; the two differ only on births that spend no name. A legality read from the table in another way (the flip menu, three-name flips) is a different scaffold with its own entry.
+- **History.**
+  - 2026-12-18 · Recorded at the referee's request for OBSTRUCTION-PAPER-20261218-001; used by THIRD-KNOT without an entry.
+
+### A695 · Hank data with three holders: the coarse and the fine reading
+
+**Assumed** · 2026-12-18 · reading
+
+- **Statement.** With a third holder per name, "the same labelled hank data" is read in one of two ways: coarse (THIRD-KNOT's reading: each knot's available names and, per hank, which knots it holds and how many places each has there) or fine (the referee's reading: each spent name that splits a hank also records its holders).
+- **Why.** Adopted for THIRD-KNOT-20261218-001 to ask whether the table sees more than the hank data; the fine reading was added by its referee.
+- **Rests on it.** [A name taken by a third knot](../research/THIRD-KNOT-20261218-001/finding.md): tables separate equal coarse data in all 79 four-birth groups, equal fine data in 5 of 5 (and 748 of 748 at six births).
+- **Challenge.** A still finer reading could leave no separating group; the separation's size depends on the reading, and its existence survives both.
+- **History.**
+  - 2026-12-18 · Recorded at the referee's request for OBSTRUCTION-PAPER-20261218-001.

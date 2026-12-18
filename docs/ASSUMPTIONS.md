@@ -744,6 +744,7 @@ evidence: results and their status come from the records each entry links.
 | [A686](#a686--compare-tables-of-different-rules-name-for-name) | Compare tables of different rules name for name | scaffold | Assumed |
 | [A687](#a687--read-the-rough-weaves-selvage-as-a-walk-with-a-drift-set-by-its-length-alone) | Read the rough weave's selvage as a walk with a drift set by its length alone | scaffold | Under challenge |
 | [A688](#a688--call-a-maximal-cycle-group-of-knots-a-hank) | Call a maximal cycle group of knots a hank | reading | Assumed |
+| [A689](#a689--let-two-names-meet-when-flipping-both-keeps-the-table-the-flip-menu) | Let two names meet when flipping both keeps the table (the flip menu) | scaffold | Assumed |
 
 ## Entries
 
@@ -11850,3 +11851,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** John may choose another word; the earlier records keep their words, read through the glossary's "One word, one meaning" table.
 - **History.**
   - 2026-12-18 · Adopted.
+
+### A689 · Let two names meet when flipping both keeps the table (the flip menu)
+
+**Assumed** · 2026-12-18 · scaffold
+
+- **Statement.** In place of the law's menu, two available names x and y may meet when flipping both letters in every word maps the table of missing words onto itself and flipping either alone does not. Under the odd rule this is exactly "equal, nonzero syndromes" (the literature's parity checks over the spent names). The named draw runs on it and spent names stay quantified away.
+- **Why.** Adopted on 2026-12-18 for FLIP-MENU-20261218-001, the advisor's top direction at THIRD-KNOT's close: the law's own menu, an existence reading, allows every pair once a third holder is allowed, so growth reading it is blind; the flip menu is the "for all" reading of the same table, of the same kind as the law's update, and needs no weight.
+- **Rests on it.** [The flip menu reads joins it can never make](../research/FLIP-MENU-20261218-001/finding.md): it reads joins on the law's tables, but from the seed every pair it allows has the same holders (proved), so growth makes only doubled links (0 of 16 tapes gain).
+- **Challenge.** The result is about this scaffold, not the law: under the law's rule W0 the flip menu is empty from the seed. Flips of three names are the next reading of the same kind: in the referee's probe a menu adding them beats the blind draw on 16 of 16 tapes. The model is not expected to keep this scaffold; a law that grows joins would have to make its own menu.
+- **History.**
+  - 2026-12-18 · Adopted for FLIP-MENU-20261218-001; its stop upheld by the independent referee.

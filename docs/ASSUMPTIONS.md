@@ -12013,6 +12013,7 @@ evidence: results and their status come from the records each entry links.
   case. Untried: other internal schedules, and a copy onto two issues (the coordinator's scratch bench, not a study). The
   future: a copy chosen by growth, not supplied.
 - **History.**
+  - 2026-12-18 · [DRAWN-CHOICE-20261218-001](../research/DRAWN-CHOICE-20261218-001/decision.md): the transfer's across copy is needed for a drawn choice to leave a paid difference after complete replacement; with the within copy before the choice the paid verdicts match (prices, tables and a chance naming nothing still differ).
   - 2026-12-18 · FOUR-RECEIVERS-20261216-001 closed ([decision](../research/FOUR-RECEIVERS-20261216-001/decision.md)). The
     outputs' restriction is about the copy; the descendants' totals are about the law (Lemma 3, Theorem 5, independent check).
   - 2026-12-16 · Adopted at the freeze.

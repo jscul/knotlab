@@ -1,0 +1,98 @@
+{
+ "F1 seed set fails the registered grade": "held",
+ "F2 grown pair passes all seven cells": "held",
+ "F3 grown minus seed at 16M 64->128: median >= 0.3, interval above 0": "held",
+ "F3b stop rule verdict is SEPARATION": "held",
+ "F4 grown 16M median above 4M median at 16, 32, 64": "held",
+ "F5 grown 256->512 at 16M below 5/3": "held",
+ "F5' grown 128->256 at 16M below 5/3": "failed",
+ "F6 roots with 2r/shell < 0.05 read median >= 2.2 at 32->64 (pooled)": "held",
+ "F7 birth epoch after x improves held-out median absolute error by < 0.1 (32 and 64)": "held",
+ "F8 seed residual from the x curve within +-0.25 at 64->128": "failed",
+ "F9 seed 512->1024 and 1024->2048 exceed 64->128 by >= 0.3": "failed",
+ "F10 seed mean minus median at 64->128 >= 0.3": "failed",
+ "F11 drop 32->64 minus 64->128 rises with 1/shell (Spearman > 0.3)": "failed",
+ "F12 1/E[C/L | L >= 1024] in [3.747, 3.751] at each weight": "held",
+ "F13 the three contrasts have the same sign at 3.747 and 3.749": "held",
+ "P5 epoch medians rise with epoch (Spearman >= 0.5 at 16, 32, 64)": "failed",
+ "P6 reading rises with log selvage at birth (Spearman > 0.2 at 16, 32, 64)": "held",
+ "P9 compensator drift 3.747 > 3.748 > 3.749 and positive at 3.747": "held",
+ "A1 attribution at 64->128 (predicted SELVAGE)": "UNRESOLVED",
+ "N1 nominated threshold epoch: younger pass and older fail": "not available (no discovery nomination)",
+ "_values": {
+  "F12_inverse_rho": [
+   3.7477146340732674,
+   3.747348508876381,
+   3.747228820814707
+  ],
+  "P5_spearman": [
+   0.8571428571428571,
+   0.6785714285714286,
+   0.39285714285714285
+  ],
+  "P9_compensator_medians": [
+   0.00023734298310779112,
+   0.00017589570043491376,
+   9.490744053713973e-05
+  ],
+  "F7_improvement": {
+   "16": 0.006089123030793342,
+   "32": 0.007765823798732585,
+   "64": 0.0247708994432993
+  },
+  "F8_seed_residual": {
+   "n": 144,
+   "median": 0.38544380515474946,
+   "range": [
+    -0.9307075723533144,
+    2.997874283214755
+   ],
+   "ci": [
+    0.15679386218488234,
+    0.5512448811318547
+   ],
+   "order": 60,
+   "coverage": 0.9631477354771626,
+   "verdict": "SEPARATED"
+  },
+  "F9": [
+   1.3897690120904465,
+   1.3409155345857133,
+   1.2698841038547763
+  ],
+  "F10_mean_median": [
+   1.6044021736604,
+   1.3897690120904465
+  ],
+  "F11": {
+   "n": 10206,
+   "spearman": -0.1535922637334602
+  },
+  "F13_signs": {
+   "3747": [
+    true,
+    false,
+    true
+   ],
+   "3749": [
+    true,
+    false,
+    true
+   ]
+  },
+  "F4": [
+   [
+    2.384042354697052,
+    2.458717696032987
+   ],
+   [
+    2.20449465108521,
+    2.3553054926966954
+   ],
+   [
+    1.965812377042423,
+    2.19772782545886
+   ]
+  ]
+ }
+}

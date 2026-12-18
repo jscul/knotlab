@@ -743,6 +743,7 @@ evidence: results and their status come from the records each entry links.
 | [A685](#a685--test-other-rules-on-the-laws-own-wirings) | Test other rules on the law's own wirings | scaffold | Assumed |
 | [A686](#a686--compare-tables-of-different-rules-name-for-name) | Compare tables of different rules name for name | scaffold | Assumed |
 | [A687](#a687--read-the-rough-weaves-selvage-as-a-walk-with-a-drift-set-by-its-length-alone) | Read the rough weave's selvage as a walk with a drift set by its length alone | scaffold | Under challenge |
+| [A688](#a688--call-a-maximal-cycle-group-of-knots-a-hank) | Call a maximal cycle group of knots a hank | reading | Assumed |
 
 ## Entries
 
@@ -11838,3 +11839,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** The drift also depends on the number of closes C (variance of C given L about 0.18L), the walk returns to short selvages more often than a walk set by L alone predicts, and the frozen test found the seed's heights not explained by L alone. A model with C as a second coordinate is the next reading.
 - **History.**
   - 2026-12-18 · Adopted and put under challenge by its own frozen verdict ("not L alone"), upheld by the referee.
+
+### A688 · Call a maximal cycle group of knots a hank
+
+**Assumed** · 2026-12-18 · reading
+
+- **Statement.** Graph theory's block of a history's knots (a largest set of spent names any two of which lie on one cycle of knots) is called a hank, and the parity table where its branches meet the hank table; "block" keeps lesson 4.8's sense and "junction" keeps its one sense, a knot of a growing structure.
+- **Why.** Adopted on 2026-12-18 on the advisor's proposal (Opus 5.5 at max effort, standing in for Fable 5.2) and the coordinator's instruction to adopt it as a challengeable choice rather than wait: the records since BEYOND-EIGHT used "block" in graph theory's sense against the glossary's, and SHARING-LINKS and JUNCTION-ORDER used "junction" for the hank table against its one sense. "Link block", "cycle class" and "unsplit set" were rejected (the guide's link, homology, no noun).
+- **Rests on it.** The glossary entry "Hank; hank table"; the LAW-NOTE draft ([decision](../research/LAW-NOTE-20261218-001/decision.md)); later records.
+- **Challenge.** John may choose another word; the earlier records keep their words, read through the glossary's "One word, one meaning" table.
+- **History.**
+  - 2026-12-18 · Adopted.

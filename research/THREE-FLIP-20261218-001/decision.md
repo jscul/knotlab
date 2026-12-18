@@ -65,3 +65,10 @@ Posted to John in the project thread, 2026-12-18 13:12 UTC:
 > **Goals:** G1 checkpoints for both studies.
 > **Assumptions:** six new scaffold entries: three-name flips, the shape reading, and four the paper's referee found unregistered (the draw, the short-cycle measure, the law's menu at three holders, the hank-data reading).
 > **Scaffolds:** "no four or fewer directions" holds under every scaffold varied (draw, cap, minimality, rule), so it is about the model. "Ends undecided" depends on the draw and the cap.
+
+## Correction: BOND-WIDTH's rule
+
+BOND-WIDTH-20261211-001's height and ball results are for six- or eight-place knots that allow odd totals and both
+constant words (the law's kind of rule), at two holders, under uniform first names with uniform partners and under
+uniform legal pairs (its `balls/proof.md` line 3, `decision.md` line 9), not for the odd rule. Records here that cite it
+as "the odd rules" are read with this rule; no result rests on it. Logged as Not a block in `docs/CORRECTIONS.md`.

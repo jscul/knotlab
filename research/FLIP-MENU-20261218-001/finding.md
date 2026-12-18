@@ -375,10 +375,3 @@ What it said about T, and my checks against the records:
 - **FOUR-RECEIVERS-20261216-001 has no decision record:** checked, it has `turnover.md` but no `decision.md`.
 - Its hand estimate that births spread across all ages of knots (so steps to the seed stay of order the logarithm) is not
   checked.
-
-## Correction after the paper draft
-
-"Weighting pairs by counts gives nearly the same weight to every pair" and "draws weighted by counts" among the readings
-closed (above) are narrowed: counts of joint states are within 33/32, but counts of missing words spread by up to about
-1.6 at four births (THIRD-KNOT's `referee-R1/out/press.txt`), and no growth weighted by counts was run, so that reading is
-bounded at the states sampled, not closed. Logged as a Narrowing in `docs/CORRECTIONS.md`.

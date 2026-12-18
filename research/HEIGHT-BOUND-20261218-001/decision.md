@@ -76,3 +76,10 @@ Posted to John in the project thread, 2026-12-18 15:22 UTC:
 > **Goals:** checkpoints for G1 (obstruction learned) and for G18 and G2, since the lemma holds for any growth law with these holders.
 > **Assumptions:** three new entries: how births are charged (a scaffold), the count staying linear for three-name flips, and the law's samples keeping a knot with all its names available.
 > **Scaffolds:** the charge rule was varied on the pair draw, down to the best possible rule; the draw (six kinds) and the cap (three and four) were varied. The bound is about the model for every draw but the uniform pair draw.
+
+## Correction: BOND-WIDTH's rule
+
+BOND-WIDTH-20261211-001's height and ball results are for six- or eight-place knots that allow odd totals and both
+constant words (the law's kind of rule), at two holders, under uniform first names with uniform partners and under
+uniform legal pairs (its `balls/proof.md` line 3, `decision.md` line 9), not for the odd rule. Records here that cite it
+as "the odd rules" are read with this rule; no result rests on it. Logged as Not a block in `docs/CORRECTIONS.md`.

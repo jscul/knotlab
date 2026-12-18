@@ -61,3 +61,12 @@ Posted to John in the project thread, 2026-12-18 09:55 UTC:
 > **Goals:** G1 checkpoint (obstruction learned, narrowed).
 > **Assumptions:** three new scaffold entries: the flip menu, the odd rule, and the cap of three holders (the third-holder study used it without an entry).
 > **Scaffolds:** the flip menu decides the result, so the result is about that menu, not the law (under the law's own rule the menu is empty). The cap of holders was varied: at two every pair is allowed; at four the runs give the same result, and the referee checked the lemma at caps three to six. Every other count rule gives an empty menu, and the choice of draw doesn't matter (proved).
+
+## Correction after the paper draft
+
+(Moved here from `finding.md`, which its closed proof manifest binds by hash; the finding is restored to its bound text.)
+
+"Weighting pairs by counts gives nearly the same weight to every pair" and "draws weighted by counts" among the readings
+closed (in the finding) are narrowed: counts of joint states are within 33/32, but counts of missing words spread by up to about
+1.6 at four births (THIRD-KNOT's `referee-R1/out/press.txt`), and no growth weighted by counts was run, so that reading is
+bounded at the states sampled, not closed. Logged as a Narrowing in `docs/CORRECTIONS.md`.

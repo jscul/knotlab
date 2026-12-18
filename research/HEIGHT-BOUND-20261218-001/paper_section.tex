@@ -1,0 +1,138 @@
+% HEIGHT-BOUND-20261218-001: a fragment for section 7 of what_growth_reads.tex, to follow Lemma 7.1 and its computed
+% paragraph, using that file's macros (\sub, \claim, \code, \source, \qedsym) and its enumitem setup. Numbering assumes
+% section 7; placed in section 8 it becomes 8.1-8.4. The orchestrator inserts it and revises the abstract, the first-page
+% table ("Logarithmic; no D <= 4; ends open") and section 8 to match; the paper itself is not edited here. Every number
+% is from research/HEIGHT-BOUND-20261218-001/finding.md or, where marked, its referee's report (referee-R1/report.md);
+% none is computed by replay.py. Revised after the referee (R1): its five narrowings are taken in.
+
+\sub{As the size grows: a bound on holder steps}
+The increments above exclude four or fewer directions at the sizes reached, and no more. One argument reaches beyond
+them, as the size grows without bound and almost surely: BOND-WIDTH-20261211-001 bounded the holder steps of growth with
+two holders by charging each birth to one earlier knot
+(\source{BOND-WIDTH-20261211-001/balls/proof.md}{\code{balls/proof.md}}, ``Paying for the height of a prefix'').
+HEIGHT-BOUND-20261218-001 (not yet public, refereed with no Block) states it for every menu and process of this paper
+and checks its one hypothesis arm by arm. It settles nothing at a fixed size, since its constants are random, and it
+speaks of holder steps only: bond distance at three holders is not compared.
+
+Charge birth $n+1$ to a knot $\pi_{n+1}$ that held one of its two names before the birth, by any rule that depends on
+the history, the pair drawn and independent randomness. Here $\pi_{n+1}$ is the first holder of the first name; for a
+process that draws a pair, it is the first holder of a uniformly random end. Knot $n+1$ and $\pi_{n+1}$ then hold a
+common name in every later state, so they stay one holder step apart. Set $h(0)=0$ and $h(n+1)=h(\pi_{n+1})+1$, the
+depth in the charge tree, and let $h^*_n=\max_{v\le n}h(v)$ be the largest depth (the literature's height of a tree).
+Let $p_n(v)$ be the chance, given the first $n$ births, that birth $n+1$ is charged to $v$, and $C_n=(n+1)\max_vp_n(v)$.
+Every knot $v$ is within $h(v)$ holder steps of the seed.
+
+\claim{Lemma 7.2 (a bound on depth in the charge tree).} Take any menu, process and cap, and fix $\theta>1$. Let
+$S_n=\sum_{v\le n}\theta^{h(v)}$ and $R_n=(n+1)\sum_vp_n(v)\theta^{h(v)}/S_n$, so that $R_n\le C_n\le n+1$. Then
+$Z_n=S_n/\prod_{j<n}(1+\theta R_j/(j+1))$ is a nonnegative martingale with $Z_0=1$, and almost surely, for every $n$,
+\[
+ h^*_n\ \le\ \log_\theta \sup_m Z_m\ +\ \frac{\theta}{\ln\theta}\sum_{j<n}\frac{R_j}{j+1}.
+\]
+If $C_j\le C$ from some birth on, then almost surely $h^*_n\le eC\ln n+K$, with $K$ a random constant, and each birth at
+which the bound fails adds at most $\ln(1+e)$ to $K$. If $\sum_{j<n}C_j/(j+1)$ grows more slowly than every power of
+$n$, so does $h^*_n$.
+
+\emph{Proof.} Birth $n+1$ adds $\theta^{h(\pi_{n+1})+1}$ to $S$, so
+$\mathbb E[S_{n+1}\mid\mathcal F_n]=S_n(1+\theta R_n/(n+1))$. The normalizer up to $j=n$ is known after $n$ births, so
+$Z_n$ is a martingale; it is integrable because $h(v)\le v$. A nonnegative martingale converges almost surely, so its
+supremum is finite. Then $\theta^{h^*_n}\le S_n$ and $\ln(1+u)\le u$, and $\theta=e$ minimizes
+$\theta/\ln\theta$.\qedsym
+
+This normalized form is the standard device for the largest depth of random trees. At $C=1$, uniform attachment, it
+gives $e\ln n$, the asymptotic largest depth of the literature's random recursive tree; for larger $C$ the constant $eC$
+is only an upper bound. Compared with BOND-WIDTH's version, which used a stopping time, Markov's inequality and a
+discount for exceptional births, the hypothesis may hold only from a random birth on or fail at a few births.
+
+\claim{Corollary 7.3 (no fixed number of directions, as the size grows).} On the event that $h^*_n$ grows more slowly
+than every power of $n$, for every knot $u$ and every $D$ and $A$, more than $Ar^D$ knots lie within $r$ holder steps of
+$u$, for all large $r$. With bounded $C$ the count grows exponentially in $r$, up to a random factor.
+
+\emph{Proof.} The first $n+1$ knots lie within $h(u)+h^*_n$ holder steps of $u$, and later knots only shorten holder
+steps. So a bound $Ar^D$ for arbitrarily large $r$ would force $h^*_n\ge(n/A)^{1/D}-h(u)$ along a sequence of
+$n$.\qedsym
+
+A knot has at most $8(\kappa-1)$ neighbours at cap $\kappa$, so with bounded charge the largest number of holder steps
+from the seed is of the order of $\ln n$. A fixed number of directions needs the opposite: by Lemma 7.2,
+$\sum_{j<n}R_j/(j+1)$ must grow like a power of $n$, so the charge must favour the deepest knots. Eden growth on the
+literature's drawn grids is one way to do so, with its births on a front of a vanishing share of sites (an intuition, not
+a consequence of the lemma). Charged to the site each new site was reached from, it has $C_n$ rising with exponents
+$0.47$, $0.29$, $0.18$, $0.11$, $0.07$ and $0.03$ (for $\mathbb Z^D$, $D=2,3,4,5,6,8$) between 400 and 25{,}600 sites.
+Unlike the increments, this rise still shows on $\mathbb Z^8$.
+
+\claim{Proposition 7.4 (the charge, process by process).} At cap $\kappa$ the spent names number at most $2n/(\kappa-1)$,
+so there are $L\ge8+6n-2n/(\kappa-1)$ available names ($L\ge5n+8$ at cap three). Each knot is the first holder of at most
+eight of them. Let $N_p$ be the names with a partner.
+\begin{itemize}[leftmargin=1.25em,itemsep=1pt]
+\item The named process and the process weighted by witnesses (its first stage is the same): $C_n\le8(n+1)/N_p$.
+\item The blind process: $C_n\le8(n+1)/L<8/5$ at cap three.
+\item Weights within a factor $\rho$ over all pairs of available names, charged at a uniformly random end:
+$C_n\le8\rho(n+1)/L$. Joint-state counts have $\rho=33/32$ at every state (Proposition 3.5). Missing-word counts have
+$\rho=(1-a)/(1-2a)$ wherever the allowed share $a$ is below $1/2$ (Proposition 5.6, with Lemma 5.7 bounding $a$).
+\item The uniform draw over the $M$ allowed pairs, charged at a uniformly random end, has
+$p_n(v)=\sum_x\deg x/(2M)$, summed over the available names $x$ first held by $v$. No count of names bounds it.
+\end{itemize}
+
+\claim{Proposition 7.5 (names with a partner).}
+(i) On the flip menu's own histories under $O$, at any cap of three or more, $N_p=L$.
+(ii) Under ``$F$ or $F_3$'', $N_p\ge3n+7-Z_n$, with $Z_n$ the available names of syndrome 0. Yet for arbitrarily
+large $n$ there is a legal history of $n$ births, under ``$F$ or $F_3$'' and under $F_3$ with $F$ where $F_3$ is empty (TF), that ends
+with $Z_n=5n-10$ and $N_p=18$.
+(iii) Under the law's menu with the odd rule, at any cap, $N_p\ge L-2$.
+(iv) Under the law's menu with $W_0$, at any cap of three or more, $N_p=L$ at every state with a full knot and $L\ge10$.
+
+\emph{Proof.} (i) By the invariants I1 and I2 of Theorem 6.3, a legal pair is two own names of one knot or a taken
+pair. So every knot keeps an even number of own names, and every available name has a partner.
+(ii) Two own names of one knot have the same holders, hence the same syndrome, and they meet under $F$ unless that
+syndrome is 0. There are at least $4n+8$ own names (six made and at most two taken per birth), and at most $n+1$ knots
+have exactly one. The histories were found by the advisor and checked with THREE-FLIP's engine, and independently by
+the referee, at up to 2{,}005 births. Each runs as follows: one birth under $F$; flips of three names that move one name
+held twice around three classes; a flip that closes one class and merges the other two; then one birth under $F$ and
+two flips that close the merged class. Both births under $F$ fall where $F_3$ is empty.
+(iii) Proposition 5.4: with two or more checks the menu is complete; with one, the names fall into two parts within
+which every pair may meet.
+(iv) The first clause of Lemma 5.2, which needs no history: the full knot's eight names meet one another, and so do the
+other $L-8\ge2$.\qedsym
+
+So Lemma 7.2 holds with $C<2$, at every state, for the flip menu, the blind process, the law's menu under the odd rule
+and joint-state weights. Under the law's rule it holds wherever a full knot exists, and for missing-word weights
+wherever $a<1/2$. For flips of three names, by (ii), it rests on the process's weighting and cannot be read from the
+menu.
+
+\textbf{Computed} (HEIGHT-BOUND and its referee, on THREE-FLIP's samples replayed through two independent engines; not
+replayed by \code{replay.py}). The constants are read at 13 checkpoints per sample, not at every birth.
+\begin{itemize}[leftmargin=1.25em,itemsep=1pt]
+\item \emph{Names with a partner.} On 16 samples per arm, $N_p/n$ is 5.50 (FT) and 5.46 (TF) at 25{,}600 births, and
+5.0 to 5.9 on every scaffold to 6{,}400. Its exponent from 400 births on (16-sample mean) is within $0.002$ of 1 on FT, TF
+and cap four. $C_n$ stays between 1.07 and 1.42 on every arm that picks a name first. Under the draw weighted by
+witnesses $N_p$ is nearly linear with a slow measured decline: its exponent is $0.994$ $[0.992,0.997]$ (16-sample mean
+$\pm$ two standard errors), the names of syndrome 0 grow from $0.20n$ to $0.29n$ between 200 and 6{,}400 births, and
+its $C_n$ creeps from 1.12 to 1.14.
+\item \emph{The law's own samples.} THIRD-KNOT's sixteen samples of the law's menu under $W_0$, continued exactly from
+100 to 25{,}600 births, have two full knots at every state from birth 16 on (the referee repeated this with its own
+random calls). There $C_n\le1.08$. Missing-word weights were not grown; on the blind samples, which stand in for them,
+Lemma 5.7 gives $a\le2^{-7367}$ at 25{,}600 births.
+\item \emph{The uniform draw over allowed pairs escapes the bounded form of the hypothesis, under every charge rule.} Charged at a
+uniformly random end, its $C_n$ grows like $n^{0.38}$ on both arms to 25{,}600 births. The least $C_n$ that any charge
+rule can reach, which the referee computed exactly by max-flow, still rises on all 32 samples: from 1.58 to 2.44
+(FT) and from 1.42 to 2.29 (TF) between 400 and 25{,}600 births, with exponents $0.096$ $[0.079,0.114]$ and $0.115$
+$[0.102,0.128]$. So no charge rule keeps $C_n$ bounded there, though the rise is slow enough to be a logarithm, which the last clause of
+Lemma 7.2 would still cover, and then Corollary 7.3 applies. The knot carrying the largest charge was born late; at 1{,}600 and 6{,}400 births the class of its names holds
+7 to 25 names first held by 2 to 9 knots, mostly born after $0.8n$. This draw is the record's equal-slot weighting
+over allowed pairs (A454; the challenge of A692).
+\item \emph{But the pair draw shows no concentration of births.} $R_n$, Lemma 7.2's own weaker quantity, stays between
+0.53 and 1.27 for $\theta$ from 1.5 to 8 (the referee). Its depth in the charge tree and its holder steps from the seed
+(12.9 and 10.6 at 25{,}600) are no larger than under FT and TF, and lie within the range of the other arms (8.0 under the
+blind process, 16.4 under FT). Half of its first-name chance lies on 20 to 25\% of the names at every size measured.
+\item \emph{The direct check.} The largest depth in the charge tree is $2.0\ln n$ to $2.3\ln n$ at the last size on
+every arm (medians over the samples), below $eC\ln n$ where $C$ is bounded. The largest number of holder steps from the
+seed adds a roughly constant amount per doubling, between 0.1 and 2.3 depending on the arm.
+\end{itemize}
+So, as the size grows without bound and almost surely, in holder steps, the menus read from the table admit no fixed
+number of directions (the literature's dimension) under the flip menu, the blind process, the law's menu under the odd
+rule and joint-state weights, where this is proved. The same holds under the law's rule wherever a full knot exists,
+which its samples show from birth 16 on. Under flips of three names (FT, TF) and cap four it holds provided the measured
+linear $N_p$ continues; under the draw weighted by witnesses, provided its slow decline stays slower than every power.
+Missing-word weights were not grown. The uniform draw over allowed pairs is open for the method: no charge rule keeps
+its $C_n$ bounded, yet its $R_n$, depth, holder steps and spread of chance read as on the other arms, so nothing
+measured shows its births concentrating, and it is no lead toward a fixed number of directions. Nothing here is settled
+at a fixed size, and bond distance at three holders is not compared.

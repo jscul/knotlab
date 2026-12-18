@@ -1,0 +1,12 @@
+HEIGHT-BOUND-20261218-001: the run, recorded before it started.
+
+Timed parts (2026-12-18, this host, idle): one FT tape replayed and measured to 25,600 births about 4 to 5 minutes
+(19,200 reached at 126 s); one pair-draw tape regrown to 12,800 in 23 s (to 25,600 estimated 2 to 3 minutes); a
+scaffold tape to 6,400 under 20 s.
+
+Phase 1: regrow the 32 pair-draw tapes (FTpair, TFpair, seeds 1-16) from 6,400 to 25,600 births with THREE-FLIP's
+engine and draws, checking the stored 6,400 births pair for pair.  Estimate 32 x 2.5 min / 12 = about 7 minutes.
+Phase 2: replay and measure 192 tapes: FT, TF, F, blind to 25,600 (stored); FTpair, TFpair to 25,600 (regrown);
+FTw, TFw, FTcap4, TFcap4, FTn, TnF to 6,400 (stored).  Estimate about 400 CPU-minutes, 12 at a time: about 35 minutes.
+Each job under systemd-run --user --scope -p MemoryMax=8G.  Total estimate under an hour; nothing cut.
+Not run: named-draw arms beyond 25,600 (their draws scan every class per birth; hours); pair arms beyond 25,600.

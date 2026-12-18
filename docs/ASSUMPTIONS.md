@@ -761,6 +761,7 @@ evidence: results and their status come from the records each entry links.
 | [A703](#a703--names-that-can-start-a-birth-stay-linear-in-the-births-under-three-name-flips) | Names that can start a birth stay linear in the births under three-name flips | premise | Assumed |
 | [A704](#a704--the-laws-own-samples-keep-a-full-knot-as-they-grow) | The law's own samples keep a full knot as they grow | premise | Assumed |
 | [A705](#a705--spend-every-name-alive-at-the-choice-by-one-written-rule) | Spend every name alive at the choice by one written rule | scaffold | Assumed |
+| [A706](#a706--read-two-drawn-choices-as-combining-when-a-paid-reading-each-leaves-is-refused-after-both-weak-or-a-list-is-removed-only-by-both-strong) | Read two drawn choices as combining when a paid reading each leaves is refused after both (weak), or a list is removed only by both (strong) | reading | Assumed |
 
 ## Entries
 
@@ -12103,3 +12104,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** With the within copy in the spending the paid verdicts match (prices still differ); the spending order changes nothing; the rule's price differs by a factor of 7,090 between the branches; one further drawn payment of an erasing class makes the branches renamings. Free continuations under the frozen weighting would replace the rule (the next study).
 - **History.**
   - 2026-12-18 · Adopted for DRAWN-CHOICE-20261218-001; upheld by its independent referee.
+
+### A706 · Read two drawn choices as combining when a paid reading each leaves is refused after both (weak), or a list is removed only by both (strong)
+
+**Assumed** · 2026-12-18 · reading
+
+- **Statement.** Two drawn payments combine (G19's B509) when a paid reading (a reader, readers in turn, or a single payment) pays after either alone and is refused after both: the weak form, a conjunction through an existing restriction. They combine strongly when the pair removes a sign list that neither removes alone.
+- **Why.** Adopted for DRAWN-COMBINE-20261218-001 as the operational reading of "a new distinction that requires both"; the referee showed that at the hand-written state every joint effect is weak (the table after both is the intersection of the tables after each).
+- **Rests on it.** [Two drawn choices combine inside one part](../research/DRAWN-COMBINE-20261218-001/decision.md).
+- **Challenge.** READ-THE-NEXT-SIX-20261212-001's joint-permission criterion covers the weak form; a reading on the table up to renaming, or a combination that changes a later chance under a named weighting, would be other readings.
+- **History.**
+  - 2026-12-18 · Adopted for DRAWN-COMBINE-20261218-001; upheld by its independent referee.

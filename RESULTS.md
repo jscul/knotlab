@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1383 current results** and 5 superseded ones, from 1042 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1383 current results** and 5 superseded ones, from 1043 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1042 epics with their closures
+- [Epics](#epics): all 1043 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -5332,6 +5332,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-18 | A working-paper draft on what the eight-name law can see (`LAW-NOTE-20261218-001`) | — | [folder](research/LAW-NOTE-20261218-001/) |
 | 2026-12-18 | Is the law's menu a function of its block tree? (`MENU-TREE-20261218-001`) | — | [folder](research/MENU-TREE-20261218-001/) |
 | 2026-12-18 | What can a growth law read? G1 obstruction as one paper (`OBSTRUCTION-PAPER-20261218-001`) | — | [folder](research/OBSTRUCTION-PAPER-20261218-001/) |
+| 2026-12-18 | The G1 paper's second draft, with the height bound (`PAPER-REVISION-20261218-001`) | — | [folder](research/PAPER-REVISION-20261218-001/) |
 | 2026-12-18 | Does the rough weave's selvage walk explain its step balls? (`SELVAGE-WALK-20261218-001`) | — | [folder](research/SELVAGE-WALK-20261218-001/) |
 | 2026-12-18 | Does a name taken by a third knot let growth read inside a hank? (`THIRD-KNOT-20261218-001`) | — | [folder](research/THIRD-KNOT-20261218-001/) |
 | 2026-12-18 | Do three-name flips grow a space or a tree? (`THREE-FLIP-20261218-001`) | — | [folder](research/THREE-FLIP-20261218-001/) |

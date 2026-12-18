@@ -740,6 +740,8 @@ evidence: results and their status come from the records each entry links.
 | [A682](#a682--one-supplied-matrix-per-local-table-for-the-free-fermion-form) | One supplied matrix per local table for the free-fermion form | scaffold | Assumed |
 | [A683](#a683--read-a-junctions-order-from-the-historys-ring) | Read a junction's order from the history's ring | reading | Assumed |
 | [A684](#a684--witness-counts-as-the-laws-own-data) | Witness counts as the law's own data | reading | Assumed |
+| [A685](#a685--test-other-rules-on-the-laws-own-wirings) | Test other rules on the law's own wirings | scaffold | Assumed |
+| [A686](#a686--compare-tables-of-different-rules-name-for-name) | Compare tables of different rules name for name | scaffold | Assumed |
 
 ## Entries
 
@@ -11801,3 +11803,25 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Show that some growth step of the law depends on a witness count (it would make the counts the law's own), or replace the counts by a quantity a payment reads.
 - **History.**
   - 2026-12-17 · Adopted for JUNCTION-ORDER-20261217-001.
+
+### A685 · Test other rules on the law's own wirings
+
+**Assumed** · 2026-12-18 · scaffold
+
+- **Statement.** To ask whether a rule W (allowed counts of ones on eight places) keeps the wiring the law's own rule forgets, the rule is placed on the rule multigraphs the eight-name law itself makes through four payments, with the law's menu generalised unchanged, rather than grown from its own seed under its own draw.
+- **Why.** Adopted on 2026-12-18 for KEEP-LINKS-20261218-001: the question is whether a rule's table can tell apart wirings that the law's table confuses, so the wirings must be the law's. Growth under W is checked along the same histories.
+- **Rests on it.** [No symmetric knot keeps the wiring its law forgets](../research/KEEP-LINKS-20261218-001/scan.md).
+- **Challenge.** Grow each knot rule from its own seed under its own draw and compare the wirings it makes; or test rules whose places carry an order, which this family cannot express. The model is expected to replace this scaffold only if a rule that keeps wiring is found and grown.
+- **History.**
+  - 2026-12-18 · Adopted for KEEP-LINKS-20261218-001.
+
+### A686 · Compare tables of different rules name for name
+
+**Assumed** · 2026-12-18 · scaffold
+
+- **Statement.** Two histories count as the same state under a rule when their missing tables are equal name for name, as the law reads them, not merely equal up to some renaming of knots chosen separately for each rule.
+- **Why.** Adopted on 2026-12-18 after the independent referee of KEEP-LINKS-20261218-001 showed that comparing up to a renaming hides the difference asked about: two histories that differ only by which of two equal knots a later knot joined are the same multigraph up to renaming. The law's futures depend on the table name for name.
+- **Rests on it.** [One-sided knots keep the wiring the law forgets](../research/KEEP-LINKS-20261218-001/scan.md): six knot rules separate, name for name, histories the law's rule merges.
+- **Challenge.** A reading in which names carry no identity beyond their knot would compare up to renaming; under it nothing through 28 names is separated.
+- **History.**
+  - 2026-12-18 · Adopted for KEEP-LINKS-20261218-001 after its referee.

@@ -64,3 +64,17 @@ Posted to John in the project thread, 2026-12-18 21:10 UTC, for MEMORY-LIFETIME-
 > **Goals:** G19 checkpoints for both studies.
 > **Assumptions:** two new reading entries: what counts as two choices combining (weak or strong), and "not fixed" read as "a matching route exists".
 > **Scaffolds:** the strong combination needs no hand-written state (from the seed under free draws). The memory result rests on the hand-written state and copies of the drawn-choice study.
+
+## Correction after the G19 lemma section
+
+Two points of the finding (bound by its proof manifest, so left as written) are narrowed by the G19 paper's lemma section
+and its referee:
+- **`finding.md` 133–136, a birth inside a part of one class.** The rule lists one exception and calls every other case a
+  guard. For a lone class of even size n ≥ 4 with odd total, the rule says guard, but the table is a parity part with the
+  remainder's names free. The study's search treated it as a guard and left the birth out, which could only miss joinings;
+  its labels were computed by names, so no number changes. Narrowing.
+- **`finding.md` 163.** "Missing before for every filling of the payers" should read "for both fillings of the parity the
+  six fixes"; on a state grown from the seed no word is missing for all four fillings. Not a block (wording).
+The advisor's premise at the close ("strong combination needs a live guard", `advisor_close_answer.md`) is narrowed too:
+guards on two parities never give the strong form; it needs a guard on three or more parities. Logged in
+`docs/CORRECTIONS.md`.

@@ -11586,6 +11586,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [Sharp cost](../research/ANCESTRAL-USE-20261215-001/converse.md), [free occurrences](../research/ANCESTRAL-USE-20261215-001/occurrence.md), [actual later permission](../research/ANCESTRAL-USE-20261215-001/prices.md) and [the repeat test](../research/ANCESTRAL-USE-20261215-001/renewal.md). Role selection and recognition of a specified record are ours.
 - **Challenge.** Require the same fixed inputs to be individually pivotal. Replace the designated sequence by any compatible continuation on the whole family. Distinguish a present degree or a price after completion from relative probabilities at the actual choice.
 - **History.**
+  - 2026-12-18 · [Turnover](../research/FOUR-RECEIVERS-20261216-001/turnover.md). The across copy applied to every intact issue of a part composes. The outputs allow the lower set of the joint lists, and the totals over the descendants keep the lists (Theorem 5, proved; independent check). The within choice keeps the totals and frees the output.
   - 2026-12-16 · An independent referee upheld the study with four fixes, none a block ([decision record](../research/ANCESTRAL-USE-20261215-001/decision.md#after-the-referee)). The sharp cost holds inside its theorem's frame and needs enough names left for the three-name minimum; with one fresh name per payment that is two names beyond the marked set. The four-payment procedure is valid on any intact issue, whatever ties it to the rest of the state. A completed run keeps only the settings of the other names at which the issue admitted an odd word, so a second reading on the same copy reads a selected state. After a copy only the issue of the last payment carries the answer; the other intact issues admit an odd word at either entrance.
   - 2026-12-15 · [A general bound](../research/JOINT-FUTURES-20261215-001/transmission.md) excludes inversion on a single intact output irrespective of the number of internal payments.
   - 2026-12-15 · Both one surviving original and full turnover before trial attain the same minimum for six ancestors. Ordinary growth gives unboundedly many ancestors too. Changing the entrance, reversing the order of the two partner choices and including outside draws separate a repeatable response from a continuing organization.
@@ -11740,6 +11741,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [The count and inverse](../research/WHOLE-CHOICES-20261216-001/counts.md) use the original two-payer addition family. For almost-sure termination the draw and divergent sum of reciprocal populations matter.
 - **Challenge.** Withhold h, use a different starting relation or let the population grow fast enough that earlier names may never pay.
 - **History.**
+  - 2026-12-18 · [Minimum two](../research/FOUR-RECEIVERS-20261216-001/minimum.md). For seeds missing the even words outside a proper subspace containing the all-ones word, h = 2 + r, and the count carries over under the same conditions. Agreement at d = h needs no class. Stopping needs two conditions, proved necessary, and on six names the second suffices.
   - 2026-12-16 · [Finite checks](../research/WHOLE-CHOICES-20261216-001/controls.md) include exact balance and both orders of two different issue sizes. Unmatched minima and insufficient service have separate obstructions.
 
 ### A678 · Match the actual parents of an entire released group
@@ -11751,6 +11753,7 @@ evidence: results and their status come from the records each entry links.
 - **Rests on it.** [The two reader controls](../research/WHOLE-CHOICES-20261216-001/prices.md) keep every legal competitor. The three issues exhaust one part. Receiving growth has no old birth marks as extra inputs.
 - **Challenge.** Keep only some members of earlier issues, allow other names in the receiving part or vary its number of issues. Check whether dropping the match on old births alone permits transfer.
 - **History.**
+  - 2026-12-18 · [Four intact issues](../research/FOUR-RECEIVERS-20261216-001/collection.md). A part of four intact issues can hold a restriction not symmetric in the issues. Matched by birth rank the two registered histories differ; matched by lineage they are one (proved: independent payments commute).
   - 2026-12-16 · [Two contrasting restrictions](../research/WHOLE-CHOICES-20261216-001/receivers.md) on three issues have identical menus until the first read is complete. Their earlier origins differ on the known example.
 
 ### A679 · Read separations from the missing table at rank two

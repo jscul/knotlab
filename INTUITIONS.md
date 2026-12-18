@@ -7221,8 +7221,8 @@ that earlier records used in two senses.
   is a cut knot. The hank table is the parity table where a hank's branches
   meet: its bits sum to the hank's number of knots, less one. The literature's
   block (biconnected component); knots and hanks form its block–cut tree. A
-  word adopted with the advisor on 18 December 2026 and recorded as a
-  challengeable assumption (A688).
+  word adopted with the advisor and recorded as a challengeable assumption
+  (A688).
 - **Minimal contact-distance.** The foundation's name for the one touch of a
   complete knot: the smallest relative existence, with no magnitude,
   direction, coordinate or metric (lesson 2.4). The intuition: in a knot, A
@@ -8032,7 +8032,7 @@ that earlier records used in two senses.
   | atom | the knot ¬A ∨ ¬B ∨ c (lesson 1.5) | an end piece of a three-regular contradiction: Fano piece; a closed knot space less a point, grown in place of a line (the learning line's torus or Fano atom): piece |
   | knot | a relation constrained as a whole and free in every part (lesson 2.1) | a knotted rope: classical knot |
   | holder | an earlier knot holding a distinction, as in “holder step” | a later or earlier distinction on a reading in the growth records: the newly introduced distinction, the replaced distinction, or a retained distinction |
-  | junction | a knot of a growing structure, the start's knots included: the growth records' word, kept beside "knot" as a second word for the same things in the growth lessons (lesson 8.1; glossary, "Junction; parent") | the parity table where the branches of a hank meet (SHARING-LINKS and JUNCTION-ORDER, 17 December): hank table |
+  | junction | a knot of a growing structure, the start's knots included: the growth records' word, kept beside "knot" as a second word for the same things in the growth lessons (lesson 8.1; glossary, "Junction; parent") | the parity table where the branches of a hank meet (SHARING-LINKS and JUNCTION-ORDER): hank table |
   | block | lesson 4.8's block of addresses (glossary, "Block; descent; finite-reader state") | graph theory's block of a history's knots (BEYOND-EIGHT and the studies after it): hank |
   | law | a rule put everywhere in a pattern (lesson 4.6) | a regularity the allowed states force: bond |
   | smallest bond | the bond with the fewest distinctions (lesson 4.6) | the knot that excludes the fewest states: weakest bond |
